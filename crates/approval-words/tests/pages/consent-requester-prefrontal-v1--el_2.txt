@@ -1,0 +1,15 @@
+=== replace-phone-list-reply.json/result/records/0 ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Allow "key-guard" in your chats?
+Card question: Until you answer, key-guard isn't used in any chat.
+Target: key-guard
+Module: key-guard
+Program: /Users/zoe/modules/key-guard/bin/key-guard
+Your messages: Can read them and change them before the model sees them
+Tool calls: Can stop a tool call before it runs (all tools)
+If it isn't running: Your messages wait
+Card without an answer: key-guard isn't used in any chat.
+Option: Allow
+Hint: Verify it’s you to approve
+Option: Don't allow

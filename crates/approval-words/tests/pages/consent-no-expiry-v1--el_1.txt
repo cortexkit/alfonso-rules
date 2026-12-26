@@ -1,0 +1,19 @@
+=== execution-reason-phone-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Approved, but it didn’t run: the Fonso’s chat ended first.
+Ended: <at 10000010000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== no-deadline-phone-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now

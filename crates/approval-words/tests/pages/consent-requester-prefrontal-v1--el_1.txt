@@ -1,0 +1,44 @@
+=== core-alias-phone-get-reply.json/result ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Allow "key-guard" in your chats?
+Card question: Until you answer, key-guard isn't used in any chat.
+Target: key-guard
+Module: key-guard
+Program: /Users/zoe/modules/key-guard/bin/key-guard
+Your messages: Can read them and change them before the model sees them
+Tool calls: Can stop a tool call before it runs (only bash)
+If it isn't running: Your messages wait
+Card without an answer: key-guard isn't used in any chat.
+Option: Allow
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== decline-phone-answer-reply.json/result/elicitation ===
+Who: Agent Coordination asks
+Place: On studio
+State: You chose: “Don't allow”
+Ended: <at 11000>
+Card title: Allow "key-guard" in your chats?
+Card question: Until you answer, key-guard isn't used in any chat.
+Target: key-guard
+Module: key-guard
+Program: /Users/zoe/modules/key-guard/bin/key-guard
+Your messages: Can read them and change them before the model sees them
+Tool calls: Can stop a tool call before it runs (only bash)
+If it isn't running: Your messages wait
+
+=== phone-approval-phone-answer-reply.json/result/elicitation ===
+Who: Agent Coordination asks
+Place: On studio
+State: You chose: “Allow”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Allow "key-guard" in your chats?
+Card question: Until you answer, key-guard isn't used in any chat.
+Target: key-guard
+Module: key-guard
+Program: /Users/zoe/modules/key-guard/bin/key-guard
+Your messages: Can read them and change them before the model sees them
+Tool calls: Can stop a tool call before it runs (only bash)
+If it isn't running: Your messages wait

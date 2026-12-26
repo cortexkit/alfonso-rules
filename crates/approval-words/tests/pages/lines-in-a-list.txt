@@ -1,0 +1,587 @@
+=== answer-any-device-v1/desktop-answer-reply.json/result/elicitation ===
+Above: Approval needed
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== basal-flow-install-cards-served-v1.2/agent-new-phone-get.json/result ===
+Above: Automations asks
+Line: Install the flow “sample-queue”?
+Place: On studio
+
+=== basal-flow-install-cards-served-v1.2/flow-secrets-phone-get.json/result ===
+Above: Approval needed
+Line: Install the flow “sample-vault”?
+Place: On studio
+
+=== basal-flow-install-cards-served-v1.2/package-register-phone-get.json/result ===
+Above: Automations asks
+Card's line: Install sample template?
+Place: On studio
+
+=== bot-grants-served-v1/cases.json/cases/0/approve/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Allow this access?
+Place: On studio
+
+=== bot-grants-served-v1/cases.json/cases/0/old_watch/items/1/card ===
+Above: Service Connections asks
+Line: Allow this access?
+Place: On studio
+
+=== bot-grants-served-v1/cases.json/cases/1/approve/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Keep these permissions?
+Place: On studio
+
+=== bot-grants-served-v1/named-cards.json/cases/2/get/reply/result ===
+Above: Credential Vault asks
+Line: Keep these 6 permissions?
+Place: On studio
+
+=== card-check-setting-v1/phone.json/sandbox/tap/answer/reply/result/elicitation ===
+Above: ALF asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== card-check-setting-v1/phone.json/website/tap/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Let ALF browse garden.example?
+Place: On studio
+
+=== config-plan-local-v1.1/local-approve.json/answer/reply/result/elicitation ===
+Above: From studio
+Line: A setting was changed in CortexKit’s files
+Place: On studio
+
+=== config-plan-texts-v1/both-lists.json/operator_reads/0/reply/result/records/0 ===
+Above: From studio
+Line: A setting was changed in CortexKit’s files
+Place: On studio
+
+=== config-plan-waiting-v1/replaced-card.json/first_card_now/reply/result ===
+Above: From studio
+Line: A setting was changed in CortexKit’s files
+Place: On studio
+
+=== consent-card-applies-to-v1/operator-get-reply.json/result ===
+Above: ALF asks
+Card's line: Install Alfonso on every computer in your fleet?
+Place: On every computer
+Asked on: Asked on studio
+
+=== consent-card-no-answer-v1/operator-get-reply.json/result ===
+Above: Automations asks
+Card's line: The flow was disabled after GitHub refused its grant. Check now re-checks the grant; Keep disabled stops background checks.
+Place: On studio
+
+=== consent-card-picks-v2/cases.json/answer_refusals/decline-with-picks/reply/body/result/elicitation ===
+Above: ALF asks
+Card's line: Let Garden Planner use these calendars and chats?
+Place: On studio
+
+=== consent-card-text-v1/flow-install-phone-get.json/result ===
+Above: Agent Coordination asks
+Line: Install the flow “morning-summary”?
+Place: On studio
+
+=== consent-card-text-v1/package-phone-get.json/result ===
+Above: Agent Coordination asks
+Card's line: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Place: On studio
+
+=== consent-no-expiry-v1/execution-reason-phone-get-reply.json/result ===
+Above: Approval needed
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== consent-phone-settled-v1/answer-acknowledged-conflict.json/result/elicitation ===
+Above: Agent Coordination asks
+Card's line: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Place: On studio
+
+=== consent-phone-v1/answer-already-answered.json/result/elicitation ===
+Above: Agent Coordination asks
+Card's line: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Place: On studio
+
+=== consent-phone-v1/browser-get-pending.json/result ===
+Above: ALF asks
+Card's line: Allow reading this documentation page?
+Place: On studio
+
+=== consent-phone-v1/flow-decision-get-pending.json/result ===
+Above: Automations asks
+Card's line: Send this summary to the inbox?
+Place: On studio
+
+=== consent-phone-v1/flow-install-get-pending.json/result ===
+Above: Agent Coordination asks
+Line: Install the flow “morning-summary”?
+Place: On studio
+
+=== consent-requester-astrocyte-card-wait-v1/search-answered-phone-answer-reply.json/result/elicitation ===
+Above: Juniper asks
+Line: Spending limit reached.
+Place: On studio
+
+=== consent-requester-astrocyte-media-v1.3/alfonso-limit-phone-get-reply.json/result ===
+Above: A Fonso asks
+Line: Spending limit reached.
+Place: On studio
+
+=== consent-requester-astrocyte-media-v1.3/allowance-exhausted-phone-answer-reply.json/result/elicitation ===
+Above: Juniper asks
+Line: Estimate: $1.12 · To reserve: $1.68 · Juniper: “one 10-second video”
+Place: On studio
+
+=== consent-requester-astrocyte-media-v1.3/ordinary-limit-only-phone-get-reply.json/result ===
+Above: Juniper asks
+Line: Cost: $1.12 · Juniper: “one 10-second video”
+Place: On studio
+
+=== consent-requester-astrocyte-v1/alfonso-limit-paired-get-reply.json/result ===
+Above: A Fonso asks
+Line: Spending limit reached.
+Place: On studio
+
+=== consent-requester-engram-v1/decline-phone-answer-reply.json/result/elicitation ===
+Above: Backup and Restore asks
+Card's line: Let Laptop use your backups?
+Place: On studio
+
+=== consent-requester-prefrontal-v1/core-alias-phone-get-reply.json/result ===
+Above: Agent Coordination asks
+Card's line: Allow "key-guard" in your chats?
+Place: On studio
+
+=== consent-session-ended-v1/phone-get-reply.json/result ===
+Above: ALF asks
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== consent-sign-in-asked-by-v1/filed.json/apps/local_desktop/get/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-asked-by-v1/no-name.json/apps/local_desktop/get/reply/result ===
+Above: A Fonso asks
+Card's line: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-asked-by-v1/passed-on.json/steps/0/phone_get/reply/result ===
+Above: Birch asks
+Card's line: Birch wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-asked-by-v1/passed-on.json/steps/1/phone_get/reply/result ===
+Above: Service Connections asks
+Card's line: Two Fonsos want to use “Send email”. The Google sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-v1/answered-dont-ask.json/answer/reply/result/elicitation ===
+Above: Service Connections asks
+Card's line: Cedar wants to use “Execute”. The sign-in at Cloudflare doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-v2/change-in-place.json/apps_after/local_desktop/get/reply/result ===
+Above: Service Connections asks
+Card's line: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-sign-in-v2/slack-labelled.json/apps/local_desktop/get/reply/result ===
+Above: Service Connections asks
+Card's line: Cedar wants to post a message. The Slack sign-in doesn't allow it yet.
+Place: On studio
+
+=== consent-watch-pending-v1/live-02-created.json/card ===
+Above: Approval needed
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== danger-option-group-v1/answer-danger-declared.json/reply/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to use TextEdit.
+Place: On studio
+
+=== flow-card-structure-v1/install-phone-get.json/result ===
+Above: Maple asks
+Card's line: Install module self-diagnosis?
+Place: On studio
+
+=== flow-card-structure-v1/update-phone-get.json/result ===
+Above: Maple asks
+Card's line: Update module self-diagnosis to version 3?
+Place: On studio
+
+=== flow-decision-phone-v1/decision-grant-lost-phone-get.json/result ===
+Above: Automations asks
+Card's line: host-flow was disabled after plexus refused its grant at 2026-05-01 00:00 UTC. Check now re-checks the permission. Keep disabled stops checking. If you don't answer, basal keeps checking in the background and changes nothing.
+Place: On studio
+
+=== flow-decision-phone-v1/decision-reconcile-phone-get.json/result ===
+Above: Automations asks
+Card's line: Run 2026-05-01 00:00 UTC of host-flow may not have finished: its call to mock.post was sent and then the connection closed before a reply came.
+Place: On studio
+
+=== flow-decision-phone-v1/decision-reenable-phone-get.json/result ===
+Above: Automations asks
+Card's line: basal disabled host-flow at 2026-05-01 00:00 UTC: it reached its limit of 1 call per 60-second window in 1 window in a row.
+Place: On studio
+
+=== gmail-send-card-served-v2/always-allow-phone-answer-send.json/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Send this email with Gmail?
+Place: On studio
+
+=== gmail-send-card-served-v2/federated-phone-get.json/reply/result ===
+Above: Service Connections asks
+Card's line: “Juniper” says Fonso Sage wants to make changes in Gmail (Send message)
+Place: On studio
+
+=== local-secret-cards-served-v1.3/ssh-passphrase-desktop-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Type the passphrase for /home/alice/.ssh/fake_ed25519 to log in to alice@example.test?
+Place: On studio
+
+=== local-secret-cards-served-v1.3/sudo-typed-desktop-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Type the password for sudo on fake-computer?
+Place: On studio
+
+=== option-presence-v1/phone.json/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Send this email with Gmail?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/1/reply/result/records/0 ===
+Above: Cedar asks
+Card's line: Let Cedar open the orchard notes page in Cedar Browser?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/6/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Let Cedar share your orchard shopping list?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/9/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to change the watering schedule?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/15/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to read the orchard weather log?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/19/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to download the soil report?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/23/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to rename the orchard notes file?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/25/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to export the orchard calendar?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/30/reply/result ===
+Above: Cedar asks
+Card's line: Let Cedar open the spring orchard notes in Cedar Browser?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/35/reply/result ===
+Above: Cedar asks
+Card's line: Let Cedar export the autumn orchard list?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/39/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to keep the orchard dashboard open?
+Place: On studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/41/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to sync orchard settings on all paired computers?
+Place: On every computer
+Asked on: Asked on studio
+
+=== phone-ordinary-cards-v1/consent.json/steps/47/reply/result ===
+Above: Cedar asks
+Card's line: Ring the orchard bell for Cedar?
+Place: On studio
+
+=== phone-ordinary-cards-v1/macos-permission.json/steps/1/reply/result/records/0 ===
+Above: Cedar asks
+Card's line: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Place: On studio
+
+=== phone-ordinary-cards-v1/refusals.json/steps/7/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to open the orchard ledger?
+Place: On studio
+
+=== phone-ordinary-cards-v1/refusals.json/steps/8/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to read 1 path: /example/orchard/ledger.csv
+Place: On studio
+
+=== phone-ordinary-cards-v1/refusals.json/steps/17/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to open the winter orchard ledger?
+Place: On studio
+
+=== phone-ordinary-cards-v1/sandbox-escape.json/steps/1/reply/result ===
+Above: Cedar asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== phone-ordinary-cards-v1/target-id.json/steps/1/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to send the harvest list to the orchard club.
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/1/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to read 1 path: /example/orchard/plan.md
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/5/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to write 1 path: /example/orchard/notes.md
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/9/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to run: ls -la /example/cedar-orchard
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/14/reply/result ===
+Above: One of Cedar’s workers asks
+Card's line: River wants to read 1 path: /example/orchard/seeds.csv
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/22/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Cedar wants to read 1 path: /example/orchard/repeat.md
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/26/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Cedar wants to read 1 path: /example/orchard/withdrawn.md
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/28/reply/result ===
+Above: A quick session asks
+Card's line: A quick session wants to read 1 path: /example/orchard/summary.txt
+Place: On studio
+
+=== phone-ordinary-cards-v1/tool-permission.json/steps/32/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to write 1 path: /example/orchard/irrigation.conf
+Place: On studio
+
+=== sandbox-escape-v1/always.json/always-with-checkbox/reply/result/elicitation ===
+Above: Lark asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== sandbox-escape-v1/cases.json/desktop-get/reply/result ===
+Above: One of Lark’s workers asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== sandbox-escape-worker-title-v1/operator-get.json/reply/result ===
+Above: One of Lark’s workers asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== sealed-text-v1.2/approve-repeat-reply.json/result/elicitation ===
+Above: ALF asks
+Card's line: Only AFT can open the sealed password. It will use it once.
+Place: On studio
+
+=== served-time-v1/phone-consent.json/already_answered/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== served-time-v1/phone-tool-permission.json/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to read 1 path: /example/orchard/inventory.txt
+Place: On studio
+
+=== session-cards-v1/access-answer-lasting-reply.json/result/elicitation ===
+Above: A quick session asks
+Card's line: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Place: On studio
+
+=== session-cards-v1/sandbox-answer-once-reply.json/result/elicitation ===
+Above: A quick session asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== tool-permission-v1.1/access-escalated-phone-get-after-answer-reply.json/result ===
+Above: A worker asks
+Card's line: A Fonso wants to read 1 path: /x/y
+Place: On studio
+
+=== tool-permission-v1.1/access-escalated-phone-get-after-head-deny-reply.json/result ===
+Above: A worker asks
+Card's line: A Fonso wants to read 1 path: /tmp/alternative
+Place: On studio
+
+=== tool-permission-v1.1/named-head-phone-get-reply.json/result ===
+Above: Navigator asks
+Card's line: Navigator wants to read 1 path: /example/notes
+Place: On studio
+
+=== tool-permission-v1.1/operator-app-answer-reply.json/result/elicitation ===
+Above: A Fonso asks
+Card's line: A Fonso wants to run: pwd
+Place: On studio
+
+=== tool-permission-v1.1/phone-get-escalated-reply.json/result ===
+Above: A worker asks
+Card's line: A Fonso wants to read 1 path: /tmp/file
+Place: On studio
+
+=== tool-permission-v1.1/phone-macos-reply.json/result ===
+Above: A Fonso asks
+Card's line: Terminal needs macOS permission to access /protected
+Place: On studio
+
+=== transient-preview-once-v1/decline.json/decline/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Send this email?
+Place: On studio
+
+=== transient-preview-v1/approve-refusals.json/another_cards_challenge/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Create this draft in Mail once?
+Place: On studio
+
+=== windows-paths-v1/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== windows-paths-v1/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to run: wc -l report.txt
+Place: On studio
+
+=== windows-paths-v1/tool-read.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to read 1 path: C:\Users\zoe\report.txt
+Place: On studio
+
+=== windows-paths-v1/tool-write.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to write 2 paths under \\server\share\folder
+Place: On studio
+
+=== grant-card-alternatives-v1/cases.json/answers/0/answer/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Allow this access?
+Place: On studio
+
+=== grant-card-alternatives-v1/cases.json/served/old_reader/watch/items/1/card ===
+Above: Approval needed
+Line: This version of Alfonso can’t read this request.
+Place: On studio
+
+=== grant-card-secrets-v1/cases.json/cases/0/approve/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Allow this access?
+Place: On studio
+
+=== grant-card-secrets-v1/cases.json/cases/0/old_reader/watch/items/1/card ===
+Above: Service Connections asks
+Line: Allow this access?
+Place: On studio
+
+=== grant-card-secrets-v1/cases.json/cases/3/approve/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Sign in to accounts.example.com with the saved login “site-password”?
+Place: On studio
+
+=== flow-install-secrets-v1/phone-get.json/reply/result ===
+Above: Approval needed
+Line: Install the flow “daily-fetch”?
+Place: On studio
+
+=== secret-use-approval-v1/single-phone-get.json/result ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to use a secret
+Place: On studio
+
+=== secret-use-approval-v1/batch-phone-get.json/result ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to use 2 secrets
+Place: On studio
+
+=== vault-access-cards-served-v1/enroll-four-grants-get-reply.json/result ===
+Above: Approval needed
+Line: Add the plugin “sample-four-grants”?
+Place: On studio
+
+=== config-plan-v5/desktop-key-removed-get-reply.json/result ===
+Above: From studio
+Line: A setting was changed in CortexKit’s files
+Place: On studio
+
+=== secret-sign-in-v1/permission-card.json/local-desktop/answers/decline/answer/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Sign in to login.example.test with the saved login “example-login”?
+Place: On studio
+
+=== secret-sign-in-v1/worker-card.json/local-desktop/answers/allow/answer/reply/result/elicitation ===
+Above: A worker asks
+Line: Sign in to login.example.test with the saved login “example-login”?
+Place: On studio
+
+=== secret-hour-v1/main-agent-card.json/local-desktop/answer/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Allow this access?
+Place: On studio
+
+=== secret-hour-v1/worker-card.json/local-desktop/answer/reply/result/elicitation ===
+Above: A worker asks
+Line: One of a Fonso’s workers wants to use a secret
+Place: On studio
+
+=== secret-use-approval-v2/single-phone-get.json/result ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to use a secret
+Place: On studio
+
+=== flow-install-secrets-v2/phone-get.json/reply/result ===
+Above: Approval needed
+Line: Install the flow “daily-fetch”?
+Place: On studio
+
+=== local-secret-cards-served-v1.3/ssh-vault-get-pending.json/result ===
+Above: Approval needed
+Line: Something on studio wants to log in to “127.0.0.1”
+Place: On studio
+
+=== local-secret-cards-served-v1.3/sudo-vault-get-pending.json/result ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to run a command as the administrator
+Place: On studio
+
+=== local-secret-cards-served-v1.3/sudo-vault-worker-get-pending.json/result ===
+Above: Approval needed
+Line: Something on studio wants to run a command as the administrator
+Place: On studio

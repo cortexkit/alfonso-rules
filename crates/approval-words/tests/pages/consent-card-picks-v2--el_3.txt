@@ -1,0 +1,8 @@
+=== cases.json/decline/reply/body/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Decline”
+Ended: <at 1800000000000>
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner

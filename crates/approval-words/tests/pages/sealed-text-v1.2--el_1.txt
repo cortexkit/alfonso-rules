@@ -1,0 +1,33 @@
+=== approve-repeat-reply.json/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Type a one-use sudo password
+Card question: Only AFT can open the sealed password. It will use it once.
+Target: TextEdit
+
+=== decline-reply.json/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Already answered: “Not now”
+Ended: <at 10000>
+Card title: Type a one-use sudo password
+Card question: Only AFT can open the sealed password. It will use it once.
+Target: TextEdit
+
+=== phone-card-reply.json/result ===
+Who: ALF asks
+Place: On studio
+Card title: Type a one-use sudo password
+Card question: Only AFT can open the sealed password. It will use it once.
+Target: TextEdit
+Field: Sudo password
+In the field: Type it here
+Sealed: Sealed on this phone. Only Agent Foundational Toolkit on studio can open it.
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Waits: Type it first.
+Option: Not now

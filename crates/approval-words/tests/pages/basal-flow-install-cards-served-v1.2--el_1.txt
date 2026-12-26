@@ -1,0 +1,21 @@
+=== agent-new-phone-get.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: New flow
+Card question: Install sample queue?
+Target: sample-queue v1
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: Nothing
+Code hash: ab59983d288f184a64cce0c2b423dd765a299fe2c0f251bc2f5496baa6233de6
+Flow: sample-queue
+Version: 1
+Author: Sample Agent (verified)
+What it does: Checks how many jobs are queued once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline

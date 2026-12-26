@@ -1,0 +1,14 @@
+=== alfonso-limit-paired-get-reply.json/result ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Spending limit reached
+Card question: This Alfonso reached its $1.00 daily limit. This needs about $2.00 more. Allow it once?
+Target: Spending Tracker
+Daily limit: $1.00
+Spent today: $0.00
+This needs about: $2.00
+End: Expires in <left until 91400000>
+Card without an answer: The spend stays blocked while it exceeds the limit.
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow

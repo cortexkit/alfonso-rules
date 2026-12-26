@@ -1,0 +1,39 @@
+=== search-answered-phone-answer-reply.json/result/elicitation ===
+Who: Spending Tracker asks
+Place: On studio
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Spending limit reached
+Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+Target: Spending Tracker
+Daily limit: $1.00
+Spent today: $0.00
+This needs about: $2.00
+
+=== search-phone-get-reply.json/result ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Spending limit reached
+Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+Target: Spending Tracker
+Daily limit: $1.00
+Spent today: $0.00
+This needs about: $2.00
+End: Expires in <left until 91400000>
+Card without an answer: The spend stays blocked while it exceeds the limit.
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== search-phone-get-withdrawn-reply.json/result ===
+Who: Spending Tracker asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 10000>
+Card title: Spending limit reached
+Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+Target: Spending Tracker
+Daily limit: $1.00
+Spent today: $0.00
+This needs about: $2.00

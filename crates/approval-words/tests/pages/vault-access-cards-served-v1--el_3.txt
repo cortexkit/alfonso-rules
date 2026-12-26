@@ -1,0 +1,14 @@
+=== enroll-four-grants-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 8600000>
+Option: Decline
+Signed question: Add the plugin “sample-four-grants”?
+Explanation: It will be able to:
+Vault grant: Read “apikey:openai”
+Vault grant: See that “apikey:anthropic” exists, without reading it
+Vault grant: Read every secret in “llm-provider”
+Vault grant: See the secrets in “web-search”, without reading them
+Asked name: It asked for the name “sample-four”.
+Lasts: Until you revoke it
+No yes: This request names the vault of another computer, so you can only decline it.

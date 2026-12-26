@@ -1,0 +1,10 @@
+=== access-escalated-phone-get-after-worker-withdraw-reply.json/result ===
+Who: A worker asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read 1 path: /x/y
+Action: Reads files
+Paths: /x/y
+Reason: Inspect the requested path

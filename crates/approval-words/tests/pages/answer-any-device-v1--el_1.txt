@@ -1,0 +1,45 @@
+=== desktop-answer-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Answered on another device: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== paired-answer-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== phone-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Not now
+
+=== phone answer ===
+--- check ---
+Allow interaction with this app?
+“Allow once” · on studio
+--- after answer ---
+Who: Approval needed
+Place: On studio
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

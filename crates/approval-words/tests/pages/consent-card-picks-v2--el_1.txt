@@ -1,0 +1,176 @@
+=== cases.json/answer_refusals/decline-with-picks/reply/body/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[ ]: Greenhouse shifts
+[ ]: Volunteer calendar
+Missing: Choose at least one calendar first.
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== cases.json/desktop_pending/reply/body/result ===
+Who: ALF asks
+Place: On studio
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[ ]: Orchard shifts
+[ ]: Volunteer calendar
+Missing: Choose at least one calendar first.
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== cases.json/phone_approved/reply/body/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Approve”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+
+=== decline-with-picks ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after refusal ---
+Who: ALF asks
+Place: On studio
+News: This choice is no longer offered. Open the card again.
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[x]: Greenhouse shifts
+[ ]: Volunteer calendar
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== development-phone ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after refusal ---
+Who: ALF asks
+Place: On studio
+News: This phone can’t answer approvals on studio.
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[x]: Greenhouse shifts
+[ ]: Volunteer calendar
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== duplicate-id ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after refusal ---
+Who: ALF asks
+Place: On studio
+News: This choice couldn’t be sent. Check the card and choose again.
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[x]: Greenhouse shifts
+[ ]: Volunteer calendar
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== extra-section ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after refusal ---
+Who: ALF asks
+Place: On studio
+News: The request wasn’t answered. Try again.
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[x]: Greenhouse shifts
+[ ]: Volunteer calendar
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== stale-digest ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after refusal ---
+Who: ALF asks
+Place: On studio
+News: The request changed. Review it again.
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner
+Without an answer: If you don’t answer: “Decline”
+Section: Calendars for River Example
+Limit: Choose 1 or 2
+[x]: Greenhouse shifts
+[ ]: Volunteer calendar
+Section: Chats for Sky Example
+Limit: Choose up to 1
+[ ]: Garden Club
+Option: Approve
+Hint: Verify it’s you to approve
+Option: Decline
+
+=== accepted selection ===
+--- check ---
+Let Garden Planner use these calendars and chats?
+ALF · “Approve” · on studio
+--- after answer ---
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Approve”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Install Garden Planner
+Card question: Let Garden Planner use these calendars and chats?
+Target: Garden Planner

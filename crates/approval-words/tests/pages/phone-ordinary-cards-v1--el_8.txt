@@ -1,0 +1,9 @@
+=== consent.json/steps/25/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Expired without an answer
+Ended: <at 1800000030000>
+Card title: Export the orchard calendar?
+Card question: Allow Cedar to export the orchard calendar?
+Target: Cedar Browser
+Site: orchard.example

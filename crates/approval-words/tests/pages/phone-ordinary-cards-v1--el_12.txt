@@ -1,0 +1,11 @@
+=== consent.json/steps/39/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Keep the orchard dashboard open?
+Card question: Allow Cedar to keep the orchard dashboard open?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Card without an answer: If you don't answer, the dashboard stays closed.
+Option: Allow once
+Option: Don't allow

@@ -1,0 +1,12 @@
+=== consent.json/steps/41/reply/result ===
+Who: Cedar asks
+Place: On every computer
+Asked on: Asked on studio
+Card title: Sync orchard settings on every computer?
+Card question: Allow Cedar to sync orchard settings on all paired computers?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow

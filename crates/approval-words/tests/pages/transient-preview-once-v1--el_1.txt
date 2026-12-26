@@ -1,0 +1,66 @@
+=== decline.json/decline/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Don't send”
+Ended: <at 10000>
+Card title: Send an email
+Card question: Send this email?
+Target: Mail
+
+=== phone.json/new_reader/approve/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Send”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send an email
+Card question: Send this email?
+Target: Mail
+
+=== phone.json/new_reader/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Card title: Send an email
+Card question: Send this email?
+Target: Mail
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Don't send
+
+=== new reader ===
+--- open text ---
+Who: ALF asks
+Place: On studio
+Card title: Send an email
+Card question: Send this email?
+Target: Mail
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Scroll down to allow
+Option: Send
+Waits: Scroll down to allow
+Option: Don't send
+--- read text ---
+Who: ALF asks
+Place: On studio
+Card title: Send an email
+Card question: Send this email?
+Target: Mail
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Option: Send
+Option: Don't send
+--- after answer ---
+Who: ALF asks
+Place: On studio
+State: You chose: “Send”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send an email
+Card question: Send this email?
+Target: Mail

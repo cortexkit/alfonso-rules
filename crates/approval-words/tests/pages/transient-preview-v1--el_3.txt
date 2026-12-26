@@ -1,0 +1,10 @@
+=== approve-refusals.json/approve_after_same_text_refile/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Create draft once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account

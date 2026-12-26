@@ -1,0 +1,13 @@
+=== decision-grant-lost-phone-get.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: host-flow lost a permission
+Card question: host-flow was disabled after plexus refused its grant at 2026-05-01 00:00 UTC. Check now re-checks the permission. Keep disabled stops checking. If you don't answer, basal keeps checking in the background and changes nothing.
+Target: host-flow
+Provider: plexus
+Grant: Read GitHub for cortexkit/basal
+Refused at: 2026-05-01 00:00 UTC
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep disabled”
+Option: Check now
+Option: Keep disabled

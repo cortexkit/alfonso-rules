@@ -1,0 +1,23 @@
+=== consent.json/steps/35/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Export the autumn orchard list
+Card question: Let Cedar export the autumn orchard list?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== consent.json/steps/37/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Export the autumn orchard list
+Card question: Let Cedar export the autumn orchard list?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5180000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow

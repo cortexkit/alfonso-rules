@@ -1,0 +1,7 @@
+=== cases.json/served/old_reader/watch/items/1/card ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Decline
+Signed question: Answer this on another device.
+No yes: This request contradicts itself, so it can’t be allowed. Decline it.

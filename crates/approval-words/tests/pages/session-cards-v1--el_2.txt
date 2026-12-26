@@ -1,0 +1,34 @@
+=== sandbox-answer-once-reply.json/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Keeps running after you answer.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+
+=== sandbox-phone-get-reply.json/result ===
+Who: A quick session asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Keeps running after you answer.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run

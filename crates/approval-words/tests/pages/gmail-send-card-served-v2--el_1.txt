@@ -1,0 +1,68 @@
+=== always-allow-phone-answer-send.json/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: You chose: “Send”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+Signature: None added
+
+=== always-allow-phone-answer-unverified.json/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+Signature: None added
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Always allow emails to zoe@example.com
+Hint: Verify it’s you to approve
+Option: Don't send
+
+=== always-allow-phone-answer.json/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: You chose: “Always allow emails to zoe@example.com”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+Signature: None added
+
+=== federated-phone-get.json/reply/result ===
+Who: Service Connections asks
+Place: On studio
+Card title: Send message on Gmail
+Card question: “Juniper” says Fonso Sage wants to make changes in Gmail (Send message)
+Target: Gmail
+Paired computer: “Juniper” is paired with this computer.
+Action: Send message
+Effect: Changes data
+Signature: None added
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Don't send
+
+=== phone-get-preview-only.json/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+Signature: None added
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Don't send

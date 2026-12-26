@@ -1,0 +1,183 @@
+=== consent-request-field-texts.json ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Undo the changes
+Signed question: 19 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Example Tools
+Setting: Sending messages
+From: Ask me first
+To: Don't ask
+Old exact: ask
+New exact: allow
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: Share of the day's budget
+From: 50 %
+To: 80 %
+Old exact: 50
+New exact: 80
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: Threads
+From: 4
+To: 6
+Old exact: 4
+New exact: 6
+Old source: Project setting
+New source: Project setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: Work in the background
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Cache size
+From: 512 MB
+To: 4 GB
+Old exact: 512
+New exact: 4096
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Cleanup
+From: Off
+To: Every day at 03:00
+Old exact: empty
+New exact: 0 3 * * *
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Engine
+From: fast
+To: thorough
+Old exact: fast
+New exact: thorough
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Notes folder
+From: not set
+To: /home/example/notes
+Old exact: not set
+New exact: /home/example/notes
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Greeting
+From: Hello
+To: Good morning
+Old exact: Hello
+New exact: Good morning
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Allowed websites
+From: no entries
+To: example.com, example.org, example.net
+Old exact: empty
+New exact: example.com, example.org, example.net
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Search key
+From: not set
+To: a saved key
+Old exact: not set
+New exact: not set
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Fable's limit
+From: 20
+To: 40
+Old exact: 20
+New exact: 40
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Model
+From: example/small
+To: example/large
+Old exact: example/small
+New exact: example/large
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Rules
+From: no entries
+To: 1 entry
+Old exact: empty
+New exact: allow: read
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Search: Enabled
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: rerank candidates
+From: 50
+To: 80
+Old exact: 50
+New exact: 80
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Voice: Enabled
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: Waiting time
+From: 30 min
+To: 2 h 15 min
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Example Tools
+Setting: old part
+From: 3
+To: not set
+Old exact: 3
+New exact: not set
+Old source: Default
+New source: Default
+Applies: Applies right away
+Details: Exact values
+Yes: Approve with your fingerprint

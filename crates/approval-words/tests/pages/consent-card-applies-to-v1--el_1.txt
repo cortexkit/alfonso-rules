@@ -1,0 +1,11 @@
+=== operator-get-reply.json/result ===
+Who: ALF asks
+Place: On every computer
+Asked on: Asked on studio
+Card title: Install Alfonso
+Card question: Install Alfonso on every computer in your fleet?
+Target: Alfonso
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow
+Option: Not now

@@ -1,0 +1,68 @@
+=== answer-danger-declared.json/reply/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Already answered: “Use the whole computer for 30 minutes”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1005000>
+Card title: Allow TextEdit
+Card question: ALF wants to use TextEdit.
+Target: TextEdit
+
+=== get-declared.json/reply ===
+Who: ALF asks
+Place: On studio
+Card title: Allow TextEdit
+Card question: ALF wants to use TextEdit.
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Use TextEdit for 30 minutes
+Option: Always allow TextEdit
+Option: Don't allow
+Option: Use the whole computer for 30 minutes
+Detail: Includes taking over your mouse and keyboard.
+Option: Always allow the whole computer
+Detail: Includes taking over your mouse and keyboard.
+
+=== get-undeclared.json/reply ===
+Who: ALF asks
+Place: On studio
+Card title: Allow TextEdit
+Card question: ALF wants to use TextEdit.
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Use TextEdit for 30 minutes
+Option: Always allow TextEdit
+Option: Don't allow
+
+=== declared danger answer ===
+--- armed ---
+Who: ALF asks
+Place: On studio
+Card title: Allow TextEdit
+Card question: ALF wants to use TextEdit.
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Use TextEdit for 30 minutes
+Option: Always allow TextEdit
+Option: Don't allow
+Option: Use the whole computer for 30 minutes
+Detail: Includes taking over your mouse and keyboard.
+Hint: Tap again to allow this much broader access
+Option: Always allow the whole computer
+Detail: Includes taking over your mouse and keyboard.
+--- after answer ---
+Who: ALF asks
+Place: On studio
+State: You chose: “Use the whole computer for 30 minutes”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1005000>
+Card title: Allow TextEdit
+Card question: ALF wants to use TextEdit.
+Target: TextEdit

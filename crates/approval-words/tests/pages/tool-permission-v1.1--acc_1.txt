@@ -1,0 +1,39 @@
+=== phone-get-escalated-reply.json/result ===
+Who: A worker asks
+Place: On studio
+Card title: Worker permission
+Card question: A Fonso wants to read 1 path: /tmp/file
+Action: Reads files
+Paths: /tmp/file
+Reason: Inspect file
+Fonso's note: Please decide
+Note: Please decide
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Allow for this task
+Option: Don't allow
+
+=== phone-settled-reply.json/result/elicitation ===
+Who: A worker asks
+Place: On studio
+State: Already answered: “Allow for this task”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read 1 path: /tmp/file
+Action: Reads files
+Paths: /tmp/file
+Reason: Inspect file
+Fonso's note: Please decide
+Note: Please decide
+
+=== phone-head-leg-reply.json ===
+--- after refusal ---
+Who: A quick session asks
+Place: On studio
+State: A Fonso decides this one. There’s nothing for you to do.
+Card title: Session permission
+Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Action: Reads files
+Paths: /example/orchard/inventory.txt
+Reason: Read the garden inventory.

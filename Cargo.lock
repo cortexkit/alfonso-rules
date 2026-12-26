@@ -15,6 +15,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "approval-words"
+version = "0.4.0"
+dependencies = [
+ "phone-approval",
+ "phone-signed",
+ "phone-signed-fakes",
+ "serde_json",
+ "service-answers",
+]
+
+[[package]]
 name = "base16ct"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"

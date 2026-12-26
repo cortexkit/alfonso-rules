@@ -1,0 +1,14 @@
+=== desktop-key-removed-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5300000>
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Yes: Approve with your fingerprint

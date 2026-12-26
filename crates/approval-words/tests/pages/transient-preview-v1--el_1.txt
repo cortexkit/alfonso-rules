@@ -1,0 +1,93 @@
+=== approve-refusals.json/another_cards_challenge/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Draft · Shown only here
+Reading: Opening…
+Option: Create draft once
+Option: Don't allow
+
+=== approve-refusals.json/approve_after_expiry/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Expired without an answer
+Ended: <at 70000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== cut-notice.json/approve/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Create draft once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== restart.json/approve_after_restart/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== two-devices.json/paired_desktop_approve/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Create draft once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== phone ===
+--- open text ---
+Who: ALF asks
+Place: On studio
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Draft · Shown only here
+Reading: Scroll down to allow
+Option: Create draft once
+Waits: Scroll down to allow
+Option: Don't allow
+--- read text ---
+Who: ALF asks
+Place: On studio
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Draft · Shown only here
+Option: Create draft once
+Option: Don't allow
+--- after answer ---
+Who: ALF asks
+Place: On studio
+State: You chose: “Create draft once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account

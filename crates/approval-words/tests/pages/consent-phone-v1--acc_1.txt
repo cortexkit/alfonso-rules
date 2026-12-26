@@ -1,0 +1,11 @@
+=== answer-not-found.json ===
+--- after refusal ---
+Who: A quick session asks
+Place: On studio
+State: This approval isn’t available
+Explanation: studio no longer has it. It may have been answered, withdrawn or expired.
+Card title: Session permission
+Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Action: Reads files
+Paths: /example/orchard/inventory.txt
+Reason: Read the garden inventory.

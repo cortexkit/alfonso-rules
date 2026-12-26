@@ -1,0 +1,21 @@
+=== agent.json ===
+Who: Wren asks
+Place: On studio
+Card title: Install morning summary
+Card question: Allow this scheduled summary flow?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== local.json ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Install morning summary
+Card question: Allow this scheduled summary flow?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now

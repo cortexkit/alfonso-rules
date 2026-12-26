@@ -1,0 +1,20 @@
+=== live-02-created.json/card ===
+Who: Approval needed
+Place: On studio
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== live-03-answered.json/card ===
+Who: Approval needed
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

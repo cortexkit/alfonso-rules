@@ -11,6 +11,7 @@
 |---|---|---|
 | [`phone-signed`](crates/phone-signed) | Approvals that a phone answers with a signature: what they say as facts, whether they can be allowed, the exact bytes to sign, and the answer | iPhone, Android |
 | [`phone-approval`](crates/phone-approval) | The page of one approval: what it shows, what can be tapped, when a yes counts, and what goes to the computer. Also the one line that a list shows about it | Android; iPhone next |
+| [`approval-words`](crates/approval-words) | The sentences for all of that: on the page of an approval, in the system's prompt and in a list. It decides nothing | iPhone first |
 | [`signed-answers`](crates/signed-answers) | A signed yes on its way: it's kept before it leaves, goes out again with the same bytes as long as nobody knows its end, and the card hears of it only after the vault has granted it. Signed permission records go the same way | Android; the iPhone next |
 | [`service-answers`](crates/service-answers) | What the answers of several services have in common: JSON kept byte for byte, how a request stands, what a vault says to a signed yes, and a path that can be shown | `phone-approval`, `signed-answers` |
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
@@ -35,7 +36,18 @@ phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "
 
 Name one commit for all crates from here.
 
+### Draw a sentence
+
+`approval-words` gives each sentence as a list of parts: the app's own words, a name, something quoted, a number, an amount of money or
+a moment. Draw them one behind the other and add nothing between them, because spaces and quotation marks are in the app's words already.
+A name says whose it is, so a face or a symbol can stand beside it. Numbers and moments are written the way the device is set, and an amount
+of money exactly as it comes. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
+page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
+[`tests/pages`](crates/approval-words/tests/pages).
+
 ### Moving to 0.4.0
+
+`approval-words` is new here: the sentences for `phone-approval`, so an app that takes both needs none of its own.
 
 `phone_approval::Kind` has `FlowDecision`: Automations asks how an automation goes on, with one button for each way. The card says all of it
 in its own words. Before, such a card could only be declined. When it's answered, the page ends with `Ending::Unclear` and the words of the
@@ -45,7 +57,7 @@ button, because "Cancel the run" is neither a yes nor a no.
 
 Nothing changed in `phone-signed`. `phone-approval` and `service-answers` are new here.
 
-An app that takes `phone-approval` must have its own sentences for a media spending card's `Media` facts before it updates —
+`approval-words` has the sentences for a media spending card. An app that takes only `phone-approval` must have its own for the card's `Media` facts before it updates —
 what is made (output, provider, model), the estimate and what is set aside (never a spending cap), why it asks, which
 allowances and limits it would cross and what is left of each, who asks and where (by its own display names, never raw ids),
 and that the yes allows this one request once — plus its own labels for the two choices and its own text for the owner

@@ -1,0 +1,12 @@
+=== operator-app-answer-reply.json/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Fonso permission
+Card question: A Fonso wants to run: pwd
+Action: Runs a command
+Command: pwd
+Reason: Inspect directory
+Covers: pwd

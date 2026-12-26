@@ -1,0 +1,183 @@
+=== alfonso-limit-phone-get-reply.json/result ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Spending limit reached
+Card question: This Alfonso reached its $1.00 daily limit. This needs about $2.00 more. Allow it once?
+Target: Spending Tracker
+Daily limit: $1.00
+Spent today: $0.00
+This needs about: $2.00
+End: Expires in <left until 91400000>
+Card without an answer: The spend stays blocked while it exceeds the limit.
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== allowance-exhausted-phone-answer-reply.json/result/elicitation ===
+Who: Juniper asks
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Crossed: This request exceeds two allowances and a spending limit.
+Row: Juniper · Video
+Amounts: One-off $2.00 · $0.12 left
+Row: Orchard · All generated media
+Amounts: $3.00 a month · $1.12 left
+Row: Everyone · Spending limit
+Amounts: $2.00 a day · $0.12 left
+Target: Spending Tracker
+
+=== allowance-exhausted-phone-get-reply.json/result ===
+Who: Juniper asks
+Place: On studio
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Crossed: This request exceeds two allowances and a spending limit.
+Row: Juniper · Video
+Amounts: One-off $2.00 · $0.12 left
+Row: Orchard · All generated media
+Amounts: $3.00 a month · $1.12 left
+Row: Everyone · Spending limit
+Amounts: $2.00 a day · $0.12 left
+Above the buttons: The provider may charge more than the reserved amount.
+Below the buttons: Approve once covers this request only.
+Target: Spending Tracker
+End: Expires in <left until 91400000>
+Option: Approve once
+Hint: Verify it’s you to approve
+Option: Deny
+
+=== default-ask-phone-get-reply.json/result ===
+Who: Juniper asks
+Place: On studio
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: No allowance set · Ask every time (default)
+Above the buttons: The provider may charge more than the reserved amount.
+Below the buttons: Approve once covers this request only.
+Target: Spending Tracker
+End: Expires in <left until 91400000>
+Option: Approve once
+Option: Deny
+
+=== ordinary-limit-only-phone-get-reply.json/result ===
+Who: Juniper asks
+Place: On studio
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Cost: $1.12
+Project: Orchard
+Asked by: Spending limit
+Crossed: This request exceeds a spending limit.
+Row: Everyone · Spending limit
+Amounts: $1.00 a day · $1.00 left
+Below the buttons: Approve once covers this request only.
+Target: Spending Tracker
+End: Expires in <left until 91400000>
+Option: Approve once
+Hint: Verify it’s you to approve
+Option: Deny
+
+=== rule-ask-phone-answer-reply.json/result/elicitation ===
+Who: Juniper asks
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Orchard · Video · Ask every time
+Target: Spending Tracker
+
+=== rule-ask-phone-get-reply.json/result ===
+Who: Juniper asks
+Place: On studio
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Orchard · Video · Ask every time
+Above the buttons: The provider may charge more than the reserved amount.
+Below the buttons: Approve once covers this request only.
+Target: Spending Tracker
+End: Expires in <left until 91400000>
+Option: Approve once
+Option: Deny
+
+=== scoped-limit-phone-get-reply.json/result ===
+Who: Juniper asks
+Place: On studio
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Cost: $1.12
+Project: Orchard
+Asked by: Spending limit
+Crossed: This request exceeds a spending limit.
+Row: Orchard · Spending limit
+Amounts: $1.00 a day · $1.00 left
+Below the buttons: Approve once covers this request only.
+Target: Spending Tracker
+End: Expires in <left until 91400000>
+Option: Approve once
+Hint: Verify it’s you to approve
+Option: Deny
+
+=== allowance exhausted answer ===
+--- check ---
+Juniper wants to make “one 10-second video”
+Estimate: $1.12 · To reserve: $1.68 · on studio
+--- after answer ---
+Who: Juniper asks
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Crossed: This request exceeds two allowances and a spending limit.
+Row: Juniper · Video
+Amounts: One-off $2.00 · $0.12 left
+Row: Orchard · All generated media
+Amounts: $3.00 a month · $1.12 left
+Row: Everyone · Spending limit
+Amounts: $2.00 a day · $0.12 left
+Target: Spending Tracker
+
+=== rule ask answer ===
+--- after answer ---
+Who: Juniper asks
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Asked by: Orchard · Video · Ask every time
+Target: Spending Tracker

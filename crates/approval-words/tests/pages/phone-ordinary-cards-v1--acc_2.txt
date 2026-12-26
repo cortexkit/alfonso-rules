@@ -1,0 +1,37 @@
+=== refusals.json/steps/8/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Fonso permission
+Card question: Cedar wants to read 1 path: /example/orchard/ledger.csv
+Action: Reads files
+Paths: /example/orchard/ledger.csv
+Reason: Read the orchard ledger
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Allow for this task
+Option: Don't allow
+
+=== tool-permission.json/steps/5/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Fonso permission
+Card question: Cedar wants to write 1 path: /example/orchard/notes.md
+Action: Changes files
+Paths: /example/orchard/notes.md
+Reason: Update the harvest notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Allow for this task
+Option: Don't allow
+
+=== tool-permission.json/steps/6/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Already answered: “Allow for this task”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to write 1 path: /example/orchard/notes.md
+Action: Changes files
+Paths: /example/orchard/notes.md
+Reason: Update the harvest notes

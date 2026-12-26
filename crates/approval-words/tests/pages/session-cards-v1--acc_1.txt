@@ -1,0 +1,37 @@
+=== access-answer-lasting-reply.json/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+Card title: Session permission
+Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Action: Reads files
+Paths: /example/orchard/inventory.txt
+Reason: Read the garden inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== access-answer-once-reply.json/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Session permission
+Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Action: Reads files
+Paths: /example/orchard/inventory.txt
+Reason: Read the garden inventory.
+
+=== access-answer-lasting-reply.json ===
+--- after refusal ---
+Who: A quick session asks
+Place: On studio
+News: This choice is no longer offered. Open the card again.
+Card title: Session permission
+Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
+Action: Reads files
+Paths: /example/orchard/inventory.txt
+Reason: Read the garden inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow

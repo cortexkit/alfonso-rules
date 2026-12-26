@@ -1,0 +1,40 @@
+=== replaced-card.json/first_card_now/reply/result ===
+Who: Approval needed
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+
+=== replaced-card.json/open_page/items/0/card ===
+Who: Approval needed
+Place: On studio
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Yes: Approve with your fingerprint
+
+=== waiting-card.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 259210000>
+Signed question: A setting was changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away

@@ -1,0 +1,40 @@
+=== decline-phone-answer-reply.json/result/elicitation ===
+Who: Backup and Restore asks
+Place: On studio
+State: You chose: “Don't allow”
+Ended: <at 11000>
+Card title: Use your backups on another computer
+Card question: Let Laptop use your backups?
+Target: Laptop
+Computer: Laptop
+What it can read: Everything in all your backups, from all your computers
+This computer: Studio keeps backing up as before
+
+=== phone-approval-phone-answer-reply.json/result/elicitation ===
+Who: Backup and Restore asks
+Place: On studio
+State: You chose: “Let it use my backups”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Use your backups on another computer
+Card question: Let Laptop use your backups?
+Target: Laptop
+Computer: Laptop
+What it can read: Everything in all your backups, from all your computers
+This computer: Studio keeps backing up as before
+
+=== phone-approval-phone-answer-without-check-reply.json/result/elicitation ===
+Who: Backup and Restore asks
+Place: On studio
+Card title: Use your backups on another computer
+Card question: Let Laptop use your backups?
+Target: Laptop
+Computer: Laptop
+What it can read: Everything in all your backups, from all your computers
+This computer: Studio keeps backing up as before
+End: Expires in <left until 91400000>
+Card without an answer: Laptop can't use your backups. You can ask again.
+Option: Let it use my backups
+Detail: Laptop starts backing up too, and your storage limit then counts for both
+Hint: Verify it’s you to approve
+Option: Don't allow

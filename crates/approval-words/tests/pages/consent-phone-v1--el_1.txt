@@ -1,0 +1,137 @@
+=== answer-already-answered.json/result/elicitation ===
+Who: Agent Coordination asks
+Place: On studio
+State: Already answered: “Approve”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Approve package dark-wake v4
+Card question: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Target: dark-wake v4
+Code hash: 443a9c90ca55ba548bfb2fc5b496916ac46e96605be0b2be9469de40bd09743c
+Package: "dark-wake"
+Version: 4
+Purpose: "Nudge this agent when its session goes quiet."
+Sinks: [{"agent":"this agent's own","digest_max":"wake"}]
+Status targets: ["this agent's own"]
+Claims: null
+Facts access: {"targets":["this agent's own"]}
+Placement: not stated
+Trigger (zone, missed policy, event origin): {"schedule":{"interval":"15m","missed":"once","tz":"UTC"}}
+Ops:
+Token cap: null
+Max output: null
+Runs as: This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Summary and package source: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+
+Flow source:
+// package script bytes⏎
+
+=== answer-expired.json/result/elicitation ===
+Who: Agent Coordination asks
+Place: On studio
+State: Expired without an answer
+Ended: <at 86410000>
+Card title: Approve package dark-wake v4
+Card question: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Target: dark-wake v4
+Code hash: 443a9c90ca55ba548bfb2fc5b496916ac46e96605be0b2be9469de40bd09743c
+Package: "dark-wake"
+Version: 4
+Purpose: "Nudge this agent when its session goes quiet."
+Sinks: [{"agent":"this agent's own","digest_max":"wake"}]
+Status targets: ["this agent's own"]
+Claims: null
+Facts access: {"targets":["this agent's own"]}
+Placement: not stated
+Trigger (zone, missed policy, event origin): {"schedule":{"interval":"15m","missed":"once","tz":"UTC"}}
+Ops:
+Token cap: null
+Max output: null
+Runs as: This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Summary and package source: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+
+Flow source:
+// package script bytes⏎
+
+=== answer-withdrawn.json/result/elicitation ===
+Who: Agent Coordination asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 11000>
+Card title: Approve package dark-wake v4
+Card question: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Target: dark-wake v4
+Code hash: 443a9c90ca55ba548bfb2fc5b496916ac46e96605be0b2be9469de40bd09743c
+Package: "dark-wake"
+Version: 4
+Purpose: "Nudge this agent when its session goes quiet."
+Sinks: [{"agent":"this agent's own","digest_max":"wake"}]
+Status targets: ["this agent's own"]
+Claims: null
+Facts access: {"targets":["this agent's own"]}
+Placement: not stated
+Trigger (zone, missed policy, event origin): {"schedule":{"interval":"15m","missed":"once","tz":"UTC"}}
+Ops:
+Token cap: null
+Max output: null
+Runs as: This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Summary and package source: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+
+Flow source:
+// package script bytes⏎
+
+=== flow-install-get-pending.json/result ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Install morning summary
+Card question: Allow this scheduled summary flow?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== package-get-pending.json/result ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Approve package dark-wake v4
+Card question: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Target: dark-wake v4
+Code hash: 443a9c90ca55ba548bfb2fc5b496916ac46e96605be0b2be9469de40bd09743c
+Package: "dark-wake"
+Version: 4
+Purpose: "Nudge this agent when its session goes quiet."
+Sinks: [{"agent":"this agent's own","digest_max":"wake"}]
+Status targets: ["this agent's own"]
+Claims: null
+Facts access: {"targets":["this agent's own"]}
+Placement: not stated
+Trigger (zone, missed policy, event origin): {"schedule":{"interval":"15m","missed":"once","tz":"UTC"}}
+Ops:
+Token cap: null
+Max output: null
+Runs as: This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+Summary and package source: Nudge this agent when its session goes quiet.
+
+This flow runs as each agent whose persona lists it. Agent-scoped grants apply to this agent's own data only.
+
+Flow source:
+// package script bytes⏎
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline

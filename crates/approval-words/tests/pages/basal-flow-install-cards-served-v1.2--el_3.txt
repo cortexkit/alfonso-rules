@@ -1,0 +1,37 @@
+=== flow-secrets-phone-get.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5120000>
+Option: Decline
+Signed question: Install the flow “sample-vault”?
+Explanation: Allowing installs this version of the flow and lets it use everything listed, until it’s uninstalled or its version changes.
+Runs on: Runs on another computer
+Version: Version 1
+Allows: What you allow
+Subject: Secret
+Destination: Sent only to
+Address: service.test/inventory
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Subject: Secret
+Destination: Sent only to
+Address: service.test/status
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Unsigned claims: What it says about itself
+Title: New flow
+What it does: Reads inventory and service status using scoped API keys.
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: Nothing
+Code hash: fca19eeb4995791a2520e2e818982c0e9e696871a67dba1e698293ec781f75bf
+Flow: sample-vault
+Version: 1
+Author: Sample Agent (verified)
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+No yes: This request names the vault of another computer, so you can only decline it.

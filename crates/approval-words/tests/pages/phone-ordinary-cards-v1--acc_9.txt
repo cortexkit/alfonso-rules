@@ -1,0 +1,26 @@
+=== tool-permission.json/steps/32/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Fonso permission
+Card question: Cedar wants to write 1 path: /example/orchard/irrigation.conf
+Action: Changes files
+Paths: /example/orchard/irrigation.conf
+Reason: Change the irrigation configuration
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Allow for this task
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== tool-permission.json/steps/34/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to write 1 path: /example/orchard/irrigation.conf
+Action: Changes files
+Paths: /example/orchard/irrigation.conf
+Reason: Change the irrigation configuration

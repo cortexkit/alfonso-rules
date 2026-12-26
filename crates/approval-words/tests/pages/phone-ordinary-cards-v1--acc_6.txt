@@ -1,0 +1,11 @@
+=== tool-permission.json/steps/22/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read 1 path: /example/orchard/repeat.md
+Action: Reads files
+Paths: /example/orchard/repeat.md
+Reason: Read the pruning notes

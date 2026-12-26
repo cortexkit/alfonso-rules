@@ -1,0 +1,851 @@
+=== cases.json/cases/0/approve/reply/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+State: Allowed on another device
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1794355300123>
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:4617236
+Repository: octo-owner/new-repo
+Exact resource: github:octo-owner/new-repo
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 00000000
+Length: Until you revoke it
+
+=== cases.json/cases/0/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 91400000>
+Option: Decline
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:4617236
+Repository: octo-owner/new-repo
+Exact resource: github:octo-owner/new-repo
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== cases.json/cases/1/approve/reply/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+State: Allowed on another device
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Signed question: Keep these permissions?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20424
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 10000000 and another computer · 20000000
+Length: Until you revoke it
+
+=== cases.json/cases/1/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Decline
+Signed question: Keep these permissions?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20420
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20421
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20422
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-01
+Exact resource: github:example-org/repo-01
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-02
+Exact resource: github:example-org/repo-02
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-03
+Exact resource: github:example-org/repo-03
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-04
+Exact resource: github:example-org/repo-04
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20423
+Repository: example-org/repo-05
+Exact resource: github:example-org/repo-05
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20424
+Repository: example-org/repo-00
+Exact resource: github:example-org/repo-00
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 10000000 and another computer · 20000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== named-cards.json/cases/0/get/reply/result ===
+Who: Cedar asks
+Place: On studio
+End: Expires in <left until 91400000>
+Option: Decline
+Signed question: Keep these permissions?
+Holder: Cedar
+Subject: Bot
+Name: example-one-alfonso
+Repository: example-org/demo
+Exact resource: github:example-org/demo
+Change: Change
+Read: Read
+Send: Send
+Holder: Cedar
+Subject: Bot
+Name: example-one-alfonso
+Repository: example-org/site
+Exact resource: github:example-org/site
+Change: Change
+Read: Read
+Send: Send
+Holder: Birch
+Subject: Bot
+Name: example-two-alfonso
+Repository: example-org/tools
+Exact resource: github:example-org/tools
+Change: Change
+Read: Read
+Send: Send
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Name: example-three-alfonso
+Repository: example-org/docs
+Exact resource: github:example-org/docs
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== named-cards.json/cases/1/get/reply/result ===
+Who: Cedar asks
+Place: On studio
+End: Expires in <left until 91400000>
+Option: Decline
+Signed question: Allow this access?
+Holder: Cedar
+Subject: Bot
+Name: example-one-alfonso
+Repository: example-org/new-repo
+Exact resource: github:example-org/new-repo
+Change: Change
+Read: Read
+Send: Send
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== named-cards.json/cases/2/get/reply/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 91400000>
+Option: Decline
+Signed question: Keep these 6 permissions?
+Holder: Cedar only
+Subject: Secret
+Exact subject: review-key
+Send: Use this secret
+Destination: Sent only to
+Address: x.test/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Holder: The flow “example-flow-0”, version 1
+Subject: Secret
+Exact subject: review-key
+Send: Use this secret
+Methods: Only GET requests
+Destination: Sent only to
+Address: x.test/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Holder: The flow “example-flow-1”, version 1
+Subject: Secret
+Exact subject: review-key
+Send: Use this secret
+Methods: Only GET requests
+Destination: Sent only to
+Address: x.test/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Holder: The flow “example-flow-2”, version 1
+Subject: Secret
+Exact subject: review-key
+Send: Use this secret
+Methods: Only GET and POST requests
+Destination: Sent only to
+Address: x.test/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Holder: The flow “example-flow-3”, version 1
+Subject: Secret
+Exact subject: review-key
+Send: Use this secret
+Methods: Only POST requests
+Destination: Sent only to
+Address: x.test/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Holder: The flow “example-flow-4”, version 1
+Subject: Saved key
+Name: OpenAI (example-team)
+Send: Use this secret
+Methods: Only POST requests
+Destination: Sent only to
+Address: api.openai.com/v1
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 00000000
+Lasts: Until you revoke it
+Length: Until you revoke it
+No yes: Update CortexKit on studio to approve this here.

@@ -1,0 +1,26 @@
+=== agent-update-v2-phone-get.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: Flow update
+Card question: Update sample queue to version 2?
+Target: sample-queue v2
+Comparison: What changed
+Author's note: Checks twice as often so the queue count stays current.
+Difference: Runs
+Change: Changed
+Text: Every hour
+Text: Every 30 minutes
+Difference: Script
+Change: Changed
+Text: New version. The source view shows it.
+Rest: Everything else is the same as “version 1, which you approved”.
+Code hash: d04997e6ef3aa42bb754438f3090dee8d4f0c5399ed96c9bfbc7933a51338ab2
+Flow: sample-queue
+Version: 2
+Author: Sample Agent (verified)
+What it does: Checks how many jobs are queued every half hour.
+Source (JavaScript): return 2;
+What a trial has shown: In the last 24 hours it would have run 48 times, every 30 minutes; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline

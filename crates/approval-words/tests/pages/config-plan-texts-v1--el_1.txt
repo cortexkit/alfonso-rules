@@ -1,0 +1,133 @@
+=== both-lists.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Example Tools
+Setting: Ask before sending
+From: On
+To: Off
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: Waiting time
+From: 30 min
+To: 2 h 15 min
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Details: Exact values
+Yes: Approve with your fingerprint
+
+=== changed-in-place.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: 2 settings were changed in CortexKit’s files
+Module: Example Tools
+Setting: Ask before sending
+From: On
+To: Off
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: How long to wait
+From: 30 min
+To: 2 hours 15 minutes
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Details: Exact values
+
+=== changed-in-place.json/list_now/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Example Tools
+Setting: Ask before sending
+From: On
+To: Off
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: How long to wait
+From: 30 min
+To: 2 hours 15 minutes
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Details: Exact values
+Yes: Approve with your fingerprint
+
+=== directions-only.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Another service
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Another service
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Yes: Approve with your fingerprint
+
+=== project-setting.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Example Tools
+Setting: Ask before sending
+From: On
+To: Off
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Warning: Loosens a protection
+Module: Example Tools
+Setting: Waiting time
+From: 30 min
+To: 2 h 15 min
+Old exact: 1800000
+New exact: 8100000
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Details: Exact values
+Projects: Projects
+Yes: Approve with your fingerprint

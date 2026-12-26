@@ -1,0 +1,15 @@
+=== decision-reconcile-phone-get.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: A run of host-flow may not have finished
+Card question: Run 2026-05-01 00:00 UTC of host-flow may not have finished: its call to mock.post was sent and then the connection closed before a reply came.
+Target: host-flow
+Run: 2026-05-01 00:00 UTC
+Call in doubt: mock.post, attempt 1
+Why unknown: The connection closed before a reply came.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Leave it unresolved”
+Option: Send the call again
+Option: Continue as applied
+Option: Cancel the run
+Option: Leave it unresolved

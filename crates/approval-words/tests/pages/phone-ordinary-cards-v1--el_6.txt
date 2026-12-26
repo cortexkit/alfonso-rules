@@ -1,0 +1,24 @@
+=== consent.json/steps/19/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Answered on another device: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Download the orchard soil report?
+Card question: Allow Cedar to download the soil report?
+Target: Cedar Browser
+Site: orchard.example
+
+=== sandbox-escape.json/steps/26/reply/result ===
+Who: Cedar asks
+Place: On studio
+State: Expired without an answer
+Ended: <at 1800000060000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox

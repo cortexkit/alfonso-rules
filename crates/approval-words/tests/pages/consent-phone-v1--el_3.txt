@@ -1,0 +1,13 @@
+=== browser-get-pending.json/result ===
+Who: ALF asks
+Place: On studio
+Card title: Allow browser access
+Card question: Allow reading this documentation page?
+Target: docs.example.org
+Origin: https://docs.example.org
+Action: Read page
+Page preview: Documentation index
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now

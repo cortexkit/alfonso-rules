@@ -1,0 +1,8 @@
+=== live-05-withdrawn.json/card ===
+Who: Approval needed
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 11000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

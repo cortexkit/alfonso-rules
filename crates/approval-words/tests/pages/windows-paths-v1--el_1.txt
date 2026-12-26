@@ -1,0 +1,61 @@
+=== sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+
+=== sandbox-escape.json/local_desktop/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: C:\Users\zoe\garden
+Programs: C:\Program Files\Git\usr\bin\make.exe
+Worktrees: Also in this project’s other worktrees
+[ ]: C:\Users\zoe\garden-spring
+[ ]: \\server\share\garden
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
+Option: Don't run
+
+=== sandbox-escape.json/phone/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Always allow these programs for this project”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+Programs section: From now on
+Project: C:\Users\zoe\garden
+Programs: C:\Program Files\Git\usr\bin\make.exe
+Worktrees: Also in this project’s other worktrees
+[x]: C:\Users\zoe\garden-spring
+[x]: \\server\share\garden

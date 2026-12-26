@@ -1,0 +1,59 @@
+=== filed.json/apps/local_desktop/get/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.
+
+=== no-name.json/apps/local_desktop/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.
+
+=== passed-on.json/steps/0/phone_get/reply/result ===
+Who: Birch asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Birch wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.
+
+=== passed-on.json/steps/1/phone_get/reply/result ===
+Who: Service Connections asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Two Fonsos want to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.

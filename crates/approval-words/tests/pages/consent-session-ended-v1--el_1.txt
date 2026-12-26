@@ -1,0 +1,9 @@
+=== phone-get-reply.json/result ===
+Who: ALF asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Approved, but it didn’t run: the Fonso’s chat ended first.
+Ended: <at 11000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

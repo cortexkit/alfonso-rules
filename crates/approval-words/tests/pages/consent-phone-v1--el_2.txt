@@ -1,0 +1,10 @@
+=== flow-decision-get-pending.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: Choose a summary destination
+Card question: Send this summary to the inbox?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now

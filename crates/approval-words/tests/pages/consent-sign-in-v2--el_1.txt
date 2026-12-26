@@ -1,0 +1,57 @@
+=== change-in-place.json/apps_after/local_desktop/get/reply/result ===
+Who: Service Connections asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify, gmail.labels
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.
+
+=== change-in-place.json/phone_get_before/reply/result ===
+Who: Service Connections asks
+Place: On studio
+Card title: Gmail needs more access
+Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.
+
+=== closed-access-added.json/apps_get/local_desktop/reply/result ===
+Who: Service Connections asks
+Place: On studio
+State: Access added
+Ended: <at 11000>
+Card title: Gmail needs more access
+Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
+Target: Gmail
+Missing: gmail.modify
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+
+=== slack-labelled.json/apps/local_desktop/get/reply/result ===
+Who: Service Connections asks
+Place: On studio
+Card title: Slack needs more access
+Card question: Cedar wants to post a message. The Slack sign-in doesn't allow it yet.
+Target: Slack
+Missing: chat:write
+Counts for: Every Fonso that may use this service
+Sign in: Sign in on studio
+Explanation: This card has the button there, in Alfonso.
+Without an answer: If you don’t answer: “Not now”
+Option: Not now
+Option: Don't ask again
+Detail: Fonsos then see only the tools that this sign-in allows.

@@ -1,0 +1,771 @@
+//! Every recorded card, and what the page says about it, as text in `tests/pages/`. Whoever changes a sentence reads the difference there.
+//!
+//! `BLESS_APPROVAL_PAGES=1 cargo test -p approval-words` writes the pages anew.
+
+use std::{
+    collections::{BTreeMap, BTreeSet},
+    fs,
+    path::{Path, PathBuf},
+};
+
+use approval_words::{CheckTitle, Headline, check, glance, page, text};
+use phone_approval::{
+    Action, Age, Answered, Approval, Came, Checked, Event, Names, Now, Opening, Reading, Signer,
+    Signing, SigningHere, State, Tap, TextEnd, TextId, VaultName,
+};
+use phone_signed::{OwnFonso, Pairing, PublicKey, Session};
+use serde_json::{Value, json};
+
+use super::{APP, no_naked_quotes, snapshot};
+
+const START: i64 = 1_800_000_000_000;
+const STEADY: i64 = 5_000_000;
+const COMPUTER: &str = "computer-studio";
+const OWN: &str = "11111111111111111111111111111111";
+const HERE: &str = "fed-computer:11111111111111111111111111111111";
+const HOME: &str = "fed-computer:22222222222222222222222222222222";
+
+fn manifest() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+}
+
+fn fixture(path: &str) -> Value {
+    read(&manifest().join("../phone-approval/fixtures").join(path))
+}
+
+fn read(path: &Path) -> Value {
+    let bytes = fs::read(path).unwrap_or_else(|error| panic!("{}: {error}", path.display()));
+    serde_json::from_slice(&bytes).unwrap_or_else(|error| panic!("{}: {error}", path.display()))
+}
+
+fn directories(path: &Path) -> Vec<PathBuf> {
+    let mut list: Vec<_> = fs::read_dir(path)
+        .unwrap()
+        .map(|one| one.unwrap().path())
+        .collect();
+    list.sort();
+    list
+}
+
+fn cards<'a>(one: &'a Value, path: &str, found: &mut Vec<(String, &'a Value)>) {
+    match one {
+        Value::Object(object)
+            if object.contains_key("elicitationId") && object.contains_key("state") =>
+        {
+            found.push((path.to_owned(), one));
+        }
+        Value::Object(object) => {
+            for (name, value) in object {
+                cards(value, &format!("{path}/{name}"), found);
+            }
+        }
+        Value::Array(values) => {
+            for (index, value) in values.iter().enumerate() {
+                cards(value, &format!("{path}/{index}"), found);
+            }
+        }
+        _ => (),
+    }
+}
+
+fn names(vault: Option<&str>) -> Names {
+    Names {
+        computer: "studio".into(),
+        vaults: vault
+            .map(|id| VaultName {
+                id: id.into(),
+                name: "studio".into(),
+            })
+            .into_iter()
+            .collect(),
+        computers: phone_signed::Place {
+            own_fonsos: [
+                ("agent-lark", "Lark"),
+                ("ag_vector_sample", "Wren"),
+                ("example-agent", "Juniper"),
+            ]
+            .map(|(id, name)| OwnFonso {
+                agent_id: id.into(),
+                name: name.into(),
+            })
+            .into(),
+            this_vault: vault.map(str::to_owned),
+            ..phone_signed::Place::default()
+        },
+    }
+}
+
+struct Replay {
+    core: Approval,
+    now: Now,
+    opening: Option<TextId>,
+}
+
+impl Replay {
+    fn new(card: &Value) -> Self {
+        Self::at_vault(card, None)
+    }
+
+    fn at_vault(card: &Value, vault: Option<&str>) -> Self {
+        let now = Now {
+            steady: STEADY,
+            real: card["createdAtMs"].as_i64().unwrap_or(START),
+        };
+        let mut phone = Self {
+            core: Approval::new(now),
+            now,
+            opening: None,
+        };
+        let age = phone.age();
+        let actions = phone.event(Event::Open(Opening {
+            computer: COMPUTER.into(),
+            id: card["elicitationId"].as_str().expect("card id").into(),
+            card: Some(Came {
+                computer: COMPUTER.into(),
+                card: serde_json::value::to_raw_value(card).unwrap().into(),
+                age,
+            }),
+            names: names(vault),
+            own_device: Some(OWN.into()),
+        }));
+        if let Some(number) = actions.into_iter().find_map(|action| {
+            if let Action::Read(number, _) = action {
+                Some(number)
+            } else {
+                None
+            }
+        }) {
+            phone.event(Event::Read(
+                number,
+                Reading::Answered(json!({"result": card}).to_string().into_bytes(), age),
+            ));
+        }
+        if let Some(about) = phone.core.signs_for() {
+            // The public P-256 generator is only a placeholder here: these pages use key availability, not a signature.
+            let point = concat!(
+                "04",
+                "6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296",
+                "4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5"
+            );
+            let bytes: Vec<_> = (0..point.len())
+                .step_by(2)
+                .map(|at| u8::from_str_radix(&point[at..at + 2], 16).unwrap())
+                .collect();
+            let pairing = Pairing::new(OWN).unwrap();
+            let session = Session::new(&"01".repeat(32), pairing.clone(), "pairing:1").unwrap();
+            phone.event(Event::Signing(Signing {
+                about,
+                here: SigningHere::Ready(Box::new(Signer {
+                    key: PublicKey::new(&bytes).unwrap(),
+                    pairing: Some(pairing),
+                    session: Some(session),
+                })),
+                clock: Some(now.real - now.steady),
+                second: Default::default(),
+            }));
+        }
+        phone.wait();
+        phone
+    }
+
+    fn age(&self) -> Age {
+        Age {
+            asked: self.now.steady,
+            clock_ahead: None,
+        }
+    }
+
+    fn event(&mut self, event: Event) -> Vec<Action> {
+        let actions = self.core.handle(event, self.now);
+        if let Some(id) = actions.iter().find_map(|one| {
+            if let Action::OpenText(id, _) = one {
+                Some(*id)
+            } else {
+                None
+            }
+        }) {
+            self.opening = Some(id);
+        }
+        actions
+    }
+
+    fn wait(&mut self) {
+        self.now.steady += 1_000;
+        self.now.real += 1_000;
+        self.event(Event::Tick);
+    }
+
+    fn page(&self) -> phone_approval::Page {
+        self.core.page().expect("an open page")
+    }
+
+    fn snapshot(&self) -> String {
+        let source = self.page();
+        snapshot::write(&source, &page(&source, &APP))
+    }
+
+    fn reads_text(&mut self, reply: &Value) -> String {
+        let id = self.opening.take().expect("the page asked for its text");
+        let actions = self.event(Event::TextCame(
+            id,
+            TextEnd::Answered(reply.to_string().into_bytes()),
+        ));
+        assert!(
+            actions
+                .iter()
+                .any(|action| matches!(action, Action::ShowText(_)))
+        );
+        let unread = self.snapshot();
+        self.event(Event::TextWasRead(id));
+        self.wait();
+        format!(
+            "--- open text ---\n{unread}--- read text ---\n{}",
+            self.snapshot()
+        )
+    }
+
+    fn sends(&mut self, option: &str) -> (phone_approval::AnswerId, String) {
+        let tap = |phone: &Self| {
+            let page = phone.page();
+            Event::Tap(Tap {
+                version: page.version,
+                choices: page.choices,
+                option: option.into(),
+            })
+        };
+        let mut actions = self.event(tap(self));
+        let mut prompts = String::new();
+        if self.page().options.iter().any(|offer| offer.is_armed) {
+            prompts.push_str("--- armed ---\n");
+            prompts.push_str(&self.snapshot());
+            self.wait();
+            actions = self.event(tap(self));
+        }
+        if let Some(Action::Check(prompt)) = actions
+            .iter()
+            .find(|action| matches!(action, Action::Check(_)))
+        {
+            let page = self.page();
+            let said = check(prompt, page.what.as_deref(), &APP);
+            let title = match said.title {
+                CheckTitle::App(sentence) => text(&sentence),
+                CheckTitle::Card(card) => card.0,
+            };
+            no_naked_quotes(&said.line);
+            prompts.push_str(&format!("--- check ---\n{title}\n{}\n", text(&said.line)));
+            actions = self.event(Event::Checked(
+                prompt.number,
+                Checked::Verified,
+                self.now.steady,
+            ));
+        }
+        let answer = actions
+            .into_iter()
+            .find_map(|action| {
+                if let Action::Answer { number, .. } = action {
+                    Some(number)
+                } else {
+                    None
+                }
+            })
+            .unwrap_or_else(|| panic!("{option} didn't go out: {:?}", self.page()));
+        (answer, prompts)
+    }
+}
+
+type Snapshots = BTreeMap<String, Vec<(String, String)>>;
+
+fn add(pages: &mut Snapshots, set: &str, id: &str, label: &str, content: String) {
+    let safe = |name: &str| {
+        name.chars()
+            .map(|ch| {
+                if ch.is_ascii_alphanumeric() || matches!(ch, '-' | '_' | '.') {
+                    ch
+                } else {
+                    '_'
+                }
+            })
+            .collect::<String>()
+    };
+    let key = format!("{}--{}.txt", safe(set), safe(id));
+    let variants = pages.entry(key).or_default();
+    if variants.iter().all(|(_, before)| before != &content) {
+        variants.push((label.to_owned(), content));
+    }
+}
+
+/// Every card as a line in a list, all in one file.
+fn add_to_list(pages: &mut Snapshots, set: &str, at: &str, card: &Value, vault: Option<&str>) {
+    let raw = serde_json::value::to_raw_value(card).unwrap().into();
+    let row = glance(&phone_approval::glance(&raw, &names(vault)), &APP);
+    let mut shown = format!("Above: {}\n", text(&row.above));
+    match &row.line {
+        Headline::App(sentence) => {
+            no_naked_quotes(sentence);
+            shown.push_str(&format!("Line: {}\n", text(sentence)));
+        }
+        Headline::Card(own) => shown.push_str(&format!("Card's line: {}\n", own.0)),
+    }
+    shown.push_str(&format!("Place: {}\n", text(&row.place)));
+    if let Some(asked_on) = &row.asked_on {
+        shown.push_str(&format!("Asked on: {}\n", text(asked_on)));
+    }
+    let rows = pages.entry("lines-in-a-list.txt".to_owned()).or_default();
+    // Most sets have the same card again and again, before and after an answer.
+    let is_known = rows
+        .iter()
+        .any(|(label, before)| label.starts_with(&format!("{set}/")) && *before == shown);
+    if !is_known {
+        rows.push((format!("{set}/{at}"), shown));
+    }
+}
+
+#[test]
+fn recorded_cards_and_answers_match_their_pages() {
+    let root = manifest().join("../phone-approval/fixtures");
+    let mut snapshots = BTreeMap::new();
+    let mut seen = 0;
+    for folder in directories(&root).into_iter().filter(|one| one.is_dir()) {
+        let set = folder.file_name().unwrap().to_str().unwrap();
+        for file in directories(&folder)
+            .into_iter()
+            .filter(|file| file.extension().is_some_and(|ext| ext == "json"))
+        {
+            let sample = read(&file);
+            let filename = file.file_name().unwrap().to_str().unwrap();
+            let mut found = Vec::new();
+            cards(&sample, filename, &mut found);
+            for (at, card) in found {
+                seen += 1;
+                let phone = Replay::new(card);
+                add_to_list(&mut snapshots, set, &at, card, None);
+                add(
+                    &mut snapshots,
+                    set,
+                    card["elicitationId"].as_str().unwrap(),
+                    &at,
+                    phone.snapshot(),
+                );
+            }
+            if set == "plugin-cards" {
+                filed_plugin(&mut snapshots, filename, &sample);
+            }
+            if set == "config-field-texts" {
+                filed_settings(&mut snapshots, filename, &sample);
+            }
+            if set == "basal-flow-install-cards-v1.10" {
+                let mut card =
+                    fixture("consent-phone-v1/flow-install-get-pending.json")["result"].clone();
+                card["flowInstall"]["author"] = sample["params"]["flow_install"]["author"].clone();
+                add(
+                    &mut snapshots,
+                    set,
+                    card["elicitationId"].as_str().unwrap(),
+                    filename,
+                    Replay::new(&card).snapshot(),
+                );
+            }
+        }
+    }
+    assert!(seen > 80, "only {seen} received cards");
+    replay_answers(&mut snapshots);
+    replay_text_answers(&mut snapshots);
+    replay_signed_cards(&mut snapshots);
+    let rewrite = std::env::var_os("BLESS_APPROVAL_PAGES");
+    // A build worker can write the new pages beside a read-only copy of the old ones.
+    let here = rewrite
+        .as_deref()
+        .filter(|value| *value != "1")
+        .map_or_else(|| manifest().join("tests/pages"), PathBuf::from);
+    if rewrite.is_some() {
+        fs::create_dir_all(&here).unwrap();
+    }
+    let mut expected = BTreeSet::new();
+    for (name, variants) in snapshots {
+        expected.insert(name.clone());
+        let text = variants
+            .into_iter()
+            .map(|(label, shown)| format!("=== {label} ===\n{shown}"))
+            .collect::<Vec<_>>()
+            .join("\n");
+        let file = here.join(&name);
+        if rewrite.is_some() {
+            fs::write(&file, &text).unwrap();
+        }
+        assert_eq!(
+            fs::read_to_string(&file).unwrap_or_else(|error| panic!("{}: {error}", file.display())),
+            text,
+            "{name}"
+        );
+    }
+    let actual = directories(&here)
+        .into_iter()
+        .filter(|file| file.extension().is_some_and(|ext| ext == "txt"))
+        .map(|file| file.file_name().unwrap().to_str().unwrap().to_owned())
+        .collect();
+    assert_eq!(expected, actual, "stale or missing recorded pages");
+}
+
+fn filed_plugin(pages: &mut Snapshots, filename: &str, filed: &Value) {
+    let mut card = json!({
+        "elicitationId": "el_1", "state": "pending", "createdAtMs": START,
+        "expiresAtMs": START + filed["expires_in_ms"].as_i64().unwrap(),
+        "requesterLabel": "reserved:plexus", "requesterName": "Service Connections",
+        "materialDamage": filed["material_damage"], "onExpiry": filed["on_expiry"],
+        "lateExecution": filed["late_execution"], "dedupKey": filed["dedup_key"], "argsDigest": filed["args_digest"],
+    });
+    for name in [
+        "default", "facts", "kind", "options", "prompt", "target", "title", "urgency", "preview",
+    ] {
+        if let Some(value) = filed.get(name) {
+            card[name] = value.clone();
+        }
+    }
+    let preview = filed.get("transient_preview").map(|preview| {
+        let (label, text) = (
+            preview["label"].as_str().unwrap(),
+            preview["text"].as_str().unwrap(),
+        );
+        card["transientPreview"] = json!({"label": label, "bytes": text.len()});
+        if preview["complete"] == true {
+            card["transientPreview"]["complete"] = json!(true);
+        }
+        (label, text)
+    });
+    let mut phone = Replay::new(&card);
+    let mut words = phone.snapshot();
+    if let Some((label, text)) = preview {
+        words.push_str(&phone.reads_text(
+            &json!({"result": {"label": label, "text": text, "challenge": "test-challenge"}}),
+        ));
+    }
+    add(pages, "plugin-cards", "el_1", filename, words);
+}
+
+fn filed_settings(pages: &mut Snapshots, filename: &str, filed: &Value) {
+    let fields = filed["plan"]["changeset"]["fields"].as_array().unwrap();
+    let changes: Vec<_> = fields.iter().map(|field| {
+        let mut change = json!({
+            "module_id": field["module_id"], "path": field["path"],
+            "old": field["old"]["value"], "new": field["new"]["value"],
+            "old_source": field["old_source"], "new_source": field["new_source"], "apply": field["apply"],
+        });
+        if field["project_id"].is_string() { change["project_id"] = field["project_id"].clone(); }
+        change
+    }).collect();
+    // The sample is a filing, not a served card. Carry its exact rows inside the same kind of frame the service would add.
+    let card = json!({
+        "elicitationId": "el_1", "kind": "config_plan", "state": "pending",
+        "createdAtMs": START, "expiresAtMs": START + 600_000,
+        "configPlan": {"plan_digest": "sha256:ab", "base_revision": "42",
+            "apply": {"operation": "change", "rollback_to": null, "modules": [], "review": null}, "changes": changes},
+        "fieldTexts": filed["field_texts"], "fieldDirections": filed["field_directions"],
+        "options": [{"id": "approve", "label": "Approve", "effect": "choose"}, {"id": "decline", "label": "Decline", "effect": "decline"}],
+    });
+    let phone = Replay::new(&card);
+    assert_eq!(phone.page().signed.unwrap().changes.len(), fields.len());
+    add(
+        pages,
+        "config-field-texts",
+        "el_1",
+        filename,
+        phone.snapshot(),
+    );
+}
+
+fn replay_answers(pages: &mut Snapshots) {
+    let sandbox = fixture("sandbox-escape-v1/cases.json");
+    let danger = fixture("danger-option-group-v1/answer-danger-declared.json");
+    let media = "consent-requester-astrocyte-media-v1.3";
+    // Use the returned AnswerId, so a reply can affect the page only if the real rules sent that answer.
+    for (set, label, card, params, reply) in [
+        (
+            "answer-any-device-v1",
+            "phone answer",
+            fixture("answer-any-device-v1/phone-get-reply.json")["result"].clone(),
+            fixture("answer-any-device-v1/phone-answer-request.json")["params"].clone(),
+            fixture("answer-any-device-v1/phone-answer-reply.json"),
+        ),
+        (
+            "sandbox-escape-v1",
+            "run-once",
+            sandbox["phone-get"]["reply"]["result"].clone(),
+            sandbox["run-once"]["params"].clone(),
+            sandbox["run-once"]["reply"].clone(),
+        ),
+        (
+            "danger-option-group-v1",
+            "declared danger answer",
+            fixture("danger-option-group-v1/get-declared.json")["reply"].clone(),
+            danger["request"].clone(),
+            json!({"result": danger["reply"]}),
+        ),
+        (
+            media,
+            "allowance exhausted answer",
+            fixture(&format!("{media}/allowance-exhausted-phone-get-reply.json"))["result"].clone(),
+            fixture(&format!(
+                "{media}/allowance-exhausted-phone-answer-request.json"
+            ))["params"]
+                .clone(),
+            fixture(&format!(
+                "{media}/allowance-exhausted-phone-answer-reply.json"
+            )),
+        ),
+        (
+            media,
+            "rule ask answer",
+            fixture(&format!("{media}/rule-ask-phone-get-reply.json"))["result"].clone(),
+            fixture(&format!("{media}/rule-ask-phone-answer-request.json"))["params"].clone(),
+            fixture(&format!("{media}/rule-ask-phone-answer-reply.json")),
+        ),
+    ] {
+        let mut phone = Replay::new(&card);
+        let option = params["choiceId"].as_str().unwrap();
+        let (answer, prompts) = phone.sends(option);
+        let age = phone.age();
+        phone.event(Event::Answered(
+            answer,
+            Answered::Answered(reply.to_string().into_bytes(), age),
+        ));
+        assert!(matches!(phone.page().state, State::Settled(_)), "{label}");
+        add(
+            pages,
+            set,
+            card["elicitationId"].as_str().unwrap(),
+            label,
+            format!("{prompts}--- after answer ---\n{}", phone.snapshot()),
+        );
+    }
+
+    let quick = fixture("session-cards-v1/access-phone-get-reply.json")["result"].clone();
+    for (set, file) in [
+        ("session-cards-v1", "access-answer-lasting-reply.json"),
+        ("tool-permission-v1.1", "phone-head-leg-reply.json"),
+        ("consent-phone-v1", "answer-not-found.json"),
+    ] {
+        let mut phone = Replay::new(&quick);
+        let (answer, prompts) = phone.sends("allow_once");
+        let reply = fixture(&format!("{set}/{file}"));
+        let age = phone.age();
+        phone.event(Event::Answered(
+            answer,
+            Answered::Answered(reply.to_string().into_bytes(), age),
+        ));
+        assert!(!matches!(phone.page().state, State::Sending { .. }));
+        add(
+            pages,
+            set,
+            quick["elicitationId"].as_str().unwrap(),
+            file,
+            format!("{prompts}--- after refusal ---\n{}", phone.snapshot()),
+        );
+    }
+
+    let card = &sandbox["phone-get"]["reply"]["result"];
+    for label in [
+        "answer-at-expiry",
+        "desktop-answer-refused",
+        "head-answer-refused",
+        "unverified-run-once-refused",
+    ] {
+        let mut phone = Replay::new(card);
+        let (answer, prompts) = phone.sends("run_once");
+        let code = sandbox[label]["reply"]["error"]["code"]
+            .as_str()
+            .unwrap()
+            .to_owned();
+        phone.event(Event::Answered(
+            answer,
+            Answered::Refused {
+                code,
+                message: String::new(),
+            },
+        ));
+        assert!(
+            !matches!(phone.page().state, State::Sending { .. }),
+            "{label}"
+        );
+        add(
+            pages,
+            "sandbox-escape-v1",
+            card["elicitationId"].as_str().unwrap(),
+            label,
+            format!("{prompts}--- after refusal ---\n{}", phone.snapshot()),
+        );
+    }
+
+    let picks = fixture("consent-card-picks-v2/cases.json");
+    for (label, case) in picks["answer_refusals"].as_object().unwrap() {
+        let reply = &case["reply"]["body"];
+        let card = &reply["result"]["elicitation"];
+        let mut phone = Replay::new(card);
+        let version = phone.page().version;
+        phone.event(Event::Pick {
+            version,
+            section: "calendars".into(),
+            thing: "greenhouse".into(),
+            on: true,
+        });
+        let (answer, prompts) = phone.sends("approve");
+        let age = phone.age();
+        phone.event(Event::Answered(
+            answer,
+            Answered::Answered(reply.to_string().into_bytes(), age),
+        ));
+        assert!(phone.page().line.is_some(), "{label}");
+        add(
+            pages,
+            "consent-card-picks-v2",
+            card["elicitationId"].as_str().unwrap(),
+            label,
+            format!("{prompts}--- after refusal ---\n{}", phone.snapshot()),
+        );
+    }
+    let card = &picks["phone_pending"]["reply"]["body"]["result"]["records"][0];
+    let mut phone = Replay::new(card);
+    for thing in ["orchard", "volunteers"] {
+        let version = phone.page().version;
+        phone.event(Event::Pick {
+            version,
+            section: "calendars".into(),
+            thing: thing.into(),
+            on: true,
+        });
+    }
+    let (answer, prompts) = phone.sends("approve");
+    let age = phone.age();
+    let reply = &picks["phone_approved"]["reply"]["body"];
+    phone.event(Event::Answered(
+        answer,
+        Answered::Answered(reply.to_string().into_bytes(), age),
+    ));
+    assert!(
+        matches!(phone.page().state, State::Settled(_)),
+        "picked approval"
+    );
+    add(
+        pages,
+        "consent-card-picks-v2",
+        card["elicitationId"].as_str().unwrap(),
+        "accepted selection",
+        format!("{prompts}--- after answer ---\n{}", phone.snapshot()),
+    );
+}
+
+fn replay_text_answers(pages: &mut Snapshots) {
+    let once = fixture("transient-preview-once-v1/phone.json");
+    for (set, label, steps, option) in [
+        (
+            "transient-preview-v1",
+            "phone",
+            fixture("transient-preview-v1/phone.json"),
+            "create_once",
+        ),
+        (
+            "transient-preview-v1",
+            "cut notice",
+            fixture("transient-preview-v1/cut-notice.json"),
+            "create_once",
+        ),
+        (
+            "transient-preview-v1",
+            "mail sized",
+            fixture("transient-preview-v1/mail-sized.json"),
+            "create_once",
+        ),
+        (
+            "transient-preview-once-v1",
+            "new reader",
+            once["new_reader"].clone(),
+            "send",
+        ),
+        (
+            "transient-preview-once-v1",
+            "old reader",
+            once["old_reader"].clone(),
+            "send",
+        ),
+    ] {
+        let card = &steps["get"]["reply"]["result"];
+        let mut phone = Replay::new(card);
+        let reading = phone.reads_text(&steps["preview_open"]["reply"]);
+        let (answer, prompts) = phone.sends(option);
+        let age = phone.age();
+        let reply = &steps["approve"]["reply"];
+        phone.event(Event::Answered(
+            answer,
+            Answered::Answered(reply.to_string().into_bytes(), age),
+        ));
+        assert!(matches!(phone.page().state, State::Settled(_)), "{label}");
+        add(
+            pages,
+            set,
+            card["elicitationId"].as_str().unwrap(),
+            label,
+            format!(
+                "{reading}{prompts}--- after answer ---\n{}",
+                phone.snapshot()
+            ),
+        );
+    }
+}
+
+fn replay_signed_cards(pages: &mut Snapshots) {
+    // Signed approvals also have served samples in the crate that reads their facts.
+    let root = manifest().join("../phone-signed/fixtures");
+    for (set, file, vault) in [
+        ("grant-card-alternatives-v1", "cases.json", HERE),
+        ("grant-card-secrets-v1", "cases.json", HERE),
+        ("flow-install-secrets-v1", "phone-get.json", HOME),
+        ("secret-use-approval-v1", "single-phone-get.json", HOME),
+        ("secret-use-approval-v1", "batch-phone-get.json", HOME),
+        (
+            "vault-access-cards-served-v1",
+            "enroll-four-grants-get-reply.json",
+            HERE,
+        ),
+        ("config-plan-v5", "desktop-key-removed-get-reply.json", HERE),
+        ("secret-sign-in-v1", "permission-card.json", HERE),
+        ("secret-sign-in-v1", "worker-card.json", HERE),
+        ("secret-hour-v1", "main-agent-card.json", HERE),
+        ("secret-hour-v1", "worker-card.json", HERE),
+        ("secret-use-approval-v2", "single-phone-get.json", HOME),
+        ("flow-install-secrets-v2", "phone-get.json", HOME),
+        (
+            "local-secret-cards-served-v1.3",
+            "ssh-vault-get-pending.json",
+            HOME,
+        ),
+        (
+            "local-secret-cards-served-v1.3",
+            "sudo-vault-get-pending.json",
+            HOME,
+        ),
+        (
+            "local-secret-cards-served-v1.3",
+            "sudo-vault-worker-get-pending.json",
+            HOME,
+        ),
+    ] {
+        let sample = read(&root.join(set).join(file));
+        let mut found = Vec::new();
+        cards(&sample, file, &mut found);
+        assert!(!found.is_empty(), "no served cards in {set}/{file}");
+        for (at, card) in found {
+            let phone = Replay::at_vault(card, Some(vault));
+            add_to_list(pages, set, &at, card, Some(vault));
+            assert!(
+                phone.page().signed.is_some(),
+                "not a signed card in {set}/{at}"
+            );
+            add(
+                pages,
+                set,
+                card["elicitationId"].as_str().unwrap(),
+                &at,
+                phone.snapshot(),
+            );
+        }
+    }
+}

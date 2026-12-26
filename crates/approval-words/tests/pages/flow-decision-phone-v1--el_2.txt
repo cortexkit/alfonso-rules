@@ -1,0 +1,12 @@
+=== decision-reenable-phone-get.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: host-flow was disabled
+Card question: basal disabled host-flow at 2026-05-01 00:00 UTC: it reached its limit of 1 call per 60-second window in 1 window in a row.
+Target: host-flow
+Disabled at: 2026-05-01 00:00 UTC
+Why disabled: It hit its limit of 1 call per 60-second window in 1 window in a row.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep disabled”
+Option: Re-enable the flow
+Option: Keep disabled

@@ -1,0 +1,43 @@
+=== macos-permission.json/steps/1/reply/result/records/0 ===
+Who: Cedar asks
+Place: On studio
+State: Nothing to answer here. The details below say what to do.
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Folder: /protected/cedar-vault
+Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
+
+=== macos-permission.json/steps/5/reply/result ===
+Who: Cedar asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Folder: /protected/cedar-vault
+Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
+
+=== tool-permission.json/steps/1/reply/result ===
+Who: Cedar asks
+Place: On studio
+Card title: Fonso permission
+Card question: Cedar wants to read 1 path: /example/orchard/plan.md
+Action: Reads files
+Paths: /example/orchard/plan.md
+Reason: Read the watering plan
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Allow for this task
+Option: Don't allow
+
+=== tool-permission.json/steps/2/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read 1 path: /example/orchard/plan.md
+Action: Reads files
+Paths: /example/orchard/plan.md
+Reason: Read the watering plan

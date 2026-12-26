@@ -1,0 +1,12 @@
+=== named-head-phone-get-reply.json/result ===
+Who: Navigator asks
+Place: On studio
+Card title: Fonso permission
+Card question: Navigator wants to read 1 path: /example/notes
+Action: Reads files
+Paths: /example/notes
+Reason: Inspect notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Allow for this task
+Option: Don't allow

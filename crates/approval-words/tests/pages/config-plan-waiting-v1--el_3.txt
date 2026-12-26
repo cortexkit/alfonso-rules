@@ -1,0 +1,13 @@
+=== replaced-card.json/list_now/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Yes: Approve with your fingerprint

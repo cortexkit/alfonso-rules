@@ -1,0 +1,10 @@
+=== tool-permission.json/steps/26/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read 1 path: /example/orchard/withdrawn.md
+Action: Reads files
+Paths: /example/orchard/withdrawn.md
+Reason: Read the compost log

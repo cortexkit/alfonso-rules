@@ -1,0 +1,15 @@
+=== cases.json/served/refile_get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 5300000>
+Option: Decline
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Secret
+Exact subject: github-token
+Send: Use this secret
+Destination: Sent only to
+Address: *.github.com/repos
+Key placement: Key goes in the Authorization header, as a bearer token
+Computers: On another computer · 10000000
+No yes: This request names the vault of another computer, so you can only decline it.

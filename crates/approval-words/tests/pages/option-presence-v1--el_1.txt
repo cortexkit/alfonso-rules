@@ -1,0 +1,37 @@
+=== phone.json/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Always allow emails to zoe@example.com”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+
+=== phone.json/answer_without_check_refused/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Always allow emails to zoe@example.com
+Hint: Verify it’s you to approve
+Option: Don't send
+
+=== phone.json/old_reader_answer_refused/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Card title: Send email with Gmail
+Card question: Send this email with Gmail?
+Target: Gmail
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Don't send

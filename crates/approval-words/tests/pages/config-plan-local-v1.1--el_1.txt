@@ -1,0 +1,26 @@
+=== local-approve.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+
+=== local-decline.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away

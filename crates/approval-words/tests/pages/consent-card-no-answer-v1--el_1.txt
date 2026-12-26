@@ -1,0 +1,10 @@
+=== operator-get-reply.json/result ===
+Who: Automations asks
+Place: On studio
+Card title: Decide about flow-x
+Card question: The flow was disabled after GitHub refused its grant. Check now re-checks the grant; Keep disabled stops background checks.
+Target: flow-x
+End: Expires in <left until 5060000>
+Card without an answer: The flow stays disabled and keeps checking the grant in the background.
+Option: Check now
+Option: Keep disabled

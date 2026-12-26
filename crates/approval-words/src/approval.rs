@@ -3,14 +3,14 @@
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
     FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, Offer, OnlyDecline, Outcome,
-    Page, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs, TicksAllow,
-    ToRead, What, Who, Without,
+    Page, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs, Thing,
+    Ticked, TicksAllow, ToRead, What, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
 use crate::{
     App, Device, Key, Language, Moment, Part, Sentence, Whose,
-    en::{count, line_key_gone_key, say, words},
+    en::{count, line_key_gone_key, say, say_many, words},
     media,
     parts::{
         Filling, computer, device_words, listed, lock_words, moment, name, number,
@@ -169,6 +169,22 @@ pub struct SectionWords {
     pub limit: Sentence,
     /// What must be chosen first, when the current selection doesn't fit.
     pub missing: Option<Sentence>,
+    /// Why some rows can't be ticked now: the list allows no more.
+    pub full: Option<Sentence>,
+    /// What stands in each row below its name and its own second line, in the order of the section's things.
+    pub rows: Vec<RowWords>,
+}
+
+/// The words in one row of a selection section. Every one of them can be missing.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RowWords {
+    /// A tick on the thing that it lies in doesn't mean this one. It stands there with and without a tick, so that a tap doesn't
+    /// change how high the row is.
+    pub stays_out: Option<Sentence>,
+    /// How many things in it aren't in the list.
+    pub more: Option<Sentence>,
+    /// That it no longer stands for everything in it, after one thing was taken out.
+    pub no_longer_follows: Option<Sentence>,
 }
 
 /// How the permissions behind the selected items stand.
@@ -969,7 +985,43 @@ fn section(choosing: &Choosing) -> SectionWords {
             limit.clone()
         }
     });
-    SectionWords { limit, missing }
+    let is_full = section.max > 0 && choosing.rows.iter().any(|row| !row.can_change);
+    SectionWords {
+        limit,
+        missing,
+        full: is_full.then(|| say(Key::PickTooMany, [vec![Part::Number(section.max)]])),
+        rows: (section.options.iter().zip(&choosing.rows))
+            .map(|(thing, row)| row_words(section, thing, *row))
+            .collect(),
+    }
+}
+
+fn row_words(section: &Section, thing: &Thing, row: Ticked) -> RowWords {
+    // A card has only the word for one thing. Where several of it are to be named, the sentence has to know them by heart.
+    let is_mail = section.item_noun.as_deref() == Some("mailbox");
+    let number = |count| vec![Part::Number(count)];
+    RowWords {
+        stays_out: thing.stays_out.then(|| words(Key::PickStaysOut)),
+        more: thing.more.map(|more| {
+            let key = if is_mail {
+                Key::PickMoreMailboxes
+            } else {
+                Key::PickMore
+            };
+            say_many(key, more, [number(more)])
+        }),
+        no_longer_follows: row.no_longer_follows.then(|| {
+            let what = name(Some(&thing.title.0), Whose::Thing).unwrap_or_default();
+            match (is_mail, thing.more) {
+                (true, None) => say(Key::PickNoNewMailboxes, [what]),
+                (false, None) => say(Key::PickNoNew, [what]),
+                (true, Some(more)) => {
+                    say_many(Key::PickNoNewMailboxesNorMore, more, [what, number(more)])
+                }
+                (false, Some(more)) => say_many(Key::PickNoNewNorMore, more, [what, number(more)]),
+            }
+        }),
+    }
 }
 
 fn ticks(ticks: &TicksAllow, device: Device) -> TicksWords {

@@ -89,14 +89,12 @@ fn an_approval_has_androids_state_and_choice_sentences() {
             noun.map(str::to_owned),
             (min, max),
             (0..4)
-                .map(|id| Thing {
-                    id: id.to_string(),
-                    label: CardText(format!("Calendar {id}")),
-                })
+                .map(|id| Thing::new(id.to_string(), CardText(format!("Calendar {id}"))))
                 .collect(),
             false,
         ),
         chosen: Vec::new(),
+        rows: Vec::new(),
         fits: false,
     };
     let limits = [

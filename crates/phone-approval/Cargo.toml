@@ -12,6 +12,7 @@ phone-signed.workspace = true
 serde.workspace = true
 serde_json = { workspace = true, features = ["raw_value"] }
 service-answers.workspace = true
+tick-list.workspace = true
 
 # For the tests, which file cards of their own and sign them.
 [dev-dependencies]

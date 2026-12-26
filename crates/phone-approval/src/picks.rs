@@ -2,6 +2,8 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
+use tick_list::{Mark, Row, Tapped, TickList};
+
 use crate::hidden::is_blank;
 use crate::page::{CardText, Line};
 use crate::raw::{Object, whole};
@@ -19,7 +21,7 @@ pub struct Section {
     pub min: u64,
     /// At most so many can be chosen.
     pub max: u64,
-    /// The things.
+    /// The things, in the order in which they're drawn. What lies in another thing follows it.
     pub options: Vec<Thing>,
     /// What is chosen here can be allowed for good and on several computers. Then the page says it in
     /// [`Page::ticks_allow`](crate::Page::ticks_allow).
@@ -33,8 +35,86 @@ pub struct Section {
 pub struct Thing {
     /// Names it in taps and in the answer.
     pub id: String,
-    /// What the person sees.
+    /// What it's called where it stands alone, for example "iCloud · Inbox". This is what the history of answers keeps.
     pub label: CardText,
+    /// What its row in the list says: the short name where the place in the list says the rest ("Inbox"), otherwise the
+    /// [`label`](Self::label).
+    pub title: CardText,
+    /// A second line in its row, for example the address of a mail account.
+    pub detail: Option<CardText>,
+    /// The id of the thing that it lies in, for example the mail account of a mailbox. **A tick on that one means this one,
+    /// too,** unless it [stays out](Self::stays_out). There is one such layer, never more.
+    pub within: Option<String>,
+    /// A tick on the thing that it lies in doesn't mean this one. The row has to say so, because nobody would expect it.
+    pub stays_out: bool,
+    /// How many things lie in this one that aren't in the list. They're only allowed together with all of it, so the row has to say
+    /// how many there are.
+    pub more: Option<u64>,
+}
+
+impl Thing {
+    /// A thing that lies in no other.
+    pub fn new(id: impl Into<String>, label: CardText) -> Self {
+        Self {
+            id: id.into(),
+            title: label.clone(),
+            label,
+            detail: None,
+            within: None,
+            stays_out: false,
+            more: None,
+        }
+    }
+
+    /// Gives the thing, and whether its place in the list is clear.
+    fn read(thing: &mut Object<'_>) -> Option<(Self, bool)> {
+        let id: String = thing.need("id")?;
+        let label: String = thing.need("label")?;
+        if is_blank(&label) {
+            return None;
+        }
+        let mut read = Self::new(id, CardText(label));
+        let mut is_clear = true;
+        // These say where it stands and what stands there. The label says it all by itself, so a broken one here doesn't make the
+        // card unreadable: the list is then drawn by the labels.
+        let mut text = |name| {
+            let text = thing.glance(name).filter(|text: &String| !is_blank(text));
+            is_clear &= text.is_some() || !thing.has(name);
+            text.map(CardText)
+        };
+        let name = text("name");
+        read.detail = text("detail");
+        read.within = thing.glance("in");
+        read.stays_out = thing.glance("staysOut").unwrap_or(false);
+        read.more = thing.glance("more").filter(|more| *more > 0);
+        is_clear &= (read.within.is_some() || !thing.has("in"))
+            && (thing.glance::<bool>("staysOut").is_some() || !thing.has("staysOut"))
+            && (read.more.is_some() || !thing.has("more"))
+            && (read.more.is_none() || read.within.is_none());
+        if let Some(name) = name {
+            read.title = name;
+        }
+        Some((read, is_clear))
+    }
+
+    /// Without the layers, the label alone has to say what a tick allows.
+    fn stands_alone(&mut self) {
+        self.title = self.label.clone();
+        self.within = None;
+        self.stays_out = false;
+    }
+}
+
+/// How a thing in the list stands, for drawing its row.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct Ticked {
+    /// Its tick.
+    pub mark: Mark,
+    /// Whether a tap would change anything. If not, more would be chosen than the list allows.
+    pub can_change: bool,
+    /// It stood for everything in it, and the person has taken one thing out. So what's new in it doesn't come along any more, and
+    /// neither does what [isn't in the list](Thing::more). The row has to say so.
+    pub no_longer_follows: bool,
 }
 
 impl Section {
@@ -60,21 +140,44 @@ impl Section {
         }
     }
 
+    /// Whether anything in it lies in another thing. Without that, it's one plain list.
+    pub fn has_layers(&self) -> bool {
+        self.options.iter().any(|thing| thing.within.is_some())
+    }
+
+    /// The rules for a tap in it.
+    fn ticks(&self) -> TickList {
+        let rows = self.options.iter().map(|thing| Row {
+            within: thing.within.clone(),
+            stays_out: thing.stays_out,
+            ..Row::new(thing.id.clone())
+        });
+        TickList::new(rows.collect(), self.max)
+    }
+
+    /// If there are no layers, or they can't be right, every thing stands for itself.
+    fn flattened_unless(mut self, is_clear: bool) -> Self {
+        if is_clear && self.ticks().has_layers() {
+            return self;
+        }
+        let says_layers = |thing: &Thing| thing.within.is_some() || thing.stays_out;
+        let is_clear = is_clear && !self.options.iter().any(says_layers);
+        for thing in &mut self.options {
+            thing.stands_alone();
+            // What isn't listed belongs to the layers, too.
+            thing.more = thing.more.filter(|_| is_clear);
+        }
+        self
+    }
+
     fn read(section: &mut Object<'_>) -> Option<Self> {
         let key: String = section.need("key")?;
         let label: String = section.need("label")?;
         let min: u64 = section.need("min")?;
         let max: u64 = section.need("max")?;
-        let options = section.list("options", |thing| {
-            whole(thing, |thing| {
-                let id = thing.need("id")?;
-                let label: String = thing.need("label")?;
-                (!is_blank(&label)).then_some(Thing {
-                    id,
-                    label: CardText(label),
-                })
-            })
-        })?;
+        let options = section.list("options", |thing| whole(thing, Thing::read))?;
+        let is_clear = options.iter().all(|(_, is_clear)| *is_clear);
+        let options: Vec<Thing> = options.into_iter().map(|(thing, _)| thing).collect();
         let signs_grants = section.take("signsGrants").unwrap_or(false);
         let preselected: Vec<String> = section.take("preselected").unwrap_or_default();
         let ids: BTreeSet<&str> = options.iter().map(|thing| thing.id.as_str()).collect();
@@ -94,7 +197,7 @@ impl Section {
                     !word.is_empty() && word.bytes().all(|byte| byte.is_ascii_lowercase())
                 })
         });
-        is_sound.then_some(Self {
+        let section = Self {
             key,
             label: CardText(label),
             item_noun,
@@ -103,7 +206,8 @@ impl Section {
             options,
             signs_grants,
             preselected,
-        })
+        };
+        is_sound.then(|| section.flattened_unless(is_clear))
     }
 
     fn has(&self, id: &str) -> bool {
@@ -123,7 +227,11 @@ pub(crate) fn read(picks: &mut Object<'_>) -> Option<Vec<Section>> {
 
 /// What the person has chosen, by the section's key.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
-pub(crate) struct Chosen(BTreeMap<String, BTreeSet<String>>);
+pub(crate) struct Chosen {
+    ids: BTreeMap<String, BTreeSet<String>>,
+    /// The things that stood for everything in them until the person took one thing out.
+    left: BTreeMap<String, BTreeSet<String>>,
+}
 
 impl Chosen {
     /// Names previously chosen items that no longer exist. A changed label or heading requires another review, not a note
@@ -146,7 +254,7 @@ impl Chosen {
                         return None;
                     }
                 } else if self
-                    .0
+                    .ids
                     .get(&before.key)
                     .is_some_and(|ids| ids.contains(&old.id))
                 {
@@ -164,43 +272,72 @@ impl Chosen {
     /// What stays chosen when these sections take the place of others: every choice that still exists. Only a section that
     /// wasn't there before begins with what the card says.
     pub fn carried(&self, to: &[Section]) -> Self {
-        let kept = |section: &Section| match self.0.get(&section.key) {
+        let kept = |section: &Section| match self.ids.get(&section.key) {
             Some(chosen) => (chosen.iter().filter(|id| section.has(id)).cloned()).collect(),
             None => section.preselected.iter().cloned().collect(),
         };
-        Self(
-            to.iter()
+        Self {
+            ids: (to.iter())
                 .map(|section| (section.key.clone(), kept(section)))
                 .collect(),
-        )
+            left: self.left.clone(),
+        }
     }
 
     /// Chooses a thing or takes it back. Where only one can be chosen, it takes the place of the other. Returns whether
     /// anything has changed.
+    ///
+    /// `on` is what the person wants. It has to differ from what the row says now, so that a tap that arrives twice counts once.
     pub fn set(&mut self, sections: &[Section], key: &str, id: &str, on: bool) -> bool {
         let Some(section) = (sections.iter()).find(|section| section.key == key && section.has(id))
         else {
             return false;
         };
-        let chosen = self.0.entry(section.key.clone()).or_default();
-        if !on {
-            return chosen.remove(id);
-        }
-        if chosen.contains(id) || section.max == 0 {
+        let (ticks, now) = (section.ticks(), self.of(section));
+        let now = || now.iter().map(String::as_str);
+        let is_on = (ticks.shown(now()).iter())
+            .zip(&section.options)
+            .any(|(row, thing)| thing.id == id && matches!(row.mark, Mark::On | Mark::Through));
+        if is_on == on {
             return false;
         }
-        if section.max == 1 {
-            chosen.clear();
-        }
-        (chosen.len() as u64) < section.max && chosen.insert(id.to_owned())
+        let Tapped::Changed(change) = ticks.tap(now(), id) else {
+            return false;
+        };
+        self.ids
+            .insert(section.key.clone(), change.ticked.into_iter().collect());
+        let mut left = self.left.remove(&section.key).unwrap_or_default();
+        left.extend(change.no_longer_follows);
+        self.left.insert(section.key.clone(), left);
+        // Once all of it is chosen again, or nothing, there's nothing more to say about it.
+        let left = (self.rows(section).iter())
+            .zip(&section.options)
+            .filter(|(row, _)| row.no_longer_follows)
+            .map(|(_, thing)| thing.id.clone())
+            .collect();
+        self.left.insert(section.key.clone(), left);
+        true
     }
 
-    /// The things chosen in this section, in the card's order.
+    /// The things chosen in this section, in the card's order. What is allowed through the thing that it lies in isn't among
+    /// them.
     pub fn of(&self, section: &Section) -> Vec<String> {
-        let chosen = self.0.get(&section.key);
-        (section.options.iter())
-            .filter(|thing| chosen.is_some_and(|chosen| chosen.contains(&thing.id)))
-            .map(|thing| thing.id.clone())
+        let chosen = self.ids.get(&section.key).into_iter().flatten();
+        section.ticks().settled(chosen.map(String::as_str))
+    }
+
+    /// How each thing in this section stands, in the card's order.
+    pub fn rows(&self, section: &Section) -> Vec<Ticked> {
+        let chosen = self.ids.get(&section.key).into_iter().flatten();
+        let left = self.left.get(&section.key);
+        (section.ticks().shown(chosen.map(String::as_str)).iter())
+            .zip(&section.options)
+            .map(|(row, thing)| Ticked {
+                mark: row.mark,
+                can_change: row.can_change,
+                no_longer_follows: row.mark == Mark::Partly
+                    && left.is_some_and(|left| left.contains(&thing.id)),
+            })
             .collect()
     }
 

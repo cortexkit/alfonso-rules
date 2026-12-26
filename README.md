@@ -16,7 +16,7 @@
 | [`service-answers`](crates/service-answers) | What the answers of several services have in common: JSON kept byte for byte, how a request stands, what a vault says to a signed yes, and a path that can be shown | `phone-approval`, `signed-answers` |
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 | [`phone-approval-fakes`](crates/phone-approval-fakes) | Only for tests: a pretend phone with a clock, invented cards, and the recorded answers for an approval page | the tests of the apps |
-| [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | iPhone next, then `phone-approval` and Android |
+| [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 
 More follow, each when a second app takes it. The messages that wait until they can be sent are next.
@@ -44,6 +44,14 @@ A name says whose it is, so a face or a symbol can stand beside it. Numbers and 
 of money exactly as it comes. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.5.0
+
+A list on an approval's page can have two layers, for example mail accounts and their mailboxes. `Thing::within` names the thing that a row
+lies in, and `Choosing::rows` says how each row is ticked. **Draw the ticks from `rows`, no longer from `chosen`:** a mailbox that is allowed
+through its account isn't among the ids chosen. `Thing::title` is the row's name, `detail` its second line, and the sentences below a row come
+from `approval-words` (`SectionWords::rows` and `full`). A list without layers has none of that and looks as before, apart from the second line.
+`Event::Pick` stays: `on` is what the person wants.
 
 ### Moving to 0.4.0
 

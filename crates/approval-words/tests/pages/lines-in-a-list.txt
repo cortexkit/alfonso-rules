@@ -79,6 +79,11 @@ Above: ALF asks
 Card's line: Let Garden Planner use these calendars and chats?
 Place: On studio
 
+=== consent-card-picks-v3/account-and-junk-phone-answer-reply.json/result/elicitation ===
+Above: ALF asks
+Card's line: Let Cedar read mail?
+Place: On studio
+
 === consent-card-text-v1/flow-install-phone-get.json/result ===
 Above: Agent Coordination asks
 Line: Install the flow “morning-summary”?
@@ -143,6 +148,11 @@ Place: On studio
 === consent-requester-astrocyte-media-v1.3/ordinary-limit-only-phone-get-reply.json/result ===
 Above: Juniper asks
 Line: Cost: $1.12 · Juniper: “one 10-second video”
+Place: On studio
+
+=== consent-requester-astrocyte-run-v1/once-phone-answer-reply.json/result/elicitation ===
+Above: A Fonso asks
+Line: Spending limit reached.
 Place: On studio
 
 === consent-requester-astrocyte-v1/alfonso-limit-paired-get-reply.json/result ===

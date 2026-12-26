@@ -928,6 +928,16 @@ fn recorded_ways() {
             "search-answered-phone-answer",
         ),
         (
+            "consent-requester-astrocyte-run-v1",
+            "once-phone-get",
+            "once-phone-answer",
+        ),
+        (
+            "consent-requester-astrocyte-run-v1",
+            "over-phone-get",
+            "over-phone-answer",
+        ),
+        (
             "consent-requester-engram-v1",
             "phone-approval-phone-get",
             "phone-approval-phone-answer",

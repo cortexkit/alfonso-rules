@@ -19,6 +19,8 @@ read.
 
 `consent-sign-in-asked-by-v1` is the tag of the same name; its `SHA256SUMS` begins with `efb16704`. It has a README and checksums of its own.
 
+`consent-card-picks-v3` is a list in two layers, mail accounts and their mailboxes, **from before its tag:** only what a phone reads and sends.
+
 `config-plan-waiting-v1` and `config-plan-texts-v1` are the tags of the same names; their
 `SHA256SUMS` begin with `02e24e0c` and `852f2c0b`. Each has a README and checksums of its own, which also name files that no phone has to do with and that
 are missing here.
@@ -51,6 +53,7 @@ These are the names of the published recording sets:
 | `config-plan-local-v1.1` | Approvals, `config-plan-local-v1.1` |
 | `consent-requester-astrocyte-card-wait-v1` | Approvals and Search, `consent-requester-astrocyte-card-wait-v1` |
 | `consent-requester-astrocyte-media-v1.3` | Spending Tracker and Approvals, `consent-requester-astrocyte-media-v1.3` |
+| `consent-requester-astrocyte-run-v1` | Spending Tracker and Approvals, before the tag of the same name: an extra amount for one step or one run |
 | `consent-requester-engram-v1` | Approvals and Knowledge, `consent-requester-engram-v1` |
 | `consent-requester-prefrontal-v1` | Approvals and Fonsos, `consent-requester-prefrontal-v1` |
 | `consent-session-ended-v1` | Approvals, `consent-session-ended-v1` |

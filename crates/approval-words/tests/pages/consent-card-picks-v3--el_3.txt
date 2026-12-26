@@ -1,0 +1,34 @@
+=== flat-list-phone-answer-reply.json/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Allow”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Let Cedar read mail?
+Card question: Cedar wants to read mail from the accounts and mailboxes that you pick.
+Target: Mail
+
+=== flat-list-phone-get-reply.json/result ===
+Who: ALF asks
+Place: On studio
+Card title: Let Cedar read mail?
+Card question: Cedar wants to read mail from the accounts and mailboxes that you pick.
+Target: Mail
+Without an answer: If you don’t answer: “Don't allow”
+Section: Mail it may read
+Limit: Choose at least 1
+[ ]: iCloud
+Its second line: ada@example.com
+    [ ]: Inbox
+    [ ]: Archive
+    [ ]: Junk
+Below it: Stays out unless you tick it
+    [ ]: Trash
+Below it: Stays out unless you tick it
+[ ]: Google
+Its second line: ada@example.org
+Below it: 120 more mailboxes, only with the whole account.
+    [ ]: Receipts
+Missing: Choose at least one mailbox first.
+Option: Allow
+Option: Don't allow

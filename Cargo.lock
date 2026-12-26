@@ -16,7 +16,7 @@ dependencies = [
 
 [[package]]
 name = "approval-words"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "phone-approval",
  "phone-signed",
@@ -492,7 +492,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "link-words"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "psl",
  "url",
@@ -530,7 +530,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "phone-approval"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -540,11 +540,12 @@ dependencies = [
  "serde",
  "serde_json",
  "service-answers",
+ "tick-list",
 ]
 
 [[package]]
 name = "phone-approval-fakes"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -559,7 +560,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -573,7 +574,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -770,7 +771,7 @@ dependencies = [
 
 [[package]]
 name = "service-answers"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -805,7 +806,7 @@ dependencies = [
 
 [[package]]
 name = "signed-answers"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "phone-signed-fakes",
  "serde",
@@ -876,7 +877,7 @@ dependencies = [
 
 [[package]]
 name = "tick-list"
-version = "0.4.0"
+version = "0.5.0"
 
 [[package]]
 name = "tinystr"

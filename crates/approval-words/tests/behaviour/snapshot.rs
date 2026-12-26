@@ -4,7 +4,7 @@ use approval_words::{
     ComparisonWords, DestinationWords, Heading, MediaWords, Sentence, SettingValue, Shown,
     SignedWords, text,
 };
-use phone_approval::{Change, Comparison, Fact, Page, Silence};
+use phone_approval::{Change, Comparison, Fact, Mark, Page, Silence};
 use phone_signed::{Destination, Facts, Permission, Wants};
 
 use super::no_naked_quotes;
@@ -103,15 +103,28 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     for (spec, wording) in source.sections.iter().zip(&shown.sections) {
         out.raw("Section", &spec.section.label.0);
         out.say("Limit", &wording.limit);
-        for item in &spec.section.options {
-            let mark = if spec.chosen.contains(&item.id) {
-                "[x]"
-            } else {
-                "[ ]"
+        for ((item, row), words) in (spec.section.options.iter())
+            .zip(&spec.rows)
+            .zip(&wording.rows)
+        {
+            let mark = match (item.within.is_some(), row.mark) {
+                (false, Mark::Off) => "[ ]",
+                (false, Mark::Partly) => "[-]",
+                (false, Mark::On | Mark::Through) => "[x]",
+                (true, Mark::Off | Mark::Partly) => "    [ ]",
+                (true, Mark::On) => "    [x]",
+                (true, Mark::Through) => "    (x)",
             };
-            out.raw(mark, &item.label.0);
+            out.raw(mark, &item.title.0);
+            if let Some(detail) = &item.detail {
+                out.raw("Its second line", &detail.0);
+            }
+            out.maybe("Below it", &words.stays_out);
+            out.maybe("Below it", &words.more);
+            out.maybe("Below it", &words.no_longer_follows);
         }
         out.maybe("Missing", &wording.missing);
+        out.maybe("Full", &wording.full);
     }
     if let Some(shown) = &shown.ticks {
         out.maybe("Ticks", &shown.title);

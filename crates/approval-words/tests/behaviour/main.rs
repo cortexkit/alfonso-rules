@@ -9,6 +9,7 @@ mod newer;
 mod recorded;
 mod sign;
 mod snapshot;
+mod two_layers;
 
 use std::collections::BTreeSet;
 

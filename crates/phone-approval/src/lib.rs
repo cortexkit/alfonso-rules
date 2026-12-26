@@ -357,7 +357,7 @@ pub use page::{
 pub use path::{PathStep, is_plain_to_see, one_line, path_steps};
 /// The facts of a signed card, the lengths and the keys are its types.
 pub use phone_signed;
-pub use picks::{Section, Thing};
+pub use picks::{Section, Thing, Ticked};
 pub use programs::{Programs, ProgramsAre, Worktrees};
 pub use seal::{Sealed, ToSeal};
 pub use signed::{
@@ -368,5 +368,7 @@ pub use signing::{
     Signer, Signing, SigningHere, SignsFor, ToTheVault,
 };
 pub use text::{OpenedText, TextEnd, TextId, TextIs, ToRead};
+/// How a row in a list of things to choose is ticked.
+pub use tick_list::Mark;
 pub use unseen::{Paragraph, Part, line, paragraphs};
 pub use vault::{LeftOut, VaultNews, VaultStage};

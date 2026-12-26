@@ -198,6 +198,7 @@ impl OpenCard {
             .map(|section| Choosing {
                 section: section.clone(),
                 chosen: self.chosen.of(section),
+                rows: self.chosen.rows(section),
                 fits: self.chosen.fits(section),
             })
             .collect()

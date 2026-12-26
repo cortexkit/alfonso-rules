@@ -7,7 +7,7 @@ use phone_signed::{Named, PermissionLine};
 use crate::events::Millis;
 use crate::lasting::{Pale, Signs, TicksAllow};
 use crate::media::Media;
-use crate::picks::Section;
+use crate::picks::{Section, Ticked};
 use crate::programs::Programs;
 use crate::signed::{Signed, SignedLine};
 use crate::text::ToRead;
@@ -329,8 +329,11 @@ pub enum Silence {
 pub struct Choosing {
     /// The section.
     pub section: Section,
-    /// The ids of the things chosen, in the section's order.
+    /// The ids of the things chosen, in the section's order. What is allowed only through the thing that it lies in isn't among
+    /// them: draw the ticks from [`rows`](Self::rows).
     pub chosen: Vec<String>,
+    /// How each of the section's things stands, in its order.
+    pub rows: Vec<Ticked>,
     /// Neither too few nor too many are chosen.
     pub fits: bool,
 }

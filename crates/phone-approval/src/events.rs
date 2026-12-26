@@ -81,7 +81,8 @@ pub enum Event {
         section: String,
         /// The thing's id.
         thing: String,
-        /// Whether it's chosen now.
+        /// Whether it's to be chosen. A row that is chosen, by itself or [through](crate::Mark::Through) the thing that it lies in,
+        /// is taken out by a tap; every other one is chosen, also one of which only a part is.
         on: bool,
     },
 

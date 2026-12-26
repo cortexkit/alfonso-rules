@@ -1,0 +1,33 @@
+=== once-phone-answer-reply.json/result/elicitation ===
+Who: Spending Tracker asks
+Place: On studio
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Allow $5.80 extra for this step?
+Card question: Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $1.80
+Estimated, price pending: $0.00
+Estimated step cost: $8.00
+Extra for this step only: $5.80
+
+=== once-phone-answer-without-check-reply.json/result/elicitation ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Allow $5.80 extra for this step?
+Card question: Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $1.80
+Estimated, price pending: $0.00
+Estimated step cost: $8.00
+Extra for this step only: $5.80
+End: Expires in <left until 91400000>
+Card without an answer: The step stays blocked without approval.
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow

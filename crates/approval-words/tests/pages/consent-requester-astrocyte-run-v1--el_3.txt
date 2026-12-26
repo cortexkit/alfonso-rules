@@ -1,0 +1,32 @@
+=== phone-list-reply.json/result/records/2 ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Allow up to $5.00 extra for this run?
+Card question: Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $4.00. Allow this run to go up to $5.00 over the limit today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $1.80
+Estimated, price pending: $0.00
+Estimated step cost: $4.00
+Extra for this run only: $5.00
+End: Expires in <left until 91400000>
+Card without an answer: The step stays blocked without approval.
+Option: Allow up to $5.00 extra
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== remaining-phone-answer-reply.json/result/elicitation ===
+Who: Spending Tracker asks
+Place: On studio
+State: You chose: “Don't allow”
+Ended: <at 11000>
+Card title: Allow up to $5.00 extra for this run?
+Card question: Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $4.00. Allow this run to go up to $5.00 over the limit today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $1.80
+Estimated, price pending: $0.00
+Estimated step cost: $4.00
+Extra for this run only: $5.00

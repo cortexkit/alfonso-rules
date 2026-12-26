@@ -40,8 +40,8 @@ mod signed;
 
 pub use approval::{
     CheckTitle, CheckWords, ComparisonWords, Details, FieldWords, Head, Heading, OptionWords,
-    PermissionWords, ProgramWords, SectionWords, SettledWords, Shown, TextWords, TicksWords, check,
-    page,
+    PermissionWords, ProgramWords, RowWords, SectionWords, SettledWords, Shown, TextWords,
+    TicksWords, check, page,
 };
 pub use en::Key;
 pub use glance::{GlanceWords, Headline, glance};

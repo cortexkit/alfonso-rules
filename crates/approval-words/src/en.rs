@@ -46,6 +46,16 @@ pub(crate) fn say<const N: usize>(key: Key, fill: [Filling; N]) -> Sentence {
     lay_out(key, pattern.one, pattern.places, &fill)
 }
 
+/// Lay out the form for one thing when `count` is 1, and the other form for every other count. The sentence only shows the number if
+/// it's among the fillings, too.
+pub(crate) fn say_many<const N: usize>(key: Key, count: u64, fill: [Filling; N]) -> Sentence {
+    let pattern = key.pattern();
+    let form = (pattern.other)
+        .filter(|_| count != 1)
+        .unwrap_or(pattern.one);
+    lay_out(key, form, pattern.places, &fill)
+}
+
 pub(crate) fn count(key: Key, count: usize) -> Sentence {
     let pattern = key.pattern();
     let branch = match (count, pattern.other) {
@@ -462,8 +472,16 @@ table! {
     PickFirstIn ("pick_first_in") "Choose in “{section}” first." [section];
     PickFirstOne ("pick_first_one") "Choose one {noun} first." [noun];
     PickFirstSome ("pick_first_some") "Choose at least one {noun} first." [noun];
+    PickMore ("pick_more") "{count} more, only with all of it." [count];
+    PickMoreMailboxes ("pick_more_mailboxes") "1 more mailbox, only with the whole account.", "{count} more mailboxes, only with the whole account." [count];
+    PickNoNew ("pick_no_new") "What’s new in {thing} no longer comes along." [thing];
+    PickNoNewMailboxes ("pick_no_new_mailboxes") "New mailboxes in {account} no longer come along." [account];
+    PickNoNewMailboxesNorMore ("pick_no_new_mailboxes_nor_more") "New mailboxes in {account} no longer come along, and neither does the one that isn’t listed.", "New mailboxes in {account} no longer come along, and neither do the {count} that aren’t listed." [account, count];
+    PickNoNewNorMore ("pick_no_new_nor_more") "What’s new in {thing} no longer comes along, and neither does the one that isn’t listed.", "What’s new in {thing} no longer comes along, and neither do the {count} that aren’t listed." [thing, count];
     PickNone ("pick_none") "Choose none" [];
     PickOneOrTwo ("pick_one_or_two") "Choose 1 or 2" [];
+    PickStaysOut ("pick_stays_out") "Stays out unless you tick it" [];
+    PickTooMany ("pick_too_many") "At most {maximum} can be ticked one by one." [maximum];
     PickUpTo ("pick_up_to") "Choose up to {maximum}" [maximum];
     PolicyFile ("policy_file") "The settings file of {module}" [module];
     PolicyHidden ("policy_hidden") "Changes. Its contents are hidden, so they can’t be shown here." [];

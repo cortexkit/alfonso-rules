@@ -1,0 +1,33 @@
+=== over-phone-answer-reply.json/result/elicitation ===
+Who: Spending Tracker asks
+Place: On studio
+State: You chose: “Allow up to $1.00 extra”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Allow up to $1.00 extra for this run?
+Card question: Your $5.00 daily limit is used up. The next step could cost $0.08. Allow this run to go up to $1.00 above the current total of $7.00 today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $6.00
+Estimated, price pending: $0.00
+Estimated step cost: $0.08
+Extra for this run only: $1.00
+
+=== over-phone-get-reply.json/result ===
+Who: Spending Tracker asks
+Place: On studio
+Card title: Allow up to $1.00 extra for this run?
+Card question: Your $5.00 daily limit is used up. The next step could cost $0.08. Allow this run to go up to $1.00 above the current total of $7.00 today?
+Target: Spending Tracker
+Daily limit: $5.00
+Paid today: $1.00
+Reserved: $6.00
+Estimated, price pending: $0.00
+Estimated step cost: $0.08
+Extra for this run only: $1.00
+End: Expires in <left until 91400000>
+Card without an answer: The step stays blocked without approval.
+Option: Allow up to $1.00 extra
+Hint: Verify it’s you to approve
+Option: Don't allow

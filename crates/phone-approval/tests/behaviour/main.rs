@@ -25,11 +25,13 @@ mod signed_recorded;
 mod signed_rounds;
 mod signed_steps;
 mod signed_vault;
+mod spending_run;
 mod stories;
 mod strange;
 mod taps;
 mod texts;
 mod times;
+mod two_layers;
 
 use phone_approval_fakes::{
     ordinary_choices as choice_support, phone as support, signed_cards as signed_support,

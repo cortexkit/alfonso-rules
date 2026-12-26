@@ -1,0 +1,29 @@
+{
+  "grant-signatures-on-a-pending-card": {
+    "error": {
+      "code": "elicitation_invalid_answer",
+      "message": "grantSignatures is not accepted on a choice that signs 2 or more things; send grantListSignature instead: the app has to be updated to sign one signature for the whole card"
+    },
+    "method": "consent.answer",
+    "params": {
+      "choiceId": "install",
+      "clientFeatures": [
+        "secret-use-approval",
+        "flow-install-grants"
+      ],
+      "elicitationId": "el_1",
+      "grantSignatures": [
+        {
+          "grant_id": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+          "signature_b64url": "MEQCIGRc9VD8dsQ6iFk0qAeJv8ppbrn92LmTVQMDwlEcn6LEAiA-o-UrLyneAV-ecizrc-XPiesAY6g7bOY7hJxptb6HDA",
+          "signer": "c8f193e678e762f9c4b28fc9e11a6e43d5cd792d2e1e376e56b80a76f22744ac"
+        },
+        {
+          "grant_id": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+          "signature_b64url": "MEUCIQDzIVKKCcrYTY1V1SQf9lI4kmV6m42MsnirWptDJSoKmAIgVvAOmrP67SO2NyX6q1yqhgMGBdvJsCOum2zrLYo8jYA",
+          "signer": "c8f193e678e762f9c4b28fc9e11a6e43d5cd792d2e1e376e56b80a76f22744ac"
+        }
+      ]
+    }
+  }
+}

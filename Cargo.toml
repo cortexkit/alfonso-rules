@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/cortexkit/alfonso-rules"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+# The members of an object keep their order. An app that takes these crates has it switched on, and Cargo joins the features of a whole
+# app. Switched on here, every crate is tested the way it ships.
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }

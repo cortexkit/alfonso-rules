@@ -1,0 +1,19 @@
+[package]
+name = "phone-signed-fakes"
+description = "For the tests of whoever uses phone-signed: a computer that prepares permissions and takes the signed ones, and the recorded cards"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64 = "0.22"
+cingulate-grant = "0.6.5"
+cortexkit-fleet-records = "0.2.5"
+p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
+serde_json = { workspace = true }
+sha2 = "0.10"
+
+[lints]
+workspace = true

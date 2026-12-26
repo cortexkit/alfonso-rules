@@ -1,0 +1,6 @@
+.DS_Store
+/target/
+
+# Internal notes and tool state stay out of git.
+.cortexkit/*
+!.cortexkit/WORKER.md

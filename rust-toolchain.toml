@@ -1,0 +1,5 @@
+# The three apps build with this version, too, so that a crate that passes here compiles there.
+[toolchain]
+channel = "1.100.0"
+profile = "minimal"
+components = ["clippy", "rustfmt"]

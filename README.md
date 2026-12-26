@@ -1,0 +1,34 @@
+# Rules that the Alfonso apps share
+
+[Alfonso](https://cortexkit.io) is the app for your Fonsos, the long-lived AI partners that run on your own computers. There is one for computers, one for [iPhone](https://github.com/cortexkit/alfonso-ios) and one for [Android](https://github.com/cortexkit/alfonso-android). What a computer's answer means, what a yes allows and what may be sent twice has to be the same in all of them. Those rules are here, in Rust. Each app only draws.
+
+> [!NOTE]
+> These crates are made for the Alfonso apps. They aren't on crates.io, and a type can change with any commit. An app names one commit and moves on when it wants.
+
+## The crates
+
+| Crate | What it decides | Who uses it |
+|---|---|---|
+| [`phone-signed`](crates/phone-signed) | Approvals that a phone answers with a signature: what they say as facts, whether they can be allowed, the exact bytes to sign, and the answer | iPhone, Android |
+| [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
+
+More follow, each when a second app takes it: the page of an approval, and the messages that wait until they can be sent.
+
+## What holds for every crate here
+
+- **No connection, clock, file, thread or storage.** The time, the randomness and what a computer said come in; what is true and what is to be sent comes out. So every rule can be tried in a test.
+- **What isn't understood allows nothing.** A card with something unknown or hidden in it can only be declined, and the crate says why.
+- **No crate can end the app.** A panic ends the whole app on a phone, so `unwrap`, `expect`, `panic!` and an index that nobody has checked are errors outside of tests.
+- **The recorded answers of the services are the contract.** They lie in `fixtures/` of the crate that reads them, unchanged, with the place that they're from. Everything in them is invented.
+
+## Use one
+
+```toml
+phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "<commit>" }
+```
+
+Name one commit for all crates from here.
+
+## Work on it
+
+`scripts/check.sh` runs what has to be right before a change lands. [CONTRIBUTING.md](CONTRIBUTING.md) has the rest. The licence is [MIT](LICENSE).

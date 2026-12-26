@@ -349,7 +349,8 @@ fn answered_with(card: &Card) -> Ending {
     match card.answered_with() {
         Some(Effect::Grant) => Ending::Allowed(label),
         Some(Effect::Decline) => Ending::Declined(label),
-        Some(Effect::Unknown) | None => Ending::Unclear(label),
+        // Such a choice says how it goes on, and that can also be an end.
+        Some(Effect::Choose | Effect::Unknown) | None => Ending::Unclear(label),
     }
 }
 

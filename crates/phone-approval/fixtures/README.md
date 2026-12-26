@@ -39,6 +39,9 @@ what it files for the installation of an automation. A test takes the automation
 `flow-card-structure-v1` and `basal-flow-install-cards-served-v1.2` are the tags of the same names: automations as Approvals serves them, with what
 they can do, what a new version changes, and what is odd about them.
 
+`flow-decision-phone-v1` is from Approvals, the tag of the same name: questions of Automations about an automation, as a phone gets them. Only
+the files that a phone has to do with are here; its own README and checksums also name the others.
+
 These are the names of the published recording sets:
 
 | Corpus | Service |

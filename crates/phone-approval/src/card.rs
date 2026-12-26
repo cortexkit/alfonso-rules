@@ -129,6 +129,8 @@ pub(crate) struct Choice {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) enum Effect {
     Grant,
+    /// One of several ways on. Only a question about an automation has these.
+    Choose,
     Decline,
     Unknown,
 }
@@ -402,7 +404,7 @@ impl Card {
         let always = (what.kind == Kind::SandboxEscape)
             .then(|| always(card, &mut unknown))
             .flatten();
-        let mut options = options(card, &mut unknown);
+        let mut options = options(card, &what.kind, &mut unknown);
         reads_what_is_behind(&mut options, raw, place);
         let sections = card.inner("cardPicks", picks::read).unwrap_or_default();
         let digest: Option<String> = card.take("picksDigest");
@@ -955,7 +957,7 @@ impl What {
 
 /// The card's options in its order. If one of them can't be read so far that its id is sure, there are none: any of the
 /// others could then share its id.
-fn options(card: &mut Object<'_>, unknown: &mut Vec<String>) -> Vec<Choice> {
+fn options(card: &mut Object<'_>, kind: &Kind, unknown: &mut Vec<String>) -> Vec<Choice> {
     let read = card.list("options", |raw| {
         let mut option = Object::read(raw)?;
         let id: String = filled(option.need::<String>("id"))?;
@@ -967,6 +969,7 @@ fn options(card: &mut Object<'_>, unknown: &mut Vec<String>) -> Vec<Choice> {
             // Something is wrong with it, and a choice that can't be read as it is may not be taken for a harmless one.
             _ if label.is_none() || option.is_broken() => Effect::Unknown,
             Some("grant") => Effect::Grant,
+            Some("choose") if *kind == Kind::FlowDecision => Effect::Choose,
             Some("decline") => Effect::Decline,
             _ => Effect::Unknown,
         };

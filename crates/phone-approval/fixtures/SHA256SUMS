@@ -124,6 +124,12 @@ d24b5b705796513512423bd281c3381b81d1d3a3fdbd02d69cff822e332f6ca5  danger-option-
 549e241963aa5bd002e0040f2df8a8f5a6e5277e8eb68bd200b03c49d6071b8d  flow-card-structure-v1/install-phone-get.json
 bca9a98ee8d54bf5b2caeb3f4b9d5b40ed9b4ff05e558727f05572394d6acf4f  flow-card-structure-v1/update-phone-get.json
 4a5e2ceb12b19fd66fc7b303328283b05efc3e758f8d5975528673282bfc3bda  flow-card-structure-v1/update-phone-watch.json
+fa7788e077a5f860316e1df0b9612c0e9334a5c809095f6d869ead3fedbf4529  flow-decision-phone-v1/README.md
+fa49ceec82ec26e9ba4e4ac234a07fb147c98577f83d00b3842c7b889cbdf05b  flow-decision-phone-v1/SHA256SUMS
+fd32784a4a51447a63393f328f51f40bdd094463e22bf6c9c5d1314a6976cddc  flow-decision-phone-v1/decision-grant-lost-phone-get.json
+c491b55c7312c4dfa5bb7ce92bb6b2e820eb1fb8ffbd64b8a5dd547be32bbf52  flow-decision-phone-v1/decision-reconcile-phone-get.json
+fd8845f1cbf517a2f3e217a07e32c1a6e05dea38f9c76a0348b63fc874bcf326  flow-decision-phone-v1/decision-reenable-phone-get.json
+c3f3a1e536e6d81fdad3d067e94a77a04e0149f2e72457a46efd08d45e3e2b41  flow-decision-phone-v1/list-pending.json
 18d79c87a1ccb4e9e680398304351a3c75036b156fc9ad3fceb7c239f2ca54d5  gmail-send-card-served-v2/always-allow-phone-answer-send.json
 24fddf0cd64f114c7245bbd4f30617de08413694c9b4f78943253021a992a6fe  gmail-send-card-served-v2/always-allow-phone-answer-unverified.json
 0fa021efbabd11874b222c3234e5ad4301a9fc434c577b07c56d2266d02964f8  gmail-send-card-served-v2/always-allow-phone-answer.json

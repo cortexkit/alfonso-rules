@@ -34,6 +34,12 @@ phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "
 
 Name one commit for all crates from here.
 
+### Moving to 0.4.0
+
+`phone_approval::Kind` has `FlowDecision`: Automations asks how an automation goes on, with one button for each way. The card says all of it
+in its own words. Before, such a card could only be declined. When it's answered, the page ends with `Ending::Unclear` and the words of the
+button, because "Cancel the run" is neither a yes nor a no.
+
 ### Moving to 0.3.0
 
 Nothing changed in `phone-signed`. `phone-approval` and `service-answers` are new here.

@@ -624,7 +624,7 @@ fn what_is_offered() {
             })
             .collect()
     };
-    let rows: [(&str, &str, &[&str], Option<OnlyDecline>); 11] = [
+    let rows: [(&str, &str, &[&str], Option<OnlyDecline>); 14] = [
         (
             "danger-option-group-v1/get-declared.json",
             "/reply",
@@ -684,8 +684,26 @@ fn what_is_offered() {
         (
             "consent-phone-v1/flow-decision-get-pending.json",
             "",
-            &["deny"],
-            Some(OnlyDecline::UnknownKind),
+            &["allow_once", "deny"],
+            None,
+        ),
+        (
+            "flow-decision-phone-v1/decision-reenable-phone-get.json",
+            "",
+            &["reenable", "keep"],
+            None,
+        ),
+        (
+            "flow-decision-phone-v1/decision-reconcile-phone-get.json",
+            "",
+            &["not_applied", "applied", "cancel", "leave"],
+            None,
+        ),
+        (
+            "flow-decision-phone-v1/decision-grant-lost-phone-get.json",
+            "",
+            &["check_now", "keep_disabled"],
+            None,
         ),
         (
             "consent-card-text-v1/flow-install-phone-get.json",
@@ -704,6 +722,41 @@ fn what_is_offered() {
         let phone = opened(path, pointer);
         assert_eq!(of(&phone), options, "{path}");
         assert_eq!(phone.page().only_decline, only_decline, "{path}");
+    }
+}
+
+/// Automations asks how an automation goes on. Whatever the answers are, each is a button, and the page has all that the card says.
+#[test]
+fn a_question_about_an_automation_can_be_answered() {
+    for name in ["reenable", "reconcile", "grant-lost"] {
+        let path = format!("flow-decision-phone-v1/decision-{name}-phone-get.json");
+        let card = sample(&path)["result"].clone();
+        let mut phone = opened(&path, "/result");
+        let what = phone.page().what.unwrap();
+        assert_eq!(what.kind, Kind::FlowDecision, "{name}");
+        assert_eq!(what.title, Some(text(card["title"].as_str().unwrap())));
+        let filed: Vec<_> = (card["facts"].as_array().unwrap().iter())
+            .map(|one| {
+                fact(
+                    one["label"].as_str().unwrap(),
+                    one["value"].as_str().unwrap(),
+                )
+            })
+            .collect();
+        assert_eq!(what.facts, filed, "{name}");
+        for option in card["options"].as_array().unwrap() {
+            let id = option["id"].as_str().unwrap();
+            let offer = phone.offer(id);
+            assert_eq!(
+                offer.label,
+                text(option["label"].as_str().unwrap()),
+                "{name}"
+            );
+            assert_eq!(offer.allows, option["effect"] == "choose", "{name}: {id}");
+        }
+        let first = card["options"][0]["id"].as_str().unwrap();
+        let (_, answer) = answer_of(&phone.taps(first)).unwrap();
+        assert_eq!(answer["choiceId"], first, "{name}");
     }
 }
 

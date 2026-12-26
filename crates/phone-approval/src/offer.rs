@@ -38,7 +38,7 @@ pub(crate) fn offers(
     }
     (options.into_iter())
         .map(|option| {
-            let allows = option.effect == Effect::Grant;
+            let allows = matches!(option.effect, Effect::Grant | Effect::Choose);
             let is_dangerous =
                 allows && (option.group == Group::Danger || is_for_programs(card, option));
             let has_read_all = (card.terms.to_read.as_ref()).is_some_and(|text| text.is_complete);
@@ -106,6 +106,7 @@ fn is_offered(card: &Card, only_decline: Option<OnlyDecline>, option: &Choice) -
                     _ => true,
                 }
         }
+        Effect::Choose => only_decline.is_none(),
         // A no carries no signature, and it's always possible.
         Effect::Decline => true,
         Effect::Unknown => false,

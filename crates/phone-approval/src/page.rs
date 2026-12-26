@@ -205,7 +205,8 @@ pub enum Ending {
     Allowed(Option<CardText>),
     /// It was declined, with this option if the card names one.
     Declined(Option<CardText>),
-    /// It was answered, and nobody here can say whether with a yes or a no. It must not be shown as allowed. With the words
+    /// It was answered with something that is neither a plain yes nor a plain no, or nobody here can say with what. It must not be
+    /// shown as allowed. With the words
     /// of the option, if the card has it.
     Unclear(Option<CardText>),
     /// Its time ran out.
@@ -565,6 +566,9 @@ pub enum Kind {
     /// An automation is to be installed, or a form of one from which Fonsos then make their own. It can be an ordinary card or a signed
     /// one.
     Install,
+    /// Automations asks how an automation goes on: one that was stopped, that lost a permission, that the person removed, or whose
+    /// last run may not have finished. The card says all of it, and each answer is a button.
+    FlowDecision,
     /// A permission is to be given, with a signature.
     Permission,
     /// The computer's settings are to be changed, with a signature.
@@ -599,6 +603,7 @@ impl From<String> for Kind {
             "sandbox_escape" => Self::SandboxEscape,
             // An automation, or a form of one that several Fonsos then use.
             "flow_install" | "package" => Self::Install,
+            "flow_decision" => Self::FlowDecision,
             "grant" => Self::Permission,
             "config_plan" => Self::Settings,
             "secret_use" => Self::SecretUse,

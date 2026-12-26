@@ -230,6 +230,7 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
         Some("consent") => Kind::Consent,
         Some("tool_permission") => Kind::ToolPermission,
         Some("sandbox_escape") => Kind::SandboxEscape,
+        Some("flow_decision") => Kind::FlowDecision,
         other => panic!("no yes for {other:?}"),
     };
     assert_eq!(what.kind, kind);

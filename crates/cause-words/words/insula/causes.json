@@ -95,14 +95,14 @@
       "about": "The sign-in that another program keeps on the computer has ended. The person signs in again in that program.",
       "values": [
         {
-          "name": "provider",
-          "type": "thing",
-          "of": "provider"
-        },
-        {
           "name": "program",
           "type": "thing",
           "of": "program"
+        },
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider"
         }
       ]
     },

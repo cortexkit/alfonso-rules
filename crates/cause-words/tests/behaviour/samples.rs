@@ -10,8 +10,13 @@ use serde_json::Value;
 use crate::refused::listed::wants;
 
 fn sample(name: &str) -> Value {
+    in_folder("causes-v1", name)
+}
+
+fn in_folder(folder: &str, name: &str) -> Value {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("fixtures/causes-v1")
+        .join("fixtures")
+        .join(folder)
         .join(name);
     serde_json::from_str(&fs::read_to_string(path).unwrap()).unwrap()
 }
@@ -99,4 +104,57 @@ fn every_type_of_a_list_is_a_kind_of_filling() {
     );
     // A kind of thing that nobody knows here is shown like a name.
     assert_eq!(kinds("thing_unknown_of")[0], Kind::Thing(Of::Other));
+}
+
+/// The first answers with causes that a part of CortexKit gives. Each has a sentence of its own in every language.
+#[test]
+fn what_usage_limits_answers_has_its_own_sentences() {
+    let rows = in_folder("quota-wire-v7", "usage-get.json");
+    let of_rows = (rows["result"].as_array().unwrap().iter()).filter_map(Causes::from_object);
+    let mut answers: Vec<Causes> = of_rows.collect();
+    for name in [
+        "error-kind_needed.json",
+        "error-reset_answer_missing.json",
+        "error-reset_refused.json",
+        "nothing-to-reset.json",
+    ] {
+        let answer = in_folder("quota-wire-v7", name);
+        let at = answer.get("detail").unwrap_or(&answer["result"]);
+        answers.push(Causes::from_object(at).unwrap());
+    }
+    let says = [
+        "OpenAI doesn’t accept this key.",
+        "Claude has a problem at the moment.",
+        "This account has several kinds of saved resets.",
+        "No clear answer came from Anthropic.",
+        "Anthropic refused to use the reset.",
+        "This Claude account has no saved reset left.",
+    ];
+    let english: Vec<String> = answers.iter().map(|its| text(&told(its)[0].says)).collect();
+    assert_eq!(english, says);
+    // Only after one of them can the reset have been used all the same.
+    let doubts = answers.iter().map(|its| told(its)[0].doubt.is_some());
+    assert_eq!(
+        doubts.collect::<Vec<_>>(),
+        [false, false, false, true, false, false]
+    );
+
+    for causes in &answers {
+        for language in Language::ALL {
+            let asked = Asked {
+                module: "insula",
+                changes: true,
+                on: Where::Here,
+            };
+            let reader = Reader {
+                language,
+                names: &(),
+            };
+            let [told] = &tell(causes, &asked, &reader)[..] else {
+                panic!("one cause each")
+            };
+            assert!(told.is_known, "{}", told.code);
+            assert_eq!(told.says.language, language, "{}", told.code);
+        }
+    }
 }

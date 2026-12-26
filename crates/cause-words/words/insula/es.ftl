@@ -20,7 +20,7 @@ local_file_unreadable = El archivo de inicio de sesión de { $program } no se pu
         [here] Vuelve a iniciar sesión en { $program } en este equipo.
        *[other] Vuelve a iniciar sesión en { $program } en { $computer }.
     }
-local_login_ended = La sesión de { $provider } en { $program } ha caducado.
+local_login_ended = La sesión de { $provider } en { $program } ya no es válida.
     .help = { $computer ->
         [here] Vuelve a iniciar sesión en { $program } en este equipo.
        *[other] Vuelve a iniciar sesión en { $program } en { $computer }.
@@ -69,7 +69,7 @@ settings_incomplete = { $setting ->
        *[other] Falta el ajuste { $setting } para { $provider }.
     }
     .help = Añádelo.
-sign_in_ended = La sesión de { $provider } ha caducado.
+sign_in_ended = La sesión de { $provider } ya no es válida.
     .help = Vuelve a iniciar sesión.
 vault_locked = La { -credential-vault } está bloqueada, así que faltan límites o son antiguos.
     .help = Desbloquéala.
@@ -78,7 +78,7 @@ vault_no_access = La { -credential-vault } no deja que «{ -usage-limits }» lea
 vault_refused = La { -credential-vault } no entrega lo que está guardado para { $provider }.
     .help = Vuelve a iniciar sesión o vuelve a guardar la clave.
 vault_silent = La { -credential-vault } no responde, así que faltan límites o son antiguos.
-web_login_ended = La sesión web de { $provider } ha caducado.
+web_login_ended = La sesión web de { $provider } ya no es válida.
     .help = Inicia sesión en su sitio web y vuelve a guardar la sesión.
 workspace_closed = Este espacio de trabajo de { $provider } está cerrado.
     .help = Quita su inicio de sesión.

@@ -49,13 +49,13 @@ local_file_unreadable
         help: Reconnectez-vous dans newer-than-this sur cet ordinateur.
 
 local_login_ended
-    all: La connexion à Z.AI dans Claude Code a expiré.
+    all: La connexion à Z.AI dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
-    on studio: La connexion à Z.AI dans Claude Code a expiré.
+    on studio: La connexion à Z.AI dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur studio.
-    provider without a name: La connexion à Newer Than This dans Claude Code a expiré.
+    provider without a name: La connexion à Newer Than This dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
-    program without a name: La connexion à Z.AI dans newer-than-this a expiré.
+    program without a name: La connexion à Z.AI dans newer-than-this n’est plus valable.
         help: Reconnectez-vous dans newer-than-this sur cet ordinateur.
 
 needs_owner
@@ -160,9 +160,9 @@ settings_incomplete
         help: Ajoutez-le.
 
 sign_in_ended
-    all: La connexion à Z.AI a expiré.
+    all: La connexion à Z.AI n’est plus valable.
         help: Reconnectez-vous.
-    provider without a name: La connexion à Newer Than This a expiré.
+    provider without a name: La connexion à Newer Than This n’est plus valable.
         help: Reconnectez-vous.
 
 vault_locked
@@ -183,9 +183,9 @@ vault_silent
     all: Le Coffre d’identifiants ne répond pas, donc des limites manquent ou sont anciennes.
 
 web_login_ended
-    all: La connexion web à Z.AI a expiré.
+    all: La connexion web à Z.AI n’est plus valable.
         help: Connectez-vous sur son site web et enregistrez à nouveau la connexion.
-    provider without a name: La connexion web à Newer Than This a expiré.
+    provider without a name: La connexion web à Newer Than This n’est plus valable.
         help: Connectez-vous sur son site web et enregistrez à nouveau la connexion.
 
 workspace_closed

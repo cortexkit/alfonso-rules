@@ -117,7 +117,7 @@ fn foreign_words(told: &Told) -> Vec<&str> {
 }
 
 fn check(text: &str) {
-    // The two marks that keep right-to-left text to itself are the door's own, and only at the ends.
+    // The marks that keep right-to-left text to itself may only stand as a pair, at both ends.
     let inner = text
         .strip_prefix('\u{2068}')
         .map_or(text, |inner| inner.strip_suffix('\u{2069}').unwrap());

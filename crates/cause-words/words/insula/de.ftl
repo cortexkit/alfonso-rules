@@ -20,7 +20,7 @@ local_file_unreadable = Die Anmeldedatei von { $program } kann nicht gelesen wer
         [here] Melde dich auf diesem Computer in { $program } neu an.
        *[other] Melde dich auf { $computer } in { $program } neu an.
     }
-local_login_ended = Die Anmeldung für { $provider } in { $program } ist abgelaufen.
+local_login_ended = Die Anmeldung für { $provider } in { $program } gilt nicht mehr.
     .help = { $computer ->
         [here] Melde dich auf diesem Computer in { $program } neu an.
        *[other] Melde dich auf { $computer } in { $program } neu an.
@@ -69,7 +69,7 @@ settings_incomplete = { $setting ->
        *[other] Für { $provider } fehlt die Einstellung { $setting }.
     }
     .help = Ergänze sie.
-sign_in_ended = Die Anmeldung für { $provider } ist abgelaufen.
+sign_in_ended = Die Anmeldung für { $provider } gilt nicht mehr.
     .help = Melde dich neu an.
 vault_locked = Der { -credential-vault } ist gesperrt, deshalb fehlen Limits oder sind veraltet.
     .help = Entsperre ihn.
@@ -78,7 +78,7 @@ vault_no_access = Der { -credential-vault } lässt „{ -usage-limits }“ keine
 vault_refused = Der { -credential-vault } gibt nicht heraus, was für { $provider } gespeichert ist.
     .help = Melde dich neu an oder speichere den Schlüssel noch einmal.
 vault_silent = Der { -credential-vault } antwortet nicht, deshalb fehlen Limits oder sind veraltet.
-web_login_ended = Die Web-Anmeldung für { $provider } ist abgelaufen.
+web_login_ended = Die Web-Anmeldung für { $provider } gilt nicht mehr.
     .help = Melde dich auf der Website an und speichere die Anmeldung erneut.
 workspace_closed = Dieser Arbeitsbereich bei { $provider } ist geschlossen.
     .help = Entferne die zugehörige Anmeldung.

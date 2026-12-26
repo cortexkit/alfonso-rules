@@ -20,7 +20,7 @@ local_file_unreadable = Le fichier de connexion de { $program } ne peut pas êtr
         [here] Reconnectez-vous dans { $program } sur cet ordinateur.
        *[other] Reconnectez-vous dans { $program } sur { $computer }.
     }
-local_login_ended = La connexion à { $provider } dans { $program } a expiré.
+local_login_ended = La connexion à { $provider } dans { $program } n’est plus valable.
     .help = { $computer ->
         [here] Reconnectez-vous dans { $program } sur cet ordinateur.
        *[other] Reconnectez-vous dans { $program } sur { $computer }.
@@ -69,7 +69,7 @@ settings_incomplete = { $setting ->
        *[other] Il manque le réglage { $setting } pour { $provider }.
     }
     .help = Ajoutez-le.
-sign_in_ended = La connexion à { $provider } a expiré.
+sign_in_ended = La connexion à { $provider } n’est plus valable.
     .help = Reconnectez-vous.
 vault_locked = Le { -credential-vault } est verrouillé, donc des limites manquent ou sont anciennes.
     .help = Déverrouillez-le.
@@ -78,7 +78,7 @@ vault_no_access = Le { -credential-vault } ne laisse « { -usage-limits } »
 vault_refused = Le { -credential-vault } ne donne pas ce qui est enregistré pour { $provider }.
     .help = Reconnectez-vous ou enregistrez à nouveau la clé.
 vault_silent = Le { -credential-vault } ne répond pas, donc des limites manquent ou sont anciennes.
-web_login_ended = La connexion web à { $provider } a expiré.
+web_login_ended = La connexion web à { $provider } n’est plus valable.
     .help = Connectez-vous sur son site web et enregistrez à nouveau la connexion.
 workspace_closed = Cet espace de travail { $provider } est fermé.
     .help = Supprimez sa connexion.

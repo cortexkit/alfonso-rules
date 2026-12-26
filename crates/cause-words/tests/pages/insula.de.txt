@@ -49,13 +49,13 @@ local_file_unreadable
         help: Melde dich auf diesem Computer in newer-than-this neu an.
 
 local_login_ended
-    all: Die Anmeldung für Z.AI in Claude Code ist abgelaufen.
+    all: Die Anmeldung für Z.AI in Claude Code gilt nicht mehr.
         help: Melde dich auf diesem Computer in Claude Code neu an.
-    on studio: Die Anmeldung für Z.AI in Claude Code ist abgelaufen.
+    on studio: Die Anmeldung für Z.AI in Claude Code gilt nicht mehr.
         help: Melde dich auf studio in Claude Code neu an.
-    provider without a name: Die Anmeldung für Newer Than This in Claude Code ist abgelaufen.
+    provider without a name: Die Anmeldung für Newer Than This in Claude Code gilt nicht mehr.
         help: Melde dich auf diesem Computer in Claude Code neu an.
-    program without a name: Die Anmeldung für Z.AI in newer-than-this ist abgelaufen.
+    program without a name: Die Anmeldung für Z.AI in newer-than-this gilt nicht mehr.
         help: Melde dich auf diesem Computer in newer-than-this neu an.
 
 needs_owner
@@ -160,9 +160,9 @@ settings_incomplete
         help: Ergänze sie.
 
 sign_in_ended
-    all: Die Anmeldung für Z.AI ist abgelaufen.
+    all: Die Anmeldung für Z.AI gilt nicht mehr.
         help: Melde dich neu an.
-    provider without a name: Die Anmeldung für Newer Than This ist abgelaufen.
+    provider without a name: Die Anmeldung für Newer Than This gilt nicht mehr.
         help: Melde dich neu an.
 
 vault_locked
@@ -183,9 +183,9 @@ vault_silent
     all: Der Zugangsdaten-Tresor antwortet nicht, deshalb fehlen Limits oder sind veraltet.
 
 web_login_ended
-    all: Die Web-Anmeldung für Z.AI ist abgelaufen.
+    all: Die Web-Anmeldung für Z.AI gilt nicht mehr.
         help: Melde dich auf der Website an und speichere die Anmeldung erneut.
-    provider without a name: Die Web-Anmeldung für Newer Than This ist abgelaufen.
+    provider without a name: Die Web-Anmeldung für Newer Than This gilt nicht mehr.
         help: Melde dich auf der Website an und speichere die Anmeldung erneut.
 
 workspace_closed

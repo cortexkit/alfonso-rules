@@ -20,7 +20,7 @@
 //! let reader = Reader { language: Language::choose(["de-AT"]), names: &() };
 //! let told = tell(&causes, &asked, &reader);
 //!
-//! assert_eq!(text(&told[0].says), "Die Anmeldung für Z.AI ist abgelaufen.");
+//! assert_eq!(text(&told[0].says), "Die Anmeldung für Z.AI gilt nicht mehr.");
 //! assert_eq!(told[0].step, Some(cause_words::Step::SignInAgain));
 //! assert_eq!(text(&told[1].says), "„Nutzungslimits“ ist an eine Grenze gestoßen.");
 //! assert!(!told[1].is_known);

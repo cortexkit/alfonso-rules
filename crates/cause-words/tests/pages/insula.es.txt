@@ -49,13 +49,13 @@ local_file_unreadable
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
 
 local_login_ended
-    all: La sesión de Z.AI en Claude Code ha caducado.
+    all: La sesión de Z.AI en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en este equipo.
-    on studio: La sesión de Z.AI en Claude Code ha caducado.
+    on studio: La sesión de Z.AI en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en studio.
-    provider without a name: La sesión de Newer Than This en Claude Code ha caducado.
+    provider without a name: La sesión de Newer Than This en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en este equipo.
-    program without a name: La sesión de Z.AI en newer-than-this ha caducado.
+    program without a name: La sesión de Z.AI en newer-than-this ya no es válida.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
 
 needs_owner
@@ -160,9 +160,9 @@ settings_incomplete
         help: Añádelo.
 
 sign_in_ended
-    all: La sesión de Z.AI ha caducado.
+    all: La sesión de Z.AI ya no es válida.
         help: Vuelve a iniciar sesión.
-    provider without a name: La sesión de Newer Than This ha caducado.
+    provider without a name: La sesión de Newer Than This ya no es válida.
         help: Vuelve a iniciar sesión.
 
 vault_locked
@@ -183,9 +183,9 @@ vault_silent
     all: La Bóveda de credenciales no responde, así que faltan límites o son antiguos.
 
 web_login_ended
-    all: La sesión web de Z.AI ha caducado.
+    all: La sesión web de Z.AI ya no es válida.
         help: Inicia sesión en su sitio web y vuelve a guardar la sesión.
-    provider without a name: La sesión web de Newer Than This ha caducado.
+    provider without a name: La sesión web de Newer Than This ya no es válida.
         help: Inicia sesión en su sitio web y vuelve a guardar la sesión.
 
 workspace_closed

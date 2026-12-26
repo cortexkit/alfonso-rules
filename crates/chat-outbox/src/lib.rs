@@ -204,6 +204,12 @@
 //! - **Look at [`Outbox::left_to_send`] when the app leaves the front.**
 //! - **Have the words.** This crate has reasons, and the app has the sentences.
 //!
+//! # Messages of another device
+//!
+//! A chat also lists what the person has sent from another device and what still waits there. The outbox knows nothing of these, and it can't
+//! edit them, because it has neither their words nor their files. The person can still delete one: [`Others`] asks for it until it's surely
+//! gone or surely stays. An app has one for each chat that is open.
+//!
 //! # Messages of another store
 //!
 //! An app that had an outbox of its own before calls [`bring`] once, before [`Outbox::start`], on the first start of the
@@ -217,7 +223,8 @@
 //! `request` what they are asked. `files` is what a message knows of its files. `message` is one message, `record` its
 //! bytes, `refused` its ten minutes. `brought` makes records of what another store has kept. `machine` takes an event.
 //! `commands`, `tries` and `seen` apply it: what the person does, what becomes of a try, and what a chat shows. `settle`
-//! then looks at what is due, and `storing` at what is written and when. `wishes` takes back what waits at its computer.
+//! then looks at what is due, and `storing` at what is written and when. `wishes` takes back what waits at its computer, and
+//! `others` the same for what another device has sent.
 
 #![cfg_attr(
     not(test),
@@ -240,6 +247,7 @@ mod lists;
 mod machine;
 mod message;
 mod names;
+mod others;
 mod record;
 mod refused;
 mod request;
@@ -266,6 +274,7 @@ pub use machine::{Found, LeftToSend, Outbox};
 pub use names::{
     Address, ComputerId, Door, FileId, FonsoId, Letter, Line, MessageId, Mode, Room, To,
 };
+pub use others::{Others, Stays, TakeBack};
 pub use record::Record;
 pub use request::{
     ENQUEUE, LEGACY_REQUEST_BYTES, RequestTooLong, default_request_bytes, json_text_bytes,

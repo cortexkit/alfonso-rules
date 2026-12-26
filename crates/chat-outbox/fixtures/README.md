@@ -8,6 +8,7 @@ A file without a line fails a test there.
 |---|---|---|---|
 | `phone-message-idempotency-v1`, `phone-reader-…`, `phone-uploads-prompt-v4` | `occipital` | `f243e478dc7214c0636106e3dca0c268704ad309` | `crates/occipital-app-reader/test-vectors/<folder>` |
 | `phone-reader-queued-sends-v1`, the same samples with neutral texts and ids | `alfonso-desktop` | `3a3b486bf7615559427b40a8d3df5639e7f9e899` | `fixtures/<folder>` |
+| `phone-reader-send-moved-v2` | `occipital` | `f680522ee7ba40f31dbd910dd07316b5903153f7` | `crates/occipital-app-reader/test-vectors/<folder>` |
 | `phone-reader-harness-not-installed-v1` | `occipital` | `0c8e6496ceb7d0cddd31abfadee8542f77ec17c4` | the same |
 | `phone-reader-send-runner-moving-v2` | `occipital` | `e8c75ced65139560f3a4d11313de971b0439e1b5` | the same |
 | `chat-list-asleep-v1`, `chat-list-holds-v1` | `occipital` | `723cb59771935d7c3ff9b653bc492a96015fda76` | the same |
@@ -19,8 +20,6 @@ A file without a line fails a test there.
 | `phone-chat-take-back-v1` | `occipital` | `b2745111bf275a133cabfe422c646ef86e6a2cd0` | the same |
 | `desktop-operator-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/desktop-operator-v1` |
 | `rooms-operator-v1`, `rooms-operator-hub-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/<folder>` |
-
-In `phone-reader-send-moved-v1` the id of the other computer is an invented one: the original has a real one there.
 
 Occipital's folders and `rooms-operator-hub-v1` are whole. The other two have only the files that say something about
 posts. Many files are answers that this crate never gets, such as those about uploads. `answers.rs` leaves them out by a

@@ -6,6 +6,7 @@ mod commands;
 mod files;
 mod lasting;
 mod moves;
+mod others;
 mod random;
 mod refusals;
 mod restarts;

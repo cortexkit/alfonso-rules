@@ -62,6 +62,9 @@ pub(crate) const LISTED_ID: Millis = LONGEST;
 /// hears that it didn't work, and can try again.
 pub(crate) const TAKE_BACK: Millis = 30 * SECOND;
 
+/// **Rule, given by the service.** So many messages can be named in one call that takes them back.
+pub(crate) const MOST_IDS: usize = 100;
+
 /// **Rule, given by the service.** So long after the first call the app goes on asking whether the computer has given a message
 /// back. The computer remembers that for 48 hours, and an hour is left for clocks that disagree.
 pub(crate) const WISH: Millis = 47 * HOUR;

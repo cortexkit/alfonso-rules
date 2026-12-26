@@ -1,0 +1,1 @@
+sample = { -vault } ist gesperrt.

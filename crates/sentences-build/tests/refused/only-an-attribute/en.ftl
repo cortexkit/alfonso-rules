@@ -1,0 +1,2 @@
+sample =
+    .short = Fine

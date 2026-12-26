@@ -1,0 +1,1 @@
+en.ftl:1: `$reason` is a word for programs: a sentence chooses by it and doesn’t show it

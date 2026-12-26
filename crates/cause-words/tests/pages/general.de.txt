@@ -1,0 +1,86 @@
+sign_in
+    insula: „Nutzungslimits“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+    claustrum: „Zugangsdaten-Tresor“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+    daemon: „CortexKit“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+    newer-than-this: „newer-than-this“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+
+vault_locked
+    insula: „Nutzungslimits“ kann deine gespeicherten Schlüssel erst lesen, wenn du sie entsperrst.
+    claustrum: „Zugangsdaten-Tresor“ kann deine gespeicherten Schlüssel erst lesen, wenn du sie entsperrst.
+    daemon: „CortexKit“ kann deine gespeicherten Schlüssel erst lesen, wenn du sie entsperrst.
+    newer-than-this: „newer-than-this“ kann deine gespeicherten Schlüssel erst lesen, wenn du sie entsperrst.
+
+permission
+    insula: Für „Nutzungslimits“ fehlt eine Berechtigung.
+    claustrum: Für „Zugangsdaten-Tresor“ fehlt eine Berechtigung.
+    daemon: Für „CortexKit“ fehlt eine Berechtigung.
+    newer-than-this: Für „newer-than-this“ fehlt eine Berechtigung.
+
+settings
+    insula: „Nutzungslimits“ hat ein Problem mit einer Einstellung.
+    claustrum: „Zugangsdaten-Tresor“ hat ein Problem mit einer Einstellung.
+    daemon: „CortexKit“ hat ein Problem mit einer Einstellung.
+    newer-than-this: „newer-than-this“ hat ein Problem mit einer Einstellung.
+
+limit
+    insula: „Nutzungslimits“ ist an eine Grenze gestoßen.
+    claustrum: „Zugangsdaten-Tresor“ ist an eine Grenze gestoßen.
+    daemon: „CortexKit“ ist an eine Grenze gestoßen.
+    newer-than-this: „newer-than-this“ ist an eine Grenze gestoßen.
+
+connection
+    insula: „Nutzungslimits“ kann einen benötigten Computer oder Dienst nicht erreichen.
+    claustrum: „Zugangsdaten-Tresor“ kann einen benötigten Computer oder Dienst nicht erreichen.
+    daemon: „CortexKit“ kann einen benötigten Computer oder Dienst nicht erreichen.
+    newer-than-this: „newer-than-this“ kann einen benötigten Computer oder Dienst nicht erreichen.
+
+provider
+    insula: Ein externer Dienst hat eine Anfrage von „Nutzungslimits“ nicht erfüllt.
+    claustrum: Ein externer Dienst hat eine Anfrage von „Zugangsdaten-Tresor“ nicht erfüllt.
+    daemon: Ein externer Dienst hat eine Anfrage von „CortexKit“ nicht erfüllt.
+    newer-than-this: Ein externer Dienst hat eine Anfrage von „newer-than-this“ nicht erfüllt.
+
+wait
+    insula: „Nutzungslimits“ braucht einen Moment. Du musst nichts tun.
+    claustrum: „Zugangsdaten-Tresor“ braucht einen Moment. Du musst nichts tun.
+    daemon: „CortexKit“ braucht einen Moment. Du musst nichts tun.
+    newer-than-this: „newer-than-this“ braucht einen Moment. Du musst nichts tun.
+
+update
+    insula: „Nutzungslimits“ hat ein Problem mit einer alten Version oder einem nicht abgeschlossenen Update.
+    claustrum: „Zugangsdaten-Tresor“ hat ein Problem mit einer alten Version oder einem nicht abgeschlossenen Update.
+    daemon: „CortexKit“ hat ein Problem mit einer alten Version oder einem nicht abgeschlossenen Update.
+    newer-than-this: „newer-than-this“ hat ein Problem mit einer alten Version oder einem nicht abgeschlossenen Update.
+
+disk
+    insula: „Nutzungslimits“ kann etwas nicht lesen oder speichern. Vielleicht ist der Speicher voll.
+    claustrum: „Zugangsdaten-Tresor“ kann etwas nicht lesen oder speichern. Vielleicht ist der Speicher voll.
+    daemon: „CortexKit“ kann etwas nicht lesen oder speichern. Vielleicht ist der Speicher voll.
+    newer-than-this: „newer-than-this“ kann etwas nicht lesen oder speichern. Vielleicht ist der Speicher voll.
+
+input
+    insula: „Nutzungslimits“ kann die Eingabe oder Auswahl nicht verwenden.
+    claustrum: „Zugangsdaten-Tresor“ kann die Eingabe oder Auswahl nicht verwenden.
+    daemon: „CortexKit“ kann die Eingabe oder Auswahl nicht verwenden.
+    newer-than-this: „newer-than-this“ kann die Eingabe oder Auswahl nicht verwenden.
+
+not_found
+    insula: „Nutzungslimits“ kann etwas nicht finden. Vielleicht wurde es gelöscht.
+    claustrum: „Zugangsdaten-Tresor“ kann etwas nicht finden. Vielleicht wurde es gelöscht.
+    daemon: „CortexKit“ kann etwas nicht finden. Vielleicht wurde es gelöscht.
+    newer-than-this: „newer-than-this“ kann etwas nicht finden. Vielleicht wurde es gelöscht.
+
+defect
+    insula: In „Nutzungslimits“ ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+    claustrum: In „Zugangsdaten-Tresor“ ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+    daemon: In „CortexKit“ ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+    newer-than-this: In „newer-than-this“ ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+
+other
+    insula: „Nutzungslimits“ hat ein Problem.
+    claustrum: „Zugangsdaten-Tresor“ hat ein Problem.
+    daemon: „CortexKit“ hat ein Problem.
+    newer-than-this: „newer-than-this“ hat ein Problem.
+
+doubt
+    Vielleicht hat es trotzdem geklappt. Sieh nach, bevor du es noch einmal versuchst.

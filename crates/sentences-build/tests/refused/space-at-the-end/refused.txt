@@ -1,0 +1,2 @@
+en.ftl:1: a space at the end of the line
+en.ftl:2: a space at an end

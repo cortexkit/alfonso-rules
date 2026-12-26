@@ -1,0 +1,17 @@
+{
+  "address_not_allowed": "open_settings",
+  "answer_not_understood": "open_updates",
+  "key_lacks_right": "replace_key",
+  "key_refused": "replace_key",
+  "key_unreadable": "replace_key",
+  "not_set_up": "open_sign_ins",
+  "readings_stopped": "restart_module",
+  "resets_held_back": "open_settings",
+  "settings_incomplete": "open_settings",
+  "sign_in_ended": "sign_in_again",
+  "vault_locked": "unlock_vault",
+  "vault_no_access": "open_permissions",
+  "vault_refused": "open_sign_ins",
+  "web_login_ended": "sign_in_again",
+  "workspace_closed": "open_sign_ins"
+}

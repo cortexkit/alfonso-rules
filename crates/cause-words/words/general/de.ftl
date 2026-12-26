@@ -1,0 +1,23 @@
+sign_in = „{ $module }“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+vault_locked = „{ $module }“ kann deine gespeicherten Schlüssel erst lesen, wenn du sie entsperrst.
+permission = Für „{ $module }“ fehlt eine Berechtigung.
+settings = „{ $module }“ hat ein Problem mit einer Einstellung.
+limit = „{ $module }“ ist an eine Grenze gestoßen.
+connection = „{ $module }“ kann einen benötigten Computer oder Dienst nicht erreichen.
+provider = Ein externer Dienst hat eine Anfrage von „{ $module }“ nicht erfüllt.
+wait = „{ $module }“ braucht einen Moment. Du musst nichts tun.
+update = „{ $module }“ hat ein Problem mit einer alten Version oder einem nicht abgeschlossenen Update.
+disk = „{ $module }“ kann etwas nicht lesen oder speichern. Vielleicht ist der Speicher voll.
+input = „{ $module }“ kann die Eingabe oder Auswahl nicht verwenden.
+not_found = „{ $module }“ kann etwas nicht finden. Vielleicht wurde es gelöscht.
+defect = In „{ $module }“ ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+other = „{ $module }“ hat ein Problem.
+
+names_and_more = { $names } und noch { $count }
+doubt = Vielleicht hat es trotzdem geklappt. Sieh nach, bevor du es noch einmal versuchst.
+a_fonso = ein Fonso
+a_fonso_first = Ein Fonso
+a_computer = ein Computer
+a_computer_first = Ein Computer
+a_project = ein Projekt
+a_project_first = Ein Projekt

@@ -1,0 +1,193 @@
+# Words in every language
+
+This page is for whoever writes a sentence for the apps, or translates one. You don't need to know how to program.
+
+The apps speak English, Turkish, Spanish, German, French and Simplified Chinese. English has every sentence. Where another language lacks one, the person reads that sentence in English.
+
+## Where the words are
+
+| Folder | What is in it |
+|---|---|
+| `crates/sentences-build/words/terms` | The names of the parts of CortexKit, such as "Usage Limits". One name for each part and language, the same in every sentence |
+| `crates/cause-words/words/general` | What the app says when it knows only roughly what went wrong |
+| `crates/cause-words/words/insula` | The sentences of one part of CortexKit, here Usage Limits. Each part has a folder, called by its id |
+| `crates/cause-words/words/names.json` | Which id belongs to which part, the names of providers and programs, and the companies behind providers. They're the same in all languages |
+
+A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`, `fr.ftl` and `zh-Hans.ftl`. The folder of a part has two more:
+
+- `causes.json` is the list of everything that can go wrong there, with one line about each. The part itself makes this list. Take it unchanged.
+- `steps.json` says what the button beside a sentence does, for example `"vault_locked": "unlock_vault"`.
+
+## What a good sentence is
+
+- **What happened first, then what to do.** What to do stands in `.help`.
+- **Short, and for somebody who isn't technical.** No "module", "credential", "operation" or "invalid". Say "the sign-in for Claude has ended" and not "authentication failed".
+- **It blames nobody,** and it's true every time. "Maybe something else was pasted" is better than a guess that sounds sure.
+- **It's whole.** Never build a sentence from halves. If two forms differ, write both.
+- **A name doesn't change its form.** Nobody can put an ending on "studio" or "Claude Code". So build the sentence around the name: in Turkish "studio bilgisayarında" and not "studio'da", in German "Einstellung in model.json" and not "model.jsons Einstellung".
+- **A time stands where any time can stand.** The app writes "14:05" today and a date with a time on other days. "Prochaine lecture : …" works with both, "à 14:05" doesn't.
+- **The same word for the same thing.** The names of the parts, and words such as "saved key", have one translation.
+- **How the app addresses the person:** "du" in German, "vous" in French, "tú" in Spanish, "siz" in Turkish, "你" in Chinese.
+- **What stays as it is:** CortexKit, Alfonso, Fonso, names such as Claude, commands and ids. Where a sentence names a command, the English command stands beside the translated name.
+
+## How a sentence is written
+
+The files are written in [Fluent](https://projectfluent.org/fluent/guide/). This is all that they may have.
+
+**A sentence** has an id, and beside it may stand a short form for small places and what to do. Each stands on one line. A line that begins with `#` explains it to translators.
+
+```
+# Two keys are saved for one provider, and only one can be read.
+two_keys_stored = Two keys are saved for one provider.
+    .short = Two keys
+    .help = Remove the one that you don’t use.
+```
+
+A translation has the same parts as the English. If one of them is missing, all of them come in English, because nobody wants to read half and half.
+
+**A value** is what differs each time. The list says which ones there are.
+
+```
+key_refused = { $provider } doesn’t accept this key.
+```
+
+**A form for each number.** `[one]` and `[many]` are the words that the language has for it, `[2]` is exactly two, and `*[other]` is everything else. An exact number wins.
+
+```
+keys = { $count ->
+    [2] Two keys are saved.
+    [one] One key is saved.
+   *[other] { $count } keys are saved.
+}
+```
+
+| Language | `[one]` | `[many]` |
+|---|---|---|
+| English, German, Turkish | 1 | |
+| Spanish | 1 | whole millions: "1 000 000 de claves" |
+| French | 0 and 1 | whole millions: "1 000 000 de clés" |
+| Chinese | | |
+
+A list of names counts, too: `{ $files -> [one] { $files } has changed. *[other] { $files } have changed. }`
+
+**A form for a value that can be missing.** Where the list says `optional`, the sentence has to work without the value.
+
+```
+setting = { $setting ->
+    [missing] A setting is missing.
+   *[other] The setting { $setting } is missing.
+}
+```
+
+**A form for each word of a choice.** The words are in the list. They're for programs, so a sentence never shows them.
+
+```
+gone = { $why ->
+    [ended] The sign-in has ended.
+    [revoked] You took the sign-in back.
+   *[other] The sign-in is gone.
+}
+```
+
+**The computer that it's about.** Every sentence can use `{ $computer }`, and then it has a form for this very computer.
+
+```
+start = { $computer ->
+    [here] Start it on this computer.
+   *[other] Start it on { $computer }.
+}
+```
+
+**The company behind a provider.** Every sentence with a `{ $provider }` can also use `{ $company }`. Say the company where it *does* something, and the provider for the person's own things there:
+
+```
+answer_missing = { $company } didn’t answer, so the sign-in for { $provider } wasn’t checked.
+```
+
+For Claude that reads "Anthropic didn’t answer, so the sign-in for Claude wasn’t checked." Where nobody has written down a company, the provider's name stands in both places.
+
+**Something without a name.** If the app doesn't know the name of a Fonso (one of the person's long-lived AI partners), a computer or a project, it says "a Fonso", "a computer" or "a project" by itself. Where that doesn't fit the grammar, write a form for it.
+
+```
+in_project = { $project ->
+    [unnamed] Die Antwort in einem Projekt fehlt.
+   *[other] Die Antwort in { $project } fehlt.
+}
+```
+
+**A moment** is `{ $at }`, only its day is `{ DAY($at) }`, and how long it is until then is `{ LEFT($at) }`. `{ NUMBER($count) }` is the same as `{ $count }`.
+
+```
+over = It ends on { DAY($at) }, that is in { LEFT($at) }.
+```
+
+**The name of a part of CortexKit** is a term, with a hyphen. Terms stand only in their own folder. One can have several forms if the language needs them; the star marks the usual one.
+
+```
+-usage-limits = { $case ->
+   *[nominative] Nutzungslimits
+    [genitive] Nutzungslimits’
+}
+
+locked = { -usage-limits } waits.
+because = Because of { -usage-limits(case: "genitive") } rules.
+```
+
+**Words from outside,** such as a provider's own message, stand between the language's quotation marks: `{ $provider } says: “{ $said }”`. If no sentence uses them, the app shows them below as a quote.
+
+**Marks and spaces**
+
+| Language | Quotes | Inside of a quote |
+|---|---|---|
+| English, Turkish, Chinese | “…” | ‘…’ |
+| German | „…“ | ‚…‘ |
+| Spanish | «…» | “…” |
+| French | « … » | “…” |
+
+An apostrophe is `’`. French has the narrow space U+202F before `;`, `!`, `?` and inside of « », and the space U+00A0 before a colon. If you can't type them, copy them from a line that has them.
+
+In German, Spanish, French and Chinese the name of a part stands between quotation marks, because it's an ordinary word there: „Nutzungslimits“ hat ein Problem. These marks belong to the language and not to the name, so write them into the sentence and never into the list of names.
+
+## What stops a build
+
+You get all messages at once, each with its file and line. Only a list that breaks its own rules gives its first mistake and no other:
+
+- an English sentence that is missing, or a sentence that the list doesn't have
+- a value, a term, a form of a term or a word of a choice that doesn't exist
+- a value that can be missing, outside of a choice with `[missing]`
+- `{ $computer }` outside of a choice with `[here]`
+- a translation that uses a value or has a part that the English doesn't have
+- a choice without `*[other]`, or with the plural word of another language
+- a sentence inside of a sentence, or anything else of Fluent that isn't on this page
+- quotation marks of another language, words from outside without them, or a mark without its partner
+- a space at an end, two spaces, a line break or a character that nobody sees
+- a step or a part of CortexKit that doesn't exist
+
+A missing translation doesn't stop it. `scripts/translations.sh` counts the sentences of each language and names the missing ones.
+
+## Look at the result
+
+`crates/cause-words/tests/pages` has a file for each part and language, such as `insula.de.txt`, with every sentence for several values. That's what a person reads. After a change of words, write the files anew and read the difference:
+
+    UPDATE=1 cargo test -p cause-words pages
+    git diff crates/cause-words/tests/pages
+
+## Add a part of CortexKit
+
+1. Make a folder with the part's id in `crates/cause-words/words`, and put its list there as `causes.json`.
+2. Write `en.ftl` and `steps.json` (`{}` if there's no button). The steps are listed in `crates/cause-words/src/listed.rs`.
+3. If its name isn't there yet, add a term in each language and its id in `names.json`.
+4. Add its id to the test `pages.rs`, so that its sentences can be read.
+
+## Sentences without a list
+
+An app can keep sentences of its own in the same files. Then the English file says which values a sentence has, and each sentence becomes a function in Rust. A sentence that is gone, or one that needs another value now, doesn't compile. The rules above are the same. `crates/sentences-build` says how a build does that.
+
+- A value that a choice has numbers or plural words for, or that stands in `NUMBER(…)`, is a number.
+- A value in `DAY(…)` or `LEFT(…)` is a time.
+- A value with other words in a choice is that choice, and with `[here]` it's a computer.
+- Everything else is a name, a quote or words that the app fills in.
+
+## Where names come from
+
+The names of providers in `names.json` began with those of [models.dev](https://models.dev) (MIT, `crates/cause-words/LICENSE-MODELS-DEV`). Where the apps already show another name, that one stands there: "Claude" for `anthropic`, "Codex" for `codex`. A provider that isn't in the list is called by its id in words: `kimi-for-coding` is "Kimi For Coding".

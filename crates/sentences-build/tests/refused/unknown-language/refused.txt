@@ -1,0 +1,1 @@
+pt.ftl: no language is called that; there are en, tr, es, de, fr, zh-Hans

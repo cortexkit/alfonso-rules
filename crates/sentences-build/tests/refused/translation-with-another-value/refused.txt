@@ -1,0 +1,2 @@
+tr.ftl:1: the English `sample` has no `.short`
+tr.ftl:2: the English sentence doesn’t have `$total`

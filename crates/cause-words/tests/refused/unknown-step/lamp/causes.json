@@ -1,0 +1,11 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "lamp",
+  "causes": [
+    {
+      "code": "off",
+      "group": "other",
+      "about": "The lamp is off."
+    }
+  ]
+}

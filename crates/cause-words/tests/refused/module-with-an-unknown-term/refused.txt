@@ -1,0 +1,1 @@
+names.json:3: there is no English term `-lamp`

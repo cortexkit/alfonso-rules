@@ -1,0 +1,86 @@
+sign_in
+    insula: «Límites de uso» tiene un problema con un inicio de sesión o una clave.
+    claustrum: «Bóveda de credenciales» tiene un problema con un inicio de sesión o una clave.
+    daemon: «CortexKit» tiene un problema con un inicio de sesión o una clave.
+    newer-than-this: «newer-than-this» tiene un problema con un inicio de sesión o una clave.
+
+vault_locked
+    insula: «Límites de uso» no puede leer tus claves guardadas hasta que las desbloquees.
+    claustrum: «Bóveda de credenciales» no puede leer tus claves guardadas hasta que las desbloquees.
+    daemon: «CortexKit» no puede leer tus claves guardadas hasta que las desbloquees.
+    newer-than-this: «newer-than-this» no puede leer tus claves guardadas hasta que las desbloquees.
+
+permission
+    insula: A «Límites de uso» le falta un permiso.
+    claustrum: A «Bóveda de credenciales» le falta un permiso.
+    daemon: A «CortexKit» le falta un permiso.
+    newer-than-this: A «newer-than-this» le falta un permiso.
+
+settings
+    insula: «Límites de uso» tiene un problema con un ajuste.
+    claustrum: «Bóveda de credenciales» tiene un problema con un ajuste.
+    daemon: «CortexKit» tiene un problema con un ajuste.
+    newer-than-this: «newer-than-this» tiene un problema con un ajuste.
+
+limit
+    insula: «Límites de uso» se ha topado con un límite.
+    claustrum: «Bóveda de credenciales» se ha topado con un límite.
+    daemon: «CortexKit» se ha topado con un límite.
+    newer-than-this: «newer-than-this» se ha topado con un límite.
+
+connection
+    insula: «Límites de uso» no puede conectar con un equipo o un servicio que necesita.
+    claustrum: «Bóveda de credenciales» no puede conectar con un equipo o un servicio que necesita.
+    daemon: «CortexKit» no puede conectar con un equipo o un servicio que necesita.
+    newer-than-this: «newer-than-this» no puede conectar con un equipo o un servicio que necesita.
+
+provider
+    insula: Un servicio externo no hizo lo que «Límites de uso» le pidió.
+    claustrum: Un servicio externo no hizo lo que «Bóveda de credenciales» le pidió.
+    daemon: Un servicio externo no hizo lo que «CortexKit» le pidió.
+    newer-than-this: Un servicio externo no hizo lo que «newer-than-this» le pidió.
+
+wait
+    insula: «Límites de uso» necesita un momento. No tienes que hacer nada.
+    claustrum: «Bóveda de credenciales» necesita un momento. No tienes que hacer nada.
+    daemon: «CortexKit» necesita un momento. No tienes que hacer nada.
+    newer-than-this: «newer-than-this» necesita un momento. No tienes que hacer nada.
+
+update
+    insula: «Límites de uso» tiene un problema con una versión antigua o una actualización sin terminar.
+    claustrum: «Bóveda de credenciales» tiene un problema con una versión antigua o una actualización sin terminar.
+    daemon: «CortexKit» tiene un problema con una versión antigua o una actualización sin terminar.
+    newer-than-this: «newer-than-this» tiene un problema con una versión antigua o una actualización sin terminar.
+
+disk
+    insula: «Límites de uso» no puede leer o guardar algo. Es posible que el disco esté lleno.
+    claustrum: «Bóveda de credenciales» no puede leer o guardar algo. Es posible que el disco esté lleno.
+    daemon: «CortexKit» no puede leer o guardar algo. Es posible que el disco esté lleno.
+    newer-than-this: «newer-than-this» no puede leer o guardar algo. Es posible que el disco esté lleno.
+
+input
+    insula: «Límites de uso» no puede usar lo que se escribió o se eligió.
+    claustrum: «Bóveda de credenciales» no puede usar lo que se escribió o se eligió.
+    daemon: «CortexKit» no puede usar lo que se escribió o se eligió.
+    newer-than-this: «newer-than-this» no puede usar lo que se escribió o se eligió.
+
+not_found
+    insula: «Límites de uso» no encuentra algo. Es posible que se haya eliminado.
+    claustrum: «Bóveda de credenciales» no encuentra algo. Es posible que se haya eliminado.
+    daemon: «CortexKit» no encuentra algo. Es posible que se haya eliminado.
+    newer-than-this: «newer-than-this» no encuentra algo. Es posible que se haya eliminado.
+
+defect
+    insula: Algo falló en «Límites de uso». El error es nuestro, no tuyo.
+    claustrum: Algo falló en «Bóveda de credenciales». El error es nuestro, no tuyo.
+    daemon: Algo falló en «CortexKit». El error es nuestro, no tuyo.
+    newer-than-this: Algo falló en «newer-than-this». El error es nuestro, no tuyo.
+
+other
+    insula: «Límites de uso» tiene un problema.
+    claustrum: «Bóveda de credenciales» tiene un problema.
+    daemon: «CortexKit» tiene un problema.
+    newer-than-this: «newer-than-this» tiene un problema.
+
+doubt
+    Es posible que se haya hecho de todos modos. Compruébalo antes de volver a intentarlo.

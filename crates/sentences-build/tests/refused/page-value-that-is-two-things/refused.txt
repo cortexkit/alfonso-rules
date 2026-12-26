@@ -1,0 +1,2 @@
+en.ftl:1: `$at` is two things: a number, a time, a computer or a word
+en.ftl:3: `DAY` needs a time, and `$at` isn’t one

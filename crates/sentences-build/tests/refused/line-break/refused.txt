@@ -1,0 +1,1 @@
+en.ftl:2: a line break: a sentence stands in one line

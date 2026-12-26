@@ -1,0 +1,4 @@
+en.ftl:1: `language` becomes a name in Rust: small letters, digits, `-` and `_`, and no word that Rust uses itself
+en.ftl:1: `type` becomes a name in Rust: small letters, digits, `-` and `_`, and no word that Rust uses itself
+en.ftl:3: another sentence is called `one_two` in Rust, too
+en.ftl:4: `Big` becomes a name in Rust: small letters, digits, `-` and `_`, and no word that Rust uses itself

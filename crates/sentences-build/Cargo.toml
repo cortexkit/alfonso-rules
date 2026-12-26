@@ -1,0 +1,25 @@
+[package]
+name = "sentences-build"
+description = "Checks files with words in several languages while a crate is built, and writes them as the table that sentences reads"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+fluent-syntax = "0.12"
+sentences.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"
+
+# By itself, because it compiles a file that the program above writes.
+[[test]]
+name = "page"
+path = "tests/page/main.rs"

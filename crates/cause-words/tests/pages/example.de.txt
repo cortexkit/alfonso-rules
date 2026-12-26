@@ -1,0 +1,72 @@
+answered_slowly
+    all: Lark hat für eine Antwort in garden 1:30 gebraucht. garden ist groß.
+    fonso without a name: Ein Fonso hat für eine Antwort in garden 1:30 gebraucht. garden ist groß.
+    project without a name: Lark hat für eine Antwort in einem Projekt 1:30 gebraucht. Ein Projekt ist groß.
+
+backup_away
+    all: studio ist nicht erreichbar.
+        help: Schalte ihn ein. Zuletzt war er am 15/01/2027 da, genauer: 09:00.
+    computer without a name: Einer deiner Computer ist nicht erreichbar.
+        help: Schalte ihn ein. Zuletzt war er am 15/01/2027 da, genauer: 09:00.
+    without since: studio ist nicht erreichbar.
+        help: Schalte ihn ein.
+
+files_changed
+    all: a.txt, b.txt und c.txt haben sich geändert.
+    files 1 of 1: a.txt hat sich geändert.
+    files 2 of 2: a.txt und b.txt haben sich geändert.
+    files 2 of 3: a.txt, b.txt und noch 1 haben sich geändert.
+    files 2 of 7: a.txt, b.txt und noch 5 haben sich geändert.
+    files 2 of 1000002: a.txt, b.txt und noch 1000000 haben sich geändert.
+
+no_space
+    all: Auf dem Speicher sind noch 5 MB frei, und 5 MB werden gebraucht.
+        help: Schaffe Platz.
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+        in English
+
+refused
+    all: Der Text ist zu lang für Claude Opus 5. Z.AI sagt: „Not today.“
+    provider without a name: Der Text ist zu lang für Claude Opus 5. Newer Than This sagt: „Not today.“
+    why too_many: Es gab zu viele Anfragen für Claude Opus 5. Z.AI sagt: „Not today.“
+    why other: Z.AI hat es abgelehnt, Claude Opus 5 zu verwenden: „Not today.“
+    without why: Z.AI hat abgelehnt: „Not today.“
+
+spent
+    all: Das Limit von 20 USD ist aufgebraucht.
+        short: Limit aufgebraucht
+        help: Es beginnt neu in 2:30.
+
+two_keys_stored
+    all: Für Z.AI sind zwei Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    count 0: Für Z.AI sind 0 Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    count 1: Für Z.AI ist ein Schlüssel zu viel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    count 5: Für Z.AI sind 5 Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    count 1000000: Für Z.AI sind 1000000 Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    without count: Für Z.AI sind mehrere Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    module without a name: Für Z.AI sind zwei Schlüssel gespeichert, und „newer-than-this“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+    provider without a name: Für Newer Than This sind zwei Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
+        short: Mehrere Schlüssel, ein Anbieter
+        help: Entferne den, den du nicht verwendest.
+
+wrong_setting
+    all: Claude Code kennt eine Einstellung in model.json nicht.
+    program without a name: newer-than-this kennt eine Einstellung in model.json nicht.
+

@@ -1,0 +1,418 @@
+//! From a message as it's written to the steps that the table has, with everything that a list of values allows.
+
+use std::collections::{BTreeMap, BTreeSet};
+
+use fluent_syntax::ast::{
+    Expression, InlineExpression, Message, Pattern, PatternElement, Variant, VariantKey,
+};
+use sentences::{Kind, Plural, Wanted, layout};
+
+use crate::{Problem, files::File, marks, terms::Terms};
+
+/// A message, checked.
+#[derive(Default)]
+pub(crate) struct Compiled {
+    pub(crate) says: Vec<Node>,
+    pub(crate) short: Option<Vec<Node>>,
+    pub(crate) help: Option<Vec<Node>>,
+    /// Which values it uses, each with the place where it's first written.
+    pub(crate) uses: BTreeMap<usize, &'static str>,
+}
+
+/// A step of a pattern.
+pub(crate) enum Node {
+    Words(String),
+    /// A value, and the form of a time.
+    Value(usize, u32),
+    Choose(usize, Vec<(Branch, Vec<Node>)>),
+}
+
+/// When a branch is taken.
+#[derive(Clone, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub(crate) enum Branch {
+    Exact(u32),
+    Plural(&'static str),
+    Word(String),
+    Missing,
+    Unnamed,
+    Here,
+    Other,
+}
+
+impl Compiled {
+    pub(crate) fn words(words: String) -> Self {
+        Self {
+            says: vec![Node::Words(words)],
+            ..Self::default()
+        }
+    }
+
+    pub(crate) fn has_all_parts_of(&self, english: &Self) -> bool {
+        !self.says.is_empty()
+            && self.short.is_some() == english.short.is_some()
+            && self.help.is_some() == english.help.is_some()
+    }
+}
+
+pub(crate) fn compile(
+    file: &File,
+    message: &Message<&'static str>,
+    values: &[Wanted<String>],
+    terms: &Terms,
+    problems: &mut Vec<Problem>,
+) -> Compiled {
+    let mut writer = Writer {
+        file,
+        values,
+        terms,
+        problems,
+        uses: BTreeMap::new(),
+    };
+    let mut compiled = Compiled::default();
+    match &message.value {
+        Some(value) => compiled.says = writer.pattern(value, message.id.name, &States::new(), 0),
+        None => writer.report(
+            message.id.name,
+            "there is no sentence, only what belongs to one",
+        ),
+    }
+    let mut seen = BTreeSet::new();
+    for attribute in &message.attributes {
+        let name = attribute.id.name;
+        let nodes = writer.pattern(&attribute.value, name, &States::new(), 0);
+        match name {
+            _ if !seen.insert(name) => writer.report(name, format!("`.{name}` is there twice")),
+            "short" => compiled.short = Some(nodes),
+            "help" => compiled.help = Some(nodes),
+            _ => writer.report(
+                name,
+                format!("a sentence has `.short` and `.help`, and no `.{name}`"),
+            ),
+        }
+    }
+    compiled.uses = writer.uses;
+    compiled
+}
+
+/// What the branches around a place say about the values.
+type States = BTreeMap<usize, State>;
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum State {
+    /// It's there, and has something to show.
+    Shown,
+    /// It isn't there, or has no name to show.
+    Hidden,
+}
+
+struct Writer<'a> {
+    file: &'a File,
+    values: &'a [Wanted<String>],
+    terms: &'a Terms,
+    problems: &'a mut Vec<Problem>,
+    uses: BTreeMap<usize, &'static str>,
+}
+
+impl Writer<'_> {
+    fn report(&mut self, at: &str, says: impl Into<String>) {
+        self.problems.push(Problem {
+            at: self.file.place(at),
+            says: says.into(),
+        });
+    }
+
+    /// `at` is where the pattern belongs, for a message about something that has no place of its own.
+    fn pattern(
+        &mut self,
+        pattern: &Pattern<&'static str>,
+        at: &'static str,
+        states: &States,
+        depth: usize,
+    ) -> Vec<Node> {
+        if depth > layout::DEEPEST {
+            self.report(at, "too many choices inside of one another");
+            return Vec::new();
+        }
+        let mut nodes: Vec<Node> = Vec::new();
+        let mut line = at;
+        for element in &pattern.elements {
+            let node = match element {
+                PatternElement::TextElement { value } => {
+                    line = value;
+                    Some(Node::Words((*value).to_owned()))
+                }
+                PatternElement::Placeable { expression } => match expression {
+                    Expression::Inline(expression) => self.inline(expression, line, states),
+                    Expression::Select { selector, variants } => {
+                        self.select(selector, variants, line, states, depth)
+                    }
+                },
+            };
+            match (node, nodes.last_mut()) {
+                (Some(Node::Words(words)), Some(Node::Words(before))) => before.push_str(&words),
+                (Some(node), _) => nodes.push(node),
+                // Something was wrong here and is reported. The marks and spaces around it are looked at as if it were there.
+                (None, _) => nodes.push(Node::Choose(0, Vec::new())),
+            }
+        }
+        for says in marks::check(self.file.language, &nodes, self.values) {
+            self.report(line, says);
+        }
+        nodes
+    }
+
+    fn inline(
+        &mut self,
+        expression: &InlineExpression<&'static str>,
+        line: &'static str,
+        states: &States,
+    ) -> Option<Node> {
+        match expression {
+            InlineExpression::TermReference {
+                id,
+                attribute: None,
+                arguments,
+            } => {
+                let named = match arguments {
+                    Some(arguments) if !arguments.positional.is_empty() => {
+                        self.report(
+                            id.name,
+                            "a form of a term is written as `case: \"genitive\"`",
+                        );
+                        return None;
+                    }
+                    Some(arguments) => arguments.named.as_slice(),
+                    None => &[],
+                };
+                match self.terms.text(self.file.language, id.name, named) {
+                    Ok(words) => Some(Node::Words(words)),
+                    Err(says) => {
+                        self.report(id.name, says);
+                        None
+                    }
+                }
+            }
+            InlineExpression::VariableReference { .. }
+            | InlineExpression::FunctionReference { .. } => {
+                let (which, name, form) = self.value(expression, line)?;
+                match (self.values.get(which)?, states.get(&which)) {
+                    (_, Some(State::Hidden)) => {
+                        self.report(name, format!("in this branch there is no `${name}`"));
+                    }
+                    (value, None) if value.is_optional => self.report(
+                        name,
+                        format!("`${name}` can be missing, so it stands only in a choice with `[missing]`"),
+                    ),
+                    (value, None) if value.kind == Kind::Place => self.report(
+                        name,
+                        format!("`${name}` can be this computer, so it stands only in a choice with `[here]`"),
+                    ),
+                    (value, _) if matches!(value.kind, Kind::Choice(_)) => self.report(
+                        name,
+                        format!("`${name}` is a word for programs: a sentence chooses by it and doesn’t show it"),
+                    ),
+                    _ => {}
+                }
+                Some(Node::Value(which, form))
+            }
+            InlineExpression::MessageReference { id, .. } => {
+                self.report(
+                    id.name,
+                    format!(
+                        "`{}` is another sentence, and a sentence isn’t put together from others",
+                        id.name
+                    ),
+                );
+                None
+            }
+            _ => {
+                self.report(
+                    line,
+                    "between `{` and `}` stands a value, a term or a choice, and nothing else",
+                );
+                None
+            }
+        }
+    }
+
+    /// A value, by itself or in one of the functions: its number, its name, and the form of a time.
+    fn value(
+        &mut self,
+        expression: &InlineExpression<&'static str>,
+        line: &'static str,
+    ) -> Option<(usize, &'static str, u32)> {
+        let (name, function) = match expression {
+            InlineExpression::VariableReference { id } => (id.name, None),
+            InlineExpression::FunctionReference { id, arguments } => {
+                match (arguments.positional.as_slice(), arguments.named.as_slice()) {
+                    ([InlineExpression::VariableReference { id: value }], []) => {
+                        (value.name, Some(id.name))
+                    }
+                    _ => {
+                        self.report(
+                            id.name,
+                            format!("`{}` takes one value and nothing else", id.name),
+                        );
+                        return None;
+                    }
+                }
+            }
+            _ => {
+                self.report(line, "a choice is made by a value, such as `{ $count -> …`");
+                return None;
+            }
+        };
+        let Some(which) = self.values.iter().position(|value| value.name == name) else {
+            self.report(name, format!("there is no value `${name}`"));
+            return None;
+        };
+        self.uses.entry(which).or_insert(name);
+        let kind = self.values.get(which).map(|value| &value.kind);
+        let form = match (function, kind) {
+            (None, _) | (Some("NUMBER"), Some(Kind::Count)) => 0,
+            (Some("DAY"), Some(Kind::Time)) => 1,
+            (Some("LEFT"), Some(Kind::Time)) => 2,
+            (Some(function @ ("NUMBER" | "DAY" | "LEFT")), _) => {
+                let wanted = if function == "NUMBER" {
+                    "a number"
+                } else {
+                    "a time"
+                };
+                self.report(
+                    name,
+                    format!("`{function}` needs {wanted}, and `${name}` isn’t one"),
+                );
+                0
+            }
+            (Some(function), _) => {
+                self.report(
+                    function,
+                    format!("there is no function `{function}`, only `NUMBER`, `DAY` and `LEFT`"),
+                );
+                0
+            }
+        };
+        Some((which, name, form))
+    }
+
+    fn select(
+        &mut self,
+        selector: &InlineExpression<&'static str>,
+        variants: &[Variant<&'static str>],
+        line: &'static str,
+        states: &States,
+        depth: usize,
+    ) -> Option<Node> {
+        let (which, name, _) = self.value(selector, line)?;
+        let value = self.values.get(which)?.clone();
+        let can_be_missing = value.is_optional && !states.contains_key(&which);
+        let mut branches: Vec<(Branch, Vec<Node>)> = Vec::new();
+        for variant in variants {
+            let (VariantKey::Identifier { name: key } | VariantKey::NumberLiteral { value: key }) =
+                variant.key;
+            let branch = match self.branch(&value, can_be_missing, &variant.key) {
+                Ok(branch) => branch,
+                Err(says) => {
+                    self.report(key, says);
+                    continue;
+                }
+            };
+            if variant.default != (branch == Branch::Other) {
+                self.report(
+                    key,
+                    "a choice ends with `*[other]`, for everything that no other branch took",
+                );
+            }
+            if branches.iter().any(|(before, _)| *before == branch) {
+                self.report(key, format!("`[{key}]` is there twice"));
+            }
+            let mut states = states.clone();
+            let is_hidden = matches!(branch, Branch::Missing | Branch::Here);
+            states.insert(
+                which,
+                if is_hidden {
+                    State::Hidden
+                } else {
+                    State::Shown
+                },
+            );
+            let nodes = self.pattern(&variant.value, key, &states, depth + 1);
+            branches.push((branch, nodes));
+        }
+        if can_be_missing
+            && !branches
+                .iter()
+                .any(|(branch, _)| *branch == Branch::Missing)
+        {
+            self.report(
+                name,
+                format!("`${name}` can be missing, so this choice needs `[missing]`"),
+            );
+        }
+        let is_place = value.kind == Kind::Place;
+        if is_place && !branches.iter().any(|(branch, _)| *branch == Branch::Here) {
+            self.report(
+                name,
+                format!("this choice needs `[here]`, for when `${name}` is this computer"),
+            );
+        }
+        // An exact number wins over a plural word, and `other` comes last.
+        branches.sort_by(|(one, _), (two, _)| one.cmp(two));
+        Some(Node::Choose(which, branches))
+    }
+
+    fn branch(
+        &self,
+        value: &Wanted<String>,
+        can_be_missing: bool,
+        key: &VariantKey<&'static str>,
+    ) -> Result<Branch, String> {
+        let name = match *key {
+            VariantKey::NumberLiteral { value: number } => {
+                return match (&value.kind, number.parse()) {
+                    (Kind::Count | Kind::Names, Ok(number)) => Ok(Branch::Exact(number)),
+                    (Kind::Count | Kind::Names, Err(_)) => Err(format!(
+                        "`[{number}]` isn’t a whole number below 4294967296"
+                    )),
+                    _ => Err(format!("`${}` isn’t a number", value.name)),
+                };
+            }
+            VariantKey::Identifier { name } => name,
+        };
+        let can_be_unnamed = match &value.kind {
+            Kind::Thing(of) => of.can_be_unnamed(),
+            Kind::Any | Kind::Place => true,
+            _ => false,
+        };
+        match (name, &value.kind) {
+            // Before `missing` and `other`, because a list may have these words for something else.
+            (name, Kind::Choice(options))
+                if name != "other" && options.iter().any(|one| one == name) =>
+            {
+                Ok(Branch::Word(name.to_owned()))
+            }
+            ("other", _) => Ok(Branch::Other),
+            ("missing", _) if can_be_missing => Ok(Branch::Missing),
+            ("missing", _) => Err(format!("`${}` is always there", value.name)),
+            ("here", Kind::Place) => Ok(Branch::Here),
+            ("unnamed", _) if can_be_unnamed => Ok(Branch::Unnamed),
+            (_, Kind::Count | Kind::Names) => {
+                let own = self.file.language.plurals();
+                let own: Vec<&str> = own.iter().map(|plural: &Plural| plural.word()).collect();
+                match own.iter().find(|word| **word == name) {
+                    Some(word) => Ok(Branch::Plural(word)),
+                    None => Err(format!(
+                        "`{name}` isn’t a plural word of this language; it has {}",
+                        own.join(", ")
+                    )),
+                }
+            }
+            (_, Kind::Choice(options)) => Err(format!(
+                "`${}` has no word `{name}`; it has {}",
+                value.name,
+                options.join(", ")
+            )),
+            _ => Err(format!("`${}` has no `[{name}]`", value.name)),
+        }
+    }
+}

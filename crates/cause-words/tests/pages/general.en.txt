@@ -1,0 +1,86 @@
+sign_in
+    insula: Usage Limits has a problem with a sign-in or a key.
+    claustrum: Credential Vault has a problem with a sign-in or a key.
+    daemon: CortexKit has a problem with a sign-in or a key.
+    newer-than-this: newer-than-this has a problem with a sign-in or a key.
+
+vault_locked
+    insula: Usage Limits can’t read your saved keys until you unlock them.
+    claustrum: Credential Vault can’t read your saved keys until you unlock them.
+    daemon: CortexKit can’t read your saved keys until you unlock them.
+    newer-than-this: newer-than-this can’t read your saved keys until you unlock them.
+
+permission
+    insula: Usage Limits is missing a permission.
+    claustrum: Credential Vault is missing a permission.
+    daemon: CortexKit is missing a permission.
+    newer-than-this: newer-than-this is missing a permission.
+
+settings
+    insula: Usage Limits has a problem with a setting.
+    claustrum: Credential Vault has a problem with a setting.
+    daemon: CortexKit has a problem with a setting.
+    newer-than-this: newer-than-this has a problem with a setting.
+
+limit
+    insula: Usage Limits ran into a limit.
+    claustrum: Credential Vault ran into a limit.
+    daemon: CortexKit ran into a limit.
+    newer-than-this: newer-than-this ran into a limit.
+
+connection
+    insula: Usage Limits can’t reach a computer or a service that it needs.
+    claustrum: Credential Vault can’t reach a computer or a service that it needs.
+    daemon: CortexKit can’t reach a computer or a service that it needs.
+    newer-than-this: newer-than-this can’t reach a computer or a service that it needs.
+
+provider
+    insula: An outside service didn’t do what Usage Limits asked for.
+    claustrum: An outside service didn’t do what Credential Vault asked for.
+    daemon: An outside service didn’t do what CortexKit asked for.
+    newer-than-this: An outside service didn’t do what newer-than-this asked for.
+
+wait
+    insula: Usage Limits needs a moment. You don’t have to do anything.
+    claustrum: Credential Vault needs a moment. You don’t have to do anything.
+    daemon: CortexKit needs a moment. You don’t have to do anything.
+    newer-than-this: newer-than-this needs a moment. You don’t have to do anything.
+
+update
+    insula: Usage Limits has a problem with an old version or an unfinished update.
+    claustrum: Credential Vault has a problem with an old version or an unfinished update.
+    daemon: CortexKit has a problem with an old version or an unfinished update.
+    newer-than-this: newer-than-this has a problem with an old version or an unfinished update.
+
+disk
+    insula: Usage Limits can’t read or save something. The disk may be full.
+    claustrum: Credential Vault can’t read or save something. The disk may be full.
+    daemon: CortexKit can’t read or save something. The disk may be full.
+    newer-than-this: newer-than-this can’t read or save something. The disk may be full.
+
+input
+    insula: Usage Limits can’t use what was entered or chosen.
+    claustrum: Credential Vault can’t use what was entered or chosen.
+    daemon: CortexKit can’t use what was entered or chosen.
+    newer-than-this: newer-than-this can’t use what was entered or chosen.
+
+not_found
+    insula: Usage Limits can’t find something. It may have been deleted.
+    claustrum: Credential Vault can’t find something. It may have been deleted.
+    daemon: CortexKit can’t find something. It may have been deleted.
+    newer-than-this: newer-than-this can’t find something. It may have been deleted.
+
+defect
+    insula: Something went wrong in Usage Limits. That’s our mistake, not yours.
+    claustrum: Something went wrong in Credential Vault. That’s our mistake, not yours.
+    daemon: Something went wrong in CortexKit. That’s our mistake, not yours.
+    newer-than-this: Something went wrong in newer-than-this. That’s our mistake, not yours.
+
+other
+    insula: Usage Limits has a problem.
+    claustrum: Credential Vault has a problem.
+    daemon: CortexKit has a problem.
+    newer-than-this: newer-than-this has a problem.
+
+doubt
+    It may have gone through. Look before you try again.

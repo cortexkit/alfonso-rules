@@ -1,0 +1,1 @@
+en.ftl:2: a sentence has `.short` and `.help`, and no `.title`

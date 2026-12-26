@@ -1,0 +1,196 @@
+account_gone
+    all: Dieses Konto gibt es nicht mehr.
+
+address_not_allowed
+    all: Die Adresse für Z.AI in den Einstellungen kann nicht verwendet werden.
+        help: Korrigiere sie. Eine Adresse außerhalb dieses Computers muss mit https:// beginnen.
+    on studio: Die Adresse für Z.AI in den Einstellungen kann nicht verwendet werden.
+        help: Korrigiere sie. Eine Adresse außerhalb von studio muss mit https:// beginnen.
+    provider without a name: Die Adresse für Newer Than This in den Einstellungen kann nicht verwendet werden.
+        help: Korrigiere sie. Eine Adresse außerhalb dieses Computers muss mit https:// beginnen.
+
+answer_not_understood
+    all: Z.AI hat auf eine Weise geantwortet, die diese Version von „Nutzungslimits“ nicht lesen kann.
+        help: Aktualisiere „Nutzungslimits“.
+    provider without a name: Newer Than This hat auf eine Weise geantwortet, die diese Version von „Nutzungslimits“ nicht lesen kann.
+        help: Aktualisiere „Nutzungslimits“.
+
+internal_fault
+    all: „Nutzungslimits“ konnte dieses Konto nicht lesen. Es wird automatisch noch einmal versucht.
+
+key_lacks_right
+    all: Dieser Schlüssel für Z.AI darf keine Limits lesen.
+        help: Gib ihm dieses Recht bei Z.AI oder speichere einen anderen Schlüssel.
+    provider without a name: Dieser Schlüssel für Newer Than This darf keine Limits lesen.
+        help: Gib ihm dieses Recht bei Newer Than This oder speichere einen anderen Schlüssel.
+
+key_refused
+    all: Z.AI akzeptiert diesen Schlüssel nicht.
+        help: Speichere einen neuen Schlüssel.
+    provider without a name: Newer Than This akzeptiert diesen Schlüssel nicht.
+        help: Speichere einen neuen Schlüssel.
+
+key_unreadable
+    all: Der für Z.AI gespeicherte Schlüssel kann nicht verwendet werden. Vielleicht wurde etwas anderes eingefügt.
+        help: Speichere den Schlüssel noch einmal.
+    provider without a name: Der für Newer Than This gespeicherte Schlüssel kann nicht verwendet werden. Vielleicht wurde etwas anderes eingefügt.
+        help: Speichere den Schlüssel noch einmal.
+
+kind_needed
+    all: Dieses Konto hat mehrere Arten gespeicherter Resets.
+        help: Wähle aus, welcher verwendet werden soll.
+
+local_file_unreadable
+    all: Die Anmeldedatei von Claude Code kann nicht gelesen werden.
+        help: Melde dich auf diesem Computer in Claude Code neu an.
+    on studio: Die Anmeldedatei von Claude Code kann nicht gelesen werden.
+        help: Melde dich auf studio in Claude Code neu an.
+    program without a name: Die Anmeldedatei von newer-than-this kann nicht gelesen werden.
+        help: Melde dich auf diesem Computer in newer-than-this neu an.
+
+local_login_ended
+    all: Die Anmeldung für Z.AI in Claude Code ist abgelaufen.
+        help: Melde dich auf diesem Computer in Claude Code neu an.
+    on studio: Die Anmeldung für Z.AI in Claude Code ist abgelaufen.
+        help: Melde dich auf studio in Claude Code neu an.
+    provider without a name: Die Anmeldung für Newer Than This in Claude Code ist abgelaufen.
+        help: Melde dich auf diesem Computer in Claude Code neu an.
+    program without a name: Die Anmeldung für Z.AI in newer-than-this ist abgelaufen.
+        help: Melde dich auf diesem Computer in newer-than-this neu an.
+
+needs_owner
+    all: Dieses Konto darf die Abrechnung von Z.AI nicht sehen.
+        help: Wende dich an die Inhaber der Organisation.
+    provider without a name: Dieses Konto darf die Abrechnung von Newer Than This nicht sehen.
+        help: Wende dich an die Inhaber der Organisation.
+
+no_limits
+    all: Z.AI nennt für dieses Konto keine Limits.
+    provider without a name: Newer Than This nennt für dieses Konto keine Limits.
+
+no_recent_reading
+    all: Es gibt keine aktuellen Zahlen von Claude Code.
+        help: Öffne Claude Code auf diesem Computer.
+    on studio: Es gibt keine aktuellen Zahlen von Claude Code.
+        help: Öffne Claude Code auf studio.
+    program without a name: Es gibt keine aktuellen Zahlen von newer-than-this.
+        help: Öffne newer-than-this auf diesem Computer.
+
+no_reset_left
+    all: Dieses Konto bei Z.AI hat keinen gespeicherten Reset mehr.
+    provider without a name: Dieses Konto bei Newer Than This hat keinen gespeicherten Reset mehr.
+
+not_from_here
+    all: Gespeicherte Resets können nur in Alfonso verwendet werden.
+
+not_set_up
+    all: Für Z.AI ist weder eine Anmeldung noch ein Schlüssel gespeichert.
+    provider without a name: Für Newer Than This ist weder eine Anmeldung noch ein Schlüssel gespeichert.
+
+payment_method_missing
+    all: Z.AI verlangt zuerst eine Zahlungsmethode.
+        help: Füge bei Z.AI eine hinzu.
+    provider without a name: Newer Than This verlangt zuerst eine Zahlungsmethode.
+        help: Füge bei Newer Than This eine hinzu.
+
+person_needed
+    all: Mehrere Personen teilen sich diesen Arbeitsbereich.
+        help: Wähle aus, wessen Reset verwendet werden soll.
+
+program_not_running
+    all: Claude Code läuft nicht, deshalb können die Limits nicht gelesen werden.
+        help: Starte Claude Code auf diesem Computer.
+    on studio: Claude Code läuft nicht, deshalb können die Limits nicht gelesen werden.
+        help: Starte Claude Code auf studio.
+    program without a name: newer-than-this läuft nicht, deshalb können die Limits nicht gelesen werden.
+        help: Starte newer-than-this auf diesem Computer.
+
+provider_asks_to_wait
+    all: Z.AI antwortet wieder ab 09:00.
+    provider without a name: Newer Than This antwortet wieder ab 09:00.
+    without until: Z.AI beantwortet eine Weile keine weiteren Fragen.
+
+provider_has_a_fault
+    all: Z.AI hat im Moment ein Problem.
+    provider without a name: Newer Than This hat im Moment ein Problem.
+
+provider_unreachable
+    all: Z.AI ist im Moment nicht erreichbar.
+    provider without a name: Newer Than This ist im Moment nicht erreichbar.
+
+readings_stopped
+    all: Seit 09:00 wurden keine Limits mehr gelesen.
+        help: Starte „Nutzungslimits“ neu.
+
+refused
+    all: Z.AI hat es abgelehnt, die Limits dieses Kontos zu zeigen.
+    provider without a name: Newer Than This hat es abgelehnt, die Limits dieses Kontos zu zeigen.
+
+reset_answer_missing
+    all: Von Z.AI kam keine klare Antwort.
+    provider without a name: Von Newer Than This kam keine klare Antwort.
+
+reset_not_recorded
+    all: Der Reset für Z.AI wurde verwendet, aber „Nutzungslimits“ konnte das nicht aufschreiben.
+        help: Sieh dir das Konto an, bevor du einen weiteren verwendest.
+    provider without a name: Der Reset für Newer Than This wurde verwendet, aber „Nutzungslimits“ konnte das nicht aufschreiben.
+        help: Sieh dir das Konto an, bevor du einen weiteren verwendest.
+
+reset_refused
+    all: Z.AI hat es abgelehnt, den Reset zu verwenden.
+        quote: Not today. (Some("the server"))
+    provider without a name: Newer Than This hat es abgelehnt, den Reset zu verwenden.
+        quote: Not today. (Some("the server"))
+    without said: Z.AI hat es abgelehnt, den Reset zu verwenden.
+
+reset_used_recently
+    all: Für dieses Konto wurde vor Kurzem ein gespeicherter Reset verwendet. Der nächste ist ab 09:00 möglich.
+    without until: Für dieses Konto wurde vor Kurzem ein gespeicherter Reset verwendet. Warte etwas bis zum nächsten.
+
+resets_held_back
+    all: Es wird kein gespeicherter Reset automatisch verwendet, weil eine Einstellung nicht gelesen werden kann.
+        help: Korrigiere die Einstellungen von „Nutzungslimits“.
+
+settings_incomplete
+    all: Für Z.AI fehlt die Einstellung model.json.
+        help: Ergänze sie.
+    provider without a name: Für Newer Than This fehlt die Einstellung model.json.
+        help: Ergänze sie.
+    without setting: Für Z.AI fehlt eine Einstellung.
+        help: Ergänze sie.
+
+sign_in_ended
+    all: Die Anmeldung für Z.AI ist abgelaufen.
+        help: Melde dich neu an.
+    provider without a name: Die Anmeldung für Newer Than This ist abgelaufen.
+        help: Melde dich neu an.
+
+vault_locked
+    all: Der Zugangsdaten-Tresor ist gesperrt, deshalb fehlen Limits oder sind veraltet.
+        help: Entsperre ihn.
+
+vault_no_access
+    all: Der Zugangsdaten-Tresor lässt „Nutzungslimits“ keine Anmeldung lesen.
+        help: Sieh dir die Berechtigungen von „Nutzungslimits“ an.
+
+vault_refused
+    all: Der Zugangsdaten-Tresor gibt nicht heraus, was für Z.AI gespeichert ist.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    provider without a name: Der Zugangsdaten-Tresor gibt nicht heraus, was für Newer Than This gespeichert ist.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+
+vault_silent
+    all: Der Zugangsdaten-Tresor antwortet nicht, deshalb fehlen Limits oder sind veraltet.
+
+web_login_ended
+    all: Die Web-Anmeldung für Z.AI ist abgelaufen.
+        help: Melde dich auf der Website an und speichere die Anmeldung erneut.
+    provider without a name: Die Web-Anmeldung für Newer Than This ist abgelaufen.
+        help: Melde dich auf der Website an und speichere die Anmeldung erneut.
+
+workspace_closed
+    all: Dieser Arbeitsbereich bei Z.AI ist geschlossen.
+        help: Entferne die zugehörige Anmeldung.
+    provider without a name: Dieser Arbeitsbereich bei Newer Than This ist geschlossen.
+        help: Entferne die zugehörige Anmeldung.
+

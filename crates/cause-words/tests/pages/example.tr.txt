@@ -1,0 +1,72 @@
+answered_slowly
+    all: Lark, garden içindeki bir yanıt için 1:30 harcadı. garden büyük.
+    fonso without a name: Bir Fonso, garden içindeki bir yanıt için 1:30 harcadı. garden büyük.
+    project without a name: Lark, bir proje içindeki bir yanıt için 1:30 harcadı. Bir proje büyük.
+
+backup_away
+    all: studio bilgisayarına ulaşılamıyor.
+        help: Bilgisayarı açın. En son şu gün oradaydı: 15/01/2027, saat 09:00.
+    computer without a name: Bilgisayarlarınızdan birine ulaşılamıyor.
+        help: Bilgisayarı açın. En son şu gün oradaydı: 15/01/2027, saat 09:00.
+    without since: studio bilgisayarına ulaşılamıyor.
+        help: Bilgisayarı açın.
+
+files_changed
+    all: Şunlar değişti: a.txt, b.txt ve c.txt.
+    files 1 of 1: a.txt değişti.
+    files 2 of 2: Şunlar değişti: a.txt ve b.txt.
+    files 2 of 3: Şunlar değişti: a.txt, b.txt ve 1 tane daha.
+    files 2 of 7: Şunlar değişti: a.txt, b.txt ve 5 tane daha.
+    files 2 of 1000002: Şunlar değişti: a.txt, b.txt ve 1000000 tane daha.
+
+no_space
+    all: Diskte 5 MB boş yer var, 5 MB gerekiyor.
+        help: Diskte yer açın.
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+        in English
+
+refused
+    all: Metin Claude Opus 5 için çok uzun. Z.AI şöyle diyor: “Not today.”
+    provider without a name: Metin Claude Opus 5 için çok uzun. Newer Than This şöyle diyor: “Not today.”
+    why too_many: Claude Opus 5 için çok fazla istek vardı. Z.AI şöyle diyor: “Not today.”
+    why other: Z.AI, Claude Opus 5 kullanımını reddetti: “Not today.”
+    without why: Z.AI reddetti: “Not today.”
+
+spent
+    all: 20 USD tutarındaki sınır doldu.
+        short: Sınır doldu
+        help: Yeniden başlamasına kalan süre: 2:30.
+
+two_keys_stored
+    all: Z.AI için iki anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    count 0: Z.AI için 0 anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    count 1: Z.AI için bir anahtar fazla kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    count 5: Z.AI için 5 anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    count 1000000: Z.AI için 1000000 anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    without count: Z.AI için birkaç anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    module without a name: Z.AI için iki anahtar kayıtlı ve newer-than-this hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+    provider without a name: Newer Than This için iki anahtar kayıtlı ve Kimlik Bilgileri Kasası hangisinin kime ait olduğunu bilmiyor.
+        short: Birkaç anahtar, tek sağlayıcı
+        help: Kullanmadığınızı kaldırın.
+
+wrong_setting
+    all: model.json dosyasındaki bir ayarı Claude Code tanımıyor.
+    program without a name: model.json dosyasındaki bir ayarı newer-than-this tanımıyor.
+

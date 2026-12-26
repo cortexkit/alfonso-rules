@@ -1,0 +1,8 @@
+{
+  "module": {
+    "lamp": "usage-limits"
+  },
+  "animal": {
+    "cat": "Tom"
+  }
+}

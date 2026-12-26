@@ -1,0 +1,3 @@
+en.ftl:1: the term `-usual` has no forms by `case`
+en.ftl:1: the term `-vault` has no form `genitive`
+en.ftl:1: the term `-vault` has no forms by `number`

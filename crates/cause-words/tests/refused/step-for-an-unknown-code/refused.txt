@@ -1,0 +1,1 @@
+lamp/steps.json:3: the list has no `of`

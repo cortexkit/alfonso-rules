@@ -1,0 +1,2 @@
+terms/en.ftl:1: a space at an end
+terms/en.ftl:1: the term `-fine` has only words and their forms

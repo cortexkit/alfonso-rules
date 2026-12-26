@@ -1,0 +1,72 @@
+answered_slowly
+    all: Lark a mis 1:30 pour répondre dans garden. garden est grand.
+    fonso without a name: Un Fonso a mis 1:30 pour répondre dans garden. garden est grand.
+    project without a name: Lark a mis 1:30 pour répondre dans un projet. Un projet est grand.
+
+backup_away
+    all: studio n’est pas joignable.
+        help: Allumez-le. Dernière connexion : 15/01/2027, 09:00.
+    computer without a name: L’un de vos ordinateurs n’est pas joignable.
+        help: Allumez-le. Dernière connexion : 15/01/2027, 09:00.
+    without since: studio n’est pas joignable.
+        help: Allumez-le.
+
+files_changed
+    all: a.txt, b.txt et c.txt ont changé.
+    files 1 of 1: a.txt a changé.
+    files 2 of 2: a.txt et b.txt ont changé.
+    files 2 of 3: a.txt, b.txt et 1 autre ont changé.
+    files 2 of 7: a.txt, b.txt et 5 autres ont changé.
+    files 2 of 1000002: a.txt, b.txt et 1000000 d’autres ont changé.
+
+no_space
+    all: Il reste 5 MB sur le disque, et il faut 5 MB.
+        help: Libérez de l’espace.
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+        in English
+
+refused
+    all: Le texte est trop long pour Claude Opus 5 ; Z.AI dit : « Not today. »
+    provider without a name: Le texte est trop long pour Claude Opus 5 ; Newer Than This dit : « Not today. »
+    why too_many: Il y a eu trop de demandes pour Claude Opus 5 ! Z.AI dit : « Not today. »
+    why other: Z.AI a refusé d’utiliser Claude Opus 5 : « Not today. »
+    without why: Z.AI a refusé : « Not today. »
+
+spent
+    all: La limite de 20 USD est atteinte.
+        short: Limite atteinte
+        help: Elle repart à zéro dans 2:30.
+
+two_keys_stored
+    all: Deux clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    count 0: 0 clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    count 1: Une clé de trop est enregistrée pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    count 5: 5 clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    count 1000000: 1000000 de clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    without count: Plusieurs clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    module without a name: Deux clés sont enregistrées pour Z.AI, et « newer-than-this » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+    provider without a name: Deux clés sont enregistrées pour Newer Than This, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        short: Plusieurs clés, un fournisseur
+        help: Supprimez celle que vous n’utilisez pas.
+
+wrong_setting
+    all: Claude Code ne connaît pas un réglage de model.json.
+    program without a name: newer-than-this ne connaît pas un réglage de model.json.
+

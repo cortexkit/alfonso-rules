@@ -1,0 +1,196 @@
+account_gone
+    all: Esta cuenta ya no existe.
+
+address_not_allowed
+    all: La dirección de Z.AI en los ajustes no se puede usar.
+        help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
+    on studio: La dirección de Z.AI en los ajustes no se puede usar.
+        help: Corrígela. Una dirección fuera de studio debe empezar por https://
+    provider without a name: La dirección de Newer Than This en los ajustes no se puede usar.
+        help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
+
+answer_not_understood
+    all: Z.AI respondió de una forma que esta versión de «Límites de uso» no puede leer.
+        help: Actualiza «Límites de uso».
+    provider without a name: Newer Than This respondió de una forma que esta versión de «Límites de uso» no puede leer.
+        help: Actualiza «Límites de uso».
+
+internal_fault
+    all: «Límites de uso» no pudo leer esta cuenta. Lo volverá a intentar automáticamente.
+
+key_lacks_right
+    all: Esta clave de Z.AI no tiene permiso para leer los límites.
+        help: Dale ese permiso en Z.AI o guarda otra clave.
+    provider without a name: Esta clave de Newer Than This no tiene permiso para leer los límites.
+        help: Dale ese permiso en Newer Than This o guarda otra clave.
+
+key_refused
+    all: Z.AI no acepta esta clave.
+        help: Guarda una clave nueva.
+    provider without a name: Newer Than This no acepta esta clave.
+        help: Guarda una clave nueva.
+
+key_unreadable
+    all: La clave guardada para Z.AI no se puede usar. Quizá se pegó otra cosa.
+        help: Vuelve a guardar la clave.
+    provider without a name: La clave guardada para Newer Than This no se puede usar. Quizá se pegó otra cosa.
+        help: Vuelve a guardar la clave.
+
+kind_needed
+    all: Esta cuenta tiene varios tipos de restablecimientos guardados.
+        help: Elige cuál quieres usar.
+
+local_file_unreadable
+    all: El archivo de inicio de sesión de Claude Code no se puede leer.
+        help: Vuelve a iniciar sesión en Claude Code en este equipo.
+    on studio: El archivo de inicio de sesión de Claude Code no se puede leer.
+        help: Vuelve a iniciar sesión en Claude Code en studio.
+    program without a name: El archivo de inicio de sesión de newer-than-this no se puede leer.
+        help: Vuelve a iniciar sesión en newer-than-this en este equipo.
+
+local_login_ended
+    all: La sesión de Z.AI en Claude Code ha caducado.
+        help: Vuelve a iniciar sesión en Claude Code en este equipo.
+    on studio: La sesión de Z.AI en Claude Code ha caducado.
+        help: Vuelve a iniciar sesión en Claude Code en studio.
+    provider without a name: La sesión de Newer Than This en Claude Code ha caducado.
+        help: Vuelve a iniciar sesión en Claude Code en este equipo.
+    program without a name: La sesión de Z.AI en newer-than-this ha caducado.
+        help: Vuelve a iniciar sesión en newer-than-this en este equipo.
+
+needs_owner
+    all: Esta cuenta no tiene permiso para ver la facturación de Z.AI.
+        help: Pídeselo a un propietario de la organización.
+    provider without a name: Esta cuenta no tiene permiso para ver la facturación de Newer Than This.
+        help: Pídeselo a un propietario de la organización.
+
+no_limits
+    all: Z.AI no indica límites para esta cuenta.
+    provider without a name: Newer Than This no indica límites para esta cuenta.
+
+no_recent_reading
+    all: No hay datos recientes de Claude Code.
+        help: Abre Claude Code en este equipo.
+    on studio: No hay datos recientes de Claude Code.
+        help: Abre Claude Code en studio.
+    program without a name: No hay datos recientes de newer-than-this.
+        help: Abre newer-than-this en este equipo.
+
+no_reset_left
+    all: A esta cuenta de Z.AI no le quedan restablecimientos guardados.
+    provider without a name: A esta cuenta de Newer Than This no le quedan restablecimientos guardados.
+
+not_from_here
+    all: Los restablecimientos guardados solo se pueden usar en Alfonso.
+
+not_set_up
+    all: No hay ningún inicio de sesión ni ninguna clave de Z.AI.
+    provider without a name: No hay ningún inicio de sesión ni ninguna clave de Newer Than This.
+
+payment_method_missing
+    all: Z.AI pide primero un método de pago.
+        help: Añade uno en Z.AI.
+    provider without a name: Newer Than This pide primero un método de pago.
+        help: Añade uno en Newer Than This.
+
+person_needed
+    all: Varias personas comparten este espacio de trabajo.
+        help: Elige de quién es el restablecimiento que quieres usar.
+
+program_not_running
+    all: Claude Code no está en marcha, así que no se pueden leer sus límites.
+        help: Inicia Claude Code en este equipo.
+    on studio: Claude Code no está en marcha, así que no se pueden leer sus límites.
+        help: Inicia Claude Code en studio.
+    program without a name: newer-than-this no está en marcha, así que no se pueden leer sus límites.
+        help: Inicia newer-than-this en este equipo.
+
+provider_asks_to_wait
+    all: Z.AI volverá a responder en este momento: 09:00.
+    provider without a name: Newer Than This volverá a responder en este momento: 09:00.
+    without until: Z.AI no responderá a más preguntas durante un rato.
+
+provider_has_a_fault
+    all: Z.AI tiene un problema en este momento.
+    provider without a name: Newer Than This tiene un problema en este momento.
+
+provider_unreachable
+    all: No se puede conectar con Z.AI en este momento.
+    provider without a name: No se puede conectar con Newer Than This en este momento.
+
+readings_stopped
+    all: Última lectura de los límites: 09:00.
+        help: Reinicia «Límites de uso».
+
+refused
+    all: Z.AI se negó a mostrar los límites de esta cuenta.
+    provider without a name: Newer Than This se negó a mostrar los límites de esta cuenta.
+
+reset_answer_missing
+    all: No llegó ninguna respuesta clara de Z.AI.
+    provider without a name: No llegó ninguna respuesta clara de Newer Than This.
+
+reset_not_recorded
+    all: El restablecimiento de Z.AI se usó, pero «Límites de uso» no pudo anotarlo.
+        help: Mira la cuenta antes de usar otro.
+    provider without a name: El restablecimiento de Newer Than This se usó, pero «Límites de uso» no pudo anotarlo.
+        help: Mira la cuenta antes de usar otro.
+
+reset_refused
+    all: Z.AI se negó a usar el restablecimiento.
+        quote: Not today. (Some("the server"))
+    provider without a name: Newer Than This se negó a usar el restablecimiento.
+        quote: Not today. (Some("the server"))
+    without said: Z.AI se negó a usar el restablecimiento.
+
+reset_used_recently
+    all: Hace poco se usó un restablecimiento guardado en esta cuenta. El siguiente será posible en este momento: 09:00.
+    without until: Hace poco se usó un restablecimiento guardado en esta cuenta. Espera un poco antes del siguiente.
+
+resets_held_back
+    all: No se usa ningún restablecimiento guardado automáticamente, porque un ajuste no se puede leer.
+        help: Corrige los ajustes de «Límites de uso».
+
+settings_incomplete
+    all: Falta el ajuste model.json para Z.AI.
+        help: Añádelo.
+    provider without a name: Falta el ajuste model.json para Newer Than This.
+        help: Añádelo.
+    without setting: Falta un ajuste para Z.AI.
+        help: Añádelo.
+
+sign_in_ended
+    all: La sesión de Z.AI ha caducado.
+        help: Vuelve a iniciar sesión.
+    provider without a name: La sesión de Newer Than This ha caducado.
+        help: Vuelve a iniciar sesión.
+
+vault_locked
+    all: La Bóveda de credenciales está bloqueada, así que faltan límites o son antiguos.
+        help: Desbloquéala.
+
+vault_no_access
+    all: La Bóveda de credenciales no deja que «Límites de uso» lea ningún inicio de sesión.
+        help: Revisa los permisos de «Límites de uso».
+
+vault_refused
+    all: La Bóveda de credenciales no entrega lo que está guardado para Z.AI.
+        help: Vuelve a iniciar sesión o vuelve a guardar la clave.
+    provider without a name: La Bóveda de credenciales no entrega lo que está guardado para Newer Than This.
+        help: Vuelve a iniciar sesión o vuelve a guardar la clave.
+
+vault_silent
+    all: La Bóveda de credenciales no responde, así que faltan límites o son antiguos.
+
+web_login_ended
+    all: La sesión web de Z.AI ha caducado.
+        help: Inicia sesión en su sitio web y vuelve a guardar la sesión.
+    provider without a name: La sesión web de Newer Than This ha caducado.
+        help: Inicia sesión en su sitio web y vuelve a guardar la sesión.
+
+workspace_closed
+    all: Este espacio de trabajo de Z.AI está cerrado.
+        help: Quita su inicio de sesión.
+    provider without a name: Este espacio de trabajo de Newer Than This está cerrado.
+        help: Quita su inicio de sesión.
+

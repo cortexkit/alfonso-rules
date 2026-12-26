@@ -1,0 +1,1 @@
+sample = There are { $count }.

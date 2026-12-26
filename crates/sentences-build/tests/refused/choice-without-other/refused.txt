@@ -1,0 +1,1 @@
+en.ftl:4: a choice ends with `*[other]`, for everything that no other branch took

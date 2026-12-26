@@ -1,0 +1,2 @@
+sample = { $provider }
+    .short = { $total }

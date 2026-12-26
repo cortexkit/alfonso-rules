@@ -1,0 +1,71 @@
+answered_slowly
+    all: Lark took 1:30 for an answer in garden. garden is large.
+    fonso without a name: A Fonso took 1:30 for an answer in garden. garden is large.
+    project without a name: Lark took 1:30 for an answer in a project. A project is large.
+
+backup_away
+    all: studio can’t be reached.
+        help: Switch it on. It was last there on 15/01/2027, at 09:00.
+    computer without a name: One of your computers can’t be reached.
+        help: Switch it on. It was last there on 15/01/2027, at 09:00.
+    without since: studio can’t be reached.
+        help: Switch it on.
+
+files_changed
+    all: a.txt, b.txt and c.txt have changed.
+    files 1 of 1: a.txt has changed.
+    files 2 of 2: a.txt and b.txt have changed.
+    files 2 of 3: a.txt, b.txt and 1 more have changed.
+    files 2 of 7: a.txt, b.txt and 5 more have changed.
+    files 2 of 1000002: a.txt, b.txt and 1000000 more have changed.
+
+no_space
+    all: The disk has 5 MB left, and 5 MB are needed.
+        help: Make room on it.
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+
+refused
+    all: The text is too long for Claude Opus 5. Z.AI says: “Not today.”
+    provider without a name: The text is too long for Claude Opus 5. Newer Than This says: “Not today.”
+    why too_many: There were too many requests for Claude Opus 5. Z.AI says: “Not today.”
+    why other: Z.AI refused to use Claude Opus 5: “Not today.”
+    without why: Z.AI refused: “Not today.”
+
+spent
+    all: The limit of 20 USD is used up.
+        short: Limit used up
+        help: It starts anew in 2:30.
+
+two_keys_stored
+    all: Two keys are saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    count 0: 0 keys are saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    count 1: One key too many is saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    count 5: 5 keys are saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    count 1000000: 1000000 keys are saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    without count: Several keys are saved for Z.AI, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    module without a name: Two keys are saved for Z.AI, and newer-than-this can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+    provider without a name: Two keys are saved for Newer Than This, and Credential Vault can’t tell whose is whose.
+        short: Several keys, one provider
+        help: Remove the one that you don’t use.
+
+wrong_setting
+    all: Claude Code doesn’t know a setting in model.json.
+    program without a name: newer-than-this doesn’t know a setting in model.json.
+

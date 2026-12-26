@@ -1,0 +1,72 @@
+answered_slowly
+    all: Lark 在 garden 中的回答用了 1:30。garden 很大。
+    fonso without a name: 一个 Fonso 在 garden 中的回答用了 1:30。garden 很大。
+    project without a name: Lark 在 一个项目 中的回答用了 1:30。一个项目 很大。
+
+backup_away
+    all: studio 连接不上。
+        help: 请打开它。它上次在线是 15/01/2027，时间是 09:00。
+    computer without a name: 你的一台电脑连接不上。
+        help: 请打开它。它上次在线是 15/01/2027，时间是 09:00。
+    without since: studio 连接不上。
+        help: 请打开它。
+
+files_changed
+    all: a.txt、b.txt和c.txt 已更改。
+    files 1 of 1: a.txt 已更改。
+    files 2 of 2: a.txt和b.txt 已更改。
+    files 2 of 3: a.txt、b.txt以及另外 1 个 已更改。
+    files 2 of 7: a.txt、b.txt以及另外 5 个 已更改。
+    files 2 of 1000002: a.txt、b.txt以及另外 1000000 个 已更改。
+
+no_space
+    all: 磁盘还剩 5 MB，而需要 5 MB。
+        help: 请腾出空间。
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+        in English
+
+refused
+    all: 文本对 Claude Opus 5 来说太长。Z.AI 说：“Not today.”
+    provider without a name: 文本对 Claude Opus 5 来说太长。Newer Than This 说：“Not today.”
+    why too_many: 对 Claude Opus 5 的请求太多。Z.AI 说：“Not today.”
+    why other: Z.AI 拒绝使用 Claude Opus 5：“Not today.”
+    without why: Z.AI 拒绝了：“Not today.”
+
+spent
+    all: 20 USD 的上限已用完。
+        short: 上限已用完
+        help: 2:30 后重新开始。
+
+two_keys_stored
+    all: 为 Z.AI 保存了两个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    count 0: 为 Z.AI 保存了 0 个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    count 1: 为 Z.AI 保存了 1 个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    count 5: 为 Z.AI 保存了 5 个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    count 1000000: 为 Z.AI 保存了 1000000 个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    without count: 为 Z.AI 保存了多个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    module without a name: 为 Z.AI 保存了两个密钥，“newer-than-this”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+    provider without a name: 为 Newer Than This 保存了两个密钥，“凭据保险库”分不清哪个是谁的。
+        short: 多个密钥，一个提供商
+        help: 请移除你不用的那个。
+
+wrong_setting
+    all: Claude Code 不认识 model.json 中的一项设置。
+    program without a name: newer-than-this 不认识 model.json 中的一项设置。
+

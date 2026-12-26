@@ -20,6 +20,8 @@ A file without a line fails a test there.
 | `desktop-operator-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/desktop-operator-v1` |
 | `rooms-operator-v1`, `rooms-operator-hub-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/<folder>` |
 
+In `phone-reader-send-moved-v1` the id of the other computer is an invented one: the original has a real one there.
+
 Occipital's folders and `rooms-operator-hub-v1` are whole. The other two have only the files that say something about
 posts. Many files are answers that this crate never gets, such as those about uploads. `answers.rs` leaves them out by a
 rule.

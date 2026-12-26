@@ -1,0 +1,2 @@
+en.ftl:2: `[4294967296]` isn’t a whole number below 4294967296
+en.ftl:3: `[1.5]` isn’t a whole number below 4294967296

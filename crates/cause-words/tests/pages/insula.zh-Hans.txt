@@ -1,0 +1,196 @@
+account_gone
+    all: 这个账户已经不存在了。
+
+address_not_allowed
+    all: 设置中 Z.AI 的地址无法使用。
+        help: 请更正。这台电脑以外的地址必须以 https:// 开头。
+    on studio: 设置中 Z.AI 的地址无法使用。
+        help: 请更正。studio 以外的地址必须以 https:// 开头。
+    provider without a name: 设置中 Newer Than This 的地址无法使用。
+        help: 请更正。这台电脑以外的地址必须以 https:// 开头。
+
+answer_not_understood
+    all: 这个版本的“用量限额”读不懂 Z.AI 的回应。
+        help: 请更新“用量限额”。
+    provider without a name: 这个版本的“用量限额”读不懂 Newer Than This 的回应。
+        help: 请更新“用量限额”。
+
+internal_fault
+    all: “用量限额”未能读取这个账户。它会自动重试。
+
+key_lacks_right
+    all: 这个 Z.AI 密钥没有读取限额的权限。
+        help: 请在 Z.AI 那里授予这项权限，或保存另一个密钥。
+    provider without a name: 这个 Newer Than This 密钥没有读取限额的权限。
+        help: 请在 Newer Than This 那里授予这项权限，或保存另一个密钥。
+
+key_refused
+    all: Z.AI 不接受这个密钥。
+        help: 请保存一个新密钥。
+    provider without a name: Newer Than This 不接受这个密钥。
+        help: 请保存一个新密钥。
+
+key_unreadable
+    all: 为 Z.AI 保存的密钥无法使用。可能粘贴了别的内容。
+        help: 请重新保存密钥。
+    provider without a name: 为 Newer Than This 保存的密钥无法使用。可能粘贴了别的内容。
+        help: 请重新保存密钥。
+
+kind_needed
+    all: 这个账户有多种已存的重置机会。
+        help: 请选择要使用哪一种。
+
+local_file_unreadable
+    all: 无法读取 Claude Code 的登录文件。
+        help: 请在这台电脑上的 Claude Code 中重新登录。
+    on studio: 无法读取 Claude Code 的登录文件。
+        help: 请在 studio 上的 Claude Code 中重新登录。
+    program without a name: 无法读取 newer-than-this 的登录文件。
+        help: 请在这台电脑上的 newer-than-this 中重新登录。
+
+local_login_ended
+    all: Claude Code 中的 Z.AI 登录已失效。
+        help: 请在这台电脑上的 Claude Code 中重新登录。
+    on studio: Claude Code 中的 Z.AI 登录已失效。
+        help: 请在 studio 上的 Claude Code 中重新登录。
+    provider without a name: Claude Code 中的 Newer Than This 登录已失效。
+        help: 请在这台电脑上的 Claude Code 中重新登录。
+    program without a name: newer-than-this 中的 Z.AI 登录已失效。
+        help: 请在这台电脑上的 newer-than-this 中重新登录。
+
+needs_owner
+    all: 这个账户无权查看 Z.AI 的账单。
+        help: 请联系组织的所有者。
+    provider without a name: 这个账户无权查看 Newer Than This 的账单。
+        help: 请联系组织的所有者。
+
+no_limits
+    all: Z.AI 没有给出这个账户的限额。
+    provider without a name: Newer Than This 没有给出这个账户的限额。
+
+no_recent_reading
+    all: 没有来自 Claude Code 的最新数据。
+        help: 请在这台电脑上打开 Claude Code。
+    on studio: 没有来自 Claude Code 的最新数据。
+        help: 请在 studio 上打开 Claude Code。
+    program without a name: 没有来自 newer-than-this 的最新数据。
+        help: 请在这台电脑上打开 newer-than-this。
+
+no_reset_left
+    all: 这个 Z.AI 账户没有剩余的已存重置机会了。
+    provider without a name: 这个 Newer Than This 账户没有剩余的已存重置机会了。
+
+not_from_here
+    all: 已存的重置机会只能在 Alfonso 中使用。
+
+not_set_up
+    all: 没有保存 Z.AI 的登录或密钥。
+    provider without a name: 没有保存 Newer Than This 的登录或密钥。
+
+payment_method_missing
+    all: Z.AI 要求先添加付款方式。
+        help: 请在 Z.AI 那里添加。
+    provider without a name: Newer Than This 要求先添加付款方式。
+        help: 请在 Newer Than This 那里添加。
+
+person_needed
+    all: 这个工作区由多人共用。
+        help: 请选择使用谁的重置机会。
+
+program_not_running
+    all: Claude Code 没有运行，因此无法读取它的限额。
+        help: 请在这台电脑上启动 Claude Code。
+    on studio: Claude Code 没有运行，因此无法读取它的限额。
+        help: 请在 studio 上启动 Claude Code。
+    program without a name: newer-than-this 没有运行，因此无法读取它的限额。
+        help: 请在这台电脑上启动 newer-than-this。
+
+provider_asks_to_wait
+    all: Z.AI 将在 09:00 恢复回应。
+    provider without a name: Newer Than This 将在 09:00 恢复回应。
+    without until: Z.AI 暂时不再回应新的请求。
+
+provider_has_a_fault
+    all: Z.AI 目前出了问题。
+    provider without a name: Newer Than This 目前出了问题。
+
+provider_unreachable
+    all: 目前无法连接 Z.AI。
+    provider without a name: 目前无法连接 Newer Than This。
+
+readings_stopped
+    all: 自 09:00 起就没有读取到限额。
+        help: 请重新启动“用量限额”。
+
+refused
+    all: Z.AI 拒绝显示这个账户的限额。
+    provider without a name: Newer Than This 拒绝显示这个账户的限额。
+
+reset_answer_missing
+    all: Z.AI 没有给出明确的回应。
+    provider without a name: Newer Than This 没有给出明确的回应。
+
+reset_not_recorded
+    all: Z.AI 的重置机会已使用，但“用量限额”未能记录下来。
+        help: 请先查看这个账户，再使用下一次。
+    provider without a name: Newer Than This 的重置机会已使用，但“用量限额”未能记录下来。
+        help: 请先查看这个账户，再使用下一次。
+
+reset_refused
+    all: Z.AI 拒绝使用这次重置机会。
+        quote: Not today. (Some("the server"))
+    provider without a name: Newer Than This 拒绝使用这次重置机会。
+        quote: Not today. (Some("the server"))
+    without said: Z.AI 拒绝使用这次重置机会。
+
+reset_used_recently
+    all: 这个账户不久前刚用过一次已存的重置机会。下一次可在 09:00 使用。
+    without until: 这个账户不久前刚用过一次已存的重置机会。请稍等一会儿再用下一次。
+
+resets_held_back
+    all: 有一项设置无法读取，因此不会自动使用已存的重置机会。
+        help: 请更正“用量限额”的设置。
+
+settings_incomplete
+    all: 缺少 Z.AI 的设置 model.json。
+        help: 请补上这项设置。
+    provider without a name: 缺少 Newer Than This 的设置 model.json。
+        help: 请补上这项设置。
+    without setting: 缺少 Z.AI 的一项设置。
+        help: 请补上这项设置。
+
+sign_in_ended
+    all: Z.AI 的登录已失效。
+        help: 请重新登录。
+    provider without a name: Newer Than This 的登录已失效。
+        help: 请重新登录。
+
+vault_locked
+    all: “凭据保险库”已锁定，因此限额缺失或不是最新的。
+        help: 请解锁。
+
+vault_no_access
+    all: “凭据保险库”不允许“用量限额”读取任何登录信息。
+        help: 请查看“用量限额”的权限。
+
+vault_refused
+    all: “凭据保险库”不提供为 Z.AI 保存的内容。
+        help: 请重新登录，或重新保存密钥。
+    provider without a name: “凭据保险库”不提供为 Newer Than This 保存的内容。
+        help: 请重新登录，或重新保存密钥。
+
+vault_silent
+    all: “凭据保险库”没有回应，因此限额缺失或不是最新的。
+
+web_login_ended
+    all: Z.AI 的网页登录已失效。
+        help: 请在它的网站上登录，然后重新保存登录信息。
+    provider without a name: Newer Than This 的网页登录已失效。
+        help: 请在它的网站上登录，然后重新保存登录信息。
+
+workspace_closed
+    all: 这个 Z.AI 工作区已关闭。
+        help: 请移除它的登录信息。
+    provider without a name: 这个 Newer Than This 工作区已关闭。
+        help: 请移除它的登录信息。
+

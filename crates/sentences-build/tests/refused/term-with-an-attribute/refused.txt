@@ -1,0 +1,1 @@
+terms/en.ftl:2: a term has forms and no attributes

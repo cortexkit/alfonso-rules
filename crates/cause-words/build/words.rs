@@ -1,0 +1,284 @@
+//! Finds the words of all parts of CortexKit and what belongs to them. The checks that every file with words has to pass are in
+//! `sentences-build`.
+
+use std::{
+    collections::{BTreeMap, BTreeSet},
+    fs,
+    path::{Path, PathBuf},
+};
+
+use sentences::{Kind, Of, Wanted};
+use sentences_build::{Built, Folder, Listed, Name, Place, Problem, Schema, Sources};
+use serde_json::Value;
+
+use cortexkit_causes::{CauseList, Group, ThingOf};
+
+use super::{
+    listed::{COMPANY, Note, Step, known_group, wants},
+    lists,
+};
+
+/// The folder's name in the keys of the general sentences. No module can be called that.
+const GENERAL: &str = "@general";
+/// The same for the names of the parts of CortexKit.
+const PART: &str = "@part";
+
+pub struct Words {
+    pub table: Built,
+    /// The names that are the same in all languages, one in each line: what it is, its id and its name, with tabs between.
+    pub names: String,
+    /// The list of each module, unchanged.
+    pub lists: Vec<String>,
+}
+
+pub fn build(root: &Path, terms: PathBuf, with_example: bool) -> Result<Words, Vec<Problem>> {
+    let mut problems = Vec::new();
+    let names = Names::read(&root.join("names.json"), &mut problems);
+    let mut sources = Sources {
+        terms: vec![terms],
+        folders: vec![general(&root.join("general"))],
+        names: names.parts,
+    };
+    let mut lists = Vec::new();
+    for path in folders(root) {
+        let name = path
+            .file_name()
+            .unwrap_or_default()
+            .to_string_lossy()
+            .into_owned();
+        if name == "general" || name == "example" && !with_example {
+            continue;
+        }
+        if !sources
+            .names
+            .iter()
+            .any(|part| part.key == format!("{PART}/{name}"))
+            && name != "example"
+        {
+            problems.push(problem(
+                &root.join("names.json"),
+                0,
+                format!("the module `{name}` has no name"),
+            ));
+        }
+        if let Some((folder, list)) = module(&path, &name, &mut problems) {
+            sources.folders.push(folder);
+            lists.push(list);
+        }
+    }
+    match sentences_build::build(&sources) {
+        Ok(table) if problems.is_empty() => Ok(Words {
+            table,
+            names: names.same,
+            lists,
+        }),
+        Ok(_) => Err(problems),
+        Err(more) => {
+            problems.extend(more);
+            problems.sort();
+            Err(problems)
+        }
+    }
+}
+
+/// The words of one module, by its list, and that list.
+pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(Folder, String)> {
+    let file = path.join("causes.json");
+    let text = read(&file, problems)?;
+    let list = match CauseList::parse(&text) {
+        Ok(list) => list,
+        Err(error) => {
+            let line = lists::line_of_error(&text, &error);
+            problems.push(problem(&file, line, error.to_string()));
+            return None;
+        }
+    };
+    if list.owner != name {
+        problems.push(problem(
+            &file,
+            1,
+            format!("this is the list of `{}`", list.owner),
+        ));
+    }
+    let steps = steps(&path.join("steps.json"), &list, problems);
+    let listed = list.causes.iter().map(|cause| Listed {
+        id: cause.code.clone(),
+        values: wants(&cause.values),
+        note: Note {
+            group: known_group(cause.group.as_str()),
+            step: steps.get(&cause.code).copied(),
+            is_retired: cause.retired,
+        }
+        .to_number(),
+        is_retired: cause.retired,
+        at: Place {
+            file: file.clone(),
+            line: lists::line_of(&text, &cause.code),
+        },
+    });
+    let folder = Folder {
+        path: path.to_owned(),
+        name: name.to_owned(),
+        schema: Schema::Listed(listed.collect()),
+    };
+    Some((folder, text))
+}
+
+fn steps(file: &Path, list: &CauseList, problems: &mut Vec<Problem>) -> BTreeMap<String, Step> {
+    let codes: BTreeSet<&str> = list
+        .causes
+        .iter()
+        .map(|cause| cause.code.as_str())
+        .collect();
+    let mut steps = BTreeMap::new();
+    let Some((text, json)) = json(file, problems) else {
+        return steps;
+    };
+    for (code, word) in json.as_object().into_iter().flatten() {
+        let line = line_of(&text, code);
+        if !codes.contains(code.as_str()) {
+            problems.push(problem(file, line, format!("the list has no `{code}`")));
+        }
+        match Step::ALL
+            .iter()
+            .find(|step| Some(step.word()) == word.as_str())
+        {
+            Some(step) => {
+                steps.insert(code.clone(), *step);
+            }
+            None => problems.push(problem(file, line, format!("there is no step {word}"))),
+        }
+    }
+    steps
+}
+
+/// The sentences for each group, and the few words that every module's sentences need.
+fn general(path: &Path) -> Folder {
+    let value = |name: &str, kind| Wanted {
+        name: name.to_owned(),
+        kind,
+        is_optional: false,
+    };
+    let listed = |id: &str, values| Listed {
+        id: id.to_owned(),
+        values,
+        note: 0,
+        is_retired: false,
+        at: Place {
+            file: path.join("en.ftl"),
+            line: 0,
+        },
+    };
+    let module = || vec![value("module", Kind::Thing(Of::Module))];
+    let mut all: Vec<Listed> = Group::KNOWN
+        .iter()
+        .map(|group| listed(group, module()))
+        .collect();
+    let names = vec![value("names", Kind::Names), value("count", Kind::Count)];
+    all.push(listed("names_and_more", names));
+    for id in [
+        "doubt",
+        "a_fonso",
+        "a_fonso_first",
+        "a_computer",
+        "a_computer_first",
+        "a_project",
+        "a_project_first",
+    ] {
+        all.push(listed(id, Vec::new()));
+    }
+    Folder {
+        path: path.to_owned(),
+        name: GENERAL.to_owned(),
+        schema: Schema::Listed(all),
+    }
+}
+
+#[derive(Default)]
+struct Names {
+    parts: Vec<Name>,
+    same: String,
+}
+
+impl Names {
+    fn read(file: &Path, problems: &mut Vec<Problem>) -> Self {
+        let mut names = Self::default();
+        let Some((text, json)) = json(file, problems) else {
+            return names;
+        };
+        for (kind, all) in json.as_object().into_iter().flatten() {
+            for (id, name) in all.as_object().into_iter().flatten() {
+                let line = line_of(&text, id);
+                let name = name.as_str().unwrap_or_default();
+                if kind == "module" {
+                    names.parts.push(Name {
+                        key: format!("{PART}/{id}"),
+                        term: name.to_owned(),
+                        at: Place {
+                            file: file.to_owned(),
+                            line,
+                        },
+                    });
+                } else if !ThingOf::KNOWN.contains(&kind.as_str()) && kind != COMPANY
+                    || name.is_empty()
+                    || name.contains(['\t', '\n'])
+                {
+                    problems.push(problem(
+                        file,
+                        line,
+                        format!("`{id}` isn’t a name of a `{kind}`"),
+                    ));
+                } else {
+                    names.same.push_str(&format!("{kind}\t{id}\t{name}\n"));
+                }
+            }
+        }
+        names
+    }
+}
+
+fn folders(root: &Path) -> Vec<PathBuf> {
+    let entries = fs::read_dir(root).into_iter().flatten().flatten();
+    let mut folders: Vec<PathBuf> = entries
+        .map(|entry| entry.path())
+        .filter(|path| path.is_dir())
+        .collect();
+    folders.sort();
+    folders
+}
+
+fn json(file: &Path, problems: &mut Vec<Problem>) -> Option<(String, Value)> {
+    let text = read(file, problems)?;
+    match serde_json::from_str(&text) {
+        Ok(json) => Some((text, json)),
+        Err(error) => {
+            problems.push(problem(
+                file,
+                error.line(),
+                format!("this isn’t JSON: {error}"),
+            ));
+            None
+        }
+    }
+}
+
+fn read(file: &Path, problems: &mut Vec<Problem>) -> Option<String> {
+    fs::read_to_string(file)
+        .map_err(|error| problems.push(problem(file, 0, format!("can’t be read: {error}"))))
+        .ok()
+}
+
+fn line_of(text: &str, member: &str) -> usize {
+    let at = text.find(&format!("\"{member}\":")).unwrap_or_default();
+    1 + text.bytes().take(at).filter(|byte| *byte == b'\n').count()
+}
+
+fn problem(file: &Path, line: usize, says: String) -> Problem {
+    Problem {
+        at: Place {
+            file: file.to_owned(),
+            line,
+        },
+        says,
+    }
+}

@@ -1,0 +1,1 @@
+en.ftl:1: between `{` and `}` stands a value, a term or a choice, and nothing else

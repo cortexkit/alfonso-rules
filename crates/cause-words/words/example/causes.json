@@ -1,0 +1,165 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "example",
+  "causes": [
+    {
+      "code": "answered_slowly",
+      "group": "wait",
+      "about": "It took long. Nothing to do.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "project",
+          "type": "thing",
+          "of": "project"
+        },
+        {
+          "name": "took",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "backup_away",
+      "group": "connection",
+      "about": "The other computer isn’t there. The person switches it on.",
+      "values": [
+        {
+          "name": "computer",
+          "type": "thing",
+          "of": "computer"
+        },
+        {
+          "name": "since",
+          "type": "time",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "files_changed",
+      "group": "input",
+      "about": "Some files changed. The person looks at them.",
+      "values": [
+        {
+          "name": "files",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "gone_for_good",
+      "group": "not_found",
+      "about": "Nobody sends this one any more.",
+      "retired": true
+    },
+    {
+      "code": "no_space",
+      "group": "disk",
+      "about": "The disk is full. The person makes room.",
+      "values": [
+        {
+          "name": "free",
+          "type": "size"
+        },
+        {
+          "name": "needed",
+          "type": "size"
+        }
+      ]
+    },
+    {
+      "code": "only_in_part",
+      "group": "other",
+      "about": "A translation that lacks one part counts as missing."
+    },
+    {
+      "code": "refused",
+      "group": "provider",
+      "about": "The provider refused, with its own words. Nothing to do.",
+      "values": [
+        {
+          "name": "model",
+          "type": "thing",
+          "of": "model"
+        },
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider"
+        },
+        {
+          "name": "said",
+          "type": "quote"
+        },
+        {
+          "name": "why",
+          "type": "choice",
+          "options": [
+            "too_long",
+            "too_many",
+            "other"
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "spent",
+      "group": "limit",
+      "about": "The money for the month is used up. The person raises the limit.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        },
+        {
+          "name": "ends",
+          "type": "time"
+        }
+      ]
+    },
+    {
+      "code": "two_keys_stored",
+      "group": "sign_in",
+      "about": "Two keys are saved for one provider. The person removes one of them.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count",
+          "optional": true
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
+        },
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider"
+        }
+      ]
+    },
+    {
+      "code": "wrong_setting",
+      "group": "settings",
+      "about": "A program reads a setting that it doesn’t know. The person corrects it.",
+      "values": [
+        {
+          "name": "file",
+          "type": "name"
+        },
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program"
+        }
+      ]
+    }
+  ]
+}

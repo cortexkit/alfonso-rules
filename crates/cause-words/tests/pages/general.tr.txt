@@ -1,0 +1,86 @@
+sign_in
+    insula: Kullanım Sınırları bir oturumla veya anahtarla ilgili sorun yaşıyor.
+    claustrum: Kimlik Bilgileri Kasası bir oturumla veya anahtarla ilgili sorun yaşıyor.
+    daemon: CortexKit bir oturumla veya anahtarla ilgili sorun yaşıyor.
+    newer-than-this: newer-than-this bir oturumla veya anahtarla ilgili sorun yaşıyor.
+
+vault_locked
+    insula: Kayıtlı anahtarlarınızın kilidini açana kadar Kullanım Sınırları onları okuyamaz.
+    claustrum: Kayıtlı anahtarlarınızın kilidini açana kadar Kimlik Bilgileri Kasası onları okuyamaz.
+    daemon: Kayıtlı anahtarlarınızın kilidini açana kadar CortexKit onları okuyamaz.
+    newer-than-this: Kayıtlı anahtarlarınızın kilidini açana kadar newer-than-this onları okuyamaz.
+
+permission
+    insula: Kullanım Sınırları için bir izin eksik.
+    claustrum: Kimlik Bilgileri Kasası için bir izin eksik.
+    daemon: CortexKit için bir izin eksik.
+    newer-than-this: newer-than-this için bir izin eksik.
+
+settings
+    insula: Kullanım Sınırları bir ayarla ilgili sorun yaşıyor.
+    claustrum: Kimlik Bilgileri Kasası bir ayarla ilgili sorun yaşıyor.
+    daemon: CortexKit bir ayarla ilgili sorun yaşıyor.
+    newer-than-this: newer-than-this bir ayarla ilgili sorun yaşıyor.
+
+limit
+    insula: Kullanım Sınırları bir sınıra takıldı.
+    claustrum: Kimlik Bilgileri Kasası bir sınıra takıldı.
+    daemon: CortexKit bir sınıra takıldı.
+    newer-than-this: newer-than-this bir sınıra takıldı.
+
+connection
+    insula: Kullanım Sınırları ihtiyaç duyduğu bir bilgisayara veya hizmete ulaşamıyor.
+    claustrum: Kimlik Bilgileri Kasası ihtiyaç duyduğu bir bilgisayara veya hizmete ulaşamıyor.
+    daemon: CortexKit ihtiyaç duyduğu bir bilgisayara veya hizmete ulaşamıyor.
+    newer-than-this: newer-than-this ihtiyaç duyduğu bir bilgisayara veya hizmete ulaşamıyor.
+
+provider
+    insula: Harici bir hizmet, Kullanım Sınırları tarafından isteneni yerine getirmedi.
+    claustrum: Harici bir hizmet, Kimlik Bilgileri Kasası tarafından isteneni yerine getirmedi.
+    daemon: Harici bir hizmet, CortexKit tarafından isteneni yerine getirmedi.
+    newer-than-this: Harici bir hizmet, newer-than-this tarafından isteneni yerine getirmedi.
+
+wait
+    insula: Kullanım Sınırları biraz zaman istiyor. Bir şey yapmanız gerekmiyor.
+    claustrum: Kimlik Bilgileri Kasası biraz zaman istiyor. Bir şey yapmanız gerekmiyor.
+    daemon: CortexKit biraz zaman istiyor. Bir şey yapmanız gerekmiyor.
+    newer-than-this: newer-than-this biraz zaman istiyor. Bir şey yapmanız gerekmiyor.
+
+update
+    insula: Kullanım Sınırları eski bir sürümle veya yarım kalmış bir güncellemeyle ilgili sorun yaşıyor.
+    claustrum: Kimlik Bilgileri Kasası eski bir sürümle veya yarım kalmış bir güncellemeyle ilgili sorun yaşıyor.
+    daemon: CortexKit eski bir sürümle veya yarım kalmış bir güncellemeyle ilgili sorun yaşıyor.
+    newer-than-this: newer-than-this eski bir sürümle veya yarım kalmış bir güncellemeyle ilgili sorun yaşıyor.
+
+disk
+    insula: Kullanım Sınırları bir şeyi okuyamıyor veya kaydedemiyor. Disk dolu olabilir.
+    claustrum: Kimlik Bilgileri Kasası bir şeyi okuyamıyor veya kaydedemiyor. Disk dolu olabilir.
+    daemon: CortexKit bir şeyi okuyamıyor veya kaydedemiyor. Disk dolu olabilir.
+    newer-than-this: newer-than-this bir şeyi okuyamıyor veya kaydedemiyor. Disk dolu olabilir.
+
+input
+    insula: Kullanım Sınırları girileni veya seçileni kullanamıyor.
+    claustrum: Kimlik Bilgileri Kasası girileni veya seçileni kullanamıyor.
+    daemon: CortexKit girileni veya seçileni kullanamıyor.
+    newer-than-this: newer-than-this girileni veya seçileni kullanamıyor.
+
+not_found
+    insula: Kullanım Sınırları bir şeyi bulamıyor. Silinmiş olabilir.
+    claustrum: Kimlik Bilgileri Kasası bir şeyi bulamıyor. Silinmiş olabilir.
+    daemon: CortexKit bir şeyi bulamıyor. Silinmiş olabilir.
+    newer-than-this: newer-than-this bir şeyi bulamıyor. Silinmiş olabilir.
+
+defect
+    insula: Kullanım Sınırları içinde bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+    claustrum: Kimlik Bilgileri Kasası içinde bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+    daemon: CortexKit içinde bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+    newer-than-this: newer-than-this içinde bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+
+other
+    insula: Kullanım Sınırları bir sorun yaşıyor.
+    claustrum: Kimlik Bilgileri Kasası bir sorun yaşıyor.
+    daemon: CortexKit bir sorun yaşıyor.
+    newer-than-this: newer-than-this bir sorun yaşıyor.
+
+doubt
+    Yine de gerçekleşmiş olabilir. Yeniden denemeden önce kontrol edin.

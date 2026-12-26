@@ -1,0 +1,1 @@
+en.ftl:1: `fine` is another sentence, and a sentence isn’t put together from others

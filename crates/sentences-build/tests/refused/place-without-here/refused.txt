@@ -1,0 +1,2 @@
+en.ftl:1: `$place` can be this computer, so it stands only in a choice with `[here]`
+en.ftl:2: this choice needs `[here]`, for when `$place` is this computer

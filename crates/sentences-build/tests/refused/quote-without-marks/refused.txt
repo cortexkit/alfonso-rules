@@ -1,0 +1,1 @@
+en.ftl:3: words from outside stand between “ and ”, so that nobody takes them for the app’s own

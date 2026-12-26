@@ -1,0 +1,5 @@
+{
+  "backup_away": "open_updates",
+  "spent": "raise_limit",
+  "two_keys_stored": "remove_one_key"
+}

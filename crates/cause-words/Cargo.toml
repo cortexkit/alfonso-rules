@@ -1,0 +1,37 @@
+[package]
+name = "cause-words"
+description = "Says what went wrong in a part of CortexKit, in the person's language, from the facts that the part has sent"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+# An invented part of CortexKit whose sentences have every kind of value. Only tests switch it on.
+example = []
+# The lists of causes that the words were written for, as text. An app doesn't need them; `cause-check` does.
+lists = []
+
+[dependencies]
+cortexkit-causes.workspace = true
+sentences.workspace = true
+
+[build-dependencies]
+cortexkit-causes.workspace = true
+sentences.workspace = true
+sentences-build.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+cause-words = { path = ".", features = ["example"] }
+sentences-build.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

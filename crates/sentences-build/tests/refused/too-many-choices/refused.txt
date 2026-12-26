@@ -1,0 +1,2 @@
+en.ftl:18: too many choices inside of one another
+en.ftl:19: too many choices inside of one another

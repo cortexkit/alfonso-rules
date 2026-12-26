@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.6.0"
+version = "0.7.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/cortexkit/alfonso-rules"
@@ -12,6 +12,11 @@ publish = false
 [workspace.dependencies]
 phone-approval = { path = "crates/phone-approval" }
 phone-approval-fakes = { path = "crates/phone-approval-fakes" }
+sentences = { path = "crates/sentences" }
+sentences-build = { path = "crates/sentences-build" }
+# Exactly this version: a newer one may have a group or a type of value that needs words here first.
+cortexkit-causes = "=0.1.0"
+cause-words = { path = "crates/cause-words" }
 phone-signed = { path = "crates/phone-signed" }
 phone-signed-fakes = { path = "crates/phone-signed-fakes" }
 service-answers = { path = "crates/service-answers" }

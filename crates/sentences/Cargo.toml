@@ -1,0 +1,16 @@
+[package]
+name = "sentences"
+description = "A sentence in pieces, the languages of the apps, the door for words from outside, and the table that holds the words"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

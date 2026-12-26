@@ -1,0 +1,2 @@
+tr.ftl:2: `$who` has no `[one]`
+tr.ftl:3: `DAY` needs a time, and `$who` isn’t one

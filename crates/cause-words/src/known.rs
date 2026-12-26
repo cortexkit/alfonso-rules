@@ -1,0 +1,88 @@
+//! The table that the build has made of `words/`.
+
+use cortexkit_causes::Cause;
+use sentences::{Filling, Kind, Language, Of, Said, Table, Where};
+
+use crate::{
+    Quote, Reader, fill,
+    listed::{COMPANY, Note, PROVIDER},
+};
+
+mod words {
+    include!(concat!(env!("OUT_DIR"), "/words.rs"));
+}
+/// The names that are the same in every language, as `build/words.rs` writes them.
+const NAMES: &str = include_str!(concat!(env!("OUT_DIR"), "/names.txt"));
+
+/// The table itself, for whoever wants to know how large it is.
+pub fn table() -> &'static Table<'static> {
+    &words::TABLE
+}
+
+/// The list of causes of each part of CortexKit that has words, as text.
+#[cfg(feature = "lists")]
+pub fn lists() -> &'static [&'static str] {
+    include!(concat!(env!("OUT_DIR"), "/lists.rs"))
+}
+
+/// The words for a cause, if this crate has them and all values fit.
+pub(crate) fn words(
+    module: &str,
+    cause: &Cause,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Option<(Note, Said, Vec<Quote>)> {
+    let entry = words::TABLE.find(&format!("{module}/{}", cause.code))?;
+    let message = entry.message(reader.language)?;
+    let language = message.language;
+    let wants = entry.wants();
+    let mut values = Vec::with_capacity(wants.len());
+    for wanted in &wants {
+        values.push(match (&wanted.kind, cause.values.get(wanted.name)) {
+            (Kind::Place, _) => Some(Filling::place(on.clone())),
+            // Only a list without a value of this name gives it to its sentences.
+            (Kind::Thing(Of::Provider), None)
+                if wanted.name == COMPANY && cause.values.contains_key(PROVIDER) =>
+            {
+                Some(fill::company(
+                    cause.values.get(PROVIDER)?,
+                    language,
+                    reader.names,
+                )?)
+            }
+            (_, None) if wanted.is_optional => None,
+            // A value that is missing, or that has another form than the list says, makes it a code that nobody knows here.
+            (_, None) => return None,
+            (kind, Some(value)) => Some(fill::value(kind, value, language, reader.names)?),
+        });
+    }
+    let said = message.say(&values)?;
+    let quotes = wants
+        .iter()
+        .zip(&said.shows)
+        .filter(|(wanted, is_shown)| wanted.kind == Kind::Quote && !**is_shown)
+        .filter_map(|(wanted, _)| fill::quote(cause.values.get(wanted.name)?))
+        .collect();
+    Some((Note::from_number(entry.note()), said, quotes))
+}
+
+/// One of the general sentences.
+pub(crate) fn general(id: &str, language: Language, values: &[Option<Filling>]) -> Option<Said> {
+    let entry = words::TABLE.find(&format!("@general/{id}"))?;
+    entry.message(language)?.say(values)
+}
+
+/// The name of a part of CortexKit in this language.
+pub(crate) fn part(id: &str, language: Language) -> Option<String> {
+    let entry = words::TABLE.find(&format!("@part/{id}"))?;
+    let said = entry.message(language)?.say(&[])?;
+    Some(sentences::text(&said.says))
+}
+
+/// The name of something that is called the same everywhere, such as a provider.
+pub(crate) fn same_everywhere(kind: &str, id: &str) -> Option<&'static str> {
+    NAMES.lines().find_map(|line| {
+        let name = line.strip_prefix(kind)?.strip_prefix('\t')?;
+        name.strip_prefix(id)?.strip_prefix('\t')
+    })
+}

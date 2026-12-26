@@ -1,0 +1,196 @@
+account_gone
+    all: Bu hesap artık yok.
+
+address_not_allowed
+    all: Ayarlardaki Z.AI adresi kullanılamıyor.
+        help: Düzeltin. Bu bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
+    on studio: Ayarlardaki Z.AI adresi kullanılamıyor.
+        help: Düzeltin. studio dışındaki bir adres https:// ile başlamalıdır.
+    provider without a name: Ayarlardaki Newer Than This adresi kullanılamıyor.
+        help: Düzeltin. Bu bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
+
+answer_not_understood
+    all: Z.AI yanıt verdi, ama Kullanım Sınırları bölümünün bu sürümü yanıtı okuyamıyor.
+        help: Kullanım Sınırları bölümünü güncelleyin.
+    provider without a name: Newer Than This yanıt verdi, ama Kullanım Sınırları bölümünün bu sürümü yanıtı okuyamıyor.
+        help: Kullanım Sınırları bölümünü güncelleyin.
+
+internal_fault
+    all: Kullanım Sınırları bu hesabı okuyamadı. Kendiliğinden yeniden deneyecek.
+
+key_lacks_right
+    all: Bu Z.AI anahtarının sınırları okuma izni yok.
+        help: Z.AI üzerinde bu izni verin veya başka bir anahtar kaydedin.
+    provider without a name: Bu Newer Than This anahtarının sınırları okuma izni yok.
+        help: Newer Than This üzerinde bu izni verin veya başka bir anahtar kaydedin.
+
+key_refused
+    all: Z.AI bu anahtarı kabul etmiyor.
+        help: Yeni bir anahtar kaydedin.
+    provider without a name: Newer Than This bu anahtarı kabul etmiyor.
+        help: Yeni bir anahtar kaydedin.
+
+key_unreadable
+    all: Z.AI için kayıtlı anahtar kullanılamıyor. Belki başka bir şey yapıştırıldı.
+        help: Anahtarı yeniden kaydedin.
+    provider without a name: Newer Than This için kayıtlı anahtar kullanılamıyor. Belki başka bir şey yapıştırıldı.
+        help: Anahtarı yeniden kaydedin.
+
+kind_needed
+    all: Bu hesapta birkaç tür kayıtlı sıfırlama var.
+        help: Hangisinin kullanılacağını seçin.
+
+local_file_unreadable
+    all: Claude Code oturum dosyası okunamıyor.
+        help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
+    on studio: Claude Code oturum dosyası okunamıyor.
+        help: studio bilgisayarında Claude Code programında yeniden oturum açın.
+    program without a name: newer-than-this oturum dosyası okunamıyor.
+        help: Bu bilgisayarda newer-than-this programında yeniden oturum açın.
+
+local_login_ended
+    all: Claude Code programındaki Z.AI oturumu sona erdi.
+        help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
+    on studio: Claude Code programındaki Z.AI oturumu sona erdi.
+        help: studio bilgisayarında Claude Code programında yeniden oturum açın.
+    provider without a name: Claude Code programındaki Newer Than This oturumu sona erdi.
+        help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
+    program without a name: newer-than-this programındaki Z.AI oturumu sona erdi.
+        help: Bu bilgisayarda newer-than-this programında yeniden oturum açın.
+
+needs_owner
+    all: Bu hesabın Z.AI faturalarını görme izni yok.
+        help: Kuruluşun sahiplerinden birine başvurun.
+    provider without a name: Bu hesabın Newer Than This faturalarını görme izni yok.
+        help: Kuruluşun sahiplerinden birine başvurun.
+
+no_limits
+    all: Z.AI bu hesap için sınır bildirmiyor.
+    provider without a name: Newer Than This bu hesap için sınır bildirmiyor.
+
+no_recent_reading
+    all: Claude Code programından yeni veri gelmedi.
+        help: Bu bilgisayarda Claude Code programını açın.
+    on studio: Claude Code programından yeni veri gelmedi.
+        help: studio bilgisayarında Claude Code programını açın.
+    program without a name: newer-than-this programından yeni veri gelmedi.
+        help: Bu bilgisayarda newer-than-this programını açın.
+
+no_reset_left
+    all: Bu Z.AI hesabında kayıtlı sıfırlama kalmadı.
+    provider without a name: Bu Newer Than This hesabında kayıtlı sıfırlama kalmadı.
+
+not_from_here
+    all: Kayıtlı sıfırlamalar yalnızca Alfonso uygulamasında kullanılabilir.
+
+not_set_up
+    all: Z.AI için kayıtlı bir oturum veya anahtar yok.
+    provider without a name: Newer Than This için kayıtlı bir oturum veya anahtar yok.
+
+payment_method_missing
+    all: Z.AI önce bir ödeme yöntemi istiyor.
+        help: Z.AI üzerinde bir ödeme yöntemi ekleyin.
+    provider without a name: Newer Than This önce bir ödeme yöntemi istiyor.
+        help: Newer Than This üzerinde bir ödeme yöntemi ekleyin.
+
+person_needed
+    all: Bu çalışma alanını birkaç kişi paylaşıyor.
+        help: Kimin sıfırlamasının kullanılacağını seçin.
+
+program_not_running
+    all: Claude Code çalışmıyor, bu yüzden sınırları okunamıyor.
+        help: Bu bilgisayarda Claude Code programını başlatın.
+    on studio: Claude Code çalışmıyor, bu yüzden sınırları okunamıyor.
+        help: studio bilgisayarında Claude Code programını başlatın.
+    program without a name: newer-than-this çalışmıyor, bu yüzden sınırları okunamıyor.
+        help: Bu bilgisayarda newer-than-this programını başlatın.
+
+provider_asks_to_wait
+    all: Z.AI şu zamanda yeniden yanıt verecek: 09:00.
+    provider without a name: Newer Than This şu zamanda yeniden yanıt verecek: 09:00.
+    without until: Z.AI bir süre yeni sorulara yanıt vermeyecek.
+
+provider_has_a_fault
+    all: Z.AI şu anda sorun yaşıyor.
+    provider without a name: Newer Than This şu anda sorun yaşıyor.
+
+provider_unreachable
+    all: Z.AI hizmetine şu anda ulaşılamıyor.
+    provider without a name: Newer Than This hizmetine şu anda ulaşılamıyor.
+
+readings_stopped
+    all: Sınırlar en son şu zamanda okundu: 09:00.
+        help: Kullanım Sınırları bölümünü yeniden başlatın.
+
+refused
+    all: Z.AI bu hesabın sınırlarını göstermeyi reddetti.
+    provider without a name: Newer Than This bu hesabın sınırlarını göstermeyi reddetti.
+
+reset_answer_missing
+    all: Z.AI tarafından açık bir yanıt gelmedi.
+    provider without a name: Newer Than This tarafından açık bir yanıt gelmedi.
+
+reset_not_recorded
+    all: Z.AI için sıfırlama kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
+        help: Bir tane daha kullanmadan önce hesaba bakın.
+    provider without a name: Newer Than This için sıfırlama kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
+        help: Bir tane daha kullanmadan önce hesaba bakın.
+
+reset_refused
+    all: Z.AI sıfırlamayı kullanmayı reddetti.
+        quote: Not today. (Some("the server"))
+    provider without a name: Newer Than This sıfırlamayı kullanmayı reddetti.
+        quote: Not today. (Some("the server"))
+    without said: Z.AI sıfırlamayı kullanmayı reddetti.
+
+reset_used_recently
+    all: Bu hesap için kısa süre önce kayıtlı bir sıfırlama kullanıldı. Bir sonraki şu zamanda kullanılabilir: 09:00.
+    without until: Bu hesap için kısa süre önce kayıtlı bir sıfırlama kullanıldı. Bir sonraki için biraz bekleyin.
+
+resets_held_back
+    all: Bir ayar okunamadığı için hiçbir kayıtlı sıfırlama kendiliğinden kullanılmıyor.
+        help: Kullanım Sınırları ayarlarını düzeltin.
+
+settings_incomplete
+    all: Z.AI için model.json ayarı eksik.
+        help: Eksik ayarı ekleyin.
+    provider without a name: Newer Than This için model.json ayarı eksik.
+        help: Eksik ayarı ekleyin.
+    without setting: Z.AI için bir ayar eksik.
+        help: Eksik ayarı ekleyin.
+
+sign_in_ended
+    all: Z.AI oturumu sona erdi.
+        help: Yeniden oturum açın.
+    provider without a name: Newer Than This oturumu sona erdi.
+        help: Yeniden oturum açın.
+
+vault_locked
+    all: Kimlik Bilgileri Kasası kilitli, bu yüzden sınırlar eksik veya eski.
+        help: Kilidini açın.
+
+vault_no_access
+    all: Kimlik Bilgileri Kasası, Kullanım Sınırları bölümünün hiçbir oturumu okumasına izin vermiyor.
+        help: Kullanım Sınırları izinlerine bakın.
+
+vault_refused
+    all: Kimlik Bilgileri Kasası, Z.AI için kayıtlı olanı vermiyor.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    provider without a name: Kimlik Bilgileri Kasası, Newer Than This için kayıtlı olanı vermiyor.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+
+vault_silent
+    all: Kimlik Bilgileri Kasası yanıt vermiyor, bu yüzden sınırlar eksik veya eski.
+
+web_login_ended
+    all: Z.AI web oturumu sona erdi.
+        help: Web sitesinde oturum açın ve oturumu yeniden kaydedin.
+    provider without a name: Newer Than This web oturumu sona erdi.
+        help: Web sitesinde oturum açın ve oturumu yeniden kaydedin.
+
+workspace_closed
+    all: Bu Z.AI çalışma alanı kapalı.
+        help: Oturumunu kaldırın.
+    provider without a name: Bu Newer Than This çalışma alanı kapalı.
+        help: Oturumunu kaldırın.
+

@@ -1,0 +1,1 @@
+names.json:6: `cat` isn’t a name of a `animal`

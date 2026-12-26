@@ -1,0 +1,86 @@
+sign_in
+    insula: « Limites d’utilisation » a un problème avec la connexion à un compte ou avec une clé.
+    claustrum: « Coffre d’identifiants » a un problème avec la connexion à un compte ou avec une clé.
+    daemon: « CortexKit » a un problème avec la connexion à un compte ou avec une clé.
+    newer-than-this: « newer-than-this » a un problème avec la connexion à un compte ou avec une clé.
+
+vault_locked
+    insula: « Limites d’utilisation » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.
+    claustrum: « Coffre d’identifiants » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.
+    daemon: « CortexKit » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.
+    newer-than-this: « newer-than-this » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.
+
+permission
+    insula: Il manque une autorisation à « Limites d’utilisation ».
+    claustrum: Il manque une autorisation à « Coffre d’identifiants ».
+    daemon: Il manque une autorisation à « CortexKit ».
+    newer-than-this: Il manque une autorisation à « newer-than-this ».
+
+settings
+    insula: « Limites d’utilisation » a un problème avec un réglage.
+    claustrum: « Coffre d’identifiants » a un problème avec un réglage.
+    daemon: « CortexKit » a un problème avec un réglage.
+    newer-than-this: « newer-than-this » a un problème avec un réglage.
+
+limit
+    insula: « Limites d’utilisation » a atteint une limite.
+    claustrum: « Coffre d’identifiants » a atteint une limite.
+    daemon: « CortexKit » a atteint une limite.
+    newer-than-this: « newer-than-this » a atteint une limite.
+
+connection
+    insula: « Limites d’utilisation » n’arrive pas à joindre un ordinateur ou un service nécessaire.
+    claustrum: « Coffre d’identifiants » n’arrive pas à joindre un ordinateur ou un service nécessaire.
+    daemon: « CortexKit » n’arrive pas à joindre un ordinateur ou un service nécessaire.
+    newer-than-this: « newer-than-this » n’arrive pas à joindre un ordinateur ou un service nécessaire.
+
+provider
+    insula: Un service externe n’a pas fait ce que « Limites d’utilisation » lui demandait.
+    claustrum: Un service externe n’a pas fait ce que « Coffre d’identifiants » lui demandait.
+    daemon: Un service externe n’a pas fait ce que « CortexKit » lui demandait.
+    newer-than-this: Un service externe n’a pas fait ce que « newer-than-this » lui demandait.
+
+wait
+    insula: « Limites d’utilisation » a besoin d’un instant. Vous n’avez rien à faire.
+    claustrum: « Coffre d’identifiants » a besoin d’un instant. Vous n’avez rien à faire.
+    daemon: « CortexKit » a besoin d’un instant. Vous n’avez rien à faire.
+    newer-than-this: « newer-than-this » a besoin d’un instant. Vous n’avez rien à faire.
+
+update
+    insula: « Limites d’utilisation » a un problème avec une ancienne version ou une mise à jour inachevée.
+    claustrum: « Coffre d’identifiants » a un problème avec une ancienne version ou une mise à jour inachevée.
+    daemon: « CortexKit » a un problème avec une ancienne version ou une mise à jour inachevée.
+    newer-than-this: « newer-than-this » a un problème avec une ancienne version ou une mise à jour inachevée.
+
+disk
+    insula: « Limites d’utilisation » n’arrive pas à lire ou à enregistrer quelque chose. Le disque est peut-être plein.
+    claustrum: « Coffre d’identifiants » n’arrive pas à lire ou à enregistrer quelque chose. Le disque est peut-être plein.
+    daemon: « CortexKit » n’arrive pas à lire ou à enregistrer quelque chose. Le disque est peut-être plein.
+    newer-than-this: « newer-than-this » n’arrive pas à lire ou à enregistrer quelque chose. Le disque est peut-être plein.
+
+input
+    insula: « Limites d’utilisation » ne peut pas utiliser ce qui a été saisi ou choisi.
+    claustrum: « Coffre d’identifiants » ne peut pas utiliser ce qui a été saisi ou choisi.
+    daemon: « CortexKit » ne peut pas utiliser ce qui a été saisi ou choisi.
+    newer-than-this: « newer-than-this » ne peut pas utiliser ce qui a été saisi ou choisi.
+
+not_found
+    insula: « Limites d’utilisation » ne trouve pas un élément. Il a peut-être été supprimé.
+    claustrum: « Coffre d’identifiants » ne trouve pas un élément. Il a peut-être été supprimé.
+    daemon: « CortexKit » ne trouve pas un élément. Il a peut-être été supprimé.
+    newer-than-this: « newer-than-this » ne trouve pas un élément. Il a peut-être été supprimé.
+
+defect
+    insula: Un problème est survenu dans « Limites d’utilisation ». L’erreur vient de nous, pas de vous.
+    claustrum: Un problème est survenu dans « Coffre d’identifiants ». L’erreur vient de nous, pas de vous.
+    daemon: Un problème est survenu dans « CortexKit ». L’erreur vient de nous, pas de vous.
+    newer-than-this: Un problème est survenu dans « newer-than-this ». L’erreur vient de nous, pas de vous.
+
+other
+    insula: « Limites d’utilisation » a un problème.
+    claustrum: « Coffre d’identifiants » a un problème.
+    daemon: « CortexKit » a un problème.
+    newer-than-this: « newer-than-this » a un problème.
+
+doubt
+    C’est peut-être fait malgré tout. Vérifiez avant de réessayer.

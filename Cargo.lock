@@ -16,7 +16,7 @@ dependencies = [
 
 [[package]]
 name = "approval-words"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "phone-approval",
  "phone-signed",
@@ -53,6 +53,27 @@ dependencies = [
 ]
 
 [[package]]
+name = "cause-check"
+version = "0.7.0"
+dependencies = [
+ "cause-words",
+ "cortexkit-causes",
+ "sentences",
+ "serde_json",
+]
+
+[[package]]
+name = "cause-words"
+version = "0.7.0"
+dependencies = [
+ "cause-words",
+ "cortexkit-causes",
+ "sentences",
+ "sentences-build",
+ "serde_json",
+]
+
+[[package]]
 name = "cc"
 version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -70,7 +91,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "chat-outbox"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -110,6 +131,16 @@ name = "const-oid"
 version = "0.9.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
+
+[[package]]
+name = "cortexkit-causes"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ce72e382a4246f541aed276fc4238003db3d21d559854620ab849ecd4d8c318c"
+dependencies = [
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "cortexkit-fleet-records"
@@ -302,6 +333,16 @@ name = "find-msvc-tools"
 version = "0.1.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1"
+
+[[package]]
+name = "fluent-syntax"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "54f0d287c53ffd184d04d8677f590f4ac5379785529e5e08b1c8083acdd5c198"
+dependencies = [
+ "memchr",
+ "thiserror",
+]
 
 [[package]]
 name = "foldhash"
@@ -500,7 +541,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "link-words"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "psl",
  "url",
@@ -538,7 +579,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "phone-approval"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -553,7 +594,7 @@ dependencies = [
 
 [[package]]
 name = "phone-approval-fakes"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -568,7 +609,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -582,7 +623,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -722,6 +763,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
 
 [[package]]
+name = "sentences"
+version = "0.7.0"
+
+[[package]]
+name = "sentences-build"
+version = "0.7.0"
+dependencies = [
+ "fluent-syntax",
+ "sentences",
+]
+
+[[package]]
 name = "serde"
 version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -779,7 +832,7 @@ dependencies = [
 
 [[package]]
 name = "service-answers"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -814,7 +867,7 @@ dependencies = [
 
 [[package]]
 name = "signed-answers"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "phone-signed-fakes",
  "serde",
@@ -884,8 +937,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "thiserror"
+version = "2.0.24"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
+dependencies = [
+ "thiserror-impl",
+]
+
+[[package]]
+name = "thiserror-impl"
+version = "2.0.24"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.10",
+]
+
+[[package]]
 name = "tick-list"
-version = "0.6.0"
+version = "0.7.0"
 
 [[package]]
 name = "tinystr"

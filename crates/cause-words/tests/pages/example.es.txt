@@ -1,0 +1,72 @@
+answered_slowly
+    all: Lark tardó 1:30 en responder en garden. garden es grande.
+    fonso without a name: Un Fonso tardó 1:30 en responder en garden. garden es grande.
+    project without a name: Lark tardó 1:30 en responder en un proyecto. Un proyecto es grande.
+
+backup_away
+    all: No se puede conectar con studio.
+        help: Enciéndelo. Última conexión: 15/01/2027, 09:00.
+    computer without a name: No se puede conectar con uno de tus equipos.
+        help: Enciéndelo. Última conexión: 15/01/2027, 09:00.
+    without since: No se puede conectar con studio.
+        help: Enciéndelo.
+
+files_changed
+    all: a.txt, b.txt y c.txt han cambiado.
+    files 1 of 1: a.txt ha cambiado.
+    files 2 of 2: a.txt y b.txt han cambiado.
+    files 2 of 3: a.txt, b.txt y 1 más han cambiado.
+    files 2 of 7: a.txt, b.txt y 5 más han cambiado.
+    files 2 of 1000002: a.txt, b.txt y 1000000 más han cambiado.
+
+no_space
+    all: Al disco le quedan 5 MB y se necesitan 5 MB.
+        help: Libera espacio.
+
+only_in_part
+    all: This stands there only in part.
+        help: So all of it comes in English.
+        in English
+
+refused
+    all: El texto es demasiado largo para Claude Opus 5. Z.AI dice: «Not today.»
+    provider without a name: El texto es demasiado largo para Claude Opus 5. Newer Than This dice: «Not today.»
+    why too_many: Hubo demasiadas peticiones para Claude Opus 5. Z.AI dice: «Not today.»
+    why other: Z.AI se negó a usar Claude Opus 5: «Not today.»
+    without why: Z.AI se negó: «Not today.»
+
+spent
+    all: El límite de 20 USD está agotado.
+        short: Límite agotado
+        help: Se renueva en 2:30.
+
+two_keys_stored
+    all: Hay dos claves guardadas para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    count 0: Hay 0 claves guardadas para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    count 1: Hay una clave de más guardada para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    count 5: Hay 5 claves guardadas para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    count 1000000: Hay 1000000 de claves guardadas para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    without count: Hay varias claves guardadas para Z.AI, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    module without a name: Hay dos claves guardadas para Z.AI, y «newer-than-this» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+    provider without a name: Hay dos claves guardadas para Newer Than This, y «Bóveda de credenciales» no sabe de quién es cada una.
+        short: Varias claves, un proveedor
+        help: Quita la que no uses.
+
+wrong_setting
+    all: Claude Code no conoce un ajuste de model.json.
+    program without a name: newer-than-this no conoce un ajuste de model.json.
+

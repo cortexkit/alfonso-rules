@@ -1,0 +1,102 @@
+//! The samples of the contract, as its own repository has them.
+
+use std::{fs, path::Path};
+
+use cause_words::{Asked, Causes, Group, Reader, Told, Where, tell};
+use cortexkit_causes::CauseList;
+use sentences::{Kind, Language, Of, text};
+use serde_json::Value;
+
+use crate::refused::listed::wants;
+
+fn sample(name: &str) -> Value {
+    let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("fixtures/causes-v1")
+        .join(name);
+    serde_json::from_str(&fs::read_to_string(path).unwrap()).unwrap()
+}
+
+fn told(causes: &Causes) -> Vec<Told> {
+    let asked = Asked {
+        module: "insula",
+        changes: true,
+        on: Where::Here,
+    };
+    tell(
+        causes,
+        &asked,
+        &Reader {
+            language: Language::English,
+            names: &(),
+        },
+    )
+}
+
+#[test]
+fn every_sample_has_a_sentence_for_each_of_its_entries() {
+    // The codes in them are invented, so each gets the sentence of its group.
+    let sign_in = "Usage Limits has a problem with a sign-in or a key.";
+    let limit = "Usage Limits ran into a limit.";
+    let elsewhere = "origin-vault has a problem with a sign-in or a key.";
+    for (name, says) in [
+        ("error-one-cause.json", vec![sign_in]),
+        ("passed-on-error.json", vec![limit, elsewhere]),
+        ("health-report.json", vec![sign_in, limit]),
+        ("row.json", vec![sign_in]),
+        ("unknown-code.json", vec![limit]),
+        ("unknown-group.json", vec!["Usage Limits has a problem."]),
+    ] {
+        let sample = sample(name);
+        let causes = Causes::from_object(sample.get("detail").unwrap_or(&sample)).unwrap();
+        let told = told(&causes);
+        let said: Vec<String> = told.iter().map(|told| text(&told.says)).collect();
+        assert_eq!(said, says, "{name}");
+        assert!(told.iter().all(|told| !told.is_known), "{name}");
+    }
+}
+
+#[test]
+fn what_cannot_be_read_is_left_out_as_the_contract_says() {
+    let sample = sample("skipped-entries.json");
+    let told = told(&Causes::from_detail(&sample["detail"]).unwrap());
+    let codes: Vec<&str> = told.iter().map(|told| told.code.as_str()).collect();
+    assert_eq!(Value::from(codes), sample["kept_codes"]);
+    // "later_value" is no word for `started` that this crate knows, so nobody can say that nothing has happened.
+    assert!(told[1].doubt.is_some() && !told[1].can_try_again);
+    assert_eq!(told[2].group, Group::OTHER);
+    for (name, detail) in sample["none_details"].as_object().unwrap() {
+        assert!(Causes::from_detail(detail).is_none(), "{name}");
+    }
+}
+
+#[test]
+fn every_type_of_a_list_is_a_kind_of_filling() {
+    let sample = sample("values.json");
+    let list = CauseList::parse(sample["list"].to_string()).unwrap();
+    let kinds = |code: &str| {
+        let cause = list.causes.iter().find(|cause| cause.code == code).unwrap();
+        wants(&cause.values)
+            .into_iter()
+            .map(|value| value.kind)
+            .collect::<Vec<_>>()
+    };
+    let options = ["expired", "revoked"].map(str::to_owned).to_vec();
+    assert_eq!(
+        kinds("all_kinds"),
+        [
+            Kind::Choice(options),
+            Kind::Count,
+            Kind::Duration,
+            Kind::Money,
+            Kind::Name,
+            Kind::Names,
+            Kind::Quote,
+            Kind::Size,
+            Kind::Thing(Of::Computer),
+            Kind::Time,
+            Kind::Place,
+        ]
+    );
+    // A kind of thing that nobody knows here is shown like a name.
+    assert_eq!(kinds("thing_unknown_of")[0], Kind::Thing(Of::Other));
+}

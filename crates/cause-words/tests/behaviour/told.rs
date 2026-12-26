@@ -1,0 +1,366 @@
+use cause_words::{Asked, Causes, Reader, Step, Where, on_computer, tell};
+use sentences::{Language, Of, Piece, text};
+use serde_json::{Value, json};
+
+use crate::{told, told_when};
+
+const ENGLISH: Language = Language::English;
+
+fn says(entry: Value) -> String {
+    text(&told(ENGLISH, &entry).says)
+}
+
+#[test]
+fn a_known_code_has_its_own_sentence_and_step() {
+    let entry = json!({"code": "sign_in_ended", "group": "sign_in", "values": {"provider": {"id": "claude"}}});
+    let told = told(ENGLISH, &entry);
+    assert!(told.is_known);
+    assert_eq!(
+        (told.module.as_str(), told.code.as_str()),
+        ("insula", "sign_in_ended")
+    );
+    assert_eq!(text(&told.says), "The sign-in for Claude has ended.");
+    assert_eq!(text(&told.help.unwrap()), "Sign in again.");
+    assert_eq!(told.step, Some(Step::SignInAgain));
+    let provider = Piece::Name {
+        text: "Claude".to_owned(),
+        of: Of::Provider,
+        id: Some("claude".to_owned()),
+    };
+    assert!(told.says.pieces.contains(&provider));
+}
+
+#[test]
+fn an_unknown_code_has_the_sentence_of_its_group_and_no_button() {
+    let entry = json!({"code": "sign_in_melted", "group": "sign_in", "module": "claustrum", "values": {"x": 1}});
+    let told_here = told(ENGLISH, &entry);
+    assert!(!told_here.is_known);
+    assert_eq!(
+        text(&told_here.says),
+        "Credential Vault has a problem with a sign-in or a key."
+    );
+    assert_eq!((told_here.step, told_here.help), (None, None));
+
+    // A group that nobody knows here is "other". A code of another module isn't this module's.
+    let entry = json!({"code": "x", "group": "weather"});
+    assert_eq!(says(entry), "Usage Limits has a problem.");
+    let entry = json!({"code": "vault_locked", "group": "vault_locked", "module": "broca"});
+    assert_eq!(
+        says(entry),
+        "Model Runner can’t read your saved keys until you unlock them."
+    );
+    let entry = json!({"code": "other", "group": "wait", "module": "@general"});
+    assert_eq!(
+        says(entry),
+        "Usage Limits needs a moment. You don’t have to do anything."
+    );
+}
+
+#[test]
+fn a_value_that_does_not_fit_makes_it_an_unknown_code_and_never_a_hole() {
+    let cause = |module: &str, code: &str, values: Value| {
+        told(
+            ENGLISH,
+            &json!({"code": code, "group": "limit", "module": module, "values": values}),
+        )
+        .is_known
+    };
+    assert!(cause(
+        "insula",
+        "no_limits",
+        json!({"provider": {"id": "zai"}, "newer": [1]})
+    ));
+    for wrong in [
+        json!({}),
+        json!({"provider": null}),
+        json!({"provider": "zai"}),
+        json!({"provider": {"name": "Z.AI"}}),
+        json!({"provider": {"id": ""}}),
+        json!({"provider": {"id": "zai", "name": 5}}),
+        json!([]),
+    ] {
+        assert!(!cause("insula", "no_limits", wrong.clone()), "{wrong}");
+    }
+    let good = json!({"amount": {"nanos": 1, "currency": "USD"}, "ends": 5});
+    assert!(cause("example", "spent", good));
+    for wrong in [
+        json!({"amount": {"nanos": 1, "currency": "dollars"}, "ends": 5}),
+        json!({"amount": {"nanos": -1, "currency": "USD"}, "ends": 5}),
+        json!({"amount": {"nanos": 1.5, "currency": "USD"}, "ends": 5}),
+        json!({"amount": {"nanos": 1, "currency": "USD"}, "ends": 9_007_199_254_740_992_u64}),
+        json!({"amount": {"nanos": 1, "currency": "USD"}, "ends": "5"}),
+    ] {
+        assert!(!cause("example", "spent", wrong.clone()), "{wrong}");
+    }
+    for (wrong, fits) in [
+        (json!({"names": ["a", "b"], "total": 2}), true),
+        (json!({"names": ["a", "b"], "total": 1}), false),
+        (json!({"names": ["a", 5], "total": 2}), false),
+        (json!({"names": [], "total": 0}), false),
+        (json!({"names": ["a"]}), false),
+    ] {
+        assert_eq!(
+            cause("example", "files_changed", json!({"files": wrong.clone()})),
+            fits,
+            "{wrong}"
+        );
+    }
+    let refused = |why: Value| json!({"model": {"id": "m"}, "provider": {"id": "zai"}, "said": {"text": "no"}, "why": why});
+    assert!(cause("example", "refused", refused(json!("too_long"))));
+    assert!(!cause("example", "refused", refused(json!("too_loud"))));
+    // Optional means that it can be missing, not that it can be something else.
+    assert!(!cause("example", "refused", refused(json!(null))));
+}
+
+#[test]
+fn a_thing_has_the_best_name_that_somebody_knows() {
+    let shown = |of: &str, values: Value| {
+        let (code, others) = match of {
+            "model" => (
+                "refused",
+                json!({"provider": {"id": "zai"}, "said": {"text": "no"}, "why": "other"}),
+            ),
+            "computer" => ("backup_away", json!({})),
+            _ => (
+                "two_keys_stored",
+                json!({"provider": {"id": "x"}, "module": {"id": "x"}}),
+            ),
+        };
+        let mut entry =
+            json!({"code": code, "group": "other", "module": "example", "values": others});
+        entry["values"][of] = values;
+        let told = told(ENGLISH, &entry);
+        assert!(told.is_known);
+        let mut names = told
+            .says
+            .pieces
+            .into_iter()
+            .filter_map(|piece| match piece {
+                Piece::Name { text, id, .. }
+                    if id.as_deref() == entry["values"][of]["id"].as_str() =>
+                {
+                    Some(text)
+                }
+                _ => None,
+            });
+        names.next_back()
+    };
+    let some = |name: &str| Some(name.to_owned());
+    // The app's own name wins, then this crate's, then the one that came, and then the id.
+    assert_eq!(
+        shown("computer", json!({"id": "c1", "name": "mac-1234"})),
+        some("studio")
+    );
+    assert_eq!(
+        shown("computer", json!({"id": "c2", "name": "mac-1234"})),
+        some("mac-1234")
+    );
+    assert_eq!(shown("computer", json!({"id": "c2"})), None);
+    assert_eq!(
+        shown("provider", json!({"id": "zai", "name": "zai!"})),
+        some("Z.AI")
+    );
+    assert_eq!(
+        shown("provider", json!({"id": "newer", "name": "Newer"})),
+        some("Newer")
+    );
+    assert_eq!(shown("provider", json!({"id": "newer"})), some("Newer"));
+    assert_eq!(
+        shown("provider", json!({"id": "kimi-for-coding"})),
+        some("Kimi For Coding")
+    );
+    assert_eq!(
+        shown("module", json!({"id": "claustrum"})),
+        some("Credential Vault")
+    );
+    assert_eq!(shown("model", json!({"id": "opus-5"})), some("opus-5"));
+}
+
+#[test]
+fn a_part_of_cortexkit_has_its_name_in_the_language_of_the_sentence() {
+    let entry = json!({"code": "vault_locked", "group": "vault_locked"});
+    let german = told(Language::German, &entry);
+    assert_eq!(
+        text(&german.says),
+        "Der Zugangsdaten-Tresor ist gesperrt, deshalb fehlen Limits oder sind veraltet."
+    );
+    assert_eq!(german.says.language, Language::German);
+    let entry = json!({"code": "x", "group": "limit"});
+    assert_eq!(
+        text(&told(Language::Turkish, &entry).says),
+        "Kullanım Sınırları bir sınıra takıldı."
+    );
+}
+
+#[test]
+fn a_sentence_that_is_translated_only_in_part_is_english_as_a_whole() {
+    let entry = json!({"code": "only_in_part", "group": "other", "module": "example"});
+    let told = told(Language::German, &entry);
+    assert!(told.is_known);
+    for sentence in [Some(told.says), told.help].into_iter().flatten() {
+        assert_eq!(sentence.language, ENGLISH);
+    }
+}
+
+#[test]
+fn a_sentence_says_on_which_computer_it_is() {
+    let entry = json!({"code": "program_not_running", "group": "wait", "values": {"program": {"id": "claude-code"}}});
+    let help = |language, on| {
+        let asked = Asked {
+            module: "insula",
+            changes: false,
+            on,
+        };
+        text(&told_when(language, &entry, &asked).help.unwrap())
+    };
+    assert_eq!(
+        help(ENGLISH, Where::default()),
+        "Start Claude Code on this computer."
+    );
+    let studio = || on_computer("studio", Some("c1"), ENGLISH);
+    assert_eq!(help(ENGLISH, studio()), "Start Claude Code on studio.");
+    assert_eq!(
+        help(Language::Turkish, studio()),
+        "studio bilgisayarında Claude Code programını başlatın."
+    );
+    let nameless = on_computer("\u{200b}", None, ENGLISH);
+    assert_eq!(help(ENGLISH, nameless), "Start Claude Code on a computer.");
+}
+
+#[test]
+fn words_of_the_provider_that_no_sentence_has_stand_by_themselves() {
+    let mut entry = json!({"code": "reset_refused", "group": "provider", "values": {"provider": {"id": "zai"}}});
+    assert_eq!(told(ENGLISH, &entry).quotes, []);
+    entry["values"]["said"] = json!({"text": "“Come back\nlater”", "from": "Z.AI"});
+    let told_here = told(ENGLISH, &entry);
+    assert_eq!(text(&told_here.says), "Z.AI refused to use the reset.");
+    let [quote] = told_here.quotes.as_slice() else {
+        panic!("one quote")
+    };
+    assert_eq!(
+        (quote.text.as_str(), quote.from.as_deref()),
+        ("“Come back later”", Some("Z.AI"))
+    );
+
+    let entry = json!({"code": "refused", "group": "provider", "module": "example", "values": {
+        "model": {"id": "m"}, "provider": {"id": "zai"}, "said": {"text": "no"},
+    }});
+    assert_eq!(told(ENGLISH, &entry).quotes, []);
+}
+
+#[test]
+fn only_what_cannot_harm_is_offered_again() {
+    let ask = |started: Option<&str>, changes| {
+        let mut entry = json!({"code": "x", "group": "connection"});
+        if let Some(started) = started {
+            entry["started"] = json!(started);
+        }
+        let asked = Asked {
+            module: "insula",
+            changes,
+            on: Where::Here,
+        };
+        let told = told_when(ENGLISH, &entry, &asked);
+        (told.can_try_again, told.doubt.map(|doubt| text(&doubt)))
+    };
+    let doubt = || Some("It may have gone through. Look before you try again.".to_owned());
+    for (started, changes, again, says) in [
+        (Some("no"), true, true, None),
+        (Some("no"), false, true, None),
+        (None, false, true, None),
+        (None, true, false, None),
+        (Some("yes"), true, false, None),
+        (Some("yes"), false, false, None),
+        (Some("unknown"), true, false, doubt()),
+        // The program knows that something may have happened, whatever the app thinks that it has asked.
+        (Some("unknown"), false, false, doubt()),
+        // A word that nobody knows here isn't a "no".
+        (Some("perhaps"), true, false, doubt()),
+    ] {
+        assert_eq!(
+            ask(started, changes),
+            (again, says),
+            "{started:?} {changes}"
+        );
+    }
+}
+
+#[test]
+fn an_entry_that_cannot_be_read_is_left_out_and_the_others_count() {
+    let read = Causes::from_object(&json!({"causes": [
+        {"code": "Bad Code", "group": "other"},
+        {"group": "other"},
+        {"code": "without_group"},
+        "text",
+        {"code": "good", "group": "other"},
+        {"code": "vault_silent", "group": "wait"},
+    ]}))
+    .unwrap();
+    let asked = Asked {
+        module: "insula",
+        changes: false,
+        on: Where::Here,
+    };
+    let told = tell(
+        &read,
+        &asked,
+        &Reader {
+            language: ENGLISH,
+            names: &(),
+        },
+    );
+    let codes: Vec<&str> = told.iter().map(|told| told.code.as_str()).collect();
+    assert_eq!(codes, ["good", "vault_silent"]);
+}
+
+#[test]
+fn where_a_provider_does_something_its_company_does_it() {
+    let provider = |id: &str| json!({"provider": {"id": id}});
+    let says = |code: &str, id: &str| {
+        text(
+            &told(
+                ENGLISH,
+                &json!({"code": code, "group": "other", "values": provider(id)}),
+            )
+            .says,
+        )
+    };
+    for (id, name, company) in [
+        ("claude", "Claude", "Anthropic"),
+        ("anthropic", "Claude", "Anthropic"),
+        ("codex", "Codex", "OpenAI"),
+        ("openai-codex", "Codex", "OpenAI"),
+        ("openai", "OpenAI", "OpenAI"),
+        ("zai", "Z.AI", "Z.AI"),
+        ("newer-one", "Newer One", "Newer One"),
+    ] {
+        assert_eq!(
+            says("sign_in_ended", id),
+            format!("The sign-in for {name} has ended.")
+        );
+        assert_eq!(
+            says("reset_refused", id),
+            format!("{company} refused to use the reset.")
+        );
+    }
+
+    // The app's own name goes before both.
+    struct Mine;
+    impl cause_words::Names for Mine {
+        fn name(&self, _: Of, id: &str) -> Option<String> {
+            (id == "claude").then(|| "My Claude".to_owned())
+        }
+    }
+    let detail = json!({"causes": [{"code": "reset_refused", "group": "other", "values": provider("claude")}]});
+    let asked = Asked {
+        module: "insula",
+        changes: false,
+        on: Where::Here,
+    };
+    let reader = Reader {
+        language: ENGLISH,
+        names: &Mine,
+    };
+    let told = tell(&Causes::from_detail(&detail).unwrap(), &asked, &reader);
+    assert_eq!(text(&told[0].says), "My Claude refused to use the reset.");
+}

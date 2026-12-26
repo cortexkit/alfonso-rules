@@ -1,0 +1,2 @@
+en.ftl:1: `"` isn’t a quotation mark of this language; it has “…”, and inside of them ‘…’
+en.ftl:1: `'` is a mark for programs; an apostrophe is `’`

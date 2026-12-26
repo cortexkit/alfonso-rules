@@ -1,0 +1,255 @@
+//! Says what went wrong in a part of CortexKit, in the person's language.
+//!
+//! A part of CortexKit doesn't know that language. So it sends [`Causes`]: a code for the exact cause, a group, and the values that a
+//! sentence needs. [`tell`] turns them into sentences. A code that these words don't know, because the program is newer than the app,
+//! gets the general sentence of its group.
+//!
+//! **Never on an approval.** What a card says decides what a person allows, and an app says that from facts that it has checked. No
+//! sentence of this crate stands beside a button that allows something.
+//!
+//! ```
+//! use cause_words::{Asked, Causes, Reader, Where, tell};
+//! use sentences::{Language, text};
+//!
+//! let detail = serde_json::json!({"causes": [
+//!     {"code": "sign_in_ended", "group": "sign_in", "values": {"provider": {"id": "zai"}}},
+//!     {"code": "from_next_year", "group": "limit"},
+//! ]});
+//! let causes = Causes::from_detail(&detail).unwrap();
+//! let asked = Asked { module: "insula", changes: false, on: Where::Here };
+//! let reader = Reader { language: Language::choose(["de-AT"]), names: &() };
+//! let told = tell(&causes, &asked, &reader);
+//!
+//! assert_eq!(text(&told[0].says), "Die Anmeldung für Z.AI ist abgelaufen.");
+//! assert_eq!(told[0].step, Some(cause_words::Step::SignInAgain));
+//! assert_eq!(text(&told[1].says), "„Nutzungslimits“ ist an eine Grenze gestoßen.");
+//! assert!(!told[1].is_known);
+//! ```
+//!
+//! # What the app does
+//!
+//! - **An error:** show the first entry. If the next one is known, it can stand below as the reason. **The health of a part:** each
+//!   entry is a line of its own. Two entries are never joined into one sentence.
+//! - Draw the pieces of a sentence as [`sentences`] says, and [`Told::quotes`] below the sentence, each as a quote.
+//! - Offer [`Told::can_try_again`] as a harmless button, and only then. Where a [`Told::doubt`] is there, show it.
+//! - Where [`Told::is_known`] is false, show the code small, with a button that copies [`details`].
+
+// A panic in this crate would end the whole app on a phone. What doesn't fit gives a general sentence instead.
+#![cfg_attr(
+    not(test),
+    deny(
+        clippy::expect_used,
+        clippy::indexing_slicing,
+        clippy::panic,
+        clippy::todo,
+        clippy::unimplemented,
+        clippy::unreachable,
+        clippy::unwrap_used
+    )
+)]
+
+mod fill;
+mod known;
+// The build uses the rest of it.
+#[allow(dead_code)]
+mod listed;
+#[cfg(feature = "lists")]
+mod lists;
+
+use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_up_to};
+
+pub use cortexkit_causes::{Cause, Causes, Group, Started};
+#[cfg(feature = "lists")]
+pub use known::lists;
+pub use known::table;
+pub use listed::Step;
+#[cfg(feature = "lists")]
+pub use lists::{line_of, line_of_error};
+pub use sentences::Where;
+
+use listed::{Note, known_group};
+
+/// What the app asked for when it got the causes.
+#[derive(Clone, Debug)]
+pub struct Asked<'a> {
+    /// The id of the part of CortexKit that answered.
+    pub module: &'a str,
+    /// Whether the request could cost or change something. A question changes nothing and can be asked again.
+    pub changes: bool,
+    /// The computer that this is about.
+    pub on: Where,
+}
+
+/// Who reads it.
+#[derive(Clone, Copy)]
+pub struct Reader<'a> {
+    /// The person's language.
+    pub language: Language,
+    /// What the app itself calls things.
+    pub names: &'a dyn Names,
+}
+
+/// The app's own names, for example what the person has called a computer. They win over every other name.
+pub trait Names {
+    /// The name of the thing with this id, or `None` if the app doesn't know it.
+    fn name(&self, of: Of, id: &str) -> Option<String>;
+}
+
+/// No names at all.
+impl Names for () {
+    fn name(&self, _: Of, _: &str) -> Option<String> {
+        None
+    }
+}
+
+/// One cause in words.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Told {
+    /// Whose code it is.
+    pub module: String,
+    /// The code, as it came.
+    pub code: String,
+    /// What kind of trouble it is. A group that this crate doesn't know is `other`.
+    pub group: &'static str,
+    /// Whether the words are for this very code. If not, they're the general ones of its group.
+    pub is_known: bool,
+    /// What happened.
+    pub says: Sentence,
+    /// The same for a small place.
+    pub short: Option<Sentence>,
+    /// What the person can do.
+    pub help: Option<Sentence>,
+    /// What somebody else said about it and none of the sentences has.
+    pub quotes: Vec<Quote>,
+    /// What a button can do about it.
+    pub step: Option<Step>,
+    /// Whether the same request can go out again without any harm.
+    pub can_try_again: bool,
+    /// That it may have happened all the same.
+    pub doubt: Option<Sentence>,
+}
+
+/// Words from outside that stand by themselves. The app puts them apart from its own words.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Quote {
+    /// The words.
+    pub text: String,
+    /// Who said them, if that is known.
+    pub from: Option<String>,
+}
+
+/// Puts words to causes, each by itself and in their order.
+pub fn tell(causes: &[Cause], asked: &Asked<'_>, reader: &Reader<'_>) -> Vec<Told> {
+    causes
+        .iter()
+        .map(|cause| tell_one(cause, asked, reader))
+        .collect()
+}
+
+fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
+    // Something that can't be the id of a module names nobody. Then the sentence names the one that answered and passed this on.
+    let module = match cause.module.as_deref() {
+        None => Some(asked.module),
+        named => named.filter(|module| is_module(module)),
+    };
+    let known = module.and_then(|module| known::words(module, cause, &asked.on, reader));
+    let module = module.unwrap_or(asked.module);
+    let is_known = known.is_some();
+    let started = cause.started.as_ref().map(Started::as_str);
+    let (note, said, quotes) = known.unwrap_or_else(|| {
+        let note = Note {
+            group: known_group(cause.group.as_str()),
+            step: None,
+            is_retired: false,
+        };
+        (note, general(note.group, module, reader), Vec::new())
+    });
+    Told {
+        module: module.to_owned(),
+        code: cause.code.clone(),
+        group: note.group,
+        is_known,
+        says: said.says,
+        short: said.short,
+        help: said.help,
+        quotes,
+        step: note.step,
+        // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
+        // also when the app thinks that it has only asked a question.
+        can_try_again: match started {
+            Some(Started::NO) => true,
+            Some(_) => false,
+            None => !asked.changes,
+        },
+        doubt: match started {
+            None | Some(Started::NO | Started::YES) => None,
+            // "unknown", or a word that is newer than this crate and must not read as if nothing had happened.
+            Some(_) => known::general("doubt", reader.language, &[]).map(|said| said.says),
+        },
+    }
+}
+
+/// The sentence of a group. It's true for each of its causes.
+fn general(group: &str, module: &str, reader: &Reader<'_>) -> Said {
+    let module = fill::thing(Of::Module, module, None, reader.language, reader.names);
+    let words = module.and_then(|module| known::general(group, reader.language, &[Some(module)]));
+    // The build has checked that each group has a sentence, so this is for a module whose id nobody could read.
+    words.unwrap_or_else(|| Said {
+        says: Sentence {
+            language: Language::English,
+            pieces: vec![Piece::Words("Something went wrong.".to_owned())],
+        },
+        short: None,
+        help: None,
+        shows: Vec::new(),
+    })
+}
+
+/// Everything about a cause for whoever repairs it, in English, to be copied. `message` is the program's own message, if there is one.
+///
+/// It isn't for the page: the person reads the sentence there.
+pub fn details(told: &Told, cause: &Cause, message: Option<&str>) -> String {
+    let mut lines = vec![format!(
+        "{}: {} ({})",
+        told.module,
+        told.code,
+        outside(cause.group.as_str()).unwrap_or_default()
+    )];
+    // Each on one line and cleaned, so that nothing from outside looks like another line of this.
+    const LONGEST: usize = 4_000;
+    if let Some(started) = cause
+        .started
+        .as_ref()
+        .and_then(|started| outside(started.as_str()))
+    {
+        lines.push(format!("Started: {started}"));
+    }
+    for (name, value) in &cause.values {
+        if let (Some(name), Some(value)) = (
+            outside(name),
+            outside_up_to(&value.to_json().to_string(), LONGEST),
+        ) {
+            lines.push(format!("{name}: {value}"));
+        }
+    }
+    if let Some(message) = message.and_then(|message| outside_up_to(message, LONGEST)) {
+        lines.push(format!("Message: {message}"));
+    }
+    lines.join("\n")
+}
+
+/// Another computer than the one that the person sits at, for [`Asked::on`]. Without a name that can be shown it's "a computer".
+pub fn on_computer(name: &str, id: Option<&str>, language: Language) -> Where {
+    Where::On(
+        Filling::name(name, Of::Computer, id)
+            .unwrap_or_else(|| fill::unnamed(Of::Computer, language)),
+    )
+}
+
+/// Whether it can be the id of a module.
+fn is_module(text: &str) -> bool {
+    (1..=cortexkit_causes::MAX_MODULE_CHARS).contains(&text.len())
+        && text
+            .bytes()
+            .all(|byte| matches!(byte, b'a'..=b'z' | b'0'..=b'9' | b'-'))
+}

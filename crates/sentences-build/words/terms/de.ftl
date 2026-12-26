@@ -1,0 +1,30 @@
+# The parts of CortexKit, as a person knows them. The same name stands in every sentence, in the menus and in the settings.
+
+-agent-coordination = Agentenkoordination
+-agent-foundational-toolkit = Grundwerkzeuge für Agenten
+-ai-model-routing = KI-Modell-Routing
+-approvals = Genehmigungen
+-automations = Automatisierungen
+-backup-and-restore = Sichern und Wiederherstellen
+-browser-and-computer-use = Browser- und Computernutzung
+-chat-bots = Chatbots
+-chat-views = Chatansichten
+-connected-devices = Verbundene Geräte
+-context-and-memory-manager = Kontext- und Gedächtnisverwaltung
+-cortexkit = CortexKit
+-credential-vault = Zugangsdaten-Tresor
+-fonsos-and-projects = Fonsos und Projekte
+-local-ai-engine = Lokale KI-Engine
+-mcp-gateway = MCP-Gateway
+-message-bus = Nachrichtenbus
+-message-bus-hub = Nachrichtenbus-Zentrale
+-message-bus-server = Nachrichtenbus-Server
+-model-catalog = Modellkatalog
+-model-runner = Modellausführung
+-process-inspector = Prozessinspektor
+-remote-builds = Remote-Builds
+-service-connections = Dienstverbindungen
+-spending-tracker = Ausgabenübersicht
+-third-party-harnesses = Agentenprogramme von Drittanbietern
+-usage-limits = Nutzungslimits
+-voice-and-media = Sprache und Medien

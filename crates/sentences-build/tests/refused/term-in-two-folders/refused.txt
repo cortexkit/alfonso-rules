@@ -1,0 +1,1 @@
+terms/en.ftl:1: another folder has the term `-vault`, too

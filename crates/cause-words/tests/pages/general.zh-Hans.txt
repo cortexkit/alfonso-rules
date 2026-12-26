@@ -1,0 +1,86 @@
+sign_in
+    insula: “用量限额”的登录或密钥出了问题。
+    claustrum: “凭据保险库”的登录或密钥出了问题。
+    daemon: “CortexKit”的登录或密钥出了问题。
+    newer-than-this: “newer-than-this”的登录或密钥出了问题。
+
+vault_locked
+    insula: 你解锁已保存的密钥后，“用量限额”才能读取它们。
+    claustrum: 你解锁已保存的密钥后，“凭据保险库”才能读取它们。
+    daemon: 你解锁已保存的密钥后，“CortexKit”才能读取它们。
+    newer-than-this: 你解锁已保存的密钥后，“newer-than-this”才能读取它们。
+
+permission
+    insula: “用量限额”缺少一项权限。
+    claustrum: “凭据保险库”缺少一项权限。
+    daemon: “CortexKit”缺少一项权限。
+    newer-than-this: “newer-than-this”缺少一项权限。
+
+settings
+    insula: “用量限额”的一项设置有问题。
+    claustrum: “凭据保险库”的一项设置有问题。
+    daemon: “CortexKit”的一项设置有问题。
+    newer-than-this: “newer-than-this”的一项设置有问题。
+
+limit
+    insula: “用量限额”达到了某项上限。
+    claustrum: “凭据保险库”达到了某项上限。
+    daemon: “CortexKit”达到了某项上限。
+    newer-than-this: “newer-than-this”达到了某项上限。
+
+connection
+    insula: “用量限额”连接不上它需要的电脑或服务。
+    claustrum: “凭据保险库”连接不上它需要的电脑或服务。
+    daemon: “CortexKit”连接不上它需要的电脑或服务。
+    newer-than-this: “newer-than-this”连接不上它需要的电脑或服务。
+
+provider
+    insula: 外部服务没有完成“用量限额”的请求。
+    claustrum: 外部服务没有完成“凭据保险库”的请求。
+    daemon: 外部服务没有完成“CortexKit”的请求。
+    newer-than-this: 外部服务没有完成“newer-than-this”的请求。
+
+wait
+    insula: “用量限额”需要一点时间。你什么都不用做。
+    claustrum: “凭据保险库”需要一点时间。你什么都不用做。
+    daemon: “CortexKit”需要一点时间。你什么都不用做。
+    newer-than-this: “newer-than-this”需要一点时间。你什么都不用做。
+
+update
+    insula: “用量限额”遇到了版本过旧或更新未完成的问题。
+    claustrum: “凭据保险库”遇到了版本过旧或更新未完成的问题。
+    daemon: “CortexKit”遇到了版本过旧或更新未完成的问题。
+    newer-than-this: “newer-than-this”遇到了版本过旧或更新未完成的问题。
+
+disk
+    insula: “用量限额”无法读取或保存某些内容。磁盘可能已满。
+    claustrum: “凭据保险库”无法读取或保存某些内容。磁盘可能已满。
+    daemon: “CortexKit”无法读取或保存某些内容。磁盘可能已满。
+    newer-than-this: “newer-than-this”无法读取或保存某些内容。磁盘可能已满。
+
+input
+    insula: “用量限额”无法使用输入或选择的内容。
+    claustrum: “凭据保险库”无法使用输入或选择的内容。
+    daemon: “CortexKit”无法使用输入或选择的内容。
+    newer-than-this: “newer-than-this”无法使用输入或选择的内容。
+
+not_found
+    insula: “用量限额”找不到某项内容。它可能已被删除。
+    claustrum: “凭据保险库”找不到某项内容。它可能已被删除。
+    daemon: “CortexKit”找不到某项内容。它可能已被删除。
+    newer-than-this: “newer-than-this”找不到某项内容。它可能已被删除。
+
+defect
+    insula: “用量限额”出了错。这是我们的问题，不是你的问题。
+    claustrum: “凭据保险库”出了错。这是我们的问题，不是你的问题。
+    daemon: “CortexKit”出了错。这是我们的问题，不是你的问题。
+    newer-than-this: “newer-than-this”出了错。这是我们的问题，不是你的问题。
+
+other
+    insula: “用量限额”出了问题。
+    claustrum: “凭据保险库”出了问题。
+    daemon: “CortexKit”出了问题。
+    newer-than-this: “newer-than-this”出了问题。
+
+doubt
+    这件事可能已经完成了。请先查看一下，再决定是否重试。

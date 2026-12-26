@@ -1,0 +1,1 @@
+lamp/steps.json:2: there is no step "open_window"

@@ -1,0 +1,1 @@
+lamp/causes.json:1: this is the list of `bulb`

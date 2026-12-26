@@ -1,0 +1,1 @@
+sample = { -vualt } is locked.

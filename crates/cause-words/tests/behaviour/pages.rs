@@ -1,0 +1,221 @@
+//! Every sentence as a person reads it: `tests/pages` has a file for each part of CortexKit and each language.
+//!
+//! After a change of words, run this test with `UPDATE=1` and read what changed in the files.
+
+use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
+
+use cause_words::{Asked, Group, Told, Where};
+use cortexkit_causes::{CauseList, ThingOf, ValueSpec, ValueType};
+use sentences::{Language, Piece, Sentence, TimeForm};
+use serde_json::{Map, Value, json};
+
+use crate::told_when;
+
+#[test]
+fn all_sentences_read_as_they_did() {
+    let mut changed = Vec::new();
+    for language in Language::ALL {
+        for (module, page) in [
+            ("general", general(language)),
+            ("insula", module("insula", language)),
+            ("example", module("example", language)),
+        ] {
+            let name = format!("{module}.{}.txt", language.tag());
+            let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+                .join("tests/pages")
+                .join(&name);
+            if std::env::var_os("UPDATE").is_some() {
+                fs::create_dir_all(path.parent().unwrap()).unwrap();
+                fs::write(&path, &page).unwrap();
+            }
+            if fs::read_to_string(&path).is_ok_and(|before| before == page) {
+                continue;
+            }
+            changed.push(name);
+        }
+    }
+    assert!(
+        changed.is_empty(),
+        "run this test with UPDATE=1 and read what changed in {changed:?}"
+    );
+}
+
+fn module(module: &str, language: Language) -> String {
+    let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("words")
+        .join(module)
+        .join("causes.json");
+    let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
+    let mut page = String::new();
+    for cause in list.causes.iter().filter(|cause| !cause.retired) {
+        let _ = writeln!(page, "{}", cause.code);
+        let mut before = BTreeSet::new();
+        for (label, values, on) in samples(&cause.values, language) {
+            let entry =
+                json!({"code": cause.code, "group": cause.group.as_str(), "values": values});
+            let asked = Asked {
+                module,
+                changes: false,
+                on,
+            };
+            let told = told_when(language, &entry, &asked);
+            assert!(told.is_known, "{module}/{} with {entry}", cause.code);
+            write(&mut page, &label, &told, language, &mut before);
+        }
+        page.push('\n');
+    }
+    page
+}
+
+fn general(language: Language) -> String {
+    let mut page = String::new();
+    let unsure = json!({"code": "from_next_year", "group": "other", "started": "unknown"});
+    for group in Group::KNOWN {
+        let _ = writeln!(page, "{}", group);
+        let entry = json!({"code": "from_next_year", "group": group});
+        for module in ["insula", "claustrum", "daemon", "newer-than-this"] {
+            let asked = Asked {
+                module,
+                changes: false,
+                on: Where::Here,
+            };
+            let told = told_when(language, &entry, &asked);
+            assert!(!told.is_known && told.says.language == language);
+            write(&mut page, module, &told, language, &mut BTreeSet::new());
+        }
+        page.push('\n');
+    }
+    let asked = Asked {
+        module: "insula",
+        changes: true,
+        on: Where::Here,
+    };
+    let doubt = told_when(language, &unsure, &asked).doubt.unwrap();
+    let _ = writeln!(page, "doubt\n    {}", shown(&doubt));
+    page
+}
+
+/// The sentences of one sample, if they don't stand there already.
+fn write(
+    page: &mut String,
+    label: &str,
+    told: &Told,
+    asked: Language,
+    before: &mut BTreeSet<String>,
+) {
+    let mut lines = String::new();
+    let _ = writeln!(lines, "{}", shown(&told.says));
+    for (name, part) in [("short", &told.short), ("help", &told.help)] {
+        if let Some(part) = part {
+            let _ = writeln!(lines, "        {name}: {}", shown(part));
+        }
+    }
+    for quote in &told.quotes {
+        let _ = writeln!(lines, "        quote: {} ({:?})", quote.text, quote.from);
+    }
+    if told.says.language != asked {
+        let _ = writeln!(lines, "        in {:?}", told.says.language);
+    }
+    if before.insert(lines.clone()) {
+        let _ = write!(page, "    {label}: {lines}");
+    }
+}
+
+/// A first sample with everything in it, and then one for each other form that a value can have.
+fn samples(values: &[ValueSpec], language: Language) -> Vec<(String, Map<String, Value>, Where)> {
+    let full: Map<String, Value> = values
+        .iter()
+        .map(|value| (value.name.clone(), forms(value).remove(0).1))
+        .collect();
+    let mut samples = vec![("all".to_owned(), full.clone(), Where::Here)];
+    let studio = || cause_words::on_computer("studio", Some("c1"), language);
+    samples.push(("on studio".to_owned(), full.clone(), studio()));
+    for value in values {
+        for (label, form) in forms(value).into_iter().skip(1) {
+            let mut other = full.clone();
+            other.insert(value.name.clone(), form);
+            samples.push((format!("{} {label}", value.name), other, Where::Here));
+        }
+        if value.optional {
+            let mut without = full.clone();
+            without.remove(&value.name);
+            samples.push((format!("without {}", value.name), without, Where::Here));
+        }
+    }
+    samples
+}
+
+fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
+    let one = |value| vec![(String::new(), value)];
+    match value.value_type {
+        ValueType::Thing => {
+            let (known, unknown) = match value.of.as_ref().map(ThingOf::as_str).unwrap() {
+                "fonso" => ("f1", "f2"),
+                "computer" => ("c1", "c2"),
+                "project" => ("p1", "p2"),
+                "provider" => ("zai", "newer-than-this"),
+                "program" => ("claude-code", "newer-than-this"),
+                "module" => ("claustrum", "newer-than-this"),
+                _ => return one(json!({"id": "opus-5", "name": "Claude Opus 5"})),
+            };
+            vec![
+                (String::new(), json!({"id": known})),
+                ("without a name".to_owned(), json!({"id": unknown})),
+            ]
+        }
+        ValueType::Name => one(json!("model.json")),
+        ValueType::Names => [
+            (vec!["a.txt", "b.txt", "c.txt"], 3),
+            (vec!["a.txt"], 1),
+            (vec!["a.txt", "b.txt"], 2),
+            (vec!["a.txt", "b.txt"], 3),
+            (vec!["a.txt", "b.txt"], 7),
+            (vec!["a.txt", "b.txt"], 1_000_002),
+        ]
+        .into_iter()
+        .map(|(names, total)| {
+            (
+                format!("{} of {total}", names.len()),
+                json!({"names": names, "total": total}),
+            )
+        })
+        .collect(),
+        ValueType::Quote => one(json!({"text": "Not today.", "from": "the server"})),
+        ValueType::Choice => value
+            .options
+            .iter()
+            .flatten()
+            .map(|option| (option.clone(), json!(option)))
+            .collect(),
+        ValueType::Count => [2_u32, 0, 1, 5, 1_000_000]
+            .map(|count| (count.to_string(), json!(count)))
+            .to_vec(),
+        ValueType::Size => one(json!(5_000_000)),
+        ValueType::Money => one(json!({"nanos": 20_000_000_000_u64, "currency": "USD"})),
+        ValueType::Time => one(json!(1_800_000_000_000_u64)),
+        ValueType::Duration => one(json!(90_000)),
+        _ => panic!("a type without a sample"),
+    }
+}
+
+/// As an app could show it. The samples have only one size, one amount and one moment, so nothing has to be computed.
+fn shown(sentence: &Sentence) -> String {
+    let mut out = String::new();
+    for piece in &sentence.pieces {
+        match piece {
+            Piece::Words(text) | Piece::Name { text, .. } | Piece::Quote { text, .. } => {
+                out.push_str(text);
+            }
+            Piece::Count(count) => out.push_str(&count.to_string()),
+            Piece::Size(_) => out.push_str("5 MB"),
+            Piece::Money { .. } => out.push_str("20 USD"),
+            Piece::Time { form, .. } => out.push_str(match form {
+                TimeForm::Moment => "09:00",
+                TimeForm::Day => "15/01/2027",
+                TimeForm::Left => "2:30",
+            }),
+            Piece::Duration(_) => out.push_str("1:30"),
+        }
+    }
+    out
+}

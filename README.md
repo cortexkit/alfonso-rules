@@ -19,6 +19,12 @@
 | [`chat-outbox`](crates/chat-outbox) | Messages to a Fonso and posts in a room that have to arrive, and only once: what is stored, what is sent when, what is shown, and what a person can still do with a message | computers, Android; the iPhone next |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
+| [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
+| [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
+| [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
+| [`cause-check`](crates/cause-check) | A program: does a release send anything that these words don't know? | the release of an app |
+
+[Words in every language](docs/words.md) is for whoever writes a sentence or translates one.
 
 More follow, each when a second app takes it.
 
@@ -27,6 +33,7 @@ More follow, each when a second app takes it.
 - **No connection, clock, file, thread or storage.** The time, the randomness and what a computer said come in; what is true and what is to be sent comes out. So every rule can be tried in a test.
 - **What isn't understood allows nothing.** A card with something unknown or hidden in it can only be declined, and the crate says why.
 - **No crate can end the app.** A panic ends the whole app on a phone, so `unwrap`, `expect`, `panic!` and an index that nobody has checked are errors outside of tests.
+- **Nobody but the app speaks in a sentence of the app.** Names and quotes from outside are pieces of their own, on one line and without anything invisible.
 - **The recorded answers of the services are the contract.** They lie in `fixtures/` of the crate that reads them, unchanged, with the place that they're from. Everything in them is invented.
 
 ## Use one

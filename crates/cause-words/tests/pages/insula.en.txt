@@ -1,0 +1,196 @@
+account_gone
+    all: This account isn’t there any more.
+
+address_not_allowed
+    all: The address for Z.AI in the settings can’t be used.
+        help: Correct it. An address outside this computer has to begin with https://
+    on studio: The address for Z.AI in the settings can’t be used.
+        help: Correct it. An address outside studio has to begin with https://
+    provider without a name: The address for Newer Than This in the settings can’t be used.
+        help: Correct it. An address outside this computer has to begin with https://
+
+answer_not_understood
+    all: Z.AI answered in a way that this version of Usage Limits can’t read.
+        help: Update Usage Limits.
+    provider without a name: Newer Than This answered in a way that this version of Usage Limits can’t read.
+        help: Update Usage Limits.
+
+internal_fault
+    all: Usage Limits couldn’t read this account. It tries again by itself.
+
+key_lacks_right
+    all: This key for Z.AI isn’t allowed to read limits.
+        help: Give it that right at Z.AI, or save another key.
+    provider without a name: This key for Newer Than This isn’t allowed to read limits.
+        help: Give it that right at Newer Than This, or save another key.
+
+key_refused
+    all: Z.AI doesn’t accept this key.
+        help: Save a new key.
+    provider without a name: Newer Than This doesn’t accept this key.
+        help: Save a new key.
+
+key_unreadable
+    all: The key saved for Z.AI can’t be used. Maybe something else was pasted.
+        help: Save the key again.
+    provider without a name: The key saved for Newer Than This can’t be used. Maybe something else was pasted.
+        help: Save the key again.
+
+kind_needed
+    all: This account has several kinds of saved resets.
+        help: Choose which one to use.
+
+local_file_unreadable
+    all: The sign-in file of Claude Code can’t be read.
+        help: Sign in again in Claude Code on this computer.
+    on studio: The sign-in file of Claude Code can’t be read.
+        help: Sign in again in Claude Code on studio.
+    program without a name: The sign-in file of newer-than-this can’t be read.
+        help: Sign in again in newer-than-this on this computer.
+
+local_login_ended
+    all: The sign-in of Claude Code for Z.AI has ended.
+        help: Sign in again in Claude Code on this computer.
+    on studio: The sign-in of Claude Code for Z.AI has ended.
+        help: Sign in again in Claude Code on studio.
+    provider without a name: The sign-in of Claude Code for Newer Than This has ended.
+        help: Sign in again in Claude Code on this computer.
+    program without a name: The sign-in of newer-than-this for Z.AI has ended.
+        help: Sign in again in newer-than-this on this computer.
+
+needs_owner
+    all: This account isn’t allowed to see the billing of Z.AI.
+        help: Ask an owner of the organization.
+    provider without a name: This account isn’t allowed to see the billing of Newer Than This.
+        help: Ask an owner of the organization.
+
+no_limits
+    all: Z.AI states no limits for this account.
+    provider without a name: Newer Than This states no limits for this account.
+
+no_recent_reading
+    all: There are no recent figures from Claude Code.
+        help: Open Claude Code on this computer.
+    on studio: There are no recent figures from Claude Code.
+        help: Open Claude Code on studio.
+    program without a name: There are no recent figures from newer-than-this.
+        help: Open newer-than-this on this computer.
+
+no_reset_left
+    all: This Z.AI account has no saved reset left.
+    provider without a name: This Newer Than This account has no saved reset left.
+
+not_from_here
+    all: Saved resets can be used only in Alfonso.
+
+not_set_up
+    all: No sign-in or key for Z.AI is saved.
+    provider without a name: No sign-in or key for Newer Than This is saved.
+
+payment_method_missing
+    all: Z.AI asks for a payment method first.
+        help: Add one at Z.AI.
+    provider without a name: Newer Than This asks for a payment method first.
+        help: Add one at Newer Than This.
+
+person_needed
+    all: Several people share this workspace.
+        help: Choose whose reset to use.
+
+program_not_running
+    all: Claude Code isn’t running, so its limits can’t be read.
+        help: Start Claude Code on this computer.
+    on studio: Claude Code isn’t running, so its limits can’t be read.
+        help: Start Claude Code on studio.
+    program without a name: newer-than-this isn’t running, so its limits can’t be read.
+        help: Start newer-than-this on this computer.
+
+provider_asks_to_wait
+    all: Z.AI answers again at 09:00.
+    provider without a name: Newer Than This answers again at 09:00.
+    without until: Z.AI doesn’t answer more questions for a while.
+
+provider_has_a_fault
+    all: Z.AI has a problem at the moment.
+    provider without a name: Newer Than This has a problem at the moment.
+
+provider_unreachable
+    all: Z.AI can’t be reached at the moment.
+    provider without a name: Newer Than This can’t be reached at the moment.
+
+readings_stopped
+    all: No limits have been read since 09:00.
+        help: Restart Usage Limits.
+
+refused
+    all: Z.AI refused to show the limits of this account.
+    provider without a name: Newer Than This refused to show the limits of this account.
+
+reset_answer_missing
+    all: No clear answer came from Z.AI.
+    provider without a name: No clear answer came from Newer Than This.
+
+reset_not_recorded
+    all: The reset for Z.AI was used, but Usage Limits couldn’t write that down.
+        help: Look at the account before you use another one.
+    provider without a name: The reset for Newer Than This was used, but Usage Limits couldn’t write that down.
+        help: Look at the account before you use another one.
+
+reset_refused
+    all: Z.AI refused to use the reset.
+        quote: Not today. (Some("the server"))
+    provider without a name: Newer Than This refused to use the reset.
+        quote: Not today. (Some("the server"))
+    without said: Z.AI refused to use the reset.
+
+reset_used_recently
+    all: A saved reset was used for this account a short time ago. The next one is possible at 09:00.
+    without until: A saved reset was used for this account a short time ago. Wait a little before the next one.
+
+resets_held_back
+    all: No saved reset is used by itself, because a setting can’t be read.
+        help: Correct the settings of Usage Limits.
+
+settings_incomplete
+    all: The setting model.json for Z.AI is missing.
+        help: Add it.
+    provider without a name: The setting model.json for Newer Than This is missing.
+        help: Add it.
+    without setting: A setting for Z.AI is missing.
+        help: Add it.
+
+sign_in_ended
+    all: The sign-in for Z.AI has ended.
+        help: Sign in again.
+    provider without a name: The sign-in for Newer Than This has ended.
+        help: Sign in again.
+
+vault_locked
+    all: The Credential Vault is locked, so limits are missing or old.
+        help: Unlock it.
+
+vault_no_access
+    all: The Credential Vault doesn’t let Usage Limits read any sign-in.
+        help: Look at the permissions of Usage Limits.
+
+vault_refused
+    all: The Credential Vault doesn’t hand out what is saved for Z.AI.
+        help: Sign in again, or save the key again.
+    provider without a name: The Credential Vault doesn’t hand out what is saved for Newer Than This.
+        help: Sign in again, or save the key again.
+
+vault_silent
+    all: The Credential Vault doesn’t answer, so limits are missing or old.
+
+web_login_ended
+    all: The web sign-in for Z.AI has ended.
+        help: Sign in on its website and save the sign-in again.
+    provider without a name: The web sign-in for Newer Than This has ended.
+        help: Sign in on its website and save the sign-in again.
+
+workspace_closed
+    all: This Z.AI workspace is closed.
+        help: Remove its sign-in.
+    provider without a name: This Newer Than This workspace is closed.
+        help: Remove its sign-in.
+

@@ -16,7 +16,15 @@
 #[macro_use]
 mod words;
 
+pub mod answer;
 pub mod paths;
+mod vault;
+
+pub use answer::Unexpected;
+pub use vault::{
+    ACCESS_APPROVE, RefusalClass, RequestResult, SECRET_APPROVE, VaultRefusal, VaultReply,
+    read_access_approval, read_secret_approval, read_vault_reply, vault_sentence,
+};
 
 use std::ops::Deref;
 

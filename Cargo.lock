@@ -793,6 +793,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "signed-answers"
+version = "0.3.0"
+dependencies = [
+ "phone-signed-fakes",
+ "serde",
+ "serde_json",
+ "service-answers",
+]
+
+[[package]]
 name = "smallvec"
 version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"

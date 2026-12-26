@@ -11,7 +11,8 @@
 |---|---|---|
 | [`phone-signed`](crates/phone-signed) | Approvals that a phone answers with a signature: what they say as facts, whether they can be allowed, the exact bytes to sign, and the answer | iPhone, Android |
 | [`phone-approval`](crates/phone-approval) | The page of one approval: what it shows, what can be tapped, when a yes counts, and what goes to the computer. Also the one line that a list shows about it | Android; iPhone next |
-| [`service-answers`](crates/service-answers) | What the answers of several services have in common: JSON kept byte for byte, how a request stands, and a path that can be shown | `phone-approval` |
+| [`signed-answers`](crates/signed-answers) | A signed yes on its way: it's kept before it leaves, goes out again with the same bytes as long as nobody knows its end, and the card hears of it only after the vault has granted it. Signed permission records go the same way | Android; the iPhone next |
+| [`service-answers`](crates/service-answers) | What the answers of several services have in common: JSON kept byte for byte, how a request stands, what a vault says to a signed yes, and a path that can be shown | `phone-approval`, `signed-answers` |
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 | [`phone-approval-fakes`](crates/phone-approval-fakes) | Only for tests: a pretend phone with a clock, invented cards, and the recorded answers for an approval page | the tests of the apps |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |

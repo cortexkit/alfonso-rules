@@ -72,6 +72,26 @@ pub(crate) fn general(id: &str, language: Language, values: &[Option<Filling>]) 
     entry.message(language)?.say(values)
 }
 
+/// What a provider, a program or a part of CortexKit is called, for a sentence that isn't about a cause. `None` for an id that this
+/// crate doesn't know, and for everything that only the app can name. Then the app says a word such as "a provider" and never the id.
+///
+/// ```
+/// use cause_words::known_name;
+/// use sentences::{Language, Of};
+///
+/// assert_eq!(known_name(Of::Provider, "openai", Language::French).as_deref(), Some("OpenAI"));
+/// assert_eq!(known_name(Of::Module, "insula", Language::German).as_deref(), Some("Nutzungslimits"));
+/// assert_eq!(known_name(Of::Provider, "nobody-knows-it", Language::English), None);
+/// ```
+pub fn known_name(of: Of, id: &str, language: Language) -> Option<String> {
+    match of {
+        Of::Provider => same_everywhere("provider", id).map(str::to_owned),
+        Of::Program => same_everywhere("program", id).map(str::to_owned),
+        Of::Module => part(id, language),
+        Of::Fonso | Of::Computer | Of::Project | Of::Model | Of::Other => None,
+    }
+}
+
 /// The name of a part of CortexKit in this language.
 pub(crate) fn part(id: &str, language: Language) -> Option<String> {
     let entry = words::TABLE.find(&format!("@part/{id}"))?;

@@ -41,13 +41,14 @@ pub(crate) fn thing(
     language: Language,
     names: &dyn Names,
 ) -> Option<Filling> {
-    let ours = match of {
-        Of::Provider => known::same_everywhere("provider", id).map(str::to_owned),
-        Of::Program => known::same_everywhere("program", id).map(str::to_owned),
-        Of::Module => known::part(id, language),
-        _ => None,
-    };
-    best(of, id, ours, name, language, names)
+    best(
+        of,
+        id,
+        known::known_name(of, id, language),
+        name,
+        language,
+        names,
+    )
 }
 
 /// The company behind a provider. Where nobody knows one, the provider's own name says it.

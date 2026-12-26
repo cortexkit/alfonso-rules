@@ -36,6 +36,15 @@ Name one commit for all crates from here.
 
 Nothing changed in `phone-signed`. `phone-approval` and `service-answers` are new here.
 
+An app that takes `phone-approval` must have its own sentences for a media spending card's `Media` facts before it updates —
+what is made (output, provider, model), the estimate and what is set aside (never a spending cap), why it asks, which
+allowances and limits it would cross and what is left of each, who asks and where (by its own display names, never raw ids),
+and that the yes allows this one request once — plus its own labels for the two choices and its own text for the owner
+check, because on a readable media card title, prompt, `facts` and `Offer.label` are empty ([media spending cards](crates/phone-approval/src/lib.rs)).
+In a list only a card marked as media is read strictly (with `GlanceLine::Unreadable` when it doesn't fit, while its page
+offers at most its own `deny`); an unmarked spending card is an ordinary request, giving `GlanceLine::Spending` for
+`spend_kind: "limit"` or no `spend_kind` and the card's own question for another `spend_kind` word.
+
 ### Moving to 0.2.0
 
 `phone_signed::Row` and `phone_signed::Use` now have a `signs_in` field. Update any struct literals or exhaustive patterns for these types.

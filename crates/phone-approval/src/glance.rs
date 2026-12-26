@@ -3,6 +3,7 @@
 use phone_signed::{Decision, Destination, Facts, Reading, Wants};
 use service_answers::{ApprovalState, Json};
 
+use crate::media::{self, MediaKind};
 use crate::raw::Object;
 use crate::{CardText, Fonso, Kind, Millis, Names, Place, Who};
 
@@ -54,6 +55,7 @@ pub enum GlanceLine {
     /// “Spending limit reached.” This request lacks a typed amount.
     Spending,
     /// A media spending request, described by the Spending Tracker's typed facts, not the card's text.
+    /// Only a marked media card that passes every strict rule has this line; one that doesn't fit has [`GlanceLine::Unreadable`].
     Media {
         /// What it makes.
         kind: MediaKind,
@@ -66,7 +68,9 @@ pub enum GlanceLine {
     },
     /// The question for allowing, retaining or installing permissions, with the number for a batch.
     Permission {
-        /// What a yes does.
+        /// What a yes does. When `count` is above one all the permissions share it: `phone-signed` only builds
+        /// `Facts::Permissions` in `several` (`crates/phone-signed/src/grant.rs`), which refuses a batch whose
+        /// permissions don't all have the same `decision` with `OnlyNo::Contradiction("records")`.
         decision: Decision,
         /// The number of permissions it covers.
         count: usize,
@@ -91,21 +95,6 @@ pub enum GlanceLine {
     RecoveryFile,
     /// “This version of Alfonso can’t read this request.”
     Unreadable,
-}
-
-/// The media kinds that the Spending Tracker can name.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum MediaKind {
-    /// A still image.
-    Image,
-    /// A video.
-    Video,
-    /// Text spoken aloud.
-    Speech,
-    /// Speech written as text.
-    Transcription,
-    /// Music.
-    Music,
 }
 
 /// The facts that give a signed secret request the same heading as its page.
@@ -149,6 +138,22 @@ pub fn glance(raw: &Json, names: &Names) -> Glance {
         return glance;
     };
     let kind = Kind::from(card.need::<String>("kind").unwrap_or_default());
+    if media::is_marked(&card) {
+        // Strict reading is only for marked media cards. An unreadable one says nothing with the card's own words.
+        glance.protected = true;
+        if let Some(facts) = media::read(&card, &kind) {
+            glance.asker = GlanceAsker::Person {
+                person: Who::Fonso(Fonso::from(&names.computers.fonso(&facts.agent_id, None))),
+            };
+            glance.line = GlanceLine::Media {
+                kind: facts.kind,
+                output: facts.output.clone(),
+                estimate_nanos: facts.estimate_nanos,
+                reservation_nanos: facts.maximum_nanos,
+            };
+        }
+        return glance;
+    }
     if signed_candidate(&card, &kind) {
         glance.protected = true;
         if let Reading::Here(signed) = phone_signed::read(raw, &names.computers)
@@ -339,7 +344,17 @@ fn ordinary_line(card: &Object<'_>, kind: &Kind) -> GlanceLine {
             .as_deref()
             == Some("spend")
     {
-        return spending_line(card).unwrap_or(GlanceLine::Unreadable);
+        // Not marked as media: an ordinary request, in the list as on the page. Only "limit" and a missing `spend_kind`
+        // have the spending line; a newer spending kind has the card's own question.
+        let scope = card.object("scope");
+        let spend_kind = scope
+            .as_ref()
+            .and_then(|scope| scope.glance::<String>("spend_kind"));
+        if spend_kind.as_deref() == Some("limit")
+            || scope.as_ref().is_none_or(|scope| !scope.has("spend_kind"))
+        {
+            return GlanceLine::Spending;
+        }
     }
     let tool_names_its_target = *kind == Kind::ToolPermission && target.is_some();
     let title_asks = title
@@ -354,43 +369,4 @@ fn ordinary_line(card: &Object<'_>, kind: &Kind) -> GlanceLine {
     chosen.map_or(GlanceLine::Unreadable, |words| {
         GlanceLine::Question(CardText(words))
     })
-}
-
-fn spending_line(card: &Object<'_>) -> Option<GlanceLine> {
-    let mut scope = card.object("scope")?;
-    match scope.need::<String>("spend_kind")?.as_str() {
-        "limit" => Some(GlanceLine::Spending),
-        "media" => scope.inner("media", |media| {
-            let kind = match media.need::<String>("kind")?.as_str() {
-                "image" => MediaKind::Image,
-                "video" => MediaKind::Video,
-                "speech" => MediaKind::Speech,
-                "transcription" => MediaKind::Transcription,
-                "music" => MediaKind::Music,
-                _ => return None,
-            };
-            if media.need::<String>("currency")? != "USD"
-                || media.need::<String>("use")? != "alfonso"
-            {
-                return None;
-            }
-            let output: String = media.need("output")?;
-            let estimate_nanos = media.need("est_cost_nanos")?;
-            let reservation_nanos: Option<u64> = media.take("max_cost_nanos");
-            if media.is_broken()
-                || crate::hidden::is_blank(&output)
-                || !crate::hidden::is_faithful(&output, false)
-                || reservation_nanos.is_some_and(|maximum| maximum < estimate_nanos)
-            {
-                return None;
-            }
-            Some(GlanceLine::Media {
-                kind,
-                output: CardText(output),
-                estimate_nanos,
-                reservation_nanos,
-            })
-        }),
-        _ => None,
-    }
 }

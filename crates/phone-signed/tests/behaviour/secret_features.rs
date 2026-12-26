@@ -9,8 +9,8 @@ use serde_json::{Value, json};
 use crate::{
     recorded::small,
     support::{
-        Phone, alternatives_card, at, bare, decode, item, parts, sample, signed, statement,
-        use_card, without_features,
+        FILED, Phone, alternatives_card, at, bare, canonical, decode, encode, item, parts,
+        record_for, sample, signed, statement, use_card, without_features,
     },
 };
 
@@ -366,6 +366,79 @@ fn refuses_two_hours_with_different_starts() {
         })
     );
     assert_eq!(hour.reach, Reach::ListedComputers);
+}
+
+/// One choice uses the login by filling it in, another signs in with it: they don't describe one permission in two
+/// lengths, so the whole card of alternatives is refused as a contradiction and nothing can be signed.
+#[test]
+fn alternatives_that_mix_using_a_login_and_signing_in_with_it_are_refused() {
+    let use_id = "11".repeat(16);
+    let sign_in_id = "22".repeat(16);
+    let lasting_use = login_alternative(&use_id, "use", None);
+    let lasting_sign_in = login_alternative(&sign_in_id, "sign_in", None);
+    let hour_sign_in = login_alternative(&sign_in_id, "sign_in", Some(FILED + 3_600_000));
+
+    for pair in [
+        [&lasting_use, &lasting_sign_in],
+        [&lasting_sign_in, &lasting_use],
+        [&hour_sign_in, &lasting_use],
+    ] {
+        let entries: Vec<Value> = pair.iter().map(|entry| (*entry).to_owned()).collect();
+        let card = signed(&alternatives_card(&json!({ "alternatives": entries })));
+        assert_eq!(card.only_no(), [OnlyNo::Contradiction("alternatives")]);
+        assert!(card.facts().is_none());
+        assert_eq!(card.choices().count(), 0);
+    }
+
+    // Controls: the same two lengths offered for filling in alone, or for signing in alone, read cleanly.
+    for action in ["use", "sign_in"] {
+        let hour_id = "33".repeat(16);
+        let hour = login_alternative(&hour_id, action, Some(FILED + 3_600_000));
+        let card = signed(&alternatives_card(&json!({
+            "alternatives": [login_alternative(&use_id, action, None), hour],
+        })));
+        assert_eq!(card.only_no(), [], "{action}");
+        assert_eq!(card.choices().count(), 2, "{action}");
+        let Some(Facts::Permission(permission)) = card.facts() else {
+            panic!("expected permission facts for {action}");
+        };
+        assert!(
+            permission
+                .rows
+                .iter()
+                .all(|row| row.signs_in == (action == "sign_in"))
+        );
+    }
+}
+
+fn login_alternative(grant_id: &str, action: &str, expires_at_ms: Option<i64>) -> Value {
+    let (definition_digest, label) = if action == "sign_in" {
+        (
+            "18f85fd642e8000935c22e19afc493f765493d0dd3716156e5cb804914ec1630",
+            "Sign in with this login",
+        )
+    } else {
+        (
+            "68830269f3dbeae0fb95c89a3522b703a9dde4cfd673c99db667954f3e4f8bbe",
+            "Use this secret",
+        )
+    };
+    let payload = canonical(&json!({
+        "kind": "grant-payload/v2", "grant_id": grant_id, "issuer": "claustrum", "decision": "use",
+        "computers": ["10".repeat(16)], "expires_at_ms": expires_at_ms, "replaces": [],
+        "rows": [{
+            "holder": {"kind": "agent", "agent_id": "agent-A", "workers": false},
+            "subject": {
+                "kind": "secret", "id": "example-login",
+                "destination": {"kind": "site_login", "use": {"origin": ORIGIN}},
+            },
+            "actions": [{"id": action, "effect": "send", "label": label, "definition_digest": definition_digest}],
+        }],
+    }));
+    json!({
+        "record_b64url": encode(&record_for(&payload, FILED, FILED + 10 * 60_000)),
+        "payload_b64url": encode(&payload),
+    })
 }
 
 fn assert_refusal(filing: &Value, why: OnlyNo) {

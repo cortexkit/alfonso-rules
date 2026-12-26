@@ -93,7 +93,7 @@ pub fn choosing() -> Value {
     })
 }
 
-pub fn with(mut card: Value, change: impl FnOnce(&mut Value)) -> Value {
+pub fn with<R>(mut card: Value, change: impl FnOnce(&mut Value) -> R) -> Value {
     change(&mut card);
     card
 }

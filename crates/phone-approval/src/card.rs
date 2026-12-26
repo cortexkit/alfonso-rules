@@ -16,6 +16,7 @@ use service_answers::{ApprovalState, Json};
 use crate::changes::{self, ChangeRow};
 use crate::hidden::{is_blank, is_faithful};
 use crate::lasting::ForGood;
+use crate::media;
 use crate::page::{
     CardText, Change, Command, Comparison, Difference, DryRun, Fact, Kind, Labeled, OnlyDecline,
     Source, Target, Tool, What,
@@ -103,6 +104,8 @@ pub(crate) struct Terms {
     pub always: Option<Always>,
     pub digest: Option<String>,
     pub only_decline: Option<OnlyDecline>,
+    /// The Spending Tracker marked this card as media, whether or not `what.media` could be read.
+    pub media_marked: bool,
 }
 
 /// One of the card's own answers.
@@ -382,6 +385,11 @@ impl Card {
 
         let kind_word: String = card.need("kind").unwrap_or_default();
         let mut what = what(card, Kind::from(kind_word.clone()));
+        let media_marked = media::is_marked(&Object::read(raw)?);
+        // `commandNote` belongs only to a command outside the sandbox. On another kind nobody reads it, so note its name.
+        if what.kind != Kind::SandboxEscape && card.has("commandNote") {
+            unknown.push("card.commandNote".to_owned());
+        }
         // Who asks here is `Newer`. The card itself only notes what can't be read of it.
         replaces(card, &what.kind, &mut unknown);
         // Title, prompt and facts of an automation's card are other words for what is signed. What its author has written and what it
@@ -401,8 +409,12 @@ impl Card {
         let has_picks = card.has("cardPicks");
         let digest_fits = has_picks == digest.as_ref().is_some_and(|digest| !digest.is_empty())
             && has_picks == card.has("picksDigest");
-        // A card that has ended has none: its text is gone.
-        let to_read = card.inner("transientPreview", Marker::read);
+        // A card that has ended has none: its text is gone. A media card never has one either.
+        let to_read = if media_marked {
+            None
+        } else {
+            card.inner("transientPreview", Marker::read)
+        };
         let every_computer = match card.take::<String>("appliesTo").as_deref() {
             Some("every_computer") => true,
             Some(other) => {
@@ -470,10 +482,30 @@ impl Card {
             Reading::NotHere(_) => None,
         };
 
+        // A marked media card is read strictly by the one function the list also uses. When its typed facts fit, none of
+        // the requester's title, prompt or facts stand beside them; when they don't, only its own decline remains.
+        let media_facts: Option<std::sync::Arc<crate::Media>> = if media_marked {
+            media::read(&Object::read(raw)?, &what.kind).map(std::sync::Arc::new)
+        } else {
+            None
+        };
+        if let Some(facts) = &media_facts {
+            what.title = None;
+            what.prompt = None;
+            what.facts = Vec::new();
+            what.media = Some(facts.clone());
+        }
+
         // The first reason that fits is the one that's told, so the most general stand first.
         let is_prompted = what.prompt.as_ref().is_some_and(|text| !is_blank(&text.0));
         let is_signed_elsewhere = crate::glance::signed_candidate(card, &what.kind);
-        let only_decline = if has_inputs && (field.is_none() || signed.is_some()) {
+        let only_decline = if media_marked {
+            if media_facts.is_some() {
+                None
+            } else {
+                Some(OnlyDecline::NotReadable)
+            }
+        } else if has_inputs && (field.is_none() || signed.is_some()) {
             Some(OnlyDecline::Input)
         } else if signed.is_some() {
             // Its reasons are its own.
@@ -527,12 +559,13 @@ impl Card {
                 what: Arc::new(what),
                 every_computer,
                 options,
-                sections,
+                sections: if media_marked { Vec::new() } else { sections },
                 to_read,
                 field,
                 always,
-                digest,
+                digest: if media_marked { None } else { digest },
                 only_decline,
+                media_marked,
             },
             require_presence,
             asker,
@@ -640,6 +673,7 @@ impl Card {
             && a.field == b.field
             && a.always == b.always
             && a.only_decline == b.only_decline
+            && a.media_marked == b.media_marked
     }
 
     /// Whether the asker may change this card under its own id, and nobody has to review it again: it's about a sign-in, and
@@ -816,6 +850,7 @@ fn what(card: &mut Object<'_>, kind: Kind) -> What {
         covers: text(card, "pattern"),
     });
     What {
+        media: None,
         title: text(card, "title"),
         prompt: text(card, "prompt"),
         target: card.inner("target", |target| {

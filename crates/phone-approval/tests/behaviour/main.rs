@@ -8,6 +8,7 @@ mod choice_support;
 mod choices;
 mod glance;
 mod in_words;
+mod media;
 mod newer;
 mod noise;
 mod programs;

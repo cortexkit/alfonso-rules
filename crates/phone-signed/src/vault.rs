@@ -1,6 +1,6 @@
 //! "Once", "for an hour" and "for a day": the vault's own request behind a card with a choice of how long.
 //!
-//! These two don't become a signed permission that travels to every computer. The vault that has filed the card gives them
+//! These three don't become a signed permission that travels to every computer. The vault that has filed the card gives them
 //! itself, against an envelope over its request. `cingulate-statements`, the library of the request's owner, reads the
 //! request and writes the envelope. What is left here is the question whether the request is about the same thing as the
 //! rows of the card, because the page shows that thing once for all choices.

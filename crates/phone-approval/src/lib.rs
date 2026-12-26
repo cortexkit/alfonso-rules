@@ -160,6 +160,51 @@
 //! judges each answer. The page only shows its state. While the vault is asked, nothing that the card says ends the
 //! page, and what the vault has allowed is never shown as anything else.
 //!
+//! # Media spending cards
+//!
+//! A card of the Spending Tracker (`reserved:astrocyte`) that asks to spend on generated media is read strictly from its typed
+//! `scope` only when the tracker marked it as media: `requesterLabel` is `reserved:astrocyte` and `scope` has a key reading as
+//! `spendkind` (case and non-letters ignored) with a string value `"media"` ignoring case. Another spelling of the key or of
+//! `"media"` still marks the card, and then fails strict reading, so a misspelled marker can never turn it into an approvable
+//! ordinary card. **Only marked cards are strict.** An unmarked spending card is an ordinary request.
+//!
+//! A marked card fits only with `kind: "consent"`, `target.kind: "spend"`, `spend_kind: "media"`, currency `USD` and use `alfonso`,
+//! closed sets of keys on `scope`, `media`, the deciding rule and each allowance (limits may add new keys, kept in
+//! [`MediaLimit::extensions`], except folded spellings of known limit keys), whole non-negative amounts (`null` on an optional
+//! member counts as present and unreadable), `max_cost_nanos` not below the estimate, a `reason` with exactly the fields that
+//! explain it, every rule and limit about this kind of media and this request's own Fonso, project or workspace with matching
+//! balances, no parts a media card never draws (including `transientPreview` and an option's `grant`), exactly two options (the
+//! `allow_once` grant and the `deny` decline, with a label and without `group` or `detail`), and a deadline that is whole
+//! milliseconds within `i64` or absent. Both the page and [`glance`] read this with one function, so they cannot disagree.
+//!
+//! **When it fits**, [`What::media`] is `Some`, and the page has none of the requester's words for what it is: `title`, `prompt`
+//! and `facts` are empty, `Offer::label` is empty on both options, `Page::who` is the Fonso of `agent_id`, and
+//! [`Action::Check`] has an empty `question` and `option`. **An app taking this version must have its own sentences for
+//! [`Media`] before it does**, because title, prompt and labels are empty then. Those sentences have to tell:
+//!
+//! - **What is made, by which provider and which model:** `output` (and `kind`), `provider` and `model`, drawn as plain text.
+//! - **The estimate and what is set aside:** `estimate_nanos` and [`Media::reservation_nanos`], exact to the nanodollar (never
+//!   rounded away). When more than the estimate is set aside, say that it is only the amount held and that the provider may
+//!   charge more than it: it is not a spending cap. When nothing above the estimate is set aside, the cost is fixed and needs
+//!   no such warning.
+//! - **Why it asks:** [`Media::reason`] and, for `rule_ask` and `allowance`, the deciding [`Media::rule`].
+//! - **Which allowances and limits it would cross:** every one in [`Media::allowances`] then [`Media::limits`], with whom each
+//!   belongs to, its amount and period and what was left ([`MediaRule::left_nanos`]). Name people, projects and workspaces by
+//!   the app's own display names and never show a raw id (a `sign_in` id never at all, and an unknown name gets a neutral word
+//!   such as "A Fonso", "A project", "A sign-in" or "Everyone").
+//! - **Who asks and where:** the Fonso by `agent_id` (from the app's names) and any `project_id`, beside `Page::place` and `target`.
+//! - **That the yes is once:** the `allow_once` grant allows this one media request only and `deny` declines it; the app names
+//!   both choices in its own words (such as "Approve once" and "Deny"). The text of the system's check is the app's, too.
+//!
+//! **When a marked card doesn't fit**, `What::media` is `None`, its served words stay in `What`, `Page::only_decline` is
+//! `Some(OnlyDecline::NotReadable)` and `Page::options` has only its own safe decline: `deny` as an ordinary decline with no
+//! `grant` behind it, when no other option shares its id and no other ordinary decline option exists, with its served label.
+//! Without such a decline `Page::options` is empty and `State::Open` has `without: Some(Without::Elsewhere)`: the app says the
+//! request can't be answered here. In a list such a card has [`GlanceLine::Unreadable`].
+//!
+//! An unmarked spending card is an ordinary card on the page. In the list it gives [`GlanceLine::Spending`] when `spend_kind` is
+//! `"limit"` or absent and its own question ([`GlanceLine::Question`]) for another `spend_kind` word.
+//!
 //! # Choices that count on several computers
 //!
 //! An ordinary card can have a choice such as "Always allow emails to anna@example.com". A signed permission stands behind it, or
@@ -221,7 +266,8 @@
 //! - **No yes before the end of what it allows was on the screen,** on every card, ordinary or signed. Somebody who can press "Allow"
 //!   below the first lines of a command allows the rest of it unseen. It doesn't matter whether the buttons stand at the end of
 //!   the page or keep still at its foot and wait. What belongs to it: the whole question, the target, and every fact, also one that
-//!   is folded up at first. What the requester only says about itself can stand behind the button.
+//!   is folded up at first. On a readable media card that is every sentence built from [`Media`] facts. What the requester only
+//!   says about itself can stand behind the button.
 //! - **The no is there from the beginning,** without scrolling and without waiting.
 //! - **When something else is asked under the same id, it has to be seen anew.** A new time or a new name of a Fonso isn't something else.
 //! - **No tap through the window of another app,** and none on a button that has just moved to where the finger is. The 700 ms after each new
@@ -229,7 +275,8 @@
 //!
 //! # The way through the crate
 //!
-//! `events` and `page` are what goes in and out. `raw`, `card`, `picks`, `programs` and `hidden` read a card, `offer` decides what can be
+//! `events` and `page` are what goes in and out. `raw`, `card`, `picks`, `programs` and `hidden` read a card, `media` reads marked
+//! media spending cards for both page and list, `offer` decides what can be
 //! tapped, `reply` knows what the computer's answers mean, and `calls` writes what goes to it. `open` has the rules of the
 //! open card, `newer` knows which card stands for it by now, `show` makes the page of it, and `machine` joins them. `limits` has every span of time, and `time` tells when a
 //! card is over.
@@ -264,6 +311,7 @@ mod limits;
 mod lookalikes;
 mod machine;
 mod mark_ranges;
+mod media;
 mod newer;
 mod offer;
 mod open;
@@ -291,7 +339,7 @@ pub use events::{
     Action, Age, AnswerId, Answered, AppProof, Call, Came, Check, CheckAbout, CheckId, Checked,
     Event, Listed, Millis, Names, Note, Now, Opening, ReadId, Reading, Tap, VaultName,
 };
-pub use glance::{Glance, GlanceAsker, GlanceLine, MediaKind, SecretGlance, glance};
+pub use glance::{Glance, GlanceAsker, GlanceLine, SecretGlance, glance};
 pub use lasting::{ForGood, Pale, Rows, RowsId, Signs, TicksAllow};
 /// The review of an installation has the same rules, and mustn't differ in any of these.
 pub use limits::{
@@ -299,6 +347,7 @@ pub use limits::{
     TICKED as TICKS_REST_FOR, VERIFIED as CHECK_COUNTS_FOR,
 };
 pub use machine::Approval;
+pub use media::{Media, MediaKind, MediaLimit, MediaReason, MediaRule};
 pub use page::{
     AtVault, By, CardText, Change, ChoicesVersion, Choosing, Command, CommandParts, Comparison,
     Difference, DryRun, End, Ending, Fact, Field, FieldState, Fonso, Gone, Kind, Labeled, Line,

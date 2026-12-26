@@ -6,6 +6,7 @@ use phone_signed::{Named, PermissionLine};
 
 use crate::events::Millis;
 use crate::lasting::{Pale, Signs, TicksAllow};
+use crate::media::Media;
 use crate::picks::Section;
 use crate::programs::Programs;
 use crate::signed::{Signed, SignedLine};
@@ -318,7 +319,7 @@ pub enum Silence {
     Words(CardText),
     /// The same as with this option, which declines.
     Option(CardText),
-    /// The card doesn't say it.
+    /// The card doesn't say it, or a media spending card's choice label is the app's own word rather than the card's.
     NotSaid,
 }
 
@@ -341,7 +342,8 @@ pub struct Offer {
     /// What stands on it. Empty for the no of a card whose yes is a signature: nobody has signed the card's word for it, and
     /// the screen has one of its own. **Empty, too, when a permission stands behind it:** the words are then those of
     /// [`Signs::choice`]. Only if that can't be read, the card's own word stands here, so that the person sees which choice it is
-    /// that can't be given.
+    /// that can't be given. **Also empty on both options of a readable media card ([`What::media`]):** the app names its own
+    /// `allow_once` grant and `deny` decline. On a marked media card that doesn't fit, the one safe `deny` keeps its served label.
     pub label: CardText,
     /// What stands below it.
     pub detail: Option<CardText>,
@@ -447,11 +449,15 @@ pub enum NoCheck {
 }
 
 /// Everything in the card that says what is asked for. Of a card whose yes is a signature it has only the
-/// [`kind`](Self::kind).
+/// [`kind`](Self::kind). Of a readable media card it has `kind`, `target` and [`media`](Self::media); `title`, `prompt` and
+/// `facts` are empty because what the page says comes from `media`, never the requester's words.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct What {
     /// The sort of request.
     pub kind: Kind,
+    /// The typed facts of a media spending card, or `None` on every other card and on a media card that can't be read exactly.
+    /// When `Some`, the app draws its own sentences from these facts and its display names, not the card's words.
+    pub media: Option<Arc<Media>>,
     /// A short title.
     pub title: Option<CardText>,
     /// The question in full.
@@ -494,6 +500,7 @@ impl What {
     pub(crate) fn only(kind: Kind) -> Self {
         Self {
             kind,
+            media: None,
             title: None,
             prompt: None,
             target: None,

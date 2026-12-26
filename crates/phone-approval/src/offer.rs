@@ -24,6 +24,7 @@ pub(crate) fn offers(
         return signed.no.iter().map(|no| no_of_signed(no)).collect();
     }
     let is_complete = (card.terms.sections.iter()).all(|section| chosen.fits(section));
+    let is_media = card.terms.what.media.is_some();
     let mut options: Vec<&Choice> = (card.terms.options.iter())
         .filter(|option| is_offered(card, only_decline, option))
         .collect();
@@ -43,7 +44,11 @@ pub(crate) fn offers(
             let has_read_all = (card.terms.to_read.as_ref()).is_some_and(|text| text.is_complete);
             Offer {
                 id: option.id.clone(),
-                label: CardText(option.label.clone()),
+                label: if is_media {
+                    CardText(String::new())
+                } else {
+                    CardText(option.label.clone())
+                },
                 detail: option.detail.clone().map(CardText),
                 allows,
                 is_dangerous,
@@ -86,6 +91,9 @@ fn is_offered(card: &Card, only_decline: Option<OnlyDecline>, option: &Choice) -
     if terms.option(&option.id).is_none() || option.group == Group::Unreadable {
         return false;
     }
+    if terms.media_marked && terms.what.media.is_none() {
+        return is_safe_media_decline(card, option);
+    }
     match option.effect {
         Effect::Grant => {
             only_decline.is_none()
@@ -102,6 +110,25 @@ fn is_offered(card: &Card, only_decline: Option<OnlyDecline>, option: &Choice) -
         Effect::Decline => true,
         Effect::Unknown => false,
     }
+}
+
+/// The one decline a marked media card that can't be read may still offer: `deny`, an ordinary decline with no permission
+/// behind it, the only ordinary decline on the card and the only option with that id. Nothing else on it can be sent.
+fn is_safe_media_decline(card: &Card, option: &Choice) -> bool {
+    option.effect == Effect::Decline
+        && option.id == crate::media::DECLINE_ID
+        && option.group == Group::None
+        && option.grant.is_none()
+        // A choice whose label couldn't be read has an empty label here: some served option didn't decode whole.
+        && !card.terms.options.iter().any(|other| other.label.is_empty())
+        && card.terms.option(&option.id).is_some()
+        && card
+            .terms
+            .options
+            .iter()
+            .filter(|other| other.effect == Effect::Decline && other.group == Group::None)
+            .count()
+            == 1
 }
 
 /// Whether this is the yes that allows the programs of a command for good.

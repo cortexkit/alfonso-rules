@@ -75,6 +75,7 @@ fn bare(page: &Page, who: Who, what: What, options: Vec<Offer>) -> Page {
 fn what(kind: Kind, title: &str, prompt: &str) -> What {
     What {
         kind,
+        media: None,
         title: Some(text(title)),
         prompt: Some(text(prompt)),
         target: None,
@@ -660,7 +661,7 @@ fn what_is_offered() {
             &["allow_once", "deny"],
             None,
         ),
-        // Its amounts are in the prompt and the facts, and `scope` is the asker's own data.
+        // Its typed facts are on `what.media` and its words are the app's, so the served prompt and facts aren't drawn.
         (
             "consent-requester-astrocyte-media-v1.3/allowance-exhausted-phone-get-reply.json",
             "",
@@ -917,10 +918,20 @@ fn recorded_ways() {
         let State::Settled(settled) = phone.state() else {
             panic!("{option} has settled it: {:?}", phone.state());
         };
-        assert!(
-            matches!(settled.how, Ending::Allowed(Some(_))),
-            "{settled:?}"
-        );
+        let is_media = phone
+            .page()
+            .what
+            .as_ref()
+            .is_some_and(|what| what.media.is_some());
+        if is_media {
+            // A media card's choices have the app's own words, so no served label goes in `how`.
+            assert!(matches!(settled.how, Ending::Allowed(None)), "{settled:?}");
+        } else {
+            assert!(
+                matches!(settled.how, Ending::Allowed(Some(_))),
+                "{settled:?}"
+            );
+        }
         // In every one of them the answer names its device or was the one that the computer recorded just then.
         let device = reply["result"]["elicitation"]["answeredDevice"].as_str();
         let by = if device.is_none_or(|device| device == OWN) {
@@ -1285,6 +1296,10 @@ fn nothing_is_lost() {
                 }
                 if !phone.approval.unknown().is_empty() && card["kind"] == "consent" {
                     missing.insert(format!("{name}: {:?}", phone.approval.unknown()));
+                }
+                if page.what.as_ref().is_some_and(|what| what.media.is_some()) {
+                    // A readable media card's words are the app's sentences from typed facts, not its served texts.
+                    continue;
                 }
                 let own = (page.signed.as_ref()).and_then(|signed| signed.says_itself.as_ref());
                 if signed_permission_words(card, &page) {

@@ -64,12 +64,16 @@ b189b711fbf9d21e47f1d07b7e6950bb36750ecb6a850ee02ec14f085c93084b  consent-reques
 4d98645526caf9827f5f2702d3cc03d1f91ee0f95a0d35cf8e18f8c1256438c4  consent-requester-astrocyte-card-wait-v1/search-phone-list-reply.json
 30ca45bc5082eb0409a8d0222a4bdb2df4372a632e1a498c41f913113df16b24  consent-requester-astrocyte-card-wait-v1/search-phone-watch-withdrawn.json
 34c1f2d783707ff2a0e24bfbc48253502fbaaecc1fa0baebb519163aa10d5a27  consent-requester-astrocyte-card-wait-v1/search-phone-watch.json
+c20ab5481a8cfb0594408338c938698b6a7f119db4ceded0ed0057f614e70c9e  consent-requester-astrocyte-media-v1.3/alfonso-limit-phone-get-reply.json
 ea51989bf9a18adb6ff8cfe3e2464f65c0ecae608e7869bd5d7ba464d554f838  consent-requester-astrocyte-media-v1.3/allowance-exhausted-phone-answer-reply.json
 e2faa51abb78b3d7313321711d0dcb70fc1865c88b3b94659a1cc0bf61bbc84f  consent-requester-astrocyte-media-v1.3/allowance-exhausted-phone-answer-request.json
 20500c8d061203996036dd44b45c132fdbb86f3bba4878f2da8295328554202b  consent-requester-astrocyte-media-v1.3/allowance-exhausted-phone-get-reply.json
+31b08fbd10393a7b2fda62a45235cf6a7364692b39520b4d89a72e39f875dd9a  consent-requester-astrocyte-media-v1.3/default-ask-phone-get-reply.json
+bd2c9e9461d3e7232e71003d76a46b34a08fb8c5e379d6b16cea2f39b1a5052b  consent-requester-astrocyte-media-v1.3/ordinary-limit-only-phone-get-reply.json
 591749d1c35749cd5dd754bebea4f9761b0cd2b5374acaab00433ef6ce000799  consent-requester-astrocyte-media-v1.3/rule-ask-phone-answer-reply.json
 1a3e7e5f96455c0e45a90cf89b03f15e74c3515cd3d581721e1df5e810ef7c76  consent-requester-astrocyte-media-v1.3/rule-ask-phone-answer-request.json
 ce97983a82b62d57b52169b260799dd862de75b373ab211b8a1a0b97a8f18544  consent-requester-astrocyte-media-v1.3/rule-ask-phone-get-reply.json
+64b4f8164d4f9004fae2e462e4ec749b584665f79a4ef3530f8454ea8842a41d  consent-requester-astrocyte-media-v1.3/scoped-limit-phone-get-reply.json
 40031e8a1ad868286c9d7fe65c7adfee0434d86c5093b57a59d57e7a2afc8a99  consent-requester-astrocyte-v1/alfonso-limit-paired-get-reply.json
 5b6c231b81a6a37fbd17e5c0b9d4691bdb03ad75b9afb73533e2dc7523c6484f  consent-requester-engram-v1/decline-phone-answer-reply.json
 8494a977b549b8e988138ee93c370a63d88e6071677be7de94c606c9dca50fc9  consent-requester-engram-v1/phone-approval-phone-answer-reply.json

@@ -47,6 +47,7 @@ These are the names of the published recording sets:
 | `budget-card-wait-v1` | Spending Tracker, `budget-card-wait-v1` |
 | `config-plan-local-v1.1` | Approvals, `config-plan-local-v1.1` |
 | `consent-requester-astrocyte-card-wait-v1` | Approvals and Search, `consent-requester-astrocyte-card-wait-v1` |
+| `consent-requester-astrocyte-media-v1.3` | Spending Tracker and Approvals, `consent-requester-astrocyte-media-v1.3` |
 | `consent-requester-engram-v1` | Approvals and Knowledge, `consent-requester-engram-v1` |
 | `consent-requester-prefrontal-v1` | Approvals and Fonsos, `consent-requester-prefrontal-v1` |
 | `consent-session-ended-v1` | Approvals, `consent-session-ended-v1` |
@@ -56,6 +57,11 @@ These are the names of the published recording sets:
 | `vault-app-approval-vectors-v2.1` | Credential Vault, `vault-app-approval-vectors-v2.1` |
 | `local-secret-cards-served-v1.3` | Approvals and Code Tools, `local-secret-cards-served-v1.3` |
 | `sealed-text-v1.2` | Approvals, `ck-cingulate` 0.23.1 |
+
+`consent-requester-astrocyte-media-v1.3` is copied unchanged from the published set of the same name, which the service records in
+the `consent_requester_astrocyte` integration test (`cingulate-vectors`) from Spending Tracker filings of tag `budget-media-v1.6`
+(commit `bb303b9a92047fb5dd32d275fb5454343222b18b`) and tag `budget-owner-v1.4` (commit `712a7ded9d1e346bda2d7815b40831b7af3d2699`).
+Only the phone `get` replies and the `allowance-exhausted` and `rule-ask` phone answers are here.
 
 Only the files that the tests read are here. `SHA256SUMS` has their checksums: `shasum -a 256 -c SHA256SUMS` in this folder.
 

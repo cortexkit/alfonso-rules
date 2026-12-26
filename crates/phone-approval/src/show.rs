@@ -232,6 +232,10 @@ impl OpenCard {
     /// The question that the check of the person asks. For a command the prompt is a warning and the title is the question.
     pub fn question(&self) -> Option<CardText> {
         let what = &self.held.as_ref()?.card.terms.what;
+        if what.media.is_some() {
+            // What the check says about a media card is the app's own sentence from the typed facts.
+            return Some(CardText(String::new()));
+        }
         match what.kind {
             Kind::SandboxEscape => what.title.clone().or_else(|| what.prompt.clone()),
             _ => what.prompt.clone(),
@@ -242,6 +246,11 @@ impl OpenCard {
         let Some(held) = &self.held else {
             return Who::NotNamed;
         };
+        if let Some(media) = &held.card.terms.what.media {
+            return Who::Fonso(Fonso::from(
+                &self.names.computers.fonso(&media.agent_id, None),
+            ));
+        }
         who(
             &held.card.asker,
             held.card.author.as_ref(),
@@ -332,8 +341,10 @@ fn allowed_for_good(card: &Card) -> Vec<PermissionLine> {
 fn answered_with(card: &Card) -> Ending {
     let choice = card.answer.choice.as_deref();
     let option = choice.and_then(|choice| card.option(choice));
-    // Nobody has signed the words of a signed card's options.
-    let label = option.filter(|option| card.signed.is_none() && option.grant.is_none());
+    // Nobody has signed the words of a signed card's options, and a readable media card's choice has the app's own words.
+    let label = option.filter(|option| {
+        card.signed.is_none() && option.grant.is_none() && card.terms.what.media.is_none()
+    });
     let label = label.map(|option| CardText(option.label.clone()));
     match card.answered_with() {
         Some(Effect::Grant) => Ending::Allowed(label),
@@ -346,6 +357,12 @@ fn silence(card: &Card) -> Silence {
     if card.signed.is_some() {
         // These words aren't signed either.
         return Silence::NotSaid;
+    }
+    if card.terms.media_marked {
+        // The choice's label on a media card is the app's own word for `deny`; a filed `noAnswer` still stands.
+        return card.no_answer.as_ref().map_or(Silence::NotSaid, |words| {
+            Silence::Words(CardText(words.clone()))
+        });
     }
     if let Some(words) = &card.no_answer {
         return Silence::Words(CardText(words.clone()));

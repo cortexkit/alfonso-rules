@@ -378,6 +378,39 @@ fn unknown_members_are_ignored_and_noted() {
     assert_eq!(phone.approval.unknown(), ["card.someday", "option.someday"]);
 }
 
+/// `commandNote` is read only on a command outside the sandbox. On another kind it isn't part of what a yes allows,
+/// and it is named in `unknown` so its presence isn't silently lost.
+#[test]
+fn a_command_note_on_another_kind_is_named_in_unknown() {
+    for note in [
+        json!("Part of the command couldn't be read."),
+        json!(7),
+        Value::Null,
+    ] {
+        let phone = Phone::with(&with(card(), |card| card["commandNote"] = note.clone()));
+        assert_eq!(phone.offered(), ["allow", "deny"]);
+        assert_eq!(phone.approval.unknown(), ["card.commandNote"], "{note}");
+        assert!(phone.page().what.unwrap().command.is_none());
+    }
+
+    // On `sandbox_escape` the note is read onto the command instead, and nothing is unknown.
+    let sandbox =
+        sample("sandbox-escape-v1/partly-read.json")["phone-get"]["reply"]["result"].clone();
+    let phone = Phone::with(&sandbox);
+    assert!(phone.approval.unknown().is_empty());
+    let page = phone.page();
+    assert!(
+        page.what
+            .as_ref()
+            .unwrap()
+            .command
+            .as_ref()
+            .unwrap()
+            .note
+            .is_some()
+    );
+}
+
 /// The caller hands in what isn't a card at all.
 #[test]
 fn no_card_at_all() {

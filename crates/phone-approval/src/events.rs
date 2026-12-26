@@ -408,13 +408,14 @@ impl fmt::Debug for Call {
 pub struct Check {
     /// Its number.
     pub number: CheckId,
-    /// The card's question.
+    /// The card's question. Empty on a readable media card: the app writes the check's own words from `Media` facts then.
     pub question: CardText,
     /// Who asks.
     pub who: Who,
     /// Where it counts.
     pub place: Place,
-    /// What stands on the option that was tapped.
+    /// What stands on the option that was tapped. Empty on a readable media card, like its
+    /// [`Offer::label`](crate::Offer::label).
     pub option: CardText,
     /// What the yes is about, for the title.
     pub about: CheckAbout,

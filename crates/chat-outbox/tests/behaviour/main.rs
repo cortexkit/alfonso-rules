@@ -1,0 +1,17 @@
+//! What the crate does, seen from outside.
+
+mod answers;
+mod brought;
+mod commands;
+mod files;
+mod lasting;
+mod moves;
+mod random;
+mod refusals;
+mod restarts;
+mod sending;
+mod support;
+mod taken;
+mod taken_over;
+mod together;
+mod wishes;

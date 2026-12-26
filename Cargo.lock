@@ -16,7 +16,7 @@ dependencies = [
 
 [[package]]
 name = "approval-words"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "phone-approval",
  "phone-signed",
@@ -67,6 +67,14 @@ name = "cfg-if"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
+
+[[package]]
+name = "chat-outbox"
+version = "0.6.0"
+dependencies = [
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "cingulate-grant"
@@ -492,7 +500,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "link-words"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "psl",
  "url",
@@ -530,7 +538,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "phone-approval"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -545,7 +553,7 @@ dependencies = [
 
 [[package]]
 name = "phone-approval-fakes"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -560,7 +568,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -574,7 +582,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -771,7 +779,7 @@ dependencies = [
 
 [[package]]
 name = "service-answers"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -806,7 +814,7 @@ dependencies = [
 
 [[package]]
 name = "signed-answers"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "phone-signed-fakes",
  "serde",
@@ -877,7 +885,7 @@ dependencies = [
 
 [[package]]
 name = "tick-list"
-version = "0.5.0"
+version = "0.6.0"
 
 [[package]]
 name = "tinystr"

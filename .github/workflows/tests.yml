@@ -31,27 +31,39 @@ jobs:
           save-if: ${{ github.ref == 'refs/heads/main' }}
       - run: scripts/check.sh
 
-  # What an app has and a test machine hasn't: other processors, 32 bits and other systems. Checked only, because linking needs their tools.
+  # What an app has and the job above hasn't: other processors, 32 bits and other systems. One library below has C code, so each runs
+  # where its compiler is.
   systems:
     name: Compiles for ${{ matrix.target }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.on }}
     timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
-        target:
-          - aarch64-apple-ios
-          - aarch64-apple-ios-sim
-          - aarch64-linux-android
-          - armv7-linux-androideabi
-          - x86_64-pc-windows-msvc
+        include:
+          - { target: aarch64-apple-ios, on: macos-latest }
+          - { target: aarch64-apple-ios-sim, on: macos-latest }
+          - { target: aarch64-linux-android, on: ubuntu-latest, clang: aarch64-linux-android29-clang }
+          - { target: armv7-linux-androideabi, on: ubuntu-latest, clang: armv7a-linux-androideabi29-clang }
+          - { target: x86_64-pc-windows-msvc, on: windows-latest }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: rustup toolchain install && rustup target add ${{ matrix.target }}
+      - run: rustup toolchain install
+      - run: rustup target add ${{ matrix.target }}
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           key: ${{ matrix.target }}
           save-if: ${{ github.ref == 'refs/heads/main' }}
+      - name: Name Android's compiler
+        if: matrix.clang
+        env:
+          TARGET: ${{ matrix.target }}
+          CLANG: ${{ matrix.clang }}
+        run: |
+          tools="$ANDROID_NDK_LATEST_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          test -x "$tools/$CLANG"
+          echo "CC_${TARGET//-/_}=$tools/$CLANG" >> "$GITHUB_ENV"
+          echo "AR_${TARGET//-/_}=$tools/llvm-ar" >> "$GITHUB_ENV"
       - run: cargo check --locked --workspace --target ${{ matrix.target }}

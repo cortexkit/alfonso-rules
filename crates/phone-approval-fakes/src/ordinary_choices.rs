@@ -1,14 +1,16 @@
-//! Ordinary cards with choices that count on several computers, made for one test, as Approvals serves them.
+//! Use these builders to try ordinary approvals whose choices grant permissions on several computers.
+//! Build the card, the permissions behind its choices, and the computer's reply for the boxes the person ticks.
 
 use cingulate_grant::{GrantPayload, Name, Names, RecordFacts, render};
-use phone_approval::{Action, Event, ReadId, Reading, Sign, TicksAllow};
+use phone_approval::{Action, Event, ReadId, Reading, Sign};
 use serde_json::{Value, json};
 
-use crate::signed_support::{canonical, digest, encode, own_key, sign_of};
-use crate::support::{MINUTE, Phone, SECOND, START, answer_of, bytes, card, read_of, with};
+use crate::phone::{MINUTE, Phone, SECOND, START, answer_of, bytes, card, read_of, with};
+use crate::signed_cards::{canonical, digest, encode, sign_of};
 
-/// The two computers that these permissions count on.
+/// The first of the computers that these permissions count on.
 pub const FIRST: &str = "10000000000000000000000000000000";
+/// The other computer that these permissions count on.
 pub const SECOND_ONE: &str = "20000000000000000000000000000000";
 
 /// The Fonsos of a section, as the options name them.
@@ -64,16 +66,19 @@ pub fn everyday_row(fonso: &str) -> Value {
     })
 }
 
+/// The grant id for this number, as 32 lowercase hexadecimal digits.
 pub fn grant_id(number: u64) -> String {
     format!("{number:032x}")
 }
 
 /// A permission with these rows, made at this time by the computer's clock, as it's served behind a choice.
+/// Panics if the rows don't form a valid grant payload.
 pub fn grant(number: u64, rows: &[Value], made: i64) -> Value {
     grant_called(number, rows, made, &names())
 }
 
 /// The same from a computer that gives the ids these names.
+/// Panics if the rows don't form a valid grant payload.
 pub fn grant_called(number: u64, rows: &[Value], made: i64, names: &Names) -> Value {
     let computers = [FIRST.to_owned(), SECOND_ONE.to_owned()];
     let payload = canonical(&json!({
@@ -134,11 +139,13 @@ pub fn asks_who() -> Value {
 }
 
 /// What the computer answers for these ticks: one permission with this number and a row for each. `birch` has none behind it.
+/// Panics if the rows don't form a valid grant payload.
 pub fn behind(card: &Value, number: u64, ticked: &[&str], made: i64) -> Value {
     behind_called(card, number, ticked, made, &names())
 }
 
 /// The same from a computer that gives the ids these names.
+/// Panics if the rows don't form a valid grant payload.
 pub fn behind_called(
     card: &Value,
     number: u64,
@@ -151,6 +158,7 @@ pub fn behind_called(
 }
 
 /// What the computer answers for these ticks, as [`behind`] has it, but `row` makes the row of the permission for each ticked Fonso.
+/// Panics if the rows don't form a valid grant payload.
 pub fn behind_with(
     card: &Value,
     number: u64,
@@ -173,6 +181,7 @@ pub fn behind_with(
 }
 
 /// The question for what the ticks allow, with its parameters.
+/// Panics if the call's parameters aren't JSON.
 pub fn question_of(actions: &[Action]) -> Option<(ReadId, Value)> {
     actions.iter().find_map(|action| match action {
         Action::Read(number, call) if call.operation == "consent.picked_grants" => {
@@ -183,17 +192,6 @@ pub fn question_of(actions: &[Action]) -> Option<(ReadId, Value)> {
     })
 }
 
-/// The sentences of what the ticks allow.
-pub fn said(ticks: Option<&TicksAllow>) -> Vec<String> {
-    match ticks {
-        Some(TicksAllow::These(grants)) => (grants.iter())
-            .flat_map(|its| its.lines.iter())
-            .map(|line| line.text.clone())
-            .collect(),
-        other => panic!("not read: {other:?}"),
-    }
-}
-
 impl Phone {
     /// The computer answers a question for the ticks.
     pub fn is_told(&mut self, number: ReadId, reply: &Value) -> Vec<Action> {
@@ -202,6 +200,7 @@ impl Phone {
     }
 
     /// Ticks these Fonsos one after the other, and waits until the computer is asked for them.
+    /// Panics if there's no page, the read comes too soon or not at all, or the parameters aren't JSON.
     pub fn ticks(&mut self, fonsos: &[&str]) -> (ReadId, Value) {
         for fonso in fonsos {
             assert_eq!(question_of(&self.picks("mail", fonso, true)), None);
@@ -210,6 +209,7 @@ impl Phone {
     }
 
     /// A tap on a yes that takes a signature.
+    /// Panics unless the page asks for a signature without sending an answer or starting a read.
     pub fn asks_to_sign(&mut self, option: &str) -> Sign {
         let actions = self.taps(option);
         assert_eq!(answer_of(&actions), None, "nothing leaves without it");
@@ -218,26 +218,11 @@ impl Phone {
     }
 
     /// The tap, the finger on the sensor, and what leaves.
+    /// Panics if the tap doesn't ask for a signature or giving it doesn't send a consent answer.
     pub fn taps_and_signs(&mut self, option: &str) -> (phone_approval::AnswerId, Value) {
         let sign = self.asks_to_sign(option);
         self.passes(SECOND);
         let actions = self.gives(&sign);
         answer_of(&actions).unwrap_or_else(|| panic!("{actions:?}\n{:#?}", self.page()))
     }
-}
-
-/// The signature in an answer with one permission, if it's one of these bytes by the phone's key.
-pub fn signature_in(params: &Value, number: u64, bytes: &[u8]) -> Value {
-    let [one] = params["grantSignatures"]
-        .as_array()
-        .expect("one")
-        .as_slice()
-    else {
-        panic!("one permission: {params}")
-    };
-    assert_eq!(one["grant_id"], json!(grant_id(number)));
-    let signature = crate::signed_support::decode(&one["signature_b64url"]);
-    assert!(own_key().fits(bytes, &signature));
-    assert_eq!(params.get("userPresence"), None, "the signature says it");
-    one["signature_b64url"].clone()
 }

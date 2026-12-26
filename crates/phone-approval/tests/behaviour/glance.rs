@@ -1,8 +1,9 @@
 use phone_approval::{CardText, GlanceAsker, GlanceLine, MediaKind, glance};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 use service_answers::{ApprovalState, Json};
 
-use crate::support::{card, names, sample, with};
+use crate::support::{card, names, with};
 
 fn raw(card: &Value) -> Json {
     serde_json::value::to_raw_value(card).unwrap().into()

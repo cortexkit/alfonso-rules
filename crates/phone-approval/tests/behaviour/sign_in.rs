@@ -5,9 +5,10 @@
 //! and Slack. `consent-sign-in-asked-by-v1` has the ones that say which Fonso has met the missing permission.
 
 use phone_approval::{Ending, Line, State, Who};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{Phone, SECOND, answer_of, ended, sample, with};
+use crate::support::{Phone, SECOND, answer_of, ended, with};
 
 const OPEN: State = State::Open { without: None };
 

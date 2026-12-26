@@ -2,9 +2,10 @@ use base64::{Engine as _, engine::general_purpose::URL_SAFE_NO_PAD};
 use phone_approval::{
     Action, Answered, Checked, Event, Field, FieldState, Line, OnlyDecline, Sealed, State, Tap,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{Phone, SECOND, answer_of, bytes, check_of, id, sample, sample_card};
+use crate::support::{Phone, SECOND, answer_of, bytes, check_of, id, sample_card};
 
 const CORPUS: &str = "sealed-text-v1.2";
 const TEXT: &[u8] = b"invented-sudo-password";

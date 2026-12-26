@@ -1,10 +1,11 @@
 //! When a card is over.
 
 use phone_approval::{Age, By, Came, End, Ending, Event, State};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{
-    MINUTE, Phone, SECOND, START, answer_of, bytes, card, ended, read_of, sample, sample_card, with,
+    MINUTE, Phone, SECOND, START, answer_of, bytes, card, ended, read_of, sample_card, with,
 };
 
 const OPEN: State = State::Open { without: None };

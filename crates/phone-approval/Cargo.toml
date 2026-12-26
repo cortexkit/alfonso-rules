@@ -16,11 +16,9 @@ service-answers.workspace = true
 # For the tests, which file cards of their own and sign them.
 [dev-dependencies]
 base64 = "0.22"
-# The computer that prepares and takes signed permissions, and the recorded cards.
-phone-signed-fakes.workspace = true
 cingulate-grant = "0.6.6"
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
-sha2 = "0.10"
+phone-approval-fakes.workspace = true
 
 [lints]
 workspace = true

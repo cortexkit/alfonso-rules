@@ -10,9 +10,10 @@ use phone_approval::{
     Answered, By, CardText, Checked, End, Ending, Event, Offer, Page, Place, Reading, Silence,
     State, Who,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{OTHER, OWN, Phone, SECOND, answer_of, bytes, card, check_of, sample, with};
+use crate::support::{OTHER, OWN, Phone, SECOND, answer_of, bytes, card, check_of, with};
 
 const FILES: [&str; 5] = [
     "consent",

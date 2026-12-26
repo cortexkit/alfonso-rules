@@ -5,11 +5,11 @@ use phone_approval::{
     Action, AnswerId, Answered, By, Checked, Ending, Event, Line, OnlyDecline, OpenedText,
     Paragraph, Part, State, TextEnd, TextId, TextIs,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{
-    Phone, SECOND, START, answer_of, answered, bytes, card, check_of, ended, no, read_of, sample,
-    with, yes,
+    Phone, SECOND, START, answer_of, answered, bytes, card, check_of, ended, no, read_of, with, yes,
 };
 
 const TEXT: &str = "To: \"Zoë\" <zoe@example.com>\nSubject: Café\n\n\tHi Zoë";

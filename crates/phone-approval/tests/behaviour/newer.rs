@@ -4,13 +4,14 @@ use phone_approval::{
     Action, Allow, Answered, By, End, Ending, Event, Line, NEW_BUTTONS_WAIT, Settled, Silence,
     State,
 };
+use phone_approval_fakes::sample;
 use phone_signed::Facts;
 use serde_json::{Value, json};
 
 use crate::signed_support::{parts, settings, sign_of, unverified};
 use crate::support::{
     MINUTE, OTHER, OWN, Phone, SECOND, answer_of, answered, bytes, card, ended, id, no, read_of,
-    sample, with, yes,
+    with, yes,
 };
 
 const OPEN: State = State::Open { without: None };

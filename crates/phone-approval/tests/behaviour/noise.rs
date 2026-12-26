@@ -6,12 +6,13 @@ use phone_approval::{
     Answered, CardText, Checked, Event, Kind, Offer, Page, Place, ProgramsAre, Reading, TextEnd,
     TextIs,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::choice_support::{asks_who, to_anna};
 use crate::support::{
     OWN, Phone, Random, SECOND, answer_of, answered, bytes, card, cases, check_of, choosing,
-    dangerous, sample, with, yes,
+    dangerous, with, yes,
 };
 use crate::texts::opening_of;
 
@@ -128,7 +129,7 @@ fn any_value(random: &mut Random) -> Value {
         0 => Value::Null,
         1 => json!(true),
         2 => json!(false),
-        3 => json!(random.next()),
+        3 => json!(random.next_u64()),
         4 => json!(-(random.below(1 << 40) as i64)),
         5 => json!(0.5),
         6 => json!([]),
@@ -504,7 +505,9 @@ fn any_bytes() {
         let random = &mut Random::new(case);
         let noise = |random: &mut Random| {
             let mut text = match random.below(3) {
-                0 => (0..random.below(40)).map(|_| random.next() as u8).collect(),
+                0 => (0..random.below(40))
+                    .map(|_| random.next_u64() as u8)
+                    .collect(),
                 1 => yes(&answered(&start(random), "allow", Some(OWN))),
                 _ => bytes(&json!({"result": start(random)})),
             };
@@ -515,7 +518,7 @@ fn any_bytes() {
                 let at = random.below(text.len() as u64) as usize;
                 match random.below(3) {
                     0 => text.truncate(at),
-                    1 => text[at] = random.next() as u8,
+                    1 => text[at] = random.next_u64() as u8,
                     _ => text.insert(at, *random.of(b"{}[]\",:\\0")),
                 }
             }

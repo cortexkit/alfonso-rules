@@ -1,11 +1,10 @@
 //! What this version doesn't understand. Then only a no is offered, or nothing at all.
 
 use phone_approval::{Action, Event, OnlyDecline, Place, State, Without};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{
-    Phone, answer_of, card, choosing, dangerous, ended, id, json_of, sample, with,
-};
+use crate::support::{Phone, answer_of, card, choosing, dangerous, ended, id, json_of, with};
 
 #[test]
 fn a_signed_part_cannot_fall_back_to_an_ordinary_yes() {

@@ -1,9 +1,10 @@
 //! "Verify it's you" is switched on or off for all everyday cards while one of them is open.
 
 use phone_approval::{Action, By, Checked, Line, NEW_BUTTONS_WAIT, State};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{Phone, answer_of, bytes, check_of, sample};
+use crate::support::{Phone, answer_of, bytes, check_of};
 
 const OPEN: State = State::Open { without: None };
 

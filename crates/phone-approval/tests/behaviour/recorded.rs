@@ -5,11 +5,11 @@ use phone_approval::{
     Kind, Labeled, Offer, OnlyDecline, Outcome, Page, Paragraph, Part, Place, Silence, State,
     Target, Tool, What, Who, Without,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{
-    OTHER, OWN, Phone, SECOND, answer_of, bytes, check_of, id, names, own_fonso, sample,
-    sample_card, with,
+    OTHER, OWN, Phone, SECOND, answer_of, bytes, check_of, id, names, own_fonso, sample_card, with,
 };
 
 fn text(text: &str) -> CardText {

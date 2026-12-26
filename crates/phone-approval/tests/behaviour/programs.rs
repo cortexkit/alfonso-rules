@@ -4,9 +4,10 @@ use phone_approval::{
     Action, By, CheckAbout, Checked, Ending, Event, Line, OnlyDecline, Page, Programs, ProgramsAre,
     State,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{OWN, Phone, SECOND, answer_of, answered, check_of, sample, with, yes};
+use crate::support::{OWN, Phone, SECOND, answer_of, answered, check_of, with, yes};
 
 const ALWAYS: &str = "always_programs";
 const RUN: &str = "run_once";

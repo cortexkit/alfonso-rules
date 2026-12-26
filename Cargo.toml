@@ -10,6 +10,8 @@ repository = "https://github.com/cortexkit/alfonso-rules"
 publish = false
 
 [workspace.dependencies]
+phone-approval = { path = "crates/phone-approval" }
+phone-approval-fakes = { path = "crates/phone-approval-fakes" }
 phone-signed = { path = "crates/phone-signed" }
 phone-signed-fakes = { path = "crates/phone-signed-fakes" }
 service-answers = { path = "crates/service-answers" }

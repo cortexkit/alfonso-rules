@@ -4,7 +4,6 @@ mod answers;
 mod changes;
 mod check_setting;
 mod checks;
-mod choice_support;
 mod choices;
 mod glance;
 mod in_words;
@@ -25,13 +24,13 @@ mod signed_names;
 mod signed_recorded;
 mod signed_rounds;
 mod signed_steps;
-mod signed_support;
 mod signed_vault;
 mod stories;
 mod strange;
-mod support;
 mod taps;
 mod texts;
 mod times;
 
-const APPROVAL_FIXTURES: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/fixtures");
+use phone_approval_fakes::{
+    ordinary_choices as choice_support, phone as support, signed_cards as signed_support,
+};

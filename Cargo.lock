@@ -524,9 +524,23 @@ dependencies = [
  "base64",
  "cingulate-grant",
  "p256",
+ "phone-approval-fakes",
+ "phone-signed",
+ "serde",
+ "serde_json",
+ "service-answers",
+]
+
+[[package]]
+name = "phone-approval-fakes"
+version = "0.3.0"
+dependencies = [
+ "base64",
+ "cingulate-grant",
+ "p256",
+ "phone-approval",
  "phone-signed",
  "phone-signed-fakes",
- "serde",
  "serde_json",
  "service-answers",
  "sha2",

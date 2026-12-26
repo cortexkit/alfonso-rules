@@ -4,11 +4,12 @@ use phone_approval::{
     Action, CardText, Checked, End, Ending, Glance, GlanceAsker, GlanceLine, MediaKind,
     MediaReason, OnlyDecline, Page, Silence, State, Without, glance,
 };
+use phone_approval_fakes::sample;
 use serde_json::{Map, Value, json};
 use service_answers::Json;
 
 use crate::support::{
-    Phone, SECOND, START, answer_of, bytes, check_of, id, json_of, names, sample, sample_card, with,
+    Phone, SECOND, START, answer_of, bytes, check_of, id, json_of, names, sample_card, with,
 };
 
 const SET: &str = "consent-requester-astrocyte-media-v1.3";

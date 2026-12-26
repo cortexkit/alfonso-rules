@@ -1,54 +1,59 @@
-//! Cards whose yes is a signature, made for one test, and the hand that signs.
+//! Use these invented cards to try approvals whose yes is a signature. The pretend phone can
+//! open them with a test key and deliver a signature as if the person used the sensor.
 
 use std::sync::LazyLock;
 
 use base64::{Engine as _, engine::general_purpose::URL_SAFE_NO_PAD};
 use p256::ecdsa::{Signature, SigningKey, signature::Signer as _, signature::Verifier as _};
 use phone_approval::{
-    Action, Allow, Event, NotHere, Sign, SignEnd, Signed, Signer, Signing, SigningHere, Switch,
-    ToTheVault, VaultName, VaultNews, VaultStage, Yes,
+    Action, Allow, Event, Names, NotHere, Sign, SignEnd, Signed, Signer, Signing, SigningHere,
+    Switch, ToTheVault, VaultName, VaultNews, VaultStage, Yes,
 };
 use phone_signed::{Pairing, PublicKey, Session};
-/// A file that `phone-signed` keeps.
+/// Reads a `phone-signed` fixture as JSON. Panics if the file can't be read as JSON.
 pub use phone_signed_fakes::sample as recorded;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 
-use crate::support::{
-    MINUTE, Names, Phone, SECOND, START, STUDIO, from_the_vault, names, own_fonso, with,
-};
+use crate::phone::{MINUTE, Phone, SECOND, START, STUDIO, from_the_vault, names, own_fonso, with};
 
-/// The vault of the computer that has the card, and the one of another computer.
+/// The vault of the computer that has the card.
 pub const HERE: &str = "fed-computer:11111111111111111111111111111111";
+/// The vault of the other paired computer.
 pub const HOME: &str = "fed-computer:22222222222222222222222222222222";
 /// How this phone is paired with every computer.
 pub const PAIRING: &str = "11111111111111111111111111111111";
 
+/// Decodes a JSON string containing unpadded URL-safe base64. Panics if the input isn't such a string.
 pub fn decode(text: &Value) -> Vec<u8> {
     let text = text.as_str().unwrap_or_else(|| panic!("no text: {text}"));
     URL_SAFE_NO_PAD.decode(text).expect("it's base64")
 }
 
+/// Encodes bytes as a JSON string containing unpadded URL-safe base64.
 pub fn encode(bytes: &[u8]) -> Value {
     URL_SAFE_NO_PAD.encode(bytes).into()
 }
 
 /// What stands in a statement or an envelope.
+/// Panics if it isn't an unpadded URL-safe base64 string containing JSON.
 pub fn parts(encoded: &Value) -> Value {
     serde_json::from_slice(&decode(encoded)).expect("it's JSON")
 }
 
 /// The text of a statement that says this.
+/// Panics if the value can't be serialized and canonicalized.
 pub fn canonical(value: &Value) -> Vec<u8> {
     let bytes = serde_json::to_vec(value).expect("it's JSON");
     cingulate_grant::canonicalize(&bytes).expect("it has a canonical form")
 }
 
+/// The SHA-256 digest of these bytes in lowercase hexadecimal.
 pub fn digest(bytes: &[u8]) -> String {
     format!("{:x}", Sha256::digest(bytes))
 }
 
-/// The text that is signed for several things, written by hand as the contract has it.
+/// Builds the signature-list text from digests and a device fingerprint without using the page's encoder.
 pub fn list_text(digests: &[String], key: &str) -> Vec<u8> {
     let digests: Vec<String> = digests.iter().map(|one| format!("\"{one}\"")).collect();
     let digests = digests.join(",");
@@ -57,7 +62,7 @@ pub fn list_text(digests: &[String], key: &str) -> Vec<u8> {
         .into_bytes()
 }
 
-/// The digests in a call or an answer, if they are as the contract wants them.
+/// The digests in a call or an answer. Panics unless there are 2 to 32 strings in strictly increasing order.
 pub fn digests_in(of: &Value) -> Vec<String> {
     let digests = of["digests"].as_array().expect("a list").iter();
     let digests: Vec<String> = digests
@@ -74,10 +79,12 @@ pub fn digests_in(of: &Value) -> Vec<String> {
 pub struct Key(SigningKey);
 
 impl Key {
+    /// Builds a deterministic test key by repeating the seed byte. Panics if that isn't a valid key.
     pub fn new(seed: u8) -> Self {
         Self(SigningKey::from_slice(&[seed; 32]).expect("it's a key"))
     }
 
+    /// The public key that the approval page uses to identify this phone.
     pub fn public(&self) -> PublicKey {
         let point = self.0.verifying_key().to_encoded_point(false);
         PublicKey::new(point.as_bytes()).expect("it's a key")
@@ -89,6 +96,7 @@ impl Key {
         signature.is_ok_and(|signature| self.0.verifying_key().verify(bytes, &signature).is_ok())
     }
 
+    /// Signs these bytes with the test key and returns the signature in DER form.
     pub fn sign(&self, bytes: &[u8]) -> Vec<u8> {
         let signature: Signature = self.0.sign(bytes);
         signature.to_der().as_bytes().to_vec()
@@ -100,10 +108,12 @@ pub fn own_key() -> Key {
     Key::new(7)
 }
 
+/// The pretend phone's pairing with the computers.
 pub fn pairing() -> Pairing {
     Pairing::new(PAIRING).expect("32 digits")
 }
 
+/// A test session for the pretend pairing. Different counts name different sessions.
 pub fn session(count: u32) -> Session {
     Session::new(&"01".repeat(32), pairing(), &format!("pairing:{count}")).expect("it's sound")
 }
@@ -149,6 +159,7 @@ pub fn request_at_home(number: u32) -> Value {
     })
 }
 
+/// The statement id for this request number.
 pub fn request_id(number: u32) -> String {
     format!("01HF7YAT{number:018}")
 }
@@ -179,6 +190,7 @@ fn items(statements: &[Value]) -> Vec<Value> {
 }
 
 /// A Fonso's card with these requests.
+/// Panics if a statement can't be canonicalized.
 pub fn uses(statements: &[Value]) -> Value {
     unsigned(
         "secret_use",
@@ -220,7 +232,7 @@ fn flow() -> Value {
     })
 }
 
-/// What an automation asks the vault for. On a new computer the card hears no envelope.
+/// A request for an automation to use a connection, in fleet form when `is_fleet` is true.
 pub fn connection(number: u32, is_fleet: bool) -> Value {
     let mut says = json!({
         "v": "ck-secret-flow-connect-statement/v1", "durations": ["version"], "flow": flow(), "member_id": HERE,
@@ -243,6 +255,7 @@ static PERMISSION: LazyLock<Value> = LazyLock::new(|| {
 });
 
 /// One permission of an automation, made at this time.
+/// Panics if the recorded grant can't be read or its record and payload can't be decoded.
 pub fn permission(number: u32, made: i64) -> Value {
     let grant_id = format!("{number:032x}");
     let payload = with(parts(&PERMISSION["payload_b64url"]), |payload| {
@@ -265,6 +278,7 @@ pub fn permission(number: u32, made: i64) -> Value {
 }
 
 /// The card of an automation with these permissions and requests.
+/// Panics if a statement can't be canonicalized.
 pub fn install(permissions: &[Value], statements: &[Value]) -> Value {
     let mut secrets = permissions.to_vec();
     secrets.extend(items(statements));
@@ -294,6 +308,7 @@ static ACCESS: LazyLock<Value> = LazyLock::new(|| {
 });
 
 /// What a plugin asks for that wants into the vault.
+/// Panics if the recorded request can't be found or decoded.
 pub fn access_request(made: i64) -> Value {
     with(ACCESS.clone(), |says| {
         says["computer"] = json!(HERE);
@@ -304,6 +319,7 @@ pub fn access_request(made: i64) -> Value {
 }
 
 /// The card with this request.
+/// Panics if the request can't be canonicalized.
 pub fn access_card(says: &Value) -> Value {
     let encoded = encode(&canonical(says));
     unsigned(
@@ -312,6 +328,7 @@ pub fn access_card(says: &Value) -> Value {
     )
 }
 
+/// A vault access card issued at [`START`]. Panics if the recorded request can't be read or decoded.
 pub fn access() -> Value {
     access_card(&access_request(START))
 }
@@ -340,6 +357,7 @@ pub fn all_names() -> Names {
 
 impl Phone {
     /// A phone with this card open and read, that may sign for it, long enough for a tap.
+    /// Panics if the card can't be opened for reading or the page doesn't ask about signing.
     pub fn signs(card: &Value) -> Self {
         let mut phone = Self::with(card);
         phone.does(Event::Names(all_names()));
@@ -348,20 +366,25 @@ impl Phone {
         phone
     }
 
+    /// Reports that the test key is ready. Panics if the page doesn't ask about signing.
     pub fn is_ready(&mut self) -> Vec<Action> {
         self.may_sign(SigningHere::Ready(Box::new(signer())))
     }
 
+    /// Reports why the phone can't sign. Panics if the page doesn't ask about signing.
     pub fn cannot(&mut self, why: NotHere) -> Vec<Action> {
         self.may_sign(SigningHere::Not(why))
     }
 
-    /// Says it with a clock of the computer that agrees with the phone's.
+    /// Reports whether the phone can sign, using the phone's clock for the computer's.
+    /// Panics if the page doesn't ask about signing.
     pub fn may_sign(&mut self, here: SigningHere) -> Vec<Action> {
         let clock = Some(self.now.real - self.now.steady);
         self.may_sign_at(here, clock)
     }
 
+    /// Reports whether the phone can sign, with the computer's wall time minus the phone's monotonic clock if known.
+    /// Panics if the page doesn't ask about signing.
     pub fn may_sign_at(&mut self, here: SigningHere, clock: Option<i64>) -> Vec<Action> {
         let about = self.approval.signs_for().expect("it could be signed");
         let second = self.second.clone();
@@ -373,10 +396,12 @@ impl Phone {
         }))
     }
 
+    /// The signed part of the current page. Panics if no signed card is open.
     pub fn signed(&self) -> Signed {
         self.page().signed.expect("a signed card is open")
     }
 
+    /// The yes offered on a signed card. Panics if there's no signed card open or no yes on it.
     pub fn yes(&self) -> Yes {
         let signed = self.signed();
         signed
@@ -385,12 +410,14 @@ impl Phone {
     }
 
     /// The ids of the lengths.
+    /// Panics if no signed card is open.
     pub fn lengths(&self) -> Vec<String> {
         let lengths = self.signed().lengths;
         lengths.into_iter().map(|choice| choice.id).collect()
     }
 
     /// A tap on the yes exactly as the page shows it.
+    /// Panics if the page doesn't offer a signed yes.
     pub fn allows(&mut self) -> Vec<Action> {
         let yes = self.yes();
         let allow = Allow {
@@ -402,6 +429,7 @@ impl Phone {
     }
 
     /// The yes, with a second tap if it takes one.
+    /// Panics if there's no yes, an arming tap emits actions, or no signature is requested.
     pub fn allows_for_sure(&mut self) -> Sign {
         let actions = self.allows();
         let actions = if self.yes().is_armed {
@@ -414,12 +442,14 @@ impl Phone {
         sign_of(&actions).expect("a signature is asked for")
     }
 
+    /// Turns a request on or off by its number. Panics if there's no page or the event emits actions.
     pub fn switches(&mut self, number: u32, on: bool) {
         let version = self.page().version;
         let thing = request_id(number);
         assert_eq!(self.does(Event::Switch { version, thing, on }), []);
     }
 
+    /// Chooses a duration by its id. Panics if there's no page or the event emits actions.
     pub fn chooses(&mut self, length: &str) {
         let version = self.page().version;
         let length = length.to_owned();
@@ -433,6 +463,7 @@ impl Phone {
     }
 
     /// Everything from the tap to the signature.
+    /// Panics if the taps don't lead to one signature request or if submitting it leads to another.
     pub fn allows_and_signs(&mut self) -> Vec<Action> {
         let sign = self.allows_for_sure();
         let actions = self.gives(&sign);
@@ -440,6 +471,7 @@ impl Phone {
         actions
     }
 
+    /// Reports the vault's stage for the card open on the phone. Panics if no page is open.
     pub fn vault_says(&mut self, stage: VaultStage) -> Vec<Action> {
         let id = self.page().id;
         self.does(Event::Vault(VaultNews {
@@ -451,6 +483,7 @@ impl Phone {
     }
 }
 
+/// The first signature request in the actions, if any.
 pub fn sign_of(actions: &[Action]) -> Option<Sign> {
     actions.iter().find_map(|action| match action {
         Action::Sign(sign) => Some((**sign).clone()),
@@ -458,6 +491,7 @@ pub fn sign_of(actions: &[Action]) -> Option<Sign> {
     })
 }
 
+/// The first approval handed to the vault in the actions, if any.
 pub fn handed_of(actions: &[Action]) -> Option<ToTheVault> {
     actions.iter().find_map(|action| match action {
         Action::ToTheVault(yes) => Some((**yes).clone()),

@@ -11,7 +11,7 @@ use phone_signed::{Facts, OnlyNo, OwnName, PublicKey};
 use serde_json::{Map, Value, json};
 
 use crate::choice_support::{
-    FIRST, asks_always, asks_who, behind, grant, question_of, row, said, signature_in, to_anna,
+    FIRST, asks_always, asks_who, behind, grant, grant_id, question_of, row, to_anna,
 };
 use crate::signed_support::{all_names, decode, encode, own_key, recorded, sign_of, signer};
 use crate::support::{
@@ -35,6 +35,33 @@ fn words(phone: &Phone, option: &str) -> Vec<String> {
     let choice = phone.offer(option).signs.and_then(|signs| signs.choice);
     let choice = choice.expect("something stands behind it");
     choice.lines.iter().map(|line| line.text.clone()).collect()
+}
+
+/// The sentences of what the ticks allow.
+fn said(ticks: Option<&TicksAllow>) -> Vec<String> {
+    match ticks {
+        Some(TicksAllow::These(grants)) => (grants.iter())
+            .flat_map(|its| its.lines.iter())
+            .map(|line| line.text.clone())
+            .collect(),
+        other => panic!("not read: {other:?}"),
+    }
+}
+
+/// The signature in an answer with one permission, if it's one of these bytes by the phone's key.
+fn signature_in(params: &Value, number: u64, bytes: &[u8]) -> Value {
+    let [one] = params["grantSignatures"]
+        .as_array()
+        .expect("one")
+        .as_slice()
+    else {
+        panic!("one permission: {params}")
+    };
+    assert_eq!(one["grant_id"], json!(grant_id(number)));
+    let signature = decode(&one["signature_b64url"]);
+    assert!(own_key().fits(bytes, &signature));
+    assert_eq!(params.get("userPresence"), None, "the signature says it");
+    one["signature_b64url"].clone()
 }
 
 // ---- Behind an option ----

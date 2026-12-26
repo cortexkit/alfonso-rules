@@ -1,11 +1,12 @@
 //! The changes of settings in the computer's own words, which stand beside the plan and which nobody signs.
 
 use phone_approval::{ChangeRow, Line, NoYes, Part, State};
+use phone_approval_fakes::sample;
 use phone_signed::Facts;
 use serde_json::{Value, json};
 
 use crate::signed_support::{decode, settings};
-use crate::support::{Phone, SECOND, answer_of, sample, with};
+use crate::support::{Phone, SECOND, answer_of, with};
 
 /// What Connected Devices files, and the card that Approvals would make of it. The frame of the card is made up.
 fn filed() -> (Value, Value) {

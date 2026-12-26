@@ -1,11 +1,12 @@
 //! The check of the person.
 
 use phone_approval::{Action, CardText, Checked, Event, Line, NoCheck, Place, State, Who};
+use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{
     MINUTE, OTHER, Phone, SECOND, START, answer_of, answered, bytes, card, check_of, choosing,
-    dangerous, ended, sample, with,
+    dangerous, ended, with,
 };
 
 const OPEN: State = State::Open { without: None };

@@ -382,7 +382,10 @@ fn local(grant: &Json, entries: &[(Entry, Served)]) -> Result<Local, OnlyNo> {
     }
     let encoded = statement.text().ok_or(OnlyNo::Unreadable(PART))?;
     // The request names one secret. A card with several can't mean them all.
-    let Some([row]) = entries.first().map(|(entry, _)| entry.payload.rows()) else {
+    let Some((entry, _)) = entries.first() else {
+        return Err(OnlyNo::Contradiction(PART));
+    };
+    let [row] = entry.payload.rows() else {
         return Err(OnlyNo::Contradiction(PART));
     };
     let (SignedHolder::Agent { agent_id, .. }, Some(goes_to)) =
@@ -394,6 +397,7 @@ fn local(grant: &Json, entries: &[(Entry, Served)]) -> Result<Local, OnlyNo> {
         agent_id,
         secret: &row.subject().id,
         goes_to,
+        signs_in: entry.payload.requires_sign_in_feature(),
     };
     let (set, request) = vault::read(encoded, &shown)?;
     let offered = set.statements().first().map(|its| its.durations());

@@ -24,7 +24,7 @@
 //! |---|---|---|---|
 //! | `grant` with one permission | `approve` | the digest of the permission's record, which holds the digest of its rows | the record and the rows |
 //! | `grant` with a choice of how long | an hour, until revoked, the same with workers | the same, for the one that's chosen | the same, for all of them |
-//! | | once, for a day | an envelope over the digest of the vault's request | the rows, which have to say the same as the request |
+//! | | once, an hour from the signature, for a day | an envelope over the digest of the vault's request | the rows, which have to say the same as the request |
 //! | `grant` with several permissions | `approve` | a list of the digests of all records | the records and the rows |
 //! | `config_plan`, settings | `approve` | a statement with the plan's digest, revision and round | **the card itself,** see below |
 //! | `flow_install` with permissions | the card's own yes | one permission by itself, or a list of the digests of all records | the records and the rows |
@@ -144,8 +144,10 @@
 //! - **Know which paired computer a vault belongs to.** A statement names it by an id that is made from its public key.
 //! - **Add `clientFeatures` to an answer that goes only to the card** and nothing else. Approvals refuses any other member beside a signed permission,
 //!   `userPresence` too.
-//! - **Show everything in the facts before offering a yes,** and the reach of each choice: "once" and "for a day" don't
-//!   count on the listed computers.
+//! - **Show everything in the facts before offering a yes,** and the reach of each choice. A choice marked
+//!   [`Reach::OnlyVault`] doesn't count on the listed computers.
+//! - **Declare [`SIGNED_CARD_FEATURES`] only once the page shows what they mean.** Show sign-in on each row or request that
+//!   signs in. Distinguish [`Lasts::HourFromNow`] from [`Lasts::Hour`], which already has a fixed end.
 //! - **Sign a choice of an ordinary card only for the very ticks that its rows were read for,** and only when all rows and
 //!   computers were on the screen.
 //! - **Store nothing of it and write nothing of it into a log.**
@@ -233,3 +235,7 @@ pub use sign::{
 pub use statement::VaultCall;
 pub use time::{Clock, Now, TimeState, Timing};
 pub use value::{Compared, Value};
+
+/// Additional features this reader understands for signed cards. Add them to the app's `clientFeatures` only once
+/// the page shows sign-in for each relevant row or request and shows when an hour starts and where it counts.
+pub const SIGNED_CARD_FEATURES: &[&str] = &["secret-hour", "secret-sign-in"];

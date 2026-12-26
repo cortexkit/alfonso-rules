@@ -1,4 +1,4 @@
-//! "Once" and "for a day": the vault's own request behind a card with a choice of how long.
+//! "Once", "for an hour" and "for a day": the vault's own request behind a card with a choice of how long.
 //!
 //! These two don't become a signed permission that travels to every computer. The vault that has filed the card gives them
 //! itself, against an envelope over its request. `cingulate-statements`, the library of the request's owner, reads the
@@ -24,6 +24,7 @@ pub(crate) struct Shown<'a> {
     pub agent_id: &'a str,
     pub secret: &'a str,
     pub goes_to: &'a SecretDestination,
+    pub signs_in: bool,
 }
 
 /// The part of the card that holds the request.
@@ -45,7 +46,8 @@ pub(crate) fn read(
         && asked.agent_id.as_deref() == Some(shown.agent_id)
         && asked.secret.name == shown.secret
         && asked.secret.kind == shown.goes_to.kind.as_str()
-        && written(&asked.destination) == shown.goes_to.r#use;
+        && written(&asked.destination) == shown.goes_to.r#use
+        && asked.sign_in == shown.signs_in;
     if !same {
         return Err(OnlyNo::Contradiction(PART));
     }

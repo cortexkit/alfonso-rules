@@ -29,6 +29,16 @@ phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "
 
 Name one commit for all crates from here.
 
+### Moving to 0.2.0
+
+`phone_signed::Row` and `phone_signed::Use` now have a `signs_in` field. Update any struct literals or exhaustive patterns for these types.
+For each row or request where it is true, show “Sign in with this login” instead of “Use this secret”. Explain that the Fonso never
+sees the password: the computer types it into the sign-in form and presses the sign-in button.
+
+On a signed card, `Lasts::HourFromNow` is an hour from the signature and counts only at the vault; `Lasts::Hour` has a fixed end.
+Once the app displays these facts, add `phone_signed::SIGNED_CARD_FEATURES` to its `clientFeatures` alongside the features it already declares.
+On an older reader, these cards are decline-only; tell the person that the app needs an update.
+
 ## Work on it
 
 `scripts/check.sh` runs what has to be right before a change lands. [CONTRIBUTING.md](CONTRIBUTING.md) has the rest. The licence is [MIT](LICENSE).

@@ -55,6 +55,9 @@ pub struct Request {
 pub struct Use {
     /// What is used, and for what.
     pub wants: Wants,
+    /// A yes to this request also presses the sign-in button. Show "Sign in with this login" instead of "Use this secret".
+    /// The Fonso never sees the password. The computer types it into the sign-in form and presses the sign-in button.
+    pub signs_in: bool,
     /// Who asks.
     pub asks: Asker,
     /// A yes also covers every worker of the Fonso, those of tomorrow included.
@@ -383,6 +386,7 @@ fn says(statement: &Statement, around: &Around<'_>) -> Result<Use, OnlyNo> {
     let lengths = common_lengths(std::slice::from_ref(statement));
     Ok(Use {
         wants,
+        signs_in: matches!(statement.body(), Body::AgentSecret(asked) if asked.sign_in),
         asks: asker(scope, agent_id.as_deref(), around),
         workers: covers_workers(statement),
         vault: around.vault(member_id),

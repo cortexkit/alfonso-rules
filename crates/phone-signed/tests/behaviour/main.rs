@@ -19,6 +19,7 @@ mod requests;
 mod reviews;
 mod same;
 mod second_key;
+mod secret_features;
 mod signatures;
 mod statements;
 mod support;

@@ -625,6 +625,8 @@ fn row(signed: &cingulate_grant::Row, labels: &Labels) -> Option<Row> {
             label: visible(&resource.label),
         }),
         abilities: sets.chain(single).collect(),
+        signs_in: subject.kind == cingulate_grant::SubjectKind::Secret
+            && signed.actions().iter().any(|action| action.id == "sign_in"),
         methods: signed.methods().unwrap_or_default().to_vec(),
     })
 }

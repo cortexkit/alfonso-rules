@@ -707,6 +707,13 @@ fn somebody_elses_request_leaves_only_the_no() {
 fn no_refused_statement_or_card_of_the_owner_can_be_allowed() {
     for case in cases("refusals.json", "statements") {
         let encoded = &case["statement_b64url"];
+        if case["name"] == "a-fleet-statement-for-an-hour" {
+            // Fleet requests can now offer an hour from the signature.
+            let card = signed(&card_of_statement(encoded));
+            assert_eq!(card.only_no(), []);
+            assert_eq!(lengths(&card), [Lasts::Once, Lasts::HourFromNow]);
+            continue;
+        }
         // Beside a good one, so that only this statement can be the reason.
         let good = item(&statement(&with(
             &says("use-v1-api-key"),

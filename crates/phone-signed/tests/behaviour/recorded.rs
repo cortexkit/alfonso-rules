@@ -221,6 +221,7 @@ fn a_card_with_a_choice_says_the_thing_once_and_each_choice_by_itself() {
             },
             resource: None,
             abilities: vec![use_secret()],
+            signs_in: false,
             methods: Vec::new(),
         }],
         computers: vec![Computer {

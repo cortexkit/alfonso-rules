@@ -9,7 +9,7 @@ publish.workspace = true
 
 [dependencies]
 base64 = "0.22"
-cingulate-grant = "0.6.5"
+cingulate-grant = "0.6.6"
 cortexkit-fleet-records = "0.2.5"
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
 serde_json = { workspace = true }

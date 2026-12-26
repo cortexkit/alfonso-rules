@@ -142,6 +142,9 @@ fn no_refused_request_can_be_allowed_and_a_newer_one_says_so() {
         let expected = if case["error"] == "unknown_version" {
             // The person may still answer it on another device.
             OnlyNo::NewerVersion
+        } else if case["name"] == "a-fleet-statement-for-an-hour" {
+            // This statement is now readable, but doesn't offer the day promised by the card.
+            OnlyNo::Contradiction("local_choices")
         } else {
             OnlyNo::Unreadable("local_statement_b64url")
         };

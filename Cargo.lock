@@ -59,9 +59,9 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "cingulate-grant"
-version = "0.6.5"
+version = "0.6.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2258c8480eb4a8e9044cd5f1358424709b502d59f858ebab23f824221de9d2e9"
+checksum = "dbdc3f032c2141205135a730358709b7cbf7997a895c84fe940d9cc8f813c03f"
 dependencies = [
  "aft-secret-rules",
  "cortexkit-fleet-records",
@@ -74,9 +74,9 @@ dependencies = [
 
 [[package]]
 name = "cingulate-statements"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8df60ac437be78207d40bec7b17bc5a663b718ac5414f1852e715c5864b95af8"
+checksum = "5910cc079104bdf8c19b40a5b7491f91c2a1a26abb06196cb609d0d9465cba22"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -496,7 +496,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -510,7 +510,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "base64",
  "cingulate-grant",

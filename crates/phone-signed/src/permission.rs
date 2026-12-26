@@ -24,7 +24,7 @@ pub struct Permission {
     pub replaces: Vec<String>,
     /// The signed frame around it: one, or one for each lasting choice of a card with a choice.
     pub records: Vec<Record>,
-    /// What "once" and "for a day" are about, on a card that offers them.
+    /// What "once", "an hour from the signature" and "for a day" are about, on a card that offers them.
     pub request: Option<VaultRequest>,
 }
 
@@ -54,6 +54,9 @@ pub struct Row {
     pub resource: Option<Resource>,
     /// What may be done, sets of actions first.
     pub abilities: Vec<Ability>,
+    /// A yes to this row also presses the sign-in button. Show "Sign in with this login" instead of "Use this secret".
+    /// The Fonso never sees the password. The computer types it into the sign-in form and presses the sign-in button.
+    pub signs_in: bool,
     /// The HTTP methods an automation may use with a key. Empty where it isn't about that.
     pub methods: Vec<String>,
 }
@@ -213,7 +216,7 @@ pub struct Computer {
     pub needs_id: bool,
 }
 
-/// The vault's request behind "once" and "for a day". All of it is signed.
+/// The vault's request behind "once", "an hour from the signature" and "for a day". All of it is signed.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct VaultRequest {
     /// Its id.

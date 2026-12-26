@@ -1,0 +1,12 @@
+# Input by scalar so the editor cannot normalize two keys into one.
+# W: plain, L: underline, C: visible code for an unsafe sign.
+command|0065 0063 0068 006f 0009 002f 0070 0061 0074 0068|WWWWWWWWWW
+path|002f 0070 0061 0074 0068 0009 006e 0061 006d 0065|WWWWWCWWWW
+path|002f 0074 006d 0070 002f 0430 00e9 1f511|WWWWWLLL
+path|0061 0301 0308 0323|LLLC
+path|002f 0301 03b2 0903|WCLL
+path|0078 034f 202e 2800 e000|WCCCC
+path|0034 20dd|LL
+command|2163 1d167 0020 0041 fe0f|LLWWC
+path|2118 0300 0061 002f|LCWW
+path|0061 0378 0062|WCW

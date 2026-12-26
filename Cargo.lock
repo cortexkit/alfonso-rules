@@ -495,8 +495,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "phone-approval"
+version = "0.3.0"
+dependencies = [
+ "base64",
+ "cingulate-grant",
+ "p256",
+ "phone-signed",
+ "phone-signed-fakes",
+ "serde",
+ "serde_json",
+ "service-answers",
+ "sha2",
+]
+
+[[package]]
 name = "phone-signed"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -510,7 +525,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -688,6 +703,14 @@ dependencies = [
  "serde",
  "serde_core",
  "zmij",
+]
+
+[[package]]
+name = "service-answers"
+version = "0.3.0"
+dependencies = [
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

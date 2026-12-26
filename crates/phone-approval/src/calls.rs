@@ -1,0 +1,163 @@
+//! The calls that go to a computer.
+
+use std::collections::BTreeMap;
+
+use serde_json::{Map, Value, json};
+
+use crate::events::Call;
+use crate::text::Challenge;
+
+/// What this version can show, in the words of the service that keeps the cards.
+///
+/// The same list has to go along with **every** call about approvals: `consent.list_pending` with each of its pages,
+/// `consent.watch_pending`, `consent.get` and `consent.answer`, a no included. The service leaves out what the caller hasn't
+/// declared, and it refuses an answer, also a no, that doesn't declare what the card came under. So with one list everywhere,
+/// each card that came can also be declined.
+///
+/// A feature is added here only when its page is built. From the second group on they are the approvals that are answered with a
+/// signature. **Their yes needs the loop, too:** as long as the caller never says [`Event::Signing`](crate::Event::Signing),
+/// such a card shows its facts, "Preparing" and only the no.
+pub const CLIENT_FEATURES: [&str; 25] = [
+    "option-group",
+    "sandbox-escape-approval",
+    "sandbox-escape-always",
+    "served-time",
+    // Cards with a text to read first. With the second one they say whether that text is complete.
+    "transient-preview",
+    "transient-preview-once",
+    // Choices on an ordinary card that count on several computers. Without the first one Approvals leaves out every option that
+    // asks for a check of the person, so such a choice would be missing, and nobody would see that it is.
+    "option-presence",
+    "option-grant",
+    // Permissions.
+    "grant-card",
+    "grant-card-groups",
+    "grant-card-secrets",
+    "grant-card-alternatives",
+    // Keys for another port than 443 or for an address of digits. The vault takes such a key only when no app of the person lacks this.
+    "secret-rule-port",
+    "grant-card-batch",
+    // Settings.
+    "config-plan",
+    "config-plan-files",
+    // Saved keys, `sudo` and SSH. Without the second one no new computer shows any of them.
+    "secret-use-approval",
+    "secret-use-envelope",
+    // An hour that counts from the yes, and a yes to a saved login that also presses the button on the page.
+    "secret-hour",
+    "secret-sign-in",
+    // Automations that ask for something to sign.
+    "flow-install-grants",
+    "flow-install-entry-statements",
+    "flow-install-fleet-statements",
+    // Programs that want into the vault.
+    "vault-access-approval",
+    // A file that brings the vault back. The card has a page of its own, outside of this crate.
+    "vault-recovery-passkey",
+];
+
+const SERVICE: &str = "cingulate";
+
+pub(crate) fn read(computer: &str, id: &str) -> Call {
+    let params = json!({ "elicitationId": id, "clientFeatures": CLIENT_FEATURES });
+    Call {
+        computer: computer.to_owned(),
+        service: SERVICE,
+        operation: "consent.get",
+        params: params.to_string(),
+    }
+}
+
+/// Opens the text that has to be read before a yes. It changes nothing but which challenge the computer takes from this device.
+pub(crate) fn open_text(computer: &str, id: &str) -> Call {
+    let params = json!({ "elicitationId": id, "clientFeatures": CLIENT_FEATURES });
+    Call {
+        computer: computer.to_owned(),
+        service: SERVICE,
+        operation: "consent.preview_open",
+        params: params.to_string(),
+    }
+}
+
+/// Asks which permissions a yes with these ticks would give. It takes what an answer takes, and stores nothing.
+pub(crate) fn picked_grants(
+    computer: &str,
+    id: &str,
+    selections: &BTreeMap<String, Vec<String>>,
+    digest: &str,
+) -> Call {
+    let params = json!({
+        "elicitationId": id, "picksDigest": digest, "selections": selections,
+        "clientFeatures": CLIENT_FEATURES,
+    });
+    Call {
+        computer: computer.to_owned(),
+        service: SERVICE,
+        operation: "consent.picked_grants",
+        params: params.to_string(),
+    }
+}
+
+/// What an answer says beside the option.
+#[derive(Default)]
+pub(crate) struct Beside {
+    /// What was chosen, and the digest that came with it, exactly as it came. Never for a no: the service refuses that.
+    pub picks: Option<(BTreeMap<String, Vec<String>>, String)>,
+    /// the device has checked the person, and the card asks for that.
+    pub is_verified: bool,
+    /// Whether programs are allowed in the project's other worktrees, too. Only for that yes, and only if the card has some: the
+    /// service refuses it on every other answer, and that yes without it.
+    pub worktrees: Option<bool>,
+    /// The person has read the text that came with this. Only for a yes: the service refuses it on a no.
+    pub challenge: Option<Challenge>,
+    /// The members that a signature adds. Beside one there's never `userPresence`: the signature itself says that it was the
+    /// person.
+    pub signature: Option<Map<String, Value>>,
+    pub sealed: Option<(u64, String, crate::Sealed)>,
+}
+
+pub(crate) fn answer(computer: &str, id: &str, option: &str, beside: Beside) -> Call {
+    let mut params = Map::new();
+    params.insert("elicitationId".into(), id.into());
+    params.insert("choiceId".into(), option.into());
+    params.insert("clientFeatures".into(), json!(CLIENT_FEATURES));
+    if let Some((selections, digest)) = &beside.picks {
+        params.insert("selections".into(), json!(selections));
+        params.insert("picksDigest".into(), digest.as_str().into());
+    }
+    if let Some(worktrees) = beside.worktrees {
+        params.insert("includeWorktrees".into(), worktrees.into());
+    }
+    if let Some(challenge) = beside.challenge {
+        params.insert("previewChallenge".into(), challenge.into_text().into());
+    }
+    if let Some((round, id, sealed)) = beside.sealed {
+        params.insert("expectedRound".into(), round.into());
+        params.insert(
+            "inputs".into(),
+            json!([{"id": id, "enc": sealed.enc, "ciphertext": sealed.ciphertext}]),
+        );
+    }
+    if let Some(signature) = beside.signature {
+        params.extend(signature);
+    } else if beside.is_verified {
+        params.insert("userPresence".into(), "verified".into());
+    }
+    Call {
+        computer: computer.to_owned(),
+        service: SERVICE,
+        operation: "consent.answer",
+        params: Value::Object(params).to_string(),
+    }
+}
+
+/// An answer to a card whose yes is a signature. Its members are finished, and only the features are added.
+pub(crate) fn signed_answer(computer: &str, mut members: Map<String, Value>) -> Call {
+    members.insert("clientFeatures".into(), json!(CLIENT_FEATURES));
+    Call {
+        computer: computer.to_owned(),
+        service: SERVICE,
+        operation: "consent.answer",
+        params: Value::Object(members).to_string(),
+    }
+}

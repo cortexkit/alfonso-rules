@@ -10,9 +10,11 @@
 | Crate | What it decides | Who uses it |
 |---|---|---|
 | [`phone-signed`](crates/phone-signed) | Approvals that a phone answers with a signature: what they say as facts, whether they can be allowed, the exact bytes to sign, and the answer | iPhone, Android |
+| [`phone-approval`](crates/phone-approval) | The page of one approval: what it shows, what can be tapped, when a yes counts, and what goes to the computer. Also the one line that a list shows about it | Android; iPhone next |
+| [`service-answers`](crates/service-answers) | What the answers of several services have in common: JSON kept byte for byte, how a request stands, and a path that can be shown | `phone-approval` |
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 
-More follow, each when a second app takes it: the page of an approval, and the messages that wait until they can be sent.
+More follow, each when a second app takes it. The messages that wait until they can be sent are next.
 
 ## What holds for every crate here
 
@@ -28,6 +30,10 @@ phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "
 ```
 
 Name one commit for all crates from here.
+
+### Moving to 0.3.0
+
+Nothing changed in `phone-signed`. `phone-approval` and `service-answers` are new here.
 
 ### Moving to 0.2.0
 

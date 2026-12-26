@@ -1,0 +1,31 @@
+[package]
+name = "phone-approval"
+description = "The page of one approval: what it shows, what can be tapped and what goes to the computer, without connection, clock, thread or file"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+phone-signed.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+service-answers.workspace = true
+
+# For the tests, which file cards of their own and sign them.
+[dev-dependencies]
+base64 = "0.22"
+# The computer that prepares and takes signed permissions, and the recorded cards.
+phone-signed-fakes.workspace = true
+cingulate-grant = "0.6.6"
+p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
+sha2 = "0.10"
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

@@ -1,0 +1,370 @@
+//! Makes the page out of what the machine knows.
+
+use phone_signed::PermissionLine;
+use service_answers::ApprovalState;
+
+use crate::card::{Card, Effect, QUICK_SESSION};
+use crate::open::{OpenCard, Stage, Why};
+use crate::page::{
+    AtVault, By, CardText, Choosing, End, Ending, Fonso, Kind, Line, Outcome, Page, Place, Settled,
+    Silence, State, Who, Without,
+};
+use crate::programs::{ALWAYS, Programs, ProgramsAre};
+use crate::vault::VaultStage;
+
+impl OpenCard {
+    pub fn page(&self) -> Page {
+        let card = self.held.as_ref().map(|held| &held.card);
+        let terms = card.map(|card| &card.terms);
+        let waits = matches!(
+            self.stage,
+            Stage::Open
+                | Stage::Checking { .. }
+                | Stage::Signing(_)
+                | Stage::GivingWay {
+                    had_buttons: true,
+                    ..
+                }
+                | Stage::Sending {
+                    is_overdue: false,
+                    ..
+                }
+        );
+        let open = card.filter(|card| waits && card.is_pending());
+        let is_signed = card.is_some_and(|card| card.signed.is_some());
+        let programs = card.and_then(|card| self.programs(card));
+        let has_lookalikes = terms
+            .and_then(|terms| terms.what.command.as_ref())
+            .is_some_and(|command| command.marked.has_lookalikes())
+            || programs.as_ref().is_some_and(Programs::has_lookalikes);
+        let who = if is_signed {
+            self.who_asks()
+        } else {
+            card.map(|_| self.who())
+        };
+        Page {
+            id: self.id.clone(),
+            version: self.version,
+            choices: self.choices,
+            state: self.state(),
+            place: self.place(),
+            request_calls_itself: card.and_then(|card| self.claimed_name(card, who.as_ref())),
+            who,
+            what: terms.map(|terms| match self.field_shown() {
+                None => terms.what.clone(),
+                Some(field) => {
+                    let mut what = terms.what.clone();
+                    std::sync::Arc::make_mut(&mut what).field = Some(field);
+                    what
+                }
+            }),
+            end: (self.held.as_ref().filter(|_| open.is_some()))
+                .map_or(End::Never, |held| self.end_of_all(held.end)),
+            continue_until: (self.held.as_ref().filter(|_| open.is_some()))
+                .and_then(|held| held.continue_until),
+            silence: open.map_or(Silence::NotSaid, silence),
+            sections: open.map_or_else(Vec::new, |card| self.choosing(card)),
+            ticks_allow: open.and_then(|_| self.lasting.shown()),
+            text: self.to_read_shown(),
+            programs,
+            has_lookalikes,
+            options: open.map_or_else(Vec::new, |_| self.offers()),
+            only_decline: open
+                .and_then(|card| self.only_decline(card))
+                .filter(|why| !is_signed || *why == crate::OnlyDecline::Input),
+            signed: self.signed_page(open.is_some()),
+            line: if self.is_refused {
+                Some(Line::PhoneNotAccepted)
+            } else {
+                self.line.clone()
+            },
+        }
+    }
+
+    fn claimed_name(&self, card: &Card, who: Option<&Who>) -> Option<CardText> {
+        let (id, label) = if let Some(signed) = &card.signed {
+            let (Who::Fonso(fonso) | Who::Worker { of: fonso, .. }) = who? else {
+                return None;
+            };
+            (fonso.id.as_str(), signed.claimed_fonso.as_deref()?)
+        } else {
+            let label = card.asker.label.as_deref()?;
+            if Some(label) == card.requester_name.as_deref() {
+                return None;
+            }
+            (card.asker.fonso.as_deref()?, label)
+        };
+        let own = self
+            .names
+            .computers
+            .own_fonsos
+            .iter()
+            .find(|known| known.agent_id == id)?;
+        let label = label.trim();
+        let own = own.name.trim();
+        if crate::hidden::is_blank(label)
+            || crate::hidden::is_blank(own)
+            || label == id
+            || label.to_lowercase() == own.to_lowercase()
+        {
+            return None;
+        }
+        Some(CardText(crate::unseen::line(label)))
+    }
+
+    pub fn state(&self) -> State {
+        match &self.stage {
+            Stage::Looking(Why::NotKnown) if self.has_failed => State::NotKnown,
+            Stage::Looking(Why::NotKnown) => State::Unsure,
+            Stage::Looking(_) if self.has_failed => State::Away,
+            Stage::Looking(_) => State::Looking,
+            Stage::Open => State::Open {
+                without: self.without(),
+            },
+            Stage::Checking { option, .. } => State::Checking {
+                option: option.clone(),
+            },
+            Stage::Sending {
+                is_overdue: true, ..
+            } => {
+                if self.has_failed {
+                    State::NotKnown
+                } else {
+                    State::Unsure
+                }
+            }
+            Stage::Sending { option, .. } => State::Sending {
+                option: option.clone(),
+            },
+            Stage::Signing(ceremony) => State::Signing {
+                length: ceremony.choice.id.clone(),
+            },
+            Stage::GivingWay {
+                had_buttons: true, ..
+            } => State::GivesWay,
+            Stage::GivingWay { .. } => State::Looking,
+            Stage::AtTheVault(stage) => self.at_the_vault(stage),
+            Stage::HasItsOwnPage => State::HasItsOwnPage,
+            Stage::Over => State::Over,
+            Stage::Unreadable => State::Unreadable,
+            Stage::Gone(why, _) => State::Gone(*why),
+            Stage::Settled => match &self.held {
+                Some(held) => State::Settled(self.settled(&held.card)),
+                None => State::Unreadable,
+            },
+        }
+    }
+
+    fn at_the_vault(&self, stage: &VaultStage) -> State {
+        State::AtTheVault(match stage {
+            VaultStage::Asking => AtVault::Asking,
+            VaultStage::Unsure => AtVault::Unsure,
+            VaultStage::Telling => AtVault::Telling,
+            VaultStage::Allowed { heard: false, .. } => AtVault::NotHeard,
+            VaultStage::Allowed { heard: true, .. } => {
+                let card = self.held.as_ref().map(|held| &held.card);
+                return State::Settled(Settled {
+                    how: Ending::Allowed(None),
+                    by: By::ThisPhone,
+                    at: card.and_then(|card| card.answer.at),
+                    lasting: Vec::new(),
+                    outcome: card.filter(|card| card.was_allowed()).and_then(outcome),
+                    replaced_by: None,
+                });
+            }
+            // The other ends lead to another state at once.
+            _ => AtVault::MayBeAllowed,
+        })
+    }
+
+    fn without(&self) -> Option<Without> {
+        let held = self.held.as_ref()?;
+        if !self.offers().is_empty() || self.offers_a_yes() {
+            return None;
+        }
+        let terms = &held.card.terms;
+        let is_ordinary = held.card.signed.is_none();
+        Some(
+            if is_ordinary && terms.only_decline.is_none() && terms.options.is_empty() {
+                Without::OnlyInforms
+            } else {
+                Without::Elsewhere
+            },
+        )
+    }
+
+    fn choosing(&self, card: &Card) -> Vec<Choosing> {
+        (card.terms.sections.iter())
+            .map(|section| Choosing {
+                section: section.clone(),
+                chosen: self.chosen.of(section),
+                fits: self.chosen.fits(section),
+            })
+            .collect()
+    }
+
+    /// The programs that can be allowed for good, or were.
+    fn programs(&self, card: &Card) -> Option<Programs> {
+        let always = card.terms.always.as_ref()?;
+        let option = card
+            .option(ALWAYS)
+            .filter(|option| option.effect == Effect::Grant)?;
+        if !card.is_pending() {
+            let was_it = card.was_allowed() && card.answer.choice.as_deref() == Some(&option.id);
+            return was_it.then(|| always.shown(ProgramsAre::Allowed, card.answer.with_worktrees));
+        }
+        if self.only_decline(card).is_some() {
+            // Nothing on this card can be allowed, and the page says why.
+            return None;
+        }
+        let are = always.why_not().unwrap_or(ProgramsAre::Offered);
+        Some(always.shown(are, self.has_worktrees))
+    }
+
+    pub fn place(&self) -> Place {
+        let name = self.names.computer.clone();
+        match &self.held {
+            Some(held) if held.card.terms.every_computer => Place::EveryComputer { asked_on: name },
+            _ => Place::On(name),
+        }
+    }
+
+    /// The question that the check of the person asks. For a command the prompt is a warning and the title is the question.
+    pub fn question(&self) -> Option<CardText> {
+        let what = &self.held.as_ref()?.card.terms.what;
+        match what.kind {
+            Kind::SandboxEscape => what.title.clone().or_else(|| what.prompt.clone()),
+            _ => what.prompt.clone(),
+        }
+    }
+
+    pub fn who(&self) -> Who {
+        let Some(held) = &self.held else {
+            return Who::NotNamed;
+        };
+        who(
+            &held.card.asker,
+            held.card.author.as_ref(),
+            held.card.requester_name.as_ref(),
+            &self.names,
+        )
+    }
+
+    fn settled(&self, card: &Card) -> Settled {
+        let by = self.ended_by(card);
+        let how = match card.state {
+            ApprovalState::Answered => answered_with(card),
+            ApprovalState::Expired => Ending::Expired,
+            // A Fonso that has passed a request on can still decline it. For the person it's over either way.
+            _ if by == By::Fonso => Ending::Declined(None),
+            _ if card.answer.access_was_added => Ending::AccessAdded,
+            _ => Ending::Withdrawn,
+        };
+        let has_outcome = matches!(how, Ending::Allowed(_) | Ending::Unclear(_));
+        Settled {
+            how,
+            by,
+            at: card.answer.at,
+            lasting: allowed_for_good(card),
+            outcome: outcome(card).filter(|_| has_outcome),
+            replaced_by: self.replaced_by(card),
+        }
+    }
+}
+
+pub(crate) fn who(
+    asker: &crate::card::Asker,
+    author: Option<&String>,
+    program: Option<&String>,
+    names: &crate::Names,
+) -> Who {
+    // The author stands there only by its name. Without one, the program that has filed the card says more.
+    let author = author.filter(|id| {
+        names
+            .computers
+            .own_fonsos
+            .iter()
+            .any(|known| &known.agent_id == *id)
+    });
+    let Some(id) = asker.fonso.as_ref().or(author) else {
+        if let Some(who) = asker.label.as_deref().and_then(quick_session) {
+            return who;
+        }
+        return program.map_or(Who::NotNamed, |name| Who::Program(CardText(name.clone())));
+    };
+    // A computer that doesn't know the name puts the id there, or the name of the program that has filed the card.
+    let label = asker
+        .label
+        .as_ref()
+        .filter(|label| *label != id && Some(*label) != program);
+    let fonso = Fonso::from(&names.computers.fonso(id, label.map(String::as_str)));
+    if asker.by_worker {
+        Who::Worker {
+            of: fonso,
+            title: asker.worker_title.clone().map(CardText),
+        }
+    } else {
+        Who::Fonso(fonso)
+    }
+}
+
+/// What the computer says about what became of it.
+fn outcome(card: &Card) -> Option<Outcome> {
+    Some(match card.answer.execution.as_deref()? {
+        "executed" => Outcome::Done,
+        "approved_not_executed" => Outcome::NotDone(card.answer.execution_reason.clone()),
+        "outcome_unknown" => Outcome::NotKnown,
+        other => Outcome::Other(other.to_owned()),
+    })
+}
+
+/// The sentences of the permission behind the option that it was allowed with.
+fn allowed_for_good(card: &Card) -> Vec<PermissionLine> {
+    let choice = card.answer.choice.as_deref().filter(|_| card.was_allowed());
+    let option = choice.and_then(|choice| card.option(choice));
+    match option.and_then(|option| option.grant.as_ref()) {
+        Some(Ok(grant)) => grant.lines().to_vec(),
+        _ => Vec::new(),
+    }
+}
+
+/// Only an option that the card itself has, and that says that it allows, is shown as allowed.
+fn answered_with(card: &Card) -> Ending {
+    let choice = card.answer.choice.as_deref();
+    let option = choice.and_then(|choice| card.option(choice));
+    // Nobody has signed the words of a signed card's options.
+    let label = option.filter(|option| card.signed.is_none() && option.grant.is_none());
+    let label = label.map(|option| CardText(option.label.clone()));
+    match card.answered_with() {
+        Some(Effect::Grant) => Ending::Allowed(label),
+        Some(Effect::Decline) => Ending::Declined(label),
+        Some(Effect::Unknown) | None => Ending::Unclear(label),
+    }
+}
+
+fn silence(card: &Card) -> Silence {
+    if card.signed.is_some() {
+        // These words aren't signed either.
+        return Silence::NotSaid;
+    }
+    if let Some(words) = &card.no_answer {
+        return Silence::Words(CardText(words.clone()));
+    }
+    let default = (card.default.as_deref()).and_then(|id| card.option(id));
+    match default {
+        Some(option) if option.effect == Effect::Decline => {
+            Silence::Option(CardText(option.label.clone()))
+        }
+        _ => Silence::NotSaid,
+    }
+}
+
+/// Without a Fonso, the label is often the raw id of a program, and nobody should read that. Only the one of a quick session is
+/// for people. Nothing else on the card says that it is one.
+fn quick_session(label: &str) -> Option<Who> {
+    let rest = label.strip_prefix(QUICK_SESSION)?;
+    let project = rest.strip_prefix(" in project ").map(str::to_owned);
+    (rest.is_empty() || project.is_some()).then(|| Who::QuickSession {
+        project: project.map(CardText),
+    })
+}

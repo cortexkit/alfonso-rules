@@ -1,0 +1,63 @@
+# Recorded cards and answers of approvals
+
+Unchanged copies from the repository `cingulate`, commit `13927a07665636aa395f598e7d5a974b0819276d`, folder
+`test-vectors/`. There they are made by the real service in its own tests. Each folder here has the name that it has there,
+where a README says what each file is about. All names, texts, ids and devices in them are invented.
+
+`served-time-v1` is younger: the tag of the same name, commit `95b9306043446f6e6d8b9bfdc506a751d4c3e541`.
+
+`sandbox-escape-v1`, `sandbox-escape-worker-title-v1`, `phone-ordinary-cards-v1`, `session-cards-v1`, `card-check-setting-v1` and
+`windows-paths-v1` are from commit `b31c671bd0c12deacd62fa3a83b76c9af66b5b0d`, where the tags `sandbox-escape-v1.3`,
+`phone-ordinary-cards-v1.3`, `session-cards-v1.2`, `card-check-setting-v1.2` and `windows-paths-v1.1` are. Since then each card about a
+command says whether it needs the person's check. Only the files that a phone has to do with are here.
+`sandbox-escape-v1/partly-read.json` is younger, from `sandbox-escape-v1.4` **before its tag**: a command of which something couldn't be
+read.
+
+`consent-sign-in-v1` is younger, too: the tag of the same name, commit `7b2da66d`. It has a README and checksums of its own.
+
+`consent-sign-in-v2` is the tag of the same name; its `SHA256SUMS` begins with `db4a45cf`. It has a README and checksums of its own.
+
+`consent-sign-in-asked-by-v1` is the tag of the same name; its `SHA256SUMS` begins with `efb16704`. It has a README and checksums of its own.
+
+`config-plan-waiting-v1` and `config-plan-texts-v1` are the tags of the same names; their
+`SHA256SUMS` begin with `02e24e0c` and `852f2c0b`. Each has a README and checksums of its own, which also name files that no phone has to do with and that
+are missing here.
+
+`config-field-texts` is from Connected Devices (Callosum), given out on 24 December 2026, before that repository had a tag for it: what it
+files for 19 changes of settings, with their words and directions. **It has no served card, so the frame around it is made up:**
+`tests/behaviour/in_words.rs` makes one with the rows unchanged. Cards as Approvals serves them are in `config-plan-texts-v1`.
+
+`transient-preview-v1` and `transient-preview-once-v1` are cards with a text to read first: folders of the same names, commit
+`b3e9f7e8235029f65e35257417ad33c3a9e3658d`. Only the files that a phone has to do with are here.
+
+`plugin-cards` is from Service Connections (Plexus), for its release of 24 December 2026: what it files for calls of a plugin's
+tool. They are filings, so a test makes the card that a phone reads out of them. It has a README and checksums of its own.
+
+`basal-flow-install-cards-v1.10` is from Automations (Basal), the tag of the same name, commit `b6bad26b098c72537fa9af06d2e9c49e598b66ab`:
+what it files for the installation of an automation. A test takes the automation's author out of it.
+
+`flow-card-structure-v1` and `basal-flow-install-cards-served-v1.2` are the tags of the same names: automations as Approvals serves them, with what
+they can do, what a new version changes, and what is odd about them.
+
+These are the names of the published recording sets:
+
+| Corpus | Service |
+|---|---|
+| `bot-grants-served-v1` | Approvals, `ck-cingulate` 0.48.0 or later |
+| `budget-card-wait-v1` | Spending Tracker, `budget-card-wait-v1` |
+| `config-plan-local-v1.1` | Approvals, `config-plan-local-v1.1` |
+| `consent-requester-astrocyte-card-wait-v1` | Approvals and Search, `consent-requester-astrocyte-card-wait-v1` |
+| `consent-requester-engram-v1` | Approvals and Knowledge, `consent-requester-engram-v1` |
+| `consent-requester-prefrontal-v1` | Approvals and Fonsos, `consent-requester-prefrontal-v1` |
+| `consent-session-ended-v1` | Approvals, `consent-session-ended-v1` |
+| `gmail-send-card-served-v2` | Approvals and Service Connections, `gmail-send-card-served-v2` |
+| `permissions-credential-grants-vectors-v1` | Approvals, `permissions-credential-grants-vectors-v1` |
+| `phone-reader-carried-cards-v1` | Chat Views, `phone-reader-carried-cards-v1` |
+| `vault-app-approval-vectors-v2.1` | Credential Vault, `vault-app-approval-vectors-v2.1` |
+| `local-secret-cards-served-v1.3` | Approvals and Code Tools, `local-secret-cards-served-v1.3` |
+| `sealed-text-v1.2` | Approvals, `ck-cingulate` 0.23.1 |
+
+Only the files that the tests read are here. `SHA256SUMS` has their checksums: `shasum -a 256 -c SHA256SUMS` in this folder.
+
+When the service records new ones, copy the files anew and make `SHA256SUMS` anew. `tests/behaviour/recorded.rs` has the
+page of each important card as a whole, and looks at every card in this folder for texts that got lost.

@@ -1,0 +1,25 @@
+[package]
+name = "link-words"
+description = "Whether a link's words name a site other than the one its web address leads to"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+url = { version = "=2.5.9", default-features = false }
+
+[dev-dependencies]
+# Exact version so differential tests compare our table with a psl release
+# built from the same Public Suffix List (public_suffix_list.dat names its
+# version and commit).
+psl = "=2.1.284"
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

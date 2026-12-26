@@ -864,6 +864,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "tick-list"
+version = "0.4.0"
+
+[[package]]
 name = "tinystr"
 version = "0.8.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"

@@ -1,0 +1,16 @@
+[package]
+name = "tick-list"
+description = "What a tap does in a list of things to tick, also where a thing lies inside another"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

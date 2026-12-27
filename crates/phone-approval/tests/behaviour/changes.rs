@@ -310,6 +310,47 @@ fn a_reading_from_before_the_card_left_the_list() {
     assert_eq!(ending(&phone), (Ending::Withdrawn, By::Nobody));
 }
 
+/// An app can read the card itself once an answer is lost, and hands that reading in as the answer's end. Meanwhile a list came without
+/// the card, and the reading was asked for before it.
+#[test]
+fn a_lost_answer_with_a_reading_from_before_the_card_left_the_list() {
+    let lost = |asked_after_the_list: bool| {
+        let mut phone = Phone::new();
+        phone.lists(&[card()]);
+        phone.opens(Some(&card()), "el_1");
+        phone.reads(&card());
+        phone.waits(SECOND);
+        let actions = phone.taps("deny");
+        let (number, _) = crate::support::answer_of(&actions).unwrap();
+        phone.waits(SECOND);
+        let before = phone.now.steady;
+        phone.waits(SECOND);
+        phone.lists(&[]);
+        phone.waits(SECOND);
+        let now = phone.now.steady;
+        let came = Came {
+            age: Age {
+                asked: if asked_after_the_list { now } else { before },
+                clock_ahead: None,
+            },
+            ..phone.came(&card())
+        };
+        phone.does(Event::Answered(
+            number,
+            phone_approval::Answered::NotKnown(Some(came)),
+        ));
+        phone
+    };
+    let mut phone = lost(false);
+    assert_eq!(phone.state(), State::Unsure);
+    assert_eq!(phone.taps("deny"), []);
+    phone.reads(&ended(&card(), "withdrawn"));
+    assert_eq!(ending(&phone), (Ending::Withdrawn, By::Nobody));
+
+    // One that was asked for later is newer than the list.
+    assert_eq!(lost(true).state(), OPEN);
+}
+
 #[test]
 fn a_card_that_comes_back_to_the_person() {
     let mut phone = Phone::with(&card());

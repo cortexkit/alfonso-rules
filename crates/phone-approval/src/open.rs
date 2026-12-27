@@ -243,8 +243,8 @@ pub(crate) struct OpenCard {
     /// The card in the last list, byte for byte. The list is told anew whenever *any* card has changed, and an old row in it
     /// is no news.
     listed: Option<String>,
-    /// The last list was without the card.
-    is_missing: bool,
+    /// When the first list without the card was asked for. A list with it begins anew.
+    missing_since: Option<Millis>,
     siblings: Vec<Sibling>,
     newer: NewerCards,
     /// The newer card because of which an answered one was read once more.
@@ -316,7 +316,7 @@ impl OpenCard {
             change_line: None,
             disproved: None,
             listed: None,
-            is_missing: false,
+            missing_since: None,
             siblings: Vec::new(),
             newer: NewerCards::default(),
             read_because_of: None,
@@ -1145,6 +1145,13 @@ impl OpenCard {
                 match card.and_then(|came| Some((self.read(&came.card)?, came.age))) {
                     // A copy from before the round that was answered says nothing of the answer.
                     Some((card, _)) if card.round < sent.round => self.doubt(sent, turn),
+                    // It was asked for before a list came without the card. That the card still waits, it can't say any more.
+                    Some((card, age))
+                        if card.is_pending()
+                            && (self.missing_since).is_some_and(|since| age.asked < since) =>
+                    {
+                        self.doubt(sent, turn);
+                    }
                     Some((card, age)) => {
                         self.hold(card, age, turn);
                         self.reopen(sent, Line::NotAnswered, turn);
@@ -1365,7 +1372,7 @@ impl OpenCard {
             }
         }
         if let Some(raw) = row {
-            self.is_missing = false;
+            self.missing_since = None;
             if self.listed.as_deref() != Some(raw.get()) {
                 self.listed = Some(raw.get().to_owned());
                 let came = Came {
@@ -1382,13 +1389,15 @@ impl OpenCard {
         // A reading that is on its way began before this list. That the card still waits, it can't say any more. Only the first list
         // without the card counts here: with a slow connection, no reading would ever be new enough otherwise.
         if is_news
-            && !self.is_missing
+            && self.missing_since.is_none()
             && self.reading.is_some()
             && matches!(self.stage, Stage::Looking(_))
         {
             self.want(turn);
         }
-        self.is_missing |= is_news;
+        if is_news {
+            self.missing_since.get_or_insert(listed.age.asked);
+        }
         if is_news && matches!(self.stage, Stage::Sending { .. } | Stage::AtTheVault(_)) {
             self.is_spoiled = true;
         }

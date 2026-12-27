@@ -32,7 +32,7 @@ job_store_missing
         help: Au prochain démarrage, « Compilations à distance » mettra les autres fichiers dans un dossier à part et commencera un nouvel historique. Les compilations précédentes n’y figureront pas.
 
 job_store_newer
-    all: L’historique des compilations a été écrit par une version plus récente de « Compilations à distance ». Cette version ne peut pas l’ouvrir.
+    all: L’historique des compilations a été écrit par une version plus récente de « Compilations à distance ». La version en cours d’utilisation ne peut pas l’ouvrir.
         help: Mettez « Compilations à distance » à jour.
 
 job_store_not_created

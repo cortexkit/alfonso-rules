@@ -1,30 +1,30 @@
-part_busy = « { $module } » est occupé à autre chose en ce moment.
+part_busy = La fonction « { $module } » est occupée à autre chose en ce moment.
     .help = Réessayez dans un instant.
 part_coming_back = Les données de « { $module } » sont en cours de restauration depuis une sauvegarde. Cela peut prendre des heures.
     .help = « { $module } » redémarrera ensuite. Réessayez à ce moment-là.
 part_needs_update = « { $module } » a besoin d’une autre partie de { -cortexkit }, qui manque ou qui est trop ancienne.
     .help = Vérifiez s’il y a des mises à jour et si tout est installé.
 part_not_installed = { $computer ->
-        [here] « { $module } » n’est pas installé sur cet ordinateur.
-        [unnamed] « { $module } » n’est pas installé sur l’ordinateur.
-       *[other] « { $module } » n’est pas installé sur { $computer }.
+        [here] La fonction « { $module } » n’est pas installée sur cet ordinateur.
+        [unnamed] La fonction « { $module } » n’est pas installée sur l’ordinateur.
+       *[other] La fonction « { $module } » n’est pas installée sur { $computer }.
     }
-    .help = Installez-le si vous voulez l’utiliser.
+    .help = Installez-la si vous voulez l’utiliser.
 part_settings_unreadable = { -cortexkit } n’arrive pas à lire les réglages que vous avez approuvés, donc « { $module } » ne peut pas démarrer.
     .help = Approuvez à nouveau les réglages, ou laissez { -cortexkit } se vérifier lui-même.
 part_starting = « { $module } » est encore en train de démarrer.
     .help = Réessayez dans un instant.
-part_stopped = « { $module } » n’est pas lancé.
-    .help = Relancez-le. S’il s’arrête à nouveau, laissez { -cortexkit } se vérifier lui-même.
-part_switched_off = « { $module } » est désactivé.
-    .help = Activez-le si vous voulez l’utiliser.
+part_stopped = La fonction « { $module } » est à l’arrêt.
+    .help = Démarrez-la. Si elle s’arrête à nouveau, laissez { -cortexkit } se vérifier lui-même.
+part_switched_off = La fonction « { $module } » est désactivée.
+    .help = Activez-la si vous voulez l’utiliser.
 part_waits_for_settings = « { $module } » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
     .help = Regardez les modifications qui attendent votre approbation.
 update_cut_off = La dernière mise à jour s’est terminée sans indiquer son résultat.
     .help = Relancez la mise à jour. Elle terminera ce qui reste à faire ou l’annulera.
 verify_another_open = Une question « Confirmez que c’est vous » posée plus tôt attend encore une réponse.
     .help = Répondez à cette question ou fermez-la, puis réessayez.
-verify_declined = La réponse à « Confirmez que c’est vous » a été non.
+verify_declined = La réponse à « Confirmez que c’est vous » a été négative.
 verify_failed = { -cortexkit } n’a pas pu vérifier que c’est vous.
     .help = Réessayez. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 verify_needs_setup = { $computer ->
@@ -60,9 +60,9 @@ verify_only_in_app = Cela ne peut pas être confirmé depuis un terminal.
     .help = Faites-le dans Alfonso.
 verify_timed_out = Personne n’a répondu à temps à « Confirmez que c’est vous ».
     .help = Réessayez et répondez à la question.
-verify_wait_a_moment = La réponse à « Confirmez que c’est vous » a été non plusieurs fois, donc la prochaine question doit attendre.
+verify_wait_a_moment = Plusieurs réponses à « Confirmez que c’est vous » ont été négatives. Il faut donc attendre avant d’afficher une nouvelle question.
     .help = Réessayez dans { LEFT($until) }.
-verify_withdrawn = « Confirmez que c’est vous » s’est fermé avant qu’une réponse soit prise en compte.
+verify_withdrawn = La fenêtre « Confirmez que c’est vous » a été fermée avant qu’une réponse soit prise en compte.
     .help = Réessayez si vous le voulez toujours.
 verify_wrong_password = Le mot de passe n’a pas été confirmé.
     .help = Réessayez avec le mot de passe qui vous sert à ouvrir votre session sur l’ordinateur.
@@ -173,7 +173,25 @@ ask_change_level = { $from ->
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_control_parts = autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de { -cortexkit }. { $who ->
+ask_control_parts = autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de { -cortexkit }. { $who ->
+        [alfonso] Demandé par Alfonso
+        [unknown] Programme inconnu !
+       *[program] { $program ->
+            [missing] Programme inconnu !
+           *[other] Programme : « { $program } »
+        }
+    }
+    .alone = Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de { -cortexkit } ? { $who ->
+        [alfonso] Demandé par Alfonso.
+        [unknown] Programme inconnu !
+       *[program] { $program ->
+            [missing] Programme inconnu !
+           *[other] Programme : « { $program } ».
+        }
+    }
+ask_delete_account = supprimer votre compte { -cortexkit }. Une fois commencée, la suppression ne peut plus être annulée
+    .alone = Supprimer votre compte { -cortexkit } ? Une fois commencée, la suppression ne peut plus être annulée.
+ask_keep_level = garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. { $who ->
         [alfonso] Demandé par Alfonso
         [unknown] Attention : programme inconnu
        *[program] { $program ->
@@ -181,29 +199,11 @@ ask_control_parts = autoriser 30 min au plus : arrêter, (re)démarrer, remplac
            *[other] Demandé par le programme « { $program } »
         }
     }
-    .alone = Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de { -cortexkit } ? { $who ->
+    .alone = Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. { $who ->
         [alfonso] Demandé par Alfonso.
         [unknown] Attention : programme inconnu.
        *[program] { $program ->
             [missing] Attention : programme inconnu.
-           *[other] Demandé par le programme « { $program } ».
-        }
-    }
-ask_delete_account = supprimer votre compte { -cortexkit }. Une fois commencée, la suppression ne peut plus être annulée
-    .alone = Supprimer votre compte { -cortexkit } ? Une fois commencée, la suppression ne peut plus être annulée.
-ask_keep_level = garder ce niveau de sécurité après les mises à jour. Rien ne change. { $who ->
-        [alfonso] Demandé par Alfonso
-        [unknown] Attention : un programme inconnu le demande
-       *[program] { $program ->
-            [missing] Attention : un programme inconnu le demande
-           *[other] Demandé par le programme « { $program } »
-        }
-    }
-    .alone = Garder ce niveau de sécurité après les mises à jour ? Rien ne change. { $who ->
-        [alfonso] Demandé par Alfonso.
-        [unknown] Attention : un programme inconnu le demande.
-       *[program] { $program ->
-            [missing] Attention : un programme inconnu le demande.
            *[other] Demandé par le programme « { $program } ».
         }
     }
@@ -223,20 +223,20 @@ ask_prepare_update = préparer une mise à jour du service { -cortexkit }, véri
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_protection_off = désactiver la protection des réglages de { -cortexkit }. Tout programme pourra les modifier. { $who ->
+ask_protection_off = ne plus protéger les réglages { -cortexkit }. Tout programme que vous lancez pourra les modifier. { $who ->
         [alfonso] Demandé par Alfonso
-        [unknown] Attention : programme inconnu
+        [unknown] Programme inconnu !
        *[program] { $program ->
-            [missing] Attention : programme inconnu
-           *[other] Demandé par le programme « { $program } »
+            [missing] Programme inconnu !
+           *[other] Programme : « { $program } »
         }
     }
-    .alone = Désactiver la protection des réglages de { -cortexkit } ? Tout programme pourra les modifier. { $who ->
+    .alone = Ne plus protéger les réglages { -cortexkit } ? Tout programme que vous lancez pourra les modifier. { $who ->
         [alfonso] Demandé par Alfonso.
-        [unknown] Attention : programme inconnu.
+        [unknown] Programme inconnu !
        *[program] { $program ->
-            [missing] Attention : programme inconnu.
-           *[other] Demandé par le programme « { $program } ».
+            [missing] Programme inconnu !
+           *[other] Programme : « { $program } ».
         }
     }
 ask_protection_on = activer la protection des réglages. Tout changement attendra votre accord. { $who ->

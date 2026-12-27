@@ -51,8 +51,8 @@ backup_list_old
         help: Redémarrez « Appareils connectés ».
 
 bus_unreachable
-    all: « Appareils connectés » n’arrive plus à joindre le Bus de messages depuis 1:30. Pendant ce temps, les autres parties de CortexKit n’apprennent pas quels appareils vous avez retirés.
-        help: Vérifiez que le Bus de messages est en marche.
+    all: « Appareils connectés » n’arrive plus à joindre « Bus de messages » depuis 1:30. Pendant ce temps, les autres parties de CortexKit n’apprennent pas quels appareils vous avez retirés.
+        help: Vérifiez que « Bus de messages » est en marche.
 
 changes_full
     all: Un appareil associé ne peut rien modifier sur cet ordinateur, car trop de ses modifications précédentes ne sont pas encore confirmées.
@@ -132,14 +132,14 @@ computer_removed
         command: ck account login --pair
 
 computer_replaced
-    all: Un autre de vos ordinateurs a remplacé celui-ci le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
-        help: Vous pouvez aussi garder cet ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+    all: Un autre de vos ordinateurs a remplacé celui-ci le 15/01/2027. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
+        help: Vous pouvez aussi garder cet ordinateur comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
         command: ck callosum keep-as-new
-    on studio: Un autre de vos ordinateurs a remplacé studio le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
-        help: Vous pouvez aussi garder studio comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+    on studio: Un autre de vos ordinateurs a remplacé studio le 15/01/2027. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
+        help: Vous pouvez aussi garder studio comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
         command: ck callosum keep-as-new
-    on one without a name: Un autre de vos ordinateurs a remplacé l’ordinateur le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
-        help: Vous pouvez aussi garder l’ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+    on one without a name: Un autre de vos ordinateurs a remplacé l’ordinateur le 15/01/2027. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
+        help: Vous pouvez aussi garder l’ordinateur comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
         command: ck callosum keep-as-new
 
 computer_restarting
@@ -213,11 +213,11 @@ history_not_kept
         command: ck doctor
 
 identity_in_two_places
-    all: Un autre ordinateur utilise la même identité CortexKit que celui-ci. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+    all: Un autre ordinateur utilise la même identité CortexKit que celui-ci. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
         help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
-    on studio: Un autre ordinateur utilise la même identité CortexKit que studio. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+    on studio: Un autre ordinateur utilise la même identité CortexKit que studio. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
         help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
-    on one without a name: Un autre ordinateur utilise la même identité CortexKit que l’ordinateur. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+    on one without a name: Un autre ordinateur utilise la même identité CortexKit que l’ordinateur. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
         help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
 
 identity_missing
@@ -237,7 +237,7 @@ identity_of_another_computer
         help: Remettez en place les données du coffre qui appartiennent à l’ordinateur.
 
 identity_waiting
-    all: « Appareils connectés » attend le Coffre d’identifiants. Tant qu’il ne répond pas, aucun appareil ne peut se connecter.
+    all: « Appareils connectés » attend « Coffre d’identifiants ». Tant que le coffre ne répond pas, aucun appareil ne peut se connecter.
 
 internal_fault
     all: Une erreur s’est produite dans « Appareils connectés ».
@@ -499,21 +499,23 @@ sign_in_needed
         command: ck account login --pair
 
 some_devices_cannot_connect
-    all: 2 des 2 appareils associés ne peuvent pas se connecter.
+    all: Appareils associés qui ne peuvent pas se connecter : 2. Nombre total d’appareils associés : 2.
         help: Regardez les appareils pour voir la raison de chacun.
-    count 0: Un des 2 appareils associés ne peut pas se connecter.
+    count 0: Certains appareils associés ne peuvent pas se connecter. Nombre total d’appareils associés : 2.
         help: Regardez les appareils pour voir la raison de chacun.
-    count 5: 5 des 2 appareils associés ne peuvent pas se connecter.
+    count 1: Un appareil associé ne peut pas se connecter. Nombre total d’appareils associés : 2.
         help: Regardez les appareils pour voir la raison de chacun.
-    count 1000000: 1000000 des 2 appareils associés ne peuvent pas se connecter.
+    count 5: Appareils associés qui ne peuvent pas se connecter : 5. Nombre total d’appareils associés : 2.
         help: Regardez les appareils pour voir la raison de chacun.
-    total 0: 2 des 0 appareils associés ne peuvent pas se connecter.
+    count 1000000: Appareils associés qui ne peuvent pas se connecter : 1000000. Nombre total d’appareils associés : 2.
         help: Regardez les appareils pour voir la raison de chacun.
-    total 1: 2 des 1 appareils associés ne peuvent pas se connecter.
+    total 0: Appareils associés qui ne peuvent pas se connecter : 2. Le nombre total d’appareils associés n’est pas connu.
         help: Regardez les appareils pour voir la raison de chacun.
-    total 5: 2 des 5 appareils associés ne peuvent pas se connecter.
+    total 1: Appareils associés qui ne peuvent pas se connecter : 2. Nombre total d’appareils associés : 1.
         help: Regardez les appareils pour voir la raison de chacun.
-    total 1000000: 2 des 1000000 appareils associés ne peuvent pas se connecter.
+    total 5: Appareils associés qui ne peuvent pas se connecter : 2. Nombre total d’appareils associés : 5.
+        help: Regardez les appareils pour voir la raison de chacun.
+    total 1000000: Appareils associés qui ne peuvent pas se connecter : 2. Nombre total d’appareils associés : 1000000.
         help: Regardez les appareils pour voir la raison de chacun.
 
 still_starting
@@ -562,7 +564,9 @@ too_much_at_once
 unpaired_again
     all: Une ancienne liste d’appareils a été remise en place. 2 appareils que vous aviez dissociés ont donc été dissociés à nouveau.
         help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
-    count 0: Une ancienne liste d’appareils a été remise en place. Un appareil que vous aviez dissocié a donc été dissocié à nouveau.
+    count 0: Une ancienne liste d’appareils a été remise en place. Des appareils que vous aviez dissociés ont donc été dissociés à nouveau.
+        help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
+    count 1: Une ancienne liste d’appareils a été remise en place. Un appareil que vous aviez dissocié a donc été dissocié à nouveau.
         help: Si vous voulez l’utiliser, associez-le à nouveau.
     count 5: Une ancienne liste d’appareils a été remise en place. 5 appareils que vous aviez dissociés ont donc été dissociés à nouveau.
         help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
@@ -578,8 +582,8 @@ unpaired_record_damaged
         help: Envoyez un rapport de diagnostic pour qu’il puisse être réparé.
 
 vault_too_old
-    all: « Appareils connectés » ne peut pas démarrer, car le Coffre d’identifiants est trop ancien.
-        help: Mettez le Coffre d’identifiants à jour.
+    all: « Appareils connectés » ne peut pas démarrer, car la version de « Coffre d’identifiants » est trop ancienne.
+        help: Mettez « Coffre d’identifiants » à jour.
 
 words_wrong
     all: Les mots saisis ne correspondent pas à ceux du téléphone.

@@ -188,21 +188,21 @@ sign_in_ended
         help: Reconnectez-vous.
 
 vault_locked
-    all: Le Coffre d’identifiants est verrouillé, donc des limites manquent ou sont anciennes.
-        help: Déverrouillez-le.
+    all: Le service « Coffre d’identifiants » est verrouillé, donc certaines limites ne sont pas affichées ou ne sont plus à jour.
+        help: Déverrouillez le coffre.
 
 vault_no_access
-    all: Le Coffre d’identifiants ne laisse « Limites d’utilisation » lire aucune session.
+    all: « Coffre d’identifiants » ne laisse « Limites d’utilisation » lire aucune session.
         help: Vérifiez les autorisations de « Limites d’utilisation ».
 
 vault_refused
-    all: Le Coffre d’identifiants ne donne pas ce qui est enregistré pour Z.AI.
+    all: « Coffre d’identifiants » ne donne pas ce qui est enregistré pour Z.AI.
         help: Reconnectez-vous ou enregistrez à nouveau la clé.
-    provider without a name: Le Coffre d’identifiants ne donne pas ce qui est enregistré pour Newer Than This.
+    provider without a name: « Coffre d’identifiants » ne donne pas ce qui est enregistré pour Newer Than This.
         help: Reconnectez-vous ou enregistrez à nouveau la clé.
 
 vault_silent
-    all: Le Coffre d’identifiants ne répond pas, donc des limites manquent ou sont anciennes.
+    all: « Coffre d’identifiants » ne répond pas, donc certaines limites ne sont pas affichées ou ne sont plus à jour.
 
 web_login_ended
     all: La session web Z.AI n’est plus valable.

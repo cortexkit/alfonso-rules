@@ -144,11 +144,11 @@ logins_refresh_delayed
 
 logins_stale
     all: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur cet ordinateur.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le service « Coffre d’identifiants » est en marche et déverrouillé sur cet ordinateur.
     on studio: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur studio.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le service « Coffre d’identifiants » est en marche et déverrouillé sur studio.
     on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur l’ordinateur.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le service « Coffre d’identifiants » est en marche et déverrouillé sur l’ordinateur.
 
 logins_unreadable
     all: « Routage des modèles d’IA » n’a pas pu lire toutes les entrées du « Coffre d’identifiants ».

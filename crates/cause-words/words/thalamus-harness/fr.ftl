@@ -19,9 +19,9 @@ setting_unusable = { $effect ->
     .help = Corrigez-le dans les réglages.
 settings_not_approved = Les réglages de « { -third-party-harnesses } » attendent votre approbation. D’ici là, les valeurs par défaut s’appliquent.
     .help = Regardez-les et approuvez-les.
-vault_not_answering = « { -third-party-harnesses } » attend le { -credential-vault }, donc aucune discussion ne démarre encore dans les programmes d’agents.
+vault_not_answering = « { -third-party-harnesses } » attend « { -credential-vault } », donc aucune discussion ne démarre encore dans les programmes d’agents.
     .help = Si le coffre est verrouillé, déverrouillez-le.
-data_from_much_older = Ces discussions viennent d’une version trop ancienne pour celle-ci.
+data_from_much_older = Ces discussions viennent d’une version trop ancienne pour la version en cours d’utilisation.
     .help = Installez d’abord une version intermédiaire, puis celle-ci. Vos discussions sont conservées.
 older_programs_running = Des programmes d’agents lancés par une version précédente travaillent encore. Quand ils auront fini, les nouvelles discussions démarreront automatiquement.
 folder_closed = Le dossier contenant vos discussions ne peut pas être ouvert avec votre compte utilisateur : { $folder }.
@@ -36,19 +36,21 @@ start_failed = « { -third-party-harnesses } » n’a pas pu démarrer. Un n
 service_not_connected = « { -third-party-harnesses } » a perdu sa connexion à { -cortexkit }. Elle se rétablira automatiquement.
 service_too_old = { -cortexkit } est trop ancien pour cette version de « { -third-party-harnesses } ».
     .help = Installez les mises à jour.
-bus_not_reachable = Le { -message-bus } n’est pas joignable. Les discussions se poursuivent, mais leurs nouvelles arriveront peut-être en retard.
+bus_not_reachable = « { -message-bus } » n’est pas joignable. Les discussions se poursuivent, mais les informations à leur sujet arriveront peut-être en retard.
 program_not_ready = { $program ->
-        [missing] L’un des programmes d’agents n’est pas encore lancé. Un nouvel essai se fera automatiquement.
-       *[other] { $program } n’est pas encore lancé. Un nouvel essai se fera automatiquement.
+        [missing] L’un des programmes d’agents ne fonctionne pas encore. Un nouvel essai se fera automatiquement.
+       *[other] { $program } ne fonctionne pas encore. Un nouvel essai se fera automatiquement.
     }
 program_silent = { $program ->
         [missing] { $chats ->
-                [one] Un programme d’agents ne donne plus signe de vie depuis longtemps dans une discussion.
+                [0] Un programme d’agents ne donne plus signe de vie depuis longtemps dans certaines discussions.
+                [1] Un programme d’agents ne donne plus signe de vie depuis longtemps dans une discussion.
                 [many] Un programme d’agents ne donne plus signe de vie depuis longtemps dans { $chats } de discussions.
                *[other] Un programme d’agents ne donne plus signe de vie depuis longtemps dans { $chats } discussions.
             }
        *[other] { $chats ->
-                [one] { $program } ne donne plus signe de vie depuis longtemps dans une discussion.
+                [0] { $program } ne donne plus signe de vie depuis longtemps dans certaines discussions.
+                [1] { $program } ne donne plus signe de vie depuis longtemps dans une discussion.
                 [many] { $program } ne donne plus signe de vie depuis longtemps dans { $chats } de discussions.
                *[other] { $program } ne donne plus signe de vie depuis longtemps dans { $chats } discussions.
             }
@@ -65,28 +67,32 @@ usage_records_closed = Le coût des réponses des programmes d’agents ne peut 
 usage_reports_wait = Des rapports sur vos comptes attendent « { -ai-model-routing } ». Ils seront envoyés automatiquement plus tard.
 restored_chats_unread = { $chats ->
         [missing] Certaines discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
-        [one] Une discussion de la sauvegarde ne peut pas être lue, donc vous ne pouvez pas y écrire.
+        [0] Certaines discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        [1] Une discussion de la sauvegarde ne peut pas être lue, donc vous ne pouvez pas y écrire.
         [many] { $chats } de discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
        *[other] { $chats } discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
     }
     .help = Restaurez-les encore une fois depuis la sauvegarde.
 moved_chats_differ = { $chats ->
-        [missing] Certaines discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-        [one] Une discussion déplacée est arrivée différente de ce qui a été envoyé, donc elle reste fermée.
-        [many] { $chats } de discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-       *[other] { $chats } discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
+        [missing] Certaines discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        [0] Certaines discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        [1] Une discussion reçue ne correspond pas à celle qui a été envoyée et reste donc fermée.
+        [many] { $chats } de discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+       *[other] { $chats } discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
     }
-    .help = Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    .help = Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
 backup_waits = { $since ->
         [missing] { $chats ->
                 [missing] Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-                [one] Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+                [0] Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+                [1] Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
                 [many] { $chats } de discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
                *[other] { $chats } discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
             }
        *[other] { $chats ->
                 [missing] Certaines discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
-                [one] Une discussion n’a pas été sauvegardée depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+                [0] Certaines discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+                [1] Une discussion n’a pas été sauvegardée depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
                 [many] { $chats } de discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
                *[other] { $chats } discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
             }
@@ -103,31 +109,32 @@ extension_not_loaded = { $program ->
     .help = Installez les mises à jour. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 steps_refused = { $chats ->
         [missing] Certaines discussions n’ont pas pu avancer plusieurs fois de suite.
-        [one] Une discussion n’a pas pu avancer plusieurs fois de suite.
+        [0] Certaines discussions n’ont pas pu avancer plusieurs fois de suite.
+        [1] Une discussion n’a pas pu avancer plusieurs fois de suite.
         [many] { $chats } de discussions n’ont pas pu avancer plusieurs fois de suite.
        *[other] { $chats } discussions n’ont pas pu avancer plusieurs fois de suite.
     }
-    .help = Regardez dans la discussion. La raison y est indiquée.
+    .help = Ouvrez les discussions concernées. Chacune indique la raison.
 
-program_missing = { $program } n’est pas installé.
+program_missing = Le programme { $program } n’est pas installé.
     .help = Installez-le pour l’utiliser dans vos discussions.
 program_missing_for_plan = { $provider ->
-        [missing] Votre abonnement ne fonctionne qu’avec { $program }, qui n’est pas installé.
-       *[other] Votre abonnement { $provider } ne fonctionne qu’avec { $program }, qui n’est pas installé.
+        [missing] Votre abonnement ne fonctionne qu’avec le programme { $program }, qui n’est pas installé.
+       *[other] Votre abonnement { $provider } ne fonctionne qu’avec le programme { $program }, qui n’est pas installé.
     }
     .help = Installez { $program }.
-program_missing_for_chats = Vous avez des discussions dans { $program }, mais il n’est pas installé, donc elles ne peuvent pas continuer.
+program_missing_for_chats = Vous avez des discussions dans le programme { $program }, mais il n’est pas installé, donc elles ne peuvent pas continuer.
     .help = Installez { $program }.
 pi_from_npm_needed = C’est à vous d’installer Pi. { -cortexkit } ne peut pas le faire.
     .help = Installez-le, puis réessayez.
 program_too_old = { $needed ->
-        [missing] { $program } est trop ancien pour { -cortexkit }.
-       *[other] { $program } est trop ancien pour { -cortexkit }. Il faut la version { $needed } ou une plus récente.
+        [missing] La version de { $program } est trop ancienne pour { -cortexkit }.
+       *[other] La version de { $program } est trop ancienne pour { -cortexkit }. Il faut la version { $needed } ou une plus récente.
     }
     .help = Mettez { $program } à jour.
 program_has_fault = { $program } { $version } a un défaut connu, donc cette version n’est pas utilisée.
     .help = Installez une autre version de { $program }.
-program_does_not_start = { $program } est installé, mais ne démarre pas.
+program_does_not_start = Le programme { $program } est installé, mais ne démarre pas.
     .help = Réinstallez-le.
 program_incomplete = Des fichiers de { $program } manquent ou ont été modifiés.
     .help = Réinstallez-le.
@@ -176,7 +183,7 @@ newer_cortexkit_needed = { $program ->
     }
     .help = Installez les mises à jour.
 installation_damaged = Une partie de « { -third-party-harnesses } » manque ou a été modifiée.
-    .help = Réinstallez-le. Vos discussions sont conservées.
+    .help = Réinstallez « { -third-party-harnesses } ». Vos discussions sont conservées.
 others_can_read = { $computer ->
         [here] D’autres personnes qui utilisent cet ordinateur peuvent lire vos discussions : { $folder }.
         [unnamed] D’autres personnes qui utilisent l’ordinateur peuvent lire vos discussions : { $folder }.

@@ -17,11 +17,11 @@ add_local_servers
         help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
 
 answer_not_passed_on
-    all: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur cet ordinateur, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+    all: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur cet ordinateur, car « Appareils connectés » n’a pas transmis cette information depuis plus d’une heure.
         help: Vérifiez que « Appareils connectés » est bien lancé.
-    on studio: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur studio, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+    on studio: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur studio, car « Appareils connectés » n’a pas transmis cette information depuis plus d’une heure.
         help: Vérifiez que « Appareils connectés » est bien lancé.
-    on one without a name: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur l’ordinateur, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+    on one without a name: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur l’ordinateur, car « Appareils connectés » n’a pas transmis cette information depuis plus d’une heure.
         help: Vérifiez que « Appareils connectés » est bien lancé.
 
 asks_each_time
@@ -80,7 +80,7 @@ bot_permissions_waiting
         command: ck doctor
 
 bus_unreachable
-    all: « Connexions aux services » n’arrive plus à joindre le Bus de messages depuis 1:30. Vos Fonsos recevront leurs notifications plus tard.
+    all: « Connexions aux services » n’arrive plus à joindre « Bus de messages » depuis 1:30. Vos Fonsos recevront leurs avis plus tard.
         help: Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
@@ -122,23 +122,23 @@ certificate_expired
         help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
 
 certificate_untrusted
-    all: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+    all: Les connexions à a.txt, b.txt et c.txt ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    on studio: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+    on studio: Les connexions à a.txt, b.txt et c.txt ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, studio doit aussi faire confiance à son certificat.
-    on one without a name: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+    on one without a name: Les connexions à a.txt, b.txt et c.txt ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, l’ordinateur doit aussi faire confiance à son certificat.
-    services 1 of 1: a.txt n’est pas joignable, car un certificat n’est pas fiable.
+    services 1 of 1: La connexion à a.txt a échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    services 2 of 2: a.txt et b.txt ne sont pas joignables, car un certificat n’est pas fiable.
+    services 2 of 2: Les connexions à a.txt et b.txt ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    services 2 of 3: a.txt, b.txt et 1 autre ne sont pas joignables, car un certificat n’est pas fiable.
+    services 2 of 3: Les connexions à a.txt, b.txt et 1 autre ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    services 2 of 7: a.txt, b.txt et 5 autres ne sont pas joignables, car un certificat n’est pas fiable.
+    services 2 of 7: Les connexions à a.txt, b.txt et 5 autres ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    services 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne sont pas joignables, car un certificat n’est pas fiable.
+    services 2 of 1000002: Les connexions à a.txt, b.txt et 1000000 d’autres ont échoué : l’ordinateur ne fait pas confiance à un certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
-    without services: Aucune connexion à ce service n’est possible, car son certificat n’est pas fiable.
+    without services: La connexion à ce service a échoué : l’ordinateur ne fait pas confiance à son certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
 
 certificate_wrong_host
@@ -162,14 +162,14 @@ changed_meanwhile
         help: Regardez à nouveau, puis décidez.
 
 check_not_completed
-    all: Rien n’a été modifié, car il n’a pas été confirmé que c’est vous.
+    all: Rien n’a été modifié, car la vérification de votre identité n’a pas abouti.
 
 connection_gone
     all: Cette connexion n’existe plus.
 
 denial_not_passed_on
-    all: Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis.
-        help: Vérifiez que « Appareils connectés » est bien lancé. Tant que ce n’est pas transmis, interdisez-le directement sur les autres ordinateurs.
+    all: Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « Appareils connectés » n’a pas transmis cette interdiction.
+        help: Vérifiez que « Appareils connectés » fonctionne. En attendant que l’interdiction soit transmise, appliquez-la directement sur les autres ordinateurs.
 
 destination_unusable
     all: Ce n’est pas une adresse e-mail ou un domaine utilisable ici.
@@ -211,7 +211,7 @@ forbidden_here
         help: Levez d’abord cette interdiction.
 
 github_app_sign_in
-    all: Les notifications de GitHub n’arrivent pas, car l’application GitHub de CortexKit n’est plus connectée.
+    all: Les avis de GitHub n’arrivent pas, car l’application GitHub de CortexKit n’est plus connectée.
         help: Connectez GitHub à nouveau.
         command: ck account relay connect github
 
@@ -232,13 +232,13 @@ github_key_sign_in
         help: Enregistrez une nouvelle clé.
 
 hub_unreachable
-    all: Les notifications de GitHub n’arrivent plus jusqu’à cet ordinateur depuis 1:30. Elles arriveront plus tard.
+    all: Les avis de GitHub n’arrivent plus jusqu’à cet ordinateur depuis 1:30. Ils arriveront plus tard.
         help: Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
-    on studio: Les notifications de GitHub n’arrivent plus jusqu’à studio depuis 1:30. Elles arriveront plus tard.
+    on studio: Les avis de GitHub n’arrivent plus jusqu’à studio depuis 1:30. Ils arriveront plus tard.
         help: Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
-    on one without a name: Les notifications de GitHub n’arrivent plus jusqu’à l’ordinateur depuis 1:30. Elles arriveront plus tard.
+    on one without a name: Les avis de GitHub n’arrivent plus jusqu’à l’ordinateur depuis 1:30. Ils arriveront plus tard.
         help: Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
@@ -251,7 +251,7 @@ keys_not_allowed
         help: Regardez les autorisations de « Connexions aux services ».
 
 keys_unavailable
-    all: Le Coffre d’identifiants ne répond pas, donc vos clés ne peuvent pas être lues.
+    all: « Coffre d’identifiants » ne répond pas, donc vos clés ne peuvent pas être lues.
         help: Réessayez dans un instant.
 
 list_damaged
@@ -308,22 +308,22 @@ newer_version_for_device
         help: Mettez « Connexions aux services » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’y appliquent pas. Les précédentes s’appliquent toujours.
 
 not_watching
-    all: Aucun de vos ordinateurs ne surveille GitHub, donc aucune notification n’en arrive.
+    all: Aucun de vos ordinateurs ne surveille GitHub, donc aucun avis n’en arrive.
         help: Si cela dure plus d’une minute, choisissez l’ordinateur qui doit surveiller GitHub et exécutez la commande sur cet ordinateur-là.
         command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
-    all: Les notifications ne peuvent pas être transmises à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
+    all: Les avis ne peuvent pas être transmis à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
 
 notices_skipped
-    all: 2 notifications n’ont pas pu être transmises et ont été ignorées.
-    count 0: Des notifications n’ont pas pu être transmises et ont été ignorées.
-    count 1: Une notification n’a pas pu être transmise et a été ignorée.
-    count 5: 5 notifications n’ont pas pu être transmises et ont été ignorées.
-    count 1000000: 1000000 de notifications n’ont pas pu être transmises et ont été ignorées.
+    all: 2 avis n’ont pas pu être transmis et ont été ignorés.
+    count 0: Des avis n’ont pas pu être transmis et ont été ignorés.
+    count 1: Un avis n’a pas pu être transmis et a été ignoré.
+    count 5: 5 avis n’ont pas pu être transmis et ont été ignorés.
+    count 1000000: 1000000 d’avis n’ont pas pu être transmis et ont été ignorés.
 
 notices_stopped
-    all: Les notifications ne sont plus transmises à vos Fonsos.
+    all: Les avis ne sont plus transmis à vos Fonsos.
         help: Redémarrez « Connexions aux services ».
 
 only_on_this_computer
@@ -379,20 +379,20 @@ proxy_refused
         help: Demandez à la personne qui gère votre réseau de l’autoriser.
 
 proxy_sign_in
-    all: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et c.txt ne sont pas joignables.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    services 1 of 1: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt n’est pas joignable.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    services 2 of 2: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt et b.txt ne sont pas joignables.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    services 2 of 3: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 1 autre ne sont pas joignables.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    services 2 of 7: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 5 autres ne sont pas joignables.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    services 2 of 1000002: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 1000000 d’autres ne sont pas joignables.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
-    without services: Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    all: Les connexions à a.txt, b.txt et c.txt ont échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    services 1 of 1: La connexion à a.txt a échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    services 2 of 2: Les connexions à a.txt et b.txt ont échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    services 2 of 3: Les connexions à a.txt, b.txt et 1 autre ont échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    services 2 of 7: Les connexions à a.txt, b.txt et 5 autres ont échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    services 2 of 1000002: Les connexions à a.txt, b.txt et 1000000 d’autres ont échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
+    without services: La connexion a échoué : le proxy de votre réseau demande de s’identifier.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
 
 proxy_unreachable
     all: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et c.txt ne sont pas joignables.
@@ -411,7 +411,7 @@ proxy_unreachable
         help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
     services 2 of 1000002: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et 1000000 d’autres ne sont pas joignables.
         help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
-    without services: Le proxy de votre réseau ne répond pas, donc aucune connexion n’est possible.
+    without services: La connexion a échoué : le proxy de votre réseau ne répond pas.
         help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
 
 public_mail_domain
@@ -419,77 +419,77 @@ public_mail_domain
         help: Autorisez plutôt des adresses précises.
 
 reading_fails
-    all: Les issues de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    all: Les issues de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    repositories 1 of 1: Les issues de a.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    repositories 1 of 1: Les issues de a.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    repositories 2 of 2: Les issues de a.txt et b.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    repositories 2 of 2: Les issues de a.txt et b.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    repositories 2 of 3: Les issues de a.txt, b.txt et 1 autre ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    repositories 2 of 3: Les issues de a.txt, b.txt et 1 autre ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    repositories 2 of 7: Les issues de a.txt, b.txt et 5 autres ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    repositories 2 of 7: Les issues de a.txt, b.txt et 5 autres ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    repositories 2 of 1000002: Les issues de a.txt, b.txt et 1000000 d’autres ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    repositories 2 of 1000002: Les issues de a.txt, b.txt et 1000000 d’autres ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    subject pull_requests: Les pull requests de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    subject pull_requests: Les pull requests de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    subject builds: Les compilations de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    subject builds: Les compilations de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    subject releases: Les versions publiées de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+    subject releases: Les versions publiées de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-    subject something: Quelque chose de a.txt, b.txt et c.txt ne peut pas être lu sur GitHub, donc aucune notification n’arrive à ce sujet.
+    subject something: Quelque chose de a.txt, b.txt et c.txt ne peut pas être lu sur GitHub, donc aucun avis n’arrive à ce sujet.
         help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
 
 relay_not_for_account
-    all: Votre compte ne reçoit pas de notifications de GitHub via CortexKit.
+    all: Votre compte ne reçoit pas d’avis de GitHub via CortexKit.
         help: Connectez GitHub à nouveau.
         command: ck account relay connect github
 
 relay_replaced
-    all: Un autre de vos ordinateurs s’occupe maintenant des notifications de GitHub.
+    all: Un autre de vos ordinateurs s’occupe maintenant des avis de GitHub.
 
 relay_sign_in
-    all: CortexKit n’accepte plus la session pour les notifications de GitHub.
+    all: CortexKit n’accepte plus la session pour les avis de GitHub.
         help: Connectez GitHub à nouveau.
         command: ck account relay connect github
 
 relay_silent
-    all: En ce moment, les notifications de GitHub n’arrivent pas tout de suite. À la place, elles sont consultées à quelques minutes d’intervalle.
+    all: En ce moment, les avis de GitHub n’arrivent pas tout de suite. À la place, ils sont consultés à quelques minutes d’intervalle.
 
 relay_unreachable
-    all: Aucune notification de GitHub ne peut arriver en ce moment.
-        help: Un nouvel essai se fera automatiquement. Les notifications attendent jusqu’à 7 jours. Ensuite, elles sont perdues.
+    all: Aucun avis de GitHub ne peut arriver en ce moment.
+        help: Un nouvel essai se fera automatiquement. Les avis attendent jusqu’à 7 jours. Ensuite, ils sont perdus.
 
 removal_not_passed_on
-    all: Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
-        help: Vérifiez que « Appareils connectés » est bien lancé. Tant que ce n’est pas transmis, révoquez l’autorisation directement sur les autres ordinateurs.
+    all: Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « Appareils connectés » n’a pas transmis cette révocation depuis plus d’une heure.
+        help: Vérifiez que « Appareils connectés » fonctionne. En attendant que la révocation soit transmise, révoquez l’autorisation directement sur les autres ordinateurs.
 
 repositories_unknown
-    all: a.txt, b.txt et c.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+    all: Les dépôts a.txt, b.txt et c.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-    repositories 1 of 1: a.txt ne peut pas être surveillé, car la connexion « GitHub Actions » a été retirée.
+    repositories 1 of 1: Le dépôt a.txt ne peut pas être surveillé, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-    repositories 2 of 2: a.txt et b.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+    repositories 2 of 2: Les dépôts a.txt et b.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-    repositories 2 of 3: a.txt, b.txt et 1 autre ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+    repositories 2 of 3: Les dépôts a.txt, b.txt et 1 autre ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-    repositories 2 of 7: a.txt, b.txt et 5 autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+    repositories 2 of 7: Les dépôts a.txt, b.txt et 5 autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-    repositories 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+    repositories 2 of 1000002: Les dépôts a.txt, b.txt et 1000000 d’autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
         help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
 
 repositories_unreadable
-    all: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et c.txt, donc aucune notification n’en arrive.
+    all: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et c.txt, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-    repositories 1 of 1: La clé GitHub enregistrée ne peut pas lire a.txt, donc aucune notification n’en arrive.
+    repositories 1 of 1: La clé GitHub enregistrée ne peut pas lire a.txt, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-    repositories 2 of 2: La clé GitHub enregistrée ne peut pas lire a.txt et b.txt, donc aucune notification n’en arrive.
+    repositories 2 of 2: La clé GitHub enregistrée ne peut pas lire a.txt et b.txt, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-    repositories 2 of 3: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1 autre, donc aucune notification n’en arrive.
+    repositories 2 of 3: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1 autre, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-    repositories 2 of 7: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 5 autres, donc aucune notification n’en arrive.
+    repositories 2 of 7: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 5 autres, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-    repositories 2 of 1000002: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1000000 d’autres, donc aucune notification n’en arrive.
+    repositories 2 of 1000002: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1000000 d’autres, donc aucun avis n’en arrive.
         help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
 
 server_already_added
@@ -500,7 +500,7 @@ server_name_taken
         help: Choisissez un autre nom.
 
 service_changed_tools
-    all: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc certaines de ses notifications n’arrivent pas.
+    all: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc certains de ses avis n’arrivent pas.
         help: Mettez « Connexions aux services » à jour.
     affects code_search: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc la recherche dans le code public ne fonctionne pas.
         help: Mettez « Connexions aux services » à jour.
@@ -508,7 +508,7 @@ service_changed_tools
         help: Mettez « Connexions aux services » à jour.
 
 service_lost_tools
-    all: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc certaines de ses notifications n’arrivent pas.
+    all: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc certains de ses avis n’arrivent pas.
     affects code_search: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc la recherche dans le code public ne fonctionne pas.
     affects web_search: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc la recherche web avec ce service ne fonctionne pas.
 
@@ -581,8 +581,8 @@ tool_returns_secrets
     all: L’outil model.json donne des mots de passe ou des clés, donc il ne peut pas être autorisé.
 
 vault_too_old
-    all: Les bots GitHub ne fonctionnent pas, car le Coffre d’identifiants est trop ancien pour cette version de « Connexions aux services ».
-        help: Mettez le Coffre d’identifiants à jour.
+    all: Les bots GitHub ne fonctionnent pas, car la version de « Coffre d’identifiants » est trop ancienne pour cette version de « Connexions aux services ».
+        help: Mettez « Coffre d’identifiants » à jour.
 
 watched_elsewhere
     all: studio surveille GitHub pour tous vos ordinateurs.

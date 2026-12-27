@@ -376,19 +376,21 @@ spending_placement_changed
 steps_used_up
     all: La réponse a atteint les 2 étapes qui lui sont fixées.
         help: Demandez la suite.
-    limit 0: La réponse a fait la seule étape qui lui est fixée.
+    limit 0: La réponse a atteint le nombre d’étapes qui lui est fixé.
+        help: Demandez la suite.
+    limit 1: La réponse a fait la seule étape qui lui est fixée.
         help: Demandez la suite.
     limit 5: La réponse a atteint les 5 étapes qui lui sont fixées.
         help: Demandez la suite.
     limit 1000000: La réponse a atteint les 1000000 d’étapes qui lui sont fixées.
         help: Demandez la suite.
-    without limit: La réponse a atteint le nombre d’étapes qui lui est fixé.
-        help: Demandez la suite.
 
 stop_not_finished
     all: 2 discussions n’ont pas encore pu être arrêtées.
         help: Appuyez encore une fois sur « Arrêter ».
-    chats 0: Une discussion n’a pas encore pu être arrêtée.
+    chats 0: Des discussions n’ont pas encore pu être arrêtées.
+        help: Appuyez encore une fois sur « Arrêter ».
+    chats 1: Une discussion n’a pas encore pu être arrêtée.
         help: Appuyez encore une fois sur « Arrêter ».
     chats 5: 5 discussions n’ont pas encore pu être arrêtées.
         help: Appuyez encore une fois sur « Arrêter ».
@@ -408,13 +410,13 @@ time_used_up
 too_much_attached
     all: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 2 au maximum à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
-    limit 0: Le modèle n’accepte qu’une image ou un fichier à la fois.
+    limit 0: Il y a trop d’images ou de fichiers pour une seule demande.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+    limit 1: Le modèle n’accepte qu’une image ou un fichier à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
     limit 5: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 5 au maximum à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
     limit 1000000: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 1000000 au maximum à la fois.
-        help: Envoyez-en moins ou commencez une nouvelle discussion.
-    without limit: Il y a trop d’images ou de fichiers pour une seule demande.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
 
 tool_not_run

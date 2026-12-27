@@ -1,15 +1,15 @@
 answered_slowly
-    all: Lark a mis 1:30 pour répondre dans garden. garden est grand.
-    fonso without a name: Un Fonso a mis 1:30 pour répondre dans garden. garden est grand.
-    project without a name: Lark a mis 1:30 pour répondre dans un projet. Un projet est grand.
+    all: Lark a mis 1:30 pour répondre dans garden. Le projet est de grande taille.
+    fonso without a name: Un Fonso a mis 1:30 pour répondre dans garden. Le projet est de grande taille.
+    project without a name: Lark a mis 1:30 pour répondre dans un projet. Le projet est de grande taille.
 
 backup_away
     all: studio n’est pas joignable.
-        help: Allumez-le. Dernière connexion : 15/01/2027, 09:00.
+        help: Allumez l’ordinateur concerné. Dernière connexion : 15/01/2027, 09:00.
     computer without a name: L’un de vos ordinateurs n’est pas joignable.
-        help: Allumez-le. Dernière connexion : 15/01/2027, 09:00.
+        help: Allumez l’ordinateur concerné. Dernière connexion : 15/01/2027, 09:00.
     without since: studio n’est pas joignable.
-        help: Allumez-le.
+        help: Allumez l’ordinateur concerné.
 
 files_changed
     all: a.txt, b.txt et c.txt ont changé.
@@ -38,33 +38,30 @@ refused
 spent
     all: La limite de 20 USD est atteinte.
         short: Limite atteinte
-        help: Elle repart à zéro dans 2:30.
+        help: La prochaine période commence dans 2:30.
 
 two_keys_stored
     all: Deux clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
-    count 0: 0 clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
+        help: Retirez celle que vous n’utilisez pas.
+    count 0: Plusieurs clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
     count 1: Une clé de trop est enregistrée pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
     count 5: 5 clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
     count 1000000: 1000000 de clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
-    without count: Plusieurs clés sont enregistrées pour Z.AI, et « Coffre d’identifiants » ne sait pas à qui est chacune.
-        short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
     module without a name: Deux clés sont enregistrées pour Z.AI, et « newer-than-this » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
     provider without a name: Deux clés sont enregistrées pour Newer Than This, et « Coffre d’identifiants » ne sait pas à qui est chacune.
         short: Plusieurs clés, un fournisseur
-        help: Supprimez celle que vous n’utilisez pas.
+        help: Retirez celle que vous n’utilisez pas.
 
 wrong_setting
     all: Claude Code ne connaît pas un réglage de model.json.
@@ -112,10 +109,10 @@ calendar_noun (label)
 
 card_count (value)
     all: 2 calendriers
-    count 0: 0 calendriers
-    count 1: 1 calendriers
+    count 0: 0 calendrier
+    count 1: 1 calendrier
     count 5: 5 calendriers
-    count 1000000: 1000000 calendriers
+    count 1000000: 1000000 de calendriers
 
 card_ignored_optional (sentence)
     without folder: Continuez.
@@ -189,7 +186,7 @@ password_opens_for_this_command (sentence)
     all: Le mot de passe n’est ouvert que pour cette commande.
 
 report_interval (sentence)
-    all: Le rapport s’exécute désormais toutes les 1:30.
+    all: Le rapport s’exécute désormais à intervalle régulier (1:30).
 
 run_over_daily_limit (sentence)
     all: Autoriser cette exécution à dépasser la limite du jour de 20 USD ?
@@ -201,7 +198,7 @@ send_email (title)
     all: Envoyer un e-mail
 
 send_one_email (sentence)
-    all: Envoyer un e-mail à model.json
+    all: Envoyer un seul e-mail à model.json
 
 sudo_password (label)
     all: Mot de passe sudo
@@ -224,6 +221,6 @@ wants_to_send_email (sentence)
     sender without a name: f2 souhaite envoyer un e-mail avec Bike Rides.
 
 which_calendars_to_read (sentence)
-    all: Quels calendriers f1 peut-il lire ?
-    agent without a name: Quels calendriers f2 peut-il lire ?
+    all: Quels calendriers est-ce que f1 peut lire ?
+    agent without a name: Quels calendriers est-ce que f2 peut lire ?
 

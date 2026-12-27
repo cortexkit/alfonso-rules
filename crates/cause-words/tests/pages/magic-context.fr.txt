@@ -39,7 +39,7 @@ memories_unreadable
         command: ck doctor
 
 memory_gone
-    all: Ce souvenir n’existe plus.
+    all: Ce souvenir n’est plus disponible.
 
 project_without_chats
     all: Dans garden, aucune discussion n’a encore utilisé « Gestionnaire de contexte et de mémoire ».
@@ -51,5 +51,5 @@ search_unreadable
         command: ck doctor
 
 summary_gone
-    all: Ce résumé n’existe plus.
+    all: Ce résumé n’est plus disponible.
 

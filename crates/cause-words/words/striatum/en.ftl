@@ -290,7 +290,7 @@ settings_not_delivered = { $previous ->
     }
     .command = ck config status
 settings_unreadable = { -ai-model-routing } couldn’t read its settings file.
-    .help = Check that the file can be opened.
+    .help = Check that the file can be opened. If { -ai-model-routing } is running already, it goes on with the last settings that worked.
 # The request is one to an AI model. What waits is the question whether it may cost more than the limit.
 spending_approval_pending = This request is waiting for permission to spend more.
     .help = Review the pending approval.

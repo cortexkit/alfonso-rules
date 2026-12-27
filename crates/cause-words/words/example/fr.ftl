@@ -1,11 +1,11 @@
-answered_slowly = { $fonso } a mis { $took } pour répondre dans { $project }. { $project } est grand.
+answered_slowly = { $fonso } a mis { $took } pour répondre dans { $project }. Le projet est de grande taille.
 backup_away = { $computer ->
         [unnamed] L’un de vos ordinateurs n’est pas joignable.
        *[other] { $computer } n’est pas joignable.
     }
     .help = { $since ->
-        [missing] Allumez-le.
-       *[other] Allumez-le. Dernière connexion : { DAY($since) }, { $since }.
+        [missing] Allumez l’ordinateur concerné.
+       *[other] Allumez l’ordinateur concerné. Dernière connexion : { DAY($since) }, { $since }.
     }
 files_changed = { $files ->
         [one] { $files } a changé.
@@ -20,16 +20,17 @@ refused = { $why ->
        *[other] { $company } a refusé d’utiliser { $model } : « { $said } »
     }
 spent = La limite de { $amount } est atteinte.
-    .help = Elle repart à zéro dans { LEFT($ends) }.
+    .help = La prochaine période commence dans { LEFT($ends) }.
     .short = Limite atteinte
 two_keys_stored = { $count ->
         [missing] Plusieurs clés sont enregistrées pour { $provider }
+        [0] Plusieurs clés sont enregistrées pour { $provider }
         [2] Deux clés sont enregistrées pour { $provider }
         [1] Une clé de trop est enregistrée pour { $provider }
         [many] { $count } de clés sont enregistrées pour { $provider }
        *[other] { $count } clés sont enregistrées pour { $provider }
     }, et « { $module } » ne sait pas à qui est chacune.
-    .help = Supprimez celle que vous n’utilisez pas.
+    .help = Retirez celle que vous n’utilisez pas.
     .short = Plusieurs clés, un fournisseur
 wrong_setting = { $program } ne connaît pas un réglage de { $file }.
     .help = Laissez CortexKit chercher ce qui ne va pas.
@@ -57,7 +58,11 @@ always_allow_recipient = { $where ->
 amount = { $amount }
 calendar_heading = Calendriers
 calendar_noun = calendriers
-card_count = { $count } calendriers
+card_count = { $count ->
+    [one] { $count } calendrier
+    [many] { $count } de calendriers
+   *[other] { $count } calendriers
+}
 card_ignored_optional = Continuez.
 card_names = { $names }
 card_optional = { $folder ->
@@ -82,14 +87,14 @@ may_send_more_mail = Ce rapport peut envoyer plus d’e-mails.
 not_now = Pas maintenant
 over_daily_limit = Dépasser la limite quotidienne de { $amount } ?
 password_opens_for_this_command = Le mot de passe n’est ouvert que pour cette commande.
-report_interval = Le rapport s’exécute désormais toutes les { $interval }.
+report_interval = Le rapport s’exécute désormais à intervalle régulier ({ $interval }).
 run_over_daily_limit = Autoriser cette exécution à dépasser la limite du jour de { $amount } ?
 send = Envoyer
 send_email = Envoyer un e-mail
-send_one_email = Envoyer un e-mail à { $recipient }
+send_one_email = Envoyer un seul e-mail à { $recipient }
 sudo_password = Mot de passe sudo
 total_with_run = Total avec cette exécution
 update_report = Mettre à jour { $report } ?
 version = Version { $number }
 wants_to_send_email = { $sender } souhaite envoyer un e-mail avec { $plugin }.
-which_calendars_to_read = Quels calendriers { $agent } peut-il lire ?
+which_calendars_to_read = Quels calendriers est-ce que { $agent } peut lire ?

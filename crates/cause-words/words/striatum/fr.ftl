@@ -103,9 +103,9 @@ logins_refresh_delayed = « { -ai-model-routing } » attend des nouvelles de
     .help = Un nouvel essai se fera automatiquement.
 logins_stale = « { -ai-model-routing } » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
     .help = { $computer ->
-        [here] Réessayez dans un instant. Si cela continue, vérifiez que le { -credential-vault } est en marche et déverrouillé sur cet ordinateur.
-        [unnamed] Réessayez dans un instant. Si cela continue, vérifiez que le { -credential-vault } est en marche et déverrouillé sur l’ordinateur.
-       *[other] Réessayez dans un instant. Si cela continue, vérifiez que le { -credential-vault } est en marche et déverrouillé sur { $computer }.
+        [here] Réessayez dans un instant. Si cela continue, vérifiez que le service « { -credential-vault } » est en marche et déverrouillé sur cet ordinateur.
+        [unnamed] Réessayez dans un instant. Si cela continue, vérifiez que le service « { -credential-vault } » est en marche et déverrouillé sur l’ordinateur.
+       *[other] Réessayez dans un instant. Si cela continue, vérifiez que le service « { -credential-vault } » est en marche et déverrouillé sur { $computer }.
     }
 logins_unreadable = « { -ai-model-routing } » n’a pas pu lire toutes les entrées du « { -credential-vault } ».
     .help = Ce qui a pu être lu reste utilisable.
@@ -240,7 +240,7 @@ settings_not_delivered = { $previous ->
        *[other] Réessayez dans un instant. Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
     }
 settings_unreadable = « { -ai-model-routing } » n’a pas pu lire son fichier de réglages.
-    .help = Vérifiez que le fichier peut être ouvert.
+    .help = Vérifiez que le fichier peut être ouvert. Si « { -ai-model-routing } » fonctionne déjà, ses derniers réglages valables restent en vigueur.
 spending_approval_pending = Cette demande attend l’autorisation de dépenser plus.
     .help = Regardez l’approbation en attente.
 spending_check_refused = Le contrôle des dépenses n’a pas autorisé cette demande.

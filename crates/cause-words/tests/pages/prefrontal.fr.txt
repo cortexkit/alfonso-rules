@@ -59,12 +59,12 @@ background_work_failing
         command: ck doctor
 
 bus_unreachable
-    all: « Coordination des agents » n’arrive pas à joindre le Bus de messages, donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes.
+    all: « Coordination des agents » n’arrive pas à joindre « Bus de messages », donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes.
         help: Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
 change_not_confirmed
-    all: La réponse à « Confirmez que c’est vous » a été non.
+    all: Vous avez répondu « non » à « Confirmez que c’est vous ».
 
 change_not_made
     all: Une partie de CortexKit n’était pas joignable, donc rien n’a été modifié.
@@ -79,10 +79,10 @@ chat_already_here
         help: Laissez-la de côté, puis réessayez.
 
 chat_module_unusable
-    all: « Coffre d’identifiants » est autorisé à regarder dans vos discussions, mais il ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
-        help: Mettez « Coffre d’identifiants » à jour ou désactivez-le.
-    module without a name: « newer-than-this » est autorisé à regarder dans vos discussions, mais il ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
-        help: Mettez « newer-than-this » à jour ou désactivez-le.
+    all: La fonction « Coffre d’identifiants » est autorisée à consulter vos discussions, mais elle ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
+        help: Mettez « Coffre d’identifiants » à jour ou désactivez cette fonction.
+    module without a name: La fonction « newer-than-this » est autorisée à consulter vos discussions, mais elle ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
+        help: Mettez « newer-than-this » à jour ou désactivez cette fonction.
 
 chat_state_unreadable
     all: Des messages pour un Fonso attendent, car son programme n’indique pas s’il est occupé. Ils sont conservés.
@@ -823,7 +823,7 @@ room_being_repaired
         help: Vous recevrez un avis quand ce sera terminé.
 
 room_busy
-    all: Il se passe trop de choses dans ce salon en ce moment.
+    all: Ce salon a trop de modifications à traiter en ce moment.
         help: Réessayez dans un instant.
 
 room_by_invitation
@@ -1124,7 +1124,7 @@ turn_failed
         help: Écrivez à nouveau pour continuer.
 
 updates_waiting
-    all: Les nouvelles de « Coordination des agents » arrivent lentement, donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes pendant un moment.
+    all: « Coordination des agents » tarde à transmettre les nouvelles informations. Les applications et vos autres ordinateurs affichent donc peut-être encore d’anciennes informations.
 
 upload_damaged
     all: Ce fichier n’est pas arrivé en entier.
@@ -1137,9 +1137,9 @@ upload_gone
 wake_fonsos
     all: Après la restauration, 2 Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
         help: Réveillez chacun d’eux quand vous voulez qu’il se remette au travail.
-    count 0: Après la restauration, 0 Fonso est en sommeil, pour qu’un ancien travail ne reprenne pas tout seul.
-        help: Réveillez-le quand vous voulez qu’il se remette au travail.
-    count 1: Après la restauration, 1 Fonso est en sommeil, pour qu’un ancien travail ne reprenne pas tout seul.
+    count 0: Après la restauration, des Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
+        help: Réveillez chacun d’eux quand vous voulez qu’il se remette au travail.
+    count 1: Après la restauration, un Fonso est en sommeil, pour qu’un ancien travail ne reprenne pas tout seul.
         help: Réveillez-le quand vous voulez qu’il se remette au travail.
     count 5: Après la restauration, 5 Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
         help: Réveillez chacun d’eux quand vous voulez qu’il se remette au travail.
@@ -1240,9 +1240,9 @@ change_stuck_more (sentence)
     fonso without a name: Les messages attendent la fin du changement. Ouvrez la page de f2 pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
 
 change_turn_paused (sentence)
-    all: Une réponse inachevée attend la réinitialisation de la limite du compte, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+    all: Une réponse inachevée attend que la limite du compte associé au modèle se renouvelle, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
     why spending: Une réponse inachevée attend votre décision sur une limite de dépenses, et un changement ne peut commencer qu’après une réponse. Décidez ou arrêtez cette réponse, puis réessayez.
-    why sign_in: Une réponse inachevée attend votre reconnexion, et un changement ne peut commencer qu’après une réponse. Connectez-vous ou arrêtez cette réponse, puis réessayez.
+    why sign_in: Une réponse inachevée attend que vous vous reconnectiez au compte associé au modèle, et un changement ne peut commencer qu’après une réponse. Reconnectez-vous à ce compte ou arrêtez cette réponse, puis réessayez.
     why other: Une réponse est en pause, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
 
 change_turn_too_long (sentence)
@@ -1259,21 +1259,21 @@ change_waits_more (sentence)
     to without a name: La discussion est enregistrée, et le changement continuera tout seul quand newer-than-this répondra. Vous n’avez rien à faire.
 
 chat_module_gone (title)
-    all: « claustrum » a été désactivé sur cet ordinateur
-    on studio: « claustrum » a été désactivé sur studio
-    on one without a name: « claustrum » a été désactivé sur un ordinateur
-    module without a name: « newer-than-this » a été désactivé sur cet ordinateur
-    how removed: « claustrum » a été retiré de cet ordinateur
+    all: La fonction « claustrum » a été désactivée sur cet ordinateur
+    on studio: La fonction « claustrum » a été désactivée sur studio
+    on one without a name: La fonction « claustrum » a été désactivée sur un ordinateur
+    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
+    how removed: La fonction « claustrum » a été retirée de cet ordinateur
 
 chat_module_gone_more (sentence)
     all: Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
 
 chat_module_gone_needed (title)
-    all: « claustrum » a été désactivé sur cet ordinateur
-    on studio: « claustrum » a été désactivé sur studio
-    on one without a name: « claustrum » a été désactivé sur un ordinateur
-    module without a name: « newer-than-this » a été désactivé sur cet ordinateur
-    how removed: « claustrum » a été retiré de cet ordinateur
+    all: La fonction « claustrum » a été désactivée sur cet ordinateur
+    on studio: La fonction « claustrum » a été désactivée sur studio
+    on one without a name: La fonction « claustrum » a été désactivée sur un ordinateur
+    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
+    how removed: La fonction « claustrum » a été retirée de cet ordinateur
 
 chat_module_gone_needed_more (sentence)
     all: a.txt, b.txt et c.txt ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
@@ -1636,22 +1636,22 @@ message_not_delivered (title)
     fonso without a name: Votre message n’est pas arrivé à f2
 
 message_not_delivered_file (sentence)
-    all: f1 travaille sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
-    fonso without a name: f2 travaille sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f2 dans Alfonso.
-    to without a name: f1 travaille sur c2, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
-    without to: f1 travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+    all: f1 vit sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+    fonso without a name: f2 vit sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f2 dans Alfonso.
+    to without a name: f1 vit sur c2, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+    without to: f1 vit sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
 
 message_not_delivered_long (sentence)
-    all: f1 travaille sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
-    fonso without a name: f2 travaille sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f2 dans Alfonso.
-    to without a name: f1 travaille sur c2, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
-    without to: f1 travaille sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+    all: f1 vit sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+    fonso without a name: f2 vit sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f2 dans Alfonso.
+    to without a name: f1 vit sur c2, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+    without to: f1 vit sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
 
 message_not_delivered_offline (sentence)
-    all: f1 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
-    fonso without a name: f2 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
-    to without a name: f1 travaille sur c2, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c2 sera allumé.
-    without to: f1 travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand cet autre ordinateur sera allumé.
+    all: f1 vit sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
+    fonso without a name: f2 vit sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
+    to without a name: f1 vit sur c2, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c2 sera allumé.
+    without to: f1 vit sur un autre ordinateur, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand cet autre ordinateur sera allumé.
 
 module (label)
     all: Module
@@ -1785,9 +1785,9 @@ room_why (sentence)
     why not_received: L’historique partagé est arrivé incomplet ou illisible.
 
 rooms_not_allowed (title)
-    all: Cet ordinateur n’a pas accès aux salons partagés
-    on studio: studio n’a pas accès aux salons partagés
-    on one without a name: L’un de vos ordinateurs n’a pas accès aux salons partagés
+    all: Cet ordinateur n’a pas l’autorisation d’accéder aux salons partagés
+    on studio: studio n’a pas l’autorisation d’accéder aux salons partagés
+    on one without a name: L’un de vos ordinateurs n’a pas l’autorisation d’accéder aux salons partagés
 
 rooms_not_allowed_more (sentence)
     all: Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
@@ -1841,15 +1841,15 @@ spend_limit_used_up_more (sentence)
     without name: La limite compte tout le travail payant. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : 09:00.
 
 turn_too_long (sentence)
-    all: La dernière demande faisait environ 2 tokens, plus que les 2 que le modèle accepte.
-    requested 0: La dernière demande faisait environ 0 tokens, plus que les 2 que le modèle accepte.
-    requested 1: La dernière demande faisait environ 1 tokens, plus que les 2 que le modèle accepte.
-    requested 5: La dernière demande faisait environ 5 tokens, plus que les 2 que le modèle accepte.
-    requested 1000000: La dernière demande faisait environ 1000000 de tokens, plus que les 2 que le modèle accepte.
-    window 0: La dernière demande faisait environ 2 tokens, plus que les 0 que le modèle accepte.
-    window 1: La dernière demande faisait environ 2 tokens, plus que les 1 que le modèle accepte.
-    window 5: La dernière demande faisait environ 2 tokens, plus que les 5 que le modèle accepte.
-    window 1000000: La dernière demande faisait environ 2 tokens, plus que les 1000000 que le modèle accepte.
+    all: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 2. Nombre maximal accepté par le modèle : 2.
+    requested 0: La dernière demande dépassait la limite du modèle. Le nombre de tokens de la demande n’est pas connu. Nombre maximal accepté par le modèle : 2.
+    requested 1: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 1. Nombre maximal accepté par le modèle : 2.
+    requested 5: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 5. Nombre maximal accepté par le modèle : 2.
+    requested 1000000: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 1000000. Nombre maximal accepté par le modèle : 2.
+    window 0: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 2. La limite exacte du modèle n’est pas connue.
+    window 1: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 2. Nombre maximal accepté par le modèle : 1.
+    window 5: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 2. Nombre maximal accepté par le modèle : 5.
+    window 1000000: La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 2. Nombre maximal accepté par le modèle : 1000000.
 
 turn_too_long_unknown (sentence)
     all: La dernière demande était plus longue que ce que le modèle accepte.

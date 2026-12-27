@@ -174,7 +174,8 @@ answer_too_long = La réponse a atteint sa longueur maximale, donc elle s’inte
     .help = Demandez la suite.
 too_much_attached = { $limit ->
         [missing] Il y a trop d’images ou de fichiers pour une seule demande.
-        [one] Le modèle n’accepte qu’une image ou un fichier à la fois.
+        [0] Il y a trop d’images ou de fichiers pour une seule demande.
+        [1] Le modèle n’accepte qu’une image ou un fichier à la fois.
        *[other] Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte { $limit } au maximum à la fois.
     }
     .help = Envoyez-en moins ou commencez une nouvelle discussion.
@@ -278,7 +279,8 @@ repeats_itself = { $tool ->
     .help = Dites autrement ce que vous voulez.
 steps_used_up = { $limit ->
         [missing] La réponse a atteint le nombre d’étapes qui lui est fixé.
-        [one] La réponse a fait la seule étape qui lui est fixée.
+        [0] La réponse a atteint le nombre d’étapes qui lui est fixé.
+        [1] La réponse a fait la seule étape qui lui est fixée.
         [many] La réponse a atteint les { $limit } d’étapes qui lui sont fixées.
        *[other] La réponse a atteint les { $limit } étapes qui lui sont fixées.
     }
@@ -287,7 +289,8 @@ time_used_up = La réponse a épuisé le temps qui lui est fixé.
     .help = Demandez la suite.
 stop_not_finished = { $chats ->
         [missing] Tout n’a pas encore pu être arrêté.
-        [one] Une discussion n’a pas encore pu être arrêtée.
+        [0] Des discussions n’ont pas encore pu être arrêtées.
+        [1] Une discussion n’a pas encore pu être arrêtée.
         [many] { $chats } de discussions n’ont pas encore pu être arrêtées.
        *[other] { $chats } discussions n’ont pas encore pu être arrêtées.
     }

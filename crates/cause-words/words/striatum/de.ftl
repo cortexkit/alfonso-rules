@@ -240,7 +240,7 @@ settings_not_delivered = { $previous ->
        *[other] Versuch es gleich noch einmal. Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
     }
 settings_unreadable = „{ -ai-model-routing }“ konnte die eigene Einstellungsdatei nicht lesen.
-    .help = Prüfe, ob sich die Datei öffnen lässt.
+    .help = Prüfe, ob sich die Datei öffnen lässt. Falls „{ -ai-model-routing }“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
 spending_approval_pending = Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
     .help = Sieh dir die ausstehende Genehmigung an.
 spending_check_refused = Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.

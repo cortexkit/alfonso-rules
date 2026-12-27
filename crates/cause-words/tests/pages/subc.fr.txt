@@ -1,7 +1,7 @@
 part_busy
-    all: « Coffre d’identifiants » est occupé à autre chose en ce moment.
+    all: La fonction « Coffre d’identifiants » est occupée à autre chose en ce moment.
         help: Réessayez dans un instant.
-    module without a name: « newer-than-this » est occupé à autre chose en ce moment.
+    module without a name: La fonction « newer-than-this » est occupée à autre chose en ce moment.
         help: Réessayez dans un instant.
 
 part_coming_back
@@ -17,14 +17,14 @@ part_needs_update
         help: Vérifiez s’il y a des mises à jour et si tout est installé.
 
 part_not_installed
-    all: « Coffre d’identifiants » n’est pas installé sur cet ordinateur.
-        help: Installez-le si vous voulez l’utiliser.
-    on studio: « Coffre d’identifiants » n’est pas installé sur studio.
-        help: Installez-le si vous voulez l’utiliser.
-    on one without a name: « Coffre d’identifiants » n’est pas installé sur l’ordinateur.
-        help: Installez-le si vous voulez l’utiliser.
-    module without a name: « newer-than-this » n’est pas installé sur cet ordinateur.
-        help: Installez-le si vous voulez l’utiliser.
+    all: La fonction « Coffre d’identifiants » n’est pas installée sur cet ordinateur.
+        help: Installez-la si vous voulez l’utiliser.
+    on studio: La fonction « Coffre d’identifiants » n’est pas installée sur studio.
+        help: Installez-la si vous voulez l’utiliser.
+    on one without a name: La fonction « Coffre d’identifiants » n’est pas installée sur l’ordinateur.
+        help: Installez-la si vous voulez l’utiliser.
+    module without a name: La fonction « newer-than-this » n’est pas installée sur cet ordinateur.
+        help: Installez-la si vous voulez l’utiliser.
 
 part_settings_unreadable
     all: CortexKit n’arrive pas à lire les réglages que vous avez approuvés, donc « Coffre d’identifiants » ne peut pas démarrer.
@@ -41,18 +41,18 @@ part_starting
         help: Réessayez dans un instant.
 
 part_stopped
-    all: « Coffre d’identifiants » n’est pas lancé.
-        help: Relancez-le. S’il s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
+    all: La fonction « Coffre d’identifiants » est à l’arrêt.
+        help: Démarrez-la. Si elle s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
         command: ck doctor
-    module without a name: « newer-than-this » n’est pas lancé.
-        help: Relancez-le. S’il s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
+    module without a name: La fonction « newer-than-this » est à l’arrêt.
+        help: Démarrez-la. Si elle s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
 part_switched_off
-    all: « Coffre d’identifiants » est désactivé.
-        help: Activez-le si vous voulez l’utiliser.
-    module without a name: « newer-than-this » est désactivé.
-        help: Activez-le si vous voulez l’utiliser.
+    all: La fonction « Coffre d’identifiants » est désactivée.
+        help: Activez-la si vous voulez l’utiliser.
+    module without a name: La fonction « newer-than-this » est désactivée.
+        help: Activez-la si vous voulez l’utiliser.
 
 part_waits_for_settings
     all: « Coffre d’identifiants » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
@@ -69,7 +69,7 @@ verify_another_open
         help: Répondez à cette question ou fermez-la, puis réessayez.
 
 verify_declined
-    all: La réponse à « Confirmez que c’est vous » a été non.
+    all: La réponse à « Confirmez que c’est vous » a été négative.
 
 verify_failed
     all: CortexKit n’a pas pu vérifier que c’est vous.
@@ -125,11 +125,11 @@ verify_timed_out
         help: Réessayez et répondez à la question.
 
 verify_wait_a_moment
-    all: La réponse à « Confirmez que c’est vous » a été non plusieurs fois, donc la prochaine question doit attendre.
+    all: Plusieurs réponses à « Confirmez que c’est vous » ont été négatives. Il faut donc attendre avant d’afficher une nouvelle question.
         help: Réessayez dans 2:30.
 
 verify_withdrawn
-    all: « Confirmez que c’est vous » s’est fermé avant qu’une réponse soit prise en compte.
+    all: La fenêtre « Confirmez que c’est vous » a été fermée avant qu’une réponse soit prise en compte.
         help: Réessayez si vous le voulez toujours.
 
 verify_wrong_password
@@ -188,24 +188,24 @@ ask_change_level (system_reason)
         alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Attention : programme inconnu.
 
 ask_control_parts (system_reason)
-    all: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Demandé par Alfonso
-        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Demandé par Alfonso.
-    who program: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Attention : programme inconnu
-        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Attention : programme inconnu.
+    all: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Demandé par Alfonso
+        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Demandé par Alfonso.
+    who program: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Demandé par « ~/bin/alfonso-helper »
+        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Demandé par « ~/bin/alfonso-helper ».
+    who unknown: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Programme inconnu !
+        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Programme inconnu !
 
 ask_delete_account (system_reason)
     all: supprimer votre compte CortexKit. Une fois commencée, la suppression ne peut plus être annulée
         alone: Supprimer votre compte CortexKit ? Une fois commencée, la suppression ne peut plus être annulée.
 
 ask_keep_level (system_reason)
-    all: garder ce niveau de sécurité après les mises à jour. Rien ne change. Demandé par Alfonso
-        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Demandé par Alfonso.
-    who program: garder ce niveau de sécurité après les mises à jour. Rien ne change. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: garder ce niveau de sécurité après les mises à jour. Rien ne change. Attention : un programme inconnu le demande
-        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Attention : un programme inconnu le demande.
+    all: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Demandé par Alfonso
+        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Demandé par Alfonso.
+    who program: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Attention : programme inconnu
+        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Attention : programme inconnu.
 
 ask_prepare_update (system_reason)
     all: préparer une mise à jour du service CortexKit, vérifiée avant de démarrer. Demandé par Alfonso
@@ -216,12 +216,12 @@ ask_prepare_update (system_reason)
         alone: Préparer une mise à jour du service CortexKit, vérifiée avant de démarrer ? Attention : un programme inconnu le demande.
 
 ask_protection_off (system_reason)
-    all: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Demandé par Alfonso
-        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Demandé par Alfonso.
-    who program: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Attention : programme inconnu
-        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Attention : programme inconnu.
+    all: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Demandé par Alfonso
+        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Demandé par Alfonso.
+    who program: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Demandé par « ~/bin/alfonso-helper »
+        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Demandé par « ~/bin/alfonso-helper ».
+    who unknown: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Programme inconnu !
+        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Programme inconnu !
 
 ask_protection_on (system_reason)
     all: activer la protection des réglages. Tout changement attendra votre accord. Demandé par Alfonso

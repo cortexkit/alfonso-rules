@@ -18,7 +18,7 @@ job_records_kept = « { -remote-builds } » a commencé un nouvel historique
     }
 job_store_missing = Le fichier principal de l’historique des compilations est introuvable.
     .help = Au prochain démarrage, « { -remote-builds } » mettra les autres fichiers dans un dossier à part et commencera un nouvel historique. Les compilations précédentes n’y figureront pas.
-job_store_newer = L’historique des compilations a été écrit par une version plus récente de « { -remote-builds } ». Cette version ne peut pas l’ouvrir.
+job_store_newer = L’historique des compilations a été écrit par une version plus récente de « { -remote-builds } ». La version en cours d’utilisation ne peut pas l’ouvrir.
     .help = Mettez « { -remote-builds } » à jour.
 job_store_not_created = { $computer ->
         [here] Il n’y a pas encore d’historique des compilations à vérifier sur cet ordinateur.

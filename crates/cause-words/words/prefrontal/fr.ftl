@@ -31,17 +31,17 @@ automation_not_possible_here = { $computer ->
 automation_refused = Cette automatisation n’a pas pu être activée.
 background_work_failing = Certains travaux réguliers de « { -agent-coordination } » en arrière-plan échouent sans cesse. Un nouvel essai se fera automatiquement.
     .help = Si cela continue, laissez { -cortexkit } se vérifier lui-même.
-bus_unreachable = « { -agent-coordination } » n’arrive pas à joindre le { -message-bus }, donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes.
+bus_unreachable = « { -agent-coordination } » n’arrive pas à joindre « { -message-bus } », donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes.
     .help = Si cela continue, laissez { -cortexkit } se vérifier lui-même.
-change_not_confirmed = La réponse à « Confirmez que c’est vous » a été non.
+change_not_confirmed = Vous avez répondu « non » à « Confirmez que c’est vous ».
 change_not_made = Une partie de { -cortexkit } n’était pas joignable, donc rien n’a été modifié.
     .help = Réessayez.
 change_unknown = On ne sait pas encore si cette modification a été faite.
     .help = Regardez à nouveau dans une minute, avant de réessayer.
 chat_already_here = L’une de ces discussions a déjà été importée.
     .help = Laissez-la de côté, puis réessayez.
-chat_module_unusable = « { $module } » est autorisé à regarder dans vos discussions, mais il ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
-    .help = Mettez « { $module } » à jour ou désactivez-le.
+chat_module_unusable = La fonction « { $module } » est autorisée à consulter vos discussions, mais elle ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
+    .help = Mettez « { $module } » à jour ou désactivez cette fonction.
 chat_state_unreadable = Des messages pour un Fonso attendent, car son programme n’indique pas s’il est occupé. Ils sont conservés.
 chat_was_replaced = Ce Fonso a continué dans une autre discussion, donc rien n’a été modifié.
     .help = Réessayez.
@@ -533,7 +533,7 @@ room_being_created = Ce salon est encore en cours de création.
     .help = Réessayez dans un instant.
 room_being_repaired = Ce salon est déjà en cours de réparation.
     .help = Vous recevrez un avis quand ce sera terminé.
-room_busy = Il se passe trop de choses dans ce salon en ce moment.
+room_busy = Ce salon a trop de modifications à traiter en ce moment.
     .help = Réessayez dans un instant.
 room_by_invitation = Vous ne pouvez entrer dans ce salon que sur invitation.
     .help = Demandez à quelqu’un qui est déjà dans le salon de vous inviter.
@@ -704,18 +704,19 @@ tools_with_same_name = { $tool ->
     .help = Désactivez l’un des deux.
 turn_failed = La dernière réponse s’est terminée par une erreur.
     .help = Écrivez à nouveau pour continuer.
-updates_waiting = Les nouvelles de « { -agent-coordination } » arrivent lentement, donc les applications et vos autres ordinateurs affichent peut-être des informations anciennes pendant un moment.
+updates_waiting = « { -agent-coordination } » tarde à transmettre les nouvelles informations. Les applications et vos autres ordinateurs affichent donc peut-être encore d’anciennes informations.
 upload_damaged = Ce fichier n’est pas arrivé en entier.
     .help = Joignez-le à nouveau.
 upload_gone = Le fichier n’est plus là.
     .help = Joignez-le à nouveau.
 wake_fonsos = { $count ->
-        [one] Après la restauration, { $count } Fonso est en sommeil, pour qu’un ancien travail ne reprenne pas tout seul.
+        [0] Après la restauration, des Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
+        [1] Après la restauration, un Fonso est en sommeil, pour qu’un ancien travail ne reprenne pas tout seul.
         [many] Après la restauration, { $count } de Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
        *[other] Après la restauration, { $count } Fonsos sont en sommeil, pour que d’anciens travaux ne reprennent pas tout seuls.
     }
     .help = { $count ->
-        [one] Réveillez-le quand vous voulez qu’il se remette au travail.
+        [1] Réveillez-le quand vous voulez qu’il se remette au travail.
        *[other] Réveillez chacun d’eux quand vous voulez qu’il se remette au travail.
     }
 wakeups_stuck = Les automatisations ne peuvent pas réveiller vos Fonsos en ce moment. Les réveils sont conservés.
@@ -776,9 +777,9 @@ change_stalled = { $step ->
 change_stuck = Le passage de { $fonso } à { $to } s’est arrêté à mi-chemin
 change_stuck_more = Les messages attendent la fin du changement. Ouvrez la page de { $fonso } pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
 change_turn_paused = { $why ->
-        [limit] Une réponse inachevée attend la réinitialisation de la limite du compte, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+        [limit] Une réponse inachevée attend que la limite du compte associé au modèle se renouvelle, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
         [spending] Une réponse inachevée attend votre décision sur une limite de dépenses, et un changement ne peut commencer qu’après une réponse. Décidez ou arrêtez cette réponse, puis réessayez.
-        [sign_in] Une réponse inachevée attend votre reconnexion, et un changement ne peut commencer qu’après une réponse. Connectez-vous ou arrêtez cette réponse, puis réessayez.
+        [sign_in] Une réponse inachevée attend que vous vous reconnectiez au compte associé au modèle, et un changement ne peut commencer qu’après une réponse. Reconnectez-vous à ce compte ou arrêtez cette réponse, puis réessayez.
        *[other] Une réponse est en pause, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
     }
 change_turn_too_long = Une réponse était encore en cours après 15 minutes, donc le passage à { $to } a été abandonné. Réessayez quand la réponse sera terminée.
@@ -786,27 +787,27 @@ change_waits = { $to } n’est pas encore prêt pour { $fonso }
 change_waits_more = La discussion est enregistrée, et le changement continuera tout seul quand { $to } répondra. Vous n’avez rien à faire.
 chat_module_gone = { $how ->
         [removed] { $computer ->
-            [here] « { $module } » a été retiré de cet ordinateur
-            [unnamed] « { $module } » a été retiré d’un ordinateur
-           *[other] « { $module } » a été retiré de { $computer }
+            [here] La fonction « { $module } » a été retirée de cet ordinateur
+            [unnamed] La fonction « { $module } » a été retirée d’un ordinateur
+           *[other] La fonction « { $module } » a été retirée de { $computer }
         }
        *[stopped] { $computer ->
-            [here] « { $module } » a été désactivé sur cet ordinateur
-            [unnamed] « { $module } » a été désactivé sur un ordinateur
-           *[other] « { $module } » a été désactivé sur { $computer }
+            [here] La fonction « { $module } » a été désactivée sur cet ordinateur
+            [unnamed] La fonction « { $module } » a été désactivée sur un ordinateur
+           *[other] La fonction « { $module } » a été désactivée sur { $computer }
         }
     }
 chat_module_gone_more = Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
 chat_module_gone_needed = { $how ->
         [removed] { $computer ->
-            [here] « { $module } » a été retiré de cet ordinateur
-            [unnamed] « { $module } » a été retiré d’un ordinateur
-           *[other] « { $module } » a été retiré de { $computer }
+            [here] La fonction « { $module } » a été retirée de cet ordinateur
+            [unnamed] La fonction « { $module } » a été retirée d’un ordinateur
+           *[other] La fonction « { $module } » a été retirée de { $computer }
         }
        *[stopped] { $computer ->
-            [here] « { $module } » a été désactivé sur cet ordinateur
-            [unnamed] « { $module } » a été désactivé sur un ordinateur
-           *[other] « { $module } » a été désactivé sur { $computer }
+            [here] La fonction « { $module } » a été désactivée sur cet ordinateur
+            [unnamed] La fonction « { $module } » a été désactivée sur un ordinateur
+           *[other] La fonction « { $module } » a été désactivée sur { $computer }
         }
     }
 chat_module_gone_needed_more = { $fonsos ->
@@ -998,19 +999,19 @@ message_delivered_late_more = { $computer ->
     } Ne le renvoyez pas.
 message_not_delivered = Votre message n’est pas arrivé à { $fonso }
 message_not_delivered_file = { $to ->
-        [missing] { $fonso } travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
-        [unnamed] { $fonso } travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
-       *[other] { $fonso } travaille sur { $to }, et un message avec un fichier ne peut pas encore y être transmis.
+        [missing] { $fonso } vit sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
+        [unnamed] { $fonso } vit sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
+       *[other] { $fonso } vit sur { $to }, et un message avec un fichier ne peut pas encore y être transmis.
     } Envoyez-le plutôt dans la discussion de { $fonso } dans Alfonso.
 message_not_delivered_long = { $to ->
-        [missing] { $fonso } travaille sur un autre ordinateur, et votre message est trop long pour y être transmis.
-        [unnamed] { $fonso } travaille sur un autre ordinateur, et votre message est trop long pour y être transmis.
-       *[other] { $fonso } travaille sur { $to }, et votre message est trop long pour y être transmis.
+        [missing] { $fonso } vit sur un autre ordinateur, et votre message est trop long pour y être transmis.
+        [unnamed] { $fonso } vit sur un autre ordinateur, et votre message est trop long pour y être transmis.
+       *[other] { $fonso } vit sur { $to }, et votre message est trop long pour y être transmis.
     } Divisez-le, ou envoyez-le dans la discussion de { $fonso } dans Alfonso.
 message_not_delivered_offline = { $to ->
-        [missing] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
-        [unnamed] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
-       *[other] { $fonso } travaille sur { $to }, et cet autre ordinateur est injoignable depuis { $waited }.
+        [missing] { $fonso } vit sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
+        [unnamed] { $fonso } vit sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
+       *[other] { $fonso } vit sur { $to }, et cet autre ordinateur est injoignable depuis { $waited }.
     } Renvoyez votre message quand { $to ->
         [missing] cet autre ordinateur
         [unnamed] cet autre ordinateur
@@ -1101,9 +1102,9 @@ room_why = { $why ->
        *[not_received] L’historique partagé est arrivé incomplet ou illisible.
     }
 rooms_not_allowed = { $computer ->
-        [here] Cet ordinateur n’a pas accès aux salons partagés
-        [unnamed] L’un de vos ordinateurs n’a pas accès aux salons partagés
-       *[other] { $computer } n’a pas accès aux salons partagés
+        [here] Cet ordinateur n’a pas l’autorisation d’accéder aux salons partagés
+        [unnamed] L’un de vos ordinateurs n’a pas l’autorisation d’accéder aux salons partagés
+       *[other] { $computer } n’a pas l’autorisation d’accéder aux salons partagés
     }
 rooms_not_allowed_more = Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
 rooms_paused_identity = { $computer ->
@@ -1165,9 +1166,12 @@ spend_limit_used_up_more = { $covers ->
         }
        *[other] La limite compte une partie de votre travail payant.
     } Utilisé ou réservé pour le travail en cours : { $used }. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : { $resets }.
-turn_too_long = { $requested ->
-        [many] La dernière demande faisait environ { $requested } de tokens, plus que les { $window } que le modèle accepte.
-       *[other] La dernière demande faisait environ { $requested } tokens, plus que les { $window } que le modèle accepte.
+turn_too_long = La dernière demande dépassait la limite du modèle. { $requested ->
+        [0] Le nombre de tokens de la demande n’est pas connu.
+       *[other] Nombre approximatif de tokens dans la demande : { $requested }.
+    } { $window ->
+        [0] La limite exacte du modèle n’est pas connue.
+       *[other] Nombre maximal accepté par le modèle : { $window }.
     }
 turn_too_long_unknown = La dernière demande était plus longue que ce que le modèle accepte.
 work_stuck = { $kind ->

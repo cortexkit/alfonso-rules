@@ -7,7 +7,7 @@ chat_unavailable
 
 module_stopping
     all: « Affichage des discussions » est en train de s’arrêter.
-        help: Réessayez quand il aura redémarré.
+        help: Réessayez quand la fonction aura redémarré.
 
 session_unknown
     all: L’application n’a pas trouvé cette discussion sur l’ordinateur.

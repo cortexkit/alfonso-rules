@@ -240,7 +240,7 @@ settings_not_delivered = { $previous ->
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse ayarların neden ulaşmadığına bakın.
     }
 settings_unreadable = { -ai-model-routing } kendi ayar dosyasını okuyamadı.
-    .help = Dosyanın açılabildiğini kontrol edin.
+    .help = Dosyanın açılabildiğini kontrol edin. { -ai-model-routing } zaten çalışıyorsa son geçerli ayarlarla devam eder.
 spending_approval_pending = Bu istek, daha fazla harcama yapma izni bekliyor.
     .help = Bekleyen onay isteğine bakın.
 spending_check_refused = Harcama denetimi bu isteğe izin vermedi.

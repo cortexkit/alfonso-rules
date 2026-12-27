@@ -53,8 +53,8 @@ app_proof_missing = Le téléphone n’a pas pu prouver qu’il utilise une vers
     .help = Installez Alfonso depuis la boutique d’applications du téléphone, puis recommencez.
 backup_list_old = La liste de ce qu’il faut sauvegarder pour « { -connected-devices } » manque ou n’est plus à jour. Vos appareils associés manquent peut-être dans les sauvegardes faites depuis.
     .help = Redémarrez « { -connected-devices } ».
-bus_unreachable = « { -connected-devices } » n’arrive plus à joindre le { -message-bus } depuis { $for }. Pendant ce temps, les autres parties de CortexKit n’apprennent pas quels appareils vous avez retirés.
-    .help = Vérifiez que le { -message-bus } est en marche.
+bus_unreachable = « { -connected-devices } » n’arrive plus à joindre « { -message-bus } » depuis { $for }. Pendant ce temps, les autres parties de CortexKit n’apprennent pas quels appareils vous avez retirés.
+    .help = Vérifiez que « { -message-bus } » est en marche.
 changes_full = { $computer ->
         [here] Un appareil associé ne peut rien modifier sur cet ordinateur, car trop de ses modifications précédentes ne sont pas encore confirmées.
         [unnamed] Un appareil associé ne peut rien modifier sur l’ordinateur, car trop de ses modifications précédentes ne sont pas encore confirmées.
@@ -125,14 +125,14 @@ computer_removed = { $computer ->
        *[other] Pour l’ajouter à nouveau, connectez-vous là-bas, puis associez-le.
     }
 computer_replaced = { $computer ->
-        [here] Un autre de vos ordinateurs a remplacé celui-ci le { DAY($at) }. Ses Fonsos travaillent maintenant sur l’autre.
-        [unnamed] Un autre de vos ordinateurs a remplacé l’ordinateur le { DAY($at) }. Ses Fonsos travaillent maintenant sur l’autre.
-       *[other] Un autre de vos ordinateurs a remplacé { $computer } le { DAY($at) }. Ses Fonsos travaillent maintenant sur l’autre.
+        [here] Un autre de vos ordinateurs a remplacé celui-ci le { DAY($at) }. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
+        [unnamed] Un autre de vos ordinateurs a remplacé l’ordinateur le { DAY($at) }. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
+       *[other] Un autre de vos ordinateurs a remplacé { $computer } le { DAY($at) }. Les Fonsos de l’ordinateur remplacé fonctionnent maintenant sur l’autre.
     }
     .help = { $computer ->
-        [here] Vous pouvez aussi garder cet ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
-        [unnamed] Vous pouvez aussi garder l’ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
-       *[other] Vous pouvez aussi garder { $computer } comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+        [here] Vous pouvez aussi garder cet ordinateur comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
+        [unnamed] Vous pouvez aussi garder l’ordinateur comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
+       *[other] Vous pouvez aussi garder { $computer } comme nouvel ordinateur. Les Fonsos de l’ordinateur remplacé restent sur l’autre.
     }
 computer_restarting = { $target ->
         [unnamed] CortexKit redémarre sur l’ordinateur.
@@ -176,9 +176,9 @@ history_not_kept = { $computer ->
     }
     .help = Laissez CortexKit se vérifier lui-même.
 identity_in_two_places = { $computer ->
-        [here] Un autre ordinateur utilise la même identité CortexKit que celui-ci. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
-        [unnamed] Un autre ordinateur utilise la même identité CortexKit que l’ordinateur. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
-       *[other] Un autre ordinateur utilise la même identité CortexKit que { $computer }. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+        [here] Un autre ordinateur utilise la même identité CortexKit que celui-ci. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
+        [unnamed] Un autre ordinateur utilise la même identité CortexKit que l’ordinateur. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
+       *[other] Un autre ordinateur utilise la même identité CortexKit que { $computer }. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils se connectent tantôt à l’un, tantôt à l’autre.
     }
     .help = Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
 identity_missing = { $computer ->
@@ -197,7 +197,7 @@ identity_of_another_computer = { $computer ->
         [unnamed] Remettez en place les données du coffre qui appartiennent à l’ordinateur.
        *[other] Remettez en place les données du coffre qui appartiennent à { $computer }.
     }
-identity_waiting = « { -connected-devices } » attend le { -credential-vault }. Tant qu’il ne répond pas, aucun appareil ne peut se connecter.
+identity_waiting = « { -connected-devices } » attend « { -credential-vault } ». Tant que le coffre ne répond pas, aucun appareil ne peut se connecter.
 internal_fault = Une erreur s’est produite dans « { -connected-devices } ».
     .help = Si cela se reproduit, envoyez un rapport de diagnostic.
 no_answer_in_time = { $target ->
@@ -418,8 +418,12 @@ sign_in_needed = { $computer ->
        *[other] Reconnectez-vous là-bas.
     }
 some_devices_cannot_connect = { $count ->
-        [one] Un des { $total } appareils associés ne peut pas se connecter.
-       *[other] { $count } des { $total } appareils associés ne peuvent pas se connecter.
+        [0] Certains appareils associés ne peuvent pas se connecter.
+        [1] Un appareil associé ne peut pas se connecter.
+       *[other] Appareils associés qui ne peuvent pas se connecter : { $count }.
+    } { $total ->
+        [0] Le nombre total d’appareils associés n’est pas connu.
+       *[other] Nombre total d’appareils associés : { $total }.
     }
     .help = Regardez les appareils pour voir la raison de chacun.
 still_starting = { $target ->
@@ -467,20 +471,21 @@ too_much_at_once = { $target ->
     }
     .help = Attendez un instant.
 unpaired_again = { $count ->
-        [one] Une ancienne liste d’appareils a été remise en place. Un appareil que vous aviez dissocié a donc été dissocié à nouveau.
+        [0] Une ancienne liste d’appareils a été remise en place. Des appareils que vous aviez dissociés ont donc été dissociés à nouveau.
+        [1] Une ancienne liste d’appareils a été remise en place. Un appareil que vous aviez dissocié a donc été dissocié à nouveau.
         [many] Une ancienne liste d’appareils a été remise en place. { $count } d’appareils que vous aviez dissociés ont donc été dissociés à nouveau.
        *[other] Une ancienne liste d’appareils a été remise en place. { $count } appareils que vous aviez dissociés ont donc été dissociés à nouveau.
     }
     .help = { $count ->
-        [one] Si vous voulez l’utiliser, associez-le à nouveau.
+        [1] Si vous voulez l’utiliser, associez-le à nouveau.
        *[other] Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
     }
 unpaired_device_fault = Un appareil qui n’est pas encore associé ne peut pas se connecter.
     .help = Regardez l’appareil pour voir la raison.
 unpaired_record_damaged = Le registre des appareils que vous avez dissociés est endommagé ou illisible. Tant qu’il n’est pas réparé, aucun appareil associé ne peut être récupéré depuis une sauvegarde. Tout le reste fonctionne.
     .help = Envoyez un rapport de diagnostic pour qu’il puisse être réparé.
-vault_too_old = « { -connected-devices } » ne peut pas démarrer, car le { -credential-vault } est trop ancien.
-    .help = Mettez le { -credential-vault } à jour.
+vault_too_old = « { -connected-devices } » ne peut pas démarrer, car la version de « { -credential-vault } » est trop ancienne.
+    .help = Mettez « { -credential-vault } » à jour.
 words_wrong = Les mots saisis ne correspondent pas à ceux du téléphone.
     .help = Recommencez avec un nouveau code.
 wrong_kind_of_device = L’appareil n’est pas du type que vous avez choisi.

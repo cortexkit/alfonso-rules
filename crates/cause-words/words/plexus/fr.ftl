@@ -9,9 +9,9 @@ certificate_expired = { $services ->
        *[other] Vérifiez que la date et l’heure de { $computer } sont justes.
     }
 certificate_untrusted = { $services ->
-        [missing] Aucune connexion à ce service n’est possible, car son certificat n’est pas fiable.
-        [one] { $services } n’est pas joignable, car un certificat n’est pas fiable.
-       *[other] { $services } ne sont pas joignables, car un certificat n’est pas fiable.
+        [missing] La connexion à ce service a échoué : l’ordinateur ne fait pas confiance à son certificat.
+        [one] La connexion à { $services } a échoué : l’ordinateur ne fait pas confiance à un certificat.
+       *[other] Les connexions à { $services } ont échoué : l’ordinateur ne fait pas confiance à un certificat.
     }
     .help = { $computer ->
         [here] Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
@@ -30,13 +30,13 @@ proxy_refused = { $services ->
     }
     .help = Demandez à la personne qui gère votre réseau de l’autoriser.
 proxy_sign_in = { $services ->
-        [missing] Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
-        [one] Le proxy de votre réseau demande de se connecter avec un compte, donc { $services } n’est pas joignable.
-       *[other] Le proxy de votre réseau demande de se connecter avec un compte, donc { $services } ne sont pas joignables.
+        [missing] La connexion a échoué : le proxy de votre réseau demande de s’identifier.
+        [one] La connexion à { $services } a échoué : le proxy de votre réseau demande de s’identifier.
+       *[other] Les connexions à { $services } ont échoué : le proxy de votre réseau demande de s’identifier.
     }
-    .help = Demandez à la personne qui gère votre réseau de laisser passer { -cortexkit } sans compte.
+    .help = Demandez à la personne qui gère votre réseau d’autoriser { -cortexkit } à se connecter sans avoir à s’identifier auprès du proxy.
 proxy_unreachable = { $services ->
-        [missing] Le proxy de votre réseau ne répond pas, donc aucune connexion n’est possible.
+        [missing] La connexion a échoué : le proxy de votre réseau ne répond pas.
         [one] Le proxy de votre réseau ne répond pas, donc { $services } n’est pas joignable.
        *[other] Le proxy de votre réseau ne répond pas, donc { $services } ne sont pas joignables.
     }
@@ -66,7 +66,7 @@ catching_up = { $computer ->
     .help = Réessayez dans quelques minutes.
 changed_meanwhile = Cela a changé entre-temps, donc rien n’a été fait.
     .help = Regardez à nouveau, puis décidez.
-check_not_completed = Rien n’a été modifié, car il n’a pas été confirmé que c’est vous.
+check_not_completed = Rien n’a été modifié, car la vérification de votre identité n’a pas abouti.
 connection_gone = Cette connexion n’existe plus.
 destination_unusable = { $kind ->
         [email] Ce n’est pas une adresse e-mail ou un domaine utilisable ici.
@@ -102,7 +102,7 @@ keys_not_allowed = « { -service-connections } » n’a pas l’autorisation
     .help = Regardez les autorisations de « { -service-connections } ».
 key_gone = La clé que vous avez choisie n’existe plus.
     .help = Choisissez-en une autre ou enregistrez-la à nouveau.
-keys_unavailable = Le { -credential-vault } ne répond pas, donc vos clés ne peuvent pas être lues.
+keys_unavailable = « { -credential-vault } » ne répond pas, donc vos clés ne peuvent pas être lues.
     .help = Réessayez dans un instant.
 local_program_changed = Les réglages de ce programme ont changé depuis que vous les avez regardés.
     .help = Regardez-les à nouveau avant d’autoriser le programme.
@@ -177,9 +177,9 @@ too_many_plugins = Il y a trop d’extensions à la fois.
     .help = Choisissez-en moins.
 
 answer_not_passed_on = { $computer ->
-        [here] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur cet ordinateur, car « { -connected-devices } » ne l’a pas transmis depuis plus d’une heure.
-        [unnamed] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur l’ordinateur, car « { -connected-devices } » ne l’a pas transmis depuis plus d’une heure.
-       *[other] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur { $computer }, car « { -connected-devices } » ne l’a pas transmis depuis plus d’une heure.
+        [here] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur cet ordinateur, car « { -connected-devices } » n’a pas transmis cette information depuis plus d’une heure.
+        [unnamed] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur l’ordinateur, car « { -connected-devices } » n’a pas transmis cette information depuis plus d’une heure.
+       *[other] Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur { $computer }, car « { -connected-devices } » n’a pas transmis cette information depuis plus d’une heure.
     }
     .help = Vérifiez que « { -connected-devices } » est bien lancé.
 bot_app_inactive = Le bot GitHub { $bot } ne peut pas encore être utilisé, car sa session n’est pas active.
@@ -211,12 +211,12 @@ bot_permissions_waiting = { $computer ->
        *[other] Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur { $computer }.
     }
     .help = Si cela continue, laissez { -cortexkit } se vérifier lui-même. Ce que vous avez autorisé auparavant s’applique toujours.
-bus_unreachable = « { -service-connections } » n’arrive plus à joindre le { -message-bus } depuis { $for }. Vos Fonsos recevront leurs notifications plus tard.
+bus_unreachable = « { -service-connections } » n’arrive plus à joindre « { -message-bus } » depuis { $for }. Vos Fonsos recevront leurs avis plus tard.
     .help = Si cela continue, laissez { -cortexkit } se vérifier lui-même.
-denial_not_passed_on = Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « { -connected-devices } » ne l’a pas transmis.
-    .help = Vérifiez que « { -connected-devices } » est bien lancé. Tant que ce n’est pas transmis, interdisez-le directement sur les autres ordinateurs.
+denial_not_passed_on = Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « { -connected-devices } » n’a pas transmis cette interdiction.
+    .help = Vérifiez que « { -connected-devices } » fonctionne. En attendant que l’interdiction soit transmise, appliquez-la directement sur les autres ordinateurs.
 fault_recovered = « { -service-connections } » a eu une erreur et l’a corrigée sans aide.
-github_app_sign_in = Les notifications de GitHub n’arrivent pas, car l’application GitHub de { -cortexkit } n’est plus connectée.
+github_app_sign_in = Les avis de GitHub n’arrivent pas, car l’application GitHub de { -cortexkit } n’est plus connectée.
     .help = Connectez GitHub à nouveau.
 github_key_sign_in = { $repositories ->
         [missing] GitHub n’accepte plus la clé enregistrée, donc les Fonsos ne peuvent pas lire le journal d’une compilation échouée.
@@ -224,9 +224,9 @@ github_key_sign_in = { $repositories ->
     }
     .help = Enregistrez une nouvelle clé.
 hub_unreachable = { $computer ->
-        [here] Les notifications de GitHub n’arrivent plus jusqu’à cet ordinateur depuis { $for }. Elles arriveront plus tard.
-        [unnamed] Les notifications de GitHub n’arrivent plus jusqu’à l’ordinateur depuis { $for }. Elles arriveront plus tard.
-       *[other] Les notifications de GitHub n’arrivent plus jusqu’à { $computer } depuis { $for }. Elles arriveront plus tard.
+        [here] Les avis de GitHub n’arrivent plus jusqu’à cet ordinateur depuis { $for }. Ils arriveront plus tard.
+        [unnamed] Les avis de GitHub n’arrivent plus jusqu’à l’ordinateur depuis { $for }. Ils arriveront plus tard.
+       *[other] Les avis de GitHub n’arrivent plus jusqu’à { $computer } depuis { $for }. Ils arriveront plus tard.
     }
     .help = Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 newer_version_for_denial = { $computer ->
@@ -245,50 +245,50 @@ newer_version_for_device = { $computer ->
         [unnamed] Mettez « { -service-connections } » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’y appliquent pas. Les précédentes s’appliquent toujours.
        *[other] Mettez « { -service-connections } » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’y appliquent pas. Les précédentes s’appliquent toujours.
     }
-not_watching = Aucun de vos ordinateurs ne surveille GitHub, donc aucune notification n’en arrive.
+not_watching = Aucun de vos ordinateurs ne surveille GitHub, donc aucun avis n’en arrive.
     .help = Si cela dure plus d’une minute, choisissez l’ordinateur qui doit surveiller GitHub et exécutez la commande sur cet ordinateur-là.
-notices_failing = Les notifications ne peuvent pas être transmises à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
+notices_failing = Les avis ne peuvent pas être transmis à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
 notices_skipped = { $count ->
-        [0] Des notifications n’ont pas pu être transmises et ont été ignorées.
-        [one] Une notification n’a pas pu être transmise et a été ignorée.
-        [many] { $count } de notifications n’ont pas pu être transmises et ont été ignorées.
-       *[other] { $count } notifications n’ont pas pu être transmises et ont été ignorées.
+        [0] Des avis n’ont pas pu être transmis et ont été ignorés.
+        [one] Un avis n’a pas pu être transmis et a été ignoré.
+        [many] { $count } d’avis n’ont pas pu être transmis et ont été ignorés.
+       *[other] { $count } avis n’ont pas pu être transmis et ont été ignorés.
     }
-notices_stopped = Les notifications ne sont plus transmises à vos Fonsos.
+notices_stopped = Les avis ne sont plus transmis à vos Fonsos.
     .help = Redémarrez « { -service-connections } ».
 reading_fails = { $subject ->
-        [builds] Les compilations de { $repositories } ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
-        [issues] Les issues de { $repositories } ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
-        [pull_requests] Les pull requests de { $repositories } ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
-        [releases] Les versions publiées de { $repositories } ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
-       *[other] Quelque chose de { $repositories } ne peut pas être lu sur GitHub, donc aucune notification n’arrive à ce sujet.
+        [builds] Les compilations de { $repositories } ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
+        [issues] Les issues de { $repositories } ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
+        [pull_requests] Les pull requests de { $repositories } ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
+        [releases] Les versions publiées de { $repositories } ne peuvent pas être lues sur GitHub, donc aucun avis n’arrive à leur sujet.
+       *[other] Quelque chose de { $repositories } ne peut pas être lu sur GitHub, donc aucun avis n’arrive à ce sujet.
     }
     .help = Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
-relay_not_for_account = Votre compte ne reçoit pas de notifications de GitHub via { -cortexkit }.
+relay_not_for_account = Votre compte ne reçoit pas d’avis de GitHub via { -cortexkit }.
     .help = Connectez GitHub à nouveau.
-relay_replaced = Un autre de vos ordinateurs s’occupe maintenant des notifications de GitHub.
-relay_sign_in = { -cortexkit } n’accepte plus la session pour les notifications de GitHub.
+relay_replaced = Un autre de vos ordinateurs s’occupe maintenant des avis de GitHub.
+relay_sign_in = { -cortexkit } n’accepte plus la session pour les avis de GitHub.
     .help = Connectez GitHub à nouveau.
-relay_silent = En ce moment, les notifications de GitHub n’arrivent pas tout de suite. À la place, elles sont consultées à quelques minutes d’intervalle.
-relay_unreachable = Aucune notification de GitHub ne peut arriver en ce moment.
-    .help = Un nouvel essai se fera automatiquement. Les notifications attendent jusqu’à 7 jours. Ensuite, elles sont perdues.
-removal_not_passed_on = Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « { -connected-devices } » ne l’a pas transmis depuis plus d’une heure.
-    .help = Vérifiez que « { -connected-devices } » est bien lancé. Tant que ce n’est pas transmis, révoquez l’autorisation directement sur les autres ordinateurs.
+relay_silent = En ce moment, les avis de GitHub n’arrivent pas tout de suite. À la place, ils sont consultés à quelques minutes d’intervalle.
+relay_unreachable = Aucun avis de GitHub ne peut arriver en ce moment.
+    .help = Un nouvel essai se fera automatiquement. Les avis attendent jusqu’à 7 jours. Ensuite, ils sont perdus.
+removal_not_passed_on = Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « { -connected-devices } » n’a pas transmis cette révocation depuis plus d’une heure.
+    .help = Vérifiez que « { -connected-devices } » fonctionne. En attendant que la révocation soit transmise, révoquez l’autorisation directement sur les autres ordinateurs.
 repositories_unknown = { $repositories ->
-        [one] { $repositories } ne peut pas être surveillé, car la connexion « GitHub Actions » a été retirée.
-       *[other] { $repositories } ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        [one] Le dépôt { $repositories } ne peut pas être surveillé, car la connexion « GitHub Actions » a été retirée.
+       *[other] Les dépôts { $repositories } ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
     }
     .help = Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
-repositories_unreadable = La clé GitHub enregistrée ne peut pas lire { $repositories }, donc aucune notification n’en arrive.
+repositories_unreadable = La clé GitHub enregistrée ne peut pas lire { $repositories }, donc aucun avis n’en arrive.
     .help = Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
 service_changed_tools = { $affects ->
-        [notices] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc certaines de ses notifications n’arrivent pas.
+        [notices] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc certains de ses avis n’arrivent pas.
         [code_search] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc la recherche dans le code public ne fonctionne pas.
        *[other] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc la recherche web avec ce service ne fonctionne pas.
     }
     .help = Mettez « { -service-connections } » à jour.
 service_lost_tools = { $affects ->
-        [notices] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc certaines de ses notifications n’arrivent pas.
+        [notices] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc certains de ses avis n’arrivent pas.
         [code_search] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc la recherche dans le code public ne fonctionne pas.
        *[other] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc la recherche web avec ce service ne fonctionne pas.
     }
@@ -298,8 +298,8 @@ sign_in_broken = { $services ->
     }
     .help = Reconnectez-vous ou enregistrez à nouveau la clé.
 starting = « { -service-connections } » démarre.
-vault_too_old = Les bots GitHub ne fonctionnent pas, car le { -credential-vault } est trop ancien pour cette version de « { -service-connections } ».
-    .help = Mettez le { -credential-vault } à jour.
+vault_too_old = Les bots GitHub ne fonctionnent pas, car la version de « { -credential-vault } » est trop ancienne pour cette version de « { -service-connections } ».
+    .help = Mettez « { -credential-vault } » à jour.
 watched_elsewhere = { $watcher ->
         [missing] Un autre de vos ordinateurs surveille GitHub.
         [unnamed] Un autre de vos ordinateurs surveille GitHub.

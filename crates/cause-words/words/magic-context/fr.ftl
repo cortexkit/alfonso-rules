@@ -13,8 +13,8 @@ project_without_chats = { $project ->
         [unnamed] Dans ce projet, aucune discussion n’a encore utilisé « { -context-and-memory-manager } ».
        *[other] Dans { $project }, aucune discussion n’a encore utilisé « { -context-and-memory-manager } ».
     }
-memory_gone = Ce souvenir n’existe plus.
-summary_gone = Ce résumé n’existe plus.
+memory_gone = Ce souvenir n’est plus disponible.
+summary_gone = Ce résumé n’est plus disponible.
 chat_unknown = « { -context-and-memory-manager } » ne connaît pas cette discussion.
     .help = La discussion elle-même n’est pas touchée.
 chat_not_unique = Deux discussions ont le même identifiant, donc aucune des deux ne peut être affichée. L’erreur vient de nous, et vous n’y pouvez rien.

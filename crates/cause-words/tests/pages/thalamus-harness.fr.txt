@@ -1,13 +1,13 @@
 backup_waits
     all: 2 discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
-    chats 0: Une discussion n’a pas été sauvegardée depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    chats 0: Certaines discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    chats 1: Une discussion n’a pas été sauvegardée depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
     chats 5: 5 discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
     chats 1000000: 1000000 de discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
-    without chats: Certaines discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
     without since: 2 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
 
 bus_not_reachable
-    all: Le Bus de messages n’est pas joignable. Les discussions se poursuivent, mais leurs nouvelles arriveront peut-être en retard.
+    all: « Bus de messages » n’est pas joignable. Les discussions se poursuivent, mais les informations à leur sujet arriveront peut-être en retard.
 
 cleanup_waits
     all: Les copies de discussions supprimées ne sont pas encore retirées de Claude Code. Un nouvel essai se fera automatiquement.
@@ -29,7 +29,7 @@ company_forbids
         help: Demandez à la personne qui gère l’ordinateur.
 
 data_from_much_older
-    all: Ces discussions viennent d’une version trop ancienne pour celle-ci.
+    all: Ces discussions viennent d’une version trop ancienne pour la version en cours d’utilisation.
         help: Installez d’abord une version intermédiaire, puis celle-ci. Vos discussions sont conservées.
 
 data_not_open
@@ -92,7 +92,7 @@ install_took_too_long
 
 installation_damaged
     all: Une partie de « Programmes d’agents tiers » manque ou a été modifiée.
-        help: Réinstallez-le. Vos discussions sont conservées.
+        help: Réinstallez « Programmes d’agents tiers ». Vos discussions sont conservées.
 
 login_part_failed
     all: Claude Code n’a pas pu se connecter au compte chez Z.AI.
@@ -111,16 +111,16 @@ machine_settings_in_way
         help: Déplacez ce fichier ailleurs ou demandez à la personne qui gère l’ordinateur.
 
 moved_chats_differ
-    all: 2 discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
-    chats 0: Une discussion déplacée est arrivée différente de ce qui a été envoyé, donc elle reste fermée.
-        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
-    chats 5: 5 discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
-    chats 1000000: 1000000 de discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
-    without chats: Certaines discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
-        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    all: 2 discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        help: Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
+    chats 0: Certaines discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        help: Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
+    chats 1: Une discussion reçue ne correspond pas à celle qui a été envoyée et reste donc fermée.
+        help: Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
+    chats 5: 5 discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        help: Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
+    chats 1000000: 1000000 de discussions reçues ne correspondent pas à celles qui ont été envoyées et restent donc fermées.
+        help: Les discussions sont toujours intactes là d’où elles viennent. Refaites le déplacement.
 
 newer_cortexkit_needed
     all: Claude Code a besoin d’une version plus récente de CortexKit.
@@ -147,9 +147,9 @@ pi_from_npm_needed
         command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
-    all: Claude Code est installé, mais ne démarre pas.
+    all: Le programme Claude Code est installé, mais ne démarre pas.
         help: Réinstallez-le.
-    program without a name: newer-than-this est installé, mais ne démarre pas.
+    program without a name: Le programme newer-than-this est installé, mais ne démarre pas.
         help: Réinstallez-le.
 
 program_has_fault
@@ -171,25 +171,25 @@ program_incomplete
         help: Réinstallez-le.
 
 program_missing
-    all: Claude Code n’est pas installé.
+    all: Le programme Claude Code n’est pas installé.
         help: Installez-le pour l’utiliser dans vos discussions.
-    program without a name: newer-than-this n’est pas installé.
+    program without a name: Le programme newer-than-this n’est pas installé.
         help: Installez-le pour l’utiliser dans vos discussions.
 
 program_missing_for_chats
-    all: Vous avez des discussions dans Claude Code, mais il n’est pas installé, donc elles ne peuvent pas continuer.
+    all: Vous avez des discussions dans le programme Claude Code, mais il n’est pas installé, donc elles ne peuvent pas continuer.
         help: Installez Claude Code.
-    program without a name: Vous avez des discussions dans newer-than-this, mais il n’est pas installé, donc elles ne peuvent pas continuer.
+    program without a name: Vous avez des discussions dans le programme newer-than-this, mais il n’est pas installé, donc elles ne peuvent pas continuer.
         help: Installez newer-than-this.
 
 program_missing_for_plan
-    all: Votre abonnement Z.AI ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+    all: Votre abonnement Z.AI ne fonctionne qu’avec le programme Claude Code, qui n’est pas installé.
         help: Installez Claude Code.
-    program without a name: Votre abonnement Z.AI ne fonctionne qu’avec newer-than-this, qui n’est pas installé.
+    program without a name: Votre abonnement Z.AI ne fonctionne qu’avec le programme newer-than-this, qui n’est pas installé.
         help: Installez newer-than-this.
-    provider without a name: Votre abonnement Newer Than This ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+    provider without a name: Votre abonnement Newer Than This ne fonctionne qu’avec le programme Claude Code, qui n’est pas installé.
         help: Installez Claude Code.
-    without provider: Votre abonnement ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+    without provider: Votre abonnement ne fonctionne qu’avec le programme Claude Code, qui n’est pas installé.
         help: Installez Claude Code.
 
 program_not_for_system
@@ -203,9 +203,9 @@ program_not_offered
         help: Réessayez plus tard ou installez newer-than-this vous-même.
 
 program_not_ready
-    all: Claude Code n’est pas encore lancé. Un nouvel essai se fera automatiquement.
-    program without a name: newer-than-this n’est pas encore lancé. Un nouvel essai se fera automatiquement.
-    without program: L’un des programmes d’agents n’est pas encore lancé. Un nouvel essai se fera automatiquement.
+    all: Claude Code ne fonctionne pas encore. Un nouvel essai se fera automatiquement.
+    program without a name: newer-than-this ne fonctionne pas encore. Un nouvel essai se fera automatiquement.
+    without program: L’un des programmes d’agents ne fonctionne pas encore. Un nouvel essai se fera automatiquement.
 
 program_silent
     all: Claude Code ne donne plus signe de vie depuis longtemps dans 2 discussions.
@@ -214,7 +214,9 @@ program_silent
         help: Attendez ou arrêtez ce qui n’avance pas.
     without program: Un programme d’agents ne donne plus signe de vie depuis longtemps dans 2 discussions.
         help: Attendez ou arrêtez ce qui n’avance pas.
-    chats 0: Claude Code ne donne plus signe de vie depuis longtemps dans une discussion.
+    chats 0: Claude Code ne donne plus signe de vie depuis longtemps dans certaines discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    chats 1: Claude Code ne donne plus signe de vie depuis longtemps dans une discussion.
         help: Attendez ou arrêtez ce qui n’avance pas.
     chats 5: Claude Code ne donne plus signe de vie depuis longtemps dans 5 discussions.
         help: Attendez ou arrêtez ce qui n’avance pas.
@@ -228,11 +230,11 @@ program_switched_off
         help: Activez-le pour l’utiliser dans vos discussions.
 
 program_too_old
-    all: Claude Code est trop ancien pour CortexKit. Il faut la version model.json ou une plus récente.
+    all: La version de Claude Code est trop ancienne pour CortexKit. Il faut la version model.json ou une plus récente.
         help: Mettez Claude Code à jour.
-    program without a name: newer-than-this est trop ancien pour CortexKit. Il faut la version model.json ou une plus récente.
+    program without a name: La version de newer-than-this est trop ancienne pour CortexKit. Il faut la version model.json ou une plus récente.
         help: Mettez newer-than-this à jour.
-    without needed: Claude Code est trop ancien pour CortexKit.
+    without needed: La version de Claude Code est trop ancienne pour CortexKit.
         help: Mettez Claude Code à jour.
 
 restore_unfinished
@@ -242,13 +244,13 @@ restore_unfinished
 restored_chats_unread
     all: 2 discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
         help: Restaurez-les encore une fois depuis la sauvegarde.
-    chats 0: Une discussion de la sauvegarde ne peut pas être lue, donc vous ne pouvez pas y écrire.
+    chats 0: Certaines discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+    chats 1: Une discussion de la sauvegarde ne peut pas être lue, donc vous ne pouvez pas y écrire.
         help: Restaurez-les encore une fois depuis la sauvegarde.
     chats 5: 5 discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
         help: Restaurez-les encore une fois depuis la sauvegarde.
     chats 1000000: 1000000 de discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
-        help: Restaurez-les encore une fois depuis la sauvegarde.
-    without chats: Certaines discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
         help: Restaurez-les encore une fois depuis la sauvegarde.
 
 service_not_connected
@@ -284,15 +286,15 @@ start_unclear
 
 steps_refused
     all: 2 discussions n’ont pas pu avancer plusieurs fois de suite.
-        help: Regardez dans la discussion. La raison y est indiquée.
-    chats 0: Une discussion n’a pas pu avancer plusieurs fois de suite.
-        help: Regardez dans la discussion. La raison y est indiquée.
+        help: Ouvrez les discussions concernées. Chacune indique la raison.
+    chats 0: Certaines discussions n’ont pas pu avancer plusieurs fois de suite.
+        help: Ouvrez les discussions concernées. Chacune indique la raison.
+    chats 1: Une discussion n’a pas pu avancer plusieurs fois de suite.
+        help: Ouvrez les discussions concernées. Chacune indique la raison.
     chats 5: 5 discussions n’ont pas pu avancer plusieurs fois de suite.
-        help: Regardez dans la discussion. La raison y est indiquée.
+        help: Ouvrez les discussions concernées. Chacune indique la raison.
     chats 1000000: 1000000 de discussions n’ont pas pu avancer plusieurs fois de suite.
-        help: Regardez dans la discussion. La raison y est indiquée.
-    without chats: Certaines discussions n’ont pas pu avancer plusieurs fois de suite.
-        help: Regardez dans la discussion. La raison y est indiquée.
+        help: Ouvrez les discussions concernées. Chacune indique la raison.
 
 usage_records_closed
     all: Le coût des réponses des programmes d’agents ne peut pas être enregistré en ce moment, donc « Suivi des dépenses » affiche peut-être trop peu.
@@ -302,7 +304,7 @@ usage_reports_wait
     all: Des rapports sur vos comptes attendent « Routage des modèles d’IA ». Ils seront envoyés automatiquement plus tard.
 
 vault_not_answering
-    all: « Programmes d’agents tiers » attend le Coffre d’identifiants, donc aucune discussion ne démarre encore dans les programmes d’agents.
+    all: « Programmes d’agents tiers » attend « Coffre d’identifiants », donc aucune discussion ne démarre encore dans les programmes d’agents.
         help: Si le coffre est verrouillé, déverrouillez-le.
 
 version_list_damaged

@@ -60,6 +60,9 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 
 ### Moving to 0.24.0
 
+**A part of CortexKit that this version doesn’t know is “Unnamed service” on an approval’s page**, in the middle of a sentence as well as at its beginning. It stands like a name, so no language has to bend it. The key
+`part_of_other_first` is gone.
+
 **The Spending Tracker's cards, and the card of a computer that is back in the account, can be read in all six languages.** Their words are in `cause-words` now. An app that calls `card-words::read` gets them without any change of its own.
 
 ### Moving to 0.23.0

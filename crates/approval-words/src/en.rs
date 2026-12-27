@@ -452,8 +452,7 @@ table! {
     PartOfNatsHub ("part_of_nats_hub") "Message Bus Hub" [];
     PartOfNatsServer ("part_of_nats_server") "Message Bus Server" [];
     PartOfOccipital ("part_of_occipital") "Chat Views" [];
-    PartOfOther ("part_of_other") "another service" [];
-    PartOfOtherFirst ("part_of_other_first") "Another service" [];
+    PartOfOther ("part_of_other") "Unnamed service" [];
     PartOfPlexus ("part_of_plexus") "Service Connections" [];
     PartOfPrefrontal ("part_of_prefrontal") "Agent Coordination" [];
     PartOfStriatum ("part_of_striatum") "AI Model Routing" [];

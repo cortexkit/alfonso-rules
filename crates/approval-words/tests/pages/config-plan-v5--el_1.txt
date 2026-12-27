@@ -5,7 +5,7 @@ End: Expires in <left until 5300000>
 Option: Undo the change
 Signed question: A setting was changed in CortexKit’s files
 Explanation: It doesn’t count until you approve it.
-Module: Another service
+Module: Unnamed service
 Old exact: off
 New exact: on
 Old source: Default

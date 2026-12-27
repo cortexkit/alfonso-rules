@@ -166,7 +166,7 @@ fn above_the_line_stands_who_asks_or_which_computer() {
         ),
         (person(Who::NotNamed), "Approval needed"),
         (issuer("claustrum"), "Credential Vault asks"),
-        (issuer("something-new"), "Another service asks"),
+        (issuer("something-new"), "Unnamed service asks"),
         (GlanceAsker::Computer, "From home-pc"),
         (GlanceAsker::ApprovalNeeded, "Approval needed"),
     ] {

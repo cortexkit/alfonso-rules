@@ -47,7 +47,7 @@ pub fn glance(glance: &Glance, app: &App<'_>) -> GlanceWords {
     GlanceWords {
         above: match &glance.asker {
             GlanceAsker::Person { person } => who_asks(Some(person)),
-            GlanceAsker::Issuer { module } => say(Key::WhoAsks, [part(module, true)]),
+            GlanceAsker::Issuer { module } => say(Key::WhoAsks, [part(module)]),
             GlanceAsker::Computer => say(Key::GlanceFrom, [computer(Some(here), None, false)]),
             GlanceAsker::ApprovalNeeded => words(Key::ApprovalNeeded),
         },

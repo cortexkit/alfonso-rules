@@ -136,7 +136,7 @@ pub(crate) fn show(settings: &Settings, rows: &[ChangeRow], home: Option<&str>) 
         replaces: settings.replaces.as_ref().map(|one| {
             say(
                 Key::ReplacesUnreadable,
-                [part(&one.module_id, false), computer(home, None, false)],
+                [part(&one.module_id), computer(home, None, false)],
             )
         }),
         policies: settings.policies.iter().map(policy).collect(),
@@ -225,10 +225,10 @@ fn change(row: &ChangeRow, settings: &Settings, home: Option<&str>) -> ChangeWor
         sources: change.map(|one| (source(&one.old_source), source(&one.new_source))),
         applies: change.map(|one| match one.applies {
             Applies::Live => words(Key::AppliesNow),
-            Applies::ModuleRestart => say(Key::AppliesRestart, [part(&one.module_id, false)]),
+            Applies::ModuleRestart => say(Key::AppliesRestart, [part(&one.module_id)]),
             Applies::DaemonRestart => say(Key::AppliesCore, [computer(home, None, false)]),
-            Applies::NextStart => say(Key::AppliesNext, [part(&one.module_id, false)]),
-            Applies::RouteRebind => say(Key::AppliesReconnect, [part(&one.module_id, false)]),
+            Applies::NextStart => say(Key::AppliesNext, [part(&one.module_id)]),
+            Applies::RouteRebind => say(Key::AppliesReconnect, [part(&one.module_id)]),
             Applies::NewSessions => words(Key::AppliesNewChats),
             Applies::Other(_) => words(Key::AppliesUnknown),
         }),
@@ -240,16 +240,16 @@ fn module_effect(effect: &ModuleEffect, home: Option<&str>) -> Vec<Sentence> {
     let id = &effect.module_id;
     let mut result = vec![match effect.transition {
         Transition::Live => words(Key::AppliesNow),
-        Transition::ModuleRestart => say(Key::EffectRestart, [part(id, false)]),
-        Transition::RouteRebind => say(Key::EffectReconnect, [part(id, false)]),
-        Transition::NextStart => say(Key::AppliesNext, [part(id, false)]),
+        Transition::ModuleRestart => say(Key::EffectRestart, [part(id)]),
+        Transition::RouteRebind => say(Key::EffectReconnect, [part(id)]),
+        Transition::NextStart => say(Key::AppliesNext, [part(id)]),
         Transition::DaemonRestart => say(Key::EffectCore, [computer(home, None, false)]),
     }];
     if effect.all_together {
-        result.push(say(Key::EffectTogether, [part(id, false)]));
+        result.push(say(Key::EffectTogether, [part(id)]));
     }
     if effect.waits_for_start {
-        result.push(say(Key::EffectWaitsStart, [part(id, true)]));
+        result.push(say(Key::EffectWaitsStart, [part(id)]));
     }
     if effect.waits_for_daemon {
         result.push(say(Key::EffectWaitsCore, [computer(home, None, false)]));
@@ -262,7 +262,7 @@ fn policy(policy: &Policy) -> PolicyWords {
         Policy::Declaration {
             module_id, entries, ..
         } => (
-            say(Key::PolicyPermissions, [part(module_id, false)]),
+            say(Key::PolicyPermissions, [part(module_id)]),
             entries.is_empty().then(|| words(Key::PolicySame)),
             entries.as_slice(),
             None,
@@ -283,7 +283,7 @@ fn policy(policy: &Policy) -> PolicyWords {
             new,
             ..
         } => (
-            say(Key::PolicyProgram, [part(module_id, false)]),
+            say(Key::PolicyProgram, [part(module_id)]),
             None,
             &[][..],
             Some((
@@ -292,7 +292,7 @@ fn policy(policy: &Policy) -> PolicyWords {
             )),
         ),
         Policy::LayerFile { module_id, .. } => (
-            say(Key::PolicyFile, [part(module_id, false)]),
+            say(Key::PolicyFile, [part(module_id)]),
             Some(words(Key::PolicySame)),
             &[][..],
             None,
@@ -413,16 +413,13 @@ fn level_key(level: SafetyLevel) -> Key {
 }
 
 fn heading(id: &str) -> Sentence {
-    say(Key::NameAlone, [part(id, true)])
+    say(Key::NameAlone, [part(id)])
 }
 
-pub(crate) fn part(id: &str, first: bool) -> Filling {
-    words(known_part(id).unwrap_or(if first {
-        Key::PartOfOtherFirst
-    } else {
-        Key::PartOfOther
-    }))
-    .parts
+/// What a part of CortexKit is called. One that this version doesn't know gets words that stand like a name, so that no
+/// language has to bend them.
+pub(crate) fn part(id: &str) -> Filling {
+    words(known_part(id).unwrap_or(Key::PartOfOther)).parts
 }
 
 pub(crate) fn known_part(id: &str) -> Option<Key> {

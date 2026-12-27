@@ -1,0 +1,45 @@
+answer_too_large
+    all: 内容太大，无法显示。
+
+chat_being_deleted
+    all: 正在删除这个聊天。
+
+chat_not_started
+    all: 聊天中有了下一条回复之后，这里才会显示内容。
+
+chat_not_unique
+    all: 两个聊天的 ID 相同，因此都无法显示。这是我们的问题，你这边无法解决。
+
+chat_ready_with_next_message
+    all: 聊天中有了下一条消息之后，这里才会显示内容。
+
+chat_unknown
+    all: “上下文与记忆管理”中没有这个聊天的记录。
+
+chats_unreadable
+    all: 目前无法读取这个聊天的信息。
+
+function_unknown
+    all: 这个版本的“上下文与记忆管理”还不支持这项功能。
+        help: 请更新“上下文与记忆管理”。
+
+head_changed_meanwhile
+    all: 这个聊天的上下文在此期间发生了变化。
+        help: 请重新打开它，查看最新的内容。
+
+memories_unreadable
+    all: 目前无法读取记忆。
+
+memory_gone
+    all: 这条记忆已经不存在了。
+
+project_without_chats
+    all: garden 中还没有聊天使用过“上下文与记忆管理”。
+    project without a name: 这个项目中还没有聊天使用过“上下文与记忆管理”。
+
+search_unreadable
+    all: 目前无法搜索这个聊天中的消息。
+
+summary_gone
+    all: 这份摘要已经不存在了。
+

@@ -59,6 +59,12 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 
 ### Moving to 0.17.0
 
+`cause_words::Told` has `about` beside `step`: the id of the part of CortexKit that the button is for. **Restart `about`, not `module`,** and open its
+settings. The CortexKit service says that another part has stopped, so the cause is the service's own and the button isn't. No cause offers to
+restart the service itself.
+
+Two lists are new: `subc` (the CortexKit service itself) and `magic-context` (Context and Memory Manager).
+
 `cause_words::Told` and `sentences::Said` have `link`: the address of a web page that helps, or `None`. It's one fixed address for a code,
 the same in every language, and never one that came with a cause. **Show it below the sentence as a button with the words of
 `cause_words::link_title` ("Open the page"), and open it in the person's browser.** An app that doesn't do that yet loses nothing but the

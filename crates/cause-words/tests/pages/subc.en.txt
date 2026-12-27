@@ -1,0 +1,129 @@
+part_busy
+    all: Credential Vault is busy with something else right now.
+        help: Try again in a moment.
+    module without a name: newer-than-this is busy with something else right now.
+        help: Try again in a moment.
+
+part_coming_back
+    all: The data of Credential Vault is being brought back from a backup. This can take hours.
+        help: Credential Vault starts again afterwards. Try again then.
+    module without a name: The data of newer-than-this is being brought back from a backup. This can take hours.
+        help: newer-than-this starts again afterwards. Try again then.
+
+part_needs_update
+    all: Credential Vault needs another part of CortexKit that’s missing or too old.
+        help: Check for updates, and that everything is installed.
+    module without a name: newer-than-this needs another part of CortexKit that’s missing or too old.
+        help: Check for updates, and that everything is installed.
+
+part_not_installed
+    all: Credential Vault isn’t installed on this computer.
+        help: Install it if you want to use it.
+    on studio: Credential Vault isn’t installed on studio.
+        help: Install it if you want to use it.
+    on one without a name: Credential Vault isn’t installed on that computer.
+        help: Install it if you want to use it.
+    module without a name: newer-than-this isn’t installed on this computer.
+        help: Install it if you want to use it.
+
+part_settings_unreadable
+    all: CortexKit can’t read your approved settings, so Credential Vault can’t start.
+        help: Approve the settings again, or let CortexKit check itself.
+        command: ck doctor
+    module without a name: CortexKit can’t read your approved settings, so newer-than-this can’t start.
+        help: Approve the settings again, or let CortexKit check itself.
+        command: ck doctor
+
+part_starting
+    all: Credential Vault is still starting.
+        help: Try again in a moment.
+    module without a name: newer-than-this is still starting.
+        help: Try again in a moment.
+
+part_stopped
+    all: Credential Vault isn’t running.
+        help: Start it again. If it stops again, let CortexKit check itself.
+        command: ck doctor
+    module without a name: newer-than-this isn’t running.
+        help: Start it again. If it stops again, let CortexKit check itself.
+        command: ck doctor
+
+part_switched_off
+    all: Credential Vault is switched off.
+        help: Switch it on if you want to use it.
+    module without a name: newer-than-this is switched off.
+        help: Switch it on if you want to use it.
+
+part_waits_for_settings
+    all: Credential Vault can’t start until a change to its settings or its program is approved.
+        help: Look at the changes that wait for your approval.
+    module without a name: newer-than-this can’t start until a change to its settings or its program is approved.
+        help: Look at the changes that wait for your approval.
+
+verify_another_open
+    all: CortexKit is still waiting for an earlier “Verify it’s you”.
+        help: Answer or close that question, then try again.
+
+verify_declined
+    all: “Verify it’s you” was answered with no.
+
+verify_failed
+    all: CortexKit couldn’t check that it’s you.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+
+verify_needs_setup
+    all: This computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on studio: studio isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on one without a name: That computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+verify_no_password
+    all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on studio: Your account on studio has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on one without a name: Your account on that computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+
+verify_nobody_here
+    all: Nobody is signed in at this computer, so “Verify it’s you” couldn’t be shown.
+        help: Sign in at its screen, then try again.
+    on studio: Nobody is signed in at studio, so “Verify it’s you” couldn’t be shown.
+        help: Sign in at its screen, then try again.
+    on one without a name: Nobody is signed in at that computer, so “Verify it’s you” couldn’t be shown.
+        help: Sign in at its screen, then try again.
+
+verify_not_possible
+    all: “Verify it’s you” doesn’t work on this computer, or at least not for the account that was used.
+        help: If that was the account “root”, use your own account on the computer.
+    on studio: “Verify it’s you” doesn’t work on studio, or at least not for the account that was used.
+        help: If that was the account “root”, use your own account on the computer.
+    on one without a name: “Verify it’s you” doesn’t work on that computer, or at least not for the account that was used.
+        help: If that was the account “root”, use your own account on the computer.
+
+verify_only_in_app
+    all: This can’t be confirmed from a terminal.
+        help: Do it in Alfonso.
+
+verify_timed_out
+    all: Nobody answered “Verify it’s you” in time.
+        help: Try again and answer the question.
+
+verify_wait_a_moment
+    all: “Verify it’s you” was answered with no several times, so the next question has to wait.
+        help: Try again in 2:30.
+
+verify_withdrawn
+    all: “Verify it’s you” was closed before an answer counted.
+        help: Try again if you still want to.
+
+verify_wrong_password
+    all: The password wasn’t confirmed.
+        help: Try again with the password that you sign in to the computer with.
+

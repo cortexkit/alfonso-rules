@@ -72,6 +72,9 @@ pub use sentences::Where;
 
 use listed::{Note, known_group};
 
+/// The ids of the CortexKit service itself, which starts all the other parts.
+const SERVICE: [&str; 2] = ["subc", "daemon"];
+
 /// What the app asked for when it got the causes.
 #[derive(Clone, Debug)]
 pub struct Asked<'a> {
@@ -134,6 +137,9 @@ pub struct Told {
     pub quotes: Vec<Quote>,
     /// What a button can do about it.
     pub step: Option<Step>,
+    /// The id of the part of CortexKit that [`step`](Self::step) is about. Mostly it's [`module`](Self::module), but the CortexKit
+    /// service, for one, also says that another part has stopped, and then only that part may be restarted.
+    pub about: String,
     /// Whether the same request can go out again without any harm.
     pub can_try_again: bool,
     /// That it may have happened all the same. As [`can_try_again`](Self::can_try_again), only the first cause has it.
@@ -185,6 +191,7 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         command,
         link,
         quotes,
+        about,
     } = known.unwrap_or_else(|| {
         let note = Note {
             group: known_group(cause.group.as_str()),
@@ -198,8 +205,12 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
             command: None,
             link: None,
             quotes: Vec::new(),
+            about: None,
         }
     });
+    let about = about.unwrap_or_else(|| module.to_owned());
+    // No button of a cause restarts the service itself, because that would stop every part of CortexKit.
+    let restarts_all = note.step == Some(Step::RestartModule) && SERVICE.contains(&about.as_str());
     Told {
         module: module.to_owned(),
         code: cause.code.clone(),
@@ -216,7 +227,8 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         },
         link,
         quotes,
-        step: note.step,
+        step: note.step.filter(|_| !restarts_all),
+        about,
         // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
         // also when the app thinks that it has only asked a question.
         can_try_again: match started {

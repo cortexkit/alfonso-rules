@@ -1,0 +1,7 @@
+{
+  "part_needs_update": "open_updates",
+  "part_settings_unreadable": "open_settings",
+  "part_stopped": "restart_module",
+  "part_switched_off": "open_settings",
+  "part_waits_for_settings": "open_settings"
+}

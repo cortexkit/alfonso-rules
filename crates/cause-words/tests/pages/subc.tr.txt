@@ -1,0 +1,129 @@
+part_busy
+    all: Kimlik Bilgileri Kasası şu anda başka bir işle meşgul.
+        help: Biraz sonra yeniden deneyin.
+    module without a name: newer-than-this şu anda başka bir işle meşgul.
+        help: Biraz sonra yeniden deneyin.
+
+part_coming_back
+    all: Kimlik Bilgileri Kasası verileri bir yedekten geri yükleniyor. Bu, saatler sürebilir.
+        help: Bu bitince Kimlik Bilgileri Kasası yeniden başlar. O zaman tekrar deneyin.
+    module without a name: newer-than-this verileri bir yedekten geri yükleniyor. Bu, saatler sürebilir.
+        help: Bu bitince newer-than-this yeniden başlar. O zaman tekrar deneyin.
+
+part_needs_update
+    all: Kimlik Bilgileri Kasası için gereken başka bir CortexKit bölümü eksik veya çok eski.
+        help: Güncelleme olup olmadığına ve her şeyin yüklü olup olmadığına bakın.
+    module without a name: newer-than-this için gereken başka bir CortexKit bölümü eksik veya çok eski.
+        help: Güncelleme olup olmadığına ve her şeyin yüklü olup olmadığına bakın.
+
+part_not_installed
+    all: Kimlik Bilgileri Kasası bu bilgisayarda yüklü değil.
+        help: Kullanmak istiyorsanız yükleyin.
+    on studio: Kimlik Bilgileri Kasası, studio bilgisayarında yüklü değil.
+        help: Kullanmak istiyorsanız yükleyin.
+    on one without a name: Kimlik Bilgileri Kasası o bilgisayarda yüklü değil.
+        help: Kullanmak istiyorsanız yükleyin.
+    module without a name: newer-than-this bu bilgisayarda yüklü değil.
+        help: Kullanmak istiyorsanız yükleyin.
+
+part_settings_unreadable
+    all: CortexKit onayladığınız ayarları okuyamıyor, bu yüzden Kimlik Bilgileri Kasası başlatılamıyor.
+        help: Ayarları yeniden onaylayın veya CortexKit kendini denetlesin.
+        command: ck doctor
+    module without a name: CortexKit onayladığınız ayarları okuyamıyor, bu yüzden newer-than-this başlatılamıyor.
+        help: Ayarları yeniden onaylayın veya CortexKit kendini denetlesin.
+        command: ck doctor
+
+part_starting
+    all: Kimlik Bilgileri Kasası hâlâ başlatılıyor.
+        help: Biraz sonra yeniden deneyin.
+    module without a name: newer-than-this hâlâ başlatılıyor.
+        help: Biraz sonra yeniden deneyin.
+
+part_stopped
+    all: Kimlik Bilgileri Kasası çalışmıyor.
+        help: Yeniden başlatın. Bir daha durursa CortexKit kendini denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this çalışmıyor.
+        help: Yeniden başlatın. Bir daha durursa CortexKit kendini denetlesin.
+        command: ck doctor
+
+part_switched_off
+    all: Kimlik Bilgileri Kasası kapatılmış.
+        help: Kullanmak istiyorsanız açın.
+    module without a name: newer-than-this kapatılmış.
+        help: Kullanmak istiyorsanız açın.
+
+part_waits_for_settings
+    all: Ayarlarındaki veya programındaki bir değişiklik onaylanana kadar Kimlik Bilgileri Kasası başlatılamıyor.
+        help: Onayınızı bekleyen değişikliklere bakın.
+    module without a name: Ayarlarındaki veya programındaki bir değişiklik onaylanana kadar newer-than-this başlatılamıyor.
+        help: Onayınızı bekleyen değişikliklere bakın.
+
+verify_another_open
+    all: CortexKit hâlâ önceki bir “Siz olduğunuzu doğrulayın” sorusuna cevap bekliyor.
+        help: O soruyu cevaplayın veya kapatın, sonra yeniden deneyin.
+
+verify_declined
+    all: “Siz olduğunuzu doğrulayın” sorusuna hayır cevabı verildi.
+
+verify_failed
+    all: CortexKit siz olduğunuzu doğrulayamadı.
+        help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+verify_needs_setup
+    all: Bu bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
+        help: Kurulumu yeniden çalıştırın. Eksik olanı tamamlar.
+        command: ck setup
+    on studio: studio bilgisayarı henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
+        help: Kurulumu yeniden çalıştırın. Eksik olanı tamamlar.
+        command: ck setup
+    on one without a name: O bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
+        help: Kurulumu yeniden çalıştırın. Eksik olanı tamamlar.
+        command: ck setup
+
+verify_no_password
+    all: Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+    on studio: studio bilgisayarındaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+    on one without a name: O bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+
+verify_nobody_here
+    all: Bu bilgisayarda kimse oturum açmamış, bu yüzden “Siz olduğunuzu doğrulayın” sorusu gösterilemedi.
+        help: Bilgisayarın başında oturum açın, sonra yeniden deneyin.
+    on studio: studio bilgisayarında kimse oturum açmamış, bu yüzden “Siz olduğunuzu doğrulayın” sorusu gösterilemedi.
+        help: Bilgisayarın başında oturum açın, sonra yeniden deneyin.
+    on one without a name: O bilgisayarda kimse oturum açmamış, bu yüzden “Siz olduğunuzu doğrulayın” sorusu gösterilemedi.
+        help: Bilgisayarın başında oturum açın, sonra yeniden deneyin.
+
+verify_not_possible
+    all: “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
+        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
+    on studio: “Siz olduğunuzu doğrulayın”, studio bilgisayarında çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
+        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
+    on one without a name: “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
+        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
+
+verify_only_in_app
+    all: Bu, terminalden onaylanamaz.
+        help: Alfonso uygulamasında yapın.
+
+verify_timed_out
+    all: “Siz olduğunuzu doğrulayın” sorusuna zamanında cevap verilmedi.
+        help: Yeniden deneyin ve soruyu cevaplayın.
+
+verify_wait_a_moment
+    all: “Siz olduğunuzu doğrulayın” sorusuna birkaç kez hayır cevabı verildi, bu yüzden bir sonraki soru için beklemek gerekiyor.
+        help: 2:30 sonra yeniden deneyin.
+
+verify_withdrawn
+    all: “Siz olduğunuzu doğrulayın” sorusu, bir cevap geçerli sayılmadan kapatıldı.
+        help: Hâlâ istiyorsanız yeniden deneyin.
+
+verify_wrong_password
+    all: Parola doğrulanmadı.
+        help: Bilgisayarda oturum açarken kullandığınız parolayla yeniden deneyin.
+

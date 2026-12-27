@@ -1,0 +1,129 @@
+part_busy
+    all: „Zugangsdaten-Tresor“ ist gerade mit etwas anderem beschäftigt.
+        help: Versuch es gleich noch einmal.
+    module without a name: „newer-than-this“ ist gerade mit etwas anderem beschäftigt.
+        help: Versuch es gleich noch einmal.
+
+part_coming_back
+    all: Die Daten von „Zugangsdaten-Tresor“ werden gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+        help: Danach startet „Zugangsdaten-Tresor“ wieder. Versuch es dann noch einmal.
+    module without a name: Die Daten von „newer-than-this“ werden gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+        help: Danach startet „newer-than-this“ wieder. Versuch es dann noch einmal.
+
+part_needs_update
+    all: „Zugangsdaten-Tresor“ braucht einen anderen Teil von CortexKit, der fehlt oder zu alt ist.
+        help: Sieh nach, ob es Updates gibt und ob alles installiert ist.
+    module without a name: „newer-than-this“ braucht einen anderen Teil von CortexKit, der fehlt oder zu alt ist.
+        help: Sieh nach, ob es Updates gibt und ob alles installiert ist.
+
+part_not_installed
+    all: „Zugangsdaten-Tresor“ ist auf diesem Computer nicht installiert.
+        help: Installiere es, wenn du es verwenden willst.
+    on studio: „Zugangsdaten-Tresor“ ist auf studio nicht installiert.
+        help: Installiere es, wenn du es verwenden willst.
+    on one without a name: „Zugangsdaten-Tresor“ ist auf dem Computer nicht installiert.
+        help: Installiere es, wenn du es verwenden willst.
+    module without a name: „newer-than-this“ ist auf diesem Computer nicht installiert.
+        help: Installiere es, wenn du es verwenden willst.
+
+part_settings_unreadable
+    all: CortexKit kann deine genehmigten Einstellungen nicht lesen, deshalb kann „Zugangsdaten-Tresor“ nicht starten.
+        help: Genehmige die Einstellungen noch einmal oder lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    module without a name: CortexKit kann deine genehmigten Einstellungen nicht lesen, deshalb kann „newer-than-this“ nicht starten.
+        help: Genehmige die Einstellungen noch einmal oder lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+part_starting
+    all: „Zugangsdaten-Tresor“ startet noch.
+        help: Versuch es gleich noch einmal.
+    module without a name: „newer-than-this“ startet noch.
+        help: Versuch es gleich noch einmal.
+
+part_stopped
+    all: „Zugangsdaten-Tresor“ läuft nicht.
+        help: Starte es noch einmal. Falls es danach wieder nicht läuft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    module without a name: „newer-than-this“ läuft nicht.
+        help: Starte es noch einmal. Falls es danach wieder nicht läuft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+part_switched_off
+    all: „Zugangsdaten-Tresor“ ist ausgeschaltet.
+        help: Schalte es ein, wenn du es verwenden willst.
+    module without a name: „newer-than-this“ ist ausgeschaltet.
+        help: Schalte es ein, wenn du es verwenden willst.
+
+part_waits_for_settings
+    all: „Zugangsdaten-Tresor“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+    module without a name: „newer-than-this“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+
+verify_another_open
+    all: Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
+        help: Beantworte oder schließ diese Frage und versuch es dann noch einmal.
+
+verify_declined
+    all: Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
+
+verify_failed
+    all: CortexKit konnte nicht prüfen, ob du es bist.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+verify_needs_setup
+    all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on studio: studio ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on one without a name: Der Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+verify_no_password
+    all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on studio: Dein Benutzerkonto auf studio hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+
+verify_nobody_here
+    all: An diesem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+        help: Melde dich direkt am Computer an und versuch es dann noch einmal.
+    on studio: An studio ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+        help: Melde dich direkt am Computer an und versuch es dann noch einmal.
+    on one without a name: An dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+        help: Melde dich direkt am Computer an und versuch es dann noch einmal.
+
+verify_not_possible
+    all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
+        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
+    on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
+        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
+    on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
+        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
+
+verify_only_in_app
+    all: In einem Terminal lässt sich das nicht bestätigen.
+        help: Mach es in Alfonso.
+
+verify_timed_out
+    all: Auf „Bestätige, dass du es bist“ hat niemand rechtzeitig geantwortet.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+verify_wait_a_moment
+    all: Bei „Bestätige, dass du es bist“ wurde mehrmals mit Nein geantwortet, deshalb muss die nächste Frage warten.
+        help: Versuch es in 2:30 noch einmal.
+
+verify_withdrawn
+    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort zählte.
+        help: Versuch es noch einmal, falls du es noch willst.
+
+verify_wrong_password
+    all: Das Passwort wurde nicht bestätigt.
+        help: Versuch es noch einmal mit dem Passwort, mit dem du dich am Computer anmeldest.
+

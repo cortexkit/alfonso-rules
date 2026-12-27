@@ -1,0 +1,45 @@
+answer_too_large
+    all: C’est trop volumineux pour être affiché.
+
+chat_being_deleted
+    all: Cette discussion est en cours de suppression.
+
+chat_not_started
+    all: Cela s’affichera après la prochaine réponse dans la discussion.
+
+chat_not_unique
+    all: Deux discussions ont le même identifiant, donc aucune des deux ne peut être affichée. L’erreur vient de nous, et vous n’y pouvez rien.
+
+chat_ready_with_next_message
+    all: Cela s’affichera après le prochain message dans la discussion.
+
+chat_unknown
+    all: « Gestionnaire de contexte et de mémoire » ne connaît pas cette discussion.
+
+chats_unreadable
+    all: Les informations sur cette discussion ne peuvent pas être lues en ce moment.
+
+function_unknown
+    all: Cette version de « Gestionnaire de contexte et de mémoire » ne sait pas encore faire cela.
+        help: Mettez « Gestionnaire de contexte et de mémoire » à jour.
+
+head_changed_meanwhile
+    all: Le contexte de cette discussion a changé entre-temps.
+        help: Rouvrez-le pour voir son état actuel.
+
+memories_unreadable
+    all: Les souvenirs ne peuvent pas être lus en ce moment.
+
+memory_gone
+    all: Ce souvenir n’existe plus.
+
+project_without_chats
+    all: Dans garden, aucune discussion n’a encore utilisé « Gestionnaire de contexte et de mémoire ».
+    project without a name: Dans ce projet, aucune discussion n’a encore utilisé « Gestionnaire de contexte et de mémoire ».
+
+search_unreadable
+    all: La recherche dans les messages de cette discussion n’est pas possible en ce moment.
+
+summary_gone
+    all: Ce résumé n’existe plus.
+

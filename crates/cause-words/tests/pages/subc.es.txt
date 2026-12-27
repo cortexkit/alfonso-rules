@@ -1,0 +1,129 @@
+part_busy
+    all: «Bóveda de credenciales» está ocupado con otra cosa en este momento.
+        help: Vuelve a intentarlo en un momento.
+    module without a name: «newer-than-this» está ocupado con otra cosa en este momento.
+        help: Vuelve a intentarlo en un momento.
+
+part_coming_back
+    all: Los datos de «Bóveda de credenciales» se están restaurando desde una copia de seguridad. Puede tardar horas.
+        help: Después, «Bóveda de credenciales» volverá a iniciarse. Inténtalo de nuevo entonces.
+    module without a name: Los datos de «newer-than-this» se están restaurando desde una copia de seguridad. Puede tardar horas.
+        help: Después, «newer-than-this» volverá a iniciarse. Inténtalo de nuevo entonces.
+
+part_needs_update
+    all: «Bóveda de credenciales» necesita otra parte de CortexKit que falta o es demasiado antigua.
+        help: Comprueba si hay actualizaciones y si está todo instalado.
+    module without a name: «newer-than-this» necesita otra parte de CortexKit que falta o es demasiado antigua.
+        help: Comprueba si hay actualizaciones y si está todo instalado.
+
+part_not_installed
+    all: «Bóveda de credenciales» no está instalado en este equipo.
+        help: Instálalo si quieres usarlo.
+    on studio: «Bóveda de credenciales» no está instalado en studio.
+        help: Instálalo si quieres usarlo.
+    on one without a name: «Bóveda de credenciales» no está instalado en ese equipo.
+        help: Instálalo si quieres usarlo.
+    module without a name: «newer-than-this» no está instalado en este equipo.
+        help: Instálalo si quieres usarlo.
+
+part_settings_unreadable
+    all: CortexKit no puede leer los ajustes que aprobaste, así que «Bóveda de credenciales» no puede iniciarse.
+        help: Vuelve a aprobar los ajustes o deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    module without a name: CortexKit no puede leer los ajustes que aprobaste, así que «newer-than-this» no puede iniciarse.
+        help: Vuelve a aprobar los ajustes o deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+part_starting
+    all: «Bóveda de credenciales» todavía se está iniciando.
+        help: Vuelve a intentarlo en un momento.
+    module without a name: «newer-than-this» todavía se está iniciando.
+        help: Vuelve a intentarlo en un momento.
+
+part_stopped
+    all: «Bóveda de credenciales» no está en marcha.
+        help: Vuelve a iniciarlo. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    module without a name: «newer-than-this» no está en marcha.
+        help: Vuelve a iniciarlo. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+part_switched_off
+    all: «Bóveda de credenciales» está desactivado.
+        help: Actívalo si quieres usarlo.
+    module without a name: «newer-than-this» está desactivado.
+        help: Actívalo si quieres usarlo.
+
+part_waits_for_settings
+    all: «Bóveda de credenciales» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
+        help: Revisa los cambios que esperan tu aprobación.
+    module without a name: «newer-than-this» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
+        help: Revisa los cambios que esperan tu aprobación.
+
+verify_another_open
+    all: CortexKit sigue esperando la respuesta a un «Verifica que eres tú» anterior.
+        help: Responde a esa pregunta o ciérrala, y vuelve a intentarlo.
+
+verify_declined
+    all: Se respondió que no a «Verifica que eres tú».
+
+verify_failed
+    all: CortexKit no pudo comprobar que eres tú.
+        help: Vuelve a intentarlo. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+verify_needs_setup
+    all: Este equipo aún no está configurado para «Verifica que eres tú».
+        help: Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+        command: ck setup
+    on studio: studio aún no está configurado para «Verifica que eres tú».
+        help: Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+        command: ck setup
+    on one without a name: Ese equipo aún no está configurado para «Verifica que eres tú».
+        help: Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+        command: ck setup
+
+verify_no_password
+    all: Tu cuenta de usuario en este equipo no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+    on studio: Tu cuenta de usuario en studio no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+    on one without a name: Tu cuenta de usuario en ese equipo no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+
+verify_nobody_here
+    all: Nadie ha iniciado sesión en este equipo, así que no se pudo mostrar «Verifica que eres tú».
+        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+    on studio: Nadie ha iniciado sesión en studio, así que no se pudo mostrar «Verifica que eres tú».
+        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+    on one without a name: Nadie ha iniciado sesión en ese equipo, así que no se pudo mostrar «Verifica que eres tú».
+        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+
+verify_not_possible
+    all: «Verifica que eres tú» no funciona en este equipo, o al menos no con la cuenta de usuario que se utilizó.
+        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
+    on studio: «Verifica que eres tú» no funciona en studio, o al menos no con la cuenta de usuario que se utilizó.
+        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
+    on one without a name: «Verifica que eres tú» no funciona en ese equipo, o al menos no con la cuenta de usuario que se utilizó.
+        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
+
+verify_only_in_app
+    all: Esto no se puede confirmar desde un terminal.
+        help: Hazlo en Alfonso.
+
+verify_timed_out
+    all: Nadie respondió a tiempo a «Verifica que eres tú».
+        help: Vuelve a intentarlo y responde a la pregunta.
+
+verify_wait_a_moment
+    all: Se respondió varias veces que no a «Verifica que eres tú», así que la próxima pregunta tiene que esperar.
+        help: Vuelve a intentarlo en 2:30.
+
+verify_withdrawn
+    all: «Verifica que eres tú» se cerró antes de que se aceptara una respuesta.
+        help: Vuelve a intentarlo si todavía quieres hacerlo.
+
+verify_wrong_password
+    all: La contraseña no se confirmó.
+        help: Vuelve a intentarlo con la contraseña con la que inicias sesión en el equipo.
+

@@ -1,0 +1,129 @@
+part_busy
+    all: « Coffre d’identifiants » est occupé à autre chose en ce moment.
+        help: Réessayez dans un instant.
+    module without a name: « newer-than-this » est occupé à autre chose en ce moment.
+        help: Réessayez dans un instant.
+
+part_coming_back
+    all: Les données de « Coffre d’identifiants » sont en cours de restauration depuis une sauvegarde. Cela peut prendre des heures.
+        help: « Coffre d’identifiants » redémarrera ensuite. Réessayez à ce moment-là.
+    module without a name: Les données de « newer-than-this » sont en cours de restauration depuis une sauvegarde. Cela peut prendre des heures.
+        help: « newer-than-this » redémarrera ensuite. Réessayez à ce moment-là.
+
+part_needs_update
+    all: « Coffre d’identifiants » a besoin d’une autre partie de CortexKit, qui manque ou qui est trop ancienne.
+        help: Vérifiez s’il y a des mises à jour et si tout est installé.
+    module without a name: « newer-than-this » a besoin d’une autre partie de CortexKit, qui manque ou qui est trop ancienne.
+        help: Vérifiez s’il y a des mises à jour et si tout est installé.
+
+part_not_installed
+    all: « Coffre d’identifiants » n’est pas installé sur cet ordinateur.
+        help: Installez-le si vous voulez l’utiliser.
+    on studio: « Coffre d’identifiants » n’est pas installé sur studio.
+        help: Installez-le si vous voulez l’utiliser.
+    on one without a name: « Coffre d’identifiants » n’est pas installé sur l’ordinateur.
+        help: Installez-le si vous voulez l’utiliser.
+    module without a name: « newer-than-this » n’est pas installé sur cet ordinateur.
+        help: Installez-le si vous voulez l’utiliser.
+
+part_settings_unreadable
+    all: CortexKit n’arrive pas à lire les réglages que vous avez approuvés, donc « Coffre d’identifiants » ne peut pas démarrer.
+        help: Approuvez à nouveau les réglages, ou laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    module without a name: CortexKit n’arrive pas à lire les réglages que vous avez approuvés, donc « newer-than-this » ne peut pas démarrer.
+        help: Approuvez à nouveau les réglages, ou laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+part_starting
+    all: « Coffre d’identifiants » est encore en train de démarrer.
+        help: Réessayez dans un instant.
+    module without a name: « newer-than-this » est encore en train de démarrer.
+        help: Réessayez dans un instant.
+
+part_stopped
+    all: « Coffre d’identifiants » n’est pas lancé.
+        help: Relancez-le. S’il s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    module without a name: « newer-than-this » n’est pas lancé.
+        help: Relancez-le. S’il s’arrête à nouveau, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+part_switched_off
+    all: « Coffre d’identifiants » est désactivé.
+        help: Activez-le si vous voulez l’utiliser.
+    module without a name: « newer-than-this » est désactivé.
+        help: Activez-le si vous voulez l’utiliser.
+
+part_waits_for_settings
+    all: « Coffre d’identifiants » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
+        help: Regardez les modifications qui attendent votre approbation.
+    module without a name: « newer-than-this » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
+        help: Regardez les modifications qui attendent votre approbation.
+
+verify_another_open
+    all: Une question « Confirmez que c’est vous » posée plus tôt attend encore une réponse.
+        help: Répondez à cette question ou fermez-la, puis réessayez.
+
+verify_declined
+    all: La réponse à « Confirmez que c’est vous » a été non.
+
+verify_failed
+    all: CortexKit n’a pas pu vérifier que c’est vous.
+        help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+verify_needs_setup
+    all: Cet ordinateur n’est pas encore configuré pour « Confirmez que c’est vous ».
+        help: Relancez la configuration initiale. Elle complétera ce qui manque.
+        command: ck setup
+    on studio: studio n’est pas encore configuré pour « Confirmez que c’est vous ».
+        help: Relancez la configuration initiale. Elle complétera ce qui manque.
+        command: ck setup
+    on one without a name: L’ordinateur n’est pas encore configuré pour « Confirmez que c’est vous ».
+        help: Relancez la configuration initiale. Elle complétera ce qui manque.
+        command: ck setup
+
+verify_no_password
+    all: Votre compte utilisateur sur cet ordinateur n’a pas de mot de passe, donc CortexKit ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+    on studio: Votre compte utilisateur sur studio n’a pas de mot de passe, donc CortexKit ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+    on one without a name: Votre compte utilisateur sur l’ordinateur n’a pas de mot de passe, donc CortexKit ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+
+verify_nobody_here
+    all: Personne n’a ouvert de session sur cet ordinateur, donc « Confirmez que c’est vous » n’a pas pu s’afficher.
+        help: Ouvrez une session directement sur l’ordinateur, puis réessayez.
+    on studio: Personne n’a ouvert de session sur studio, donc « Confirmez que c’est vous » n’a pas pu s’afficher.
+        help: Ouvrez une session directement sur l’ordinateur, puis réessayez.
+    on one without a name: Personne n’a ouvert de session sur l’ordinateur, donc « Confirmez que c’est vous » n’a pas pu s’afficher.
+        help: Ouvrez une session directement sur l’ordinateur, puis réessayez.
+
+verify_not_possible
+    all: « Confirmez que c’est vous » ne fonctionne pas sur cet ordinateur, ou du moins pas avec le compte utilisateur employé.
+        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
+    on studio: « Confirmez que c’est vous » ne fonctionne pas sur studio, ou du moins pas avec le compte utilisateur employé.
+        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
+    on one without a name: « Confirmez que c’est vous » ne fonctionne pas sur l’ordinateur, ou du moins pas avec le compte utilisateur employé.
+        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
+
+verify_only_in_app
+    all: Cela ne peut pas être confirmé depuis un terminal.
+        help: Faites-le dans Alfonso.
+
+verify_timed_out
+    all: Personne n’a répondu à temps à « Confirmez que c’est vous ».
+        help: Réessayez et répondez à la question.
+
+verify_wait_a_moment
+    all: La réponse à « Confirmez que c’est vous » a été non plusieurs fois, donc la prochaine question doit attendre.
+        help: Réessayez dans 2:30.
+
+verify_withdrawn
+    all: « Confirmez que c’est vous » s’est fermé avant qu’une réponse soit prise en compte.
+        help: Réessayez si vous le voulez toujours.
+
+verify_wrong_password
+    all: Le mot de passe n’a pas été confirmé.
+        help: Réessayez avec le mot de passe qui vous sert à ouvrir votre session sur l’ordinateur.
+

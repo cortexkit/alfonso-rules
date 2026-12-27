@@ -1,0 +1,45 @@
+answer_too_large
+    all: Das ist zu groß, um es anzuzeigen.
+
+chat_being_deleted
+    all: Dieser Chat wird gerade gelöscht.
+
+chat_not_started
+    all: Das erscheint erst nach der nächsten Antwort im Chat.
+
+chat_not_unique
+    all: Zwei Chats haben dieselbe ID, deshalb lässt sich keiner von beiden anzeigen. Der Fehler liegt bei uns, und du kannst nichts daran ändern.
+
+chat_ready_with_next_message
+    all: Das erscheint erst nach der nächsten Nachricht im Chat.
+
+chat_unknown
+    all: „Kontext- und Gedächtnisverwaltung“ kennt diesen Chat nicht.
+
+chats_unreadable
+    all: Die Angaben zu diesem Chat lassen sich im Moment nicht lesen.
+
+function_unknown
+    all: Diese Version von „Kontext- und Gedächtnisverwaltung“ kann das noch nicht.
+        help: Aktualisiere „Kontext- und Gedächtnisverwaltung“.
+
+head_changed_meanwhile
+    all: Der Kontext dieses Chats hat sich inzwischen geändert.
+        help: Öffne ihn noch einmal, um den aktuellen Stand zu sehen.
+
+memories_unreadable
+    all: Die Gedächtniseinträge lassen sich im Moment nicht lesen.
+
+memory_gone
+    all: Diesen Gedächtniseintrag gibt es nicht mehr.
+
+project_without_chats
+    all: In garden hat noch kein Chat „Kontext- und Gedächtnisverwaltung“ verwendet.
+    project without a name: In diesem Projekt hat noch kein Chat „Kontext- und Gedächtnisverwaltung“ verwendet.
+
+search_unreadable
+    all: Die Nachrichten in diesem Chat lassen sich im Moment nicht durchsuchen.
+
+summary_gone
+    all: Diese Zusammenfassung gibt es nicht mehr.
+

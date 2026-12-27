@@ -1,0 +1,129 @@
+part_busy
+    all: “凭据保险库”正忙于其他任务。
+        help: 请稍后重试。
+    module without a name: “newer-than-this”正忙于其他任务。
+        help: 请稍后重试。
+
+part_coming_back
+    all: 正在从备份中恢复“凭据保险库”的数据。这可能需要几个小时。
+        help: 恢复完成后，“凭据保险库”会重新启动。请到那时再试。
+    module without a name: 正在从备份中恢复“newer-than-this”的数据。这可能需要几个小时。
+        help: 恢复完成后，“newer-than-this”会重新启动。请到那时再试。
+
+part_needs_update
+    all: “凭据保险库”需要 CortexKit 的另一个部分，但那个部分缺失或版本太旧。
+        help: 请检查是否有更新，以及是否都已安装。
+    module without a name: “newer-than-this”需要 CortexKit 的另一个部分，但那个部分缺失或版本太旧。
+        help: 请检查是否有更新，以及是否都已安装。
+
+part_not_installed
+    all: 这台电脑上没有安装“凭据保险库”。
+        help: 如果你想使用它，请先安装。
+    on studio: studio 上没有安装“凭据保险库”。
+        help: 如果你想使用它，请先安装。
+    on one without a name: 那台电脑上没有安装“凭据保险库”。
+        help: 如果你想使用它，请先安装。
+    module without a name: 这台电脑上没有安装“newer-than-this”。
+        help: 如果你想使用它，请先安装。
+
+part_settings_unreadable
+    all: CortexKit 无法读取你已批准的设置，因此“凭据保险库”无法启动。
+        help: 请重新批准这些设置，或让 CortexKit 自行检查。
+        command: ck doctor
+    module without a name: CortexKit 无法读取你已批准的设置，因此“newer-than-this”无法启动。
+        help: 请重新批准这些设置，或让 CortexKit 自行检查。
+        command: ck doctor
+
+part_starting
+    all: “凭据保险库”还在启动。
+        help: 请稍后重试。
+    module without a name: “newer-than-this”还在启动。
+        help: 请稍后重试。
+
+part_stopped
+    all: “凭据保险库”没有运行。
+        help: 请重新启动它。如果它再次停止，请让 CortexKit 自行检查。
+        command: ck doctor
+    module without a name: “newer-than-this”没有运行。
+        help: 请重新启动它。如果它再次停止，请让 CortexKit 自行检查。
+        command: ck doctor
+
+part_switched_off
+    all: “凭据保险库”已关闭。
+        help: 如果你想使用它，请将它开启。
+    module without a name: “newer-than-this”已关闭。
+        help: 如果你想使用它，请将它开启。
+
+part_waits_for_settings
+    all: “凭据保险库”的设置或程序有一项更改需要批准，批准后它才能启动。
+        help: 请查看正在等待你批准的更改。
+    module without a name: “newer-than-this”的设置或程序有一项更改需要批准，批准后它才能启动。
+        help: 请查看正在等待你批准的更改。
+
+verify_another_open
+    all: CortexKit 还在等待之前一次“请验证身份”的回答。
+        help: 请先回答或关闭那个问题，然后重试。
+
+verify_declined
+    all: 对“请验证身份”的回答是“否”。
+
+verify_failed
+    all: CortexKit 未能确认是不是你本人。
+        help: 请重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+
+verify_needs_setup
+    all: 这台电脑还没有为“请验证身份”做好设置。
+        help: 请再次运行初始设置，它会补上缺少的部分。
+        command: ck setup
+    on studio: studio 还没有为“请验证身份”做好设置。
+        help: 请再次运行初始设置，它会补上缺少的部分。
+        command: ck setup
+    on one without a name: 那台电脑还没有为“请验证身份”做好设置。
+        help: 请再次运行初始设置，它会补上缺少的部分。
+        command: ck setup
+
+verify_no_password
+    all: 你在这台电脑上的用户账户没有密码，因此 CortexKit 无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+    on studio: 你在 studio 上的用户账户没有密码，因此 CortexKit 无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+    on one without a name: 你在那台电脑上的用户账户没有密码，因此 CortexKit 无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+
+verify_nobody_here
+    all: 这台电脑上没有人登录，因此无法显示“请验证身份”。
+        help: 请直接在电脑上登录，然后重试。
+    on studio: studio 上没有人登录，因此无法显示“请验证身份”。
+        help: 请直接在电脑上登录，然后重试。
+    on one without a name: 那台电脑上没有人登录，因此无法显示“请验证身份”。
+        help: 请直接在电脑上登录，然后重试。
+
+verify_not_possible
+    all: “请验证身份”无法在这台电脑上使用，或者至少不适用于所用的用户账户。
+        help: 如果用的是“root”账户，请改用你自己在电脑上的用户账户。
+    on studio: “请验证身份”无法在 studio 上使用，或者至少不适用于所用的用户账户。
+        help: 如果用的是“root”账户，请改用你自己在电脑上的用户账户。
+    on one without a name: “请验证身份”无法在那台电脑上使用，或者至少不适用于所用的用户账户。
+        help: 如果用的是“root”账户，请改用你自己在电脑上的用户账户。
+
+verify_only_in_app
+    all: 这无法在终端中确认。
+        help: 请在 Alfonso 中操作。
+
+verify_timed_out
+    all: 没有人及时回答“请验证身份”。
+        help: 请重试并回答问题。
+
+verify_wait_a_moment
+    all: 对“请验证身份”的回答多次是“否”，因此下一次提问需要等一等。
+        help: 请在 2:30 后重试。
+
+verify_withdrawn
+    all: 还没有得到有效的回答，“请验证身份”就关闭了。
+        help: 如果你仍想继续，请重试。
+
+verify_wrong_password
+    all: 密码没有得到确认。
+        help: 请用你登录电脑时使用的密码重试。
+

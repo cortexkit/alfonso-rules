@@ -1,0 +1,45 @@
+answer_too_large
+    all: This is too large to be shown.
+
+chat_being_deleted
+    all: This chat is being deleted.
+
+chat_not_started
+    all: This shows after the next answer in the chat.
+
+chat_not_unique
+    all: Two chats have the same ID, so neither can be shown. That’s our mistake, and there’s nothing you can do about it.
+
+chat_ready_with_next_message
+    all: This shows after the next message in the chat.
+
+chat_unknown
+    all: Context and Memory Manager doesn’t know this chat.
+
+chats_unreadable
+    all: This chat’s details can’t be read at the moment.
+
+function_unknown
+    all: This version of Context and Memory Manager can’t do that yet.
+        help: Update Context and Memory Manager.
+
+head_changed_meanwhile
+    all: This chat’s context changed in the meantime.
+        help: Open it again to see it as it is now.
+
+memories_unreadable
+    all: The memories can’t be read at the moment.
+
+memory_gone
+    all: This memory isn’t there any more.
+
+project_without_chats
+    all: No chat in garden has used Context and Memory Manager yet.
+    project without a name: No chat in this project has used Context and Memory Manager yet.
+
+search_unreadable
+    all: The chat’s messages can’t be searched at the moment.
+
+summary_gone
+    all: This summary isn’t there any more.
+

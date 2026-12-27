@@ -1,12 +1,15 @@
 //! The table that the build has made of `words/`.
 
-use cortexkit_causes::Cause;
+use cortexkit_causes::{Cause, Value};
 use sentences::{Filling, Kind, Language, Of, Said, Table, Where};
 
 use crate::{
     Quote, Reader, fill,
     listed::{COMPANY, Note, PROVIDER},
 };
+
+/// The name under which a cause of one part of CortexKit says that it's about another part.
+const MODULE: &str = "module";
 
 mod words {
     include!(concat!(env!("OUT_DIR"), "/words.rs"));
@@ -33,6 +36,8 @@ pub(crate) struct Words {
     pub(crate) link: Option<&'static str>,
     /// What came with the cause from outside and stands in none of the sentences.
     pub(crate) quotes: Vec<Quote>,
+    /// The id of the other part of CortexKit that the cause is about, if it names one.
+    pub(crate) about: Option<String>,
 }
 
 /// The words for a cause, if this crate has them and all values fit.
@@ -68,12 +73,20 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
         .filter(|(wanted, is_shown)| wanted.kind == Kind::Quote && !**is_shown)
         .filter_map(|(wanted, _)| fill::quote(cause.values.get(wanted.name)?))
         .collect();
+    let about = wants
+        .iter()
+        .find(|wanted| wanted.name == MODULE && wanted.kind == Kind::Thing(Of::Module))
+        .and_then(|_| match cause.values.get(MODULE)? {
+            Value::Thing { id, .. } => Some(id.clone()),
+            _ => None,
+        });
     Some(Words {
         note: Note::from_number(entry.note()),
         said,
         command: entry.command(),
         link: entry.link(),
         quotes,
+        about,
     })
 }
 

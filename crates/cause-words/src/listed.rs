@@ -32,7 +32,7 @@ steps! {
     ReplaceKey "replace_key",
     /// Choosing which of two keys goes.
     RemoveOneKey "remove_one_key",
-    /// The settings of the part of CortexKit that the cause is about.
+    /// The settings of the part of CortexKit in [`Told::about`](crate::Told::about).
     OpenSettings "open_settings",
     /// Its permissions.
     OpenPermissions "open_permissions",
@@ -44,7 +44,7 @@ steps! {
     OpenUpdates "open_updates",
     /// The update of the app itself: the store of a phone, or the computer app's own update.
     UpdateApp "update_app",
-    /// Starting that part of CortexKit anew.
+    /// Starting the part of CortexKit in [`Told::about`](crate::Told::about) anew. It isn't always the part whose cause it is.
     RestartModule "restart_module",
     /// Installing the program that the cause names.
     InstallProgram "install_program",

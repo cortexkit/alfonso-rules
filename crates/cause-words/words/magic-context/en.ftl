@@ -1,0 +1,34 @@
+# Everything here is only read, so nothing was changed.
+
+# The app tried to read from the memory store, which couldn't answer. A memory is one thing that was remembered.
+memories_unreadable = The memories can’t be read at the moment.
+# What is saved about this chat couldn't be read.
+chats_unreadable = This chat’s details can’t be read at the moment.
+# What is needed to search the chat's messages couldn't be read.
+search_unreadable = The chat’s messages can’t be searched at the moment.
+# "This" is whatever the person wanted to look at. A chat that was brought here needs a new message before it can be shown.
+chat_ready_with_next_message = This shows after the next message in the chat.
+# "This" as above. The chat hasn't answered since this part of CortexKit was started.
+chat_not_started = This shows after the next answer in the chat.
+# No chat is known for this project.
+project_without_chats = { $project ->
+        [missing] No chat in this project has used { -context-and-memory-manager } yet.
+        [unnamed] No chat in this project has used { -context-and-memory-manager } yet.
+       *[other] No chat in { $project } has used { -context-and-memory-manager } yet.
+    }
+memory_gone = This memory isn’t there any more.
+# A summary of the older part of a chat.
+summary_gone = This summary isn’t there any more.
+chat_unknown = { -context-and-memory-manager } doesn’t know this chat.
+# The app can't tell which of the two is meant. Nobody but us can repair that.
+chat_not_unique = Two chats have the same ID, so neither can be shown. That’s our mistake, and there’s nothing you can do about it.
+# The app was in the middle of reading a chat's context when a newer one took its place.
+head_changed_meanwhile = This chat’s context changed in the meantime.
+    .help = Open it again to see it as it is now.
+# The answer is larger than what the app can receive at once.
+answer_too_large = This is too large to be shown.
+# It has begun, and the chat isn't shown any more.
+chat_being_deleted = This chat is being deleted.
+# The app asked for something that only a newer version can do.
+function_unknown = This version of { -context-and-memory-manager } can’t do that yet.
+    .help = Update { -context-and-memory-manager }.

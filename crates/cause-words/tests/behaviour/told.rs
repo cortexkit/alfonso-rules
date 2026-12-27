@@ -86,6 +86,47 @@ fn a_link_is_the_one_of_the_code_and_never_one_that_came() {
 }
 
 #[test]
+fn a_button_that_restarts_is_for_the_part_that_has_stopped_and_never_for_the_service_itself() {
+    let stopped = |module: &str, code: &str, values: Value| {
+        told(
+            ENGLISH,
+            &json!({"code": code, "group": "other", "module": module, "values": values}),
+        )
+    };
+    let its = stopped("subc", "part_stopped", json!({"module": {"id": "insula"}}));
+    assert_eq!(text(&its.says), "Usage Limits isn’t running.");
+    assert_eq!(its.module, "subc");
+    assert_eq!(
+        (its.step, its.about.as_str()),
+        (Some(Step::RestartModule), "insula")
+    );
+    // Most causes are about the part that sends them.
+    let own = stopped("claustrum", "vault_stalled", json!({}));
+    assert_eq!(
+        (own.step, own.about.as_str()),
+        (Some(Step::RestartModule), "claustrum")
+    );
+
+    // Restarting the service would stop every part.
+    for service in ["subc", "daemon"] {
+        let itself = stopped("subc", "part_stopped", json!({"module": {"id": service}}));
+        assert_eq!(text(&itself.says), "CortexKit isn’t running.");
+        assert!(itself.help.is_some() && itself.command.is_some());
+        assert_eq!(itself.step, None);
+    }
+    // Without the part, only the sentence of the group is true, and that one has no button.
+    for nobody in [
+        json!({}),
+        json!({"module": {"name": "Usage Limits"}}),
+        json!({"module": {"id": ""}}),
+    ] {
+        let told = stopped("subc", "part_stopped", nobody);
+        assert!(!told.is_known);
+        assert_eq!((told.step, told.about.as_str()), (None, "subc"));
+    }
+}
+
+#[test]
 fn an_unknown_code_has_the_sentence_of_its_group_and_no_button() {
     let entry = json!({"code": "sign_in_melted", "group": "sign_in", "module": "claustrum", "values": {"x": 1}});
     let told_here = told(ENGLISH, &entry);

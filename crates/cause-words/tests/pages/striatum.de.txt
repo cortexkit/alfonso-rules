@@ -1,10 +1,10 @@
 catalog_not_confirmed
-    all: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
-        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf diesem Computer neu.
-    on studio: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
-        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf studio neu.
-    on one without a name: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
-        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf dem Computer neu.
+    all: Die erste Liste der Modelle ist noch nicht da, deshalb gibt es noch keine Modelle.
+        help: Prüfe die Internetverbindung dieses Computers. Die Liste wird dann automatisch geladen.
+    on studio: Die erste Liste der Modelle ist noch nicht da, deshalb gibt es noch keine Modelle.
+        help: Prüfe die Internetverbindung von studio. Die Liste wird dann automatisch geladen.
+    on one without a name: Die erste Liste der Modelle ist noch nicht da, deshalb gibt es noch keine Modelle.
+        help: Prüfe die Internetverbindung des Computers. Die Liste wird dann automatisch geladen.
 
 catalog_reloading
     all: „KI-Modell-Routing“ lädt gerade eine neue Liste der Modelle.
@@ -20,15 +20,17 @@ catalog_unreachable
 
 catalog_unreadable
     all: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
-        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf diesem Computer neu.
+        help: Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf diesem Computer den Zustand von „Modellkatalog“ an.
+        command: ck health fusiform
     on studio: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
-        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf studio neu.
+        help: Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf studio den Zustand von „Modellkatalog“ an.
+        command: ck health fusiform
     on one without a name: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
-        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf dem Computer neu.
+        help: Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf dem Computer den Zustand von „Modellkatalog“ an.
+        command: ck health fusiform
 
 catalog_withdrawn
     all: Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
-        help: Sieh nach, ob es eine neuere Version von „Modellkatalog“ gibt.
 
 keys_withheld
     all: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
@@ -60,11 +62,11 @@ logins_missing
 
 logins_stale
     all: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf diesem Computer läuft.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf diesem Computer läuft und entsperrt ist.
     on studio: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf studio läuft.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf studio läuft und entsperrt ist.
     on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft und entsperrt ist.
 
 prices_pending
     all: Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.

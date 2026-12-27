@@ -611,8 +611,8 @@ go_on_asking (sentence)
     target without a name: c2 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
 
 removed_allowed_again (value)
-    all: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c1 bilgisayarında yeniden geçerli olur
-    target without a name: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c2 bilgisayarında yeniden geçerli olur
+    all: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c1 bilgisayarında yeniden geçerli olacak
+    target without a name: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c2 bilgisayarında yeniden geçerli olacak
 
 stop_asking (sentence)
     all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz

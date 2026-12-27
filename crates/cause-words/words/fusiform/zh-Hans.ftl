@@ -15,7 +15,6 @@ catalog_update_slow = 这次目录更新比平时慢。你的模型仍可使用�
 catalog_update_unusable = “{ -model-catalog }”无法使用最新的目录更新，会继续自动重试。
     .help = 如果超过一天还是这样，请查看有没有新版本。
 catalog_withdrawn = 出于安全原因，这份目录已被撤回，因此没有可用的模型。修正后的目录一发布就会自动加载。
-    .help = 请查看有没有新版本。
 checking = “{ -model-catalog }”正在查找新的模型和价格。现有的仍可使用。
 checks_stopped = “{ -model-catalog }”已停止查找新的模型和价格。现有的仍可使用。
     .help = 请重新启动“{ -model-catalog }”。

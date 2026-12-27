@@ -15,7 +15,6 @@ catalog_update_slow = Ein Update des Katalogs dauert länger als sonst. Deine Mo
 catalog_update_unusable = „{ -model-catalog }“ konnte das neueste Update des Katalogs nicht verwenden und versucht es automatisch weiter.
     .help = Dauert das länger als einen Tag, sieh nach, ob es eine neuere Version gibt.
 catalog_withdrawn = Dieser Katalog wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald ein korrigierter da ist, wird er automatisch geladen.
-    .help = Sieh nach, ob es eine neuere Version gibt.
 checking = „{ -model-catalog }“ sucht nach neuen Modellen und Preisen. Was du schon hast, bleibt verfügbar.
 checks_stopped = „{ -model-catalog }“ sucht nicht mehr nach neuen Modellen und Preisen. Was du schon hast, bleibt verfügbar.
     .help = Starte „{ -model-catalog }“ neu.

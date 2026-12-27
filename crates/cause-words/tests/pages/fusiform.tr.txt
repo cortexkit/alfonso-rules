@@ -33,7 +33,6 @@ catalog_update_unusable
 
 catalog_withdrawn
     all: Bu katalog güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş katalog çıkınca otomatik olarak yüklenir.
-        help: Daha yeni bir sürüm olup olmadığına bakın.
 
 checking
     all: Model Kataloğu yeni model ve fiyat olup olmadığına bakıyor. Mevcut modellerinizi kullanmaya devam edebilirsiniz.

@@ -15,7 +15,6 @@ catalog_update_slow = Katalog güncellemesi her zamankinden uzun sürüyor. Mode
 catalog_update_unusable = { -model-catalog } en son katalog güncellemesini kullanamadı. Otomatik olarak denemeye devam ediyor.
     .help = Bir günden uzun sürerse daha yeni bir sürüm olup olmadığına bakın.
 catalog_withdrawn = Bu katalog güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş katalog çıkınca otomatik olarak yüklenir.
-    .help = Daha yeni bir sürüm olup olmadığına bakın.
 checking = { -model-catalog } yeni model ve fiyat olup olmadığına bakıyor. Mevcut modellerinizi kullanmaya devam edebilirsiniz.
 checks_stopped = { -model-catalog } artık yeni model ve fiyat olup olmadığına bakmıyor. Mevcut modellerinizi kullanmaya devam edebilirsiniz.
     .help = { -model-catalog } bölümünü yeniden başlatın.

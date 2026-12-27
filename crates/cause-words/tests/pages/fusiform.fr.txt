@@ -33,7 +33,6 @@ catalog_update_unusable
 
 catalog_withdrawn
     all: Ce catalogue a été retiré par sécurité, donc aucun modèle n’est disponible. Dès qu’un catalogue corrigé existera, il sera chargé automatiquement.
-        help: Regardez s’il existe une version plus récente.
 
 checking
     all: « Catalogue de modèles » cherche de nouveaux modèles et de nouveaux prix. Ceux que vous avez restent disponibles.

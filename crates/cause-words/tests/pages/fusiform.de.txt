@@ -33,7 +33,6 @@ catalog_update_unusable
 
 catalog_withdrawn
     all: Dieser Katalog wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald ein korrigierter da ist, wird er automatisch geladen.
-        help: Sieh nach, ob es eine neuere Version gibt.
 
 checking
     all: „Modellkatalog“ sucht nach neuen Modellen und Preisen. Was du schon hast, bleibt verfügbar.

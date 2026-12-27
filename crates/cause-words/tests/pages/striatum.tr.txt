@@ -1,10 +1,10 @@
 catalog_not_confirmed
-    all: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
-        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse bu bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
-    on studio: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
-        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse studio bilgisayarında Model Kataloğu bölümünü yeniden başlatın.
-    on one without a name: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
-        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse o bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+    all: İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
+        help: Bu bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
+    on studio: İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
+        help: studio bilgisayarının internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
+    on one without a name: İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
+        help: O bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
 
 catalog_reloading
     all: Yapay Zekâ Modeli Yönlendirme yeni bir model listesi yüklüyor.
@@ -20,15 +20,17 @@ catalog_unreachable
 
 catalog_unreadable
     all: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
-        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse bu bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+        help: Bir dakika sonra yeniden deneyin. Sorun sürerse bu bilgisayarda Model Kataloğu bölümünün durumuna bakın.
+        command: ck health fusiform
     on studio: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
-        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse studio bilgisayarında Model Kataloğu bölümünü yeniden başlatın.
+        help: Bir dakika sonra yeniden deneyin. Sorun sürerse studio bilgisayarında Model Kataloğu bölümünün durumuna bakın.
+        command: ck health fusiform
     on one without a name: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
-        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse o bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+        help: Bir dakika sonra yeniden deneyin. Sorun sürerse o bilgisayarda Model Kataloğu bölümünün durumuna bakın.
+        command: ck health fusiform
 
 catalog_withdrawn
     all: Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
-        help: Model Kataloğu bölümünün daha yeni bir sürümü olup olmadığına bakın.
 
 keys_withheld
     all: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
@@ -60,11 +62,11 @@ logins_missing
 
 logins_stale
     all: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
-        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün bu bilgisayarda çalıştığından emin olun.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün bu bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
     on studio: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
-        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün studio bilgisayarında çalıştığından emin olun.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün studio bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     on one without a name: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
-        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından emin olun.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
 
 prices_pending
     all: Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.

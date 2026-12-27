@@ -1,8 +1,8 @@
-catalog_not_confirmed = “{ -model-catalog }”正在检查并加载模型列表。完成之前没有可用的模型。
+catalog_not_confirmed = 还没有收到第一份模型列表，因此没有可用的模型。
     .help = { $computer ->
-        [here] 请一分钟后重试。如果超过 15 分钟仍未完成，请在这台电脑上重新启动“{ -model-catalog }”。
-        [unnamed] 请一分钟后重试。如果超过 15 分钟仍未完成，请在那台电脑上重新启动“{ -model-catalog }”。
-       *[other] 请一分钟后重试。如果超过 15 分钟仍未完成，请在 { $computer } 上重新启动“{ -model-catalog }”。
+        [here] 请检查这台电脑的互联网连接。之后会自动加载列表。
+        [unnamed] 请检查那台电脑的互联网连接。之后会自动加载列表。
+       *[other] 请检查 { $computer } 的互联网连接。之后会自动加载列表。
     }
 catalog_reloading = “{ -ai-model-routing }”正在加载新的模型列表。
     .help = 请稍后重试。
@@ -14,12 +14,11 @@ catalog_unreachable = “{ -model-catalog }”没有回应，因此“{ -ai-mode
     }
 catalog_unreadable = 目前无法检查模型列表是否仍然有效，因此没有使用它。
     .help = { $computer ->
-        [here] 请几分钟后重试。如果一直这样，请在这台电脑上重新启动“{ -model-catalog }”。
-        [unnamed] 请几分钟后重试。如果一直这样，请在那台电脑上重新启动“{ -model-catalog }”。
-       *[other] 请几分钟后重试。如果一直这样，请在 { $computer } 上重新启动“{ -model-catalog }”。
+        [here] 请一分钟后重试。如果一直这样，请在这台电脑上查看“{ -model-catalog }”的状态。
+        [unnamed] 请一分钟后重试。如果一直这样，请在那台电脑上查看“{ -model-catalog }”的状态。
+       *[other] 请一分钟后重试。如果一直这样，请在 { $computer } 上查看“{ -model-catalog }”的状态。
     }
 catalog_withdrawn = 出于安全原因，模型列表已被撤回，因此没有可用的模型。修正后的列表一发布就会自动加载。
-    .help = 请查看“{ -model-catalog }”有没有新版本。
 keys_withheld = { $category ->
         [llm-gateway] “{ -ai-model-routing }”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
         [media-provider] “{ -ai-model-routing }”没有权限查看你为图像、视频和语音保存了哪些密钥。
@@ -40,9 +39,9 @@ logins_missing = “{ -ai-model-routing }”没有找到可以使用的登录或
     .help = 请登录一个 AI 提供商，或保存一个密钥。
 logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥列表，因为这份列表已经过期。
     .help = { $computer ->
-        [here] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在这台电脑上运行。
-        [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行。
-       *[other] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在 { $computer } 上运行。
+        [here] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在这台电脑上运行，并且已解锁。
+        [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行，并且已解锁。
+       *[other] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在 { $computer } 上运行，并且已解锁。
     }
 prices_pending = 模型的价格还没有加载，因此无法开始新的请求。
     .help = 请稍后重试。

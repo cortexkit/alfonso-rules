@@ -1,10 +1,10 @@
 catalog_not_confirmed
-    all: Model Catalog is checking and loading its list of models. Until that is done, it offers no models.
-        help: Try again in a minute. If this lasts for more than 15 minutes, restart Model Catalog on this computer.
-    on studio: Model Catalog is checking and loading its list of models. Until that is done, it offers no models.
-        help: Try again in a minute. If this lasts for more than 15 minutes, restart Model Catalog on studio.
-    on one without a name: Model Catalog is checking and loading its list of models. Until that is done, it offers no models.
-        help: Try again in a minute. If this lasts for more than 15 minutes, restart Model Catalog on that computer.
+    all: The first list of models isn’t there yet, so no models are offered.
+        help: Check the internet connection of this computer. The list is loaded by itself then.
+    on studio: The first list of models isn’t there yet, so no models are offered.
+        help: Check the internet connection of studio. The list is loaded by itself then.
+    on one without a name: The first list of models isn’t there yet, so no models are offered.
+        help: Check the internet connection of that computer. The list is loaded by itself then.
 
 catalog_reloading
     all: AI Model Routing is loading a new list of models.
@@ -20,15 +20,17 @@ catalog_unreachable
 
 catalog_unreadable
     all: It can’t be checked at the moment whether the list of models is still valid, so it isn’t used.
-        help: Try again in a few minutes. If this lasts, restart Model Catalog on this computer.
+        help: Try again in a minute. If this lasts, look at the state of Model Catalog on this computer.
+        command: ck health fusiform
     on studio: It can’t be checked at the moment whether the list of models is still valid, so it isn’t used.
-        help: Try again in a few minutes. If this lasts, restart Model Catalog on studio.
+        help: Try again in a minute. If this lasts, look at the state of Model Catalog on studio.
+        command: ck health fusiform
     on one without a name: It can’t be checked at the moment whether the list of models is still valid, so it isn’t used.
-        help: Try again in a few minutes. If this lasts, restart Model Catalog on that computer.
+        help: Try again in a minute. If this lasts, look at the state of Model Catalog on that computer.
+        command: ck health fusiform
 
 catalog_withdrawn
     all: The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-        help: Look for a newer version of Model Catalog.
 
 keys_withheld
     all: AI Model Routing isn’t allowed to see which keys are saved for services such as OpenRouter, which pass requests on to many AI providers.
@@ -60,11 +62,11 @@ logins_missing
 
 logins_stale
     all: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
-        help: Try again in a moment. If this lasts, check that the Credential Vault is running on this computer.
+        help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on this computer.
     on studio: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
-        help: Try again in a moment. If this lasts, check that the Credential Vault is running on studio.
+        help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on studio.
     on one without a name: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
-        help: Try again in a moment. If this lasts, check that the Credential Vault is running on that computer.
+        help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on that computer.
 
 prices_pending
     all: The prices of the models aren’t loaded yet, so nothing new can start.

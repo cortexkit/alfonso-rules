@@ -1,10 +1,10 @@
 catalog_not_confirmed
-    all: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
-        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur cet ordinateur.
-    on studio: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
-        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur studio.
-    on one without a name: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
-        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur l’ordinateur.
+    all: La première liste de modèles n’est pas encore arrivée, donc aucun modèle n’est disponible.
+        help: Vérifiez la connexion à internet sur cet ordinateur. La liste sera ensuite chargée automatiquement.
+    on studio: La première liste de modèles n’est pas encore arrivée, donc aucun modèle n’est disponible.
+        help: Vérifiez la connexion à internet sur studio. La liste sera ensuite chargée automatiquement.
+    on one without a name: La première liste de modèles n’est pas encore arrivée, donc aucun modèle n’est disponible.
+        help: Vérifiez la connexion à internet sur l’ordinateur. La liste sera ensuite chargée automatiquement.
 
 catalog_reloading
     all: « Routage des modèles d’IA » charge une nouvelle liste de modèles.
@@ -20,15 +20,17 @@ catalog_unreachable
 
 catalog_unreadable
     all: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
-        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur cet ordinateur.
+        help: Réessayez dans une minute. Si cela continue, regardez l’état de « Catalogue de modèles » sur cet ordinateur.
+        command: ck health fusiform
     on studio: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
-        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur studio.
+        help: Réessayez dans une minute. Si cela continue, regardez l’état de « Catalogue de modèles » sur studio.
+        command: ck health fusiform
     on one without a name: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
-        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur l’ordinateur.
+        help: Réessayez dans une minute. Si cela continue, regardez l’état de « Catalogue de modèles » sur l’ordinateur.
+        command: ck health fusiform
 
 catalog_withdrawn
     all: La liste des modèles a été retirée par sécurité, donc aucun modèle n’est disponible. Dès qu’une liste corrigée existera, elle sera chargée automatiquement.
-        help: Regardez s’il existe une version plus récente de « Catalogue de modèles ».
 
 keys_withheld
     all: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
@@ -60,11 +62,11 @@ logins_missing
 
 logins_stale
     all: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur cet ordinateur.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur cet ordinateur.
     on studio: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur studio.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur studio.
     on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
-        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur l’ordinateur.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur l’ordinateur.
 
 prices_pending
     all: Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.

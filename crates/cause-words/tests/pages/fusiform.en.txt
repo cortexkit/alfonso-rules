@@ -33,7 +33,6 @@ catalog_update_unusable
 
 catalog_withdrawn
     all: This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-        help: Look for a newer version.
 
 checking
     all: Model Catalog is looking for new models and prices. The ones you have stay available.

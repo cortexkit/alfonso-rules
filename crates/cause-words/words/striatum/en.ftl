@@ -1,10 +1,10 @@
 # Many of these stand below a message that couldn't go out, so what is said to be tried again is that message. No sentence may sound as if
 # the message went out later by itself. The list of models is what the Model Catalog offers.
-catalog_not_confirmed = { -model-catalog } is checking and loading its list of models. Until that is done, it offers no models.
+catalog_not_confirmed = The first list of models isn’t there yet, so no models are offered.
     .help = { $computer ->
-        [here] Try again in a minute. If this lasts for more than 15 minutes, restart { -model-catalog } on this computer.
-        [unnamed] Try again in a minute. If this lasts for more than 15 minutes, restart { -model-catalog } on that computer.
-       *[other] Try again in a minute. If this lasts for more than 15 minutes, restart { -model-catalog } on { $computer }.
+        [here] Check the internet connection of this computer. The list is loaded by itself then.
+        [unnamed] Check the internet connection of that computer. The list is loaded by itself then.
+       *[other] Check the internet connection of { $computer }. The list is loaded by itself then.
     }
 catalog_reloading = { -ai-model-routing } is loading a new list of models.
     .help = Try again in a moment.
@@ -16,12 +16,12 @@ catalog_unreachable = { -model-catalog } doesn’t answer, so { -ai-model-routin
     }
 catalog_unreadable = It can’t be checked at the moment whether the list of models is still valid, so it isn’t used.
     .help = { $computer ->
-        [here] Try again in a few minutes. If this lasts, restart { -model-catalog } on this computer.
-        [unnamed] Try again in a few minutes. If this lasts, restart { -model-catalog } on that computer.
-       *[other] Try again in a few minutes. If this lasts, restart { -model-catalog } on { $computer }.
+        [here] Try again in a minute. If this lasts, look at the state of { -model-catalog } on this computer.
+        [unnamed] Try again in a minute. If this lasts, look at the state of { -model-catalog } on that computer.
+       *[other] Try again in a minute. If this lasts, look at the state of { -model-catalog } on { $computer }.
     }
+    .command = ck health fusiform
 catalog_withdrawn = The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-    .help = Look for a newer version of { -model-catalog }.
 # Nobody knows whether such a key is saved: this part may not even look. So no sentence may say that there is one, or none. The last form is
 # for the companies with models of their own.
 keys_withheld = { $category ->
@@ -45,9 +45,9 @@ logins_missing = { -ai-model-routing } found no sign-in and no key that it can u
 # Often the computer has slept for a long time, and the list is there again a moment later.
 logins_stale = { -ai-model-routing } can’t use its list of sign-ins and keys, because it’s out of date.
     .help = { $computer ->
-        [here] Try again in a moment. If this lasts, check that the { -credential-vault } is running on this computer.
-        [unnamed] Try again in a moment. If this lasts, check that the { -credential-vault } is running on that computer.
-       *[other] Try again in a moment. If this lasts, check that the { -credential-vault } is running on { $computer }.
+        [here] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on this computer.
+        [unnamed] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on that computer.
+       *[other] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on { $computer }.
     }
 # Without a price nobody can say what a request will cost, so none is sent.
 prices_pending = The prices of the models aren’t loaded yet, so nothing new can start.

@@ -1,8 +1,8 @@
-catalog_not_confirmed = „{ -model-catalog }“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
+catalog_not_confirmed = Die erste Liste der Modelle ist noch nicht da, deshalb gibt es noch keine Modelle.
     .help = { $computer ->
-        [here] Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ auf diesem Computer neu.
-        [unnamed] Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ auf dem Computer neu.
-       *[other] Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ auf { $computer } neu.
+        [here] Prüfe die Internetverbindung dieses Computers. Die Liste wird dann automatisch geladen.
+        [unnamed] Prüfe die Internetverbindung des Computers. Die Liste wird dann automatisch geladen.
+       *[other] Prüfe die Internetverbindung von { $computer }. Die Liste wird dann automatisch geladen.
     }
 catalog_reloading = „{ -ai-model-routing }“ lädt gerade eine neue Liste der Modelle.
     .help = Versuch es gleich noch einmal.
@@ -14,12 +14,11 @@ catalog_unreachable = „{ -model-catalog }“ antwortet nicht, deshalb kann „
     }
 catalog_unreadable = Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
     .help = { $computer ->
-        [here] Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „{ -model-catalog }“ auf diesem Computer neu.
-        [unnamed] Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „{ -model-catalog }“ auf dem Computer neu.
-       *[other] Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „{ -model-catalog }“ auf { $computer } neu.
+        [here] Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf diesem Computer den Zustand von „{ -model-catalog }“ an.
+        [unnamed] Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf dem Computer den Zustand von „{ -model-catalog }“ an.
+       *[other] Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf { $computer } den Zustand von „{ -model-catalog }“ an.
     }
 catalog_withdrawn = Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
-    .help = Sieh nach, ob es eine neuere Version von „{ -model-catalog }“ gibt.
 keys_withheld = { $category ->
         [llm-gateway] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
         [media-provider] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Bilder, Videos und Sprache gespeichert sind.
@@ -40,9 +39,9 @@ logins_missing = „{ -ai-model-routing }“ hat keine brauchbare Anmeldung und 
     .help = Melde dich bei einem KI-Anbieter an oder speichere einen Schlüssel.
 logins_stale = „{ -ai-model-routing }“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
     .help = { $computer ->
-        [here] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf diesem Computer läuft.
-        [unnamed] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf dem Computer läuft.
-       *[other] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf { $computer } läuft.
+        [here] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf diesem Computer läuft und entsperrt ist.
+        [unnamed] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf dem Computer läuft und entsperrt ist.
+       *[other] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf { $computer } läuft und entsperrt ist.
     }
 prices_pending = Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
     .help = Versuch es gleich noch einmal.

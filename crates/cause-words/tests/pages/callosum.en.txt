@@ -611,12 +611,12 @@ go_on_asking (sentence)
     target without a name: Fonsos on c2 go on asking you each time until another of your computers is on.
 
 removed_allowed_again (value)
-    all: What you took away on another computer meanwhile is allowed on c1 again until that computer is on
-    target without a name: What you took away on another computer meanwhile is allowed on c2 again until that computer is on
+    all: What you took away on another computer meanwhile would be allowed on c1 again until that computer is on
+    target without a name: What you took away on another computer meanwhile would be allowed on c2 again until that computer is on
 
 stop_asking (sentence)
-    all: Fonsos on c1 stop asking for what you allowed on all your computers
-    target without a name: Fonsos on c2 stop asking for what you allowed on all your computers
+    all: Fonsos on c1 no longer ask about what you allowed for all your computers
+    target without a name: Fonsos on c2 no longer ask about what you allowed for all your computers
 
 this_computer (label)
     all: This computer
@@ -633,8 +633,8 @@ use_permissions_again (title)
     all: Use the permissions for all your computers again?
 
 use_permissions_here (sentence)
-    all: Let Fonsos on c1 use what you allowed on all your computers?
-    target without a name: Let Fonsos on c2 use what you allowed on all your computers?
+    all: Let Fonsos on c1 use what you allowed for all your computers?
+    target without a name: Let Fonsos on c2 use what you allowed for all your computers?
 
 use_them_now (button)
     all: Use them now

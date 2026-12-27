@@ -1,8 +1,8 @@
-catalog_not_confirmed = «{ -model-catalog }» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
+catalog_not_confirmed = La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
     .help = { $computer ->
-        [here] Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «{ -model-catalog }» en este equipo.
-        [unnamed] Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «{ -model-catalog }» en ese equipo.
-       *[other] Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «{ -model-catalog }» en { $computer }.
+        [here] Comprueba la conexión a internet de este equipo. Después, la lista se cargará automáticamente.
+        [unnamed] Comprueba la conexión a internet de ese equipo. Después, la lista se cargará automáticamente.
+       *[other] Comprueba la conexión a internet de { $computer }. Después, la lista se cargará automáticamente.
     }
 catalog_reloading = «{ -ai-model-routing }» está cargando una nueva lista de modelos.
     .help = Vuelve a intentarlo en un momento.
@@ -14,12 +14,11 @@ catalog_unreachable = «{ -model-catalog }» no responde, así que «{ -ai-model
     }
 catalog_unreadable = En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
     .help = { $computer ->
-        [here] Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «{ -model-catalog }» en este equipo.
-        [unnamed] Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «{ -model-catalog }» en ese equipo.
-       *[other] Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «{ -model-catalog }» en { $computer }.
+        [here] Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «{ -model-catalog }» en este equipo.
+        [unnamed] Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «{ -model-catalog }» en ese equipo.
+       *[other] Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «{ -model-catalog }» en { $computer }.
     }
 catalog_withdrawn = La lista de modelos se retiró por seguridad, así que no hay modelos disponibles. Cuando haya una corregida, se cargará automáticamente.
-    .help = Mira si hay una versión más reciente de «{ -model-catalog }».
 keys_withheld = { $category ->
         [llm-gateway] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
         [media-provider] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
@@ -40,9 +39,9 @@ logins_missing = «{ -ai-model-routing }» no encontró ninguna sesión ni ningu
     .help = Inicia sesión en un proveedor de IA o guarda una clave de API.
 logins_stale = «{ -ai-model-routing }» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
     .help = { $computer ->
-        [here] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha en este equipo.
-        [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha en ese equipo.
-       *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha en { $computer }.
+        [here] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en este equipo.
+        [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en ese equipo.
+       *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en { $computer }.
     }
 prices_pending = Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.
     .help = Vuelve a intentarlo en un momento.

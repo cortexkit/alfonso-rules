@@ -17,7 +17,6 @@ catalog_update_slow = An update of the catalog takes longer than usual. Your mod
 catalog_update_unusable = { -model-catalog } couldn’t use the newest update of the catalog. It keeps trying by itself.
     .help = If this lasts for more than a day, look for a newer version.
 catalog_withdrawn = This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-    .help = Look for a newer version.
 checking = { -model-catalog } is looking for new models and prices. The ones you have stay available.
 checks_stopped = { -model-catalog } has stopped looking for new models and prices. The ones you have stay available.
     .help = Restart { -model-catalog }.

@@ -1,10 +1,10 @@
 catalog_not_confirmed
-    all: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
-        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en este equipo.
-    on studio: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
-        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en studio.
-    on one without a name: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
-        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en ese equipo.
+    all: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+        help: Comprueba la conexión a internet de este equipo. Después, la lista se cargará automáticamente.
+    on studio: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+        help: Comprueba la conexión a internet de studio. Después, la lista se cargará automáticamente.
+    on one without a name: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+        help: Comprueba la conexión a internet de ese equipo. Después, la lista se cargará automáticamente.
 
 catalog_reloading
     all: «Enrutamiento de modelos de IA» está cargando una nueva lista de modelos.
@@ -20,15 +20,17 @@ catalog_unreachable
 
 catalog_unreadable
     all: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
-        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en este equipo.
+        help: Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «Catálogo de modelos» en este equipo.
+        command: ck health fusiform
     on studio: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
-        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en studio.
+        help: Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «Catálogo de modelos» en studio.
+        command: ck health fusiform
     on one without a name: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
-        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en ese equipo.
+        help: Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «Catálogo de modelos» en ese equipo.
+        command: ck health fusiform
 
 catalog_withdrawn
     all: La lista de modelos se retiró por seguridad, así que no hay modelos disponibles. Cuando haya una corregida, se cargará automáticamente.
-        help: Mira si hay una versión más reciente de «Catálogo de modelos».
 
 keys_withheld
     all: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
@@ -60,11 +62,11 @@ logins_missing
 
 logins_stale
     all: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en este equipo.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en este equipo.
     on studio: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en studio.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en studio.
     on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en ese equipo.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en ese equipo.
 
 prices_pending
     all: Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.

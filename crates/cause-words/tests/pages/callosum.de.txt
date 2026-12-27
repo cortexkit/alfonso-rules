@@ -611,8 +611,8 @@ go_on_asking (sentence)
     target without a name: Fonsos auf c2 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
 
 removed_allowed_again (value)
-    all: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, gelten auf c1 wieder, bis der andere Computer eingeschaltet ist
-    target without a name: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, gelten auf c2 wieder, bis der andere Computer eingeschaltet ist
+    all: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf c1 wieder gelten, bis der andere Computer eingeschaltet ist
+    target without a name: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf c2 wieder gelten, bis der andere Computer eingeschaltet ist
 
 stop_asking (sentence)
     all: Fonsos auf c1 fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast

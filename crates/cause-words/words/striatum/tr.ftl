@@ -1,8 +1,8 @@
-catalog_not_confirmed = Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar { -model-catalog } model sunamaz.
+catalog_not_confirmed = İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
     .help = { $computer ->
-        [here] Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse bu bilgisayarda { -model-catalog } bölümünü yeniden başlatın.
-        [unnamed] Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse o bilgisayarda { -model-catalog } bölümünü yeniden başlatın.
-       *[other] Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse { $computer } bilgisayarında { -model-catalog } bölümünü yeniden başlatın.
+        [here] Bu bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
+        [unnamed] O bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
+       *[other] { $computer } bilgisayarının internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
     }
 catalog_reloading = { -ai-model-routing } yeni bir model listesi yüklüyor.
     .help = Biraz sonra yeniden deneyin.
@@ -14,12 +14,11 @@ catalog_unreachable = { -model-catalog } yanıt vermiyor, bu yüzden { -ai-model
     }
 catalog_unreadable = Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
     .help = { $computer ->
-        [here] Birkaç dakika sonra yeniden deneyin. Sorun sürerse bu bilgisayarda { -model-catalog } bölümünü yeniden başlatın.
-        [unnamed] Birkaç dakika sonra yeniden deneyin. Sorun sürerse o bilgisayarda { -model-catalog } bölümünü yeniden başlatın.
-       *[other] Birkaç dakika sonra yeniden deneyin. Sorun sürerse { $computer } bilgisayarında { -model-catalog } bölümünü yeniden başlatın.
+        [here] Bir dakika sonra yeniden deneyin. Sorun sürerse bu bilgisayarda { -model-catalog } bölümünün durumuna bakın.
+        [unnamed] Bir dakika sonra yeniden deneyin. Sorun sürerse o bilgisayarda { -model-catalog } bölümünün durumuna bakın.
+       *[other] Bir dakika sonra yeniden deneyin. Sorun sürerse { $computer } bilgisayarında { -model-catalog } bölümünün durumuna bakın.
     }
 catalog_withdrawn = Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
-    .help = { -model-catalog } bölümünün daha yeni bir sürümü olup olmadığına bakın.
 keys_withheld = { $category ->
         [llm-gateway] { -ai-model-routing } bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         [media-provider] { -ai-model-routing } bölümünün resim, video ve konuşma için hangi anahtarların kayıtlı olduğunu görme izni yok.
@@ -40,9 +39,9 @@ logins_missing = { -ai-model-routing } kullanabileceği bir oturum veya anahtar 
     .help = Bir yapay zekâ sağlayıcısında oturum açın veya bir anahtar kaydedin.
 logins_stale = { -ai-model-routing } elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
     .help = { $computer ->
-        [here] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün bu bilgisayarda çalıştığından emin olun.
-        [unnamed] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün o bilgisayarda çalıştığından emin olun.
-       *[other] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün { $computer } bilgisayarında çalıştığından emin olun.
+        [here] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün bu bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
+        [unnamed] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
+       *[other] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün { $computer } bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     }
 prices_pending = Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
     .help = Biraz sonra yeniden deneyin.

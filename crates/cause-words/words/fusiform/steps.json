@@ -6,7 +6,6 @@
   "catalog_trust_problem": "restart_module",
   "catalog_update_slow": "restart_module",
   "catalog_update_unusable": "open_updates",
-  "catalog_withdrawn": "open_updates",
   "checks_stopped": "restart_module",
   "could_not_start": "restart_module",
   "data_from_newer_version": "open_updates",

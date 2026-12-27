@@ -15,7 +15,6 @@ catalog_update_slow = La mise à jour du catalogue prend plus de temps que d’h
 catalog_update_unusable = « { -model-catalog } » n’a pas pu utiliser la dernière mise à jour du catalogue. Les essais se poursuivent automatiquement.
     .help = Si cela dure plus d’un jour, regardez s’il existe une version plus récente.
 catalog_withdrawn = Ce catalogue a été retiré par sécurité, donc aucun modèle n’est disponible. Dès qu’un catalogue corrigé existera, il sera chargé automatiquement.
-    .help = Regardez s’il existe une version plus récente.
 checking = « { -model-catalog } » cherche de nouveaux modèles et de nouveaux prix. Ceux que vous avez restent disponibles.
 checks_stopped = « { -model-catalog } » ne cherche plus de nouveaux modèles ni de nouveaux prix. Ceux que vous avez restent disponibles.
     .help = Redémarrez « { -model-catalog } ».

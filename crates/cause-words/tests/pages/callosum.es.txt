@@ -611,8 +611,8 @@ go_on_asking (sentence)
     target without a name: Los Fonsos en c2 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
 
 removed_allowed_again (value)
-    all: Los permisos que mientras tanto hayas revocado en otro equipo vuelven a valer en c1 hasta que ese otro equipo esté encendido
-    target without a name: Los permisos que mientras tanto hayas revocado en otro equipo vuelven a valer en c2 hasta que ese otro equipo esté encendido
+    all: Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en c1 hasta que ese otro equipo esté encendido
+    target without a name: Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en c2 hasta que ese otro equipo esté encendido
 
 stop_asking (sentence)
     all: Los Fonsos en c1 dejan de preguntarte por lo que permitiste para todos tus equipos

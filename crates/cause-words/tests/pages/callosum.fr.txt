@@ -607,8 +607,8 @@ go_on_asking (sentence)
     target without a name: Les Fonsos sur c2 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
 
 removed_allowed_again (value)
-    all: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur sont à nouveau valables sur c1, jusqu’à ce que cet autre ordinateur soit allumé
-    target without a name: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur sont à nouveau valables sur c2, jusqu’à ce que cet autre ordinateur soit allumé
+    all: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur c1, jusqu’à ce que cet autre ordinateur soit allumé
+    target without a name: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur c2, jusqu’à ce que cet autre ordinateur soit allumé
 
 stop_asking (sentence)
     all: Les Fonsos sur c1 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs

@@ -33,7 +33,6 @@ catalog_update_unusable
 
 catalog_withdrawn
     all: 出于安全原因，这份目录已被撤回，因此没有可用的模型。修正后的目录一发布就会自动加载。
-        help: 请查看有没有新版本。
 
 checking
     all: “模型目录”正在查找新的模型和价格。现有的仍可使用。

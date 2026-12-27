@@ -15,7 +15,7 @@ chat_at_its_ceiling
         help: Start a new chat.
 
 chat_at_work
-    all: This chat is working, and this is only possible when it rests.
+    all: This chat is working. What you want to do is only possible when it rests.
         help: Wait for the answer, or stop it.
 
 chat_deleted

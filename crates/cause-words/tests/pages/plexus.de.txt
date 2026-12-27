@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 1000000), deshalb ändert sich bei ihm nichts.
         help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
 
+bot_home_unknown
+    all: Mindestens ein GitHub-Bot kann von diesem Computer aus nichts schreiben, weil CortexKit nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon 1:30.
+        help: Das endet meist von selbst. Falls nicht, starte CortexKit neu.
+    on studio: Mindestens ein GitHub-Bot kann von studio aus nichts schreiben, weil CortexKit nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon 1:30.
+        help: Das endet meist von selbst. Falls nicht, starte CortexKit neu.
+    on one without a name: Mindestens ein GitHub-Bot kann von dem Computer aus nichts schreiben, weil CortexKit nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon 1:30.
+        help: Das endet meist von selbst. Falls nicht, starte CortexKit neu.
+
 bot_identity_taken
     all: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf diesem Computer schon einen Bot mit derselben Identität gibt.
         help: Lösche den, den du nicht willst.
@@ -167,6 +175,10 @@ check_not_completed
 connection_gone
     all: Diese Verbindung gibt es nicht mehr.
 
+damaged_backup
+    all: Eine Datei dieser Sicherung ist beschädigt, deshalb hat „Dienstverbindungen“ nichts wiederhergestellt.
+        help: Hier hat sich nichts geändert. Wähle eine andere Sicherung.
+
 denial_not_passed_on
     all: Etwas, das du verboten hast, ist auf deinen anderen Computern vielleicht noch nicht verboten, weil „Verbundene Geräte“ es nicht weitergegeben hat.
         help: Prüfe, ob „Verbundene Geräte“ läuft. Solange das nicht weitergegeben ist, verbiete es direkt auf den anderen Computern.
@@ -216,17 +228,17 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und c.txt.
+    all: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt, b.txt und c.txt keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
-    repositories 1 of 1: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt.
+    repositories 1 of 1: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
-    repositories 2 of 2: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt und b.txt.
+    repositories 2 of 2: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt und b.txt keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
-    repositories 2 of 3: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 1.
+    repositories 2 of 3: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt, b.txt und noch 1 keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
-    repositories 2 of 7: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 5.
+    repositories 2 of 7: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt, b.txt und noch 5 keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
-    repositories 2 of 1000002: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 1000000.
+    repositories 2 of 1000002: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von a.txt, b.txt und noch 1000000 keine Hinweise mehr.
         help: Speichere einen neuen Schlüssel.
     without repositories: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb können Fonsos das Protokoll eines fehlgeschlagenen Builds nicht lesen.
         help: Speichere einen neuen Schlüssel.
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: Alle Fonsos, die Bike Rides verwenden dürfen
 
 keep_their_access (sentence)
-    all: Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.
+    all: Fonsos, die schon Zugriff darauf haben, behalten ihn.
 
 missing (label)
     all: Was fehlt

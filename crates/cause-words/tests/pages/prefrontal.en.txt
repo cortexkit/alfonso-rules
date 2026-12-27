@@ -130,7 +130,7 @@ finished_work_waiting
 
 first_message_unknown
     all: It isn’t known yet whether your first message arrived.
-        help: Look in a minute whether the session is there, before you send it again.
+        help: Look in a minute whether the quick session is there, before you send it again.
 
 folder_not_approved
     all: The folder model.json isn’t approved for the project.
@@ -139,9 +139,9 @@ folder_not_approved
         help: Approve it in the project, or choose another one.
 
 folder_not_found
-    all: The folder model.json isn’t there.
+    all: There’s no folder at model.json.
         help: Choose another one.
-    without folder: This folder isn’t there.
+    without folder: There’s no such folder.
         help: Choose another one.
 
 folder_not_readable
@@ -189,11 +189,11 @@ fonso_moving
 
 fonso_on_other_computer
     all: Lark runs on studio.
-        help: Change it there.
+        help: Change its settings there.
     fonso without a name: This Fonso runs on studio.
-        help: Change it there.
+        help: Change its settings there.
     on without a name: Lark runs on another computer.
-        help: Change it there.
+        help: Change its settings there.
 
 fonso_still_starting
     all: Lark is still being set up.
@@ -644,7 +644,7 @@ program_change_needs_part
         help: Try again when everything is running.
 
 program_change_past_stop
-    all: It’s too late to stop this change. It finishes, or goes back by itself.
+    all: It’s too late to stop this change. Either it finishes, or the Fonso goes back to its old program by itself.
 
 program_change_running
     all: Lark is already changing to another program.
@@ -1299,12 +1299,12 @@ fonso_chat_refuses_messages (title)
     fonso without a name: f2’s chat refuses its messages.
 
 fonso_chat_refuses_messages_more (sentence)
-    all: All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
-    fonso without a name: All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f2’s setup.
-    waiting 0: All 0 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
-    waiting 1: The waiting message is kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
-    waiting 5: All 5 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
-    waiting 1000000: All 1000000 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+    all: All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
+    fonso without a name: All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f2’s setup.
+    waiting 0: All 0 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 1: The waiting message is kept. It’s tried again when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 5: All 5 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 1000000: All 1000000 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
 
 fonso_files_kept (title)
     all: f1’s own files are still on this computer.
@@ -1572,7 +1572,7 @@ import_finished_in_part_more (sentence)
     again no: See in the import what stopped the others.
 
 import_finished_more (sentence)
-    all: Every Fonso of these projects can use them.
+    all: Every Fonso of these projects can use these memories and notes.
 
 import_long_chats (sentence)
     all: A long chat can take a few minutes to show all its messages.
@@ -1780,7 +1780,7 @@ room_still_damaged_more (sentence)
 
 room_why (sentence)
     all: The other computers no longer have all the messages that are needed for it.
-    why gap: The shared history has a gap, or another computer claims the same room.
+    why gap: The shared history has a gap, or two computers have different versions of the same room.
     why unreadable: A message in the shared history couldn’t be opened or saved.
     why not_received: The shared history arrived incomplete or unreadable.
 
@@ -1811,12 +1811,12 @@ rooms_stuck_more (sentence)
     all: The next one to send was written by another computer.
 
 runs_scripts (sentence)
-    all: Runs scripts: a.txt, b.txt and c.txt
-    scripts 1 of 1: Runs scripts: a.txt
-    scripts 2 of 2: Runs scripts: a.txt and b.txt
-    scripts 2 of 3: Runs scripts: a.txt, b.txt and 1 more
-    scripts 2 of 7: Runs scripts: a.txt, b.txt and 5 more
-    scripts 2 of 1000002: Runs scripts: a.txt, b.txt and 1000000 more
+    all: Can run these scripts: a.txt, b.txt and c.txt
+    scripts 1 of 1: Can run these scripts: a.txt
+    scripts 2 of 2: Can run these scripts: a.txt and b.txt
+    scripts 2 of 3: Can run these scripts: a.txt, b.txt and 1 more
+    scripts 2 of 7: Can run these scripts: a.txt, b.txt and 5 more
+    scripts 2 of 1000002: Can run these scripts: a.txt, b.txt and 1000000 more
 
 spend_limit_too_little_left (title)
     all: Your spending limit of 20 USD a day may not be enough for the next step.

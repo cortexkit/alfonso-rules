@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: Keines deiner Modelle kann im Moment einen Sprachanruf führen.
     without kind: Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
 
+history_access
+    all: „KI-Modell-Routing“ kann nicht starten, weil die Verlaufsdatei nicht gelesen werden konnte.
+        help: Prüfe, ob sich die Datei und ihr Ordner öffnen lassen.
+
+history_check_due
+    all: „KI-Modell-Routing“ prüft beim nächsten Start die Verlaufsdatei.
+
+history_copy_found
+    all: Eine zweite Verlaufsdatei von „KI-Modell-Routing“ wurde gefunden.
+        help: Das heißt nicht, dass schon ein neuer Verlauf verwendet wird.
+
+history_repair_pending
+    all: „KI-Modell-Routing“ beginnt beim nächsten Start mit einem leeren Verlauf.
+        help: Du musst nichts reparieren.
+
 keys_withheld
     all: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für Dienste wie OpenRouter gespeichert sind. Solche Dienste leiten Anfragen an viele KI-Anbieter weiter.
         help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
@@ -318,6 +333,11 @@ runner_update_needed
     all: Das Programm, das dieses Modell ausführt, ist zu alt für die Prüfung der Ausgaben, deshalb wurde nichts gesendet.
         help: Sieh nach, ob es Updates gibt.
 
+settings_check_failed
+    all: Eine der Einstellungen von „KI-Modell-Routing“ ist ungültig.
+        help: Dieser Befehl zeigt dir, welche es ist.
+        command: ck config status
+
 settings_invalid
     all: Die letzte Änderung an den Einstellungen von „KI-Modell-Routing“ enthält einen Fehler und gilt deshalb nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
         help: Sieh nach, was nicht stimmt, und korrigiere es.
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: „KI-Modell-Routing“ hat die eigenen Einstellungen noch nicht bekommen und kann deshalb nicht starten.
         help: Versuch es gleich noch einmal. Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
         command: ck config status
+
+settings_unreadable
+    all: „KI-Modell-Routing“ konnte die eigene Einstellungsdatei nicht lesen.
+        help: Prüfe, ob sich die Datei öffnen lässt. Falls „KI-Modell-Routing“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
 
 spending_approval_pending
     all: Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
@@ -369,6 +393,12 @@ task_not_allowed
     all: Ein Teil von CortexKit wollte ein Modell für etwas, das nicht zu ihm gehört, und hat deshalb keines bekommen. Der Fehler liegt bei uns, nicht bei dir.
         help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
+
+unrelated_journal
+    all: Die Datenbank von „KI-Modell-Routing“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
+        help: „KI-Modell-Routing“ legt diese Datei beim nächsten Start von selbst beiseite.
+    file history: Der Verlauf von „KI-Modell-Routing“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
+        help: „KI-Modell-Routing“ legt diese Datei beim nächsten Start von selbst beiseite.
 
 usage_check_failed
     all: In „KI-Modell-Routing“ ist ein Fehler aufgetreten, deshalb können die Nutzungslimits nicht gelesen werden.

@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 Cedar: schon installiert, bleibt unverändert.
-Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.
+Fonsos, die schon Zugriff darauf haben, behalten ihn.
 
 Fir
 Fügt keine Verbindung zu einem Dienst hinzu.

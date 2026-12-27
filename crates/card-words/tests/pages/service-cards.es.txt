@@ -207,7 +207,7 @@ Enviar un correo con Cedar
         Los caracteres que no se ven se muestran como códigos, por ejemplo \u202e.
 
 [ Enviar ]
-[ Permitir siempre correos a birch@example.com en este equipo ]
+[ Permitir siempre enviar correos a birch@example.com en este equipo ]
 [ No enviar ]
 
 
@@ -236,7 +236,7 @@ Read events en Cedar
     Efecto | Puede eliminar datos
 
     Read events en Cedar
-        Aquí no se muestra todo, solo los primeros 82 KB de 82 KB
+        Solo se muestra el principio: 82 KB de 82 KB.
         Los caracteres que no se ven se muestran como códigos, por ejemplo \u202e.
 
 [ Permitir una vez ]
@@ -254,7 +254,7 @@ Read events en Cedar
     Efecto | Solo lee
 
     Qué se envía
-        (no se envía información)
+        (sin datos adicionales)
 
 [ Permitir una vez ]
 [ No permitir ]
@@ -455,7 +455,7 @@ Enviar un correo con Gmail
     Correo
 
 [ Enviar ]
-[ Permitir siempre correos a fir@example.com ]
+[ Permitir siempre enviar correos a fir@example.com ]
 [ No enviar ]
 
 
@@ -464,8 +464,8 @@ Enviar un correo con Gmail
 Install five plugins
 
 Cedar
-Cedar: ya está instalado y no cambia.
-Los Fonsos que ya lo usan conservan su acceso.
+Cedar: el complemento ya está instalado y no se modifica.
+Los Fonsos que ya tienen acceso lo conservan.
 
 Fir
 No añade ninguna conexión con un servicio.

@@ -139,9 +139,9 @@ folder_not_approved
         help: Approuvez-le dans le projet ou choisissez-en un autre.
 
 folder_not_found
-    all: Le dossier model.json n’est pas là.
+    all: Il n’y a pas de dossier à cet emplacement : model.json.
         help: Choisissez-en un autre.
-    without folder: Ce dossier n’est pas là.
+    without folder: Ce dossier n’existe pas.
         help: Choisissez-en un autre.
 
 folder_not_readable
@@ -189,11 +189,11 @@ fonso_moving
 
 fonso_on_other_computer
     all: Lark travaille sur studio.
-        help: Faites la modification là-bas.
+        help: Modifiez ses réglages là-bas.
     fonso without a name: Ce Fonso travaille sur studio.
-        help: Faites la modification là-bas.
+        help: Modifiez ses réglages là-bas.
     on without a name: Lark travaille sur un autre ordinateur.
-        help: Faites la modification là-bas.
+        help: Modifiez ses réglages là-bas.
 
 fonso_still_starting
     all: Lark est encore en cours de préparation.
@@ -644,7 +644,7 @@ program_change_needs_part
         help: Réessayez quand tout sera en marche.
 
 program_change_past_stop
-    all: Il est trop tard pour arrêter ce changement. Il ira à son terme ou sera annulé automatiquement.
+    all: Il est trop tard pour arrêter ce changement. Soit il ira à son terme, soit le Fonso reviendra de lui-même à son ancien programme.
 
 program_change_running
     all: Lark est déjà en train de changer de programme.
@@ -1299,12 +1299,12 @@ fonso_chat_refuses_messages (title)
     fonso without a name: La discussion de f2 refuse les messages
 
 fonso_chat_refuses_messages_more (sentence)
-    all: Les 2 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
-    fonso without a name: Les 2 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f2.
-    waiting 0: Les 0 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
-    waiting 1: Le message en attente est conservé. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
-    waiting 5: Les 5 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
-    waiting 1000000: Les 1000000 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    all: Les 2 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    fonso without a name: Les 2 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f2.
+    waiting 0: Les 0 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 1: Le message en attente est conservé. Il sera renvoyé quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 5: Les 5 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 1000000: Les 1000000 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
 
 fonso_files_kept (title)
     all: Les fichiers propres à f1 sont encore sur cet ordinateur
@@ -1572,7 +1572,7 @@ import_finished_in_part_more (sentence)
     again no: Regardez dans l’importation ce qui a arrêté les autres.
 
 import_finished_more (sentence)
-    all: Tous les Fonsos de ces projets peuvent les utiliser.
+    all: Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
 
 import_long_chats (sentence)
     all: Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
@@ -1780,7 +1780,7 @@ room_still_damaged_more (sentence)
 
 room_why (sentence)
     all: Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
-    why gap: Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon.
+    why gap: Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon.
     why unreadable: Un message de l’historique partagé n’a pas pu être ouvert ou enregistré.
     why not_received: L’historique partagé est arrivé incomplet ou illisible.
 
@@ -1811,12 +1811,12 @@ rooms_stuck_more (sentence)
     all: Le prochain message à envoyer a été écrit par un autre ordinateur.
 
 runs_scripts (sentence)
-    all: Exécute des scripts : a.txt, b.txt et c.txt
-    scripts 1 of 1: Exécute des scripts : a.txt
-    scripts 2 of 2: Exécute des scripts : a.txt et b.txt
-    scripts 2 of 3: Exécute des scripts : a.txt, b.txt et 1 autre
-    scripts 2 of 7: Exécute des scripts : a.txt, b.txt et 5 autres
-    scripts 2 of 1000002: Exécute des scripts : a.txt, b.txt et 1000000 d’autres
+    all: Peut exécuter ces scripts : a.txt, b.txt et c.txt
+    scripts 1 of 1: Peut exécuter ces scripts : a.txt
+    scripts 2 of 2: Peut exécuter ces scripts : a.txt et b.txt
+    scripts 2 of 3: Peut exécuter ces scripts : a.txt, b.txt et 1 autre
+    scripts 2 of 7: Peut exécuter ces scripts : a.txt, b.txt et 5 autres
+    scripts 2 of 1000002: Peut exécuter ces scripts : a.txt, b.txt et 1000000 d’autres
 
 spend_limit_too_little_left (title)
     all: Limite de dépenses peut-être insuffisante pour la prochaine étape : 20 USD par jour

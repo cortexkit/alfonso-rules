@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 1000000 more), so nothing changes for it.
         help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
 
+bot_home_unknown
+    all: At least one GitHub bot can’t write from this computer, because CortexKit doesn’t know on which computer its Fonso is. This has lasted for 1:30.
+        help: This usually ends by itself. If it doesn’t, restart CortexKit.
+    on studio: At least one GitHub bot can’t write from studio, because CortexKit doesn’t know on which computer its Fonso is. This has lasted for 1:30.
+        help: This usually ends by itself. If it doesn’t, restart CortexKit.
+    on one without a name: At least one GitHub bot can’t write from that computer, because CortexKit doesn’t know on which computer its Fonso is. This has lasted for 1:30.
+        help: This usually ends by itself. If it doesn’t, restart CortexKit.
+
 bot_identity_taken
     all: The GitHub bot model.json can’t be used, because this computer already has a bot with the same identity.
         help: Delete the one that you don’t want.
@@ -167,6 +175,10 @@ check_not_completed
 connection_gone
     all: This connection isn’t there any more.
 
+damaged_backup
+    all: A file of this backup is damaged, so Service Connections brought nothing back.
+        help: Nothing here has changed. Choose another backup.
+
 denial_not_passed_on
     all: Something that you have forbidden may not be forbidden on your other computers yet, because Connected Devices hasn’t passed it on.
         help: Check that Connected Devices is running. Until it has passed this on, forbid it on the other computers themselves.
@@ -216,17 +228,17 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and c.txt.
+    all: GitHub doesn’t accept the saved key any more, so no notices come from a.txt, b.txt and c.txt any more.
         help: Save a new key.
-    repositories 1 of 1: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt.
+    repositories 1 of 1: GitHub doesn’t accept the saved key any more, so no notices come from a.txt any more.
         help: Save a new key.
-    repositories 2 of 2: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt and b.txt.
+    repositories 2 of 2: GitHub doesn’t accept the saved key any more, so no notices come from a.txt and b.txt any more.
         help: Save a new key.
-    repositories 2 of 3: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 1 more.
+    repositories 2 of 3: GitHub doesn’t accept the saved key any more, so no notices come from a.txt, b.txt and 1 more any more.
         help: Save a new key.
-    repositories 2 of 7: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 5 more.
+    repositories 2 of 7: GitHub doesn’t accept the saved key any more, so no notices come from a.txt, b.txt and 5 more any more.
         help: Save a new key.
-    repositories 2 of 1000002: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 1000000 more.
+    repositories 2 of 1000002: GitHub doesn’t accept the saved key any more, so no notices come from a.txt, b.txt and 1000000 more any more.
         help: Save a new key.
     without repositories: GitHub doesn’t accept the saved key any more, so Fonsos can’t read the log of a failed build.
         help: Save a new key.
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: Every Fonso that may use Bike Rides
 
 keep_their_access (sentence)
-    all: Fonsos that already use it keep their access.
+    all: Fonsos that already have access to it keep it.
 
 missing (label)
     all: Missing

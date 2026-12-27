@@ -402,12 +402,15 @@ permissions_paused
         help: 请打开你的另一台电脑。
 
 permissions_unread
-    all: 你在另一台电脑上撤销的一项权限在这台电脑上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
-        help: 请打开你的主电脑。
-    on studio: 你在另一台电脑上撤销的一项权限在 studio 上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
-        help: 请打开你的主电脑。
-    on one without a name: 你在别处撤销的一项权限在那台电脑上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
-        help: 请打开你的主电脑。
+    all: 你在另一台电脑上撤销的一项权限在这台电脑上可能仍然有效，因为自 09:00 起，它一直无法读取你其他电脑上的更改。
+        help: 请确认你的主电脑已开机。如果已开机，请发送诊断报告。
+        command: ck doctor --issue
+    on studio: 你在另一台电脑上撤销的一项权限在 studio 上可能仍然有效，因为自 09:00 起，它一直无法读取你其他电脑上的更改。
+        help: 请确认你的主电脑已开机。如果已开机，请发送诊断报告。
+        command: ck doctor --issue
+    on one without a name: 你在别处撤销的一项权限在那台电脑上可能仍然有效，因为自 09:00 起，它一直无法读取你其他电脑上的更改。
+        help: 请确认你的主电脑已开机。如果已开机，请发送诊断报告。
+        command: ck doctor --issue
 
 phone_not_verified
     all: 该手机在这台电脑上已不再是已配对且通过验证的手机。
@@ -523,13 +526,13 @@ still_starting
     target without a name: 那台电脑上的 CortexKit 仍在启动。
 
 store_damaged
-    all: 这台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+    all: 这台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
         help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: studio 上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+    on studio: studio 上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
         help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: 那台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+    on one without a name: 那台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
         help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

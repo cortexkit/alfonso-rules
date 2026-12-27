@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 Cedar: zaten yüklü, değişmiyor.
-Bunu zaten kullanan Fonsolar erişimini korur.
+Buna zaten erişimi olan Fonsolar erişimini korur.
 
 Fir
 Hiçbir hizmete bağlantı eklemez.

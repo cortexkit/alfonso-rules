@@ -139,9 +139,9 @@ folder_not_approved
         help: Apruébala en el proyecto o elige otra.
 
 folder_not_found
-    all: La carpeta model.json no está.
+    all: No hay ninguna carpeta en model.json.
         help: Elige otra.
-    without folder: Esta carpeta no está.
+    without folder: No existe esa carpeta.
         help: Elige otra.
 
 folder_not_readable
@@ -189,11 +189,11 @@ fonso_moving
 
 fonso_on_other_computer
     all: Lark funciona en studio.
-        help: Cámbialo allí.
+        help: Cambia sus ajustes allí.
     fonso without a name: Este Fonso funciona en studio.
-        help: Cámbialo allí.
+        help: Cambia sus ajustes allí.
     on without a name: Lark funciona en otro equipo.
-        help: Cámbialo allí.
+        help: Cambia sus ajustes allí.
 
 fonso_still_starting
     all: Lark todavía se está preparando.
@@ -644,7 +644,7 @@ program_change_needs_part
         help: Vuelve a intentarlo cuando todo esté en marcha.
 
 program_change_past_stop
-    all: Ya es tarde para detener este cambio. Terminará o se deshará automáticamente.
+    all: Ya es tarde para detener este cambio. O termina, o el Fonso vuelve por sí solo a su programa anterior.
 
 program_change_running
     all: Lark ya está cambiando a otro programa.
@@ -1299,12 +1299,12 @@ fonso_chat_refuses_messages (title)
     fonso without a name: El chat de f2 rechaza los mensajes
 
 fonso_chat_refuses_messages_more (sentence)
-    all: Se conservan todos los mensajes en espera (2). El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
-    fonso without a name: Se conservan todos los mensajes en espera (2). El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f2.
-    waiting 0: Se conservan todos los mensajes en espera (0). El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
-    waiting 1: El mensaje en espera se conserva. El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
-    waiting 5: Se conservan todos los mensajes en espera (5). El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
-    waiting 1000000: Se conservan todos los mensajes en espera (1000000). El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
+    all: Se conservan todos los mensajes en espera (2). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
+    fonso without a name: Se conservan todos los mensajes en espera (2). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f2.
+    waiting 0: Se conservan todos los mensajes en espera (0). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
+    waiting 1: El mensaje en espera se conserva. Se volverá a intentar enviarlo cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
+    waiting 5: Se conservan todos los mensajes en espera (5). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
+    waiting 1000000: Se conservan todos los mensajes en espera (1000000). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
 
 fonso_files_kept (title)
     all: Los archivos propios de f1 siguen en este equipo
@@ -1780,7 +1780,7 @@ room_still_damaged_more (sentence)
 
 room_why (sentence)
     all: Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
-    why gap: En el historial compartido falta una parte, u otro equipo reclama la misma sala.
+    why gap: En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala.
     why unreadable: Un mensaje del historial compartido no se pudo abrir o guardar.
     why not_received: El historial compartido llegó incompleto o ilegible.
 
@@ -1811,12 +1811,12 @@ rooms_stuck_more (sentence)
     all: El próximo mensaje por enviar lo escribió otro equipo.
 
 runs_scripts (sentence)
-    all: Ejecuta scripts: a.txt, b.txt y c.txt
-    scripts 1 of 1: Ejecuta scripts: a.txt
-    scripts 2 of 2: Ejecuta scripts: a.txt y b.txt
-    scripts 2 of 3: Ejecuta scripts: a.txt, b.txt y 1 más
-    scripts 2 of 7: Ejecuta scripts: a.txt, b.txt y 5 más
-    scripts 2 of 1000002: Ejecuta scripts: a.txt, b.txt y 1000000 más
+    all: Puede ejecutar estos scripts: a.txt, b.txt y c.txt
+    scripts 1 of 1: Puede ejecutar estos scripts: a.txt
+    scripts 2 of 2: Puede ejecutar estos scripts: a.txt y b.txt
+    scripts 2 of 3: Puede ejecutar estos scripts: a.txt, b.txt y 1 más
+    scripts 2 of 7: Puede ejecutar estos scripts: a.txt, b.txt y 5 más
+    scripts 2 of 1000002: Puede ejecutar estos scripts: a.txt, b.txt y 1000000 más
 
 spend_limit_too_little_left (title)
     all: El siguiente paso puede superar lo que queda. Límite de gasto: 20 USD al día

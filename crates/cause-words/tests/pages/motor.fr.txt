@@ -42,7 +42,7 @@ job_store_not_created
 
 job_store_unreadable
     all: « Compilations à distance » ne peut pas démarrer, car son historique des compilations est illisible.
-        help: Gardez les fichiers. Préparez un rapport de diagnostic sans données sensibles et relisez-le avant de le partager.
+        help: Gardez les fichiers. Préparez un rapport de diagnostic et relisez-le avant de le partager.
         command: ck doctor --issue
 
 low_disk_space

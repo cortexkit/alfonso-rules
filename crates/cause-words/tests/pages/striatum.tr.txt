@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: Modellerinizden hiçbiri şu anda sesli arama yapamıyor.
     without kind: Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
 
+history_access
+    all: Yapay Zekâ Modeli Yönlendirme başlatılamıyor, çünkü geçmiş dosyası okunamadı.
+        help: Dosyanın ve klasörünün açılabildiğini kontrol edin.
+
+history_check_due
+    all: Yapay Zekâ Modeli Yönlendirme bir sonraki başlatılışında geçmiş dosyasını denetleyecek.
+
+history_copy_found
+    all: Yapay Zekâ Modeli Yönlendirme için ikinci bir geçmiş dosyası bulundu.
+        help: Bu, yeni bir geçmişin kullanılmaya başlandığı anlamına gelmez.
+
+history_repair_pending
+    all: Yapay Zekâ Modeli Yönlendirme bir sonraki başlatılışında boş bir geçmişle başlayacak.
+        help: Hiçbir şeyi onarmanız gerekmiyor.
+
 keys_withheld
     all: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         help: Buna bu bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
@@ -318,6 +333,11 @@ runner_update_needed
     all: Bu modeli çalıştıran program, harcama denetimi için çok eski, bu yüzden hiçbir şey gönderilmedi.
         help: Güncelleme olup olmadığına bakın.
 
+settings_check_failed
+    all: Yapay Zekâ Modeli Yönlendirme ayarlarından biri geçerli değil.
+        help: Bu komut hangisi olduğunu gösterir.
+        command: ck config status
+
 settings_invalid
     all: Yapay Zekâ Modeli Yönlendirme ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
         help: Neyin yanlış olduğuna bakın ve düzeltin.
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: Yapay Zekâ Modeli Yönlendirme kendi ayarlarını henüz almadı, bu yüzden başlatılamıyor.
         help: Biraz sonra yeniden deneyin. Sorun sürerse ayarların neden ulaşmadığına bakın.
         command: ck config status
+
+settings_unreadable
+    all: Yapay Zekâ Modeli Yönlendirme kendi ayar dosyasını okuyamadı.
+        help: Dosyanın açılabildiğini kontrol edin. Yapay Zekâ Modeli Yönlendirme zaten çalışıyorsa son geçerli ayarlarla devam eder.
 
 spending_approval_pending
     all: Bu istek, daha fazla harcama yapma izni bekliyor.
@@ -369,6 +393,12 @@ task_not_allowed
     all: Bir CortexKit bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
         help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
+
+unrelated_journal
+    all: Yapay Zekâ Modeli Yönlendirme veritabanı denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+        help: Yapay Zekâ Modeli Yönlendirme bir sonraki başlatılışında bu dosyayı kendiliğinden kenara taşır.
+    file history: Yapay Zekâ Modeli Yönlendirme geçmişi denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+        help: Yapay Zekâ Modeli Yönlendirme bir sonraki başlatılışında bu dosyayı kendiliğinden kenara taşır.
 
 usage_check_failed
     all: Yapay Zekâ Modeli Yönlendirme bölümünde bir hata oluştu, bu yüzden kullanım sınırları okunamıyor.

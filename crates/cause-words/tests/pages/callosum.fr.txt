@@ -402,12 +402,15 @@ permissions_paused
         help: Allumez un autre de vos ordinateurs.
 
 permissions_unread
-    all: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur cet ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
-        help: Allumez votre ordinateur principal.
-    on studio: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur studio, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
-        help: Allumez votre ordinateur principal.
-    on one without a name: Une autorisation que vous avez révoquée ailleurs s’applique peut-être encore sur l’ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
-        help: Allumez votre ordinateur principal.
+    all: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur cet ordinateur, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : 09:00.
+        help: Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
+        command: ck doctor --issue
+    on studio: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur studio, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : 09:00.
+        help: Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
+        command: ck doctor --issue
+    on one without a name: Une autorisation que vous avez révoquée ailleurs s’applique peut-être encore sur l’ordinateur, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : 09:00.
+        help: Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
+        command: ck doctor --issue
 
 phone_not_verified
     all: Le téléphone n’est plus associé et vérifié sur cet ordinateur.
@@ -523,13 +526,13 @@ still_starting
     target without a name: CortexKit est encore en train de démarrer sur l’ordinateur.
 
 store_damaged
-    all: Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+    all: Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
         help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Les données sur vos appareils associés sur studio sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+    on studio: Les données sur vos appareils associés sur studio sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
         help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+    on one without a name: Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
         help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

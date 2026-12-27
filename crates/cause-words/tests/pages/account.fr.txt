@@ -103,11 +103,11 @@ key_limit
 
 key_retired
     all: Le compte n’accepte plus l’ancienne clé de cet ordinateur.
-        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a peut-être été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
     on studio: Le compte n’accepte plus l’ancienne clé de studio.
-        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a peut-être été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
     on one without a name: Le compte n’accepte plus l’ancienne clé de l’ordinateur.
-        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a peut-être été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
 
 missing_machine_name
     all: Cet ordinateur n’a pas de nom.

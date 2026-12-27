@@ -511,15 +511,15 @@ Sohbet aktarıldı
 === import-finished-only-projects
 --- on that computer
 Artık burada: projelerinizin bellek kayıtları ve notları
-    Bu projelerdeki her Fonso bunları kullanabilir.
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
 
 --- on a phone, from Studio
 Artık Studio bilgisayarında: projelerinizin bellek kayıtları ve notları
-    Bu projelerdeki her Fonso bunları kullanabilir.
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
 
 --- on a phone, from a computer without a name
 Aktarıldı: projelerinizin bellek kayıtları ve notları
-    Bu projelerdeki her Fonso bunları kullanabilir.
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
 
 === import-projects-missing-of-several
 --- on that computer
@@ -695,15 +695,15 @@ Mara için Laptop bilgisayarına taşınma tamamlanmadı
 === room-still-damaged
 --- on that computer
 “Garden plans” odası bu bilgisayarda hâlâ bozuk
-    Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor. Buradaki mesajlar değişmedi.
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Buradaki mesajlar değişmedi.
 
 --- on a phone, from Studio
 “Garden plans” odası Studio bilgisayarında hâlâ bozuk
-    Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor. Studio bilgisayarındaki mesajlar değişmedi.
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Studio bilgisayarındaki mesajlar değişmedi.
 
 --- on a phone, from a computer without a name
 “Garden plans” odası bir bilgisayarda hâlâ bozuk
-    Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor. Oradaki mesajlar değişmedi.
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Oradaki mesajlar değişmedi.
 
 === rooms-not-allowed
 --- on that computer

@@ -402,12 +402,15 @@ permissions_paused
         help: Başka bir bilgisayarınızı açın.
 
 permissions_unread
-    all: Başka bir bilgisayarda geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri buraya ulaşmıyor: 09:00.
-        help: Ana bilgisayarınızı açın.
-    on studio: Başka bir bilgisayarda geri aldığınız bir izin studio bilgisayarında hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: 09:00.
-        help: Ana bilgisayarınızı açın.
-    on one without a name: Başka bir yerde geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: 09:00.
-        help: Ana bilgisayarınızı açın.
+    all: Başka bir bilgisayarda geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri burada okunamıyor: 09:00.
+        help: Ana bilgisayarınızın açık olduğundan emin olun. Açıksa bir tanılama raporu gönderin.
+        command: ck doctor --issue
+    on studio: Başka bir bilgisayarda geri aldığınız bir izin studio bilgisayarında hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri orada okunamıyor: 09:00.
+        help: Ana bilgisayarınızın açık olduğundan emin olun. Açıksa bir tanılama raporu gönderin.
+        command: ck doctor --issue
+    on one without a name: Başka bir yerde geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri orada okunamıyor: 09:00.
+        help: Ana bilgisayarınızın açık olduğundan emin olun. Açıksa bir tanılama raporu gönderin.
+        command: ck doctor --issue
 
 phone_not_verified
     all: Telefon artık bu bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
@@ -523,13 +526,13 @@ still_starting
     target without a name: CortexKit o bilgisayarda hâlâ başlatılıyor.
 
 store_damaged
-    all: Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+    all: Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
         help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: studio bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+    on studio: studio bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
         help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+    on one without a name: O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
         help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

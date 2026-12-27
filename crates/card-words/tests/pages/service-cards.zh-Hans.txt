@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 Cedar：已安装，不会改变。
-已经在使用它的 Fonso 会保留访问权限。
+已经有访问权限的 Fonso 会保留权限。
 
 Fir
 不会添加与任何服务的连接。

@@ -33,9 +33,9 @@ Este permiso vale para todos tus Fonsos en Studio y para el trabajo que encargan
 
     Módulo | Key Guard
     Programa | /workspace/example/key-guard
-    Llamadas a herramientas que puede detener | bash, edit, glob, grep, read, write, webfetch
-    Llamadas a herramientas sobre las que puede preguntarte | bash, edit, glob, grep, read, write, webfetch
-    Llamadas a herramientas que puede modificar | bash, edit, glob, grep, read, write, webfetch
+    Herramientas cuyas llamadas puede detener | bash, edit, glob, grep, read, write, webfetch
+    Herramientas sobre cuyas llamadas puede preguntarte | bash, edit, glob, grep, read, write, webfetch
+    Herramientas cuyas llamadas puede modificar | bash, edit, glob, grep, read, write, webfetch
     Herramientas cuyos resultados puede leer y modificar | bash, edit, glob, grep, read, write, webfetch
     Herramientas cuyos resultados puede leer y a los que puede añadir texto | bash, edit, glob, grep, read, write, webfetch
     Herramientas cuyos resultados puede leer | bash, edit, glob, grep, read, write, webfetch
@@ -113,7 +113,7 @@ Lo que instala la «persona» cambió después de tu primera aprobación, así q
 
 === retire
 
-¿Jubilar el Fonso contratado Mara?
+¿Jubilar al Fonso contratado Mara?
 
 La jubilación es definitiva. El chat del Fonso se elimina, su trabajo se detiene y sus preguntas se cierran, así que guarda antes lo que aún necesites del chat.
 
@@ -132,7 +132,7 @@ Sorts new issues.
 What every persona of ours knows.
 Habilidad release-notes 0.4.0:
 Writes release notes.
-Ejecuta scripts: collect.sh y draft.py
+Puede ejecutar estos scripts: collect.sh y draft.py
 Rol para agentes auxiliares checker 2.0.0:
 Reads a change once more.
 

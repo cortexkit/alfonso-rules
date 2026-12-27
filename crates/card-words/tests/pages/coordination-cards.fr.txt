@@ -132,7 +132,7 @@ Persona Basics 1.0.3, sur lequel un autre repose :
 What every persona of ours knows.
 Compétence release-notes 0.4.0 :
 Writes release notes.
-Exécute des scripts : collect.sh et draft.py
+Peut exécuter ces scripts : collect.sh et draft.py
 Rôle pour agents auxiliaires checker 2.0.0 :
 Reads a change once more.
 

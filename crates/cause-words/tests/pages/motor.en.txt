@@ -42,7 +42,7 @@ job_store_not_created
 
 job_store_unreadable
     all: Remote Builds can’t start because it can’t read the build history.
-        help: Keep the files. Prepare a cleaned-up report and review it before sharing it.
+        help: Keep the files. Prepare a diagnostic report, and read it before you share it.
         command: ck doctor --issue
 
 low_disk_space

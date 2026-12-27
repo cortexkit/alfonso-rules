@@ -74,6 +74,11 @@ const DIFFERENT: &[(&str, &str, &str)] = &[
         "These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.",
     ),
     (
+        "fonso-chat-refuses-messages/body",
+        "All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change Mara’s setup.\n\nThe runner is shutting down.",
+        "All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change Mara’s setup.\n\nThe runner is shutting down.",
+    ),
+    (
         "fonso-turns-fail/body",
         "This began at 09:50. Its messages wait until a turn works again.\n\nThe provider did not answer.",
         "This began at 27 Dec, 09:50. Its messages wait until a turn works again.\n\nThe provider did not answer.",

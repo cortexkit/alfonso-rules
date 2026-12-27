@@ -42,7 +42,7 @@ job_store_not_created
 
 job_store_unreadable
     all: Uzak Derlemeler, derleme geçmişini okuyamadığı için başlayamıyor.
-        help: Dosyaları saklayın. Hassas bilgilerden arındırılmış bir tanılama raporu hazırlayın ve paylaşmadan önce gözden geçirin.
+        help: Dosyaları saklayın. Bir tanılama raporu hazırlayın ve paylaşmadan önce gözden geçirin.
         command: ck doctor --issue
 
 low_disk_space

@@ -108,7 +108,7 @@ proxy_unreachable
         help: Vérifiez l’adresse du proxy dans les réglages. Sur un réseau d’entreprise, votre service informatique peut vous aider.
 
 restore_needs_update
-    all: Les données de la sauvegarde viennent d’une version plus récente de « Catalogue de modèles ». La version en cours d’utilisation ne peut pas les utiliser. Vos données précédentes sont remises en place.
+    all: Les données de la sauvegarde viennent d’une version plus récente de « Catalogue de modèles ». La version en cours d’utilisation ne peut pas les utiliser. CortexKit est en train de remettre vos données précédentes en place.
         help: Installez la dernière version, puis relancez la restauration.
 
 restore_not_confirmed
@@ -116,7 +116,7 @@ restore_not_confirmed
         help: Vérifiez que votre compte utilisateur peut modifier les fichiers de « Catalogue de modèles ».
 
 restore_unreadable
-    all: « Catalogue de modèles » ne peut pas utiliser les données de la sauvegarde. Vos données précédentes sont remises en place.
+    all: « Catalogue de modèles » ne peut pas utiliser les données de la sauvegarde. CortexKit est en train de remettre vos données précédentes en place.
 
 server_answer_unusable
     all: « Catalogue de modèles » ne reçoit pas de réponse utilisable de son serveur. Les essais se poursuivent automatiquement.

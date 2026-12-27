@@ -403,11 +403,14 @@ permissions_paused
 
 permissions_unread
     all: Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
-        help: Enciende tu equipo principal.
+        help: Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
+        command: ck doctor --issue
     on studio: Es posible que un permiso que revocaste en otro equipo aún valga en studio, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
-        help: Enciende tu equipo principal.
+        help: Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
+        command: ck doctor --issue
     on one without a name: Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
-        help: Enciende tu equipo principal.
+        help: Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
+        command: ck doctor --issue
 
 phone_not_verified
     all: El teléfono ya no está vinculado y verificado en este equipo.
@@ -523,13 +526,13 @@ still_starting
     target without a name: CortexKit aún se está iniciando en ese equipo.
 
 store_damaged
-    all: Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+    all: Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
         help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Los datos sobre tus dispositivos vinculados en studio están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+    on studio: Los datos sobre tus dispositivos vinculados en studio están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
         help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+    on one without a name: Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
         help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

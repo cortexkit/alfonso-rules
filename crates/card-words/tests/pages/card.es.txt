@@ -92,7 +92,7 @@ dry_run_text/summary
     Simulación
 
 dry_run_text/would/0
-    Enviar un correo a cedar@example.com
+    Enviar un solo correo a cedar@example.com
 
 preview_notes/0
     Este informe puede enviar más correos.

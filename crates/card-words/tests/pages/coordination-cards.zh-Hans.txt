@@ -132,7 +132,7 @@ Sorts new issues.
 What every persona of ours knows.
 技能 release-notes 0.4.0：
 Writes release notes.
-会运行脚本：collect.sh和draft.py
+可以运行这些脚本：collect.sh和draft.py
 辅助智能体角色 checker 2.0.0：
 Reads a change once more.
 

@@ -108,7 +108,7 @@ proxy_unreachable
         help: Check the proxy address in the settings. On a company network, your IT department can help.
 
 restore_needs_update
-    all: The data from the backup comes from a newer Model Catalog, so this one can’t use it. Your previous data is put back.
+    all: The data from the backup comes from a newer Model Catalog, so this one can’t use it. CortexKit puts your previous data back now.
         help: Install the newest version, then try the restore again.
 
 restore_not_confirmed
@@ -116,7 +116,7 @@ restore_not_confirmed
         help: Check that your account may change the files of Model Catalog.
 
 restore_unreadable
-    all: Model Catalog can’t use the data from the backup. Your previous data is put back.
+    all: Model Catalog can’t use the data from the backup. CortexKit puts your previous data back now.
 
 server_answer_unusable
     all: Model Catalog gets no usable answer from its server. It keeps trying by itself.

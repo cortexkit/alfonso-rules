@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt以及另外 1000000 个）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
 
+bot_home_unknown
+    all: 至少有一个 GitHub 机器人无法从这台电脑发布内容，因为 CortexKit 不知道它的 Fonso 在哪台电脑上。已持续 1:30。
+        help: 这通常会自行恢复。如果没有，请重新启动 CortexKit。
+    on studio: 至少有一个 GitHub 机器人无法从 studio 发布内容，因为 CortexKit 不知道它的 Fonso 在哪台电脑上。已持续 1:30。
+        help: 这通常会自行恢复。如果没有，请重新启动 CortexKit。
+    on one without a name: 至少有一个 GitHub 机器人无法从那台电脑发布内容，因为 CortexKit 不知道它的 Fonso 在哪台电脑上。已持续 1:30。
+        help: 这通常会自行恢复。如果没有，请重新启动 CortexKit。
+
 bot_identity_taken
     all: GitHub 机器人 model.json 不能使用，因为这台电脑上已有一个身份相同的机器人。
         help: 请删除你不需要的那个。
@@ -167,6 +175,10 @@ check_not_completed
 connection_gone
     all: 这个连接已经不存在。
 
+damaged_backup
+    all: 这份备份中有一个文件已损坏，因此“服务连接”没有恢复任何内容。
+        help: 这里没有任何更改。请选择另一份备份。
+
 denial_not_passed_on
     all: 你的一项禁止在其他电脑上可能还没有生效，因为“已连接的设备”还没有把它传过去。
         help: 请检查“已连接的设备”是否在运行。在它传过去之前，请直接在其他电脑上禁止。
@@ -216,17 +228,17 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt和c.txt 的消息。
+    all: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt和c.txt 的提示。
         help: 请保存一个新密钥。
-    repositories 1 of 1: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt 的消息。
+    repositories 1 of 1: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt 的提示。
         help: 请保存一个新密钥。
-    repositories 2 of 2: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt和b.txt 的消息。
+    repositories 2 of 2: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt和b.txt 的提示。
         help: 请保存一个新密钥。
-    repositories 2 of 3: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 1 个 的消息。
+    repositories 2 of 3: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt以及另外 1 个 的提示。
         help: 请保存一个新密钥。
-    repositories 2 of 7: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 5 个 的消息。
+    repositories 2 of 7: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt以及另外 5 个 的提示。
         help: 请保存一个新密钥。
-    repositories 2 of 1000002: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 1000000 个 的消息。
+    repositories 2 of 1000002: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt以及另外 1000000 个 的提示。
         help: 请保存一个新密钥。
     without repositories: GitHub 不再接受已保存的密钥，因此 Fonso 无法读取失败构建的日志。
         help: 请保存一个新密钥。
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: 所有可以使用 Bike Rides 的 Fonso
 
 keep_their_access (sentence)
-    all: 已经在使用它的 Fonso 会保留访问权限。
+    all: 已经有访问权限的 Fonso 会保留权限。
 
 missing (label)
     all: 缺少的内容

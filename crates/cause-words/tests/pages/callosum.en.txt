@@ -402,12 +402,15 @@ permissions_paused
         help: Turn on another of your computers.
 
 permissions_unread
-    all: A permission that you revoked on another computer may still count on this computer, because changes from your other computers haven’t arrived here since 09:00.
-        help: Turn your main computer on.
-    on studio: A permission that you revoked on another computer may still count on studio, because changes from your other computers haven’t arrived there since 09:00.
-        help: Turn your main computer on.
-    on one without a name: A permission that you revoked elsewhere may still count on that computer, because changes from your other computers haven’t arrived there since 09:00.
-        help: Turn your main computer on.
+    all: A permission that you revoked on another computer may still count on this computer, because it hasn’t been able to read changes from your other computers since 09:00.
+        help: Make sure that your main computer is on. If it is, send a diagnostic report.
+        command: ck doctor --issue
+    on studio: A permission that you revoked on another computer may still count on studio, because it hasn’t been able to read changes from your other computers since 09:00.
+        help: Make sure that your main computer is on. If it is, send a diagnostic report.
+        command: ck doctor --issue
+    on one without a name: A permission that you revoked elsewhere may still count on that computer, because it hasn’t been able to read changes from your other computers since 09:00.
+        help: Make sure that your main computer is on. If it is, send a diagnostic report.
+        command: ck doctor --issue
 
 phone_not_verified
     all: The phone is no longer paired and verified on this computer.
@@ -444,7 +447,7 @@ removed_by_computer
         help: Pair them again.
 
 router_port_lost
-    all: The router no longer lets your devices in directly from outside, so from there they connect through your account.
+    all: The router no longer lets your devices in directly from outside. Outside your network, they connect through your account.
         help: Check the UPnP setting of your router.
 
 same_computer_id
@@ -523,13 +526,13 @@ still_starting
     target without a name: CortexKit is still starting on that computer.
 
 store_damaged
-    all: The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+    all: The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
         help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: The data about your paired devices on studio is damaged or can’t be read. What each device was allowed to do is gone, too.
+    on studio: The data about your paired devices on studio is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
         help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+    on one without a name: The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
         help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

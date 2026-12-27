@@ -139,9 +139,9 @@ folder_not_approved
         help: Klasörü projede onaylayın veya başka bir klasör seçin.
 
 folder_not_found
-    all: model.json klasörü yerinde yok.
+    all: model.json konumunda bir klasör yok.
         help: Başka bir klasör seçin.
-    without folder: Bu klasör yerinde yok.
+    without folder: Böyle bir klasör yok.
         help: Başka bir klasör seçin.
 
 folder_not_readable
@@ -189,11 +189,11 @@ fonso_moving
 
 fonso_on_other_computer
     all: Lark, studio bilgisayarında çalışıyor.
-        help: Değişikliği orada yapın.
+        help: Ayarlarını orada değiştirin.
     fonso without a name: Bu Fonso studio bilgisayarında çalışıyor.
-        help: Değişikliği orada yapın.
+        help: Ayarlarını orada değiştirin.
     on without a name: Lark başka bir bilgisayarda çalışıyor.
-        help: Değişikliği orada yapın.
+        help: Ayarlarını orada değiştirin.
 
 fonso_still_starting
     all: Lark hâlâ hazırlanıyor.
@@ -644,7 +644,7 @@ program_change_needs_part
         help: Hepsi çalışınca yeniden deneyin.
 
 program_change_past_stop
-    all: Bu geçişi durdurmak için artık çok geç. Ya tamamlanacak ya da otomatik olarak geri alınacak.
+    all: Bu geçişi durdurmak için artık çok geç. Ya tamamlanacak ya da Fonso kendiliğinden eski programına dönecek.
 
 program_change_running
     all: Lark zaten başka bir programa geçiyor.
@@ -1572,7 +1572,7 @@ import_finished_in_part_more (sentence)
     again no: Diğerlerinin neden kaldığını içe aktarma sayfasında görebilirsiniz.
 
 import_finished_more (sentence)
-    all: Bu projelerdeki her Fonso bunları kullanabilir.
+    all: Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
 
 import_long_chats (sentence)
     all: Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
@@ -1780,7 +1780,7 @@ room_still_damaged_more (sentence)
 
 room_why (sentence)
     all: Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
-    why gap: Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor.
+    why gap: Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var.
     why unreadable: Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi.
     why not_received: Ortak geçmiş eksik veya okunamaz halde ulaştı.
 
@@ -1811,12 +1811,12 @@ rooms_stuck_more (sentence)
     all: Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
 
 runs_scripts (sentence)
-    all: Çalıştırdığı betikler: a.txt, b.txt ve c.txt
-    scripts 1 of 1: Çalıştırdığı betikler: a.txt
-    scripts 2 of 2: Çalıştırdığı betikler: a.txt ve b.txt
-    scripts 2 of 3: Çalıştırdığı betikler: a.txt, b.txt ve 1 tane daha
-    scripts 2 of 7: Çalıştırdığı betikler: a.txt, b.txt ve 5 tane daha
-    scripts 2 of 1000002: Çalıştırdığı betikler: a.txt, b.txt ve 1000000 tane daha
+    all: Çalıştırabileceği betikler: a.txt, b.txt ve c.txt
+    scripts 1 of 1: Çalıştırabileceği betikler: a.txt
+    scripts 2 of 2: Çalıştırabileceği betikler: a.txt ve b.txt
+    scripts 2 of 3: Çalıştırabileceği betikler: a.txt, b.txt ve 1 tane daha
+    scripts 2 of 7: Çalıştırabileceği betikler: a.txt, b.txt ve 5 tane daha
+    scripts 2 of 1000002: Çalıştırabileceği betikler: a.txt, b.txt ve 1000000 tane daha
 
 spend_limit_too_little_left (title)
     all: Harcama sınırı sonraki adıma yetmeyebilir: günde 20 USD

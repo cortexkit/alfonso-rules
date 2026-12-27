@@ -139,9 +139,9 @@ folder_not_approved
         help: Genehmige ihn im Projekt oder wähle einen anderen.
 
 folder_not_found
-    all: Der Ordner model.json ist nicht da.
+    all: Unter model.json gibt es keinen Ordner.
         help: Wähle einen anderen.
-    without folder: Dieser Ordner ist nicht da.
+    without folder: Diesen Ordner gibt es nicht.
         help: Wähle einen anderen.
 
 folder_not_readable
@@ -189,11 +189,11 @@ fonso_moving
 
 fonso_on_other_computer
     all: Lark läuft auf studio.
-        help: Ändere es dort.
+        help: Ändere die Einstellungen dort.
     fonso without a name: Dieser Fonso läuft auf studio.
-        help: Ändere es dort.
+        help: Ändere die Einstellungen dort.
     on without a name: Lark läuft auf einem anderen Computer.
-        help: Ändere es dort.
+        help: Ändere die Einstellungen dort.
 
 fonso_still_starting
     all: Lark wird noch eingerichtet.
@@ -644,7 +644,7 @@ program_change_needs_part
         help: Versuch es noch einmal, wenn alles läuft.
 
 program_change_past_stop
-    all: Dieser Wechsel lässt sich nicht mehr stoppen. Er wird abgeschlossen oder automatisch rückgängig gemacht.
+    all: Dieser Wechsel lässt sich nicht mehr stoppen. Entweder wird er abgeschlossen, oder der Fonso kehrt von selbst in sein altes Programm zurück.
 
 program_change_running
     all: Lark wechselt schon in ein anderes Programm.
@@ -1299,12 +1299,12 @@ fonso_chat_refuses_messages (title)
     fonso without a name: Der Chat von f2 lehnt Nachrichten ab
 
 fonso_chat_refuses_messages_more (sentence)
-    all: Alle 2 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
-    fonso without a name: Alle 2 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f2 änderst.
-    waiting 0: Alle 0 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
-    waiting 1: Die wartende Nachricht bleibt gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
-    waiting 5: Alle 5 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
-    waiting 1000000: Alle 1000000 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
+    all: Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
+    fonso without a name: Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f2 änderst.
+    waiting 0: Alle 0 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
+    waiting 1: Die wartende Nachricht bleibt gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
+    waiting 5: Alle 5 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
+    waiting 1000000: Alle 1000000 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
 
 fonso_files_kept (title)
     all: Eigene Dateien von f1 sind noch auf diesem Computer
@@ -1572,7 +1572,7 @@ import_finished_in_part_more (sentence)
     again no: Sieh im Import nach, woran es bei den anderen lag.
 
 import_finished_more (sentence)
-    all: Alle Fonsos dieser Projekte können sie nutzen.
+    all: Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
 
 import_long_chats (sentence)
     all: Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
@@ -1780,7 +1780,7 @@ room_still_damaged_more (sentence)
 
 room_why (sentence)
     all: Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
-    why gap: Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum.
+    why gap: Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums.
     why unreadable: Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern.
     why not_received: Der gemeinsame Verlauf kam unvollständig oder unlesbar an.
 
@@ -1811,12 +1811,12 @@ rooms_stuck_more (sentence)
     all: Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
 
 runs_scripts (sentence)
-    all: Führt Skripte aus: a.txt, b.txt und c.txt
-    scripts 1 of 1: Führt Skripte aus: a.txt
-    scripts 2 of 2: Führt Skripte aus: a.txt und b.txt
-    scripts 2 of 3: Führt Skripte aus: a.txt, b.txt und noch 1
-    scripts 2 of 7: Führt Skripte aus: a.txt, b.txt und noch 5
-    scripts 2 of 1000002: Führt Skripte aus: a.txt, b.txt und noch 1000000
+    all: Kann diese Skripte ausführen: a.txt, b.txt und c.txt
+    scripts 1 of 1: Kann diese Skripte ausführen: a.txt
+    scripts 2 of 2: Kann diese Skripte ausführen: a.txt und b.txt
+    scripts 2 of 3: Kann diese Skripte ausführen: a.txt, b.txt und noch 1
+    scripts 2 of 7: Kann diese Skripte ausführen: a.txt, b.txt und noch 5
+    scripts 2 of 1000002: Kann diese Skripte ausführen: a.txt, b.txt und noch 1000000
 
 spend_limit_too_little_left (title)
     all: Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: 20 USD pro Tag

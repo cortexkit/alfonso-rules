@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: Ninguno de tus modelos puede atender una llamada de voz en este momento.
     without kind: Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
 
+history_access
+    all: «Enrutamiento de modelos de IA» no puede iniciarse, porque no se pudo leer su archivo de historial.
+        help: Comprueba que el archivo y su carpeta se puedan abrir.
+
+history_check_due
+    all: «Enrutamiento de modelos de IA» revisará su archivo de historial la próxima vez que se inicie.
+
+history_copy_found
+    all: Se encontró un segundo archivo de historial de «Enrutamiento de modelos de IA».
+        help: Eso no significa que ya se esté usando un historial nuevo.
+
+history_repair_pending
+    all: «Enrutamiento de modelos de IA» empezará con un historial vacío la próxima vez que se inicie.
+        help: No tienes que reparar nada.
+
 keys_withheld
     all: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
         help: Permite esa consulta en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
@@ -318,6 +333,11 @@ runner_update_needed
     all: El programa que ejecuta este modelo es demasiado antiguo para la comprobación de gastos, así que no se envió nada.
         help: Mira si hay actualizaciones.
 
+settings_check_failed
+    all: Uno de los ajustes de «Enrutamiento de modelos de IA» no es válido.
+        help: Este comando indica cuál es.
+        command: ck config status
+
 settings_invalid
     all: El último cambio en los ajustes de «Enrutamiento de modelos de IA» tiene un error, así que no se aplica. Todo funciona como antes, con los ajustes anteriores.
         help: Mira cuál es el problema y corrígelo.
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: «Enrutamiento de modelos de IA» aún no ha recibido sus ajustes, así que no puede iniciarse.
         help: Vuelve a intentarlo en un momento. Si sigue así, mira por qué no han llegado los ajustes.
         command: ck config status
+
+settings_unreadable
+    all: «Enrutamiento de modelos de IA» no pudo leer su archivo de ajustes.
+        help: Comprueba que el archivo se pueda abrir. Si «Enrutamiento de modelos de IA» ya está en marcha, sigue con los últimos ajustes válidos.
 
 spending_approval_pending
     all: Esta solicitud espera permiso para gastar más.
@@ -369,6 +393,12 @@ task_not_allowed
     all: Una parte de CortexKit pidió un modelo para algo que no le corresponde, así que no recibió ninguno. El error es nuestro, no tuyo.
         help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
+
+unrelated_journal
+    all: No se pudo revisar la base de datos de «Enrutamiento de modelos de IA», porque lo impide un archivo que quedó de otra base de datos.
+        help: «Enrutamiento de modelos de IA» apartará ese archivo automáticamente la próxima vez que se inicie.
+    file history: No se pudo revisar el historial de «Enrutamiento de modelos de IA», porque lo impide un archivo que quedó de otra base de datos.
+        help: «Enrutamiento de modelos de IA» apartará ese archivo automáticamente la próxima vez que se inicie.
 
 usage_check_failed
     all: Se produjo un error en «Enrutamiento de modelos de IA», así que no puede leer los límites de uso.

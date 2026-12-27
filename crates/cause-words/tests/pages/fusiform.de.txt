@@ -108,7 +108,7 @@ proxy_unreachable
         help: Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk kann dir die IT-Abteilung helfen.
 
 restore_needs_update
-    all: Die Daten aus der Sicherung stammen von einer neueren Version von „Modellkatalog“. Die laufende Version kann sie nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
+    all: Die Daten aus der Sicherung stammen von einer neueren Version von „Modellkatalog“. Die laufende Version kann sie nicht verwenden. CortexKit holt gerade deine bisherigen Daten zurück.
         help: Installiere die neueste Version und starte die Wiederherstellung dann noch einmal.
 
 restore_not_confirmed
@@ -116,7 +116,7 @@ restore_not_confirmed
         help: Prüfe, ob dein Benutzerkonto die Dateien von „Modellkatalog“ ändern darf.
 
 restore_unreadable
-    all: „Modellkatalog“ kann die Daten aus der Sicherung nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
+    all: „Modellkatalog“ kann die Daten aus der Sicherung nicht verwenden. CortexKit holt gerade deine bisherigen Daten zurück.
 
 server_answer_unusable
     all: „Modellkatalog“ bekommt vom Server keine brauchbare Antwort und versucht es automatisch weiter.

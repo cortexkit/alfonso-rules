@@ -1,7 +1,7 @@
 Only the titles, on a phone, from Studio
 
-« Key Guard » a été désactivé sur Studio
-« Key Guard » a été retiré de Studio
+La fonction « Key Guard » a été désactivée sur Studio
+La fonction « Key Guard » a été retirée de Studio
 La discussion de Mara n’a pas démarré
 La discussion de Mara refuse les messages
 Les fichiers propres à Mara sont restés sur Studio
@@ -32,8 +32,8 @@ Les données enregistrées de CortexKit datent d’un moment antérieur
 Mara reste sur Claude Code
 Le passage de Mara à OpenCode s’est arrêté à mi-chemin
 OpenCode n’est pas encore prêt pour Mara
-« Key Guard » a été désactivé sur Studio
-« Key Guard » a été retiré de Studio
+La fonction « Key Guard » a été désactivée sur Studio
+La fonction « Key Guard » a été retirée de Studio
 Les fichiers propres à Mara sont encore sur Studio
 Les messages pour Mara sont retenus
 Mara ne peut pas répondre : les 3 dernières réponses se sont terminées par une erreur
@@ -55,7 +55,7 @@ Le salon « Garden plans » n’est reconstruit qu’en partie sur Studio
 Le salon « Garden plans » est en pause
 Le salon « Garden plans » est reconstruit sur Studio
 Le salon « Garden plans » est toujours endommagé sur Studio
-Studio n’a pas accès aux salons partagés
+Studio n’a pas l’autorisation d’accéder aux salons partagés
 Les salons partagés sont en pause sur Studio
 Les messages des salons partagés ne quittent pas Studio
 Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par mois
@@ -66,28 +66,28 @@ Un travail de Mara n’avance plus
 
 === chat-module-gone
 --- on that computer
-« Key Guard » a été désactivé sur cet ordinateur
+La fonction « Key Guard » a été désactivée sur cet ordinateur
     Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
 
 --- on a phone, from Studio
-« Key Guard » a été désactivé sur Studio
+La fonction « Key Guard » a été désactivée sur Studio
     Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
 
 --- on a phone, from a computer without a name
-« Key Guard » a été désactivé sur un ordinateur
+La fonction « Key Guard » a été désactivée sur un ordinateur
     Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
 
 === chat-module-gone-needed
 --- on that computer
-« Key Guard » a été retiré de cet ordinateur
+La fonction « Key Guard » a été retirée de cet ordinateur
     Mara, Sable, Wren et 4 autres ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from Studio
-« Key Guard » a été retiré de Studio
+La fonction « Key Guard » a été retirée de Studio
     Mara, Sable, Wren et 4 autres ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from a computer without a name
-« Key Guard » a été retiré d’un ordinateur
+La fonction « Key Guard » a été retirée d’un ordinateur
     Mara, Sable, Wren et 4 autres ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 === fonso-chat-not-started
@@ -99,7 +99,7 @@ La discussion de Mara n’a pas démarré
 === fonso-chat-refuses-messages
 --- on that computer
 La discussion de Mara refuse les messages
-    Les 2 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de Mara.
+    Les 2 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de Mara.
     | The runner is shutting down.
 
 === fonso-files-stayed
@@ -389,7 +389,7 @@ Mara reste sur Claude Code
 === change-turn-paused-limit
 --- on that computer
 Mara reste sur Claude Code
-    Une réponse inachevée attend la réinitialisation de la limite du compte, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+    Une réponse inachevée attend que la limite du compte associé au modèle se renouvelle, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
 
 === change-turn-paused-spending
 --- on that computer
@@ -399,7 +399,7 @@ Mara reste sur Claude Code
 === change-turn-paused-sign-in
 --- on that computer
 Mara reste sur Claude Code
-    Une réponse inachevée attend votre reconnexion, et un changement ne peut commencer qu’après une réponse. Connectez-vous ou arrêtez cette réponse, puis réessayez.
+    Une réponse inachevée attend que vous vous reconnectiez au compte associé au modèle, et un changement ne peut commencer qu’après une réponse. Reconnectez-vous à ce compte ou arrêtez cette réponse, puis réessayez.
 
 === change-turn-paused-other
 --- on that computer
@@ -423,28 +423,28 @@ OpenCode n’est pas encore prêt pour Mara
 
 === chat-module-gone-needed-by-one
 --- on that computer
-« Key Guard » a été désactivé sur cet ordinateur
+La fonction « Key Guard » a été désactivée sur cet ordinateur
     Mara a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from Studio
-« Key Guard » a été désactivé sur Studio
+La fonction « Key Guard » a été désactivée sur Studio
     Mara a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from a computer without a name
-« Key Guard » a été désactivé sur un ordinateur
+La fonction « Key Guard » a été désactivée sur un ordinateur
     Mara a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 === chat-module-gone-needed-by-somebody
 --- on that computer
-« Key Guard » a été retiré de cet ordinateur
+La fonction « Key Guard » a été retirée de cet ordinateur
     Un Fonso a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from Studio
-« Key Guard » a été retiré de Studio
+La fonction « Key Guard » a été retirée de Studio
     Un Fonso a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 --- on a phone, from a computer without a name
-« Key Guard » a été retiré d’un ordinateur
+La fonction « Key Guard » a été retirée d’un ordinateur
     Un Fonso a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
 
 === fonso-files-kept
@@ -469,7 +469,7 @@ Les messages pour Mara sont retenus
 --- on that computer
 Mara ne peut pas répondre : les 3 dernières réponses se sont terminées par une erreur
     Début : 27 Dec, 09:50. Les messages attendent qu’une réponse aboutisse à nouveau.
-    La dernière demande faisait environ 1,043,000 tokens, plus que les 1,000,000 que le modèle accepte.
+    La dernière demande dépassait la limite du modèle. Nombre approximatif de tokens dans la demande : 1,043,000. Nombre maximal accepté par le modèle : 1,000,000.
 
 === fonso-turns-fail-chat-too-long-unknown
 --- on that computer
@@ -511,15 +511,15 @@ Les 3 discussions ont toutes été reprises
 === import-finished-only-projects
 --- on that computer
 Maintenant ici : souvenirs et notes de vos projets
-    Tous les Fonsos de ces projets peuvent les utiliser.
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
 
 --- on a phone, from Studio
 Maintenant sur Studio : souvenirs et notes de vos projets
-    Tous les Fonsos de ces projets peuvent les utiliser.
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
 
 --- on a phone, from a computer without a name
 Repris : souvenirs et notes de vos projets
-    Tous les Fonsos de ces projets peuvent les utiliser.
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
 
 === import-projects-missing-of-several
 --- on that computer
@@ -563,18 +563,18 @@ Votre message à Mara est finalement arrivé
 === message-not-delivered-offline
 --- on that computer
 Votre message n’est pas arrivé à Mara
-    Mara travaille sur Laptop, et cet autre ordinateur est injoignable depuis 3 days. Renvoyez votre message quand Laptop sera allumé.
+    Mara vit sur Laptop, et cet autre ordinateur est injoignable depuis 3 days. Renvoyez votre message quand Laptop sera allumé.
     | Can you look at the draft before
 
 === message-not-delivered-file
 --- on that computer
 Votre message n’est pas arrivé à Mara
-    Mara travaille sur Laptop, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de Mara dans Alfonso.
+    Mara vit sur Laptop, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de Mara dans Alfonso.
 
 === message-not-delivered-long
 --- on that computer
 Votre message n’est pas arrivé à Mara
-    Mara travaille sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de Mara dans Alfonso.
+    Mara vit sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de Mara dans Alfonso.
 
 === move-unconfirmed-to-a-named-one
 --- on that computer
@@ -695,27 +695,27 @@ Le salon « Garden plans » est reconstruit sur un ordinateur
 === room-still-damaged
 --- on that computer
 Le salon « Garden plans » est toujours endommagé sur cet ordinateur
-    Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon. Ici, les messages n’ont pas changé.
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Ici, les messages n’ont pas changé.
 
 --- on a phone, from Studio
 Le salon « Garden plans » est toujours endommagé sur Studio
-    Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon. Les messages de Studio n’ont pas changé.
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Les messages de Studio n’ont pas changé.
 
 --- on a phone, from a computer without a name
 Le salon « Garden plans » est toujours endommagé sur un ordinateur
-    Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon. Là-bas, les messages n’ont pas changé.
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Là-bas, les messages n’ont pas changé.
 
 === rooms-not-allowed
 --- on that computer
-Cet ordinateur n’a pas accès aux salons partagés
+Cet ordinateur n’a pas l’autorisation d’accéder aux salons partagés
     Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
 
 --- on a phone, from Studio
-Studio n’a pas accès aux salons partagés
+Studio n’a pas l’autorisation d’accéder aux salons partagés
     Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
 
 --- on a phone, from a computer without a name
-L’un de vos ordinateurs n’a pas accès aux salons partagés
+L’un de vos ordinateurs n’a pas l’autorisation d’accéder aux salons partagés
     Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
 
 === rooms-paused-identity

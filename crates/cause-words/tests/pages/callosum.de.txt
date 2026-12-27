@@ -402,12 +402,15 @@ permissions_paused
         help: Schalte einen anderen deiner Computer ein.
 
 permissions_unread
-    all: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf diesem Computer vielleicht noch, weil Änderungen von deinen anderen Computern hier seit 09:00 nicht mehr ankommen.
-        help: Schalte deinen Hauptcomputer ein.
-    on studio: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf studio vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr ankommen.
-        help: Schalte deinen Hauptcomputer ein.
-    on one without a name: Eine Berechtigung, die du anderswo widerrufen hast, gilt auf dem Computer vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr ankommen.
-        help: Schalte deinen Hauptcomputer ein.
+    all: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf diesem Computer vielleicht noch, weil Änderungen von deinen anderen Computern hier seit 09:00 nicht mehr gelesen werden können.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
+        command: ck doctor --issue
+    on studio: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf studio vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr gelesen werden können.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
+        command: ck doctor --issue
+    on one without a name: Eine Berechtigung, die du anderswo widerrufen hast, gilt auf dem Computer vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr gelesen werden können.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
+        command: ck doctor --issue
 
 phone_not_verified
     all: Das Telefon gilt auf diesem Computer nicht mehr als gekoppelt und überprüft.
@@ -523,13 +526,13 @@ still_starting
     target without a name: CortexKit startet auf dem Computer noch.
 
 store_damaged
-    all: Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+    all: Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
         help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Die Daten über deine gekoppelten Geräte auf studio sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+    on studio: Die Daten über deine gekoppelten Geräte auf studio sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
         help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+    on one without a name: Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
         help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 

@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt, b.txt y 1000000 más), así que no cambia nada en él.
         help: Revoca los que ya no sean correctos. Hasta entonces, el bot conserva los permisos que tiene.
 
+bot_home_unknown
+    all: Al menos un bot de GitHub no puede escribir desde este equipo, porque CortexKit no sabe en qué equipo está su Fonso. Tiempo transcurrido: 1:30.
+        help: Suele resolverse por sí solo. Si no, reinicia CortexKit.
+    on studio: Al menos un bot de GitHub no puede escribir desde studio, porque CortexKit no sabe en qué equipo está su Fonso. Tiempo transcurrido: 1:30.
+        help: Suele resolverse por sí solo. Si no, reinicia CortexKit.
+    on one without a name: Al menos un bot de GitHub no puede escribir desde ese equipo, porque CortexKit no sabe en qué equipo está su Fonso. Tiempo transcurrido: 1:30.
+        help: Suele resolverse por sí solo. Si no, reinicia CortexKit.
+
 bot_identity_taken
     all: El bot de GitHub model.json no se puede usar, porque en este equipo ya hay un bot con la misma identidad.
         help: Elimina el que no quieras.
@@ -167,6 +175,10 @@ check_not_completed
 connection_gone
     all: Esta conexión ya no está disponible.
 
+damaged_backup
+    all: Un archivo de esta copia de seguridad está dañado, así que «Conexiones con servicios» no ha restaurado nada.
+        help: Aquí no ha cambiado nada. Elige otra copia de seguridad.
+
 denial_not_passed_on
     all: Es posible que algo que has prohibido aún no esté prohibido en tus otros equipos, porque «Dispositivos conectados» no lo ha transmitido.
         help: Comprueba que «Dispositivos conectados» esté en marcha. Mientras no lo haya transmitido, prohíbelo directamente en los otros equipos.
@@ -216,17 +228,17 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y c.txt.
+    all: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt, b.txt y c.txt.
         help: Guarda una clave nueva.
-    repositories 1 of 1: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt.
+    repositories 1 of 1: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt.
         help: Guarda una clave nueva.
-    repositories 2 of 2: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt y b.txt.
+    repositories 2 of 2: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt y b.txt.
         help: Guarda una clave nueva.
-    repositories 2 of 3: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 1 más.
+    repositories 2 of 3: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt, b.txt y 1 más.
         help: Guarda una clave nueva.
-    repositories 2 of 7: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 5 más.
+    repositories 2 of 7: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt, b.txt y 5 más.
         help: Guarda una clave nueva.
-    repositories 2 of 1000002: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 1000000 más.
+    repositories 2 of 1000002: GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de a.txt, b.txt y 1000000 más.
         help: Guarda una clave nueva.
     without repositories: GitHub ya no acepta la clave de API guardada, así que los Fonsos no pueden leer el registro de una compilación fallida.
         help: Guarda una clave nueva.
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: Todos los Fonsos que pueden usar Bike Rides
 
 keep_their_access (sentence)
-    all: Los Fonsos que ya lo usan conservan su acceso.
+    all: Los Fonsos que ya tienen acceso lo conservan.
 
 missing (label)
     all: Lo que falta

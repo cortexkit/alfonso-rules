@@ -367,7 +367,7 @@ fn rtl_names_are_isolated_without_changing_their_letters() {
     let words = french(&card).unwrap();
     assert_eq!(
         plain(words.get("dry_run_text/would/0").unwrap()),
-        "Envoyer un e-mail à \u{2068}ليلى\u{2069}"
+        "Envoyer un seul e-mail à \u{2068}ليلى\u{2069}"
     );
 }
 
@@ -390,11 +390,11 @@ fn the_app_can_name_a_thing_but_the_proof_uses_its_filed_name() {
     let for_proof = explain(&card, "example", &reader).unwrap();
     assert_eq!(
         plain(from_app.prompt().unwrap()),
-        "Quels calendriers Maple peut-il lire ?"
+        "Quels calendriers est-ce que Maple peut lire ?"
     );
     assert_eq!(
         plain(for_proof.prompt().unwrap()),
-        "Quels calendriers Cedar peut-il lire ?"
+        "Quels calendriers est-ce que Cedar peut lire ?"
     );
 }
 

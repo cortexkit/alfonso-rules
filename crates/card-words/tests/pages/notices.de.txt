@@ -99,7 +99,7 @@ Der Chat von Mara ist nicht gestartet
 === fonso-chat-refuses-messages
 --- on that computer
 Der Chat von Mara lehnt Nachrichten ab
-    Alle 2 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von Mara änderst.
+    Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von Mara änderst.
     | The runner is shutting down.
 
 === fonso-files-stayed
@@ -511,15 +511,15 @@ Alle 3 Chats wurden übernommen
 === import-finished-only-projects
 --- on that computer
 Jetzt hier: Gedächtnis und Notizen deiner Projekte
-    Alle Fonsos dieser Projekte können sie nutzen.
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
 
 --- on a phone, from Studio
 Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
-    Alle Fonsos dieser Projekte können sie nutzen.
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
 
 --- on a phone, from a computer without a name
 Übernommen: Gedächtnis und Notizen deiner Projekte
-    Alle Fonsos dieser Projekte können sie nutzen.
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
 
 === import-projects-missing-of-several
 --- on that computer
@@ -695,15 +695,15 @@ Raum „Garden plans“ ist auf einem Computer wiederhergestellt
 === room-still-damaged
 --- on that computer
 Raum „Garden plans“ ist auf diesem Computer immer noch beschädigt
-    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten hier sind unverändert.
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten hier sind unverändert.
 
 --- on a phone, from Studio
 Raum „Garden plans“ ist auf Studio immer noch beschädigt
-    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten auf Studio sind unverändert.
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten auf Studio sind unverändert.
 
 --- on a phone, from a computer without a name
 Raum „Garden plans“ ist auf einem Computer immer noch beschädigt
-    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten dort sind unverändert.
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten dort sind unverändert.
 
 === rooms-not-allowed
 --- on that computer

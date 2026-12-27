@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 1000000 d’autres), donc rien ne change pour lui.
         help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
 
+bot_home_unknown
+    all: Au moins un bot GitHub ne peut pas écrire depuis cet ordinateur, car CortexKit ne sait pas sur quel ordinateur se trouve son Fonso. Durée : 1:30.
+        help: Cela se règle en général tout seul. Sinon, redémarrez CortexKit.
+    on studio: Au moins un bot GitHub ne peut pas écrire depuis studio, car CortexKit ne sait pas sur quel ordinateur se trouve son Fonso. Durée : 1:30.
+        help: Cela se règle en général tout seul. Sinon, redémarrez CortexKit.
+    on one without a name: Au moins un bot GitHub ne peut pas écrire depuis l’ordinateur, car CortexKit ne sait pas sur quel ordinateur se trouve son Fonso. Durée : 1:30.
+        help: Cela se règle en général tout seul. Sinon, redémarrez CortexKit.
+
 bot_identity_taken
     all: Le bot GitHub model.json ne peut pas être utilisé, car cet ordinateur a déjà un bot avec la même identité.
         help: Supprimez celui dont vous ne voulez pas.
@@ -167,6 +175,10 @@ check_not_completed
 connection_gone
     all: Cette connexion n’existe plus.
 
+damaged_backup
+    all: Un fichier de cette sauvegarde est endommagé, donc « Connexions aux services » n’a rien restauré.
+        help: Rien n’a changé ici. Choisissez une autre sauvegarde.
+
 denial_not_passed_on
     all: Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « Appareils connectés » n’a pas transmis cette interdiction.
         help: Vérifiez que « Appareils connectés » fonctionne. En attendant que l’interdiction soit transmise, appliquez-la directement sur les autres ordinateurs.
@@ -216,17 +228,17 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et c.txt.
+    all: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt, b.txt et c.txt.
         help: Enregistrez une nouvelle clé.
-    repositories 1 of 1: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt.
+    repositories 1 of 1: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt.
         help: Enregistrez une nouvelle clé.
-    repositories 2 of 2: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt et b.txt.
+    repositories 2 of 2: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt et b.txt.
         help: Enregistrez une nouvelle clé.
-    repositories 2 of 3: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 1 autre.
+    repositories 2 of 3: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt, b.txt et 1 autre.
         help: Enregistrez une nouvelle clé.
-    repositories 2 of 7: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 5 autres.
+    repositories 2 of 7: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt, b.txt et 5 autres.
         help: Enregistrez une nouvelle clé.
-    repositories 2 of 1000002: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 1000000 d’autres.
+    repositories 2 of 1000002: GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de a.txt, b.txt et 1000000 d’autres.
         help: Enregistrez une nouvelle clé.
     without repositories: GitHub n’accepte plus la clé enregistrée, donc les Fonsos ne peuvent pas lire le journal d’une compilation échouée.
         help: Enregistrez une nouvelle clé.
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: Tous les Fonsos qui peuvent utiliser Bike Rides
 
 keep_their_access (sentence)
-    all: Les Fonsos qui l’utilisent déjà gardent leur accès.
+    all: Les Fonsos qui y ont déjà accès le gardent.
 
 missing (label)
     all: Ce qui manque

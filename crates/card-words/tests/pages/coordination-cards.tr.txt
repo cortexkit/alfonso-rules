@@ -132,7 +132,7 @@ Persona Basics 1.0.3 (başka bir persona bunun üzerine kurulu):
 What every persona of ours knows.
 Beceri release-notes 0.4.0:
 Writes release notes.
-Çalıştırdığı betikler: collect.sh ve draft.py
+Çalıştırabileceği betikler: collect.sh ve draft.py
 Yardımcı ajan rolü checker 2.0.0:
 Reads a change once more.
 

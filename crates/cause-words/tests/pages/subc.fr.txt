@@ -190,8 +190,8 @@ ask_change_level (system_reason)
 ask_control_parts (system_reason)
     all: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Demandé par Alfonso
         alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Demandé par Alfonso.
-    who program: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Demandé par « ~/bin/alfonso-helper »
-        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Demandé par « ~/bin/alfonso-helper ».
+    who program: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Programme : « ~/bin/alfonso-helper »
+        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Programme : « ~/bin/alfonso-helper ».
     who unknown: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Programme inconnu !
         alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Programme inconnu !
 
@@ -218,8 +218,8 @@ ask_prepare_update (system_reason)
 ask_protection_off (system_reason)
     all: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Demandé par Alfonso
         alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Demandé par Alfonso.
-    who program: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Demandé par « ~/bin/alfonso-helper »
-        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Demandé par « ~/bin/alfonso-helper ».
+    who program: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Programme : « ~/bin/alfonso-helper »
+        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Programme : « ~/bin/alfonso-helper ».
     who unknown: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Programme inconnu !
         alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Programme inconnu !
 

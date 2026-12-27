@@ -99,7 +99,7 @@ Mara 的聊天没有开始
 === fonso-chat-refuses-messages
 --- on that computer
 Mara 的聊天拒收消息
-    等待中的 2 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 Mara 的设置后，会再试一次。
+    等待中的 2 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 Mara 的设置后，会再次尝试发送。
     | The runner is shutting down.
 
 === fonso-files-stayed
@@ -511,15 +511,15 @@ Mara 无法回复：最近 4 次回复都因出错而结束
 === import-finished-only-projects
 --- on that computer
 你的项目的记忆和笔记已在这里
-    这些项目中的每个 Fonso 都可以使用它们。
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
 
 --- on a phone, from Studio
 你的项目的记忆和笔记已在 Studio 上
-    这些项目中的每个 Fonso 都可以使用它们。
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
 
 --- on a phone, from a computer without a name
 你的项目的记忆和笔记已导入
-    这些项目中的每个 Fonso 都可以使用它们。
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
 
 === import-projects-missing-of-several
 --- on that computer
@@ -695,15 +695,15 @@ Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消�
 === room-still-damaged
 --- on that computer
 聊天室“Garden plans”在这台电脑上的副本仍然损坏
-    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。这里的消息没有变化。
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。这里的消息没有变化。
 
 --- on a phone, from Studio
 聊天室“Garden plans”在 Studio 上的副本仍然损坏
-    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。Studio 上的消息没有变化。
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。Studio 上的消息没有变化。
 
 --- on a phone, from a computer without a name
 聊天室“Garden plans”在一台电脑上的副本仍然损坏
-    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。那里的消息没有变化。
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。那里的消息没有变化。
 
 === rooms-not-allowed
 --- on that computer

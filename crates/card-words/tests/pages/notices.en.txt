@@ -99,7 +99,7 @@ Mara’s chat didn’t start.
 === fonso-chat-refuses-messages
 --- on that computer
 Mara’s chat refuses its messages.
-    All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change Mara’s setup.
+    All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change Mara’s setup.
     | The runner is shutting down.
 
 === fonso-files-stayed
@@ -511,15 +511,15 @@ All 3 chats were brought over.
 === import-finished-only-projects
 --- on that computer
 The memories and notes of your projects are here.
-    Every Fonso of these projects can use them.
+    Every Fonso of these projects can use these memories and notes.
 
 --- on a phone, from Studio
 The memories and notes of your projects are on Studio now.
-    Every Fonso of these projects can use them.
+    Every Fonso of these projects can use these memories and notes.
 
 --- on a phone, from a computer without a name
 The memories and notes of your projects were brought over.
-    Every Fonso of these projects can use them.
+    Every Fonso of these projects can use these memories and notes.
 
 === import-projects-missing-of-several
 --- on that computer
@@ -695,15 +695,15 @@ A computer’s copy of room “Garden plans” was rebuilt.
 === room-still-damaged
 --- on that computer
 This computer’s copy of room “Garden plans” is still damaged.
-    The shared history has a gap, or another computer claims the same room. Its messages here are unchanged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages here are unchanged.
 
 --- on a phone, from Studio
 Studio’s copy of room “Garden plans” is still damaged.
-    The shared history has a gap, or another computer claims the same room. Its messages on Studio are unchanged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages on Studio are unchanged.
 
 --- on a phone, from a computer without a name
 A computer’s copy of room “Garden plans” is still damaged.
-    The shared history has a gap, or another computer claims the same room. Its messages there are unchanged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages there are unchanged.
 
 === rooms-not-allowed
 --- on that computer

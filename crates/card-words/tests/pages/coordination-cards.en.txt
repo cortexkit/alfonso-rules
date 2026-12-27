@@ -132,7 +132,7 @@ Persona Basics 1.0.3, which another one builds on:
 What every persona of ours knows.
 Skill release-notes 0.4.0:
 Writes release notes.
-Runs scripts: collect.sh and draft.py
+Can run these scripts: collect.sh and draft.py
 Role for workers checker 2.0.0:
 Reads a change once more.
 

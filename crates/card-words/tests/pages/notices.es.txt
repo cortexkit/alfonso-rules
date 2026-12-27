@@ -15,15 +15,15 @@ Mara no puede responder: las últimas 3 respuestas terminaron con un error
 Mara lleva 1 minute esperando tu respuesta
 Mara espera a «Key Guard», que no has permitido en sus chats
 Mara no puede funcionar porque no hay ninguna cuenta libre para su modelo
-Varios Fonsos de Studio aparecieron a la vez en otro equipo
+Varios Fonsos de Studio se detectaron a la vez en otro equipo
 No se trajo ninguno de los 3 chats
 Chats importados: 1 de 3
-Recuerdos y notas importados: 1 de 3 proyectos
+Proyectos con recuerdos y notas importados: 1 de 3
 El chat ya está en Studio, pero falta algo
 El traslado de Mara a otro equipo no ha terminado
 A «Key Guard» no le llegan los mensajes
 Los registros de CortexKit son de un momento anterior
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 al día
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 al día
 Límite de gasto agotado: $5.00 al mes
 Un agente auxiliar de Mara no avanza
 Hay trabajo esperando un modelo libre
@@ -31,7 +31,7 @@ Hay trabajo esperando a que Example Model quede libre
 Los registros de CortexKit son de un momento anterior
 Mara sigue en Claude Code
 El cambio de Mara a OpenCode se quedó a medias
-OpenCode aún no está listo para Mara
+OpenCode aún no puede recibir a Mara
 «Key Guard» se desactivó en Studio
 «Key Guard» se quitó de Studio
 Los archivos propios de Mara siguen en Studio
@@ -47,19 +47,19 @@ Tu mensaje a Mara al final sí llegó
 Tu mensaje no llegó a Mara
 El traslado de Mara a Laptop no ha terminado
 A «Programas de agentes de terceros» no le llegan los mensajes
-La sala «Garden plans» ya no está en Studio: su copia no se pudo reconstruir
+Se quitó de Studio la copia de la sala «Garden plans» porque no se pudo reconstruir
 Sala «Garden plans»: a Studio ya no le llegan mensajes de tus otros equipos
 La sala «Garden plans» retiene mensajes
-La sala «Garden plans» ya solo existe en Studio, con todo su historial
-La sala «Garden plans» solo se ha reconstruido en parte en Studio
+La sala «Garden plans» sigue activa solo en Studio, con todo su historial
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en Studio
 La sala «Garden plans» está en pausa
-La sala «Garden plans» se ha reconstruido en Studio
-La sala «Garden plans» sigue dañada en Studio
+La copia de la sala «Garden plans» se ha reconstruido en Studio
+La copia de la sala «Garden plans» sigue dañada en Studio
 Studio no tiene permiso para las salas compartidas
 Las salas compartidas están en pausa en Studio
 Los mensajes de las salas compartidas no salen de Studio
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 al mes
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 por periodo
 Una investigación de Mara no avanza
 Una revisión de varios modelos para Mara no avanza
 Un trabajo de Mara no avanza
@@ -99,37 +99,37 @@ El chat de Mara no se inició
 === fonso-chat-refuses-messages
 --- on that computer
 El chat de Mara rechaza los mensajes
-    Los 2 mensajes en espera se conservan. El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de Mara.
+    Se conservan todos los mensajes en espera (2). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de Mara.
     | The runner is shutting down.
 
 === fonso-files-stayed
 --- on that computer
 Los archivos propios de Mara se quedaron en este equipo
-    Están en /workspace/example. Copia los que hagan falta en el equipo nuevo y pregúntale allí a Mara en qué carpeta trabaja.
+    Están en /workspace/example. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a Mara en qué carpeta trabaja.
 
 --- on a phone, from Studio
 Los archivos propios de Mara se quedaron en Studio
-    Están en /workspace/example. Copia los que hagan falta en el equipo nuevo y pregúntale allí a Mara en qué carpeta trabaja.
+    Están en /workspace/example. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a Mara en qué carpeta trabaja.
 
 --- on a phone, from a computer without a name
 Los archivos propios de Mara se quedaron en el equipo anterior
-    Están en /workspace/example. Copia los que hagan falta en el equipo nuevo y pregúntale allí a Mara en qué carpeta trabaja.
+    Están en /workspace/example. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a Mara en qué carpeta trabaja.
 
 === fonso-folder-not-approved
 --- on that computer
 Mara espera a que apruebes su carpeta
-    Los 2 mensajes en espera se conservan. En cuanto apruebes la carpeta en su proyecto, se enviará todo.
+    Se conservan todos los mensajes en espera (2). En cuanto apruebes la carpeta en su proyecto, se enviará todo.
 
 === fonso-gets-no-messages
 --- on that computer
 Mara no recibe mensajes
-    El programa con el que funciona el chat los rechaza una y otra vez. Los 2 mensajes en espera se conservan y se volverá a intentar enviarlos.
+    El programa con el que funciona el chat los rechaza una y otra vez. Se conservan todos los mensajes en espera (2) y se volverá a intentar el envío.
     | The runner is shutting down.
 
 === fonso-messages-on-hold
 --- on that computer
 Los mensajes para Mara están retenidos
-    El programa con el que funciona el chat los rechazó, y volver a intentarlo no sirve. Los 2 mensajes en espera se conservan. Todo se enviará cuando el chat se configure de nuevo, por ejemplo, cuando Mara cambie a otro programa.
+    El programa con el que funciona el chat los rechazó, y volver a intentarlo no sirve. Se conservan todos los mensajes en espera (2). Todo se enviará cuando el chat se configure de nuevo, por ejemplo, cuando Mara cambie a otro programa.
     | The runner is shutting down.
 
 === fonso-needs-sign-in
@@ -177,15 +177,15 @@ Mara no puede funcionar porque no hay ninguna cuenta libre para su modelo
 
 === fonsos-reported-elsewhere
 --- on that computer
-Varios Fonsos de este equipo aparecieron a la vez en otro
+Varios Fonsos de este equipo se detectaron a la vez en otro
     No es un traslado normal, así que no se cerró ninguno de sus chats. Mira en la página de cada uno dónde funciona. Si alguno se ha trasladado de verdad, reinicia «Coordinación de agentes» cuando termine el traslado.
 
 --- on a phone, from Studio
-Varios Fonsos de Studio aparecieron a la vez en otro equipo
+Varios Fonsos de Studio se detectaron a la vez en otro equipo
     No es un traslado normal, así que no se cerró ninguno de sus chats. Mira en la página de cada uno dónde funciona. Si alguno se ha trasladado de verdad, reinicia «Coordinación de agentes» cuando termine el traslado.
 
 --- on a phone, from a computer without a name
-Varios Fonsos de un equipo aparecieron a la vez en otro
+Varios Fonsos de un equipo se detectaron a la vez en otro
     No es un traslado normal, así que no se cerró ninguno de sus chats. Mira en la página de cada uno dónde funciona. Si alguno se ha trasladado de verdad, reinicia «Coordinación de agentes» cuando termine el traslado.
 
 === import-brought-nothing
@@ -200,7 +200,7 @@ Chats importados: 1 de 3
 
 === import-projects-in-part
 --- on that computer
-Recuerdos y notas importados: 1 de 3 proyectos
+Proyectos con recuerdos y notas importados: 1 de 3
     Mira en la importación el motivo.
 
 === import-projects-missing
@@ -232,7 +232,7 @@ El traslado de Mara a otro equipo no ha terminado
 === program-takes-no-messages
 --- on that computer
 A «Key Guard» no le llegan los mensajes
-    Mara y Sable llevan 10 minutes sin recibir mensajes. Los mensajes esperan y llegarán cuando vuelva a funcionar.
+    Mara y Sable llevan 10 minutes sin recibir mensajes. Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
 
 === records-set-back
 --- on that computer
@@ -242,8 +242,8 @@ Los registros de CortexKit son de un momento anterior
 
 === spend-limit-too-little-left
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 al día
-    El límite cuenta todo el trabajo de pago. Queda $1.10. Usado o reservado para trabajo en curso: $3.90. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 10:10.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 al día
+    El límite cuenta todo el trabajo de pago. Restante: $1.10. Usado o reservado para trabajo en curso: $3.90. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 10:10.
 
 === spend-limit-used-up
 --- on that computer
@@ -369,7 +369,7 @@ Mara sigue en Claude Code
 === change-part-not-understood
 --- on that computer
 Mara sigue en Claude Code
-    «Gestor de contexto y memoria» dio una respuesta que esta versión de CortexKit no puede leer, así que se abandonó el cambio a OpenCode y no se trasladó nada.
+    «Gestor de contexto y memoria» dio una respuesta que la versión en uso de CortexKit no puede leer, así que se abandonó el cambio a OpenCode y no se trasladó nada.
 
 === change-stalled-summary
 --- on that computer
@@ -389,22 +389,22 @@ Mara sigue en Claude Code
 === change-turn-paused-limit
 --- on that computer
 Mara sigue en Claude Code
-    Hay una respuesta a medias que espera a que se renueve el límite de la cuenta, y un cambio solo puede empezar después de una respuesta. Detén esa respuesta y vuelve a intentarlo.
+    Hay una respuesta a medias que espera a que se renueve el límite de la cuenta, y el cambio solo puede empezar cuando termine la respuesta en curso. Detén esa respuesta y vuelve a intentarlo.
 
 === change-turn-paused-spending
 --- on that computer
 Mara sigue en Claude Code
-    Hay una respuesta a medias que espera tu decisión sobre un límite de gasto, y un cambio solo puede empezar después de una respuesta. Decide o detén esa respuesta, y vuelve a intentarlo.
+    Hay una respuesta a medias que espera tu decisión sobre un límite de gasto, y el cambio solo puede empezar cuando termine la respuesta en curso. Decide o detén esa respuesta, y vuelve a intentarlo.
 
 === change-turn-paused-sign-in
 --- on that computer
 Mara sigue en Claude Code
-    Hay una respuesta a medias que espera a que vuelvas a iniciar sesión, y un cambio solo puede empezar después de una respuesta. Inicia sesión o detén esa respuesta, y vuelve a intentarlo.
+    Hay una respuesta a medias que espera a que vuelvas a iniciar sesión en la cuenta del modelo, y el cambio solo puede empezar cuando termine la respuesta en curso. Inicia sesión o detén esa respuesta, y vuelve a intentarlo.
 
 === change-turn-paused-other
 --- on that computer
 Mara sigue en Claude Code
-    Hay una respuesta en pausa, y un cambio solo puede empezar después de una respuesta. Detén esa respuesta y vuelve a intentarlo.
+    Hay una respuesta en pausa, y el cambio solo puede empezar cuando termine la respuesta en curso. Detén esa respuesta y vuelve a intentarlo.
 
 === change-turn-too-long
 --- on that computer
@@ -418,7 +418,7 @@ El cambio de Mara a OpenCode se quedó a medias
 
 === change-waits
 --- on that computer
-OpenCode aún no está listo para Mara
+OpenCode aún no puede recibir a Mara
     El chat está guardado y el cambio continuará por sí solo en cuanto OpenCode responda. No tienes que hacer nada.
 
 === chat-module-gone-needed-by-one
@@ -469,7 +469,7 @@ Los mensajes para Mara están retenidos
 --- on that computer
 Mara no puede responder: las últimas 3 respuestas terminaron con un error
     Inicio: 27 Dec, 09:50. Los mensajes esperan hasta que una respuesta vuelva a funcionar.
-    La última solicitud tenía unos 1,043,000 tokens, más de los 1,000,000 que admite el modelo.
+    La última solicitud superó el máximo del modelo. Tokens aproximados de la solicitud: 1,043,000. Máximo del modelo: 1,000,000.
 
 === fonso-turns-fail-chat-too-long-unknown
 --- on that computer
@@ -511,15 +511,15 @@ Se han traído los 3 chats
 === import-finished-only-projects
 --- on that computer
 Ya están aquí los recuerdos y las notas de tus proyectos
-    Todos los Fonsos de estos proyectos pueden usarlos.
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
 
 --- on a phone, from Studio
 Ya están en Studio los recuerdos y las notas de tus proyectos
-    Todos los Fonsos de estos proyectos pueden usarlos.
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
 
 --- on a phone, from a computer without a name
 Se han traído los recuerdos y las notas de tus proyectos
-    Todos los Fonsos de estos proyectos pueden usarlos.
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
 
 === import-projects-missing-of-several
 --- on that computer
@@ -592,19 +592,19 @@ El traslado de Mara a Laptop no ha terminado
 === our-own-program-takes-no-messages
 --- on that computer
 A «Programas de agentes de terceros» no le llegan los mensajes
-    Mara lleva 10 minutes sin recibir mensajes. Los mensajes esperan y llegarán cuando vuelva a funcionar.
+    Mara lleva 10 minutes sin recibir mensajes. Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
 
 === room-copy-removed
 --- on that computer
-La sala «Garden plans» ya no está en este equipo: su copia no se pudo reconstruir
+Se quitó de este equipo la copia de la sala «Garden plans» porque no se pudo reconstruir
     Los mensajes que solo tenía este equipo ya están en tus otros equipos. Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
 
 --- on a phone, from Studio
-La sala «Garden plans» ya no está en Studio: su copia no se pudo reconstruir
+Se quitó de Studio la copia de la sala «Garden plans» porque no se pudo reconstruir
     Los mensajes que solo tenía Studio ya están en tus otros equipos. Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» ya no está en un equipo: su copia no se pudo reconstruir
+Se quitó de un equipo la copia de la sala «Garden plans» porque no se pudo reconstruir
     Los mensajes que solo tenía ese equipo ya están en tus otros equipos. Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
 
 === room-gets-nothing
@@ -637,41 +637,41 @@ La sala «Garden plans» retiene mensajes
 
 === room-only-here
 --- on that computer
-La sala «Garden plans» ya solo existe en este equipo, con todo su historial
+La sala «Garden plans» sigue activa solo en este equipo, con todo su historial
     Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
 
 --- on a phone, from Studio
-La sala «Garden plans» ya solo existe en Studio, con todo su historial
+La sala «Garden plans» sigue activa solo en Studio, con todo su historial
     Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» ya solo existe en un equipo, con todo su historial
+La sala «Garden plans» sigue activa solo en un equipo, con todo su historial
     Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
 
 === room-partly-rebuilt
 --- on that computer
-La sala «Garden plans» solo se ha reconstruido en parte en este equipo
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en este equipo
     Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 12 de 40. Los demás ya no se pueden leer en este equipo.
 
 --- on a phone, from Studio
-La sala «Garden plans» solo se ha reconstruido en parte en Studio
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en Studio
     Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 12 de 40. Los demás ya no se pueden leer en Studio.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» solo se ha reconstruido en parte en un equipo
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en un equipo
     Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 12 de 40. Los demás ya no se pueden leer en ese equipo.
 
 === room-partly-rebuilt-unknown-before
 --- on that computer
-La sala «Garden plans» solo se ha reconstruido en parte en este equipo
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en este equipo
     El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en este equipo.
 
 --- on a phone, from Studio
-La sala «Garden plans» solo se ha reconstruido en parte en Studio
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en Studio
     El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en Studio.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» solo se ha reconstruido en parte en un equipo
+La copia de la sala «Garden plans» solo se ha reconstruido en parte en un equipo
     El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en ese equipo.
 
 === room-paused-damaged
@@ -681,29 +681,29 @@ La sala «Garden plans» está en pausa
 
 === room-rebuilt
 --- on that computer
-La sala «Garden plans» se ha reconstruido en este equipo
+La copia de la sala «Garden plans» se ha reconstruido en este equipo
     Contiene todos los mensajes que comparten tus equipos.
 
 --- on a phone, from Studio
-La sala «Garden plans» se ha reconstruido en Studio
+La copia de la sala «Garden plans» se ha reconstruido en Studio
     Contiene todos los mensajes que comparten tus equipos.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» se ha reconstruido en un equipo
+La copia de la sala «Garden plans» se ha reconstruido en un equipo
     Contiene todos los mensajes que comparten tus equipos.
 
 === room-still-damaged
 --- on that computer
-La sala «Garden plans» sigue dañada en este equipo
-    En el historial compartido falta una parte, u otro equipo reclama la misma sala. Los mensajes de aquí no han cambiado.
+La copia de la sala «Garden plans» sigue dañada en este equipo
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de aquí no han cambiado.
 
 --- on a phone, from Studio
-La sala «Garden plans» sigue dañada en Studio
-    En el historial compartido falta una parte, u otro equipo reclama la misma sala. Los mensajes de Studio no han cambiado.
+La copia de la sala «Garden plans» sigue dañada en Studio
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de Studio no han cambiado.
 
 --- on a phone, from a computer without a name
-La sala «Garden plans» sigue dañada en un equipo
-    En el historial compartido falta una parte, u otro equipo reclama la misma sala. Los mensajes de allí no han cambiado.
+La copia de la sala «Garden plans» sigue dañada en un equipo
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de allí no han cambiado.
 
 === rooms-not-allowed
 --- on that computer
@@ -746,33 +746,33 @@ Los mensajes de las salas compartidas no salen de uno de tus equipos
 
 === spend-limit-too-little-left-project
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
-    El límite cuenta lo que gasta el proyecto Orchard. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 al mes
+    El límite cuenta lo que gasta el proyecto Orchard. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
-    El límite cuenta lo que se gasta con la cuenta conectada mara@example.com. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 al mes
+    El límite cuenta lo que se gasta con la sesión mara@example.com. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
-    El límite cuenta lo que gasta uno de tus proyectos. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 por periodo
+    El límite cuenta lo que gasta uno de tus proyectos. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
-    El límite cuenta lo que gasta uno de tus Fonsos. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 por periodo
+    El límite cuenta lo que gasta uno de tus Fonsos. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
-    El límite cuenta lo que se gasta con una de tus cuentas conectadas. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 por periodo
+    El límite cuenta lo que se gasta con una de tus cuentas conectadas. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
-    El límite cuenta una parte de tu trabajo de pago. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
+El siguiente paso puede superar lo que queda. Límite de gasto: $5.00 por periodo
+    El límite cuenta una parte de tu trabajo de pago. Restante: $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === work-stuck-research
 --- on that computer

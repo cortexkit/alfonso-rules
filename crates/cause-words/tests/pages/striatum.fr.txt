@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: Aucun de vos modèles ne peut prendre un appel vocal en ce moment.
     without kind: Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
 
+history_access
+    all: « Routage des modèles d’IA » ne peut pas démarrer, car son fichier d’historique n’a pas pu être lu.
+        help: Vérifiez que le fichier et son dossier peuvent être ouverts.
+
+history_check_due
+    all: « Routage des modèles d’IA » vérifiera son fichier d’historique au prochain démarrage.
+
+history_copy_found
+    all: Un deuxième fichier d’historique de « Routage des modèles d’IA » a été trouvé.
+        help: Cela ne veut pas dire qu’un nouvel historique est déjà utilisé.
+
+history_repair_pending
+    all: « Routage des modèles d’IA » repartira d’un historique vide au prochain démarrage.
+        help: Vous n’avez rien à réparer.
+
 keys_withheld
     all: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
         help: Autorisez-le sur cet ordinateur, dans les réglages de « Routage des modèles d’IA ».
@@ -318,6 +333,11 @@ runner_update_needed
     all: Le programme qui exécute ce modèle est trop ancien pour le contrôle des dépenses, donc rien n’a été envoyé.
         help: Regardez s’il y a des mises à jour.
 
+settings_check_failed
+    all: L’un des réglages de « Routage des modèles d’IA » n’est pas valable.
+        help: Cette commande indique lequel.
+        command: ck config status
+
 settings_invalid
     all: La dernière modification des réglages de « Routage des modèles d’IA » contient une erreur, donc elle n’est pas prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
         help: Regardez ce qui ne va pas, puis corrigez-le.
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: « Routage des modèles d’IA » n’a pas encore reçu ses réglages, donc il ne peut pas démarrer.
         help: Réessayez dans un instant. Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
         command: ck config status
+
+settings_unreadable
+    all: « Routage des modèles d’IA » n’a pas pu lire son fichier de réglages.
+        help: Vérifiez que le fichier peut être ouvert. Si « Routage des modèles d’IA » fonctionne déjà, ses derniers réglages valables restent en vigueur.
 
 spending_approval_pending
     all: Cette demande attend l’autorisation de dépenser plus.
@@ -369,6 +393,12 @@ task_not_allowed
     all: Une partie de CortexKit a demandé un modèle pour quelque chose qui ne la concerne pas, donc elle n’en a pas reçu. L’erreur vient de nous, pas de vous.
         help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
+
+unrelated_journal
+    all: La base de données de « Routage des modèles d’IA » n’a pas pu être vérifiée, car un fichier laissé par une autre base de données l’empêche.
+        help: « Routage des modèles d’IA » mettra ce fichier de côté automatiquement au prochain démarrage.
+    file history: L’historique de « Routage des modèles d’IA » n’a pas pu être vérifié, car un fichier laissé par une autre base de données l’empêche.
+        help: « Routage des modèles d’IA » mettra ce fichier de côté automatiquement au prochain démarrage.
 
 usage_check_failed
     all: Une erreur s’est produite dans « Routage des modèles d’IA », les limites d’utilisation ne peuvent donc pas être lues.

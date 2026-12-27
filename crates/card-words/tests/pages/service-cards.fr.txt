@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 L’extension Cedar est déjà installée et ne change pas.
-Les Fonsos qui l’utilisent déjà gardent leur accès.
+Les Fonsos qui y ont déjà accès le gardent.
 
 Fir
 N’ajoute aucune connexion à un service.

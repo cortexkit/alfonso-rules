@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: None of your models can take a voice call right now.
     without kind: None of your models for images, video and speech can do this right now.
 
+history_access
+    all: AI Model Routing can’t start, because it couldn’t read its history file.
+        help: Check that the file and its folder can be opened.
+
+history_check_due
+    all: AI Model Routing checks its history file the next time it starts.
+
+history_copy_found
+    all: A second history file of AI Model Routing was found.
+        help: That doesn’t mean that a new history is already in use.
+
+history_repair_pending
+    all: AI Model Routing will begin with an empty history the next time it starts.
+        help: You don’t have to repair anything.
+
 keys_withheld
     all: AI Model Routing isn’t allowed to see which keys are saved for services such as OpenRouter, which pass requests on to many AI providers.
         help: Allow it on this computer, in the settings of AI Model Routing.
@@ -318,6 +333,11 @@ runner_update_needed
     all: The program that runs this model is too old for the check of your spending, so nothing was sent.
         help: Check for updates.
 
+settings_check_failed
+    all: One of the settings of AI Model Routing isn’t valid.
+        help: This command says which one.
+        command: ck config status
+
 settings_invalid
     all: The last change to the settings of AI Model Routing has a mistake, so it doesn’t count. Everything works as before, with the previous settings.
         help: Look at what is wrong, and correct it.
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: AI Model Routing hasn’t received its settings yet, so it can’t start.
         help: Try again in a moment. If this lasts, look why the settings haven’t arrived.
         command: ck config status
+
+settings_unreadable
+    all: AI Model Routing couldn’t read its settings file.
+        help: Check that the file can be opened. If AI Model Routing is running already, it goes on with the last settings that worked.
 
 spending_approval_pending
     all: This request is waiting for permission to spend more.
@@ -369,6 +393,12 @@ task_not_allowed
     all: A part of CortexKit asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
         help: Send a diagnostic report, so that the cause can be found.
         command: ck doctor --issue
+
+unrelated_journal
+    all: The database of AI Model Routing couldn’t be checked, because a leftover file of another database is in the way.
+        help: AI Model Routing moves that file aside by itself the next time it starts.
+    file history: The history of AI Model Routing couldn’t be checked, because a leftover file of another database is in the way.
+        help: AI Model Routing moves that file aside by itself the next time it starts.
 
 usage_check_failed
     all: Something in AI Model Routing failed, so it can’t read the usage limits.

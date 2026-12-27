@@ -42,7 +42,7 @@ job_store_not_created
 
 job_store_unreadable
     all: «Compilaciones remotas» no puede iniciarse porque no puede leer el historial de compilaciones.
-        help: Conserva los archivos. Prepara un informe de diagnóstico sin datos delicados y revísalo antes de compartirlo.
+        help: Conserva los archivos. Prepara un informe de diagnóstico y revísalo antes de compartirlo.
         command: ck doctor --issue
 
 low_disk_space

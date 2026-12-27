@@ -102,6 +102,21 @@ engine_unavailable
     kind realtime: 你的模型目前都无法进行语音通话。
     without kind: 你用于图像、视频和语音的模型目前都做不了这件事。
 
+history_access
+    all: “AI 模型路由”无法启动，因为无法读取它的历史记录文件。
+        help: 请检查这个文件及其所在的文件夹能否打开。
+
+history_check_due
+    all: “AI 模型路由”下次启动时会检查它的历史记录文件。
+
+history_copy_found
+    all: 发现了“AI 模型路由”的另一个历史记录文件。
+        help: 这并不表示已经在使用新的历史记录。
+
+history_repair_pending
+    all: “AI 模型路由”下次启动时会从空的历史记录开始。
+        help: 你不需要修复任何内容。
+
 keys_withheld
     all: “AI 模型路由”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
         help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
@@ -318,6 +333,11 @@ runner_update_needed
     all: 运行这个模型的程序版本太旧，无法进行支出检查，因此没有发送任何内容。
         help: 请检查是否有更新。
 
+settings_check_failed
+    all: “AI 模型路由”的一项设置无效。
+        help: 这个命令会显示是哪一项。
+        command: ck config status
+
 settings_invalid
     all: “AI 模型路由”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
         help: 请查看哪里有问题，并更正。
@@ -333,6 +353,10 @@ settings_not_delivered
     previous none: “AI 模型路由”还没有收到自己的设置，因此无法启动。
         help: 请稍后重试。如果一直这样，请查看设置为什么没有送达。
         command: ck config status
+
+settings_unreadable
+    all: “AI 模型路由”无法读取自己的设置文件。
+        help: 请检查这个文件能否打开。如果“AI 模型路由”已在运行，它会继续使用上次有效的设置。
 
 spending_approval_pending
     all: 这个请求正在等待你批准超出限额的支出。
@@ -369,6 +393,12 @@ task_not_allowed
     all: CortexKit 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。
         help: 请发送一份诊断报告，以便找出原因。
         command: ck doctor --issue
+
+unrelated_journal
+    all: 无法检查“AI 模型路由”的数据库，因为另一个数据库遗留的文件妨碍了检查。
+        help: “AI 模型路由”下次启动时会自动把这个文件移到一边。
+    file history: 无法检查“AI 模型路由”的历史记录，因为另一个数据库遗留的文件妨碍了检查。
+        help: “AI 模型路由”下次启动时会自动把这个文件移到一边。
 
 usage_check_failed
     all: “AI 模型路由”出现错误，因此无法读取用量限额。

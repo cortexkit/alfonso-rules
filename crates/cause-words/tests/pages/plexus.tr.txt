@@ -54,6 +54,14 @@ bot_has_several_owners
     owners 2 of 1000002: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 1000000 tane daha), bu yüzden botta hiçbir şey değişmiyor.
         help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
 
+bot_home_unknown
+    all: En az bir GitHub botu bu bilgisayardan yazamıyor, çünkü CortexKit bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: 1:30.
+        help: Bu genellikle kendiliğinden düzelir. Düzelmezse CortexKit hizmetini yeniden başlatın.
+    on studio: En az bir GitHub botu studio bilgisayarından yazamıyor, çünkü CortexKit bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: 1:30.
+        help: Bu genellikle kendiliğinden düzelir. Düzelmezse CortexKit hizmetini yeniden başlatın.
+    on one without a name: En az bir GitHub botu o bilgisayardan yazamıyor, çünkü CortexKit bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: 1:30.
+        help: Bu genellikle kendiliğinden düzelir. Düzelmezse CortexKit hizmetini yeniden başlatın.
+
 bot_identity_taken
     all: GitHub botu model.json kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
         help: İstemediğiniz botu silin.
@@ -166,6 +174,10 @@ check_not_completed
 
 connection_gone
     all: Bu bağlantı artık yok.
+
+damaged_backup
+    all: Bu yedekteki bir dosya bozuk, bu yüzden Hizmet Bağlantıları hiçbir şeyi geri yüklemedi.
+        help: Burada hiçbir şey değişmedi. Başka bir yedek seçin.
 
 denial_not_passed_on
     all: Koyduğunuz bir yasak diğer bilgisayarlarınızda henüz geçerli olmayabilir, çünkü Bağlı Cihazlar bunu iletmedi.
@@ -711,7 +723,7 @@ every_fonso_with (value)
     all: Bike Rides eklentisini kullanabilen tüm Fonsolar
 
 keep_their_access (sentence)
-    all: Bunu zaten kullanan Fonsolar erişimini korur.
+    all: Buna zaten erişimi olan Fonsolar erişimini korur.
 
 missing (label)
     all: Eksik olan

@@ -42,7 +42,7 @@ job_store_not_created
 
 job_store_unreadable
     all: “远程构建”读不出构建历史记录，因此无法启动。
-        help: 请保留这些文件。请生成一份去除敏感信息的诊断报告，分享之前先看一遍。
+        help: 请保留这些文件。请生成一份诊断报告，分享之前先看一遍。
         command: ck doctor --issue
 
 low_disk_space

@@ -1,13 +1,10 @@
 not_checked_elsewhere
     all: Die Datenbank von „Zugangsdaten-Tresor“ liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
         help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     module without a name: Die Datenbank von „newer-than-this“ liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
         help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     without module: Die Datenbank eines Teils von CortexKit liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
         help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
 
 not_checked_in_use
     all: Die Datenbank von „Zugangsdaten-Tresor“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.

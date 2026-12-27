@@ -1,13 +1,10 @@
 not_checked_elsewhere
     all: La base de données de « Coffre d’identifiants » se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
         help: Remettez-la dans le dossier de cette partie. D’ici là, CortexKit ne peut pas la vérifier, et une mise à jour qui doit d’abord en enregistrer une copie s’arrêtera.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     module without a name: La base de données de « newer-than-this » se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
         help: Remettez-la dans le dossier de cette partie. D’ici là, CortexKit ne peut pas la vérifier, et une mise à jour qui doit d’abord en enregistrer une copie s’arrêtera.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     without module: La base de données d’une partie de CortexKit se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
         help: Remettez-la dans le dossier de cette partie. D’ici là, CortexKit ne peut pas la vérifier, et une mise à jour qui doit d’abord en enregistrer une copie s’arrêtera.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
 
 not_checked_in_use
     all: La base de données de « Coffre d’identifiants » était utilisée à ce moment-là, donc elle n’a pas été vérifiée.

@@ -1,13 +1,10 @@
 not_checked_elsewhere
     all: The database of Credential Vault is in a different folder, so it wasn’t checked.
         help: Move it back into the part’s own folder. Until then CortexKit can’t check it, and an update that has to save a copy of it first will stop.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     module without a name: The database of newer-than-this is in a different folder, so it wasn’t checked.
         help: Move it back into the part’s own folder. Until then CortexKit can’t check it, and an update that has to save a copy of it first will stop.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
     without module: The database of a part of CortexKit is in a different folder, so it wasn’t checked.
         help: Move it back into the part’s own folder. Until then CortexKit can’t check it, and an update that has to save a copy of it first will stop.
-        link: https://docs.cortexkit.io/troubleshooting/doctor-findings#move-a-database-back-into-its-parts-folder
 
 not_checked_in_use
     all: The database of Credential Vault was in use, so it wasn’t checked.

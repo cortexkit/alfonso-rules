@@ -65,6 +65,12 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 
 **The Spending Tracker's cards, and the card of a computer that is back in the account, can be read in all six languages.** Their words are in `cause-words` now. An app that calls `card-words::read` gets them without any change of its own.
 
+The list of AI Model Routing has 14 causes more: its start, its list of models, its sign-ins and keys, its settings, and keys that it isn’t
+allowed to see. The last one, `keys_withheld`, has no button, because it can be allowed only in the settings on that computer.
+
+In the list of `ck`, five causes call the main computer `main_computer` now, and their sentences can name the computer that they’re about,
+too. More of its causes have a command: to start CortexKit again, to undo an update, or to run the setup again.
+
 ### Moving to 0.23.0
 
 **An approval card can speak the person’s language.** `card-words::read` takes the served card, the filing module's id and the app's `Reader`. Draw all `Text::Ours` from the pieces it gives, and keep `Text::AsWritten` in the card's own words, set apart. On `None`, show the whole card as it came, marked English for the screen reader. Do not mix the card's filed English with partial translations. The reader does not decide what an option allows; use the option's `id` and `effect` as before. Use the system's language for a `system_reason`.

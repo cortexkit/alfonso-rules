@@ -56,9 +56,11 @@ app_being_placed
 
 app_changed
     all: model.json se modificó después de la instalación.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
     without app: Una aplicación se modificó después de instalarla.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
 
 app_did_not_open
     all: La aplicación pasó la comprobación, pero no se abrió.
@@ -66,7 +68,8 @@ app_did_not_open
 
 app_files_differ
     all: Los archivos de la aplicación no son los que se descargaron y comprobaron, así que la aplicación no se abrió.
-        help: Vuelve a instalar la aplicación antes de abrirla.
+        help: Vuelve a ejecutar la configuración inicial antes de abrir la aplicación. Volverá a poner la correcta.
+        command: ck setup
 
 app_is_open
     all: La aplicación o una parte de ella sigue en marcha, así que la nueva versión aún no está instalada.
@@ -74,15 +77,19 @@ app_is_open
 
 app_link_changed
     all: model.json abre ahora un programa distinto del que se instaló.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
     without app: Una aplicación abre ahora un programa distinto del que se instaló.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
 
 app_missing
     all: model.json estaba en el equipo, pero ahora falta.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
     without app: Falta una aplicación que estaba instalada.
-        help: Vuelve a instalar la aplicación.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
+        command: ck setup
 
 app_not_placed
     all: La nueva versión de la aplicación se descargó, pero no se pudo instalar.
@@ -111,7 +118,7 @@ asked_too_often
         help: Vuelve a intentarlo en un momento.
 
 backup_not_possible
-    all: CortexKit no pudo hacer una copia de seguridad antes de la actualización.
+    all: CortexKit no pudo hacer una copia de seguridad antes de la actualización, así que no se actualizó nada.
         help: Comprueba que el disco no esté lleno antes de decidir si actualizas sin copia de seguridad.
 
 bad_args
@@ -220,13 +227,12 @@ daemon_connection_lost
         command: ck doctor
 
 daemon_cpu_high
-    all: El servicio de CortexKit tiene el procesador más ocupado de lo normal.
-        help: Si sigue así, deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+    all: El servicio de CortexKit tiene el procesador más ocupado de lo normal. No tienes que hacer nada.
 
 daemon_not_answering
     all: El servicio de CortexKit no responde.
-        help: Reinícialo. Si sigue así, pide ayuda en cortexkit.io/support.
+        help: Vuelve a iniciar el servicio. Si sigue así, pide ayuda en cortexkit.io/support.
+        command: ck stack start
         link: https://cortexkit.io/support
 
 daemon_override_not_answering
@@ -265,6 +271,8 @@ doctor_nested_fix_refused
 
 doctor_usage
     all: La revisión se inició con opciones que faltan o que no van juntas.
+        help: Mira qué opciones hay.
+        command: ck doctor --help
 
 download_damaged
     all: El archivo descargado está dañado o no es el correcto.
@@ -383,16 +391,24 @@ hub_not_named
         help: Comprueba que esté encendido y conectado, y vuelve a intentarlo.
 
 hub_peer_away
-    all: No hay conexión con studio, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+    all: Este equipo no tiene conexión con studio, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de este equipo.
         help: Comprueba que tu equipo principal esté encendido y conectado.
-    computer without a name: No hay conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+    on studio: studio no tiene conexión con studio, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de studio.
+        help: Comprueba que tu equipo principal esté encendido y conectado.
+    on one without a name: Ese equipo no tiene conexión con studio, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de ese equipo.
+        help: Comprueba que tu equipo principal esté encendido y conectado.
+    main_computer without a name: Este equipo no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de este equipo.
         help: Comprueba que tu equipo principal esté encendido y conectado.
 
 hub_signed_out
-    all: No se puede conectar con studio, tu equipo principal, porque la sesión de tu cuenta de CortexKit ya no es válida.
-        help: Vuelve a iniciar sesión.
-    computer without a name: No se puede conectar con tu equipo principal, porque la sesión de tu cuenta de CortexKit ya no es válida.
-        help: Vuelve a iniciar sesión.
+    all: La sesión de tu cuenta de CortexKit en este equipo ya no es válida, así que no se puede conectar con studio, tu equipo principal.
+        help: Vuelve a iniciar sesión en este equipo.
+    on studio: La sesión de tu cuenta de CortexKit en studio ya no es válida, así que no se puede conectar con studio, tu equipo principal.
+        help: Vuelve a iniciar sesión en studio.
+    on one without a name: La sesión de tu cuenta de CortexKit en ese equipo ya no es válida, así que no se puede conectar con studio, tu equipo principal.
+        help: Vuelve a iniciar sesión en ese equipo.
+    main_computer without a name: La sesión de tu cuenta de CortexKit en este equipo ya no es válida, así que no se puede conectar con tu equipo principal.
+        help: Vuelve a iniciar sesión en este equipo.
 
 hub_unavailable
     all: studio, tu equipo principal, no respondió.
@@ -420,11 +436,11 @@ hub_verify_needs_password
 
 hub_verify_needs_service
     all: «Verifica que eres tú» no funciona en este equipo, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla. Después, vuelve a intentarlo.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1». Después, vuelve a intentarlo.
     on studio: «Verifica que eres tú» no funciona en studio, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla. Después, vuelve a intentarlo.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1». Después, vuelve a intentarlo.
     on one without a name: «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla. Después, vuelve a intentarlo.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1». Después, vuelve a intentarlo.
 
 hub_verify_needs_setup
     all: Este equipo aún no está configurado para «Verifica que eres tú».
@@ -496,6 +512,7 @@ issue_preview_changed
 issue_sign_in_unavailable
     all: El informe no se pudo publicar, porque no hay ninguna sesión iniciada en GitHub CLI.
         help: Inicia sesión en GitHub CLI y vuelve a intentarlo.
+        command: gh auth login
 
 join_agent_archived_in_fleet
     all: Un Fonso que debía venir también está archivado en otro de tus equipos.
@@ -776,11 +793,14 @@ module_unknown_state
 
 module_unrecognized
     all: CortexKit no reconoce «Bóveda de credenciales» tal como está instalado.
-        help: Vuelve a instalar esa parte desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la parte correcta.
+        command: ck setup
     module without a name: CortexKit no reconoce «newer-than-this» tal como está instalado.
-        help: Vuelve a instalar esa parte desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la parte correcta.
+        command: ck setup
     without module: Hay instalada una parte que este CortexKit no conoce.
-        help: Vuelve a instalar esa parte desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner la parte correcta.
+        command: ck setup
 
 module_unresponsive
     all: «Bóveda de credenciales» no responde.
@@ -799,7 +819,7 @@ module_waits_for_approval
 modules_unavailable
     all: Las partes de CortexKit no se pudieron revisar, porque su servicio no responde.
         help: Reinicia el servicio. Después, deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        command: ck stack restart
 
 move_wait_expired
     all: El cambio de equipo principal está tardando más de lo esperado. No se ha detenido.
@@ -935,7 +955,11 @@ other_installer_running
 pair_with_hub
     all: Este equipo no está vinculado con studio, el equipo principal de tus otros equipos.
         help: Primero vincula los dos y vuelve a intentarlo.
-    computer without a name: Este equipo no está vinculado con tu equipo principal.
+    on studio: studio no está vinculado con studio, el equipo principal de tus otros equipos.
+        help: Primero vincula los dos y vuelve a intentarlo.
+    on one without a name: Ese equipo no está vinculado con studio, el equipo principal de tus otros equipos.
+        help: Primero vincula los dos y vuelve a intentarlo.
+    main_computer without a name: Este equipo no está vinculado con tu equipo principal.
         help: Primero vincula los dos y vuelve a intentarlo.
 
 part_cannot_be_used
@@ -952,12 +976,32 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: Faltan por seleccionar algunas partes que CortexKit necesita.
-        help: Selecciónalas también.
+    all: CortexKit también necesita: a.txt, b.txt y c.txt.
+        help: Selecciona lo que falta.
+    parts 1 of 1: CortexKit también necesita: a.txt.
+        help: Selecciona lo que falta.
+    parts 2 of 2: CortexKit también necesita: a.txt y b.txt.
+        help: Selecciona lo que falta.
+    parts 2 of 3: CortexKit también necesita: a.txt, b.txt y 1 más.
+        help: Selecciona lo que falta.
+    parts 2 of 7: CortexKit también necesita: a.txt, b.txt y 5 más.
+        help: Selecciona lo que falta.
+    parts 2 of 1000002: CortexKit también necesita: a.txt, b.txt y 1000000 más.
+        help: Selecciona lo que falta.
 
 parts_cannot_be_chosen
-    all: Esta configuración inicial no ofrece algunas de las partes seleccionadas.
-        help: Quítalas de la selección.
+    all: Esta configuración inicial no ofrece: a.txt, b.txt y c.txt.
+        help: Quítalo de la selección.
+    parts 1 of 1: Esta configuración inicial no ofrece: a.txt.
+        help: Quítalo de la selección.
+    parts 2 of 2: Esta configuración inicial no ofrece: a.txt y b.txt.
+        help: Quítalo de la selección.
+    parts 2 of 3: Esta configuración inicial no ofrece: a.txt, b.txt y 1 más.
+        help: Quítalo de la selección.
+    parts 2 of 7: Esta configuración inicial no ofrece: a.txt, b.txt y 5 más.
+        help: Quítalo de la selección.
+    parts 2 of 1000002: Esta configuración inicial no ofrece: a.txt, b.txt y 1000000 más.
+        help: Quítalo de la selección.
 
 pending_writes
     all: 2 cambios aún no han llegado a tu equipo principal anterior.
@@ -992,27 +1036,36 @@ plan_changed
 
 program_changed
     all: Claude Code se modificó después de la instalación.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     program without a name: newer-than-this se modificó después de la instalación.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     without program: Un programa de CortexKit se modificó después de instalarlo.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
 
 program_missing
     all: Claude Code estaba instalado, pero ahora falta.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     program without a name: newer-than-this estaba instalado, pero ahora falta.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     without program: Un programa de CortexKit estaba instalado, pero ahora falta.
-        help: Vuelve a instalarlo.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
 
 program_signature_invalid
     all: No se pudo confirmar que Claude Code venga de verdad de su editor.
-        help: Vuelve a instalarlo desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     program without a name: No se pudo confirmar que newer-than-this venga de verdad de su editor.
-        help: Vuelve a instalarlo desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
     without program: No se pudo confirmar que un programa de CortexKit venga de verdad de su editor.
-        help: Vuelve a instalarlo desde una fuente de confianza.
+        help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
+        command: ck setup
 
 programs_emulated
     all: El CortexKit instalado en este equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
@@ -1024,11 +1077,14 @@ programs_emulated
 
 programs_unprotected
     all: En este equipo, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
-        help: Activa la protección de los programas en marcha.
+        help: Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
+        command: ck setup
     on studio: En studio, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
-        help: Activa la protección de los programas en marcha.
+        help: Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
+        command: ck setup
     on one without a name: En ese equipo, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
-        help: Activa la protección de los programas en marcha.
+        help: Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
+        command: ck setup
 
 project_limit_unused
     all: Un límite de los ajustes de garden no se aplica en este equipo.
@@ -1110,14 +1166,20 @@ protection_turned_off
 
 proxy_failed
     all: CortexKit no pudo conectarse a través del proxy de tu red.
+        help: Revisa el ajuste model.json o pregúntale a quien administra tu red.
+    without setting: CortexKit no pudo conectarse a través del proxy de tu red.
         help: Revisa los ajustes del proxy o pregúntale a quien administra tu red.
 
 proxy_not_answering
     all: El proxy de tu red no responde, así que no hay conexión.
+        help: Comprueba su dirección en el ajuste model.json o pregúntale a quien administra tu red.
+    without setting: El proxy de tu red no responde, así que no hay conexión.
         help: Comprueba su dirección en los ajustes del proxy o pregúntale a quien administra tu red.
 
 proxy_refused
     all: El proxy de tu red no deja pasar esta conexión.
+        help: Pídele a quien administra tu red que lo permita. El proxy viene del ajuste model.json.
+    without setting: El proxy de tu red no deja pasar esta conexión.
         help: Pídele a quien administra tu red que lo permita.
 
 proxy_script_unsupported
@@ -1130,14 +1192,21 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: El proxy de tu red pide iniciar sesión, así que no hay conexión.
+        help: Comprueba el nombre y la contraseña en el ajuste model.json.
+    without setting: El proxy de tu red pide iniciar sesión, así que no hay conexión.
         help: Comprueba el nombre y la contraseña en los ajustes del proxy.
 
 proxy_sign_in_unsupported
     all: El proxy de tu red pide una forma de iniciar sesión que CortexKit no admite, así que no hay conexión.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión. El proxy viene del ajuste model.json.
+    without setting: El proxy de tu red pide una forma de iniciar sesión que CortexKit no admite, así que no hay conexión.
         help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
 
 proxy_terminal_only
-    all: Solo este terminal usa un proxy. Las partes de CortexKit se conectan sin él.
+    all: Solo este terminal usa el proxy del ajuste model.json. Las partes de CortexKit se conectan sin él.
+        help: Vuelve a ejecutar la configuración inicial si también deben usarlo.
+        command: ck setup
+    without setting: Solo este terminal usa un proxy. Las partes de CortexKit se conectan sin él.
         help: Vuelve a ejecutar la configuración inicial si también deben usarlo.
         command: ck setup
 
@@ -1164,7 +1233,11 @@ report_of_another_hub
 report_timeout
     all: Este equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
-    computer without a name: Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    on studio: studio ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+        help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+    on one without a name: Ese equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+        help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+    main_computer without a name: Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 
 report_unreadable
@@ -1207,10 +1280,13 @@ service_not_loaded
 service_not_running
     all: El servicio de CortexKit no está en marcha en este equipo.
         help: Inícialo y vuelve a intentarlo.
+        command: ck stack start
     on studio: El servicio de CortexKit no está en marcha en studio.
         help: Inícialo y vuelve a intentarlo.
+        command: ck stack start
     on one without a name: El servicio de CortexKit no está en marcha en ese equipo.
         help: Inícialo y vuelve a intentarlo.
+        command: ck stack start
 
 service_port_in_use
     all: Otro programa usa el puerto que necesita el servicio de CortexKit.
@@ -1224,11 +1300,12 @@ service_state_unknown
     all: La revisión no pudo averiguar si el servicio de CortexKit está en marcha.
 
 service_stop_marker_stale
-    all: El servicio de CortexKit está en marcha, aunque todavía consta como detenido.
+    all: El servicio de CortexKit está en marcha, aunque todavía consta como detenido. No tienes que hacer nada.
 
 service_stopped
     all: El servicio de CortexKit se detuvo a propósito.
         help: Vuelve a iniciarlo cuando lo necesites.
+        command: ck stack start
 
 settings_change_refused
     all: CortexKit no permite que esta cuenta de usuario cambie sus ajustes.
@@ -1281,7 +1358,8 @@ several_computers
 
 signature_not_accepted
     all: No se pudo confirmar que la aplicación venga de verdad de CortexKit, así que no se abrió.
-        help: Vuelve a instalar la aplicación antes de abrirla.
+        help: Vuelve a ejecutar la configuración inicial antes de abrir la aplicación. Volverá a poner la correcta.
+        command: ck setup
 
 stack_container_unproven
     all: Claude Code no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
@@ -1330,9 +1408,13 @@ status_unread
         help: Vuelve a intentarlo en un momento.
 
 still_connecting
-    all: La conexión con studio, tu equipo principal, aún no está lista.
+    all: La conexión de este equipo con studio, tu equipo principal, aún no está lista.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
-    computer without a name: La conexión con tu equipo principal aún no está lista.
+    on studio: La conexión de studio con studio, tu equipo principal, aún no está lista.
+        help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+    on one without a name: La conexión de ese equipo con studio, tu equipo principal, aún no está lista.
+        help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+    main_computer without a name: La conexión de este equipo con tu equipo principal aún no está lista.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 
 system_too_old
@@ -1369,11 +1451,11 @@ unfinished_confirm_needs_password
 
 unfinished_confirm_needs_service
     all: «Verifica que eres tú» no funciona en este equipo, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1».
     on studio: «Verifica que eres tú» no funciona en studio, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1».
     on one without a name: «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
-        help: Alguien con una cuenta de administrador en el equipo puede instalarla.
+        help: Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1».
 
 unfinished_confirm_not_set_up
     all: Este equipo aún no está configurado para «Verifica que eres tú».
@@ -1494,7 +1576,7 @@ update_cleanup_blocked
         help: Libera espacio en otra parte del disco.
 
 update_closed_low_space
-    all: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto.
+    all: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
 
 update_did_not_start
     all: No está claro si la actualización ha empezado.
@@ -1506,42 +1588,76 @@ update_failed
 
 update_interrupted
     all: Una actualización se detuvo en el paso 2 de 2.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     step 0: Una actualización se detuvo en el paso 0 de 2.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     step 1: Una actualización se detuvo en el paso 1 de 2.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     step 5: Una actualización se detuvo en el paso 5 de 2.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     step 1000000: Una actualización se detuvo en el paso 1000000 de 2.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     without step: Una actualización se detuvo antes de terminar.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     total 0: Una actualización se detuvo en el paso 2 de 0.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     total 1: Una actualización se detuvo en el paso 2 de 1.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     total 5: Una actualización se detuvo en el paso 2 de 5.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     total 1000000: Una actualización se detuvo en el paso 2 de 1000000.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     without total: Una actualización se detuvo en el paso 2, antes de terminar.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
 
 update_module_unhealthy
     all: «Bóveda de credenciales» dejó de funcionar después de una actualización.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     module without a name: «newer-than-this» dejó de funcionar después de una actualización.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
     without module: Una parte de CortexKit dejó de funcionar después de una actualización.
-        help: Mira la actualización. Quizá puedas deshacerla.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
 
 update_not_finished
-    all: La actualización no terminó. Algunas partes ya tienen su nueva versión y otras siguen en la antigua.
+    all: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
         help: Vuelve a iniciar la actualización para terminarla.
-    without not_updated: La actualización no terminó. Algunas partes ya tienen su nueva versión.
+    not_updated 1 of 1: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt.
         help: Vuelve a iniciar la actualización para terminarla.
-    without updated: La actualización no terminó. Algunas partes siguen en su versión antigua.
+    not_updated 2 of 2: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt y b.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 3: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 1 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 7: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 5 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 1000002: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 1000000 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    without not_updated: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 1 of 1: La actualización no terminó. Ya actualizado: a.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 2: La actualización no terminó. Ya actualizado: a.txt y b.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 3: La actualización no terminó. Ya actualizado: a.txt, b.txt y 1 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 7: La actualización no terminó. Ya actualizado: a.txt, b.txt y 5 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 1000002: La actualización no terminó. Ya actualizado: a.txt, b.txt y 1000000 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    without updated: La actualización no terminó. Aún sin actualizar: a.txt, b.txt y c.txt.
         help: Vuelve a iniciar la actualización para terminarla.
 
 update_plan_not_possible
@@ -1572,7 +1688,8 @@ update_running
 
 update_undo_interrupted
     all: Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
-        help: Mira la actualización. Quizá puedas seguir deshaciéndola.
+        help: Mira la actualización o sigue deshaciéndola.
+        command: ck upgrade --undo
 
 update_undo_running
     all: Se está deshaciendo una actualización en este momento.
@@ -1583,8 +1700,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: La Bóveda de credenciales se detuvo y no volvió a iniciarse.
-        help: Vuelve a iniciarla. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
-        command: ck doctor
+        help: Reinicia el servicio de CortexKit. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
+        command: ck stack restart
 
 vault_key_missing
     all: Este equipo no encuentra ninguna clave que abra la bóveda.

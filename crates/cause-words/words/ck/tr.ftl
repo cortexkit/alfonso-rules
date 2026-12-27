@@ -35,23 +35,23 @@ app_changed = { $app ->
         [missing] Bir uygulama, yüklendikten sonra değiştirilmiş.
        *[other] { $app } uygulaması, yüklendikten sonra değiştirilmiş.
     }
-    .help = Uygulamayı yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
 app_did_not_open = Uygulama denetimden geçti ama açılmadı.
     .help = Bir kez daha açmayı deneyin.
 app_files_differ = Uygulamanın dosyaları, indirilip denetlenen dosyalarla aynı değil. Bu yüzden uygulama açılmadı.
-    .help = Açmadan önce uygulamayı yeniden yükleyin.
+    .help = Uygulamayı açmadan önce kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
 app_is_open = Uygulama veya onun bir parçası hâlâ çalışıyor, bu yüzden yeni sürüm henüz yüklenmedi.
     .help = Uygulamadan çıkın. Yeni sürüm ondan sonra yüklenebilir.
 app_link_changed = { $app ->
         [missing] Bir uygulama artık, yüklenen programdan başka bir programı açıyor.
        *[other] { $app } uygulaması artık, yüklenen programdan başka bir programı açıyor.
     }
-    .help = Uygulamayı yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
 app_missing = { $app ->
         [missing] Yüklenmiş bir uygulama artık yerinde yok.
        *[other] { $app } uygulaması yüklenmişti ama artık yerinde yok.
     }
-    .help = Uygulamayı yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
 app_not_placed = Uygulamanın yeni sürümü indirildi ama yüklenemedi.
     .help = Güncellemeyi yeniden başlatın.
 app_only = Güvenlik düzeyi, bilgisayarlarınızı bu yolla birleştirmenize izin vermiyor.
@@ -67,7 +67,7 @@ asked_too_often = “Siz olduğunuzu doğrulayın” sorusuna az önce hayır ce
         [missing] Biraz sonra yeniden deneyin.
        *[other] { $wait } sonra yeniden deneyin.
     }
-backup_not_possible = { -cortexkit } güncellemeden önce yedek alamadı.
+backup_not_possible = { -cortexkit } güncellemeden önce yedek alamadı, bu yüzden hiçbir şey güncellenmedi.
     .help = Yedek almadan güncellemeye karar vermeden önce diskin dolu olup olmadığına bakın.
 bad_args = Bu { -cortexkit } sürümü isteği anlamıyor, bu yüzden bilgisayarlarınızı birleştiremiyor.
     .help = { -cortexkit } yazılımını güncelleyin.
@@ -128,8 +128,7 @@ daemon_busy = { -cortexkit } hizmeti çalışıyor ama zamanında yanıt vermedi
     .help = Biraz sonra { -cortexkit } kendini bir kez daha denetlesin.
 daemon_connection_lost = Denetim sırasında { -cortexkit } hizmetiyle bağlantı koptu.
     .help = { -cortexkit } kendini bir kez daha denetlesin.
-daemon_cpu_high = { -cortexkit } hizmeti işlemciyi her zamankinden çok meşgul ediyor.
-    .help = Sorun sürerse { -cortexkit } kendini bir kez daha denetlesin.
+daemon_cpu_high = { -cortexkit } hizmeti işlemciyi her zamankinden çok meşgul ediyor. Bir şey yapmanız gerekmiyor.
 daemon_not_answering = { -cortexkit } hizmeti yanıt vermiyor.
     .help = Hizmeti yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
 daemon_override_not_answering = Bu denetim için seçilen { -cortexkit } hizmeti yanıt vermiyor.
@@ -153,6 +152,7 @@ doctor_context_refused = Denetim, kendisine verilen ek bilgileri kullanamadı.
 doctor_nested_fix_refused = Tanılama asistanı bu onarımı kendisi başlatamaz.
     .help = { -cortexkit } kendini bir kez daha denetlesin, siz de onarımı orada seçin.
 doctor_usage = Denetim, eksik veya birbirine uymayan seçeneklerle başlatıldı.
+    .help = Hangi seçeneklerin olduğuna bakın.
 download_damaged = İndirilen dosya bozuk veya doğru dosya değil.
     .help = Dosyayı yeniden indirin.
 download_failed = İndirme tamamlanmadı.
@@ -225,17 +225,45 @@ hub_not_named = { $computer ->
     }
     .help = Açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 hub_peer_away = { $computer ->
-        [missing] Ana bilgisayarınızla bağlantı yok. Bağlantı kurulana kadar paylaşılan projelerde hiçbir şey değişmez.
-        [unnamed] Ana bilgisayarınızla bağlantı yok. Bağlantı kurulana kadar paylaşılan projelerde hiçbir şey değişmez.
-       *[other] Ana bilgisayarınız olan { $computer } ile bağlantı yok. Bağlantı kurulana kadar paylaşılan projelerde hiçbir şey değişmez.
+        [here] { $main_computer ->
+                [missing] Bu bilgisayarın ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde bu bilgisayarda hiçbir şey değişmez.
+                [unnamed] Bu bilgisayarın ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde bu bilgisayarda hiçbir şey değişmez.
+               *[other] Bu bilgisayarın ana bilgisayarınız olan { $main_computer } ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde bu bilgisayarda hiçbir şey değişmez.
+            }
+        [unnamed] { $main_computer ->
+                [missing] O bilgisayarın ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde o bilgisayarda hiçbir şey değişmez.
+                [unnamed] O bilgisayarın ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde o bilgisayarda hiçbir şey değişmez.
+               *[other] O bilgisayarın ana bilgisayarınız olan { $main_computer } ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde o bilgisayarda hiçbir şey değişmez.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } bilgisayarının ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde { $computer } bilgisayarında hiçbir şey değişmez.
+                [unnamed] { $computer } bilgisayarının ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde { $computer } bilgisayarında hiçbir şey değişmez.
+               *[other] { $computer } bilgisayarının ana bilgisayarınız olan { $main_computer } ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde { $computer } bilgisayarında hiçbir şey değişmez.
+            }
     }
     .help = Ana bilgisayarınızın açık ve bağlı olduğundan emin olun.
 hub_signed_out = { $computer ->
-        [missing] { -cortexkit } hesabınızdaki oturum sona erdiği için ana bilgisayarınıza ulaşılamıyor.
-        [unnamed] { -cortexkit } hesabınızdaki oturum sona erdiği için ana bilgisayarınıza ulaşılamıyor.
-       *[other] { -cortexkit } hesabınızdaki oturum sona erdiği için ana bilgisayarınız olan { $computer } bilgisayarına ulaşılamıyor.
+        [here] { $main_computer ->
+                [missing] Bu bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+                [unnamed] Bu bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+               *[other] Bu bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan { $main_computer } bilgisayarına ulaşamıyor.
+            }
+        [unnamed] { $main_computer ->
+                [missing] O bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+                [unnamed] O bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+               *[other] O bilgisayarın { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan { $main_computer } bilgisayarına ulaşamıyor.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } bilgisayarının { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+                [unnamed] { $computer } bilgisayarının { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+               *[other] { $computer } bilgisayarının { -cortexkit } hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan { $main_computer } bilgisayarına ulaşamıyor.
+            }
     }
-    .help = Yeniden oturum açın.
+    .help = { $computer ->
+        [here] Bu bilgisayarda yeniden oturum açın.
+        [unnamed] O bilgisayarda yeniden oturum açın.
+       *[other] { $computer } bilgisayarında yeniden oturum açın.
+    }
 hub_unavailable = { $computer ->
         [missing] Ana bilgisayarınız yanıt vermedi.
         [unnamed] Ana bilgisayarınız yanıt vermedi.
@@ -261,7 +289,7 @@ hub_verify_needs_service = { $computer ->
         [unnamed] Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
        *[other] Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” { $computer } bilgisayarında çalışmıyor.
     }
-    .help = Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Ardından yeniden deneyin.
+    .help = Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”. Ardından yeniden deneyin.
 hub_verify_needs_setup = { $computer ->
         [here] Bu bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
         [unnamed] O bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
@@ -468,7 +496,7 @@ module_unrecognized = { $module ->
         [missing] Bu { -cortexkit } sürümünün tanımadığı bir bölüm yüklü.
        *[other] { -cortexkit }, yüklü { $module } bölümünü tanımıyor.
     }
-    .help = Güvendiğiniz bir kaynaktan yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru bölümü geri getirir.
 module_unresponsive = { $module ->
         [missing] Bir { -cortexkit } bölümü yanıt vermiyor.
        *[other] { $module } yanıt vermiyor.
@@ -553,19 +581,31 @@ other_installer_running = { $computer ->
     }
     .help = Bitmesini bekleyin, sonra yeniden deneyin.
 pair_with_hub = { $computer ->
-        [missing] Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
-        [unnamed] Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
-       *[other] Bu bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan { $computer } ile eşleştirilmemiş.
+        [here] { $main_computer ->
+                [missing] Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
+                [unnamed] Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
+               *[other] Bu bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan { $main_computer } ile eşleştirilmemiş.
+            }
+        [unnamed] { $main_computer ->
+                [missing] O bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
+                [unnamed] O bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
+               *[other] O bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan { $main_computer } ile eşleştirilmemiş.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer }, ana bilgisayarınızla eşleştirilmemiş.
+                [unnamed] { $computer }, ana bilgisayarınızla eşleştirilmemiş.
+               *[other] { $computer }, diğer bilgisayarlarınızın ana bilgisayarı olan { $main_computer } ile eşleştirilmemiş.
+            }
     }
     .help = Önce ikisini eşleştirin, sonra yeniden deneyin.
 part_cannot_be_used = Güncellenen bir bölüm henüz kullanılamıyor, çünkü ihtiyaç duyduğu başka bir bölüm hazır değil.
     .help = Hangisi olduğunu bulmak için { -cortexkit } kendini denetlesin.
 part_not_running = { $module } güncellemeden sonra hâlâ çalışmıyor.
     .help = Sorunun ne olduğunu bulmak için { -cortexkit } kendini denetlesin.
-parts_are_needed = { -cortexkit } için gereken bazı bölümler seçilmemiş.
-    .help = Onları da seçin.
-parts_cannot_be_chosen = Bu kurulum, seçilen bölümlerin bazılarını sunmuyor.
-    .help = Onları seçimden çıkarın.
+parts_are_needed = { -cortexkit } için şu da gerekiyor: { $parts }.
+    .help = Eksik olanı seçin.
+parts_cannot_be_chosen = Bu kurulum şunu sunmuyor: { $parts }.
+    .help = Bunu seçimden çıkarın.
 pending_writes = { $count ->
         [missing] Bazı değişiklikler önceki ana bilgisayarınıza henüz ulaşmadı.
         [one] Bir değişiklik önceki ana bilgisayarınıza henüz ulaşmadı.
@@ -590,17 +630,17 @@ program_changed = { $program ->
         [missing] Bir { -cortexkit } programı, yüklendikten sonra değiştirilmiş.
        *[other] { $program }, yüklendikten sonra değiştirilmiş.
     }
-    .help = Yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
 program_missing = { $program ->
         [missing] Bir { -cortexkit } programı yüklenmişti ama artık yerinde yok.
        *[other] { $program } yüklenmişti ama artık yerinde yok.
     }
-    .help = Yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
 program_signature_invalid = { $program ->
         [missing] Bir { -cortexkit } programının gerçekten yayıncısından geldiği doğrulanamadı.
        *[other] { $program } programının gerçekten yayıncısından geldiği doğrulanamadı.
     }
-    .help = Güvendiğiniz bir kaynaktan yeniden yükleyin.
+    .help = Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
 programs_emulated = { $computer ->
         [here] Bu bilgisayardaki { -cortexkit } başka tür bir işlemci için yapılmış, bu yüzden bazı bölümler çalışmıyor.
         [unnamed] O bilgisayardaki { -cortexkit } başka tür bir işlemci için yapılmış, bu yüzden bazı bölümler çalışmıyor.
@@ -612,7 +652,7 @@ programs_unprotected = { $computer ->
         [unnamed] O bilgisayardaki başka programlar, çalışan programların içine bakabiliyor. Bu yüzden kasa hiçbir kayıtlı anahtarı vermiyor.
        *[other] { $computer } bilgisayarındaki başka programlar, çalışan programların içine bakabiliyor. Bu yüzden kasa hiçbir kayıtlı anahtarı vermiyor.
     }
-    .help = Çalışan programların korumasını açın.
+    .help = Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
 project_limit_unused = { $project ->
         [missing] { $computer ->
                 [here] Bir projenin ayarlarındaki bir sınır bu bilgisayarda etkili değil.
@@ -690,20 +730,38 @@ protection_turned_off = { $computer ->
     }
     .help = Ayar değişikliklerinin onayınızı beklemesini istiyorsanız açın.
 proxy_failed = { -cortexkit }, ağınızın proxy sunucusu üzerinden bağlanamadı.
-    .help = Proxy ayarlarını kontrol edin veya ağınızı yöneten kişiye sorun.
+    .help = { $setting ->
+        [missing] Proxy ayarlarını kontrol edin veya ağınızı yöneten kişiye sorun.
+       *[other] { $setting } ayarını kontrol edin veya ağınızı yöneten kişiye sorun.
+    }
 proxy_not_answering = Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
-    .help = Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    .help = { $setting ->
+        [missing] Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+       *[other] { $setting } ayarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    }
 proxy_refused = Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
-    .help = Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    .help = { $setting ->
+        [missing] Ağınızı yöneten kişiden buna izin vermesini isteyin.
+       *[other] Ağınızı yöneten kişiden buna izin vermesini isteyin. Proxy sunucusu { $setting } ayarından geliyor.
+    }
 proxy_script_unsupported = Ağınız, proxy sunucusunu bir betikle seçiyor. { -cortexkit } bunu kullanamıyor, proxy olmadan da bağlanamadı.
     .help = Proxy adresini kendiniz girin. Ağınızı yöneten kişi bu adresi bilir.
 proxy_setting_invalid = { -cortexkit }, kayıtlı proxy ayarını kullanamıyor.
     .help = Proxy ayarını düzeltin.
 proxy_sign_in = Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
-    .help = Proxy ayarlarındaki adı ve parolayı kontrol edin.
+    .help = { $setting ->
+        [missing] Proxy ayarlarındaki adı ve parolayı kontrol edin.
+       *[other] { $setting } ayarındaki adı ve parolayı kontrol edin.
+    }
 proxy_sign_in_unsupported = Ağınızın proxy sunucusu, { -cortexkit } için mümkün olmayan bir oturum açma yöntemi istiyor. Bu yüzden bağlantı kurulamıyor.
-    .help = Ağınızı yöneten kişiden, { -cortexkit } bağlantılarını oturum açılmadan geçirmesini isteyin.
-proxy_terminal_only = Proxy sunucusunu yalnızca bu terminal kullanıyor. { -cortexkit } bölümleri onsuz bağlanıyor.
+    .help = { $setting ->
+        [missing] Ağınızı yöneten kişiden, { -cortexkit } bağlantılarını oturum açılmadan geçirmesini isteyin.
+       *[other] Ağınızı yöneten kişiden, { -cortexkit } bağlantılarını oturum açılmadan geçirmesini isteyin. Proxy sunucusu { $setting } ayarından geliyor.
+    }
+proxy_terminal_only = { $setting ->
+        [missing] Proxy sunucusunu yalnızca bu terminal kullanıyor. { -cortexkit } bölümleri onsuz bağlanıyor.
+       *[other] { $setting } ayarındaki proxy sunucusunu yalnızca bu terminal kullanıyor. { -cortexkit } bölümleri onsuz bağlanıyor.
+    }
     .help = Onların da kullanmasını istiyorsanız kurulumu yeniden çalıştırın.
 release_list_too_old = Yeni sürümlerin listesi güncel değil, bu yüzden şu anda hiçbir şey güncellenemiyor.
     .help = Daha sonra yeniden deneyin.
@@ -716,9 +774,21 @@ report_changed = Birlikte gelecekler bu arada değişti.
 report_of_another_hub = Birlikte geleceklerin bu listesi, kullandığınızdan başka bir ana bilgisayar için.
     .help = Yeniden denemeden önce hangi ana bilgisayarı kullandığınıza bakın.
 report_timeout = { $computer ->
-        [missing] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-        [unnamed] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-       *[other] Bu bilgisayarın ana bilgisayarı artık { $computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+        [here] { $main_computer ->
+                [missing] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [unnamed] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+               *[other] Bu bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+            }
+        [unnamed] { $main_computer ->
+                [missing] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [unnamed] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+               *[other] O bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [unnamed] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+               *[other] { $computer } bilgisayarının ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+            }
     }
     .help = Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 report_unreadable = Birlikte geleceklerin listesi okunamadı.
@@ -752,7 +822,7 @@ service_port_in_use = { -cortexkit } hizmeti için gereken bağlantı noktasın�
 service_start_blocked = Bir güncellemenin geri alınması tamamlanmadığı için { -cortexkit } hizmeti başlatılamıyor.
     .help = Önce güncellemeyi geri alma işlemini tamamlayın.
 service_state_unknown = Denetim, { -cortexkit } hizmetinin çalışıp çalışmadığını anlayamadı.
-service_stop_marker_stale = { -cortexkit } hizmeti çalışıyor, ama kayıtta hâlâ durdurulmuş görünüyor.
+service_stop_marker_stale = { -cortexkit } hizmeti çalışıyor, ama kayıtta hâlâ durdurulmuş görünüyor. Bir şey yapmanız gerekmiyor.
 service_stopped = { -cortexkit } hizmeti bilerek durdurulmuş.
     .help = İhtiyacınız olduğunda yeniden başlatın.
 settings_change_refused = { -cortexkit } bu hesabın ayarları değiştirmesine izin vermiyor.
@@ -779,7 +849,7 @@ setup_part_skipped = Kurulum bu bölümü olduğu gibi bıraktı.
 several_computers = Eşleştirilmiş bilgisayarlarınızdan birkaçı bu adı taşıyor.
     .help = Birine başka bir ad verin, sonra yeniden deneyin.
 signature_not_accepted = Uygulamanın gerçekten { -cortexkit } tarafından yayımlandığı doğrulanamadı, bu yüzden açılmadı.
-    .help = Açmadan önce uygulamayı yeniden yükleyin.
+    .help = Uygulamayı açmadan önce kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
 stack_container_unproven = { $program ->
         [missing] Bir program, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.
        *[other] { $program }, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.
@@ -807,9 +877,21 @@ stack_roster_unreadable = { -cortexkit } tarafından başlatılan programların 
 status_unread = { -cortexkit }, birleştirilmeyi bekleyen bir bilgisayar olup olmadığını öğrenemedi.
     .help = Biraz sonra yeniden deneyin.
 still_connecting = { $computer ->
-        [missing] Ana bilgisayarınızla bağlantı henüz hazır değil.
-        [unnamed] Ana bilgisayarınızla bağlantı henüz hazır değil.
-       *[other] Ana bilgisayarınız olan { $computer } ile bağlantı henüz hazır değil.
+        [here] { $main_computer ->
+                [missing] Bu bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
+                [unnamed] Bu bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
+               *[other] Bu bilgisayarın ana bilgisayarınız olan { $main_computer } ile bağlantısı henüz hazır değil.
+            }
+        [unnamed] { $main_computer ->
+                [missing] O bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
+                [unnamed] O bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
+               *[other] O bilgisayarın ana bilgisayarınız olan { $main_computer } ile bağlantısı henüz hazır değil.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } bilgisayarının ana bilgisayarınızla bağlantısı henüz hazır değil.
+                [unnamed] { $computer } bilgisayarının ana bilgisayarınızla bağlantısı henüz hazır değil.
+               *[other] { $computer } bilgisayarının ana bilgisayarınız olan { $main_computer } ile bağlantısı henüz hazır değil.
+            }
     }
     .help = Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 system_too_old = { $system ->
@@ -846,7 +928,7 @@ unfinished_confirm_needs_service = { $computer ->
         [unnamed] Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
        *[other] Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” { $computer } bilgisayarında çalışmıyor.
     }
-    .help = Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir.
+    .help = Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”.
 unfinished_confirm_not_set_up = { $computer ->
         [here] Bu bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
         [unnamed] O bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
@@ -913,7 +995,7 @@ unfinished_vault_protection = Fonsolarınızın komutları kayıtlı anahtarlar�
     .help = Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
 update_cleanup_blocked = Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
     .help = Diskin başka bir yerinde biraz yer açın.
-update_closed_low_space = Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi.
+update_closed_low_space = Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
 update_did_not_start = Güncellemenin başlayıp başlamadığı belli değil.
     .help = Yeniden denemeden önce son güncellemeye bakın.
 update_failed = Güncelleme başarısız oldu, tüm bölümler eski sürümlerinde.
@@ -925,20 +1007,20 @@ update_interrupted = { $step ->
                *[other] Bir güncelleme { $total } adımın { $step }. adımında durdu.
             }
     }
-    .help = Güncellemeye bakın. Belki geri alabilirsiniz.
+    .help = Güncellemeye bakın veya onu geri alın.
 update_module_unhealthy = { $module ->
         [missing] Bir { -cortexkit } bölümü, bir güncellemeden beri çalışmıyor.
        *[other] { $module }, bir güncellemeden beri çalışmıyor.
     }
-    .help = Güncellemeye bakın. Belki geri alabilirsiniz.
+    .help = Güncellemeye bakın veya onu geri alın.
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] Güncelleme tamamlanmadı.
-               *[other] Güncelleme tamamlanmadı. Bazı bölümler hâlâ eski sürümlerinde.
+               *[other] Güncelleme tamamlanmadı. Henüz güncellenmeyen: { $not_updated }.
             }
        *[other] { $not_updated ->
-                [missing] Güncelleme tamamlanmadı. Bazı bölümler yeni sürümlerine geçti.
-               *[other] Güncelleme tamamlanmadı. Bazı bölümler yeni sürümlerine geçti, diğerleri hâlâ eski sürümlerinde.
+                [missing] Güncelleme tamamlanmadı. Güncellenen: { $updated }.
+               *[other] Güncelleme tamamlanmadı. Güncellenen: { $updated }. Henüz güncellenmeyen: { $not_updated }.
             }
     }
     .help = Tamamlamak için güncellemeyi yeniden başlatın.
@@ -954,12 +1036,12 @@ update_run_not_found = Bu güncellemenin ayrıntıları artık yok.
     .help = Onun yerine son güncellemeye bakın.
 update_running = Bir güncelleme hâlâ sürüyor.
 update_undo_interrupted = Bir güncellemenin geri alınması yarıda kaldı.
-    .help = Güncellemeye bakın. Belki geri almayı sürdürebilirsiniz.
+    .help = Güncellemeye bakın veya geri almayı sürdürün.
 update_undo_running = Bir güncelleme şu anda geri alınıyor.
 update_undo_unconfirmed = Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
     .help = { -cortexkit } yazılımını başlatmadan önce güncellemeye yeniden bakın.
 vault_did_not_restart = { -credential-vault } durduruldu ve yeniden başlamadı.
-    .help = Yeniden başlatın. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
+    .help = { -cortexkit } hizmetini yeniden başlatın. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
 vault_key_missing = { $computer ->
         [here] Bu bilgisayar kasayı açan bir anahtar bulamıyor.
         [unnamed] O bilgisayar kasayı açan bir anahtar bulamıyor.

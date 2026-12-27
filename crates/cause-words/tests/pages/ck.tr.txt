@@ -56,9 +56,11 @@ app_being_placed
 
 app_changed
     all: model.json uygulaması, yüklendikten sonra değiştirilmiş.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
     without app: Bir uygulama, yüklendikten sonra değiştirilmiş.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
 
 app_did_not_open
     all: Uygulama denetimden geçti ama açılmadı.
@@ -66,7 +68,8 @@ app_did_not_open
 
 app_files_differ
     all: Uygulamanın dosyaları, indirilip denetlenen dosyalarla aynı değil. Bu yüzden uygulama açılmadı.
-        help: Açmadan önce uygulamayı yeniden yükleyin.
+        help: Uygulamayı açmadan önce kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
 
 app_is_open
     all: Uygulama veya onun bir parçası hâlâ çalışıyor, bu yüzden yeni sürüm henüz yüklenmedi.
@@ -74,15 +77,19 @@ app_is_open
 
 app_link_changed
     all: model.json uygulaması artık, yüklenen programdan başka bir programı açıyor.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
     without app: Bir uygulama artık, yüklenen programdan başka bir programı açıyor.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
 
 app_missing
     all: model.json uygulaması yüklenmişti ama artık yerinde yok.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
     without app: Yüklenmiş bir uygulama artık yerinde yok.
-        help: Uygulamayı yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
 
 app_not_placed
     all: Uygulamanın yeni sürümü indirildi ama yüklenemedi.
@@ -111,7 +118,7 @@ asked_too_often
         help: Biraz sonra yeniden deneyin.
 
 backup_not_possible
-    all: CortexKit güncellemeden önce yedek alamadı.
+    all: CortexKit güncellemeden önce yedek alamadı, bu yüzden hiçbir şey güncellenmedi.
         help: Yedek almadan güncellemeye karar vermeden önce diskin dolu olup olmadığına bakın.
 
 bad_args
@@ -220,13 +227,12 @@ daemon_connection_lost
         command: ck doctor
 
 daemon_cpu_high
-    all: CortexKit hizmeti işlemciyi her zamankinden çok meşgul ediyor.
-        help: Sorun sürerse CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+    all: CortexKit hizmeti işlemciyi her zamankinden çok meşgul ediyor. Bir şey yapmanız gerekmiyor.
 
 daemon_not_answering
     all: CortexKit hizmeti yanıt vermiyor.
         help: Hizmeti yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
+        command: ck stack start
         link: https://cortexkit.io/support
 
 daemon_override_not_answering
@@ -265,6 +271,8 @@ doctor_nested_fix_refused
 
 doctor_usage
     all: Denetim, eksik veya birbirine uymayan seçeneklerle başlatıldı.
+        help: Hangi seçeneklerin olduğuna bakın.
+        command: ck doctor --help
 
 download_damaged
     all: İndirilen dosya bozuk veya doğru dosya değil.
@@ -383,16 +391,24 @@ hub_not_named
         help: Açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 
 hub_peer_away
-    all: Ana bilgisayarınız olan studio ile bağlantı yok. Bağlantı kurulana kadar paylaşılan projelerde hiçbir şey değişmez.
+    all: Bu bilgisayarın ana bilgisayarınız olan studio ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde bu bilgisayarda hiçbir şey değişmez.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun.
-    computer without a name: Ana bilgisayarınızla bağlantı yok. Bağlantı kurulana kadar paylaşılan projelerde hiçbir şey değişmez.
+    on studio: studio bilgisayarının ana bilgisayarınız olan studio ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde studio bilgisayarında hiçbir şey değişmez.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun.
+    on one without a name: O bilgisayarın ana bilgisayarınız olan studio ile bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde o bilgisayarda hiçbir şey değişmez.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun.
+    main_computer without a name: Bu bilgisayarın ana bilgisayarınızla bağlantısı yok. Bağlantı kurulana kadar paylaşılan projelerde bu bilgisayarda hiçbir şey değişmez.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun.
 
 hub_signed_out
-    all: CortexKit hesabınızdaki oturum sona erdiği için ana bilgisayarınız olan studio bilgisayarına ulaşılamıyor.
-        help: Yeniden oturum açın.
-    computer without a name: CortexKit hesabınızdaki oturum sona erdiği için ana bilgisayarınıza ulaşılamıyor.
-        help: Yeniden oturum açın.
+    all: Bu bilgisayarın CortexKit hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan studio bilgisayarına ulaşamıyor.
+        help: Bu bilgisayarda yeniden oturum açın.
+    on studio: studio bilgisayarının CortexKit hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan studio bilgisayarına ulaşamıyor.
+        help: studio bilgisayarında yeniden oturum açın.
+    on one without a name: O bilgisayarın CortexKit hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınız olan studio bilgisayarına ulaşamıyor.
+        help: O bilgisayarda yeniden oturum açın.
+    main_computer without a name: Bu bilgisayarın CortexKit hesabınızdaki oturumu sona erdi, bu yüzden ana bilgisayarınıza ulaşamıyor.
+        help: Bu bilgisayarda yeniden oturum açın.
 
 hub_unavailable
     all: Ana bilgisayarınız studio yanıt vermedi.
@@ -420,11 +436,11 @@ hub_verify_needs_password
 
 hub_verify_needs_service
     all: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Ardından yeniden deneyin.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”. Ardından yeniden deneyin.
     on studio: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” studio bilgisayarında çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Ardından yeniden deneyin.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”. Ardından yeniden deneyin.
     on one without a name: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Ardından yeniden deneyin.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”. Ardından yeniden deneyin.
 
 hub_verify_needs_setup
     all: Bu bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
@@ -496,6 +512,7 @@ issue_preview_changed
 issue_sign_in_unavailable
     all: GitHub CLI programında oturum açılmadığı için rapor yayımlanamadı.
         help: GitHub CLI programında oturum açın, sonra yeniden deneyin.
+        command: gh auth login
 
 join_agent_archived_in_fleet
     all: Birlikte gelecek bir Fonso, başka bir bilgisayarınızda arşivlenmiş.
@@ -776,11 +793,14 @@ module_unknown_state
 
 module_unrecognized
     all: CortexKit, yüklü Kimlik Bilgileri Kasası bölümünü tanımıyor.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru bölümü geri getirir.
+        command: ck setup
     module without a name: CortexKit, yüklü newer-than-this bölümünü tanımıyor.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru bölümü geri getirir.
+        command: ck setup
     without module: Bu CortexKit sürümünün tanımadığı bir bölüm yüklü.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru bölümü geri getirir.
+        command: ck setup
 
 module_unresponsive
     all: Kimlik Bilgileri Kasası yanıt vermiyor.
@@ -799,7 +819,7 @@ module_waits_for_approval
 modules_unavailable
     all: CortexKit hizmeti yanıt vermediği için bölümleri denetlenemedi.
         help: Hizmeti yeniden başlatın. Ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        command: ck stack restart
 
 move_wait_expired
     all: Ana bilgisayarın değiştirilmesi beklenenden uzun sürüyor. İşlem durmadı.
@@ -935,7 +955,11 @@ other_installer_running
 pair_with_hub
     all: Bu bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan studio ile eşleştirilmemiş.
         help: Önce ikisini eşleştirin, sonra yeniden deneyin.
-    computer without a name: Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
+    on studio: studio, diğer bilgisayarlarınızın ana bilgisayarı olan studio ile eşleştirilmemiş.
+        help: Önce ikisini eşleştirin, sonra yeniden deneyin.
+    on one without a name: O bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan studio ile eşleştirilmemiş.
+        help: Önce ikisini eşleştirin, sonra yeniden deneyin.
+    main_computer without a name: Bu bilgisayar, ana bilgisayarınızla eşleştirilmemiş.
         help: Önce ikisini eşleştirin, sonra yeniden deneyin.
 
 part_cannot_be_used
@@ -952,12 +976,32 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: CortexKit için gereken bazı bölümler seçilmemiş.
-        help: Onları da seçin.
+    all: CortexKit için şu da gerekiyor: a.txt, b.txt ve c.txt.
+        help: Eksik olanı seçin.
+    parts 1 of 1: CortexKit için şu da gerekiyor: a.txt.
+        help: Eksik olanı seçin.
+    parts 2 of 2: CortexKit için şu da gerekiyor: a.txt ve b.txt.
+        help: Eksik olanı seçin.
+    parts 2 of 3: CortexKit için şu da gerekiyor: a.txt, b.txt ve 1 tane daha.
+        help: Eksik olanı seçin.
+    parts 2 of 7: CortexKit için şu da gerekiyor: a.txt, b.txt ve 5 tane daha.
+        help: Eksik olanı seçin.
+    parts 2 of 1000002: CortexKit için şu da gerekiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Eksik olanı seçin.
 
 parts_cannot_be_chosen
-    all: Bu kurulum, seçilen bölümlerin bazılarını sunmuyor.
-        help: Onları seçimden çıkarın.
+    all: Bu kurulum şunu sunmuyor: a.txt, b.txt ve c.txt.
+        help: Bunu seçimden çıkarın.
+    parts 1 of 1: Bu kurulum şunu sunmuyor: a.txt.
+        help: Bunu seçimden çıkarın.
+    parts 2 of 2: Bu kurulum şunu sunmuyor: a.txt ve b.txt.
+        help: Bunu seçimden çıkarın.
+    parts 2 of 3: Bu kurulum şunu sunmuyor: a.txt, b.txt ve 1 tane daha.
+        help: Bunu seçimden çıkarın.
+    parts 2 of 7: Bu kurulum şunu sunmuyor: a.txt, b.txt ve 5 tane daha.
+        help: Bunu seçimden çıkarın.
+    parts 2 of 1000002: Bu kurulum şunu sunmuyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Bunu seçimden çıkarın.
 
 pending_writes
     all: 2 değişiklik önceki ana bilgisayarınıza henüz ulaşmadı.
@@ -992,27 +1036,36 @@ plan_changed
 
 program_changed
     all: Claude Code, yüklendikten sonra değiştirilmiş.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     program without a name: newer-than-this, yüklendikten sonra değiştirilmiş.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     without program: Bir CortexKit programı, yüklendikten sonra değiştirilmiş.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
 
 program_missing
     all: Claude Code yüklenmişti ama artık yerinde yok.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     program without a name: newer-than-this yüklenmişti ama artık yerinde yok.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     without program: Bir CortexKit programı yüklenmişti ama artık yerinde yok.
-        help: Yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
 
 program_signature_invalid
     all: Claude Code programının gerçekten yayıncısından geldiği doğrulanamadı.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     program without a name: newer-than-this programının gerçekten yayıncısından geldiği doğrulanamadı.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
     without program: Bir CortexKit programının gerçekten yayıncısından geldiği doğrulanamadı.
-        help: Güvendiğiniz bir kaynaktan yeniden yükleyin.
+        help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
+        command: ck setup
 
 programs_emulated
     all: Bu bilgisayardaki CortexKit başka tür bir işlemci için yapılmış, bu yüzden bazı bölümler çalışmıyor.
@@ -1024,11 +1077,14 @@ programs_emulated
 
 programs_unprotected
     all: Bu bilgisayardaki başka programlar, çalışan programların içine bakabiliyor. Bu yüzden kasa hiçbir kayıtlı anahtarı vermiyor.
-        help: Çalışan programların korumasını açın.
+        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
+        command: ck setup
     on studio: studio bilgisayarındaki başka programlar, çalışan programların içine bakabiliyor. Bu yüzden kasa hiçbir kayıtlı anahtarı vermiyor.
-        help: Çalışan programların korumasını açın.
+        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
+        command: ck setup
     on one without a name: O bilgisayardaki başka programlar, çalışan programların içine bakabiliyor. Bu yüzden kasa hiçbir kayıtlı anahtarı vermiyor.
-        help: Çalışan programların korumasını açın.
+        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
+        command: ck setup
 
 project_limit_unused
     all: garden projesinin ayarlarındaki bir sınır bu bilgisayarda etkili değil.
@@ -1110,14 +1166,20 @@ protection_turned_off
 
 proxy_failed
     all: CortexKit, ağınızın proxy sunucusu üzerinden bağlanamadı.
+        help: model.json ayarını kontrol edin veya ağınızı yöneten kişiye sorun.
+    without setting: CortexKit, ağınızın proxy sunucusu üzerinden bağlanamadı.
         help: Proxy ayarlarını kontrol edin veya ağınızı yöneten kişiye sorun.
 
 proxy_not_answering
     all: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        help: model.json ayarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    without setting: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
         help: Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
 
 proxy_refused
     all: Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin. Proxy sunucusu model.json ayarından geliyor.
+    without setting: Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
         help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
 
 proxy_script_unsupported
@@ -1130,14 +1192,21 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        help: model.json ayarındaki adı ve parolayı kontrol edin.
+    without setting: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
         help: Proxy ayarlarındaki adı ve parolayı kontrol edin.
 
 proxy_sign_in_unsupported
     all: Ağınızın proxy sunucusu, CortexKit için mümkün olmayan bir oturum açma yöntemi istiyor. Bu yüzden bağlantı kurulamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin. Proxy sunucusu model.json ayarından geliyor.
+    without setting: Ağınızın proxy sunucusu, CortexKit için mümkün olmayan bir oturum açma yöntemi istiyor. Bu yüzden bağlantı kurulamıyor.
         help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
 
 proxy_terminal_only
-    all: Proxy sunucusunu yalnızca bu terminal kullanıyor. CortexKit bölümleri onsuz bağlanıyor.
+    all: model.json ayarındaki proxy sunucusunu yalnızca bu terminal kullanıyor. CortexKit bölümleri onsuz bağlanıyor.
+        help: Onların da kullanmasını istiyorsanız kurulumu yeniden çalıştırın.
+        command: ck setup
+    without setting: Proxy sunucusunu yalnızca bu terminal kullanıyor. CortexKit bölümleri onsuz bağlanıyor.
         help: Onların da kullanmasını istiyorsanız kurulumu yeniden çalıştırın.
         command: ck setup
 
@@ -1164,7 +1233,11 @@ report_of_another_hub
 report_timeout
     all: Bu bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
-    computer without a name: Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+    on studio: studio bilgisayarının ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
+    on one without a name: O bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
+    main_computer without a name: Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 
 report_unreadable
@@ -1207,10 +1280,13 @@ service_not_loaded
 service_not_running
     all: CortexKit hizmeti bu bilgisayarda çalışmıyor.
         help: Hizmeti başlatın, sonra yeniden deneyin.
+        command: ck stack start
     on studio: CortexKit hizmeti studio bilgisayarında çalışmıyor.
         help: Hizmeti başlatın, sonra yeniden deneyin.
+        command: ck stack start
     on one without a name: CortexKit hizmeti o bilgisayarda çalışmıyor.
         help: Hizmeti başlatın, sonra yeniden deneyin.
+        command: ck stack start
 
 service_port_in_use
     all: CortexKit hizmeti için gereken bağlantı noktasını başka bir program kullanıyor.
@@ -1224,11 +1300,12 @@ service_state_unknown
     all: Denetim, CortexKit hizmetinin çalışıp çalışmadığını anlayamadı.
 
 service_stop_marker_stale
-    all: CortexKit hizmeti çalışıyor, ama kayıtta hâlâ durdurulmuş görünüyor.
+    all: CortexKit hizmeti çalışıyor, ama kayıtta hâlâ durdurulmuş görünüyor. Bir şey yapmanız gerekmiyor.
 
 service_stopped
     all: CortexKit hizmeti bilerek durdurulmuş.
         help: İhtiyacınız olduğunda yeniden başlatın.
+        command: ck stack start
 
 settings_change_refused
     all: CortexKit bu hesabın ayarları değiştirmesine izin vermiyor.
@@ -1281,7 +1358,8 @@ several_computers
 
 signature_not_accepted
     all: Uygulamanın gerçekten CortexKit tarafından yayımlandığı doğrulanamadı, bu yüzden açılmadı.
-        help: Açmadan önce uygulamayı yeniden yükleyin.
+        help: Uygulamayı açmadan önce kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
+        command: ck setup
 
 stack_container_unproven
     all: Claude Code, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.
@@ -1330,9 +1408,13 @@ status_unread
         help: Biraz sonra yeniden deneyin.
 
 still_connecting
-    all: Ana bilgisayarınız olan studio ile bağlantı henüz hazır değil.
+    all: Bu bilgisayarın ana bilgisayarınız olan studio ile bağlantısı henüz hazır değil.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
-    computer without a name: Ana bilgisayarınızla bağlantı henüz hazır değil.
+    on studio: studio bilgisayarının ana bilgisayarınız olan studio ile bağlantısı henüz hazır değil.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
+    on one without a name: O bilgisayarın ana bilgisayarınız olan studio ile bağlantısı henüz hazır değil.
+        help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
+    main_computer without a name: Bu bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 
 system_too_old
@@ -1369,11 +1451,11 @@ unfinished_confirm_needs_password
 
 unfinished_confirm_needs_service
     all: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”.
     on studio: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” studio bilgisayarında çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”.
     on one without a name: Linux sisteminin parola soran parçası eksik olduğu için “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
-        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir.
+        help: Bilgisayarda yönetici hesabı olan biri bu parçayı yükleyebilir. Paketin adı Ubuntu ve Debian sistemlerinde “polkitd”, Fedora ve Red Hat sistemlerinde “polkit”. Masaüstünün ayrıca parola soran kendi penceresi olmalı, örneğin “polkit-kde-agent-1”.
 
 unfinished_confirm_not_set_up
     all: Bu bilgisayar henüz “Siz olduğunuzu doğrulayın” için ayarlanmamış.
@@ -1494,7 +1576,7 @@ update_cleanup_blocked
         help: Diskin başka bir yerinde biraz yer açın.
 
 update_closed_low_space
-    all: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi.
+    all: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
 
 update_did_not_start
     all: Güncellemenin başlayıp başlamadığı belli değil.
@@ -1506,42 +1588,76 @@ update_failed
 
 update_interrupted
     all: Bir güncelleme 2 adımın 2. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     step 0: Bir güncelleme 2 adımın 0. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     step 1: Bir güncelleme 2 adımın 1. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     step 5: Bir güncelleme 2 adımın 5. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     step 1000000: Bir güncelleme 2 adımın 1000000. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     without step: Bir güncelleme tamamlanmadan durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     total 0: Bir güncelleme 0 adımın 2. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     total 1: Bir güncelleme 1 adımın 2. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     total 5: Bir güncelleme 5 adımın 2. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     total 1000000: Bir güncelleme 1000000 adımın 2. adımında durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     without total: Bir güncelleme 2. adımda, tamamlanmadan durdu.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
 
 update_module_unhealthy
     all: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     module without a name: newer-than-this, bir güncellemeden beri çalışmıyor.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
     without module: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor.
-        help: Güncellemeye bakın. Belki geri alabilirsiniz.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
 
 update_not_finished
-    all: Güncelleme tamamlanmadı. Bazı bölümler yeni sürümlerine geçti, diğerleri hâlâ eski sürümlerinde.
+    all: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
         help: Tamamlamak için güncellemeyi yeniden başlatın.
-    without not_updated: Güncelleme tamamlanmadı. Bazı bölümler yeni sürümlerine geçti.
+    not_updated 1 of 1: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt.
         help: Tamamlamak için güncellemeyi yeniden başlatın.
-    without updated: Güncelleme tamamlanmadı. Bazı bölümler hâlâ eski sürümlerinde.
+    not_updated 2 of 2: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt ve b.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 3: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 1 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 7: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 5 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 1000002: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 1000000 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    without not_updated: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 1 of 1: Güncelleme tamamlanmadı. Güncellenen: a.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 2: Güncelleme tamamlanmadı. Güncellenen: a.txt ve b.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 3: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve 1 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 7: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve 5 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 1000002: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve 1000000 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    without updated: Güncelleme tamamlanmadı. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
         help: Tamamlamak için güncellemeyi yeniden başlatın.
 
 update_plan_not_possible
@@ -1572,7 +1688,8 @@ update_running
 
 update_undo_interrupted
     all: Bir güncellemenin geri alınması yarıda kaldı.
-        help: Güncellemeye bakın. Belki geri almayı sürdürebilirsiniz.
+        help: Güncellemeye bakın veya geri almayı sürdürün.
+        command: ck upgrade --undo
 
 update_undo_running
     all: Bir güncelleme şu anda geri alınıyor.
@@ -1583,8 +1700,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: Kimlik Bilgileri Kasası durduruldu ve yeniden başlamadı.
-        help: Yeniden başlatın. Bu işe yaramazsa CortexKit kendini denetlesin.
-        command: ck doctor
+        help: CortexKit hizmetini yeniden başlatın. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck stack restart
 
 vault_key_missing
     all: Bu bilgisayar kasayı açan bir anahtar bulamıyor.

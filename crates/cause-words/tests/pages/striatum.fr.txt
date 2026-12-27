@@ -1,3 +1,91 @@
+catalog_not_confirmed
+    all: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
+        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur cet ordinateur.
+    on studio: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
+        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur studio.
+    on one without a name: « Catalogue de modèles » vérifie et charge sa liste de modèles. En attendant, aucun modèle n’est disponible.
+        help: Réessayez dans une minute. Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles » sur l’ordinateur.
+
+catalog_reloading
+    all: « Routage des modèles d’IA » charge une nouvelle liste de modèles.
+        help: Réessayez dans un instant.
+
+catalog_unreachable
+    all: « Catalogue de modèles » ne répond pas, donc « Routage des modèles d’IA » ne peut pas vérifier la liste des modèles.
+        help: Réessayez dans un instant. Si cela continue, redémarrez « Catalogue de modèles » sur cet ordinateur.
+    on studio: « Catalogue de modèles » ne répond pas, donc « Routage des modèles d’IA » ne peut pas vérifier la liste des modèles.
+        help: Réessayez dans un instant. Si cela continue, redémarrez « Catalogue de modèles » sur studio.
+    on one without a name: « Catalogue de modèles » ne répond pas, donc « Routage des modèles d’IA » ne peut pas vérifier la liste des modèles.
+        help: Réessayez dans un instant. Si cela continue, redémarrez « Catalogue de modèles » sur l’ordinateur.
+
+catalog_unreadable
+    all: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
+        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur cet ordinateur.
+    on studio: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
+        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur studio.
+    on one without a name: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
+        help: Réessayez dans quelques minutes. Si cela continue, redémarrez « Catalogue de modèles » sur l’ordinateur.
+
+catalog_withdrawn
+    all: La liste des modèles a été retirée par sécurité, donc aucun modèle n’est disponible. Dès qu’une liste corrigée existera, elle sera chargée automatiquement.
+        help: Regardez s’il existe une version plus récente de « Catalogue de modèles ».
+
+keys_withheld
+    all: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
+        help: Autorisez-le sur cet ordinateur, dans les réglages de « Routage des modèles d’IA ».
+    on studio: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
+        help: Autorisez-le sur studio, dans les réglages de « Routage des modèles d’IA ».
+    on one without a name: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
+        help: Autorisez-le sur l’ordinateur, dans les réglages de « Routage des modèles d’IA ».
+    category llm-provider: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des fournisseurs d’IA comme Anthropic.
+        help: Autorisez-le sur cet ordinateur, dans les réglages de « Routage des modèles d’IA ».
+    category media-provider: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour les images, la vidéo et la voix.
+        help: Autorisez-le sur cet ordinateur, dans les réglages de « Routage des modèles d’IA ».
+
+loading_data
+    all: « Routage des modèles d’IA » est encore en train de démarrer et charge ses données.
+        help: Réessayez dans un instant.
+
+loading_settings
+    all: « Routage des modèles d’IA » est encore en train de démarrer et charge ses réglages.
+        help: Réessayez dans un instant.
+
+logins_loading
+    all: « Routage des modèles d’IA » est encore en train de charger les sessions et les clés.
+        help: Réessayez dans un instant.
+
+logins_missing
+    all: « Routage des modèles d’IA » n’a trouvé aucune session ni aucune clé utilisable.
+        help: Connectez-vous chez un fournisseur d’IA ou enregistrez une clé.
+
+logins_stale
+    all: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur cet ordinateur.
+    on studio: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur studio.
+    on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche sur l’ordinateur.
+
+prices_pending
+    all: Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.
+        help: Réessayez dans un instant.
+
+settings_invalid
+    all: La dernière modification des réglages de « Routage des modèles d’IA » contient une erreur, donc elle n’est pas prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
+        help: Regardez ce qui ne va pas, puis corrigez-le.
+        command: ck config status
+    previous none: « Routage des modèles d’IA » ne peut pas démarrer, car ses réglages contiennent une erreur.
+        help: Regardez ce qui ne va pas, puis corrigez-le.
+        command: ck config status
+
+settings_not_delivered
+    all: La dernière modification des réglages de « Routage des modèles d’IA » n’est pas encore arrivée, donc elle n’est pas encore prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
+        help: Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
+        command: ck config status
+    previous none: « Routage des modèles d’IA » n’a pas encore reçu ses réglages, donc il ne peut pas démarrer.
+        help: Réessayez dans un instant. Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
+        command: ck config status
+
 spending_approval_pending
     all: Cette demande attend l’autorisation de dépenser plus.
         help: Regardez l’approbation en attente.

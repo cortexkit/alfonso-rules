@@ -3,6 +3,107 @@
   "owner": "striatum",
   "causes": [
     {
+      "code": "catalog_not_confirmed",
+      "group": "wait",
+      "about": "The Model Catalog has no verified list yet."
+    },
+    {
+      "code": "catalog_reloading",
+      "group": "wait",
+      "about": "Routing is loading an updated list of models."
+    },
+    {
+      "code": "catalog_unreachable",
+      "group": "connection",
+      "about": "The Model Catalog did not answer the check. Routing retries."
+    },
+    {
+      "code": "catalog_unreadable",
+      "group": "defect",
+      "about": "Routing cannot tell whether the model list is valid."
+    },
+    {
+      "code": "catalog_withdrawn",
+      "group": "wait",
+      "about": "The model list was withdrawn. No new choices are made until a trusted list is available."
+    },
+    {
+      "code": "keys_withheld",
+      "group": "permission",
+      "about": "Routing lacks permission to list this category of keys. Review permissions.",
+      "values": [
+        {
+          "name": "category",
+          "type": "choice",
+          "options": [
+            "llm-gateway",
+            "llm-provider",
+            "media-provider"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "loading_data",
+      "group": "wait",
+      "about": "Routing is loading its saved data."
+    },
+    {
+      "code": "loading_settings",
+      "group": "wait",
+      "about": "Routing is waiting for its initial settings."
+    },
+    {
+      "code": "logins_loading",
+      "group": "wait",
+      "about": "The first list of logins has not arrived yet."
+    },
+    {
+      "code": "logins_missing",
+      "group": "sign_in",
+      "about": "No login that routing can use was found. Sign in to a service."
+    },
+    {
+      "code": "logins_stale",
+      "group": "connection",
+      "about": "The last list of sign-ins and keys is too old to use. Routing keeps trying to get a new one."
+    },
+    {
+      "code": "prices_pending",
+      "group": "wait",
+      "about": "New requests must wait for prices from the Model Catalog."
+    },
+    {
+      "code": "settings_invalid",
+      "group": "settings",
+      "about": "The settings failed validation. Correct them using `ck config status` for details.",
+      "values": [
+        {
+          "name": "previous",
+          "type": "choice",
+          "options": [
+            "kept",
+            "none"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "settings_not_delivered",
+      "group": "connection",
+      "about": "The service did not supply the settings. Check `ck config status`.",
+      "values": [
+        {
+          "name": "previous",
+          "type": "choice",
+          "options": [
+            "kept",
+            "none"
+          ]
+        }
+      ]
+    },
+    {
       "code": "spending_approval_pending",
       "group": "wait",
       "about": "A spending limit stopped this request and a decision is pending. Review the existing approval request."

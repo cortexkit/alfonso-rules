@@ -1,3 +1,91 @@
+catalog_not_confirmed
+    all: “模型目录”正在检查并加载模型列表。完成之前没有可用的模型。
+        help: 请一分钟后重试。如果超过 15 分钟仍未完成，请在这台电脑上重新启动“模型目录”。
+    on studio: “模型目录”正在检查并加载模型列表。完成之前没有可用的模型。
+        help: 请一分钟后重试。如果超过 15 分钟仍未完成，请在 studio 上重新启动“模型目录”。
+    on one without a name: “模型目录”正在检查并加载模型列表。完成之前没有可用的模型。
+        help: 请一分钟后重试。如果超过 15 分钟仍未完成，请在那台电脑上重新启动“模型目录”。
+
+catalog_reloading
+    all: “AI 模型路由”正在加载新的模型列表。
+        help: 请稍后重试。
+
+catalog_unreachable
+    all: “模型目录”没有回应，因此“AI 模型路由”无法检查模型列表。
+        help: 请稍后重试。如果一直这样，请在这台电脑上重新启动“模型目录”。
+    on studio: “模型目录”没有回应，因此“AI 模型路由”无法检查模型列表。
+        help: 请稍后重试。如果一直这样，请在 studio 上重新启动“模型目录”。
+    on one without a name: “模型目录”没有回应，因此“AI 模型路由”无法检查模型列表。
+        help: 请稍后重试。如果一直这样，请在那台电脑上重新启动“模型目录”。
+
+catalog_unreadable
+    all: 目前无法检查模型列表是否仍然有效，因此没有使用它。
+        help: 请几分钟后重试。如果一直这样，请在这台电脑上重新启动“模型目录”。
+    on studio: 目前无法检查模型列表是否仍然有效，因此没有使用它。
+        help: 请几分钟后重试。如果一直这样，请在 studio 上重新启动“模型目录”。
+    on one without a name: 目前无法检查模型列表是否仍然有效，因此没有使用它。
+        help: 请几分钟后重试。如果一直这样，请在那台电脑上重新启动“模型目录”。
+
+catalog_withdrawn
+    all: 出于安全原因，模型列表已被撤回，因此没有可用的模型。修正后的列表一发布就会自动加载。
+        help: 请查看“模型目录”有没有新版本。
+
+keys_withheld
+    all: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+        help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
+    on studio: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+        help: 请在 studio 上打开“AI 模型路由”的设置，允许它查看。
+    on one without a name: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+        help: 请在那台电脑上打开“AI 模型路由”的设置，允许它查看。
+    category llm-provider: “AI 模型路由”没有权限查看你为 Anthropic 等 AI 提供商保存了哪些密钥。
+        help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
+    category media-provider: “AI 模型路由”没有权限查看你为图像、视频和语音保存了哪些密钥。
+        help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
+
+loading_data
+    all: “AI 模型路由”还在启动，正在加载自己的数据。
+        help: 请稍后重试。
+
+loading_settings
+    all: “AI 模型路由”还在启动，正在加载自己的设置。
+        help: 请稍后重试。
+
+logins_loading
+    all: “AI 模型路由”还在加载登录和密钥。
+        help: 请稍后重试。
+
+logins_missing
+    all: “AI 模型路由”没有找到可以使用的登录或密钥。
+        help: 请登录一个 AI 提供商，或保存一个密钥。
+
+logins_stale
+    all: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+        help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在这台电脑上运行。
+    on studio: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+        help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在 studio 上运行。
+    on one without a name: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+        help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在那台电脑上运行。
+
+prices_pending
+    all: 模型的价格还没有加载，因此无法开始新的请求。
+        help: 请稍后重试。
+
+settings_invalid
+    all: “AI 模型路由”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
+        help: 请查看哪里有问题，并更正。
+        command: ck config status
+    previous none: “AI 模型路由”的设置有错误，因此无法启动。
+        help: 请查看哪里有问题，并更正。
+        command: ck config status
+
+settings_not_delivered
+    all: “AI 模型路由”的设置最近一次更改还没有送达，因此还没有生效。一切仍按之前的设置照常运行。
+        help: 如果一直这样，请查看设置为什么没有送达。
+        command: ck config status
+    previous none: “AI 模型路由”还没有收到自己的设置，因此无法启动。
+        help: 请稍后重试。如果一直这样，请查看设置为什么没有送达。
+        command: ck config status
+
 spending_approval_pending
     all: 这个请求正在等待允许更多支出。
         help: 请查看待处理的批准请求。

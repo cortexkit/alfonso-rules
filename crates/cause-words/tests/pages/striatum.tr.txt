@@ -1,3 +1,91 @@
+catalog_not_confirmed
+    all: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
+        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse bu bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+    on studio: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
+        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse studio bilgisayarında Model Kataloğu bölümünü yeniden başlatın.
+    on one without a name: Model listesi kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
+        help: Bir dakika sonra yeniden deneyin. 15 dakikadan uzun sürerse o bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+
+catalog_reloading
+    all: Yapay Zekâ Modeli Yönlendirme yeni bir model listesi yüklüyor.
+        help: Biraz sonra yeniden deneyin.
+
+catalog_unreachable
+    all: Model Kataloğu yanıt vermiyor, bu yüzden Yapay Zekâ Modeli Yönlendirme model listesini kontrol edemiyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse bu bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+    on studio: Model Kataloğu yanıt vermiyor, bu yüzden Yapay Zekâ Modeli Yönlendirme model listesini kontrol edemiyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse studio bilgisayarında Model Kataloğu bölümünü yeniden başlatın.
+    on one without a name: Model Kataloğu yanıt vermiyor, bu yüzden Yapay Zekâ Modeli Yönlendirme model listesini kontrol edemiyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse o bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+
+catalog_unreadable
+    all: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
+        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse bu bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+    on studio: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
+        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse studio bilgisayarında Model Kataloğu bölümünü yeniden başlatın.
+    on one without a name: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
+        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse o bilgisayarda Model Kataloğu bölümünü yeniden başlatın.
+
+catalog_withdrawn
+    all: Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
+        help: Model Kataloğu bölümünün daha yeni bir sürümü olup olmadığına bakın.
+
+keys_withheld
+    all: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
+        help: Buna bu bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    on studio: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
+        help: Buna studio bilgisayarında, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    on one without a name: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
+        help: Buna o bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    category llm-provider: Yapay Zekâ Modeli Yönlendirme bölümünün, Anthropic gibi yapay zekâ sağlayıcıları için hangi anahtarların kayıtlı olduğunu görme izni yok.
+        help: Buna bu bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    category media-provider: Yapay Zekâ Modeli Yönlendirme bölümünün resim, video ve konuşma için hangi anahtarların kayıtlı olduğunu görme izni yok.
+        help: Buna bu bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+
+loading_data
+    all: Yapay Zekâ Modeli Yönlendirme hâlâ başlatılıyor ve verilerini yüklüyor.
+        help: Biraz sonra yeniden deneyin.
+
+loading_settings
+    all: Yapay Zekâ Modeli Yönlendirme hâlâ başlatılıyor ve ayarlarını yüklüyor.
+        help: Biraz sonra yeniden deneyin.
+
+logins_loading
+    all: Yapay Zekâ Modeli Yönlendirme oturumları ve anahtarları hâlâ yüklüyor.
+        help: Biraz sonra yeniden deneyin.
+
+logins_missing
+    all: Yapay Zekâ Modeli Yönlendirme kullanabileceği bir oturum veya anahtar bulamadı.
+        help: Bir yapay zekâ sağlayıcısında oturum açın veya bir anahtar kaydedin.
+
+logins_stale
+    all: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün bu bilgisayarda çalıştığından emin olun.
+    on studio: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün studio bilgisayarında çalıştığından emin olun.
+    on one without a name: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından emin olun.
+
+prices_pending
+    all: Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+settings_invalid
+    all: Yapay Zekâ Modeli Yönlendirme ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
+        help: Neyin yanlış olduğuna bakın ve düzeltin.
+        command: ck config status
+    previous none: Yapay Zekâ Modeli Yönlendirme ayarlarında bir hata var, bu yüzden bu bölüm başlatılamıyor.
+        help: Neyin yanlış olduğuna bakın ve düzeltin.
+        command: ck config status
+
+settings_not_delivered
+    all: Yapay Zekâ Modeli Yönlendirme ayarlarında yapılan son değişiklik henüz ulaşmadı, bu yüzden şimdilik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
+        help: Sorun sürerse ayarların neden ulaşmadığına bakın.
+        command: ck config status
+    previous none: Yapay Zekâ Modeli Yönlendirme kendi ayarlarını henüz almadı, bu yüzden başlatılamıyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse ayarların neden ulaşmadığına bakın.
+        command: ck config status
+
 spending_approval_pending
     all: Bu istek, daha fazla harcama yapma izni bekliyor.
         help: Bekleyen onay isteğine bakın.

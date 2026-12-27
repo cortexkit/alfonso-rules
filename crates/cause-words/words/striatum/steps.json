@@ -1,4 +1,7 @@
 {
+  "catalog_withdrawn": "open_updates",
+  "logins_missing": "open_sign_ins",
+  "settings_invalid": "open_settings",
   "spending_approval_pending": "open_approvals",
   "spending_limit": "raise_limit"
 }

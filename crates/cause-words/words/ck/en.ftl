@@ -48,23 +48,27 @@ app_changed = { $app ->
         [missing] An app was changed after it was installed.
        *[other] { $app } was changed after it was installed.
     }
-    .help = Install it again.
+    .help = Run the setup again. It puts the right app back.
+    .command = ck setup
 app_did_not_open = The app passed its check, but it didn’t open.
     .help = Try to open it once more.
 app_files_differ = The app’s files aren’t the ones that were downloaded and checked, so the app wasn’t opened.
-    .help = Install the app again before you open it.
+    .help = Run the setup again before you open the app. It puts the right one back.
+    .command = ck setup
 app_is_open = The app or a part of it is still running, so the new version isn’t installed yet.
     .help = Quit the app. Then the new version can be installed.
 app_link_changed = { $app ->
         [missing] An app opens a different program now than the one that was installed.
        *[other] { $app } opens a different program now than the one that was installed.
     }
-    .help = Install it again.
+    .help = Run the setup again. It puts the right app back.
+    .command = ck setup
 app_missing = { $app ->
         [missing] An app that was installed is missing now.
        *[other] { $app } was installed, but it’s missing now.
     }
-    .help = Install it again.
+    .help = Run the setup again. It puts the right app back.
+    .command = ck setup
 app_not_placed = The new version of the app was downloaded, but it couldn’t be installed.
     .help = Start the update again.
 app_only = The safety level doesn’t allow joining your computers in this way.
@@ -81,7 +85,7 @@ asked_too_often = “Verify it’s you” was answered with no a moment ago, so 
         [missing] Try again in a moment.
        *[other] Try again in { $wait }.
     }
-backup_not_possible = { -cortexkit } couldn’t make a backup before the update.
+backup_not_possible = { -cortexkit } couldn’t make a backup before the update, so nothing was updated.
     .help = Check that the disk isn’t full before you decide to update without a backup.
 bad_args = This version of { -cortexkit } doesn’t understand what was asked for, so it can’t join your computers.
     .help = Update { -cortexkit }.
@@ -149,11 +153,10 @@ daemon_busy = The { -cortexkit } service is running, but it didn’t answer in t
 daemon_connection_lost = The connection to the { -cortexkit } service was lost during the check.
     .help = Let { -cortexkit } check itself again.
     .command = ck doctor
-daemon_cpu_high = The { -cortexkit } service is keeping the processor busier than usual.
-    .help = If this continues, let { -cortexkit } check itself again.
-    .command = ck doctor
+daemon_cpu_high = The { -cortexkit } service is keeping the processor busier than usual. You don’t have to do anything.
 daemon_not_answering = The { -cortexkit } service isn’t answering.
-    .help = Restart it. If this continues, ask for help at cortexkit.io/support.
+    .help = Start the service again. If this continues, ask for help at cortexkit.io/support.
+    .command = ck stack start
     .link = https://cortexkit.io/support
 # Somebody has told the check to use another service than the usual one.
 daemon_override_not_answering = The { -cortexkit } service that was chosen for this check isn’t answering.
@@ -180,6 +183,8 @@ doctor_nested_fix_refused = The doctor’s assistant can’t start this fix itse
     .help = Let { -cortexkit } check itself again, and choose the fix there.
     .command = ck doctor
 doctor_usage = The check was started with options that are missing or don’t go together.
+    .help = Look at which options there are.
+    .command = ck doctor --help
 download_damaged = The downloaded file is damaged or isn’t the right one.
     .help = Download it again.
 download_failed = The download didn’t finish.
@@ -260,19 +265,48 @@ hub_not_named = { $computer ->
        *[other] { $computer } hasn’t said yet which main computer it uses.
     }
     .help = Check that it’s on and connected, then try again.
+# $computer is the computer that this is about, and $main_computer the one that keeps the shared things together. Both can have a name.
 hub_peer_away = { $computer ->
-        [missing] There’s no connection to your main computer. Until it’s back, nothing changes in shared projects.
-        [unnamed] There’s no connection to your main computer. Until it’s back, nothing changes in shared projects.
-       *[other] There’s no connection to { $computer }, your main computer. Until it’s back, nothing changes in shared projects.
+        [here] { $main_computer ->
+                [missing] This computer has no connection to your main computer. Until the connection is back, nothing changes in shared projects on this computer.
+                [unnamed] This computer has no connection to your main computer. Until the connection is back, nothing changes in shared projects on this computer.
+               *[other] This computer has no connection to { $main_computer }, your main computer. Until the connection is back, nothing changes in shared projects on this computer.
+            }
+        [unnamed] { $main_computer ->
+                [missing] That computer has no connection to your main computer. Until the connection is back, nothing changes in shared projects on that computer.
+                [unnamed] That computer has no connection to your main computer. Until the connection is back, nothing changes in shared projects on that computer.
+               *[other] That computer has no connection to { $main_computer }, your main computer. Until the connection is back, nothing changes in shared projects on that computer.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } has no connection to your main computer. Until the connection is back, nothing changes in shared projects on { $computer }.
+                [unnamed] { $computer } has no connection to your main computer. Until the connection is back, nothing changes in shared projects on { $computer }.
+               *[other] { $computer } has no connection to { $main_computer }, your main computer. Until the connection is back, nothing changes in shared projects on { $computer }.
+            }
     }
     .help = Check that your main computer is on and connected.
 # A computer that is signed out reaches only computers on its own network.
 hub_signed_out = { $computer ->
-        [missing] Your main computer can’t be reached, because the sign-in to your { -cortexkit } account has ended.
-        [unnamed] Your main computer can’t be reached, because the sign-in to your { -cortexkit } account has ended.
-       *[other] { $computer }, your main computer, can’t be reached, because the sign-in to your { -cortexkit } account has ended.
+        [here] { $main_computer ->
+                [missing] The sign-in of this computer to your { -cortexkit } account has ended, so it can’t reach your main computer.
+                [unnamed] The sign-in of this computer to your { -cortexkit } account has ended, so it can’t reach your main computer.
+               *[other] The sign-in of this computer to your { -cortexkit } account has ended, so it can’t reach { $main_computer }, your main computer.
+            }
+        [unnamed] { $main_computer ->
+                [missing] The sign-in of that computer to your { -cortexkit } account has ended, so it can’t reach your main computer.
+                [unnamed] The sign-in of that computer to your { -cortexkit } account has ended, so it can’t reach your main computer.
+               *[other] The sign-in of that computer to your { -cortexkit } account has ended, so it can’t reach { $main_computer }, your main computer.
+            }
+       *[other] { $main_computer ->
+                [missing] The sign-in of { $computer } to your { -cortexkit } account has ended, so it can’t reach your main computer.
+                [unnamed] The sign-in of { $computer } to your { -cortexkit } account has ended, so it can’t reach your main computer.
+               *[other] The sign-in of { $computer } to your { -cortexkit } account has ended, so it can’t reach { $main_computer }, your main computer.
+            }
     }
-    .help = Sign in again.
+    .help = { $computer ->
+        [here] Sign in again on this computer.
+        [unnamed] Sign in again on that computer.
+       *[other] Sign in again on { $computer }.
+    }
 hub_unavailable = { $computer ->
         [missing] Your main computer didn’t answer.
         [unnamed] Your main computer didn’t answer.
@@ -298,7 +332,7 @@ hub_verify_needs_service = { $computer ->
         [unnamed] “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
        *[other] “Verify it’s you” doesn’t work on { $computer }, because the part of Linux that asks for passwords is missing.
     }
-    .help = Somebody with an administrator account on the computer can install it. Then try again.
+    .help = Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”. Then try again.
 hub_verify_needs_setup = { $computer ->
         [here] This computer isn’t set up yet for “Verify it’s you”.
         [unnamed] That computer isn’t set up yet for “Verify it’s you”.
@@ -346,6 +380,7 @@ issue_preview_changed = The report has changed since the preview, or it would go
 # “GitHub CLI” is the name of a program.
 issue_sign_in_unavailable = The report couldn’t be published, because GitHub CLI isn’t signed in.
     .help = Sign in to GitHub CLI, then try again.
+    .command = gh auth login
 join_agent_archived_in_fleet = A Fonso that should come along is archived on another of your computers.
     .help = Bring it back from the archive there, then try again.
 # Its role is what it's responsible for, and its relationships are which Fonso it reports to.
@@ -523,7 +558,8 @@ module_unrecognized = { $module ->
         [missing] A part is installed that this { -cortexkit } doesn’t know.
        *[other] The installed { $module } isn’t one that { -cortexkit } knows.
     }
-    .help = Install it again, from a source that you trust.
+    .help = Run the setup again. It puts the right part back.
+    .command = ck setup
 module_unresponsive = { $module ->
         [missing] A part of { -cortexkit } isn’t answering.
        *[other] { $module } isn’t answering.
@@ -533,7 +569,7 @@ module_waits_for_approval = The new version of { $module } can’t start until y
     .help = Look at the changes that wait for your approval.
 modules_unavailable = The parts of { -cortexkit } couldn’t be checked, because its service isn’t answering.
     .help = Restart the service. Then let { -cortexkit } check itself again.
-    .command = ck doctor
+    .command = ck stack restart
 move_wait_expired = Changing the main computer is taking longer than expected. It hasn’t stopped.
     .help = Look a little later which main computer you’re using.
 move_waits_for_join = The change of the main computer can’t be finished, because the new one doesn’t know yet that your computers belong together.
@@ -615,9 +651,21 @@ other_installer_running = { $computer ->
     }
     .help = Wait until it’s done, then try again.
 pair_with_hub = { $computer ->
-        [missing] This computer isn’t paired with your main computer.
-        [unnamed] This computer isn’t paired with your main computer.
-       *[other] This computer isn’t paired with { $computer }, the main computer of your other computers.
+        [here] { $main_computer ->
+                [missing] This computer isn’t paired with your main computer.
+                [unnamed] This computer isn’t paired with your main computer.
+               *[other] This computer isn’t paired with { $main_computer }, the main computer of your other computers.
+            }
+        [unnamed] { $main_computer ->
+                [missing] That computer isn’t paired with your main computer.
+                [unnamed] That computer isn’t paired with your main computer.
+               *[other] That computer isn’t paired with { $main_computer }, the main computer of your other computers.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } isn’t paired with your main computer.
+                [unnamed] { $computer } isn’t paired with your main computer.
+               *[other] { $computer } isn’t paired with { $main_computer }, the main computer of your other computers.
+            }
     }
     .help = Pair the two first, then try again.
 part_cannot_be_used = An updated part can’t be used yet, because another part that it needs isn’t available.
@@ -626,10 +674,11 @@ part_cannot_be_used = An updated part can’t be used yet, because another part 
 part_not_running = { $module } still doesn’t work after the update.
     .help = Let { -cortexkit } check itself to find out what’s wrong.
     .command = ck doctor
-parts_are_needed = Some parts that { -cortexkit } needs aren’t selected.
-    .help = Select them, too.
-parts_cannot_be_chosen = This setup doesn’t offer some of the selected parts.
-    .help = Leave them out.
+# $parts are names for people, one or several. So no sentence with them has a form for one or for many.
+parts_are_needed = { -cortexkit } also needs { $parts }.
+    .help = Select what’s missing.
+parts_cannot_be_chosen = This setup doesn’t offer { $parts }.
+    .help = Leave that out.
 pending_writes = { $count ->
         [missing] Some changes haven’t reached your earlier main computer yet.
         [one] One change hasn’t reached your earlier main computer yet.
@@ -654,17 +703,20 @@ program_changed = { $program ->
         [missing] A program of { -cortexkit } was changed after it was installed.
        *[other] { $program } was changed after it was installed.
     }
-    .help = Install it again.
+    .help = Run the setup again. It puts the right program back.
+    .command = ck setup
 program_missing = { $program ->
         [missing] A program of { -cortexkit } was installed, but it’s missing now.
        *[other] { $program } was installed, but it’s missing now.
     }
-    .help = Install it again.
+    .help = Run the setup again. It puts the right program back.
+    .command = ck setup
 program_signature_invalid = { $program ->
         [missing] It couldn’t be confirmed that a program of { -cortexkit } comes from its publisher.
        *[other] It couldn’t be confirmed that { $program } comes from its publisher.
     }
-    .help = Install it again, from a source that you trust.
+    .help = Run the setup again. It puts the right program back.
+    .command = ck setup
 # Windows computers with an Arm processor on which the programs for x64 were installed.
 programs_emulated = { $computer ->
         [here] { -cortexkit } on this computer was made for another kind of processor, so some parts don’t work.
@@ -677,7 +729,8 @@ programs_unprotected = { $computer ->
         [unnamed] Other programs on that computer can look into running programs, so the vault doesn’t give out any saved keys.
        *[other] Other programs on { $computer } can look into running programs, so the vault doesn’t give out any saved keys.
     }
-    .help = Turn on the protection for running programs.
+    .help = Run the setup again. It turns on the protection that’s missing for this.
+    .command = ck setup
 project_limit_unused = { $project ->
         [missing] { $computer ->
                 [here] A limit from a project’s settings has no effect on this computer.
@@ -758,21 +811,40 @@ protection_turned_off = { $computer ->
        *[other] Settings protection was turned off on { $computer }.
     }
     .help = Turn it on if changes to the settings should wait for your approval.
+# $setting is the name of the setting with the proxy, here and in each proxy_…: one of the system, such as HTTPS_PROXY, or one of { -cortexkit }.
 proxy_failed = { -cortexkit } couldn’t connect through your network’s proxy.
-    .help = Check the proxy settings, or ask whoever runs your network.
+    .help = { $setting ->
+        [missing] Check the proxy settings, or ask whoever runs your network.
+       *[other] Check the setting { $setting }, or ask whoever runs your network.
+    }
 proxy_not_answering = Your network’s proxy doesn’t answer, so there’s no connection.
-    .help = Check its address in the proxy settings, or ask whoever runs your network.
+    .help = { $setting ->
+        [missing] Check its address in the proxy settings, or ask whoever runs your network.
+       *[other] Check the proxy’s address in the setting { $setting }, or ask whoever runs your network.
+    }
 proxy_refused = Your network’s proxy doesn’t let this connection through.
-    .help = Ask whoever runs your network to allow it.
+    .help = { $setting ->
+        [missing] Ask whoever runs your network to allow it.
+       *[other] Ask whoever runs your network to allow it. The proxy comes from the setting { $setting }.
+    }
 proxy_script_unsupported = Your network uses a script to choose its proxy. { -cortexkit } can’t use that, and it couldn’t connect without a proxy.
     .help = Enter the address of the proxy yourself. Whoever runs your network knows it.
 proxy_setting_invalid = { -cortexkit } can’t use the proxy setting that’s saved.
     .help = Correct the proxy setting.
 proxy_sign_in = Your network’s proxy wants a sign-in, so there’s no connection.
-    .help = Check the name and the password in the proxy settings.
+    .help = { $setting ->
+        [missing] Check the name and the password in the proxy settings.
+       *[other] Check the name and the password in the setting { $setting }.
+    }
 proxy_sign_in_unsupported = Your network’s proxy wants a kind of sign-in that { -cortexkit } can’t do, so there’s no connection.
-    .help = Ask whoever runs your network to let { -cortexkit } through without one.
-proxy_terminal_only = Only this terminal uses a proxy. The parts of { -cortexkit } connect without it.
+    .help = { $setting ->
+        [missing] Ask whoever runs your network to let { -cortexkit } through without one.
+       *[other] Ask whoever runs your network to let { -cortexkit } through without one. The proxy comes from the setting { $setting }.
+    }
+proxy_terminal_only = { $setting ->
+        [missing] Only this terminal uses a proxy. The parts of { -cortexkit } connect without it.
+       *[other] Only this terminal uses the proxy from the setting { $setting }. The parts of { -cortexkit } connect without it.
+    }
     .help = Run the setup again if they should use it, too.
     .command = ck setup
 release_list_too_old = The list of new versions is out of date, so nothing can be updated at the moment.
@@ -786,9 +858,21 @@ report_changed = What comes along has changed in the meantime.
 report_of_another_hub = This list of what comes along is for another main computer than the one that you’re using.
     .help = Check which main computer you’re using before you try again.
 report_timeout = { $computer ->
-        [missing] This computer uses your new main computer now, but none of your other computers has let it in yet.
-        [unnamed] This computer uses your new main computer now, but none of your other computers has let it in yet.
-       *[other] This computer uses { $computer } as its main computer now, but none of your other computers has let it in yet.
+        [here] { $main_computer ->
+                [missing] This computer uses your new main computer now, but none of your other computers has let it in yet.
+                [unnamed] This computer uses your new main computer now, but none of your other computers has let it in yet.
+               *[other] This computer uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+            }
+        [unnamed] { $main_computer ->
+                [missing] That computer uses your new main computer now, but none of your other computers has let it in yet.
+                [unnamed] That computer uses your new main computer now, but none of your other computers has let it in yet.
+               *[other] That computer uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } uses your new main computer now, but none of your other computers has let it in yet.
+                [unnamed] { $computer } uses your new main computer now, but none of your other computers has let it in yet.
+               *[other] { $computer } uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+            }
     }
     .help = Check that your main computer is on and connected, then try again.
 report_unreadable = The list of what comes along couldn’t be read.
@@ -821,14 +905,16 @@ service_not_running = { $computer ->
        *[other] The { -cortexkit } service isn’t running on { $computer }.
     }
     .help = Start it, then try again.
+    .command = ck stack start
 service_port_in_use = Another program uses the port that the { -cortexkit } service needs.
     .help = Free the port, or choose another one in the settings.
 service_start_blocked = The { -cortexkit } service can’t start, because undoing an update isn’t finished.
     .help = Finish undoing the update first.
 service_state_unknown = The check couldn’t find out whether the { -cortexkit } service is running.
-service_stop_marker_stale = The { -cortexkit } service is running, although it’s still noted down as stopped.
+service_stop_marker_stale = The { -cortexkit } service is running, although it’s still noted down as stopped. You don’t have to do anything.
 service_stopped = The { -cortexkit } service was stopped on purpose.
     .help = Start it again when you need it.
+    .command = ck stack start
 settings_change_refused = { -cortexkit } doesn’t allow this account to change its settings.
     .help = Use the account with which { -cortexkit } runs.
 settings_protection_off = Settings protection is off.
@@ -855,7 +941,8 @@ setup_part_skipped = Setup left this part as it was.
 several_computers = Several of your paired computers have this name.
     .help = Give one of them another name, then try again.
 signature_not_accepted = It couldn’t be confirmed that the app comes from { -cortexkit }, so it wasn’t opened.
-    .help = Install the app again before you open it.
+    .help = Run the setup again before you open the app. It puts the right one back.
+    .command = ck setup
 stack_container_unproven = { $program ->
         [missing] A program wasn’t stopped, because it isn’t certain that it belongs to this installation.
        *[other] { $program } wasn’t stopped, because it isn’t certain that it belongs to this installation.
@@ -886,9 +973,21 @@ stack_roster_unreadable = The record of the programs that { -cortexkit } has sta
 status_unread = { -cortexkit } couldn’t find out whether a computer is waiting to be joined.
     .help = Try again in a moment.
 still_connecting = { $computer ->
-        [missing] The connection to your main computer isn’t ready yet.
-        [unnamed] The connection to your main computer isn’t ready yet.
-       *[other] The connection to { $computer }, your main computer, isn’t ready yet.
+        [here] { $main_computer ->
+                [missing] The connection from this computer to your main computer isn’t ready yet.
+                [unnamed] The connection from this computer to your main computer isn’t ready yet.
+               *[other] The connection from this computer to { $main_computer }, your main computer, isn’t ready yet.
+            }
+        [unnamed] { $main_computer ->
+                [missing] The connection from that computer to your main computer isn’t ready yet.
+                [unnamed] The connection from that computer to your main computer isn’t ready yet.
+               *[other] The connection from that computer to { $main_computer }, your main computer, isn’t ready yet.
+            }
+       *[other] { $main_computer ->
+                [missing] The connection from { $computer } to your main computer isn’t ready yet.
+                [unnamed] The connection from { $computer } to your main computer isn’t ready yet.
+               *[other] The connection from { $computer } to { $main_computer }, your main computer, isn’t ready yet.
+            }
     }
     .help = Check that your main computer is on and connected, then try again.
 system_too_old = { $system ->
@@ -927,7 +1026,7 @@ unfinished_confirm_needs_service = { $computer ->
         [unnamed] “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
        *[other] “Verify it’s you” doesn’t work on { $computer }, because the part of Linux that asks for passwords is missing.
     }
-    .help = Somebody with an administrator account on the computer can install it.
+    .help = Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”.
 unfinished_confirm_not_set_up = { $computer ->
         [here] This computer isn’t set up yet for “Verify it’s you”.
         [unnamed] That computer isn’t set up yet for “Verify it’s you”.
@@ -1006,7 +1105,7 @@ unfinished_vault_protection = Your Fonsos’ commands can’t use your saved key
     .command = ck setup
 update_cleanup_blocked = The disk is almost full, but the saved data of an update can’t be deleted yet.
     .help = Free up some space elsewhere on the disk.
-update_closed_low_space = The disk was almost full, so the saved data of an update was deleted earlier than planned.
+update_closed_low_space = The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
 update_did_not_start = It isn’t clear whether the update has started.
     .help = Look at the latest update before you try again.
 update_failed = The update failed, and every part has its old version.
@@ -1018,20 +1117,22 @@ update_interrupted = { $step ->
                *[other] An update stopped at step { $step } of { $total }.
             }
     }
-    .help = Look at the update. Maybe you can undo it.
+    .help = Look at the update, or undo it.
+    .command = ck upgrade --undo
 update_module_unhealthy = { $module ->
         [missing] A part of { -cortexkit } doesn’t work any more since an update.
        *[other] { $module } doesn’t work any more since an update.
     }
-    .help = Look at the update. Maybe you can undo it.
+    .help = Look at the update, or undo it.
+    .command = ck upgrade --undo
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] The update didn’t finish.
-               *[other] The update didn’t finish. Some parts still have their old version.
+               *[other] The update didn’t finish. Not updated yet: { $not_updated }.
             }
        *[other] { $not_updated ->
-                [missing] The update didn’t finish. Some parts have their new version already.
-               *[other] The update didn’t finish. Some parts have their new version already, and others still have their old one.
+                [missing] The update didn’t finish. Already updated: { $updated }.
+               *[other] The update didn’t finish. Already updated: { $updated }. Not updated yet: { $not_updated }.
             }
     }
     .help = Start the update again to finish it.
@@ -1050,13 +1151,14 @@ update_run_not_found = The details of this update aren’t there any more.
     .help = Look at the latest update instead.
 update_running = An update is still running.
 update_undo_interrupted = Undoing an update stopped before it was finished.
-    .help = Look at the update. Maybe you can go on undoing it.
+    .help = Look at the update, or go on undoing it.
+    .command = ck upgrade --undo
 update_undo_running = An update is being undone right now.
 update_undo_unconfirmed = It isn’t clear whether an update is still being undone.
     .help = Look at the update again before you start { -cortexkit }.
 vault_did_not_restart = The { -credential-vault } was stopped and didn’t start again.
-    .help = Start it again. If that doesn’t help, let { -cortexkit } check itself.
-    .command = ck doctor
+    .help = Restart the { -cortexkit } service. If that doesn’t help, let { -cortexkit } check itself.
+    .command = ck stack restart
 vault_key_missing = { $computer ->
         [here] This computer can’t find a key that opens the vault.
         [unnamed] That computer can’t find a key that opens the vault.

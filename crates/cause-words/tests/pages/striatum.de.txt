@@ -1,3 +1,91 @@
+catalog_not_confirmed
+    all: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
+        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf diesem Computer neu.
+    on studio: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
+        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf studio neu.
+    on one without a name: „Modellkatalog“ prüft und lädt gerade die Liste der Modelle. So lange gibt es keine Modelle.
+        help: Versuch es in einer Minute noch einmal. Dauert das länger als 15 Minuten, starte „Modellkatalog“ auf dem Computer neu.
+
+catalog_reloading
+    all: „KI-Modell-Routing“ lädt gerade eine neue Liste der Modelle.
+        help: Versuch es gleich noch einmal.
+
+catalog_unreachable
+    all: „Modellkatalog“ antwortet nicht, deshalb kann „KI-Modell-Routing“ die Liste der Modelle nicht prüfen.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf diesem Computer neu.
+    on studio: „Modellkatalog“ antwortet nicht, deshalb kann „KI-Modell-Routing“ die Liste der Modelle nicht prüfen.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf studio neu.
+    on one without a name: „Modellkatalog“ antwortet nicht, deshalb kann „KI-Modell-Routing“ die Liste der Modelle nicht prüfen.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf dem Computer neu.
+
+catalog_unreadable
+    all: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
+        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf diesem Computer neu.
+    on studio: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
+        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf studio neu.
+    on one without a name: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
+        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, starte „Modellkatalog“ auf dem Computer neu.
+
+catalog_withdrawn
+    all: Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
+        help: Sieh nach, ob es eine neuere Version von „Modellkatalog“ gibt.
+
+keys_withheld
+    all: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+        help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
+    on studio: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+        help: Erlaube es auf studio in den Einstellungen von „KI-Modell-Routing“.
+    on one without a name: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+        help: Erlaube es auf dem Computer in den Einstellungen von „KI-Modell-Routing“.
+    category llm-provider: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für KI-Anbieter wie Anthropic gespeichert sind.
+        help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
+    category media-provider: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Bilder, Videos und Sprache gespeichert sind.
+        help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
+
+loading_data
+    all: „KI-Modell-Routing“ startet noch und lädt die eigenen Daten.
+        help: Versuch es gleich noch einmal.
+
+loading_settings
+    all: „KI-Modell-Routing“ startet noch und lädt die eigenen Einstellungen.
+        help: Versuch es gleich noch einmal.
+
+logins_loading
+    all: „KI-Modell-Routing“ lädt noch die Anmeldungen und Schlüssel.
+        help: Versuch es gleich noch einmal.
+
+logins_missing
+    all: „KI-Modell-Routing“ hat keine brauchbare Anmeldung und keinen brauchbaren Schlüssel gefunden.
+        help: Melde dich bei einem KI-Anbieter an oder speichere einen Schlüssel.
+
+logins_stale
+    all: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf diesem Computer läuft.
+    on studio: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf studio läuft.
+    on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft.
+
+prices_pending
+    all: Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
+        help: Versuch es gleich noch einmal.
+
+settings_invalid
+    all: Die letzte Änderung an den Einstellungen von „KI-Modell-Routing“ enthält einen Fehler und gilt deshalb nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
+        help: Sieh nach, was nicht stimmt, und korrigiere es.
+        command: ck config status
+    previous none: „KI-Modell-Routing“ kann nicht starten, weil die Einstellungen einen Fehler enthalten.
+        help: Sieh nach, was nicht stimmt, und korrigiere es.
+        command: ck config status
+
+settings_not_delivered
+    all: Die letzte Änderung an den Einstellungen von „KI-Modell-Routing“ ist noch nicht angekommen und gilt deshalb noch nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
+        help: Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
+        command: ck config status
+    previous none: „KI-Modell-Routing“ hat die eigenen Einstellungen noch nicht bekommen und kann deshalb nicht starten.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
+        command: ck config status
+
 spending_approval_pending
     all: Diese Anfrage wartet auf die Erlaubnis, mehr auszugeben.
         help: Sieh dir die offene Genehmigungsanfrage an.

@@ -56,9 +56,11 @@ app_being_placed
 
 app_changed
     all: model.json was changed after it was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
     without app: An app was changed after it was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
 
 app_did_not_open
     all: The app passed its check, but it didn’t open.
@@ -66,7 +68,8 @@ app_did_not_open
 
 app_files_differ
     all: The app’s files aren’t the ones that were downloaded and checked, so the app wasn’t opened.
-        help: Install the app again before you open it.
+        help: Run the setup again before you open the app. It puts the right one back.
+        command: ck setup
 
 app_is_open
     all: The app or a part of it is still running, so the new version isn’t installed yet.
@@ -74,15 +77,19 @@ app_is_open
 
 app_link_changed
     all: model.json opens a different program now than the one that was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
     without app: An app opens a different program now than the one that was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
 
 app_missing
     all: model.json was installed, but it’s missing now.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
     without app: An app that was installed is missing now.
-        help: Install it again.
+        help: Run the setup again. It puts the right app back.
+        command: ck setup
 
 app_not_placed
     all: The new version of the app was downloaded, but it couldn’t be installed.
@@ -111,7 +118,7 @@ asked_too_often
         help: Try again in a moment.
 
 backup_not_possible
-    all: CortexKit couldn’t make a backup before the update.
+    all: CortexKit couldn’t make a backup before the update, so nothing was updated.
         help: Check that the disk isn’t full before you decide to update without a backup.
 
 bad_args
@@ -220,13 +227,12 @@ daemon_connection_lost
         command: ck doctor
 
 daemon_cpu_high
-    all: The CortexKit service is keeping the processor busier than usual.
-        help: If this continues, let CortexKit check itself again.
-        command: ck doctor
+    all: The CortexKit service is keeping the processor busier than usual. You don’t have to do anything.
 
 daemon_not_answering
     all: The CortexKit service isn’t answering.
-        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        help: Start the service again. If this continues, ask for help at cortexkit.io/support.
+        command: ck stack start
         link: https://cortexkit.io/support
 
 daemon_override_not_answering
@@ -265,6 +271,8 @@ doctor_nested_fix_refused
 
 doctor_usage
     all: The check was started with options that are missing or don’t go together.
+        help: Look at which options there are.
+        command: ck doctor --help
 
 download_damaged
     all: The downloaded file is damaged or isn’t the right one.
@@ -383,16 +391,24 @@ hub_not_named
         help: Check that it’s on and connected, then try again.
 
 hub_peer_away
-    all: There’s no connection to studio, your main computer. Until it’s back, nothing changes in shared projects.
+    all: This computer has no connection to studio, your main computer. Until the connection is back, nothing changes in shared projects on this computer.
         help: Check that your main computer is on and connected.
-    computer without a name: There’s no connection to your main computer. Until it’s back, nothing changes in shared projects.
+    on studio: studio has no connection to studio, your main computer. Until the connection is back, nothing changes in shared projects on studio.
+        help: Check that your main computer is on and connected.
+    on one without a name: That computer has no connection to studio, your main computer. Until the connection is back, nothing changes in shared projects on that computer.
+        help: Check that your main computer is on and connected.
+    main_computer without a name: This computer has no connection to your main computer. Until the connection is back, nothing changes in shared projects on this computer.
         help: Check that your main computer is on and connected.
 
 hub_signed_out
-    all: studio, your main computer, can’t be reached, because the sign-in to your CortexKit account has ended.
-        help: Sign in again.
-    computer without a name: Your main computer can’t be reached, because the sign-in to your CortexKit account has ended.
-        help: Sign in again.
+    all: The sign-in of this computer to your CortexKit account has ended, so it can’t reach studio, your main computer.
+        help: Sign in again on this computer.
+    on studio: The sign-in of studio to your CortexKit account has ended, so it can’t reach studio, your main computer.
+        help: Sign in again on studio.
+    on one without a name: The sign-in of that computer to your CortexKit account has ended, so it can’t reach studio, your main computer.
+        help: Sign in again on that computer.
+    main_computer without a name: The sign-in of this computer to your CortexKit account has ended, so it can’t reach your main computer.
+        help: Sign in again on this computer.
 
 hub_unavailable
     all: studio, your main computer, didn’t answer.
@@ -420,11 +436,11 @@ hub_verify_needs_password
 
 hub_verify_needs_service
     all: “Verify it’s you” doesn’t work on this computer, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it. Then try again.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”. Then try again.
     on studio: “Verify it’s you” doesn’t work on studio, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it. Then try again.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”. Then try again.
     on one without a name: “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it. Then try again.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”. Then try again.
 
 hub_verify_needs_setup
     all: This computer isn’t set up yet for “Verify it’s you”.
@@ -496,6 +512,7 @@ issue_preview_changed
 issue_sign_in_unavailable
     all: The report couldn’t be published, because GitHub CLI isn’t signed in.
         help: Sign in to GitHub CLI, then try again.
+        command: gh auth login
 
 join_agent_archived_in_fleet
     all: A Fonso that should come along is archived on another of your computers.
@@ -776,11 +793,14 @@ module_unknown_state
 
 module_unrecognized
     all: The installed Credential Vault isn’t one that CortexKit knows.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right part back.
+        command: ck setup
     module without a name: The installed newer-than-this isn’t one that CortexKit knows.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right part back.
+        command: ck setup
     without module: A part is installed that this CortexKit doesn’t know.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right part back.
+        command: ck setup
 
 module_unresponsive
     all: Credential Vault isn’t answering.
@@ -799,7 +819,7 @@ module_waits_for_approval
 modules_unavailable
     all: The parts of CortexKit couldn’t be checked, because its service isn’t answering.
         help: Restart the service. Then let CortexKit check itself again.
-        command: ck doctor
+        command: ck stack restart
 
 move_wait_expired
     all: Changing the main computer is taking longer than expected. It hasn’t stopped.
@@ -935,7 +955,11 @@ other_installer_running
 pair_with_hub
     all: This computer isn’t paired with studio, the main computer of your other computers.
         help: Pair the two first, then try again.
-    computer without a name: This computer isn’t paired with your main computer.
+    on studio: studio isn’t paired with studio, the main computer of your other computers.
+        help: Pair the two first, then try again.
+    on one without a name: That computer isn’t paired with studio, the main computer of your other computers.
+        help: Pair the two first, then try again.
+    main_computer without a name: This computer isn’t paired with your main computer.
         help: Pair the two first, then try again.
 
 part_cannot_be_used
@@ -952,12 +976,32 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: Some parts that CortexKit needs aren’t selected.
-        help: Select them, too.
+    all: CortexKit also needs a.txt, b.txt and c.txt.
+        help: Select what’s missing.
+    parts 1 of 1: CortexKit also needs a.txt.
+        help: Select what’s missing.
+    parts 2 of 2: CortexKit also needs a.txt and b.txt.
+        help: Select what’s missing.
+    parts 2 of 3: CortexKit also needs a.txt, b.txt and 1 more.
+        help: Select what’s missing.
+    parts 2 of 7: CortexKit also needs a.txt, b.txt and 5 more.
+        help: Select what’s missing.
+    parts 2 of 1000002: CortexKit also needs a.txt, b.txt and 1000000 more.
+        help: Select what’s missing.
 
 parts_cannot_be_chosen
-    all: This setup doesn’t offer some of the selected parts.
-        help: Leave them out.
+    all: This setup doesn’t offer a.txt, b.txt and c.txt.
+        help: Leave that out.
+    parts 1 of 1: This setup doesn’t offer a.txt.
+        help: Leave that out.
+    parts 2 of 2: This setup doesn’t offer a.txt and b.txt.
+        help: Leave that out.
+    parts 2 of 3: This setup doesn’t offer a.txt, b.txt and 1 more.
+        help: Leave that out.
+    parts 2 of 7: This setup doesn’t offer a.txt, b.txt and 5 more.
+        help: Leave that out.
+    parts 2 of 1000002: This setup doesn’t offer a.txt, b.txt and 1000000 more.
+        help: Leave that out.
 
 pending_writes
     all: 2 changes haven’t reached your earlier main computer yet.
@@ -992,27 +1036,36 @@ plan_changed
 
 program_changed
     all: Claude Code was changed after it was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     program without a name: newer-than-this was changed after it was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     without program: A program of CortexKit was changed after it was installed.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
 
 program_missing
     all: Claude Code was installed, but it’s missing now.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     program without a name: newer-than-this was installed, but it’s missing now.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     without program: A program of CortexKit was installed, but it’s missing now.
-        help: Install it again.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
 
 program_signature_invalid
     all: It couldn’t be confirmed that Claude Code comes from its publisher.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     program without a name: It couldn’t be confirmed that newer-than-this comes from its publisher.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
     without program: It couldn’t be confirmed that a program of CortexKit comes from its publisher.
-        help: Install it again, from a source that you trust.
+        help: Run the setup again. It puts the right program back.
+        command: ck setup
 
 programs_emulated
     all: CortexKit on this computer was made for another kind of processor, so some parts don’t work.
@@ -1024,11 +1077,14 @@ programs_emulated
 
 programs_unprotected
     all: Other programs on this computer can look into running programs, so the vault doesn’t give out any saved keys.
-        help: Turn on the protection for running programs.
+        help: Run the setup again. It turns on the protection that’s missing for this.
+        command: ck setup
     on studio: Other programs on studio can look into running programs, so the vault doesn’t give out any saved keys.
-        help: Turn on the protection for running programs.
+        help: Run the setup again. It turns on the protection that’s missing for this.
+        command: ck setup
     on one without a name: Other programs on that computer can look into running programs, so the vault doesn’t give out any saved keys.
-        help: Turn on the protection for running programs.
+        help: Run the setup again. It turns on the protection that’s missing for this.
+        command: ck setup
 
 project_limit_unused
     all: A limit from the settings of garden has no effect on this computer.
@@ -1110,14 +1166,20 @@ protection_turned_off
 
 proxy_failed
     all: CortexKit couldn’t connect through your network’s proxy.
+        help: Check the setting model.json, or ask whoever runs your network.
+    without setting: CortexKit couldn’t connect through your network’s proxy.
         help: Check the proxy settings, or ask whoever runs your network.
 
 proxy_not_answering
     all: Your network’s proxy doesn’t answer, so there’s no connection.
+        help: Check the proxy’s address in the setting model.json, or ask whoever runs your network.
+    without setting: Your network’s proxy doesn’t answer, so there’s no connection.
         help: Check its address in the proxy settings, or ask whoever runs your network.
 
 proxy_refused
     all: Your network’s proxy doesn’t let this connection through.
+        help: Ask whoever runs your network to allow it. The proxy comes from the setting model.json.
+    without setting: Your network’s proxy doesn’t let this connection through.
         help: Ask whoever runs your network to allow it.
 
 proxy_script_unsupported
@@ -1130,14 +1192,21 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: Your network’s proxy wants a sign-in, so there’s no connection.
+        help: Check the name and the password in the setting model.json.
+    without setting: Your network’s proxy wants a sign-in, so there’s no connection.
         help: Check the name and the password in the proxy settings.
 
 proxy_sign_in_unsupported
     all: Your network’s proxy wants a kind of sign-in that CortexKit can’t do, so there’s no connection.
+        help: Ask whoever runs your network to let CortexKit through without one. The proxy comes from the setting model.json.
+    without setting: Your network’s proxy wants a kind of sign-in that CortexKit can’t do, so there’s no connection.
         help: Ask whoever runs your network to let CortexKit through without one.
 
 proxy_terminal_only
-    all: Only this terminal uses a proxy. The parts of CortexKit connect without it.
+    all: Only this terminal uses the proxy from the setting model.json. The parts of CortexKit connect without it.
+        help: Run the setup again if they should use it, too.
+        command: ck setup
+    without setting: Only this terminal uses a proxy. The parts of CortexKit connect without it.
         help: Run the setup again if they should use it, too.
         command: ck setup
 
@@ -1164,7 +1233,11 @@ report_of_another_hub
 report_timeout
     all: This computer uses studio as its main computer now, but none of your other computers has let it in yet.
         help: Check that your main computer is on and connected, then try again.
-    computer without a name: This computer uses your new main computer now, but none of your other computers has let it in yet.
+    on studio: studio uses studio as its main computer now, but none of your other computers has let it in yet.
+        help: Check that your main computer is on and connected, then try again.
+    on one without a name: That computer uses studio as its main computer now, but none of your other computers has let it in yet.
+        help: Check that your main computer is on and connected, then try again.
+    main_computer without a name: This computer uses your new main computer now, but none of your other computers has let it in yet.
         help: Check that your main computer is on and connected, then try again.
 
 report_unreadable
@@ -1207,10 +1280,13 @@ service_not_loaded
 service_not_running
     all: The CortexKit service isn’t running on this computer.
         help: Start it, then try again.
+        command: ck stack start
     on studio: The CortexKit service isn’t running on studio.
         help: Start it, then try again.
+        command: ck stack start
     on one without a name: The CortexKit service isn’t running on that computer.
         help: Start it, then try again.
+        command: ck stack start
 
 service_port_in_use
     all: Another program uses the port that the CortexKit service needs.
@@ -1224,11 +1300,12 @@ service_state_unknown
     all: The check couldn’t find out whether the CortexKit service is running.
 
 service_stop_marker_stale
-    all: The CortexKit service is running, although it’s still noted down as stopped.
+    all: The CortexKit service is running, although it’s still noted down as stopped. You don’t have to do anything.
 
 service_stopped
     all: The CortexKit service was stopped on purpose.
         help: Start it again when you need it.
+        command: ck stack start
 
 settings_change_refused
     all: CortexKit doesn’t allow this account to change its settings.
@@ -1281,7 +1358,8 @@ several_computers
 
 signature_not_accepted
     all: It couldn’t be confirmed that the app comes from CortexKit, so it wasn’t opened.
-        help: Install the app again before you open it.
+        help: Run the setup again before you open the app. It puts the right one back.
+        command: ck setup
 
 stack_container_unproven
     all: Claude Code wasn’t stopped, because it isn’t certain that it belongs to this installation.
@@ -1330,9 +1408,13 @@ status_unread
         help: Try again in a moment.
 
 still_connecting
-    all: The connection to studio, your main computer, isn’t ready yet.
+    all: The connection from this computer to studio, your main computer, isn’t ready yet.
         help: Check that your main computer is on and connected, then try again.
-    computer without a name: The connection to your main computer isn’t ready yet.
+    on studio: The connection from studio to studio, your main computer, isn’t ready yet.
+        help: Check that your main computer is on and connected, then try again.
+    on one without a name: The connection from that computer to studio, your main computer, isn’t ready yet.
+        help: Check that your main computer is on and connected, then try again.
+    main_computer without a name: The connection from this computer to your main computer isn’t ready yet.
         help: Check that your main computer is on and connected, then try again.
 
 system_too_old
@@ -1369,11 +1451,11 @@ unfinished_confirm_needs_password
 
 unfinished_confirm_needs_service
     all: “Verify it’s you” doesn’t work on this computer, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”.
     on studio: “Verify it’s you” doesn’t work on studio, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”.
     on one without a name: “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
-        help: Somebody with an administrator account on the computer can install it.
+        help: Somebody with an administrator account on the computer can install it. The package is called “polkitd” on Ubuntu and Debian, and “polkit” on Fedora and Red Hat. The desktop needs its own window for passwords, too, such as “polkit-kde-agent-1”.
 
 unfinished_confirm_not_set_up
     all: This computer isn’t set up yet for “Verify it’s you”.
@@ -1494,7 +1576,7 @@ update_cleanup_blocked
         help: Free up some space elsewhere on the disk.
 
 update_closed_low_space
-    all: The disk was almost full, so the saved data of an update was deleted earlier than planned.
+    all: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
 
 update_did_not_start
     all: It isn’t clear whether the update has started.
@@ -1506,42 +1588,76 @@ update_failed
 
 update_interrupted
     all: An update stopped at step 2 of 2.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     step 0: An update stopped at step 0 of 2.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     step 1: An update stopped at step 1 of 2.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     step 5: An update stopped at step 5 of 2.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     step 1000000: An update stopped at step 1000000 of 2.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     without step: An update stopped before it was finished.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     total 0: An update stopped at step 2 of 0.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     total 1: An update stopped at step 2 of 1.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     total 5: An update stopped at step 2 of 5.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     total 1000000: An update stopped at step 2 of 1000000.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     without total: An update stopped at step 2, before it was finished.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
 
 update_module_unhealthy
     all: Credential Vault doesn’t work any more since an update.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     module without a name: newer-than-this doesn’t work any more since an update.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
     without module: A part of CortexKit doesn’t work any more since an update.
-        help: Look at the update. Maybe you can undo it.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
 
 update_not_finished
-    all: The update didn’t finish. Some parts have their new version already, and others still have their old one.
+    all: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and c.txt.
         help: Start the update again to finish it.
-    without not_updated: The update didn’t finish. Some parts have their new version already.
+    not_updated 1 of 1: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt.
         help: Start the update again to finish it.
-    without updated: The update didn’t finish. Some parts still have their old version.
+    not_updated 2 of 2: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt and b.txt.
+        help: Start the update again to finish it.
+    not_updated 2 of 3: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 1 more.
+        help: Start the update again to finish it.
+    not_updated 2 of 7: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 5 more.
+        help: Start the update again to finish it.
+    not_updated 2 of 1000002: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 1000000 more.
+        help: Start the update again to finish it.
+    without not_updated: The update didn’t finish. Already updated: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 1 of 1: The update didn’t finish. Already updated: a.txt. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 2: The update didn’t finish. Already updated: a.txt and b.txt. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 3: The update didn’t finish. Already updated: a.txt, b.txt and 1 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 7: The update didn’t finish. Already updated: a.txt, b.txt and 5 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 1000002: The update didn’t finish. Already updated: a.txt, b.txt and 1000000 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    without updated: The update didn’t finish. Not updated yet: a.txt, b.txt and c.txt.
         help: Start the update again to finish it.
 
 update_plan_not_possible
@@ -1572,7 +1688,8 @@ update_running
 
 update_undo_interrupted
     all: Undoing an update stopped before it was finished.
-        help: Look at the update. Maybe you can go on undoing it.
+        help: Look at the update, or go on undoing it.
+        command: ck upgrade --undo
 
 update_undo_running
     all: An update is being undone right now.
@@ -1583,8 +1700,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: The Credential Vault was stopped and didn’t start again.
-        help: Start it again. If that doesn’t help, let CortexKit check itself.
-        command: ck doctor
+        help: Restart the CortexKit service. If that doesn’t help, let CortexKit check itself.
+        command: ck stack restart
 
 vault_key_missing
     all: This computer can’t find a key that opens the vault.

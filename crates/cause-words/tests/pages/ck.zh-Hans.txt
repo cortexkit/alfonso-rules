@@ -56,9 +56,11 @@ app_being_placed
 
 app_changed
     all: 应用“model.json”在安装后被更改了。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
     without app: 有一个应用在安装后被更改了。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
 
 app_did_not_open
     all: 应用通过了检查，但没有打开。
@@ -66,7 +68,8 @@ app_did_not_open
 
 app_files_differ
     all: 应用的文件与下载并检查过的文件不同，因此没有打开应用。
-        help: 打开之前，请先重新安装应用。
+        help: 打开应用之前，请先再次运行初始设置，它会装回正确的应用。
+        command: ck setup
 
 app_is_open
     all: 应用或它的一部分还在运行，因此新版本还没有安装。
@@ -74,15 +77,19 @@ app_is_open
 
 app_link_changed
     all: 应用“model.json”现在打开的程序与当初安装的不同。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
     without app: 有一个应用现在打开的程序与当初安装的不同。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
 
 app_missing
     all: 应用“model.json”安装过，但现在找不到了。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
     without app: 有一个已安装的应用现在找不到了。
-        help: 请重新安装这个应用。
+        help: 请再次运行初始设置，它会装回正确的应用。
+        command: ck setup
 
 app_not_placed
     all: 应用的新版本已下载，但未能安装。
@@ -111,7 +118,7 @@ asked_too_often
         help: 请稍后重试。
 
 backup_not_possible
-    all: CortexKit 未能在更新前创建备份。
+    all: CortexKit 未能在更新前创建备份，因此没有更新任何内容。
         help: 在决定不备份就更新之前，请先检查磁盘是否已满。
 
 bad_args
@@ -220,13 +227,12 @@ daemon_connection_lost
         command: ck doctor
 
 daemon_cpu_high
-    all: CortexKit 服务让处理器比平时更忙。
-        help: 如果一直这样，请让 CortexKit 再次自行检查。
-        command: ck doctor
+    all: CortexKit 服务让处理器比平时更忙。你什么都不用做。
 
 daemon_not_answering
     all: CortexKit 服务没有回应。
-        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
+        help: 请再次启动这项服务。如果一直这样，请到 cortexkit.io/support 寻求帮助。
+        command: ck stack start
         link: https://cortexkit.io/support
 
 daemon_override_not_answering
@@ -265,6 +271,8 @@ doctor_nested_fix_refused
 
 doctor_usage
     all: 启动检查时缺少选项，或选项之间不匹配。
+        help: 请查看有哪些选项。
+        command: ck doctor --help
 
 download_damaged
     all: 下载的文件已损坏，或不是正确的文件。
@@ -383,16 +391,24 @@ hub_not_named
         help: 请检查它是否已开机并连接，然后重试。
 
 hub_peer_away
-    all: 连接不上你的主电脑 studio。在恢复连接之前，共享的项目不会有任何变化。
+    all: 这台电脑连接不上你的主电脑 studio。在恢复连接之前，这台电脑上的共享项目不会有任何变化。
         help: 请检查你的主电脑是否已开机并连接。
-    computer without a name: 连接不上你的主电脑。在恢复连接之前，共享的项目不会有任何变化。
+    on studio: studio 连接不上你的主电脑 studio。在恢复连接之前，studio 上的共享项目不会有任何变化。
+        help: 请检查你的主电脑是否已开机并连接。
+    on one without a name: 那台电脑连接不上你的主电脑 studio。在恢复连接之前，那台电脑上的共享项目不会有任何变化。
+        help: 请检查你的主电脑是否已开机并连接。
+    main_computer without a name: 这台电脑连接不上你的主电脑。在恢复连接之前，这台电脑上的共享项目不会有任何变化。
         help: 请检查你的主电脑是否已开机并连接。
 
 hub_signed_out
-    all: 你的 CortexKit 账户登录已失效，因此连接不上你的主电脑 studio。
-        help: 请重新登录。
-    computer without a name: 你的 CortexKit 账户登录已失效，因此连接不上你的主电脑。
-        help: 请重新登录。
+    all: 这台电脑上的 CortexKit 账户登录已失效，因此它连接不上你的主电脑 studio。
+        help: 请在这台电脑上重新登录。
+    on studio: studio 上的 CortexKit 账户登录已失效，因此它连接不上你的主电脑 studio。
+        help: 请在 studio 上重新登录。
+    on one without a name: 那台电脑上的 CortexKit 账户登录已失效，因此它连接不上你的主电脑 studio。
+        help: 请在那台电脑上重新登录。
+    main_computer without a name: 这台电脑上的 CortexKit 账户登录已失效，因此它连接不上你的主电脑。
+        help: 请在这台电脑上重新登录。
 
 hub_unavailable
     all: 你的主电脑 studio 没有回应。
@@ -420,11 +436,11 @@ hub_verify_needs_password
 
 hub_verify_needs_service
     all: “请验证身份”无法在这台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。然后请重试。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。然后请重试。
     on studio: “请验证身份”无法在 studio 上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。然后请重试。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。然后请重试。
     on one without a name: “请验证身份”无法在那台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。然后请重试。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。然后请重试。
 
 hub_verify_needs_setup
     all: 这台电脑还没有为“请验证身份”做好设置。
@@ -496,6 +512,7 @@ issue_preview_changed
 issue_sign_in_unavailable
     all: 未能发布报告，因为 GitHub CLI 没有登录。
         help: 请在 GitHub CLI 中登录，然后重试。
+        command: gh auth login
 
 join_agent_archived_in_fleet
     all: 一个本应一起过来的 Fonso 在你的另一台电脑上已归档。
@@ -776,11 +793,14 @@ module_unknown_state
 
 module_unrecognized
     all: CortexKit 不认识已安装的这个“凭据保险库”。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的部分。
+        command: ck setup
     module without a name: CortexKit 不认识已安装的这个“newer-than-this”。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的部分。
+        command: ck setup
     without module: 有一个已安装的部分，这个 CortexKit 不认识。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的部分。
+        command: ck setup
 
 module_unresponsive
     all: “凭据保险库”没有回应。
@@ -799,7 +819,7 @@ module_waits_for_approval
 modules_unavailable
     all: 未能检查 CortexKit 的各个部分，因为它的服务没有回应。
         help: 请重新启动这项服务，然后让 CortexKit 再次自行检查。
-        command: ck doctor
+        command: ck stack restart
 
 move_wait_expired
     all: 更换主电脑花的时间比预期长。它并没有停止。
@@ -935,7 +955,11 @@ other_installer_running
 pair_with_hub
     all: 这台电脑没有与你其他电脑的主电脑 studio 配对。
         help: 请先将这两台电脑配对，然后重试。
-    computer without a name: 这台电脑没有与你的主电脑配对。
+    on studio: studio 没有与你其他电脑的主电脑 studio 配对。
+        help: 请先将这两台电脑配对，然后重试。
+    on one without a name: 那台电脑没有与你其他电脑的主电脑 studio 配对。
+        help: 请先将这两台电脑配对，然后重试。
+    main_computer without a name: 这台电脑没有与你的主电脑配对。
         help: 请先将这两台电脑配对，然后重试。
 
 part_cannot_be_used
@@ -952,12 +976,32 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: 有一些 CortexKit 需要的部分没有选中。
-        help: 请把它们也选上。
+    all: CortexKit 还需要：a.txt、b.txt和c.txt。
+        help: 请选中缺少的部分。
+    parts 1 of 1: CortexKit 还需要：a.txt。
+        help: 请选中缺少的部分。
+    parts 2 of 2: CortexKit 还需要：a.txt和b.txt。
+        help: 请选中缺少的部分。
+    parts 2 of 3: CortexKit 还需要：a.txt、b.txt以及另外 1 个。
+        help: 请选中缺少的部分。
+    parts 2 of 7: CortexKit 还需要：a.txt、b.txt以及另外 5 个。
+        help: 请选中缺少的部分。
+    parts 2 of 1000002: CortexKit 还需要：a.txt、b.txt以及另外 1000000 个。
+        help: 请选中缺少的部分。
 
 parts_cannot_be_chosen
-    all: 选中的一些部分，这个初始设置不提供。
-        help: 请取消选择它们。
+    all: 这个初始设置不提供：a.txt、b.txt和c.txt。
+        help: 请取消选择。
+    parts 1 of 1: 这个初始设置不提供：a.txt。
+        help: 请取消选择。
+    parts 2 of 2: 这个初始设置不提供：a.txt和b.txt。
+        help: 请取消选择。
+    parts 2 of 3: 这个初始设置不提供：a.txt、b.txt以及另外 1 个。
+        help: 请取消选择。
+    parts 2 of 7: 这个初始设置不提供：a.txt、b.txt以及另外 5 个。
+        help: 请取消选择。
+    parts 2 of 1000002: 这个初始设置不提供：a.txt、b.txt以及另外 1000000 个。
+        help: 请取消选择。
 
 pending_writes
     all: 有 2 项更改还没有送达你之前的主电脑。
@@ -992,27 +1036,36 @@ plan_changed
 
 program_changed
     all: Claude Code 在安装后被更改了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     program without a name: newer-than-this 在安装后被更改了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     without program: CortexKit 的一个程序在安装后被更改了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
 
 program_missing
     all: Claude Code 安装过，但现在找不到了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     program without a name: newer-than-this 安装过，但现在找不到了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     without program: CortexKit 的一个程序安装过，但现在找不到了。
-        help: 请重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
 
 program_signature_invalid
     all: 无法确认 Claude Code 确实来自它的发布者。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     program without a name: 无法确认 newer-than-this 确实来自它的发布者。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
     without program: 无法确认 CortexKit 的一个程序确实来自它的发布者。
-        help: 请从你信任的来源重新安装。
+        help: 请再次运行初始设置，它会装回正确的程序。
+        command: ck setup
 
 programs_emulated
     all: 这台电脑上的 CortexKit 是为另一种处理器制作的，因此有些部分无法工作。
@@ -1024,11 +1077,14 @@ programs_emulated
 
 programs_unprotected
     all: 这台电脑上的其他程序可以查看正在运行的程序的内部，因此保险库不会交出任何已保存的密钥。
-        help: 请开启对运行中程序的保护。
+        help: 请再次运行初始设置，它会开启为此缺少的保护。
+        command: ck setup
     on studio: studio 上的其他程序可以查看正在运行的程序的内部，因此保险库不会交出任何已保存的密钥。
-        help: 请开启对运行中程序的保护。
+        help: 请再次运行初始设置，它会开启为此缺少的保护。
+        command: ck setup
     on one without a name: 那台电脑上的其他程序可以查看正在运行的程序的内部，因此保险库不会交出任何已保存的密钥。
-        help: 请开启对运行中程序的保护。
+        help: 请再次运行初始设置，它会开启为此缺少的保护。
+        command: ck setup
 
 project_limit_unused
     all: garden 的设置中有一项限额在这台电脑上不起作用。
@@ -1110,14 +1166,20 @@ protection_turned_off
 
 proxy_failed
     all: CortexKit 未能通过你网络的代理服务器连接。
+        help: 请检查设置 model.json，或询问管理你网络的人。
+    without setting: CortexKit 未能通过你网络的代理服务器连接。
         help: 请检查代理设置，或询问管理你网络的人。
 
 proxy_not_answering
     all: 你网络的代理服务器没有回应，因此无法连接。
+        help: 请检查设置 model.json 中的代理地址，或询问管理你网络的人。
+    without setting: 你网络的代理服务器没有回应，因此无法连接。
         help: 请检查代理设置中的地址，或询问管理你网络的人。
 
 proxy_refused
     all: 你网络的代理服务器不让这个连接通过。
+        help: 请让管理你网络的人允许它。代理服务器来自设置 model.json。
+    without setting: 你网络的代理服务器不让这个连接通过。
         help: 请让管理你网络的人允许它。
 
 proxy_script_unsupported
@@ -1130,14 +1192,21 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: 你网络的代理服务器要求登录，因此无法连接。
+        help: 请检查设置 model.json 中的名称和密码。
+    without setting: 你网络的代理服务器要求登录，因此无法连接。
         help: 请检查代理设置中的名称和密码。
 
 proxy_sign_in_unsupported
     all: 你网络的代理服务器要求的登录方式，CortexKit 不支持，因此无法连接。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。代理服务器来自设置 model.json。
+    without setting: 你网络的代理服务器要求的登录方式，CortexKit 不支持，因此无法连接。
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
 
 proxy_terminal_only
-    all: 只有这个终端使用代理服务器。CortexKit 的各个部分不通过它连接。
+    all: 只有这个终端使用设置 model.json 中的代理服务器。CortexKit 的各个部分不通过它连接。
+        help: 如果它们也应该使用代理服务器，请再次运行初始设置。
+        command: ck setup
+    without setting: 只有这个终端使用代理服务器。CortexKit 的各个部分不通过它连接。
         help: 如果它们也应该使用代理服务器，请再次运行初始设置。
         command: ck setup
 
@@ -1164,7 +1233,11 @@ report_of_another_hub
 report_timeout
     all: 这台电脑现在使用 studio 作为主电脑，但你的其他电脑都还没有接受它。
         help: 请检查你的主电脑是否已开机并连接，然后重试。
-    computer without a name: 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+    on studio: studio 现在使用 studio 作为主电脑，但你的其他电脑都还没有接受它。
+        help: 请检查你的主电脑是否已开机并连接，然后重试。
+    on one without a name: 那台电脑现在使用 studio 作为主电脑，但你的其他电脑都还没有接受它。
+        help: 请检查你的主电脑是否已开机并连接，然后重试。
+    main_computer without a name: 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
         help: 请检查你的主电脑是否已开机并连接，然后重试。
 
 report_unreadable
@@ -1207,10 +1280,13 @@ service_not_loaded
 service_not_running
     all: CortexKit 服务没有在这台电脑上运行。
         help: 请启动它，然后重试。
+        command: ck stack start
     on studio: CortexKit 服务没有在 studio 上运行。
         help: 请启动它，然后重试。
+        command: ck stack start
     on one without a name: CortexKit 服务没有在那台电脑上运行。
         help: 请启动它，然后重试。
+        command: ck stack start
 
 service_port_in_use
     all: 另一个程序正在使用 CortexKit 服务需要的端口。
@@ -1224,11 +1300,12 @@ service_state_unknown
     all: 检查未能查明 CortexKit 服务是否正在运行。
 
 service_stop_marker_stale
-    all: CortexKit 服务正在运行，但在记录中仍标为已停止。
+    all: CortexKit 服务正在运行，但在记录中仍标为已停止。你什么都不用做。
 
 service_stopped
     all: CortexKit 服务被有意停止了。
         help: 需要时，请再次启动它。
+        command: ck stack start
 
 settings_change_refused
     all: CortexKit 不允许这个用户账户更改它的设置。
@@ -1281,7 +1358,8 @@ several_computers
 
 signature_not_accepted
     all: 无法确认应用确实来自 CortexKit，因此没有打开它。
-        help: 打开之前，请先重新安装应用。
+        help: 打开应用之前，请先再次运行初始设置，它会装回正确的应用。
+        command: ck setup
 
 stack_container_unproven
     all: 没有停止 Claude Code，因为无法确定它是否属于这个 CortexKit。
@@ -1330,9 +1408,13 @@ status_unread
         help: 请稍后重试。
 
 still_connecting
-    all: 与你的主电脑 studio 的连接还没有就绪。
+    all: 这台电脑与你的主电脑 studio 的连接还没有就绪。
         help: 请检查你的主电脑是否已开机并连接，然后重试。
-    computer without a name: 与你主电脑的连接还没有就绪。
+    on studio: studio 与你的主电脑 studio 的连接还没有就绪。
+        help: 请检查你的主电脑是否已开机并连接，然后重试。
+    on one without a name: 那台电脑与你的主电脑 studio 的连接还没有就绪。
+        help: 请检查你的主电脑是否已开机并连接，然后重试。
+    main_computer without a name: 这台电脑与你的主电脑的连接还没有就绪。
         help: 请检查你的主电脑是否已开机并连接，然后重试。
 
 system_too_old
@@ -1369,11 +1451,11 @@ unfinished_confirm_needs_password
 
 unfinished_confirm_needs_service
     all: “请验证身份”无法在这台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。
     on studio: “请验证身份”无法在 studio 上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。
     on one without a name: “请验证身份”无法在那台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
-        help: 在电脑上有管理员账户的人可以安装它。
+        help: 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。
 
 unfinished_confirm_not_set_up
     all: 这台电脑还没有为“请验证身份”做好设置。
@@ -1494,7 +1576,7 @@ update_cleanup_blocked
         help: 请在磁盘的其他地方腾出一些空间。
 
 update_closed_low_space
-    all: 磁盘快满了，因此提前删除了某次更新保存的数据。
+    all: 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。
 
 update_did_not_start
     all: 无法确定更新是否已开始。
@@ -1506,42 +1588,76 @@ update_failed
 
 update_interrupted
     all: 有一次更新在第 2 步停止了，一共有 2 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     step 0: 有一次更新在第 0 步停止了，一共有 2 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     step 1: 有一次更新在第 1 步停止了，一共有 2 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     step 5: 有一次更新在第 5 步停止了，一共有 2 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     step 1000000: 有一次更新在第 1000000 步停止了，一共有 2 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     without step: 有一次更新还没有完成就停止了。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     total 0: 有一次更新在第 2 步停止了，一共有 0 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     total 1: 有一次更新在第 2 步停止了，一共有 1 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     total 5: 有一次更新在第 2 步停止了，一共有 5 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     total 1000000: 有一次更新在第 2 步停止了，一共有 1000000 步。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     without total: 有一次更新在第 2 步停止了，还没有完成。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
 
 update_module_unhealthy
     all: 在一次更新之后，“凭据保险库”无法工作了。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     module without a name: 在一次更新之后，“newer-than-this”无法工作了。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
     without module: 在一次更新之后，CortexKit 的一个部分无法工作了。
-        help: 请查看这次更新。你也许可以撤销它。
+        help: 请查看这次更新，或撤销它。
+        command: ck upgrade --undo
 
 update_not_finished
-    all: 更新没有完成。有些部分已是新版本，其他部分仍是旧版本。
+    all: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt和c.txt。
         help: 请重新开始更新，以便将它完成。
-    without not_updated: 更新没有完成。有些部分已是新版本。
+    not_updated 1 of 1: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt。
         help: 请重新开始更新，以便将它完成。
-    without updated: 更新没有完成。有些部分仍是旧版本。
+    not_updated 2 of 2: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt和b.txt。
+        help: 请重新开始更新，以便将它完成。
+    not_updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
+        help: 请重新开始更新，以便将它完成。
+    not_updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
+        help: 请重新开始更新，以便将它完成。
+    not_updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
+        help: 请重新开始更新，以便将它完成。
+    without not_updated: 更新没有完成。已更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    updated 1 of 1: 更新没有完成。已更新：a.txt。尚未更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    updated 2 of 2: 更新没有完成。已更新：a.txt和b.txt。尚未更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt和c.txt。
+        help: 请重新开始更新，以便将它完成。
+    without updated: 更新没有完成。尚未更新：a.txt、b.txt和c.txt。
         help: 请重新开始更新，以便将它完成。
 
 update_plan_not_possible
@@ -1572,7 +1688,8 @@ update_running
 
 update_undo_interrupted
     all: 撤销某次更新时停止了，还没有完成。
-        help: 请查看这次更新。你也许可以继续撤销。
+        help: 请查看这次更新，或继续撤销。
+        command: ck upgrade --undo
 
 update_undo_running
     all: 正在撤销一次更新。
@@ -1583,8 +1700,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: “凭据保险库”停止后没有重新启动。
-        help: 请再次启动它。如果不起作用，请让 CortexKit 自行检查。
-        command: ck doctor
+        help: 请重新启动 CortexKit 服务。如果不起作用，请让 CortexKit 自行检查。
+        command: ck stack restart
 
 vault_key_missing
     all: 这台电脑找不到能打开保险库的密钥。

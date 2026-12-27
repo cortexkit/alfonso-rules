@@ -35,23 +35,23 @@ app_changed = { $app ->
         [missing] Una aplicación se modificó después de instalarla.
        *[other] { $app } se modificó después de la instalación.
     }
-    .help = Vuelve a instalar la aplicación.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
 app_did_not_open = La aplicación pasó la comprobación, pero no se abrió.
     .help = Prueba a abrirla otra vez.
 app_files_differ = Los archivos de la aplicación no son los que se descargaron y comprobaron, así que la aplicación no se abrió.
-    .help = Vuelve a instalar la aplicación antes de abrirla.
+    .help = Vuelve a ejecutar la configuración inicial antes de abrir la aplicación. Volverá a poner la correcta.
 app_is_open = La aplicación o una parte de ella sigue en marcha, así que la nueva versión aún no está instalada.
     .help = Cierra la aplicación del todo. Después se podrá instalar la nueva versión.
 app_link_changed = { $app ->
         [missing] Una aplicación abre ahora un programa distinto del que se instaló.
        *[other] { $app } abre ahora un programa distinto del que se instaló.
     }
-    .help = Vuelve a instalar la aplicación.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
 app_missing = { $app ->
         [missing] Falta una aplicación que estaba instalada.
        *[other] { $app } estaba en el equipo, pero ahora falta.
     }
-    .help = Vuelve a instalar la aplicación.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner la aplicación correcta.
 app_not_placed = La nueva versión de la aplicación se descargó, pero no se pudo instalar.
     .help = Vuelve a iniciar la actualización.
 app_only = El nivel de seguridad no permite unir tus equipos de esta forma.
@@ -67,7 +67,7 @@ asked_too_often = Hace un momento se respondió que no a «Verifica que eres tú
         [missing] Vuelve a intentarlo en un momento.
        *[other] Vuelve a intentarlo dentro de { $wait }.
     }
-backup_not_possible = { -cortexkit } no pudo hacer una copia de seguridad antes de la actualización.
+backup_not_possible = { -cortexkit } no pudo hacer una copia de seguridad antes de la actualización, así que no se actualizó nada.
     .help = Comprueba que el disco no esté lleno antes de decidir si actualizas sin copia de seguridad.
 bad_args = Esta versión de { -cortexkit } no entiende la solicitud, así que no puede unir tus equipos.
     .help = Actualiza { -cortexkit }.
@@ -128,10 +128,9 @@ daemon_busy = El servicio de { -cortexkit } está en marcha, pero no respondió 
     .help = Dentro de un momento, deja que { -cortexkit } se revise a sí mismo otra vez.
 daemon_connection_lost = La conexión con el servicio de { -cortexkit } se perdió durante la revisión.
     .help = Deja que { -cortexkit } se revise a sí mismo otra vez.
-daemon_cpu_high = El servicio de { -cortexkit } tiene el procesador más ocupado de lo normal.
-    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo otra vez.
+daemon_cpu_high = El servicio de { -cortexkit } tiene el procesador más ocupado de lo normal. No tienes que hacer nada.
 daemon_not_answering = El servicio de { -cortexkit } no responde.
-    .help = Reinícialo. Si sigue así, pide ayuda en cortexkit.io/support.
+    .help = Vuelve a iniciar el servicio. Si sigue así, pide ayuda en cortexkit.io/support.
 daemon_override_not_answering = El servicio de { -cortexkit } elegido para esta revisión no responde.
     .help = Comprueba que se haya elegido el correcto.
 declined = Tus equipos no se unieron, porque no se confirmó que eres tú.
@@ -153,6 +152,7 @@ doctor_context_refused = La revisión no pudo usar los datos adicionales que rec
 doctor_nested_fix_refused = El asistente de diagnóstico no puede iniciar esta reparación por su cuenta.
     .help = Deja que { -cortexkit } se revise a sí mismo otra vez y elige allí la reparación.
 doctor_usage = La revisión se inició con opciones que faltan o que no van juntas.
+    .help = Mira qué opciones hay.
 download_damaged = El archivo descargado está dañado o no es el correcto.
     .help = Descárgalo otra vez.
 download_failed = La descarga no terminó.
@@ -225,17 +225,45 @@ hub_not_named = { $computer ->
     }
     .help = Comprueba que esté encendido y conectado, y vuelve a intentarlo.
 hub_peer_away = { $computer ->
-        [missing] No hay conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
-        [unnamed] No hay conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
-       *[other] No hay conexión con { $computer }, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+        [here] { $main_computer ->
+                [missing] Este equipo no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de este equipo.
+                [unnamed] Este equipo no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de este equipo.
+               *[other] Este equipo no tiene conexión con { $main_computer }, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de este equipo.
+            }
+        [unnamed] { $main_computer ->
+                [missing] Ese equipo no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de ese equipo.
+                [unnamed] Ese equipo no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de ese equipo.
+               *[other] Ese equipo no tiene conexión con { $main_computer }, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de ese equipo.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de { $computer }.
+                [unnamed] { $computer } no tiene conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de { $computer }.
+               *[other] { $computer } no tiene conexión con { $main_computer }, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos de { $computer }.
+            }
     }
     .help = Comprueba que tu equipo principal esté encendido y conectado.
 hub_signed_out = { $computer ->
-        [missing] No se puede conectar con tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
-        [unnamed] No se puede conectar con tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
-       *[other] No se puede conectar con { $computer }, tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
+        [here] { $main_computer ->
+                [missing] La sesión de tu cuenta de { -cortexkit } en este equipo ya no es válida, así que no se puede conectar con tu equipo principal.
+                [unnamed] La sesión de tu cuenta de { -cortexkit } en este equipo ya no es válida, así que no se puede conectar con tu equipo principal.
+               *[other] La sesión de tu cuenta de { -cortexkit } en este equipo ya no es válida, así que no se puede conectar con { $main_computer }, tu equipo principal.
+            }
+        [unnamed] { $main_computer ->
+                [missing] La sesión de tu cuenta de { -cortexkit } en ese equipo ya no es válida, así que no se puede conectar con tu equipo principal.
+                [unnamed] La sesión de tu cuenta de { -cortexkit } en ese equipo ya no es válida, así que no se puede conectar con tu equipo principal.
+               *[other] La sesión de tu cuenta de { -cortexkit } en ese equipo ya no es válida, así que no se puede conectar con { $main_computer }, tu equipo principal.
+            }
+       *[other] { $main_computer ->
+                [missing] La sesión de tu cuenta de { -cortexkit } en { $computer } ya no es válida, así que no se puede conectar con tu equipo principal.
+                [unnamed] La sesión de tu cuenta de { -cortexkit } en { $computer } ya no es válida, así que no se puede conectar con tu equipo principal.
+               *[other] La sesión de tu cuenta de { -cortexkit } en { $computer } ya no es válida, así que no se puede conectar con { $main_computer }, tu equipo principal.
+            }
     }
-    .help = Vuelve a iniciar sesión.
+    .help = { $computer ->
+        [here] Vuelve a iniciar sesión en este equipo.
+        [unnamed] Vuelve a iniciar sesión en ese equipo.
+       *[other] Vuelve a iniciar sesión en { $computer }.
+    }
 hub_unavailable = { $computer ->
         [missing] Tu equipo principal no respondió.
         [unnamed] Tu equipo principal no respondió.
@@ -261,7 +289,7 @@ hub_verify_needs_service = { $computer ->
         [unnamed] «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
        *[other] «Verifica que eres tú» no funciona en { $computer }, porque falta la parte de Linux que pide las contraseñas.
     }
-    .help = Alguien con una cuenta de administrador en el equipo puede instalarla. Después, vuelve a intentarlo.
+    .help = Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1». Después, vuelve a intentarlo.
 hub_verify_needs_setup = { $computer ->
         [here] Este equipo aún no está configurado para «Verifica que eres tú».
         [unnamed] Ese equipo aún no está configurado para «Verifica que eres tú».
@@ -468,7 +496,7 @@ module_unrecognized = { $module ->
         [missing] Hay instalada una parte que este { -cortexkit } no conoce.
        *[other] { -cortexkit } no reconoce «{ $module }» tal como está instalado.
     }
-    .help = Vuelve a instalar esa parte desde una fuente de confianza.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner la parte correcta.
 module_unresponsive = { $module ->
         [missing] Una parte de { -cortexkit } no responde.
        *[other] «{ $module }» no responde.
@@ -553,19 +581,31 @@ other_installer_running = { $computer ->
     }
     .help = Espera a que termine y vuelve a intentarlo.
 pair_with_hub = { $computer ->
-        [missing] Este equipo no está vinculado con tu equipo principal.
-        [unnamed] Este equipo no está vinculado con tu equipo principal.
-       *[other] Este equipo no está vinculado con { $computer }, el equipo principal de tus otros equipos.
+        [here] { $main_computer ->
+                [missing] Este equipo no está vinculado con tu equipo principal.
+                [unnamed] Este equipo no está vinculado con tu equipo principal.
+               *[other] Este equipo no está vinculado con { $main_computer }, el equipo principal de tus otros equipos.
+            }
+        [unnamed] { $main_computer ->
+                [missing] Ese equipo no está vinculado con tu equipo principal.
+                [unnamed] Ese equipo no está vinculado con tu equipo principal.
+               *[other] Ese equipo no está vinculado con { $main_computer }, el equipo principal de tus otros equipos.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } no está vinculado con tu equipo principal.
+                [unnamed] { $computer } no está vinculado con tu equipo principal.
+               *[other] { $computer } no está vinculado con { $main_computer }, el equipo principal de tus otros equipos.
+            }
     }
     .help = Primero vincula los dos y vuelve a intentarlo.
 part_cannot_be_used = Una parte actualizada aún no se puede usar, porque otra parte que necesita no está disponible.
     .help = Deja que { -cortexkit } se revise a sí mismo para saber cuál es.
 part_not_running = «{ $module }» sigue sin funcionar después de la actualización.
     .help = Deja que { -cortexkit } se revise a sí mismo para saber cuál es el problema.
-parts_are_needed = Faltan por seleccionar algunas partes que { -cortexkit } necesita.
-    .help = Selecciónalas también.
-parts_cannot_be_chosen = Esta configuración inicial no ofrece algunas de las partes seleccionadas.
-    .help = Quítalas de la selección.
+parts_are_needed = { -cortexkit } también necesita: { $parts }.
+    .help = Selecciona lo que falta.
+parts_cannot_be_chosen = Esta configuración inicial no ofrece: { $parts }.
+    .help = Quítalo de la selección.
 pending_writes = { $count ->
         [missing] Algunos cambios aún no han llegado a tu equipo principal anterior.
         [one] Un cambio aún no ha llegado a tu equipo principal anterior.
@@ -591,17 +631,17 @@ program_changed = { $program ->
         [missing] Un programa de { -cortexkit } se modificó después de instalarlo.
        *[other] { $program } se modificó después de la instalación.
     }
-    .help = Vuelve a instalarlo.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
 program_missing = { $program ->
         [missing] Un programa de { -cortexkit } estaba instalado, pero ahora falta.
        *[other] { $program } estaba instalado, pero ahora falta.
     }
-    .help = Vuelve a instalarlo.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
 program_signature_invalid = { $program ->
         [missing] No se pudo confirmar que un programa de { -cortexkit } venga de verdad de su editor.
        *[other] No se pudo confirmar que { $program } venga de verdad de su editor.
     }
-    .help = Vuelve a instalarlo desde una fuente de confianza.
+    .help = Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
 programs_emulated = { $computer ->
         [here] El { -cortexkit } instalado en este equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
         [unnamed] El { -cortexkit } instalado en ese equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
@@ -613,7 +653,7 @@ programs_unprotected = { $computer ->
         [unnamed] En ese equipo, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
        *[other] En { $computer }, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
     }
-    .help = Activa la protección de los programas en marcha.
+    .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
 project_limit_unused = { $project ->
         [missing] { $computer ->
                 [here] Un límite de los ajustes de un proyecto no se aplica en este equipo.
@@ -696,20 +736,38 @@ protection_turned_off = { $computer ->
     }
     .help = Actívala si quieres que los cambios en los ajustes esperen tu aprobación.
 proxy_failed = { -cortexkit } no pudo conectarse a través del proxy de tu red.
-    .help = Revisa los ajustes del proxy o pregúntale a quien administra tu red.
+    .help = { $setting ->
+        [missing] Revisa los ajustes del proxy o pregúntale a quien administra tu red.
+       *[other] Revisa el ajuste { $setting } o pregúntale a quien administra tu red.
+    }
 proxy_not_answering = El proxy de tu red no responde, así que no hay conexión.
-    .help = Comprueba su dirección en los ajustes del proxy o pregúntale a quien administra tu red.
+    .help = { $setting ->
+        [missing] Comprueba su dirección en los ajustes del proxy o pregúntale a quien administra tu red.
+       *[other] Comprueba su dirección en el ajuste { $setting } o pregúntale a quien administra tu red.
+    }
 proxy_refused = El proxy de tu red no deja pasar esta conexión.
-    .help = Pídele a quien administra tu red que lo permita.
+    .help = { $setting ->
+        [missing] Pídele a quien administra tu red que lo permita.
+       *[other] Pídele a quien administra tu red que lo permita. El proxy viene del ajuste { $setting }.
+    }
 proxy_script_unsupported = Tu red elige el proxy con un script. { -cortexkit } no puede usarlo, y sin proxy tampoco pudo conectarse.
     .help = Escribe tú la dirección del proxy. Quien administra tu red la conoce.
 proxy_setting_invalid = { -cortexkit } no puede usar el ajuste de proxy que está guardado.
     .help = Corrige el ajuste del proxy.
 proxy_sign_in = El proxy de tu red pide iniciar sesión, así que no hay conexión.
-    .help = Comprueba el nombre y la contraseña en los ajustes del proxy.
+    .help = { $setting ->
+        [missing] Comprueba el nombre y la contraseña en los ajustes del proxy.
+       *[other] Comprueba el nombre y la contraseña en el ajuste { $setting }.
+    }
 proxy_sign_in_unsupported = El proxy de tu red pide una forma de iniciar sesión que { -cortexkit } no admite, así que no hay conexión.
-    .help = Pídele a quien administra tu red que deje pasar a { -cortexkit } sin iniciar sesión.
-proxy_terminal_only = Solo este terminal usa un proxy. Las partes de { -cortexkit } se conectan sin él.
+    .help = { $setting ->
+        [missing] Pídele a quien administra tu red que deje pasar a { -cortexkit } sin iniciar sesión.
+       *[other] Pídele a quien administra tu red que deje pasar a { -cortexkit } sin iniciar sesión. El proxy viene del ajuste { $setting }.
+    }
+proxy_terminal_only = { $setting ->
+        [missing] Solo este terminal usa un proxy. Las partes de { -cortexkit } se conectan sin él.
+       *[other] Solo este terminal usa el proxy del ajuste { $setting }. Las partes de { -cortexkit } se conectan sin él.
+    }
     .help = Vuelve a ejecutar la configuración inicial si también deben usarlo.
 release_list_too_old = La lista de versiones nuevas está anticuada, así que en este momento no se puede actualizar nada.
     .help = Vuelve a intentarlo más tarde.
@@ -722,9 +780,21 @@ report_changed = Lo que viene con el equipo ha cambiado entretanto.
 report_of_another_hub = Esta lista de lo que viene con el equipo es para otro equipo principal que el que estás usando.
     .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
 report_timeout = { $computer ->
-        [missing] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-        [unnamed] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-       *[other] Este equipo ya usa { $computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+        [here] { $main_computer ->
+                [missing] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [unnamed] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+               *[other] Este equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+            }
+        [unnamed] { $main_computer ->
+                [missing] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [unnamed] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+               *[other] Ese equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [unnamed] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+               *[other] { $computer } ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+            }
     }
     .help = Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 report_unreadable = No se pudo leer la lista de lo que viene con el equipo.
@@ -758,7 +828,7 @@ service_port_in_use = Otro programa usa el puerto que necesita el servicio de { 
 service_start_blocked = El servicio de { -cortexkit } no puede iniciarse, porque no se ha terminado de deshacer una actualización.
     .help = Primero, termina de deshacer la actualización.
 service_state_unknown = La revisión no pudo averiguar si el servicio de { -cortexkit } está en marcha.
-service_stop_marker_stale = El servicio de { -cortexkit } está en marcha, aunque todavía consta como detenido.
+service_stop_marker_stale = El servicio de { -cortexkit } está en marcha, aunque todavía consta como detenido. No tienes que hacer nada.
 service_stopped = El servicio de { -cortexkit } se detuvo a propósito.
     .help = Vuelve a iniciarlo cuando lo necesites.
 settings_change_refused = { -cortexkit } no permite que esta cuenta de usuario cambie sus ajustes.
@@ -786,7 +856,7 @@ setup_part_skipped = La configuración inicial dejó esta parte como estaba.
 several_computers = Varios de tus equipos vinculados tienen este nombre.
     .help = Ponle otro nombre a uno de ellos y vuelve a intentarlo.
 signature_not_accepted = No se pudo confirmar que la aplicación venga de verdad de { -cortexkit }, así que no se abrió.
-    .help = Vuelve a instalar la aplicación antes de abrirla.
+    .help = Vuelve a ejecutar la configuración inicial antes de abrir la aplicación. Volverá a poner la correcta.
 stack_container_unproven = { $program ->
         [missing] Un programa no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
        *[other] { $program } no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
@@ -814,9 +884,21 @@ stack_roster_unreadable = No se puede leer el registro de los programas que { -c
 status_unread = { -cortexkit } no pudo averiguar si algún equipo está esperando a unirse.
     .help = Vuelve a intentarlo en un momento.
 still_connecting = { $computer ->
-        [missing] La conexión con tu equipo principal aún no está lista.
-        [unnamed] La conexión con tu equipo principal aún no está lista.
-       *[other] La conexión con { $computer }, tu equipo principal, aún no está lista.
+        [here] { $main_computer ->
+                [missing] La conexión de este equipo con tu equipo principal aún no está lista.
+                [unnamed] La conexión de este equipo con tu equipo principal aún no está lista.
+               *[other] La conexión de este equipo con { $main_computer }, tu equipo principal, aún no está lista.
+            }
+        [unnamed] { $main_computer ->
+                [missing] La conexión de ese equipo con tu equipo principal aún no está lista.
+                [unnamed] La conexión de ese equipo con tu equipo principal aún no está lista.
+               *[other] La conexión de ese equipo con { $main_computer }, tu equipo principal, aún no está lista.
+            }
+       *[other] { $main_computer ->
+                [missing] La conexión de { $computer } con tu equipo principal aún no está lista.
+                [unnamed] La conexión de { $computer } con tu equipo principal aún no está lista.
+               *[other] La conexión de { $computer } con { $main_computer }, tu equipo principal, aún no está lista.
+            }
     }
     .help = Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 system_too_old = { $system ->
@@ -853,7 +935,7 @@ unfinished_confirm_needs_service = { $computer ->
         [unnamed] «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
        *[other] «Verifica que eres tú» no funciona en { $computer }, porque falta la parte de Linux que pide las contraseñas.
     }
-    .help = Alguien con una cuenta de administrador en el equipo puede instalarla.
+    .help = Alguien con una cuenta de administrador en el equipo puede instalarla. El paquete se llama «polkitd» en Ubuntu y Debian, y «polkit» en Fedora y Red Hat. El escritorio necesita además su propia ventana para contraseñas, por ejemplo «polkit-kde-agent-1».
 unfinished_confirm_not_set_up = { $computer ->
         [here] Este equipo aún no está configurado para «Verifica que eres tú».
         [unnamed] Ese equipo aún no está configurado para «Verifica que eres tú».
@@ -920,7 +1002,7 @@ unfinished_vault_protection = Los comandos de tus Fonsos no pueden usar tus clav
     .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
 update_cleanup_blocked = El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
     .help = Libera espacio en otra parte del disco.
-update_closed_low_space = El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto.
+update_closed_low_space = El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
 update_did_not_start = No está claro si la actualización ha empezado.
     .help = Mira la última actualización antes de volver a intentarlo.
 update_failed = La actualización falló y todas las partes tienen su versión antigua.
@@ -932,20 +1014,20 @@ update_interrupted = { $step ->
                *[other] Una actualización se detuvo en el paso { $step } de { $total }.
             }
     }
-    .help = Mira la actualización. Quizá puedas deshacerla.
+    .help = Mira la actualización o deshazla.
 update_module_unhealthy = { $module ->
         [missing] Una parte de { -cortexkit } dejó de funcionar después de una actualización.
        *[other] «{ $module }» dejó de funcionar después de una actualización.
     }
-    .help = Mira la actualización. Quizá puedas deshacerla.
+    .help = Mira la actualización o deshazla.
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] La actualización no terminó.
-               *[other] La actualización no terminó. Algunas partes siguen en su versión antigua.
+               *[other] La actualización no terminó. Aún sin actualizar: { $not_updated }.
             }
        *[other] { $not_updated ->
-                [missing] La actualización no terminó. Algunas partes ya tienen su nueva versión.
-               *[other] La actualización no terminó. Algunas partes ya tienen su nueva versión y otras siguen en la antigua.
+                [missing] La actualización no terminó. Ya actualizado: { $updated }.
+               *[other] La actualización no terminó. Ya actualizado: { $updated }. Aún sin actualizar: { $not_updated }.
             }
     }
     .help = Vuelve a iniciar la actualización para terminarla.
@@ -961,12 +1043,12 @@ update_run_not_found = Los detalles de esta actualización ya no están.
     .help = Mira en su lugar la última actualización.
 update_running = Una actualización sigue en curso.
 update_undo_interrupted = Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
-    .help = Mira la actualización. Quizá puedas seguir deshaciéndola.
+    .help = Mira la actualización o sigue deshaciéndola.
 update_undo_running = Se está deshaciendo una actualización en este momento.
 update_undo_unconfirmed = No está claro si todavía se está deshaciendo una actualización.
     .help = Vuelve a mirar la actualización antes de iniciar { -cortexkit }.
 vault_did_not_restart = La { -credential-vault } se detuvo y no volvió a iniciarse.
-    .help = Vuelve a iniciarla. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
+    .help = Reinicia el servicio de { -cortexkit }. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
 vault_key_missing = { $computer ->
         [here] Este equipo no encuentra ninguna clave que abra la bóveda.
         [unnamed] Ese equipo no encuentra ninguna clave que abra la bóveda.

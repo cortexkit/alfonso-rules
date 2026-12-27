@@ -1,3 +1,91 @@
+catalog_not_confirmed
+    all: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
+        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en este equipo.
+    on studio: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
+        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en studio.
+    on one without a name: «Catálogo de modelos» está comprobando y cargando la lista de modelos. Hasta que termine, no hay modelos disponibles.
+        help: Vuelve a intentarlo en un minuto. Si tarda más de 15 minutos, reinicia «Catálogo de modelos» en ese equipo.
+
+catalog_reloading
+    all: «Enrutamiento de modelos de IA» está cargando una nueva lista de modelos.
+        help: Vuelve a intentarlo en un momento.
+
+catalog_unreachable
+    all: «Catálogo de modelos» no responde, así que «Enrutamiento de modelos de IA» no puede comprobar la lista de modelos.
+        help: Vuelve a intentarlo en un momento. Si sigue así, reinicia «Catálogo de modelos» en este equipo.
+    on studio: «Catálogo de modelos» no responde, así que «Enrutamiento de modelos de IA» no puede comprobar la lista de modelos.
+        help: Vuelve a intentarlo en un momento. Si sigue así, reinicia «Catálogo de modelos» en studio.
+    on one without a name: «Catálogo de modelos» no responde, así que «Enrutamiento de modelos de IA» no puede comprobar la lista de modelos.
+        help: Vuelve a intentarlo en un momento. Si sigue así, reinicia «Catálogo de modelos» en ese equipo.
+
+catalog_unreadable
+    all: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
+        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en este equipo.
+    on studio: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
+        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en studio.
+    on one without a name: En este momento no se puede comprobar si la lista de modelos sigue siendo válida, así que no se usa.
+        help: Vuelve a intentarlo en unos minutos. Si sigue así, reinicia «Catálogo de modelos» en ese equipo.
+
+catalog_withdrawn
+    all: La lista de modelos se retiró por seguridad, así que no hay modelos disponibles. Cuando haya una corregida, se cargará automáticamente.
+        help: Mira si hay una versión más reciente de «Catálogo de modelos».
+
+keys_withheld
+    all: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    on studio: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permítelo en studio, en los ajustes de «Enrutamiento de modelos de IA».
+    on one without a name: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permítelo en ese equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    category llm-provider: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para proveedores de IA como Anthropic.
+        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    category media-provider: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
+        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+
+loading_data
+    all: «Enrutamiento de modelos de IA» todavía se está iniciando y está cargando sus datos.
+        help: Vuelve a intentarlo en un momento.
+
+loading_settings
+    all: «Enrutamiento de modelos de IA» todavía se está iniciando y está cargando sus ajustes.
+        help: Vuelve a intentarlo en un momento.
+
+logins_loading
+    all: «Enrutamiento de modelos de IA» todavía está cargando las sesiones y las claves de API.
+        help: Vuelve a intentarlo en un momento.
+
+logins_missing
+    all: «Enrutamiento de modelos de IA» no encontró ninguna sesión ni ninguna clave de API que pueda usar.
+        help: Inicia sesión en un proveedor de IA o guarda una clave de API.
+
+logins_stale
+    all: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en este equipo.
+    on studio: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en studio.
+    on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha en ese equipo.
+
+prices_pending
+    all: Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.
+        help: Vuelve a intentarlo en un momento.
+
+settings_invalid
+    all: El último cambio en los ajustes de «Enrutamiento de modelos de IA» tiene un error, así que no se aplica. Todo funciona como antes, con los ajustes anteriores.
+        help: Mira cuál es el problema y corrígelo.
+        command: ck config status
+    previous none: «Enrutamiento de modelos de IA» no puede iniciarse, porque sus ajustes tienen un error.
+        help: Mira cuál es el problema y corrígelo.
+        command: ck config status
+
+settings_not_delivered
+    all: El último cambio en los ajustes de «Enrutamiento de modelos de IA» aún no ha llegado, así que todavía no se aplica. Todo funciona como antes, con los ajustes anteriores.
+        help: Si sigue así, mira por qué no han llegado los ajustes.
+        command: ck config status
+    previous none: «Enrutamiento de modelos de IA» aún no ha recibido sus ajustes, así que no puede iniciarse.
+        help: Vuelve a intentarlo en un momento. Si sigue así, mira por qué no han llegado los ajustes.
+        command: ck config status
+
 spending_approval_pending
     all: Esta solicitud espera permiso para gastar más.
         help: Revisa la aprobación pendiente.

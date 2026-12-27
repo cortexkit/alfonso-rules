@@ -35,23 +35,23 @@ app_changed = { $app ->
         [missing] 有一个应用在安装后被更改了。
        *[other] 应用“{ $app }”在安装后被更改了。
     }
-    .help = 请重新安装这个应用。
+    .help = 请再次运行初始设置，它会装回正确的应用。
 app_did_not_open = 应用通过了检查，但没有打开。
     .help = 请再试着打开一次。
 app_files_differ = 应用的文件与下载并检查过的文件不同，因此没有打开应用。
-    .help = 打开之前，请先重新安装应用。
+    .help = 打开应用之前，请先再次运行初始设置，它会装回正确的应用。
 app_is_open = 应用或它的一部分还在运行，因此新版本还没有安装。
     .help = 请退出应用，之后就可以安装新版本。
 app_link_changed = { $app ->
         [missing] 有一个应用现在打开的程序与当初安装的不同。
        *[other] 应用“{ $app }”现在打开的程序与当初安装的不同。
     }
-    .help = 请重新安装这个应用。
+    .help = 请再次运行初始设置，它会装回正确的应用。
 app_missing = { $app ->
         [missing] 有一个已安装的应用现在找不到了。
        *[other] 应用“{ $app }”安装过，但现在找不到了。
     }
-    .help = 请重新安装这个应用。
+    .help = 请再次运行初始设置，它会装回正确的应用。
 app_not_placed = 应用的新版本已下载，但未能安装。
     .help = 请重新开始更新。
 app_only = 安全级别不允许用这种方式把你的电脑合并到一起。
@@ -67,7 +67,7 @@ asked_too_often = 刚才对“请验证身份”的回答是“否”，因此�
         [missing] 请稍后重试。
        *[other] 请在 { $wait } 后重试。
     }
-backup_not_possible = { -cortexkit } 未能在更新前创建备份。
+backup_not_possible = { -cortexkit } 未能在更新前创建备份，因此没有更新任何内容。
     .help = 在决定不备份就更新之前，请先检查磁盘是否已满。
 bad_args = 这个版本的 { -cortexkit } 看不懂这个请求，因此无法合并你的电脑。
     .help = 请更新 { -cortexkit }。
@@ -128,10 +128,9 @@ daemon_busy = { -cortexkit } 服务正在运行，但没有及时回应。
     .help = 请稍后让 { -cortexkit } 再次自行检查。
 daemon_connection_lost = 检查期间，与 { -cortexkit } 服务的连接中断了。
     .help = 请让 { -cortexkit } 再次自行检查。
-daemon_cpu_high = { -cortexkit } 服务让处理器比平时更忙。
-    .help = 如果一直这样，请让 { -cortexkit } 再次自行检查。
+daemon_cpu_high = { -cortexkit } 服务让处理器比平时更忙。你什么都不用做。
 daemon_not_answering = { -cortexkit } 服务没有回应。
-    .help = 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
+    .help = 请再次启动这项服务。如果一直这样，请到 cortexkit.io/support 寻求帮助。
 daemon_override_not_answering = 为这次检查选择的 { -cortexkit } 服务没有回应。
     .help = 请检查选择的服务是否正确。
 declined = 没有合并你的电脑，因为没有确认是你本人。
@@ -153,6 +152,7 @@ doctor_context_refused = 检查未能使用提供给它的附加信息。
 doctor_nested_fix_refused = 诊断助手不能自己开始这项修复。
     .help = 请让 { -cortexkit } 再次自行检查，并在那里选择这项修复。
 doctor_usage = 启动检查时缺少选项，或选项之间不匹配。
+    .help = 请查看有哪些选项。
 download_damaged = 下载的文件已损坏，或不是正确的文件。
     .help = 请重新下载。
 download_failed = 下载没有完成。
@@ -225,17 +225,45 @@ hub_not_named = { $computer ->
     }
     .help = 请检查它是否已开机并连接，然后重试。
 hub_peer_away = { $computer ->
-        [missing] 连接不上你的主电脑。在恢复连接之前，共享的项目不会有任何变化。
-        [unnamed] 连接不上你的主电脑。在恢复连接之前，共享的项目不会有任何变化。
-       *[other] 连接不上你的主电脑 { $computer }。在恢复连接之前，共享的项目不会有任何变化。
+        [here] { $main_computer ->
+                [missing] 这台电脑连接不上你的主电脑。在恢复连接之前，这台电脑上的共享项目不会有任何变化。
+                [unnamed] 这台电脑连接不上你的主电脑。在恢复连接之前，这台电脑上的共享项目不会有任何变化。
+               *[other] 这台电脑连接不上你的主电脑 { $main_computer }。在恢复连接之前，这台电脑上的共享项目不会有任何变化。
+            }
+        [unnamed] { $main_computer ->
+                [missing] 那台电脑连接不上你的主电脑。在恢复连接之前，那台电脑上的共享项目不会有任何变化。
+                [unnamed] 那台电脑连接不上你的主电脑。在恢复连接之前，那台电脑上的共享项目不会有任何变化。
+               *[other] 那台电脑连接不上你的主电脑 { $main_computer }。在恢复连接之前，那台电脑上的共享项目不会有任何变化。
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } 连接不上你的主电脑。在恢复连接之前，{ $computer } 上的共享项目不会有任何变化。
+                [unnamed] { $computer } 连接不上你的主电脑。在恢复连接之前，{ $computer } 上的共享项目不会有任何变化。
+               *[other] { $computer } 连接不上你的主电脑 { $main_computer }。在恢复连接之前，{ $computer } 上的共享项目不会有任何变化。
+            }
     }
     .help = 请检查你的主电脑是否已开机并连接。
 hub_signed_out = { $computer ->
-        [missing] 你的 { -cortexkit } 账户登录已失效，因此连接不上你的主电脑。
-        [unnamed] 你的 { -cortexkit } 账户登录已失效，因此连接不上你的主电脑。
-       *[other] 你的 { -cortexkit } 账户登录已失效，因此连接不上你的主电脑 { $computer }。
+        [here] { $main_computer ->
+                [missing] 这台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+                [unnamed] 这台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+               *[other] 这台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑 { $main_computer }。
+            }
+        [unnamed] { $main_computer ->
+                [missing] 那台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+                [unnamed] 那台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+               *[other] 那台电脑上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑 { $main_computer }。
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } 上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+                [unnamed] { $computer } 上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑。
+               *[other] { $computer } 上的 { -cortexkit } 账户登录已失效，因此它连接不上你的主电脑 { $main_computer }。
+            }
     }
-    .help = 请重新登录。
+    .help = { $computer ->
+        [here] 请在这台电脑上重新登录。
+        [unnamed] 请在那台电脑上重新登录。
+       *[other] 请在 { $computer } 上重新登录。
+    }
 hub_unavailable = { $computer ->
         [missing] 你的主电脑没有回应。
         [unnamed] 你的主电脑没有回应。
@@ -261,7 +289,7 @@ hub_verify_needs_service = { $computer ->
         [unnamed] “请验证身份”无法在那台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
        *[other] “请验证身份”无法在 { $computer } 上使用，因为缺少 Linux 中负责询问密码的组件。
     }
-    .help = 在电脑上有管理员账户的人可以安装它。然后请重试。
+    .help = 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。然后请重试。
 hub_verify_needs_setup = { $computer ->
         [here] 这台电脑还没有为“请验证身份”做好设置。
         [unnamed] 那台电脑还没有为“请验证身份”做好设置。
@@ -468,7 +496,7 @@ module_unrecognized = { $module ->
         [missing] 有一个已安装的部分，这个 { -cortexkit } 不认识。
        *[other] { -cortexkit } 不认识已安装的这个“{ $module }”。
     }
-    .help = 请从你信任的来源重新安装。
+    .help = 请再次运行初始设置，它会装回正确的部分。
 module_unresponsive = { $module ->
         [missing] { -cortexkit } 的一个部分没有回应。
        *[other] “{ $module }”没有回应。
@@ -553,19 +581,31 @@ other_installer_running = { $computer ->
     }
     .help = 请等它完成，然后重试。
 pair_with_hub = { $computer ->
-        [missing] 这台电脑没有与你的主电脑配对。
-        [unnamed] 这台电脑没有与你的主电脑配对。
-       *[other] 这台电脑没有与你其他电脑的主电脑 { $computer } 配对。
+        [here] { $main_computer ->
+                [missing] 这台电脑没有与你的主电脑配对。
+                [unnamed] 这台电脑没有与你的主电脑配对。
+               *[other] 这台电脑没有与你其他电脑的主电脑 { $main_computer } 配对。
+            }
+        [unnamed] { $main_computer ->
+                [missing] 那台电脑没有与你的主电脑配对。
+                [unnamed] 那台电脑没有与你的主电脑配对。
+               *[other] 那台电脑没有与你其他电脑的主电脑 { $main_computer } 配对。
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } 没有与你的主电脑配对。
+                [unnamed] { $computer } 没有与你的主电脑配对。
+               *[other] { $computer } 没有与你其他电脑的主电脑 { $main_computer } 配对。
+            }
     }
     .help = 请先将这两台电脑配对，然后重试。
 part_cannot_be_used = 一个已更新的部分还不能使用，因为它需要的另一个部分不可用。
     .help = 请让 { -cortexkit } 自行检查，找出是哪一个。
 part_not_running = 更新之后，“{ $module }”仍然无法工作。
     .help = 请让 { -cortexkit } 自行检查，找出问题所在。
-parts_are_needed = 有一些 { -cortexkit } 需要的部分没有选中。
-    .help = 请把它们也选上。
-parts_cannot_be_chosen = 选中的一些部分，这个初始设置不提供。
-    .help = 请取消选择它们。
+parts_are_needed = { -cortexkit } 还需要：{ $parts }。
+    .help = 请选中缺少的部分。
+parts_cannot_be_chosen = 这个初始设置不提供：{ $parts }。
+    .help = 请取消选择。
 pending_writes = { $count ->
         [missing] 有一些更改还没有送达你之前的主电脑。
        *[other] 有 { $count } 项更改还没有送达你之前的主电脑。
@@ -589,17 +629,17 @@ program_changed = { $program ->
         [missing] { -cortexkit } 的一个程序在安装后被更改了。
        *[other] { $program } 在安装后被更改了。
     }
-    .help = 请重新安装。
+    .help = 请再次运行初始设置，它会装回正确的程序。
 program_missing = { $program ->
         [missing] { -cortexkit } 的一个程序安装过，但现在找不到了。
        *[other] { $program } 安装过，但现在找不到了。
     }
-    .help = 请重新安装。
+    .help = 请再次运行初始设置，它会装回正确的程序。
 program_signature_invalid = { $program ->
         [missing] 无法确认 { -cortexkit } 的一个程序确实来自它的发布者。
        *[other] 无法确认 { $program } 确实来自它的发布者。
     }
-    .help = 请从你信任的来源重新安装。
+    .help = 请再次运行初始设置，它会装回正确的程序。
 programs_emulated = { $computer ->
         [here] 这台电脑上的 { -cortexkit } 是为另一种处理器制作的，因此有些部分无法工作。
         [unnamed] 那台电脑上的 { -cortexkit } 是为另一种处理器制作的，因此有些部分无法工作。
@@ -611,7 +651,7 @@ programs_unprotected = { $computer ->
         [unnamed] 那台电脑上的其他程序可以查看正在运行的程序的内部，因此保险库不会交出任何已保存的密钥。
        *[other] { $computer } 上的其他程序可以查看正在运行的程序的内部，因此保险库不会交出任何已保存的密钥。
     }
-    .help = 请开启对运行中程序的保护。
+    .help = 请再次运行初始设置，它会开启为此缺少的保护。
 project_limit_unused = { $project ->
         [missing] { $computer ->
                 [here] 某个项目设置中的一项限额在这台电脑上不起作用。
@@ -684,20 +724,38 @@ protection_turned_off = { $computer ->
     }
     .help = 如果你希望设置的更改先等你批准，请将它开启。
 proxy_failed = { -cortexkit } 未能通过你网络的代理服务器连接。
-    .help = 请检查代理设置，或询问管理你网络的人。
+    .help = { $setting ->
+        [missing] 请检查代理设置，或询问管理你网络的人。
+       *[other] 请检查设置 { $setting }，或询问管理你网络的人。
+    }
 proxy_not_answering = 你网络的代理服务器没有回应，因此无法连接。
-    .help = 请检查代理设置中的地址，或询问管理你网络的人。
+    .help = { $setting ->
+        [missing] 请检查代理设置中的地址，或询问管理你网络的人。
+       *[other] 请检查设置 { $setting } 中的代理地址，或询问管理你网络的人。
+    }
 proxy_refused = 你网络的代理服务器不让这个连接通过。
-    .help = 请让管理你网络的人允许它。
+    .help = { $setting ->
+        [missing] 请让管理你网络的人允许它。
+       *[other] 请让管理你网络的人允许它。代理服务器来自设置 { $setting }。
+    }
 proxy_script_unsupported = 你的网络用脚本来选择代理服务器。{ -cortexkit } 不支持这种方式，而且不用代理也未能连接。
     .help = 请自己输入代理服务器的地址。管理你网络的人知道这个地址。
 proxy_setting_invalid = { -cortexkit } 无法使用已保存的代理设置。
     .help = 请更正代理设置。
 proxy_sign_in = 你网络的代理服务器要求登录，因此无法连接。
-    .help = 请检查代理设置中的名称和密码。
+    .help = { $setting ->
+        [missing] 请检查代理设置中的名称和密码。
+       *[other] 请检查设置 { $setting } 中的名称和密码。
+    }
 proxy_sign_in_unsupported = 你网络的代理服务器要求的登录方式，{ -cortexkit } 不支持，因此无法连接。
-    .help = 请让管理你网络的人允许 { -cortexkit } 不登录就通过。
-proxy_terminal_only = 只有这个终端使用代理服务器。{ -cortexkit } 的各个部分不通过它连接。
+    .help = { $setting ->
+        [missing] 请让管理你网络的人允许 { -cortexkit } 不登录就通过。
+       *[other] 请让管理你网络的人允许 { -cortexkit } 不登录就通过。代理服务器来自设置 { $setting }。
+    }
+proxy_terminal_only = { $setting ->
+        [missing] 只有这个终端使用代理服务器。{ -cortexkit } 的各个部分不通过它连接。
+       *[other] 只有这个终端使用设置 { $setting } 中的代理服务器。{ -cortexkit } 的各个部分不通过它连接。
+    }
     .help = 如果它们也应该使用代理服务器，请再次运行初始设置。
 release_list_too_old = 新版本的列表已过时，因此目前无法更新任何内容。
     .help = 请稍后重试。
@@ -710,9 +768,21 @@ report_changed = 会一起过来的内容在此期间有了变化。
 report_of_another_hub = 这份列表列出的是会一起过来的内容，但它对应的主电脑不是你正在使用的那台。
     .help = 重试之前，请先查看你正在使用哪台主电脑。
 report_timeout = { $computer ->
-        [missing] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-        [unnamed] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-       *[other] 这台电脑现在使用 { $computer } 作为主电脑，但你的其他电脑都还没有接受它。
+        [here] { $main_computer ->
+                [missing] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+                [unnamed] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+               *[other] 这台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+            }
+        [unnamed] { $main_computer ->
+                [missing] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+                [unnamed] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+               *[other] 那台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+                [unnamed] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受它。
+               *[other] { $computer } 现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+            }
     }
     .help = 请检查你的主电脑是否已开机并连接，然后重试。
 report_unreadable = 未能读取会一起过来的内容的列表。
@@ -746,7 +816,7 @@ service_port_in_use = 另一个程序正在使用 { -cortexkit } 服务需要的
 service_start_blocked = { -cortexkit } 服务无法启动，因为还没有完成对一次更新的撤销。
     .help = 请先完成这次撤销。
 service_state_unknown = 检查未能查明 { -cortexkit } 服务是否正在运行。
-service_stop_marker_stale = { -cortexkit } 服务正在运行，但在记录中仍标为已停止。
+service_stop_marker_stale = { -cortexkit } 服务正在运行，但在记录中仍标为已停止。你什么都不用做。
 service_stopped = { -cortexkit } 服务被有意停止了。
     .help = 需要时，请再次启动它。
 settings_change_refused = { -cortexkit } 不允许这个用户账户更改它的设置。
@@ -772,7 +842,7 @@ setup_part_skipped = 初始设置没有改动这个部分。
 several_computers = 你已配对的电脑中有几台叫这个名称。
     .help = 请给其中一台换一个名称，然后重试。
 signature_not_accepted = 无法确认应用确实来自 { -cortexkit }，因此没有打开它。
-    .help = 打开之前，请先重新安装应用。
+    .help = 打开应用之前，请先再次运行初始设置，它会装回正确的应用。
 stack_container_unproven = { $program ->
         [missing] 没有停止一个程序，因为无法确定它是否属于这个 { -cortexkit }。
        *[other] 没有停止 { $program }，因为无法确定它是否属于这个 { -cortexkit }。
@@ -800,9 +870,21 @@ stack_roster_unreadable = 无法读取 { -cortexkit } 所启动程序的记录�
 status_unread = { -cortexkit } 未能查明是否有电脑在等待合并。
     .help = 请稍后重试。
 still_connecting = { $computer ->
-        [missing] 与你主电脑的连接还没有就绪。
-        [unnamed] 与你主电脑的连接还没有就绪。
-       *[other] 与你的主电脑 { $computer } 的连接还没有就绪。
+        [here] { $main_computer ->
+                [missing] 这台电脑与你的主电脑的连接还没有就绪。
+                [unnamed] 这台电脑与你的主电脑的连接还没有就绪。
+               *[other] 这台电脑与你的主电脑 { $main_computer } 的连接还没有就绪。
+            }
+        [unnamed] { $main_computer ->
+                [missing] 那台电脑与你的主电脑的连接还没有就绪。
+                [unnamed] 那台电脑与你的主电脑的连接还没有就绪。
+               *[other] 那台电脑与你的主电脑 { $main_computer } 的连接还没有就绪。
+            }
+       *[other] { $main_computer ->
+                [missing] { $computer } 与你的主电脑的连接还没有就绪。
+                [unnamed] { $computer } 与你的主电脑的连接还没有就绪。
+               *[other] { $computer } 与你的主电脑 { $main_computer } 的连接还没有就绪。
+            }
     }
     .help = 请检查你的主电脑是否已开机并连接，然后重试。
 system_too_old = { $system ->
@@ -839,7 +921,7 @@ unfinished_confirm_needs_service = { $computer ->
         [unnamed] “请验证身份”无法在那台电脑上使用，因为缺少 Linux 中负责询问密码的组件。
        *[other] “请验证身份”无法在 { $computer } 上使用，因为缺少 Linux 中负责询问密码的组件。
     }
-    .help = 在电脑上有管理员账户的人可以安装它。
+    .help = 在电脑上有管理员账户的人可以安装它。软件包在 Ubuntu 和 Debian 上叫“polkitd”，在 Fedora 和 Red Hat 上叫“polkit”。桌面环境还需要自己的密码窗口，例如“polkit-kde-agent-1”。
 unfinished_confirm_not_set_up = { $computer ->
         [here] 这台电脑还没有为“请验证身份”做好设置。
         [unnamed] 那台电脑还没有为“请验证身份”做好设置。
@@ -906,7 +988,7 @@ unfinished_vault_protection = 你的 Fonso 运行的命令无法使用你已保�
     .help = 请再次运行初始设置，它会开启为此缺少的保护。
 update_cleanup_blocked = 磁盘快满了，但还不能删除某次更新保存的数据。
     .help = 请在磁盘的其他地方腾出一些空间。
-update_closed_low_space = 磁盘快满了，因此提前删除了某次更新保存的数据。
+update_closed_low_space = 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。
 update_did_not_start = 无法确定更新是否已开始。
     .help = 重试之前，请先查看最近一次更新。
 update_failed = 更新失败，所有部分都仍是旧版本。
@@ -918,20 +1000,20 @@ update_interrupted = { $step ->
                *[other] 有一次更新在第 { $step } 步停止了，一共有 { $total } 步。
             }
     }
-    .help = 请查看这次更新。你也许可以撤销它。
+    .help = 请查看这次更新，或撤销它。
 update_module_unhealthy = { $module ->
         [missing] 在一次更新之后，{ -cortexkit } 的一个部分无法工作了。
        *[other] 在一次更新之后，“{ $module }”无法工作了。
     }
-    .help = 请查看这次更新。你也许可以撤销它。
+    .help = 请查看这次更新，或撤销它。
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] 更新没有完成。
-               *[other] 更新没有完成。有些部分仍是旧版本。
+               *[other] 更新没有完成。尚未更新：{ $not_updated }。
             }
        *[other] { $not_updated ->
-                [missing] 更新没有完成。有些部分已是新版本。
-               *[other] 更新没有完成。有些部分已是新版本，其他部分仍是旧版本。
+                [missing] 更新没有完成。已更新：{ $updated }。
+               *[other] 更新没有完成。已更新：{ $updated }。尚未更新：{ $not_updated }。
             }
     }
     .help = 请重新开始更新，以便将它完成。
@@ -947,12 +1029,12 @@ update_run_not_found = 这次更新的详细信息已经不在了。
     .help = 请改为查看最近一次更新。
 update_running = 有一次更新仍在进行。
 update_undo_interrupted = 撤销某次更新时停止了，还没有完成。
-    .help = 请查看这次更新。你也许可以继续撤销。
+    .help = 请查看这次更新，或继续撤销。
 update_undo_running = 正在撤销一次更新。
 update_undo_unconfirmed = 无法确定是否仍在撤销某次更新。
     .help = 启动 { -cortexkit } 之前，请再查看一下这次更新。
 vault_did_not_restart = “{ -credential-vault }”停止后没有重新启动。
-    .help = 请再次启动它。如果不起作用，请让 { -cortexkit } 自行检查。
+    .help = 请重新启动 { -cortexkit } 服务。如果不起作用，请让 { -cortexkit } 自行检查。
 vault_key_missing = { $computer ->
         [here] 这台电脑找不到能打开保险库的密钥。
         [unnamed] 那台电脑找不到能打开保险库的密钥。

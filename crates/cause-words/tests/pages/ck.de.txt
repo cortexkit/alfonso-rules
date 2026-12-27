@@ -56,9 +56,11 @@ app_being_placed
 
 app_changed
     all: model.json wurde nach der Installation verändert.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
     without app: Eine App wurde nach der Installation verändert.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
 
 app_did_not_open
     all: Die App hat die Prüfung bestanden, ließ sich aber nicht öffnen.
@@ -66,7 +68,8 @@ app_did_not_open
 
 app_files_differ
     all: Die Dateien der App sind nicht die, die heruntergeladen und geprüft wurden. Deshalb wurde die App nicht geöffnet.
-        help: Installiere die App neu, bevor du sie öffnest.
+        help: Führ die Einrichtung noch einmal aus, bevor du die App öffnest. Sie bringt die richtige zurück.
+        command: ck setup
 
 app_is_open
     all: Die App oder ein Teil davon läuft noch, deshalb ist die neue Version noch nicht installiert.
@@ -74,15 +77,19 @@ app_is_open
 
 app_link_changed
     all: model.json öffnet jetzt ein anderes Programm als das, das installiert wurde.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
     without app: Eine App öffnet jetzt ein anderes Programm als das, das installiert wurde.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
 
 app_missing
     all: model.json war installiert, fehlt jetzt aber.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
     without app: Eine App, die installiert war, fehlt jetzt.
-        help: Installiere die App neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt die richtige App zurück.
+        command: ck setup
 
 app_not_placed
     all: Die neue Version der App wurde heruntergeladen, konnte aber nicht installiert werden.
@@ -111,7 +118,7 @@ asked_too_often
         help: Versuch es gleich noch einmal.
 
 backup_not_possible
-    all: CortexKit konnte vor dem Update keine Sicherung machen.
+    all: CortexKit konnte vor dem Update keine Sicherung machen, deshalb wurde nichts aktualisiert.
         help: Prüfe, ob der Speicher voll ist, bevor du dich für ein Update ohne Sicherung entscheidest.
 
 bad_args
@@ -220,13 +227,12 @@ daemon_connection_lost
         command: ck doctor
 
 daemon_cpu_high
-    all: Der CortexKit-Dienst lastet den Prozessor stärker aus als sonst.
-        help: Falls das so bleibt, lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+    all: Der CortexKit-Dienst lastet den Prozessor stärker aus als sonst. Du musst nichts tun.
 
 daemon_not_answering
     all: Der CortexKit-Dienst antwortet nicht.
-        help: Starte ihn neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        help: Starte den Dienst noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        command: ck stack start
         link: https://cortexkit.io/support
 
 daemon_override_not_answering
@@ -265,6 +271,8 @@ doctor_nested_fix_refused
 
 doctor_usage
     all: Die Prüfung wurde mit Optionen gestartet, die fehlen oder nicht zusammenpassen.
+        help: Sieh nach, welche Optionen es gibt.
+        command: ck doctor --help
 
 download_damaged
     all: Die heruntergeladene Datei ist beschädigt oder nicht die richtige.
@@ -383,16 +391,24 @@ hub_not_named
         help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
 hub_peer_away
-    all: Es gibt keine Verbindung zu deinem Hauptcomputer studio. Bis sie wieder da ist, ändert sich in geteilten Projekten nichts.
+    all: Dieser Computer hat keine Verbindung zu deinem Hauptcomputer studio. Bis sie wieder da ist, ändert sich auf diesem Computer in geteilten Projekten nichts.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
-    computer without a name: Es gibt keine Verbindung zu deinem Hauptcomputer. Bis sie wieder da ist, ändert sich in geteilten Projekten nichts.
+    on studio: studio hat keine Verbindung zu deinem Hauptcomputer studio. Bis sie wieder da ist, ändert sich auf studio in geteilten Projekten nichts.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
+    on one without a name: Der Computer hat keine Verbindung zu deinem Hauptcomputer studio. Bis sie wieder da ist, ändert sich auf dem Computer in geteilten Projekten nichts.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
+    main_computer without a name: Dieser Computer hat keine Verbindung zu deinem Hauptcomputer. Bis sie wieder da ist, ändert sich auf diesem Computer in geteilten Projekten nichts.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
 
 hub_signed_out
-    all: Dein Hauptcomputer studio ist nicht erreichbar, weil die Anmeldung bei deinem CortexKit-Konto nicht mehr gilt.
-        help: Melde dich neu an.
-    computer without a name: Dein Hauptcomputer ist nicht erreichbar, weil die Anmeldung bei deinem CortexKit-Konto nicht mehr gilt.
-        help: Melde dich neu an.
+    all: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+        help: Melde dich auf diesem Computer neu an.
+    on studio: Die Anmeldung von studio bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+        help: Melde dich auf studio neu an.
+    on one without a name: Die Anmeldung des Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+        help: Melde dich auf dem Computer neu an.
+    main_computer without a name: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer nicht.
+        help: Melde dich auf diesem Computer neu an.
 
 hub_unavailable
     all: Dein Hauptcomputer studio hat nicht geantwortet.
@@ -420,11 +436,11 @@ hub_verify_needs_password
 
 hub_verify_needs_service
     all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“. Versuch es dann noch einmal.
     on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“. Versuch es dann noch einmal.
     on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“. Versuch es dann noch einmal.
 
 hub_verify_needs_setup
     all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
@@ -496,6 +512,7 @@ issue_preview_changed
 issue_sign_in_unavailable
     all: Der Bericht konnte nicht veröffentlicht werden, weil du bei GitHub CLI nicht angemeldet bist.
         help: Melde dich bei GitHub CLI an und versuch es dann noch einmal.
+        command: gh auth login
 
 join_agent_archived_in_fleet
     all: Ein Fonso, der mitkommen soll, ist auf einem anderen deiner Computer archiviert.
@@ -776,11 +793,14 @@ module_unknown_state
 
 module_unrecognized
     all: CortexKit erkennt „Zugangsdaten-Tresor“ so, wie es installiert ist, nicht.
-        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
+        command: ck setup
     module without a name: CortexKit erkennt „newer-than-this“ so, wie es installiert ist, nicht.
-        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
+        command: ck setup
     without module: Es ist ein Teil installiert, den dieses CortexKit nicht kennt.
-        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
+        command: ck setup
 
 module_unresponsive
     all: „Zugangsdaten-Tresor“ antwortet nicht.
@@ -799,7 +819,7 @@ module_waits_for_approval
 modules_unavailable
     all: Die Teile von CortexKit konnten nicht geprüft werden, weil der Dienst nicht antwortet.
         help: Starte den Dienst neu. Lass CortexKit sich dann noch einmal selbst prüfen.
-        command: ck doctor
+        command: ck stack restart
 
 move_wait_expired
     all: Der Wechsel des Hauptcomputers dauert länger als erwartet. Er ist nicht abgebrochen.
@@ -935,7 +955,11 @@ other_installer_running
 pair_with_hub
     all: Dieser Computer ist nicht mit studio gekoppelt, dem Hauptcomputer deiner anderen Computer.
         help: Kopple zuerst die beiden und versuch es dann noch einmal.
-    computer without a name: Dieser Computer ist nicht mit deinem Hauptcomputer gekoppelt.
+    on studio: studio ist nicht mit studio gekoppelt, dem Hauptcomputer deiner anderen Computer.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+    on one without a name: Der Computer ist nicht mit studio gekoppelt, dem Hauptcomputer deiner anderen Computer.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+    main_computer without a name: Dieser Computer ist nicht mit deinem Hauptcomputer gekoppelt.
         help: Kopple zuerst die beiden und versuch es dann noch einmal.
 
 part_cannot_be_used
@@ -952,12 +976,32 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: Einige Teile, die CortexKit braucht, sind nicht ausgewählt.
-        help: Wähle auch diese aus.
+    all: CortexKit braucht auch: a.txt, b.txt und c.txt.
+        help: Wähle aus, was fehlt.
+    parts 1 of 1: CortexKit braucht auch: a.txt.
+        help: Wähle aus, was fehlt.
+    parts 2 of 2: CortexKit braucht auch: a.txt und b.txt.
+        help: Wähle aus, was fehlt.
+    parts 2 of 3: CortexKit braucht auch: a.txt, b.txt und noch 1.
+        help: Wähle aus, was fehlt.
+    parts 2 of 7: CortexKit braucht auch: a.txt, b.txt und noch 5.
+        help: Wähle aus, was fehlt.
+    parts 2 of 1000002: CortexKit braucht auch: a.txt, b.txt und noch 1000000.
+        help: Wähle aus, was fehlt.
 
 parts_cannot_be_chosen
-    all: Einige der ausgewählten Teile gibt es in dieser Einrichtung nicht.
-        help: Nimm sie aus der Auswahl heraus.
+    all: Diese Einrichtung bietet das nicht an: a.txt, b.txt und c.txt.
+        help: Lass das weg.
+    parts 1 of 1: Diese Einrichtung bietet das nicht an: a.txt.
+        help: Lass das weg.
+    parts 2 of 2: Diese Einrichtung bietet das nicht an: a.txt und b.txt.
+        help: Lass das weg.
+    parts 2 of 3: Diese Einrichtung bietet das nicht an: a.txt, b.txt und noch 1.
+        help: Lass das weg.
+    parts 2 of 7: Diese Einrichtung bietet das nicht an: a.txt, b.txt und noch 5.
+        help: Lass das weg.
+    parts 2 of 1000002: Diese Einrichtung bietet das nicht an: a.txt, b.txt und noch 1000000.
+        help: Lass das weg.
 
 pending_writes
     all: 2 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
@@ -992,27 +1036,36 @@ plan_changed
 
 program_changed
     all: Claude Code wurde nach der Installation verändert.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     program without a name: newer-than-this wurde nach der Installation verändert.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     without program: Ein Programm von CortexKit wurde nach der Installation verändert.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
 
 program_missing
     all: Claude Code war installiert, fehlt jetzt aber.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     program without a name: newer-than-this war installiert, fehlt jetzt aber.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     without program: Ein Programm von CortexKit war installiert, fehlt jetzt aber.
-        help: Installiere es neu.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
 
 program_signature_invalid
     all: Es ließ sich nicht bestätigen, dass Claude Code wirklich von seinem Herausgeber stammt.
-        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     program without a name: Es ließ sich nicht bestätigen, dass newer-than-this wirklich von seinem Herausgeber stammt.
-        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
     without program: Es ließ sich nicht bestätigen, dass ein Programm von CortexKit wirklich von seinem Herausgeber stammt.
-        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
+        command: ck setup
 
 programs_emulated
     all: CortexKit auf diesem Computer ist für eine andere Art von Prozessor gemacht, deshalb funktionieren einige Teile nicht.
@@ -1024,11 +1077,14 @@ programs_emulated
 
 programs_unprotected
     all: Andere Programme auf diesem Computer können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
-        help: Schalte den Schutz für laufende Programme ein.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
+        command: ck setup
     on studio: Andere Programme auf studio können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
-        help: Schalte den Schutz für laufende Programme ein.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
+        command: ck setup
     on one without a name: Andere Programme auf dem Computer können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
-        help: Schalte den Schutz für laufende Programme ein.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
+        command: ck setup
 
 project_limit_unused
     all: Ein Limit aus den Einstellungen von garden gilt auf diesem Computer nicht.
@@ -1110,14 +1166,20 @@ protection_turned_off
 
 proxy_failed
     all: CortexKit konnte sich nicht über den Proxy deines Netzwerks verbinden.
+        help: Prüfe die Einstellung model.json oder frag die Person, die dein Netzwerk verwaltet.
+    without setting: CortexKit konnte sich nicht über den Proxy deines Netzwerks verbinden.
         help: Prüfe die Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
 
 proxy_not_answering
     all: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in der Einstellung model.json oder frag die Person, die dein Netzwerk verwaltet.
+    without setting: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
         help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
 
 proxy_refused
     all: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben. Der Proxy stammt aus der Einstellung model.json.
+    without setting: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
         help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
 
 proxy_script_unsupported
@@ -1130,14 +1192,21 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Prüfe den Namen und das Passwort in der Einstellung model.json.
+    without setting: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
         help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen.
 
 proxy_sign_in_unsupported
     all: Der Proxy deines Netzwerks verlangt eine Art der Anmeldung, die CortexKit nicht beherrscht. Deshalb gibt es keine Verbindung.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen. Der Proxy stammt aus der Einstellung model.json.
+    without setting: Der Proxy deines Netzwerks verlangt eine Art der Anmeldung, die CortexKit nicht beherrscht. Deshalb gibt es keine Verbindung.
         help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
 
 proxy_terminal_only
-    all: Nur dieses Terminal verwendet einen Proxy. Die Teile von CortexKit verbinden sich ohne ihn.
+    all: Nur dieses Terminal verwendet den Proxy aus der Einstellung model.json. Die Teile von CortexKit verbinden sich ohne ihn.
+        help: Führ die Einrichtung noch einmal aus, wenn auch sie ihn verwenden sollen.
+        command: ck setup
+    without setting: Nur dieses Terminal verwendet einen Proxy. Die Teile von CortexKit verbinden sich ohne ihn.
         help: Führ die Einrichtung noch einmal aus, wenn auch sie ihn verwenden sollen.
         command: ck setup
 
@@ -1164,7 +1233,11 @@ report_of_another_hub
 report_timeout
     all: Dieser Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
-    computer without a name: Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+    on studio: studio verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    on one without a name: Der Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    main_computer without a name: Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
 report_unreadable
@@ -1207,10 +1280,13 @@ service_not_loaded
 service_not_running
     all: Der CortexKit-Dienst läuft auf diesem Computer nicht.
         help: Starte ihn und versuch es dann noch einmal.
+        command: ck stack start
     on studio: Der CortexKit-Dienst läuft auf studio nicht.
         help: Starte ihn und versuch es dann noch einmal.
+        command: ck stack start
     on one without a name: Der CortexKit-Dienst läuft auf dem Computer nicht.
         help: Starte ihn und versuch es dann noch einmal.
+        command: ck stack start
 
 service_port_in_use
     all: Ein anderes Programm verwendet den Port, den der CortexKit-Dienst braucht.
@@ -1224,11 +1300,12 @@ service_state_unknown
     all: Die Prüfung konnte nicht herausfinden, ob der CortexKit-Dienst läuft.
 
 service_stop_marker_stale
-    all: Der CortexKit-Dienst läuft, obwohl er noch als gestoppt vermerkt ist.
+    all: Der CortexKit-Dienst läuft, obwohl er noch als gestoppt vermerkt ist. Du musst nichts tun.
 
 service_stopped
     all: Der CortexKit-Dienst wurde absichtlich gestoppt.
         help: Starte ihn wieder, wenn du ihn brauchst.
+        command: ck stack start
 
 settings_change_refused
     all: CortexKit erlaubt diesem Benutzerkonto nicht, seine Einstellungen zu ändern.
@@ -1281,7 +1358,8 @@ several_computers
 
 signature_not_accepted
     all: Es ließ sich nicht bestätigen, dass die App wirklich von CortexKit stammt. Deshalb wurde sie nicht geöffnet.
-        help: Installiere die App neu, bevor du sie öffnest.
+        help: Führ die Einrichtung noch einmal aus, bevor du die App öffnest. Sie bringt die richtige zurück.
+        command: ck setup
 
 stack_container_unproven
     all: Claude Code wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
@@ -1330,9 +1408,13 @@ status_unread
         help: Versuch es gleich noch einmal.
 
 still_connecting
-    all: Die Verbindung zu deinem Hauptcomputer studio steht noch nicht.
+    all: Die Verbindung von diesem Computer zu deinem Hauptcomputer studio steht noch nicht.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
-    computer without a name: Die Verbindung zu deinem Hauptcomputer steht noch nicht.
+    on studio: Die Verbindung von studio zu deinem Hauptcomputer studio steht noch nicht.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    on one without a name: Die Verbindung von dem Computer zu deinem Hauptcomputer studio steht noch nicht.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    main_computer without a name: Die Verbindung von diesem Computer zu deinem Hauptcomputer steht noch nicht.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
 system_too_old
@@ -1369,11 +1451,11 @@ unfinished_confirm_needs_password
 
 unfinished_confirm_needs_service
     all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“.
     on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“.
     on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
-        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Das Paket heißt unter Ubuntu und Debian „polkitd“ und unter Fedora und Red Hat „polkit“. Der Desktop braucht außerdem ein eigenes Fenster für Passwörter, zum Beispiel „polkit-kde-agent-1“.
 
 unfinished_confirm_not_set_up
     all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
@@ -1494,7 +1576,7 @@ update_cleanup_blocked
         help: Schaff an anderer Stelle etwas Platz.
 
 update_closed_low_space
-    all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht.
+    all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen.
 
 update_did_not_start
     all: Es ist nicht klar, ob das Update begonnen hat.
@@ -1506,42 +1588,76 @@ update_failed
 
 update_interrupted
     all: Ein Update ist bei Schritt 2 von 2 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     step 0: Ein Update ist bei Schritt 0 von 2 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     step 1: Ein Update ist bei Schritt 1 von 2 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     step 5: Ein Update ist bei Schritt 5 von 2 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     step 1000000: Ein Update ist bei Schritt 1000000 von 2 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     without step: Ein Update ist stehen geblieben, bevor es fertig war.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     total 0: Ein Update ist bei Schritt 2 von 0 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     total 1: Ein Update ist bei Schritt 2 von 1 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     total 5: Ein Update ist bei Schritt 2 von 5 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     total 1000000: Ein Update ist bei Schritt 2 von 1000000 stehen geblieben.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     without total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
 
 update_module_unhealthy
     all: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     module without a name: „newer-than-this“ funktioniert seit einem Update nicht mehr.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
     without module: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr.
-        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
 
 update_not_finished
-    all: Das Update wurde nicht fertig. Einige Teile haben schon ihre neue Version, andere noch die alte.
+    all: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
         help: Starte das Update noch einmal, um es abzuschließen.
-    without not_updated: Das Update wurde nicht fertig. Einige Teile haben schon ihre neue Version.
+    not_updated 1 of 1: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt.
         help: Starte das Update noch einmal, um es abzuschließen.
-    without updated: Das Update wurde nicht fertig. Einige Teile haben noch ihre alte Version.
+    not_updated 2 of 2: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt und b.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 3: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 1.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 7: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 5.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 1000002: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 1000000.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without not_updated: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 1 of 1: Das Update wurde nicht fertig. Schon aktualisiert: a.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 2: Das Update wurde nicht fertig. Schon aktualisiert: a.txt und b.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 3: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und noch 1. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 7: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und noch 5. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 1000002: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und noch 1000000. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without updated: Das Update wurde nicht fertig. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
         help: Starte das Update noch einmal, um es abzuschließen.
 
 update_plan_not_possible
@@ -1572,7 +1688,8 @@ update_running
 
 update_undo_interrupted
     all: Ein Update sollte rückgängig gemacht werden, aber das ist stehen geblieben, bevor es fertig war.
-        help: Sieh dir das Update an. Vielleicht kannst du damit weitermachen.
+        help: Sieh dir das Update an oder setz das Rückgängigmachen fort.
+        command: ck upgrade --undo
 
 update_undo_running
     all: Ein Update wird gerade rückgängig gemacht.
@@ -1583,8 +1700,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: Der Zugangsdaten-Tresor wurde beendet und ist nicht wieder gestartet.
-        help: Starte ihn noch einmal. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
-        command: ck doctor
+        help: Starte den CortexKit-Dienst neu. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck stack restart
 
 vault_key_missing
     all: Dieser Computer findet keinen Schlüssel, der den Tresor öffnet.

@@ -1,23 +1,23 @@
 ### Words for the signed approval.
 ### Keep the limits on what a yes would allow. The card can ask for more than has been granted; don’t say it ran just because permission was granted.
 
-# Access add — in the question on the vault access card.
-# $name: studio.
+# Question on the card and in the system check when enrolling a new plugin in the vault.
+# $name: the plugin’s own name, e.g. “Harbour”. Only the listed access, if any, would be granted.
 access_add = Add the plugin “{ $name }”?
 
-# Access asked name — in the details of a vault access request.
-# $name: studio.
+# Detail when a plugin asked for a name different from the one it will use. “It” is the plugin.
+# $name: requested plugin name, e.g. “Harbour Beta”, not a secret name.
 access_asked_name = It asked for the name “{ $name }”.
 
-# Access can — in the question above the answer buttons.
+# Heading before what the plugin or CortexKit part could do if approved. “It” is the requester named in the question.
+# The lines below limit its access; don't imply access already exists.
 access_can = It will be able to:
 
-# Access give — in the question on the vault access card.
-# $name: studio.
+# Question on the card and in the system check to extend an existing plugin’s vault access, not add a new plugin.
+# $name: the plugin’s name, e.g. “Harbour”. Unlike keeping permissions, this grants more access.
 access_give = Give the plugin “{ $name }” more access?
 
-# Access give part — in the question on the vault access card.
-# $module: Usage Limits.
+# Same extension question for a recognized part of CortexKit. $module: shared part name, e.g. Service Connections.
 access_give_part = { $module ->
     [aft] Give { -agent-foundational-toolkit } more access?
     [astrocyte] Give { -spending-tracker } more access?
@@ -50,161 +50,160 @@ access_give_part = { $module ->
     [wernicke] Give { -chat-bots } more access?
 }
 
-# Access give unknown — in the question on the vault access card.
-# $name: studio.
+# Same for an unrecognized CortexKit part. $name: supplied part name, e.g. “Archive Connector”, not a verified display name.
 access_give_unknown = Give “{ $name }” more access?
 
-# Access list all — in the list of access a vault request asks for.
-# $name: studio.
+# Capability in a vault grant. $name: category of secrets, e.g. “Work logins”.
+# Only lists their existence; it does not reveal the values. “Them” are the secrets, not the categories.
 access_list_all = See the secrets in “{ $name }”, without reading them
 
-# Access list one — in the list of access a vault request asks for.
-# $name: studio.
+# Same capability for one item. $name: saved secret label, e.g. “Harbour token”. The secret’s value remains unreadable.
 access_list_one = See that “{ $name }” exists, without reading it
 
-# Access nothing — in the question above the answer buttons.
+# Below the new-plugin question if it requests no vault access. “It” is the plugin. A yes enrolls it but grants no access to secrets.
 access_nothing = It asks for no access. You can give it access later.
 
-# Access read all — in the list of access a vault request asks for.
-# $name: studio.
+# Capability that would allow reading actual values of every secret in a category.
+# $name: category label, e.g. “Work logins”. This is broader than listing their names.
 access_read_all = Read every secret in “{ $name }”
 
-# Access read one — in the list of access a vault request asks for.
-# $name: studio.
+# Capability that would allow reading one secret’s value. $name: its saved label, e.g. “Harbour token”, never the secret value.
 access_read_one = Read “{ $name }”
 
-# Act allow revoked — in the button that gives a yes.
+# Yes button when a lasting permission needs no local identity prompt at this point. It lasts until the person revokes it.
 act_allow_revoked = Allow until revoked
 
-# Another computer — in the line naming the computers a permission reaches.
+# Value in the list after “On …” when one covered computer has no readable name, e.g. “On studio and another computer”.
+# It is a member of the permission’s scope, not the device showing the page. A short identifying mark may follow.
 another_computer = another computer
 
-# Asked from — in the details of a request to use a saved item.
-# $home: studio or an unnamed computer.
+# Detail of a secret request that came from a computer other than the one the card is on.
+# $home: asking computer, e.g. studio, or unnamed. Do not confuse it with the vault computer where access counts.
 asked_from = { $home ->
     [unnamed] Asked from another computer
    *[other] Asked from { $home }
 }
 
-# Asker not yours — in the signed approval.
+# Warning under the signed question when the requester is not recognized as one of the person’s Fonsos.
+# This is not evidence that the requester is a malicious program.
 asker_not_yours = Not one of your Fonsos.
 
-# Check everywhere — in the system prompt for a signature.
+# Short value at the end of the system check’s middle-dot line, e.g. “Juniper · Once · on every computer”.
+# This is where permission counts, not where the person is answering.
 check_everywhere = on every computer
 
-# Code changed — in the explanation of what the vault answered.
+# Refusal after the computer found a mismatch with the approved request or enrollment state.
+# “It” is the operation that produced the card; start it again at its original source, not by resending the yes.
 code_changed = Something changed on the computer since this card was made. Start it again where you began it.
 
-# Code decided — in the explanation of what the vault answered.
+# Refusal because this request already has an answer. Do not say whether it was allowed or declined.
 code_decided = This request was already answered.
 
-# Code expired — in the explanation of what the vault answered.
+# Refusal or status when the signed request’s own deadline passed. The requester must ask again; the old yes will not work.
 code_expired = This request has expired. The Fonso has to ask again.
 
-# Code grant conflict — in the explanation of what the vault answered.
+# Vault refusal because an existing permission conflicts with the requested grant.
+# Permissions is the view to inspect; do not imply that the old permission was removed.
 code_grant_conflict = Another permission is in the way of this one. Look under Permissions.
 
-# Code home elsewhere — in the explanation of what the vault answered.
+# Vault refusal from a computer that is not the one holding these secrets. It does not say where they are.
 code_home_elsewhere = The secrets are kept on another computer.
 
-# Code invalid — in the explanation of what the vault answered.
+# Vault refusal of an invalid approval. Expiry and another answer are possibilities, not known causes.
 code_invalid = The computer didn’t accept the approval. It may have expired or been answered already.
 
-# Code key unproven — in the explanation of what the vault answered.
-# $device: the phone, tablet or computer showing the page.
+# Vault refusal because the approval key is not yet confirmed. $device: device with that key, e.g. iPhone.
+# This is not the person’s identity check or a permanent ban; retry is offered.
 code_key_unproven = The computer hasn’t confirmed { WORDS($device, -this-device) }’s key for approvals yet. Try again in a moment.
 
-# Code name used — in the explanation of what the vault answered.
+# Vault refusal of plugin enrollment because the requested name is already in use or has grants.
+# “It” is the enrollment process. Start it again with a different name rather than replacing the other plugin.
 code_name_used = Another plugin already has this name. Start it again with another name.
 
-# Code no keys — in the explanation of what the vault answered.
-# $device: the phone, tablet or computer showing the page.
+# Vault refusal because the computer does not yet have the device’s registration keys.
+# $device: device answering, e.g. iPhone, not the computer that stores the secrets.
 code_no_keys = The computer doesn’t have { WORDS($device, -this-device) }’s keys yet. Try again.
 
-# Code no pairing — in the explanation of what the vault answered.
-# $device: the phone, tablet or computer showing the page.
+# Vault refusal when the computer could not check pairing just now. $device: paired device, e.g. iPhone.
+# Do not claim the device has been unpaired; try again is appropriate.
 code_no_pairing = The computer couldn’t check { WORDS($device, -this-device) }’s pairing just now. Try again.
 
-# Code no programs — in the explanation of what the vault answered.
-# $home: studio or an unnamed computer.
+# Vault refusal because local sudo-password use is disabled. $home: computer that rejected it, e.g. studio, or unnamed.
 code_no_programs = { $home ->
     [unnamed] The computer doesn’t accept sudo passwords yet.
    *[other] { $home } doesn’t accept sudo passwords yet.
 }
 
-# Code not found — in the explanation of what the vault answered.
-# $device: the phone, tablet or computer showing the page.
+# Vault refusal that does not distinguish an absent secret from lack of permission to use secrets from this device.
+# $device: e.g. iPhone. Keep both possibilities; do not report the secret as definitely missing.
 code_not_found = The computer has no such secret, or doesn’t let { WORDS($device, -this-device) } use secrets.
 
-# Code not genuine — in the explanation of what the vault answered.
+# Vault refusal because the app build was not attested. A release build is required; do not call the app counterfeit.
 code_not_genuine = Only a release build of Alfonso can approve this.
 
-# Code not understood — in the explanation of what the vault answered.
+# Vault refusal of request details the computer did not accept. Version mismatch is possible, not certain.
 code_not_understood = The computer didn’t accept the request. This version of Alfonso may not match the computer’s.
 
-# Code other — in the explanation of what the vault answered.
+# Generic refusal when the vault’s reason is unknown to this app. Do not infer the cause or promise a retry will help.
 code_other = The computer refused the request.
 
-# Code other keys — in the explanation of what the vault answered.
-# $device: the phone, tablet or computer showing the page.
+# Vault refusal because the computer has different keys for this device. $device: e.g. iPhone.
+# The device has to be paired again before storing or approving secrets. The computer’s secrets were not necessarily lost.
 code_other_keys = The computer holds other keys for { WORDS($device, -this-device) }. { WORDS($device, -this-device-first) } can’t store or approve secrets until it’s paired again.
 
-# Code remote setup — in the explanation of what the vault answered.
+# Vault refusal because the computer cannot identify which computer holds the secrets for remote use.
 code_remote_setup = The computer can’t tell which computer keeps the secrets.
 
-# Code replaced — in the explanation of what the vault answered.
+# Vault refusal because the saved key the approval was for was replaced or removed. Not a failure to verify the person.
 code_replaced = The saved key changed or was removed.
 
-# Code revoking — in the explanation of what the vault answered.
+# Temporary vault refusal while earlier revocations are pending. “Other permissions” are those being taken back, not the one requested.
 code_revoking = The computer is still taking other permissions back. Try again in a moment.
 
-# Code setup — in the explanation of what the vault answered.
+# Vault refusal because secret storage has not been set up on this computer. Not a missing individual secret.
 code_setup = The computer isn’t set up to store secrets yet.
 
-# Code store — in the explanation of what the vault answered.
+# Vault refusal after a failed save. “That” is what the request asked the vault to save. No change was made.
 code_store = The computer couldn’t save that. Nothing changed. Try again.
 
-# Code sync not ready — in the explanation of what the vault answered.
-# $home: studio or an unnamed computer.
+# Vault refusal because key sharing has not started yet. $home: computer whose vault isn't ready, e.g. studio, or unnamed.
 code_sync_not_ready = { $home ->
     [unnamed] The computer isn’t sharing keys with your other computers yet.
    *[other] { $home } isn’t sharing keys with your other computers yet.
 }
 
-# Code too large — in the explanation of what the vault answered.
+# Vault refusal due to a computer-side size limit. “This” is the value or request the vault rejected; no size is supplied.
 code_too_large = This is larger than the computer accepts.
 
-# Covers fonso — in the scope of a requested grant.
+# Scope line by a duration choice. A yes covers this Fonso alone, not any of its workers.
 covers_fonso = Covers only this Fonso, not its workers.
 
-# Covers what asked — in the scope of a requested grant.
+# Scope line when permission is limited to the particular requester, whose type this choice does not specify.
 covers_what_asked = Covers only what asked.
 
-# Covers worker — in the scope of a requested grant.
+# Scope line for the single requesting worker, not its parent Fonso or its fellow workers.
 covers_worker = Covers only this worker.
 
-# Covers workers — in the scope of a requested grant.
+# Scope line when the grant covers the Fonso and all its workers, not just the one doing this task.
 covers_workers = Covers the Fonso and all its workers.
 
-# Effect change — in one row of the signed permissions.
+# Ability labels in a permission row: change the resource, read it, or send something. This is what access permits, not what ran.
 effect_change = Change
 
-# Effect read — in one row of the signed permissions.
 effect_read = Read
 
-# Effect send — in one row of the signed permissions.
 effect_send = Send
 
-# Expects in words — in the details of a request to use a saved item.
-# $fonso: Juniper, or unnamed.
+# Heading above the requester’s own statement of the expected result.
+# $fonso: its Fonso, e.g. Juniper, or unnamed. Do not present an expected result as a guarantee by the app.
 expects_in_words = { $fonso ->
     [unnamed] What the Fonso expects
    *[other] What { $fonso } expects
 }
 
-# Warning before a lasting grant. It must not say this access was already granted.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone. $secret is the chosen secret’s label, for example work.
+# Warning for a duration choice covering one secret until revoked, more than this request needs. It does not say a grant already exists.
+# $secret: quoted saved label, e.g. “Harbour token”; $fonso: Juniper or unnamed; $home: computer that asked, e.g. studio or unnamed.
+# $asker: Fonso, worker, unnamed Fonso or worker, or program on that computer; $device: approval device, e.g. iPhone.
 far_text = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers can use “{ $secret }” until you revoke it. That’s more than this request needs right now. You can revoke it under Permissions.
@@ -226,9 +225,8 @@ far_text = { $asker ->
     }
 }
 
-# Warning before a lasting grant. It must not say this access was already granted.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone.
+# Same duration warning when there is no single secret label to show. “Them” are the requested secrets.
+# $asker, $fonso, $home and $device have the same meanings as in the one-secret warning above.
 far_text_many = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers can use them until you revoke it. That’s more than this request needs right now. You can revoke it under Permissions.
@@ -250,88 +248,86 @@ far_text_many = { $asker ->
     }
 }
 
-# Far title — in the signed approval.
+# Heading over the warning about a lasting grant. “It” is the permission the person can revoke later.
 far_title = Lasts until you revoke it
 
-# Here away — in the reason you cannot approve on this device.
-# $home: studio or an unnamed computer.
+# Reason the yes is unavailable because the vault’s computer cannot be reached.
+# $home: vault computer, e.g. studio, or unnamed, not necessarily the computer that filed the card.
 here_away = { $home ->
     [unnamed] The computer can’t be reached.
    *[other] { $home } can’t be reached.
 }
 
-# Here confirm — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer.
+# Reason and fix when vault access from this device awaits confirmation on the vault computer.
+# $device: approval device, e.g. iPhone; $home: vault computer, e.g. studio, or unnamed.
+# “Its secrets” belong to that computer. Computers is the view on that computer; the command is shown separately.
 here_confirm = { $home ->
     [unnamed] Confirm { WORDS($device, -this-device) } on the computer first. Until then, its secrets can’t be used from { WORDS($device, -this-device) }. On the computer, open Computers and allow vault use for { WORDS($device, -this-device) }, or run the command below.
    *[other] Confirm { WORDS($device, -this-device) } on { $home } first. Until then, its secrets can’t be used from { WORDS($device, -this-device) }. On { $home }, open Computers and allow vault use for { WORDS($device, -this-device) }, or run the command below.
 }
 
-# Here elsewhere — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page.
+# Reason a yes is unavailable here: the approval device is not paired with the vault computer.
+# $device: e.g. iPhone. “This” is the requested access, not a local approval-device setting.
 here_elsewhere = This is on a computer that { WORDS($device, -this-device) } isn’t paired with. Answer on a computer.
 
-# Here no finger — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page.
+# Reason a yes is unavailable without an enrolled face or fingerprint. $device: e.g. iPhone.
+# Lock and settings terms must both match that device. A basic screen lock alone will not enable approval.
 here_no_finger = To approve this, add a fingerprint or your face in { WORDS($device, -device-settings) }. On { WORDS($device, -this-device) }, { WORDS($device, -screen-lock) } alone isn’t enough.
 
-# Here no lock — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page.
+# Reason and fix when the device has no base lock registered. $device: e.g. Android phone with a screen lock, or iPhone with a passcode.
 here_no_lock = To approve this, set up { WORDS($device, -screen-lock) } on { WORDS($device, -this-device) }.
 
-# Here no phones — in the explanation of what the vault answered.
-# $home: studio or an unnamed computer.
+# Reason or refusal when the vault has phone access turned off for everyone, not just for an unpaired device.
+# $home: vault computer, e.g. studio, or unnamed.
 here_no_phones = { $home ->
     [unnamed] Phone access is off for the vault on the computer.
    *[other] Phone access is off for the vault on { $home }.
 }
 
-# Here no sensor — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page.
+# Reason the device cannot sign a request requiring biometric verification: no face or fingerprint sensor.
+# $device: e.g. Android phone. Use a different device, not another setting here.
 here_no_sensor = { WORDS($device, -this-device-first) } can’t approve this. It needs a fingerprint or your face to verify it’s you, and it has no sensor for either. Approve on another device.
 
-# Here not accepted — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer.
+# Reason a yes is unavailable because the computer does not know this device’s key. A no is still possible.
+# $device: e.g. iPhone; $home: card or vault computer that does not accept it, e.g. studio, or unnamed.
 here_not_accepted = { $home ->
     [unnamed] { WORDS($device, -this-device-first) } isn’t set up to approve on the computer yet. You can still decline.
    *[other] { WORDS($device, -this-device-first) } isn’t set up to approve on { $home } yet. You can still decline.
 }
 
-# Here preparing — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer.
+# Status while setting up this approval device for the other computer; not yet ready to accept yes.
+# $device: device being set up, e.g. iPhone; $home: computer it would approve for, e.g. studio, or unnamed.
 here_preparing = { $home ->
-    [unnamed] Setting { WORDS($device, -this-device) } up to approve on the computer…
-   *[other] Setting { WORDS($device, -this-device) } up to approve on { $home }…
+    [unnamed] Setting up approvals from { WORDS($device, -this-device) } for the computer…
+   *[other] Setting up approvals from { WORDS($device, -this-device) } for { $home }…
 }
 
-# Here refused — in the reason you cannot approve on this device.
-# $device: the phone, tablet or computer showing the page.
+# Reason this device cannot approve for the vault. $device: e.g. iPhone. Say to use a computer, not just to try again here.
 here_refused = { WORDS($device, -this-device-first) } can’t approve for this vault. Use a computer.
 
-# Holder automation — in the line saying who would get the permission.
-# $flow: daily-briefing, the automation’s name; $version: 2.1.0.
+# Recipient label in a permission row or the system check line. Access is for one specific installed flow version.
+# $flow: quoted flow name or id, e.g. “daily-briefing”; $version: its version number, e.g. 4.
 holder_automation = The flow “{ $flow }”, version { $version }
 
-# Holder computer — in the line saying who would get the permission.
+# Recipient label in a permission row or system check when the holder represents each computer, not an individual Fonso.
 holder_computer = Each computer
 
-# Holder package — in the line saying who would get the permission.
-# $package: a value supplied by the request, such as “work”.
+# Recipient label in a permission row or system check. $package: quoted package name, e.g. “harbour-reporter”.
 holder_package = The package “{ $package }”
 
-# Holder project — in the line saying who would get the permission.
-# $project: Orchard, the supplied project name.
+# Recipient label in a permission row or system check. Permission covers everyone in the named project.
+# $project: quoted project name, e.g. “Orchard”. Do not restrict the meaning to the project’s owner.
 holder_project = Everyone in “{ $project }”
 
-# Holder of a requested permission. $fonso can be Juniper or unnamed, $device is the approval device.
-# $workers says whether access includes the workers, excludes them, or the request does not say.
+# Recipient label on a permission row, also first in the system check’s middle-dot line if all rows name it. It is not necessarily who asked.
+# $workers: includes workers, excludes workers, or unspecified; $fonso: Juniper or unnamed; $device: device showing it, e.g. iPhone.
 holder_fonso = { $workers ->
     [with_workers] { $fonso ->
-        [unnamed] A Fonso { WORDS($device, -this-device) } doesn’t know and its workers
+        [unnamed] A Fonso { WORDS($device, -this-device) } doesn’t know, with its workers
        *[other] { $fonso } and its workers
     }
     [only] { $fonso ->
-        [unnamed] A Fonso { WORDS($device, -this-device) } doesn’t know only
+        [unnamed] Only a Fonso { WORDS($device, -this-device) } doesn’t know, without its workers
        *[other] { $fonso } only
     }
    *[other] { $fonso ->
@@ -340,359 +336,339 @@ holder_fonso = { $workers ->
     }
 }
 
-# How long — in the duration picker.
+# Heading over duration choices, or label beside one offered duration. It tells how long the resulting permission would last.
 how_long = How long
 
-# Install runs elsewhere — in the details of an automation install request.
+# Location label when an automation would run on another computer whose name cannot be shown here.
 install_runs_elsewhere = Runs on another computer
 
-# Install runs on — in the details of an automation install request.
-# $home: studio or an unnamed computer.
+# Location label for where the flow would run if installed. $home: running computer, e.g. studio, or unnamed; not the reader’s device.
 install_runs_on = { $home ->
     [unnamed] Runs on the computer
    *[other] Runs on { $home }
 }
 
-# Install says itself — in the details of an automation install request.
+# Heading over an automation author’s description of the flow, not a statement verified by the app. “It” is the flow.
 install_says_itself = What it says about itself
 
-# Install text — in the question above the answer buttons.
+# Explanation under the installation question. A yes installs this version and gives it the listed access.
+# “It” is the flow. Permission lasts only while that same version is installed.
 install_text = Allowing installs this version of the flow and lets it use everything listed, until it’s uninstalled or its version changes.
 
-# Install title — in the question above the answer buttons.
-# $flow: daily-briefing, the automation’s name.
+# Question on the card, in the list and in the system check; keep short. $flow: quoted automation label, e.g. “Daily briefing”.
+# Not a claim that the flow was installed, nor a request to run it just once.
 install_title = Install the flow “{ $flow }”?
 
-# Install version — in the details of an automation install request.
-# $version: 2.1.0.
+# Label beside the flow version being installed, e.g. $version = 4. Not the current CortexKit or Alfonso version.
 install_version = Version { $version }
 
-# Key basic — in the description of where a key goes.
-# $name: studio.
+# Destination detail on a secret request. The token is used in HTTP Basic sign-in.
+# $name: quoted account/user name, e.g. “build”, not the token or a secret label.
 key_basic = Sign in as “{ $name }” with this token
 
-# Key bearer — in the description of where a key goes.
+# Destination detail: the saved key goes in the HTTP Authorization header as a bearer token. No key value is shown here.
 key_bearer = Key goes in the Authorization header, as a bearer token
 
-# Key header — in the description of where a key goes.
-# $name: studio.
+# Destination detail. $name: quoted HTTP header name, e.g. “X-API-Key”, not the key value.
 key_header = Key goes in the “{ $name }” header
 
-# Key json — in the description of where a key goes.
-# $name: studio.
+# Destination detail. $name: quoted path in the JSON body, e.g. “/auth/key”; the key goes at that path.
 key_json = Key goes in the JSON body at “{ $name }”
 
-# Key place unknown — in the description of where a key goes.
+# Destination detail when this app cannot describe where in the request the key will go. No guessed header or field.
 key_place_unknown = Key goes in a place this app doesn’t know.
 
-# Key query — in the description of where a key goes.
-# $name: studio.
+# Destination detail. $name: quoted query parameter name, e.g. “api_key”, not its secret value.
 key_query = Key goes in the “{ $name }” query parameter
 
-# Lasts day — in the answer about how long permission lasts.
+# Duration labels in the chooser, permission details and system check, e.g. “Juniper · For a day · on studio”.
+# These say how long access lasts, not when this card expires. Use the form that fits after a middle dot.
 lasts_day = For a day
 
-# Lasts hour — in the answer about how long permission lasts.
 lasts_hour = For an hour
 
-# Lasts hour from now — in the answer about how long permission lasts.
+# Use when the hour starts at approval, not merely when an already running period has one hour left.
 lasts_hour_from_now = For an hour after you allow it
 
-# Lasts installed — in the answer about how long permission lasts.
+# The grant lasts only while this version of the flow is installed; an upgrade or uninstall ends it.
 lasts_installed = As long as this version is installed
 
-# Lasts once — in the answer about how long permission lasts.
+# Permission for one use, not one day or one visit to the approval screen.
 lasts_once = Once
 
-# Lasts revoked — in the answer about how long permission lasts.
+# No fixed deadline; the person must revoke the permission to end it. “It” is the grant.
 lasts_revoked = Until you revoke it
 
-# Lasts until — in the answer about how long permission lasts.
-# $time: 14:05 today.
+# $time: an actual expiry date/time, e.g. 14:05 today, not the steady countdown for answering the request.
 lasts_until = Until { $time }
 
-# Login never seen — in the signed approval.
+# Privacy note for a saved login. The computer fills the password for the Fonso, but in this form it does not press the sign-in button.
 login_never_seen = The Fonso never sees the password. The computer types it into the sign-in form.
 
-# Login pressed — in the signed approval.
+# Same privacy note when the computer also submits the sign-in form. The password itself is still not shown to the Fonso.
 login_pressed = The Fonso never sees the password. The computer types it into the sign-in form and presses the sign-in button.
 
-# Login presses — in the details of a request to use a saved item.
+# Short per-request note when a mixed card has some computer-submitted logins. Its subject is the computer, not the Fonso.
 login_presses = Also presses the sign-in button
 
-# Neither never seen — in the signed approval.
+# Privacy note for a mixed request for secrets and logins. “These secrets” are the saved values the computer uses on the requester’s behalf.
 neither_never_seen = The Fonso never sees these secrets.
 
-# No contradicts — in the reason only a no is offered.
+# Decline-only reason when conflicting facts within the signed request make it unsafe to allow. The person can still say no.
 no_contradicts = This request contradicts itself, so it can’t be allowed. Decline it.
 
-# No fonso — in the reason only a no is offered.
+# Decline-only reason when a request that needs a Fonso identity does not name one. Do not assign access to an unnamed Fonso.
 no_fonso = This request doesn’t say which Fonso asks, so it can’t be allowed.
 
-# No hidden value — in the reason only a no is offered.
-# $device: the phone, tablet or computer showing the page.
+# Decline-only reason when a hidden setting may change and the app cannot determine whether it does.
+# $device: approval device, e.g. iPhone. Do not describe the hidden value, or claim it changed or stayed the same.
 no_hidden_value = A value in this request is hidden, and { WORDS($device, -this-device) } can’t tell whether it changes. So it can’t be allowed here.
 
-# No more than shown — in the reason only a no is offered.
+# Decline-only reason when the request contains more than the app can represent. Do not ask the person to approve just the visible part.
 no_more_than_shown = There’s more in this request than this version of Alfonso can show, so it can’t be allowed here.
 
-# No needs more — in the reason only a no is offered.
+# Reason a yes is not offered: the request needs another input or step this app does not support. A plain yes would not be enough.
 no_needs_more = This request needs something besides your approval, and this version of Alfonso can’t ask for it.
 
-# No newer — in the reason only a no is offered.
+# Decline-only reason for signed details from a newer version. Suggest updating this app or using another device, not updating the vault computer.
 no_newer = This request needs a newer version of Alfonso. Update the app, or answer it on another device.
 
-# No other computer — in the reason only a no is offered.
+# Decline-only reason for a flow set to run on another computer. It cannot be approved from here; it was not installed there by this request.
 no_other_computer = This flow runs on another computer, so it can’t be allowed here.
 
-# No other vault — in the reason only a no is offered.
+# Decline-only reason when the request names another computer’s vault. Do not confuse this with the flow’s running location.
 no_other_vault = This request names the vault of another computer, so you can only decline it.
 
-# No request over — in the reason a signed request cannot be approved.
+# Above a card still shown as open when the signed request’s vault deadline already passed. The Fonso needs to ask again.
 no_request_over = This request has expired. The Fonso has to ask again.
 
-# No too many — in the reason only a no is offered.
-# $count: 3.
+# Decline-only here when the request needs more signatures than this device can handle.
+# $count: required signatures, e.g. 5, not a count of people. Direct the person to a computer.
 no_too_many = This needs { $count } signatures. Answer it on a computer.
 
-# No unreadable — in the reason a signed request cannot be approved.
+# Reason beside a signed choice or request that cannot be read here. It cannot be allowed, not necessarily impossible to decline.
 no_unreadable = This request can’t be read here, so it can’t be allowed.
 
-# No words unreadable — in the reason a signed request cannot be approved.
+# Reason an automation cannot be approved: the app cannot show its author’s description, source, changes or trial.
+# “This flow” is the automation to be installed; it is not the card’s own title that is unreadable.
 no_words_unreadable = What this flow says about itself can’t be read, so it can’t be allowed here.
 
-# Nothing allowed — in the status line below the heading.
-# $reason: a finished explanation, such as “The request has expired.”.
+# Two-sentence status after a vault refusal. $reason: a complete explanation, e.g. “This request was already answered.”
+# Keep the opening assurance that this attempt allowed nothing, separate from the explanation; use the language’s sentence spacing.
 nothing_allowed = Nothing was allowed. { $reason }
 
-# On no length — in the reason a signed request cannot be approved.
+# By the yes button if the secret requests switched on do not share a possible duration.
+# “The rest” are the requests still switched on after the person turns an incompatible one off.
 on_no_length = The requests switched on don’t share a duration. Switch one off to allow the rest.
 
-# On none — in the reason a signed request cannot be approved.
+# Hint by a disabled yes when all individual requests are switched off. Switching one on selects it; it does not yet allow it.
 on_none = Switch on at least one request to allow it.
 
-# On not usable — in the reason a signed request cannot be approved.
+# Reason by the yes when the switched requests cannot be used after the card changed. Reopen to review them.
 on_not_usable = This request has changed. Open it again.
 
-# Only methods — in the line saying which methods a permission covers.
-# $methods: post and send, the methods allowed.
+# Scope limit beside a permission that allows only some HTTP request methods.
+# $methods: already joined method names, e.g. GET and POST. “Requests” means network requests, not approval cards.
 only_methods = Only { $methods } requests
 
-# Open settings — in the signed approval.
+# Button to open this device’s settings, offered when it needs a screen lock or a face/fingerprint enrolled.
 open_settings = Open settings
 
-# Perm sheet on — in the line naming the computers a permission reaches.
-# $computers: studio and laptop, names already joined by the app.
+# Scope line beside a signed permission. $computers: already joined names, e.g. studio, laptop and 3 more.
+# Computers omitted from a shortened list are still covered; do not say only the named computers are allowed.
 perm_sheet_on = On { $computers }
 
-# Permission install — in the question for signed permissions.
+# Question on cards, in the list and in the system window when installing with no additional permission rows.
+# “This” is the flow being installed. Keep it short and don't imply installation already happened.
 permission_install = Install this?
 
-# Permission install use — in the question for signed permissions.
+# Same short question when a yes installs the flow and gives the access on the card, not installation alone.
 permission_install_use = Install and allow this access?
 
-# Permission keep — in the question for signed permissions.
+# Question on the card and in the system check to retain permissions already present.
+# “These” are the permissions listed, not new access and not access beyond that list.
 permission_keep = Keep these permissions?
 
-# Permission many — in the question for signed permissions.
-# $count: 3.
+# Question on the card and in the system check to grant the listed permissions.
+# $count: number of permissions, e.g. 2. Unlike “Keep…”, they are being allowed, not merely retained.
 permission_many = Allow these { $count } permissions?
 
-# Permission many install — in the question for signed permissions.
-# $count: 3.
+# Adds installation to the yes on the stated permissions. $count: number of permissions, e.g. 2, not number of flows.
 permission_many_install = Install this and allow { $count } permissions?
 
-# Permission many keep — in the question for signed permissions.
-# $count: 3.
+# Same scope as the list, but retain existing grants. $count: number retained, e.g. 2. Not “give more access”.
 permission_many_keep = Keep these { $count } permissions?
 
-# Permission replaces — in the note about permissions that would be replaced.
-# $count: 3.
+# Detail beside a permission that supersedes earlier grants if allowed.
+# $count: number of earlier permissions it replaces, e.g. 2. Do not describe them as additional access that stays in force.
 permission_replaces = { $count ->
     [one] Replaces an earlier permission
    *[other] Replaces { $count } earlier permissions
 }
 
-# Permission use — in the question for signed permissions.
+# Question on the card and in the system check to allow the single listed access, rather than keep existing grants or install a flow.
 permission_use = Allow this access?
 
-# Reach only — in the line naming where a grant counts.
-# $home: studio or an unnamed computer.
+# Scope beside a signed choice limited to one computer or vault. $home: that computer, e.g. studio, or unnamed.
+# This is where the grant counts, not which device can show the approval.
 reach_only = { $home ->
     [unnamed] Only on the computer
    *[other] Only on { $home }
 }
 
-# Resource account — in one row of the signed permissions.
+# Labels beside the exact resource an individual permission covers. The value comes separately from the facts (e.g. “Work”).
+# These labels name the kind of resource, not an action it permits. The variants here run from Account through Website, including Repository.
 resource_account = Account
 
-# Resource email — in one row of the signed permissions.
 resource_email = Email
 
-# Resource folder — in one row of the signed permissions.
 resource_folder = Folder
 
-# Resource host — in one row of the signed permissions.
 resource_host = Host
 
-# Resource mail domain — in one row of the signed permissions.
 resource_mail_domain = Mail domain
 
-# Resource repository — in one row of the signed permissions.
 resource_repository = Repository
 
-# Resource target — in one row of the signed permissions.
 resource_target = Target
 
-# Resource website — in one row of the signed permissions.
 resource_website = Website
 
-# Secret never seen — in the signed approval.
+# Privacy note for using a saved secret. The computer adds the secret to the Fonso’s requests without disclosing its value.
 secret_never_seen = The Fonso never sees the secret. The computer adds it to the Fonso’s requests.
 
-# Secret sent only — in the description of where a secret goes.
+# Destination label beside the allowed endpoints of a saved key. “Sent” refers to the secret when used, not this approval answer.
 secret_sent_only = Sent only to
 
-# Secret signs in — in the description of where a secret goes.
+# Destination label beside sites where a saved login can be used. The computer signs in for the requester.
 secret_signs_in = Signs in at
 
-# Secret sudo on — in the description of where a secret goes.
-# $home: studio or an unnamed computer.
+# Destination line for a saved sudo password. $home: the computer where sudo can use the password, e.g. studio, or unnamed.
 secret_sudo_on = { $home ->
     [unnamed] Used by sudo on the computer
    *[other] Used by sudo on { $home }
 }
 
-# Secrets never seen — in the signed approval.
+# Same non-disclosure note for several saved secrets. “Them” are the secret values used in the Fonso’s requests.
 secrets_never_seen = The Fonso never sees them. The computer adds them to the Fonso’s requests.
 
-# Settings changed in files — in the question above the answer buttons.
-# $count: 3.
+# Question-area heading or list summary for a settings edit already written to files but not yet approved to apply.
+# $count: number of changed settings, e.g. 3. In the list the app has only the generic singular summary.
 settings_changed_in_files = { $count ->
     [one] A setting was changed in CortexKit’s files
    *[other] { $count } settings were changed in CortexKit’s files
 }
 
-# Settings not yet — in the question above the answer buttons.
-# $count: 3.
+# Below the settings-edit heading. “It” or “they” are the settings edited in the files.
+# $count: number edited, e.g. 3, selects the wording. Do not say the edits are in use before approval.
 settings_not_yet = { $count ->
     [one] It doesn’t count until you approve it.
    *[other] They don’t count until you approve them.
 }
 
-# Settings on — in the question above the answer buttons.
-# $home: studio or an unnamed computer.
+# Heading for a proposed settings change. $home: computer with the settings to approve, e.g. studio, or unnamed.
 settings_on = { $home ->
     [unnamed] Settings on the computer
    *[other] Settings on { $home }
 }
 
-# Sign settings title — in the system prompt for a signature.
+# Short stand-alone question/title in the system check for giving a yes to a settings change. Not a report that it was applied.
 sign_settings_title = Approve this settings change
 
-# Signed cannot — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Status after trying a yes that this device cannot sign. $device: device showing the card, e.g. iPhone.
 signed_cannot = This can’t be approved on { WORDS($device, -this-device) }.
 
-# Signed changed — in the status line below the heading.
+# Status when the request changed during signing. This answer was not sent, for either the old or the new version.
 signed_changed = The request changed. Nothing was sent.
 
-# Signed check clock — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Status when the reading of the approval device’s clock prevents signing.
+# $device: e.g. iPhone. Ask to check its date and time, not the vault computer’s countdown.
 signed_check_clock = Check the date and time on { WORDS($device, -this-device) }.
 
-# Signed delivery over — in the status line below the heading.
+# Status when the deadline for delivering the signature passed. Distinct from an expired permission or expired request.
 signed_delivery_over = The delivery deadline has passed.
 
-# Signed not verified — in the status line below the heading.
+# Status when the computer cannot verify a signature and did not apply the approval. “Nothing” refers to the requested changes.
 signed_not_verified = The approval couldn’t be verified. Nothing was changed.
 
-# Signed permission over — in the status line below the heading.
+# Status when the time of the permission itself ran out. This is not the card’s deadline for answering.
 signed_permission_over = This permission has expired.
 
-# Signed tap not set up — in the status line below the heading.
-# $home: studio or an unnamed computer.
+# Status after a failed attempt to set up tap-only approval. $home: computer involved, e.g. studio, or unnamed.
+# “This” is the tap setup; a retry still needs the identity check, and nothing was allowed.
 signed_tap_not_set_up = { $home ->
     [unnamed] Couldn’t set this up on the computer. Try again.
    *[other] Couldn’t set this up on { $home }. Try again.
 }
 
-# Signed vault away — in the status line below the heading.
+# Failure status when the vault could not be contacted before the deadline. In this case the app knows nothing was allowed.
 signed_vault_away = The vault couldn’t be reached in time. Nothing was allowed.
 
-# Signed vault not all — in the status line below the heading.
+# Failure status when the vault did not allow everything the flow needs. It was not installed; do not claim all access was granted.
 signed_vault_not_all = The vault didn’t allow everything that this flow needs, so it wasn’t installed.
 
-# Signed vault refused — in the status line below the heading.
+# Failure status when the vault refused to allow anything needed for the action. “This” is the requested access or installation.
 signed_vault_refused = The vault didn’t allow this. Nothing changed.
 
-# Signed wrong — in the status line below the heading.
+# Status when the signature could not be made or accepted locally. This answer was not sent.
 signed_wrong = The signature didn’t work. Nothing was sent.
 
-# Subject ability — in one row of the signed permissions.
+# Labels beside what a permission is for (or an automation asks to use); each has its exact item beside it.
+# The following labels are item kinds, not grant actions: Ability, Bot, Connection, Saved key, Package, Secret.
 subject_ability = Ability
 
-# Subject bot — in one row of the signed permissions.
 subject_bot = Bot
 
-# Subject connection — in a permission the automation will need.
 subject_connection = Connection
 
-# Subject credential — in a permission the automation will need.
 subject_credential = Saved key
 
-# Subject package — in one row of the signed permissions.
 subject_package = Package
 
-# Subject secret — in a permission the automation will need.
 subject_secret = Secret
 
-# Thing left out — in the note beside a disabled switch.
+# Beside one disabled switch when the computer left that request out of the possible yes. “This one” is that individual request.
 thing_left_out = Left out. The computer won’t allow this one.
 
-# Thing over — in the note beside a disabled switch.
+# Beside one disabled switch when that individual request has expired, not necessarily all requests on the card.
 thing_over = The time for this one is over.
 
-# Undo no — in the details of a request to use a saved item.
-# $fonso: Juniper, or unnamed.
+# Detail above the requester’s description. “It” is the proposed action, not the approval or permanent grant.
+# $fonso: the Fonso making the claim, e.g. Juniper, or unnamed. This is not an independent conclusion by the app.
 undo_no = { $fonso ->
     [unnamed] The Fonso says it can’t be undone
    *[other] { $fonso } says it can’t be undone
 }
 
-# Undo unknown — in the details of a request to use a saved item.
-# $fonso: Juniper, or unnamed.
+# Same detail when the requester does not know whether the action can be undone. $fonso: Juniper or unnamed.
 undo_unknown = { $fonso ->
     [unnamed] The Fonso doesn’t know whether it can be undone
    *[other] { $fonso } doesn’t know whether it can be undone
 }
 
-# Undo yes — in the details of a request to use a saved item.
-# $fonso: Juniper, or unnamed.
+# Same when the requester says it can be undone. $fonso: Juniper or unnamed; not an app guarantee of undo.
 undo_yes = { $fonso ->
     [unnamed] The Fonso says it can be undone
    *[other] { $fonso } says it can be undone
 }
 
-# Unnamed thing — in the line saying who would get the permission.
-# $device: the phone, tablet or computer showing the page.
+# Note beside a permission subject or in place of its holder name if there is no readable name to check.
+# “It” is the unnamed secret, resource, package, project or flow on that row. $device: approval device, e.g. iPhone.
 unnamed_thing = It has no name that { WORDS($device, -this-device) } can check.
 
-# Wants login — in the signed approval.
-# $login: work, the name of the saved login; $site: example.com.
+# Question on the card, in the list and in the system check. The computer would use the saved login, not reveal its password.
+# $site: single supplied site, e.g. example.com; $login: quoted saved login label, e.g. “Harbour”.
 wants_login = Sign in to { $site } with the saved login “{ $login }”?
 
-# Title of a saved-login request. $site is the supplied address when it isn't plain text, such as “localhost:8080 (dev)”.
-# $login is the saved name, such as “work”. This asks the person; it doesn't say sign-in has happened.
+# Same short question when the single supplied site is not plain text. $site: quoted, e.g. “localhost:8080 (dev)”; $login: “Harbour”.
 wants_login_quoted_site = Sign in to “{ $site }” with the saved login “{ $login }”?
 
-# Wants login several — in the signed approval.
-# $login: work, the name of the saved login.
+# Same short question with no single site to name. $login: quoted saved login label, e.g. “Harbour”. Do not pick a site from the list.
 wants_login_several = Sign in with the saved login “{ $login }”?
 
-# Title of the request to use a secret or run a command. This is what was requested, not what the person allowed.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone.
+# Title on the card, in the list and in the system check for using a secret. It says what is asked, not what already happened.
+# $asker: named Fonso or worker, unknown Fonso/worker, a program on the computer, or an unspecified requester there (“Something”).
+# $fonso: Juniper or unnamed; $home: asking computer, e.g. studio, or unnamed; $device: approval device, e.g. iPhone.
 wants_secret = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers wants to use a secret
@@ -714,9 +690,8 @@ wants_secret = { $asker ->
     }
 }
 
-# Title of the request to use a secret or run a command. This is what was requested, not what the person allowed.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone. $count is the number of secrets, such as 3.
+# Same title for several requested secrets. $count: number requested, e.g. 3; not how many are ticked.
+# $asker, $fonso, $home and $device have the same meanings as in the one-secret title above.
 wants_secrets = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers wants to use { $count } secrets
@@ -738,9 +713,8 @@ wants_secrets = { $asker ->
     }
 }
 
-# Title of the request to use a secret or run a command. This is what was requested, not what the person allowed.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone. $host is the supplied host, for example studio.
+# Same short title for an SSH login rather than general secret use. $host: quoted destination host, e.g. “build.example.com”.
+# $asker, $fonso, $home and $device are the same requester and device values as above; the destination may be another computer.
 wants_ssh = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers wants to log in to “{ $host }”
@@ -762,9 +736,8 @@ wants_ssh = { $asker ->
     }
 }
 
-# Title of the request to use a secret or run a command. This is what was requested, not what the person allowed.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone.
+# Same short title for a command run as the administrator, not just an ordinary login.
+# $asker, $fonso, $home and $device have the same meanings as in the one-secret title above.
 wants_sudo = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers wants to run a command as the administrator
@@ -786,9 +759,8 @@ wants_sudo = { $asker ->
     }
 }
 
-# Title of the request to use a secret or run a command. This is what was requested, not what the person allowed.
-# $asker identifies the requester; $fonso can be Juniper or unnamed. $home is the request’s computer (studio).
-# $device is the app’s device, such as an iPhone. $user is the account name, for example build.
+# Use for a named non-administrator account. $user: quoted account name, e.g. “build”.
+# $asker, $fonso, $home and $device have the same meanings as in the one-secret title above.
 wants_sudo_as = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers wants to run a command as “{ $user }”
@@ -810,9 +782,9 @@ wants_sudo_as = { $asker ->
     }
 }
 
-# Button that starts a system check before sending an answer. Don't say the answer has already been sent.
-# $action says what the person chose; $check_by names the expected check (for example face_id), or then_verify when unknown.
-# $selected and $total count the items, for example 2 of 5. Only show them in a form that names those items.
+# Button that starts the system identity check before sending. The answer has not been sent on the first tap.
+# $action: use new settings, approve, allow some, both, all, once or allow. $check_by: e.g. Face ID or then_verify when unknown.
+# $selected and $total: chosen and offered items, e.g. 2 of 5; show them only in the matching count forms.
 confirm_action = { $action ->
     [use_new] { $check_by ->
         [then_verify] Use the new settings, then verify it’s you
@@ -844,8 +816,9 @@ confirm_action = { $action ->
     }
 }
 
-# The requester in the signature prompt, separated from duration and reach by middle dots.
-# $asker identifies who asks, $fonso can be Juniper, and $home can be studio. $device shows the prompt.
+# First value in the system signature prompt before the duration and scope, e.g. “Juniper · Once · on studio”.
+# $asker: Fonso/worker, unknown Fonso/worker, or program on the asking computer; don't invent a name.
+# $fonso: Juniper or unnamed; $home: asking computer, e.g. studio, or unnamed; $device: approval device, e.g. iPhone.
 requester_label = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers

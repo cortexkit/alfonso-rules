@@ -1,423 +1,419 @@
 ### Words for the approval page.
 ### Keep the difference between asking, checking, sending and a settled answer. A yes does not mean that the action ran.
 
-# Act decline — in beside an answer button.
+# Button to say no when this is not a settings change with a specific keep-or-undo action.
 act_decline = Decline
 
-# Approval access added — in the settled answer.
+# Settled heading when the requester took the card back because someone signed in at the service and it now has the access it needed.
 approval_access_added = Access added
 
-# Approval allowed — in the settled answer.
+# Settled headings when there is no usable choice label: who answered is shown only when known.
+# A yes is permission, not evidence that the requested work ran.
 approval_allowed = Allowed
 
-# Approval already — in the settled answer.
-# $choice: Allow once.
+# Settled heading when a label is known but the app cannot say who answered.
+# $choice: quoted label of the answer chosen, e.g. “Allow once”; may be a no.
 approval_already = Already answered: “{ $choice }”
 
-# Approval always allowed — in the details of a settled approval.
+# Detail below a settled answer that created lasting permissions. Those permissions can still be revoked.
 approval_always_allowed = Always allowed
 
-# Approval asked on — in the approval page.
-# $home: studio or an unnamed computer.
+# Secondary scope label when the request applies to every computer but came from one.
+# $home: computer that asked, e.g. studio, or unnamed; not the approval device.
 approval_asked_on = { $home ->
     [unnamed] Asked on the computer
    *[other] Asked on { $home }
 }
 
-# Approval away — in the request status.
-# $home: studio or an unnamed computer.
+# Below the unreachable heading, before the card has opened. This is automatic on reconnection, not approval.
+# $home: computer that holds the request, e.g. studio, or unnamed.
 approval_away = { $home ->
     [unnamed] This approval opens as soon as the computer answers again.
    *[other] This approval opens as soon as { $home } answers again.
 }
 
-# Approval by fonso — in the settled answer.
-# $choice: Allow once.
+# Settled heading when a Fonso answered. $choice: quoted answer label, e.g. “Decline”; not necessarily yes.
 approval_by_fonso = A Fonso answered: “{ $choice }”
 
-# Approval continue — in an approval page.
-# $until: a deadline on the app’s own clock.
+# Hint when answering before an early cutoff lets the requester proceed now. It does not show when the approval expires.
+# $until: countdown to that cutoff, e.g. 20 seconds.
 approval_continue = Answer within { COUNTDOWN($until) } to continue now
 
-# Approval declined — in the settled answer.
+# Settled heading after a no with no label or known answerer.
 approval_declined = Declined
 
-# Approval elsewhere — in the note below the question when a yes is not offered.
+# Status when this device cannot read or answer the request and a different device is needed.
+# The request is not declined merely because it cannot be answered here.
 approval_elsewhere = Answer this on another device.
 
-# Approval end unknown — in the time left to answer.
-# $device: the phone, tablet or computer showing the page.
+# Expiry area for an open card with a deadline the app does not know.
+# $device: device showing the card, e.g. iPhone; do not imply it is open indefinitely.
 approval_end_unknown = It’s still open. { WORDS($device, -this-device-first) } doesn’t know until when.
 
-# Approval everywhere — in the approval page.
+# Scope label for permission on every computer. A separate line can name the computer that asked.
 approval_everywhere = On every computer
 
-# Approval expired — in the request status.
+# Status heading when the app can no longer accept an answer because time ran out.
 approval_expired = Expired
 
-# Approval expired unanswered — in the settled answer.
+# Settled heading when the recorded outcome is expiry without an answer, not a decline.
 approval_expired_unanswered = Expired without an answer
 
-# Approval expires in — in the time left to answer.
-# $until: a deadline on the app’s own clock.
+# Expiry label on an open approval. $until: time left to answer, e.g. 30 seconds; not how long a grant lasts.
 approval_expires_in = Expires in { COUNTDOWN($until) }
 
-# Approval filed by — in the top of the approval page.
-# $part: Backup Helper, the program that filed the request.
+# Attribution under a Fonso, worker or quick session, distinct from who requested the action.
+# $part: the part of CortexKit that filed the card, e.g. Browser and Computer Use.
 approval_filed_by = From { $part }
 
-# Approval fonso allowed — in the settled answer.
+# Settled heading specifically for a Fonso’s yes. “It” is the request, not the action it would permit.
 approval_fonso_allowed = A Fonso allowed it
 
-# Approval fonso decides — in the request status.
+# Status when this request is for a Fonso to answer, not the person looking at the card.
 approval_fonso_decides = A Fonso decides this one. There’s nothing for you to do.
 
-# Approval fonso declined — in the settled answer.
+# Settled heading specifically for a Fonso’s no. “It” is the approval request.
 approval_fonso_declined = A Fonso declined it
 
-# Approval gone — in the request status.
+# Heading when an openable copy of the approval cannot be found; reason follows separately.
 approval_gone = This approval isn’t available
 
-# Approval gone from — in the request status.
-# $home: studio or an unnamed computer.
+# Below the unavailable heading when the request is no longer on the computer.
+# $home: computer that held the approval, e.g. studio, or unnamed. The reason is not known.
 approval_gone_from = { $home ->
     [unnamed] The computer no longer has it. It may have been answered, withdrawn or expired.
    *[other] { $home } no longer has it. It may have been answered, withdrawn or expired.
 }
 
-# Approval informs — in the request status.
+# Status for an information-only card. It may have instructions, but no approval to answer here.
 approval_informs = Nothing to answer here. The details below say what to do.
 
-# Approval needed — in the approval page.
+# Requester heading in the list when there is no useful name or identity for who asked.
 approval_needed = Approval needed
 
-# Approval not built — in the note below the question when a yes is not offered.
+# Reason beside a decline-only request of a kind the app does not support. A no is still possible.
 approval_not_built = This version of Alfonso can’t allow this kind of request. You can still decline it.
 
-# Approval not known — in the request status.
-# $home: studio or an unnamed computer.
+# Final status when the app cannot establish whether the request was allowed, not an instruction to resend.
+# $home: computer to look on for the result, e.g. studio, or unnamed.
 approval_not_known = { $home ->
     [unnamed] It isn’t known whether this was allowed. Look on the computer.
    *[other] It isn’t known whether this was allowed. Look on { $home }.
 }
 
-# Approval on — in the approval page.
-# $home: studio or an unnamed computer.
+# Scope label when permission applies on one computer. $home: that computer, e.g. studio, or unnamed.
 approval_on = { $home ->
     [unnamed] On the computer
    *[other] On { $home }
 }
 
-# Approval open newer — in the details of a settled approval.
+# Button on a replaced card that opens the replacement, not a button that answers it.
 approval_open_newer = Open the newer one
 
-# Approval open permissions — in an approval page.
+# Button in the vault status when the person can check the permission separately. Opens the Permissions view.
 approval_open_permissions = Open Permissions
 
-# Approval opening — in the request status.
+# Status before the approval card has loaded. No choice has been made.
 approval_opening = Opening approval
 
-# Approval other device — in the settled answer.
-# $choice: Allow once.
+# Settled heading for an answer made on another device. $choice: quoted label, e.g. “Allow once”.
 approval_other_device = Answered on another device: “{ $choice }”
 
-# Approval other device allowed — in the settled answer.
+# Settled heading for another device’s yes, when the chosen label cannot be shown.
 approval_other_device_allowed = Allowed on another device
 
-# Approval other device declined — in the settled answer.
+# Same settled heading for another device’s no, when the chosen label cannot be shown.
 approval_other_device_declined = Declined on another device
 
-# Approval replaced — in the details of a settled approval.
+# Detail on the settled card when a newer request replaces it. Answer the newer card, not this one.
 approval_replaced = This request was replaced by a newer one
 
-# Approval sending — in the request status.
+# Status after the person answers but before the computer confirms it. Not yet allowed or declined.
 approval_sending = Sending your answer…
 
-# Approval sign in on — in the request details.
-# $home: studio or an unnamed computer.
+# Heading above the instructions to sign in on the computer, not on the device reading the card.
+# $home: computer where the sign-in button is, e.g. studio, or unnamed.
 approval_sign_in_on = { $home ->
     [unnamed] Sign in on the computer
    *[other] Sign in on { $home }
 }
 
-# Approval silence — in an approval page.
-# $choice: Allow once.
+# Label for what the card specifies happens if nobody answers.
+# $choice: quoted app or card answer label, e.g. “Decline”. It is not a choice the person made.
 approval_silence = If you don’t answer: “{ $choice }”
 
-# Approval trial — in the request details.
+# Heading before evidence from a trial of an automation or action. Not a guarantee about the real run.
 approval_trial = What a trial has shown
 
-# Approval unclear — in the settled answer.
+# Settled heading when an answer was recorded but this version cannot name that choice. Do not infer yes or no.
 approval_unclear = Already answered: a choice this app cannot name
 
-# Approval unsure — in the status while the vault processes an answer.
+# Status when the app is checking whether an answer got through. Does not say it failed or succeeded.
 approval_unsure = Checking your answer…
 
-# Approval verifying — in the request status.
+# Status while the system is asking the person to confirm their identity, before sending the answer.
 approval_verifying = Waiting for you to verify it’s you…
 
-# Approval withdrawn — in the settled answer.
+# Settled heading when the request was taken back before the person answered. Not their decline.
 approval_withdrawn = Withdrawn before you answered
 
-# Approval worker title — in the top of the approval page.
-# $text: Tidy up.
+# Extra caption below the requester: $text is the worker’s own task title, e.g. “Sort my photos”.
+# Not a verified name or the actual permission being requested.
 approval_worker_title = A worker asked: ‹{ $text }›.
 
-# Approval you allowed — in the settled answer.
+# Settled heading for a yes on this device when the answer label is omitted. “It” is the request.
 approval_you_allowed = You allowed it
 
-# Approval you chose — in the settled answer.
-# $choice: Allow once.
+# Settled heading for a choice on this device. $choice: quoted answer label, e.g. “Allow once”.
 approval_you_chose = You chose: “{ $choice }”
 
-# Approval you declined — in the settled answer.
+# Settled heading for a no on this device when the answer label is omitted. “It” is the request.
 approval_you_declined = You declined it
 
-# Cant reach — in the request status.
-# $home: studio or an unnamed computer.
+# Heading when the card cannot open because the computer is unreachable.
+# $home: computer that should supply it, e.g. studio, or unnamed; not necessarily switched off.
 cant_reach = { $home ->
     [unnamed] Can’t reach the computer
    *[other] Can’t reach { $home }
 }
 
-# Capabilities title — in the request details.
+# Heading before the capabilities of an automation or the thing being approved, not a list of actions already run.
 capabilities_title = What it can do
 
-# Check line — in the system prompt that checks the person.
-# $choice: Allow once; $place: a complete label, such as “on studio”; $who: Juniper.
+# Short line in the system’s identity check for an ordinary approval; confirming is required before sending.
+# $who: requester label such as “One of Juniper’s workers”; $choice: quoted answer label, e.g. “Allow once”.
+# $place: a scope label, e.g. “on studio” or “on every computer”, not the place where the dialog is drawn.
 check_line = { $who } · “{ $choice }” · { $place }
 
-# Check line nobody — in the system prompt that checks the person.
-# $choice: Allow once; $place: a complete label, such as “on studio”.
+# Same short check line, with no known requester. $choice: “Allow once”; $place: “on studio” or “on every computer”.
 check_line_nobody = “{ $choice }” · { $place }
 
-# Check on — in the system prompt that checks the person.
-# $home: studio or an unnamed computer.
+# Value in the system check lines, e.g. “Juniper · Once · on studio” or “Allow once · on studio”.
+# $home: computer where the answer counts, e.g. studio, or unnamed. Supply the preposition here.
 check_on = { $home ->
     [unnamed] on the computer
    *[other] on { $home }
 }
 
-# Check title — in the system prompt that checks the person.
+# Short stand-alone title in the system’s identity window when there is no more specific question.
 check_title = Verify it’s you
 
-# Choice always — in beside an answer button.
+# Label for an answer that gives lasting permission until taken back, not a one-off approval.
 choice_always = Always allow
 
-# Choice for now — in beside an answer button.
+# Left part of an answer label followed by a middle dot and its duration, e.g. “Allow · For a day”.
+# Do not imply this is permanent or that the allowance has already been given.
 choice_for_now = Allow
 
-# Choice then a tap — in beside an answer button.
+# Note beside an answer that would make future comparable everyday permissions require only a tap.
+# “From then on” means after this answer takes effect, not a bypass for riskier requests.
 choice_then_a_tap = From then on a tap is enough for everyday permissions like this one.
 
-# Choice unreadable — in beside an answer button.
+# Reason beside a disabled answer whose signed details this app version cannot interpret. Only that choice is described.
 choice_unreadable = This version of Alfonso can’t read this choice.
 
-# Comparison rest — in the list of differences from an earlier version.
-# $version: 2.1.0.
+# Line below an automation’s list of differences. $version: reference version, e.g. 2.1.0; only unlisted details are unchanged.
 comparison_rest = Everything else is the same as { $version }.
 
-# Below the list of differences. $version is the supplied version, quoted because it isn't plain, such as “2.1 (beta)”.
-# Only what isn't in the list is unchanged.
+# Same line if the version is not a plain identifier. $version: quoted supplied label, e.g. “2.1 (beta)”.
 comparison_rest_quoted = Everything else is the same as “{ $version }”.
 
-# Comparison title — in the list of differences from an earlier version.
+# Heading above the changes compared with a reference version of the automation.
 comparison_title = What changed
 
-# Details — in the text that must be read before answering yes.
+# Heading above the text document the person must read before allowing the request.
 details = Details
 
-# Entry added — in the list of differences from an earlier version.
+# Badges beside compared settings or automation rows: a new, changed or removed entry, not proof it is in effect.
+# This badge is for an entry absent from the earlier version.
 entry_added = Added
 
-# Entry changed — in the list of differences from an earlier version.
+# Badge for an entry present in both versions whose value differs.
 entry_changed = Changed
 
-# Entry removed — in the list of differences from an earlier version.
+# Badge for an entry present only in the earlier version.
 entry_removed = Removed
 
-# Escape keeps running — in the request details.
+# Note on the command card when the command may continue after the person answers. “It” is the command.
 escape_keeps_running = Keeps running after you answer.
 
-# Escape lookalikes — in the approval page.
+# Warning above underlined, confusable characters in a command or other request text. Do not call them definitely deceptive.
+# This form is used when the only supported run button is Run once.
 escape_lookalikes = Underlined characters can look like other characters. Check them before you tap Run once.
 
-# Escape lookalikes always — in the approval page.
+# Mention both buttons when the card also offers a lasting exception.
 escape_lookalikes_always = Underlined characters can look like other characters. Check them before you tap Run once or Always allow.
 
-# Escape lookalikes only — in the approval page.
+# Only the warning about the characters, when the app cannot point to a Run once button.
 escape_lookalikes_only = Underlined characters can look like other characters.
 
-# Escape title — in the question above the answer buttons.
+# Question on the command approval and in the list. “One command” is the requested run, not the scope of every available answer.
 escape_title = Run one command outside the sandbox?
 
-# Escape warning — in the question above the answer buttons.
+# Below the command approval question. The command would have the person’s full access, not sandbox protection.
 escape_warning = Runs outside the sandbox, with full access to your logins and files.
 
-# Field cleared — in beside the text entry box.
+# Note by an empty text box while the card is open, after the app cleared previously entered text. It was not sent by clearing it.
 field_cleared = What you typed was cleared from this screen, so type it again.
 
-# Field sealed — in beside the text entry box.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer; $requester: Backup Helper, the program that would read the entry.
+# Privacy note by the text box. “It” is the typed text; only the named requester on the named computer can open it.
+# $device: device where it is sealed, e.g. iPhone; $home: destination computer, e.g. studio, or unnamed.
+# $requester: name of the program allowed to read it, e.g. Backup Helper.
 field_sealed = { $home ->
     [unnamed] Sealed on { WORDS($device, -this-device) }. Only { $requester } on the computer can open it.
    *[other] Sealed on { WORDS($device, -this-device) }. Only { $requester } on { $home } can open it.
 }
 
-# Field sealed nobody — in beside the text entry box.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer.
+# Same privacy note when only the destination computer is named. $device: e.g. iPhone; $home: studio or unnamed.
 field_sealed_nobody = { $home ->
     [unnamed] Sealed on { WORDS($device, -this-device) }. Only the computer can open it.
    *[other] Sealed on { WORDS($device, -this-device) }. Only { $home } can open it.
 }
 
-# Field too long — in beside the text entry box.
+# Note by the text box when the entered text exceeds this card’s limit. It does not imply the text was sent.
 field_too_long = Too long for this request.
 
-# Field type first — in the approval page.
+# Hint by a disabled approval button until the person enters the requested text.
 field_type_first = Type it first.
 
-# Field type here — in beside the text entry box.
+# Placeholder inside the box for the text the requester needs.
 field_type_here = Type it here
 
-# Install you allow — in the permission behind the choices selected.
+# Heading above the permissions a yes would give: selected items on a card or access requested by an installed automation.
 install_you_allow = What you allow
 
-# Line changed — in the status line below the heading.
+# After an attempted answer, the request has changed and needs to be reviewed again. Do not imply the old approval still applies.
 line_changed = The request changed. Review it again.
 
-# Line choice gone — in the status after the request changed during selection.
-# $choice: Allow once.
+# Status after a card update dropped one selected choice. $choice: quoted removed item label, e.g. “Inbox”.
+# Other ticks are retained; they have not been approved by this update.
 line_choice_gone = This request changed while you were choosing. “{ $choice }” is gone; your other choices are kept.
 
-# Line choices gone — in the status after the request changed during selection.
-# $choices: “Inbox” and “Work”, quoted by the app.
+# Same status for multiple removals. $choices: an already joined list, e.g. “Inbox”, “Work” and 3 more; do not add quote marks.
 line_choices_gone = This request changed while you were choosing. { $choices } are gone; your other choices are kept.
 
-# Line choices gone unnamed — in the status after the request changed during selection.
-# $count: 3.
+# Same status when no removed choice label can be shown. $count: how many were removed, e.g. 2.
 line_choices_gone_unnamed = { $count ->
     [one] This request changed while you were choosing. One of your choices is gone; the others are kept.
    *[other] This request changed while you were choosing. { $count } of your choices are gone; the others are kept.
 }
 
-# Line confirmation now needed — in the status line below the heading.
+# Status after a yes that could not be applied because the current card requires an identity check. Nothing was approved.
 line_confirmation_now_needed = Nothing was approved. This request now needs your confirmation.
 
-# Line key gone — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# After a failed identity check when this device’s approval key is unusable. $device: e.g. Android phone or iPhone.
+# Only Android is known to have removed the key; do not say an iPhone deleted it.
 line_key_gone = { $device ->
     [android_phone] Android has deleted this phone’s approval key, for example because the screen lock was changed. Set up approvals again.
    *[other] { WORDS($device, -this-device-first) } can’t use its approval key any more. Set up approvals again.
 }
 
-# Line no check — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Status after the system could not verify the person. $device: device showing the card, e.g. iPhone. A retry is possible.
 line_no_check = { WORDS($device, -this-device-first) } couldn’t verify it’s you. Try again.
 
-# Line no finger — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Check failed because no face or fingerprint is enrolled; the basic screen lock is insufficient.
+# $device: e.g. Android phone; the settings and kind of lock also depend on that device.
 line_no_finger = { WORDS($device, -this-device-first) } needs a fingerprint or your face to verify it’s you; { WORDS($device, -screen-lock) } alone isn’t enough. Add one in { WORDS($device, -device-settings) }.
 
-# Line no screen lock — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Check failed because the device has no base lock configured, not merely a missing biometric.
+# $device: e.g. iPhone with a passcode or Android phone with a screen lock.
 line_no_screen_lock = { WORDS($device, -this-device-first) } doesn’t have { WORDS($device, -screen-lock) }, so it can’t verify it’s you. Set one up in { WORDS($device, -device-settings) }.
 
-# Line no sensor — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page.
+# Check requires a face or fingerprint but this device cannot sense either. $device: e.g. Android phone.
+# Direct the person to another device; setting a lock here is not a fix.
 line_no_sensor = { WORDS($device, -this-device-first) } can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
 
-# Line not answered — in the status line below the heading.
+# Status when the answer attempt did not finish in time, but the request remains open for retry. Not a decline.
 line_not_answered = The request wasn’t answered. Try again.
 
-# Line not offered — in the status line below the heading.
+# After tapping an answer that the current card version does not offer. “This choice” is that answer button.
 line_not_offered = This choice is no longer offered. Open the card again.
 
-# Line not sent — in the status line below the heading.
-# $home: studio or an unnamed computer.
+# Failed answer status: the app knows it sent nothing. $home: unreachable computer, e.g. studio, or unnamed.
+# Different from the status where delivery is uncertain and a grant may already exist.
 line_not_sent = { $home ->
     [unnamed] Nothing was sent. The computer couldn’t be reached.
    *[other] Nothing was sent. { $home } couldn’t be reached.
 }
 
-# Line nothing approved — in the status line below the heading.
+# After a yes interrupted before identity verification completed. Explicitly say that it approved nothing.
 line_nothing_approved = Nothing was approved. Verifying it’s you didn’t complete.
 
-# Line phone not accepted — in the status line below the heading.
-# $device: the phone, tablet or computer showing the page; $home: studio or an unnamed computer.
+# This device is not accepted for answering approvals on the other computer.
+# $device: approval device, e.g. iPhone; $home: computer holding the request, e.g. studio, or unnamed.
 line_phone_not_accepted = { $home ->
     [unnamed] { WORDS($device, -this-device-first) } can’t answer approvals on the computer.
    *[other] { WORDS($device, -this-device-first) } can’t answer approvals on { $home }.
 }
 
-# Line replaced — in the status line below the heading.
+# A different version took over while the card was open. Review the current request before answering.
 line_replaced = This request changed while you had it open. Please look again.
 
-# Line wrong choices — in the status line below the heading.
+# Status after sending a choice that no longer matches the offered choices. Review and choose again, rather than automatically retrying.
 line_wrong_choices = This choice couldn’t be sent. Check the card and choose again.
 
-# Media allow once — in beside an answer button.
+# Yes button on a spending card. Approves this one request, not an allowance for future requests.
 media_allow_once = Approve once
 
-# Media deny — in beside an answer button.
+# No button on that spending card. The app does not grant the one-off exception.
 media_deny = Decline
 
-# Name alone — in the system prompt that checks the person.
-# $text: Tidy up.
+# Shows exactly one already prepared value with no added text. $text: e.g. a name such as studio, a time, or $0.04.
 name_alone = { $text }
 
-# No not read yet — in beside an answer button.
-# $home: studio or an unnamed computer.
+# Temporary reason beside a disabled yes while the app checks the request with its computer.
+# $home: checking computer, e.g. studio, or unnamed. Do not promise that checking will enable yes.
 no_not_read_yet = { $home ->
     [unnamed] Checking the request on the computer…
    *[other] Checking the request on { $home }…
 }
 
-# No too old — in beside an answer button.
-# $home: studio or an unnamed computer.
+# Reason a yes is unavailable on this device because the other computer’s CortexKit is too old.
+# $home: computer that must be updated, e.g. studio, or unnamed. Updating this app is not the instruction.
 no_too_old = { $home ->
     [unnamed] Update CortexKit on the computer to approve this here.
    *[other] Update CortexKit on { $home } to approve this here.
 }
 
-# Offer armed — in beside an answer button.
+# Hint or button text after the first tap of a two-tap yes. The next tap confirms the choice; nothing has been allowed by the first.
 offer_armed = Tap again to allow
 
-# Offer armed danger — in beside an answer button.
+# Same hint when the armed choice gives access much broader than this request needs.
 offer_armed_danger = Tap again to allow this much broader access
 
-# Offer armed decline — in beside an answer button.
+# Second-tap hint for a non-allowing choice. Do not use words that sound like approving.
 offer_armed_decline = Tap again to choose this
 
-# Offer checks — in beside an answer button.
+# Hint by a yes that first requires the system to verify the person. Not confirmation that a grant exists.
 offer_checks = Verify it’s you to approve
 
-# Offer danger — in an approval page.
+# Heading over choices that would allow much more than the card asks for.
 offer_danger = Danger zone
 
-# Offer danger explained — in an approval page.
+# Under the danger heading. “These” are the broader answer choices in this section, not the programs being requested.
 offer_danger_explained = These allow much more than this request asks for.
 
-# Only app not proven — in the note below the question when a yes is not offered.
-# $device: the phone, tablet or computer showing the page.
+# Decline-only explanation for a command when the computer cannot verify that this is the official Alfonso app.
+# $device: e.g. Android phone. Say that yes is blocked, not that the app was found to be fake.
 only_app_not_proven = { WORDS($device, -this-device-first) } can’t prove that it runs the official Alfonso app, so it can’t approve running this command. You can still decline.
 
-# Only hidden — in the note below the question when a yes is not offered.
-# $device: the phone, tablet or computer showing the page.
+# Decline-only explanation when characters in the request cannot be shown safely by the app.
+# $device: approval device, e.g. iPhone. Do not imply it can be approved unseen.
 only_hidden = This request has characters { WORDS($device, -this-device) } can’t show, so it can’t be allowed from here. You can still decline it.
 
-# Only input — in the note below the question when a yes is not offered.
+# Decline-only explanation when this version cannot take the text input needed to answer yes.
 only_input = Something has to be typed in for this, and this version of Alfonso can’t do that yet. You can still decline it.
 
-# Only no computer — in the note below the question when a yes is not offered.
-# $device: the phone, tablet or computer showing the page.
+# Decline-only explanation when the app cannot identify the computer an approval is about.
+# $device: approval device, e.g. iPhone; not the unnamed computer.
 only_no_computer = { WORDS($device, -this-device-first) } doesn’t know which computer this is about, so it can’t be allowed from here. You can still decline it.
 
-# Only unanswerable — in the note below the question when a yes is not offered.
+# Status when an unreadable request cannot be answered at all here, not even with a no.
 only_unanswerable = This version of Alfonso can’t read this request, so it can’t be answered here.
 
-# Line explaining a vault answer or why approval isn’t offered. Keep uncertainty; don’t say more was allowed than the line says.
-# $asker identifies the requester; $fonso can be Juniper or unnamed; $program can be Backup Helper.
+# Decline-only explanation when the app cannot interpret the request or one of its choices.
+# $asker: Fonso, worker, named program, quick session or nobody known; $fonso: Juniper or unnamed.
+# $program: requesting program, e.g. Backup Helper. With nobody known, don’t invent a requester.
 only_unreadable = { $asker ->
     [worker] { $fonso ->
         [unnamed] This version of Alfonso can’t read what one of a Fonso’s workers asks for, so it can’t be allowed here. You can still decline it.
@@ -432,242 +428,221 @@ only_unreadable = { $asker ->
     [nobody] This version of Alfonso can’t read this request, so it can’t be allowed here. You can still decline it.
 }
 
-# Outcome chat ended — in the line saying what happened after an answer.
+# Below a recorded yes when the Fonso’s chat ended before the approved action ran. “It” is that action.
 outcome_chat_ended = Approved, but it didn’t run: the Fonso’s chat ended first.
 
-# Outcome done — in the line saying what happened after an answer.
+# Short outcome below an approval that the computer reports as done, not just allowed.
 outcome_done = Done
 
-# Outcome newer — in the line saying what happened after an answer.
+# After a recorded yes when this app version cannot interpret the outcome. An update lets it read the result, not rerun the action.
 outcome_newer = Approved. Update the app to see what happened next.
 
-# Outcome not done — in the line saying what happened after an answer.
+# After a recorded yes when the action did not run and there is no more specific explanation.
 outcome_not_done = Approved, but it didn’t run.
 
-# Outcome not recorded — in the line saying what happened after an answer.
+# After a recorded yes when the computer could not record the permission. The requested action did not run.
 outcome_not_recorded = Approved, but it didn’t run: the computer couldn’t record the permission.
 
-# Outcome refused — in the line saying what happened after an answer.
+# After a recorded yes when the approved action was refused at run time, so it did not run.
 outcome_refused = Approved, but it didn’t run: it was refused when it was about to run.
 
-# Outcome settings allowed — in the line saying what happened after an answer.
+# After a yes on a settings approval. The computer must check the approval before changing settings; don't say they changed.
 outcome_settings_allowed = The computer checks the approval before it changes anything.
 
-# Outcome target gone — in the line saying what happened after an answer.
+# After a recorded yes when the target of the action is no longer there. The action did not run.
 outcome_target_gone = Approved, but it didn’t run: what it was for is no longer there.
 
-# Outcome unknown — in the line saying what happened after an answer.
+# After a recorded yes when the actual result is unknown. Don't call it success or failure.
 outcome_unknown = Approved; the result is unknown
 
-# Outcome vault access allowed — in the line saying what happened after an answer.
+# Outcome when an existing recipient has been granted vault access. “It” is the recipient (a plugin or CortexKit part).
+# The recipient can now use that access; not that it already used it.
 outcome_vault_access_allowed = It can use this access now.
 
-# Outcome vault access new plugin — in the line saying what happened after an answer.
+# Outcome when a new plugin is granted its initial access. It can sign in; this does not say it has signed in.
 outcome_vault_access_new_plugin = The plugin can sign in now.
 
-# Outcome waiting — in the line saying what happened after an answer.
+# After a yes when the result depends on the Fonso acting on it. “It” means the permission granted for this request.
 outcome_waiting = Waiting for the Fonso to act on it.
 
-# Parts — in the system prompt that checks the person.
-# $first: the first label; $second: the second label.
+# Middle-dot join for two finished values, not for fragments that need to agree with one another.
+# $first and $second: e.g. “Cost: $0.04” and “on studio”; also used to join labels and duration in checks.
 parts = { $first } · { $second }
 
-# Pick at least — in the number needed in a group of choices.
-# $minimum: a value supplied by the request, such as “work”.
+# Instructions above a group of ticks: how many items the person may or must select, not how many are already chosen.
+# $minimum: lower bound, e.g. 2. This form has no restrictive upper bound beyond all listed choices.
 pick_at_least = Choose at least { $minimum }
 
-# Pick between — in the number needed in a group of choices.
-# $maximum: a value supplied by the request, such as “work”; $minimum: a value supplied by the request, such as “work”.
+# $minimum and $maximum: inclusive lower and upper bounds, e.g. 2 and 5.
 pick_between = Choose { $minimum } to { $maximum }
 
-# Pick exactly — in the number needed in a group of choices.
-# $count: 3.
+# $count: exact number of ticks needed, e.g. 3.
 pick_exactly = Choose { $count }
 
-# Pick first in — in the instructions above a group of choices.
-# $section: Mailboxes, the card’s label for the group.
+# Hint on a section that depends on a selection in another section. $section: quoted name of that section, e.g. “Accounts”.
 pick_first_in = Choose in “{ $section }” first.
 
-# Pick first one — in the instructions above a group of choices.
-# $noun: mailbox, the card’s word for one item.
+# Same hint when a named item type must be chosen first. $noun: card’s singular item label, e.g. mailbox.
 pick_first_one = Choose one { $noun } first.
 
-# Pick first some — in the instructions above a group of choices.
-# $noun: mailbox, the card’s word for one item.
+# Use when one or more of that item type are required first. $noun: e.g. mailbox.
 pick_first_some = Choose at least one { $noun } first.
 
-# Pick more — in the note beside a choice.
-# $count: 3.
+# Row saying some items are not listed individually. $count: number omitted, e.g. 3.
+# Those extra items are included only when allowing the entire group, not when ticking listed items.
 pick_more = { $count } more, only with all of it.
 
-# Pick more mailboxes — in the note beside a choice.
-# $count: 3.
+# Same for a mail account. $count: number of unlisted mailboxes, e.g. 3; only whole-account access covers them.
 pick_more_mailboxes = { $count ->
     [one] 1 more mailbox, only with the whole account.
    *[other] { $count } more mailboxes, only with the whole account.
 }
 
-# Pick no new — in the note beside a choice.
-# $thing: the selected item.
+# Row explaining that restricting a group also excludes future additions.
+# $thing: the whole group that could have new items, e.g. a folder called Work.
 pick_no_new = What’s new in { $thing } no longer comes along.
 
-# Pick no new mailboxes — in the note beside a choice.
-# $account: Work, the account name.
+# Same for future mailboxes. $account: mail account label, e.g. Work; not a mailbox name.
 pick_no_new_mailboxes = New mailboxes in { $account } no longer come along.
 
-# Pick no new mailboxes nor more — in the note beside a choice.
-# $account: Work, the account name; $count: 3.
+# Also exclude existing mailboxes omitted from the list. $account: e.g. Work; $count: number unlisted, e.g. 3.
 pick_no_new_mailboxes_nor_more = { $count ->
     [one] New mailboxes in { $account } no longer come along, and neither does the one that isn’t listed.
    *[other] New mailboxes in { $account } no longer come along, and neither do the { $count } that aren’t listed.
 }
 
-# Pick no new nor more — in the note beside a choice.
-# $count: 3; $thing: the selected item.
+# Same for other groups. $thing: the whole group, e.g. Work; $count: existing unlisted items also excluded, e.g. 3.
 pick_no_new_nor_more = { $count ->
     [one] What’s new in { $thing } no longer comes along, and neither does the one that isn’t listed.
    *[other] What’s new in { $thing } no longer comes along, and neither do the { $count } that aren’t listed.
 }
 
-# Pick none — in the number needed in a group of choices.
+# Tick instructions when this group does not permit any selections.
 pick_none = Choose none
 
-# Pick one or two — in the number needed in a group of choices.
+# Tick instructions for the special range allowing either one item or two.
 pick_one_or_two = Choose 1 or 2
 
-# Pick stays out — in the note beside a choice.
+# Hint beside a suggested item that is excluded unless explicitly ticked. “It” is that individual item.
 pick_stays_out = Stays out unless you tick it
 
-# Pick too many — in the instructions above a group of choices.
-# $maximum: a value supplied by the request, such as “work”.
+# Limit note when the number selected reaches the maximum. $maximum: how many may be ticked individually, e.g. 5.
 pick_too_many = At most { $maximum } can be ticked one by one.
 
-# Pick up to — in the number needed in a group of choices.
-# $maximum: a value supplied by the request, such as “work”.
+# Tick instructions when zero items are allowed. $maximum: largest number that may be ticked, e.g. 5.
 pick_up_to = Choose up to { $maximum }
 
-# Programs ask — in the system prompt that checks the person.
+# Short question in the system check for a lasting exception for the listed programs in one project. Not Run once.
 programs_ask = Always allow these programs for this project?
 
-# Programs ask worktrees — in the system prompt that checks the person.
+# Same question when the exception also reaches the project’s other working copies.
 programs_ask_worktrees = Always allow these programs for this project and its other worktrees?
 
-# Programs from now on — in the list of programs or folders in the request.
+# Heading over what a lasting exception for commands would allow, not a statement that it has been granted.
 programs_from_now_on = From now on
 
-# Programs hidden — in the list of programs or folders in the request.
-# $device: the phone, tablet or computer showing the page.
+# Reason these program or folder paths cannot be allowed here: the app cannot show their characters.
+# $device: device showing the card, e.g. iPhone. Do not suggest approving the paths unseen.
 programs_hidden = These programs or folders have characters { WORDS($device, -this-device) } can’t show, so they can’t be allowed from here.
 
-# Programs not plain — in the list of programs or folders in the request.
+# Reason a lasting exception is not offered here: the programs or folders are not plain paths the app can verify.
 programs_not_plain = These programs or folders aren’t written as plain paths, so they can’t be allowed from here.
 
-# Programs programs — in the list of programs or folders in the request.
+# Label beside the list of programs and folders that the lasting exception would cover.
 programs_programs = Programs
 
-# Programs project — in the list of programs or folders in the request.
+# Label beside a project name. Used for the command exception’s scope and for the project on a spending card.
 programs_project = Project
 
-# Programs warning — in the list of programs or folders in the request.
+# Warning under the programs covered by a lasting exception. The Fonso could run arbitrary code with the person’s full access.
+# “Their options” are the listed programs’ command options; build files are from the project.
 programs_warning = The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
 
-# Programs worktrees — in the list of programs or folders in the request.
+# Scope note when the lasting exception also covers the other working copies of this same project.
 programs_worktrees = Also in this project’s other worktrees
 
-# Quick project — in the top of the approval page.
-# $project: Orchard, the supplied project name.
+# Caption below a quick-session requester. $project: quoted project label from the card, e.g. “Orchard”.
 quick_project = In the project “{ $project }”
 
-# Quoted — in the status after the request changed during selection.
-# $text: Tidy up.
+# Already quoted display value used before a middle dot beside the provider of a model.
+# $text: supplied model label that isn’t a plain identifier, e.g. “Video Model (beta)”.
 quoted = “{ $text }”
 
-# Request calls itself — in the top of the approval page.
-# $name: studio.
+# Separate caution below the known requester’s name, never a replacement for it.
+# $name: the card’s own unsigned requester label, e.g. “Harbour”.
 request_calls_itself = The request calls itself “{ $name }”.
 
-# Send answer again — in an approval page.
+# Button when sending the same answer again is offered. Do not imply a new approval or that the earlier send failed.
 send_answer_again = Send the answer again
 
-# Settings expired — in the request status.
+# Status heading when a settings request times out with no answer. It does not say the changes were applied.
 settings_expired = This request ended without an answer
 
-# Settings keep — in beside an answer button.
+# No-side button on a settings card when it means leaving the previously approved settings in place.
+# “Ones” are the approved settings, not the proposed replacements.
 settings_keep = Keep the approved ones
 
-# Settings still wait — in the request status.
+# Below the expired settings heading when proposed changes remain pending and a new request will come for them.
+# Do not say the changes were applied or reverted in the meantime.
 settings_still_wait = The changes still wait, and a new request comes for them.
 
-# Settings undo — in beside an answer button.
-# $count: 3.
+# No-side button when declining asks the computer to restore approved settings.
+# $count: number of changes, e.g. 2. The button requests undo; it does not report completion.
 settings_undo = { $count ->
     [one] Undo the change
    *[other] Undo the changes
 }
 
-# Sign in button there — in the request details.
+# Below the sign-in heading if the card says the button is available in Alfonso on the other computer, not on this device.
 sign_in_button_there = This card has the button there, in Alfonso.
 
-# Source in — in the source label in the settings changes.
-# $programming_language: TypeScript, the known programming language.
+# Label above source code. $programming_language: the app’s known name for the language, e.g. TypeScript.
 source_in = Source ({ $programming_language })
 
-# Text changed — in the status line below the heading.
+# Status when the text required for this approval changed since it was read. Have the person read the current text before allowing.
 text_changed = The text has changed. Read it again.
 
-# Text not opened — in the text that must be read before answering yes.
+# Status inside the required reading area after it failed to open. “The text” is the document, not a typed answer.
 text_not_opened = Couldn’t open the text.
 
-# Text opening — in the text that must be read before answering yes.
+# Status inside the required reading area while its document is loading.
 text_opening = Opening…
 
-# Text scroll — in the text that must be read before answering yes.
+# Hint in the reading area and by the disabled yes. Scroll to the end of the required text before approval is possible.
 text_scroll = Scroll down to allow
 
-# Text shown here — in the text that must be read before answering yes.
-# $label: Allow once, the card’s button label.
+# Heading above text visible only in this app. $label: a complete app label such as “Details”, joined with a middle dot.
 text_shown_here = { $label } · Shown only here
 
-# Ticks not read — in the permission behind the choices selected.
+# Status for the permissions behind the selected items when the app cannot read what allowing them would give. Ask for a retry.
 ticks_not_read = Couldn’t read what this allows. Try again.
 
-# Ticks reading — in the permission behind the choices selected.
+# Status while the app is loading what the selected ticks would allow. It is not yet a grant.
 ticks_reading = Reading what this allows…
 
-# Ticks to the end — in the approval page.
+# Hint by a yes that requires scrolling to the end of the permissions first. “What you allow” is their scope, not the card’s typed input.
 ticks_to_the_end = Scroll to the end to see what you allow.
 
-# Try again — in an approval page.
+# Button to retry the step that led to the current failure or interruption. The surrounding status says which step.
 try_again = Try again
 
-# Vault asking — in the status while the vault processes an answer.
-# $home: studio or an unnamed computer.
+# Status after the answer is being sent to the vault for checking. $home: computer that hosts it, e.g. studio, or unnamed.
+# Not confirmation that the vault has granted access.
 vault_asking = { $home ->
     [unnamed] Asking the vault on the computer…
    *[other] Asking the vault on { $home }…
 }
 
-# Vault can close — in the status while the vault processes an answer.
+# Line below the vault-contact status when it is safe to close the page while processing continues, not proof of success.
 vault_can_close = You can close this page.
 
-# Line explaining a vault answer or why approval isn’t offered. Keep uncertainty; don’t say more was allowed than the line says.
-# $asker identifies the requester; $fonso can be Juniper or unnamed; $program can be Backup Helper.
-vault_maybe = { $asker ->
-    [worker] { $fonso ->
-        [unnamed] This may already be allowed. If one of a Fonso’s workers still needs it, it asks again. See Permissions.
-       *[other] This may already be allowed. If one of { $fonso }’s workers still needs it, it asks again. See Permissions.
-    }
-   *[other] { $fonso ->
-        [unnamed] This may already be allowed. If a Fonso still needs it, it asks again. See Permissions.
-       *[other] This may already be allowed. If { $fonso } still needs it, it asks again. See Permissions.
-    }
-    [program] This may already be allowed. If { $program } still needs it, it asks again. See Permissions.
-    [quick] This may already be allowed. If a quick session still needs it, it asks again. See Permissions.
-    [nobody] This may already be allowed. If the Fonso still needs it, it asks again. See Permissions.
-}
+# Status when the vault may have recorded the grant but the app cannot confirm it. “It” is the requested permission.
+# The person is asked again only if the permission is still needed. Permissions is the view where grants can be checked.
+vault_maybe = This may already be allowed. If it’s still needed, you’re asked again. See Permissions.
 
-# Line explaining a vault answer or why approval isn’t offered. Keep uncertainty; don’t say more was allowed than the line says.
-# $asker identifies the requester; $fonso can be Juniper or unnamed; $program can be Backup Helper.
+# Status when the vault granted permission but delivery to the requester was not confirmed. “This” is the requested permission.
+# $asker: Fonso, worker, named program, quick session or unknown; $fonso: Juniper or unnamed; $program: Backup Helper.
+# When nobody is known, the English uses a generic Fonso instead of making up a name.
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
         [unnamed] This is allowed, but one of a Fonso’s workers hasn’t been told. See Permissions.
@@ -682,8 +657,7 @@ vault_not_heard = { $asker ->
     [nobody] This is allowed, but the Fonso hasn’t been told. See Permissions.
 }
 
-# Line explaining a vault answer or why approval isn’t offered. Keep uncertainty; don’t say more was allowed than the line says.
-# $asker identifies the requester; $fonso can be Juniper or unnamed; $program can be Backup Helper.
+# Status while notifying the requester of a grant. $asker, $fonso and $program are as in the grant-not-delivered line above.
 vault_telling = { $asker ->
     [worker] { $fonso ->
         [unnamed] Telling one of a Fonso’s workers…
@@ -698,15 +672,15 @@ vault_telling = { $asker ->
     [nobody] Telling the Fonso…
 }
 
-# Vault unsure — in the status while the vault processes an answer.
-# $home: studio or an unnamed computer.
+# Line below the checking status before resending the identical answer to the vault.
+# $home: vault computer, e.g. studio, or unnamed. The vault may have allowed it already; retry counts only once.
 vault_unsure = { $home ->
     [unnamed] The computer may have allowed it already. The same answer is sent again, and it counts only once.
    *[other] { $home } may have allowed it already. The same answer is sent again, and it counts only once.
 }
 
-# Page title or requester label above a row in the approval list. Does not say that the request has been allowed.
-# $asker identifies who asks, $fonso can be Juniper or unnamed, and $program can be Backup Helper.
+# Requester heading on an approval and in the list. $asker: Fonso, worker, program, quick session or nobody known.
+# $fonso: Juniper or unnamed; $program: Backup Helper. With nobody known, put the request first, not an invented name.
 who_asks = { $asker ->
     [worker] { $fonso ->
         [unnamed] A worker asks
@@ -721,15 +695,16 @@ who_asks = { $asker ->
     [nobody] Approval needed
 }
 
-# Why in words — in the request details.
-# $fonso: Juniper, or unnamed.
+# Heading above the explanation supplied by the requester, not the app’s explanation.
+# $fonso: the Fonso who supplied the words, e.g. Juniper, or unnamed.
 why_in_words = { $fonso ->
     [unnamed] Why, in the Fonso’s words
    *[other] Why, in { $fonso }’s words
 }
 
-# The requester in a system check, before the choice and the computer.
-# $asker identifies who asks, $fonso can be Juniper, and $program can be Backup Helper.
+# Value at the start of the system check’s middle-dot line, before the quoted choice and scope. Keep it short.
+# $asker: Fonso, worker, quick session or named program; $fonso: Juniper or unnamed; $program: Backup Helper.
+# When nobody is known, the check uses a separate line without the requester.
 check_requester = { $asker ->
     [worker] { $fonso ->
         [unnamed] One of a Fonso’s workers

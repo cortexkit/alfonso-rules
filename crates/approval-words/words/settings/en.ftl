@@ -1,18 +1,18 @@
 ### Words for the settings approval.
 ### A change named on the card is not necessarily in use yet. Distinguish what is in the file, what is waiting, and what the app cannot read.
 
-# Applies core — in the description of a settings change.
-# $home: studio or an unnamed computer.
+# Beside one changed setting: when it will take effect if allowed, not what is already active.
+# $home: computer that must restart CortexKit, e.g. studio, or unnamed.
 applies_core = { $home ->
     [unnamed] Applies when CortexKit restarts on the computer
    *[other] Applies when CortexKit restarts on { $home }
 }
 
-# Applies new chats — in the description of a settings change.
+# Timing label when the proposed setting affects new chats, not chats already open.
 applies_new_chats = Applies to new chats
 
-# Applies next — in the description of a settings change.
-# $module: Usage Limits.
+# Timing label when the part next starts, not a promise to start it immediately.
+# $module: affected part, e.g. Usage Limits, or an unrecognized service.
 applies_next = { $module ->
     [aft] Applies the next time { -agent-foundational-toolkit } starts
     [astrocyte] Applies the next time { -spending-tracker } starts
@@ -45,11 +45,10 @@ applies_next = { $module ->
     [wernicke] Applies the next time { -chat-bots } starts
 }
 
-# Applies now — in the description of a settings change.
+# Timing label when the approved value can take effect without waiting for a restart. Approval is still required.
 applies_now = Applies right away
 
-# Applies reconnect — in the description of a settings change.
-# $module: Usage Limits.
+# Timing label when the affected part reconnects, not necessarily a full restart. $module: e.g. Service Connections.
 applies_reconnect = { $module ->
     [aft] Applies when { -agent-foundational-toolkit } reconnects
     [astrocyte] Applies when { -spending-tracker } reconnects
@@ -82,8 +81,7 @@ applies_reconnect = { $module ->
     [wernicke] Applies when { -chat-bots } reconnects
 }
 
-# Applies restart — in the description of a settings change.
-# $module: Usage Limits.
+# Timing label when the affected part restarts, not all of CortexKit. $module: e.g. Usage Limits.
 applies_restart = { $module ->
     [aft] Applies when { -agent-foundational-toolkit } restarts
     [astrocyte] Applies when { -spending-tracker } restarts
@@ -116,11 +114,11 @@ applies_restart = { $module ->
     [wernicke] Applies when { -chat-bots } restarts
 }
 
-# Applies unknown — in the description of a settings change.
+# Timing label for a change whose activation timing this app version cannot interpret. No promise of immediate effect.
 applies_unknown = It isn’t known when this applies
 
-# Above a setting that changed, or above the author’s own note. Don’t imply that a command deliberately changed it.
-# $asker is the kind of author. $fonso can be Juniper or unnamed.
+# Attribution under a setting that changed, when the author is known to have changed it.
+# $asker: Fonso, its worker or quick session; $fonso: e.g. Juniper, or unnamed. The change need not be active yet.
 changed_by = { $asker ->
     [worker] { $fonso ->
         [unnamed] Changed by one of a Fonso’s workers
@@ -133,14 +131,14 @@ changed_by = { $asker ->
     }
 }
 
-# Changed others — in the settings approval.
+# Extra line when other actors also changed the same setting. It does not identify them.
 changed_others = A person or another program changed it, too.
 
-# Changed unknown — in the settings approval.
+# Instead of an attribution when there are no known authors of this setting change.
 changed_unknown = It isn’t known who changed it.
 
-# Above a setting that changed, or above the author’s own note. Don’t imply that a command deliberately changed it.
-# $asker is the kind of author. $fonso can be Juniper or unnamed.
+# Attribution when the setting changed while an author’s command ran, not necessarily by the author’s intent.
+# $asker: Fonso, worker or quick session; $fonso: e.g. Juniper, or unnamed.
 changed_while = { $asker ->
     [worker] { $fonso ->
         [unnamed] Changed while a command of one of a Fonso’s workers ran.
@@ -153,8 +151,8 @@ changed_while = { $asker ->
     }
 }
 
-# Above a setting that changed, or above the author’s own note. Don’t imply that a command deliberately changed it.
-# $asker is the kind of author. $fonso can be Juniper or unnamed. $text is the saved note, for example “Tidy up”.
+# Quoted note supplied by the known author, below the attribution, not an app claim.
+# $asker: Fonso, worker or quick session; $fonso: Juniper or unnamed; $text: the author’s note, e.g. “Set the limit to 5”.
 changed_wrote = { $asker ->
     [worker] The worker wrote: “{ $text }”
     [quick] The quick session wrote: “{ $text }”
@@ -164,21 +162,21 @@ changed_wrote = { $asker ->
     }
 }
 
-# Effect core — in the note saying what a settings change would do.
-# $home: studio or an unnamed computer.
+# Under the effects heading: a yes calls for restarting all of CortexKit on the named computer.
+# $home: computer to restart CortexKit on, e.g. studio, or unnamed. Not a reboot of the computer.
 effect_core = { $home ->
     [unnamed] Restarts CortexKit on the computer
    *[other] Restarts CortexKit on { $home }
 }
 
-# Effect goes back — in the settings approval.
+# Under the effects heading when a yes would restore an earlier set of settings. Not necessarily earlier program files.
 effect_goes_back = The settings go back to an earlier version.
 
-# Effect matches — in the settings approval.
+# After a rollback, the computer aligns running parts with the restored settings. Parts may change state; do not promise every part restarts.
 effect_matches = Afterwards, the computer applies the new settings. Parts of CortexKit may start, stop or restart to match them.
 
-# Effect reconnect — in the note saying what a settings change would do.
-# $module: Usage Limits.
+# Effect of a yes on live connections of a single part; they close and reconnect.
+# $module: affected part, e.g. Service Connections. Not a restart of all of CortexKit.
 effect_reconnect = { $module ->
     [aft] The open connections of { -agent-foundational-toolkit } close and open again.
     [astrocyte] The open connections of { -spending-tracker } close and open again.
@@ -211,8 +209,7 @@ effect_reconnect = { $module ->
     [wernicke] The open connections of { -chat-bots } close and open again.
 }
 
-# Effect restart — in the note saying what a settings change would do.
-# $module: Usage Limits.
+# Effect of a yes when one part restarts. $module: part that restarts, e.g. Usage Limits.
 effect_restart = { $module ->
     [aft] Restarts { -agent-foundational-toolkit }
     [astrocyte] Restarts { -spending-tracker }
@@ -245,8 +242,8 @@ effect_restart = { $module ->
     [wernicke] Restarts { -chat-bots }
 }
 
-# Effect together — in the note saying what a settings change would do.
-# $module: Usage Limits.
+# Effect note when the approved new settings for one part take effect as a group.
+# $module: the affected part, e.g. Usage Limits; not all parts or all settings in the app.
 effect_together = { $module ->
     [aft] All new settings of { -agent-foundational-toolkit } take effect together.
     [astrocyte] All new settings of { -spending-tracker } take effect together.
@@ -279,15 +276,15 @@ effect_together = { $module ->
     [wernicke] All new settings of { -chat-bots } take effect together.
 }
 
-# Effect waits core — in the note saying what a settings change would do.
-# $home: studio or an unnamed computer.
+# Additional timing note when these settings wait for a CortexKit restart.
+# $home: computer where that restart must occur, e.g. studio, or unnamed.
 effect_waits_core = { $home ->
     [unnamed] Waits until CortexKit restarts on the computer.
    *[other] Waits until CortexKit restarts on { $home }.
 }
 
-# Effect waits start — in the note saying what a settings change would do.
-# $module: Usage Limits.
+# Additional timing note for a part that is not running. $module: part that must start, e.g. Usage Limits.
+# “This” is the setting change; a yes does not itself guarantee that the part will start.
 effect_waits_start = { $module ->
     [aft] { -agent-foundational-toolkit } isn’t running, so this waits until it starts.
     [astrocyte] { -spending-tracker } isn’t running, so this waits until it starts.
@@ -320,20 +317,21 @@ effect_waits_start = { $module ->
     [wernicke] { -chat-bots } isn’t running, so this waits until it starts.
 }
 
-# File adopts — in the settings approval.
+# Row label for what the plan does to one settings file: adopt the edits already made outside this approval.
+# The next two labels distinguish accepting a removal and writing a file.
 file_adopts = Accepts this file as it was changed by hand
 
-# File gone — in the settings approval.
+# The plan accepts a file that has already been removed; it does not newly delete it.
 file_gone = Accepts that this file is gone
 
-# File writes — in the settings approval.
+# The plan writes changes to the named file if approved; this is not a report of a completed write.
 file_writes = Changes this file
 
-# Folders projects — in the settings approval.
+# Heading over the projects named in the settings plan.
 folders_projects = Projects
 
-# Policy file — in the details of a settings request about policy.
-# $module: Usage Limits.
+# Heading above the settings file of one part of CortexKit in the policy review.
+# $module: the part that owns the file, e.g. Usage Limits, or an unrecognized service.
 policy_file = { $module ->
     [aft] The settings file of { -agent-foundational-toolkit }
     [astrocyte] The settings file of { -spending-tracker }
@@ -366,14 +364,15 @@ policy_file = { $module ->
     [wernicke] The settings file of { -chat-bots }
 }
 
-# Policy hidden — in the details of a settings request about policy.
+# Under the CortexKit settings policy heading, when changes exist but their contents are hidden here.
+# Do not infer what the changes are or say there are none.
 policy_hidden = Changes. Its contents are hidden, so they can’t be shown here.
 
-# Policy own — in the details of a settings request about policy.
+# Heading for changes to CortexKit’s own settings, distinct from a particular part’s claimed needs or reviewed program.
 policy_own = CortexKit’s own settings
 
-# Policy permissions — in the details of a settings request about policy.
-# $module: Usage Limits.
+# Heading for the changes to what a part declares it needs. Not a statement that all those needs have been granted.
+# $module: the declaring part, e.g. Usage Limits, or an unrecognized service.
 policy_permissions = { $module ->
     [aft] What { -agent-foundational-toolkit } says it needs
     [astrocyte] What { -spending-tracker } says it needs
@@ -406,8 +405,8 @@ policy_permissions = { $module ->
     [wernicke] What { -chat-bots } says it needs
 }
 
-# Policy program — in the details of a settings request about policy.
-# $module: Usage Limits.
+# Heading above the old and proposed approved program for a part.
+# $module: part whose program is reviewed, e.g. Usage Limits, or an unrecognized service.
 policy_program = { $module ->
     [aft] The approved program of { -agent-foundational-toolkit }
     [astrocyte] The approved program of { -spending-tracker }
@@ -440,17 +439,17 @@ policy_program = { $module ->
     [wernicke] The approved program of { -chat-bots }
 }
 
-# Policy same — in the details of a settings request about policy.
+# Under a policy heading when no setting changes are listed for that section; other effects may still occur.
 policy_same = No setting changes.
 
-# Program none — in the old or proposed startup command.
+# Value in an old or proposed program column when no program is set, not when it is hidden or unknown.
 program_none = No program
 
-# Program unreadable — in the old or proposed startup command.
+# In a program column when the app cannot show the supplied program description. Not an empty or unchanged value.
 program_unreadable = Something that this app can’t show
 
-# Replaces unreadable — in the settings approval.
-# $home: studio or an unnamed computer; $module: Usage Limits.
+# Warning before a yes that would replace the unreadable existing settings in full, not merge with them.
+# $module: affected part, e.g. Usage Limits; $home: computer holding the settings, e.g. studio, or unnamed.
 replaces_unreadable = { $module ->
     [aft] { $home ->
         [unnamed] The settings of { -agent-foundational-toolkit } on the computer can’t be read. Approving replaces them completely.
@@ -570,93 +569,98 @@ replaces_unreadable = { $module ->
     }
 }
 
-# Safety from to — in the settings approval.
-# $after: the proposed value; $before: the value in use now.
+# Value next to Safety level showing the previous level and proposed level, with the arrow pointing to the proposed level.
+# $before and $after: level choices, e.g. Balanced → Careful. This is not a confirmation the change applied.
 safety_from_to = { WORDS($before, -safety-level) } → { WORDS($after, -safety-level) }
 
-# The safety level the settings request names when it does not name a previous level.
-# $after can be open, balanced, careful, locked or custom. This does not say the level has taken effect.
+# Same label’s value when no previous level is given. $after: proposed level, e.g. Careful.
 safety_value = { WORDS($after, -safety-level) }
 
-# Scope project — in the settings approval.
+# Scope badge beside a settings file: applies to one project, rather than a workspace.
 scope_project = Project
 
-# Scope workspace — in the settings approval.
+# Scope badge beside a settings file: applies to the workspace rather than a single project.
 scope_workspace = Workspace
 
-# Settings empty — in the app’s label for a settings value.
+# Value in a before/after column when a set text or collection displays as empty. Not unset or hidden.
 settings_empty = empty
 
-# Settings exact — in the settings approval.
+# Heading over the readable before-and-after values when there are also explanations from the card.
 settings_exact = Exact values
 
-# Settings files — in the settings approval.
+# Heading over settings files affected by the plan, with their operation and scope in each row.
 settings_files = Settings files
 
-# Settings hidden — in the settings approval.
+# Value in a before/after column when the setting exists but is hidden. Do not invent its value.
+# The next three forms compare a new hidden value against an earlier one without revealing either.
 settings_hidden = a hidden value
 
-# Settings hidden other — in the settings approval.
+# New value is hidden and differs from the earlier hidden value.
 settings_hidden_other = a different hidden value
 
-# Settings hidden same — in the settings approval.
+# New value is hidden and checked to match the earlier hidden value.
 settings_hidden_same = the same hidden value
 
-# Settings hidden unknown — in the settings approval.
+# New value is hidden and the app cannot tell whether it changed.
 settings_hidden_unknown = hidden, can’t tell
 
-# Settings keep note — in the settings approval.
+# Note by the no-side choice. The edited file stays on disk but the new settings do not take effect.
+# “Approved ones” are the previously approved settings, not the edits in that file.
 settings_keep_note = If you keep the approved ones, the file stays as it is and its new values have no effect.
 
-# Settings loosens — in the description of a settings change.
+# Warning badge on a change that weakens a protection if approved, not merely a different setting value.
 settings_loosens = Loosens a protection
 
-# Settings no — in the app’s label for a settings value.
+# Boolean value in a before/after settings column: disabled. Not the person’s no answer.
 settings_no = off
 
-# Settings not set — in the app’s label for a settings value.
+# Value in a before/after column for an unset setting. Distinct from a set but empty value.
 settings_not_set = not set
 
-# Settings not shown — in the settings approval.
+# Heading above the parts of the settings plan this app cannot display. Do not claim they are absent.
 settings_not_shown = Parts this app can’t show
 
-# Settings programs — in the settings approval.
+# Heading over programs the plan would run if approved, with their old and new launch details.
 settings_programs = Programs that will run
 
-# Settings safety — in the settings approval.
+# Label beside the safety-level value or before-and-after arrow on the settings card.
 settings_safety = Safety level
 
-# Settings when — in the settings approval.
+# Heading above the effects of a yes and when they occur, not when the request itself expires.
 settings_when = When it takes effect
 
-# Settings yes — in the app’s label for a settings value.
+# Boolean value in a before/after settings column: enabled. Not the person’s yes answer.
 settings_yes = on
 
-# Source — in the settings approval.
+# Heading above visible source code supplied with an approval, when the app has no language label to add.
 source = Source
 
-# Source default — in the source label in the settings changes.
+# Source badge beside an old or new value. The following variants name where the particular value came from.
+# This value came from CortexKit’s default, not an explicit setting made by the person.
 source_default = Default
 
-# Source project — in the source label in the settings changes.
+# Value came from project settings.
 source_project = Project setting
 
-# Source unknown — in the source label in the settings changes.
+# The value’s source is not one this app can describe; do not call it a default.
 source_unknown = Set by something this app doesn’t know
 
-# Source workspace — in the source label in the settings changes.
+# Value came from workspace settings.
 source_workspace = Workspace setting
 
-# Source yours — in the source label in the settings changes.
+# Value came from the person’s settings, rather than a project or workspace.
 source_yours = Your setting
 
-# Starts changed active — in the settings approval.
+# Note beside a part running an earlier program; if allowed, the plan restarts it with the proposed program.
+# “It” is that part of CortexKit, not the computer.
 starts_changed_active = It is running an older program. It restarts on this plan’s program.
 
-# Starts changed target — in the settings approval.
+# Note beside a part whose program changed after the target version; a restart uses the program now on disk.
+# “Its” is that part of CortexKit. Do not promise to recover the earlier program file.
 starts_changed_target = Its program changed since that version. It restarts on the program now on disk.
 
-# The heading of a group of settings for one CortexKit part. $module selects its shared name, such as Usage Limits.
+# Heading naming a part in the settings change, startup or rollback list.
+# $module: the affected part, e.g. Usage Limits, or an unrecognized service; use the shared term, not its internal id.
 module_title = { $module ->
     [aft] { -agent-foundational-toolkit }
     [astrocyte] { -spending-tracker }

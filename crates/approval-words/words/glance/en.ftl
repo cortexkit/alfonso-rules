@@ -1,37 +1,39 @@
 ### Words for the list of approvals.
 ### A row names the request, not the result of performing it. Its requester, the asking computer and where the answer counts can be different.
 
-# Glance from — in the scope or requester above a row in the approval list.
-# $home: studio or an unnamed computer.
+# Requester label above a list row when the computer itself asks, not the scope line showing where permission counts.
+# $home: computer that asked, e.g. studio, or unnamed.
 glance_from = { $home ->
     [unnamed] From the computer
    *[other] From { $home }
 }
 
-# Glance media — in the status line below the heading.
-# $cost: $0.04; $output: one 10-second video, the description from the request; $fonso: Juniper, or unnamed.
+# Main line for a typed media request in the approvals list. Put cost first so it survives truncation.
+# $cost: complete cost label, e.g. “Cost: $0.04” or “Estimate: $0.04 · To reserve: $0.05”; not a cap.
+# $fonso: Juniper or unnamed; $output: quoted requested output, e.g. “one 10-second video”, not a finished result.
 glance_media = { $fonso ->
     [unnamed] { $cost } · A Fonso: “{ $output }”
    *[other] { $cost } · { $fonso }: “{ $output }”
 }
 
-# Media row in the approval list when the output description cannot be shown.
-# $cost is the label for the estimated cost (for example “About $0.04”); $fonso can be Juniper or unnamed.
+# Same main line when the output description cannot be shown; don't infer a kind or quantity.
+# $cost: complete cost label, e.g. “Cost: $0.04”; $fonso: Juniper or unnamed.
 glance_media_no_output = { $fonso ->
     [unnamed] { $cost } · A Fonso
    *[other] { $cost } · { $fonso }
 }
 
-# Glance recovery file — in the status line below the heading.
+# Main line of a list row asking to make a recovery passkey file. It has not been made by the act of asking.
 glance_recovery_file = Make a recovery passkey file
 
-# Glance spending — in the status line below the heading.
+# Main line for a spending-limit card when the list does not have a typed amount. Do not add a cost or an allowance.
 glance_spending = Spending limit reached.
 
-# Glance unreadable — in the status line below the heading.
+# Main line in the list when the app cannot safely describe a request. Don't infer its contents or say it was declined.
 glance_unreadable = This version of Alfonso can’t read this request.
 
-# The requester label in a list when a part of CortexKit filed the request. $module selects the part, such as Usage Limits.
+# Requester label above a list row when a CortexKit part issued a signed record.
+# $module: issuing part, e.g. Usage Limits, or an unrecognized service. The issuer is not necessarily the holder getting permission.
 module_asks = { $module ->
     [aft] { -agent-foundational-toolkit } asks
     [astrocyte] { -spending-tracker } asks

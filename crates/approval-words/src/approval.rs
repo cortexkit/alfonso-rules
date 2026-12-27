@@ -589,10 +589,7 @@ fn at_the_vault(lang: Language, step: AtVault, page: &Page) -> Heading {
             w::approval::vault_not_heard(lang, who.kind, who.fonso, who.program),
             None,
         ),
-        AtVault::MayBeAllowed => Heading::new(
-            w::approval::vault_maybe(lang, who.kind, who.fonso, who.program),
-            None,
-        ),
+        AtVault::MayBeAllowed => Heading::new(w::approval::vault_maybe(lang), None),
     }
 }
 

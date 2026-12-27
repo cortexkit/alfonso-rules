@@ -70,7 +70,7 @@ fn each_state_has_its_heading_or_deliberate_silence() {
         (
             State::AtTheVault(AtVault::MayBeAllowed),
             Some(
-                "This may already be allowed. If the Fonso still needs it, it asks again. See Permissions.",
+                "This may already be allowed. If it’s still needed, you’re asked again. See Permissions.",
             ),
         ),
         (State::Unsure, Some("Checking your answer…")),
@@ -592,7 +592,7 @@ fn each_reason_a_yes_is_unavailable_has_words() {
     let here = [
         (
             NotHere::Preparing,
-            "Setting this phone up to approve on home-pc…",
+            "Setting up approvals from this phone for home-pc…",
         ),
         (
             NotHere::NoScreenLock,

@@ -137,7 +137,7 @@ approval/approval_withdrawn
   在你回答之前已撤回
 
 approval/approval_worker_title
-  $text=Sort my photos → 辅助智能体的任务标题：“Sort my photos”
+  $text=Sort my photos → 辅助智能体的任务：“Sort my photos”
 
 approval/approval_you_allowed
   你已允许
@@ -634,21 +634,21 @@ approval/vault_maybe
   这个请求可能已得到允许。如果仍然需要，会再次询问你。请查看“权限”。
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-  $asker=fonso, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
-  $asker=nobody → 已允许，但 Fonso 还没有收到通知。请查看“权限”。
-  $asker=program, $program=Backup Helper → 已允许，但 Backup Helper 还没有收到通知。请查看“权限”。
-  $asker=program_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-  $asker=program_on_home, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
-  $asker=quick → 已允许，但一个快速聊天还没有收到通知。请查看“权限”。
-  $asker=something_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-  $asker=something_on_home, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
-  $asker=unknown_fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-  $asker=unknown_fonso, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
-  $asker=unknown_worker, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-  $asker=unknown_worker, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
-  $asker=worker, $fonso=[unnamed] → 已允许，但一个 Fonso 的辅助智能体还没有收到通知。请查看“权限”。
-  $asker=worker, $fonso=Juniper → 已允许，但 Juniper 的一个辅助智能体还没有收到通知。请查看“权限”。
+  $asker=fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+  $asker=fonso, $fonso=Juniper → 已允许，但 Juniper 可能还不知道。请查看“权限”。
+  $asker=nobody → 已允许，但 Fonso 可能还不知道。请查看“权限”。
+  $asker=program, $program=Backup Helper → 已允许，但 Backup Helper 可能还不知道。请查看“权限”。
+  $asker=program_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+  $asker=program_on_home, $fonso=Juniper → 已允许，但 Juniper 可能还不知道。请查看“权限”。
+  $asker=quick → 已允许，但一个快速聊天可能还不知道。请查看“权限”。
+  $asker=something_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+  $asker=something_on_home, $fonso=Juniper → 已允许，但 Juniper 可能还不知道。请查看“权限”。
+  $asker=unknown_fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+  $asker=unknown_fonso, $fonso=Juniper → 已允许，但 Juniper 可能还不知道。请查看“权限”。
+  $asker=unknown_worker, $fonso=[unnamed] → 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+  $asker=unknown_worker, $fonso=Juniper → 已允许，但 Juniper 可能还不知道。请查看“权限”。
+  $asker=worker, $fonso=[unnamed] → 已允许，但一个 Fonso 的辅助智能体可能还不知道。请查看“权限”。
+  $asker=worker, $fonso=Juniper → 已允许，但 Juniper 的一个辅助智能体可能还不知道。请查看“权限”。
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → 正在通知一个 Fonso…
@@ -1238,7 +1238,7 @@ settings/policy_file
   $module=wernicke → “聊天机器人”的设置文件
 
 settings/policy_hidden
-  有更改。内容已隐藏，因此无法在这里显示。
+  这里有更改，但内容已隐藏，因此无法显示。
 
 settings/policy_own
   CortexKit 自己的设置
@@ -1975,13 +1975,13 @@ signed/on_not_usable
   这个请求已更改。请重新打开。
 
 signed/only_methods
-  $methods=GET + POST → 仅限 GET和POST 请求
+  $methods=GET + POST → 仅限 GET 和 POST 请求
 
 signed/open_settings
   打开设置
 
 signed/perm_sheet_on
-  $computers=studio + laptop → 适用的电脑：studio和laptop
+  $computers=studio + laptop → 适用的电脑：studio 和 laptop
 
 signed/permission_install
   安装这项自动化吗？

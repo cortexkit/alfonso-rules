@@ -51,7 +51,7 @@ Birch 想使用 Cedar 中的“Read events”。目前的登录还不允许这�
 
 Cedar 需要更多访问权限
 
-你已登录 Cedar，但那里还没有勾选：events:read和events:write。有一个 Fonso 想使用 Cedar 中的“Read events”。由你在 Cedar 自己的页面上决定，只有在那里才能添加权限。
+你已登录 Cedar，但那里还没有勾选：events:read 和 events:write。有一个 Fonso 想使用 Cedar 中的“Read events”。由你在 Cedar 自己的页面上决定，只有在那里才能添加权限。
 
     缺少的内容 | events:read
         events:write
@@ -115,7 +115,7 @@ Birch 想使用 Cedar 中的“Read events”。目前的登录还不允许这�
 
 Cedar 需要更多访问权限
 
-你已登录 Cedar，但那里还没有勾选：events:read、events:write和Read calendar。Birch 想使用 Cedar 中的“Read events”。由你在 Cedar 自己的页面上决定，只有在那里才能添加权限。
+你已登录 Cedar，但那里还没有勾选：events:read、events:write 和 Read calendar。Birch 想使用 Cedar 中的“Read events”。由你在 Cedar 自己的页面上决定，只有在那里才能添加权限。
 
     缺少的内容 | Read calendar
         events:read
@@ -297,7 +297,7 @@ Fir
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 
-    哪些 Fonso 可以使用 Cedar和Fir？
+    哪些 Fonso 可以使用 Cedar 和 Fir？
         ( ) Birch
 
     这次更新后，哪些 Fonso 可以使用 Birch？没有选中的 Fonso 会失去访问权限。
@@ -475,17 +475,17 @@ Maple
 连接到：mcp_remote · maple.example.com
 登录：OAuth
 登录的权限：“读取你的邮件”和“查看你的任务”
-连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft和Add label。
+连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft 和 Add label。
 
 Ada
 连接到：mcp_remote · ada.example.com
 登录：API 密钥
-登录的权限：events:read和events:write
+登录的权限：events:read 和 events:write
 
 Willow
 连接到：mcp_remote · willow.example.com
 登录：不需要
-以下技能包含脚本文件：Letters和Invoices。不会自动运行这些脚本。
+以下技能包含脚本文件：Letters 和 Invoices。不会自动运行这些脚本。
 
 
     要让更多 Fonso 访问 Cedar 吗？
@@ -495,7 +495,7 @@ Willow
     哪些 Fonso 可以使用 Maple？
         ( ) Birch
 
-    这次更新后，哪些 Fonso 可以使用 Ada和Willow？没有选中的 Fonso 会失去访问权限。
+    这次更新后，哪些 Fonso 可以使用 Ada 和 Willow？没有选中的 Fonso 会失去访问权限。
         ( ) Birch
 
 [ 暂不 ]

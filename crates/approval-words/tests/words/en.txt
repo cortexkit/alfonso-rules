@@ -137,7 +137,7 @@ approval/approval_withdrawn
   Withdrawn before you answered
 
 approval/approval_worker_title
-  $text=Sort my photos → A worker asked: ‹Sort my photos›.
+  $text=Sort my photos → The worker’s task: “Sort my photos”
 
 approval/approval_you_allowed
   You allowed it
@@ -637,21 +637,21 @@ approval/vault_maybe
   This may already be allowed. If it’s still needed, you’re asked again. See Permissions.
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → This is allowed, but a Fonso hasn’t been told. See Permissions.
-  $asker=fonso, $fonso=Juniper → This is allowed, but Juniper hasn’t been told. See Permissions.
-  $asker=nobody → This is allowed, but the Fonso hasn’t been told. See Permissions.
-  $asker=program, $program=Backup Helper → This is allowed, but Backup Helper hasn’t been told. See Permissions.
-  $asker=program_on_home, $fonso=[unnamed] → This is allowed, but a Fonso hasn’t been told. See Permissions.
-  $asker=program_on_home, $fonso=Juniper → This is allowed, but Juniper hasn’t been told. See Permissions.
-  $asker=quick → This is allowed, but a quick session hasn’t been told. See Permissions.
-  $asker=something_on_home, $fonso=[unnamed] → This is allowed, but a Fonso hasn’t been told. See Permissions.
-  $asker=something_on_home, $fonso=Juniper → This is allowed, but Juniper hasn’t been told. See Permissions.
-  $asker=unknown_fonso, $fonso=[unnamed] → This is allowed, but a Fonso hasn’t been told. See Permissions.
-  $asker=unknown_fonso, $fonso=Juniper → This is allowed, but Juniper hasn’t been told. See Permissions.
-  $asker=unknown_worker, $fonso=[unnamed] → This is allowed, but a Fonso hasn’t been told. See Permissions.
-  $asker=unknown_worker, $fonso=Juniper → This is allowed, but Juniper hasn’t been told. See Permissions.
-  $asker=worker, $fonso=[unnamed] → This is allowed, but one of a Fonso’s workers hasn’t been told. See Permissions.
-  $asker=worker, $fonso=Juniper → This is allowed, but one of Juniper’s workers hasn’t been told. See Permissions.
+  $asker=fonso, $fonso=[unnamed] → This is allowed, but a Fonso may not know it yet. See Permissions.
+  $asker=fonso, $fonso=Juniper → This is allowed, but Juniper may not know it yet. See Permissions.
+  $asker=nobody → This is allowed, but the Fonso may not know it yet. See Permissions.
+  $asker=program, $program=Backup Helper → This is allowed, but Backup Helper may not know it yet. See Permissions.
+  $asker=program_on_home, $fonso=[unnamed] → This is allowed, but a Fonso may not know it yet. See Permissions.
+  $asker=program_on_home, $fonso=Juniper → This is allowed, but Juniper may not know it yet. See Permissions.
+  $asker=quick → This is allowed, but a quick session may not know it yet. See Permissions.
+  $asker=something_on_home, $fonso=[unnamed] → This is allowed, but a Fonso may not know it yet. See Permissions.
+  $asker=something_on_home, $fonso=Juniper → This is allowed, but Juniper may not know it yet. See Permissions.
+  $asker=unknown_fonso, $fonso=[unnamed] → This is allowed, but a Fonso may not know it yet. See Permissions.
+  $asker=unknown_fonso, $fonso=Juniper → This is allowed, but Juniper may not know it yet. See Permissions.
+  $asker=unknown_worker, $fonso=[unnamed] → This is allowed, but a Fonso may not know it yet. See Permissions.
+  $asker=unknown_worker, $fonso=Juniper → This is allowed, but Juniper may not know it yet. See Permissions.
+  $asker=worker, $fonso=[unnamed] → This is allowed, but one of a Fonso’s workers may not know it yet. See Permissions.
+  $asker=worker, $fonso=Juniper → This is allowed, but one of Juniper’s workers may not know it yet. See Permissions.
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → Telling a Fonso…
@@ -696,19 +696,19 @@ approval/why_in_words
   $fonso=Juniper → Why, in Juniper’s words
 
 approval/check_requester
-  $asker=fonso, $fonso=[unnamed] → a Fonso
+  $asker=fonso, $fonso=[unnamed] → A Fonso
   $asker=fonso, $fonso=Juniper → Juniper
-  $asker=nobody, $fonso=[unnamed] → a Fonso
+  $asker=nobody, $fonso=[unnamed] → A Fonso
   $asker=nobody, $fonso=Juniper → Juniper
   $asker=program, $program=Backup Helper → Backup Helper
-  $asker=program_on_home, $fonso=[unnamed] → a Fonso
+  $asker=program_on_home, $fonso=[unnamed] → A Fonso
   $asker=program_on_home, $fonso=Juniper → Juniper
   $asker=quick → Quick session
-  $asker=something_on_home, $fonso=[unnamed] → a Fonso
+  $asker=something_on_home, $fonso=[unnamed] → A Fonso
   $asker=something_on_home, $fonso=Juniper → Juniper
-  $asker=unknown_fonso, $fonso=[unnamed] → a Fonso
+  $asker=unknown_fonso, $fonso=[unnamed] → A Fonso
   $asker=unknown_fonso, $fonso=Juniper → Juniper
-  $asker=unknown_worker, $fonso=[unnamed] → a Fonso
+  $asker=unknown_worker, $fonso=[unnamed] → A Fonso
   $asker=unknown_worker, $fonso=Juniper → Juniper
   $asker=worker, $fonso=[unnamed] → One of a Fonso’s workers
   $asker=worker, $fonso=Juniper → One of Juniper’s workers
@@ -811,7 +811,7 @@ media/media_estimated_cost
   Estimated cost
 
 media/media_everyone
-  Everyone
+  All Fonsos
 
 media/media_exceeds
   $allowances=0, $limits=0 → This request exceeds 0 spending limits.
@@ -1241,7 +1241,7 @@ settings/policy_file
   $module=wernicke → The settings file of Chat Bots
 
 settings/policy_hidden
-  Changes. Its contents are hidden, so they can’t be shown here.
+  This changes, but its contents are hidden, so they can’t be shown here.
 
 settings/policy_own
   CortexKit’s own settings
@@ -1687,7 +1687,7 @@ signed/covers_fonso
   Covers only this Fonso, not its workers.
 
 signed/covers_what_asked
-  Covers only what asked.
+  Covers only the one that asked.
 
 signed/covers_worker
   Covers only this worker.

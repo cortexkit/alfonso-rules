@@ -976,11 +976,11 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: CortexKit 还需要：a.txt、b.txt和c.txt。
+    all: CortexKit 还需要：a.txt、b.txt 和 c.txt。
         help: 请选中缺少的部分。
     parts 1 of 1: CortexKit 还需要：a.txt。
         help: 请选中缺少的部分。
-    parts 2 of 2: CortexKit 还需要：a.txt和b.txt。
+    parts 2 of 2: CortexKit 还需要：a.txt 和 b.txt。
         help: 请选中缺少的部分。
     parts 2 of 3: CortexKit 还需要：a.txt、b.txt以及另外 1 个。
         help: 请选中缺少的部分。
@@ -990,11 +990,11 @@ parts_are_needed
         help: 请选中缺少的部分。
 
 parts_cannot_be_chosen
-    all: 这个初始设置不提供：a.txt、b.txt和c.txt。
+    all: 这个初始设置不提供：a.txt、b.txt 和 c.txt。
         help: 请取消选择。
     parts 1 of 1: 这个初始设置不提供：a.txt。
         help: 请取消选择。
-    parts 2 of 2: 这个初始设置不提供：a.txt和b.txt。
+    parts 2 of 2: 这个初始设置不提供：a.txt 和 b.txt。
         help: 请取消选择。
     parts 2 of 3: 这个初始设置不提供：a.txt、b.txt以及另外 1 个。
         help: 请取消选择。
@@ -1634,31 +1634,31 @@ update_module_unhealthy
         command: ck upgrade --undo
 
 update_not_finished
-    all: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt和c.txt。
+    all: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    not_updated 1 of 1: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt。
+    not_updated 1 of 1: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 2: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt和b.txt。
+    not_updated 2 of 2: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt 和 b.txt。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
+    not_updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
+    not_updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt和c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
+    not_updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
         help: 请重新开始更新，以便将它完成。
-    without not_updated: 更新没有完成。已更新：a.txt、b.txt和c.txt。
+    without not_updated: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 1 of 1: 更新没有完成。已更新：a.txt。尚未更新：a.txt、b.txt和c.txt。
+    updated 1 of 1: 更新没有完成。已更新：a.txt。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 2: 更新没有完成。已更新：a.txt和b.txt。尚未更新：a.txt、b.txt和c.txt。
+    updated 2 of 2: 更新没有完成。已更新：a.txt 和 b.txt。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt和c.txt。
+    updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt和c.txt。
+    updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt和c.txt。
+    updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    without updated: 更新没有完成。尚未更新：a.txt、b.txt和c.txt。
+    without updated: 更新没有完成。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
 
 update_plan_not_possible

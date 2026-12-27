@@ -46,7 +46,7 @@ Studio 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开
 Studio
 
     这台电脑 | Studio，自 26 Dec 起重新加入你的账户
-    无法连接 | Laptop、Server和Studio Two
+    无法连接 | Laptop、Server 和 Studio Two
     可能发生的情况 | 如果现在重新使用权限，你这段时间在另一台电脑上撤销的权限会在 Studio 上重新生效，直到撤销权限的那台电脑开机
 
 [ 立即使用 ]

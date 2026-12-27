@@ -211,14 +211,14 @@ wants_to_change_in (sentence)
     count 1000000: model.json 想更改 model.json 中的 1000000 个文件或文件夹
 
 wants_to_change_these (sentence)
-    all: model.json 想更改 2 个文件或文件夹：a.txt、b.txt和c.txt
-    without asker: 一个 Fonso 想更改 2 个文件或文件夹：a.txt、b.txt和c.txt
-    count 0: model.json 想更改 0 个文件或文件夹：a.txt、b.txt和c.txt
-    count 1: model.json 想更改 1 个文件或文件夹：a.txt、b.txt和c.txt
-    count 5: model.json 想更改 5 个文件或文件夹：a.txt、b.txt和c.txt
-    count 1000000: model.json 想更改 1000000 个文件或文件夹：a.txt、b.txt和c.txt
+    all: model.json 想更改 2 个文件或文件夹：a.txt、b.txt 和 c.txt
+    without asker: 一个 Fonso 想更改 2 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 0: model.json 想更改 0 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 1: model.json 想更改 1 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 5: model.json 想更改 5 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 1000000: model.json 想更改 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 想更改 2 个文件或文件夹：a.txt
-    paths 2 of 2: model.json 想更改 2 个文件或文件夹：a.txt和b.txt
+    paths 2 of 2: model.json 想更改 2 个文件或文件夹：a.txt 和 b.txt
     paths 2 of 3: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
     paths 2 of 7: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
     paths 2 of 1000002: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个
@@ -240,14 +240,14 @@ wants_to_read_in (sentence)
     count 1000000: model.json 想读取 model.json 中的 1000000 个文件或文件夹
 
 wants_to_read_these (sentence)
-    all: model.json 想读取 2 个文件或文件夹：a.txt、b.txt和c.txt
-    without asker: 一个 Fonso 想读取 2 个文件或文件夹：a.txt、b.txt和c.txt
-    count 0: model.json 想读取 0 个文件或文件夹：a.txt、b.txt和c.txt
-    count 1: model.json 想读取 1 个文件或文件夹：a.txt、b.txt和c.txt
-    count 5: model.json 想读取 5 个文件或文件夹：a.txt、b.txt和c.txt
-    count 1000000: model.json 想读取 1000000 个文件或文件夹：a.txt、b.txt和c.txt
+    all: model.json 想读取 2 个文件或文件夹：a.txt、b.txt 和 c.txt
+    without asker: 一个 Fonso 想读取 2 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 0: model.json 想读取 0 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 1: model.json 想读取 1 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 5: model.json 想读取 5 个文件或文件夹：a.txt、b.txt 和 c.txt
+    count 1000000: model.json 想读取 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 想读取 2 个文件或文件夹：a.txt
-    paths 2 of 2: model.json 想读取 2 个文件或文件夹：a.txt和b.txt
+    paths 2 of 2: model.json 想读取 2 个文件或文件夹：a.txt 和 b.txt
     paths 2 of 3: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
     paths 2 of 7: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
     paths 2 of 1000002: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个

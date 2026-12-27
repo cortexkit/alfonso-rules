@@ -1,13 +1,13 @@
 add_local_servers
-    all: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+    all: a.txt、b.txt 和 c.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
-    on studio: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在 studio 上启动。
+    on studio: a.txt、b.txt 和 c.txt 曾在你以前的电脑上运行，还不能在 studio 上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
-    on one without a name: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在那台电脑上启动。
+    on one without a name: a.txt、b.txt 和 c.txt 曾在你以前的电脑上运行，还不能在那台电脑上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
     servers 1 of 1: a.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
-    servers 2 of 2: a.txt和b.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+    servers 2 of 2: a.txt 和 b.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
     servers 2 of 3: a.txt、b.txt以及另外 1 个 曾在你以前的电脑上运行，还不能在这台电脑上启动。
         help: 请用原来的名称重新添加为 MCP 服务器。
@@ -39,13 +39,13 @@ bot_has_several_apps
         help: 请删除你不需要的机器人。
 
 bot_has_several_owners
-    all: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt和c.txt）名下的代码仓库，因此机器人的权限没有更改。
+    all: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt 和 c.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    fonso without a name: 某个 Fonso 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt和c.txt）名下的代码仓库，因此机器人的权限没有更改。
+    fonso without a name: 某个 Fonso 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt 和 c.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 1 of 1: Lark 的 GitHub 机器人有权访问多个所有者（a.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 2 of 2: Lark 的 GitHub 机器人有权访问多个所有者（a.txt和b.txt）名下的代码仓库，因此机器人的权限没有更改。
+    owners 2 of 2: Lark 的 GitHub 机器人有权访问多个所有者（a.txt 和 b.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 2 of 3: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt以及另外 1 个）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
@@ -110,15 +110,15 @@ catching_up
         help: 请几分钟后重试。
 
 certificate_expired
-    all: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+    all: 连接不上 a.txt、b.txt 和 c.txt，因为有一个证书已过期或尚未生效。
         help: 请检查这台电脑的日期和时间是否正确。
-    on studio: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+    on studio: 连接不上 a.txt、b.txt 和 c.txt，因为有一个证书已过期或尚未生效。
         help: 请检查 studio 的日期和时间是否正确。
-    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+    on one without a name: 连接不上 a.txt、b.txt 和 c.txt，因为有一个证书已过期或尚未生效。
         help: 请检查那台电脑的日期和时间是否正确。
     services 1 of 1: 连接不上 a.txt，因为有一个证书已过期或尚未生效。
         help: 请检查这台电脑的日期和时间是否正确。
-    services 2 of 2: 连接不上 a.txt和b.txt，因为有一个证书已过期或尚未生效。
+    services 2 of 2: 连接不上 a.txt 和 b.txt，因为有一个证书已过期或尚未生效。
         help: 请检查这台电脑的日期和时间是否正确。
     services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为有一个证书已过期或尚未生效。
         help: 请检查这台电脑的日期和时间是否正确。
@@ -130,15 +130,15 @@ certificate_expired
         help: 请检查这台电脑的日期和时间是否正确。
 
 certificate_untrusted
-    all: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
+    all: 连接不上 a.txt、b.txt 和 c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    on studio: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
+    on studio: 连接不上 a.txt、b.txt 和 c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，studio 也必须信任它的证书。
-    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
+    on one without a name: 连接不上 a.txt、b.txt 和 c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，那台电脑也必须信任它的证书。
     services 1 of 1: 连接不上 a.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    services 2 of 2: 连接不上 a.txt和b.txt，因为发起连接的电脑不信任其中一张证书。
+    services 2 of 2: 连接不上 a.txt 和 b.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
     services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
@@ -150,11 +150,11 @@ certificate_untrusted
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
 
 certificate_wrong_host
-    all: 连接不上 a.txt、b.txt和c.txt，因为回应的是另一台服务器。
+    all: 连接不上 a.txt、b.txt 和 c.txt，因为回应的是另一台服务器。
         help: 请检查地址，或询问管理你网络的人。
     services 1 of 1: 连接不上 a.txt，因为回应的是另一台服务器。
         help: 请检查地址，或询问管理你网络的人。
-    services 2 of 2: 连接不上 a.txt和b.txt，因为回应的是另一台服务器。
+    services 2 of 2: 连接不上 a.txt 和 b.txt，因为回应的是另一台服务器。
         help: 请检查地址，或询问管理你网络的人。
     services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为回应的是另一台服务器。
         help: 请检查地址，或询问管理你网络的人。
@@ -228,11 +228,11 @@ github_app_sign_in
         command: ck account relay connect github
 
 github_key_sign_in
-    all: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt和c.txt 的提示。
+    all: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt 和 c.txt 的提示。
         help: 请保存一个新密钥。
     repositories 1 of 1: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt 的提示。
         help: 请保存一个新密钥。
-    repositories 2 of 2: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt和b.txt 的提示。
+    repositories 2 of 2: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt 和 b.txt 的提示。
         help: 请保存一个新密钥。
     repositories 2 of 3: GitHub 不再接受已保存的密钥，因此不再收到来自 a.txt、b.txt以及另外 1 个 的提示。
         help: 请保存一个新密钥。
@@ -267,11 +267,11 @@ keys_unavailable
         help: 请稍后重试。
 
 list_damaged
-    all: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt和c.txt）。
+    all: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt 和 c.txt）。
         help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 1 of 1: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt）。
         help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
-    files 2 of 2: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt和b.txt）。
+    files 2 of 2: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt 和 b.txt）。
         help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 2 of 3: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 1 个）。
         help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
@@ -375,11 +375,11 @@ plugin_unreadable
         help: 请稍后重试。
 
 proxy_refused
-    all: 你网络的代理服务器不让与 a.txt、b.txt和c.txt 的连接通过。
+    all: 你网络的代理服务器不让与 a.txt、b.txt 和 c.txt 的连接通过。
         help: 请让管理你网络的人允许它。
     services 1 of 1: 你网络的代理服务器不让与 a.txt 的连接通过。
         help: 请让管理你网络的人允许它。
-    services 2 of 2: 你网络的代理服务器不让与 a.txt和b.txt 的连接通过。
+    services 2 of 2: 你网络的代理服务器不让与 a.txt 和 b.txt 的连接通过。
         help: 请让管理你网络的人允许它。
     services 2 of 3: 你网络的代理服务器不让与 a.txt、b.txt以及另外 1 个 的连接通过。
         help: 请让管理你网络的人允许它。
@@ -391,11 +391,11 @@ proxy_refused
         help: 请让管理你网络的人允许它。
 
 proxy_sign_in
-    all: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt和c.txt。
+    all: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt 和 c.txt。
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
     services 1 of 1: 你网络的代理服务器要求登录，因此连接不上 a.txt。
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
-    services 2 of 2: 你网络的代理服务器要求登录，因此连接不上 a.txt和b.txt。
+    services 2 of 2: 你网络的代理服务器要求登录，因此连接不上 a.txt 和 b.txt。
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
     services 2 of 3: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt以及另外 1 个。
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
@@ -407,15 +407,15 @@ proxy_sign_in
         help: 请让管理你网络的人允许 CortexKit 不登录就通过。
 
 proxy_unreachable
-    all: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+    all: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt 和 c.txt。
         help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
-    on studio: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+    on studio: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt 和 c.txt。
         help: 请在 studio 的网络设置中检查它的地址，或询问管理你网络的人。
-    on one without a name: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+    on one without a name: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt 和 c.txt。
         help: 请在那台电脑的网络设置中检查它的地址，或询问管理你网络的人。
     services 1 of 1: 你网络的代理服务器没有回应，因此连接不上 a.txt。
         help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
-    services 2 of 2: 你网络的代理服务器没有回应，因此连接不上 a.txt和b.txt。
+    services 2 of 2: 你网络的代理服务器没有回应，因此连接不上 a.txt 和 b.txt。
         help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
     services 2 of 3: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt以及另外 1 个。
         help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
@@ -431,11 +431,11 @@ public_mail_domain
         help: 请改为允许单个邮箱地址。
 
 reading_fails
-    all: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的议题，因此没有相关提示。
+    all: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 1 of 1: 无法在 GitHub 上读取 a.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 2 of 2: 无法在 GitHub 上读取 a.txt和b.txt 的议题，因此没有相关提示。
+    repositories 2 of 2: 无法在 GitHub 上读取 a.txt 和 b.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 2 of 3: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
@@ -443,13 +443,13 @@ reading_fails
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 2 of 1000002: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1000000 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的拉取请求，因此没有相关提示。
+    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的拉取请求，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject builds: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的构建，因此没有相关提示。
+    subject builds: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的构建，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject releases: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的发布版本，因此没有相关提示。
+    subject releases: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的发布版本，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject something: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的某些内容，因此没有相关提示。
+    subject something: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的某些内容，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
 
 relay_not_for_account
@@ -477,11 +477,11 @@ removal_not_passed_on
         help: 请检查“已连接的设备”是否在运行。在它传过去之前，请直接在其他电脑上撤销这项权限。
 
 repositories_unknown
-    all: 无法关注 a.txt、b.txt和c.txt 的动态，因为“GitHub Actions”连接已被移除。
+    all: 无法关注 a.txt、b.txt 和 c.txt 的动态，因为“GitHub Actions”连接已被移除。
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
     repositories 1 of 1: 无法关注 a.txt 的动态，因为“GitHub Actions”连接已被移除。
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
-    repositories 2 of 2: 无法关注 a.txt和b.txt 的动态，因为“GitHub Actions”连接已被移除。
+    repositories 2 of 2: 无法关注 a.txt 和 b.txt 的动态，因为“GitHub Actions”连接已被移除。
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
     repositories 2 of 3: 无法关注 a.txt、b.txt以及另外 1 个 的动态，因为“GitHub Actions”连接已被移除。
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
@@ -491,11 +491,11 @@ repositories_unknown
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
 
 repositories_unreadable
-    all: 已保存的 GitHub 密钥无法读取 a.txt、b.txt和c.txt，因此收不到那里的提示。
+    all: 已保存的 GitHub 密钥无法读取 a.txt、b.txt 和 c.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
     repositories 1 of 1: 已保存的 GitHub 密钥无法读取 a.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 2 of 2: 已保存的 GitHub 密钥无法读取 a.txt和b.txt，因此收不到那里的提示。
+    repositories 2 of 2: 已保存的 GitHub 密钥无法读取 a.txt 和 b.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
     repositories 2 of 3: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1 个，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
@@ -529,11 +529,11 @@ shared_permissions_full
         help: 请撤销一些不再需要的权限。
 
 sign_in_broken
-    all: a.txt、b.txt和c.txt 的登录或密钥已失效。
+    all: a.txt、b.txt 和 c.txt 的登录或密钥已失效。
         help: 请重新登录，或重新保存密钥。
     services 1 of 1: a.txt 的登录或密钥已失效。
         help: 请重新登录，或重新保存密钥。
-    services 2 of 2: a.txt和b.txt 的登录或密钥已失效。
+    services 2 of 2: a.txt 和 b.txt 的登录或密钥已失效。
         help: 请重新登录，或重新保存密钥。
     services 2 of 3: a.txt、b.txt以及另外 1 个 的登录或密钥已失效。
         help: 请重新登录，或重新保存密钥。
@@ -543,11 +543,11 @@ sign_in_broken
         help: 请重新登录，或重新保存密钥。
 
 sign_in_elsewhere
-    all: a.txt、b.txt和c.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+    all: a.txt、b.txt 和 c.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
         help: 那台电脑开机后就能恢复使用。
     services 1 of 1: a.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
         help: 那台电脑开机后就能恢复使用。
-    services 2 of 2: a.txt和b.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+    services 2 of 2: a.txt 和 b.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
         help: 那台电脑开机后就能恢复使用。
     services 2 of 3: a.txt、b.txt以及另外 1 个 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
         help: 那台电脑开机后就能恢复使用。
@@ -784,9 +784,9 @@ server_tools_ask_first (sentence)
     all: 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 server_tools_with_exceptions (sentence)
-    all: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt和c.txt。
+    all: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt 和 c.txt。
     tools 1 of 1: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt。
-    tools 2 of 2: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt和b.txt。
+    tools 2 of 2: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt 和 b.txt。
     tools 2 of 3: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 1 个。
     tools 2 of 7: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 5 个。
     tools 2 of 1000002: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 1000000 个。
@@ -802,9 +802,9 @@ sign_in_access (label)
     permissions cut: 登录的权限：“管理你的草稿并发送邮件”以及另外 1 个
 
 sign_in_access_names (label)
-    all: 登录的权限：a.txt、b.txt和c.txt
+    all: 登录的权限：a.txt、b.txt 和 c.txt
     names 1 of 1: 登录的权限：a.txt
-    names 2 of 2: 登录的权限：a.txt和b.txt
+    names 2 of 2: 登录的权限：a.txt 和 b.txt
     names 2 of 3: 登录的权限：a.txt、b.txt以及另外 1 个
     names 2 of 7: 登录的权限：a.txt、b.txt以及另外 5 个
     names 2 of 1000002: 登录的权限：a.txt、b.txt以及另外 1000000 个
@@ -822,9 +822,9 @@ signature (label)
     all: 签名
 
 signed_in_without (sentence)
-    all: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt和c.txt。
+    all: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt 和 c.txt。
     missing 1 of 1: 你已登录 model.json，但那里还没有勾选：a.txt。
-    missing 2 of 2: 你已登录 model.json，但那里还没有勾选：a.txt和b.txt。
+    missing 2 of 2: 你已登录 model.json，但那里还没有勾选：a.txt 和 b.txt。
     missing 2 of 3: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 1 个。
     missing 2 of 7: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 5 个。
     missing 2 of 1000002: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 1000000 个。
@@ -841,9 +841,9 @@ skill_has_scripts (sentence)
     all: 技能“model.json”包含脚本文件。不会自动运行这些脚本。
 
 skills_have_scripts (sentence)
-    all: 以下技能包含脚本文件：a.txt、b.txt和c.txt。不会自动运行这些脚本。
+    all: 以下技能包含脚本文件：a.txt、b.txt 和 c.txt。不会自动运行这些脚本。
     skills 1 of 1: 以下技能包含脚本文件：a.txt。不会自动运行这些脚本。
-    skills 2 of 2: 以下技能包含脚本文件：a.txt和b.txt。不会自动运行这些脚本。
+    skills 2 of 2: 以下技能包含脚本文件：a.txt 和 b.txt。不会自动运行这些脚本。
     skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。不会自动运行这些脚本。
     skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。不会自动运行这些脚本。
     skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。不会自动运行这些脚本。
@@ -884,9 +884,9 @@ waiting_count (value)
     count 1000000: 1000000 个 Fonso
 
 waiting_fonsos (value)
-    all: a.txt、b.txt和c.txt
+    all: a.txt、b.txt 和 c.txt
     fonsos 1 of 1: a.txt
-    fonsos 2 of 2: a.txt和b.txt
+    fonsos 2 of 2: a.txt 和 b.txt
     fonsos 2 of 3: a.txt、b.txt以及另外 1 个
     fonsos 2 of 7: a.txt、b.txt以及另外 5 个
     fonsos 2 of 1000002: a.txt、b.txt以及另外 1000000 个
@@ -899,17 +899,17 @@ what_it_sends (label)
     all: 发送的内容
 
 which_fonsos_after_update (label)
-    all: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt和c.txt？没有选中的 Fonso 会失去访问权限。
+    all: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt 和 c.txt？没有选中的 Fonso 会失去访问权限。
     plugins 1 of 1: 这次更新后，哪些 Fonso 可以使用 a.txt？没有选中的 Fonso 会失去访问权限。
-    plugins 2 of 2: 这次更新后，哪些 Fonso 可以使用 a.txt和b.txt？没有选中的 Fonso 会失去访问权限。
+    plugins 2 of 2: 这次更新后，哪些 Fonso 可以使用 a.txt 和 b.txt？没有选中的 Fonso 会失去访问权限。
     plugins 2 of 3: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 1 个？没有选中的 Fonso 会失去访问权限。
     plugins 2 of 7: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 5 个？没有选中的 Fonso 会失去访问权限。
     plugins 2 of 1000002: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 1000000 个？没有选中的 Fonso 会失去访问权限。
 
 which_fonsos_may_use (label)
-    all: 哪些 Fonso 可以使用 a.txt、b.txt和c.txt？
+    all: 哪些 Fonso 可以使用 a.txt、b.txt 和 c.txt？
     plugins 1 of 1: 哪些 Fonso 可以使用 a.txt？
-    plugins 2 of 2: 哪些 Fonso 可以使用 a.txt和b.txt？
+    plugins 2 of 2: 哪些 Fonso 可以使用 a.txt 和 b.txt？
     plugins 2 of 3: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 1 个？
     plugins 2 of 7: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 5 个？
     plugins 2 of 1000002: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 1000000 个？

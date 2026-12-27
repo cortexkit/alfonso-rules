@@ -4,7 +4,7 @@
 
 可以读取你的消息。
 可以读取模型的回复。
-可以读取工具返回的结果。仅限 bash和read。
+可以读取工具返回的结果。仅限 bash 和 read。
 可以在工具调用开始前阻止它。仅限 bash。
 如果这个程序没有运行，你的消息就无法发送。
 如果这个程序没有运行，这些工具调用就不会运行。
@@ -132,7 +132,7 @@ Sorts new issues.
 What every persona of ours knows.
 技能 release-notes 0.4.0：
 Writes release notes.
-可以运行这些脚本：collect.sh和draft.py
+可以运行这些脚本：collect.sh 和 draft.py
 辅助智能体角色 checker 2.0.0：
 Reads a change once more.
 

@@ -137,7 +137,7 @@ approval/approval_withdrawn
   Zurückgezogen, bevor du geantwortet hast
 
 approval/approval_worker_title
-  $text=Sort my photos → Ein Hilfsagent fragt für seine Aufgabe „Sort my photos“.
+  $text=Sort my photos → Die Aufgabe des Hilfsagenten: „Sort my photos“
 
 approval/approval_you_allowed
   Du hast es erlaubt
@@ -637,21 +637,21 @@ approval/vault_maybe
   Vielleicht ist das schon erlaubt. Falls es noch gebraucht wird, wirst du noch einmal gefragt. Sieh unter „Berechtigungen“ nach.
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=fonso, $fonso=Juniper → Das ist erlaubt, aber Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=nobody → Das ist erlaubt, aber der Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=program, $program=Backup Helper → Das ist erlaubt, aber Backup Helper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=program_on_home, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=program_on_home, $fonso=Juniper → Das ist erlaubt, aber Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=quick → Das ist erlaubt, aber ein Schnellchat hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=something_on_home, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=something_on_home, $fonso=Juniper → Das ist erlaubt, aber Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=unknown_fonso, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=unknown_fonso, $fonso=Juniper → Das ist erlaubt, aber Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=unknown_worker, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=unknown_worker, $fonso=Juniper → Das ist erlaubt, aber Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=worker, $fonso=[unnamed] → Das ist erlaubt, aber ein Hilfsagent eines Fonsos hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-  $asker=worker, $fonso=Juniper → Das ist erlaubt, aber ein Hilfsagent von Juniper hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
+  $asker=fonso, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=fonso, $fonso=Juniper → Das ist erlaubt, aber Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=nobody → Das ist erlaubt, aber der Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=program, $program=Backup Helper → Das ist erlaubt, aber Backup Helper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=program_on_home, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=program_on_home, $fonso=Juniper → Das ist erlaubt, aber Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=quick → Das ist erlaubt, aber ein Schnellchat weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=something_on_home, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=something_on_home, $fonso=Juniper → Das ist erlaubt, aber Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=unknown_fonso, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=unknown_fonso, $fonso=Juniper → Das ist erlaubt, aber Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=unknown_worker, $fonso=[unnamed] → Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=unknown_worker, $fonso=Juniper → Das ist erlaubt, aber Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=worker, $fonso=[unnamed] → Das ist erlaubt, aber ein Hilfsagent eines Fonsos weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+  $asker=worker, $fonso=Juniper → Das ist erlaubt, aber ein Hilfsagent von Juniper weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → Ein Fonso wird benachrichtigt…
@@ -1241,7 +1241,7 @@ settings/policy_file
   $module=wernicke → Die Einstellungsdatei von „Chatbots“
 
 settings/policy_hidden
-  Hier gibt es Änderungen. Ihr Inhalt ist verborgen und kann deshalb nicht angezeigt werden.
+  Das ändert sich, aber der Inhalt ist verborgen und kann deshalb nicht angezeigt werden.
 
 settings/policy_own
   Eigene Einstellungen von CortexKit

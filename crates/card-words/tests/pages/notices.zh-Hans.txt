@@ -232,7 +232,7 @@ Mara 迁移到另一台电脑的过程尚未完成
 === program-takes-no-messages
 --- on that computer
 消息无法送达“Key Guard”
-    以下 Fonso 已有 10 minutes 没有收到消息：Mara和Sable。这些消息正在等待，恢复正常后就会送达。
+    以下 Fonso 已有 10 minutes 没有收到消息：Mara 和 Sable。这些消息正在等待，恢复正常后就会送达。
 
 === records-set-back
 --- on that computer

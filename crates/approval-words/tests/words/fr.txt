@@ -137,7 +137,7 @@ approval/approval_withdrawn
   Demande retirée avant votre réponse
 
 approval/approval_worker_title
-  $text=Sort my photos → Un agent auxiliaire a demandé : « Sort my photos ».
+  $text=Sort my photos → La tâche de l’agent auxiliaire : « Sort my photos »
 
 approval/approval_you_allowed
   Vous avez autorisé la demande
@@ -638,21 +638,21 @@ approval/vault_maybe
   C’est peut-être déjà autorisé. Si c’est encore nécessaire, la question vous sera posée à nouveau. Regardez dans « Autorisations ».
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=nobody → C’est autorisé, mais le Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=program, $program=Backup Helper → C’est autorisé, mais Backup Helper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=program_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=program_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=quick → C’est autorisé, mais une discussion rapide ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=something_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=something_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=unknown_fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=unknown_fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=unknown_worker, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=unknown_worker, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=worker, $fonso=[unnamed] → C’est autorisé, mais un agent auxiliaire lancé par un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-  $asker=worker, $fonso=Juniper → C’est autorisé, mais un agent auxiliaire lancé par Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=nobody → C’est autorisé, mais le Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=program, $program=Backup Helper → C’est autorisé, mais Backup Helper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=program_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=program_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=quick → C’est autorisé, mais une discussion rapide ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=something_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=something_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_worker, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_worker, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=worker, $fonso=[unnamed] → C’est autorisé, mais un agent auxiliaire lancé par un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+  $asker=worker, $fonso=Juniper → C’est autorisé, mais un agent auxiliaire lancé par Juniper ne le sait peut-être pas encore. Regardez dans « Autorisations ».
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
@@ -812,7 +812,7 @@ media/media_estimated_cost
   Coût estimé
 
 media/media_everyone
-  Tout le monde
+  Tous les Fonsos
 
 media/media_exceeds
   $allowances=0, $limits=0 → Cette demande dépasserait 0 limites de dépenses.

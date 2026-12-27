@@ -535,11 +535,11 @@ persona_edited_meanwhile
         help: 请打开最新版本，然后再更改。
 
 persona_in_move
-    all: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt和c.txt。
+    all: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt 和 c.txt。
         help: 请在迁移完成后重试。
     fonsos 1 of 1: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt。
         help: 请在迁移完成后重试。
-    fonsos 2 of 2: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt和b.txt。
+    fonsos 2 of 2: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt 和 b.txt。
         help: 请在迁移完成后重试。
     fonsos 2 of 3: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt以及另外 1 个。
         help: 请在迁移完成后重试。
@@ -551,11 +551,11 @@ persona_in_move
         help: 请在迁移完成后重试。
 
 persona_in_use
-    all: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt和c.txt。
+    all: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt 和 c.txt。
         help: 请先让 Fonso 换用另一个角色设定。
     fonsos 1 of 1: 以下 Fonso 仍在使用这个角色设定：a.txt。
         help: 请先让 Fonso 换用另一个角色设定。
-    fonsos 2 of 2: 以下 Fonso 仍在使用这个角色设定：a.txt和b.txt。
+    fonsos 2 of 2: 以下 Fonso 仍在使用这个角色设定：a.txt 和 b.txt。
         help: 请先让 Fonso 换用另一个角色设定。
     fonsos 2 of 3: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt以及另外 1 个。
         help: 请先让 Fonso 换用另一个角色设定。
@@ -1276,9 +1276,9 @@ chat_module_gone_needed (title)
     how removed: “claustrum”已从这台电脑上移除
 
 chat_module_gone_needed_more (sentence)
-    all: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt和c.txt。你的其他聊天会在没有这个程序的情况下继续。
+    all: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt 和 c.txt。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 1 of 1: a.txt 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
-    fonsos 2 of 2: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt和b.txt。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 2: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt 和 b.txt。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 2 of 3: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1 个。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 2 of 7: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 5 个。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 2 of 1000002: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1000000 个。你的其他聊天会在没有这个程序的情况下继续。
@@ -1422,9 +1422,9 @@ fonsos_reported_elsewhere_more (sentence)
     all: 这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
 
 fonsos_without_chat (sentence)
-    all: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt和c.txt。请让它们退休，然后重新聘用。
+    all: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt 和 c.txt。请让它们退休，然后重新聘用。
     fonsos 1 of 1: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt。请让它们退休，然后重新聘用。
-    fonsos 2 of 2: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt和b.txt。请让它们退休，然后重新聘用。
+    fonsos 2 of 2: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt 和 b.txt。请让它们退休，然后重新聘用。
     fonsos 2 of 3: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 1 个。请让它们退休，然后重新聘用。
     fonsos 2 of 7: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 5 个。请让它们退休，然后重新聘用。
     fonsos 2 of 1000002: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 1000000 个。请让它们退休，然后重新聘用。
@@ -1499,9 +1499,9 @@ hook_only_count (sentence)
     count 1000000: 仅限 1000000 个工具。
 
 hook_only_tools (sentence)
-    all: 仅限 a.txt、b.txt和c.txt。
+    all: 仅限 a.txt、b.txt 和 c.txt。
     tools 1 of 1: 仅限 a.txt。
-    tools 2 of 2: 仅限 a.txt和b.txt。
+    tools 2 of 2: 仅限 a.txt 和 b.txt。
     tools 2 of 3: 仅限 a.txt、b.txt以及另外 1 个。
     tools 2 of 7: 仅限 a.txt、b.txt以及另外 5 个。
     tools 2 of 1000002: 仅限 a.txt、b.txt以及另外 1000000 个。
@@ -1683,9 +1683,9 @@ program_takes_no_messages (title)
     module without a name: 消息无法送达“newer-than-this”
 
 program_takes_no_messages_more (sentence)
-    all: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt和c.txt。这些消息正在等待，恢复正常后就会送达。
+    all: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt 和 c.txt。这些消息正在等待，恢复正常后就会送达。
     fonsos 1 of 1: 以下 Fonso 已有 1:30 没有收到消息：a.txt。这些消息正在等待，恢复正常后就会送达。
-    fonsos 2 of 2: 以下 Fonso 已有 1:30 没有收到消息：a.txt和b.txt。这些消息正在等待，恢复正常后就会送达。
+    fonsos 2 of 2: 以下 Fonso 已有 1:30 没有收到消息：a.txt 和 b.txt。这些消息正在等待，恢复正常后就会送达。
     fonsos 2 of 3: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 1 个。这些消息正在等待，恢复正常后就会送达。
     fonsos 2 of 7: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 5 个。这些消息正在等待，恢复正常后就会送达。
     fonsos 2 of 1000002: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 1000000 个。这些消息正在等待，恢复正常后就会送达。
@@ -1811,9 +1811,9 @@ rooms_stuck_more (sentence)
     all: 下一条要发出的消息是由另一台电脑写的。
 
 runs_scripts (sentence)
-    all: 可以运行这些脚本：a.txt、b.txt和c.txt
+    all: 可以运行这些脚本：a.txt、b.txt 和 c.txt
     scripts 1 of 1: 可以运行这些脚本：a.txt
-    scripts 2 of 2: 可以运行这些脚本：a.txt和b.txt
+    scripts 2 of 2: 可以运行这些脚本：a.txt 和 b.txt
     scripts 2 of 3: 可以运行这些脚本：a.txt、b.txt以及另外 1 个
     scripts 2 of 7: 可以运行这些脚本：a.txt、b.txt以及另外 5 个
     scripts 2 of 1000002: 可以运行这些脚本：a.txt、b.txt以及另外 1000000 个

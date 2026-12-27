@@ -31,7 +31,7 @@ Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media
 Amounts: $3.00 a month · $1.12 left
-Row: Everyone · Spending limit
+Row: All Fonsos · Spending limit
 Amounts: $2.00 a day · $0.12 left
 Target: Spending Tracker
 
@@ -50,7 +50,7 @@ Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media
 Amounts: $3.00 a month · $1.12 left
-Row: Everyone · Spending limit
+Row: All Fonsos · Spending limit
 Amounts: $2.00 a day · $0.12 left
 Above the buttons: The provider may charge more than the reserved amount.
 Below the buttons: Approve once covers this request only.
@@ -88,7 +88,7 @@ Cost: $1.12
 Project: Orchard
 Why you’re asked: Spending limit
 Crossed: This request exceeds a spending limit.
-Row: Everyone · Spending limit
+Row: All Fonsos · Spending limit
 Amounts: $1.00 a day · $1.00 left
 Below the buttons: Approve once covers this request only.
 Target: Spending Tracker
@@ -171,7 +171,7 @@ Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media
 Amounts: $3.00 a month · $1.12 left
-Row: Everyone · Spending limit
+Row: All Fonsos · Spending limit
 Amounts: $2.00 a day · $0.12 left
 Target: Spending Tracker
 

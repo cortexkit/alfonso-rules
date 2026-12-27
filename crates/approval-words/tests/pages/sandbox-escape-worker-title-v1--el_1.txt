@@ -1,6 +1,6 @@
 === operator-get.json/reply/result ===
 Who: One of Lark’s workers asks
-Work: A worker asked: ‹Restore the index›.
+Work: The worker’s task: “Restore the index”
 Place: On studio
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.

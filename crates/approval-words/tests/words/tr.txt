@@ -137,7 +137,7 @@ approval/approval_withdrawn
   Siz cevaplamadan geri çekildi
 
 approval/approval_worker_title
-  $text=Sort my photos → Bunu isteyen yardımcı ajan: “Sort my photos”
+  $text=Sort my photos → Yardımcı ajanın görevi: “Sort my photos”
 
 approval/approval_you_allowed
   İzin verdiniz
@@ -637,21 +637,21 @@ approval/vault_maybe
   Buna zaten izin verilmiş olabilir. Hâlâ gerekiyorsa size yeniden sorulur. İzinler sayfasına bakın.
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=nobody → Buna izin verildi, ama Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=program, $program=Backup Helper → Buna izin verildi, ama Backup Helper programına henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=program_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=program_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=quick → Buna izin verildi, ama bir hızlı sohbete henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=something_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=something_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=unknown_fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=unknown_fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=unknown_worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=unknown_worker, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun yardımcı ajanına henüz haber verilmedi. İzinler sayfasına bakın.
-  $asker=worker, $fonso=Juniper → Buna izin verildi, ama Juniper için çalışan bir yardımcı ajana henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=nobody → Buna izin verildi, ama Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=program, $program=Backup Helper → Buna izin verildi, ama Backup Helper programının bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=program_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=program_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=quick → Buna izin verildi, ama bir hızlı sohbetin bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=something_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=something_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=unknown_fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=unknown_fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=unknown_worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=unknown_worker, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun yardımcı ajanının bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+  $asker=worker, $fonso=Juniper → Buna izin verildi, ama Juniper için çalışan bir yardımcı ajanın bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
@@ -811,7 +811,7 @@ media/media_estimated_cost
   Tahmini maliyet
 
 media/media_everyone
-  Herkes
+  Tüm Fonsolar
 
 media/media_exceeds
   $allowances=0, $limits=0 → Bu istek 0 harcama sınırını aşıyor.
@@ -1241,7 +1241,7 @@ settings/policy_file
   $module=wernicke → Sohbet Botları bölümünün ayar dosyası
 
 settings/policy_hidden
-  Değişiyor. İçeriği gizli, bu yüzden burada gösterilemiyor.
+  Bu değişiyor, ama içeriği gizli olduğu için burada gösterilemiyor.
 
 settings/policy_own
   CortexKit yazılımının kendi ayarları

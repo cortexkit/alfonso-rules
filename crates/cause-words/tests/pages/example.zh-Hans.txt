@@ -12,9 +12,9 @@ backup_away
         help: 请打开它。
 
 files_changed
-    all: a.txt、b.txt和c.txt 已更改。
+    all: a.txt、b.txt 和 c.txt 已更改。
     files 1 of 1: a.txt 已更改。
-    files 2 of 2: a.txt和b.txt 已更改。
+    files 2 of 2: a.txt 和 b.txt 已更改。
     files 2 of 3: a.txt、b.txt以及另外 1 个 已更改。
     files 2 of 7: a.txt、b.txt以及另外 5 个 已更改。
     files 2 of 1000002: a.txt、b.txt以及另外 1000000 个 已更改。
@@ -121,9 +121,9 @@ card_ignored_optional (sentence)
     without folder: 继续。
 
 card_names (value)
-    all: a.txt、b.txt和c.txt
+    all: a.txt、b.txt 和 c.txt
     names 1 of 1: a.txt
-    names 2 of 2: a.txt和b.txt
+    names 2 of 2: a.txt 和 b.txt
     names 2 of 3: a.txt、b.txt以及另外 1 个
     names 2 of 7: a.txt、b.txt以及另外 5 个
     names 2 of 1000002: a.txt、b.txt以及另外 1000000 个

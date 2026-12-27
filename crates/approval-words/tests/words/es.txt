@@ -137,7 +137,7 @@ approval/approval_withdrawn
   Se retiró antes de que respondieras
 
 approval/approval_worker_title
-  $text=Sort my photos → La tarea del agente auxiliar: «Sort my photos».
+  $text=Sort my photos → La tarea del agente auxiliar: «Sort my photos»
 
 approval/approval_you_allowed
   Lo permitiste
@@ -640,21 +640,21 @@ approval/vault_maybe
   Puede que esto ya esté permitido. Si todavía hace falta, se te volverá a preguntar. Mira en «Permisos».
 
 approval/vault_not_heard
-  $asker=fonso, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-  $asker=fonso, $fonso=Juniper → Esto está permitido, pero no se ha avisado a Juniper. Mira en «Permisos».
-  $asker=nobody → Esto está permitido, pero no se ha avisado al Fonso. Mira en «Permisos».
-  $asker=program, $program=Backup Helper → Esto está permitido, pero no se ha avisado a Backup Helper. Mira en «Permisos».
-  $asker=program_on_home, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-  $asker=program_on_home, $fonso=Juniper → Esto está permitido, pero no se ha avisado a Juniper. Mira en «Permisos».
-  $asker=quick → Esto está permitido, pero no se ha avisado a un chat rápido. Mira en «Permisos».
-  $asker=something_on_home, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-  $asker=something_on_home, $fonso=Juniper → Esto está permitido, pero no se ha avisado a Juniper. Mira en «Permisos».
-  $asker=unknown_fonso, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-  $asker=unknown_fonso, $fonso=Juniper → Esto está permitido, pero no se ha avisado a Juniper. Mira en «Permisos».
-  $asker=unknown_worker, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-  $asker=unknown_worker, $fonso=Juniper → Esto está permitido, pero no se ha avisado a Juniper. Mira en «Permisos».
-  $asker=worker, $fonso=[unnamed] → Esto está permitido, pero no se ha avisado a un agente auxiliar de un Fonso. Mira en «Permisos».
-  $asker=worker, $fonso=Juniper → Esto está permitido, pero no se ha avisado a un agente auxiliar de Juniper. Mira en «Permisos».
+  $asker=fonso, $fonso=[unnamed] → Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=fonso, $fonso=Juniper → Esto está permitido, pero puede que Juniper todavía no lo sepa. Mira en «Permisos».
+  $asker=nobody → Esto está permitido, pero puede que el Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=program, $program=Backup Helper → Esto está permitido, pero puede que Backup Helper todavía no lo sepa. Mira en «Permisos».
+  $asker=program_on_home, $fonso=[unnamed] → Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=program_on_home, $fonso=Juniper → Esto está permitido, pero puede que Juniper todavía no lo sepa. Mira en «Permisos».
+  $asker=quick → Esto está permitido, pero puede que un chat rápido todavía no lo sepa. Mira en «Permisos».
+  $asker=something_on_home, $fonso=[unnamed] → Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=something_on_home, $fonso=Juniper → Esto está permitido, pero puede que Juniper todavía no lo sepa. Mira en «Permisos».
+  $asker=unknown_fonso, $fonso=[unnamed] → Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=unknown_fonso, $fonso=Juniper → Esto está permitido, pero puede que Juniper todavía no lo sepa. Mira en «Permisos».
+  $asker=unknown_worker, $fonso=[unnamed] → Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=unknown_worker, $fonso=Juniper → Esto está permitido, pero puede que Juniper todavía no lo sepa. Mira en «Permisos».
+  $asker=worker, $fonso=[unnamed] → Esto está permitido, pero puede que un agente auxiliar de un Fonso todavía no lo sepa. Mira en «Permisos».
+  $asker=worker, $fonso=Juniper → Esto está permitido, pero puede que un agente auxiliar de Juniper todavía no lo sepa. Mira en «Permisos».
 
 approval/vault_telling
   $asker=fonso, $fonso=[unnamed] → Avisando a un Fonso…
@@ -814,7 +814,7 @@ media/media_estimated_cost
   Coste estimado
 
 media/media_everyone
-  Todos
+  Todos los Fonsos
 
 media/media_exceeds
   $allowances=0, $limits=0 → Esta solicitud supera 0 límites de gasto.
@@ -1244,7 +1244,7 @@ settings/policy_file
   $module=wernicke → El archivo de ajustes de «Bots de chat»
 
 settings/policy_hidden
-  Hay cambios. Su contenido está oculto, así que no se puede mostrar aquí.
+  Esto cambia, pero su contenido está oculto, así que no se puede mostrar aquí.
 
 settings/policy_own
   Los ajustes propios de CortexKit

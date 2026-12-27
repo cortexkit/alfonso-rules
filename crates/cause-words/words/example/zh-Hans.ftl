@@ -33,6 +33,8 @@ wrong_setting = { $program } 不认识 { $file } 中的一项设置。
 about_report = 关于这份报告
 allow_once = 允许一次
 allow_over_limit = 允许超出限额 { $amount }
+allow_settings_change = 允许为 { $plugin } 更改 { $count } 项设置
+    .alone = 允许为 { $plugin } 更改 { $count } 项设置吗？
 always_allow_recipient = { $where ->
     [this_computer] 始终允许在此电脑上向 { $recipient } 发送邮件
    *[signed_computers] 始终允许向 { $recipient } 发送邮件
@@ -50,6 +52,7 @@ card_optional = { $folder ->
 card_quote = 内容是“{ $quote }”。
 card_set = { WORDS($permissions, -example-permission) }
 card_system = 发送一条消息
+    .alone = 发送一条消息吗？
 card_time = { $at }
 choose_calendars = 选择日历
 confirm_amount_over_limit = 确认超出每日限额 { $amount } 吗？

@@ -7,7 +7,7 @@ use fluent_syntax::ast::{
 };
 use sentences::{Kind, Language, Of, Plural, Wanted, layout};
 
-use crate::{Problem, files::File, marks, terms::Terms};
+use crate::{Phrase, Problem, files::File, marks, terms::Terms};
 
 /// A message, checked.
 #[derive(Default)]
@@ -15,6 +15,8 @@ pub(crate) struct Compiled {
     pub(crate) says: Vec<Node>,
     pub(crate) short: Option<Vec<Node>>,
     pub(crate) help: Option<Vec<Node>>,
+    /// Only a text for a window of the system has it.
+    pub(crate) alone: Option<Vec<Node>>,
     /// Only English has it, because a command is the same in every language.
     pub(crate) command: Option<String>,
     /// The address of a web page, which only English has, too.
@@ -56,6 +58,7 @@ impl Compiled {
         !self.says.is_empty()
             && self.short.is_some() == english.short.is_some()
             && self.help.is_some() == english.help.is_some()
+            && self.alone.is_some() == english.alone.is_some()
     }
 }
 
@@ -65,7 +68,7 @@ pub(crate) fn compile(
     values: &[Wanted<String>],
     terms: &Terms,
     problems: &mut Vec<Problem>,
-    phrase: bool,
+    phrase: Option<&Phrase>,
 ) -> Compiled {
     let mut writer = Writer {
         file,
@@ -73,7 +76,7 @@ pub(crate) fn compile(
         terms,
         problems,
         uses: BTreeMap::new(),
-        phrase,
+        phrase: phrase.is_some(),
     };
     let mut compiled = Compiled::default();
     match &message.value {
@@ -86,8 +89,15 @@ pub(crate) fn compile(
     let mut seen = BTreeSet::new();
     for attribute in &message.attributes {
         let name = attribute.id.name;
-        if phrase && matches!(name, "help" | "command" | "link") {
+        if phrase.is_some() && matches!(name, "help" | "command" | "link") {
             writer.report(name, format!("a phrase has no `.{name}`"));
+            continue;
+        }
+        if name == "alone" && !phrase.is_some_and(Phrase::is_system_reason) {
+            writer.report(
+                name,
+                "only a phrase with `as: \"system_reason\"` has `.alone`",
+            );
             continue;
         }
         if !seen.insert(name) {
@@ -106,6 +116,7 @@ pub(crate) fn compile(
         match name {
             "short" => compiled.short = Some(nodes),
             "help" => compiled.help = Some(nodes),
+            "alone" => compiled.alone = Some(nodes),
             _ => writer.report(
                 name,
                 format!(

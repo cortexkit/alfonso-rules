@@ -102,6 +102,13 @@ pub struct Phrase {
     pub derived: Vec<Derived>,
 }
 
+impl Phrase {
+    /// Whether the operating system shows it in a window of its own. Only such a phrase has `.alone`.
+    pub(crate) fn is_system_reason(&self) -> bool {
+        self.usage == "system_reason"
+    }
+}
+
 /// A value of a phrase that isn't sent with it. A phrase can leave it out.
 #[derive(Clone, Debug)]
 pub struct Derived {
@@ -295,7 +302,7 @@ fn read_folder(
             let mut listed = causes.clone();
             for phrase in definitions {
                 phrases::listed(phrase, problems);
-                phrases.insert(phrase.listed.id.clone(), phrase.derived.clone());
+                phrases.insert(phrase.listed.id.clone(), phrase.clone());
                 listed.push(phrase.listed.clone());
             }
             listed
@@ -327,24 +334,10 @@ fn read_folder(
             }
             continue;
         };
-        let derived = phrases.get(&one.id);
-        let compiled = compile(
-            &english,
-            message,
-            &one.values,
-            terms,
-            problems,
-            derived.is_some(),
-        );
-        if let Some(derived) = derived {
-            phrases::check(
-                &english,
-                message,
-                (&one, derived),
-                &compiled,
-                None,
-                problems,
-            );
+        let phrase = phrases.get(&one.id);
+        let compiled = compile(&english, message, &one.values, terms, problems, phrase);
+        if let Some(phrase) = phrase {
+            phrases::check(&english, message, phrase, &compiled, None, problems);
         }
         known.insert(one.id.clone(), (one, compiled));
     }
@@ -359,24 +352,10 @@ fn read_folder(
                 });
                 continue;
             };
-            let derived = phrases.get(&one.id);
-            let compiled = compile(
-                file,
-                message,
-                &one.values,
-                terms,
-                problems,
-                derived.is_some(),
-            );
-            if let Some(derived) = derived {
-                phrases::check(
-                    file,
-                    message,
-                    (one, derived),
-                    &compiled,
-                    Some(english),
-                    problems,
-                );
+            let phrase = phrases.get(&one.id);
+            let compiled = compile(file, message, &one.values, terms, problems, phrase);
+            if let Some(phrase) = phrase {
+                phrases::check(file, message, phrase, &compiled, Some(english), problems);
             }
             compare(
                 file,

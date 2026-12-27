@@ -33,13 +33,40 @@ pub fn phrase(
     on: Option<&Where>,
     reader: &Reader<'_>,
 ) -> Result<Sentence, PhraseProblem> {
-    render(phrase, filed_by, on, reader, false)
+    render(phrase, filed_by, on, reader, Form::Any)
 }
 
-/// Reads a system authentication reason in the system's language, not the app's.
-/// Only phrases listed as `system_reason` are accepted.
+/// What a window of the operating system says about a yes, where the system puts it into a sentence of its own. macOS does: "CortexKit is
+/// trying to **allow the change of 3 settings**." For Windows and polkit, where the text stands alone, take [`system_question`].
+///
+/// The reader's language is the system's, not the app's. Only phrases listed as `system_reason` are accepted, and nothing is made to fit:
+/// if a value would change, a sent one isn't used, or the language lacks the phrase, it's `None`. Then show the English that came along.
+///
+/// The filed English is the English of this form, on every system. So whoever compares reads this one in English and compares it letter
+/// for letter. If a system has room for only so many characters and this is longer, show that English and never cut a text.
 pub fn system_reason(phrase: &Phrase, filed_by: &str, system: &Reader<'_>) -> Option<Sentence> {
-    render(phrase, filed_by, None, system, true).ok()
+    render(phrase, filed_by, None, system, Form::Reason).ok()
+}
+
+/// The same as [`system_reason`] where the text stands alone, as in Windows Hello and with polkit on Linux: "Allow the change of
+/// 3 settings?"
+///
+/// It's as strict, and has the same values. **Don't compare this form with the English that came along,** also not in English: that one
+/// is the English of [`system_reason`]. If this form is `None`, or longer than the system has room for, show that English and never cut
+/// a text.
+pub fn system_question(phrase: &Phrase, filed_by: &str, system: &Reader<'_>) -> Option<Sentence> {
+    render(phrase, filed_by, None, system, Form::Question).ok()
+}
+
+/// Which form of which phrases is read.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Form {
+    /// The first form of any phrase.
+    Any,
+    /// The first form, only of a phrase for a window of the system.
+    Reason,
+    /// The form of such a phrase that stands alone.
+    Question,
 }
 
 fn render(
@@ -47,7 +74,7 @@ fn render(
     filed_by: &str,
     on: Option<&Where>,
     reader: &Reader<'_>,
-    system: bool,
+    form: Form,
 ) -> Result<Sentence, PhraseProblem> {
     // The sample mail phrases are only built when the test catalog is enabled.
     let module = phrase.module.as_deref().unwrap_or(filed_by);
@@ -66,7 +93,7 @@ fn render(
         .find(&format!("{module}/{}", phrase.code))
         .ok_or(PhraseProblem::Unknown)?;
     let note = Note::from_number(entry.note());
-    if !note.is_phrase || system && !note.system_reason {
+    if !note.is_phrase || form != Form::Any && !note.system_reason {
         return Err(PhraseProblem::Unknown);
     }
     let message = entry
@@ -99,7 +126,11 @@ fn render(
         };
         fillings.push(filling);
     }
-    let (sentence, shows) = message.primary(&fillings).ok_or_else(|| {
+    let read = match form {
+        Form::Any | Form::Reason => message.primary(&fillings),
+        Form::Question => message.alone(&fillings),
+    };
+    let (sentence, shows) = read.ok_or_else(|| {
         let place = wants.iter().find(|want| want.kind == Kind::Place);
         let missing = place
             .filter(|_| on.is_none())

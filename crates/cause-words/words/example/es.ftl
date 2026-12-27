@@ -38,6 +38,16 @@ wrong_setting = { $program } no conoce un ajuste de { $file }.
 about_report = Sobre el informe
 allow_once = Permitir una vez
 allow_over_limit = Permitir { $amount } por encima del límite
+allow_settings_change = { $count ->
+    [1] permitir el cambio de un ajuste para { $plugin }
+    [many] permitir el cambio de { $count } de ajustes para { $plugin }
+   *[other] permitir el cambio de { $count } ajustes para { $plugin }
+}
+    .alone = { $count ->
+        [1] ¿Permitir el cambio de un ajuste para { $plugin }?
+        [many] ¿Permitir el cambio de { $count } de ajustes para { $plugin }?
+       *[other] ¿Permitir el cambio de { $count } ajustes para { $plugin }?
+    }
 always_allow_recipient = { $where ->
     [this_computer] Permitir siempre correos a { $recipient } en este equipo
    *[signed_computers] Permitir siempre correos a { $recipient }
@@ -55,6 +65,7 @@ card_optional = { $folder ->
 card_quote = Dice «{ $quote }».
 card_set = { WORDS($permissions, -example-permission) }
 card_system = enviar un mensaje
+    .alone = ¿Enviar un mensaje?
 card_time = { $at }
 choose_calendars = Elige calendarios
 confirm_amount_over_limit = ¿Confirmas un gasto de { $amount } por encima del límite diario?

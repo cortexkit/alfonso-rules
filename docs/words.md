@@ -194,7 +194,14 @@ In German, Spanish, French and Chinese the name of a part stands between quotati
 
 ## Phrases
 
-The list can also have `phrases`: texts such as the question, facts and buttons of an approval, or the title and body of a notice. They go in the same files as causes. The `as` in the list says how the text is used. Write a title or a label without a final full stop; a title can ask a question. A value answers the label beside it. A button is an action, not the name of the action. A sentence stands on its own. A system reason fits after the system's “Alfonso is trying to” and has no final full stop.
+The list can also have `phrases`: texts such as the question, facts and buttons of an approval, or the title and body of a notice. They go in the same files as causes. The `as` in the list says how the text is used. Write a title or a label without a final full stop; a title can ask a question. A value answers the label beside it. A button is an action, not the name of the action. A sentence stands on its own. A system reason has two forms, which the next part explains.
+
+**A system reason** says what a yes allows, in the window in which a computer itself asks "Verify it's you". Such a window shows it in one of two ways, so it has two forms:
+
+- The first form fits into a sentence of the system, as on macOS: "CortexKit is trying to **allow the change of 3 settings**." It begins small and has no full stop.
+- `.alone`, on the line below, stands there by itself, as in Windows Hello and on Linux: "Allow the change of 3 settings?" It's a short question, like the title of a card, and doesn't name CortexKit.
+
+Only a phrase with `as: "system_reason"` has `.alone`, and it needs it in English and in each translation. Both forms use the same values, and a time in the same form. Such a window is small, so each form has at most 120 characters without its values. Where a choice has several branches, the longest one counts.
 
 The title of a notice also stands alone on a locked phone and is cut after about 40 characters, so what happened, and to whom, comes first. In English it's a sentence with a full stop; the other languages write it without one, as a headline. The body below it can lean on the title, but not with a word whose gender depends on a name.
 
@@ -206,8 +213,9 @@ The title of a notice also stands alone on a locked phone and is cut after about
 | `button` | Allow | İzin ver | Permitir | Erlauben | Autoriser | 允许 |
 | `sentence` | The request is ready. | İstek hazır. | La solicitud está lista. | Die Anfrage ist bereit. | La demande est prête. | 请求已就绪。 |
 | `system_reason` | send a message | bir mesaj göndermeye | enviar un mensaje | eine Nachricht zu senden | envoyer un message | 发送一条消息 |
+| `system_reason`, `.alone` | Send a message? | Bir mesaj gönderilsin mi? | ¿Enviar un mensaje? | Eine Nachricht senden? | Envoyer un message ? | 发送一条消息吗？ |
 
-Every form in every language must use each required value, including in `.short`. For a `choice`, choosing by the value counts: write one branch for each listed word and put the `*` on one of those branches, not on a catch-all. For a count, show the number unless the branch is for an exact number, such as `[1]`. `[one]` is not exact. Use a time in the same form as English: a moment, `DAY` or `LEFT`. A phrase has no `.help`, `.command`, `.link` or step.
+Every form in every language must use each required value, including in `.short` and `.alone`. For a `choice`, choosing by the value counts: write one branch for each listed word and put the `*` on one of those branches, not on a catch-all. For a count, show the number unless the branch is for an exact number, such as `[1]`. `[one]` is not exact. Use a time in the same form as English: a moment, `DAY` or `LEFT`. A phrase has no `.help`, `.command`, `.link` or step.
 
 A notice can use `{ $computer }`, the computer that sent it, in the three forms above, because the person may read it on a phone. Where English chooses by the computer, each translation has to do it, too. A card can't use it: it names a computer by a value of its own. `{ $company }` works in both, and counts as using the provider.
 
@@ -222,6 +230,8 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a value that can be missing, outside of a choice with `[missing]`
 - `{ $computer }` outside of a choice with `[here]`
 - a translated phrase that doesn't choose by the computer where English does
+- a system reason without `.alone`, in English or in a translation, and `.alone` anywhere else
+- a value that only one form of a system reason uses, or a form of it with more than 120 characters beside its values
 - a choice over a computer without `[unnamed]`
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`

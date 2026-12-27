@@ -3,7 +3,7 @@
 use std::fs;
 
 use sentences::{Filling, Kind, Language, Of, Piece, TimeForm, Wanted, text};
-use sentences_build::{Built, Folder, Listed, Place, Schema, Sources, build};
+use sentences_build::{Built, Folder, Listed, Phrase, Place, Schema, Sources, build};
 
 /// A table from these files, with a list of values for the only sentence, `sample`.
 fn made(name: &str, files: &[(&str, &str)], values: Vec<Wanted<String>>) -> Built {
@@ -216,6 +216,60 @@ fn the_table_gives_back_what_the_list_says() {
         },
     ];
     assert_eq!(wants, expected);
+}
+
+/// Exactly as many characters as a window of the system has room for, in the longest branch and without the value.
+#[test]
+fn a_phrase_for_a_window_of_the_system_has_a_form_that_stands_alone() {
+    let path = std::env::temp_dir().join(format!("sentences-build-{}-alone", std::process::id()));
+    fs::create_dir_all(&path).unwrap();
+    let room = "é".repeat(119);
+    let words = format!(
+        "sample = {room} {{ $n }}\n    .alone = {{ $n ->\n        [1] One?\n       *[other] {{ $n }}{room}?\n    }}\n"
+    );
+    fs::write(path.join("en.ftl"), words).unwrap();
+    let phrase = Phrase {
+        listed: Listed {
+            id: "sample".to_owned(),
+            values: vec![wanted("n", Kind::Count, false)],
+            note: 0,
+            is_retired: false,
+            at: Place {
+                file: "list".into(),
+                line: 1,
+            },
+        },
+        usage: "system_reason".to_owned(),
+        step: None,
+        derived: Vec::new(),
+    };
+    let built = build(&Sources {
+        terms: Vec::new(),
+        folders: vec![Folder {
+            path: path.clone(),
+            name: "words".to_owned(),
+            schema: Schema::WithPhrases {
+                causes: Vec::new(),
+                phrases: vec![phrase],
+            },
+        }],
+        names: Vec::new(),
+    });
+    fs::remove_dir_all(path).unwrap();
+    let built = built.unwrap_or_else(|problems| panic!("{problems:#?}"));
+    let entry = built.table().find("words/sample").unwrap();
+    let message = entry.message(Language::English).unwrap();
+    for (count, alone) in [(1, "One?".to_owned()), (5, format!("5{room}?"))] {
+        let values = [Some(Filling::count(count))];
+        let read = |form: Option<(sentences::Sentence, Vec<bool>)>| {
+            let (sentence, shows) = form.unwrap();
+            assert_eq!(shows, [true]);
+            text(&sentence)
+        };
+        assert_eq!(read(message.primary(&values)), format!("{room} {count}"));
+        assert_eq!(read(message.alone(&values)), alone);
+    }
+    assert_eq!(message.alone(&[None]), None);
 }
 
 /// The page for translators shows what a file may have. Every example on it is right, or somebody would copy a mistake.

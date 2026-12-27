@@ -42,6 +42,14 @@ wrong_setting = { $program } doesn’t know a setting in { $file }.
 about_report = About the report
 allow_once = Allow once
 allow_over_limit = Allow { $amount } over the limit
+allow_settings_change = { $count ->
+    [1] allow the change of one setting for { $plugin }
+   *[other] allow the change of { $count } settings for { $plugin }
+}
+    .alone = { $count ->
+        [1] Allow the change of one setting for { $plugin }?
+       *[other] Allow the change of { $count } settings for { $plugin }?
+    }
 always_allow_recipient = { $where ->
     [this_computer] Always allow emails to { $recipient } on this computer
    *[signed_computers] Always allow emails to { $recipient }
@@ -59,6 +67,7 @@ card_optional = { $folder ->
 card_quote = It says “{ $quote }”.
 card_set = { WORDS($permissions, -example-permission) }
 card_system = send a message
+    .alone = Send a message?
 card_time = { $at }
 card_untranslated = Details
 choose_calendars = Choose calendars

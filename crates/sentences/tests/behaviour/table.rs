@@ -25,6 +25,9 @@ fn a_broken_table_says_nothing_and_never_ends_the_app() {
         3,
         0,
         0, // whose sentence is "words"
+        2,
+        1 << 28 | 3,
+        0, // and whose form that stands alone is "key"
     ];
     let table = Table::new("keywords", &index, &good);
     let entry = table.find("key").unwrap();
@@ -34,6 +37,8 @@ fn a_broken_table_says_nothing_and_never_ends_the_app() {
     let said = entry.message(Language::French).unwrap().say(&[]).unwrap();
     assert_eq!(said.says.language, Language::English);
     assert_eq!(sentences::text(&said.says), "words");
+    let alone = entry.message(Language::French).unwrap().alone(&[]).unwrap();
+    assert_eq!(sentences::text(&alone.0), "key");
     assert!(table.find("kez").is_none());
 
     // Each number once as something else, and the list cut off everywhere.
@@ -58,6 +63,7 @@ fn read_all(table: Table<'_>) {
         for language in Language::ALL {
             if let Some(message) = entry.message(language) {
                 message.say(&[]);
+                message.alone(&[]);
                 message.say(&[Some(Filling::count(1)), None]);
             }
         }

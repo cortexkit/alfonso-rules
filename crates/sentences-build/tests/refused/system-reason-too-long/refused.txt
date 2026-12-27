@@ -1,0 +1,2 @@
+de.ftl:2: sample.alone: without its values it has 137 characters, and a window of the system has room for 120
+en.ftl:1: sample: without its values it has 131 characters, and a window of the system has room for 120

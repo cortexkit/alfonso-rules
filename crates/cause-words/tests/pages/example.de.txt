@@ -85,6 +85,18 @@ allow_once (button)
 allow_over_limit (button)
     all: 20 USD über dem Limit erlauben
 
+allow_settings_change (system_reason)
+    all: die Änderung von 2 Einstellungen für model.json zu erlauben
+        alone: Änderung von 2 Einstellungen für model.json erlauben?
+    count 0: die Änderung von 0 Einstellungen für model.json zu erlauben
+        alone: Änderung von 0 Einstellungen für model.json erlauben?
+    count 1: die Änderung einer Einstellung für model.json zu erlauben
+        alone: Änderung einer Einstellung für model.json erlauben?
+    count 5: die Änderung von 5 Einstellungen für model.json zu erlauben
+        alone: Änderung von 5 Einstellungen für model.json erlauben?
+    count 1000000: die Änderung von 1000000 Einstellungen für model.json zu erlauben
+        alone: Änderung von 1000000 Einstellungen für model.json erlauben?
+
 always_allow_recipient (button)
     all: E-Mails an model.json immer erlauben
     where this_computer: E-Mails an model.json auf diesem Computer immer erlauben
@@ -129,6 +141,7 @@ card_set (value)
 
 card_system (system_reason)
     all: eine Nachricht zu senden
+        alone: Eine Nachricht senden?
 
 card_time (value)
     all: 09:00

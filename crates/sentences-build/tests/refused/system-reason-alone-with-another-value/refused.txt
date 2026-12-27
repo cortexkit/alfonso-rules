@@ -1,0 +1,2 @@
+de.ftl:5: sample.alone: both forms must use the same values, and only one of them has `$count`
+en.ftl:2: sample.alone: both forms must use the same values, and only one of them has `$count`

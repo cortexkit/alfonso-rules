@@ -25,8 +25,8 @@ pub struct Table<'a> {
 ///      and for a choice or set of choices: how many words, and for each word: start, length
 /// ```
 ///
-/// A message is three patterns: the sentence, its short form and what to do. Each begins with its length, and 0 means that it
-/// isn't there. A pattern is a row of the steps below; the highest four bits say which one.
+/// A message is four patterns: the sentence, its short form, what to do, and the form that stands alone. Each begins with its
+/// length, and 0 means that it isn't there. A pattern is a row of the steps below; the highest four bits say which one.
 pub mod layout {
     /// The numbers of an entry before its languages: key, note, how many values, command, and link.
     pub const LANGUAGES: usize = 8;
@@ -175,7 +175,7 @@ impl<S> Kind<S> {
 /// What a table needs.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Size {
-    /// Sentences, short forms and helps, in all languages.
+    /// Sentences, short forms, helps and forms that stand alone, in all languages.
     pub sentences: usize,
     /// Bytes of text. The same words stand there only once.
     pub text: usize,
@@ -235,7 +235,7 @@ impl<'a> Table<'a> {
             .flat_map(|entry| Language::ALL.map(|language| entry.own(language)))
             .flatten()
             .map(|message| {
-                (0..3)
+                (0..4)
                     .filter(|&part| message.pattern(part).is_some())
                     .count()
             })
@@ -377,8 +377,17 @@ impl<'a> Entry<'a> {
 impl Message<'_> {
     /// Reads only the main text, with which values were shown or selected exactly in that text.
     pub fn primary(&self, values: &[Option<Filling>]) -> Option<(Sentence, Vec<bool>)> {
+        self.exactly(0, values)
+    }
+
+    /// The same for the form that stands alone, which only a text for a window of the system has.
+    pub fn alone(&self, values: &[Option<Filling>]) -> Option<(Sentence, Vec<bool>)> {
+        self.exactly(3, values)
+    }
+
+    fn exactly(&self, part: usize, values: &[Option<Filling>]) -> Option<(Sentence, Vec<bool>)> {
         let mut shows = vec![false; values.len()];
-        let sentence = self.lay(self.pattern(0)?, values, &mut shows, true)?;
+        let sentence = self.lay(self.pattern(part)?, values, &mut shows, true)?;
         Some((sentence, shows))
     }
 

@@ -1,0 +1,1 @@
+en.ftl:5: the phrase’s choice `$reason` needs a form for `[revoked]`

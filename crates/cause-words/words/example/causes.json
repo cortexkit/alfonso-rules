@@ -185,6 +185,21 @@
       ]
     },
     {
+      "code": "allow_settings_change",
+      "as": "system_reason",
+      "about": "Allow settings change.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
       "code": "always_allow_recipient",
       "as": "button",
       "about": "Always allow recipient.",

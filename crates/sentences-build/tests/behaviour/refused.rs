@@ -47,14 +47,18 @@ fn each_broken_file_is_refused_with_its_line() {
         let name = path.file_name().unwrap().to_str().unwrap().to_owned();
         let schema = if name.starts_with("page-") {
             Schema::FromEnglish
-        } else if let Some(case) = name.strip_prefix("phrase-") {
+        } else if let Some((case, usage)) = (name.strip_prefix("phrase-"))
+            .map(|case| (case, "sentence"))
+            .or_else(|| Some((name.strip_prefix("system-reason-")?, "system_reason")))
+        {
             let mut entry = listed().remove(0);
-            let field = match case {
+            let field = match case.strip_prefix("alone-").unwrap_or(case) {
                 "omits-fact" => "provider",
                 "incomplete-choice" => "reason",
-                "hides-count" => "total",
+                "hides-count" | "too-long" => "total",
                 "another-time-form" => "at",
                 "forgets-the-computer" => "place",
+                "with-another-value" => "count",
                 _ => "",
             };
             entry.values.retain(|one| one.name == field);
@@ -62,7 +66,7 @@ fn each_broken_file_is_refused_with_its_line() {
                 causes: vec![],
                 phrases: vec![Phrase {
                     listed: entry,
-                    usage: "sentence".to_owned(),
+                    usage: usage.to_owned(),
                     derived: vec![Derived {
                         name: "place".to_owned(),
                         by: None,

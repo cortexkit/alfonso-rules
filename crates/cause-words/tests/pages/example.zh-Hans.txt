@@ -85,6 +85,18 @@ allow_once (button)
 allow_over_limit (button)
     all: 允许超出限额 20 USD
 
+allow_settings_change (system_reason)
+    all: 允许为 model.json 更改 2 项设置
+        alone: 允许为 model.json 更改 2 项设置吗？
+    count 0: 允许为 model.json 更改 0 项设置
+        alone: 允许为 model.json 更改 0 项设置吗？
+    count 1: 允许为 model.json 更改 1 项设置
+        alone: 允许为 model.json 更改 1 项设置吗？
+    count 5: 允许为 model.json 更改 5 项设置
+        alone: 允许为 model.json 更改 5 项设置吗？
+    count 1000000: 允许为 model.json 更改 1000000 项设置
+        alone: 允许为 model.json 更改 1000000 项设置吗？
+
 always_allow_recipient (button)
     all: 始终允许向 model.json 发送邮件
     where this_computer: 始终允许在此电脑上向 model.json 发送邮件
@@ -129,6 +141,7 @@ card_set (value)
 
 card_system (system_reason)
     all: 发送一条消息
+        alone: 发送一条消息吗？
 
 card_time (value)
     all: 09:00

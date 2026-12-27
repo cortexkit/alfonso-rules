@@ -4,7 +4,9 @@
 
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
-use cause_words::{Asked, Group, Reader, Told, Where, command_title, link_title, phrase};
+use cause_words::{
+    Asked, Group, Reader, Told, Where, command_title, link_title, phrase, system_question,
+};
 use cortexkit_causes::{CauseList, Text, ThingOf, ValueSpec, ValueType};
 use sentences::{Language, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
@@ -117,6 +119,11 @@ fn module(module: &str, language: Language) -> String {
                 names: &(),
             };
             let line = match phrase(&source, module, Some(&on), &reader) {
+                Ok(sentence) if definition.r#as.as_str() == "system_reason" => {
+                    let alone = system_question(&source, module, &reader)
+                        .unwrap_or_else(|| panic!("{} has no other form", definition.code));
+                    format!("{}\n        alone: {}", shown(&sentence), shown(&alone))
+                }
                 Ok(sentence) => shown(&sentence),
                 Err(cause_words::PhraseProblem::Untranslated) => "(not translated)".to_owned(),
                 // An optional value can belong to only some of the forms, and nobody sends it with the others.

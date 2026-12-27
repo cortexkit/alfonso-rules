@@ -37,6 +37,14 @@ wrong_setting = { $file } dosyasındaki bir ayarı { $program } tanımıyor.
 about_report = Rapor hakkında
 allow_once = Bir kez izin ver
 allow_over_limit = Sınırın { $amount } üzerine çıkmaya izin ver
+allow_settings_change = { $count ->
+    [1] { $plugin } için bir ayarın değiştirilmesine izin vermeye
+   *[other] { $plugin } için { $count } ayarın değiştirilmesine izin vermeye
+}
+    .alone = { $count ->
+        [1] { $plugin } için bir ayarın değiştirilmesine izin verilsin mi?
+       *[other] { $plugin } için { $count } ayarın değiştirilmesine izin verilsin mi?
+    }
 always_allow_recipient = { $where ->
     [this_computer] Bu bilgisayarda { $recipient } adresine e-posta göndermeye her zaman izin ver
    *[signed_computers] { $recipient } adresine e-posta göndermeye her zaman izin ver
@@ -54,6 +62,7 @@ card_optional = { $folder ->
 card_quote = Şunu diyor: “{ $quote }”.
 card_set = { WORDS($permissions, -example-permission) }
 card_system = bir mesaj göndermeye
+    .alone = Bir mesaj gönderilsin mi?
 card_time = { $at }
 choose_calendars = Takvim seçin
 confirm_amount_over_limit = Günlük sınırın { $amount } üzerine çıkmayı onaylıyor musunuz?

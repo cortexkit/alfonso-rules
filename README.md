@@ -76,6 +76,8 @@ and `task_not_allowed`.
 
 **The cards and notices of Agent Coordination have their words in all six languages:** modules in chats, hiring and retiring, and everything it puts in the bell. On a card and in a notice, a part of CortexKit is called by its name in the person’s language if the sender filed our English name for that very id.
 
+**A phrase with `as: "system_reason"` has a second form, `.alone`,** and a build stops without it. `cause_words::system_question` (also in `card_words`) reads it for a window in which the text stands by itself: Windows Hello, and polkit on Linux. macOS puts the text into a sentence of its own, so it still takes `system_reason`, and only the English of that one is compared with the English that came along. Neither form has more than 120 characters beside its values. If the whole is still too long for a system, show the filed English and don't cut it. [How to write it](docs/words.md#phrases).
+
 ### Moving to 0.24.0
 
 **A part of CortexKit that this version doesn’t know is “Unnamed service” on an approval’s page**, in the middle of a sentence as well as at its beginning. It stands like a name, so no language has to bend it. The key

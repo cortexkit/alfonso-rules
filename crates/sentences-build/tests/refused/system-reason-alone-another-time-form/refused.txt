@@ -1,0 +1,2 @@
+en.ftl:2: sample.alone: `$at` must show the same time form as the form before `.alone` (moment, `DAY` or `LEFT`)
+es.ftl:2: sample.alone: `$at` must show the same time form as the form before `.alone` (moment, `DAY` or `LEFT`)

@@ -73,6 +73,7 @@ impl Writer {
                 Some(&message.says),
                 message.short.as_ref(),
                 message.help.as_ref(),
+                message.alone.as_ref(),
             ] {
                 let pattern = part.map(|nodes| self.pattern(nodes)).unwrap_or_default();
                 self.code.push(number(pattern.len()));

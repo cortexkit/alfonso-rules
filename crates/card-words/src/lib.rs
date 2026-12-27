@@ -20,7 +20,7 @@ mod shape;
 mod text;
 
 use cause_words::PhraseProblem;
-pub use cause_words::{Reader, Where, on_computer, system_reason};
+pub use cause_words::{Reader, Where, on_computer, system_question, system_reason};
 use sentences::{EnglishZone, Language, Piece, Sentence, english};
 use serde_json::Value;
 use std::fmt;

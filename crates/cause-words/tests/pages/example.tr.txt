@@ -85,6 +85,18 @@ allow_once (button)
 allow_over_limit (button)
     all: Sınırın 20 USD üzerine çıkmaya izin ver
 
+allow_settings_change (system_reason)
+    all: model.json için 2 ayarın değiştirilmesine izin vermeye
+        alone: model.json için 2 ayarın değiştirilmesine izin verilsin mi?
+    count 0: model.json için 0 ayarın değiştirilmesine izin vermeye
+        alone: model.json için 0 ayarın değiştirilmesine izin verilsin mi?
+    count 1: model.json için bir ayarın değiştirilmesine izin vermeye
+        alone: model.json için bir ayarın değiştirilmesine izin verilsin mi?
+    count 5: model.json için 5 ayarın değiştirilmesine izin vermeye
+        alone: model.json için 5 ayarın değiştirilmesine izin verilsin mi?
+    count 1000000: model.json için 1000000 ayarın değiştirilmesine izin vermeye
+        alone: model.json için 1000000 ayarın değiştirilmesine izin verilsin mi?
+
 always_allow_recipient (button)
     all: model.json adresine e-posta göndermeye her zaman izin ver
     where this_computer: Bu bilgisayarda model.json adresine e-posta göndermeye her zaman izin ver
@@ -129,6 +141,7 @@ card_set (value)
 
 card_system (system_reason)
     all: bir mesaj göndermeye
+        alone: Bir mesaj gönderilsin mi?
 
 card_time (value)
     all: 09:00

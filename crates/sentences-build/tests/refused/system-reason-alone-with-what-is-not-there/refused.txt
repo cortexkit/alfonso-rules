@@ -1,0 +1,3 @@
+en.ftl:2: the term `-vault` has no form `dative`
+en.ftl:2: there is no term `-valt` in en.ftl
+en.ftl:2: there is no value `$key`

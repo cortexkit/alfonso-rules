@@ -2,7 +2,9 @@
 
 #![recursion_limit = "256"]
 
-use card_words::{OfOption, Reader, Text, Unreadable, Why, Words, explain, read, system_reason};
+use card_words::{
+    OfOption, Reader, Text, Unreadable, Why, Words, explain, read, system_question, system_reason,
+};
 use cause_words::{Names, PhraseProblem};
 use sentences::{EnglishZone, Language, Of, Piece, english, text};
 use serde_json::{Value, json};
@@ -403,8 +405,13 @@ fn system_reason_reads_in_the_systems_language() {
         text(&system_reason(&reason, "example", &reader(Language::German)).unwrap()),
         "eine Nachricht zu senden"
     );
+    assert_eq!(
+        text(&system_question(&reason, "example", &reader(Language::German)).unwrap()),
+        "Eine Nachricht senden?"
+    );
     let button = cause_words::Phrase::new("allow_once");
     assert!(system_reason(&button, "example", &reader(Language::German)).is_none());
+    assert!(system_question(&button, "example", &reader(Language::German)).is_none());
 }
 
 #[test]

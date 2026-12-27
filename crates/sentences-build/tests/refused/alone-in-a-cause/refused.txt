@@ -1,0 +1,1 @@
+en.ftl:2: only a phrase with `as: "system_reason"` has `.alone`

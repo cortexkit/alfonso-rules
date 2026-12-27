@@ -68,7 +68,7 @@ pub use known::{known_name, provider_page, table};
 pub use listed::Step;
 #[cfg(feature = "lists")]
 pub use lists::{line_of, line_of_error};
-pub use phrase::{PhraseProblem, phrase, system_reason};
+pub use phrase::{PhraseProblem, phrase, system_question, system_reason};
 pub use sentences::Where;
 
 use listed::{Note, known_group};

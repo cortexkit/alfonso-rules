@@ -9,6 +9,10 @@ use crate::{
     files::File,
 };
 
+/// How many characters of fixed text a phrase for a window of the system may have. Such a window has little room, and nobody may cut
+/// a text that says what a yes allows. The rest is for the values.
+const LONGEST_FOR_THE_SYSTEM: usize = 120;
+
 pub(crate) fn listed(phrase: &Phrase, problems: &mut Vec<Problem>) {
     if !matches!(
         phrase.usage.as_str(),
@@ -27,48 +31,83 @@ pub(crate) fn listed(phrase: &Phrase, problems: &mut Vec<Problem>) {
 pub(crate) fn check(
     file: &File,
     message: &Message<&'static str>,
-    (listed, derived): (&Listed, &[Derived]),
+    phrase: &Phrase,
     compiled: &Compiled,
     english: Option<&Compiled>,
     problems: &mut Vec<Problem>,
 ) {
-    for (part, actual, source) in [
+    let (listed, derived) = (&phrase.listed, phrase.derived.as_slice());
+    if phrase.is_system_reason() && compiled.alone.is_none() {
+        problems.push(Problem {
+            at: file.place(message.id.name),
+            says: format!(
+                "{}: a phrase with `as: \"system_reason\"` needs `.alone`, a short question that stands without a sentence around it",
+                listed.id
+            ),
+        });
+    }
+    // The form that stands alone is compared with the one in front of it, which is compared with English.
+    for (part, actual, (source, source_is)) in [
         (
             "",
             Some(compiled.says.as_slice()),
-            english.map(|one| one.says.as_slice()),
+            (english.map(|one| one.says.as_slice()), "English"),
         ),
         (
             ".short",
             compiled.short.as_deref(),
-            english.and_then(|one| one.short.as_deref()),
+            (english.and_then(|one| one.short.as_deref()), "English"),
+        ),
+        (
+            ".alone",
+            compiled.alone.as_deref(),
+            (Some(compiled.says.as_slice()), "the form before `.alone`"),
         ),
     ] {
         let Some(actual) = actual else { continue };
-        let at = if part == ".short" {
-            message
-                .attributes
-                .iter()
-                .find(|one| one.id.name == "short")
-                .map_or(message.id.name, |one| one.id.name)
-        } else {
-            message.id.name
-        };
+        let name = part.trim_start_matches('.');
+        let at = message
+            .attributes
+            .iter()
+            .find(|one| one.id.name == name)
+            .map_or(message.id.name, |one| one.id.name);
         let mut report = |says: String| {
             problems.push(Problem {
                 at: file.place(at),
                 says: format!("{}{}: {says}", listed.id, part),
             })
         };
+        if phrase.is_system_reason() && part != ".short" {
+            let length = longest(actual);
+            if length > LONGEST_FOR_THE_SYSTEM {
+                report(format!(
+                    "without its values it has {length} characters, and a window of the system has room for {LONGEST_FOR_THE_SYSTEM}"
+                ));
+            }
+        }
         for (index, want) in listed.values.iter().enumerate() {
             let kind = &want.kind;
-            if derived.iter().any(|one| one.name == want.name) {
+            // A value that has to be there is looked for below. One that can be left out must not be left out of only one form, or the
+            // same facts could be read in one system's window and not in another's.
+            let is_derived = derived.iter().any(|one| one.name == want.name);
+            if part == ".alone"
+                && (want.is_optional && !is_derived || *kind == Kind::Place)
+                && has(actual, listed, derived, index)
+                    != has(&compiled.says, listed, derived, index)
+            {
+                report(format!(
+                    "both forms must use the same values, and only one of them has `${}`",
+                    want.name
+                ));
+                continue;
+            }
+            if is_derived {
                 // Without this, a translation could say "this computer" about another one.
                 if *kind == Kind::Place
                     && source.is_some_and(|source| selects(source, index))
                     && !selects(actual, index)
                 {
-                    report(format!("choose by `${}`, as English does", want.name));
+                    report(format!("choose by `${}`, as {source_is} does", want.name));
                 }
                 continue;
             }
@@ -102,13 +141,49 @@ pub(crate) fn check(
                     && usage(source, index, kind).some != use_of.some
                 {
                     report(format!(
-                        "`${}` must show the same time form as English (moment, `DAY` or `LEFT`)",
+                        "`${}` must show the same time form as {source_is} (moment, `DAY` or `LEFT`)",
                         want.name
                     ));
                 }
             }
         }
     }
+}
+
+/// Whether a form shows this value anywhere, or chooses by it if it's a computer. A company counts as its provider.
+fn has(nodes: &[Node], listed: &Listed, derived: &[Derived], index: usize) -> bool {
+    let Some(want) = listed.values.get(index) else {
+        return false;
+    };
+    if want.kind == Kind::Place {
+        return selects(nodes, index);
+    }
+    let by = |name: &str| {
+        (derived.iter()).any(|one| one.name == name && one.by.as_ref() == Some(&want.name))
+    };
+    listed
+        .values
+        .iter()
+        .enumerate()
+        .filter(|(at, one)| *at == index || by(&one.name))
+        .any(|(at, one)| usage(nodes, at, &one.kind).some != 0)
+}
+
+/// How many characters of its own a text has at most, whichever branches are taken. A value counts nothing, because its length isn't
+/// known here, and neither do the words of a set, which are as many as somebody sends.
+fn longest(nodes: &[Node]) -> usize {
+    nodes
+        .iter()
+        .map(|node| match node {
+            Node::Words(words) => words.chars().count(),
+            Node::Value(..) | Node::Choices(..) => 0,
+            Node::Choose(_, branches) => branches
+                .iter()
+                .map(|(_, nodes)| longest(nodes))
+                .max()
+                .unwrap_or_default(),
+        })
+        .sum()
 }
 
 #[derive(Default)]

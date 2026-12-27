@@ -1,0 +1,1 @@
+en.ftl:2: sample.alone: show `$total` in every form except one for an exact number

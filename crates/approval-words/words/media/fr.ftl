@@ -12,7 +12,7 @@ media_cost_short = Coût : { $amount }
 media_default_ask = Aucun budget médias défini · Demander à chaque fois (par défaut)
 media_estimate_short = Estimation : { $amount } · À réserver : { $reserved }
 media_estimated_cost = Coût estimé
-media_everyone = Tout le monde
+media_everyone = Tous les Fonsos
 media_exceeds = { $allowances ->
     [0] { $limits ->
         [1] Cette demande dépasserait une limite de dépenses.

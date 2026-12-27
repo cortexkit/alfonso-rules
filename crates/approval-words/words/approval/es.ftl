@@ -249,16 +249,16 @@ vault_can_close = Puedes cerrar esta página.
 vault_maybe = Puede que esto ya esté permitido. Si todavía hace falta, se te volverá a preguntar. Mira en «Permisos».
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Esto está permitido, pero no se ha avisado a un agente auxiliar de un Fonso. Mira en «Permisos».
-       *[other] Esto está permitido, pero no se ha avisado a un agente auxiliar de { $fonso }. Mira en «Permisos».
+        [unnamed] Esto está permitido, pero puede que un agente auxiliar de un Fonso todavía no lo sepa. Mira en «Permisos».
+       *[other] Esto está permitido, pero puede que un agente auxiliar de { $fonso } todavía no lo sepa. Mira en «Permisos».
     }
    *[other] { $fonso ->
-        [unnamed] Esto está permitido, pero no se ha avisado a un Fonso. Mira en «Permisos».
-       *[other] Esto está permitido, pero no se ha avisado a { $fonso }. Mira en «Permisos».
+        [unnamed] Esto está permitido, pero puede que un Fonso todavía no lo sepa. Mira en «Permisos».
+       *[other] Esto está permitido, pero puede que { $fonso } todavía no lo sepa. Mira en «Permisos».
     }
-    [program] Esto está permitido, pero no se ha avisado a { $program }. Mira en «Permisos».
-    [quick] Esto está permitido, pero no se ha avisado a un chat rápido. Mira en «Permisos».
-    [nobody] Esto está permitido, pero no se ha avisado al Fonso. Mira en «Permisos».
+    [program] Esto está permitido, pero puede que { $program } todavía no lo sepa. Mira en «Permisos».
+    [quick] Esto está permitido, pero puede que un chat rápido todavía no lo sepa. Mira en «Permisos».
+    [nobody] Esto está permitido, pero puede que el Fonso todavía no lo sepa. Mira en «Permisos».
 }
 vault_telling = { $asker ->
     [worker] { $fonso ->

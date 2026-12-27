@@ -246,16 +246,16 @@ vault_can_close = Bu sayfayı kapatabilirsiniz.
 vault_maybe = Buna zaten izin verilmiş olabilir. Hâlâ gerekiyorsa size yeniden sorulur. İzinler sayfasına bakın.
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Buna izin verildi, ama bir Fonsonun yardımcı ajanına henüz haber verilmedi. İzinler sayfasına bakın.
-       *[other] Buna izin verildi, ama { $fonso } için çalışan bir yardımcı ajana henüz haber verilmedi. İzinler sayfasına bakın.
+        [unnamed] Buna izin verildi, ama bir Fonsonun yardımcı ajanının bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+       *[other] Buna izin verildi, ama { $fonso } için çalışan bir yardımcı ajanın bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
     }
    *[other] { $fonso ->
-        [unnamed] Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
-       *[other] Buna izin verildi, ama { $fonso } adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+        [unnamed] Buna izin verildi, ama bir Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+       *[other] Buna izin verildi, ama { $fonso } adlı Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
     }
-    [program] Buna izin verildi, ama { $program } programına henüz haber verilmedi. İzinler sayfasına bakın.
-    [quick] Buna izin verildi, ama bir hızlı sohbete henüz haber verilmedi. İzinler sayfasına bakın.
-    [nobody] Buna izin verildi, ama Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+    [program] Buna izin verildi, ama { $program } programının bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+    [quick] Buna izin verildi, ama bir hızlı sohbetin bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
+    [nobody] Buna izin verildi, ama Fonsonun bundan henüz haberi olmayabilir. İzinler sayfasına bakın.
 }
 vault_telling = { $asker ->
     [worker] { $fonso ->

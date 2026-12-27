@@ -58,7 +58,7 @@ approval_unclear = Réponse déjà donnée : un choix que cette application ne 
 approval_unsure = Vérification de votre réponse…
 approval_verifying = En attente : confirmez que c’est vous…
 approval_withdrawn = Demande retirée avant votre réponse
-approval_worker_title = Un agent auxiliaire a demandé : « { $text } ».
+approval_worker_title = La tâche de l’agent auxiliaire : « { $text } »
 approval_you_allowed = Vous avez autorisé la demande
 approval_you_chose = Vous avez choisi : « { $choice } »
 approval_you_declined = Vous avez refusé la demande
@@ -247,16 +247,16 @@ vault_can_close = Vous pouvez fermer cette page.
 vault_maybe = C’est peut-être déjà autorisé. Si c’est encore nécessaire, la question vous sera posée à nouveau. Regardez dans « Autorisations ».
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] C’est autorisé, mais un agent auxiliaire lancé par un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-       *[other] C’est autorisé, mais un agent auxiliaire lancé par { $fonso } ne le sait pas encore. Regardez dans « Autorisations ».
+        [unnamed] C’est autorisé, mais un agent auxiliaire lancé par un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+       *[other] C’est autorisé, mais un agent auxiliaire lancé par { $fonso } ne le sait peut-être pas encore. Regardez dans « Autorisations ».
     }
    *[other] { $fonso ->
-        [unnamed] C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
-       *[other] C’est autorisé, mais { $fonso } ne le sait pas encore. Regardez dans « Autorisations ».
+        [unnamed] C’est autorisé, mais un Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+       *[other] C’est autorisé, mais { $fonso } ne le sait peut-être pas encore. Regardez dans « Autorisations ».
     }
-    [program] C’est autorisé, mais { $program } ne le sait pas encore. Regardez dans « Autorisations ».
-    [quick] C’est autorisé, mais une discussion rapide ne le sait pas encore. Regardez dans « Autorisations ».
-    [nobody] C’est autorisé, mais le Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+    [program] C’est autorisé, mais { $program } ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+    [quick] C’est autorisé, mais une discussion rapide ne le sait peut-être pas encore. Regardez dans « Autorisations ».
+    [nobody] C’est autorisé, mais le Fonso ne le sait peut-être pas encore. Regardez dans « Autorisations ».
 }
 vault_telling = { $asker ->
     [worker] { $fonso ->

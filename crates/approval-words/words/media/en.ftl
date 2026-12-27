@@ -49,7 +49,7 @@ media_estimate_short = Estimate: { $amount } · To reserve: { $reserved }
 media_estimated_cost = Estimated cost
 
 # Start of a scope row, e.g. “Everyone · Images”. This rule covers all Fonsos, not just the requesting Fonso.
-media_everyone = Everyone
+media_everyone = All Fonsos
 
 # Heading above the rules this request exceeds, not permission to spend beyond them.
 # $allowances and $limits: number of crossed media allowances and ordinary spending limits, e.g. 2 allowances and 1 limit.

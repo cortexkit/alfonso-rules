@@ -645,16 +645,16 @@ vault_maybe = This may already be allowed. If it’s still needed, you’re aske
 # When nobody is known, the English uses a generic Fonso instead of making up a name.
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] This is allowed, but one of a Fonso’s workers hasn’t been told. See Permissions.
-       *[other] This is allowed, but one of { $fonso }’s workers hasn’t been told. See Permissions.
+        [unnamed] This is allowed, but one of a Fonso’s workers may not know it yet. See Permissions.
+       *[other] This is allowed, but one of { $fonso }’s workers may not know it yet. See Permissions.
     }
    *[other] { $fonso ->
-        [unnamed] This is allowed, but a Fonso hasn’t been told. See Permissions.
-       *[other] This is allowed, but { $fonso } hasn’t been told. See Permissions.
+        [unnamed] This is allowed, but a Fonso may not know it yet. See Permissions.
+       *[other] This is allowed, but { $fonso } may not know it yet. See Permissions.
     }
-    [program] This is allowed, but { $program } hasn’t been told. See Permissions.
-    [quick] This is allowed, but a quick session hasn’t been told. See Permissions.
-    [nobody] This is allowed, but the Fonso hasn’t been told. See Permissions.
+    [program] This is allowed, but { $program } may not know it yet. See Permissions.
+    [quick] This is allowed, but a quick session may not know it yet. See Permissions.
+    [nobody] This is allowed, but the Fonso may not know it yet. See Permissions.
 }
 
 # Status while notifying the requester of a grant. $asker, $fonso and $program are as in the grant-not-delivered line above.

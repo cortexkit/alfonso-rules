@@ -231,16 +231,16 @@ vault_can_close = 你可以关闭这个页面。
 vault_maybe = 这个请求可能已得到允许。如果仍然需要，会再次询问你。请查看“权限”。
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] 已允许，但一个 Fonso 的辅助智能体还没有收到通知。请查看“权限”。
-       *[other] 已允许，但 { $fonso } 的一个辅助智能体还没有收到通知。请查看“权限”。
+        [unnamed] 已允许，但一个 Fonso 的辅助智能体可能还不知道。请查看“权限”。
+       *[other] 已允许，但 { $fonso } 的一个辅助智能体可能还不知道。请查看“权限”。
     }
    *[other] { $fonso ->
-        [unnamed] 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
-       *[other] 已允许，但 { $fonso } 还没有收到通知。请查看“权限”。
+        [unnamed] 已允许，但一个 Fonso 可能还不知道。请查看“权限”。
+       *[other] 已允许，但 { $fonso } 可能还不知道。请查看“权限”。
     }
-    [program] 已允许，但 { $program } 还没有收到通知。请查看“权限”。
-    [quick] 已允许，但一个快速聊天还没有收到通知。请查看“权限”。
-    [nobody] 已允许，但 Fonso 还没有收到通知。请查看“权限”。
+    [program] 已允许，但 { $program } 可能还不知道。请查看“权限”。
+    [quick] 已允许，但一个快速聊天可能还不知道。请查看“权限”。
+    [nobody] 已允许，但 Fonso 可能还不知道。请查看“权限”。
 }
 vault_telling = { $asker ->
     [worker] { $fonso ->

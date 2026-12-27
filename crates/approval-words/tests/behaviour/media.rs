@@ -365,7 +365,7 @@ fn every_crossed_allowance_and_limit_has_its_row() {
             ),
             (
                 Covers::Everyone,
-                "Everyone · Speech / $3.00 a day · $0.01 left"
+                "All Fonsos · Speech / $3.00 a day · $0.01 left"
             ),
             (
                 Covers::Fonso(id("example-agent")),
@@ -381,7 +381,7 @@ fn every_crossed_allowance_and_limit_has_its_row() {
             ),
             (
                 Covers::Everyone,
-                "Everyone · Spending limit / $2.00 a day · $0.00 left"
+                "All Fonsos · Spending limit / $2.00 a day · $0.00 left"
             ),
         ]
         .map(|(covers, words)| (covers, words.to_owned()))

@@ -65,7 +65,7 @@ fn each_state_has_its_heading_or_deliberate_silence() {
         ),
         (
             State::AtTheVault(AtVault::NotHeard),
-            Some("This is allowed, but the Fonso hasn’t been told. See Permissions."),
+            Some("This is allowed, but the Fonso may not know it yet. See Permissions."),
         ),
         (
             State::AtTheVault(AtVault::MayBeAllowed),

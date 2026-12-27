@@ -12,7 +12,7 @@ media_cost_short = Maliyet: { $amount }
 media_default_ask = Medya bütçesi belirlenmemiş · Her seferinde sor (varsayılan)
 media_estimate_short = Tahmini: { $amount } · Ayrılacak: { $reserved }
 media_estimated_cost = Tahmini maliyet
-media_everyone = Herkes
+media_everyone = Tüm Fonsolar
 media_exceeds = { $allowances ->
     [0] { $limits ->
         [1] Bu istek bir harcama sınırını aşıyor.

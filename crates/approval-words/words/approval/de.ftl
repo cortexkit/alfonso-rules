@@ -246,16 +246,16 @@ vault_can_close = Du kannst diese Seite schließen.
 vault_maybe = Vielleicht ist das schon erlaubt. Falls es noch gebraucht wird, wirst du noch einmal gefragt. Sieh unter „Berechtigungen“ nach.
 vault_not_heard = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Das ist erlaubt, aber ein Hilfsagent eines Fonsos hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-       *[other] Das ist erlaubt, aber ein Hilfsagent von { $fonso } hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
+        [unnamed] Das ist erlaubt, aber ein Hilfsagent eines Fonsos weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+       *[other] Das ist erlaubt, aber ein Hilfsagent von { $fonso } weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
     }
    *[other] { $fonso ->
-        [unnamed] Das ist erlaubt, aber ein Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-       *[other] Das ist erlaubt, aber { $fonso } hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
+        [unnamed] Das ist erlaubt, aber ein Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+       *[other] Das ist erlaubt, aber { $fonso } weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
     }
-    [program] Das ist erlaubt, aber { $program } hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-    [quick] Das ist erlaubt, aber ein Schnellchat hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
-    [nobody] Das ist erlaubt, aber der Fonso hat es noch nicht erfahren. Sieh unter „Berechtigungen“ nach.
+    [program] Das ist erlaubt, aber { $program } weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+    [quick] Das ist erlaubt, aber ein Schnellchat weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
+    [nobody] Das ist erlaubt, aber der Fonso weiß es vielleicht noch nicht. Sieh unter „Berechtigungen“ nach.
 }
 vault_telling = { $asker ->
     [worker] { $fonso ->

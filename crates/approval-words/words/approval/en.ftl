@@ -159,7 +159,7 @@ approval_withdrawn = Withdrawn before you answered
 
 # Extra caption below the requester: $text is the worker’s own task title, e.g. “Sort my photos”.
 # Not a verified name or the actual permission being requested.
-approval_worker_title = A worker asked: ‹{ $text }›.
+approval_worker_title = The worker’s task: “{ $text }”
 
 # Settled heading for a yes on this device when the answer label is omitted. “It” is the request.
 approval_you_allowed = You allowed it
@@ -711,7 +711,7 @@ check_requester = { $asker ->
        *[other] One of { $fonso }’s workers
     }
    *[other] { $fonso ->
-        [unnamed] a Fonso
+        [unnamed] A Fonso
        *[other] { $fonso }
     }
     [program] { $program }

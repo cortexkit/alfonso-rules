@@ -299,7 +299,7 @@ policy_file = { $module ->
     [thalamus] { -third-party-harnesses } bölümünün ayar dosyası
     [wernicke] { -chat-bots } bölümünün ayar dosyası
 }
-policy_hidden = Değişiyor. İçeriği gizli, bu yüzden burada gösterilemiyor.
+policy_hidden = Bu değişiyor, ama içeriği gizli olduğu için burada gösterilemiyor.
 policy_own = CortexKit yazılımının kendi ayarları
 policy_permissions = { $module ->
     [aft] { -agent-foundational-toolkit } bölümünün bildirdiği ihtiyaçlar

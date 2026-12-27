@@ -179,6 +179,29 @@ impl Language {
         }
     }
 
+    /// A joining word between two names, with the spaces that it needs beside these names. Chinese has a space between its own signs and Latin
+    /// letters or numbers, and none between two of its signs: "studio 和 laptop", but "小明和小红".
+    pub(crate) fn beside_names(self, before: &str, join: &str, after: &str) -> String {
+        let meet = |left: Option<char>, right: Option<char>| match (left, right) {
+            (Some(left), Some(right)) => {
+                is_han(left) && is_latin_like(right) || is_latin_like(left) && is_han(right)
+            }
+            _ => false,
+        };
+        if self != Self::SimplifiedChinese {
+            return join.to_owned();
+        }
+        let mut words = String::with_capacity(join.len() + 2);
+        if meet(before.chars().next_back(), join.chars().next()) {
+            words.push(' ');
+        }
+        words.push_str(join);
+        if meet(join.chars().next_back(), after.chars().next()) {
+            words.push(' ');
+        }
+        words
+    }
+
     /// What surrounds the number of unlisted members of a translated set.
     pub(crate) fn more_words(self, count: u64) -> (&'static str, &'static str) {
         match self {
@@ -208,6 +231,16 @@ impl Plural {
             Self::Other => "other",
         }
     }
+}
+
+/// A Chinese sign, and not one of the marks between sentences.
+fn is_han(ch: char) -> bool {
+    matches!(ch, '\u{3400}'..='\u{4dbf}' | '\u{4e00}'..='\u{9fff}' | '\u{f900}'..='\u{faff}' | '\u{20000}'..='\u{3ffff}')
+}
+
+/// A letter or number of a script that is written with spaces.
+fn is_latin_like(ch: char) -> bool {
+    ch.is_alphanumeric() && !is_han(ch) && !matches!(ch, '\u{3040}'..='\u{30ff}' | '\u{ac00}'..='\u{d7af}')
 }
 
 /// Spanish says "e" instead of "y" before the sound of an i: "Ana e Inés", "madre e hija". Before "hielo" or "Iowa" the i is only

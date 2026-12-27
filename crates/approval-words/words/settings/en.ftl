@@ -366,7 +366,7 @@ policy_file = { $module ->
 
 # Under the CortexKit settings policy heading, when changes exist but their contents are hidden here.
 # Do not infer what the changes are or say there are none.
-policy_hidden = Changes. Its contents are hidden, so they can’t be shown here.
+policy_hidden = This changes, but its contents are hidden, so they can’t be shown here.
 
 # Heading for changes to CortexKit’s own settings, distinct from a particular part’s claimed needs or reviewed program.
 policy_own = CortexKit’s own settings

@@ -97,7 +97,7 @@ impl Filling {
         };
         let (before_last, before) = language.between_names(text);
         let last_index = others.len();
-        let mut pieces = Vec::new();
+        let mut pieces: Vec<Piece> = Vec::new();
         for (at, name) in names.into_iter().enumerate() {
             if at > 0 {
                 let join = if at == last_index && more == 0 {
@@ -105,7 +105,8 @@ impl Filling {
                 } else {
                     before
                 };
-                pieces.push(Piece::Words(join.to_owned()));
+                let (left, right) = (pieces.last().map_or("", text_of), name.pieces.first().map_or("", text_of));
+                pieces.push(Piece::Words(language.beside_names(left, join, right)));
             }
             pieces.extend(name.pieces);
         }
@@ -122,7 +123,7 @@ impl Filling {
         let (last, others) = names.split_last()?;
         let (before_last, before) = language.between_names(last);
         let before_last = if is_whole { before_last } else { before };
-        let mut pieces = Vec::with_capacity(names.len() * 2);
+        let mut pieces: Vec<Piece> = Vec::with_capacity(names.len() * 2);
         for (at, name) in names.iter().enumerate() {
             if at > 0 {
                 let between = if at == others.len() {
@@ -130,7 +131,8 @@ impl Filling {
                 } else {
                     before
                 };
-                pieces.push(Piece::Words(between.to_owned()));
+                let left = pieces.last().map_or("", text_of);
+                pieces.push(Piece::Words(language.beside_names(left, between, name)));
             }
             pieces.push(Piece::Name {
                 text: name.clone(),
@@ -227,10 +229,11 @@ impl Filling {
     fn end_list(language: Language, mut pieces: Vec<Piece>, last_index: usize, more: u64) -> Self {
         if more != 0 {
             let (before, after) = language.more_words(more);
+            let before = language.beside_names(pieces.last().map_or("", text_of), before, "");
             if let Some(Piece::Words(words)) = pieces.last_mut() {
-                words.push_str(before);
+                words.push_str(&before);
             } else {
-                pieces.push(Piece::Words(before.to_owned()));
+                pieces.push(Piece::Words(before));
             }
             pieces.push(Piece::Count(more));
             if !after.is_empty() {
@@ -347,5 +350,13 @@ impl Filling {
             pieces: vec![piece],
             picks: Picks::Nothing,
         }
+    }
+}
+
+/// What a name or a word shows, to see which letters stand beside each other.
+fn text_of(piece: &Piece) -> &str {
+    match piece {
+        Piece::Name { text, .. } | Piece::Quote { text, .. } | Piece::Words(text) => text,
+        _ => "",
     }
 }

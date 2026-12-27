@@ -179,7 +179,7 @@ code_too_large = This is larger than the computer accepts.
 covers_fonso = Covers only this Fonso, not its workers.
 
 # Scope line when permission is limited to the particular requester, whose type this choice does not specify.
-covers_what_asked = Covers only what asked.
+covers_what_asked = Covers only the one that asked.
 
 # Scope line for the single requesting worker, not its parent Fonso or its fellow workers.
 covers_worker = Covers only this worker.

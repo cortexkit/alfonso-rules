@@ -299,7 +299,7 @@ policy_file = { $module ->
     [thalamus] El archivo de ajustes de «{ -third-party-harnesses }»
     [wernicke] El archivo de ajustes de «{ -chat-bots }»
 }
-policy_hidden = Hay cambios. Su contenido está oculto, así que no se puede mostrar aquí.
+policy_hidden = Esto cambia, pero su contenido está oculto, así que no se puede mostrar aquí.
 policy_own = Los ajustes propios de CortexKit
 policy_permissions = { $module ->
     [aft] Lo que «{ -agent-foundational-toolkit }» dice que necesita

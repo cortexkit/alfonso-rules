@@ -558,17 +558,19 @@ impl Laid<'_> {
         let (before_last, before) = self.language.between_names(translated(*last)?);
         for (at, word) in words.iter().enumerate() {
             if at != 0 {
-                self.add_words(if at + 1 == words.len() && more == 0 {
+                let join = if at + 1 == words.len() && more == 0 {
                     before_last
                 } else {
                     before
-                });
+                };
+                let left = translated(*words.get(at.checked_sub(1)?)?)?;
+                self.add_words(&self.language.beside_names(left, join, translated(*word)?));
             }
             self.add_words(translated(*word)?);
         }
         if more != 0 {
             let (before, after) = self.language.more_words(more);
-            self.add_words(before);
+            self.add_words(&self.language.beside_names(translated(*last)?, before, ""));
             self.pieces.push(Piece::Count(more));
             self.add_words(after);
         }

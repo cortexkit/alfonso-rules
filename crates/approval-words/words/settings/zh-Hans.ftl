@@ -299,7 +299,7 @@ policy_file = { $module ->
     [thalamus] “{ -third-party-harnesses }”的设置文件
     [wernicke] “{ -chat-bots }”的设置文件
 }
-policy_hidden = 有更改。内容已隐藏，因此无法在这里显示。
+policy_hidden = 这里有更改，但内容已隐藏，因此无法显示。
 policy_own = CortexKit 自己的设置
 policy_permissions = { $module ->
     [aft] “{ -agent-foundational-toolkit }”声明的需求

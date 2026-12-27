@@ -40,6 +40,7 @@ approval_on = { $home ->
     [unnamed] En el equipo
    *[other] En { $home }
 }
+approval_only_no = Esta solicitud solo se puede rechazar.
 approval_open_newer = Abrir la más reciente
 approval_open_permissions = Abrir Permisos
 approval_opening = Abriendo la solicitud

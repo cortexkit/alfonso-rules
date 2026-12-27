@@ -552,7 +552,19 @@ fn device_sentences(device: Device) -> Vec<Sentence> {
             },
             &app,
         );
-        sentences.extend(with_only_no.signed.unwrap().no_yes);
+        let said = with_only_no.signed.unwrap();
+        // Nothing of the card could be read. Whether another device helps depends on the reason.
+        let is_wrong_itself = matches!(why, OnlyNo::Contradiction(_) | OnlyNo::NoFonso);
+        assert_eq!(
+            text(&said.question.title),
+            if is_wrong_itself {
+                "This request can only be declined."
+            } else {
+                "Answer this on another device."
+            }
+        );
+        sentences.push(said.question.title);
+        sentences.extend(said.no_yes);
 
         let ticks = page(
             &Page {

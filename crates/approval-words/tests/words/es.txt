@@ -90,6 +90,9 @@ approval/approval_on
   $home=[unnamed] → En el equipo
   $home=studio → En studio
 
+approval/approval_only_no
+  Esta solicitud solo se puede rechazar.
+
 approval/approval_open_newer
   Abrir la más reciente
 

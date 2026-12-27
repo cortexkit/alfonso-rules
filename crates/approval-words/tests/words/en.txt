@@ -90,6 +90,9 @@ approval/approval_on
   $home=[unnamed] → On the computer
   $home=studio → On studio
 
+approval/approval_only_no
+  This request can only be declined.
+
 approval/approval_open_newer
   Open the newer one
 

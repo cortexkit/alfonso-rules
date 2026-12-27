@@ -90,6 +90,9 @@ approval/approval_on
   $home=[unnamed] → Sur l’ordinateur
   $home=studio → Sur studio
 
+approval/approval_only_no
+  Vous pouvez seulement refuser cette demande.
+
 approval/approval_open_newer
   Ouvrir la nouvelle demande
 

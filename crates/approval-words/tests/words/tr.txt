@@ -90,6 +90,9 @@ approval/approval_on
   $home=[unnamed] → Bilgisayarda
   $home=studio → studio bilgisayarında
 
+approval/approval_only_no
+  Bu istek yalnızca reddedilebilir.
+
 approval/approval_open_newer
   Daha yeni olanı aç
 

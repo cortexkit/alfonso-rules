@@ -247,9 +247,10 @@ fn awaits(entry: &Map<String, Value>) -> Awaits {
                 .flatten();
             refusal(ForNow::Restoring { reason, path })
         }
-        ("run_paused", Some("auth_required" | "spend_limit" | "tool_held" | "account_limit")) => {
-            refusal(ForNow::ReplyPaused(PausedBy::of(cause)))
-        }
+        (
+            "run_paused",
+            Some("auth_required" | "spend_limit" | "spend_check" | "tool_held" | "account_limit"),
+        ) => refusal(ForNow::ReplyPaused(PausedBy::of(cause))),
         _ => None,
     }
     .filter(|_| {

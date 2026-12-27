@@ -11,6 +11,7 @@ mod random;
 mod refusals;
 mod restarts;
 mod sending;
+mod spend_check;
 mod support;
 mod taken;
 mod taken_over;

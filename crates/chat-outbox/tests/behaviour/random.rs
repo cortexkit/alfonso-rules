@@ -1015,8 +1015,11 @@ impl World {
         let answer = if chat == ROOM {
             format!(r#"{{"eventId":"ev-{id}","roomId":"rm_release","state":"sending"}}"#)
         } else if self.fails(12) {
-            let answer =
-                r#"{"ok":false,"code":"not_delivered","reason":"withdrawn","terminal":true}"#;
+            let answer = if self.random.once_in(2) {
+                r#"{"ok":false,"code":"not_delivered","reason":"spend_check_unavailable","terminal":true}"#
+            } else {
+                r#"{"ok":false,"code":"not_delivered","reason":"withdrawn","terminal":true}"#
+            };
             self.remember(key, request, answer.to_owned());
             return Outcome::Answered(answer.to_owned());
         } else {
@@ -1045,12 +1048,19 @@ impl World {
             2 => self.random.between(0, 2 * MINUTE),
             _ => self.random.between(0, 4 * HOUR),
         };
-        Some(match (self.random.below(8), chat) {
-            (0..5, ROOM) => refused("store_busy", &format!(r#"{{"retry_after_ms":{wait}}}"#)),
+        Some(match (self.random.below(10), chat) {
+            (0..5 | 8 | 9, ROOM) => {
+                refused("store_busy", &format!(r#"{{"retry_after_ms":{wait}}}"#))
+            }
             (0..5, _) => refused("runner_refused", &busy("account_limit_exhausted", wait)),
             (5, ROOM) => refused("terminal", ""),
             (5, _) => refused("not_found", ""),
             (6, _) => refused("a_later_code", ""),
+            (8, _) => refused("spend_check_unavailable", ""),
+            (9, _) => refused(
+                "runner_refused",
+                r#"{"class":"transient","runnerCode":"run_paused","cause":"spend_check"}"#,
+            ),
             _ => refused("invalid_request", ""),
         })
     }

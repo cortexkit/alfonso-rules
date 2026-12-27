@@ -373,6 +373,6 @@ fn refuse(
     waiting.refused = Some(refused);
     // One that may have arrived goes on for as long as the computer recognizes it. "It wasn't sent" could be wrong.
     if !in_doubt && (is_too_far || is_enough) {
-        live.stops_because(Why::Refused { by, until }, Some(code), now);
+        live.stops_because(by.stopped(until), Some(code), now);
     }
 }

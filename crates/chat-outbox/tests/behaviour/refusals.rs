@@ -3,7 +3,7 @@
 use chat_outbox::{ComputerId, Event, ForNow, NotRun, Place, Request, Shows, State, WaitsFor, Why};
 
 use crate::support::{
-    App, AsId, DAY, HOUR, MINUTE, Random, SECOND, busy, done, laptop, replied, sent, studio,
+    App, AsId, DAY, HOUR, MINUTE, Random, SECOND, busy, done, id_in, laptop, replied, sent, studio,
     to_the_room,
 };
 
@@ -123,6 +123,57 @@ fn ten_minutes_after_the_first_refusal_it_stops() {
         app.wants_again("m1", "n1"),
         [replied("m1", chat_outbox::Command::SendAgain, done("m1"))]
     );
+}
+
+#[test]
+fn spend_check_direct_refusals_try_automatically_and_keep_the_id() {
+    let mut app = App::at_studio();
+    let mut request = app.sends("m1");
+    let first = app.now.real;
+    assert_eq!(app.refuses(&request, "spend_check_unavailable", ""), []);
+    assert_eq!(app.waits(10 * SECOND), []);
+    assert_eq!(
+        app.waits_for("m1"),
+        WaitsFor::Refusal {
+            by: ForNow::SpendCheck,
+            next: None,
+            until: Some(first + 10 * MINUTE),
+        }
+    );
+    let mut tries = 1;
+    while let Some((next, _)) = next_try(&mut app, MINUTE) {
+        request = next;
+        assert_eq!(id_in(&request), "m1".as_id());
+        assert_eq!(
+            app.refuses(
+                &request,
+                "runner_refused",
+                r#"{"class":"transient","runnerCode":"spend_check_unavailable"}"#
+            ),
+            []
+        );
+        tries += 1;
+        assert!(tries <= 20, "should stop after the short refusal window");
+    }
+    assert_eq!(tries, 20);
+    assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
+    assert!(app.offers("m1").send_again);
+    assert_eq!(app.waits(MINUTE), []);
+    let actions = app.wants_again("m1", "unused");
+    assert_eq!(id_in(&sent(&actions[1..])), "m1".as_id());
+}
+
+#[test]
+fn spend_check_refusal_with_a_retry_time_outside_the_window_is_still_unsent() {
+    let mut app = App::at_studio();
+    let request = app.sends("m1");
+    let detail = format!(r#"{{"retryAfterMs":{}}}"#, 8 * DAY);
+    assert_eq!(
+        app.refuses(&request, "spend_check_unavailable", &detail),
+        []
+    );
+    assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
+    assert!(app.offers("m1").send_again);
 }
 
 #[test]

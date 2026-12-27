@@ -241,6 +241,7 @@ fn a_paused_reply_is_waited_for_as_long_as_its_cause_needs() {
         ("auth_required", PausedBy::SignIn, false),
         ("account_limit", PausedBy::AccountLimit, false),
         ("spend_limit", PausedBy::SpendLimit, false),
+        ("spend_check", PausedBy::SpendCheck, false),
         ("tool_held", PausedBy::HeldTool, false),
         ("restart", PausedBy::Restart, true),
         ("a_later_one", other("a_later_one"), true),

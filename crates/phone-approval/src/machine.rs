@@ -207,6 +207,7 @@ impl Approval {
         };
         match event {
             Event::Tap(tap) => self.sent.extend(open.tap(&tap, turn)),
+            Event::Folded => open.forget_the_first_tap(),
             Event::FieldChanged { version, bytes } => open.field_changed(version, bytes),
             Event::Send(tap) => {
                 open.submit(&tap, turn);

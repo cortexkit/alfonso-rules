@@ -57,6 +57,9 @@ pub enum Event {
 
     /// The person taps an option.
     Tap(Tap),
+    /// The options that allow much more were folded away. The first of two taps on one of them is forgotten, so that nobody finds it half
+    /// pressed when they unfold it again.
+    Folded,
     /// What size the editor holds now, in UTF-8 bytes, without its value.
     FieldChanged {
         /// The version shown on the field, not the page version.

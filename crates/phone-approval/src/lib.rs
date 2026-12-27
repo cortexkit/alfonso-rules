@@ -269,6 +269,7 @@
 //!   is folded up at first. On a readable media card that is every sentence built from [`Media`] facts. What the requester only
 //!   says about itself can stand behind the button.
 //! - **The no is there from the beginning,** without scrolling and without waiting.
+//! - **Say [`Event::Folded`] when the options that allow much more are folded away.** Folding them is a way of not wanting them.
 //! - **When something else is asked under the same id, it has to be seen anew.** A new time or a new name of a Fonso isn't something else.
 //! - **No tap through the window of another app,** and none on a button that has just moved to where the finger is. The 700 ms after each new
 //!   [`Version`] are only for what this crate changes.

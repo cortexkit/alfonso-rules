@@ -144,6 +144,13 @@ fn the_first_of_two_taps_is_forgotten() {
     assert_eq!(phone.taps("more"), []);
     assert!(!phone.offer("all").is_armed);
     assert!(phone.offer("more").is_armed);
+
+    // By folding them away.
+    phone.waits(SECOND);
+    assert_eq!(phone.does(Event::Folded), []);
+    assert!(!phone.offer("more").is_armed);
+    phone.waits(SECOND);
+    assert_eq!(phone.taps("more"), []);
 }
 
 /// Even when the machine isn't woken in time, a first tap of long ago isn't one.

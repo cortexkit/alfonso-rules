@@ -1,0 +1,514 @@
+# “Browser and Computer Use” lets a person’s Fonsos use browsers and apps on a computer, each only as far as the person allowed it.
+# Whoever reads this may hold a phone, and the computer is in another room.
+
+# --- How this part is doing.
+#
+# Three things must never be mixed up: a permission that the person GAVE and that doesn’t count for now, one that they REVOKED and that
+# may still count, and something that they FORBADE and that isn’t forbidden. The last two are dangers. “May still count” is no “still
+# counts”. An “approval card” is the question that a Fonso puts to the person, with “Allow” and “Don’t allow”.
+
+# The help shows the address of the support page and also has it as a link, because somebody may want to type it on another device.
+removal_refused = { $computer ->
+        [here] A permission that you revoked still counts on this computer, because revoking it couldn’t be saved.
+        [unnamed] A permission that you revoked still counts on that computer, because revoking it couldn’t be saved.
+       *[other] A permission that you revoked still counts on { $computer }, because revoking it couldn’t be saved.
+    }
+    .help = Trying again won’t help. Ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+shared_change_not_saved = { $computer ->
+        [here] A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on this computer.
+        [unnamed] A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on that computer.
+       *[other] A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on { $computer }.
+    }
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full.
+        [unnamed] Check that the disk of that computer isn’t full.
+       *[other] Check that the disk of { $computer } isn’t full.
+    }
+removal_unfinished = { $computer ->
+        [here] A permission that you revoked may still count on this computer, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+        [unnamed] A permission that you revoked may still count on that computer, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+       *[other] A permission that you revoked may still count on { $computer }, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+    }
+    .help = If this lasts longer than a few minutes, restart { -connected-devices }.
+# “Forbidden” is what the button “Don’t allow” does.
+deny_unread = { $computer ->
+        [here] Something that you have forbidden on several computers isn’t forbidden on this computer, because this version of { -browser-and-computer-use } can’t read that.
+        [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them, because this version of { -browser-and-computer-use } can’t read that.
+       *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer }, because this version of { -browser-and-computer-use } can’t read that.
+    }
+    .help = Update { -browser-and-computer-use }.
+# The person’s own computers form a group. This one has left it.
+deny_of_another_group = { $computer ->
+        [here] Something that you have forbidden on several computers isn’t forbidden on this computer any more, because this computer isn’t in that group of computers any more.
+        [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them any more, because it isn’t in that group of computers any more.
+       *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer } any more, because { $computer } isn’t in that group of computers any more.
+    }
+    .help = Forbid it again if you still want that.
+# The accounts here are email accounts: it can’t be forbidden for only one of them.
+deny_without_effect = { $computer ->
+        [here] Something that you have forbidden on several computers isn’t forbidden on this computer, or only in part.
+        [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them, or only in part.
+       *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer }, or only in part.
+    }
+    .help = On several computers at once, you can only forbid sending emails with Apple Mail, and only for all email accounts together.
+# Accounts are the users that can sign in to the computer.
+permissions_were_open = { $computer ->
+        [here] Other accounts on this computer could change your saved permissions. They can’t any more.
+        [unnamed] Other accounts on that computer could change your saved permissions. They can’t any more.
+       *[other] Other accounts on { $computer } could change your saved permissions. They can’t any more.
+    }
+    .help = Look through your permissions, because another account may have changed them.
+# Whatever the person decided, it’s the decision that may not count yet. A thing that they revoked may still be allowed.
+signer_unread = { $computer ->
+        [here] If you allow, forbid or revoke something with one of your phones or computers, that may not count on this computer yet, because this version of { -browser-and-computer-use } can’t check it.
+        [unnamed] If you allow, forbid or revoke something with one of your phones or computers, that may not count on one of your computers yet, because this version of { -browser-and-computer-use } can’t check it.
+       *[other] If you allow, forbid or revoke something with one of your phones or computers, that may not count on { $computer } yet, because this version of { -browser-and-computer-use } can’t check it.
+    }
+    .help = Update { -browser-and-computer-use }.
+connected_devices_silent = { $computer ->
+        [here] { -connected-devices } doesn’t answer, so this computer doesn’t hear what you allow, forbid or revoke on your other devices.
+        [unnamed] { -connected-devices } doesn’t answer, so that computer doesn’t hear what you allow, forbid or revoke on your other devices.
+       *[other] { -connected-devices } doesn’t answer, so { $computer } doesn’t hear what you allow, forbid or revoke on your other devices.
+    }
+    .help = If this lasts, restart { -connected-devices }.
+# As above, it’s the decision that doesn’t count yet.
+permission_dated_ahead = { $computer ->
+        [here] One of your decisions to allow, forbid or revoke something doesn’t count on this computer yet, because its date is in the future.
+        [unnamed] One of your decisions to allow, forbid or revoke something doesn’t count on that computer yet, because its date is in the future.
+       *[other] One of your decisions to allow, forbid or revoke something doesn’t count on { $computer } yet, because its date is in the future.
+    }
+    .help = Check that the clocks of your computers and phones are right.
+# The parts of CortexKit tell each other over the Message Bus what the person has revoked. Nobody has to know its name.
+message_service_unreachable = { -browser-and-computer-use } can’t hear from the other parts of { -cortexkit } at the moment, so a permission that you revoke may still count for a while.
+    .help = { $computer ->
+        [here] If this lasts, restart this computer.
+        [unnamed] If this lasts, restart that computer.
+       *[other] If this lasts, restart { $computer }.
+    }
+permission_files_unsafe = { $computer ->
+        [here] Your saved permissions don’t count at the moment, because other accounts on this computer could change them.
+        [unnamed] Your saved permissions don’t count at the moment, because other accounts on that computer could change them.
+       *[other] Your saved permissions don’t count at the moment, because other accounts on { $computer } could change them.
+    }
+    .help = Let { -cortexkit } check itself. It says what to do.
+    .command = ck doctor
+permissions_unreadable = Your saved permissions can’t be read, so your Fonsos ask again for what you had allowed.
+    .help = Let { -cortexkit } check itself. It says what to do.
+    .command = ck doctor
+# In this one and the next three, the person’s yes doesn’t count for a while, for safety. That’s a nuisance and no danger.
+removal_newer = { $computer ->
+        [here] What you allowed on approval cards doesn’t count on this computer, because this version of { -browser-and-computer-use } can’t read something that you revoked.
+        [unnamed] What you allowed on approval cards doesn’t count on that computer, because this version of { -browser-and-computer-use } can’t read something that you revoked.
+       *[other] What you allowed on approval cards doesn’t count on { $computer }, because this version of { -browser-and-computer-use } can’t read something that you revoked.
+    }
+    .help = Update { -browser-and-computer-use }.
+removal_not_saved = What you allowed on approval cards doesn’t count for now, because something that you revoked couldn’t be saved.
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full.
+        [unnamed] Check that the disk of that computer isn’t full.
+       *[other] Check that the disk of { $computer } isn’t full.
+    }
+removals_unreachable = What you allowed on approval cards doesn’t count for now, because { -browser-and-computer-use } can’t find out what you revoked.
+    .help = { $computer ->
+        [here] If this lasts, restart this computer.
+        [unnamed] If this lasts, restart that computer.
+       *[other] If this lasts, restart { $computer }.
+    }
+removals_still_checked = What you allowed on approval cards doesn’t count for now, because { -browser-and-computer-use } is still checking what you revoked.
+    .help = { $computer ->
+        [here] If this lasts, restart this computer.
+        [unnamed] If this lasts, restart that computer.
+       *[other] If this lasts, restart { $computer }.
+    }
+# A restart finishes the change. That’s the real cure here.
+permission_change_interrupted = A change to your permissions was interrupted, so for now you can’t allow or revoke anything for websites and apps.
+    .help = Restart { -browser-and-computer-use }. That finishes the change.
+shared_permissions_unreadable = { $computer ->
+        [here] The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        [unnamed] The permissions shared between your computers can’t be read, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+       *[other] The permissions shared between your computers can’t be read, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+    }
+    .help = Restart { -browser-and-computer-use }. If that doesn’t help, ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+shared_permissions_newer = { $computer ->
+        [here] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        [unnamed] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+       *[other] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+    }
+    .help = Update { -browser-and-computer-use }.
+shared_permissions_not_opened = { $computer ->
+        [here] The permissions shared between your computers couldn’t be saved, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        [unnamed] The permissions shared between your computers couldn’t be saved, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+       *[other] The permissions shared between your computers couldn’t be saved, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+    }
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full.
+        [unnamed] Check that the disk of that computer isn’t full.
+       *[other] Check that the disk of { $computer } isn’t full.
+    }
+shared_permissions_missing = { $computer ->
+        [here] The permissions shared between your computers are missing on this computer, so none of them counts here.
+        [unnamed] The permissions shared between your computers are missing on that computer, so none of them counts there.
+       *[other] The permissions shared between your computers are missing on { $computer }, so none of them counts there.
+    }
+    .help = If this lasts longer than a few minutes, restart { -connected-devices }.
+shared_permissions_paused = { $computer ->
+        [here] The permissions shared between your computers don’t count on this computer until everything that you revoked has arrived here, so your Fonsos ask again.
+        [unnamed] The permissions shared between your computers don’t count on that computer until everything that you revoked has arrived there, so your Fonsos ask again.
+       *[other] The permissions shared between your computers don’t count on { $computer } until everything that you revoked has arrived there, so your Fonsos ask again.
+    }
+    .help = { $computer ->
+        [here] If this lasts, check that this computer is online.
+        [unnamed] If this lasts, check that the computer is online.
+       *[other] If this lasts, check that { $computer } is online.
+    }
+# A phone can have an app called Mail, too, so the help always says on which computer.
+email_still_handed_over = What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
+    .help = { $computer ->
+        [here] If this lasts longer than a few minutes, quit Mail on this computer and open it again.
+        [unnamed] If this lasts longer than a few minutes, quit Mail on that computer and open it again.
+       *[other] If this lasts longer than a few minutes, quit Mail on { $computer } and open it again.
+    }
+deleted_fonso_browser_left = { $computer ->
+        [here] The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on this computer.
+        [unnamed] The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on that computer.
+       *[other] The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on { $computer }.
+    }
+    .help = { $computer ->
+        [here] Restart this computer. Then it’s tried again.
+        [unnamed] Restart that computer. Then it’s tried again.
+       *[other] Restart { $computer }. Then it’s tried again.
+    }
+# Alfonso puts the text into Mail as a signature for a moment. “Alfonso temporary text” is the name of that signature and stays in
+# English in every language.
+mail_text_left_no_permission = The text of an email may be left in Mail, and Alfonso isn’t allowed to remove it.
+    .help = { $computer ->
+        [here] Delete the signature “Alfonso temporary text” in Mail on this computer.
+        [unnamed] Delete the signature “Alfonso temporary text” in Mail on that computer.
+       *[other] Delete the signature “Alfonso temporary text” in Mail on { $computer }.
+    }
+# “Alfonso temporary text” is the name of the signature and stays in English in every language.
+mail_text_left = The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
+    .help = { $computer ->
+        [here] Open Mail on this computer, and Alfonso removes it.
+        [unnamed] Open Mail on that computer, and Alfonso removes it.
+       *[other] Open Mail on { $computer }, and Alfonso removes it.
+    }
+service_too_old = { -cortexkit } is too old for { -browser-and-computer-use }, so some things don’t work.
+    .help = Update { -cortexkit }.
+settings_refused = { -browser-and-computer-use } can’t use its settings, so it turns down everything that your Fonsos ask for.
+    .help = Look at what is wrong with them.
+    .command = ck config status
+settings_missing = { -browser-and-computer-use } hasn’t received its settings yet. Until then, it turns down everything that your Fonsos ask for.
+    .help = If this lasts, look why they’re missing.
+    .command = ck config status
+still_starting = { -browser-and-computer-use } is taking long to start. Until then, it turns down everything that your Fonsos ask for.
+    .help = If this lasts, look whether it’s waiting for its settings.
+    .command = ck config status
+moves_unreadable = { -browser-and-computer-use } turns down everything that your Fonsos ask for, because it can’t read which Fonsos have moved to another computer.
+    .help = If this lasts, ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+# This log is only for looking up what Fonsos did. Nothing waits for it.
+activity_not_saved = What your Fonsos do in browsers and apps can’t be written to the log. They can go on working.
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full.
+        [unnamed] Check that the disk of that computer isn’t full.
+       *[other] Check that the disk of { $computer } isn’t full.
+    }
+calls_not_saved = { -browser-and-computer-use } turns down everything that your Fonsos ask for, because it can’t save its records.
+    .help = If this lasts, free up disk space and restart { -browser-and-computer-use }.
+cards_newer = Your Fonsos can’t ask you for anything new, because a newer version of { -browser-and-computer-use } saved the list of open approval cards.
+    .help = Update { -browser-and-computer-use }.
+cards_unreadable = Your Fonsos can’t ask you for anything new, because the list of open approval cards can’t be read.
+    .help = Let { -cortexkit } check itself. It says what to do.
+    .command = ck doctor
+# An extension in the person’s own Chrome lets Fonsos use it.
+chrome_not_listened = { $computer ->
+        [here] Your Fonsos can’t reach your Chrome on this computer, because the connection to the Alfonso extension couldn’t be opened.
+        [unnamed] Your Fonsos can’t reach your Chrome on that computer, because the connection to the Alfonso extension couldn’t be opened.
+       *[other] Your Fonsos can’t reach your Chrome on { $computer }, because the connection to the Alfonso extension couldn’t be opened.
+    }
+    .help = { $computer ->
+        [here] If this lasts, restart this computer.
+        [unnamed] If this lasts, restart that computer.
+       *[other] If this lasts, restart { $computer }.
+    }
+# It remembers which chats have seen something private, such as an email.
+private_record_unreadable = { -browser-and-computer-use } can’t read which chats have seen something private, such as an email. For now, it treats all chats as private.
+    .help = Let { -cortexkit } check itself. It says what to do.
+    .command = ck doctor
+computer_id_missing = { $computer ->
+        [here] The ID of this computer can’t be read, so permissions can’t be saved or revoked for good.
+        [unnamed] The ID of that computer can’t be read, so permissions can’t be saved or revoked for good.
+       *[other] The ID of { $computer } can’t be read, so permissions can’t be saved or revoked for good.
+    }
+    .help = { $computer ->
+        [here] Restart this computer. If that doesn’t help, ask for help at cortexkit.io/support.
+        [unnamed] Restart that computer. If that doesn’t help, ask for help at cortexkit.io/support.
+       *[other] Restart { $computer }. If that doesn’t help, ask for help at cortexkit.io/support.
+    }
+    .link = https://cortexkit.io/support
+shared_permissions_nearly_full = There’s hardly any room left for changes to the permissions shared between your computers.
+    .help = Revoking permissions frees no room. Ask for help at cortexkit.io/support before it’s full.
+    .link = https://cortexkit.io/support
+action_doesnt_end = An action in an app or a browser doesn’t end, so the next ones may have to wait.
+    .help = If this lasts longer than a few minutes, restart { -browser-and-computer-use }.
+action_takes_long = An action of a Fonso in an app or a browser is taking unusually long, so others may have to wait.
+    .help = If it doesn’t end, restart { -browser-and-computer-use }.
+answers_slowly = { -browser-and-computer-use } is answering slowly at the moment, so your Fonsos may have to wait.
+    .help = If this lasts longer than a few minutes, restart { -browser-and-computer-use }.
+saves_slowly = { -browser-and-computer-use } can save only very slowly, so some actions of your Fonsos are turned down.
+    .help = { $computer ->
+        [here] If this lasts, check that the disk isn’t full, and restart this computer.
+        [unnamed] If this lasts, check that the disk isn’t full, and restart that computer.
+       *[other] If this lasts, check that the disk isn’t full, and restart { $computer }.
+    }
+
+# --- Switching an ability on or off for a Fonso. An ability lets a Fonso read something of the person, such as a calendar, or use an app.
+
+abilities_being_checked = The list of installed abilities is being checked.
+    .help = Try again in a moment.
+ability_changed = This ability, or what you can choose for it, has changed in the meantime.
+    .help = Look at it again before you switch it on.
+ability_copy_invalid = This ability doesn’t work, because its files are missing or were changed.
+    .help = Remove the ability and install it again.
+# Some abilities are built in. Others are installed from a catalog.
+ability_host_unavailable = This version of { -browser-and-computer-use } can only use built-in abilities, not installed ones.
+    .help = Use a built-in ability, or update { -browser-and-computer-use }.
+ability_not_installed = This ability isn’t installed any more.
+    .help = Install it again if you still want to use it.
+ability_permissions_newer = A newer version of { -browser-and-computer-use } saved which abilities are on, and this one can’t read that.
+    .help = Update { -browser-and-computer-use }.
+ability_permissions_not_saved = The change couldn’t be saved.
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full. Then look whether the ability is on or off.
+        [unnamed] Check that the disk of that computer isn’t full. Then look whether the ability is on or off.
+       *[other] Check that the disk of { $computer } isn’t full. Then look whether the ability is on or off.
+    }
+ability_permissions_unreadable = { -browser-and-computer-use } can’t read which abilities are on, so none can be used, switched on or switched off.
+    .help = Let { -cortexkit } check itself. It says what to do.
+    .command = ck doctor
+ability_unknown = { $computer ->
+        [here] This ability doesn’t exist on this computer.
+        [unnamed] This ability doesn’t exist on that computer.
+       *[other] This ability doesn’t exist on { $computer }.
+    }
+    .help = Look at the list of abilities again.
+ability_version_revoked = The publisher withdrew this version of the ability.
+    .help = Remove the ability, or install a corrected version.
+# The person typed the address of which a Fonso may read the mail.
+address_invalid = This isn’t a single, complete email address.
+    .help = Enter one email address, such as billing@example.com.
+# An email address can belong to one Fonso only.
+address_taken = Another Fonso already has this address.
+    .help = Enter another one, or switch the ability off for the other Fonso first.
+nothing_to_pick = { $computer ->
+        [here] There is nothing on this computer that you could choose for this ability.
+        [unnamed] There is nothing on that computer that you could choose for this ability.
+       *[other] There is nothing on { $computer } that you could choose for this ability.
+    }
+    .help = Add something first, for example a calendar. Then try again.
+platform_unlisted = { $computer ->
+        [here] The publisher doesn’t offer this ability for the system of this computer.
+        [unnamed] The publisher doesn’t offer this ability for the system of that computer.
+       *[other] The publisher doesn’t offer this ability for the system of { $computer }.
+    }
+    .help = Use it on a computer that it supports.
+# Its limits say which apps and websites the ability may use.
+reach_unenforceable = { $computer ->
+        [here] { -browser-and-computer-use } can’t make sure on this computer that this ability uses only the apps and websites that it may use, so the ability stays off.
+        [unnamed] { -browser-and-computer-use } can’t make sure on that computer that this ability uses only the apps and websites that it may use, so the ability stays off.
+       *[other] { -browser-and-computer-use } can’t make sure on { $computer } that this ability uses only the apps and websites that it may use, so the ability stays off.
+    }
+    .help = Use this ability on another computer.
+# Good news: the person switched off an ability or revoked a permission for sending email, and that has worked. Only what Apple Mail
+# already had may still go out or be saved as a draft. It must not sound like an error.
+mail_may_still_finish = Access is off. At most, Apple Mail still finishes an email or a draft that it already had.
+
+# --- Reading what is on the person’s computer. { $store } says what: calendars, contacts, mail, chats of Apple’s app Messages, or reminders.
+# Messages has its own name in each language on a Mac.
+
+# The system of the computer has to allow it. That works only on the computer, not from a phone.
+store_setup_needed = { $store ->
+        [calendar] { -browser-and-computer-use } isn’t allowed to read your calendars yet.
+        [contacts] { -browser-and-computer-use } isn’t allowed to read your contacts yet.
+        [mail] { -browser-and-computer-use } isn’t allowed to read your mail yet.
+        [messages] { -browser-and-computer-use } isn’t allowed to read your chats in Messages yet.
+        [reminders] { -browser-and-computer-use } isn’t allowed to read your reminders yet.
+       *[other] { -browser-and-computer-use } isn’t allowed to read this yet.
+    }
+    .help = { $computer ->
+        [here] Allow it on this computer, then try again.
+        [unnamed] Allow it on that computer itself, then try again.
+       *[other] Allow it on { $computer } itself, then try again.
+    }
+# The system asked the person, and the answer was no or none.
+store_setup_declined = { $store ->
+        [calendar] { -browser-and-computer-use } wasn’t given access to your calendars.
+        [contacts] { -browser-and-computer-use } wasn’t given access to your contacts.
+        [mail] { -browser-and-computer-use } wasn’t given access to your mail.
+        [messages] { -browser-and-computer-use } wasn’t given access to your chats in Messages.
+        [reminders] { -browser-and-computer-use } wasn’t given access to your reminders.
+       *[other] { -browser-and-computer-use } wasn’t given access to this.
+    }
+    .help = { $computer ->
+        [here] Allow it in the system settings of this computer, then try again.
+        [unnamed] Allow it in the system settings of that computer, then try again.
+       *[other] Allow it in the system settings of { $computer }, then try again.
+    }
+store_slow = { $store ->
+        [calendar] It took too long to read your calendars.
+        [contacts] It took too long to read your contacts.
+        [mail] It took too long to read your mail.
+        [messages] It took too long to read your chats in Messages.
+        [reminders] It took too long to read your reminders.
+       *[other] It took too long to read this.
+    }
+    .help = Try again in a moment.
+store_unsupported = { $computer ->
+        [here] { $store ->
+            [calendar] Your calendars can’t be read with the system of this computer.
+            [contacts] Your contacts can’t be read with the system of this computer.
+            [mail] Your mail can’t be read with the system of this computer.
+            [messages] Your chats in Messages can’t be read with the system of this computer.
+            [reminders] Your reminders can’t be read with the system of this computer.
+           *[other] This can’t be read with the system of this computer.
+        }
+        [unnamed] { $store ->
+            [calendar] Your calendars can’t be read with the system of that computer.
+            [contacts] Your contacts can’t be read with the system of that computer.
+            [mail] Your mail can’t be read with the system of that computer.
+            [messages] Your chats in Messages can’t be read with the system of that computer.
+            [reminders] Your reminders can’t be read with the system of that computer.
+           *[other] This can’t be read with the system of that computer.
+        }
+       *[other] { $store ->
+            [calendar] Your calendars can’t be read with the system of { $computer }.
+            [contacts] Your contacts can’t be read with the system of { $computer }.
+            [mail] Your mail can’t be read with the system of { $computer }.
+            [messages] Your chats in Messages can’t be read with the system of { $computer }.
+            [reminders] Your reminders can’t be read with the system of { $computer }.
+           *[other] This can’t be read with the system of { $computer }.
+        }
+    }
+    .help = Updating the system may help. Otherwise, use another computer.
+# That happens mostly after the system was updated.
+store_format_unknown = { $store ->
+        [calendar] Your calendars can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
+        [contacts] Your contacts can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
+        [mail] Your mail can’t be read, because this version of { -browser-and-computer-use } doesn’t know how it’s saved.
+        [messages] Your chats in Messages can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
+        [reminders] Your reminders can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
+       *[other] This can’t be read, because this version of { -browser-and-computer-use } doesn’t know how it’s saved.
+    }
+    .help = Update { -browser-and-computer-use }.
+store_failed = { $store ->
+        [calendar] Your calendars can’t be read at the moment.
+        [contacts] Your contacts can’t be read at the moment.
+        [mail] Your mail can’t be read at the moment.
+        [messages] Your chats in Messages can’t be read at the moment.
+        [reminders] Your reminders can’t be read at the moment.
+       *[other] This can’t be read at the moment.
+    }
+    .help = Try again in a moment. If this continues, check that the app with this data still works.
+# A small program of ours reads the data. It’s started only if it belongs to this version.
+reader_unverified = { $store ->
+        [calendar] Your calendars can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+        [contacts] Your contacts can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+        [mail] Your mail can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+        [messages] Your chats in Messages can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+        [reminders] Your reminders can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+       *[other] This can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+    }
+    .help = Update { -browser-and-computer-use }, or install it again.
+mail_missing = { $computer ->
+        [here] There is no mail in Apple Mail on this computer.
+        [unnamed] There is no mail in Apple Mail on that computer.
+       *[other] There is no mail in Apple Mail on { $computer }.
+    }
+    .help = { $computer ->
+        [here] Open Mail on this computer, add an email account and wait until your mail is there. Then try again.
+        [unnamed] Open Mail on that computer, add an email account and wait until your mail is there. Then try again.
+       *[other] Open Mail on { $computer }, add an email account and wait until your mail is there. Then try again.
+    }
+# Messages is Apple’s app.
+messages_missing = { $computer ->
+        [here] There are no chats in Messages on this computer.
+        [unnamed] There are no chats in Messages on that computer.
+       *[other] There are no chats in Messages on { $computer }.
+    }
+    .help = { $computer ->
+        [here] Open Messages on this computer, sign in and wait until your chats are there. Then try again.
+        [unnamed] Open Messages on that computer, sign in and wait until your chats are there. Then try again.
+       *[other] Open Messages on { $computer }, sign in and wait until your chats are there. Then try again.
+    }
+# Only on Linux, in this one and the next two. GNOME Calendar, GNOME Contacts and Evolution are apps.
+calendar_missing = { $computer ->
+        [here] There is no calendar on this computer that can be read.
+        [unnamed] There is no calendar on that computer that can be read.
+       *[other] There is no calendar on { $computer } that can be read.
+    }
+    .help = Install GNOME Calendar or Evolution and add a calendar. Then try again.
+reminders_missing = { $computer ->
+        [here] There is no task list on this computer that can be read.
+        [unnamed] There is no task list on that computer that can be read.
+       *[other] There is no task list on { $computer } that can be read.
+    }
+    .help = Install Evolution and add a task list. Then try again.
+contacts_missing = { $computer ->
+        [here] There is no address book on this computer that can be read.
+        [unnamed] There is no address book on that computer that can be read.
+       *[other] There is no address book on { $computer } that can be read.
+    }
+    .help = Install GNOME Contacts or Evolution and add an address book. Then try again.
+
+# --- “Verify it’s you”: before an ability is switched on, the person confirms with a fingerprint, a face or a password. The words are the
+# same as in the list of the CortexKit service.
+
+check_declined = “Verify it’s you” was answered with no, or it failed too often.
+    .help = Try again if you still want to switch the ability on.
+check_not_completed = “Verify it’s you” was closed, or nobody answered it in time.
+    .help = Try again and answer the question.
+check_unavailable = { $computer ->
+        [here] “Verify it’s you” can’t be shown on this computer at the moment.
+        [unnamed] “Verify it’s you” can’t be shown on that computer at the moment.
+       *[other] “Verify it’s you” can’t be shown on { $computer } at the moment.
+    }
+    .help = { $computer ->
+        [here] If the screen of this computer is locked, unlock it. Then try again.
+        [unnamed] If the screen of that computer is locked, unlock it. Then try again.
+       *[other] If the screen of { $computer } is locked, unlock it. Then try again.
+    }
+check_failed = “Verify it’s you” couldn’t be shown, because of a fault in { -cortexkit }.
+    .help = Try again. If this continues, look for a newer version.
+
+# --- Revoking or confirming a permission that the person gave earlier.
+
+# “Allow again” is a button. Take the word that the apps have for it.
+deny_needs_your_device = You have forbidden this on several of your computers, so you can’t simply take that back.
+    .help = Choose “Allow again” for it and verify it’s you.
+email_permissions_unavailable = What you allowed or forbade for sending emails can’t be read or changed at the moment.
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full. Then try again.
+        [unnamed] Check that the disk of that computer isn’t full. Then try again.
+       *[other] Check that the disk of { $computer } isn’t full. Then try again.
+    }
+permission_gone = This permission isn’t there any more, or it doesn’t count on several computers.
+    .help = Look at your permissions again.
+permission_not_removed = Revoking this permission couldn’t be saved, so it may still count.
+    .help = { $computer ->
+        [here] Check that the disk of this computer isn’t full. Then try again.
+        [unnamed] Check that the disk of that computer isn’t full. Then try again.
+       *[other] Check that the disk of { $computer } isn’t full. Then try again.
+    }
+shared_permission_unusable = { $computer ->
+        [here] This permission is shared between your computers, but this computer can’t use it.
+        [unnamed] This permission is shared between your computers, but one of them can’t use it.
+       *[other] This permission is shared between your computers, but { $computer } can’t use it.
+    }
+    .help = { $computer ->
+        [here] Check that this computer is still connected to your other computers.
+        [unnamed] Check that the computer is still connected to your others.
+       *[other] Check that { $computer } is still connected to your other computers.
+    }

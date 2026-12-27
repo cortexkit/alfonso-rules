@@ -56,7 +56,7 @@ bus_unreachable = Your computers can’t reach each other.
 
 A command is one line in plain characters and has no values. It's the same in every language, so it stands only in `en.ftl`. Use one only if there's no other way, because nobody can run it on a phone.
 
-**The address of a web page** that helps stands in `.link`. `.help` says what the person does there and doesn't show the address. The app puts a button with "Open the page" below the sentence.
+**The address of a web page** that helps stands in `.link`. `.help` says what the person does there and doesn't show the address. The app puts a button with "Open the page" below the sentence. Only the support page is different: "Ask for help at cortexkit.io/support." shows its address and has the link, too, because somebody may want to read it out or type it on another device.
 
 ```
 driver_old = The driver of this graphics card is too old.

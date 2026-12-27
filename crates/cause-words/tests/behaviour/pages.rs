@@ -21,6 +21,7 @@ fn all_sentences_read_as_they_did() {
             ("astrocyte", module("astrocyte", language)),
             ("basal", module("basal", language)),
             ("broca", module("broca", language)),
+            ("cerebellum", module("cerebellum", language)),
             ("cingulate", module("cingulate", language)),
             ("claustrum", module("claustrum", language)),
             ("colliculus", module("colliculus", language)),

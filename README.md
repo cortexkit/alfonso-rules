@@ -63,7 +63,8 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 settings. The CortexKit service says that another part has stopped, so the cause is the service's own and the button isn't. No cause offers to
 restart the service itself.
 
-Two lists are new: `subc` (the CortexKit service itself) and `magic-context` (Context and Memory Manager).
+Three lists are new: `subc` (the CortexKit service itself), `magic-context` (Context and Memory Manager) and `cerebellum` (Browser and
+Computer Use).
 
 `cause_words::Told` and `sentences::Said` have `link`: the address of a web page that helps, or `None`. It's one fixed address for a code,
 the same in every language, and never one that came with a cause. **Show it below the sentence as a button with the words of

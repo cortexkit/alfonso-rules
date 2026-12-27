@@ -1,0 +1,584 @@
+abilities_being_checked
+    all: 正在检查已安装能力的列表。
+        help: 请稍后重试。
+
+ability_changed
+    all: 这项能力或它的可选内容在此期间有了变化。
+        help: 请先重新查看，再开启它。
+
+ability_copy_invalid
+    all: 这项能力无法使用，因为它的文件缺失或被改动过。
+        help: 请移除这项能力，然后重新安装。
+
+ability_host_unavailable
+    all: 当前版本的“浏览器与电脑使用”只能使用内置能力，不能使用另外安装的能力。
+        help: 请使用内置能力，或更新“浏览器与电脑使用”。
+
+ability_not_installed
+    all: 这项能力现在没有安装。
+        help: 如果你还想使用它，请重新安装。
+
+ability_permissions_newer
+    all: 更新版本的“浏览器与电脑使用”保存了哪些能力已开启，当前版本无法读取。
+        help: 请更新“浏览器与电脑使用”。
+
+ability_permissions_not_saved
+    all: 更改未能保存。
+        help: 请检查这台电脑的磁盘是否已满。然后查看这项能力是开启还是关闭。
+    on studio: 更改未能保存。
+        help: 请检查 studio 的磁盘是否已满。然后查看这项能力是开启还是关闭。
+    on one without a name: 更改未能保存。
+        help: 请检查那台电脑的磁盘是否已满。然后查看这项能力是开启还是关闭。
+
+ability_permissions_unreadable
+    all: “浏览器与电脑使用”无法读取哪些能力已开启，因此所有能力都无法使用、开启或关闭。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+
+ability_unknown
+    all: 这台电脑上没有这项能力。
+        help: 请重新查看能力列表。
+    on studio: studio 上没有这项能力。
+        help: 请重新查看能力列表。
+    on one without a name: 那台电脑上没有这项能力。
+        help: 请重新查看能力列表。
+
+ability_version_revoked
+    all: 发布者撤回了这项能力的这个版本。
+        help: 请移除这项能力，或安装修复后的版本。
+
+action_doesnt_end
+    all: 应用或浏览器中的一项操作一直没有结束，因此后面的操作可能需要等待。
+        help: 如果几分钟后还是这样，请重新启动“浏览器与电脑使用”。
+
+action_takes_long
+    all: 某个 Fonso 在应用或浏览器中的一项操作耗时特别长，因此其他操作可能需要等待。
+        help: 如果它一直不结束，请重新启动“浏览器与电脑使用”。
+
+activity_not_saved
+    all: 无法把你的 Fonso 在浏览器和应用中的操作写入日志。它们仍可以继续工作。
+        help: 请检查这台电脑的磁盘是否已满。
+    on studio: 无法把你的 Fonso 在浏览器和应用中的操作写入日志。它们仍可以继续工作。
+        help: 请检查 studio 的磁盘是否已满。
+    on one without a name: 无法把你的 Fonso 在浏览器和应用中的操作写入日志。它们仍可以继续工作。
+        help: 请检查那台电脑的磁盘是否已满。
+
+address_invalid
+    all: 这不是单个完整的邮箱地址。
+        help: 请只输入一个邮箱地址，例如 billing@example.com。
+
+address_taken
+    all: 另一个 Fonso 已经在使用这个地址。
+        help: 请输入另一个地址，或先为那个 Fonso 关闭这项能力。
+
+answers_slowly
+    all: “浏览器与电脑使用”目前回应很慢，因此你的 Fonso 可能需要等待。
+        help: 如果几分钟后还是这样，请重新启动“浏览器与电脑使用”。
+
+calendar_missing
+    all: 这台电脑上没有可以读取的日历。
+        help: 请安装 GNOME Calendar 或 Evolution，添加一个日历，然后重试。
+    on studio: studio 上没有可以读取的日历。
+        help: 请安装 GNOME Calendar 或 Evolution，添加一个日历，然后重试。
+    on one without a name: 那台电脑上没有可以读取的日历。
+        help: 请安装 GNOME Calendar 或 Evolution，添加一个日历，然后重试。
+
+calls_not_saved
+    all: “浏览器与电脑使用”会拒绝你的 Fonso 的所有请求，因为它无法保存记录。
+        help: 如果一直这样，请腾出磁盘空间，然后重新启动“浏览器与电脑使用”。
+
+cards_newer
+    all: 你的 Fonso 无法向你提出新的请求，因为待处理的批准卡片列表是由更新版本的“浏览器与电脑使用”保存的。
+        help: 请更新“浏览器与电脑使用”。
+
+cards_unreadable
+    all: 你的 Fonso 无法向你提出新的请求，因为无法读取待处理的批准卡片列表。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+
+check_declined
+    all: 对“请验证身份”的回答是“否”，或者验证失败的次数太多。
+        help: 如果你仍想开启这项能力，请重试。
+
+check_failed
+    all: 因为 CortexKit 出错，未能显示“请验证身份”。
+        help: 请重试。如果一直这样，请查看有没有新版本。
+
+check_not_completed
+    all: “请验证身份”被关闭了，或者没有人及时回答。
+        help: 请重试并回答问题。
+
+check_unavailable
+    all: 目前无法在这台电脑上显示“请验证身份”。
+        help: 如果这台电脑的屏幕已锁定，请先解锁，然后重试。
+    on studio: 目前无法在 studio 上显示“请验证身份”。
+        help: 如果 studio 的屏幕已锁定，请先解锁，然后重试。
+    on one without a name: 目前无法在那台电脑上显示“请验证身份”。
+        help: 如果那台电脑的屏幕已锁定，请先解锁，然后重试。
+
+chrome_not_listened
+    all: 你的 Fonso 无法使用这台电脑上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+        help: 如果一直这样，请重新启动这台电脑。
+    on studio: 你的 Fonso 无法使用 studio 上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+        help: 如果一直这样，请重新启动 studio。
+    on one without a name: 你的 Fonso 无法使用那台电脑上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+        help: 如果一直这样，请重新启动那台电脑。
+
+computer_id_missing
+    all: 无法读取这台电脑的 ID，因此无法永久保存或撤销权限。
+        help: 请重新启动这台电脑。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on studio: 无法读取 studio 的 ID，因此无法永久保存或撤销权限。
+        help: 请重新启动 studio。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on one without a name: 无法读取那台电脑的 ID，因此无法永久保存或撤销权限。
+        help: 请重新启动那台电脑。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+connected_devices_silent
+    all: “已连接的设备”没有回应，因此这台电脑不知道你在其他设备上允许、禁止或撤销了什么。
+        help: 如果一直这样，请重新启动“已连接的设备”。
+    on studio: “已连接的设备”没有回应，因此 studio 不知道你在其他设备上允许、禁止或撤销了什么。
+        help: 如果一直这样，请重新启动“已连接的设备”。
+    on one without a name: “已连接的设备”没有回应，因此那台电脑不知道你在其他设备上允许、禁止或撤销了什么。
+        help: 如果一直这样，请重新启动“已连接的设备”。
+
+contacts_missing
+    all: 这台电脑上没有可以读取的通讯录。
+        help: 请安装 GNOME Contacts 或 Evolution，添加一个通讯录，然后重试。
+    on studio: studio 上没有可以读取的通讯录。
+        help: 请安装 GNOME Contacts 或 Evolution，添加一个通讯录，然后重试。
+    on one without a name: 那台电脑上没有可以读取的通讯录。
+        help: 请安装 GNOME Contacts 或 Evolution，添加一个通讯录，然后重试。
+
+deleted_fonso_browser_left
+    all: 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在这台电脑上。
+        help: 请重新启动这台电脑，之后会再次尝试移除。
+    on studio: 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在 studio 上。
+        help: 请重新启动 studio，之后会再次尝试移除。
+    on one without a name: 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在那台电脑上。
+        help: 请重新启动那台电脑，之后会再次尝试移除。
+
+deny_needs_your_device
+    all: 你已在多台电脑上禁止这样做，因此不能直接解除这项禁止。
+        help: 请选择“再次允许”，并验证身份。
+
+deny_of_another_group
+    all: 你对多台电脑设置的一项禁止在这台电脑上不再有效，因为这台电脑已不在那组电脑中。
+        help: 如果你仍想禁止，请重新禁止。
+    on studio: 你对多台电脑设置的一项禁止在 studio 上不再有效，因为 studio 已不在那组电脑中。
+        help: 如果你仍想禁止，请重新禁止。
+    on one without a name: 你对多台电脑设置的一项禁止在其中一台电脑上不再有效，因为那台电脑已不在这个组中。
+        help: 如果你仍想禁止，请重新禁止。
+
+deny_unread
+    all: 你对多台电脑设置的一项禁止在这台电脑上没有生效，因为当前版本的“浏览器与电脑使用”无法读取它。
+        help: 请更新“浏览器与电脑使用”。
+    on studio: 你对多台电脑设置的一项禁止在 studio 上没有生效，因为当前版本的“浏览器与电脑使用”无法读取它。
+        help: 请更新“浏览器与电脑使用”。
+    on one without a name: 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，因为当前版本的“浏览器与电脑使用”无法读取它。
+        help: 请更新“浏览器与电脑使用”。
+
+deny_without_effect
+    all: 你对多台电脑设置的一项禁止在这台电脑上没有生效，或只有一部分生效。
+        help: 要同时在多台电脑上禁止，只能禁止用 Apple Mail 发送邮件，而且只能对所有邮箱账户一起禁止。
+    on studio: 你对多台电脑设置的一项禁止在 studio 上没有生效，或只有一部分生效。
+        help: 要同时在多台电脑上禁止，只能禁止用 Apple Mail 发送邮件，而且只能对所有邮箱账户一起禁止。
+    on one without a name: 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，或只有一部分生效。
+        help: 要同时在多台电脑上禁止，只能禁止用 Apple Mail 发送邮件，而且只能对所有邮箱账户一起禁止。
+
+email_permissions_unavailable
+    all: 你为发送邮件允许或禁止的内容目前无法读取，也无法更改。
+        help: 请检查这台电脑的磁盘是否已满。然后重试。
+    on studio: 你为发送邮件允许或禁止的内容目前无法读取，也无法更改。
+        help: 请检查 studio 的磁盘是否已满。然后重试。
+    on one without a name: 你为发送邮件允许或禁止的内容目前无法读取，也无法更改。
+        help: 请检查那台电脑的磁盘是否已满。然后重试。
+
+email_still_handed_over
+    all: 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
+        help: 如果几分钟后还是这样，请在这台电脑上退出 Apple Mail，然后重新打开。
+    on studio: 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
+        help: 如果几分钟后还是这样，请在 studio 上退出 Apple Mail，然后重新打开。
+    on one without a name: 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
+        help: 如果几分钟后还是这样，请在那台电脑上退出 Apple Mail，然后重新打开。
+
+mail_may_still_finish
+    all: 访问权限已关闭。Apple Mail 最多只会处理完之前已收到的一封邮件或一份草稿。
+
+mail_missing
+    all: 这台电脑上的 Apple Mail 中没有邮件。
+        help: 请在这台电脑上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+    on studio: studio 上的 Apple Mail 中没有邮件。
+        help: 请在 studio 上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+    on one without a name: 那台电脑上的 Apple Mail 中没有邮件。
+        help: 请在那台电脑上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+
+mail_text_left
+    all: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
+        help: 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+    on studio: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
+        help: 请在 studio 上打开“邮件”应用，Alfonso 随后会移除它。
+    on one without a name: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
+        help: 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+
+mail_text_left_no_permission
+    all: 某封邮件的文字可能还留在“邮件”应用中，而 Alfonso 没有权限移除它。
+        help: 请在这台电脑的“邮件”应用中删除签名“Alfonso temporary text”。
+    on studio: 某封邮件的文字可能还留在“邮件”应用中，而 Alfonso 没有权限移除它。
+        help: 请在 studio 的“邮件”应用中删除签名“Alfonso temporary text”。
+    on one without a name: 某封邮件的文字可能还留在“邮件”应用中，而 Alfonso 没有权限移除它。
+        help: 请在那台电脑的“邮件”应用中删除签名“Alfonso temporary text”。
+
+message_service_unreachable
+    all: “浏览器与电脑使用”目前收不到 CortexKit 其他部分的消息，因此你撤销的权限可能还会继续有效一段时间。
+        help: 如果一直这样，请重新启动这台电脑。
+    on studio: “浏览器与电脑使用”目前收不到 CortexKit 其他部分的消息，因此你撤销的权限可能还会继续有效一段时间。
+        help: 如果一直这样，请重新启动 studio。
+    on one without a name: “浏览器与电脑使用”目前收不到 CortexKit 其他部分的消息，因此你撤销的权限可能还会继续有效一段时间。
+        help: 如果一直这样，请重新启动那台电脑。
+
+messages_missing
+    all: 这台电脑上的“信息”应用中没有聊天。
+        help: 请在这台电脑上打开“信息”应用并登录，等聊天出现后重试。
+    on studio: studio 上的“信息”应用中没有聊天。
+        help: 请在 studio 上打开“信息”应用并登录，等聊天出现后重试。
+    on one without a name: 那台电脑上的“信息”应用中没有聊天。
+        help: 请在那台电脑上打开“信息”应用并登录，等聊天出现后重试。
+
+moves_unreadable
+    all: “浏览器与电脑使用”会拒绝你的 Fonso 的所有请求，因为它无法读取哪些 Fonso 已迁移到另一台电脑。
+        help: 如果一直这样，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+nothing_to_pick
+    all: 这台电脑上没有可以为这项能力选择的内容。
+        help: 请先添加一些内容，例如日历，然后重试。
+    on studio: studio 上没有可以为这项能力选择的内容。
+        help: 请先添加一些内容，例如日历，然后重试。
+    on one without a name: 那台电脑上没有可以为这项能力选择的内容。
+        help: 请先添加一些内容，例如日历，然后重试。
+
+permission_change_interrupted
+    all: 你的权限有一项更改中断了，因此暂时无法为网站和应用授予或撤销权限。
+        help: 请重新启动“浏览器与电脑使用”，这样就能完成更改。
+
+permission_dated_ahead
+    all: 你允许、禁止或撤销某项内容的一个决定在这台电脑上还没有生效，因为它的日期在未来。
+        help: 请检查你的电脑和手机的时钟是否准确。
+    on studio: 你允许、禁止或撤销某项内容的一个决定在 studio 上还没有生效，因为它的日期在未来。
+        help: 请检查你的电脑和手机的时钟是否准确。
+    on one without a name: 你允许、禁止或撤销某项内容的一个决定在那台电脑上还没有生效，因为它的日期在未来。
+        help: 请检查你的电脑和手机的时钟是否准确。
+
+permission_files_unsafe
+    all: 你已保存的权限目前不生效，因为这台电脑上的其他账户可以更改它们。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+    on studio: 你已保存的权限目前不生效，因为 studio 上的其他账户可以更改它们。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+    on one without a name: 你已保存的权限目前不生效，因为那台电脑上的其他账户可以更改它们。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+
+permission_gone
+    all: 这项权限已经不存在，或者它不适用于多台电脑。
+        help: 请重新查看你的权限。
+
+permission_not_removed
+    all: 撤销未能保存，因此这项权限可能仍然有效。
+        help: 请检查这台电脑的磁盘是否已满。然后重试。
+    on studio: 撤销未能保存，因此这项权限可能仍然有效。
+        help: 请检查 studio 的磁盘是否已满。然后重试。
+    on one without a name: 撤销未能保存，因此这项权限可能仍然有效。
+        help: 请检查那台电脑的磁盘是否已满。然后重试。
+
+permissions_unreadable
+    all: 无法读取你已保存的权限，因此你的 Fonso 会再次询问你已经允许过的内容。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+
+permissions_were_open
+    all: 这台电脑上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+        help: 请仔细查看你的权限，因为其他账户可能改动过它们。
+    on studio: studio 上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+        help: 请仔细查看你的权限，因为其他账户可能改动过它们。
+    on one without a name: 那台电脑上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+        help: 请仔细查看你的权限，因为其他账户可能改动过它们。
+
+platform_unlisted
+    all: 发布者没有为这台电脑的系统提供这项能力。
+        help: 请在支持这项能力的电脑上使用它。
+    on studio: 发布者没有为 studio 的系统提供这项能力。
+        help: 请在支持这项能力的电脑上使用它。
+    on one without a name: 发布者没有为那台电脑的系统提供这项能力。
+        help: 请在支持这项能力的电脑上使用它。
+
+private_record_unreadable
+    all: “浏览器与电脑使用”无法读取哪些聊天中出现过私密内容，例如邮件。因此，目前所有聊天都按私密处理。
+        help: 请让 CortexKit 自行检查。它会告诉你该怎么做。
+        command: ck doctor
+
+reach_unenforceable
+    all: “浏览器与电脑使用”无法确保这项能力在这台电脑上只使用允许的应用和网站，因此它保持关闭。
+        help: 请在另一台电脑上使用这项能力。
+    on studio: “浏览器与电脑使用”无法确保这项能力在 studio 上只使用允许的应用和网站，因此它保持关闭。
+        help: 请在另一台电脑上使用这项能力。
+    on one without a name: “浏览器与电脑使用”无法确保这项能力在那台电脑上只使用允许的应用和网站，因此它保持关闭。
+        help: 请在另一台电脑上使用这项能力。
+
+reader_unverified
+    all: 无法读取你的日历，因为“浏览器与电脑使用”的一个组件不属于当前版本。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+    store contacts: 无法读取你的联系人，因为“浏览器与电脑使用”的一个组件不属于当前版本。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+    store mail: 无法读取你的邮件，因为“浏览器与电脑使用”的一个组件不属于当前版本。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+    store messages: 无法读取你在“信息”应用中的聊天，因为“浏览器与电脑使用”的一个组件不属于当前版本。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+    store reminders: 无法读取你的提醒，因为“浏览器与电脑使用”的一个组件不属于当前版本。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+
+reminders_missing
+    all: 这台电脑上没有可以读取的任务列表。
+        help: 请安装 Evolution，添加一个任务列表，然后重试。
+    on studio: studio 上没有可以读取的任务列表。
+        help: 请安装 Evolution，添加一个任务列表，然后重试。
+    on one without a name: 那台电脑上没有可以读取的任务列表。
+        help: 请安装 Evolution，添加一个任务列表，然后重试。
+
+removal_newer
+    all: 你在批准卡片上允许的内容在这台电脑上不生效，因为当前版本的“浏览器与电脑使用”无法读取你的一项撤销。
+        help: 请更新“浏览器与电脑使用”。
+    on studio: 你在批准卡片上允许的内容在 studio 上不生效，因为当前版本的“浏览器与电脑使用”无法读取你的一项撤销。
+        help: 请更新“浏览器与电脑使用”。
+    on one without a name: 你在批准卡片上允许的内容在那台电脑上不生效，因为当前版本的“浏览器与电脑使用”无法读取你的一项撤销。
+        help: 请更新“浏览器与电脑使用”。
+
+removal_not_saved
+    all: 你在批准卡片上允许的内容暂时不生效，因为你的一项撤销未能保存。
+        help: 请检查这台电脑的磁盘是否已满。
+    on studio: 你在批准卡片上允许的内容暂时不生效，因为你的一项撤销未能保存。
+        help: 请检查 studio 的磁盘是否已满。
+    on one without a name: 你在批准卡片上允许的内容暂时不生效，因为你的一项撤销未能保存。
+        help: 请检查那台电脑的磁盘是否已满。
+
+removal_refused
+    all: 你撤销的一项权限在这台电脑上仍然有效，因为这次撤销未能保存。
+        help: 再试也没有用。请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on studio: 你撤销的一项权限在 studio 上仍然有效，因为这次撤销未能保存。
+        help: 再试也没有用。请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on one without a name: 你撤销的一项权限在那台电脑上仍然有效，因为这次撤销未能保存。
+        help: 再试也没有用。请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+removal_unfinished
+    all: 你撤销的一项权限在这台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+    on studio: 你撤销的一项权限在 studio 上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+    on one without a name: 你撤销的一项权限在那台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+
+removals_still_checked
+    all: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”还在检查你撤销了什么。
+        help: 如果一直这样，请重新启动这台电脑。
+    on studio: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”还在检查你撤销了什么。
+        help: 如果一直这样，请重新启动 studio。
+    on one without a name: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”还在检查你撤销了什么。
+        help: 如果一直这样，请重新启动那台电脑。
+
+removals_unreachable
+    all: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”无法得知你撤销了什么。
+        help: 如果一直这样，请重新启动这台电脑。
+    on studio: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”无法得知你撤销了什么。
+        help: 如果一直这样，请重新启动 studio。
+    on one without a name: 你在批准卡片上允许的内容暂时不生效，因为“浏览器与电脑使用”无法得知你撤销了什么。
+        help: 如果一直这样，请重新启动那台电脑。
+
+saves_slowly
+    all: “浏览器与电脑使用”保存得非常慢，因此你的 Fonso 的一些操作会被拒绝。
+        help: 如果一直这样，请检查磁盘是否已满，并重新启动这台电脑。
+    on studio: “浏览器与电脑使用”保存得非常慢，因此你的 Fonso 的一些操作会被拒绝。
+        help: 如果一直这样，请检查磁盘是否已满，并重新启动 studio。
+    on one without a name: “浏览器与电脑使用”保存得非常慢，因此你的 Fonso 的一些操作会被拒绝。
+        help: 如果一直这样，请检查磁盘是否已满，并重新启动那台电脑。
+
+service_too_old
+    all: CortexKit 的版本对“浏览器与电脑使用”来说太旧，因此有些功能无法使用。
+        help: 请更新 CortexKit。
+
+settings_missing
+    all: “浏览器与电脑使用”还没有收到自己的设置。在收到之前，它会拒绝你的 Fonso 的所有请求。
+        help: 如果一直这样，请查看为什么缺少设置。
+        command: ck config status
+
+settings_refused
+    all: “浏览器与电脑使用”无法使用自己的设置，因此会拒绝你的 Fonso 的所有请求。
+        help: 请查看这些设置有什么问题。
+        command: ck config status
+
+shared_change_not_saved
+    all: 你的电脑之间共享的权限有一项更改未能保存，因此在这台电脑上仍然适用旧的权限。
+        help: 请检查这台电脑的磁盘是否已满。
+    on studio: 你的电脑之间共享的权限有一项更改未能保存，因此在 studio 上仍然适用旧的权限。
+        help: 请检查 studio 的磁盘是否已满。
+    on one without a name: 你的电脑之间共享的权限有一项更改未能保存，因此在其中一台电脑上仍然适用旧的权限。
+        help: 请检查那台电脑的磁盘是否已满。
+
+shared_permission_unusable
+    all: 你的电脑之间共享这项权限，但这台电脑无法使用它。
+        help: 请检查这台电脑是否仍与你的其他电脑相连。
+    on studio: 你的电脑之间共享这项权限，但 studio 无法使用它。
+        help: 请检查 studio 是否仍与你的其他电脑相连。
+    on one without a name: 你的电脑之间共享这项权限，但其中一台电脑无法使用它。
+        help: 请检查那台电脑是否仍与你的其他电脑相连。
+
+shared_permissions_missing
+    all: 你的电脑之间共享的权限在这台电脑上缺失，因此在这里都不生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+    on studio: 你的电脑之间共享的权限在 studio 上缺失，因此在那里都不生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+    on one without a name: 你的电脑之间共享的权限在其中一台电脑上缺失，因此在那里都不生效。
+        help: 如果几分钟后还是这样，请重新启动“已连接的设备”。
+
+shared_permissions_nearly_full
+    all: 用来更改你的电脑之间共享的权限的空间快满了。
+        help: 撤销权限不会腾出空间。请在空间用完之前到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+shared_permissions_newer
+    all: 你的电脑之间共享的权限是由更新版本的“浏览器与电脑使用”保存的，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请更新“浏览器与电脑使用”。
+    on studio: 你的电脑之间共享的权限是由更新版本的“浏览器与电脑使用”保存的，因此这些权限在 studio 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请更新“浏览器与电脑使用”。
+    on one without a name: 你的电脑之间共享的权限是由更新版本的“浏览器与电脑使用”保存的，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请更新“浏览器与电脑使用”。
+
+shared_permissions_not_opened
+    all: 你的电脑之间共享的权限未能保存，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请检查这台电脑的磁盘是否已满。
+    on studio: 你的电脑之间共享的权限未能保存，因此这些权限在 studio 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请检查 studio 的磁盘是否已满。
+    on one without a name: 你的电脑之间共享的权限未能保存，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请检查那台电脑的磁盘是否已满。
+
+shared_permissions_paused
+    all: 在收到你的所有撤销之前，你的电脑之间共享的权限在这台电脑上不生效，因此你的 Fonso 会再次询问。
+        help: 如果一直这样，请检查这台电脑是否在线。
+    on studio: 在收到你的所有撤销之前，你的电脑之间共享的权限在 studio 上不生效，因此你的 Fonso 会再次询问。
+        help: 如果一直这样，请检查 studio 是否在线。
+    on one without a name: 在收到你的所有撤销之前，你的电脑之间共享的权限在其中一台电脑上不生效，因此你的 Fonso 会再次询问。
+        help: 如果一直这样，请检查那台电脑是否在线。
+
+shared_permissions_unreadable
+    all: 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请重新启动“浏览器与电脑使用”。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on studio: 无法读取你的电脑之间共享的权限，因此这些权限在 studio 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请重新启动“浏览器与电脑使用”。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on one without a name: 无法读取你的电脑之间共享的权限，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        help: 请重新启动“浏览器与电脑使用”。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+signer_unread
+    all: 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在这台电脑上可能还没有生效，因为当前版本的“浏览器与电脑使用”无法验证。
+        help: 请更新“浏览器与电脑使用”。
+    on studio: 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在 studio 上可能还没有生效，因为当前版本的“浏览器与电脑使用”无法验证。
+        help: 请更新“浏览器与电脑使用”。
+    on one without a name: 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在你的其中一台电脑上可能还没有生效，因为当前版本的“浏览器与电脑使用”无法验证。
+        help: 请更新“浏览器与电脑使用”。
+
+still_starting
+    all: “浏览器与电脑使用”启动得很慢。在启动完成之前，它会拒绝你的 Fonso 的所有请求。
+        help: 如果一直这样，请查看它是否在等待自己的设置。
+        command: ck config status
+
+store_failed
+    all: 目前无法读取你的日历。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+    store contacts: 目前无法读取你的联系人。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+    store mail: 目前无法读取你的邮件。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+    store messages: 目前无法读取你在“信息”应用中的聊天。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+    store reminders: 目前无法读取你的提醒。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+
+store_format_unknown
+    all: 无法读取你的日历，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+    store contacts: 无法读取你的联系人，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+    store mail: 无法读取你的邮件，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+    store messages: 无法读取你在“信息”应用中的聊天，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+    store reminders: 无法读取你的提醒，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+
+store_setup_declined
+    all: “浏览器与电脑使用”没有获准访问你的日历。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+    on studio: “浏览器与电脑使用”没有获准访问你的日历。
+        help: 请在 studio 的系统设置中允许，然后重试。
+    on one without a name: “浏览器与电脑使用”没有获准访问你的日历。
+        help: 请在那台电脑的系统设置中允许，然后重试。
+    store contacts: “浏览器与电脑使用”没有获准访问你的联系人。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+    store mail: “浏览器与电脑使用”没有获准访问你的邮件。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+    store messages: “浏览器与电脑使用”没有获准访问你在“信息”应用中的聊天。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+    store reminders: “浏览器与电脑使用”没有获准访问你的提醒。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+
+store_setup_needed
+    all: “浏览器与电脑使用”还没有获准读取你的日历。
+        help: 请直接在这台电脑上允许，然后重试。
+    on studio: “浏览器与电脑使用”还没有获准读取你的日历。
+        help: 请直接在 studio 上允许，然后重试。
+    on one without a name: “浏览器与电脑使用”还没有获准读取你的日历。
+        help: 请直接在那台电脑上允许，然后重试。
+    store contacts: “浏览器与电脑使用”还没有获准读取你的联系人。
+        help: 请直接在这台电脑上允许，然后重试。
+    store mail: “浏览器与电脑使用”还没有获准读取你的邮件。
+        help: 请直接在这台电脑上允许，然后重试。
+    store messages: “浏览器与电脑使用”还没有获准读取你在“信息”应用中的聊天。
+        help: 请直接在这台电脑上允许，然后重试。
+    store reminders: “浏览器与电脑使用”还没有获准读取你的提醒。
+        help: 请直接在这台电脑上允许，然后重试。
+
+store_slow
+    all: 读取你的日历花的时间太长。
+        help: 请稍后重试。
+    store contacts: 读取你的联系人花的时间太长。
+        help: 请稍后重试。
+    store mail: 读取你的邮件花的时间太长。
+        help: 请稍后重试。
+    store messages: 读取你在“信息”应用中的聊天花的时间太长。
+        help: 请稍后重试。
+    store reminders: 读取你的提醒花的时间太长。
+        help: 请稍后重试。
+
+store_unsupported
+    all: 这台电脑的系统不支持读取你的日历。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    on studio: studio 的系统不支持读取你的日历。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    on one without a name: 那台电脑的系统不支持读取你的日历。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    store contacts: 这台电脑的系统不支持读取你的联系人。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    store mail: 这台电脑的系统不支持读取你的邮件。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    store messages: 这台电脑的系统不支持读取你在“信息”应用中的聊天。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    store reminders: 这台电脑的系统不支持读取你的提醒。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+

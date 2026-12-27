@@ -1,0 +1,584 @@
+abilities_being_checked
+    all: La liste des capacités installées est en cours de vérification.
+        help: Réessayez dans un instant.
+
+ability_changed
+    all: Cette capacité, ou ce que vous pouvez choisir pour elle, a changé entre-temps.
+        help: Regardez-la à nouveau avant de l’activer.
+
+ability_copy_invalid
+    all: Cette capacité ne fonctionne pas, car ses fichiers manquent ou ont été modifiés.
+        help: Retirez la capacité, puis installez-la à nouveau.
+
+ability_host_unavailable
+    all: Cette version de « Utilisation du navigateur et de l’ordinateur » ne peut utiliser que les capacités intégrées, pas celles qui sont installées à part.
+        help: Utilisez une capacité intégrée ou mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+ability_not_installed
+    all: Cette capacité n’est plus installée.
+        help: Installez-la à nouveau si vous voulez toujours l’utiliser.
+
+ability_permissions_newer
+    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré quelles capacités sont activées, et celle-ci ne peut pas le lire.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+ability_permissions_not_saved
+    all: La modification n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein. Regardez ensuite si la capacité est activée ou désactivée.
+    on studio: La modification n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de studio n’est pas plein. Regardez ensuite si la capacité est activée ou désactivée.
+    on one without a name: La modification n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein. Regardez ensuite si la capacité est activée ou désactivée.
+
+ability_permissions_unreadable
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire quelles capacités sont activées, donc aucune ne peut être utilisée, activée ou désactivée.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+ability_unknown
+    all: Cette capacité n’existe pas sur cet ordinateur.
+        help: Regardez à nouveau la liste des capacités.
+    on studio: Cette capacité n’existe pas sur studio.
+        help: Regardez à nouveau la liste des capacités.
+    on one without a name: Cette capacité n’existe pas sur l’ordinateur.
+        help: Regardez à nouveau la liste des capacités.
+
+ability_version_revoked
+    all: L’éditeur a retiré cette version de la capacité.
+        help: Retirez la capacité ou installez une version corrigée.
+
+action_doesnt_end
+    all: Une action dans une application ou un navigateur ne se termine pas, donc les suivantes devront peut-être attendre.
+        help: Si cela dure plus de quelques minutes, redémarrez « Utilisation du navigateur et de l’ordinateur ».
+
+action_takes_long
+    all: Une action d’un Fonso dans une application ou un navigateur prend beaucoup plus de temps que d’habitude, donc d’autres devront peut-être attendre.
+        help: Si elle ne se termine pas, redémarrez « Utilisation du navigateur et de l’ordinateur ».
+
+activity_not_saved
+    all: Ce que font vos Fonsos dans les navigateurs et les applications ne peut pas être inscrit dans le journal. Ils peuvent continuer à travailler.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein.
+    on studio: Ce que font vos Fonsos dans les navigateurs et les applications ne peut pas être inscrit dans le journal. Ils peuvent continuer à travailler.
+        help: Vérifiez que le disque de studio n’est pas plein.
+    on one without a name: Ce que font vos Fonsos dans les navigateurs et les applications ne peut pas être inscrit dans le journal. Ils peuvent continuer à travailler.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein.
+
+address_invalid
+    all: Ce n’est pas une adresse e-mail unique et complète.
+        help: Saisissez une seule adresse e-mail, par exemple billing@example.com.
+
+address_taken
+    all: Un autre Fonso a déjà cette adresse.
+        help: Saisissez-en une autre, ou désactivez d’abord la capacité pour l’autre Fonso.
+
+answers_slowly
+    all: « Utilisation du navigateur et de l’ordinateur » répond lentement en ce moment, donc vos Fonsos devront peut-être attendre.
+        help: Si cela dure plus de quelques minutes, redémarrez « Utilisation du navigateur et de l’ordinateur ».
+
+calendar_missing
+    all: Il n’y a sur cet ordinateur aucun calendrier qui puisse être lu.
+        help: Installez GNOME Calendar ou Evolution et ajoutez un calendrier. Puis réessayez.
+    on studio: Il n’y a sur studio aucun calendrier qui puisse être lu.
+        help: Installez GNOME Calendar ou Evolution et ajoutez un calendrier. Puis réessayez.
+    on one without a name: Il n’y a sur l’ordinateur aucun calendrier qui puisse être lu.
+        help: Installez GNOME Calendar ou Evolution et ajoutez un calendrier. Puis réessayez.
+
+calls_not_saved
+    all: « Utilisation du navigateur et de l’ordinateur » refuse tout ce que demandent vos Fonsos, car il ne peut rien enregistrer à ce sujet.
+        help: Si cela continue, libérez de la place sur le disque et redémarrez « Utilisation du navigateur et de l’ordinateur ».
+
+cards_newer
+    all: Vos Fonsos ne peuvent rien vous demander de nouveau, car une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré la liste des cartes d’approbation ouvertes.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+cards_unreadable
+    all: Vos Fonsos ne peuvent rien vous demander de nouveau, car la liste des cartes d’approbation ouvertes ne peut pas être lue.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+check_declined
+    all: La réponse à « Confirmez que c’est vous » a été non, ou la vérification a échoué trop souvent.
+        help: Réessayez si vous voulez toujours activer la capacité.
+
+check_failed
+    all: « Confirmez que c’est vous » n’a pas pu s’afficher à cause d’une erreur de CortexKit.
+        help: Réessayez. Si cela continue, regardez s’il existe une version plus récente.
+
+check_not_completed
+    all: « Confirmez que c’est vous » s’est fermé, ou personne n’a répondu à temps.
+        help: Réessayez et répondez à la question.
+
+check_unavailable
+    all: « Confirmez que c’est vous » ne peut pas s’afficher sur cet ordinateur en ce moment.
+        help: Si l’écran de cet ordinateur est verrouillé, déverrouillez-le. Puis réessayez.
+    on studio: « Confirmez que c’est vous » ne peut pas s’afficher sur studio en ce moment.
+        help: Si l’écran de studio est verrouillé, déverrouillez-le. Puis réessayez.
+    on one without a name: « Confirmez que c’est vous » ne peut pas s’afficher sur l’ordinateur en ce moment.
+        help: Si l’écran de l’ordinateur est verrouillé, déverrouillez-le. Puis réessayez.
+
+chrome_not_listened
+    all: Vos Fonsos n’ont pas accès à votre Chrome sur cet ordinateur, car la connexion avec l’extension Alfonso n’a pas pu être établie.
+        help: Si cela continue, redémarrez cet ordinateur.
+    on studio: Vos Fonsos n’ont pas accès à votre Chrome sur studio, car la connexion avec l’extension Alfonso n’a pas pu être établie.
+        help: Si cela continue, redémarrez studio.
+    on one without a name: Vos Fonsos n’ont pas accès à votre Chrome sur l’ordinateur, car la connexion avec l’extension Alfonso n’a pas pu être établie.
+        help: Si cela continue, redémarrez l’ordinateur.
+
+computer_id_missing
+    all: L’identifiant de cet ordinateur ne peut pas être lu, donc les autorisations ne peuvent être ni enregistrées ni révoquées durablement.
+        help: Redémarrez cet ordinateur. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: L’identifiant de studio ne peut pas être lu, donc les autorisations ne peuvent être ni enregistrées ni révoquées durablement.
+        help: Redémarrez studio. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: L’identifiant de l’ordinateur ne peut pas être lu, donc les autorisations ne peuvent être ni enregistrées ni révoquées durablement.
+        help: Redémarrez l’ordinateur. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+connected_devices_silent
+    all: « Appareils connectés » ne répond pas, donc cet ordinateur ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
+        help: Si cela continue, redémarrez « Appareils connectés ».
+    on studio: « Appareils connectés » ne répond pas, donc studio ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
+        help: Si cela continue, redémarrez « Appareils connectés ».
+    on one without a name: « Appareils connectés » ne répond pas, donc l’ordinateur ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
+        help: Si cela continue, redémarrez « Appareils connectés ».
+
+contacts_missing
+    all: Il n’y a sur cet ordinateur aucun carnet d’adresses qui puisse être lu.
+        help: Installez GNOME Contacts ou Evolution et ajoutez un carnet d’adresses. Puis réessayez.
+    on studio: Il n’y a sur studio aucun carnet d’adresses qui puisse être lu.
+        help: Installez GNOME Contacts ou Evolution et ajoutez un carnet d’adresses. Puis réessayez.
+    on one without a name: Il n’y a sur l’ordinateur aucun carnet d’adresses qui puisse être lu.
+        help: Installez GNOME Contacts ou Evolution et ajoutez un carnet d’adresses. Puis réessayez.
+
+deleted_fonso_browser_left
+    all: Le navigateur d’un Fonso supprimé n’a pas encore pu être retiré, donc ses sessions sont peut-être encore sur cet ordinateur.
+        help: Redémarrez cet ordinateur. Un nouvel essai se fera alors.
+    on studio: Le navigateur d’un Fonso supprimé n’a pas encore pu être retiré, donc ses sessions sont peut-être encore sur studio.
+        help: Redémarrez studio. Un nouvel essai se fera alors.
+    on one without a name: Le navigateur d’un Fonso supprimé n’a pas encore pu être retiré, donc ses sessions sont peut-être encore sur l’ordinateur.
+        help: Redémarrez l’ordinateur. Un nouvel essai se fera alors.
+
+deny_needs_your_device
+    all: Vous avez interdit cela sur plusieurs de vos ordinateurs, donc vous ne pouvez pas simplement lever cette interdiction.
+        help: Choisissez « Autoriser à nouveau » et confirmez que c’est vous.
+
+deny_of_another_group
+    all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur cet ordinateur, car celui-ci ne fait plus partie de ce groupe d’ordinateurs.
+        help: Interdisez-le à nouveau si vous le voulez toujours.
+    on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur studio, car studio ne fait plus partie de ce groupe d’ordinateurs.
+        help: Interdisez-le à nouveau si vous le voulez toujours.
+    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’un d’eux, car celui-ci ne fait plus partie du groupe.
+        help: Interdisez-le à nouveau si vous le voulez toujours.
+
+deny_unread
+    all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur studio, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+deny_without_effect
+    all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, ou seulement en partie.
+        help: Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble.
+    on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur studio, ou seulement en partie.
+        help: Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble.
+    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, ou seulement en partie.
+        help: Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble.
+
+email_permissions_unavailable
+    all: Ce que vous avez autorisé ou interdit pour l’envoi d’e-mails ne peut être ni lu ni modifié en ce moment.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein. Puis réessayez.
+    on studio: Ce que vous avez autorisé ou interdit pour l’envoi d’e-mails ne peut être ni lu ni modifié en ce moment.
+        help: Vérifiez que le disque de studio n’est pas plein. Puis réessayez.
+    on one without a name: Ce que vous avez autorisé ou interdit pour l’envoi d’e-mails ne peut être ni lu ni modifié en ce moment.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein. Puis réessayez.
+
+email_still_handed_over
+    all: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car Apple Mail est encore occupé par un e-mail.
+        help: Si cela dure plus de quelques minutes, quittez Mail sur cet ordinateur, puis ouvrez-le à nouveau.
+    on studio: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car Apple Mail est encore occupé par un e-mail.
+        help: Si cela dure plus de quelques minutes, quittez Mail sur studio, puis ouvrez-le à nouveau.
+    on one without a name: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car Apple Mail est encore occupé par un e-mail.
+        help: Si cela dure plus de quelques minutes, quittez Mail sur l’ordinateur, puis ouvrez-le à nouveau.
+
+mail_may_still_finish
+    all: L’accès est désactivé. Tout au plus, Apple Mail terminera un e-mail ou un brouillon qu’il avait déjà.
+
+mail_missing
+    all: Il n’y a pas d’e-mails dans Apple Mail sur cet ordinateur.
+        help: Ouvrez Mail sur cet ordinateur, ajoutez un compte de messagerie et attendez que vos e-mails soient là. Puis réessayez.
+    on studio: Il n’y a pas d’e-mails dans Apple Mail sur studio.
+        help: Ouvrez Mail sur studio, ajoutez un compte de messagerie et attendez que vos e-mails soient là. Puis réessayez.
+    on one without a name: Il n’y a pas d’e-mails dans Apple Mail sur l’ordinateur.
+        help: Ouvrez Mail sur l’ordinateur, ajoutez un compte de messagerie et attendez que vos e-mails soient là. Puis réessayez.
+
+mail_text_left
+    all: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
+        help: Ouvrez Mail sur cet ordinateur, et Alfonso le retirera.
+    on studio: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
+        help: Ouvrez Mail sur studio, et Alfonso le retirera.
+    on one without a name: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
+        help: Ouvrez Mail sur l’ordinateur, et Alfonso le retirera.
+
+mail_text_left_no_permission
+    all: Le texte d’un e-mail est peut-être resté dans Mail, et Alfonso n’a pas le droit de le retirer.
+        help: Supprimez la signature « Alfonso temporary text » dans Mail sur cet ordinateur.
+    on studio: Le texte d’un e-mail est peut-être resté dans Mail, et Alfonso n’a pas le droit de le retirer.
+        help: Supprimez la signature « Alfonso temporary text » dans Mail sur studio.
+    on one without a name: Le texte d’un e-mail est peut-être resté dans Mail, et Alfonso n’a pas le droit de le retirer.
+        help: Supprimez la signature « Alfonso temporary text » dans Mail sur l’ordinateur.
+
+message_service_unreachable
+    all: « Utilisation du navigateur et de l’ordinateur » ne reçoit rien des autres parties de CortexKit en ce moment, donc une autorisation que vous révoquez peut encore s’appliquer un certain temps.
+        help: Si cela continue, redémarrez cet ordinateur.
+    on studio: « Utilisation du navigateur et de l’ordinateur » ne reçoit rien des autres parties de CortexKit en ce moment, donc une autorisation que vous révoquez peut encore s’appliquer un certain temps.
+        help: Si cela continue, redémarrez studio.
+    on one without a name: « Utilisation du navigateur et de l’ordinateur » ne reçoit rien des autres parties de CortexKit en ce moment, donc une autorisation que vous révoquez peut encore s’appliquer un certain temps.
+        help: Si cela continue, redémarrez l’ordinateur.
+
+messages_missing
+    all: Il n’y a pas de discussions dans « Messages » sur cet ordinateur.
+        help: Ouvrez « Messages » sur cet ordinateur, connectez-vous et attendez que vos discussions soient là. Puis réessayez.
+    on studio: Il n’y a pas de discussions dans « Messages » sur studio.
+        help: Ouvrez « Messages » sur studio, connectez-vous et attendez que vos discussions soient là. Puis réessayez.
+    on one without a name: Il n’y a pas de discussions dans « Messages » sur l’ordinateur.
+        help: Ouvrez « Messages » sur l’ordinateur, connectez-vous et attendez que vos discussions soient là. Puis réessayez.
+
+moves_unreadable
+    all: « Utilisation du navigateur et de l’ordinateur » refuse tout ce que demandent vos Fonsos, car il ne peut pas lire quels Fonsos ont été déplacés vers un autre ordinateur.
+        help: Si cela continue, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+nothing_to_pick
+    all: Il n’y a rien sur cet ordinateur que vous puissiez choisir pour cette capacité.
+        help: Ajoutez d’abord quelque chose, par exemple un calendrier. Puis réessayez.
+    on studio: Il n’y a rien sur studio que vous puissiez choisir pour cette capacité.
+        help: Ajoutez d’abord quelque chose, par exemple un calendrier. Puis réessayez.
+    on one without a name: Il n’y a rien sur l’ordinateur que vous puissiez choisir pour cette capacité.
+        help: Ajoutez d’abord quelque chose, par exemple un calendrier. Puis réessayez.
+
+permission_change_interrupted
+    all: Une modification de vos autorisations a été interrompue. Pour l’instant, vous ne pouvez donc rien autoriser ni révoquer pour les sites web et les applications.
+        help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Cela terminera la modification.
+
+permission_dated_ahead
+    all: L’une de vos décisions d’autoriser, d’interdire ou de révoquer quelque chose ne s’applique pas encore sur cet ordinateur, car sa date est dans le futur.
+        help: Vérifiez que les horloges de vos ordinateurs et de vos téléphones sont à l’heure.
+    on studio: L’une de vos décisions d’autoriser, d’interdire ou de révoquer quelque chose ne s’applique pas encore sur studio, car sa date est dans le futur.
+        help: Vérifiez que les horloges de vos ordinateurs et de vos téléphones sont à l’heure.
+    on one without a name: L’une de vos décisions d’autoriser, d’interdire ou de révoquer quelque chose ne s’applique pas encore sur l’ordinateur, car sa date est dans le futur.
+        help: Vérifiez que les horloges de vos ordinateurs et de vos téléphones sont à l’heure.
+
+permission_files_unsafe
+    all: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de cet ordinateur pourraient les modifier.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+    on studio: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de studio pourraient les modifier.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+    on one without a name: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de l’ordinateur pourraient les modifier.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+permission_gone
+    all: Cette autorisation n’existe plus, ou elle ne s’applique pas sur plusieurs ordinateurs.
+        help: Regardez à nouveau vos autorisations.
+
+permission_not_removed
+    all: La révocation n’a pas pu être enregistrée, donc cette autorisation s’applique peut-être encore.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein. Puis réessayez.
+    on studio: La révocation n’a pas pu être enregistrée, donc cette autorisation s’applique peut-être encore.
+        help: Vérifiez que le disque de studio n’est pas plein. Puis réessayez.
+    on one without a name: La révocation n’a pas pu être enregistrée, donc cette autorisation s’applique peut-être encore.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein. Puis réessayez.
+
+permissions_unreadable
+    all: Vos autorisations enregistrées ne peuvent pas être lues, donc vos Fonsos vous redemandent ce que vous aviez déjà autorisé.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+permissions_were_open
+    all: D’autres comptes de cet ordinateur pouvaient modifier vos autorisations enregistrées. Ce n’est plus possible.
+        help: Passez vos autorisations en revue, car un autre compte les a peut-être modifiées.
+    on studio: D’autres comptes de studio pouvaient modifier vos autorisations enregistrées. Ce n’est plus possible.
+        help: Passez vos autorisations en revue, car un autre compte les a peut-être modifiées.
+    on one without a name: D’autres comptes de l’ordinateur pouvaient modifier vos autorisations enregistrées. Ce n’est plus possible.
+        help: Passez vos autorisations en revue, car un autre compte les a peut-être modifiées.
+
+platform_unlisted
+    all: L’éditeur ne propose pas cette capacité pour le système de cet ordinateur.
+        help: Utilisez-la sur un ordinateur compatible.
+    on studio: L’éditeur ne propose pas cette capacité pour le système de studio.
+        help: Utilisez-la sur un ordinateur compatible.
+    on one without a name: L’éditeur ne propose pas cette capacité pour le système de l’ordinateur.
+        help: Utilisez-la sur un ordinateur compatible.
+
+private_record_unreadable
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire dans quelles discussions quelque chose de privé est apparu, comme un e-mail. Pour l’instant, toutes les discussions sont considérées comme privées.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+reach_unenforceable
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas garantir que cette capacité n’utilise sur cet ordinateur que les applications et les sites web autorisés. Elle reste donc désactivée.
+        help: Utilisez cette capacité sur un autre ordinateur.
+    on studio: « Utilisation du navigateur et de l’ordinateur » ne peut pas garantir que cette capacité n’utilise sur studio que les applications et les sites web autorisés. Elle reste donc désactivée.
+        help: Utilisez cette capacité sur un autre ordinateur.
+    on one without a name: « Utilisation du navigateur et de l’ordinateur » ne peut pas garantir que cette capacité n’utilise sur l’ordinateur que les applications et les sites web autorisés. Elle reste donc désactivée.
+        help: Utilisez cette capacité sur un autre ordinateur.
+
+reader_unverified
+    all: Vos calendriers ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+    store contacts: Vos contacts ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+    store mail: Vos e-mails ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+    store messages: Vos discussions dans « Messages » ne peuvent pas être lues, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+    store reminders: Vos rappels ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+
+reminders_missing
+    all: Il n’y a sur cet ordinateur aucune liste de tâches qui puisse être lue.
+        help: Installez Evolution et ajoutez une liste de tâches. Puis réessayez.
+    on studio: Il n’y a sur studio aucune liste de tâches qui puisse être lue.
+        help: Installez Evolution et ajoutez une liste de tâches. Puis réessayez.
+    on one without a name: Il n’y a sur l’ordinateur aucune liste de tâches qui puisse être lue.
+        help: Installez Evolution et ajoutez une liste de tâches. Puis réessayez.
+
+removal_newer
+    all: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas sur cet ordinateur, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire quelque chose que vous avez révoqué.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on studio: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas sur studio, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire quelque chose que vous avez révoqué.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on one without a name: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas sur l’ordinateur, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire quelque chose que vous avez révoqué.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+removal_not_saved
+    all: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car l’une de vos révocations n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein.
+    on studio: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car l’une de vos révocations n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de studio n’est pas plein.
+    on one without a name: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car l’une de vos révocations n’a pas pu être enregistrée.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein.
+
+removal_refused
+    all: Une autorisation que vous avez révoquée s’applique toujours sur cet ordinateur, car la révocation n’a pas pu être enregistrée.
+        help: Réessayer ne servira à rien. Demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Une autorisation que vous avez révoquée s’applique toujours sur studio, car la révocation n’a pas pu être enregistrée.
+        help: Réessayer ne servira à rien. Demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Une autorisation que vous avez révoquée s’applique toujours sur l’ordinateur, car la révocation n’a pas pu être enregistrée.
+        help: Réessayer ne servira à rien. Demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+removal_unfinished
+    all: Une autorisation que vous avez révoquée s’applique peut-être encore sur cet ordinateur, car la révocation n’est pas terminée. Ce que vous avez autorisé sur des cartes d’approbation attend qu’elle le soit.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+    on studio: Une autorisation que vous avez révoquée s’applique peut-être encore sur studio, car la révocation n’est pas terminée. Ce que vous avez autorisé sur des cartes d’approbation attend qu’elle le soit.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+    on one without a name: Une autorisation que vous avez révoquée s’applique peut-être encore sur l’ordinateur, car la révocation n’est pas terminée. Ce que vous avez autorisé sur des cartes d’approbation attend qu’elle le soit.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+
+removals_still_checked
+    all: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » vérifie encore ce que vous avez révoqué.
+        help: Si cela continue, redémarrez cet ordinateur.
+    on studio: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » vérifie encore ce que vous avez révoqué.
+        help: Si cela continue, redémarrez studio.
+    on one without a name: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » vérifie encore ce que vous avez révoqué.
+        help: Si cela continue, redémarrez l’ordinateur.
+
+removals_unreachable
+    all: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » n’arrive pas à savoir ce que vous avez révoqué.
+        help: Si cela continue, redémarrez cet ordinateur.
+    on studio: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » n’arrive pas à savoir ce que vous avez révoqué.
+        help: Si cela continue, redémarrez studio.
+    on one without a name: Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car « Utilisation du navigateur et de l’ordinateur » n’arrive pas à savoir ce que vous avez révoqué.
+        help: Si cela continue, redémarrez l’ordinateur.
+
+saves_slowly
+    all: « Utilisation du navigateur et de l’ordinateur » n’enregistre que très lentement, donc certaines actions de vos Fonsos sont refusées.
+        help: Si cela continue, vérifiez que le disque n’est pas plein et redémarrez cet ordinateur.
+    on studio: « Utilisation du navigateur et de l’ordinateur » n’enregistre que très lentement, donc certaines actions de vos Fonsos sont refusées.
+        help: Si cela continue, vérifiez que le disque n’est pas plein et redémarrez studio.
+    on one without a name: « Utilisation du navigateur et de l’ordinateur » n’enregistre que très lentement, donc certaines actions de vos Fonsos sont refusées.
+        help: Si cela continue, vérifiez que le disque n’est pas plein et redémarrez l’ordinateur.
+
+service_too_old
+    all: CortexKit est trop ancien pour « Utilisation du navigateur et de l’ordinateur », donc certaines choses ne fonctionnent pas.
+        help: Mettez CortexKit à jour.
+
+settings_missing
+    all: « Utilisation du navigateur et de l’ordinateur » n’a pas encore reçu ses réglages. D’ici là, il refuse tout ce que demandent vos Fonsos.
+        help: Si cela continue, regardez pourquoi ils manquent.
+        command: ck config status
+
+settings_refused
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas utiliser ses réglages et refuse tout ce que demandent vos Fonsos.
+        help: Regardez ce qui ne va pas dans ces réglages.
+        command: ck config status
+
+shared_change_not_saved
+    all: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur cet ordinateur.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein.
+    on studio: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur studio.
+        help: Vérifiez que le disque de studio n’est pas plein.
+    on one without a name: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’un de ces ordinateurs.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein.
+
+shared_permission_unusable
+    all: Cette autorisation est partagée entre vos ordinateurs, mais cet ordinateur ne peut pas l’utiliser.
+        help: Vérifiez que cet ordinateur est toujours connecté à vos autres ordinateurs.
+    on studio: Cette autorisation est partagée entre vos ordinateurs, mais studio ne peut pas l’utiliser.
+        help: Vérifiez que studio est toujours connecté à vos autres ordinateurs.
+    on one without a name: Cette autorisation est partagée entre vos ordinateurs, mais l’un d’eux ne peut pas l’utiliser.
+        help: Vérifiez que l’ordinateur est toujours connecté à vos autres ordinateurs.
+
+shared_permissions_missing
+    all: Les autorisations partagées entre vos ordinateurs manquent sur cet ordinateur, donc aucune ne s’y applique.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+    on studio: Les autorisations partagées entre vos ordinateurs manquent sur studio, donc aucune ne s’y applique.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+    on one without a name: Les autorisations partagées entre vos ordinateurs manquent sur l’un de ces ordinateurs, donc aucune ne s’y applique.
+        help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
+
+shared_permissions_nearly_full
+    all: Il n’y a presque plus de place pour modifier les autorisations partagées entre vos ordinateurs.
+        help: Révoquer des autorisations ne libère pas de place. Demandez de l’aide sur cortexkit.io/support avant qu’il n’y en ait plus du tout.
+        link: https://cortexkit.io/support
+
+shared_permissions_newer
+    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on studio: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on one without a name: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+shared_permissions_not_opened
+    all: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Vérifiez que le disque de cet ordinateur n’est pas plein.
+    on studio: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Vérifiez que le disque de studio n’est pas plein.
+    on one without a name: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Vérifiez que le disque de l’ordinateur n’est pas plein.
+
+shared_permissions_paused
+    all: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+        help: Si cela continue, vérifiez que cet ordinateur est en ligne.
+    on studio: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur studio tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+        help: Si cela continue, vérifiez que studio est en ligne.
+    on one without a name: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’un de ces ordinateurs tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+        help: Si cela continue, vérifiez que l’ordinateur est en ligne.
+
+shared_permissions_unreadable
+    all: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+signer_unread
+    all: Si vous autorisez, interdisez ou révoquez quelque chose avec l’un de vos téléphones ou ordinateurs, cela ne s’applique peut-être pas encore sur cet ordinateur, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas le vérifier.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on studio: Si vous autorisez, interdisez ou révoquez quelque chose avec l’un de vos téléphones ou ordinateurs, cela ne s’applique peut-être pas encore sur studio, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas le vérifier.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    on one without a name: Si vous autorisez, interdisez ou révoquez quelque chose avec l’un de vos téléphones ou ordinateurs, cela ne s’applique peut-être pas encore sur l’un de vos ordinateurs, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas le vérifier.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+still_starting
+    all: « Utilisation du navigateur et de l’ordinateur » met longtemps à démarrer. D’ici là, il refuse tout ce que demandent vos Fonsos.
+        help: Si cela continue, regardez s’il attend ses réglages.
+        command: ck config status
+
+store_failed
+    all: Vos calendriers ne peuvent pas être lus en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+    store contacts: Vos contacts ne peuvent pas être lus en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+    store mail: Vos e-mails ne peuvent pas être lus en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+    store messages: Vos discussions dans « Messages » ne peuvent pas être lues en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+    store reminders: Vos rappels ne peuvent pas être lus en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+
+store_format_unknown
+    all: Vos calendriers ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    store contacts: Vos contacts ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    store mail: Vos e-mails ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    store messages: Vos discussions dans « Messages » ne peuvent pas être lues, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment elles sont enregistrées.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    store reminders: Vos rappels ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
+store_setup_declined
+    all: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+    on studio: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de studio, puis réessayez.
+    on one without a name: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de l’ordinateur, puis réessayez.
+    store contacts: L’accès à vos contacts n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+    store mail: L’accès à vos e-mails n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+    store messages: L’accès à vos discussions dans « Messages » n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+    store reminders: L’accès à vos rappels n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+
+store_setup_needed
+    all: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
+        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+    on studio: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
+        help: Autorisez-le directement sur studio, puis réessayez.
+    on one without a name: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
+        help: Autorisez-le directement sur l’ordinateur, puis réessayez.
+    store contacts: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos contacts.
+        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+    store mail: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos e-mails.
+        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+    store messages: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos discussions dans « Messages ».
+        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+    store reminders: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos rappels.
+        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+
+store_slow
+    all: La lecture de vos calendriers a pris trop de temps.
+        help: Réessayez dans un instant.
+    store contacts: La lecture de vos contacts a pris trop de temps.
+        help: Réessayez dans un instant.
+    store mail: La lecture de vos e-mails a pris trop de temps.
+        help: Réessayez dans un instant.
+    store messages: La lecture de vos discussions dans « Messages » a pris trop de temps.
+        help: Réessayez dans un instant.
+    store reminders: La lecture de vos rappels a pris trop de temps.
+        help: Réessayez dans un instant.
+
+store_unsupported
+    all: Vos calendriers ne peuvent pas être lus avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    on studio: Vos calendriers ne peuvent pas être lus avec le système de studio.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    on one without a name: Vos calendriers ne peuvent pas être lus avec le système de l’ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    store contacts: Vos contacts ne peuvent pas être lus avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    store mail: Vos e-mails ne peuvent pas être lus avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    store messages: Vos discussions dans « Messages » ne peuvent pas être lues avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    store reminders: Vos rappels ne peuvent pas être lus avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+

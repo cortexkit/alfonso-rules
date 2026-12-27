@@ -1,0 +1,584 @@
+abilities_being_checked
+    all: Se está comprobando la lista de capacidades instaladas.
+        help: Vuelve a intentarlo en un momento.
+
+ability_changed
+    all: Esta capacidad, o lo que puedes elegir para ella, ha cambiado mientras tanto.
+        help: Vuelve a mirarla antes de activarla.
+
+ability_copy_invalid
+    all: Esta capacidad no funciona, porque sus archivos faltan o se han modificado.
+        help: Quita la capacidad y vuelve a instalarla.
+
+ability_host_unavailable
+    all: Esta versión de «Uso del navegador y del equipo» solo puede usar capacidades integradas, no las que se instalan aparte.
+        help: Usa una capacidad integrada o actualiza «Uso del navegador y del equipo».
+
+ability_not_installed
+    all: Esta capacidad ya no está instalada.
+        help: Vuelve a instalarla si todavía quieres usarla.
+
+ability_permissions_newer
+    all: Una versión más reciente de «Uso del navegador y del equipo» guardó qué capacidades están activadas, y esta no puede leerlo.
+        help: Actualiza «Uso del navegador y del equipo».
+
+ability_permissions_not_saved
+    all: No se pudo guardar el cambio.
+        help: Comprueba que el disco de este equipo no esté lleno. Después, mira si la capacidad está activada o desactivada.
+    on studio: No se pudo guardar el cambio.
+        help: Comprueba que el disco de studio no esté lleno. Después, mira si la capacidad está activada o desactivada.
+    on one without a name: No se pudo guardar el cambio.
+        help: Comprueba que el disco de ese equipo no esté lleno. Después, mira si la capacidad está activada o desactivada.
+
+ability_permissions_unreadable
+    all: «Uso del navegador y del equipo» no puede leer qué capacidades están activadas, así que no se puede usar, activar ni desactivar ninguna.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+ability_unknown
+    all: Esta capacidad no existe en este equipo.
+        help: Vuelve a mirar la lista de capacidades.
+    on studio: Esta capacidad no existe en studio.
+        help: Vuelve a mirar la lista de capacidades.
+    on one without a name: Esta capacidad no existe en ese equipo.
+        help: Vuelve a mirar la lista de capacidades.
+
+ability_version_revoked
+    all: El editor ha retirado esta versión de la capacidad.
+        help: Quita la capacidad o instala una versión corregida.
+
+action_doesnt_end
+    all: Una acción en una aplicación o un navegador no termina, así que es posible que las siguientes tengan que esperar.
+        help: Si esto dura más de unos minutos, reinicia «Uso del navegador y del equipo».
+
+action_takes_long
+    all: Una acción de un Fonso en una aplicación o un navegador está tardando más de lo normal, así que es posible que otras tengan que esperar.
+        help: Si no termina, reinicia «Uso del navegador y del equipo».
+
+activity_not_saved
+    all: No se puede guardar el registro de lo que hacen tus Fonsos en navegadores y aplicaciones. Aun así, pueden seguir trabajando.
+        help: Comprueba que el disco de este equipo no esté lleno.
+    on studio: No se puede guardar el registro de lo que hacen tus Fonsos en navegadores y aplicaciones. Aun así, pueden seguir trabajando.
+        help: Comprueba que el disco de studio no esté lleno.
+    on one without a name: No se puede guardar el registro de lo que hacen tus Fonsos en navegadores y aplicaciones. Aun así, pueden seguir trabajando.
+        help: Comprueba que el disco de ese equipo no esté lleno.
+
+address_invalid
+    all: Esto no es una única dirección de correo completa.
+        help: Escribe una sola dirección de correo, como billing@example.com.
+
+address_taken
+    all: Otro Fonso ya tiene esta dirección.
+        help: Escribe otra o desactiva antes la capacidad en el otro Fonso.
+
+answers_slowly
+    all: «Uso del navegador y del equipo» responde despacio en este momento, así que es posible que tus Fonsos tengan que esperar.
+        help: Si esto dura más de unos minutos, reinicia «Uso del navegador y del equipo».
+
+calendar_missing
+    all: En este equipo no hay ningún calendario que se pueda leer.
+        help: Instala GNOME Calendar o Evolution y añade un calendario. Después, vuelve a intentarlo.
+    on studio: En studio no hay ningún calendario que se pueda leer.
+        help: Instala GNOME Calendar o Evolution y añade un calendario. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay ningún calendario que se pueda leer.
+        help: Instala GNOME Calendar o Evolution y añade un calendario. Después, vuelve a intentarlo.
+
+calls_not_saved
+    all: «Uso del navegador y del equipo» rechaza todo lo que piden tus Fonsos, porque no puede guardar sus registros.
+        help: Si sigue así, libera espacio en el disco y reinicia «Uso del navegador y del equipo».
+
+cards_newer
+    all: Tus Fonsos no pueden pedirte nada nuevo, porque una versión más reciente de «Uso del navegador y del equipo» guardó la lista de tarjetas de aprobación abiertas.
+        help: Actualiza «Uso del navegador y del equipo».
+
+cards_unreadable
+    all: Tus Fonsos no pueden pedirte nada nuevo, porque no se puede leer la lista de tarjetas de aprobación abiertas.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+check_declined
+    all: Se respondió que no a «Verifica que eres tú», o la verificación falló demasiadas veces.
+        help: Vuelve a intentarlo si todavía quieres activar la capacidad.
+
+check_failed
+    all: No se pudo mostrar «Verifica que eres tú» por un error de CortexKit.
+        help: Vuelve a intentarlo. Si sigue así, mira si hay una versión más reciente.
+
+check_not_completed
+    all: «Verifica que eres tú» se cerró, o nadie respondió a tiempo.
+        help: Vuelve a intentarlo y responde a la pregunta.
+
+check_unavailable
+    all: En este momento no se puede mostrar «Verifica que eres tú» en este equipo.
+        help: Si la pantalla de este equipo está bloqueada, desbloquéala. Después, vuelve a intentarlo.
+    on studio: En este momento no se puede mostrar «Verifica que eres tú» en studio.
+        help: Si la pantalla de studio está bloqueada, desbloquéala. Después, vuelve a intentarlo.
+    on one without a name: En este momento no se puede mostrar «Verifica que eres tú» en ese equipo.
+        help: Si la pantalla de ese equipo está bloqueada, desbloquéala. Después, vuelve a intentarlo.
+
+chrome_not_listened
+    all: Tus Fonsos no pueden acceder a tu Chrome en este equipo, porque no se pudo abrir la conexión con la extensión de Alfonso.
+        help: Si sigue así, reinicia este equipo.
+    on studio: Tus Fonsos no pueden acceder a tu Chrome en studio, porque no se pudo abrir la conexión con la extensión de Alfonso.
+        help: Si sigue así, reinicia studio.
+    on one without a name: Tus Fonsos no pueden acceder a tu Chrome en ese equipo, porque no se pudo abrir la conexión con la extensión de Alfonso.
+        help: Si sigue así, reinicia ese equipo.
+
+computer_id_missing
+    all: No se puede leer el ID de este equipo, así que los permisos no se pueden guardar ni revocar de forma permanente.
+        help: Reinicia este equipo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: No se puede leer el ID de studio, así que los permisos no se pueden guardar ni revocar de forma permanente.
+        help: Reinicia studio. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: No se puede leer el ID de ese equipo, así que los permisos no se pueden guardar ni revocar de forma permanente.
+        help: Reinicia ese equipo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+connected_devices_silent
+    all: «Dispositivos conectados» no responde, así que este equipo no se entera de lo que permites, prohíbes o revocas en tus otros dispositivos.
+        help: Si sigue así, reinicia «Dispositivos conectados».
+    on studio: «Dispositivos conectados» no responde, así que studio no se entera de lo que permites, prohíbes o revocas en tus otros dispositivos.
+        help: Si sigue así, reinicia «Dispositivos conectados».
+    on one without a name: «Dispositivos conectados» no responde, así que ese equipo no se entera de lo que permites, prohíbes o revocas en tus otros dispositivos.
+        help: Si sigue así, reinicia «Dispositivos conectados».
+
+contacts_missing
+    all: En este equipo no hay ninguna libreta de direcciones que se pueda leer.
+        help: Instala GNOME Contacts o Evolution y añade una libreta de direcciones. Después, vuelve a intentarlo.
+    on studio: En studio no hay ninguna libreta de direcciones que se pueda leer.
+        help: Instala GNOME Contacts o Evolution y añade una libreta de direcciones. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay ninguna libreta de direcciones que se pueda leer.
+        help: Instala GNOME Contacts o Evolution y añade una libreta de direcciones. Después, vuelve a intentarlo.
+
+deleted_fonso_browser_left
+    all: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en este equipo.
+        help: Reinicia este equipo. Después se volverá a intentar.
+    on studio: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en studio.
+        help: Reinicia studio. Después se volverá a intentar.
+    on one without a name: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en ese equipo.
+        help: Reinicia ese equipo. Después se volverá a intentar.
+
+deny_needs_your_device
+    all: Has prohibido esto en varios de tus equipos, así que no puedes quitar la prohibición sin más.
+        help: Elige «Volver a permitir» y verifica que eres tú.
+
+deny_of_another_group
+    all: Algo que has prohibido en varios equipos ya no está prohibido en este equipo, porque este ya no pertenece a ese grupo de equipos.
+        help: Vuelve a prohibirlo si todavía quieres hacerlo.
+    on studio: Algo que has prohibido en varios equipos ya no está prohibido en studio, porque studio ya no pertenece a ese grupo de equipos.
+        help: Vuelve a prohibirlo si todavía quieres hacerlo.
+    on one without a name: Algo que has prohibido en varios equipos ya no está prohibido en uno de ellos, porque ese equipo ya no pertenece al grupo.
+        help: Vuelve a prohibirlo si todavía quieres hacerlo.
+
+deny_unread
+    all: Algo que has prohibido en varios equipos no está prohibido en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+        help: Actualiza «Uso del navegador y del equipo».
+    on studio: Algo que has prohibido en varios equipos no está prohibido en studio, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+        help: Actualiza «Uso del navegador y del equipo».
+    on one without a name: Algo que has prohibido en varios equipos no está prohibido en uno de ellos, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+        help: Actualiza «Uso del navegador y del equipo».
+
+deny_without_effect
+    all: Algo que has prohibido en varios equipos no está prohibido en este equipo, o solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas.
+    on studio: Algo que has prohibido en varios equipos no está prohibido en studio, o solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas.
+    on one without a name: Algo que has prohibido en varios equipos no está prohibido en uno de ellos, o solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas.
+
+email_permissions_unavailable
+    all: Lo que has permitido o prohibido para el envío de correos no se puede leer ni modificar en este momento.
+        help: Comprueba que el disco de este equipo no esté lleno. Después, vuelve a intentarlo.
+    on studio: Lo que has permitido o prohibido para el envío de correos no se puede leer ni modificar en este momento.
+        help: Comprueba que el disco de studio no esté lleno. Después, vuelve a intentarlo.
+    on one without a name: Lo que has permitido o prohibido para el envío de correos no se puede leer ni modificar en este momento.
+        help: Comprueba que el disco de ese equipo no esté lleno. Después, vuelve a intentarlo.
+
+email_still_handed_over
+    all: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque Apple Mail sigue ocupado con un correo.
+        help: Si esto dura más de unos minutos, cierra Mail en este equipo y vuelve a abrirlo.
+    on studio: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque Apple Mail sigue ocupado con un correo.
+        help: Si esto dura más de unos minutos, cierra Mail en studio y vuelve a abrirlo.
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque Apple Mail sigue ocupado con un correo.
+        help: Si esto dura más de unos minutos, cierra Mail en ese equipo y vuelve a abrirlo.
+
+mail_may_still_finish
+    all: El acceso está desactivado. Como mucho, Apple Mail terminará un correo o un borrador que ya tenía.
+
+mail_missing
+    all: En este equipo no hay correos en Apple Mail.
+        help: Abre Mail en este equipo, añade una cuenta de correo y espera a que aparezcan tus correos. Después, vuelve a intentarlo.
+    on studio: En studio no hay correos en Apple Mail.
+        help: Abre Mail en studio, añade una cuenta de correo y espera a que aparezcan tus correos. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay correos en Apple Mail.
+        help: Abre Mail en ese equipo, añade una cuenta de correo y espera a que aparezcan tus correos. Después, vuelve a intentarlo.
+
+mail_text_left
+    all: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
+        help: Abre Mail en este equipo y Alfonso lo quitará.
+    on studio: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
+        help: Abre Mail en studio y Alfonso lo quitará.
+    on one without a name: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
+        help: Abre Mail en ese equipo y Alfonso lo quitará.
+
+mail_text_left_no_permission
+    all: Es posible que el texto de un correo siga en Mail, y Alfonso no tiene permiso para quitarlo.
+        help: Elimina la firma «Alfonso temporary text» de Mail en este equipo.
+    on studio: Es posible que el texto de un correo siga en Mail, y Alfonso no tiene permiso para quitarlo.
+        help: Elimina la firma «Alfonso temporary text» de Mail en studio.
+    on one without a name: Es posible que el texto de un correo siga en Mail, y Alfonso no tiene permiso para quitarlo.
+        help: Elimina la firma «Alfonso temporary text» de Mail en ese equipo.
+
+message_service_unreachable
+    all: «Uso del navegador y del equipo» no recibe nada de las otras partes de CortexKit en este momento, así que un permiso que revoques puede seguir valiendo un tiempo.
+        help: Si sigue así, reinicia este equipo.
+    on studio: «Uso del navegador y del equipo» no recibe nada de las otras partes de CortexKit en este momento, así que un permiso que revoques puede seguir valiendo un tiempo.
+        help: Si sigue así, reinicia studio.
+    on one without a name: «Uso del navegador y del equipo» no recibe nada de las otras partes de CortexKit en este momento, así que un permiso que revoques puede seguir valiendo un tiempo.
+        help: Si sigue así, reinicia ese equipo.
+
+messages_missing
+    all: En este equipo no hay chats en «Mensajes».
+        help: Abre «Mensajes» en este equipo, inicia sesión y espera a que aparezcan tus chats. Después, vuelve a intentarlo.
+    on studio: En studio no hay chats en «Mensajes».
+        help: Abre «Mensajes» en studio, inicia sesión y espera a que aparezcan tus chats. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay chats en «Mensajes».
+        help: Abre «Mensajes» en ese equipo, inicia sesión y espera a que aparezcan tus chats. Después, vuelve a intentarlo.
+
+moves_unreadable
+    all: «Uso del navegador y del equipo» rechaza todo lo que piden tus Fonsos, porque no puede leer qué Fonsos se trasladaron a otro equipo.
+        help: Si sigue así, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+nothing_to_pick
+    all: En este equipo no hay nada que puedas elegir para esta capacidad.
+        help: Añade algo antes, por ejemplo un calendario. Después, vuelve a intentarlo.
+    on studio: En studio no hay nada que puedas elegir para esta capacidad.
+        help: Añade algo antes, por ejemplo un calendario. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay nada que puedas elegir para esta capacidad.
+        help: Añade algo antes, por ejemplo un calendario. Después, vuelve a intentarlo.
+
+permission_change_interrupted
+    all: Se interrumpió un cambio en tus permisos, así que por ahora no puedes permitir ni revocar nada para sitios web y aplicaciones.
+        help: Reinicia «Uso del navegador y del equipo». Así se completará el cambio.
+
+permission_dated_ahead
+    all: Una de tus decisiones de permitir, prohibir o revocar algo aún no vale en este equipo, porque tiene una fecha futura.
+        help: Comprueba que los relojes de tus equipos y teléfonos vayan bien.
+    on studio: Una de tus decisiones de permitir, prohibir o revocar algo aún no vale en studio, porque tiene una fecha futura.
+        help: Comprueba que los relojes de tus equipos y teléfonos vayan bien.
+    on one without a name: Una de tus decisiones de permitir, prohibir o revocar algo aún no vale en ese equipo, porque tiene una fecha futura.
+        help: Comprueba que los relojes de tus equipos y teléfonos vayan bien.
+
+permission_files_unsafe
+    all: Tus permisos guardados no valen en este momento, porque otras cuentas de este equipo podrían modificarlos.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+    on studio: Tus permisos guardados no valen en este momento, porque otras cuentas de studio podrían modificarlos.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+    on one without a name: Tus permisos guardados no valen en este momento, porque otras cuentas de ese equipo podrían modificarlos.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+permission_gone
+    all: Este permiso ya no existe, o no vale en varios equipos.
+        help: Vuelve a mirar tus permisos.
+
+permission_not_removed
+    all: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
+        help: Comprueba que el disco de este equipo no esté lleno. Después, vuelve a intentarlo.
+    on studio: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
+        help: Comprueba que el disco de studio no esté lleno. Después, vuelve a intentarlo.
+    on one without a name: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
+        help: Comprueba que el disco de ese equipo no esté lleno. Después, vuelve a intentarlo.
+
+permissions_unreadable
+    all: No se pueden leer tus permisos guardados, así que tus Fonsos vuelven a preguntar por lo que ya habías permitido.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+permissions_were_open
+    all: Otras cuentas de este equipo podían modificar tus permisos guardados. Ahora ya no pueden.
+        help: Revisa tus permisos, porque es posible que otra cuenta los haya modificado.
+    on studio: Otras cuentas de studio podían modificar tus permisos guardados. Ahora ya no pueden.
+        help: Revisa tus permisos, porque es posible que otra cuenta los haya modificado.
+    on one without a name: Otras cuentas de ese equipo podían modificar tus permisos guardados. Ahora ya no pueden.
+        help: Revisa tus permisos, porque es posible que otra cuenta los haya modificado.
+
+platform_unlisted
+    all: El editor no ofrece esta capacidad para el sistema de este equipo.
+        help: Úsala en un equipo compatible.
+    on studio: El editor no ofrece esta capacidad para el sistema de studio.
+        help: Úsala en un equipo compatible.
+    on one without a name: El editor no ofrece esta capacidad para el sistema de ese equipo.
+        help: Úsala en un equipo compatible.
+
+private_record_unreadable
+    all: «Uso del navegador y del equipo» no puede leer en qué chats ha aparecido algo privado, como un correo. Por ahora, todos los chats cuentan como privados.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+reach_unenforceable
+    all: «Uso del navegador y del equipo» no puede garantizar que esta capacidad use en este equipo solo las aplicaciones y los sitios web permitidos, así que sigue desactivada.
+        help: Usa esta capacidad en otro equipo.
+    on studio: «Uso del navegador y del equipo» no puede garantizar que esta capacidad use en studio solo las aplicaciones y los sitios web permitidos, así que sigue desactivada.
+        help: Usa esta capacidad en otro equipo.
+    on one without a name: «Uso del navegador y del equipo» no puede garantizar que esta capacidad use en ese equipo solo las aplicaciones y los sitios web permitidos, así que sigue desactivada.
+        help: Usa esta capacidad en otro equipo.
+
+reader_unverified
+    all: No se pueden leer tus calendarios, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
+        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+    store contacts: No se pueden leer tus contactos, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
+        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+    store mail: No se puede leer tu correo, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
+        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+    store messages: No se pueden leer tus chats de «Mensajes», porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
+        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+    store reminders: No se pueden leer tus recordatorios, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
+        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+
+reminders_missing
+    all: En este equipo no hay ninguna lista de tareas que se pueda leer.
+        help: Instala Evolution y añade una lista de tareas. Después, vuelve a intentarlo.
+    on studio: En studio no hay ninguna lista de tareas que se pueda leer.
+        help: Instala Evolution y añade una lista de tareas. Después, vuelve a intentarlo.
+    on one without a name: En ese equipo no hay ninguna lista de tareas que se pueda leer.
+        help: Instala Evolution y añade una lista de tareas. Después, vuelve a intentarlo.
+
+removal_newer
+    all: Lo que permitiste en tarjetas de aprobación no vale en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+        help: Actualiza «Uso del navegador y del equipo».
+    on studio: Lo que permitiste en tarjetas de aprobación no vale en studio, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+        help: Actualiza «Uso del navegador y del equipo».
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale en ese equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+        help: Actualiza «Uso del navegador y del equipo».
+
+removal_not_saved
+    all: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque no se pudo guardar una de tus revocaciones.
+        help: Comprueba que el disco de este equipo no esté lleno.
+    on studio: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque no se pudo guardar una de tus revocaciones.
+        help: Comprueba que el disco de studio no esté lleno.
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque no se pudo guardar una de tus revocaciones.
+        help: Comprueba que el disco de ese equipo no esté lleno.
+
+removal_refused
+    all: Un permiso que revocaste sigue valiendo en este equipo, porque no se pudo guardar la revocación.
+        help: Volver a intentarlo no servirá de nada. Pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Un permiso que revocaste sigue valiendo en studio, porque no se pudo guardar la revocación.
+        help: Volver a intentarlo no servirá de nada. Pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Un permiso que revocaste sigue valiendo en ese equipo, porque no se pudo guardar la revocación.
+        help: Volver a intentarlo no servirá de nada. Pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+removal_unfinished
+    all: Es posible que un permiso que revocaste aún valga en este equipo, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+    on studio: Es posible que un permiso que revocaste aún valga en studio, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+    on one without a name: Es posible que un permiso que revocaste aún valga en ese equipo, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+
+removals_still_checked
+    all: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» todavía está comprobando qué has revocado.
+        help: Si sigue así, reinicia este equipo.
+    on studio: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» todavía está comprobando qué has revocado.
+        help: Si sigue así, reinicia studio.
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» todavía está comprobando qué has revocado.
+        help: Si sigue así, reinicia ese equipo.
+
+removals_unreachable
+    all: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» no puede averiguar qué has revocado.
+        help: Si sigue así, reinicia este equipo.
+    on studio: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» no puede averiguar qué has revocado.
+        help: Si sigue así, reinicia studio.
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» no puede averiguar qué has revocado.
+        help: Si sigue así, reinicia ese equipo.
+
+saves_slowly
+    all: «Uso del navegador y del equipo» tarda mucho en guardar cada cosa, así que algunas acciones de tus Fonsos se rechazan.
+        help: Si sigue así, comprueba que el disco no esté lleno y reinicia este equipo.
+    on studio: «Uso del navegador y del equipo» tarda mucho en guardar cada cosa, así que algunas acciones de tus Fonsos se rechazan.
+        help: Si sigue así, comprueba que el disco no esté lleno y reinicia studio.
+    on one without a name: «Uso del navegador y del equipo» tarda mucho en guardar cada cosa, así que algunas acciones de tus Fonsos se rechazan.
+        help: Si sigue así, comprueba que el disco no esté lleno y reinicia ese equipo.
+
+service_too_old
+    all: CortexKit es demasiado antiguo para «Uso del navegador y del equipo», así que algunas cosas no funcionan.
+        help: Actualiza CortexKit.
+
+settings_missing
+    all: «Uso del navegador y del equipo» aún no ha recibido sus ajustes. Hasta entonces, rechaza todo lo que piden tus Fonsos.
+        help: Si sigue así, mira por qué faltan.
+        command: ck config status
+
+settings_refused
+    all: «Uso del navegador y del equipo» no puede usar sus ajustes, así que rechaza todo lo que piden tus Fonsos.
+        help: Mira cuál es el problema.
+        command: ck config status
+
+shared_change_not_saved
+    all: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en este equipo aún valen los anteriores.
+        help: Comprueba que el disco de este equipo no esté lleno.
+    on studio: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en studio aún valen los anteriores.
+        help: Comprueba que el disco de studio no esté lleno.
+    on one without a name: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en uno de esos equipos aún valen los anteriores.
+        help: Comprueba que el disco de ese equipo no esté lleno.
+
+shared_permission_unusable
+    all: Tus equipos comparten este permiso, pero este equipo no puede usarlo.
+        help: Comprueba que este equipo siga conectado con tus otros equipos.
+    on studio: Tus equipos comparten este permiso, pero studio no puede usarlo.
+        help: Comprueba que studio siga conectado con tus otros equipos.
+    on one without a name: Tus equipos comparten este permiso, pero uno de ellos no puede usarlo.
+        help: Comprueba que ese equipo siga conectado con tus otros equipos.
+
+shared_permissions_missing
+    all: En este equipo faltan los permisos que comparten tus equipos, así que aquí no vale ninguno.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+    on studio: En studio faltan los permisos que comparten tus equipos, así que allí no vale ninguno.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+    on one without a name: En uno de tus equipos faltan los permisos que comparten todos, así que allí no vale ninguno.
+        help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+
+shared_permissions_nearly_full
+    all: Casi no queda sitio para cambios en los permisos que comparten tus equipos.
+        help: Revocar permisos no libera sitio. Pide ayuda en cortexkit.io/support antes de que se llene.
+        link: https://cortexkit.io/support
+
+shared_permissions_newer
+    all: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Actualiza «Uso del navegador y del equipo».
+    on studio: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Actualiza «Uso del navegador y del equipo».
+    on one without a name: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Actualiza «Uso del navegador y del equipo».
+
+shared_permissions_not_opened
+    all: No se pudieron guardar los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Comprueba que el disco de este equipo no esté lleno.
+    on studio: No se pudieron guardar los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Comprueba que el disco de studio no esté lleno.
+    on one without a name: No se pudieron guardar los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Comprueba que el disco de ese equipo no esté lleno.
+
+shared_permissions_paused
+    all: Los permisos que comparten tus equipos no valen en este equipo hasta que llegue aquí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+        help: Si sigue así, comprueba que este equipo esté conectado.
+    on studio: Los permisos que comparten tus equipos no valen en studio hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+        help: Si sigue así, comprueba que studio esté conectado.
+    on one without a name: Los permisos que comparten tus equipos no valen en uno de esos equipos hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+        help: Si sigue así, comprueba que ese equipo esté conectado.
+
+shared_permissions_unreadable
+    all: No se pueden leer los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Reinicia «Uso del navegador y del equipo». Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: No se pueden leer los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Reinicia «Uso del navegador y del equipo». Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: No se pueden leer los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él.
+        help: Reinicia «Uso del navegador y del equipo». Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+signer_unread
+    all: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+        help: Actualiza «Uso del navegador y del equipo».
+    on studio: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en studio, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+        help: Actualiza «Uso del navegador y del equipo».
+    on one without a name: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en uno de tus equipos, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+        help: Actualiza «Uso del navegador y del equipo».
+
+still_starting
+    all: «Uso del navegador y del equipo» está tardando mucho en iniciarse. Hasta entonces, rechaza todo lo que piden tus Fonsos.
+        help: Si sigue así, mira si está esperando sus ajustes.
+        command: ck config status
+
+store_failed
+    all: No se pueden leer tus calendarios en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
+    store contacts: No se pueden leer tus contactos en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
+    store mail: No se puede leer tu correo en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
+    store messages: No se pueden leer tus chats de «Mensajes» en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
+    store reminders: No se pueden leer tus recordatorios en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
+
+store_format_unknown
+    all: No se pueden leer tus calendarios, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+        help: Actualiza «Uso del navegador y del equipo».
+    store contacts: No se pueden leer tus contactos, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+        help: Actualiza «Uso del navegador y del equipo».
+    store mail: No se puede leer tu correo, porque esta versión de «Uso del navegador y del equipo» no sabe cómo está guardado.
+        help: Actualiza «Uso del navegador y del equipo».
+    store messages: No se pueden leer tus chats de «Mensajes», porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+        help: Actualiza «Uso del navegador y del equipo».
+    store reminders: No se pueden leer tus recordatorios, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+        help: Actualiza «Uso del navegador y del equipo».
+
+store_setup_declined
+    all: No se permitió que «Uso del navegador y del equipo» accediera a tus calendarios.
+        help: Permítelo en los ajustes del sistema de este equipo y vuelve a intentarlo.
+    on studio: No se permitió que «Uso del navegador y del equipo» accediera a tus calendarios.
+        help: Permítelo en los ajustes del sistema de studio y vuelve a intentarlo.
+    on one without a name: No se permitió que «Uso del navegador y del equipo» accediera a tus calendarios.
+        help: Permítelo en los ajustes del sistema de ese equipo y vuelve a intentarlo.
+    store contacts: No se permitió que «Uso del navegador y del equipo» accediera a tus contactos.
+        help: Permítelo en los ajustes del sistema de este equipo y vuelve a intentarlo.
+    store mail: No se permitió que «Uso del navegador y del equipo» accediera a tu correo.
+        help: Permítelo en los ajustes del sistema de este equipo y vuelve a intentarlo.
+    store messages: No se permitió que «Uso del navegador y del equipo» accediera a tus chats de «Mensajes».
+        help: Permítelo en los ajustes del sistema de este equipo y vuelve a intentarlo.
+    store reminders: No se permitió que «Uso del navegador y del equipo» accediera a tus recordatorios.
+        help: Permítelo en los ajustes del sistema de este equipo y vuelve a intentarlo.
+
+store_setup_needed
+    all: «Uso del navegador y del equipo» aún no tiene permiso para leer tus calendarios.
+        help: Permítelo directamente en este equipo y vuelve a intentarlo.
+    on studio: «Uso del navegador y del equipo» aún no tiene permiso para leer tus calendarios.
+        help: Permítelo directamente en studio y vuelve a intentarlo.
+    on one without a name: «Uso del navegador y del equipo» aún no tiene permiso para leer tus calendarios.
+        help: Permítelo directamente en ese equipo y vuelve a intentarlo.
+    store contacts: «Uso del navegador y del equipo» aún no tiene permiso para leer tus contactos.
+        help: Permítelo directamente en este equipo y vuelve a intentarlo.
+    store mail: «Uso del navegador y del equipo» aún no tiene permiso para leer tu correo.
+        help: Permítelo directamente en este equipo y vuelve a intentarlo.
+    store messages: «Uso del navegador y del equipo» aún no tiene permiso para leer tus chats de «Mensajes».
+        help: Permítelo directamente en este equipo y vuelve a intentarlo.
+    store reminders: «Uso del navegador y del equipo» aún no tiene permiso para leer tus recordatorios.
+        help: Permítelo directamente en este equipo y vuelve a intentarlo.
+
+store_slow
+    all: Se tardó demasiado en leer tus calendarios.
+        help: Vuelve a intentarlo en un momento.
+    store contacts: Se tardó demasiado en leer tus contactos.
+        help: Vuelve a intentarlo en un momento.
+    store mail: Se tardó demasiado en leer tu correo.
+        help: Vuelve a intentarlo en un momento.
+    store messages: Se tardó demasiado en leer tus chats de «Mensajes».
+        help: Vuelve a intentarlo en un momento.
+    store reminders: Se tardó demasiado en leer tus recordatorios.
+        help: Vuelve a intentarlo en un momento.
+
+store_unsupported
+    all: Con el sistema de este equipo no se pueden leer tus calendarios.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    on studio: Con el sistema de studio no se pueden leer tus calendarios.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    on one without a name: Con el sistema de ese equipo no se pueden leer tus calendarios.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    store contacts: Con el sistema de este equipo no se pueden leer tus contactos.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    store mail: Con el sistema de este equipo no se puede leer tu correo.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    store messages: Con el sistema de este equipo no se pueden leer tus chats de «Mensajes».
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+    store reminders: Con el sistema de este equipo no se pueden leer tus recordatorios.
+        help: Puede que ayude actualizar el sistema. Si no, usa otro equipo.
+

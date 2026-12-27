@@ -1,0 +1,584 @@
+abilities_being_checked
+    all: The list of installed abilities is being checked.
+        help: Try again in a moment.
+
+ability_changed
+    all: This ability, or what you can choose for it, has changed in the meantime.
+        help: Look at it again before you switch it on.
+
+ability_copy_invalid
+    all: This ability doesn’t work, because its files are missing or were changed.
+        help: Remove the ability and install it again.
+
+ability_host_unavailable
+    all: This version of Browser and Computer Use can only use built-in abilities, not installed ones.
+        help: Use a built-in ability, or update Browser and Computer Use.
+
+ability_not_installed
+    all: This ability isn’t installed any more.
+        help: Install it again if you still want to use it.
+
+ability_permissions_newer
+    all: A newer version of Browser and Computer Use saved which abilities are on, and this one can’t read that.
+        help: Update Browser and Computer Use.
+
+ability_permissions_not_saved
+    all: The change couldn’t be saved.
+        help: Check that the disk of this computer isn’t full. Then look whether the ability is on or off.
+    on studio: The change couldn’t be saved.
+        help: Check that the disk of studio isn’t full. Then look whether the ability is on or off.
+    on one without a name: The change couldn’t be saved.
+        help: Check that the disk of that computer isn’t full. Then look whether the ability is on or off.
+
+ability_permissions_unreadable
+    all: Browser and Computer Use can’t read which abilities are on, so none can be used, switched on or switched off.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+ability_unknown
+    all: This ability doesn’t exist on this computer.
+        help: Look at the list of abilities again.
+    on studio: This ability doesn’t exist on studio.
+        help: Look at the list of abilities again.
+    on one without a name: This ability doesn’t exist on that computer.
+        help: Look at the list of abilities again.
+
+ability_version_revoked
+    all: The publisher withdrew this version of the ability.
+        help: Remove the ability, or install a corrected version.
+
+action_doesnt_end
+    all: An action in an app or a browser doesn’t end, so the next ones may have to wait.
+        help: If this lasts longer than a few minutes, restart Browser and Computer Use.
+
+action_takes_long
+    all: An action of a Fonso in an app or a browser is taking unusually long, so others may have to wait.
+        help: If it doesn’t end, restart Browser and Computer Use.
+
+activity_not_saved
+    all: What your Fonsos do in browsers and apps can’t be written to the log. They can go on working.
+        help: Check that the disk of this computer isn’t full.
+    on studio: What your Fonsos do in browsers and apps can’t be written to the log. They can go on working.
+        help: Check that the disk of studio isn’t full.
+    on one without a name: What your Fonsos do in browsers and apps can’t be written to the log. They can go on working.
+        help: Check that the disk of that computer isn’t full.
+
+address_invalid
+    all: This isn’t a single, complete email address.
+        help: Enter one email address, such as billing@example.com.
+
+address_taken
+    all: Another Fonso already has this address.
+        help: Enter another one, or switch the ability off for the other Fonso first.
+
+answers_slowly
+    all: Browser and Computer Use is answering slowly at the moment, so your Fonsos may have to wait.
+        help: If this lasts longer than a few minutes, restart Browser and Computer Use.
+
+calendar_missing
+    all: There is no calendar on this computer that can be read.
+        help: Install GNOME Calendar or Evolution and add a calendar. Then try again.
+    on studio: There is no calendar on studio that can be read.
+        help: Install GNOME Calendar or Evolution and add a calendar. Then try again.
+    on one without a name: There is no calendar on that computer that can be read.
+        help: Install GNOME Calendar or Evolution and add a calendar. Then try again.
+
+calls_not_saved
+    all: Browser and Computer Use turns down everything that your Fonsos ask for, because it can’t save its records.
+        help: If this lasts, free up disk space and restart Browser and Computer Use.
+
+cards_newer
+    all: Your Fonsos can’t ask you for anything new, because a newer version of Browser and Computer Use saved the list of open approval cards.
+        help: Update Browser and Computer Use.
+
+cards_unreadable
+    all: Your Fonsos can’t ask you for anything new, because the list of open approval cards can’t be read.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+check_declined
+    all: “Verify it’s you” was answered with no, or it failed too often.
+        help: Try again if you still want to switch the ability on.
+
+check_failed
+    all: “Verify it’s you” couldn’t be shown, because of a fault in CortexKit.
+        help: Try again. If this continues, look for a newer version.
+
+check_not_completed
+    all: “Verify it’s you” was closed, or nobody answered it in time.
+        help: Try again and answer the question.
+
+check_unavailable
+    all: “Verify it’s you” can’t be shown on this computer at the moment.
+        help: If the screen of this computer is locked, unlock it. Then try again.
+    on studio: “Verify it’s you” can’t be shown on studio at the moment.
+        help: If the screen of studio is locked, unlock it. Then try again.
+    on one without a name: “Verify it’s you” can’t be shown on that computer at the moment.
+        help: If the screen of that computer is locked, unlock it. Then try again.
+
+chrome_not_listened
+    all: Your Fonsos can’t reach your Chrome on this computer, because the connection to the Alfonso extension couldn’t be opened.
+        help: If this lasts, restart this computer.
+    on studio: Your Fonsos can’t reach your Chrome on studio, because the connection to the Alfonso extension couldn’t be opened.
+        help: If this lasts, restart studio.
+    on one without a name: Your Fonsos can’t reach your Chrome on that computer, because the connection to the Alfonso extension couldn’t be opened.
+        help: If this lasts, restart that computer.
+
+computer_id_missing
+    all: The ID of this computer can’t be read, so permissions can’t be saved or revoked for good.
+        help: Restart this computer. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: The ID of studio can’t be read, so permissions can’t be saved or revoked for good.
+        help: Restart studio. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: The ID of that computer can’t be read, so permissions can’t be saved or revoked for good.
+        help: Restart that computer. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+connected_devices_silent
+    all: Connected Devices doesn’t answer, so this computer doesn’t hear what you allow, forbid or revoke on your other devices.
+        help: If this lasts, restart Connected Devices.
+    on studio: Connected Devices doesn’t answer, so studio doesn’t hear what you allow, forbid or revoke on your other devices.
+        help: If this lasts, restart Connected Devices.
+    on one without a name: Connected Devices doesn’t answer, so that computer doesn’t hear what you allow, forbid or revoke on your other devices.
+        help: If this lasts, restart Connected Devices.
+
+contacts_missing
+    all: There is no address book on this computer that can be read.
+        help: Install GNOME Contacts or Evolution and add an address book. Then try again.
+    on studio: There is no address book on studio that can be read.
+        help: Install GNOME Contacts or Evolution and add an address book. Then try again.
+    on one without a name: There is no address book on that computer that can be read.
+        help: Install GNOME Contacts or Evolution and add an address book. Then try again.
+
+deleted_fonso_browser_left
+    all: The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on this computer.
+        help: Restart this computer. Then it’s tried again.
+    on studio: The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on studio.
+        help: Restart studio. Then it’s tried again.
+    on one without a name: The browser of a deleted Fonso couldn’t be removed yet, so its sign-ins may still be on that computer.
+        help: Restart that computer. Then it’s tried again.
+
+deny_needs_your_device
+    all: You have forbidden this on several of your computers, so you can’t simply take that back.
+        help: Choose “Allow again” for it and verify it’s you.
+
+deny_of_another_group
+    all: Something that you have forbidden on several computers isn’t forbidden on this computer any more, because this computer isn’t in that group of computers any more.
+        help: Forbid it again if you still want that.
+    on studio: Something that you have forbidden on several computers isn’t forbidden on studio any more, because studio isn’t in that group of computers any more.
+        help: Forbid it again if you still want that.
+    on one without a name: Something that you have forbidden on several computers isn’t forbidden on one of them any more, because it isn’t in that group of computers any more.
+        help: Forbid it again if you still want that.
+
+deny_unread
+    all: Something that you have forbidden on several computers isn’t forbidden on this computer, because this version of Browser and Computer Use can’t read that.
+        help: Update Browser and Computer Use.
+    on studio: Something that you have forbidden on several computers isn’t forbidden on studio, because this version of Browser and Computer Use can’t read that.
+        help: Update Browser and Computer Use.
+    on one without a name: Something that you have forbidden on several computers isn’t forbidden on one of them, because this version of Browser and Computer Use can’t read that.
+        help: Update Browser and Computer Use.
+
+deny_without_effect
+    all: Something that you have forbidden on several computers isn’t forbidden on this computer, or only in part.
+        help: On several computers at once, you can only forbid sending emails with Apple Mail, and only for all email accounts together.
+    on studio: Something that you have forbidden on several computers isn’t forbidden on studio, or only in part.
+        help: On several computers at once, you can only forbid sending emails with Apple Mail, and only for all email accounts together.
+    on one without a name: Something that you have forbidden on several computers isn’t forbidden on one of them, or only in part.
+        help: On several computers at once, you can only forbid sending emails with Apple Mail, and only for all email accounts together.
+
+email_permissions_unavailable
+    all: What you allowed or forbade for sending emails can’t be read or changed at the moment.
+        help: Check that the disk of this computer isn’t full. Then try again.
+    on studio: What you allowed or forbade for sending emails can’t be read or changed at the moment.
+        help: Check that the disk of studio isn’t full. Then try again.
+    on one without a name: What you allowed or forbade for sending emails can’t be read or changed at the moment.
+        help: Check that the disk of that computer isn’t full. Then try again.
+
+email_still_handed_over
+    all: What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
+        help: If this lasts longer than a few minutes, quit Mail on this computer and open it again.
+    on studio: What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
+        help: If this lasts longer than a few minutes, quit Mail on studio and open it again.
+    on one without a name: What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
+        help: If this lasts longer than a few minutes, quit Mail on that computer and open it again.
+
+mail_may_still_finish
+    all: Access is off. At most, Apple Mail still finishes an email or a draft that it already had.
+
+mail_missing
+    all: There is no mail in Apple Mail on this computer.
+        help: Open Mail on this computer, add an email account and wait until your mail is there. Then try again.
+    on studio: There is no mail in Apple Mail on studio.
+        help: Open Mail on studio, add an email account and wait until your mail is there. Then try again.
+    on one without a name: There is no mail in Apple Mail on that computer.
+        help: Open Mail on that computer, add an email account and wait until your mail is there. Then try again.
+
+mail_text_left
+    all: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
+        help: Open Mail on this computer, and Alfonso removes it.
+    on studio: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
+        help: Open Mail on studio, and Alfonso removes it.
+    on one without a name: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
+        help: Open Mail on that computer, and Alfonso removes it.
+
+mail_text_left_no_permission
+    all: The text of an email may be left in Mail, and Alfonso isn’t allowed to remove it.
+        help: Delete the signature “Alfonso temporary text” in Mail on this computer.
+    on studio: The text of an email may be left in Mail, and Alfonso isn’t allowed to remove it.
+        help: Delete the signature “Alfonso temporary text” in Mail on studio.
+    on one without a name: The text of an email may be left in Mail, and Alfonso isn’t allowed to remove it.
+        help: Delete the signature “Alfonso temporary text” in Mail on that computer.
+
+message_service_unreachable
+    all: Browser and Computer Use can’t hear from the other parts of CortexKit at the moment, so a permission that you revoke may still count for a while.
+        help: If this lasts, restart this computer.
+    on studio: Browser and Computer Use can’t hear from the other parts of CortexKit at the moment, so a permission that you revoke may still count for a while.
+        help: If this lasts, restart studio.
+    on one without a name: Browser and Computer Use can’t hear from the other parts of CortexKit at the moment, so a permission that you revoke may still count for a while.
+        help: If this lasts, restart that computer.
+
+messages_missing
+    all: There are no chats in Messages on this computer.
+        help: Open Messages on this computer, sign in and wait until your chats are there. Then try again.
+    on studio: There are no chats in Messages on studio.
+        help: Open Messages on studio, sign in and wait until your chats are there. Then try again.
+    on one without a name: There are no chats in Messages on that computer.
+        help: Open Messages on that computer, sign in and wait until your chats are there. Then try again.
+
+moves_unreadable
+    all: Browser and Computer Use turns down everything that your Fonsos ask for, because it can’t read which Fonsos have moved to another computer.
+        help: If this lasts, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+nothing_to_pick
+    all: There is nothing on this computer that you could choose for this ability.
+        help: Add something first, for example a calendar. Then try again.
+    on studio: There is nothing on studio that you could choose for this ability.
+        help: Add something first, for example a calendar. Then try again.
+    on one without a name: There is nothing on that computer that you could choose for this ability.
+        help: Add something first, for example a calendar. Then try again.
+
+permission_change_interrupted
+    all: A change to your permissions was interrupted, so for now you can’t allow or revoke anything for websites and apps.
+        help: Restart Browser and Computer Use. That finishes the change.
+
+permission_dated_ahead
+    all: One of your decisions to allow, forbid or revoke something doesn’t count on this computer yet, because its date is in the future.
+        help: Check that the clocks of your computers and phones are right.
+    on studio: One of your decisions to allow, forbid or revoke something doesn’t count on studio yet, because its date is in the future.
+        help: Check that the clocks of your computers and phones are right.
+    on one without a name: One of your decisions to allow, forbid or revoke something doesn’t count on that computer yet, because its date is in the future.
+        help: Check that the clocks of your computers and phones are right.
+
+permission_files_unsafe
+    all: Your saved permissions don’t count at the moment, because other accounts on this computer could change them.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+    on studio: Your saved permissions don’t count at the moment, because other accounts on studio could change them.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+    on one without a name: Your saved permissions don’t count at the moment, because other accounts on that computer could change them.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+permission_gone
+    all: This permission isn’t there any more, or it doesn’t count on several computers.
+        help: Look at your permissions again.
+
+permission_not_removed
+    all: Revoking this permission couldn’t be saved, so it may still count.
+        help: Check that the disk of this computer isn’t full. Then try again.
+    on studio: Revoking this permission couldn’t be saved, so it may still count.
+        help: Check that the disk of studio isn’t full. Then try again.
+    on one without a name: Revoking this permission couldn’t be saved, so it may still count.
+        help: Check that the disk of that computer isn’t full. Then try again.
+
+permissions_unreadable
+    all: Your saved permissions can’t be read, so your Fonsos ask again for what you had allowed.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+permissions_were_open
+    all: Other accounts on this computer could change your saved permissions. They can’t any more.
+        help: Look through your permissions, because another account may have changed them.
+    on studio: Other accounts on studio could change your saved permissions. They can’t any more.
+        help: Look through your permissions, because another account may have changed them.
+    on one without a name: Other accounts on that computer could change your saved permissions. They can’t any more.
+        help: Look through your permissions, because another account may have changed them.
+
+platform_unlisted
+    all: The publisher doesn’t offer this ability for the system of this computer.
+        help: Use it on a computer that it supports.
+    on studio: The publisher doesn’t offer this ability for the system of studio.
+        help: Use it on a computer that it supports.
+    on one without a name: The publisher doesn’t offer this ability for the system of that computer.
+        help: Use it on a computer that it supports.
+
+private_record_unreadable
+    all: Browser and Computer Use can’t read which chats have seen something private, such as an email. For now, it treats all chats as private.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+reach_unenforceable
+    all: Browser and Computer Use can’t make sure on this computer that this ability uses only the apps and websites that it may use, so the ability stays off.
+        help: Use this ability on another computer.
+    on studio: Browser and Computer Use can’t make sure on studio that this ability uses only the apps and websites that it may use, so the ability stays off.
+        help: Use this ability on another computer.
+    on one without a name: Browser and Computer Use can’t make sure on that computer that this ability uses only the apps and websites that it may use, so the ability stays off.
+        help: Use this ability on another computer.
+
+reader_unverified
+    all: Your calendars can’t be read, because a part of Browser and Computer Use doesn’t belong to this version.
+        help: Update Browser and Computer Use, or install it again.
+    store contacts: Your contacts can’t be read, because a part of Browser and Computer Use doesn’t belong to this version.
+        help: Update Browser and Computer Use, or install it again.
+    store mail: Your mail can’t be read, because a part of Browser and Computer Use doesn’t belong to this version.
+        help: Update Browser and Computer Use, or install it again.
+    store messages: Your chats in Messages can’t be read, because a part of Browser and Computer Use doesn’t belong to this version.
+        help: Update Browser and Computer Use, or install it again.
+    store reminders: Your reminders can’t be read, because a part of Browser and Computer Use doesn’t belong to this version.
+        help: Update Browser and Computer Use, or install it again.
+
+reminders_missing
+    all: There is no task list on this computer that can be read.
+        help: Install Evolution and add a task list. Then try again.
+    on studio: There is no task list on studio that can be read.
+        help: Install Evolution and add a task list. Then try again.
+    on one without a name: There is no task list on that computer that can be read.
+        help: Install Evolution and add a task list. Then try again.
+
+removal_newer
+    all: What you allowed on approval cards doesn’t count on this computer, because this version of Browser and Computer Use can’t read something that you revoked.
+        help: Update Browser and Computer Use.
+    on studio: What you allowed on approval cards doesn’t count on studio, because this version of Browser and Computer Use can’t read something that you revoked.
+        help: Update Browser and Computer Use.
+    on one without a name: What you allowed on approval cards doesn’t count on that computer, because this version of Browser and Computer Use can’t read something that you revoked.
+        help: Update Browser and Computer Use.
+
+removal_not_saved
+    all: What you allowed on approval cards doesn’t count for now, because something that you revoked couldn’t be saved.
+        help: Check that the disk of this computer isn’t full.
+    on studio: What you allowed on approval cards doesn’t count for now, because something that you revoked couldn’t be saved.
+        help: Check that the disk of studio isn’t full.
+    on one without a name: What you allowed on approval cards doesn’t count for now, because something that you revoked couldn’t be saved.
+        help: Check that the disk of that computer isn’t full.
+
+removal_refused
+    all: A permission that you revoked still counts on this computer, because revoking it couldn’t be saved.
+        help: Trying again won’t help. Ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: A permission that you revoked still counts on studio, because revoking it couldn’t be saved.
+        help: Trying again won’t help. Ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: A permission that you revoked still counts on that computer, because revoking it couldn’t be saved.
+        help: Trying again won’t help. Ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+removal_unfinished
+    all: A permission that you revoked may still count on this computer, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+    on studio: A permission that you revoked may still count on studio, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+    on one without a name: A permission that you revoked may still count on that computer, because revoking it isn’t finished. What you allowed on approval cards waits for that.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+
+removals_still_checked
+    all: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use is still checking what you revoked.
+        help: If this lasts, restart this computer.
+    on studio: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use is still checking what you revoked.
+        help: If this lasts, restart studio.
+    on one without a name: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use is still checking what you revoked.
+        help: If this lasts, restart that computer.
+
+removals_unreachable
+    all: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use can’t find out what you revoked.
+        help: If this lasts, restart this computer.
+    on studio: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use can’t find out what you revoked.
+        help: If this lasts, restart studio.
+    on one without a name: What you allowed on approval cards doesn’t count for now, because Browser and Computer Use can’t find out what you revoked.
+        help: If this lasts, restart that computer.
+
+saves_slowly
+    all: Browser and Computer Use can save only very slowly, so some actions of your Fonsos are turned down.
+        help: If this lasts, check that the disk isn’t full, and restart this computer.
+    on studio: Browser and Computer Use can save only very slowly, so some actions of your Fonsos are turned down.
+        help: If this lasts, check that the disk isn’t full, and restart studio.
+    on one without a name: Browser and Computer Use can save only very slowly, so some actions of your Fonsos are turned down.
+        help: If this lasts, check that the disk isn’t full, and restart that computer.
+
+service_too_old
+    all: CortexKit is too old for Browser and Computer Use, so some things don’t work.
+        help: Update CortexKit.
+
+settings_missing
+    all: Browser and Computer Use hasn’t received its settings yet. Until then, it turns down everything that your Fonsos ask for.
+        help: If this lasts, look why they’re missing.
+        command: ck config status
+
+settings_refused
+    all: Browser and Computer Use can’t use its settings, so it turns down everything that your Fonsos ask for.
+        help: Look at what is wrong with them.
+        command: ck config status
+
+shared_change_not_saved
+    all: A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on this computer.
+        help: Check that the disk of this computer isn’t full.
+    on studio: A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on studio.
+        help: Check that the disk of studio isn’t full.
+    on one without a name: A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on that computer.
+        help: Check that the disk of that computer isn’t full.
+
+shared_permission_unusable
+    all: This permission is shared between your computers, but this computer can’t use it.
+        help: Check that this computer is still connected to your other computers.
+    on studio: This permission is shared between your computers, but studio can’t use it.
+        help: Check that studio is still connected to your other computers.
+    on one without a name: This permission is shared between your computers, but one of them can’t use it.
+        help: Check that the computer is still connected to your others.
+
+shared_permissions_missing
+    all: The permissions shared between your computers are missing on this computer, so none of them counts here.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+    on studio: The permissions shared between your computers are missing on studio, so none of them counts there.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+    on one without a name: The permissions shared between your computers are missing on that computer, so none of them counts there.
+        help: If this lasts longer than a few minutes, restart Connected Devices.
+
+shared_permissions_nearly_full
+    all: There’s hardly any room left for changes to the permissions shared between your computers.
+        help: Revoking permissions frees no room. Ask for help at cortexkit.io/support before it’s full.
+        link: https://cortexkit.io/support
+
+shared_permissions_newer
+    all: A newer version of Browser and Computer Use saved the permissions shared between your computers, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Update Browser and Computer Use.
+    on studio: A newer version of Browser and Computer Use saved the permissions shared between your computers, so none of them counts on studio. If it’s a Mac, no Fonso can send emails from it either.
+        help: Update Browser and Computer Use.
+    on one without a name: A newer version of Browser and Computer Use saved the permissions shared between your computers, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Update Browser and Computer Use.
+
+shared_permissions_not_opened
+    all: The permissions shared between your computers couldn’t be saved, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Check that the disk of this computer isn’t full.
+    on studio: The permissions shared between your computers couldn’t be saved, so none of them counts on studio. If it’s a Mac, no Fonso can send emails from it either.
+        help: Check that the disk of studio isn’t full.
+    on one without a name: The permissions shared between your computers couldn’t be saved, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Check that the disk of that computer isn’t full.
+
+shared_permissions_paused
+    all: The permissions shared between your computers don’t count on this computer until everything that you revoked has arrived here, so your Fonsos ask again.
+        help: If this lasts, check that this computer is online.
+    on studio: The permissions shared between your computers don’t count on studio until everything that you revoked has arrived there, so your Fonsos ask again.
+        help: If this lasts, check that studio is online.
+    on one without a name: The permissions shared between your computers don’t count on that computer until everything that you revoked has arrived there, so your Fonsos ask again.
+        help: If this lasts, check that the computer is online.
+
+shared_permissions_unreadable
+    all: The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Restart Browser and Computer Use. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: The permissions shared between your computers can’t be read, so none of them counts on studio. If it’s a Mac, no Fonso can send emails from it either.
+        help: Restart Browser and Computer Use. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: The permissions shared between your computers can’t be read, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
+        help: Restart Browser and Computer Use. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+signer_unread
+    all: If you allow, forbid or revoke something with one of your phones or computers, that may not count on this computer yet, because this version of Browser and Computer Use can’t check it.
+        help: Update Browser and Computer Use.
+    on studio: If you allow, forbid or revoke something with one of your phones or computers, that may not count on studio yet, because this version of Browser and Computer Use can’t check it.
+        help: Update Browser and Computer Use.
+    on one without a name: If you allow, forbid or revoke something with one of your phones or computers, that may not count on one of your computers yet, because this version of Browser and Computer Use can’t check it.
+        help: Update Browser and Computer Use.
+
+still_starting
+    all: Browser and Computer Use is taking long to start. Until then, it turns down everything that your Fonsos ask for.
+        help: If this lasts, look whether it’s waiting for its settings.
+        command: ck config status
+
+store_failed
+    all: Your calendars can’t be read at the moment.
+        help: Try again in a moment. If this continues, check that the app with this data still works.
+    store contacts: Your contacts can’t be read at the moment.
+        help: Try again in a moment. If this continues, check that the app with this data still works.
+    store mail: Your mail can’t be read at the moment.
+        help: Try again in a moment. If this continues, check that the app with this data still works.
+    store messages: Your chats in Messages can’t be read at the moment.
+        help: Try again in a moment. If this continues, check that the app with this data still works.
+    store reminders: Your reminders can’t be read at the moment.
+        help: Try again in a moment. If this continues, check that the app with this data still works.
+
+store_format_unknown
+    all: Your calendars can’t be read, because this version of Browser and Computer Use doesn’t know how they’re saved.
+        help: Update Browser and Computer Use.
+    store contacts: Your contacts can’t be read, because this version of Browser and Computer Use doesn’t know how they’re saved.
+        help: Update Browser and Computer Use.
+    store mail: Your mail can’t be read, because this version of Browser and Computer Use doesn’t know how it’s saved.
+        help: Update Browser and Computer Use.
+    store messages: Your chats in Messages can’t be read, because this version of Browser and Computer Use doesn’t know how they’re saved.
+        help: Update Browser and Computer Use.
+    store reminders: Your reminders can’t be read, because this version of Browser and Computer Use doesn’t know how they’re saved.
+        help: Update Browser and Computer Use.
+
+store_setup_declined
+    all: Browser and Computer Use wasn’t given access to your calendars.
+        help: Allow it in the system settings of this computer, then try again.
+    on studio: Browser and Computer Use wasn’t given access to your calendars.
+        help: Allow it in the system settings of studio, then try again.
+    on one without a name: Browser and Computer Use wasn’t given access to your calendars.
+        help: Allow it in the system settings of that computer, then try again.
+    store contacts: Browser and Computer Use wasn’t given access to your contacts.
+        help: Allow it in the system settings of this computer, then try again.
+    store mail: Browser and Computer Use wasn’t given access to your mail.
+        help: Allow it in the system settings of this computer, then try again.
+    store messages: Browser and Computer Use wasn’t given access to your chats in Messages.
+        help: Allow it in the system settings of this computer, then try again.
+    store reminders: Browser and Computer Use wasn’t given access to your reminders.
+        help: Allow it in the system settings of this computer, then try again.
+
+store_setup_needed
+    all: Browser and Computer Use isn’t allowed to read your calendars yet.
+        help: Allow it on this computer, then try again.
+    on studio: Browser and Computer Use isn’t allowed to read your calendars yet.
+        help: Allow it on studio itself, then try again.
+    on one without a name: Browser and Computer Use isn’t allowed to read your calendars yet.
+        help: Allow it on that computer itself, then try again.
+    store contacts: Browser and Computer Use isn’t allowed to read your contacts yet.
+        help: Allow it on this computer, then try again.
+    store mail: Browser and Computer Use isn’t allowed to read your mail yet.
+        help: Allow it on this computer, then try again.
+    store messages: Browser and Computer Use isn’t allowed to read your chats in Messages yet.
+        help: Allow it on this computer, then try again.
+    store reminders: Browser and Computer Use isn’t allowed to read your reminders yet.
+        help: Allow it on this computer, then try again.
+
+store_slow
+    all: It took too long to read your calendars.
+        help: Try again in a moment.
+    store contacts: It took too long to read your contacts.
+        help: Try again in a moment.
+    store mail: It took too long to read your mail.
+        help: Try again in a moment.
+    store messages: It took too long to read your chats in Messages.
+        help: Try again in a moment.
+    store reminders: It took too long to read your reminders.
+        help: Try again in a moment.
+
+store_unsupported
+    all: Your calendars can’t be read with the system of this computer.
+        help: Updating the system may help. Otherwise, use another computer.
+    on studio: Your calendars can’t be read with the system of studio.
+        help: Updating the system may help. Otherwise, use another computer.
+    on one without a name: Your calendars can’t be read with the system of that computer.
+        help: Updating the system may help. Otherwise, use another computer.
+    store contacts: Your contacts can’t be read with the system of this computer.
+        help: Updating the system may help. Otherwise, use another computer.
+    store mail: Your mail can’t be read with the system of this computer.
+        help: Updating the system may help. Otherwise, use another computer.
+    store messages: Your chats in Messages can’t be read with the system of this computer.
+        help: Updating the system may help. Otherwise, use another computer.
+    store reminders: Your reminders can’t be read with the system of this computer.
+        help: Updating the system may help. Otherwise, use another computer.
+

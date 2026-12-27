@@ -1,0 +1,448 @@
+removal_refused = { $computer ->
+        [here] 你撤销的一项权限在这台电脑上仍然有效，因为这次撤销未能保存。
+        [unnamed] 你撤销的一项权限在那台电脑上仍然有效，因为这次撤销未能保存。
+       *[other] 你撤销的一项权限在 { $computer } 上仍然有效，因为这次撤销未能保存。
+    }
+    .help = 再试也没有用。请到 cortexkit.io/support 寻求帮助。
+shared_change_not_saved = { $computer ->
+        [here] 你的电脑之间共享的权限有一项更改未能保存，因此在这台电脑上仍然适用旧的权限。
+        [unnamed] 你的电脑之间共享的权限有一项更改未能保存，因此在其中一台电脑上仍然适用旧的权限。
+       *[other] 你的电脑之间共享的权限有一项更改未能保存，因此在 { $computer } 上仍然适用旧的权限。
+    }
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。
+        [unnamed] 请检查那台电脑的磁盘是否已满。
+       *[other] 请检查 { $computer } 的磁盘是否已满。
+    }
+removal_unfinished = { $computer ->
+        [here] 你撤销的一项权限在这台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+        [unnamed] 你撤销的一项权限在那台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+       *[other] 你撤销的一项权限在 { $computer } 上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+    }
+    .help = 如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
+deny_unread = { $computer ->
+        [here] 你对多台电脑设置的一项禁止在这台电脑上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
+        [unnamed] 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
+       *[other] 你对多台电脑设置的一项禁止在 { $computer } 上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”。
+deny_of_another_group = { $computer ->
+        [here] 你对多台电脑设置的一项禁止在这台电脑上不再有效，因为这台电脑已不在那组电脑中。
+        [unnamed] 你对多台电脑设置的一项禁止在其中一台电脑上不再有效，因为那台电脑已不在这个组中。
+       *[other] 你对多台电脑设置的一项禁止在 { $computer } 上不再有效，因为 { $computer } 已不在那组电脑中。
+    }
+    .help = 如果你仍想禁止，请重新禁止。
+deny_without_effect = { $computer ->
+        [here] 你对多台电脑设置的一项禁止在这台电脑上没有生效，或只有一部分生效。
+        [unnamed] 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，或只有一部分生效。
+       *[other] 你对多台电脑设置的一项禁止在 { $computer } 上没有生效，或只有一部分生效。
+    }
+    .help = 要同时在多台电脑上禁止，只能禁止用 Apple Mail 发送邮件，而且只能对所有邮箱账户一起禁止。
+permissions_were_open = { $computer ->
+        [here] 这台电脑上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+        [unnamed] 那台电脑上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+       *[other] { $computer } 上的其他账户曾经可以更改你已保存的权限。现在已经不能了。
+    }
+    .help = 请仔细查看你的权限，因为其他账户可能改动过它们。
+signer_unread = { $computer ->
+        [here] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在这台电脑上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
+        [unnamed] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在你的其中一台电脑上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
+       *[other] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在 { $computer } 上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”。
+connected_devices_silent = { $computer ->
+        [here] “{ -connected-devices }”没有回应，因此这台电脑不知道你在其他设备上允许、禁止或撤销了什么。
+        [unnamed] “{ -connected-devices }”没有回应，因此那台电脑不知道你在其他设备上允许、禁止或撤销了什么。
+       *[other] “{ -connected-devices }”没有回应，因此 { $computer } 不知道你在其他设备上允许、禁止或撤销了什么。
+    }
+    .help = 如果一直这样，请重新启动“{ -connected-devices }”。
+permission_dated_ahead = { $computer ->
+        [here] 你允许、禁止或撤销某项内容的一个决定在这台电脑上还没有生效，因为它的日期在未来。
+        [unnamed] 你允许、禁止或撤销某项内容的一个决定在那台电脑上还没有生效，因为它的日期在未来。
+       *[other] 你允许、禁止或撤销某项内容的一个决定在 { $computer } 上还没有生效，因为它的日期在未来。
+    }
+    .help = 请检查你的电脑和手机的时钟是否准确。
+message_service_unreachable = “{ -browser-and-computer-use }”目前收不到 { -cortexkit } 其他部分的消息，因此你撤销的权限可能还会继续有效一段时间。
+    .help = { $computer ->
+        [here] 如果一直这样，请重新启动这台电脑。
+        [unnamed] 如果一直这样，请重新启动那台电脑。
+       *[other] 如果一直这样，请重新启动 { $computer }。
+    }
+permission_files_unsafe = { $computer ->
+        [here] 你已保存的权限目前不生效，因为这台电脑上的其他账户可以更改它们。
+        [unnamed] 你已保存的权限目前不生效，因为那台电脑上的其他账户可以更改它们。
+       *[other] 你已保存的权限目前不生效，因为 { $computer } 上的其他账户可以更改它们。
+    }
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+permissions_unreadable = 无法读取你已保存的权限，因此你的 Fonso 会再次询问你已经允许过的内容。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+removal_newer = { $computer ->
+        [here] 你在批准卡片上允许的内容在这台电脑上不生效，因为当前版本的“{ -browser-and-computer-use }”无法读取你的一项撤销。
+        [unnamed] 你在批准卡片上允许的内容在那台电脑上不生效，因为当前版本的“{ -browser-and-computer-use }”无法读取你的一项撤销。
+       *[other] 你在批准卡片上允许的内容在 { $computer } 上不生效，因为当前版本的“{ -browser-and-computer-use }”无法读取你的一项撤销。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”。
+removal_not_saved = 你在批准卡片上允许的内容暂时不生效，因为你的一项撤销未能保存。
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。
+        [unnamed] 请检查那台电脑的磁盘是否已满。
+       *[other] 请检查 { $computer } 的磁盘是否已满。
+    }
+removals_unreachable = 你在批准卡片上允许的内容暂时不生效，因为“{ -browser-and-computer-use }”无法得知你撤销了什么。
+    .help = { $computer ->
+        [here] 如果一直这样，请重新启动这台电脑。
+        [unnamed] 如果一直这样，请重新启动那台电脑。
+       *[other] 如果一直这样，请重新启动 { $computer }。
+    }
+removals_still_checked = 你在批准卡片上允许的内容暂时不生效，因为“{ -browser-and-computer-use }”还在检查你撤销了什么。
+    .help = { $computer ->
+        [here] 如果一直这样，请重新启动这台电脑。
+        [unnamed] 如果一直这样，请重新启动那台电脑。
+       *[other] 如果一直这样，请重新启动 { $computer }。
+    }
+permission_change_interrupted = 你的权限有一项更改中断了，因此暂时无法为网站和应用授予或撤销权限。
+    .help = 请重新启动“{ -browser-and-computer-use }”，这样就能完成更改。
+shared_permissions_unreadable = { $computer ->
+        [here] 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        [unnamed] 无法读取你的电脑之间共享的权限，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+       *[other] 无法读取你的电脑之间共享的权限，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+    }
+    .help = 请重新启动“{ -browser-and-computer-use }”。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+shared_permissions_newer = { $computer ->
+        [here] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        [unnamed] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+       *[other] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”。
+shared_permissions_not_opened = { $computer ->
+        [here] 你的电脑之间共享的权限未能保存，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+        [unnamed] 你的电脑之间共享的权限未能保存，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+       *[other] 你的电脑之间共享的权限未能保存，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。
+    }
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。
+        [unnamed] 请检查那台电脑的磁盘是否已满。
+       *[other] 请检查 { $computer } 的磁盘是否已满。
+    }
+shared_permissions_missing = { $computer ->
+        [here] 你的电脑之间共享的权限在这台电脑上缺失，因此在这里都不生效。
+        [unnamed] 你的电脑之间共享的权限在其中一台电脑上缺失，因此在那里都不生效。
+       *[other] 你的电脑之间共享的权限在 { $computer } 上缺失，因此在那里都不生效。
+    }
+    .help = 如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
+shared_permissions_paused = { $computer ->
+        [here] 在收到你的所有撤销之前，你的电脑之间共享的权限在这台电脑上不生效，因此你的 Fonso 会再次询问。
+        [unnamed] 在收到你的所有撤销之前，你的电脑之间共享的权限在其中一台电脑上不生效，因此你的 Fonso 会再次询问。
+       *[other] 在收到你的所有撤销之前，你的电脑之间共享的权限在 { $computer } 上不生效，因此你的 Fonso 会再次询问。
+    }
+    .help = { $computer ->
+        [here] 如果一直这样，请检查这台电脑是否在线。
+        [unnamed] 如果一直这样，请检查那台电脑是否在线。
+       *[other] 如果一直这样，请检查 { $computer } 是否在线。
+    }
+email_still_handed_over = 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
+    .help = { $computer ->
+        [here] 如果几分钟后还是这样，请在这台电脑上退出 Apple Mail，然后重新打开。
+        [unnamed] 如果几分钟后还是这样，请在那台电脑上退出 Apple Mail，然后重新打开。
+       *[other] 如果几分钟后还是这样，请在 { $computer } 上退出 Apple Mail，然后重新打开。
+    }
+deleted_fonso_browser_left = { $computer ->
+        [here] 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在这台电脑上。
+        [unnamed] 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在那台电脑上。
+       *[other] 一个已删除的 Fonso 的浏览器还没能移除，因此其中的登录可能还留在 { $computer } 上。
+    }
+    .help = { $computer ->
+        [here] 请重新启动这台电脑，之后会再次尝试移除。
+        [unnamed] 请重新启动那台电脑，之后会再次尝试移除。
+       *[other] 请重新启动 { $computer }，之后会再次尝试移除。
+    }
+mail_text_left_no_permission = 某封邮件的文字可能还留在“邮件”应用中，而 Alfonso 没有权限移除它。
+    .help = { $computer ->
+        [here] 请在这台电脑的“邮件”应用中删除签名“Alfonso temporary text”。
+        [unnamed] 请在那台电脑的“邮件”应用中删除签名“Alfonso temporary text”。
+       *[other] 请在 { $computer } 的“邮件”应用中删除签名“Alfonso temporary text”。
+    }
+mail_text_left = 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
+    .help = { $computer ->
+        [here] 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+        [unnamed] 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+       *[other] 请在 { $computer } 上打开“邮件”应用，Alfonso 随后会移除它。
+    }
+service_too_old = { -cortexkit } 的版本对“{ -browser-and-computer-use }”来说太旧，因此有些功能无法使用。
+    .help = 请更新 { -cortexkit }。
+settings_refused = “{ -browser-and-computer-use }”无法使用自己的设置，因此会拒绝你的 Fonso 的所有请求。
+    .help = 请查看这些设置有什么问题。
+settings_missing = “{ -browser-and-computer-use }”还没有收到自己的设置。在收到之前，它会拒绝你的 Fonso 的所有请求。
+    .help = 如果一直这样，请查看为什么缺少设置。
+still_starting = “{ -browser-and-computer-use }”启动得很慢。在启动完成之前，它会拒绝你的 Fonso 的所有请求。
+    .help = 如果一直这样，请查看它是否在等待自己的设置。
+moves_unreadable = “{ -browser-and-computer-use }”会拒绝你的 Fonso 的所有请求，因为它无法读取哪些 Fonso 已迁移到另一台电脑。
+    .help = 如果一直这样，请到 cortexkit.io/support 寻求帮助。
+activity_not_saved = 无法把你的 Fonso 在浏览器和应用中的操作写入日志。它们仍可以继续工作。
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。
+        [unnamed] 请检查那台电脑的磁盘是否已满。
+       *[other] 请检查 { $computer } 的磁盘是否已满。
+    }
+calls_not_saved = “{ -browser-and-computer-use }”会拒绝你的 Fonso 的所有请求，因为它无法保存记录。
+    .help = 如果一直这样，请腾出磁盘空间，然后重新启动“{ -browser-and-computer-use }”。
+cards_newer = 你的 Fonso 无法向你提出新的请求，因为待处理的批准卡片列表是由更新版本的“{ -browser-and-computer-use }”保存的。
+    .help = 请更新“{ -browser-and-computer-use }”。
+cards_unreadable = 你的 Fonso 无法向你提出新的请求，因为无法读取待处理的批准卡片列表。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+chrome_not_listened = { $computer ->
+        [here] 你的 Fonso 无法使用这台电脑上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+        [unnamed] 你的 Fonso 无法使用那台电脑上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+       *[other] 你的 Fonso 无法使用 { $computer } 上的 Chrome，因为未能建立与 Alfonso 扩展程序的连接。
+    }
+    .help = { $computer ->
+        [here] 如果一直这样，请重新启动这台电脑。
+        [unnamed] 如果一直这样，请重新启动那台电脑。
+       *[other] 如果一直这样，请重新启动 { $computer }。
+    }
+private_record_unreadable = “{ -browser-and-computer-use }”无法读取哪些聊天中出现过私密内容，例如邮件。因此，目前所有聊天都按私密处理。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+computer_id_missing = { $computer ->
+        [here] 无法读取这台电脑的 ID，因此无法永久保存或撤销权限。
+        [unnamed] 无法读取那台电脑的 ID，因此无法永久保存或撤销权限。
+       *[other] 无法读取 { $computer } 的 ID，因此无法永久保存或撤销权限。
+    }
+    .help = { $computer ->
+        [here] 请重新启动这台电脑。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+        [unnamed] 请重新启动那台电脑。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+       *[other] 请重新启动 { $computer }。如果不起作用，请到 cortexkit.io/support 寻求帮助。
+    }
+shared_permissions_nearly_full = 用来更改你的电脑之间共享的权限的空间快满了。
+    .help = 撤销权限不会腾出空间。请在空间用完之前到 cortexkit.io/support 寻求帮助。
+action_doesnt_end = 应用或浏览器中的一项操作一直没有结束，因此后面的操作可能需要等待。
+    .help = 如果几分钟后还是这样，请重新启动“{ -browser-and-computer-use }”。
+action_takes_long = 某个 Fonso 在应用或浏览器中的一项操作耗时特别长，因此其他操作可能需要等待。
+    .help = 如果它一直不结束，请重新启动“{ -browser-and-computer-use }”。
+answers_slowly = “{ -browser-and-computer-use }”目前回应很慢，因此你的 Fonso 可能需要等待。
+    .help = 如果几分钟后还是这样，请重新启动“{ -browser-and-computer-use }”。
+saves_slowly = “{ -browser-and-computer-use }”保存得非常慢，因此你的 Fonso 的一些操作会被拒绝。
+    .help = { $computer ->
+        [here] 如果一直这样，请检查磁盘是否已满，并重新启动这台电脑。
+        [unnamed] 如果一直这样，请检查磁盘是否已满，并重新启动那台电脑。
+       *[other] 如果一直这样，请检查磁盘是否已满，并重新启动 { $computer }。
+    }
+abilities_being_checked = 正在检查已安装能力的列表。
+    .help = 请稍后重试。
+ability_changed = 这项能力或它的可选内容在此期间有了变化。
+    .help = 请先重新查看，再开启它。
+ability_copy_invalid = 这项能力无法使用，因为它的文件缺失或被改动过。
+    .help = 请移除这项能力，然后重新安装。
+ability_host_unavailable = 当前版本的“{ -browser-and-computer-use }”只能使用内置能力，不能使用另外安装的能力。
+    .help = 请使用内置能力，或更新“{ -browser-and-computer-use }”。
+ability_not_installed = 这项能力现在没有安装。
+    .help = 如果你还想使用它，请重新安装。
+ability_permissions_newer = 更新版本的“{ -browser-and-computer-use }”保存了哪些能力已开启，当前版本无法读取。
+    .help = 请更新“{ -browser-and-computer-use }”。
+ability_permissions_not_saved = 更改未能保存。
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。然后查看这项能力是开启还是关闭。
+        [unnamed] 请检查那台电脑的磁盘是否已满。然后查看这项能力是开启还是关闭。
+       *[other] 请检查 { $computer } 的磁盘是否已满。然后查看这项能力是开启还是关闭。
+    }
+ability_permissions_unreadable = “{ -browser-and-computer-use }”无法读取哪些能力已开启，因此所有能力都无法使用、开启或关闭。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+ability_unknown = { $computer ->
+        [here] 这台电脑上没有这项能力。
+        [unnamed] 那台电脑上没有这项能力。
+       *[other] { $computer } 上没有这项能力。
+    }
+    .help = 请重新查看能力列表。
+ability_version_revoked = 发布者撤回了这项能力的这个版本。
+    .help = 请移除这项能力，或安装修复后的版本。
+address_invalid = 这不是单个完整的邮箱地址。
+    .help = 请只输入一个邮箱地址，例如 billing@example.com。
+address_taken = 另一个 Fonso 已经在使用这个地址。
+    .help = 请输入另一个地址，或先为那个 Fonso 关闭这项能力。
+nothing_to_pick = { $computer ->
+        [here] 这台电脑上没有可以为这项能力选择的内容。
+        [unnamed] 那台电脑上没有可以为这项能力选择的内容。
+       *[other] { $computer } 上没有可以为这项能力选择的内容。
+    }
+    .help = 请先添加一些内容，例如日历，然后重试。
+platform_unlisted = { $computer ->
+        [here] 发布者没有为这台电脑的系统提供这项能力。
+        [unnamed] 发布者没有为那台电脑的系统提供这项能力。
+       *[other] 发布者没有为 { $computer } 的系统提供这项能力。
+    }
+    .help = 请在支持这项能力的电脑上使用它。
+reach_unenforceable = { $computer ->
+        [here] “{ -browser-and-computer-use }”无法确保这项能力在这台电脑上只使用允许的应用和网站，因此它保持关闭。
+        [unnamed] “{ -browser-and-computer-use }”无法确保这项能力在那台电脑上只使用允许的应用和网站，因此它保持关闭。
+       *[other] “{ -browser-and-computer-use }”无法确保这项能力在 { $computer } 上只使用允许的应用和网站，因此它保持关闭。
+    }
+    .help = 请在另一台电脑上使用这项能力。
+mail_may_still_finish = 访问权限已关闭。Apple Mail 最多只会处理完之前已收到的一封邮件或一份草稿。
+store_setup_needed = { $store ->
+        [calendar] “{ -browser-and-computer-use }”还没有获准读取你的日历。
+        [contacts] “{ -browser-and-computer-use }”还没有获准读取你的联系人。
+        [mail] “{ -browser-and-computer-use }”还没有获准读取你的邮件。
+        [messages] “{ -browser-and-computer-use }”还没有获准读取你在“信息”应用中的聊天。
+        [reminders] “{ -browser-and-computer-use }”还没有获准读取你的提醒。
+       *[other] “{ -browser-and-computer-use }”还没有获准读取这些内容。
+    }
+    .help = { $computer ->
+        [here] 请直接在这台电脑上允许，然后重试。
+        [unnamed] 请直接在那台电脑上允许，然后重试。
+       *[other] 请直接在 { $computer } 上允许，然后重试。
+    }
+store_setup_declined = { $store ->
+        [calendar] “{ -browser-and-computer-use }”没有获准访问你的日历。
+        [contacts] “{ -browser-and-computer-use }”没有获准访问你的联系人。
+        [mail] “{ -browser-and-computer-use }”没有获准访问你的邮件。
+        [messages] “{ -browser-and-computer-use }”没有获准访问你在“信息”应用中的聊天。
+        [reminders] “{ -browser-and-computer-use }”没有获准访问你的提醒。
+       *[other] “{ -browser-and-computer-use }”没有获准访问这些内容。
+    }
+    .help = { $computer ->
+        [here] 请在这台电脑的系统设置中允许，然后重试。
+        [unnamed] 请在那台电脑的系统设置中允许，然后重试。
+       *[other] 请在 { $computer } 的系统设置中允许，然后重试。
+    }
+store_slow = { $store ->
+        [calendar] 读取你的日历花的时间太长。
+        [contacts] 读取你的联系人花的时间太长。
+        [mail] 读取你的邮件花的时间太长。
+        [messages] 读取你在“信息”应用中的聊天花的时间太长。
+        [reminders] 读取你的提醒花的时间太长。
+       *[other] 读取这些内容花的时间太长。
+    }
+    .help = 请稍后重试。
+store_unsupported = { $computer ->
+        [here] { $store ->
+            [calendar] 这台电脑的系统不支持读取你的日历。
+            [contacts] 这台电脑的系统不支持读取你的联系人。
+            [mail] 这台电脑的系统不支持读取你的邮件。
+            [messages] 这台电脑的系统不支持读取你在“信息”应用中的聊天。
+            [reminders] 这台电脑的系统不支持读取你的提醒。
+           *[other] 这台电脑的系统不支持读取这些内容。
+        }
+        [unnamed] { $store ->
+            [calendar] 那台电脑的系统不支持读取你的日历。
+            [contacts] 那台电脑的系统不支持读取你的联系人。
+            [mail] 那台电脑的系统不支持读取你的邮件。
+            [messages] 那台电脑的系统不支持读取你在“信息”应用中的聊天。
+            [reminders] 那台电脑的系统不支持读取你的提醒。
+           *[other] 那台电脑的系统不支持读取这些内容。
+        }
+       *[other] { $store ->
+            [calendar] { $computer } 的系统不支持读取你的日历。
+            [contacts] { $computer } 的系统不支持读取你的联系人。
+            [mail] { $computer } 的系统不支持读取你的邮件。
+            [messages] { $computer } 的系统不支持读取你在“信息”应用中的聊天。
+            [reminders] { $computer } 的系统不支持读取你的提醒。
+           *[other] { $computer } 的系统不支持读取这些内容。
+        }
+    }
+    .help = 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+store_format_unknown = { $store ->
+        [calendar] 无法读取你的日历，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [contacts] 无法读取你的联系人，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [mail] 无法读取你的邮件，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [messages] 无法读取你在“信息”应用中的聊天，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [reminders] 无法读取你的提醒，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+       *[other] 无法读取这些内容，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”。
+store_failed = { $store ->
+        [calendar] 目前无法读取你的日历。
+        [contacts] 目前无法读取你的联系人。
+        [mail] 目前无法读取你的邮件。
+        [messages] 目前无法读取你在“信息”应用中的聊天。
+        [reminders] 目前无法读取你的提醒。
+       *[other] 目前无法读取这些内容。
+    }
+    .help = 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+reader_unverified = { $store ->
+        [calendar] 无法读取你的日历，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+        [contacts] 无法读取你的联系人，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+        [mail] 无法读取你的邮件，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+        [messages] 无法读取你在“信息”应用中的聊天，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+        [reminders] 无法读取你的提醒，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+       *[other] 无法读取这些内容，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+    }
+    .help = 请更新“{ -browser-and-computer-use }”，或重新安装它。
+mail_missing = { $computer ->
+        [here] 这台电脑上的 Apple Mail 中没有邮件。
+        [unnamed] 那台电脑上的 Apple Mail 中没有邮件。
+       *[other] { $computer } 上的 Apple Mail 中没有邮件。
+    }
+    .help = { $computer ->
+        [here] 请在这台电脑上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+        [unnamed] 请在那台电脑上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+       *[other] 请在 { $computer } 上打开 Apple Mail，添加邮箱账户，等邮件出现后重试。
+    }
+messages_missing = { $computer ->
+        [here] 这台电脑上的“信息”应用中没有聊天。
+        [unnamed] 那台电脑上的“信息”应用中没有聊天。
+       *[other] { $computer } 上的“信息”应用中没有聊天。
+    }
+    .help = { $computer ->
+        [here] 请在这台电脑上打开“信息”应用并登录，等聊天出现后重试。
+        [unnamed] 请在那台电脑上打开“信息”应用并登录，等聊天出现后重试。
+       *[other] 请在 { $computer } 上打开“信息”应用并登录，等聊天出现后重试。
+    }
+calendar_missing = { $computer ->
+        [here] 这台电脑上没有可以读取的日历。
+        [unnamed] 那台电脑上没有可以读取的日历。
+       *[other] { $computer } 上没有可以读取的日历。
+    }
+    .help = 请安装 GNOME Calendar 或 Evolution，添加一个日历，然后重试。
+reminders_missing = { $computer ->
+        [here] 这台电脑上没有可以读取的任务列表。
+        [unnamed] 那台电脑上没有可以读取的任务列表。
+       *[other] { $computer } 上没有可以读取的任务列表。
+    }
+    .help = 请安装 Evolution，添加一个任务列表，然后重试。
+contacts_missing = { $computer ->
+        [here] 这台电脑上没有可以读取的通讯录。
+        [unnamed] 那台电脑上没有可以读取的通讯录。
+       *[other] { $computer } 上没有可以读取的通讯录。
+    }
+    .help = 请安装 GNOME Contacts 或 Evolution，添加一个通讯录，然后重试。
+check_declined = 对“请验证身份”的回答是“否”，或者验证失败的次数太多。
+    .help = 如果你仍想开启这项能力，请重试。
+check_not_completed = “请验证身份”被关闭了，或者没有人及时回答。
+    .help = 请重试并回答问题。
+check_unavailable = { $computer ->
+        [here] 目前无法在这台电脑上显示“请验证身份”。
+        [unnamed] 目前无法在那台电脑上显示“请验证身份”。
+       *[other] 目前无法在 { $computer } 上显示“请验证身份”。
+    }
+    .help = { $computer ->
+        [here] 如果这台电脑的屏幕已锁定，请先解锁，然后重试。
+        [unnamed] 如果那台电脑的屏幕已锁定，请先解锁，然后重试。
+       *[other] 如果 { $computer } 的屏幕已锁定，请先解锁，然后重试。
+    }
+check_failed = 因为 { -cortexkit } 出错，未能显示“请验证身份”。
+    .help = 请重试。如果一直这样，请查看有没有新版本。
+deny_needs_your_device = 你已在多台电脑上禁止这样做，因此不能直接解除这项禁止。
+    .help = 请选择“再次允许”，并验证身份。
+email_permissions_unavailable = 你为发送邮件允许或禁止的内容目前无法读取，也无法更改。
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。然后重试。
+        [unnamed] 请检查那台电脑的磁盘是否已满。然后重试。
+       *[other] 请检查 { $computer } 的磁盘是否已满。然后重试。
+    }
+permission_gone = 这项权限已经不存在，或者它不适用于多台电脑。
+    .help = 请重新查看你的权限。
+permission_not_removed = 撤销未能保存，因此这项权限可能仍然有效。
+    .help = { $computer ->
+        [here] 请检查这台电脑的磁盘是否已满。然后重试。
+        [unnamed] 请检查那台电脑的磁盘是否已满。然后重试。
+       *[other] 请检查 { $computer } 的磁盘是否已满。然后重试。
+    }
+shared_permission_unusable = { $computer ->
+        [here] 你的电脑之间共享这项权限，但这台电脑无法使用它。
+        [unnamed] 你的电脑之间共享这项权限，但其中一台电脑无法使用它。
+       *[other] 你的电脑之间共享这项权限，但 { $computer } 无法使用它。
+    }
+    .help = { $computer ->
+        [here] 请检查这台电脑是否仍与你的其他电脑相连。
+        [unnamed] 请检查那台电脑是否仍与你的其他电脑相连。
+       *[other] 请检查 { $computer } 是否仍与你的其他电脑相连。
+    }

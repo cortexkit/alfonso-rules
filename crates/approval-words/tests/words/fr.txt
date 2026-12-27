@@ -1,0 +1,2568 @@
+Approval words — fr
+Values are examples; bracketed times stand for the app’s clock display.
+
+approval/act_decline
+  Refuser
+
+approval/approval_access_added
+  Accès ajouté
+
+approval/approval_allowed
+  Autorisé
+
+approval/approval_already
+  $choice=Allow once → Réponse déjà donnée : « Allow once »
+
+approval/approval_always_allowed
+  Toujours autorisé
+
+approval/approval_asked_on
+  $home=[unnamed] → Demande faite sur l’ordinateur
+  $home=studio → Demande faite sur studio
+
+approval/approval_away
+  $home=[unnamed] → Cette demande s’ouvrira dès que l’ordinateur répondra à nouveau.
+  $home=studio → Cette demande s’ouvrira dès que studio répondra à nouveau.
+
+approval/approval_by_fonso
+  $choice=Allow once → Un Fonso a répondu : « Allow once »
+
+approval/approval_continue
+  $until=30 s → Répondez d’ici ⟨30 s⟩ pour continuer maintenant
+
+approval/approval_declined
+  Refusé
+
+approval/approval_elsewhere
+  Répondez à cette demande sur un autre appareil.
+
+approval/approval_end_unknown
+  $device=android_phone → La demande est encore ouverte. Ce téléphone ne sait pas jusqu’à quand.
+  $device=computer → La demande est encore ouverte. Cet ordinateur ne sait pas jusqu’à quand.
+  $device=ipad → La demande est encore ouverte. Cet iPad ne sait pas jusqu’à quand.
+  $device=iphone → La demande est encore ouverte. Cet iPhone ne sait pas jusqu’à quand.
+
+approval/approval_everywhere
+  Sur tous les ordinateurs
+
+approval/approval_expired
+  Expiré
+
+approval/approval_expired_unanswered
+  Expiré sans réponse
+
+approval/approval_expires_in
+  $until=30 s → Expire dans ⟨30 s⟩
+
+approval/approval_filed_by
+  $part=Browser and Computer Use → Via « Browser and Computer Use »
+
+approval/approval_fonso_allowed
+  Un Fonso a autorisé la demande
+
+approval/approval_fonso_decides
+  C’est un Fonso qui décide ici. Vous n’avez rien à faire.
+
+approval/approval_fonso_declined
+  Un Fonso a refusé la demande
+
+approval/approval_gone
+  Cette demande n’est pas disponible
+
+approval/approval_gone_from
+  $home=[unnamed] → L’ordinateur n’a plus cette demande. Elle a peut-être reçu une réponse, été retirée ou expiré.
+  $home=studio → studio n’a plus cette demande. Elle a peut-être reçu une réponse, été retirée ou expiré.
+
+approval/approval_informs
+  Aucune réponse à donner ici. Les détails ci-dessous indiquent quoi faire.
+
+approval/approval_needed
+  Approbation nécessaire
+
+approval/approval_not_built
+  Cette version d’Alfonso ne peut pas autoriser ce type de demande. Vous pouvez quand même la refuser.
+
+approval/approval_not_known
+  $home=[unnamed] → On ne sait pas si cela a été autorisé. Regardez sur l’ordinateur.
+  $home=studio → On ne sait pas si cela a été autorisé. Regardez sur studio.
+
+approval/approval_on
+  $home=[unnamed] → Sur l’ordinateur
+  $home=studio → Sur studio
+
+approval/approval_open_newer
+  Ouvrir la nouvelle demande
+
+approval/approval_open_permissions
+  Ouvrir les autorisations
+
+approval/approval_opening
+  Ouverture de la demande
+
+approval/approval_other_device
+  $choice=Allow once → Réponse donnée sur un autre appareil : « Allow once »
+
+approval/approval_other_device_allowed
+  Autorisé sur un autre appareil
+
+approval/approval_other_device_declined
+  Refusé sur un autre appareil
+
+approval/approval_replaced
+  Cette demande a été remplacée par une plus récente
+
+approval/approval_sending
+  Envoi de votre réponse…
+
+approval/approval_sign_in_on
+  $home=[unnamed] → Connectez-vous sur l’ordinateur
+  $home=studio → Connectez-vous sur studio
+
+approval/approval_silence
+  $choice=Allow once → Si vous ne répondez pas : « Allow once »
+
+approval/approval_trial
+  Ce qu’un essai a montré
+
+approval/approval_unclear
+  Réponse déjà donnée : un choix que cette application ne peut pas nommer
+
+approval/approval_unsure
+  Vérification de votre réponse…
+
+approval/approval_verifying
+  En attente : confirmez que c’est vous…
+
+approval/approval_withdrawn
+  Demande retirée avant votre réponse
+
+approval/approval_worker_title
+  $text=Sort my photos → Un agent auxiliaire a demandé : « Sort my photos ».
+
+approval/approval_you_allowed
+  Vous avez autorisé la demande
+
+approval/approval_you_chose
+  $choice=Allow once → Vous avez choisi : « Allow once »
+
+approval/approval_you_declined
+  Vous avez refusé la demande
+
+approval/cant_reach
+  $home=[unnamed] → Impossible de joindre l’ordinateur
+  $home=studio → Impossible de joindre studio
+
+approval/capabilities_title
+  Actions possibles
+
+approval/check_line
+  $choice=Allow once, $place=on studio, $who=Juniper → Juniper · « Allow once » · on studio
+
+approval/check_line_nobody
+  $choice=Allow once, $place=on studio → « Allow once » · on studio
+
+approval/check_on
+  $home=[unnamed] → sur l’ordinateur
+  $home=studio → sur studio
+
+approval/check_title
+  Confirmez que c’est vous
+
+approval/choice_always
+  Toujours autoriser
+
+approval/choice_for_now
+  Autoriser
+
+approval/choice_then_a_tap
+  Ensuite, un simple toucher suffira pour les autorisations courantes comme celle-ci.
+
+approval/choice_unreadable
+  Cette version d’Alfonso ne peut pas lire ce choix.
+
+approval/comparison_rest
+  $version=2.1.0 → Tout le reste est identique à la version 2.1.0.
+
+approval/comparison_rest_quoted
+  $version=2.1 Beta → Tout le reste est identique à la version « 2.1 Beta ».
+
+approval/comparison_title
+  Ce qui a changé
+
+approval/details
+  Détails
+
+approval/entry_added
+  Ajouté
+
+approval/entry_changed
+  Modifié
+
+approval/entry_removed
+  Retiré
+
+approval/escape_keeps_running
+  Continue de s’exécuter après votre réponse.
+
+approval/escape_lookalikes
+  Les caractères soulignés peuvent ressembler à d’autres. Vérifiez-les avant de toucher « Exécuter une fois ».
+
+approval/escape_lookalikes_always
+  Les caractères soulignés peuvent ressembler à d’autres. Vérifiez-les avant de toucher « Exécuter une fois » ou « Toujours autoriser ».
+
+approval/escape_lookalikes_only
+  Les caractères soulignés peuvent ressembler à d’autres.
+
+approval/escape_title
+  Exécuter une commande hors du bac à sable ?
+
+approval/escape_warning
+  S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+
+approval/field_cleared
+  Votre texte a été effacé de cet écran. Saisissez-le à nouveau.
+
+approval/field_sealed
+  $device=android_phone, $home=[unnamed], $requester=Backup Helper → Chiffré sur ce téléphone. Seul le programme Backup Helper sur l’ordinateur peut l’ouvrir.
+  $device=android_phone, $home=studio, $requester=Backup Helper → Chiffré sur ce téléphone. Seul le programme Backup Helper sur studio peut l’ouvrir.
+  $device=computer, $home=[unnamed], $requester=Backup Helper → Chiffré sur cet ordinateur. Seul le programme Backup Helper sur l’ordinateur peut l’ouvrir.
+  $device=computer, $home=studio, $requester=Backup Helper → Chiffré sur cet ordinateur. Seul le programme Backup Helper sur studio peut l’ouvrir.
+  $device=ipad, $home=[unnamed], $requester=Backup Helper → Chiffré sur cet iPad. Seul le programme Backup Helper sur l’ordinateur peut l’ouvrir.
+  $device=ipad, $home=studio, $requester=Backup Helper → Chiffré sur cet iPad. Seul le programme Backup Helper sur studio peut l’ouvrir.
+  $device=iphone, $home=[unnamed], $requester=Backup Helper → Chiffré sur cet iPhone. Seul le programme Backup Helper sur l’ordinateur peut l’ouvrir.
+  $device=iphone, $home=studio, $requester=Backup Helper → Chiffré sur cet iPhone. Seul le programme Backup Helper sur studio peut l’ouvrir.
+
+approval/field_sealed_nobody
+  $device=android_phone, $home=[unnamed] → Chiffré sur ce téléphone. Seul l’ordinateur peut l’ouvrir.
+  $device=android_phone, $home=studio → Chiffré sur ce téléphone. Seul l’ordinateur studio peut l’ouvrir.
+  $device=computer, $home=[unnamed] → Chiffré sur cet ordinateur. Seul l’ordinateur peut l’ouvrir.
+  $device=computer, $home=studio → Chiffré sur cet ordinateur. Seul l’ordinateur studio peut l’ouvrir.
+  $device=ipad, $home=[unnamed] → Chiffré sur cet iPad. Seul l’ordinateur peut l’ouvrir.
+  $device=ipad, $home=studio → Chiffré sur cet iPad. Seul l’ordinateur studio peut l’ouvrir.
+  $device=iphone, $home=[unnamed] → Chiffré sur cet iPhone. Seul l’ordinateur peut l’ouvrir.
+  $device=iphone, $home=studio → Chiffré sur cet iPhone. Seul l’ordinateur studio peut l’ouvrir.
+
+approval/field_too_long
+  Texte trop long pour cette demande.
+
+approval/field_type_first
+  Saisissez d’abord le texte.
+
+approval/field_type_here
+  Saisissez le texte ici
+
+approval/install_you_allow
+  Ce que vous autorisez
+
+approval/line_changed
+  La demande a changé. Vérifiez-la à nouveau.
+
+approval/line_choice_gone
+  $choice=Allow once → Cette demande a changé pendant que vous choisissiez. « Allow once » n’y est plus ; vos autres choix sont conservés.
+
+approval/line_choices_gone
+  $choices=Inbox + Work + 3 more → Cette demande a changé pendant que vous choisissiez. « Inbox », « Work » et 3 autres n’y sont plus ; vos autres choix sont conservés.
+
+approval/line_choices_gone_unnamed
+  $count=0 → Cette demande a changé pendant que vous choisissiez. L’un de vos choix n’y est plus ; les autres sont conservés.
+  $count=1 → Cette demande a changé pendant que vous choisissiez. L’un de vos choix n’y est plus ; les autres sont conservés.
+  $count=2 → Cette demande a changé pendant que vous choisissiez. 2 de vos choix n’y sont plus ; les autres sont conservés.
+  $count=5 → Cette demande a changé pendant que vous choisissiez. 5 de vos choix n’y sont plus ; les autres sont conservés.
+
+approval/line_confirmation_now_needed
+  Rien n’a été approuvé. Il faut maintenant confirmer que c’est vous pour cette demande.
+
+approval/line_key_gone
+  $device=android_phone → Android a supprimé la clé d’approbation de ce téléphone, par exemple parce que le verrouillage de l’écran a été modifié. Configurez à nouveau les approbations.
+  $device=computer → Cet ordinateur ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+  $device=ipad → Cet iPad ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+  $device=iphone → Cet iPhone ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+
+approval/line_no_check
+  $device=android_phone → Ce téléphone n’a pas pu confirmer que c’est vous. Réessayez.
+  $device=computer → Cet ordinateur n’a pas pu confirmer que c’est vous. Réessayez.
+  $device=ipad → Cet iPad n’a pas pu confirmer que c’est vous. Réessayez.
+  $device=iphone → Cet iPhone n’a pas pu confirmer que c’est vous. Réessayez.
+
+approval/line_no_finger
+  $device=android_phone → Ce téléphone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le verrouillage de l’écran seul ne suffit pas. Ajoutez l’un ou l’autre dans les réglages d’Android.
+  $device=computer → Cet ordinateur a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le mot de passe seul ne suffit pas. Ajoutez l’un ou l’autre dans les réglages de votre ordinateur.
+  $device=ipad → Cet iPad a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Ajoutez l’un ou l’autre dans les Réglages.
+  $device=iphone → Cet iPhone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Ajoutez l’un ou l’autre dans les Réglages.
+
+approval/line_no_screen_lock
+  $device=android_phone → Ce téléphone n’a pas de verrouillage de l’écran et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les réglages d’Android.
+  $device=computer → Cet ordinateur n’a pas de mot de passe et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les réglages de votre ordinateur.
+  $device=ipad → Cet iPad n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
+  $device=iphone → Cet iPhone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
+
+approval/line_no_sensor
+  $device=android_phone → Ce téléphone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=computer → Cet ordinateur ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=ipad → Cet iPad ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=iphone → Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+
+approval/line_not_answered
+  La demande n’a pas reçu de réponse. Réessayez.
+
+approval/line_not_offered
+  Ce choix n’est plus proposé. Ouvrez la carte à nouveau.
+
+approval/line_not_sent
+  $home=[unnamed] → Rien n’a été envoyé. L’ordinateur était injoignable.
+  $home=studio → Rien n’a été envoyé. studio était injoignable.
+
+approval/line_nothing_approved
+  Rien n’a été approuvé. La confirmation de votre identité n’a pas abouti.
+
+approval/line_phone_not_accepted
+  $device=android_phone, $home=[unnamed] → Ce téléphone ne peut pas répondre aux demandes d’approbation sur l’ordinateur.
+  $device=android_phone, $home=studio → Ce téléphone ne peut pas répondre aux demandes d’approbation sur studio.
+  $device=computer, $home=[unnamed] → Cet ordinateur ne peut pas répondre aux demandes d’approbation sur l’ordinateur.
+  $device=computer, $home=studio → Cet ordinateur ne peut pas répondre aux demandes d’approbation sur studio.
+  $device=ipad, $home=[unnamed] → Cet iPad ne peut pas répondre aux demandes d’approbation sur l’ordinateur.
+  $device=ipad, $home=studio → Cet iPad ne peut pas répondre aux demandes d’approbation sur studio.
+  $device=iphone, $home=[unnamed] → Cet iPhone ne peut pas répondre aux demandes d’approbation sur l’ordinateur.
+  $device=iphone, $home=studio → Cet iPhone ne peut pas répondre aux demandes d’approbation sur studio.
+
+approval/line_replaced
+  Cette demande a changé pendant qu’elle était ouverte. Regardez-la à nouveau.
+
+approval/line_wrong_choices
+  Ce choix n’a pas pu être envoyé. Vérifiez la carte et choisissez à nouveau.
+
+approval/media_allow_once
+  Approuver une fois
+
+approval/media_deny
+  Refuser
+
+approval/name_alone
+  $text=Harbour Studio → Harbour Studio
+
+approval/no_not_read_yet
+  $home=[unnamed] → Vérification de la demande sur l’ordinateur…
+  $home=studio → Vérification de la demande sur studio…
+
+approval/no_too_old
+  $home=[unnamed] → Mettez CortexKit à jour sur l’ordinateur pour pouvoir approuver cette demande ici.
+  $home=studio → Mettez CortexKit à jour sur studio pour pouvoir approuver cette demande ici.
+
+approval/offer_armed
+  Touchez à nouveau pour autoriser
+
+approval/offer_armed_danger
+  Touchez à nouveau pour autoriser cet accès bien plus large
+
+approval/offer_armed_decline
+  Touchez à nouveau pour choisir cette réponse
+
+approval/offer_checks
+  Pour approuver, confirmez que c’est vous
+
+approval/offer_danger
+  Zone de danger
+
+approval/offer_danger_explained
+  Ces choix autorisent bien plus que ce que cette demande nécessite.
+
+approval/only_app_not_proven
+  $device=android_phone → Ce téléphone ne peut pas prouver qu’il utilise l’application officielle Alfonso, il ne peut donc pas approuver l’exécution de cette commande. Vous pouvez quand même refuser.
+  $device=computer → Cet ordinateur ne peut pas prouver qu’il utilise l’application officielle Alfonso, il ne peut donc pas approuver l’exécution de cette commande. Vous pouvez quand même refuser.
+  $device=ipad → Cet iPad ne peut pas prouver qu’il utilise l’application officielle Alfonso, il ne peut donc pas approuver l’exécution de cette commande. Vous pouvez quand même refuser.
+  $device=iphone → Cet iPhone ne peut pas prouver qu’il utilise l’application officielle Alfonso, il ne peut donc pas approuver l’exécution de cette commande. Vous pouvez quand même refuser.
+
+approval/only_hidden
+  $device=android_phone → Cette demande contient des caractères que ce téléphone ne peut pas afficher, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=computer → Cette demande contient des caractères que cet ordinateur ne peut pas afficher, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=ipad → Cette demande contient des caractères que cet iPad ne peut pas afficher, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=iphone → Cette demande contient des caractères que cet iPhone ne peut pas afficher, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+
+approval/only_input
+  Il faut saisir quelque chose pour cette demande, et cette version d’Alfonso ne le permet pas encore. Vous pouvez quand même la refuser.
+
+approval/only_no_computer
+  $device=android_phone → Ce téléphone ne sait pas quel ordinateur cette demande concerne, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=computer → Cet ordinateur ne sait pas quel ordinateur cette demande concerne, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=ipad → Cet iPad ne sait pas quel ordinateur cette demande concerne, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $device=iphone → Cet iPhone ne sait pas quel ordinateur cette demande concerne, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+
+approval/only_unanswerable
+  Cette version d’Alfonso ne peut pas lire cette demande, il est donc impossible d’y répondre ici.
+
+approval/only_unreadable
+  $asker=fonso, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=fonso, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=nobody → Cette version d’Alfonso ne peut pas lire cette demande, elle ne peut donc pas être autorisée ici. Vous pouvez quand même la refuser.
+  $asker=program, $program=Backup Helper → Cette version d’Alfonso ne peut pas lire ce que demande Backup Helper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=program_on_home, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=program_on_home, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=quick → Cette version d’Alfonso ne peut pas lire ce que demande une discussion rapide, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=something_on_home, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=something_on_home, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=unknown_fonso, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=unknown_fonso, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=unknown_worker, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=unknown_worker, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=worker, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un agent auxiliaire lancé par un Fonso, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+  $asker=worker, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande un agent auxiliaire lancé par Juniper, cela ne peut donc pas être autorisé ici. Vous pouvez quand même refuser.
+
+approval/outcome_chat_ended
+  Approuvé, mais pas exécuté : la discussion du Fonso a pris fin avant.
+
+approval/outcome_done
+  Terminé
+
+approval/outcome_newer
+  Approuvé. Mettez l’application à jour pour voir la suite.
+
+approval/outcome_not_done
+  Approuvé, mais pas exécuté.
+
+approval/outcome_not_recorded
+  Approuvé, mais pas exécuté : l’ordinateur n’a pas pu enregistrer l’autorisation.
+
+approval/outcome_refused
+  Approuvé, mais pas exécuté : l’action a été refusée au moment de démarrer.
+
+approval/outcome_settings_allowed
+  L’ordinateur vérifie l’approbation avant de modifier quoi que ce soit.
+
+approval/outcome_target_gone
+  Approuvé, mais pas exécuté : ce que l’action concernait n’existe plus.
+
+approval/outcome_unknown
+  Approuvé ; le résultat est inconnu
+
+approval/outcome_vault_access_allowed
+  Cet accès peut maintenant être utilisé.
+
+approval/outcome_vault_access_new_plugin
+  L’extension peut maintenant se connecter.
+
+approval/outcome_waiting
+  Le Fonso doit encore y donner suite.
+
+approval/parts
+  $first=Allow, $second=For a day → Allow · For a day
+
+approval/pick_at_least
+  $minimum=0 → Choisissez-en au moins 0
+  $minimum=1 → Choisissez-en au moins 1
+  $minimum=2 → Choisissez-en au moins 2
+  $minimum=5 → Choisissez-en au moins 5
+
+approval/pick_between
+  $maximum=0, $minimum=0 → Choisissez-en de 0 à 0
+  $maximum=0, $minimum=1 → Choisissez-en de 1 à 0
+  $maximum=0, $minimum=2 → Choisissez-en de 2 à 0
+  $maximum=0, $minimum=5 → Choisissez-en de 5 à 0
+  $maximum=1, $minimum=0 → Choisissez-en de 0 à 1
+  $maximum=1, $minimum=1 → Choisissez-en de 1 à 1
+  $maximum=1, $minimum=2 → Choisissez-en de 2 à 1
+  $maximum=1, $minimum=5 → Choisissez-en de 5 à 1
+  $maximum=2, $minimum=0 → Choisissez-en de 0 à 2
+  $maximum=2, $minimum=1 → Choisissez-en de 1 à 2
+  $maximum=2, $minimum=2 → Choisissez-en de 2 à 2
+  $maximum=2, $minimum=5 → Choisissez-en de 5 à 2
+  $maximum=5, $minimum=0 → Choisissez-en de 0 à 5
+  $maximum=5, $minimum=1 → Choisissez-en de 1 à 5
+  $maximum=5, $minimum=2 → Choisissez-en de 2 à 5
+  $maximum=5, $minimum=5 → Choisissez-en de 5 à 5
+
+approval/pick_exactly
+  $count=0 → Choisissez-en 0
+  $count=1 → Choisissez-en 1
+  $count=2 → Choisissez-en 2
+  $count=5 → Choisissez-en 5
+
+approval/pick_first_in
+  $section=Accounts → Choisissez d’abord dans « Accounts ».
+
+approval/pick_first_one
+  $noun=mailbox → Choisissez d’abord un élément : mailbox.
+
+approval/pick_first_some
+  $noun=mailbox → Choisissez d’abord au moins un élément : mailbox.
+
+approval/pick_more
+  $count=0 → 0 de plus, seulement si vous autorisez l’ensemble.
+  $count=1 → 1 de plus, seulement si vous autorisez l’ensemble.
+  $count=2 → 2 de plus, seulement si vous autorisez l’ensemble.
+  $count=5 → 5 de plus, seulement si vous autorisez l’ensemble.
+
+approval/pick_more_mailboxes
+  $count=0 → 0 boîtes aux lettres de plus, seulement si vous autorisez tout le compte.
+  $count=1 → 1 boîte aux lettres de plus, seulement si vous autorisez tout le compte.
+  $count=2 → 2 boîtes aux lettres de plus, seulement si vous autorisez tout le compte.
+  $count=5 → 5 boîtes aux lettres de plus, seulement si vous autorisez tout le compte.
+  $count=1000000 → 1000000 de boîtes aux lettres de plus, seulement si vous autorisez tout le compte.
+
+approval/pick_no_new
+  $thing=Photo Library → Ce qui s’ajoutera à Photo Library ne sera plus inclus.
+
+approval/pick_no_new_mailboxes
+  $account=Work Mail → Les boîtes aux lettres qui s’ajouteront à Work Mail ne seront plus incluses.
+
+approval/pick_no_new_mailboxes_nor_more
+  $account=Work Mail, $count=0 → Les boîtes aux lettres qui s’ajouteront à Work Mail ne seront plus incluses. Les 0 qui ne sont pas affichées ici ne le seront pas non plus.
+  $account=Work Mail, $count=1 → Les boîtes aux lettres qui s’ajouteront à Work Mail ne seront plus incluses. Celle qui n’est pas affichée ici ne le sera pas non plus.
+  $account=Work Mail, $count=2 → Les boîtes aux lettres qui s’ajouteront à Work Mail ne seront plus incluses. Les 2 qui ne sont pas affichées ici ne le seront pas non plus.
+  $account=Work Mail, $count=5 → Les boîtes aux lettres qui s’ajouteront à Work Mail ne seront plus incluses. Les 5 qui ne sont pas affichées ici ne le seront pas non plus.
+
+approval/pick_no_new_nor_more
+  $count=0, $thing=Photo Library → Ce qui s’ajoutera à Photo Library ne sera plus inclus. Les 0 éléments qui ne sont pas affichés ici ne le seront pas non plus.
+  $count=1, $thing=Photo Library → Ce qui s’ajoutera à Photo Library ne sera plus inclus. L’élément qui n’est pas affiché ici ne le sera pas non plus.
+  $count=2, $thing=Photo Library → Ce qui s’ajoutera à Photo Library ne sera plus inclus. Les 2 éléments qui ne sont pas affichés ici ne le seront pas non plus.
+  $count=5, $thing=Photo Library → Ce qui s’ajoutera à Photo Library ne sera plus inclus. Les 5 éléments qui ne sont pas affichés ici ne le seront pas non plus.
+
+approval/pick_none
+  Ne choisissez rien
+
+approval/pick_one_or_two
+  Choisissez-en 1 ou 2
+
+approval/pick_stays_out
+  Inclus seulement si vous cochez la case
+
+approval/pick_too_many
+  $maximum=0 → Vous pouvez en cocher 0 au maximum individuellement.
+  $maximum=1 → Vous pouvez en cocher 1 au maximum individuellement.
+  $maximum=2 → Vous pouvez en cocher 2 au maximum individuellement.
+  $maximum=5 → Vous pouvez en cocher 5 au maximum individuellement.
+
+approval/pick_up_to
+  $maximum=0 → Choisissez-en 0 au maximum
+  $maximum=1 → Choisissez-en 1 au maximum
+  $maximum=2 → Choisissez-en 2 au maximum
+  $maximum=5 → Choisissez-en 5 au maximum
+
+approval/programs_ask
+  Toujours autoriser ces programmes hors du bac à sable pour ce projet ?
+
+approval/programs_ask_worktrees
+  Toujours autoriser ces programmes hors du bac à sable pour ce projet et ses autres copies de travail ?
+
+approval/programs_from_now_on
+  Désormais
+
+approval/programs_hidden
+  $device=android_phone → Ces programmes ou dossiers contiennent des caractères que ce téléphone ne peut pas afficher, ils ne peuvent donc pas être autorisés ici.
+  $device=computer → Ces programmes ou dossiers contiennent des caractères que cet ordinateur ne peut pas afficher, ils ne peuvent donc pas être autorisés ici.
+  $device=ipad → Ces programmes ou dossiers contiennent des caractères que cet iPad ne peut pas afficher, ils ne peuvent donc pas être autorisés ici.
+  $device=iphone → Ces programmes ou dossiers contiennent des caractères que cet iPhone ne peut pas afficher, ils ne peuvent donc pas être autorisés ici.
+
+approval/programs_not_plain
+  Ces programmes ou dossiers ne sont pas écrits comme de simples chemins, ils ne peuvent donc pas être autorisés ici.
+
+approval/programs_programs
+  Programmes
+
+approval/programs_project
+  Projet
+
+approval/programs_warning
+  Avec ces programmes, le Fonso peut exécuter n’importe quel code avec tous vos droits d’accès, en passant par leurs options ou par les fichiers de compilation du projet.
+
+approval/programs_worktrees
+  Aussi dans les autres copies de travail de ce projet
+
+approval/quick_project
+  $project=Orchard Photos → Dans le projet « Orchard Photos »
+
+approval/quoted
+  $text=Harbour Studio → « Harbour Studio »
+
+approval/request_calls_itself
+  $name=Harbour → La demande se présente comme « Harbour ».
+
+approval/send_answer_again
+  Renvoyer la réponse
+
+approval/settings_expired
+  Cette demande a pris fin sans réponse
+
+approval/settings_keep
+  Garder les réglages approuvés
+
+approval/settings_still_wait
+  Les modifications sont toujours en attente, et une nouvelle demande vous sera envoyée à leur sujet.
+
+approval/settings_undo
+  $count=0 → Annuler la modification
+  $count=1 → Annuler la modification
+  $count=2 → Annuler les modifications
+  $count=5 → Annuler les modifications
+
+approval/sign_in_button_there
+  Le bouton se trouve sur l’ordinateur, sur cette même carte, dans Alfonso.
+
+approval/source_in
+  $programming_language=TypeScript → Code source (TypeScript)
+
+approval/text_changed
+  Le texte a changé. Relisez-le.
+
+approval/text_not_opened
+  Impossible d’ouvrir le texte.
+
+approval/text_opening
+  Ouverture…
+
+approval/text_scroll
+  Faites défiler jusqu’en bas pour pouvoir autoriser
+
+approval/text_shown_here
+  $label=Details → Details · Visible seulement ici
+
+approval/ticks_not_read
+  Impossible de lire ce que cela autorise. Réessayez.
+
+approval/ticks_reading
+  Lecture de ce que cela autorise…
+
+approval/ticks_to_the_end
+  Faites défiler jusqu’à la fin pour voir ce que vous autorisez.
+
+approval/try_again
+  Réessayer
+
+approval/vault_asking
+  $home=[unnamed] → Demande en cours auprès du coffre sur l’ordinateur…
+  $home=studio → Demande en cours auprès du coffre sur studio…
+
+approval/vault_can_close
+  Vous pouvez fermer cette page.
+
+approval/vault_maybe
+  C’est peut-être déjà autorisé. Si c’est encore nécessaire, la question vous sera posée à nouveau. Regardez dans « Autorisations ».
+
+approval/vault_not_heard
+  $asker=fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=nobody → C’est autorisé, mais le Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=program, $program=Backup Helper → C’est autorisé, mais Backup Helper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=program_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=program_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=quick → C’est autorisé, mais une discussion rapide ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=something_on_home, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=something_on_home, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_fonso, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_fonso, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_worker, $fonso=[unnamed] → C’est autorisé, mais un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=unknown_worker, $fonso=Juniper → C’est autorisé, mais Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=worker, $fonso=[unnamed] → C’est autorisé, mais un agent auxiliaire lancé par un Fonso ne le sait pas encore. Regardez dans « Autorisations ».
+  $asker=worker, $fonso=Juniper → C’est autorisé, mais un agent auxiliaire lancé par Juniper ne le sait pas encore. Regardez dans « Autorisations ».
+
+approval/vault_telling
+  $asker=fonso, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
+  $asker=fonso, $fonso=Juniper → Envoi de la réponse à Juniper…
+  $asker=nobody → Envoi de la réponse au Fonso…
+  $asker=program, $program=Backup Helper → Envoi de la réponse à Backup Helper…
+  $asker=program_on_home, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
+  $asker=program_on_home, $fonso=Juniper → Envoi de la réponse à Juniper…
+  $asker=quick → Envoi de la réponse à une discussion rapide…
+  $asker=something_on_home, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
+  $asker=something_on_home, $fonso=Juniper → Envoi de la réponse à Juniper…
+  $asker=unknown_fonso, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
+  $asker=unknown_fonso, $fonso=Juniper → Envoi de la réponse à Juniper…
+  $asker=unknown_worker, $fonso=[unnamed] → Envoi de la réponse à un Fonso…
+  $asker=unknown_worker, $fonso=Juniper → Envoi de la réponse à Juniper…
+  $asker=worker, $fonso=[unnamed] → Envoi de la réponse à un agent auxiliaire lancé par un Fonso…
+  $asker=worker, $fonso=Juniper → Envoi de la réponse à un agent auxiliaire lancé par Juniper…
+
+approval/vault_unsure
+  $home=[unnamed] → L’ordinateur l’a peut-être déjà autorisé. La même réponse est renvoyée et ne compte qu’une fois.
+  $home=studio → studio l’a peut-être déjà autorisé. La même réponse est renvoyée et ne compte qu’une fois.
+
+approval/who_asks
+  $asker=fonso, $fonso=[unnamed] → Un Fonso vous demande
+  $asker=fonso, $fonso=Juniper → Juniper vous demande
+  $asker=nobody → Approbation nécessaire
+  $asker=program, $program=Backup Helper → Backup Helper vous demande
+  $asker=program_on_home, $fonso=[unnamed] → Un Fonso vous demande
+  $asker=program_on_home, $fonso=Juniper → Juniper vous demande
+  $asker=quick → Une discussion rapide vous demande
+  $asker=something_on_home, $fonso=[unnamed] → Un Fonso vous demande
+  $asker=something_on_home, $fonso=Juniper → Juniper vous demande
+  $asker=unknown_fonso, $fonso=[unnamed] → Un Fonso vous demande
+  $asker=unknown_fonso, $fonso=Juniper → Juniper vous demande
+  $asker=unknown_worker, $fonso=[unnamed] → Un Fonso vous demande
+  $asker=unknown_worker, $fonso=Juniper → Juniper vous demande
+  $asker=worker, $fonso=[unnamed] → Un agent auxiliaire vous demande
+  $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper vous demande
+
+approval/why_in_words
+  $fonso=[unnamed] → Pourquoi, selon le Fonso
+  $fonso=Juniper → Pourquoi, selon Juniper
+
+approval/check_requester
+  $asker=fonso, $fonso=[unnamed] → Un Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → Un Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $program=Backup Helper → Backup Helper
+  $asker=program_on_home, $fonso=[unnamed] → Un Fonso
+  $asker=program_on_home, $fonso=Juniper → Juniper
+  $asker=quick → Discussion rapide
+  $asker=something_on_home, $fonso=[unnamed] → Un Fonso
+  $asker=something_on_home, $fonso=Juniper → Juniper
+  $asker=unknown_fonso, $fonso=[unnamed] → Un Fonso
+  $asker=unknown_fonso, $fonso=Juniper → Juniper
+  $asker=unknown_worker, $fonso=[unnamed] → Un Fonso
+  $asker=unknown_worker, $fonso=Juniper → Juniper
+  $asker=worker, $fonso=[unnamed] → Agent auxiliaire lancé par un Fonso
+  $asker=worker, $fonso=Juniper → Agent auxiliaire lancé par Juniper
+
+glance/glance_from
+  $home=[unnamed] → Depuis l’ordinateur
+  $home=studio → Depuis studio
+
+glance/glance_media
+  $cost=Cost: USD 0.04, $fonso=[unnamed], $output=one 10-second video → Cost: USD 0.04 · Un Fonso : « one 10-second video »
+  $cost=Cost: USD 0.04, $fonso=Juniper, $output=one 10-second video → Cost: USD 0.04 · Juniper : « one 10-second video »
+
+glance/glance_media_no_output
+  $cost=Cost: USD 0.04, $fonso=[unnamed] → Cost: USD 0.04 · Un Fonso
+  $cost=Cost: USD 0.04, $fonso=Juniper → Cost: USD 0.04 · Juniper
+
+glance/glance_recovery_file
+  Créer un fichier de récupération avec clé d’accès
+
+glance/glance_spending
+  Limite de dépenses atteinte.
+
+glance/glance_unreadable
+  Cette version d’Alfonso ne peut pas lire cette demande.
+
+glance/module_asks
+  $module=aft → « Outils de base des agents » vous demande
+  $module=astrocyte → « Suivi des dépenses » vous demande
+  $module=basal → « Automatisations » vous demande
+  $module=broca → « Exécution des modèles » vous demande
+  $module=callosum → « Appareils connectés » vous demande
+  $module=cerebellum → « Utilisation du navigateur et de l’ordinateur » vous demande
+  $module=cingulate → « Approbations » vous demande
+  $module=ckbus → « Bus de messages » vous demande
+  $module=claustrum → « Coffre d’identifiants » vous demande
+  $module=colliculus → « Voix et médias » vous demande
+  $module=core → CortexKit vous demande
+  $module=engram → « Sauvegarde et restauration » vous demande
+  $module=entorhinal → « Fonsos et projets » vous demande
+  $module=fusiform → « Catalogue de modèles » vous demande
+  $module=inspect → « Inspecteur de processus » vous demande
+  $module=insula → « Limites d’utilisation » vous demande
+  $module=magic_context → « Gestionnaire de contexte et de mémoire » vous demande
+  $module=mcp → « Passerelle MCP » vous demande
+  $module=motor → « Compilations à distance » vous demande
+  $module=nats_hub → « Centre du bus de messages » vous demande
+  $module=nats_server → « Serveur du bus de messages » vous demande
+  $module=occipital → « Affichage des discussions » vous demande
+  $module=other_service → Un service sans nom vous demande
+  $module=plexus → « Connexions aux services » vous demande
+  $module=prefrontal → « Coordination des agents » vous demande
+  $module=striatum → « Routage des modèles d’IA » vous demande
+  $module=synapse → « Moteur d’IA local » vous demande
+  $module=thalamus → « Programmes d’agents tiers » vous demande
+  $module=wernicke → « Robots de discussion » vous demande
+
+media/media_a_day
+  $amount=USD 0.04 → USD 0.04 par jour
+
+media/media_a_month
+  $amount=USD 0.04 → USD 0.04 par mois
+
+media/media_a_project
+  Un projet
+
+media/media_a_provider
+  $device=android_phone → un fournisseur que ce téléphone ne connaît pas
+  $device=computer → un fournisseur que cet ordinateur ne connaît pas
+  $device=ipad → un fournisseur que cet iPad ne connaît pas
+  $device=iphone → un fournisseur que cet iPhone ne connaît pas
+
+media/media_a_sign_in
+  Une session
+
+media/media_a_workspace
+  Un espace de travail
+
+media/media_all
+  Tous les médias générés
+
+media/media_ask_every_time
+  Demander à chaque fois
+
+media/media_asked_by
+  Raison de la demande
+
+media/media_cost
+  Coût
+
+media/media_cost_short
+  $amount=USD 0.04 → Coût : USD 0.04
+
+media/media_default_ask
+  Aucun budget médias défini · Demander à chaque fois (par défaut)
+
+media/media_estimate_short
+  $amount=USD 0.04, $reserved=USD 0.05 → Estimation : USD 0.04 · À réserver : USD 0.05
+
+media/media_estimated_cost
+  Coût estimé
+
+media/media_everyone
+  Tout le monde
+
+media/media_exceeds
+  $allowances=0, $limits=0 → Cette demande dépasserait 0 limites de dépenses.
+  $allowances=0, $limits=1 → Cette demande dépasserait une limite de dépenses.
+  $allowances=0, $limits=2 → Cette demande dépasserait 2 limites de dépenses.
+  $allowances=0, $limits=5 → Cette demande dépasserait 5 limites de dépenses.
+  $allowances=1, $limits=0 → Cette demande dépasserait un budget médias.
+  $allowances=1, $limits=1 → Cette demande dépasserait un budget médias et une limite de dépenses.
+  $allowances=1, $limits=2 → Cette demande dépasserait un budget médias et 2 limites de dépenses.
+  $allowances=1, $limits=5 → Cette demande dépasserait un budget médias et 5 limites de dépenses.
+  $allowances=2, $limits=0 → Cette demande dépasserait 2 budgets médias.
+  $allowances=2, $limits=1 → Cette demande dépasserait 2 budgets médias et une limite de dépenses.
+  $allowances=2, $limits=2 → Cette demande dépasserait 2 budgets médias et 2 limites de dépenses.
+  $allowances=2, $limits=5 → Cette demande dépasserait 2 budgets médias et 5 limites de dépenses.
+  $allowances=5, $limits=0 → Cette demande dépasserait 5 budgets médias.
+  $allowances=5, $limits=1 → Cette demande dépasserait 5 budgets médias et une limite de dépenses.
+  $allowances=5, $limits=2 → Cette demande dépasserait 5 budgets médias et 2 limites de dépenses.
+  $allowances=5, $limits=5 → Cette demande dépasserait 5 budgets médias et 5 limites de dépenses.
+
+media/media_images
+  Images
+
+media/media_left
+  $amount=USD 0.04 → Restant : USD 0.04
+
+media/media_may_cost_more
+  Le fournisseur peut facturer plus que le montant réservé.
+
+media/media_model
+  Modèle
+
+media/media_fonso_label
+  $fonso=[unnamed] → Un Fonso
+  $fonso=Juniper → Juniper
+
+media/media_music
+  Musique
+
+media/media_one_off
+  $amount=USD 0.04 → Montant unique : USD 0.04
+
+media/media_only_this_one
+  « Approuver une fois » ne vaut que pour cette demande.
+
+media/media_other
+  Autres médias
+
+media/media_speech
+  Synthèse vocale
+
+media/media_spending_limit
+  Limite de dépenses
+
+media/media_to_reserve
+  $amount=USD 0.04, $reserved=USD 0.05 → USD 0.04 · USD 0.05 à réserver
+
+media/media_transcription
+  Transcription
+
+media/media_unshown
+  $device=android_phone → Impossible à afficher sur ce téléphone
+  $device=computer → Impossible à afficher sur cet ordinateur
+  $device=ipad → Impossible à afficher sur cet iPad
+  $device=iphone → Impossible à afficher sur cet iPhone
+
+media/media_video
+  Vidéo
+
+media/media_wants
+  $fonso=[unnamed], $output=one 10-second video → Un Fonso veut créer « one 10-second video »
+  $fonso=Juniper, $output=one 10-second video → Juniper veut créer « one 10-second video »
+
+media/media_wants_unnamed
+  $fonso=[unnamed] → Un Fonso veut générer des médias
+  $fonso=Juniper → Juniper veut générer des médias
+
+media/spending_for
+  $fonso=Juniper → Pour Juniper
+
+settings/applies_core
+  $home=[unnamed] → S’applique au redémarrage de CortexKit sur l’ordinateur
+  $home=studio → S’applique au redémarrage de CortexKit sur studio
+
+settings/applies_new_chats
+  S’applique aux nouvelles discussions
+
+settings/applies_next
+  $module=aft → S’applique au prochain démarrage de « Outils de base des agents »
+  $module=astrocyte → S’applique au prochain démarrage de « Suivi des dépenses »
+  $module=basal → S’applique au prochain démarrage de « Automatisations »
+  $module=broca → S’applique au prochain démarrage de « Exécution des modèles »
+  $module=callosum → S’applique au prochain démarrage de « Appareils connectés »
+  $module=cerebellum → S’applique au prochain démarrage de « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → S’applique au prochain démarrage de « Approbations »
+  $module=ckbus → S’applique au prochain démarrage de « Bus de messages »
+  $module=claustrum → S’applique au prochain démarrage de « Coffre d’identifiants »
+  $module=colliculus → S’applique au prochain démarrage de « Voix et médias »
+  $module=core → S’applique au prochain démarrage de CortexKit
+  $module=engram → S’applique au prochain démarrage de « Sauvegarde et restauration »
+  $module=entorhinal → S’applique au prochain démarrage de « Fonsos et projets »
+  $module=fusiform → S’applique au prochain démarrage de « Catalogue de modèles »
+  $module=inspect → S’applique au prochain démarrage de « Inspecteur de processus »
+  $module=insula → S’applique au prochain démarrage de « Limites d’utilisation »
+  $module=magic_context → S’applique au prochain démarrage de « Gestionnaire de contexte et de mémoire »
+  $module=mcp → S’applique au prochain démarrage de « Passerelle MCP »
+  $module=motor → S’applique au prochain démarrage de « Compilations à distance »
+  $module=nats_hub → S’applique au prochain démarrage de « Centre du bus de messages »
+  $module=nats_server → S’applique au prochain démarrage de « Serveur du bus de messages »
+  $module=occipital → S’applique au prochain démarrage de « Affichage des discussions »
+  $module=other_service → S’applique au prochain démarrage d’un service sans nom
+  $module=plexus → S’applique au prochain démarrage de « Connexions aux services »
+  $module=prefrontal → S’applique au prochain démarrage de « Coordination des agents »
+  $module=striatum → S’applique au prochain démarrage de « Routage des modèles d’IA »
+  $module=synapse → S’applique au prochain démarrage de « Moteur d’IA local »
+  $module=thalamus → S’applique au prochain démarrage de « Programmes d’agents tiers »
+  $module=wernicke → S’applique au prochain démarrage de « Robots de discussion »
+
+settings/applies_now
+  S’applique immédiatement
+
+settings/applies_reconnect
+  $module=aft → S’applique à la reconnexion de « Outils de base des agents »
+  $module=astrocyte → S’applique à la reconnexion de « Suivi des dépenses »
+  $module=basal → S’applique à la reconnexion de « Automatisations »
+  $module=broca → S’applique à la reconnexion de « Exécution des modèles »
+  $module=callosum → S’applique à la reconnexion de « Appareils connectés »
+  $module=cerebellum → S’applique à la reconnexion de « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → S’applique à la reconnexion de « Approbations »
+  $module=ckbus → S’applique à la reconnexion de « Bus de messages »
+  $module=claustrum → S’applique à la reconnexion de « Coffre d’identifiants »
+  $module=colliculus → S’applique à la reconnexion de « Voix et médias »
+  $module=core → S’applique à la reconnexion de CortexKit
+  $module=engram → S’applique à la reconnexion de « Sauvegarde et restauration »
+  $module=entorhinal → S’applique à la reconnexion de « Fonsos et projets »
+  $module=fusiform → S’applique à la reconnexion de « Catalogue de modèles »
+  $module=inspect → S’applique à la reconnexion de « Inspecteur de processus »
+  $module=insula → S’applique à la reconnexion de « Limites d’utilisation »
+  $module=magic_context → S’applique à la reconnexion de « Gestionnaire de contexte et de mémoire »
+  $module=mcp → S’applique à la reconnexion de « Passerelle MCP »
+  $module=motor → S’applique à la reconnexion de « Compilations à distance »
+  $module=nats_hub → S’applique à la reconnexion de « Centre du bus de messages »
+  $module=nats_server → S’applique à la reconnexion de « Serveur du bus de messages »
+  $module=occipital → S’applique à la reconnexion de « Affichage des discussions »
+  $module=other_service → S’applique à la reconnexion d’un service sans nom
+  $module=plexus → S’applique à la reconnexion de « Connexions aux services »
+  $module=prefrontal → S’applique à la reconnexion de « Coordination des agents »
+  $module=striatum → S’applique à la reconnexion de « Routage des modèles d’IA »
+  $module=synapse → S’applique à la reconnexion de « Moteur d’IA local »
+  $module=thalamus → S’applique à la reconnexion de « Programmes d’agents tiers »
+  $module=wernicke → S’applique à la reconnexion de « Robots de discussion »
+
+settings/applies_restart
+  $module=aft → S’applique au redémarrage de « Outils de base des agents »
+  $module=astrocyte → S’applique au redémarrage de « Suivi des dépenses »
+  $module=basal → S’applique au redémarrage de « Automatisations »
+  $module=broca → S’applique au redémarrage de « Exécution des modèles »
+  $module=callosum → S’applique au redémarrage de « Appareils connectés »
+  $module=cerebellum → S’applique au redémarrage de « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → S’applique au redémarrage de « Approbations »
+  $module=ckbus → S’applique au redémarrage de « Bus de messages »
+  $module=claustrum → S’applique au redémarrage de « Coffre d’identifiants »
+  $module=colliculus → S’applique au redémarrage de « Voix et médias »
+  $module=core → S’applique au redémarrage de CortexKit
+  $module=engram → S’applique au redémarrage de « Sauvegarde et restauration »
+  $module=entorhinal → S’applique au redémarrage de « Fonsos et projets »
+  $module=fusiform → S’applique au redémarrage de « Catalogue de modèles »
+  $module=inspect → S’applique au redémarrage de « Inspecteur de processus »
+  $module=insula → S’applique au redémarrage de « Limites d’utilisation »
+  $module=magic_context → S’applique au redémarrage de « Gestionnaire de contexte et de mémoire »
+  $module=mcp → S’applique au redémarrage de « Passerelle MCP »
+  $module=motor → S’applique au redémarrage de « Compilations à distance »
+  $module=nats_hub → S’applique au redémarrage de « Centre du bus de messages »
+  $module=nats_server → S’applique au redémarrage de « Serveur du bus de messages »
+  $module=occipital → S’applique au redémarrage de « Affichage des discussions »
+  $module=other_service → S’applique au redémarrage d’un service sans nom
+  $module=plexus → S’applique au redémarrage de « Connexions aux services »
+  $module=prefrontal → S’applique au redémarrage de « Coordination des agents »
+  $module=striatum → S’applique au redémarrage de « Routage des modèles d’IA »
+  $module=synapse → S’applique au redémarrage de « Moteur d’IA local »
+  $module=thalamus → S’applique au redémarrage de « Programmes d’agents tiers »
+  $module=wernicke → S’applique au redémarrage de « Robots de discussion »
+
+settings/applies_unknown
+  On ne sait pas quand cela s’applique
+
+settings/changed_by
+  $asker=fonso, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=fonso, $fonso=Juniper → Modifié par Juniper
+  $asker=nobody, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=nobody, $fonso=Juniper → Modifié par Juniper
+  $asker=program, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=program, $fonso=Juniper → Modifié par Juniper
+  $asker=program_on_home, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=program_on_home, $fonso=Juniper → Modifié par Juniper
+  $asker=quick → Modifié dans une discussion rapide
+  $asker=something_on_home, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=something_on_home, $fonso=Juniper → Modifié par Juniper
+  $asker=unknown_fonso, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=unknown_fonso, $fonso=Juniper → Modifié par Juniper
+  $asker=unknown_worker, $fonso=[unnamed] → Modifié par un Fonso
+  $asker=unknown_worker, $fonso=Juniper → Modifié par Juniper
+  $asker=worker, $fonso=[unnamed] → Modifié par un agent auxiliaire lancé par un Fonso
+  $asker=worker, $fonso=Juniper → Modifié par un agent auxiliaire lancé par Juniper
+
+settings/changed_others
+  Une personne ou un autre programme l’a aussi modifié.
+
+settings/changed_unknown
+  On ne sait pas qui l’a modifié.
+
+settings/changed_while
+  $asker=fonso, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=fonso, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=nobody, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=nobody, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=program, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=program, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=program_on_home, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=program_on_home, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=quick → Modifié pendant l’exécution d’une commande d’une discussion rapide.
+  $asker=something_on_home, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=something_on_home, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=unknown_fonso, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=unknown_fonso, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=unknown_worker, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande lancée par un Fonso.
+  $asker=unknown_worker, $fonso=Juniper → Modifié pendant l’exécution d’une commande lancée par Juniper.
+  $asker=worker, $fonso=[unnamed] → Modifié pendant l’exécution d’une commande d’un agent auxiliaire lancé par un Fonso.
+  $asker=worker, $fonso=Juniper → Modifié pendant l’exécution d’une commande d’un agent auxiliaire lancé par Juniper.
+
+settings/changed_wrote
+  $asker=fonso, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=nobody, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=nobody, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=program, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=program, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=program_on_home, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=program_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=quick, $text=Set the limit to 5 → La discussion rapide a écrit : « Set the limit to 5 »
+  $asker=something_on_home, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=something_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=unknown_fonso, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=unknown_fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=unknown_worker, $fonso=[unnamed], $text=Set the limit to 5 → Un Fonso a écrit : « Set the limit to 5 »
+  $asker=unknown_worker, $fonso=Juniper, $text=Set the limit to 5 → Juniper a écrit : « Set the limit to 5 »
+  $asker=worker, $text=Set the limit to 5 → L’agent auxiliaire a écrit : « Set the limit to 5 »
+
+settings/effect_core
+  $home=[unnamed] → Redémarrage de CortexKit sur l’ordinateur
+  $home=studio → Redémarrage de CortexKit sur studio
+
+settings/effect_goes_back
+  Les réglages reviennent à une version antérieure.
+
+settings/effect_matches
+  Ensuite, l’ordinateur applique les nouveaux réglages. Des parties de CortexKit peuvent alors démarrer, s’arrêter ou redémarrer pour s’y adapter.
+
+settings/effect_reconnect
+  $module=aft → Les connexions ouvertes de « Outils de base des agents » se ferment, puis se rouvrent.
+  $module=astrocyte → Les connexions ouvertes de « Suivi des dépenses » se ferment, puis se rouvrent.
+  $module=basal → Les connexions ouvertes de « Automatisations » se ferment, puis se rouvrent.
+  $module=broca → Les connexions ouvertes de « Exécution des modèles » se ferment, puis se rouvrent.
+  $module=callosum → Les connexions ouvertes de « Appareils connectés » se ferment, puis se rouvrent.
+  $module=cerebellum → Les connexions ouvertes de « Utilisation du navigateur et de l’ordinateur » se ferment, puis se rouvrent.
+  $module=cingulate → Les connexions ouvertes de « Approbations » se ferment, puis se rouvrent.
+  $module=ckbus → Les connexions ouvertes de « Bus de messages » se ferment, puis se rouvrent.
+  $module=claustrum → Les connexions ouvertes de « Coffre d’identifiants » se ferment, puis se rouvrent.
+  $module=colliculus → Les connexions ouvertes de « Voix et médias » se ferment, puis se rouvrent.
+  $module=core → Les connexions ouvertes de CortexKit se ferment, puis se rouvrent.
+  $module=engram → Les connexions ouvertes de « Sauvegarde et restauration » se ferment, puis se rouvrent.
+  $module=entorhinal → Les connexions ouvertes de « Fonsos et projets » se ferment, puis se rouvrent.
+  $module=fusiform → Les connexions ouvertes de « Catalogue de modèles » se ferment, puis se rouvrent.
+  $module=inspect → Les connexions ouvertes de « Inspecteur de processus » se ferment, puis se rouvrent.
+  $module=insula → Les connexions ouvertes de « Limites d’utilisation » se ferment, puis se rouvrent.
+  $module=magic_context → Les connexions ouvertes de « Gestionnaire de contexte et de mémoire » se ferment, puis se rouvrent.
+  $module=mcp → Les connexions ouvertes de « Passerelle MCP » se ferment, puis se rouvrent.
+  $module=motor → Les connexions ouvertes de « Compilations à distance » se ferment, puis se rouvrent.
+  $module=nats_hub → Les connexions ouvertes de « Centre du bus de messages » se ferment, puis se rouvrent.
+  $module=nats_server → Les connexions ouvertes de « Serveur du bus de messages » se ferment, puis se rouvrent.
+  $module=occipital → Les connexions ouvertes de « Affichage des discussions » se ferment, puis se rouvrent.
+  $module=other_service → Les connexions ouvertes d’un service sans nom se ferment, puis se rouvrent.
+  $module=plexus → Les connexions ouvertes de « Connexions aux services » se ferment, puis se rouvrent.
+  $module=prefrontal → Les connexions ouvertes de « Coordination des agents » se ferment, puis se rouvrent.
+  $module=striatum → Les connexions ouvertes de « Routage des modèles d’IA » se ferment, puis se rouvrent.
+  $module=synapse → Les connexions ouvertes de « Moteur d’IA local » se ferment, puis se rouvrent.
+  $module=thalamus → Les connexions ouvertes de « Programmes d’agents tiers » se ferment, puis se rouvrent.
+  $module=wernicke → Les connexions ouvertes de « Robots de discussion » se ferment, puis se rouvrent.
+
+settings/effect_restart
+  $module=aft → Redémarrage de « Outils de base des agents »
+  $module=astrocyte → Redémarrage de « Suivi des dépenses »
+  $module=basal → Redémarrage de « Automatisations »
+  $module=broca → Redémarrage de « Exécution des modèles »
+  $module=callosum → Redémarrage de « Appareils connectés »
+  $module=cerebellum → Redémarrage de « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → Redémarrage de « Approbations »
+  $module=ckbus → Redémarrage de « Bus de messages »
+  $module=claustrum → Redémarrage de « Coffre d’identifiants »
+  $module=colliculus → Redémarrage de « Voix et médias »
+  $module=core → Redémarrage de CortexKit
+  $module=engram → Redémarrage de « Sauvegarde et restauration »
+  $module=entorhinal → Redémarrage de « Fonsos et projets »
+  $module=fusiform → Redémarrage de « Catalogue de modèles »
+  $module=inspect → Redémarrage de « Inspecteur de processus »
+  $module=insula → Redémarrage de « Limites d’utilisation »
+  $module=magic_context → Redémarrage de « Gestionnaire de contexte et de mémoire »
+  $module=mcp → Redémarrage de « Passerelle MCP »
+  $module=motor → Redémarrage de « Compilations à distance »
+  $module=nats_hub → Redémarrage de « Centre du bus de messages »
+  $module=nats_server → Redémarrage de « Serveur du bus de messages »
+  $module=occipital → Redémarrage de « Affichage des discussions »
+  $module=other_service → Redémarrage d’un service sans nom
+  $module=plexus → Redémarrage de « Connexions aux services »
+  $module=prefrontal → Redémarrage de « Coordination des agents »
+  $module=striatum → Redémarrage de « Routage des modèles d’IA »
+  $module=synapse → Redémarrage de « Moteur d’IA local »
+  $module=thalamus → Redémarrage de « Programmes d’agents tiers »
+  $module=wernicke → Redémarrage de « Robots de discussion »
+
+settings/effect_together
+  $module=aft → Tous les nouveaux réglages de « Outils de base des agents » prennent effet en même temps.
+  $module=astrocyte → Tous les nouveaux réglages de « Suivi des dépenses » prennent effet en même temps.
+  $module=basal → Tous les nouveaux réglages de « Automatisations » prennent effet en même temps.
+  $module=broca → Tous les nouveaux réglages de « Exécution des modèles » prennent effet en même temps.
+  $module=callosum → Tous les nouveaux réglages de « Appareils connectés » prennent effet en même temps.
+  $module=cerebellum → Tous les nouveaux réglages de « Utilisation du navigateur et de l’ordinateur » prennent effet en même temps.
+  $module=cingulate → Tous les nouveaux réglages de « Approbations » prennent effet en même temps.
+  $module=ckbus → Tous les nouveaux réglages de « Bus de messages » prennent effet en même temps.
+  $module=claustrum → Tous les nouveaux réglages de « Coffre d’identifiants » prennent effet en même temps.
+  $module=colliculus → Tous les nouveaux réglages de « Voix et médias » prennent effet en même temps.
+  $module=core → Tous les nouveaux réglages de CortexKit prennent effet en même temps.
+  $module=engram → Tous les nouveaux réglages de « Sauvegarde et restauration » prennent effet en même temps.
+  $module=entorhinal → Tous les nouveaux réglages de « Fonsos et projets » prennent effet en même temps.
+  $module=fusiform → Tous les nouveaux réglages de « Catalogue de modèles » prennent effet en même temps.
+  $module=inspect → Tous les nouveaux réglages de « Inspecteur de processus » prennent effet en même temps.
+  $module=insula → Tous les nouveaux réglages de « Limites d’utilisation » prennent effet en même temps.
+  $module=magic_context → Tous les nouveaux réglages de « Gestionnaire de contexte et de mémoire » prennent effet en même temps.
+  $module=mcp → Tous les nouveaux réglages de « Passerelle MCP » prennent effet en même temps.
+  $module=motor → Tous les nouveaux réglages de « Compilations à distance » prennent effet en même temps.
+  $module=nats_hub → Tous les nouveaux réglages de « Centre du bus de messages » prennent effet en même temps.
+  $module=nats_server → Tous les nouveaux réglages de « Serveur du bus de messages » prennent effet en même temps.
+  $module=occipital → Tous les nouveaux réglages de « Affichage des discussions » prennent effet en même temps.
+  $module=other_service → Tous les nouveaux réglages d’un service sans nom prennent effet en même temps.
+  $module=plexus → Tous les nouveaux réglages de « Connexions aux services » prennent effet en même temps.
+  $module=prefrontal → Tous les nouveaux réglages de « Coordination des agents » prennent effet en même temps.
+  $module=striatum → Tous les nouveaux réglages de « Routage des modèles d’IA » prennent effet en même temps.
+  $module=synapse → Tous les nouveaux réglages de « Moteur d’IA local » prennent effet en même temps.
+  $module=thalamus → Tous les nouveaux réglages de « Programmes d’agents tiers » prennent effet en même temps.
+  $module=wernicke → Tous les nouveaux réglages de « Robots de discussion » prennent effet en même temps.
+
+settings/effect_waits_core
+  $home=[unnamed] → Ne prend effet qu’au redémarrage de CortexKit sur l’ordinateur.
+  $home=studio → Ne prend effet qu’au redémarrage de CortexKit sur studio.
+
+settings/effect_waits_start
+  $module=aft → « Outils de base des agents » est à l’arrêt, la modification attend donc son démarrage.
+  $module=astrocyte → « Suivi des dépenses » est à l’arrêt, la modification attend donc son démarrage.
+  $module=basal → « Automatisations » est à l’arrêt, la modification attend donc son démarrage.
+  $module=broca → « Exécution des modèles » est à l’arrêt, la modification attend donc son démarrage.
+  $module=callosum → « Appareils connectés » est à l’arrêt, la modification attend donc son démarrage.
+  $module=cerebellum → « Utilisation du navigateur et de l’ordinateur » est à l’arrêt, la modification attend donc son démarrage.
+  $module=cingulate → « Approbations » est à l’arrêt, la modification attend donc son démarrage.
+  $module=ckbus → « Bus de messages » est à l’arrêt, la modification attend donc son démarrage.
+  $module=claustrum → « Coffre d’identifiants » est à l’arrêt, la modification attend donc son démarrage.
+  $module=colliculus → « Voix et médias » est à l’arrêt, la modification attend donc son démarrage.
+  $module=core → CortexKit est à l’arrêt, la modification attend donc son démarrage.
+  $module=engram → « Sauvegarde et restauration » est à l’arrêt, la modification attend donc son démarrage.
+  $module=entorhinal → « Fonsos et projets » est à l’arrêt, la modification attend donc son démarrage.
+  $module=fusiform → « Catalogue de modèles » est à l’arrêt, la modification attend donc son démarrage.
+  $module=inspect → « Inspecteur de processus » est à l’arrêt, la modification attend donc son démarrage.
+  $module=insula → « Limites d’utilisation » est à l’arrêt, la modification attend donc son démarrage.
+  $module=magic_context → « Gestionnaire de contexte et de mémoire » est à l’arrêt, la modification attend donc son démarrage.
+  $module=mcp → « Passerelle MCP » est à l’arrêt, la modification attend donc son démarrage.
+  $module=motor → « Compilations à distance » est à l’arrêt, la modification attend donc son démarrage.
+  $module=nats_hub → « Centre du bus de messages » est à l’arrêt, la modification attend donc son démarrage.
+  $module=nats_server → « Serveur du bus de messages » est à l’arrêt, la modification attend donc son démarrage.
+  $module=occipital → « Affichage des discussions » est à l’arrêt, la modification attend donc son démarrage.
+  $module=other_service → Un service sans nom est à l’arrêt, la modification attend donc son démarrage.
+  $module=plexus → « Connexions aux services » est à l’arrêt, la modification attend donc son démarrage.
+  $module=prefrontal → « Coordination des agents » est à l’arrêt, la modification attend donc son démarrage.
+  $module=striatum → « Routage des modèles d’IA » est à l’arrêt, la modification attend donc son démarrage.
+  $module=synapse → « Moteur d’IA local » est à l’arrêt, la modification attend donc son démarrage.
+  $module=thalamus → « Programmes d’agents tiers » est à l’arrêt, la modification attend donc son démarrage.
+  $module=wernicke → « Robots de discussion » est à l’arrêt, la modification attend donc son démarrage.
+
+settings/file_adopts
+  Accepte ce fichier tel qu’il a été modifié à la main
+
+settings/file_gone
+  Accepte que ce fichier n’existe plus
+
+settings/file_writes
+  Modifie ce fichier
+
+settings/folders_projects
+  Projets
+
+settings/policy_file
+  $module=aft → Fichier de réglages de « Outils de base des agents »
+  $module=astrocyte → Fichier de réglages de « Suivi des dépenses »
+  $module=basal → Fichier de réglages de « Automatisations »
+  $module=broca → Fichier de réglages de « Exécution des modèles »
+  $module=callosum → Fichier de réglages de « Appareils connectés »
+  $module=cerebellum → Fichier de réglages de « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → Fichier de réglages de « Approbations »
+  $module=ckbus → Fichier de réglages de « Bus de messages »
+  $module=claustrum → Fichier de réglages de « Coffre d’identifiants »
+  $module=colliculus → Fichier de réglages de « Voix et médias »
+  $module=core → Fichier de réglages de CortexKit
+  $module=engram → Fichier de réglages de « Sauvegarde et restauration »
+  $module=entorhinal → Fichier de réglages de « Fonsos et projets »
+  $module=fusiform → Fichier de réglages de « Catalogue de modèles »
+  $module=inspect → Fichier de réglages de « Inspecteur de processus »
+  $module=insula → Fichier de réglages de « Limites d’utilisation »
+  $module=magic_context → Fichier de réglages de « Gestionnaire de contexte et de mémoire »
+  $module=mcp → Fichier de réglages de « Passerelle MCP »
+  $module=motor → Fichier de réglages de « Compilations à distance »
+  $module=nats_hub → Fichier de réglages de « Centre du bus de messages »
+  $module=nats_server → Fichier de réglages de « Serveur du bus de messages »
+  $module=occipital → Fichier de réglages de « Affichage des discussions »
+  $module=other_service → Fichier de réglages d’un service sans nom
+  $module=plexus → Fichier de réglages de « Connexions aux services »
+  $module=prefrontal → Fichier de réglages de « Coordination des agents »
+  $module=striatum → Fichier de réglages de « Routage des modèles d’IA »
+  $module=synapse → Fichier de réglages de « Moteur d’IA local »
+  $module=thalamus → Fichier de réglages de « Programmes d’agents tiers »
+  $module=wernicke → Fichier de réglages de « Robots de discussion »
+
+settings/policy_hidden
+  Il y a des modifications. Leur contenu est masqué et ne peut donc pas s’afficher ici.
+
+settings/policy_own
+  Réglages propres à CortexKit
+
+settings/policy_permissions
+  $module=aft → Ce dont « Outils de base des agents » dit avoir besoin
+  $module=astrocyte → Ce dont « Suivi des dépenses » dit avoir besoin
+  $module=basal → Ce dont « Automatisations » dit avoir besoin
+  $module=broca → Ce dont « Exécution des modèles » dit avoir besoin
+  $module=callosum → Ce dont « Appareils connectés » dit avoir besoin
+  $module=cerebellum → Ce dont « Utilisation du navigateur et de l’ordinateur » dit avoir besoin
+  $module=cingulate → Ce dont « Approbations » dit avoir besoin
+  $module=ckbus → Ce dont « Bus de messages » dit avoir besoin
+  $module=claustrum → Ce dont « Coffre d’identifiants » dit avoir besoin
+  $module=colliculus → Ce dont « Voix et médias » dit avoir besoin
+  $module=core → Ce dont CortexKit dit avoir besoin
+  $module=engram → Ce dont « Sauvegarde et restauration » dit avoir besoin
+  $module=entorhinal → Ce dont « Fonsos et projets » dit avoir besoin
+  $module=fusiform → Ce dont « Catalogue de modèles » dit avoir besoin
+  $module=inspect → Ce dont « Inspecteur de processus » dit avoir besoin
+  $module=insula → Ce dont « Limites d’utilisation » dit avoir besoin
+  $module=magic_context → Ce dont « Gestionnaire de contexte et de mémoire » dit avoir besoin
+  $module=mcp → Ce dont « Passerelle MCP » dit avoir besoin
+  $module=motor → Ce dont « Compilations à distance » dit avoir besoin
+  $module=nats_hub → Ce dont « Centre du bus de messages » dit avoir besoin
+  $module=nats_server → Ce dont « Serveur du bus de messages » dit avoir besoin
+  $module=occipital → Ce dont « Affichage des discussions » dit avoir besoin
+  $module=other_service → Ce dont un service sans nom dit avoir besoin
+  $module=plexus → Ce dont « Connexions aux services » dit avoir besoin
+  $module=prefrontal → Ce dont « Coordination des agents » dit avoir besoin
+  $module=striatum → Ce dont « Routage des modèles d’IA » dit avoir besoin
+  $module=synapse → Ce dont « Moteur d’IA local » dit avoir besoin
+  $module=thalamus → Ce dont « Programmes d’agents tiers » dit avoir besoin
+  $module=wernicke → Ce dont « Robots de discussion » dit avoir besoin
+
+settings/policy_program
+  $module=aft → Programme approuvé pour « Outils de base des agents »
+  $module=astrocyte → Programme approuvé pour « Suivi des dépenses »
+  $module=basal → Programme approuvé pour « Automatisations »
+  $module=broca → Programme approuvé pour « Exécution des modèles »
+  $module=callosum → Programme approuvé pour « Appareils connectés »
+  $module=cerebellum → Programme approuvé pour « Utilisation du navigateur et de l’ordinateur »
+  $module=cingulate → Programme approuvé pour « Approbations »
+  $module=ckbus → Programme approuvé pour « Bus de messages »
+  $module=claustrum → Programme approuvé pour « Coffre d’identifiants »
+  $module=colliculus → Programme approuvé pour « Voix et médias »
+  $module=core → Programme approuvé pour CortexKit
+  $module=engram → Programme approuvé pour « Sauvegarde et restauration »
+  $module=entorhinal → Programme approuvé pour « Fonsos et projets »
+  $module=fusiform → Programme approuvé pour « Catalogue de modèles »
+  $module=inspect → Programme approuvé pour « Inspecteur de processus »
+  $module=insula → Programme approuvé pour « Limites d’utilisation »
+  $module=magic_context → Programme approuvé pour « Gestionnaire de contexte et de mémoire »
+  $module=mcp → Programme approuvé pour « Passerelle MCP »
+  $module=motor → Programme approuvé pour « Compilations à distance »
+  $module=nats_hub → Programme approuvé pour « Centre du bus de messages »
+  $module=nats_server → Programme approuvé pour « Serveur du bus de messages »
+  $module=occipital → Programme approuvé pour « Affichage des discussions »
+  $module=other_service → Programme approuvé pour un service sans nom
+  $module=plexus → Programme approuvé pour « Connexions aux services »
+  $module=prefrontal → Programme approuvé pour « Coordination des agents »
+  $module=striatum → Programme approuvé pour « Routage des modèles d’IA »
+  $module=synapse → Programme approuvé pour « Moteur d’IA local »
+  $module=thalamus → Programme approuvé pour « Programmes d’agents tiers »
+  $module=wernicke → Programme approuvé pour « Robots de discussion »
+
+settings/policy_same
+  Aucun réglage ne change.
+
+settings/program_none
+  Aucun programme
+
+settings/program_unreadable
+  Contenu que cette application ne peut pas afficher
+
+settings/replaces_unreadable
+  $home=[unnamed], $module=aft → Les réglages de « Outils de base des agents » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=astrocyte → Les réglages de « Suivi des dépenses » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=basal → Les réglages de « Automatisations » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=broca → Les réglages de « Exécution des modèles » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=callosum → Les réglages de « Appareils connectés » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=cerebellum → Les réglages de « Utilisation du navigateur et de l’ordinateur » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=cingulate → Les réglages de « Approbations » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=ckbus → Les réglages de « Bus de messages » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=claustrum → Les réglages de « Coffre d’identifiants » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=colliculus → Les réglages de « Voix et médias » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=core → Les réglages de CortexKit sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=engram → Les réglages de « Sauvegarde et restauration » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=entorhinal → Les réglages de « Fonsos et projets » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=fusiform → Les réglages de « Catalogue de modèles » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=inspect → Les réglages de « Inspecteur de processus » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=insula → Les réglages de « Limites d’utilisation » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=magic_context → Les réglages de « Gestionnaire de contexte et de mémoire » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=mcp → Les réglages de « Passerelle MCP » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=motor → Les réglages de « Compilations à distance » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=nats_hub → Les réglages de « Centre du bus de messages » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=nats_server → Les réglages de « Serveur du bus de messages » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=occipital → Les réglages de « Affichage des discussions » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=other_service → Les réglages d’un service sans nom sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=plexus → Les réglages de « Connexions aux services » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=prefrontal → Les réglages de « Coordination des agents » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=striatum → Les réglages de « Routage des modèles d’IA » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=synapse → Les réglages de « Moteur d’IA local » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=thalamus → Les réglages de « Programmes d’agents tiers » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=wernicke → Les réglages de « Robots de discussion » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=aft → Les réglages de « Outils de base des agents » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=astrocyte → Les réglages de « Suivi des dépenses » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=basal → Les réglages de « Automatisations » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=broca → Les réglages de « Exécution des modèles » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=callosum → Les réglages de « Appareils connectés » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=cerebellum → Les réglages de « Utilisation du navigateur et de l’ordinateur » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=cingulate → Les réglages de « Approbations » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=ckbus → Les réglages de « Bus de messages » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=claustrum → Les réglages de « Coffre d’identifiants » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=colliculus → Les réglages de « Voix et médias » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=core → Les réglages de CortexKit sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=engram → Les réglages de « Sauvegarde et restauration » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=entorhinal → Les réglages de « Fonsos et projets » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=fusiform → Les réglages de « Catalogue de modèles » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=inspect → Les réglages de « Inspecteur de processus » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=insula → Les réglages de « Limites d’utilisation » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=magic_context → Les réglages de « Gestionnaire de contexte et de mémoire » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=mcp → Les réglages de « Passerelle MCP » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=motor → Les réglages de « Compilations à distance » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=nats_hub → Les réglages de « Centre du bus de messages » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=nats_server → Les réglages de « Serveur du bus de messages » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=occipital → Les réglages de « Affichage des discussions » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=other_service → Les réglages d’un service sans nom sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=plexus → Les réglages de « Connexions aux services » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=prefrontal → Les réglages de « Coordination des agents » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=striatum → Les réglages de « Routage des modèles d’IA » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=synapse → Les réglages de « Moteur d’IA local » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=thalamus → Les réglages de « Programmes d’agents tiers » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=wernicke → Les réglages de « Robots de discussion » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+
+settings/safety_from_to
+  $after=balanced, $before=balanced → Équilibré → Équilibré
+  $after=balanced, $before=careful → Prudent → Équilibré
+  $after=balanced, $before=custom → Personnalisé → Équilibré
+  $after=balanced, $before=locked → Verrouillé → Équilibré
+  $after=balanced, $before=open → Ouvert → Équilibré
+  $after=careful, $before=balanced → Équilibré → Prudent
+  $after=careful, $before=careful → Prudent → Prudent
+  $after=careful, $before=custom → Personnalisé → Prudent
+  $after=careful, $before=locked → Verrouillé → Prudent
+  $after=careful, $before=open → Ouvert → Prudent
+  $after=custom, $before=balanced → Équilibré → Personnalisé
+  $after=custom, $before=careful → Prudent → Personnalisé
+  $after=custom, $before=custom → Personnalisé → Personnalisé
+  $after=custom, $before=locked → Verrouillé → Personnalisé
+  $after=custom, $before=open → Ouvert → Personnalisé
+  $after=locked, $before=balanced → Équilibré → Verrouillé
+  $after=locked, $before=careful → Prudent → Verrouillé
+  $after=locked, $before=custom → Personnalisé → Verrouillé
+  $after=locked, $before=locked → Verrouillé → Verrouillé
+  $after=locked, $before=open → Ouvert → Verrouillé
+  $after=open, $before=balanced → Équilibré → Ouvert
+  $after=open, $before=careful → Prudent → Ouvert
+  $after=open, $before=custom → Personnalisé → Ouvert
+  $after=open, $before=locked → Verrouillé → Ouvert
+  $after=open, $before=open → Ouvert → Ouvert
+
+settings/safety_value
+  $after=balanced → Équilibré
+  $after=careful → Prudent
+  $after=custom → Personnalisé
+  $after=locked → Verrouillé
+  $after=open → Ouvert
+
+settings/scope_project
+  Projet
+
+settings/scope_workspace
+  Espace de travail
+
+settings/settings_empty
+  vide
+
+settings/settings_exact
+  Valeurs exactes
+
+settings/settings_files
+  Fichiers de réglages
+
+settings/settings_hidden
+  une valeur masquée
+
+settings/settings_hidden_other
+  une autre valeur masquée
+
+settings/settings_hidden_same
+  la même valeur masquée
+
+settings/settings_hidden_unknown
+  masquée, on ne sait pas si elle change
+
+settings/settings_keep_note
+  Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
+
+settings/settings_loosens
+  Affaiblit une protection
+
+settings/settings_no
+  désactivé
+
+settings/settings_not_set
+  non défini
+
+settings/settings_not_shown
+  Parties que cette application ne peut pas afficher
+
+settings/settings_programs
+  Programmes qui seront exécutés
+
+settings/settings_safety
+  Niveau de sécurité
+
+settings/settings_when
+  Prise d’effet
+
+settings/settings_yes
+  activé
+
+settings/source
+  Code source
+
+settings/source_default
+  Par défaut
+
+settings/source_project
+  Réglage du projet
+
+settings/source_unknown
+  Défini par un élément que cette application ne connaît pas
+
+settings/source_workspace
+  Réglage de l’espace de travail
+
+settings/source_yours
+  Votre réglage
+
+settings/starts_changed_active
+  Cette partie utilise encore un ancien programme. Elle redémarrera avec le programme prévu ici.
+
+settings/starts_changed_target
+  Le programme de cette partie a changé depuis cette version. Elle redémarrera avec le programme qui est maintenant sur le disque.
+
+settings/module_title
+  $module=aft → Outils de base des agents
+  $module=astrocyte → Suivi des dépenses
+  $module=basal → Automatisations
+  $module=broca → Exécution des modèles
+  $module=callosum → Appareils connectés
+  $module=cerebellum → Utilisation du navigateur et de l’ordinateur
+  $module=cingulate → Approbations
+  $module=ckbus → Bus de messages
+  $module=claustrum → Coffre d’identifiants
+  $module=colliculus → Voix et médias
+  $module=core → CortexKit
+  $module=engram → Sauvegarde et restauration
+  $module=entorhinal → Fonsos et projets
+  $module=fusiform → Catalogue de modèles
+  $module=inspect → Inspecteur de processus
+  $module=insula → Limites d’utilisation
+  $module=magic_context → Gestionnaire de contexte et de mémoire
+  $module=mcp → Passerelle MCP
+  $module=motor → Compilations à distance
+  $module=nats_hub → Centre du bus de messages
+  $module=nats_server → Serveur du bus de messages
+  $module=occipital → Affichage des discussions
+  $module=other_service → Service sans nom
+  $module=plexus → Connexions aux services
+  $module=prefrontal → Coordination des agents
+  $module=striatum → Routage des modèles d’IA
+  $module=synapse → Moteur d’IA local
+  $module=thalamus → Programmes d’agents tiers
+  $module=wernicke → Robots de discussion
+
+signed/access_add
+  $name=Harbour → Ajouter l’extension « Harbour » ?
+
+signed/access_asked_name
+  $name=Harbour → Elle a demandé le nom « Harbour ».
+
+signed/access_can
+  Votre accord lui permettra de :
+
+signed/access_give
+  $name=Harbour → Donner plus d’accès à l’extension « Harbour » ?
+
+signed/access_give_part
+  $module=aft → Donner plus d’accès à « Outils de base des agents » ?
+  $module=astrocyte → Donner plus d’accès à « Suivi des dépenses » ?
+  $module=basal → Donner plus d’accès à « Automatisations » ?
+  $module=broca → Donner plus d’accès à « Exécution des modèles » ?
+  $module=callosum → Donner plus d’accès à « Appareils connectés » ?
+  $module=cerebellum → Donner plus d’accès à « Utilisation du navigateur et de l’ordinateur » ?
+  $module=cingulate → Donner plus d’accès à « Approbations » ?
+  $module=ckbus → Donner plus d’accès à « Bus de messages » ?
+  $module=claustrum → Donner plus d’accès à « Coffre d’identifiants » ?
+  $module=colliculus → Donner plus d’accès à « Voix et médias » ?
+  $module=core → Donner plus d’accès à CortexKit ?
+  $module=engram → Donner plus d’accès à « Sauvegarde et restauration » ?
+  $module=entorhinal → Donner plus d’accès à « Fonsos et projets » ?
+  $module=fusiform → Donner plus d’accès à « Catalogue de modèles » ?
+  $module=inspect → Donner plus d’accès à « Inspecteur de processus » ?
+  $module=insula → Donner plus d’accès à « Limites d’utilisation » ?
+  $module=magic_context → Donner plus d’accès à « Gestionnaire de contexte et de mémoire » ?
+  $module=mcp → Donner plus d’accès à « Passerelle MCP » ?
+  $module=motor → Donner plus d’accès à « Compilations à distance » ?
+  $module=nats_hub → Donner plus d’accès à « Centre du bus de messages » ?
+  $module=nats_server → Donner plus d’accès à « Serveur du bus de messages » ?
+  $module=occipital → Donner plus d’accès à « Affichage des discussions » ?
+  $module=other_service → Donner plus d’accès à un service sans nom ?
+  $module=plexus → Donner plus d’accès à « Connexions aux services » ?
+  $module=prefrontal → Donner plus d’accès à « Coordination des agents » ?
+  $module=striatum → Donner plus d’accès à « Routage des modèles d’IA » ?
+  $module=synapse → Donner plus d’accès à « Moteur d’IA local » ?
+  $module=thalamus → Donner plus d’accès à « Programmes d’agents tiers » ?
+  $module=wernicke → Donner plus d’accès à « Robots de discussion » ?
+
+signed/access_give_unknown
+  $name=Harbour → Donner plus d’accès à « Harbour » ?
+
+signed/access_list_all
+  $name=Work Logins → Voir quels secrets se trouvent dans « Work Logins », sans pouvoir les lire
+
+signed/access_list_one
+  $name=Harbour token → Voir que « Harbour token » existe, sans pouvoir le lire
+
+signed/access_nothing
+  Elle ne demande aucun accès. Vous pourrez lui en donner plus tard.
+
+signed/access_read_all
+  $name=Work Logins → Lire tous les secrets dans « Work Logins »
+
+signed/access_read_one
+  $name=Harbour token → Lire « Harbour token »
+
+signed/act_allow_revoked
+  Autoriser jusqu’à révocation
+
+signed/another_computer
+  un autre ordinateur
+
+signed/asked_from
+  $home=[unnamed] → Demande faite depuis un autre ordinateur
+  $home=studio → Demande faite depuis studio
+
+signed/asker_not_yours
+  Ce n’est pas l’un de vos Fonsos.
+
+signed/check_everywhere
+  sur tous les ordinateurs
+
+signed/code_changed
+  Quelque chose a changé sur l’ordinateur depuis la création de cette carte. Recommencez là où vous aviez lancé l’opération.
+
+signed/code_decided
+  Cette demande a déjà reçu une réponse.
+
+signed/code_expired
+  Cette demande a expiré. Le Fonso doit demander à nouveau.
+
+signed/code_grant_conflict
+  Une autre autorisation empêche celle-ci. Regardez dans « Autorisations ».
+
+signed/code_home_elsewhere
+  Les secrets sont conservés sur un autre ordinateur.
+
+signed/code_invalid
+  L’ordinateur n’a pas accepté l’approbation. La demande a peut-être expiré ou déjà reçu une réponse.
+
+signed/code_key_unproven
+  $device=android_phone → L’ordinateur n’a pas encore confirmé la clé d’approbation de ce téléphone. Réessayez dans un instant.
+  $device=computer → L’ordinateur n’a pas encore confirmé la clé d’approbation de cet ordinateur. Réessayez dans un instant.
+  $device=ipad → L’ordinateur n’a pas encore confirmé la clé d’approbation de cet iPad. Réessayez dans un instant.
+  $device=iphone → L’ordinateur n’a pas encore confirmé la clé d’approbation de cet iPhone. Réessayez dans un instant.
+
+signed/code_name_used
+  Une autre extension porte déjà ce nom. Recommencez avec un autre nom.
+
+signed/code_no_keys
+  $device=android_phone → L’ordinateur n’a pas encore les clés de ce téléphone. Réessayez.
+  $device=computer → L’ordinateur n’a pas encore les clés de cet ordinateur. Réessayez.
+  $device=ipad → L’ordinateur n’a pas encore les clés de cet iPad. Réessayez.
+  $device=iphone → L’ordinateur n’a pas encore les clés de cet iPhone. Réessayez.
+
+signed/code_no_pairing
+  $device=android_phone → L’ordinateur n’a pas pu vérifier l’association de ce téléphone à l’instant. Réessayez.
+  $device=computer → L’ordinateur n’a pas pu vérifier l’association de cet ordinateur à l’instant. Réessayez.
+  $device=ipad → L’ordinateur n’a pas pu vérifier l’association de cet iPad à l’instant. Réessayez.
+  $device=iphone → L’ordinateur n’a pas pu vérifier l’association de cet iPhone à l’instant. Réessayez.
+
+signed/code_no_programs
+  $home=[unnamed] → L’ordinateur n’accepte pas encore les mots de passe sudo.
+  $home=studio → studio n’accepte pas encore les mots de passe sudo.
+
+signed/code_not_found
+  $device=android_phone → L’ordinateur n’a pas ce secret, ou n’autorise pas ce téléphone à utiliser des secrets.
+  $device=computer → L’ordinateur n’a pas ce secret, ou n’autorise pas cet ordinateur à utiliser des secrets.
+  $device=ipad → L’ordinateur n’a pas ce secret, ou n’autorise pas cet iPad à utiliser des secrets.
+  $device=iphone → L’ordinateur n’a pas ce secret, ou n’autorise pas cet iPhone à utiliser des secrets.
+
+signed/code_not_genuine
+  Seule une version publiée d’Alfonso peut approuver cela.
+
+signed/code_not_understood
+  L’ordinateur n’a pas accepté la demande. Cette version d’Alfonso ne correspond peut-être pas à celle de l’ordinateur.
+
+signed/code_other
+  L’ordinateur a refusé la demande.
+
+signed/code_other_keys
+  $device=android_phone → L’ordinateur a d’autres clés pour ce téléphone. Ce téléphone ne peut ni enregistrer ni approuver de secrets tant qu’il n’est pas associé à nouveau.
+  $device=computer → L’ordinateur a d’autres clés pour cet ordinateur. Cet ordinateur ne peut ni enregistrer ni approuver de secrets tant qu’il n’est pas associé à nouveau.
+  $device=ipad → L’ordinateur a d’autres clés pour cet iPad. Cet iPad ne peut ni enregistrer ni approuver de secrets tant qu’il n’est pas associé à nouveau.
+  $device=iphone → L’ordinateur a d’autres clés pour cet iPhone. Cet iPhone ne peut ni enregistrer ni approuver de secrets tant qu’il n’est pas associé à nouveau.
+
+signed/code_remote_setup
+  L’ordinateur ne sait pas quel ordinateur conserve les secrets.
+
+signed/code_replaced
+  La clé enregistrée a changé ou a été retirée.
+
+signed/code_revoking
+  L’ordinateur est encore en train de révoquer d’autres autorisations. Réessayez dans un instant.
+
+signed/code_setup
+  L’ordinateur n’est pas encore configuré pour enregistrer des secrets.
+
+signed/code_store
+  L’ordinateur n’a pas pu enregistrer cela. Rien n’a changé. Réessayez.
+
+signed/code_sync_not_ready
+  $home=[unnamed] → L’ordinateur ne partage pas encore de clés avec vos autres ordinateurs.
+  $home=studio → studio ne partage pas encore de clés avec vos autres ordinateurs.
+
+signed/code_too_large
+  C’est plus volumineux que ce que l’ordinateur accepte.
+
+signed/covers_fonso
+  S’applique seulement à ce Fonso, pas à ses agents auxiliaires.
+
+signed/covers_what_asked
+  S’applique seulement à l’auteur de cette demande.
+
+signed/covers_worker
+  S’applique seulement à cet agent auxiliaire.
+
+signed/covers_workers
+  S’applique au Fonso et à tous ses agents auxiliaires.
+
+signed/effect_change
+  Modifier
+
+signed/effect_read
+  Lire
+
+signed/effect_send
+  Envoyer
+
+signed/expects_in_words
+  $fonso=[unnamed] → Résultat prévu par le Fonso
+  $fonso=Juniper → Résultat prévu par Juniper
+
+signed/far_text
+  $asker=fonso, $fonso=[unnamed], $secret=Harbour token → Un Fonso pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=fonso, $fonso=Juniper, $secret=Harbour token → Juniper pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=nobody, $fonso=[unnamed], $secret=Harbour token → Un Fonso pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=nobody, $fonso=Juniper, $secret=Harbour token → Juniper pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program, $fonso=[unnamed], $secret=Harbour token → Un Fonso pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program, $fonso=Juniper, $secret=Harbour token → Juniper pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program_on_home, $home=[unnamed], $secret=Harbour token → Un programme sur l’ordinateur pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program_on_home, $home=studio, $secret=Harbour token → Un programme sur studio pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=quick, $fonso=[unnamed], $secret=Harbour token → Un Fonso pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=quick, $fonso=Juniper, $secret=Harbour token → Juniper pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=something_on_home, $home=[unnamed], $secret=Harbour token → Quelque chose sur l’ordinateur pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=something_on_home, $home=studio, $secret=Harbour token → Quelque chose sur studio pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=android_phone, $secret=Harbour token → Un Fonso que ce téléphone ne connaît pas pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=computer, $secret=Harbour token → Un Fonso que cet ordinateur ne connaît pas pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=ipad, $secret=Harbour token → Un Fonso que cet iPad ne connaît pas pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=iphone, $secret=Harbour token → Un Fonso que cet iPhone ne connaît pas pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_worker, $secret=Harbour token → Un agent auxiliaire pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=worker, $fonso=[unnamed], $secret=Harbour token → Un agent auxiliaire lancé par un Fonso pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=worker, $fonso=Juniper, $secret=Harbour token → Un agent auxiliaire lancé par Juniper pourra utiliser « Harbour token » jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+
+signed/far_text_many
+  $asker=fonso, $fonso=[unnamed] → Un Fonso pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=fonso, $fonso=Juniper → Juniper pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=nobody, $fonso=[unnamed] → Un Fonso pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=nobody, $fonso=Juniper → Juniper pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program, $fonso=[unnamed] → Un Fonso pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program, $fonso=Juniper → Juniper pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program_on_home, $home=[unnamed] → Un programme sur l’ordinateur pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=program_on_home, $home=studio → Un programme sur studio pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=quick, $fonso=[unnamed] → Un Fonso pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=quick, $fonso=Juniper → Juniper pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=something_on_home, $home=[unnamed] → Quelque chose sur l’ordinateur pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=something_on_home, $home=studio → Quelque chose sur studio pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=android_phone → Un Fonso que ce téléphone ne connaît pas pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=computer → Un Fonso que cet ordinateur ne connaît pas pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=ipad → Un Fonso que cet iPad ne connaît pas pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_fonso, $device=iphone → Un Fonso que cet iPhone ne connaît pas pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=unknown_worker → Un agent auxiliaire pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=worker, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+  $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
+
+signed/far_title
+  Valable jusqu’à ce que vous la révoquiez
+
+signed/here_away
+  $home=[unnamed] → L’ordinateur est injoignable.
+  $home=studio → studio est injoignable.
+
+signed/here_confirm
+  $device=android_phone, $home=[unnamed] → Confirmez d’abord ce téléphone sur l’ordinateur. D’ici là, les secrets de l’ordinateur ne peuvent pas être utilisés depuis ce téléphone. Sur l’ordinateur, ouvrez « Ordinateurs » et autorisez ce téléphone à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=android_phone, $home=studio → Confirmez d’abord ce téléphone sur studio. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis ce téléphone. Sur studio, ouvrez « Ordinateurs » et autorisez ce téléphone à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=computer, $home=[unnamed] → Confirmez d’abord cet ordinateur sur l’ordinateur. D’ici là, les secrets de l’ordinateur ne peuvent pas être utilisés depuis cet ordinateur. Sur l’ordinateur, ouvrez « Ordinateurs » et autorisez cet ordinateur à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=computer, $home=studio → Confirmez d’abord cet ordinateur sur studio. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis cet ordinateur. Sur studio, ouvrez « Ordinateurs » et autorisez cet ordinateur à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=ipad, $home=[unnamed] → Confirmez d’abord cet iPad sur l’ordinateur. D’ici là, les secrets de l’ordinateur ne peuvent pas être utilisés depuis cet iPad. Sur l’ordinateur, ouvrez « Ordinateurs » et autorisez cet iPad à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=ipad, $home=studio → Confirmez d’abord cet iPad sur studio. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis cet iPad. Sur studio, ouvrez « Ordinateurs » et autorisez cet iPad à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=iphone, $home=[unnamed] → Confirmez d’abord cet iPhone sur l’ordinateur. D’ici là, les secrets de l’ordinateur ne peuvent pas être utilisés depuis cet iPhone. Sur l’ordinateur, ouvrez « Ordinateurs » et autorisez cet iPhone à utiliser le coffre, ou exécutez la commande ci-dessous.
+  $device=iphone, $home=studio → Confirmez d’abord cet iPhone sur studio. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis cet iPhone. Sur studio, ouvrez « Ordinateurs » et autorisez cet iPhone à utiliser le coffre, ou exécutez la commande ci-dessous.
+
+signed/here_elsewhere
+  $device=android_phone → Cela concerne un ordinateur auquel ce téléphone n’est pas associé. Répondez sur un ordinateur.
+  $device=computer → Cela concerne un ordinateur auquel cet ordinateur n’est pas associé. Répondez sur un ordinateur.
+  $device=ipad → Cela concerne un ordinateur auquel cet iPad n’est pas associé. Répondez sur un ordinateur.
+  $device=iphone → Cela concerne un ordinateur auquel cet iPhone n’est pas associé. Répondez sur un ordinateur.
+
+signed/here_no_finger
+  $device=android_phone → Pour approuver cela, ajoutez une empreinte ou votre visage dans les réglages d’Android. Sur ce téléphone, le verrouillage de l’écran seul ne suffit pas.
+  $device=computer → Pour approuver cela, ajoutez une empreinte ou votre visage dans les réglages de votre ordinateur. Sur cet ordinateur, le mot de passe seul ne suffit pas.
+  $device=ipad → Pour approuver cela, ajoutez une empreinte ou votre visage dans les Réglages. Sur cet iPad, le code seul ne suffit pas.
+  $device=iphone → Pour approuver cela, ajoutez une empreinte ou votre visage dans les Réglages. Sur cet iPhone, le code seul ne suffit pas.
+
+signed/here_no_lock
+  $device=android_phone → Pour approuver cela, définissez un verrouillage de l’écran sur ce téléphone.
+  $device=computer → Pour approuver cela, définissez un mot de passe sur cet ordinateur.
+  $device=ipad → Pour approuver cela, définissez un code sur cet iPad.
+  $device=iphone → Pour approuver cela, définissez un code sur cet iPhone.
+
+signed/here_no_phones
+  $home=[unnamed] → L’accès depuis un téléphone est désactivé pour le coffre sur l’ordinateur.
+  $home=studio → L’accès depuis un téléphone est désactivé pour le coffre sur studio.
+
+signed/here_no_sensor
+  $device=android_phone → Ce téléphone ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=computer → Cet ordinateur ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=ipad → Cet iPad ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+  $device=iphone → Cet iPhone ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+
+signed/here_not_accepted
+  $device=android_phone, $home=[unnamed] → Ce téléphone n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
+  $device=android_phone, $home=studio → Ce téléphone n’est pas encore configuré pour approuver sur studio. Vous pouvez quand même refuser.
+  $device=computer, $home=[unnamed] → Cet ordinateur n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
+  $device=computer, $home=studio → Cet ordinateur n’est pas encore configuré pour approuver sur studio. Vous pouvez quand même refuser.
+  $device=ipad, $home=[unnamed] → Cet iPad n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
+  $device=ipad, $home=studio → Cet iPad n’est pas encore configuré pour approuver sur studio. Vous pouvez quand même refuser.
+  $device=iphone, $home=[unnamed] → Cet iPhone n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
+  $device=iphone, $home=studio → Cet iPhone n’est pas encore configuré pour approuver sur studio. Vous pouvez quand même refuser.
+
+signed/here_preparing
+  $device=android_phone, $home=[unnamed] → Configuration des approbations depuis ce téléphone pour l’ordinateur…
+  $device=android_phone, $home=studio → Configuration des approbations depuis ce téléphone pour studio…
+  $device=computer, $home=[unnamed] → Configuration des approbations depuis cet ordinateur pour l’ordinateur…
+  $device=computer, $home=studio → Configuration des approbations depuis cet ordinateur pour studio…
+  $device=ipad, $home=[unnamed] → Configuration des approbations depuis cet iPad pour l’ordinateur…
+  $device=ipad, $home=studio → Configuration des approbations depuis cet iPad pour studio…
+  $device=iphone, $home=[unnamed] → Configuration des approbations depuis cet iPhone pour l’ordinateur…
+  $device=iphone, $home=studio → Configuration des approbations depuis cet iPhone pour studio…
+
+signed/here_refused
+  $device=android_phone → Ce téléphone ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+  $device=computer → Cet ordinateur ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+  $device=ipad → Cet iPad ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+  $device=iphone → Cet iPhone ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+
+signed/holder_automation
+  $flow=Daily Briefing, $version=4 → L’automatisation « Daily Briefing », version 4
+
+signed/holder_computer
+  Chaque ordinateur
+
+signed/holder_package
+  $package=Harbour Reporter → Le paquet « Harbour Reporter »
+
+signed/holder_project
+  $project=Orchard Photos → Tout le monde dans « Orchard Photos »
+
+signed/holder_fonso
+  $device=android_phone, $fonso=[unnamed], $workers=with_workers → Un Fonso que ce téléphone ne connaît pas, avec ses agents auxiliaires
+  $device=android_phone, $fonso=[unnamed], $workers=only → Seulement un Fonso que ce téléphone ne connaît pas, sans ses agents auxiliaires
+  $device=android_phone, $fonso=[unnamed], $workers=other → Un Fonso que ce téléphone ne connaît pas
+  $fonso=Juniper, $workers=with_workers → Juniper et ses agents auxiliaires
+  $fonso=Juniper, $workers=only → Juniper seulement
+  $fonso=Juniper, $workers=other → Juniper
+  $device=computer, $fonso=[unnamed], $workers=with_workers → Un Fonso que cet ordinateur ne connaît pas, avec ses agents auxiliaires
+  $device=computer, $fonso=[unnamed], $workers=only → Seulement un Fonso que cet ordinateur ne connaît pas, sans ses agents auxiliaires
+  $device=computer, $fonso=[unnamed], $workers=other → Un Fonso que cet ordinateur ne connaît pas
+  $device=ipad, $fonso=[unnamed], $workers=with_workers → Un Fonso que cet iPad ne connaît pas, avec ses agents auxiliaires
+  $device=ipad, $fonso=[unnamed], $workers=only → Seulement un Fonso que cet iPad ne connaît pas, sans ses agents auxiliaires
+  $device=ipad, $fonso=[unnamed], $workers=other → Un Fonso que cet iPad ne connaît pas
+  $device=iphone, $fonso=[unnamed], $workers=with_workers → Un Fonso que cet iPhone ne connaît pas, avec ses agents auxiliaires
+  $device=iphone, $fonso=[unnamed], $workers=only → Seulement un Fonso que cet iPhone ne connaît pas, sans ses agents auxiliaires
+  $device=iphone, $fonso=[unnamed], $workers=other → Un Fonso que cet iPhone ne connaît pas
+
+signed/how_long
+  Durée
+
+signed/install_runs_elsewhere
+  S’exécute sur un autre ordinateur
+
+signed/install_runs_on
+  $home=[unnamed] → S’exécute sur l’ordinateur
+  $home=studio → S’exécute sur studio
+
+signed/install_says_itself
+  Ce que l’automatisation dit d’elle-même
+
+signed/install_text
+  Si vous autorisez, cette version de l’automatisation est installée et peut utiliser tout ce qui figure dans la liste, jusqu’à ce qu’elle soit désinstallée ou change de version.
+
+signed/install_title
+  $flow=Daily Briefing → Installer l’automatisation « Daily Briefing » ?
+
+signed/install_version
+  $version=4 → Version 4
+
+signed/key_basic
+  $name=build → Connexion avec ce jeton sous le compte « build »
+
+signed/key_bearer
+  La clé se place dans l’en-tête Authorization, comme jeton Bearer
+
+signed/key_header
+  $name=X-API-Key → La clé se place dans l’en-tête « X-API-Key »
+
+signed/key_json
+  $name=/auth/key → La clé se place dans le corps JSON, à « /auth/key »
+
+signed/key_place_unknown
+  La clé se place à un endroit que cette application ne connaît pas.
+
+signed/key_query
+  $name=api_key → La clé se place dans le paramètre d’URL « api_key »
+
+signed/lasts_day
+  Pendant un jour
+
+signed/lasts_hour
+  Pendant une heure
+
+signed/lasts_hour_from_now
+  Pendant une heure après votre autorisation
+
+signed/lasts_installed
+  Tant que cette version est installée
+
+signed/lasts_once
+  Une fois
+
+signed/lasts_revoked
+  Jusqu’à ce que vous la révoquiez
+
+signed/lasts_until
+  $time=14:05 → Expiration : ⟨14:05⟩
+
+signed/login_never_seen
+  Le Fonso ne voit jamais le mot de passe. L’ordinateur le saisit dans le formulaire de connexion.
+
+signed/login_pressed
+  Le Fonso ne voit jamais le mot de passe. L’ordinateur le saisit dans le formulaire de connexion et appuie sur le bouton de connexion.
+
+signed/login_presses
+  L’ordinateur appuie aussi sur le bouton de connexion
+
+signed/neither_never_seen
+  Le Fonso ne voit jamais ces secrets.
+
+signed/no_contradicts
+  Cette demande se contredit, elle ne peut donc pas être autorisée. Refusez-la.
+
+signed/no_fonso
+  Cette demande n’indique pas quel Fonso l’a faite, elle ne peut donc pas être autorisée.
+
+signed/no_hidden_value
+  $device=android_phone → Une valeur de cette demande est masquée, et ce téléphone ne peut pas savoir si elle change. La demande ne peut donc pas être autorisée ici.
+  $device=computer → Une valeur de cette demande est masquée, et cet ordinateur ne peut pas savoir si elle change. La demande ne peut donc pas être autorisée ici.
+  $device=ipad → Une valeur de cette demande est masquée, et cet iPad ne peut pas savoir si elle change. La demande ne peut donc pas être autorisée ici.
+  $device=iphone → Une valeur de cette demande est masquée, et cet iPhone ne peut pas savoir si elle change. La demande ne peut donc pas être autorisée ici.
+
+signed/no_more_than_shown
+  Cette demande contient plus que ce que cette version d’Alfonso peut afficher, elle ne peut donc pas être autorisée ici.
+
+signed/no_needs_more
+  Votre approbation ne suffit pas pour cette demande : il faut autre chose, que cette version d’Alfonso ne peut pas vous demander.
+
+signed/no_newer
+  Cette demande nécessite une version plus récente d’Alfonso. Mettez l’application à jour, ou répondez sur un autre appareil.
+
+signed/no_other_computer
+  Cette automatisation s’exécute sur un autre ordinateur, elle ne peut donc pas être autorisée ici.
+
+signed/no_other_vault
+  Cette demande concerne le coffre d’un autre ordinateur, vous pouvez donc seulement la refuser.
+
+signed/no_request_over
+  Cette demande a expiré. Le Fonso doit demander à nouveau.
+
+signed/no_too_many
+  $count=0 → Cette demande nécessite 0 signatures. Répondez sur un ordinateur.
+  $count=1 → Cette demande nécessite 1 signatures. Répondez sur un ordinateur.
+  $count=2 → Cette demande nécessite 2 signatures. Répondez sur un ordinateur.
+  $count=5 → Cette demande nécessite 5 signatures. Répondez sur un ordinateur.
+
+signed/no_unreadable
+  Cette demande est illisible ici, elle ne peut donc pas être autorisée.
+
+signed/no_words_unreadable
+  Ce que cette automatisation dit d’elle-même est illisible, elle ne peut donc pas être autorisée ici.
+
+signed/nothing_allowed
+  $reason=The request has expired. → Rien n’a été autorisé. The request has expired.
+
+signed/on_no_length
+  Les demandes activées n’ont pas de durée en commun. Désactivez-en une pour autoriser les autres.
+
+signed/on_none
+  Activez au moins une demande pour l’autoriser.
+
+signed/on_not_usable
+  Cette demande a changé. Ouvrez-la à nouveau.
+
+signed/only_methods
+  $methods=GET + POST → Seulement les requêtes GET et POST
+
+signed/open_settings
+  Ouvrir les réglages
+
+signed/perm_sheet_on
+  $computers=studio + laptop → Sur studio et laptop
+
+signed/permission_install
+  Installer cette automatisation ?
+
+signed/permission_install_use
+  Installer l’automatisation et autoriser cet accès ?
+
+signed/permission_keep
+  Garder ces autorisations déjà accordées ?
+
+signed/permission_many
+  $count=0 → Accorder ces 0 autorisations ?
+  $count=1 → Accorder ces 1 autorisations ?
+  $count=2 → Accorder ces 2 autorisations ?
+  $count=5 → Accorder ces 5 autorisations ?
+
+signed/permission_many_install
+  $count=0 → Installer l’automatisation et accorder 0 autorisations ?
+  $count=1 → Installer l’automatisation et accorder 1 autorisations ?
+  $count=2 → Installer l’automatisation et accorder 2 autorisations ?
+  $count=5 → Installer l’automatisation et accorder 5 autorisations ?
+
+signed/permission_many_keep
+  $count=0 → Garder ces 0 autorisations déjà accordées ?
+  $count=1 → Garder ces 1 autorisations déjà accordées ?
+  $count=2 → Garder ces 2 autorisations déjà accordées ?
+  $count=5 → Garder ces 5 autorisations déjà accordées ?
+
+signed/permission_replaces
+  $count=0 → Remplace 0 autorisations précédentes
+  $count=1 → Remplace une autorisation précédente
+  $count=2 → Remplace 2 autorisations précédentes
+  $count=5 → Remplace 5 autorisations précédentes
+  $count=1000000 → Remplace 1000000 d’autorisations précédentes
+
+signed/permission_use
+  Autoriser cet accès ?
+
+signed/reach_only
+  $home=[unnamed] → Seulement sur l’ordinateur
+  $home=studio → Seulement sur studio
+
+signed/resource_account
+  Compte
+
+signed/resource_email
+  E-mail
+
+signed/resource_folder
+  Dossier
+
+signed/resource_host
+  Hôte
+
+signed/resource_mail_domain
+  Domaine de messagerie
+
+signed/resource_repository
+  Dépôt
+
+signed/resource_target
+  Cible
+
+signed/resource_website
+  Site web
+
+signed/secret_never_seen
+  Le Fonso ne voit jamais le secret. L’ordinateur l’ajoute aux requêtes du Fonso.
+
+signed/secret_sent_only
+  Envoi uniquement à
+
+signed/secret_signs_in
+  Connexion à
+
+signed/secret_sudo_on
+  $home=[unnamed] → Utilisé par sudo sur l’ordinateur
+  $home=studio → Utilisé par sudo sur studio
+
+signed/secrets_never_seen
+  Le Fonso ne voit jamais les secrets. L’ordinateur les ajoute aux requêtes du Fonso.
+
+signed/settings_changed_in_files
+  $count=0 → 0 réglages ont été modifiés dans les fichiers de CortexKit
+  $count=1 → Un réglage a été modifié dans les fichiers de CortexKit
+  $count=2 → 2 réglages ont été modifiés dans les fichiers de CortexKit
+  $count=5 → 5 réglages ont été modifiés dans les fichiers de CortexKit
+  $count=1000000 → 1000000 de réglages ont été modifiés dans les fichiers de CortexKit
+
+signed/settings_not_yet
+  $count=0 → Il ne s’applique pas tant que vous ne l’avez pas approuvé.
+  $count=1 → Il ne s’applique pas tant que vous ne l’avez pas approuvé.
+  $count=2 → Ils ne s’appliquent pas tant que vous ne les avez pas approuvés.
+  $count=5 → Ils ne s’appliquent pas tant que vous ne les avez pas approuvés.
+
+signed/settings_on
+  $home=[unnamed] → Réglages sur l’ordinateur
+  $home=studio → Réglages sur studio
+
+signed/sign_settings_title
+  Approuver ce changement de réglages
+
+signed/signed_cannot
+  $device=android_phone → Impossible d’approuver cela sur ce téléphone.
+  $device=computer → Impossible d’approuver cela sur cet ordinateur.
+  $device=ipad → Impossible d’approuver cela sur cet iPad.
+  $device=iphone → Impossible d’approuver cela sur cet iPhone.
+
+signed/signed_changed
+  La demande a changé. Rien n’a été envoyé.
+
+signed/signed_check_clock
+  $device=android_phone → Vérifiez la date et l’heure sur ce téléphone.
+  $device=computer → Vérifiez la date et l’heure sur cet ordinateur.
+  $device=ipad → Vérifiez la date et l’heure sur cet iPad.
+  $device=iphone → Vérifiez la date et l’heure sur cet iPhone.
+
+signed/signed_delivery_over
+  Le délai d’envoi est dépassé.
+
+signed/signed_not_verified
+  L’approbation n’a pas pu être vérifiée. Rien n’a été modifié.
+
+signed/signed_permission_over
+  Cette autorisation a expiré.
+
+signed/signed_tap_not_set_up
+  $home=[unnamed] → Impossible de configurer cela sur l’ordinateur. Réessayez.
+  $home=studio → Impossible de configurer cela sur studio. Réessayez.
+
+signed/signed_vault_away
+  Le coffre n’a pas pu être joint à temps. Rien n’a été autorisé.
+
+signed/signed_vault_not_all
+  Le coffre n’a pas autorisé tout ce que cette automatisation nécessite, elle n’a donc pas été installée.
+
+signed/signed_vault_refused
+  Le coffre n’a pas autorisé cela. Rien n’a changé.
+
+signed/signed_wrong
+  La signature n’a pas fonctionné. Rien n’a été envoyé.
+
+signed/subject_ability
+  Capacité
+
+signed/subject_bot
+  Bot
+
+signed/subject_connection
+  Connexion
+
+signed/subject_credential
+  Clé enregistrée
+
+signed/subject_package
+  Paquet
+
+signed/subject_secret
+  Secret
+
+signed/thing_left_out
+  Pas incluse. L’ordinateur n’autorisera pas cette demande.
+
+signed/thing_over
+  Le délai pour cette demande est dépassé.
+
+signed/undo_no
+  $fonso=[unnamed] → Selon le Fonso, cette action est irréversible
+  $fonso=Juniper → Selon Juniper, cette action est irréversible
+
+signed/undo_unknown
+  $fonso=[unnamed] → Le Fonso ne sait pas si cette action peut être annulée
+  $fonso=Juniper → Juniper ne sait pas si cette action peut être annulée
+
+signed/undo_yes
+  $fonso=[unnamed] → Selon le Fonso, cette action peut être annulée
+  $fonso=Juniper → Selon Juniper, cette action peut être annulée
+
+signed/unnamed_thing
+  $device=android_phone → Cet élément n’a pas de nom que ce téléphone puisse vérifier.
+  $device=computer → Cet élément n’a pas de nom que cet ordinateur puisse vérifier.
+  $device=ipad → Cet élément n’a pas de nom que cet iPad puisse vérifier.
+  $device=iphone → Cet élément n’a pas de nom que cet iPhone puisse vérifier.
+
+signed/wants_login
+  $login=Harbour, $site=harbour.example → Se connecter à harbour.example avec l’identifiant enregistré « Harbour » ?
+
+signed/wants_login_quoted_site
+  $login=Harbour, $site=Local Site → Se connecter à « Local Site » avec l’identifiant enregistré « Harbour » ?
+
+signed/wants_login_several
+  $login=Harbour → Se connecter avec l’identifiant enregistré « Harbour » ?
+
+signed/wants_secret
+  $asker=fonso, $fonso=[unnamed] → Un Fonso veut utiliser un secret
+  $asker=fonso, $fonso=Juniper → Juniper veut utiliser un secret
+  $asker=nobody, $fonso=[unnamed] → Un Fonso veut utiliser un secret
+  $asker=nobody, $fonso=Juniper → Juniper veut utiliser un secret
+  $asker=program, $fonso=[unnamed] → Un Fonso veut utiliser un secret
+  $asker=program, $fonso=Juniper → Juniper veut utiliser un secret
+  $asker=program_on_home, $home=[unnamed] → Un programme sur l’ordinateur veut utiliser un secret
+  $asker=program_on_home, $home=studio → Un programme sur studio veut utiliser un secret
+  $asker=quick, $fonso=[unnamed] → Un Fonso veut utiliser un secret
+  $asker=quick, $fonso=Juniper → Juniper veut utiliser un secret
+  $asker=something_on_home, $home=[unnamed] → Quelque chose sur l’ordinateur veut utiliser un secret
+  $asker=something_on_home, $home=studio → Quelque chose sur studio veut utiliser un secret
+  $asker=unknown_fonso, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut utiliser un secret
+  $asker=unknown_fonso, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut utiliser un secret
+  $asker=unknown_fonso, $device=ipad → Un Fonso que cet iPad ne connaît pas veut utiliser un secret
+  $asker=unknown_fonso, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut utiliser un secret
+  $asker=unknown_worker → Un agent auxiliaire veut utiliser un secret
+  $asker=worker, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut utiliser un secret
+  $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut utiliser un secret
+
+signed/wants_secrets
+  $asker=fonso, $count=0, $fonso=[unnamed] → Un Fonso veut utiliser 0 secrets
+  $asker=fonso, $count=0, $fonso=Juniper → Juniper veut utiliser 0 secrets
+  $asker=fonso, $count=1, $fonso=[unnamed] → Un Fonso veut utiliser 1 secrets
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper veut utiliser 1 secrets
+  $asker=fonso, $count=2, $fonso=[unnamed] → Un Fonso veut utiliser 2 secrets
+  $asker=fonso, $count=2, $fonso=Juniper → Juniper veut utiliser 2 secrets
+  $asker=fonso, $count=5, $fonso=[unnamed] → Un Fonso veut utiliser 5 secrets
+  $asker=fonso, $count=5, $fonso=Juniper → Juniper veut utiliser 5 secrets
+  $asker=nobody, $count=0, $fonso=[unnamed] → Un Fonso veut utiliser 0 secrets
+  $asker=nobody, $count=0, $fonso=Juniper → Juniper veut utiliser 0 secrets
+  $asker=nobody, $count=1, $fonso=[unnamed] → Un Fonso veut utiliser 1 secrets
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper veut utiliser 1 secrets
+  $asker=nobody, $count=2, $fonso=[unnamed] → Un Fonso veut utiliser 2 secrets
+  $asker=nobody, $count=2, $fonso=Juniper → Juniper veut utiliser 2 secrets
+  $asker=nobody, $count=5, $fonso=[unnamed] → Un Fonso veut utiliser 5 secrets
+  $asker=nobody, $count=5, $fonso=Juniper → Juniper veut utiliser 5 secrets
+  $asker=program, $count=0, $fonso=[unnamed] → Un Fonso veut utiliser 0 secrets
+  $asker=program, $count=0, $fonso=Juniper → Juniper veut utiliser 0 secrets
+  $asker=program, $count=1, $fonso=[unnamed] → Un Fonso veut utiliser 1 secrets
+  $asker=program, $count=1, $fonso=Juniper → Juniper veut utiliser 1 secrets
+  $asker=program, $count=2, $fonso=[unnamed] → Un Fonso veut utiliser 2 secrets
+  $asker=program, $count=2, $fonso=Juniper → Juniper veut utiliser 2 secrets
+  $asker=program, $count=5, $fonso=[unnamed] → Un Fonso veut utiliser 5 secrets
+  $asker=program, $count=5, $fonso=Juniper → Juniper veut utiliser 5 secrets
+  $asker=program_on_home, $count=0, $home=[unnamed] → Un programme sur l’ordinateur veut utiliser 0 secrets
+  $asker=program_on_home, $count=0, $home=studio → Un programme sur studio veut utiliser 0 secrets
+  $asker=program_on_home, $count=1, $home=[unnamed] → Un programme sur l’ordinateur veut utiliser 1 secrets
+  $asker=program_on_home, $count=1, $home=studio → Un programme sur studio veut utiliser 1 secrets
+  $asker=program_on_home, $count=2, $home=[unnamed] → Un programme sur l’ordinateur veut utiliser 2 secrets
+  $asker=program_on_home, $count=2, $home=studio → Un programme sur studio veut utiliser 2 secrets
+  $asker=program_on_home, $count=5, $home=[unnamed] → Un programme sur l’ordinateur veut utiliser 5 secrets
+  $asker=program_on_home, $count=5, $home=studio → Un programme sur studio veut utiliser 5 secrets
+  $asker=quick, $count=0, $fonso=[unnamed] → Un Fonso veut utiliser 0 secrets
+  $asker=quick, $count=0, $fonso=Juniper → Juniper veut utiliser 0 secrets
+  $asker=quick, $count=1, $fonso=[unnamed] → Un Fonso veut utiliser 1 secrets
+  $asker=quick, $count=1, $fonso=Juniper → Juniper veut utiliser 1 secrets
+  $asker=quick, $count=2, $fonso=[unnamed] → Un Fonso veut utiliser 2 secrets
+  $asker=quick, $count=2, $fonso=Juniper → Juniper veut utiliser 2 secrets
+  $asker=quick, $count=5, $fonso=[unnamed] → Un Fonso veut utiliser 5 secrets
+  $asker=quick, $count=5, $fonso=Juniper → Juniper veut utiliser 5 secrets
+  $asker=something_on_home, $count=0, $home=[unnamed] → Quelque chose sur l’ordinateur veut utiliser 0 secrets
+  $asker=something_on_home, $count=0, $home=studio → Quelque chose sur studio veut utiliser 0 secrets
+  $asker=something_on_home, $count=1, $home=[unnamed] → Quelque chose sur l’ordinateur veut utiliser 1 secrets
+  $asker=something_on_home, $count=1, $home=studio → Quelque chose sur studio veut utiliser 1 secrets
+  $asker=something_on_home, $count=2, $home=[unnamed] → Quelque chose sur l’ordinateur veut utiliser 2 secrets
+  $asker=something_on_home, $count=2, $home=studio → Quelque chose sur studio veut utiliser 2 secrets
+  $asker=something_on_home, $count=5, $home=[unnamed] → Quelque chose sur l’ordinateur veut utiliser 5 secrets
+  $asker=something_on_home, $count=5, $home=studio → Quelque chose sur studio veut utiliser 5 secrets
+  $asker=unknown_fonso, $count=0, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut utiliser 0 secrets
+  $asker=unknown_fonso, $count=0, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut utiliser 0 secrets
+  $asker=unknown_fonso, $count=0, $device=ipad → Un Fonso que cet iPad ne connaît pas veut utiliser 0 secrets
+  $asker=unknown_fonso, $count=0, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut utiliser 0 secrets
+  $asker=unknown_fonso, $count=1, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut utiliser 1 secrets
+  $asker=unknown_fonso, $count=1, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut utiliser 1 secrets
+  $asker=unknown_fonso, $count=1, $device=ipad → Un Fonso que cet iPad ne connaît pas veut utiliser 1 secrets
+  $asker=unknown_fonso, $count=1, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut utiliser 1 secrets
+  $asker=unknown_fonso, $count=2, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut utiliser 2 secrets
+  $asker=unknown_fonso, $count=2, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut utiliser 2 secrets
+  $asker=unknown_fonso, $count=2, $device=ipad → Un Fonso que cet iPad ne connaît pas veut utiliser 2 secrets
+  $asker=unknown_fonso, $count=2, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut utiliser 2 secrets
+  $asker=unknown_fonso, $count=5, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut utiliser 5 secrets
+  $asker=unknown_fonso, $count=5, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut utiliser 5 secrets
+  $asker=unknown_fonso, $count=5, $device=ipad → Un Fonso que cet iPad ne connaît pas veut utiliser 5 secrets
+  $asker=unknown_fonso, $count=5, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut utiliser 5 secrets
+  $asker=unknown_worker, $count=0 → Un agent auxiliaire veut utiliser 0 secrets
+  $asker=unknown_worker, $count=1 → Un agent auxiliaire veut utiliser 1 secrets
+  $asker=unknown_worker, $count=2 → Un agent auxiliaire veut utiliser 2 secrets
+  $asker=unknown_worker, $count=5 → Un agent auxiliaire veut utiliser 5 secrets
+  $asker=worker, $count=0, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut utiliser 0 secrets
+  $asker=worker, $count=0, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut utiliser 0 secrets
+  $asker=worker, $count=1, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut utiliser 1 secrets
+  $asker=worker, $count=1, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut utiliser 1 secrets
+  $asker=worker, $count=2, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut utiliser 2 secrets
+  $asker=worker, $count=2, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut utiliser 2 secrets
+  $asker=worker, $count=5, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut utiliser 5 secrets
+  $asker=worker, $count=5, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut utiliser 5 secrets
+
+signed/wants_ssh
+  $asker=fonso, $fonso=[unnamed], $host=build.example → Un Fonso veut se connecter à « build.example »
+  $asker=fonso, $fonso=Juniper, $host=build.example → Juniper veut se connecter à « build.example »
+  $asker=nobody, $fonso=[unnamed], $host=build.example → Un Fonso veut se connecter à « build.example »
+  $asker=nobody, $fonso=Juniper, $host=build.example → Juniper veut se connecter à « build.example »
+  $asker=program, $fonso=[unnamed], $host=build.example → Un Fonso veut se connecter à « build.example »
+  $asker=program, $fonso=Juniper, $host=build.example → Juniper veut se connecter à « build.example »
+  $asker=program_on_home, $home=[unnamed], $host=build.example → Un programme sur l’ordinateur veut se connecter à « build.example »
+  $asker=program_on_home, $home=studio, $host=build.example → Un programme sur studio veut se connecter à « build.example »
+  $asker=quick, $fonso=[unnamed], $host=build.example → Un Fonso veut se connecter à « build.example »
+  $asker=quick, $fonso=Juniper, $host=build.example → Juniper veut se connecter à « build.example »
+  $asker=something_on_home, $home=[unnamed], $host=build.example → Quelque chose sur l’ordinateur veut se connecter à « build.example »
+  $asker=something_on_home, $home=studio, $host=build.example → Quelque chose sur studio veut se connecter à « build.example »
+  $asker=unknown_fonso, $device=android_phone, $host=build.example → Un Fonso que ce téléphone ne connaît pas veut se connecter à « build.example »
+  $asker=unknown_fonso, $device=computer, $host=build.example → Un Fonso que cet ordinateur ne connaît pas veut se connecter à « build.example »
+  $asker=unknown_fonso, $device=ipad, $host=build.example → Un Fonso que cet iPad ne connaît pas veut se connecter à « build.example »
+  $asker=unknown_fonso, $device=iphone, $host=build.example → Un Fonso que cet iPhone ne connaît pas veut se connecter à « build.example »
+  $asker=unknown_worker, $host=build.example → Un agent auxiliaire veut se connecter à « build.example »
+  $asker=worker, $fonso=[unnamed], $host=build.example → Un agent auxiliaire lancé par un Fonso veut se connecter à « build.example »
+  $asker=worker, $fonso=Juniper, $host=build.example → Un agent auxiliaire lancé par Juniper veut se connecter à « build.example »
+
+signed/wants_sudo
+  $asker=fonso, $fonso=[unnamed] → Un Fonso veut exécuter une commande en tant qu’administrateur
+  $asker=fonso, $fonso=Juniper → Juniper veut exécuter une commande en tant qu’administrateur
+  $asker=nobody, $fonso=[unnamed] → Un Fonso veut exécuter une commande en tant qu’administrateur
+  $asker=nobody, $fonso=Juniper → Juniper veut exécuter une commande en tant qu’administrateur
+  $asker=program, $fonso=[unnamed] → Un Fonso veut exécuter une commande en tant qu’administrateur
+  $asker=program, $fonso=Juniper → Juniper veut exécuter une commande en tant qu’administrateur
+  $asker=program_on_home, $home=[unnamed] → Un programme sur l’ordinateur veut exécuter une commande en tant qu’administrateur
+  $asker=program_on_home, $home=studio → Un programme sur studio veut exécuter une commande en tant qu’administrateur
+  $asker=quick, $fonso=[unnamed] → Un Fonso veut exécuter une commande en tant qu’administrateur
+  $asker=quick, $fonso=Juniper → Juniper veut exécuter une commande en tant qu’administrateur
+  $asker=something_on_home, $home=[unnamed] → Quelque chose sur l’ordinateur veut exécuter une commande en tant qu’administrateur
+  $asker=something_on_home, $home=studio → Quelque chose sur studio veut exécuter une commande en tant qu’administrateur
+  $asker=unknown_fonso, $device=android_phone → Un Fonso que ce téléphone ne connaît pas veut exécuter une commande en tant qu’administrateur
+  $asker=unknown_fonso, $device=computer → Un Fonso que cet ordinateur ne connaît pas veut exécuter une commande en tant qu’administrateur
+  $asker=unknown_fonso, $device=ipad → Un Fonso que cet iPad ne connaît pas veut exécuter une commande en tant qu’administrateur
+  $asker=unknown_fonso, $device=iphone → Un Fonso que cet iPhone ne connaît pas veut exécuter une commande en tant qu’administrateur
+  $asker=unknown_worker → Un agent auxiliaire veut exécuter une commande en tant qu’administrateur
+  $asker=worker, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso veut exécuter une commande en tant qu’administrateur
+  $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper veut exécuter une commande en tant qu’administrateur
+
+signed/wants_sudo_as
+  $asker=fonso, $fonso=[unnamed], $user=build → Un Fonso veut exécuter une commande sous le compte « build »
+  $asker=fonso, $fonso=Juniper, $user=build → Juniper veut exécuter une commande sous le compte « build »
+  $asker=nobody, $fonso=[unnamed], $user=build → Un Fonso veut exécuter une commande sous le compte « build »
+  $asker=nobody, $fonso=Juniper, $user=build → Juniper veut exécuter une commande sous le compte « build »
+  $asker=program, $fonso=[unnamed], $user=build → Un Fonso veut exécuter une commande sous le compte « build »
+  $asker=program, $fonso=Juniper, $user=build → Juniper veut exécuter une commande sous le compte « build »
+  $asker=program_on_home, $home=[unnamed], $user=build → Un programme sur l’ordinateur veut exécuter une commande sous le compte « build »
+  $asker=program_on_home, $home=studio, $user=build → Un programme sur studio veut exécuter une commande sous le compte « build »
+  $asker=quick, $fonso=[unnamed], $user=build → Un Fonso veut exécuter une commande sous le compte « build »
+  $asker=quick, $fonso=Juniper, $user=build → Juniper veut exécuter une commande sous le compte « build »
+  $asker=something_on_home, $home=[unnamed], $user=build → Quelque chose sur l’ordinateur veut exécuter une commande sous le compte « build »
+  $asker=something_on_home, $home=studio, $user=build → Quelque chose sur studio veut exécuter une commande sous le compte « build »
+  $asker=unknown_fonso, $device=android_phone, $user=build → Un Fonso que ce téléphone ne connaît pas veut exécuter une commande sous le compte « build »
+  $asker=unknown_fonso, $device=computer, $user=build → Un Fonso que cet ordinateur ne connaît pas veut exécuter une commande sous le compte « build »
+  $asker=unknown_fonso, $device=ipad, $user=build → Un Fonso que cet iPad ne connaît pas veut exécuter une commande sous le compte « build »
+  $asker=unknown_fonso, $device=iphone, $user=build → Un Fonso que cet iPhone ne connaît pas veut exécuter une commande sous le compte « build »
+  $asker=unknown_worker, $user=build → Un agent auxiliaire veut exécuter une commande sous le compte « build »
+  $asker=worker, $fonso=[unnamed], $user=build → Un agent auxiliaire lancé par un Fonso veut exécuter une commande sous le compte « build »
+  $asker=worker, $fonso=Juniper, $user=build → Un agent auxiliaire lancé par Juniper veut exécuter une commande sous le compte « build »
+
+signed/confirm_action
+  $action=allow, $check_by=face → Autoriser avec votre visage
+  $action=allow, $check_by=face_id → Autoriser avec Face ID
+  $action=allow, $check_by=fingerprint → Autoriser avec votre empreinte
+  $action=allow, $check_by=password → Autoriser avec votre mot de passe
+  $action=allow, $check_by=screen_lock → Autoriser avec le verrouillage de l’écran
+  $action=allow, $check_by=then_verify → Autoriser, puis confirmer que c’est vous
+  $action=allow, $check_by=touch_id → Autoriser avec Touch ID
+  $action=allow, $check_by=windows_hello → Autoriser avec Windows Hello
+  $action=allow_all, $check_by=face, $total=0 → Tout autoriser (0) avec votre visage
+  $action=allow_all, $check_by=face, $total=1 → Tout autoriser (1) avec votre visage
+  $action=allow_all, $check_by=face, $total=2 → Tout autoriser (2) avec votre visage
+  $action=allow_all, $check_by=face, $total=5 → Tout autoriser (5) avec votre visage
+  $action=allow_all, $check_by=face_id, $total=0 → Tout autoriser (0) avec Face ID
+  $action=allow_all, $check_by=face_id, $total=1 → Tout autoriser (1) avec Face ID
+  $action=allow_all, $check_by=face_id, $total=2 → Tout autoriser (2) avec Face ID
+  $action=allow_all, $check_by=face_id, $total=5 → Tout autoriser (5) avec Face ID
+  $action=allow_all, $check_by=fingerprint, $total=0 → Tout autoriser (0) avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=1 → Tout autoriser (1) avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=2 → Tout autoriser (2) avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=5 → Tout autoriser (5) avec votre empreinte
+  $action=allow_all, $check_by=password, $total=0 → Tout autoriser (0) avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=1 → Tout autoriser (1) avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=2 → Tout autoriser (2) avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=5 → Tout autoriser (5) avec votre mot de passe
+  $action=allow_all, $check_by=screen_lock, $total=0 → Tout autoriser (0) avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=1 → Tout autoriser (1) avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=2 → Tout autoriser (2) avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=5 → Tout autoriser (5) avec le verrouillage de l’écran
+  $action=allow_all, $check_by=then_verify, $total=0 → Tout autoriser (0), puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=1 → Tout autoriser (1), puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=2 → Tout autoriser (2), puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=5 → Tout autoriser (5), puis confirmer que c’est vous
+  $action=allow_all, $check_by=touch_id, $total=0 → Tout autoriser (0) avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=1 → Tout autoriser (1) avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=2 → Tout autoriser (2) avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=5 → Tout autoriser (5) avec Touch ID
+  $action=allow_all, $check_by=windows_hello, $total=0 → Tout autoriser (0) avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=1 → Tout autoriser (1) avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=2 → Tout autoriser (2) avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=5 → Tout autoriser (5) avec Windows Hello
+  $action=allow_both, $check_by=face → Autoriser les deux avec votre visage
+  $action=allow_both, $check_by=face_id → Autoriser les deux avec Face ID
+  $action=allow_both, $check_by=fingerprint → Autoriser les deux avec votre empreinte
+  $action=allow_both, $check_by=password → Autoriser les deux avec votre mot de passe
+  $action=allow_both, $check_by=screen_lock → Autoriser les deux avec le verrouillage de l’écran
+  $action=allow_both, $check_by=then_verify → Autoriser les deux, puis confirmer que c’est vous
+  $action=allow_both, $check_by=touch_id → Autoriser les deux avec Touch ID
+  $action=allow_both, $check_by=windows_hello → Autoriser les deux avec Windows Hello
+  $action=allow_once, $check_by=face → Autoriser une fois avec votre visage
+  $action=allow_once, $check_by=face_id → Autoriser une fois avec Face ID
+  $action=allow_once, $check_by=fingerprint → Autoriser une fois avec votre empreinte
+  $action=allow_once, $check_by=password → Autoriser une fois avec votre mot de passe
+  $action=allow_once, $check_by=screen_lock → Autoriser une fois avec le verrouillage de l’écran
+  $action=allow_once, $check_by=then_verify → Autoriser une fois, puis confirmer que c’est vous
+  $action=allow_once, $check_by=touch_id → Autoriser une fois avec Touch ID
+  $action=allow_once, $check_by=windows_hello → Autoriser une fois avec Windows Hello
+  $action=allow_some, $check_by=face, $selected=0, $total=0 → Autoriser 0 sur 0 avec votre visage
+  $action=allow_some, $check_by=face, $selected=0, $total=1 → Autoriser 0 sur 1 avec votre visage
+  $action=allow_some, $check_by=face, $selected=0, $total=2 → Autoriser 0 sur 2 avec votre visage
+  $action=allow_some, $check_by=face, $selected=0, $total=5 → Autoriser 0 sur 5 avec votre visage
+  $action=allow_some, $check_by=face, $selected=1, $total=0 → Autoriser 1 sur 0 avec votre visage
+  $action=allow_some, $check_by=face, $selected=1, $total=1 → Autoriser 1 sur 1 avec votre visage
+  $action=allow_some, $check_by=face, $selected=1, $total=2 → Autoriser 1 sur 2 avec votre visage
+  $action=allow_some, $check_by=face, $selected=1, $total=5 → Autoriser 1 sur 5 avec votre visage
+  $action=allow_some, $check_by=face, $selected=2, $total=0 → Autoriser 2 sur 0 avec votre visage
+  $action=allow_some, $check_by=face, $selected=2, $total=1 → Autoriser 2 sur 1 avec votre visage
+  $action=allow_some, $check_by=face, $selected=2, $total=2 → Autoriser 2 sur 2 avec votre visage
+  $action=allow_some, $check_by=face, $selected=2, $total=5 → Autoriser 2 sur 5 avec votre visage
+  $action=allow_some, $check_by=face, $selected=5, $total=0 → Autoriser 5 sur 0 avec votre visage
+  $action=allow_some, $check_by=face, $selected=5, $total=1 → Autoriser 5 sur 1 avec votre visage
+  $action=allow_some, $check_by=face, $selected=5, $total=2 → Autoriser 5 sur 2 avec votre visage
+  $action=allow_some, $check_by=face, $selected=5, $total=5 → Autoriser 5 sur 5 avec votre visage
+  $action=allow_some, $check_by=face_id, $selected=0, $total=0 → Autoriser 0 sur 0 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=0, $total=1 → Autoriser 0 sur 1 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=0, $total=2 → Autoriser 0 sur 2 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=0, $total=5 → Autoriser 0 sur 5 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=1, $total=0 → Autoriser 1 sur 0 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=1, $total=1 → Autoriser 1 sur 1 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=1, $total=2 → Autoriser 1 sur 2 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=1, $total=5 → Autoriser 1 sur 5 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=2, $total=0 → Autoriser 2 sur 0 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=2, $total=1 → Autoriser 2 sur 1 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=2, $total=2 → Autoriser 2 sur 2 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=2, $total=5 → Autoriser 2 sur 5 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=5, $total=0 → Autoriser 5 sur 0 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=5, $total=1 → Autoriser 5 sur 1 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=5, $total=2 → Autoriser 5 sur 2 avec Face ID
+  $action=allow_some, $check_by=face_id, $selected=5, $total=5 → Autoriser 5 sur 5 avec Face ID
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=0 → Autoriser 0 sur 0 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=1 → Autoriser 0 sur 1 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=2 → Autoriser 0 sur 2 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=5 → Autoriser 0 sur 5 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=0 → Autoriser 1 sur 0 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=1 → Autoriser 1 sur 1 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=2 → Autoriser 1 sur 2 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=5 → Autoriser 1 sur 5 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=0 → Autoriser 2 sur 0 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=1 → Autoriser 2 sur 1 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=2 → Autoriser 2 sur 2 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=5 → Autoriser 2 sur 5 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=0 → Autoriser 5 sur 0 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → Autoriser 5 sur 1 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → Autoriser 5 sur 2 avec votre empreinte
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → Autoriser 5 sur 5 avec votre empreinte
+  $action=allow_some, $check_by=password, $selected=0, $total=0 → Autoriser 0 sur 0 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=0, $total=1 → Autoriser 0 sur 1 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=0, $total=2 → Autoriser 0 sur 2 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=0, $total=5 → Autoriser 0 sur 5 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=1, $total=0 → Autoriser 1 sur 0 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=1, $total=1 → Autoriser 1 sur 1 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=1, $total=2 → Autoriser 1 sur 2 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=1, $total=5 → Autoriser 1 sur 5 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=2, $total=0 → Autoriser 2 sur 0 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=2, $total=1 → Autoriser 2 sur 1 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=2, $total=2 → Autoriser 2 sur 2 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=2, $total=5 → Autoriser 2 sur 5 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=5, $total=0 → Autoriser 5 sur 0 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=5, $total=1 → Autoriser 5 sur 1 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=5, $total=2 → Autoriser 5 sur 2 avec votre mot de passe
+  $action=allow_some, $check_by=password, $selected=5, $total=5 → Autoriser 5 sur 5 avec votre mot de passe
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=0 → Autoriser 0 sur 0 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=1 → Autoriser 0 sur 1 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=2 → Autoriser 0 sur 2 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=5 → Autoriser 0 sur 5 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=0 → Autoriser 1 sur 0 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=1 → Autoriser 1 sur 1 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=2 → Autoriser 1 sur 2 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=5 → Autoriser 1 sur 5 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=0 → Autoriser 2 sur 0 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=1 → Autoriser 2 sur 1 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=2 → Autoriser 2 sur 2 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=5 → Autoriser 2 sur 5 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=0 → Autoriser 5 sur 0 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=1 → Autoriser 5 sur 1 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=2 → Autoriser 5 sur 2 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=5 → Autoriser 5 sur 5 avec le verrouillage de l’écran
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=0 → Autoriser 0 sur 0, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=1 → Autoriser 0 sur 1, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=2 → Autoriser 0 sur 2, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=5 → Autoriser 0 sur 5, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=0 → Autoriser 1 sur 0, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=1 → Autoriser 1 sur 1, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=2 → Autoriser 1 sur 2, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=5 → Autoriser 1 sur 5, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=0 → Autoriser 2 sur 0, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=1 → Autoriser 2 sur 1, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=2 → Autoriser 2 sur 2, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=5 → Autoriser 2 sur 5, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=0 → Autoriser 5 sur 0, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=1 → Autoriser 5 sur 1, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=2 → Autoriser 5 sur 2, puis confirmer que c’est vous
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=5 → Autoriser 5 sur 5, puis confirmer que c’est vous
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=0 → Autoriser 0 sur 0 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=1 → Autoriser 0 sur 1 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=2 → Autoriser 0 sur 2 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=5 → Autoriser 0 sur 5 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=0 → Autoriser 1 sur 0 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=1 → Autoriser 1 sur 1 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=2 → Autoriser 1 sur 2 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=5 → Autoriser 1 sur 5 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=0 → Autoriser 2 sur 0 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=1 → Autoriser 2 sur 1 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=2 → Autoriser 2 sur 2 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=5 → Autoriser 2 sur 5 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=0 → Autoriser 5 sur 0 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=1 → Autoriser 5 sur 1 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=2 → Autoriser 5 sur 2 avec Touch ID
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=5 → Autoriser 5 sur 5 avec Touch ID
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=0 → Autoriser 0 sur 0 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=1 → Autoriser 0 sur 1 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=2 → Autoriser 0 sur 2 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=5 → Autoriser 0 sur 5 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=0 → Autoriser 1 sur 0 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=1 → Autoriser 1 sur 1 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=2 → Autoriser 1 sur 2 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=5 → Autoriser 1 sur 5 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=0 → Autoriser 2 sur 0 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=1 → Autoriser 2 sur 1 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=2 → Autoriser 2 sur 2 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=5 → Autoriser 2 sur 5 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=0 → Autoriser 5 sur 0 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=1 → Autoriser 5 sur 1 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=2 → Autoriser 5 sur 2 avec Windows Hello
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=5 → Autoriser 5 sur 5 avec Windows Hello
+  $action=approve, $check_by=face → Approuver avec votre visage
+  $action=approve, $check_by=face_id → Approuver avec Face ID
+  $action=approve, $check_by=fingerprint → Approuver avec votre empreinte
+  $action=approve, $check_by=password → Approuver avec votre mot de passe
+  $action=approve, $check_by=screen_lock → Approuver avec le verrouillage de l’écran
+  $action=approve, $check_by=then_verify → Approuver, puis confirmer que c’est vous
+  $action=approve, $check_by=touch_id → Approuver avec Touch ID
+  $action=approve, $check_by=windows_hello → Approuver avec Windows Hello
+  $action=use_new, $check_by=face → Utiliser les nouveaux réglages avec votre visage
+  $action=use_new, $check_by=face_id → Utiliser les nouveaux réglages avec Face ID
+  $action=use_new, $check_by=fingerprint → Utiliser les nouveaux réglages avec votre empreinte
+  $action=use_new, $check_by=password → Utiliser les nouveaux réglages avec votre mot de passe
+  $action=use_new, $check_by=screen_lock → Utiliser les nouveaux réglages avec le verrouillage de l’écran
+  $action=use_new, $check_by=then_verify → Utiliser les nouveaux réglages, puis confirmer que c’est vous
+  $action=use_new, $check_by=touch_id → Utiliser les nouveaux réglages avec Touch ID
+  $action=use_new, $check_by=windows_hello → Utiliser les nouveaux réglages avec Windows Hello
+
+signed/requester_label
+  $asker=fonso, $fonso=[unnamed] → Un Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → Un Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $fonso=[unnamed] → Un Fonso
+  $asker=program, $fonso=Juniper → Juniper
+  $asker=program_on_home, $home=[unnamed] → Un programme sur l’ordinateur
+  $asker=program_on_home, $home=studio → Un programme sur studio
+  $asker=quick, $fonso=[unnamed] → Un Fonso
+  $asker=quick, $fonso=Juniper → Juniper
+  $asker=something_on_home, $home=[unnamed] → Quelque chose sur l’ordinateur
+  $asker=something_on_home, $home=studio → Quelque chose sur studio
+  $asker=unknown_fonso, $device=android_phone → Un Fonso que ce téléphone ne connaît pas
+  $asker=unknown_fonso, $device=computer → Un Fonso que cet ordinateur ne connaît pas
+  $asker=unknown_fonso, $device=ipad → Un Fonso que cet iPad ne connaît pas
+  $asker=unknown_fonso, $device=iphone → Un Fonso que cet iPhone ne connaît pas
+  $asker=unknown_worker → Un agent auxiliaire
+  $asker=worker, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso
+  $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper
+
+Terms not reached by a message
+  -check-method[then_verify] → la vérification du système

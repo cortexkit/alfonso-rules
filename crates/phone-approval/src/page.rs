@@ -449,6 +449,11 @@ pub enum Line {
 pub enum NoCheck {
     /// The phone has no screen lock.
     NoScreenLock,
+    /// It has one, but this system takes only a fingerprint or a face for the check, and none of them is set up. Android 10 is like
+    /// that for a key that has to be unlocked each time.
+    NoFinger,
+    /// The same, and the phone has no sensor for either. So nothing in its settings helps.
+    NoSensor,
     /// The key for approvals is gone, for example after a change of the screen lock.
     KeyGone,
     /// Any other reason.

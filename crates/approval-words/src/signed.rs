@@ -17,7 +17,7 @@ use crate::{
     en::{count, say, words},
     parts::{
         Filling, computer, device_words, listed, lock_words, marked, moment, name, number,
-        plain_address_or_marked, quoted,
+        plain_address_or_marked, quoted, settings_words,
     },
     settings,
 };
@@ -212,8 +212,11 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
         lasts_long: None,
         yes: signed.yes.as_ref().map(|one| yes(one, signed, app.check)),
         no_yes,
-        open_settings: matches!(signed.no_yes, Some(NoYes::NotHere(NotHere::NoScreenLock)))
-            .then(|| words(Key::OpenSettings)),
+        open_settings: matches!(
+            signed.no_yes,
+            Some(NoYes::NotHere(NotHere::NoScreenLock | NotHere::NoFinger))
+        )
+        .then(|| words(Key::OpenSettings)),
         permissions: Vec::new(),
         settings: None,
         install: None,
@@ -1123,6 +1126,15 @@ pub(crate) fn not_here(
             Key::HereNoLock,
             [device_words(device, false), lock_words(device)],
         ),
+        NotHere::NoFinger => say(
+            Key::HereNoFinger,
+            [
+                settings_words(device),
+                device_words(device, false),
+                lock_words(device),
+            ],
+        ),
+        NotHere::NoSensor => say(Key::HereNoSensor, [device_words(device, true)]),
         NotHere::NotAccepted => say(
             Key::HereNotAccepted,
             [device_words(device, true), computer(home, None, false)],

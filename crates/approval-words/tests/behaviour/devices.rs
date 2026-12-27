@@ -368,6 +368,8 @@ fn device_sentences(device: Device) -> Vec<Sentence> {
 
     let lines = [
         Line::NoCheck(NoCheck::NoScreenLock),
+        Line::NoCheck(NoCheck::NoFinger),
+        Line::NoCheck(NoCheck::NoSensor),
         Line::NoCheck(NoCheck::KeyGone),
         Line::NoCheck(NoCheck::Other),
         Line::PhoneNotAccepted,
@@ -459,6 +461,8 @@ fn device_sentences(device: Device) -> Vec<Sentence> {
     let here_reasons = [
         NotHere::Preparing,
         NotHere::NoScreenLock,
+        NotHere::NoFinger,
+        NotHere::NoSensor,
         NotHere::NotAccepted,
         NotHere::NotAcceptedAtTheVault,
         NotHere::VaultTakesNoPhones,

@@ -53,6 +53,12 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.15.0
+
+`NoCheck` and `NotHere` have two reasons more, `NoFinger` and `NoSensor`: the device has a screen lock, but its system takes only a fingerprint or
+a face for the check. Only Android 10 is like that, so an app for another system never gives them and only has to name them where it lists all
+reasons.
+
 ### Moving to 0.14.0
 
 `sentences-build` now refuses a sentence that chooses by a computer and has no `[unnamed]` form in **every** language, so in English and

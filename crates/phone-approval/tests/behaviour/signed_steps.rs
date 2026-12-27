@@ -151,6 +151,10 @@ fn a_prompt_that_ends_without_a_signature_ends_all() {
             Line::NoCheck(NoCheck::NoScreenLock),
         ),
         (
+            SignEnd::NotPossible(NoCheck::NoFinger),
+            Line::NoCheck(NoCheck::NoFinger),
+        ),
+        (
             SignEnd::NotPossible(NoCheck::Other),
             Line::NoCheck(NoCheck::Other),
         ),

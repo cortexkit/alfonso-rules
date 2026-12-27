@@ -274,8 +274,10 @@ table! {
     HereAway ("here_away") "{computer} can’t be reached." [computer];
     HereConfirm ("here_confirm") "Confirm {device} on {computer} first. Until then, its secrets can’t be used from {device}. On {computer}, open Computers and allow vault use for {device}, or run the command below." [device, computer];
     HereElsewhere ("here_elsewhere") "This is on a computer that {device} isn’t paired with. Answer on a computer." [device];
+    HereNoFinger ("here_no_finger") "To approve this, add a fingerprint or your face in {settings}. On {device}, {lock} alone isn’t enough." [settings, device, lock];
     HereNoLock ("here_no_lock") "To approve this, set up {lock} on {device}." [device, lock];
     HereNoPhones ("here_no_phones") "Phone access is off for the vault on {computer}." [computer];
+    HereNoSensor ("here_no_sensor") "{device} can’t approve this. It needs a fingerprint or your face to verify it’s you, and it has no sensor for either. Approve on another device." [device];
     HereNotAccepted ("here_not_accepted") "{device} isn’t set up to approve on {computer} yet. You can still decline." [device, computer];
     HerePreparing ("here_preparing") "Setting {device} up to approve on {computer}…" [device, computer];
     HereRefused ("here_refused") "{device} can’t approve for this vault. Use a computer." [device];
@@ -314,7 +316,9 @@ table! {
     LineKeyGone ("line_key_gone") "Android has deleted {device}’s approval key, for example because the screen lock was changed. Set up approvals again." [device];
     LineKeyGoneElsewhere ("line_key_gone_elsewhere") "{device} can’t use its approval key any more. Set up approvals again." [device];
     LineNoCheck ("line_no_check") "{device} couldn’t verify it’s you. Try again." [device];
+    LineNoFinger ("line_no_finger") "{device} needs a fingerprint or your face to verify it’s you; {lock} alone isn’t enough. Add one in {settings}." [device, lock, settings];
     LineNoScreenLock ("line_no_screen_lock") "{device} doesn’t have {lock}, so it can’t verify it’s you. Set one up in {settings}." [device, lock, settings];
+    LineNoSensor ("line_no_sensor") "{device} can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device." [device];
     LineNotAnswered ("line_not_answered") "The request wasn’t answered. Try again." [];
     LineNotOffered ("line_not_offered") "This choice is no longer offered. Open the card again." [];
     LineNotSent ("line_not_sent") "Nothing was sent. {computer} couldn’t be reached." [computer];

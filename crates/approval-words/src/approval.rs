@@ -758,6 +758,15 @@ fn line(line: &Line, page: &Page, device: Device) -> Sentence {
                 settings_words(device),
             ],
         ),
+        Line::NoCheck(NoCheck::NoFinger) => say(
+            Key::LineNoFinger,
+            [
+                device_words(device, true),
+                lock_words(device),
+                settings_words(device),
+            ],
+        ),
+        Line::NoCheck(NoCheck::NoSensor) => say(Key::LineNoSensor, [device_words(device, true)]),
         Line::NoCheck(NoCheck::KeyGone) => {
             let key = line_key_gone_key(device);
             if key == Key::LineKeyGone {

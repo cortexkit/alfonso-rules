@@ -137,6 +137,10 @@ pub enum NotHere {
     Preparing,
     /// "To approve this, set up a screen lock on this device."
     NoScreenLock,
+    /// "To approve this, add a fingerprint or your face." See [`NoCheck::NoFinger`](crate::NoCheck::NoFinger).
+    NoFinger,
+    /// "This device can't approve this." See [`NoCheck::NoSensor`](crate::NoCheck::NoSensor).
+    NoSensor,
     /// "This phone isn't set up to approve permissions on studio yet. You can still decline." It names the computer that has
     /// the card.
     NotAccepted,

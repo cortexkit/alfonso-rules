@@ -230,6 +230,27 @@ fn endings_and_outcomes_do_not_confuse_allowed_and_done() {
 }
 
 #[test]
+fn the_way_to_the_settings_is_there_only_when_it_helps() {
+    for (why, helps) in [
+        (NotHere::NoScreenLock, true),
+        (NotHere::NoFinger, true),
+        (NotHere::NoSensor, false),
+        (NotHere::NotAccepted, false),
+    ] {
+        let signed = phone_approval::Signed {
+            no_yes: Some(NoYes::NotHere(why.clone())),
+            ..signed()
+        };
+        let card = phone_approval::Page {
+            signed: Some(signed),
+            ..blank()
+        };
+        let shown = page(&card, &APP).signed.unwrap();
+        assert_eq!(shown.open_settings.is_some(), helps, "{why:?}");
+    }
+}
+
+#[test]
 fn each_ordinary_and_signed_line_has_words() {
     let ordinary = [
         (Line::Changed, Key::LineChanged),
@@ -244,6 +265,8 @@ fn each_ordinary_and_signed_line_has_words() {
         (Line::NothingApproved, Key::LineNothingApproved),
         (Line::ConfirmationNowNeeded, Key::LineConfirmationNowNeeded),
         (Line::NoCheck(NoCheck::NoScreenLock), Key::LineNoScreenLock),
+        (Line::NoCheck(NoCheck::NoFinger), Key::LineNoFinger),
+        (Line::NoCheck(NoCheck::NoSensor), Key::LineNoSensor),
         (Line::NoCheck(NoCheck::KeyGone), Key::LineKeyGone),
         (Line::NoCheck(NoCheck::Other), Key::LineNoCheck),
         (Line::NotOffered, Key::LineNotOffered),
@@ -390,6 +413,8 @@ fn each_reason_a_yes_is_unavailable_has_words() {
     let here = [
         (NotHere::Preparing, Key::HerePreparing),
         (NotHere::NoScreenLock, Key::HereNoLock),
+        (NotHere::NoFinger, Key::HereNoFinger),
+        (NotHere::NoSensor, Key::HereNoSensor),
         (NotHere::NotAccepted, Key::HereNotAccepted),
         (NotHere::NotAcceptedAtTheVault, Key::HereNotAccepted),
         (NotHere::VaultTakesNoPhones, Key::HereNoPhones),

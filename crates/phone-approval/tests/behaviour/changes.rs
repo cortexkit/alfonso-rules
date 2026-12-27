@@ -476,3 +476,42 @@ fn a_change_during_the_sending() {
     assert!(matches!(actions[..], [Action::Read(..)]), "{actions:?}");
     assert_eq!(phone.state(), State::Looking);
 }
+
+/// The computer takes an answer by its option's id. One that has waited for the connection would then allow what nobody has read.
+#[test]
+fn an_answer_that_waits_leaves_only_for_what_was_read() {
+    let waits = |change: &dyn Fn(&mut Phone)| {
+        let mut phone = Phone::with(&card());
+        let (number, _) = crate::support::answer_of(&phone.taps("allow")).unwrap();
+        assert!(phone.approval.may_leave(number));
+        phone.waits(SECOND);
+        change(&mut phone);
+        phone.approval.may_leave(number)
+    };
+    let hears = |change: &'static dyn Fn(&mut Value)| {
+        waits(&|phone| {
+            phone.hears(&with(card(), |card| change(card)));
+        })
+    };
+    assert!(hears(&|_| {}), "the same card once more");
+    assert!(!hears(&|card| card["prompt"] = json!("Another question")));
+    assert!(!hears(
+        &|card| card["options"][0]["label"] = json!("Always allow")
+    ));
+    assert!(
+        !hears(&|card| card["round"] = json!(7)),
+        "it was filed again"
+    );
+    assert!(!hears(&|card| card["state"] = json!("withdrawn")));
+    assert!(
+        !waits(&|phone| {
+            phone.lists(&[]);
+        }),
+        "it has left the list"
+    );
+
+    // Closing the page takes nothing back. Opened again, it knows of the change as soon as the card is read.
+    assert!(waits(&|phone| {
+        phone.does(Event::Close);
+    }));
+}

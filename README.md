@@ -59,6 +59,10 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 a face for the check. Only Android 10 is like that, so an app for another system never gives them and only has to name them where it lists all
 reasons.
 
+`Approval::sealed_may_leave` is `Approval::may_leave` now and holds for every answer, not only for one with something typed. Ask it right before
+the bytes of any answer go: while an answer waits for its computer, the card can come to say something else, and the computer takes an answer by
+its option's id alone.
+
 ### Moving to 0.14.0
 
 `sentences-build` now refuses a sentence that chooses by a computer and has no `[unnamed]` form in **every** language, so in English and

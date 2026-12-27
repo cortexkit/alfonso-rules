@@ -87,11 +87,21 @@ impl Approval {
         self.open.as_ref().map(OpenCard::page)
     }
 
-    /// Whether a queued sealed answer can still leave from the page that gave it.
-    pub fn sealed_may_leave(&self, number: AnswerId) -> bool {
-        self.open
-            .as_ref()
-            .is_some_and(|open| open.sealed_may_leave(number))
+    /// Whether an answer that still waits for its computer may leave now. To be asked right before its bytes go, beside `until`.
+    ///
+    /// The computer takes an answer by its option's id. So an answer to words that have changed meanwhile would count for the new ones, which
+    /// nobody has read. After a "no", say [`Answered::NotSent`](crate::Answered::NotSent). An ordinary answer whose page is closed goes on.
+    /// A sealed one leaves only from the page on which it was typed.
+    pub fn may_leave(&self, number: AnswerId) -> bool {
+        let Some(sent) = self.sent.iter().find(|sent| sent.number == number) else {
+            return false;
+        };
+        match &self.open {
+            Some(open) if open.computer == sent.computer && open.id == sent.id => {
+                open.may_leave(sent)
+            }
+            _ => sent.sealed_reading.is_none(),
+        }
     }
 
     /// Which card the page is about, and which filing of it: its id and its round.

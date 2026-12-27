@@ -142,6 +142,10 @@ logins_stale
     on one without a name: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
         help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
 
+model_choice_disabled
+    all: Ayarlarınızda, seçilebilecek hiçbir modele izin verilmiyor.
+        help: Hangi modellere izin verildiğine Yapay Zekâ Modeli Yönlendirme ayarlarından bakın.
+
 model_choice_invalid
     all: Bunun için seçilen adda bir model yok.
         help: Başka bir model seçin.
@@ -149,6 +153,14 @@ model_choice_invalid
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında yeniden bir model seçin.
     without field: Bunun için seçilen model kullanılamıyor.
         help: Başka bir model seçin.
+
+model_list_pending
+    all: Kimlik Bilgileri Kasası model listesini hâlâ hazırlıyor.
+        help: Bir iki dakika sonra yeniden deneyin.
+    module without a name: newer-than-this model listesini hâlâ hazırlıyor.
+        help: Bir iki dakika sonra yeniden deneyin.
+    without module: Model listesi henüz hazır değil.
+        help: Bir iki dakika sonra yeniden deneyin.
 
 model_missing
     all: Seçilen Z.AI modeli, model listesinde yok.
@@ -184,6 +196,14 @@ model_retired
     without provider: Seçilen model artık sunulmuyor.
         help: Başka bir model seçin.
 
+no_matching_login
+    all: Z.AI için olan oturumlarınızdan ve anahtarlarınızdan hiçbiri seçilen programla çalışmıyor.
+        help: Başka bir oturum veya anahtar ekleyin ya da başka bir program seçin.
+    provider without a name: Newer Than This için olan oturumlarınızdan ve anahtarlarınızdan hiçbiri seçilen programla çalışmıyor.
+        help: Başka bir oturum veya anahtar ekleyin ya da başka bir program seçin.
+    without provider: Oturumlarınızdan ve anahtarlarınızdan hiçbiri seçilen programla çalışmıyor.
+        help: Başka bir oturum veya anahtar ekleyin ya da başka bir program seçin.
+
 no_suitable_model
     all: Bunu yapabilecek modellerden hiçbiri şu anda kullanılamıyor.
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
@@ -199,6 +219,26 @@ paid_use_not_allowed
 prices_pending
     all: Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
         help: Biraz sonra yeniden deneyin.
+
+program_disabled
+    all: Seçilen program bu bilgisayarda kapalı.
+        help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
+    on studio: Seçilen program studio bilgisayarında kapalı.
+        help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
+    on one without a name: Seçilen program o bilgisayarda kapalı.
+        help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
+    module without a name: Seçilen program bu bilgisayarda kapalı.
+        help: Programı newer-than-this ayarlarından açın veya başka bir program seçin.
+    without module: Seçilen program bu bilgisayarda kapalı.
+        help: Programı açın veya başka bir program seçin.
+
+program_missing
+    all: Seçilen program bu bilgisayarda yüklü değil.
+        help: Programı yükleyin veya başka bir program seçin.
+    on studio: Seçilen program studio bilgisayarında yüklü değil.
+        help: Programı yükleyin veya başka bir program seçin.
+    on one without a name: Seçilen program o bilgisayarda yüklü değil.
+        help: Programı yükleyin veya başka bir program seçin.
 
 prompt_too_large
     all: Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.

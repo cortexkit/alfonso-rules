@@ -142,6 +142,10 @@ logins_stale
     on one without a name: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
         help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on that computer.
 
+model_choice_disabled
+    all: Your settings leave no model to choose from.
+        help: Look in the settings of AI Model Routing which models are allowed.
+
 model_choice_invalid
     all: There’s no model with the name that was chosen for this.
         help: Choose another model.
@@ -149,6 +153,14 @@ model_choice_invalid
         help: Choose a model again in the settings of AI Model Routing.
     without field: The model that was chosen for this can’t be used.
         help: Choose another model.
+
+model_list_pending
+    all: Credential Vault is still preparing the list of models.
+        help: Try again in a minute or two.
+    module without a name: newer-than-this is still preparing the list of models.
+        help: Try again in a minute or two.
+    without module: The list of models isn’t ready yet.
+        help: Try again in a minute or two.
 
 model_missing
     all: The chosen Z.AI model isn’t in the list of models.
@@ -184,6 +196,14 @@ model_retired
     without provider: The chosen model isn’t offered any more.
         help: Choose another model.
 
+no_matching_login
+    all: None of your sign-ins and keys for Z.AI work with the chosen program.
+        help: Add another one, or choose another program.
+    provider without a name: None of your sign-ins and keys for Newer Than This work with the chosen program.
+        help: Add another one, or choose another program.
+    without provider: None of your sign-ins and keys work with the chosen program.
+        help: Add another one, or choose another program.
+
 no_suitable_model
     all: No model that could do this can be used right now.
         help: Allow more models in the settings of AI Model Routing, or sign in to another account.
@@ -199,6 +219,26 @@ paid_use_not_allowed
 prices_pending
     all: The prices of the models aren’t loaded yet, so nothing new can start.
         help: Try again in a moment.
+
+program_disabled
+    all: The chosen program is switched off on this computer.
+        help: Switch it on in the settings of Credential Vault, or choose another program.
+    on studio: The chosen program is switched off on studio.
+        help: Switch it on in the settings of Credential Vault, or choose another program.
+    on one without a name: The chosen program is switched off on that computer.
+        help: Switch it on in the settings of Credential Vault, or choose another program.
+    module without a name: The chosen program is switched off on this computer.
+        help: Switch it on in the settings of newer-than-this, or choose another program.
+    without module: The chosen program is switched off on this computer.
+        help: Switch it on, or choose another program.
+
+program_missing
+    all: The chosen program isn’t installed on this computer.
+        help: Install it, or choose another program.
+    on studio: The chosen program isn’t installed on studio.
+        help: Install it, or choose another program.
+    on one without a name: The chosen program isn’t installed on that computer.
+        help: Install it, or choose another program.
 
 prompt_too_large
     all: This is too long for every model that can be used right now.

@@ -142,6 +142,10 @@ logins_stale
     on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
         help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur l’ordinateur.
 
+model_choice_disabled
+    all: Vos réglages n’autorisent aucun des modèles que vous pourriez choisir.
+        help: Vérifiez dans les réglages de « Routage des modèles d’IA » quels modèles sont autorisés.
+
 model_choice_invalid
     all: Aucun modèle ne porte le nom choisi pour cela.
         help: Choisissez un autre modèle.
@@ -149,6 +153,14 @@ model_choice_invalid
         help: Choisissez à nouveau un modèle dans les réglages de « Routage des modèles d’IA ».
     without field: Le modèle choisi pour cela ne peut pas être utilisé.
         help: Choisissez un autre modèle.
+
+model_list_pending
+    all: « Coffre d’identifiants » prépare encore la liste des modèles.
+        help: Réessayez dans une ou deux minutes.
+    module without a name: « newer-than-this » prépare encore la liste des modèles.
+        help: Réessayez dans une ou deux minutes.
+    without module: La liste des modèles n’est pas encore prête.
+        help: Réessayez dans une ou deux minutes.
 
 model_missing
     all: Le modèle Z.AI choisi n’est pas dans la liste des modèles.
@@ -184,6 +196,14 @@ model_retired
     without provider: Le modèle choisi n’est plus proposé.
         help: Choisissez un autre modèle.
 
+no_matching_login
+    all: Aucune de vos sessions ni de vos clés pour Z.AI ne fonctionne avec le programme choisi.
+        help: Ajoutez-en une autre ou choisissez un autre programme.
+    provider without a name: Aucune de vos sessions ni de vos clés pour Newer Than This ne fonctionne avec le programme choisi.
+        help: Ajoutez-en une autre ou choisissez un autre programme.
+    without provider: Aucune de vos sessions ni de vos clés ne fonctionne avec le programme choisi.
+        help: Ajoutez-en une autre ou choisissez un autre programme.
+
 no_suitable_model
     all: Aucun des modèles qui pourraient faire cela n’est utilisable en ce moment.
         help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
@@ -199,6 +219,26 @@ paid_use_not_allowed
 prices_pending
     all: Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.
         help: Réessayez dans un instant.
+
+program_disabled
+    all: Le programme choisi est désactivé sur cet ordinateur.
+        help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
+    on studio: Le programme choisi est désactivé sur studio.
+        help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
+    on one without a name: Le programme choisi est désactivé sur l’ordinateur.
+        help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
+    module without a name: Le programme choisi est désactivé sur cet ordinateur.
+        help: Activez-le dans les réglages de « newer-than-this » ou choisissez un autre programme.
+    without module: Le programme choisi est désactivé sur cet ordinateur.
+        help: Activez-le ou choisissez un autre programme.
+
+program_missing
+    all: Le programme choisi n’est pas installé sur cet ordinateur.
+        help: Installez-le ou choisissez un autre programme.
+    on studio: Le programme choisi n’est pas installé sur studio.
+        help: Installez-le ou choisissez un autre programme.
+    on one without a name: Le programme choisi n’est pas installé sur l’ordinateur.
+        help: Installez-le ou choisissez un autre programme.
 
 prompt_too_large
     all: C’est trop long pour tous les modèles utilisables en ce moment.

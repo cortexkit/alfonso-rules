@@ -142,6 +142,10 @@ logins_stale
     on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft und entsperrt ist.
 
+model_choice_disabled
+    all: Deine Einstellungen lassen kein Modell zur Auswahl übrig.
+        help: Sieh in den Einstellungen von „KI-Modell-Routing“ nach, welche Modelle erlaubt sind.
+
 model_choice_invalid
     all: Es gibt kein Modell mit dem Namen, der dafür gewählt wurde.
         help: Wähle ein anderes Modell.
@@ -149,6 +153,14 @@ model_choice_invalid
         help: Wähle in den Einstellungen von „KI-Modell-Routing“ noch einmal ein Modell.
     without field: Das Modell, das dafür gewählt wurde, kann nicht verwendet werden.
         help: Wähle ein anderes Modell.
+
+model_list_pending
+    all: „Zugangsdaten-Tresor“ stellt die Modellliste noch zusammen.
+        help: Versuch es in ein, zwei Minuten noch einmal.
+    module without a name: „newer-than-this“ stellt die Modellliste noch zusammen.
+        help: Versuch es in ein, zwei Minuten noch einmal.
+    without module: Die Modellliste ist noch nicht fertig.
+        help: Versuch es in ein, zwei Minuten noch einmal.
 
 model_missing
     all: Das gewählte Modell von Z.AI steht nicht in der Liste der Modelle.
@@ -184,6 +196,14 @@ model_retired
     without provider: Das gewählte Modell wird nicht mehr angeboten.
         help: Wähle ein anderes Modell.
 
+no_matching_login
+    all: Keine deiner Anmeldungen und keiner deiner Schlüssel für Z.AI funktioniert mit dem gewählten Programm.
+        help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
+    provider without a name: Keine deiner Anmeldungen und keiner deiner Schlüssel für Newer Than This funktioniert mit dem gewählten Programm.
+        help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
+    without provider: Keine deiner Anmeldungen und keiner deiner Schlüssel funktioniert mit dem gewählten Programm.
+        help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
+
 no_suitable_model
     all: Keines der Modelle, die das könnten, lässt sich gerade verwenden.
         help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
@@ -199,6 +219,26 @@ paid_use_not_allowed
 prices_pending
     all: Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
         help: Versuch es gleich noch einmal.
+
+program_disabled
+    all: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+        help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
+    on studio: Das gewählte Programm ist auf studio ausgeschaltet.
+        help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
+    on one without a name: Das gewählte Programm ist auf dem Computer ausgeschaltet.
+        help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
+    module without a name: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+        help: Schalte es in den Einstellungen von „newer-than-this“ ein oder wähle ein anderes Programm.
+    without module: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+        help: Schalte es ein oder wähle ein anderes Programm.
+
+program_missing
+    all: Das gewählte Programm ist auf diesem Computer nicht installiert.
+        help: Installiere es oder wähle ein anderes Programm.
+    on studio: Das gewählte Programm ist auf studio nicht installiert.
+        help: Installiere es oder wähle ein anderes Programm.
+    on one without a name: Das gewählte Programm ist auf dem Computer nicht installiert.
+        help: Installiere es oder wähle ein anderes Programm.
 
 prompt_too_large
     all: Das ist zu lang für alle Modelle, die gerade verwendet werden können.

@@ -142,6 +142,10 @@ logins_stale
     on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en ese equipo.
 
+model_choice_disabled
+    all: Tus ajustes no permiten ningún modelo de los que se podrían elegir.
+        help: Mira en los ajustes de «Enrutamiento de modelos de IA» qué modelos están permitidos.
+
 model_choice_invalid
     all: No hay ningún modelo con el nombre que se eligió para esto.
         help: Elige otro modelo.
@@ -149,6 +153,14 @@ model_choice_invalid
         help: Vuelve a elegir un modelo en los ajustes de «Enrutamiento de modelos de IA».
     without field: El modelo que se eligió para esto no se puede usar.
         help: Elige otro modelo.
+
+model_list_pending
+    all: «Bóveda de credenciales» todavía está preparando la lista de modelos.
+        help: Vuelve a intentarlo en un par de minutos.
+    module without a name: «newer-than-this» todavía está preparando la lista de modelos.
+        help: Vuelve a intentarlo en un par de minutos.
+    without module: La lista de modelos aún no está lista.
+        help: Vuelve a intentarlo en un par de minutos.
 
 model_missing
     all: El modelo elegido de Z.AI no está en la lista de modelos.
@@ -184,6 +196,14 @@ model_retired
     without provider: El modelo elegido ya no se ofrece.
         help: Elige otro modelo.
 
+no_matching_login
+    all: Ninguna de tus sesiones ni claves de API de Z.AI funciona con el programa elegido.
+        help: Añade otra o elige otro programa.
+    provider without a name: Ninguna de tus sesiones ni claves de API de Newer Than This funciona con el programa elegido.
+        help: Añade otra o elige otro programa.
+    without provider: Ninguna de tus sesiones ni claves de API funciona con el programa elegido.
+        help: Añade otra o elige otro programa.
+
 no_suitable_model
     all: Ninguno de los modelos que podrían hacer esto se puede usar en este momento.
         help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
@@ -199,6 +219,26 @@ paid_use_not_allowed
 prices_pending
     all: Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.
         help: Vuelve a intentarlo en un momento.
+
+program_disabled
+    all: El programa elegido está desactivado en este equipo.
+        help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
+    on studio: El programa elegido está desactivado en studio.
+        help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
+    on one without a name: El programa elegido está desactivado en ese equipo.
+        help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
+    module without a name: El programa elegido está desactivado en este equipo.
+        help: Actívalo en los ajustes de «newer-than-this» o elige otro programa.
+    without module: El programa elegido está desactivado en este equipo.
+        help: Actívalo o elige otro programa.
+
+program_missing
+    all: El programa elegido no está instalado en este equipo.
+        help: Instálalo o elige otro programa.
+    on studio: El programa elegido no está instalado en studio.
+        help: Instálalo o elige otro programa.
+    on one without a name: El programa elegido no está instalado en ese equipo.
+        help: Instálalo o elige otro programa.
 
 prompt_too_large
     all: Esto es demasiado largo para todos los modelos que se pueden usar en este momento.

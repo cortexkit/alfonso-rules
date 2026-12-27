@@ -72,6 +72,8 @@ The list of AI Model Routing has 13 causes more: why no account could be used. T
 
 The first form of a system reason follows what macOS really writes in front of it. That changes how it is written in Turkish and German ([how](docs/words.md#phrases)), so an app with phrases of its own looks at those two.
 
+The list of AI Model Routing also says why there’s no model to choose from: `model_list_pending`, `program_missing`, `program_disabled`, `model_choice_disabled`, `no_matching_login`.
+
 The list of AI Model Routing has three causes more: `runner_update_needed` and `spending_tracker_update_needed` lead to the updates, and `spending_placement_changed` comes without “Try again”. `catalog_withdrawn` leads to the updates now, too.
 
 `undelivered` of `cortexkit-restore` can say who hasn’t received something yet: `module` or `to_computer`. The place where it waits is still the computer that the app gives in `Asked::on`.

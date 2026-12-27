@@ -186,6 +186,11 @@
       "about": "The last list of sign-ins and keys is too old to use. Routing keeps trying to get a new one."
     },
     {
+      "code": "model_choice_disabled",
+      "group": "settings",
+      "about": "Settings exclude the choices that would otherwise be available. Review the settings."
+    },
+    {
       "code": "model_choice_invalid",
       "group": "settings",
       "about": "The saved model choice cannot be used. Review the selection rule.",
@@ -197,6 +202,19 @@
             "pin",
             "pin_slot"
           ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "model_list_pending",
+      "group": "wait",
+      "about": "The runner is still preparing its list.",
+      "values": [
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module",
           "optional": true
         }
       ]
@@ -259,6 +277,19 @@
       ]
     },
     {
+      "code": "no_matching_login",
+      "group": "sign_in",
+      "about": "No available login works with the selected program and models.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "no_suitable_model",
       "group": "other",
       "about": "No available model can handle this task."
@@ -280,6 +311,32 @@
       "code": "prices_pending",
       "group": "wait",
       "about": "New requests must wait for prices from the Model Catalog."
+    },
+    {
+      "code": "program_disabled",
+      "group": "settings",
+      "about": "The chat program is turned off. Enable it or choose another program.",
+      "values": [
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "program_missing",
+      "group": "not_found",
+      "about": "The selected chat program is not installed. Install it or choose another one.",
+      "values": [
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "prompt_too_large",

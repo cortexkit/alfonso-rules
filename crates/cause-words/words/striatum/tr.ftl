@@ -96,6 +96,8 @@ logins_stale = { -ai-model-routing } elindeki oturum ve anahtar listesini kullan
         [unnamed] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün { $computer } bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     }
+model_choice_disabled = Ayarlarınızda, seçilebilecek hiçbir modele izin verilmiyor.
+    .help = Hangi modellere izin verildiğine { -ai-model-routing } ayarlarından bakın.
 model_choice_invalid = { $field ->
         [missing] Bunun için seçilen model kullanılamıyor.
         [pin] Bunun için seçilen adda bir model yok.
@@ -108,6 +110,11 @@ model_choice_invalid = { $field ->
         [pin_slot] { -ai-model-routing } ayarlarında yeniden bir model seçin.
        *[other] Başka bir model seçin.
     }
+model_list_pending = { $module ->
+        [missing] Model listesi henüz hazır değil.
+       *[other] { $module } model listesini hâlâ hazırlıyor.
+    }
+    .help = Bir iki dakika sonra yeniden deneyin.
 model_missing = { $provider ->
         [missing] Seçilen model, model listesinde yok.
        *[other] Seçilen { $provider } modeli, model listesinde yok.
@@ -131,6 +138,11 @@ model_retired = { $company ->
        *[other] { $company } seçilen modeli artık sunmuyor.
     }
     .help = Başka bir model seçin.
+no_matching_login = { $provider ->
+        [missing] Oturumlarınızdan ve anahtarlarınızdan hiçbiri seçilen programla çalışmıyor.
+       *[other] { $provider } için olan oturumlarınızdan ve anahtarlarınızdan hiçbiri seçilen programla çalışmıyor.
+    }
+    .help = Başka bir oturum veya anahtar ekleyin ya da başka bir program seçin.
 no_suitable_model = Bunu yapabilecek modellerden hiçbiri şu anda kullanılamıyor.
     .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 paid_use_not_allowed = { $provider ->
@@ -140,6 +152,21 @@ paid_use_not_allowed = { $provider ->
     .help = İsterseniz buna { -ai-model-routing } ayarlarında izin verin.
 prices_pending = Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
     .help = Biraz sonra yeniden deneyin.
+program_disabled = { $computer ->
+        [here] Seçilen program bu bilgisayarda kapalı.
+        [unnamed] Seçilen program o bilgisayarda kapalı.
+       *[other] Seçilen program { $computer } bilgisayarında kapalı.
+    }
+    .help = { $module ->
+        [missing] Programı açın veya başka bir program seçin.
+       *[other] Programı { $module } ayarlarından açın veya başka bir program seçin.
+    }
+program_missing = { $computer ->
+        [here] Seçilen program bu bilgisayarda yüklü değil.
+        [unnamed] Seçilen program o bilgisayarda yüklü değil.
+       *[other] Seçilen program { $computer } bilgisayarında yüklü değil.
+    }
+    .help = Programı yükleyin veya başka bir program seçin.
 prompt_too_large = Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.
     .help = Kısaltın veya daha uzun metinleri okuyabilen bir model seçin.
 provider_verification_required = { $company ->

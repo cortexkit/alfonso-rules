@@ -119,6 +119,8 @@ logins_stale = { -ai-model-routing } can’t use its list of sign-ins and keys, 
         [unnamed] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on that computer.
        *[other] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on { $computer }.
     }
+model_choice_disabled = Your settings leave no model to choose from.
+    .help = Look in the settings of { -ai-model-routing } which models are allowed.
 # The model’s name can come from the person, from an automation or from a Fonso, so no form says who chose it. [pin] is a name that can’t be
 # read as a model. [pin_slot] is a choice that should be in the settings and isn’t.
 model_choice_invalid = { $field ->
@@ -133,6 +135,11 @@ model_choice_invalid = { $field ->
         [pin_slot] Choose a model again in the settings of { -ai-model-routing }.
        *[other] Choose another model.
     }
+model_list_pending = { $module ->
+        [missing] The list of models isn’t ready yet.
+       *[other] { $module } is still preparing the list of models.
+    }
+    .help = Try again in a minute or two.
 model_missing = { $provider ->
         [missing] The chosen model isn’t in the list of models.
        *[other] The chosen { $provider } model isn’t in the list of models.
@@ -158,6 +165,11 @@ model_retired = { $company ->
        *[other] { $company } doesn’t offer the chosen model any more.
     }
     .help = Choose another model.
+no_matching_login = { $provider ->
+        [missing] None of your sign-ins and keys work with the chosen program.
+       *[other] None of your sign-ins and keys for { $provider } work with the chosen program.
+    }
+    .help = Add another one, or choose another program.
 # Models that could do it may exist, but none has a sign-in or a key, is allowed and works at the moment.
 no_suitable_model = No model that could do this can be used right now.
     .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
@@ -170,6 +182,24 @@ paid_use_not_allowed = { $provider ->
 # Without a price nobody can say what a request will cost, so none is sent.
 prices_pending = The prices of the models aren’t loaded yet, so nothing new can start.
     .help = Try again in a moment.
+# $module is the part in whose settings the program is switched off.
+program_disabled = { $computer ->
+        [here] The chosen program is switched off on this computer.
+        [unnamed] The chosen program is switched off on that computer.
+       *[other] The chosen program is switched off on { $computer }.
+    }
+    .help = { $module ->
+        [missing] Switch it on, or choose another program.
+       *[other] Switch it on in the settings of { $module }, or choose another program.
+    }
+# The program that a chat would run in, for example Claude Code. The person has just chosen it, or a Fonso has it. The part that can’t find it is
+# in $module, and nobody needs to know that.
+program_missing = { $computer ->
+        [here] The chosen program isn’t installed on this computer.
+        [unnamed] The chosen program isn’t installed on that computer.
+       *[other] The chosen program isn’t installed on { $computer }.
+    }
+    .help = Install it, or choose another program.
 # Everything that the model would have to read counts, so in a chat also its earlier messages.
 prompt_too_large = This is too long for every model that can be used right now.
     .help = Shorten it, or choose a model that reads more.

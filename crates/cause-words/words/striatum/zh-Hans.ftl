@@ -96,6 +96,8 @@ logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥�
         [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行，并且已解锁。
        *[other] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在 { $computer } 上运行，并且已解锁。
     }
+model_choice_disabled = 你的设置不允许使用任何可选的模型。
+    .help = 请在“{ -ai-model-routing }”的设置中查看允许使用哪些模型。
 model_choice_invalid = { $field ->
         [missing] 为此选择的模型无法使用。
         [pin] 所选的模型名称不对应任何模型。
@@ -108,6 +110,11 @@ model_choice_invalid = { $field ->
         [pin_slot] 请在“{ -ai-model-routing }”的设置中重新选择一个模型。
        *[other] 请选择另一个模型。
     }
+model_list_pending = { $module ->
+        [missing] 模型列表还没有准备好。
+       *[other] “{ $module }”还在准备模型列表。
+    }
+    .help = 请过一两分钟再试。
 model_missing = { $provider ->
         [missing] 所选的模型不在模型列表中。
        *[other] 所选的 { $provider } 模型不在模型列表中。
@@ -131,6 +138,11 @@ model_retired = { $company ->
        *[other] { $company } 不再提供所选的模型。
     }
     .help = 请选择另一个模型。
+no_matching_login = { $provider ->
+        [missing] 你的登录和密钥都不能用于所选的程序。
+       *[other] 你的 { $provider } 登录和密钥都不能用于所选的程序。
+    }
+    .help = 请添加另一个登录或密钥，或选择另一个程序。
 no_suitable_model = 能做这件事的模型目前都无法使用。
     .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
 paid_use_not_allowed = { $provider ->
@@ -140,6 +152,21 @@ paid_use_not_allowed = { $provider ->
     .help = 如果你愿意，请在“{ -ai-model-routing }”的设置中允许。
 prices_pending = 模型的价格还没有加载，因此无法开始新的请求。
     .help = 请稍后重试。
+program_disabled = { $computer ->
+        [here] 所选的程序在这台电脑上已关闭。
+        [unnamed] 所选的程序在那台电脑上已关闭。
+       *[other] 所选的程序在 { $computer } 上已关闭。
+    }
+    .help = { $module ->
+        [missing] 请打开它，或选择另一个程序。
+       *[other] 请在“{ $module }”的设置中打开它，或选择另一个程序。
+    }
+program_missing = { $computer ->
+        [here] 这台电脑上没有安装所选的程序。
+        [unnamed] 那台电脑上没有安装所选的程序。
+       *[other] { $computer } 上没有安装所选的程序。
+    }
+    .help = 请安装它，或选择另一个程序。
 prompt_too_large = 内容太长，目前可用的模型都读不完。
     .help = 请缩短内容，或选择能阅读更多内容的模型。
 provider_verification_required = { $company ->

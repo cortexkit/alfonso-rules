@@ -96,6 +96,8 @@ logins_stale = « { -ai-model-routing } » ne peut pas utiliser sa liste de 
         [unnamed] Réessayez dans un instant. Si cela continue, vérifiez que le { -credential-vault } est en marche et déverrouillé sur l’ordinateur.
        *[other] Réessayez dans un instant. Si cela continue, vérifiez que le { -credential-vault } est en marche et déverrouillé sur { $computer }.
     }
+model_choice_disabled = Vos réglages n’autorisent aucun des modèles que vous pourriez choisir.
+    .help = Vérifiez dans les réglages de « { -ai-model-routing } » quels modèles sont autorisés.
 model_choice_invalid = { $field ->
         [missing] Le modèle choisi pour cela ne peut pas être utilisé.
         [pin] Aucun modèle ne porte le nom choisi pour cela.
@@ -108,6 +110,11 @@ model_choice_invalid = { $field ->
         [pin_slot] Choisissez à nouveau un modèle dans les réglages de « { -ai-model-routing } ».
        *[other] Choisissez un autre modèle.
     }
+model_list_pending = { $module ->
+        [missing] La liste des modèles n’est pas encore prête.
+       *[other] « { $module } » prépare encore la liste des modèles.
+    }
+    .help = Réessayez dans une ou deux minutes.
 model_missing = { $provider ->
         [missing] Le modèle choisi n’est pas dans la liste des modèles.
        *[other] Le modèle { $provider } choisi n’est pas dans la liste des modèles.
@@ -131,6 +138,11 @@ model_retired = { $company ->
        *[other] { $company } ne propose plus le modèle choisi.
     }
     .help = Choisissez un autre modèle.
+no_matching_login = { $provider ->
+        [missing] Aucune de vos sessions ni de vos clés ne fonctionne avec le programme choisi.
+       *[other] Aucune de vos sessions ni de vos clés pour { $provider } ne fonctionne avec le programme choisi.
+    }
+    .help = Ajoutez-en une autre ou choisissez un autre programme.
 no_suitable_model = Aucun des modèles qui pourraient faire cela n’est utilisable en ce moment.
     .help = Autorisez davantage de modèles dans les réglages de « { -ai-model-routing } » ou connectez-vous à un autre compte.
 paid_use_not_allowed = { $provider ->
@@ -140,6 +152,21 @@ paid_use_not_allowed = { $provider ->
     .help = Si vous le souhaitez, autorisez-la dans les réglages de « { -ai-model-routing } ».
 prices_pending = Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.
     .help = Réessayez dans un instant.
+program_disabled = { $computer ->
+        [here] Le programme choisi est désactivé sur cet ordinateur.
+        [unnamed] Le programme choisi est désactivé sur l’ordinateur.
+       *[other] Le programme choisi est désactivé sur { $computer }.
+    }
+    .help = { $module ->
+        [missing] Activez-le ou choisissez un autre programme.
+       *[other] Activez-le dans les réglages de « { $module } » ou choisissez un autre programme.
+    }
+program_missing = { $computer ->
+        [here] Le programme choisi n’est pas installé sur cet ordinateur.
+        [unnamed] Le programme choisi n’est pas installé sur l’ordinateur.
+       *[other] Le programme choisi n’est pas installé sur { $computer }.
+    }
+    .help = Installez-le ou choisissez un autre programme.
 prompt_too_large = C’est trop long pour tous les modèles utilisables en ce moment.
     .help = Raccourcissez le texte ou choisissez un modèle qui peut en lire plus.
 provider_verification_required = { $company ->

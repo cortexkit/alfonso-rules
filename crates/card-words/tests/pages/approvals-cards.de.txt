@@ -19,7 +19,7 @@ Cedar möchte ausführen: ls
 
 Berechtigung für einen Fonso
 
-Cedar möchte lesen: 2 Dateien oder Ordner in /example/orchard
+Cedar möchte 2 Dateien oder Ordner in /example/orchard lesen
 
     Aktion | Dateien lesen
     Dateien und Ordner | /example/orchard/inventory.txt
@@ -259,7 +259,7 @@ Ein Fonso möchte ändern: /example/orchard/reports/autumn/north-meadow/harvest-
 
 Berechtigung für einen Fonso
 
-Cedar möchte ändern: 3 Dateien oder Ordner in /example/orchard
+Cedar möchte 3 Dateien oder Ordner in /example/orchard ändern
 
     Aktion | Dateien ändern
     Dateien und Ordner | /example/orchard/plan.md
@@ -460,7 +460,7 @@ Ein Fonso möchte ändern: /example/orchard/plan.md
 
 Berechtigung für einen Hilfsagenten
 
-Ein Fonso möchte ändern: 2 Dateien oder Ordner in /example/orchard
+Ein Fonso möchte 2 Dateien oder Ordner in /example/orchard ändern
 
     Aktion | Dateien ändern
     Dateien und Ordner | /example/orchard/plan.md

@@ -2,7 +2,7 @@
 
 Autorisation pour un Fonso
 
-Cedar veut exécuter : ls
+Cedar veut exécuter cette commande : ls
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -194,7 +194,7 @@ Commande shell
 
 [ Exécuter une fois ]
 [ Ne pas exécuter ]
-[ Toujours autoriser : ces programmes pour ce projet ]
+[ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]
 
 
 === sandbox-always-get-without-feature
@@ -346,7 +346,7 @@ Une discussion rapide veut lire un fichier, mais n’a pas dit lequel
 
 Autorisation pour une discussion rapide
 
-Une discussion rapide veut exécuter : ls
+Une discussion rapide veut exécuter cette commande : ls
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -361,7 +361,7 @@ Une discussion rapide veut exécuter : ls
 
 Autorisation pour un Fonso
 
-Cedar veut exécuter : sort plan.md
+Cedar veut exécuter cette commande : sort plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -378,7 +378,7 @@ Cedar veut exécuter : sort plan.md
 
 Autorisation pour un Fonso
 
-Cedar veut exécuter : wc -l plan.md
+Cedar veut exécuter cette commande : wc -l plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -395,7 +395,7 @@ Cedar veut exécuter : wc -l plan.md
 
 Autorisation pour un Fonso
 
-Un Fonso veut exécuter : wc -l plan.md
+Un Fonso veut exécuter cette commande : wc -l plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -494,7 +494,7 @@ Un Fonso veut modifier 2 fichiers ou dossiers : /example/orchard/plan.md et /sa
 
 Autorisation pour un agent auxiliaire
 
-Un Fonso veut exécuter : ls
+Un Fonso veut exécuter cette commande : ls
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -511,7 +511,7 @@ Un Fonso veut exécuter : ls
 
 Autorisation pour un agent auxiliaire
 
-Un Fonso veut exécuter : sort plan.md
+Un Fonso veut exécuter cette commande : sort plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -528,7 +528,7 @@ Un Fonso veut exécuter : sort plan.md
 
 Autorisation pour un agent auxiliaire
 
-Un Fonso veut exécuter : wc -l plan.md
+Un Fonso veut exécuter cette commande : wc -l plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard
@@ -545,7 +545,7 @@ Un Fonso veut exécuter : wc -l plan.md
 
 Autorisation pour un agent auxiliaire
 
-Un Fonso veut exécuter : wc -l plan.md
+Un Fonso veut exécuter cette commande : wc -l plan.md
 
     Action | Exécuter une commande
     Dossier | /example/orchard

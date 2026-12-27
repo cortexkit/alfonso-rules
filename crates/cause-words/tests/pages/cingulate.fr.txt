@@ -31,7 +31,7 @@ permission_too_large
 permissions_expired
     all: 2 autorisations pour vos autres ordinateurs ont expiré avant de pouvoir être envoyées.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
-    count 0: Aucune autorisation pour vos autres ordinateurs n’a expiré avant d’avoir pu être envoyée.
+    count 0: Des autorisations pour vos autres ordinateurs ont expiré avant de pouvoir être envoyées.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
     count 1: Une autorisation pour vos autres ordinateurs a expiré avant de pouvoir être envoyée.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
@@ -43,7 +43,7 @@ permissions_expired
 removals_waiting
     all: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
-    count 0: Aucune révocation de plus de six jours n’est en attente de confirmation par « Coffre d’identifiants ».
+    count 0: Vous avez révoqué des autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     count 1: Vous avez révoqué une autorisation il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elle y est peut-être encore utilisée.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.

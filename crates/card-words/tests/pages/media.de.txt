@@ -2,14 +2,14 @@
 
 Ausgaben für Medien genehmigen
 
-„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Damit würde ein Medienbudget überschritten. Einmal erlauben?
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Damit würde ein Medienbudget überschritten. Einmal erlauben?
 
 Ausgabenübersicht
 
     Ergebnis | one 10-second video
     Anbieter | example-provider
     Modell | example-model
-    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Kosten | Geschätzt $1.12; vorgesehene Reservierung: $1.68
     Warum eine Genehmigung nötig ist | Damit würde ein Medienbudget überschritten.
     Videobudget des Fonso | Limit $2.00; übrig $0.12
     Medienbudget des Projekts | Limit $3.00; übrig $1.12
@@ -23,14 +23,14 @@ Ausgabenübersicht
 
 Ausgaben für Medien genehmigen
 
-„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Es ist kein Medienbudget festgelegt. Einmal erlauben?
 
 Ausgabenübersicht
 
     Ergebnis | one 10-second video
     Anbieter | example-provider
     Modell | example-model
-    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Kosten | Geschätzt $1.12; vorgesehene Reservierung: $1.68
     Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
 
 [ Einmal erlauben ]
@@ -60,14 +60,14 @@ Ausgabenübersicht
 
 Ausgaben für Medien genehmigen
 
-„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Eine Medienregel verlangt eine Genehmigung. Einmal erlauben?
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Eine Medienregel verlangt eine Genehmigung. Einmal erlauben?
 
 Ausgabenübersicht
 
     Ergebnis | one 10-second video
     Anbieter | example-provider
     Modell | example-model
-    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Kosten | Geschätzt $1.12; vorgesehene Reservierung: $1.68
     Warum eine Genehmigung nötig ist | Eine Medienregel verlangt eine Genehmigung.
 
 [ Einmal erlauben ]

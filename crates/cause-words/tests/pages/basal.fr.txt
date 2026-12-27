@@ -146,8 +146,8 @@ restarting_after_error
 restore_automations_paused
     all: Après une restauration, 2 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
         help: Elles restent en pause jusqu’à ce que vous les réactiviez.
-    count 0: Après une restauration, aucune automatisation n’est en pause.
-        help: Aucune automatisation à réactiver.
+    count 0: Après une restauration, des automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
+        help: Elles restent en pause jusqu’à ce que vous les réactiviez.
     count 1: Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
         help: Elle reste en pause jusqu’à ce que vous la réactiviez.
     count 5: Après une restauration, 5 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
@@ -158,8 +158,8 @@ restore_automations_paused
 restore_reminders_due
     all: 2 rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
-    count 0: Aucun rappel n’était prévu avant la restauration.
-        help: Aucun de ces rappels à vérifier.
+    count 0: Des rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
+        help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
     count 1: Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
         help: Vérifiez si vous l’avez reçu avant de le redemander.
     count 5: 5 rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
@@ -170,8 +170,8 @@ restore_reminders_due
 restore_reminders_unfinished
     all: D’après la sauvegarde, 2 rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
-    count 0: D’après la sauvegarde, aucun rappel n’a démarré sans résultat connu.
-        help: Aucun de ces rappels à vérifier.
+    count 0: D’après la sauvegarde, des rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
+        help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
     count 1: D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
         help: Vérifiez si vous l’avez reçu avant de le redemander.
     count 5: D’après la sauvegarde, 5 rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.

@@ -9,7 +9,7 @@ Control de gastos
     Límite diario | $10.00
     Pagado hoy | $1.50
     Reservado | $3.25
-    Estimado, a la espera del precio | $1.15
+    Estimación, a la espera del precio definitivo | $1.15
     Coste estimado de la solicitud | $5.00
 
 [ Permitir una vez ]
@@ -29,7 +29,7 @@ Control de gastos
     Límite mensual | $5.00
     Pagado este mes | $0.00
     Reservado | $2.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]
@@ -49,7 +49,7 @@ Control de gastos
     Límite mensual | $5.00
     Pagado este mes | $0.00
     Reservado | $2.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]
@@ -69,7 +69,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $1.00
     Reservado | $1.80
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]
@@ -89,7 +89,7 @@ Control de gastos
     Límite diario | $10.00
     Pagado hoy | $0.00
     Reservado | $5.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $1.00
 
 [ Permitir una vez ]
@@ -109,7 +109,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $1.00
     Reservado | $1.80
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado del paso | $8.00
     Extra solo para este paso | $5.80
 
@@ -130,7 +130,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $1.00
     Reservado | $6.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado del paso | $0.08
     Extra solo para esta ejecución | $1.00
 
@@ -151,7 +151,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $1.00
     Reservado | $1.80
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado del paso | $4.00
     Extra solo para esta ejecución | $5.00
 
@@ -172,7 +172,7 @@ Control de gastos
     Límite mensual | $5.00
     Pagado este mes | $1.00
     Reservado | $6.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado del paso | $8.00
     Extra solo para este paso | $9.00
 
@@ -184,14 +184,14 @@ Control de gastos
 
 Límite de gasto
 
-De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. Esta solicitud podría costar $4.00. «Permitir una vez» inicia esta búsqueda. Si el Fonso ya no está esperando, la búsqueda se hará cuando él la retome.
+De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. Esta solicitud podría costar $4.00. «Permitir una vez» inicia esta búsqueda. Si el Fonso ya no está esperando, la búsqueda se hará cuando la retome.
 
 Control de gastos
 
     Límite diario | $5.00
     Pagado hoy | $1.00
     Reservado | $1.80
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]
@@ -204,14 +204,14 @@ El gasto seguirá bloqueado mientras supere el límite.
 
 Límite de gasto
 
-Del límite diario de $5.00 de esta cuenta conectada quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. El límite mensual de $2.00 de este Fonso está agotado. Del límite diario de $4.00 de este proyecto quedan $2.00 tras descontar las reservas. De tu límite mensual de $5.00 quedan $1.50 tras descontar las reservas. ¿Permitirlo una vez?
+Del límite diario de $5.00 de esta sesión quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. El límite mensual de $2.00 de este Fonso está agotado. Del límite diario de $4.00 de este proyecto quedan $2.00 tras descontar las reservas. De tu límite mensual de $5.00 quedan $1.50 tras descontar las reservas. ¿Permitirlo una vez?
 
 Control de gastos
 
     Límite diario | $5.00
     Pagado hoy | $0.00
     Reservado | $2.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
     Límite mensual del Fonso | Límite $2.00; contabilizado $2.00; restante $0.00
     Límite diario del proyecto | Límite $4.00; contabilizado $2.00; restante $2.00
@@ -227,14 +227,14 @@ El gasto seguirá bloqueado mientras supere el límite.
 
 Límite de gasto
 
-Del límite diario de $5.00 de esta cuenta conectada quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+Del límite diario de $5.00 de esta sesión quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
 
 Control de gastos
 
     Límite diario | $5.00
     Pagado hoy | $0.00
     Reservado | $2.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]
@@ -254,7 +254,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $5.00
     Reservado | $0.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Precio | Desconocido
 
 [ Permitir una vez ]
@@ -274,7 +274,7 @@ Control de gastos
     Límite diario | $5.000000001
     Pagado hoy | $1.00
     Reservado | $1.80
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Precio | Desconocido
 
 [ Permitir una vez ]
@@ -294,7 +294,7 @@ Control de gastos
     Límite diario | $5.00
     Pagado hoy | $5.00
     Reservado | $0.00
-    Estimado, a la espera del precio | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
     Coste estimado de la solicitud | $4.00
 
 [ Permitir una vez ]

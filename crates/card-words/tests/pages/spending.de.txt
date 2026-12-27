@@ -123,7 +123,7 @@ Ohne Genehmigung bleibt der Schritt gesperrt.
 
 Bis zu $1.00 extra für diesen Durchlauf erlauben?
 
-Dein Tageslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $0.08 kosten. Darf dieser Durchlauf heute bis zu $1.00 über die aktuelle Gesamtsumme von $7.00 hinausgehen?
+Dein Tageslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $0.08 kosten. Darf dieser Durchlauf die aktuelle Gesamtsumme von $7.00 heute um bis zu $1.00 erhöhen?
 
 Ausgabenübersicht
 
@@ -165,7 +165,7 @@ Ohne Genehmigung bleibt der Schritt gesperrt.
 
 $9.00 extra für diesen Schritt erlauben?
 
-Dein Monatslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $8.00 kosten. Mit der früheren Reservierung kämen dadurch $9.00 zur Gesamtsumme hinzu. Nur diesen Schritt erlauben, auch wenn er diesen Monat $9.00 über die aktuelle Gesamtsumme von $7.00 hinausgeht?
+Dein Monatslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $8.00 kosten. Mit der früheren Reservierung kämen dadurch $9.00 zur Gesamtsumme hinzu. Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von $7.00 diesen Monat um $9.00 erhöht?
 
 Ausgabenübersicht
 

@@ -4,7 +4,7 @@
 
 要生成“one 10-second video”吗？预计费用为 $1.12，为此将预留 $1.68。这会超出一项媒体预算。要允许一次吗？
 
-支出跟踪
+“支出跟踪”
 
     生成内容 | one 10-second video
     提供商 | example-provider
@@ -25,7 +25,7 @@
 
 要生成“one 10-second video”吗？预计费用为 $1.12，为此将预留 $1.68。没有设定媒体预算。要允许一次吗？
 
-支出跟踪
+“支出跟踪”
 
     生成内容 | one 10-second video
     提供商 | example-provider
@@ -43,7 +43,7 @@
 
 要花 $1.12 生成“one 10-second video”吗？这会超出一项支出限额。要允许一次吗？
 
-支出跟踪
+“支出跟踪”
 
     生成内容 | one 10-second video
     提供商 | example-provider
@@ -62,7 +62,7 @@
 
 要生成“one 10-second video”吗？预计费用为 $1.12，为此将预留 $1.68。一项媒体规则要求批准。要允许一次吗？
 
-支出跟踪
+“支出跟踪”
 
     生成内容 | one 10-second video
     提供商 | example-provider
@@ -80,7 +80,7 @@
 
 要花 $1.12 生成“one 10-second video”吗？这会超出一项支出限额。要允许一次吗？
 
-支出跟踪
+“支出跟踪”
 
     生成内容 | one 10-second video
     提供商 | example-provider

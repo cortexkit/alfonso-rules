@@ -4,7 +4,7 @@ Limite de dépenses
 
 Il reste $4.10 sur votre limite quotidienne de $10.00, réservations déduites. Cette demande pourrait coûter $5.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $10.00
     Payé aujourd’hui | $1.50
@@ -24,7 +24,7 @@ Limite de dépenses
 
 Il reste $3.00 sur la limite mensuelle de $5.00 de ce Fonso, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite mensuelle | $5.00
     Payé ce mois-ci | $0.00
@@ -44,7 +44,7 @@ Limite de dépenses
 
 Il reste $3.00 sur la limite mensuelle de $5.00 de ce projet, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite mensuelle | $5.00
     Payé ce mois-ci | $0.00
@@ -64,7 +64,7 @@ Limite de dépenses
 
 Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $1.00
@@ -84,7 +84,7 @@ Limite de dépenses
 
 Il reste $5.00 sur votre limite quotidienne de $10.00, réservations déduites. Cette demande pourrait coûter $1.00. Avec la réservation précédente, cela ajouterait $8.00 au total. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $10.00
     Payé aujourd’hui | $0.00
@@ -102,9 +102,9 @@ La dépense reste bloquée tant qu’elle dépasse la limite.
 
 Autoriser $5.80 de plus pour cette étape ?
 
-Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $8.00. Autoriser seulement cette étape, même si elle va aujourd’hui $5.80 au-dessus de la limite ?
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $8.00. Autoriser seulement cette étape, qui dépasserait la limite de $5.80 aujourd’hui ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $1.00
@@ -123,9 +123,9 @@ Sans approbation, l’étape reste bloquée.
 
 Autoriser jusqu’à $1.00 de plus pour cette exécution ?
 
-Votre limite quotidienne de $5.00 est épuisée. La prochaine étape pourrait coûter $0.08. Autoriser cette exécution à aller aujourd’hui jusqu’à $1.00 au-dessus du total actuel de $7.00 ?
+Votre limite quotidienne de $5.00 est épuisée. La prochaine étape pourrait coûter $0.08. Autoriser une hausse du total actuel ($7.00) d’au plus $1.00 aujourd’hui pour cette exécution ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $1.00
@@ -144,9 +144,9 @@ Sans approbation, l’étape reste bloquée.
 
 Autoriser jusqu’à $5.00 de plus pour cette exécution ?
 
-Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $4.00. Autoriser cette exécution à aller aujourd’hui jusqu’à $5.00 au-dessus de la limite ?
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $4.00. Autoriser cette exécution à dépasser la limite d’au plus $5.00 aujourd’hui ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $1.00
@@ -165,9 +165,9 @@ Sans approbation, l’étape reste bloquée.
 
 Autoriser $9.00 de plus pour cette étape ?
 
-Votre limite mensuelle de $5.00 est épuisée. La prochaine étape pourrait coûter $8.00. Avec la réservation précédente, cela ajouterait $9.00 au total. Autoriser seulement cette étape, même si elle va ce mois-ci $9.00 au-dessus du total actuel de $7.00 ?
+Votre limite mensuelle de $5.00 est épuisée. La prochaine étape pourrait coûter $8.00. Avec la réservation précédente, cela ajouterait $9.00 au total. Autoriser seulement cette étape, qui ajouterait $9.00 au total actuel ($7.00) ce mois-ci ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite mensuelle | $5.00
     Payé ce mois-ci | $1.00
@@ -184,9 +184,9 @@ Suivi des dépenses
 
 Limite de dépenses
 
-Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. Cette demande pourrait coûter $4.00. « Autoriser une fois » lance cette recherche. Si le Fonso n’attend plus, la recherche se fera quand il la reprendra.
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. Cette demande pourrait coûter $4.00. « Autoriser une fois » lance cette recherche. Si l’agent n’attend plus le résultat, la recherche sera lancée quand il la reprendra.
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $1.00
@@ -204,9 +204,9 @@ La dépense reste bloquée tant qu’elle dépasse la limite.
 
 Limite de dépenses
 
-Il reste $3.00 sur la limite quotidienne de $5.00 de ce compte connecté, réservations déduites. Cette demande pourrait coûter $4.00. La limite mensuelle de $2.00 de ce Fonso est épuisée. Il reste $2.00 sur la limite quotidienne de $4.00 de ce projet, réservations déduites. Il reste $1.50 sur votre limite mensuelle de $5.00, réservations déduites. L’autoriser une fois ?
+Il reste $3.00 sur la limite quotidienne de $5.00 de cette session, réservations déduites. Cette demande pourrait coûter $4.00. La limite mensuelle de $2.00 de ce Fonso est épuisée. Il reste $2.00 sur la limite quotidienne de $4.00 de ce projet, réservations déduites. Il reste $1.50 sur votre limite mensuelle de $5.00, réservations déduites. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $0.00
@@ -227,9 +227,9 @@ La dépense reste bloquée tant qu’elle dépasse la limite.
 
 Limite de dépenses
 
-Il reste $3.00 sur la limite quotidienne de $5.00 de ce compte connecté, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+Il reste $3.00 sur la limite quotidienne de $5.00 de cette session, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $0.00
@@ -249,7 +249,7 @@ Limite de dépenses
 
 Votre limite quotidienne de $5.00 est épuisée. Le prix de cette demande n’est pas connu. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $5.00
@@ -269,7 +269,7 @@ Limite de dépenses
 
 Il reste $2.200000001 sur votre limite quotidienne de $5.000000001, réservations déduites. Le prix de cette demande n’est pas connu. Avec la réservation précédente, cela ajouterait $3.000000002 au total. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.000000001
     Payé aujourd’hui | $1.00
@@ -289,7 +289,7 @@ Limite de dépenses
 
 Votre limite quotidienne de $5.00 est épuisée. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Limite quotidienne | $5.00
     Payé aujourd’hui | $5.00

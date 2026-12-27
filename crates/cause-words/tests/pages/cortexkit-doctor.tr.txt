@@ -1,0 +1,64 @@
+not_checked_elsewhere
+    all: Kimlik Bilgileri Kasası veritabanı başka bir klasörde olduğu için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun ve veritabanını bölümün kendi klasörüne geri taşıyın.
+    module without a name: newer-than-this veritabanı başka bir klasörde olduğu için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun ve veritabanını bölümün kendi klasörüne geri taşıyın.
+    without module: Bir CortexKit bölümünün veritabanı başka bir klasörde olduğu için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun ve veritabanını bölümün kendi klasörüne geri taşıyın.
+
+not_checked_in_use
+    all: Kimlik Bilgileri Kasası veritabanı o sırada kullanıldığı için denetlenmedi.
+        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this veritabanı o sırada kullanıldığı için denetlenmedi.
+        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    without module: Bir CortexKit bölümünün veritabanı o sırada kullanıldığı için denetlenmedi.
+        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+
+not_checked_maybe_in_use
+    all: Kimlik Bilgileri Kasası veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    without module: Bir CortexKit bölümünün veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
+        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+
+not_checked_needs_start
+    all: Kimlik Bilgileri Kasası veritabanı, ancak bu bölüm bir kez daha başladıktan sonra denetlenebilir.
+        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this veritabanı, ancak bu bölüm bir kez daha başladıktan sonra denetlenebilir.
+        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+    without module: Bir CortexKit bölümünün veritabanı, ancak o bölüm bir kez daha başladıktan sonra denetlenebilir.
+        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+
+not_checked_network_disk
+    all: Kimlik Bilgileri Kasası veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+        help: CortexKit klasörü bu bilgisayarın kendi diskinde olmalı.
+    on studio: Kimlik Bilgileri Kasası veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+        help: CortexKit klasörü studio bilgisayarının kendi diskinde olmalı.
+    on one without a name: Kimlik Bilgileri Kasası veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+        help: CortexKit klasörü o bilgisayarın kendi diskinde olmalı.
+    module without a name: newer-than-this veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+        help: CortexKit klasörü bu bilgisayarın kendi diskinde olmalı.
+    without module: Bir CortexKit bölümünün veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+        help: CortexKit klasörü bu bilgisayarın kendi diskinde olmalı.
+
+not_checked_unreadable
+    all: Kimlik Bilgileri Kasası veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
+        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+    module without a name: newer-than-this veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
+        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+    without module: Bir CortexKit bölümünün veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
+        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+

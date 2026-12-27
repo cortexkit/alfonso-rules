@@ -141,6 +141,46 @@ restarting_after_error
         help: CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
+restore_automations_paused
+    all: Nach einer Wiederherstellung sind 2 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+        help: Sie bleiben angehalten, bis du sie wieder einschaltest.
+    count 0: Nach einer Wiederherstellung sind 0 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+        help: Sie bleiben angehalten, bis du sie wieder einschaltest.
+    count 1: Nach einer Wiederherstellung ist eine Automatisierung angehalten, damit du sie dir zuerst ansehen kannst.
+        help: Sie bleibt angehalten, bis du sie wieder einschaltest.
+    count 5: Nach einer Wiederherstellung sind 5 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+        help: Sie bleiben angehalten, bis du sie wieder einschaltest.
+    count 1000000: Nach einer Wiederherstellung sind 1000000 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+        help: Sie bleiben angehalten, bis du sie wieder einschaltest.
+
+restore_reminders_due
+    all: 2 Erinnerungen waren vor der Wiederherstellung fällig und sind vielleicht nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 0: 0 Erinnerungen waren vor der Wiederherstellung fällig und sind vielleicht nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 1: Eine Erinnerung war vor der Wiederherstellung fällig und ist vielleicht nie bei dir angekommen.
+        help: Sieh nach, ob du sie bekommen hast, bevor du noch einmal um sie bittest.
+    count 5: 5 Erinnerungen waren vor der Wiederherstellung fällig und sind vielleicht nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 1000000: 1000000 Erinnerungen waren vor der Wiederherstellung fällig und sind vielleicht nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+
+restore_reminders_unfinished
+    all: Laut der Sicherung wurden 2 Erinnerungen gestartet, aber es steht nicht darin, ob sie fertig wurden. Vielleicht sind sie nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 0: Laut der Sicherung wurden 0 Erinnerungen gestartet, aber es steht nicht darin, ob sie fertig wurden. Vielleicht sind sie nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 1: Laut der Sicherung wurde eine Erinnerung gestartet, aber es steht nicht darin, ob sie fertig wurde. Vielleicht ist sie nie bei dir angekommen.
+        help: Sieh nach, ob du sie bekommen hast, bevor du noch einmal um sie bittest.
+    count 5: Laut der Sicherung wurden 5 Erinnerungen gestartet, aber es steht nicht darin, ob sie fertig wurden. Vielleicht sind sie nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    count 1000000: Laut der Sicherung wurden 1000000 Erinnerungen gestartet, aber es steht nicht darin, ob sie fertig wurden. Vielleicht sind sie nie bei dir angekommen.
+        help: Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+
+restore_stage_failed
+    all: Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
+        help: Prüf, ob der Speicher funktioniert und noch Platz hat, und versuch es noch einmal.
+
 run_cancelled
     all: Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
 

@@ -47,6 +47,8 @@ key_store_unavailable = { $computer ->
        *[other] Le trousseau de mots de passe de { $computer } est verrouillé ou ne répond pas.
     }
     .help = Déverrouillez-le pour que le coffre puisse lire sa clé.
+needs_recovery_key = Le coffre a besoin de la clé de récupération de cette sauvegarde.
+    .help = Saisissez la clé de récupération que vous aviez quand la sauvegarde a été faite.
 needs_sign_in = Il y a un problème avec une clé ou une session enregistrée.
     .help = Regardez quelle clé remplacer ou à quel compte vous reconnecter.
 password_needed = Le coffre a besoin de son mot de passe.
@@ -69,6 +71,8 @@ recovery_key_elsewhere = Un autre ordinateur a une clé de récupération que ce
     }
 recovery_key_unreadable = Le coffre ne peut pas lire sa clé de récupération enregistrée.
     .help = Vérifiez la clé de récupération avant de compter dessus.
+recovery_key_wrong = Cette clé de récupération n’ouvre pas la sauvegarde.
+    .help = Saisissez celle que vous aviez quand cette sauvegarde a été faite. Elle est peut-être plus ancienne que celle que vous utilisez maintenant.
 recovery_write_failed = Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
     .help = Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le { -credential-vault }.
 renewal_delayed = Le renouvellement d’une session prend trop de temps.
@@ -77,6 +81,29 @@ renewal_failing = Depuis plus d’un jour, le coffre n’arrive pas à renouvele
     .help = Si elle ne fonctionne plus, reconnectez-vous.
 renewal_interrupted = Le { -credential-vault } s’est arrêté pendant le renouvellement d’une session.
     .help = Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
+restore_chat_key_conflict = { $count ->
+        [one] Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
+       *[other] Certaines anciennes discussions ne s’ouvriront peut-être pas, car { $count } de leurs clés n’ont pas pu être reprises de la sauvegarde.
+    }
+    .help = Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+restore_not_accepted = { $count ->
+        [one] Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
+        [many] Le coffre n’a pas pu reprendre { $count } d’éléments enregistrés de la sauvegarde.
+       *[other] Le coffre n’a pas pu reprendre { $count } éléments enregistrés de la sauvegarde.
+    }
+    .help = Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+restore_sign_in_again = { $count ->
+        [one] Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
+        [many] Par sécurité, { $count } de sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+       *[other] Par sécurité, { $count } sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+    }
+    .help = Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+restore_unreadable = { $count ->
+        [one] Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
+        [many] Le coffre n’a pas pu lire { $count } d’éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+       *[other] Le coffre n’a pas pu lire { $count } éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+    }
+    .help = Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
 saved_account_unknown = Le coffre ne sait pas à quel compte appartient la session enregistrée.
     .help = Vérifiez avant de la remplacer. Rien n’a été remplacé.
 saved_item_unreadable = Le coffre ne peut pas lire un élément enregistré.

@@ -6,6 +6,7 @@
   "renewal_delayed": "restart_module",
   "renewal_failing": "open_sign_ins",
   "renewal_interrupted": "open_sign_ins",
+  "restore_sign_in_again": "open_sign_ins",
   "shared_login_update_needed": "open_updates",
   "store_newer": "open_updates",
   "sync_key_unverified": "open_updates",

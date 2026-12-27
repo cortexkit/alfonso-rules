@@ -1,0 +1,56 @@
+certificate_expired
+    all: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+    on studio: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
+        help: studio bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+    on one without a name: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
+        help: O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+    without host: Bir sunucunun sertifikasının süresi dolmuş veya henüz başlamamış.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+
+certificate_not_trusted
+    all: model.json sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir. Bunu ağınızı yöneten kişi ayarlayabilir.
+    on studio: model.json sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa studio bilgisayarının onun sertifikasına da güvenmesi gerekir. Bunu ağınızı yöneten kişi ayarlayabilir.
+    on one without a name: model.json sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa o bilgisayarın onun sertifikasına da güvenmesi gerekir. Bunu ağınızı yöneten kişi ayarlayabilir.
+    without host: Bir sunucunun sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir. Bunu ağınızı yöneten kişi ayarlayabilir.
+
+certificate_wrong_address
+    all: model.json sertifikası başka bir adres için verilmiş.
+        help: Adresi kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı düzeltmesi gerekir.
+    without host: Bir sunucunun sertifikası başka bir adres için verilmiş.
+        help: Adresi kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı düzeltmesi gerekir.
+
+no_secure_connection
+    all: model.json ile güvenli bir bağlantı kurulamadı.
+        help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+    without host: Güvenli bir bağlantı kurulamadı.
+        help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+proxy_needs_sign_in
+    all: model.json proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        help: Proxy ayarlarındaki adı ve parolayı kontrol edin veya ağınızı yöneten kişiye sorun.
+    without host: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        help: Proxy ayarlarındaki adı ve parolayı kontrol edin veya ağınızı yöneten kişiye sorun.
+
+proxy_not_usable
+    all: CortexKit, model.json proxy sunucusu için kayıtlı ayarı kullanamıyor.
+        help: Proxy ayarlarını kontrol edin veya ağınızı yöneten kişiye sorun.
+    without host: CortexKit, kayıtlı proxy ayarını kullanamıyor.
+        help: Proxy ayarlarını kontrol edin veya ağınızı yöneten kişiye sorun.
+
+proxy_refused
+    all: model.json proxy sunucusu bu bağlantıya izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    without host: Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+
+proxy_unreachable
+    all: model.json proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        help: Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    without host: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        help: Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+

@@ -141,6 +141,46 @@ restarting_after_error
         help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
+restore_automations_paused
+    all: Tras una restauración hay 2 automatizaciones en pausa, para que puedas revisarlas antes.
+        help: Seguirán en pausa hasta que vuelvas a activarlas.
+    count 0: Tras una restauración hay 0 automatizaciones en pausa, para que puedas revisarlas antes.
+        help: Seguirán en pausa hasta que vuelvas a activarlas.
+    count 1: Tras una restauración hay una automatización en pausa, para que puedas revisarla antes.
+        help: Seguirá en pausa hasta que vuelvas a activarla.
+    count 5: Tras una restauración hay 5 automatizaciones en pausa, para que puedas revisarlas antes.
+        help: Seguirán en pausa hasta que vuelvas a activarlas.
+    count 1000000: Tras una restauración hay 1000000 de automatizaciones en pausa, para que puedas revisarlas antes.
+        help: Seguirán en pausa hasta que vuelvas a activarlas.
+
+restore_reminders_due
+    all: 2 recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 0: 0 recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 1: Un recordatorio estaba previsto para antes de la restauración, y es posible que nunca te llegara.
+        help: Comprueba si te llegó antes de volver a pedirlo.
+    count 5: 5 recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 1000000: 1000000 de recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+
+restore_reminders_unfinished
+    all: Según la copia de seguridad, 2 recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 0: Según la copia de seguridad, 0 recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 1: Según la copia de seguridad, un recordatorio se inició, pero no consta si terminó. Es posible que nunca te llegara.
+        help: Comprueba si te llegó antes de volver a pedirlo.
+    count 5: Según la copia de seguridad, 5 recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    count 1000000: Según la copia de seguridad, 1000000 de recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+        help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
+
+restore_stage_failed
+    all: No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
+        help: Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.
+
 run_cancelled
     all: La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
 

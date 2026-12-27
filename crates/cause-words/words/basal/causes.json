@@ -195,6 +195,44 @@
       "values": []
     },
     {
+      "code": "restore_automations_paused",
+      "group": "settings",
+      "about": "After a restore, review copies held by this or an earlier restore, not copies already paused by their owner.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "restore_reminders_due",
+      "group": "other",
+      "about": "These reminders were due by restore time. The backup has no start for them. The original computer might have sent them later.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "restore_reminders_unfinished",
+      "group": "other",
+      "about": "The backup has a run for each of these reminders but no final result.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "restore_stage_failed",
+      "group": "disk",
+      "about": "Automations could not prepare the backup copy for use. The original data is unchanged."
+    },
+    {
       "code": "run_cancelled",
       "group": "other",
       "about": "The run was cancelled. Some steps may have finished.",

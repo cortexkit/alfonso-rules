@@ -115,6 +115,14 @@ shared_totals_unreadable
     on one without a name: Bir bilgisayar, başka bir bilgisayarın harcama toplamlarını okuyamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.
         help: Tüm bilgisayarlarınızda CortexKit güncellemesi olup olmadığına bakın.
 
+spending_history_here
+    all: Bu bilgisayarda zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+        help: Yedektekileri, henüz harcama kaydı olmayan bir bilgisayara geri yükleyin.
+    on studio: studio bilgisayarında zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+        help: Yedektekileri, henüz harcama kaydı olmayan bir bilgisayara geri yükleyin.
+    on one without a name: O bilgisayarda zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+        help: Yedektekileri, henüz harcama kaydı olmayan bir bilgisayara geri yükleyin.
+
 step_position_expired
     all: Kayıtlı konum artık canlı geçmişte yok.
         help: Adımları yeniden yükleyin.

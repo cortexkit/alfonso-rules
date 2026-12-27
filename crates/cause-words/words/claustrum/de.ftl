@@ -47,6 +47,8 @@ key_store_unavailable = { $computer ->
        *[other] Der Passwortspeicher von { $computer } ist gesperrt oder antwortet nicht.
     }
     .help = Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+needs_recovery_key = Der Tresor braucht den Wiederherstellungsschlüssel für diese Sicherung.
+    .help = Gib den Wiederherstellungsschlüssel ein, den du hattest, als die Sicherung gemacht wurde.
 needs_sign_in = Um einen gespeicherten Schlüssel oder eine Anmeldung musst du dich kümmern.
     .help = Sieh nach, welchen Schlüssel du ersetzen oder bei welchem Konto du dich neu anmelden musst.
 password_needed = Für den Tresor ist ein Passwort nötig.
@@ -69,6 +71,8 @@ recovery_key_elsewhere = Ein anderer Computer hat einen Wiederherstellungsschlü
     }
 recovery_key_unreadable = Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
     .help = Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
+recovery_key_wrong = Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
+    .help = Gib den ein, den du hattest, als diese Sicherung gemacht wurde. Vielleicht ist er älter als der, den du jetzt verwendest.
 recovery_write_failed = Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
     .help = Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den { -credential-vault } neu.
 renewal_delayed = Das Erneuern einer Anmeldung dauert zu lange.
@@ -77,6 +81,26 @@ renewal_failing = Der Tresor kann eine Anmeldung seit mehr als einem Tag nicht e
     .help = Falls die Anmeldung nicht mehr funktioniert, melde dich neu an.
 renewal_interrupted = Der { -credential-vault } wurde beendet, während er eine Anmeldung erneuerte.
     .help = Melde dich neu an. Vielleicht hat der Dienst die alte Anmeldung schon ersetzt.
+restore_chat_key_conflict = { $count ->
+        [one] Einige ältere Chats lassen sich vielleicht nicht öffnen, weil einer ihrer Schlüssel nicht aus der Sicherung übernommen werden konnte.
+       *[other] Einige ältere Chats lassen sich vielleicht nicht öffnen, weil { $count } ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
+    }
+    .help = Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+restore_not_accepted = { $count ->
+        [one] Der Tresor konnte einen gespeicherten Eintrag aus der Sicherung nicht übernehmen.
+       *[other] Der Tresor konnte { $count } gespeicherte Einträge aus der Sicherung nicht übernehmen.
+    }
+    .help = Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+restore_sign_in_again = { $count ->
+        [one] Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen ist oder geändert wurde.
+       *[other] { $count } Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+    }
+    .help = Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+restore_unreadable = { $count ->
+        [one] Der Tresor konnte einen gespeicherten Eintrag in der Sicherung nicht lesen. Er hat ihn ausgelassen und mit den anderen weitergemacht.
+       *[other] Der Tresor konnte { $count } gespeicherte Einträge in der Sicherung nicht lesen. Er hat sie ausgelassen und mit den anderen weitergemacht.
+    }
+    .help = Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
 saved_account_unknown = Der Tresor erkennt nicht, zu welchem Konto die gespeicherte Anmeldung gehört.
     .help = Sieh nach, bevor du sie ersetzt. Bisher wurde nichts ersetzt.
 saved_item_unreadable = Der Tresor kann einen gespeicherten Eintrag nicht lesen.

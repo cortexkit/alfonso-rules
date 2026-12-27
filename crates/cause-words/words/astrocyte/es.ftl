@@ -78,6 +78,12 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
     }
     .help = Mira en todos tus equipos si hay una actualización de CortexKit.
+spending_history_here = { $computer ->
+        [here] En este equipo ya hay gastos registrados. Se han conservado, y los de la copia de seguridad no se han añadido.
+        [unnamed] En ese equipo ya hay gastos registrados. Se han conservado, y los de la copia de seguridad no se han añadido.
+       *[other] En { $computer } ya hay gastos registrados. Se han conservado, y los de la copia de seguridad no se han añadido.
+    }
+    .help = Restaura los de la copia de seguridad en un equipo que aún no tenga gastos registrados.
 step_position_expired = La posición guardada ya no está en el historial en directo.
     .help = Vuelve a cargar los pasos.
 unknown_time_zone = «{ -spending-tracker }» no reconoce esta zona horaria.

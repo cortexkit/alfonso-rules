@@ -1,0 +1,58 @@
+database_damaged
+    all: The database of Credential Vault is damaged.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+    module without a name: The database of newer-than-this is damaged.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+database_foreign
+    all: The database in the folder of Credential Vault comes from another part of CortexKit or from another installation.
+        help: If you moved or copied files there, put the right ones back. If not, let CortexKit check itself.
+        command: ck doctor
+    module without a name: The database in the folder of newer-than-this comes from another part of CortexKit or from another installation.
+        help: If you moved or copied files there, put the right ones back. If not, let CortexKit check itself.
+        command: ck doctor
+
+database_in_use
+    all: Another program is using the database of Credential Vault.
+        help: Try again in a moment.
+    module without a name: Another program is using the database of newer-than-this.
+        help: Try again in a moment.
+
+database_internal
+    all: Credential Vault can’t open its database. That’s our mistake, not yours.
+        help: Send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+    module without a name: newer-than-this can’t open its database. That’s our mistake, not yours.
+        help: Send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+
+database_newer
+    all: A newer version of Credential Vault has changed its data, and this version can’t read it.
+        help: Check for updates.
+    module without a name: A newer version of newer-than-this has changed its data, and this version can’t read it.
+        help: Check for updates.
+
+database_unavailable
+    all: Credential Vault can’t open its database.
+        help: Check that the disk works and has free space. If that doesn’t help, let CortexKit check itself.
+        command: ck doctor
+    module without a name: newer-than-this can’t open its database.
+        help: Check that the disk works and has free space. If that doesn’t help, let CortexKit check itself.
+        command: ck doctor
+
+deletions_unreadable
+    all: Credential Vault can’t read the list of what you deleted. So that nothing deleted comes back, it shows nothing at all for now.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+    module without a name: newer-than-this can’t read the list of what you deleted. So that nothing deleted comes back, it shows nothing at all for now.
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+disk_full
+    all: The disk is full, so Credential Vault can’t save anything.
+        help: Free up some space, then try again.
+    module without a name: The disk is full, so newer-than-this can’t save anything.
+        help: Free up some space, then try again.
+

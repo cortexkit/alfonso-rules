@@ -78,6 +78,12 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } konnte die Summe der Ausgaben eines anderen Computers nicht lesen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird dort nicht zugelassen.
     }
     .help = Sieh auf allen deinen Computern nach, ob es ein Update für CortexKit gibt.
+spending_history_here = { $computer ->
+        [here] Auf diesem Computer sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+        [unnamed] Auf dem Computer sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+       *[other] Auf { $computer } sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+    }
+    .help = Stell die Ausgaben aus der Sicherung auf einem Computer wieder her, auf dem noch keine erfasst sind.
 step_position_expired = Die gespeicherte Stelle gibt es im Live-Verlauf nicht mehr.
     .help = Lade die Schritte neu.
 unknown_time_zone = „{ -spending-tracker }“ kennt diese Zeitzone nicht.

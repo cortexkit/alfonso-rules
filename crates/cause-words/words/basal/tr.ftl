@@ -90,6 +90,32 @@ rate_paused = Bu otomasyon, sınırına tekrar tekrar ulaştığı için durakla
     .help = Siz yeniden açana kadar duraklatılmış kalır.
 restarting_after_error = { -automations } bir hatadan sonra durdu, yeniden başlatılması gerekiyor.
     .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
+restore_automations_paused = { $count ->
+        [one] Geri yüklemeden sonra bir otomasyon duraklatılmış durumda. Böylece önce ona bakabilirsiniz.
+       *[other] Geri yüklemeden sonra { $count } otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+    }
+    .help = { $count ->
+        [one] Siz yeniden açana kadar duraklatılmış kalır.
+       *[other] Siz yeniden açana kadar duraklatılmış kalırlar.
+    }
+restore_reminders_due = { $count ->
+        [one] Geri yüklemeden önce bir hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilir.
+       *[other] Geri yüklemeden önce { $count } hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
+    }
+    .help = { $count ->
+        [one] Onu yeniden istemeden önce size ulaşıp ulaşmadığına bakın.
+       *[other] Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    }
+restore_reminders_unfinished = { $count ->
+        [one] Yedeğe göre bir hatırlatma başlamış, ama tamamlanıp tamamlanmadığı belli değil. Size hiç ulaşmamış olabilir.
+       *[other] Yedeğe göre { $count } hatırlatma başlamış, ama tamamlanıp tamamlanmadıkları belli değil. Size hiç ulaşmamış olabilirler.
+    }
+    .help = { $count ->
+        [one] Onu yeniden istemeden önce size ulaşıp ulaşmadığına bakın.
+       *[other] Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    }
+restore_stage_failed = Yedekten alınan kopya hazırlanamadı. Önceden var olan hiçbir şey değişmedi.
+    .help = Diskin çalıştığından ve boş yeri olduğundan emin olun, sonra yeniden deneyin.
 run_cancelled = Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
 run_engine_mismatch = Otomasyonu çalıştıran program değiştiği için bu çalıştırma devam edemiyor.
 run_failed = Çalıştırma başarısız oldu. Bazı adımlar tamamlanmış olabilir.

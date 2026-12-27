@@ -47,6 +47,8 @@ key_store_unavailable = { $computer ->
        *[other] { $computer } 的密码存储已锁定或没有响应。
     }
     .help = 请将它解锁，让保险库能够读取自己的密钥。
+needs_recovery_key = 保险库需要这份备份的恢复密钥。
+    .help = 请输入创建这份备份时你所用的恢复密钥。
 needs_sign_in = 有一个已保存的密钥或登录需要处理。
     .help = 请查看要更换哪个密钥，或要重新登录哪个账户。
 password_needed = 需要保险库的密码。
@@ -69,6 +71,8 @@ recovery_key_elsewhere = 另一台电脑有一个恢复密钥，这个保险库�
     }
 recovery_key_unreadable = 保险库读不出它保存的恢复密钥。
     .help = 在依靠恢复密钥之前，请先检查它。
+recovery_key_wrong = 这个恢复密钥打不开这份备份。
+    .help = 请输入创建这份备份时你所用的恢复密钥。它可能比你现在用的更旧。
 recovery_write_failed = 保险库未能完成恢复数据的检查或保存。
     .help = 请检查磁盘空间和文件夹权限，然后重新启动“{ -credential-vault }”。
 renewal_delayed = 有一个登录的续期时间过长。
@@ -77,6 +81,14 @@ renewal_failing = 保险库已经一天多无法为一个登录续期。
     .help = 如果这个登录不能用了，请重新登录。
 renewal_interrupted = “{ -credential-vault }”在为一个登录续期时停止了。
     .help = 请重新登录。服务可能已经替换了旧的登录。
+restore_chat_key_conflict = 一些较早的聊天可能无法打开，因为有 { $count } 个用来打开它们的密钥未能从备份中取回。
+    .help = 请保留备份。缺少的密钥可能在别处都找不到。
+restore_not_accepted = 保险库未能取回备份中 { $count } 项保存的内容。
+    .help = 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+restore_sign_in_again = 为安全起见，备份中有 { $count } 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+    .help = 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+restore_unreadable = 保险库无法读取备份中 { $count } 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+    .help = 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
 saved_account_unknown = 保险库无法判断已保存的登录属于哪个账户。
     .help = 替换之前请先确认。目前没有替换任何内容。
 saved_item_unreadable = 保险库读不出一项已保存的内容。

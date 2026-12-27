@@ -1,0 +1,16 @@
+database_damaged = { $module } veritabanı bozulmuş.
+    .help = { -cortexkit } kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+database_foreign = { $module } klasöründeki veritabanı başka bir { -cortexkit } bölümüne veya başka bir kuruluma ait.
+    .help = Oraya dosya taşıdıysanız veya kopyaladıysanız doğru dosyaları geri koyun. Öyle değilse { -cortexkit } kendini denetlesin.
+database_in_use = { $module } veritabanını şu anda başka bir program kullanıyor.
+    .help = Biraz sonra yeniden deneyin.
+database_internal = { $module } kendi veritabanını açamıyor. Bu bizim hatamız, sizin değil.
+    .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+database_newer = Daha yeni bir sürüm { $module } verilerini değiştirmiş, bu yüzden bu sürüm onları okuyamıyor.
+    .help = Güncelleme olup olmadığına bakın.
+database_unavailable = { $module } kendi veritabanını açamıyor.
+    .help = Diskin çalıştığını ve boş yer olduğunu kontrol edin. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
+deletions_unreadable = { $module }, sildiklerinizin listesini okuyamıyor. Silinen bir şey geri gelmesin diye şimdilik hiçbir şey göstermiyor.
+    .help = { -cortexkit } kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+disk_full = Disk dolu olduğu için { $module } hiçbir şey kaydedemiyor.
+    .help = Biraz yer açın, sonra yeniden deneyin.

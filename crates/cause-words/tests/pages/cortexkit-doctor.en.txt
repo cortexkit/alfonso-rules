@@ -1,0 +1,64 @@
+not_checked_elsewhere
+    all: The database of Credential Vault is in a different folder, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and move the database back into the part’s own folder.
+    module without a name: The database of newer-than-this is in a different folder, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and move the database back into the part’s own folder.
+    without module: The database of a part of CortexKit is in a different folder, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and move the database back into the part’s own folder.
+
+not_checked_in_use
+    all: The database of Credential Vault was in use, so it wasn’t checked.
+        help: That’s normal while the part is running. If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+    module without a name: The database of newer-than-this was in use, so it wasn’t checked.
+        help: That’s normal while the part is running. If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+    without module: The database of a part of CortexKit was in use, so it wasn’t checked.
+        help: That’s normal while the part is running. If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+
+not_checked_maybe_in_use
+    all: The database of Credential Vault may be in use, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+    module without a name: The database of newer-than-this may be in use, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+    without module: The database of a part of CortexKit may be in use, so it wasn’t checked.
+        help: If you want it to be checked, stop the part and let CortexKit check itself again.
+        command: ck doctor
+
+not_checked_needs_start
+    all: The database of Credential Vault can only be checked after Credential Vault has started once more.
+        help: Start the part and stop it again. Then let CortexKit check itself again.
+        command: ck doctor
+    module without a name: The database of newer-than-this can only be checked after newer-than-this has started once more.
+        help: Start the part and stop it again. Then let CortexKit check itself again.
+        command: ck doctor
+    without module: The database of a part of CortexKit can only be checked after that part has started once more.
+        help: Start the part and stop it again. Then let CortexKit check itself again.
+        command: ck doctor
+
+not_checked_network_disk
+    all: The database of Credential Vault is on a network disk, so it can’t be checked.
+        help: The folder of CortexKit should be on a disk of this computer itself.
+    on studio: The database of Credential Vault is on a network disk, so it can’t be checked.
+        help: The folder of CortexKit should be on a disk of studio itself.
+    on one without a name: The database of Credential Vault is on a network disk, so it can’t be checked.
+        help: The folder of CortexKit should be on a disk of that computer itself.
+    module without a name: The database of newer-than-this is on a network disk, so it can’t be checked.
+        help: The folder of CortexKit should be on a disk of this computer itself.
+    without module: The database of a part of CortexKit is on a network disk, so it can’t be checked.
+        help: The folder of CortexKit should be on a disk of this computer itself.
+
+not_checked_unreadable
+    all: The database of Credential Vault couldn’t be checked. That doesn’t mean that something is wrong with it.
+        help: Stop the part and let CortexKit check itself again. If that doesn’t help, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+    module without a name: The database of newer-than-this couldn’t be checked. That doesn’t mean that something is wrong with it.
+        help: Stop the part and let CortexKit check itself again. If that doesn’t help, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+    without module: The database of a part of CortexKit couldn’t be checked. That doesn’t mean that something is wrong with it.
+        help: Stop the part and let CortexKit check itself again. If that doesn’t help, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+

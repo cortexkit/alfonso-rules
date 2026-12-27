@@ -143,6 +143,46 @@ restarting_after_error
         help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
+restore_automations_paused
+    all: Geri yüklemeden sonra 2 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+        help: Siz yeniden açana kadar duraklatılmış kalırlar.
+    count 0: Geri yüklemeden sonra 0 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+        help: Siz yeniden açana kadar duraklatılmış kalırlar.
+    count 1: Geri yüklemeden sonra bir otomasyon duraklatılmış durumda. Böylece önce ona bakabilirsiniz.
+        help: Siz yeniden açana kadar duraklatılmış kalır.
+    count 5: Geri yüklemeden sonra 5 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+        help: Siz yeniden açana kadar duraklatılmış kalırlar.
+    count 1000000: Geri yüklemeden sonra 1000000 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+        help: Siz yeniden açana kadar duraklatılmış kalırlar.
+
+restore_reminders_due
+    all: Geri yüklemeden önce 2 hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 0: Geri yüklemeden önce 0 hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 1: Geri yüklemeden önce bir hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilir.
+        help: Onu yeniden istemeden önce size ulaşıp ulaşmadığına bakın.
+    count 5: Geri yüklemeden önce 5 hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 1000000: Geri yüklemeden önce 1000000 hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+
+restore_reminders_unfinished
+    all: Yedeğe göre 2 hatırlatma başlamış, ama tamamlanıp tamamlanmadıkları belli değil. Size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 0: Yedeğe göre 0 hatırlatma başlamış, ama tamamlanıp tamamlanmadıkları belli değil. Size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 1: Yedeğe göre bir hatırlatma başlamış, ama tamamlanıp tamamlanmadığı belli değil. Size hiç ulaşmamış olabilir.
+        help: Onu yeniden istemeden önce size ulaşıp ulaşmadığına bakın.
+    count 5: Yedeğe göre 5 hatırlatma başlamış, ama tamamlanıp tamamlanmadıkları belli değil. Size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+    count 1000000: Yedeğe göre 1000000 hatırlatma başlamış, ama tamamlanıp tamamlanmadıkları belli değil. Size hiç ulaşmamış olabilirler.
+        help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
+
+restore_stage_failed
+    all: Yedekten alınan kopya hazırlanamadı. Önceden var olan hiçbir şey değişmedi.
+        help: Diskin çalıştığından ve boş yeri olduğundan emin olun, sonra yeniden deneyin.
+
 run_cancelled
     all: Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
 

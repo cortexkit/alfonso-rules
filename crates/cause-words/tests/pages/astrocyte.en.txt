@@ -115,6 +115,14 @@ shared_totals_unreadable
     on one without a name: A computer couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.
         help: Check for updates to CortexKit on all your computers.
 
+spending_history_here
+    all: There are already records of spending on this computer. They were kept, and the ones from the backup weren’t added.
+        help: Bring them back on a computer that has none yet.
+    on studio: There are already records of spending on studio. They were kept, and the ones from the backup weren’t added.
+        help: Bring them back on a computer that has none yet.
+    on one without a name: There are already records of spending on that computer. They were kept, and the ones from the backup weren’t added.
+        help: Bring them back on a computer that has none yet.
+
 step_position_expired
     all: The saved position is no longer available in the live history.
         help: Reload the steps.

@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: A computer’s password store is locked or isn’t responding.
         help: Unlock the password store so that the vault can read its key.
 
+needs_recovery_key
+    all: The vault needs the recovery key for this backup.
+        help: Enter the recovery key that you had when the backup was made.
+
 needs_sign_in
     all: A saved key or sign-in needs your attention.
         help: Check which key to replace or which account to sign in to again.
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: The vault can’t read its saved recovery key.
         help: Check the recovery key before relying on it.
 
+recovery_key_wrong
+    all: This recovery key doesn’t open the backup.
+        help: Enter the one that you had when this backup was made. It may be older than the one you use now.
+
 recovery_write_failed
     all: The vault couldn’t finish checking or saving its recovery data.
         help: Check disk space and folder permissions, then restart the Credential Vault.
@@ -146,6 +154,64 @@ renewal_failing
 renewal_interrupted
     all: The Credential Vault stopped during a sign-in renewal.
         help: Sign in again. The service may already have replaced the old sign-in.
+
+restore_chat_key_conflict
+    all: Some older chats may not open, because 2 of their keys couldn’t be taken over from the backup.
+        help: Keep the backup. What’s missing may be nowhere else.
+    count 0: Some older chats may not open, because 0 of their keys couldn’t be taken over from the backup.
+        help: Keep the backup. What’s missing may be nowhere else.
+    count 1: Some older chats may not open, because one of their keys couldn’t be taken over from the backup.
+        help: Keep the backup. What’s missing may be nowhere else.
+    count 5: Some older chats may not open, because 5 of their keys couldn’t be taken over from the backup.
+        help: Keep the backup. What’s missing may be nowhere else.
+    count 1000000: Some older chats may not open, because 1000000 of their keys couldn’t be taken over from the backup.
+        help: Keep the backup. What’s missing may be nowhere else.
+
+restore_not_accepted
+    all: The vault couldn’t take over 2 saved items from the backup.
+        help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: The vault couldn’t take over 0 saved items from the backup.
+        help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: The vault couldn’t take over one saved item from the backup.
+        help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: The vault couldn’t take over 5 saved items from the backup.
+        help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: The vault couldn’t take over 1000000 saved items from the backup.
+        help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: 2 sign-ins from the backup couldn’t be taken over safely, because they may have ended or changed since then.
+        help: See which services are missing from your sign-ins and keys, and sign in to them again.
+    count 0: 0 sign-ins from the backup couldn’t be taken over safely, because they may have ended or changed since then.
+        help: See which services are missing from your sign-ins and keys, and sign in to them again.
+    count 1: One sign-in from the backup couldn’t be taken over safely, because it may have ended or changed since then.
+        help: See which services are missing from your sign-ins and keys, and sign in to them again.
+    count 5: 5 sign-ins from the backup couldn’t be taken over safely, because they may have ended or changed since then.
+        help: See which services are missing from your sign-ins and keys, and sign in to them again.
+    count 1000000: 1000000 sign-ins from the backup couldn’t be taken over safely, because they may have ended or changed since then.
+        help: See which services are missing from your sign-ins and keys, and sign in to them again.
+
+restore_unreadable
+    all: The vault couldn’t read 2 saved items in the backup. It left them out and went on with the others.
+        help: Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: The vault couldn’t read 0 saved items in the backup. It left them out and went on with the others.
+        help: Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: The vault couldn’t read one saved item in the backup. It left it out and went on with the others.
+        help: Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: The vault couldn’t read 5 saved items in the backup. It left them out and went on with the others.
+        help: Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: The vault couldn’t read 1000000 saved items in the backup. It left them out and went on with the others.
+        help: Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: The vault can’t tell which account the saved sign-in belongs to.

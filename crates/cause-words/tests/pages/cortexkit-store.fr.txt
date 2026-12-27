@@ -1,0 +1,58 @@
+database_damaged
+    all: La base de données de « Coffre d’identifiants » est endommagée.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+    module without a name: La base de données de « newer-than-this » est endommagée.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+database_foreign
+    all: La base de données dans le dossier de « Coffre d’identifiants » appartient à une autre partie de CortexKit ou à une autre installation.
+        help: Si vous y avez déplacé ou copié des fichiers, remettez les bons. Sinon, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    module without a name: La base de données dans le dossier de « newer-than-this » appartient à une autre partie de CortexKit ou à une autre installation.
+        help: Si vous y avez déplacé ou copié des fichiers, remettez les bons. Sinon, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+database_in_use
+    all: Un autre programme utilise la base de données de « Coffre d’identifiants ».
+        help: Réessayez dans un instant.
+    module without a name: Un autre programme utilise la base de données de « newer-than-this ».
+        help: Réessayez dans un instant.
+
+database_internal
+    all: « Coffre d’identifiants » ne peut pas ouvrir sa base de données. L’erreur vient de nous, pas de vous.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+    module without a name: « newer-than-this » ne peut pas ouvrir sa base de données. L’erreur vient de nous, pas de vous.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+
+database_newer
+    all: Une version plus récente de « Coffre d’identifiants » a déjà modifié ses données, donc celle-ci ne peut pas les lire.
+        help: Regardez s’il y a des mises à jour.
+    module without a name: Une version plus récente de « newer-than-this » a déjà modifié ses données, donc celle-ci ne peut pas les lire.
+        help: Regardez s’il y a des mises à jour.
+
+database_unavailable
+    all: « Coffre d’identifiants » ne peut pas ouvrir sa base de données.
+        help: Vérifiez que le disque fonctionne et qu’il reste de la place. Si cela n’aide pas, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    module without a name: « newer-than-this » ne peut pas ouvrir sa base de données.
+        help: Vérifiez que le disque fonctionne et qu’il reste de la place. Si cela n’aide pas, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+deletions_unreadable
+    all: « Coffre d’identifiants » ne peut pas lire la liste de ce que vous avez supprimé. Pour que rien de tout cela ne réapparaisse, rien du tout n’est affiché pour l’instant.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+    module without a name: « newer-than-this » ne peut pas lire la liste de ce que vous avez supprimé. Pour que rien de tout cela ne réapparaisse, rien du tout n’est affiché pour l’instant.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira quoi faire.
+        command: ck doctor
+
+disk_full
+    all: Le disque est plein, donc « Coffre d’identifiants » ne peut rien enregistrer.
+        help: Libérez de la place, puis réessayez.
+    module without a name: Le disque est plein, donc « newer-than-this » ne peut rien enregistrer.
+        help: Libérez de la place, puis réessayez.
+

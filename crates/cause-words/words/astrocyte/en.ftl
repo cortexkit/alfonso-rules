@@ -82,6 +82,13 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.
     }
     .help = Check for updates to CortexKit on all your computers.
+# Records from two computers can't be put together.
+spending_history_here = { $computer ->
+        [here] There are already records of spending on this computer. They were kept, and the ones from the backup weren’t added.
+        [unnamed] There are already records of spending on that computer. They were kept, and the ones from the backup weren’t added.
+       *[other] There are already records of spending on { $computer }. They were kept, and the ones from the backup weren’t added.
+    }
+    .help = Bring them back on a computer that has none yet.
 step_position_expired = The saved position is no longer available in the live history.
     .help = Reload the steps.
 unknown_time_zone = { -spending-tracker } doesn’t recognize this time zone.

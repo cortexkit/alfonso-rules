@@ -1,0 +1,64 @@
+not_checked_elsewhere
+    all: La base de datos de «Bóveda de credenciales» está en otra carpeta, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y vuelve a poner la base de datos en la carpeta de esa parte.
+    module without a name: La base de datos de «newer-than-this» está en otra carpeta, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y vuelve a poner la base de datos en la carpeta de esa parte.
+    without module: La base de datos de una parte de CortexKit está en otra carpeta, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y vuelve a poner la base de datos en la carpeta de esa parte.
+
+not_checked_in_use
+    all: La base de datos de «Bóveda de credenciales» estaba en uso, así que no se ha revisado.
+        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    module without a name: La base de datos de «newer-than-this» estaba en uso, así que no se ha revisado.
+        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    without module: La base de datos de una parte de CortexKit estaba en uso, así que no se ha revisado.
+        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+
+not_checked_maybe_in_use
+    all: Es posible que la base de datos de «Bóveda de credenciales» estuviera en uso, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    module without a name: Es posible que la base de datos de «newer-than-this» estuviera en uso, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    without module: Es posible que la base de datos de una parte de CortexKit estuviera en uso, así que no se ha revisado.
+        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+
+not_checked_needs_start
+    all: La base de datos de «Bóveda de credenciales» solo se puede revisar después de que «Bóveda de credenciales» se inicie una vez más.
+        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    module without a name: La base de datos de «newer-than-this» solo se puede revisar después de que «newer-than-this» se inicie una vez más.
+        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+    without module: La base de datos de una parte de CortexKit solo se puede revisar después de que esa parte se inicie una vez más.
+        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+
+not_checked_network_disk
+    all: La base de datos de «Bóveda de credenciales» está en un disco de red, así que no se puede revisar.
+        help: La carpeta de CortexKit debería estar en un disco de este mismo equipo.
+    on studio: La base de datos de «Bóveda de credenciales» está en un disco de red, así que no se puede revisar.
+        help: La carpeta de CortexKit debería estar en un disco propio de studio.
+    on one without a name: La base de datos de «Bóveda de credenciales» está en un disco de red, así que no se puede revisar.
+        help: La carpeta de CortexKit debería estar en un disco de ese mismo equipo.
+    module without a name: La base de datos de «newer-than-this» está en un disco de red, así que no se puede revisar.
+        help: La carpeta de CortexKit debería estar en un disco de este mismo equipo.
+    without module: La base de datos de una parte de CortexKit está en un disco de red, así que no se puede revisar.
+        help: La carpeta de CortexKit debería estar en un disco de este mismo equipo.
+
+not_checked_unreadable
+    all: No se ha podido revisar la base de datos de «Bóveda de credenciales». Eso no significa que tenga algún problema.
+        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+    module without a name: No se ha podido revisar la base de datos de «newer-than-this». Eso no significa que tenga algún problema.
+        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+    without module: No se ha podido revisar la base de datos de una parte de CortexKit. Eso no significa que tenga algún problema.
+        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+

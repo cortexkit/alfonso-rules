@@ -57,6 +57,10 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.23.0
+
+Four lists are new, from libraries that several parts share: `cortexkit-store` (why a part can't use its database), `cortexkit-tls` (certificates and proxies), `cortexkit-doctor` (why the check of an installation left out a database) and `cortexkit-restore` (why the data of a part wasn't brought back from a backup). The lists of the Credential Vault, Automations and the Spending Tracker have ten codes more, for what a restore leaves to the person.
+
 ### Moving to 0.22.0
 
 `cause_words::Told` has a new field, `page`: where a button for `Step::OpenProvider` leads. The addresses stand in this crate, and somebody has

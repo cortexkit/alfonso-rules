@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: 那台电脑的密码存储已锁定或没有响应。
         help: 请将它解锁，让保险库能够读取自己的密钥。
 
+needs_recovery_key
+    all: 保险库需要这份备份的恢复密钥。
+        help: 请输入创建这份备份时你所用的恢复密钥。
+
 needs_sign_in
     all: 有一个已保存的密钥或登录需要处理。
         help: 请查看要更换哪个密钥，或要重新登录哪个账户。
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: 保险库读不出它保存的恢复密钥。
         help: 在依靠恢复密钥之前，请先检查它。
 
+recovery_key_wrong
+    all: 这个恢复密钥打不开这份备份。
+        help: 请输入创建这份备份时你所用的恢复密钥。它可能比你现在用的更旧。
+
 recovery_write_failed
     all: 保险库未能完成恢复数据的检查或保存。
         help: 请检查磁盘空间和文件夹权限，然后重新启动“凭据保险库”。
@@ -146,6 +154,64 @@ renewal_failing
 renewal_interrupted
     all: “凭据保险库”在为一个登录续期时停止了。
         help: 请重新登录。服务可能已经替换了旧的登录。
+
+restore_chat_key_conflict
+    all: 一些较早的聊天可能无法打开，因为有 2 个用来打开它们的密钥未能从备份中取回。
+        help: 请保留备份。缺少的密钥可能在别处都找不到。
+    count 0: 一些较早的聊天可能无法打开，因为有 0 个用来打开它们的密钥未能从备份中取回。
+        help: 请保留备份。缺少的密钥可能在别处都找不到。
+    count 1: 一些较早的聊天可能无法打开，因为有 1 个用来打开它们的密钥未能从备份中取回。
+        help: 请保留备份。缺少的密钥可能在别处都找不到。
+    count 5: 一些较早的聊天可能无法打开，因为有 5 个用来打开它们的密钥未能从备份中取回。
+        help: 请保留备份。缺少的密钥可能在别处都找不到。
+    count 1000000: 一些较早的聊天可能无法打开，因为有 1000000 个用来打开它们的密钥未能从备份中取回。
+        help: 请保留备份。缺少的密钥可能在别处都找不到。
+
+restore_not_accepted
+    all: 保险库未能取回备份中 2 项保存的内容。
+        help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 0: 保险库未能取回备份中 0 项保存的内容。
+        help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 1: 保险库未能取回备份中 1 项保存的内容。
+        help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 5: 保险库未能取回备份中 5 项保存的内容。
+        help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 1000000: 保险库未能取回备份中 1000000 项保存的内容。
+        help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: 为安全起见，备份中有 2 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+        help: 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+    count 0: 为安全起见，备份中有 0 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+        help: 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+    count 1: 为安全起见，备份中有 1 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+        help: 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+    count 5: 为安全起见，备份中有 5 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+        help: 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+    count 1000000: 为安全起见，备份中有 1000000 个登录没有取回，因为备份之后它们可能已失效或有了变化。
+        help: 请查看你的登录和密钥中缺少哪些服务，并重新登录这些服务。
+
+restore_unreadable
+    all: 保险库无法读取备份中 2 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+        help: 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 0: 保险库无法读取备份中 0 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+        help: 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 1: 保险库无法读取备份中 1 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+        help: 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 5: 保险库无法读取备份中 5 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+        help: 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    count 1000000: 保险库无法读取备份中 1000000 项保存的内容。它跳过了这些内容，并继续处理其余内容。
+        help: 请保留备份。如果缺少你需要的内容，请前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: 保险库无法判断已保存的登录属于哪个账户。

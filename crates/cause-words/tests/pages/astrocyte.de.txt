@@ -115,6 +115,14 @@ shared_totals_unreadable
     on one without a name: Ein Computer konnte die Summe der Ausgaben eines anderen nicht lesen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird dort nicht zugelassen.
         help: Sieh auf allen deinen Computern nach, ob es ein Update für CortexKit gibt.
 
+spending_history_here
+    all: Auf diesem Computer sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+        help: Stell die Ausgaben aus der Sicherung auf einem Computer wieder her, auf dem noch keine erfasst sind.
+    on studio: Auf studio sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+        help: Stell die Ausgaben aus der Sicherung auf einem Computer wieder her, auf dem noch keine erfasst sind.
+    on one without a name: Auf dem Computer sind schon Ausgaben erfasst. Sie wurden behalten, und die aus der Sicherung wurden nicht hinzugefügt.
+        help: Stell die Ausgaben aus der Sicherung auf einem Computer wieder her, auf dem noch keine erfasst sind.
+
 step_position_expired
     all: Die gespeicherte Stelle gibt es im Live-Verlauf nicht mehr.
         help: Lade die Schritte neu.

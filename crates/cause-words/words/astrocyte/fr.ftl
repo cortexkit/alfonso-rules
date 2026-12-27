@@ -78,6 +78,12 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } n’a pas pu lire les totaux des dépenses d’un autre ordinateur. Aucun nouveau travail payant soumis à une limite de dépenses n’y sera autorisé.
     }
     .help = Regardez sur tous vos ordinateurs s’il existe une mise à jour de CortexKit.
+spending_history_here = { $computer ->
+        [here] Des dépenses sont déjà enregistrées sur cet ordinateur. Elles ont été gardées, et celles de la sauvegarde n’ont pas été ajoutées.
+        [unnamed] Des dépenses sont déjà enregistrées sur l’ordinateur. Elles ont été gardées, et celles de la sauvegarde n’ont pas été ajoutées.
+       *[other] Des dépenses sont déjà enregistrées sur { $computer }. Elles ont été gardées, et celles de la sauvegarde n’ont pas été ajoutées.
+    }
+    .help = Restaurez celles de la sauvegarde sur un ordinateur où aucune dépense n’est encore enregistrée.
 step_position_expired = La position enregistrée n’existe plus dans l’historique en direct.
     .help = Rechargez les étapes.
 unknown_time_zone = « { -spending-tracker } » ne reconnaît pas ce fuseau horaire.

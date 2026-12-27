@@ -1,0 +1,64 @@
+not_checked_elsewhere
+    all: La base de données de « Coffre d’identifiants » se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et remettez la base de données dans le dossier de cette partie.
+    module without a name: La base de données de « newer-than-this » se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et remettez la base de données dans le dossier de cette partie.
+    without module: La base de données d’une partie de CortexKit se trouve dans un autre dossier, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et remettez la base de données dans le dossier de cette partie.
+
+not_checked_in_use
+    all: La base de données de « Coffre d’identifiants » était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    module without a name: La base de données de « newer-than-this » était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    without module: La base de données d’une partie de CortexKit était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+
+not_checked_maybe_in_use
+    all: La base de données de « Coffre d’identifiants » était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    module without a name: La base de données de « newer-than-this » était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    without module: La base de données d’une partie de CortexKit était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
+        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+
+not_checked_needs_start
+    all: La base de données de « Coffre d’identifiants » ne peut être vérifiée qu’après un nouveau démarrage de « Coffre d’identifiants ».
+        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    module without a name: La base de données de « newer-than-this » ne peut être vérifiée qu’après un nouveau démarrage de « newer-than-this ».
+        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+    without module: La base de données d’une partie de CortexKit ne peut être vérifiée qu’après un nouveau démarrage de cette partie.
+        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+
+not_checked_network_disk
+    all: La base de données de « Coffre d’identifiants » se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
+        help: Le dossier de CortexKit devrait se trouver sur un disque de cet ordinateur lui-même.
+    on studio: La base de données de « Coffre d’identifiants » se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
+        help: Le dossier de CortexKit devrait se trouver sur un disque propre à studio.
+    on one without a name: La base de données de « Coffre d’identifiants » se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
+        help: Le dossier de CortexKit devrait se trouver sur un disque de l’ordinateur lui-même.
+    module without a name: La base de données de « newer-than-this » se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
+        help: Le dossier de CortexKit devrait se trouver sur un disque de cet ordinateur lui-même.
+    without module: La base de données d’une partie de CortexKit se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
+        help: Le dossier de CortexKit devrait se trouver sur un disque de cet ordinateur lui-même.
+
+not_checked_unreadable
+    all: La base de données de « Coffre d’identifiants » n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
+        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+    module without a name: La base de données de « newer-than-this » n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
+        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+    without module: La base de données d’une partie de CortexKit n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
+        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+

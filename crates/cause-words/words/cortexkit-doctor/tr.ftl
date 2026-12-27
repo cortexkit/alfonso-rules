@@ -1,0 +1,34 @@
+not_checked_elsewhere = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı başka bir klasörde olduğu için denetlenmedi.
+       *[other] { $module } veritabanı başka bir klasörde olduğu için denetlenmedi.
+    }
+    .help = Denetlenmesini istiyorsanız bölümü durdurun ve veritabanını bölümün kendi klasörüne geri taşıyın.
+not_checked_in_use = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı o sırada kullanıldığı için denetlenmedi.
+       *[other] { $module } veritabanı o sırada kullanıldığı için denetlenmedi.
+    }
+    .help = Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından { -cortexkit } kendini bir kez daha denetlesin.
+not_checked_maybe_in_use = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
+       *[other] { $module } veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
+    }
+    .help = Denetlenmesini istiyorsanız bölümü durdurun, ardından { -cortexkit } kendini bir kez daha denetlesin.
+not_checked_needs_start = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı, ancak o bölüm bir kez daha başladıktan sonra denetlenebilir.
+       *[other] { $module } veritabanı, ancak bu bölüm bir kez daha başladıktan sonra denetlenebilir.
+    }
+    .help = Bölümü başlatın, sonra yeniden durdurun. Ardından { -cortexkit } kendini bir kez daha denetlesin.
+not_checked_network_disk = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+       *[other] { $module } veritabanı bir ağ diskinde olduğu için denetlenemiyor.
+    }
+    .help = { $computer ->
+        [here] { -cortexkit } klasörü bu bilgisayarın kendi diskinde olmalı.
+        [unnamed] { -cortexkit } klasörü o bilgisayarın kendi diskinde olmalı.
+       *[other] { -cortexkit } klasörü { $computer } bilgisayarının kendi diskinde olmalı.
+    }
+not_checked_unreadable = { $module ->
+        [missing] Bir { -cortexkit } bölümünün veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
+       *[other] { $module } veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
+    }
+    .help = Bölümü durdurun, ardından { -cortexkit } kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.

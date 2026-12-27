@@ -1,5 +1,8 @@
 {
   "key_not_granted": "open_sign_ins",
   "permission_lost": "open_permissions",
+  "restore_automations_paused": "open_automations",
+  "restore_reminders_due": "open_automations",
+  "restore_reminders_unfinished": "open_automations",
   "waiting_for_card": "open_approvals"
 }

@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: Der Passwortspeicher eines Computers ist gesperrt oder antwortet nicht.
         help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
 
+needs_recovery_key
+    all: Der Tresor braucht den Wiederherstellungsschlüssel für diese Sicherung.
+        help: Gib den Wiederherstellungsschlüssel ein, den du hattest, als die Sicherung gemacht wurde.
+
 needs_sign_in
     all: Um einen gespeicherten Schlüssel oder eine Anmeldung musst du dich kümmern.
         help: Sieh nach, welchen Schlüssel du ersetzen oder bei welchem Konto du dich neu anmelden musst.
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
         help: Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
 
+recovery_key_wrong
+    all: Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
+        help: Gib den ein, den du hattest, als diese Sicherung gemacht wurde. Vielleicht ist er älter als der, den du jetzt verwendest.
+
 recovery_write_failed
     all: Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
         help: Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den Zugangsdaten-Tresor neu.
@@ -146,6 +154,64 @@ renewal_failing
 renewal_interrupted
     all: Der Zugangsdaten-Tresor wurde beendet, während er eine Anmeldung erneuerte.
         help: Melde dich neu an. Vielleicht hat der Dienst die alte Anmeldung schon ersetzt.
+
+restore_chat_key_conflict
+    all: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 2 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
+        help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+    count 0: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 0 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
+        help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+    count 1: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil einer ihrer Schlüssel nicht aus der Sicherung übernommen werden konnte.
+        help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+    count 5: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 5 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
+        help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+    count 1000000: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 1000000 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
+        help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+
+restore_not_accepted
+    all: Der Tresor konnte 2 gespeicherte Einträge aus der Sicherung nicht übernehmen.
+        help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: Der Tresor konnte 0 gespeicherte Einträge aus der Sicherung nicht übernehmen.
+        help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: Der Tresor konnte einen gespeicherten Eintrag aus der Sicherung nicht übernehmen.
+        help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: Der Tresor konnte 5 gespeicherte Einträge aus der Sicherung nicht übernehmen.
+        help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: Der Tresor konnte 1000000 gespeicherte Einträge aus der Sicherung nicht übernehmen.
+        help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: 2 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+        help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+    count 0: 0 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+        help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+    count 1: Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen ist oder geändert wurde.
+        help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+    count 5: 5 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+        help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+    count 1000000: 1000000 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+        help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
+
+restore_unreadable
+    all: Der Tresor konnte 2 gespeicherte Einträge in der Sicherung nicht lesen. Er hat sie ausgelassen und mit den anderen weitergemacht.
+        help: Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: Der Tresor konnte 0 gespeicherte Einträge in der Sicherung nicht lesen. Er hat sie ausgelassen und mit den anderen weitergemacht.
+        help: Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: Der Tresor konnte einen gespeicherten Eintrag in der Sicherung nicht lesen. Er hat ihn ausgelassen und mit den anderen weitergemacht.
+        help: Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: Der Tresor konnte 5 gespeicherte Einträge in der Sicherung nicht lesen. Er hat sie ausgelassen und mit den anderen weitergemacht.
+        help: Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: Der Tresor konnte 1000000 gespeicherte Einträge in der Sicherung nicht lesen. Er hat sie ausgelassen und mit den anderen weitergemacht.
+        help: Behalte die Sicherung. Wenn etwas fehlt, das du brauchst, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: Der Tresor erkennt nicht, zu welchem Konto die gespeicherte Anmeldung gehört.

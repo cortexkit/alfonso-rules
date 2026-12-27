@@ -143,6 +143,46 @@ restarting_after_error
         help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
         command: ck doctor
 
+restore_automations_paused
+    all: After a restore, 2 automations are paused, so that you can look at them first.
+        help: They stay paused until you turn them back on.
+    count 0: After a restore, 0 automations are paused, so that you can look at them first.
+        help: They stay paused until you turn them back on.
+    count 1: After a restore, one automation is paused, so that you can look at it first.
+        help: It stays paused until you turn it back on.
+    count 5: After a restore, 5 automations are paused, so that you can look at them first.
+        help: They stay paused until you turn them back on.
+    count 1000000: After a restore, 1000000 automations are paused, so that you can look at them first.
+        help: They stay paused until you turn them back on.
+
+restore_reminders_due
+    all: 2 reminders were due before the restore, and they may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 0: 0 reminders were due before the restore, and they may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 1: One reminder was due before the restore, and it may never have come.
+        help: Check whether you got it before you ask for it again.
+    count 5: 5 reminders were due before the restore, and they may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 1000000: 1000000 reminders were due before the restore, and they may never have come.
+        help: Check which of them you got before you ask for one again.
+
+restore_reminders_unfinished
+    all: The backup shows that 2 reminders were started, but not whether they were finished. They may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 0: The backup shows that 0 reminders were started, but not whether they were finished. They may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 1: The backup shows that one reminder was started, but not whether it was finished. It may never have come.
+        help: Check whether you got it before you ask for it again.
+    count 5: The backup shows that 5 reminders were started, but not whether they were finished. They may never have come.
+        help: Check which of them you got before you ask for one again.
+    count 1000000: The backup shows that 1000000 reminders were started, but not whether they were finished. They may never have come.
+        help: Check which of them you got before you ask for one again.
+
+restore_stage_failed
+    all: The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
+        help: Check that the disk works and has free space, then try again.
+
 run_cancelled
     all: The run was cancelled. Some steps may have finished.
 

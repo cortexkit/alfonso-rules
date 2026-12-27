@@ -1,4 +1,6 @@
 [
+  "needs_recovery_key",
+  "recovery_key_wrong",
   "shared_login_update_needed",
   "store_newer",
   "sync_update_needed"

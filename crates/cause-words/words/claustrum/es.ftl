@@ -47,6 +47,8 @@ key_store_unavailable = { $computer ->
        *[other] El almacén de contraseñas de { $computer } está bloqueado o no responde.
     }
     .help = Desbloquéalo para que la bóveda pueda leer su clave.
+needs_recovery_key = La bóveda necesita la clave de recuperación de esta copia de seguridad.
+    .help = Introduce la clave de recuperación que tenías cuando se hizo la copia de seguridad.
 needs_sign_in = Hay un problema con una clave de API guardada o una sesión.
     .help = Mira qué clave tienes que reemplazar o en qué cuenta tienes que volver a iniciar sesión.
 password_needed = La bóveda necesita su contraseña.
@@ -69,6 +71,8 @@ recovery_key_elsewhere = Otro equipo tiene una clave de recuperación que esta b
     }
 recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que tiene guardada.
     .help = Comprueba la clave de recuperación antes de confiar en ella.
+recovery_key_wrong = Esta clave de recuperación no abre la copia de seguridad.
+    .help = Introduce la que tenías cuando se hizo esta copia de seguridad. Es posible que sea más antigua que la que usas ahora.
 recovery_write_failed = La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
     .help = Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la { -credential-vault }.
 renewal_delayed = La renovación de una sesión está tardando demasiado.
@@ -77,6 +81,29 @@ renewal_failing = La bóveda lleva más de un día sin poder renovar una sesión
     .help = Si deja de funcionar, vuelve a iniciar sesión.
 renewal_interrupted = La { -credential-vault } se detuvo mientras renovaba una sesión.
     .help = Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
+restore_chat_key_conflict = { $count ->
+        [one] Es posible que algunos chats antiguos no se abran, porque una de sus claves no se pudo recuperar de la copia de seguridad.
+       *[other] Es posible que algunos chats antiguos no se abran, porque { $count } de sus claves no se pudieron recuperar de la copia de seguridad.
+    }
+    .help = Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+restore_not_accepted = { $count ->
+        [one] La bóveda no pudo recuperar un elemento guardado de la copia de seguridad.
+        [many] La bóveda no pudo recuperar { $count } de elementos guardados de la copia de seguridad.
+       *[other] La bóveda no pudo recuperar { $count } elementos guardados de la copia de seguridad.
+    }
+    .help = Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+restore_sign_in_again = { $count ->
+        [one] Una sesión de la copia de seguridad no se pudo recuperar de forma segura, porque es posible que haya terminado o cambiado desde entonces.
+        [many] { $count } de sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+       *[other] { $count } sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+    }
+    .help = Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+restore_unreadable = { $count ->
+        [one] La bóveda no pudo leer un elemento guardado de la copia de seguridad. Lo omitió y siguió con los demás.
+        [many] La bóveda no pudo leer { $count } de elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+       *[other] La bóveda no pudo leer { $count } elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+    }
+    .help = Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
 saved_account_unknown = La bóveda no sabe de qué cuenta es la sesión guardada.
     .help = Compruébalo antes de reemplazarla. No se ha reemplazado nada.
 saved_item_unreadable = La bóveda no puede leer un elemento guardado.

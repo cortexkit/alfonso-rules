@@ -78,6 +78,12 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } bilgisayarı, başka bir bilgisayarın harcama toplamlarını okuyamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.
     }
     .help = Tüm bilgisayarlarınızda CortexKit güncellemesi olup olmadığına bakın.
+spending_history_here = { $computer ->
+        [here] Bu bilgisayarda zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+        [unnamed] O bilgisayarda zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+       *[other] { $computer } bilgisayarında zaten harcama kayıtları var. Bunlar korundu, yedektekiler eklenmedi.
+    }
+    .help = Yedektekileri, henüz harcama kaydı olmayan bir bilgisayara geri yükleyin.
 step_position_expired = Kayıtlı konum artık canlı geçmişte yok.
     .help = Adımları yeniden yükleyin.
 unknown_time_zone = { -spending-tracker } bu saat dilimini tanımıyor.

@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: Le trousseau de mots de passe d’un ordinateur est verrouillé ou ne répond pas.
         help: Déverrouillez-le pour que le coffre puisse lire sa clé.
 
+needs_recovery_key
+    all: Le coffre a besoin de la clé de récupération de cette sauvegarde.
+        help: Saisissez la clé de récupération que vous aviez quand la sauvegarde a été faite.
+
 needs_sign_in
     all: Il y a un problème avec une clé ou une session enregistrée.
         help: Regardez quelle clé remplacer ou à quel compte vous reconnecter.
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: Le coffre ne peut pas lire sa clé de récupération enregistrée.
         help: Vérifiez la clé de récupération avant de compter dessus.
 
+recovery_key_wrong
+    all: Cette clé de récupération n’ouvre pas la sauvegarde.
+        help: Saisissez celle que vous aviez quand cette sauvegarde a été faite. Elle est peut-être plus ancienne que celle que vous utilisez maintenant.
+
 recovery_write_failed
     all: Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
         help: Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le Coffre d’identifiants.
@@ -146,6 +154,54 @@ renewal_failing
 renewal_interrupted
     all: Le Coffre d’identifiants s’est arrêté pendant le renouvellement d’une session.
         help: Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
+
+restore_chat_key_conflict
+    all: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 2 de leurs clés n’ont pas pu être reprises de la sauvegarde.
+        help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+    count 0: Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
+        help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+    count 5: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 5 de leurs clés n’ont pas pu être reprises de la sauvegarde.
+        help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+    count 1000000: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 1000000 de leurs clés n’ont pas pu être reprises de la sauvegarde.
+        help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+
+restore_not_accepted
+    all: Le coffre n’a pas pu reprendre 2 éléments enregistrés de la sauvegarde.
+        help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
+        help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: Le coffre n’a pas pu reprendre 5 éléments enregistrés de la sauvegarde.
+        help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: Le coffre n’a pas pu reprendre 1000000 d’éléments enregistrés de la sauvegarde.
+        help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: Par sécurité, 2 sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+        help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+    count 0: Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
+        help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+    count 5: Par sécurité, 5 sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+        help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+    count 1000000: Par sécurité, 1000000 de sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+        help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+
+restore_unreadable
+    all: Le coffre n’a pas pu lire 2 éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+        help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
+        help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: Le coffre n’a pas pu lire 5 éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+        help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: Le coffre n’a pas pu lire 1000000 d’éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+        help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: Le coffre ne sait pas à quel compte appartient la session enregistrée.

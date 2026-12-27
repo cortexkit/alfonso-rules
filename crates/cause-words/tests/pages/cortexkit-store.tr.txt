@@ -1,0 +1,58 @@
+database_damaged
+    all: Kimlik Bilgileri Kasası veritabanı bozulmuş.
+        help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+    module without a name: newer-than-this veritabanı bozulmuş.
+        help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+
+database_foreign
+    all: Kimlik Bilgileri Kasası klasöründeki veritabanı başka bir CortexKit bölümüne veya başka bir kuruluma ait.
+        help: Oraya dosya taşıdıysanız veya kopyaladıysanız doğru dosyaları geri koyun. Öyle değilse CortexKit kendini denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this klasöründeki veritabanı başka bir CortexKit bölümüne veya başka bir kuruluma ait.
+        help: Oraya dosya taşıdıysanız veya kopyaladıysanız doğru dosyaları geri koyun. Öyle değilse CortexKit kendini denetlesin.
+        command: ck doctor
+
+database_in_use
+    all: Kimlik Bilgileri Kasası veritabanını şu anda başka bir program kullanıyor.
+        help: Biraz sonra yeniden deneyin.
+    module without a name: newer-than-this veritabanını şu anda başka bir program kullanıyor.
+        help: Biraz sonra yeniden deneyin.
+
+database_internal
+    all: Kimlik Bilgileri Kasası kendi veritabanını açamıyor. Bu bizim hatamız, sizin değil.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+    module without a name: newer-than-this kendi veritabanını açamıyor. Bu bizim hatamız, sizin değil.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+
+database_newer
+    all: Daha yeni bir sürüm Kimlik Bilgileri Kasası verilerini değiştirmiş, bu yüzden bu sürüm onları okuyamıyor.
+        help: Güncelleme olup olmadığına bakın.
+    module without a name: Daha yeni bir sürüm newer-than-this verilerini değiştirmiş, bu yüzden bu sürüm onları okuyamıyor.
+        help: Güncelleme olup olmadığına bakın.
+
+database_unavailable
+    all: Kimlik Bilgileri Kasası kendi veritabanını açamıyor.
+        help: Diskin çalıştığını ve boş yer olduğunu kontrol edin. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck doctor
+    module without a name: newer-than-this kendi veritabanını açamıyor.
+        help: Diskin çalıştığını ve boş yer olduğunu kontrol edin. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck doctor
+
+deletions_unreadable
+    all: Kimlik Bilgileri Kasası, sildiklerinizin listesini okuyamıyor. Silinen bir şey geri gelmesin diye şimdilik hiçbir şey göstermiyor.
+        help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+    module without a name: newer-than-this, sildiklerinizin listesini okuyamıyor. Silinen bir şey geri gelmesin diye şimdilik hiçbir şey göstermiyor.
+        help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+
+disk_full
+    all: Disk dolu olduğu için Kimlik Bilgileri Kasası hiçbir şey kaydedemiyor.
+        help: Biraz yer açın, sonra yeniden deneyin.
+    module without a name: Disk dolu olduğu için newer-than-this hiçbir şey kaydedemiyor.
+        help: Biraz yer açın, sonra yeniden deneyin.
+

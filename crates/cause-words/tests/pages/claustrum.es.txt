@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: El almacén de contraseñas de un equipo está bloqueado o no responde.
         help: Desbloquéalo para que la bóveda pueda leer su clave.
 
+needs_recovery_key
+    all: La bóveda necesita la clave de recuperación de esta copia de seguridad.
+        help: Introduce la clave de recuperación que tenías cuando se hizo la copia de seguridad.
+
 needs_sign_in
     all: Hay un problema con una clave de API guardada o una sesión.
         help: Mira qué clave tienes que reemplazar o en qué cuenta tienes que volver a iniciar sesión.
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: La bóveda no puede leer la clave de recuperación que tiene guardada.
         help: Comprueba la clave de recuperación antes de confiar en ella.
 
+recovery_key_wrong
+    all: Esta clave de recuperación no abre la copia de seguridad.
+        help: Introduce la que tenías cuando se hizo esta copia de seguridad. Es posible que sea más antigua que la que usas ahora.
+
 recovery_write_failed
     all: La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
         help: Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la Bóveda de credenciales.
@@ -146,6 +154,64 @@ renewal_failing
 renewal_interrupted
     all: La Bóveda de credenciales se detuvo mientras renovaba una sesión.
         help: Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
+
+restore_chat_key_conflict
+    all: Es posible que algunos chats antiguos no se abran, porque 2 de sus claves no se pudieron recuperar de la copia de seguridad.
+        help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+    count 0: Es posible que algunos chats antiguos no se abran, porque 0 de sus claves no se pudieron recuperar de la copia de seguridad.
+        help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+    count 1: Es posible que algunos chats antiguos no se abran, porque una de sus claves no se pudo recuperar de la copia de seguridad.
+        help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+    count 5: Es posible que algunos chats antiguos no se abran, porque 5 de sus claves no se pudieron recuperar de la copia de seguridad.
+        help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+    count 1000000: Es posible que algunos chats antiguos no se abran, porque 1000000 de sus claves no se pudieron recuperar de la copia de seguridad.
+        help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+
+restore_not_accepted
+    all: La bóveda no pudo recuperar 2 elementos guardados de la copia de seguridad.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: La bóveda no pudo recuperar 0 elementos guardados de la copia de seguridad.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: La bóveda no pudo recuperar un elemento guardado de la copia de seguridad.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: La bóveda no pudo recuperar 5 elementos guardados de la copia de seguridad.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: La bóveda no pudo recuperar 1000000 de elementos guardados de la copia de seguridad.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: 2 sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+        help: Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+    count 0: 0 sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+        help: Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+    count 1: Una sesión de la copia de seguridad no se pudo recuperar de forma segura, porque es posible que haya terminado o cambiado desde entonces.
+        help: Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+    count 5: 5 sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+        help: Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+    count 1000000: 1000000 de sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
+        help: Mira qué servicios faltan en tus sesiones y claves, y vuelve a iniciar sesión en ellos.
+
+restore_unreadable
+    all: La bóveda no pudo leer 2 elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+        help: Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 0: La bóveda no pudo leer 0 elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+        help: Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: La bóveda no pudo leer un elemento guardado de la copia de seguridad. Lo omitió y siguió con los demás.
+        help: Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 5: La bóveda no pudo leer 5 elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+        help: Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1000000: La bóveda no pudo leer 1000000 de elementos guardados de la copia de seguridad. Los omitió y siguió con los demás.
+        help: Conserva la copia de seguridad. Si falta algo que necesitas, pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: La bóveda no sabe de qué cuenta es la sesión guardada.

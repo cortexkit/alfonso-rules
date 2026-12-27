@@ -54,6 +54,10 @@ key_store_unavailable = { $computer ->
        *[other] The password store of { $computer } is locked or isn’t responding.
     }
     .help = Unlock the password store so that the vault can read its key.
+# The vault is being brought back from a backup, here, in recovery_key_wrong and in each restore_…. Those with a $count stay on a list until the
+# person has done something about them or puts them away.
+needs_recovery_key = The vault needs the recovery key for this backup.
+    .help = Enter the recovery key that you had when the backup was made.
 needs_sign_in = A saved key or sign-in needs your attention.
     .help = Check which key to replace or which account to sign in to again.
 password_needed = The vault needs its password.
@@ -78,6 +82,8 @@ recovery_key_elsewhere = Another computer has a recovery key this vault doesn’
     }
 recovery_key_unreadable = The vault can’t read its saved recovery key.
     .help = Check the recovery key before relying on it.
+recovery_key_wrong = This recovery key doesn’t open the backup.
+    .help = Enter the one that you had when this backup was made. It may be older than the one you use now.
 recovery_write_failed = The vault couldn’t finish checking or saving its recovery data.
     .help = Check disk space and folder permissions, then restart the { -credential-vault }.
 # The vault renews a sign-in by itself, without the person.
@@ -87,6 +93,29 @@ renewal_failing = The vault has been unable to renew a sign-in for more than a d
     .help = If the sign-in stops working, sign in again.
 renewal_interrupted = The { -credential-vault } stopped during a sign-in renewal.
     .help = Sign in again. The service may already have replaced the old sign-in.
+# The keys open the texts of older chats. The vault already has another key under the same name and keeps that one. $count is keys, not chats.
+restore_chat_key_conflict = { $count ->
+        [one] Some older chats may not open, because one of their keys couldn’t be taken over from the backup.
+       *[other] Some older chats may not open, because { $count } of their keys couldn’t be taken over from the backup.
+    }
+    .help = Keep the backup. What’s missing may be nowhere else.
+restore_not_accepted = { $count ->
+        [one] The vault couldn’t take over one saved item from the backup.
+       *[other] The vault couldn’t take over { $count } saved items from the backup.
+    }
+    .help = Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+restore_sign_in_again = { $count ->
+        [one] One sign-in from the backup couldn’t be taken over safely, because it may have ended or changed since then.
+       *[other] { $count } sign-ins from the backup couldn’t be taken over safely, because they may have ended or changed since then.
+    }
+    .help = See which services are missing from your sign-ins and keys, and sign in to them again.
+restore_unreadable = { $count ->
+        [one] The vault couldn’t read one saved item in the backup. It left it out and went on with the others.
+       *[other] The vault couldn’t read { $count } saved items in the backup. It left them out and went on with the others.
+    }
+    .help = Keep the backup. If something that you need is missing, ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
 saved_account_unknown = The vault can’t tell which account the saved sign-in belongs to.
     .help = Check before you replace it. Nothing was replaced.
 saved_item_unreadable = The vault can’t read a saved item.

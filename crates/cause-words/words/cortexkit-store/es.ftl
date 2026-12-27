@@ -1,0 +1,16 @@
+database_damaged = La base de datos de «{ $module }» está dañada.
+    .help = Deja que { -cortexkit } se revise a sí mismo. Te dirá qué hacer.
+database_foreign = La base de datos que hay en la carpeta de «{ $module }» es de otra parte de { -cortexkit } o de otra instalación.
+    .help = Si moviste o copiaste archivos allí, vuelve a poner los correctos. Si no, deja que { -cortexkit } se revise a sí mismo.
+database_in_use = Otro programa está usando la base de datos de «{ $module }».
+    .help = Vuelve a intentarlo en un momento.
+database_internal = «{ $module }» no puede abrir su base de datos. El error es nuestro, no tuyo.
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+database_newer = Una versión más reciente de «{ $module }» ya ha modificado sus datos, así que esta no puede leerlos.
+    .help = Mira si hay actualizaciones.
+database_unavailable = «{ $module }» no puede abrir su base de datos.
+    .help = Comprueba que el disco funcione y que quede espacio libre. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
+deletions_unreadable = «{ $module }» no puede leer la lista de lo que has eliminado. Para que no reaparezca nada eliminado, por ahora no muestra nada en absoluto.
+    .help = Deja que { -cortexkit } se revise a sí mismo. Te dirá qué hacer.
+disk_full = El disco está lleno, así que «{ $module }» no puede guardar nada.
+    .help = Libera espacio y vuelve a intentarlo.

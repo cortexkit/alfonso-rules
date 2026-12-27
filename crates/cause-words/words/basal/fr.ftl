@@ -93,6 +93,35 @@ rate_paused = Cette automatisation est en pause, car elle a atteint sa limite pl
     .help = Elle reste en pause jusqu’à ce que vous la réactiviez.
 restarting_after_error = « { -automations } » s’est arrêté après une erreur et doit redémarrer.
     .help = CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+restore_automations_paused = { $count ->
+        [one] Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
+        [many] Après une restauration, { $count } d’automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
+       *[other] Après une restauration, { $count } automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
+    }
+    .help = { $count ->
+        [one] Elle reste en pause jusqu’à ce que vous la réactiviez.
+       *[other] Elles restent en pause jusqu’à ce que vous les réactiviez.
+    }
+restore_reminders_due = { $count ->
+        [one] Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
+        [many] { $count } de rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
+       *[other] { $count } rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
+    }
+    .help = { $count ->
+        [one] Vérifiez si vous l’avez reçu avant de le redemander.
+       *[other] Vérifiez lesquels vous avez reçus avant d’en redemander un.
+    }
+restore_reminders_unfinished = { $count ->
+        [one] D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
+        [many] D’après la sauvegarde, { $count } de rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
+       *[other] D’après la sauvegarde, { $count } rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
+    }
+    .help = { $count ->
+        [one] Vérifiez si vous l’avez reçu avant de le redemander.
+       *[other] Vérifiez lesquels vous avez reçus avant d’en redemander un.
+    }
+restore_stage_failed = La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
+    .help = Vérifiez que le disque fonctionne et qu’il reste de l’espace libre, puis réessayez.
 run_cancelled = L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.
 run_engine_mismatch = Cette exécution ne peut pas continuer, car le programme qui s’en charge a changé.
 run_failed = L’exécution a échoué. Certaines étapes sont peut-être déjà terminées.

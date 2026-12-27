@@ -1,0 +1,16 @@
+database_damaged = “{ $module }”的数据库已损坏。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+database_foreign = “{ $module }”文件夹中的数据库属于 { -cortexkit } 的另一个部分，或属于另一个安装的 { -cortexkit }。
+    .help = 如果你往那里移动或复制过文件，请把正确的文件放回去。如果没有，请让 { -cortexkit } 自行检查。
+database_in_use = 另一个程序正在使用“{ $module }”的数据库。
+    .help = 请稍后重试。
+database_internal = “{ $module }”打不开自己的数据库。这是我们的问题，不是你的问题。
+    .help = 请发送一份诊断报告，以便找出原因。
+database_newer = 更新版本的“{ $module }”已经更改了数据，因此当前版本无法读取。
+    .help = 请检查是否有更新。
+database_unavailable = “{ $module }”打不开自己的数据库。
+    .help = 请检查磁盘是否正常，以及是否还有空间。如果不起作用，请让 { -cortexkit } 自行检查。
+deletions_unreadable = “{ $module }”读不出你删除过哪些内容。为了不让已删除的内容重新出现，它暂时什么都不显示。
+    .help = 请让 { -cortexkit } 自行检查。它会告诉你该怎么做。
+disk_full = 磁盘已满，因此“{ $module }”无法保存任何内容。
+    .help = 请腾出一些空间，然后重试。

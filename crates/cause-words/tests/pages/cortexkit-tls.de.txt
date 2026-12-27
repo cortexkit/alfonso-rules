@@ -1,0 +1,56 @@
+certificate_expired
+    all: Das Zertifikat von model.json ist abgelaufen oder noch nicht gültig.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
+    on studio: Das Zertifikat von model.json ist abgelaufen oder noch nicht gültig.
+        help: Prüfe, ob Datum und Uhrzeit von studio stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
+    on one without a name: Das Zertifikat von model.json ist abgelaufen oder noch nicht gültig.
+        help: Prüfe, ob Datum und Uhrzeit des Computers stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
+    without host: Das Zertifikat eines Servers ist abgelaufen oder noch nicht gültig.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
+
+certificate_not_trusted
+    all: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    on studio: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss studio auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    on one without a name: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    without host: Es gibt keine Verbindung, weil das Zertifikat eines Servers nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+
+certificate_wrong_address
+    all: Das Zertifikat von model.json gilt für eine andere Adresse.
+        help: Prüfe die Adresse. Wenn sie stimmt, muss die Person, die den Server betreibt, das Zertifikat korrigieren.
+    without host: Das Zertifikat eines Servers gilt für eine andere Adresse.
+        help: Prüfe die Adresse. Wenn sie stimmt, muss die Person, die den Server betreibt, das Zertifikat korrigieren.
+
+no_secure_connection
+    all: Zu model.json kam keine sichere Verbindung zustande.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+    without host: Es kam keine sichere Verbindung zustande.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+proxy_needs_sign_in
+    all: Der Proxy model.json verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+    without host: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+
+proxy_not_usable
+    all: CortexKit kann die gespeicherte Einstellung für den Proxy model.json nicht verwenden.
+        help: Prüfe die Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+    without host: CortexKit kann die gespeicherte Proxy-Einstellung nicht verwenden.
+        help: Prüfe die Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+
+proxy_refused
+    all: Der Proxy model.json lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    without host: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+
+proxy_unreachable
+    all: Der Proxy model.json antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+    without host: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+

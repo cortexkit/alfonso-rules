@@ -93,6 +93,32 @@ rate_paused = Diese Automatisierung wurde angehalten, weil sie ihr Limit wiederh
     .help = Sie bleibt angehalten, bis du sie wieder einschaltest.
 restarting_after_error = „{ -automations }“ wurde nach einem Fehler beendet und muss neu starten.
     .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
+restore_automations_paused = { $count ->
+        [one] Nach einer Wiederherstellung ist eine Automatisierung angehalten, damit du sie dir zuerst ansehen kannst.
+       *[other] Nach einer Wiederherstellung sind { $count } Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+    }
+    .help = { $count ->
+        [one] Sie bleibt angehalten, bis du sie wieder einschaltest.
+       *[other] Sie bleiben angehalten, bis du sie wieder einschaltest.
+    }
+restore_reminders_due = { $count ->
+        [one] Eine Erinnerung war vor der Wiederherstellung fällig und ist vielleicht nie bei dir angekommen.
+       *[other] { $count } Erinnerungen waren vor der Wiederherstellung fällig und sind vielleicht nie bei dir angekommen.
+    }
+    .help = { $count ->
+        [one] Sieh nach, ob du sie bekommen hast, bevor du noch einmal um sie bittest.
+       *[other] Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    }
+restore_reminders_unfinished = { $count ->
+        [one] Laut der Sicherung wurde eine Erinnerung gestartet, aber es steht nicht darin, ob sie fertig wurde. Vielleicht ist sie nie bei dir angekommen.
+       *[other] Laut der Sicherung wurden { $count } Erinnerungen gestartet, aber es steht nicht darin, ob sie fertig wurden. Vielleicht sind sie nie bei dir angekommen.
+    }
+    .help = { $count ->
+        [one] Sieh nach, ob du sie bekommen hast, bevor du noch einmal um sie bittest.
+       *[other] Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
+    }
+restore_stage_failed = Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
+    .help = Prüf, ob der Speicher funktioniert und noch Platz hat, und versuch es noch einmal.
 run_cancelled = Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
 run_engine_mismatch = Dieser Durchlauf kann nicht weitergehen, weil sich das Programm dafür geändert hat.
 run_failed = Der Durchlauf ist fehlgeschlagen. Einige Schritte sind vielleicht schon erledigt.

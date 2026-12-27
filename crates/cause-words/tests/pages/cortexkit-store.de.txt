@@ -1,0 +1,58 @@
+database_damaged
+    all: Die Datenbank von „Zugangsdaten-Tresor“ ist beschädigt.
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+    module without a name: Die Datenbank von „newer-than-this“ ist beschädigt.
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+
+database_foreign
+    all: Die Datenbank im Ordner von „Zugangsdaten-Tresor“ gehört zu einem anderen Teil von CortexKit oder zu einer anderen Installation.
+        help: Falls du Dateien dorthin verschoben oder kopiert hast, leg die richtigen wieder hinein. Falls nicht, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    module without a name: Die Datenbank im Ordner von „newer-than-this“ gehört zu einem anderen Teil von CortexKit oder zu einer anderen Installation.
+        help: Falls du Dateien dorthin verschoben oder kopiert hast, leg die richtigen wieder hinein. Falls nicht, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+database_in_use
+    all: Ein anderes Programm verwendet gerade die Datenbank von „Zugangsdaten-Tresor“.
+        help: Versuch es gleich noch einmal.
+    module without a name: Ein anderes Programm verwendet gerade die Datenbank von „newer-than-this“.
+        help: Versuch es gleich noch einmal.
+
+database_internal
+    all: „Zugangsdaten-Tresor“ kann die eigene Datenbank nicht öffnen. Der Fehler liegt bei uns, nicht bei dir.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
+    module without a name: „newer-than-this“ kann die eigene Datenbank nicht öffnen. Der Fehler liegt bei uns, nicht bei dir.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
+
+database_newer
+    all: Eine neuere Version von „Zugangsdaten-Tresor“ hat die Daten schon verändert, deshalb kann diese sie nicht lesen.
+        help: Sieh nach, ob es Updates gibt.
+    module without a name: Eine neuere Version von „newer-than-this“ hat die Daten schon verändert, deshalb kann diese sie nicht lesen.
+        help: Sieh nach, ob es Updates gibt.
+
+database_unavailable
+    all: „Zugangsdaten-Tresor“ kann die eigene Datenbank nicht öffnen.
+        help: Prüfe, ob der Datenträger funktioniert und noch Platz hat. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    module without a name: „newer-than-this“ kann die eigene Datenbank nicht öffnen.
+        help: Prüfe, ob der Datenträger funktioniert und noch Platz hat. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+deletions_unreadable
+    all: „Zugangsdaten-Tresor“ kann nicht mehr nachlesen, was du gelöscht hast. Damit nichts Gelöschtes wieder auftaucht, wird vorerst gar nichts angezeigt.
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+    module without a name: „newer-than-this“ kann nicht mehr nachlesen, was du gelöscht hast. Damit nichts Gelöschtes wieder auftaucht, wird vorerst gar nichts angezeigt.
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+
+disk_full
+    all: Der Speicher ist voll, deshalb kann „Zugangsdaten-Tresor“ nichts speichern.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+    module without a name: Der Speicher ist voll, deshalb kann „newer-than-this“ nichts speichern.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+

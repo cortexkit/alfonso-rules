@@ -78,6 +78,12 @@ shared_totals_unreadable = { $computer ->
        *[other] { $computer } 未能读取另一台电脑的支出总额，因此不允许受支出限额约束的新付费工作。
     }
     .help = 请查看你所有电脑上的 CortexKit 有没有更新。
+spending_history_here = { $computer ->
+        [here] 这台电脑上已经有支出记录。这些记录已保留，备份中的记录没有加入。
+        [unnamed] 那台电脑上已经有支出记录。这些记录已保留，备份中的记录没有加入。
+       *[other] { $computer } 上已经有支出记录。这些记录已保留，备份中的记录没有加入。
+    }
+    .help = 请把备份中的记录恢复到一台还没有支出记录的电脑上。
 step_position_expired = 已保存的位置已不在实时历史记录中。
     .help = 请重新加载步骤。
 unknown_time_zone = “{ -spending-tracker }”不认识这个时区。

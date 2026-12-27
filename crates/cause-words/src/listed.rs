@@ -58,6 +58,8 @@ steps! {
     OpenProvider "open_provider",
     /// The person's Fonsos, to wake those that are asleep.
     OpenFonsos "open_fonsos",
+    /// The person's automations.
+    OpenAutomations "open_automations",
     /// Repairing the room that the refused request was about. No value names the room, because the app knows it from its request.
     RepairRoom "repair_room",
 }

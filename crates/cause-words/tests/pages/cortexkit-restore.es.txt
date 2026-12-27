@@ -1,0 +1,74 @@
+folder_unreadable
+    all: Los archivos que se trajeron de la copia de seguridad no se pueden leer. Por eso no se ha reemplazado nada.
+        help: Vuelve a iniciar la restauración de tus datos. Así se traerán otra vez de la copia de seguridad.
+
+here_unreadable
+    all: En este equipo ya hay datos, pero no se pueden leer. Por eso no se ha reemplazado nada.
+        help: Deja que CortexKit se revise a sí mismo para saber cuál es el problema.
+        command: ck doctor
+    on studio: En studio ya hay datos, pero no se pueden leer. Por eso no se ha reemplazado nada.
+        help: Deja que CortexKit se revise a sí mismo para saber cuál es el problema.
+        command: ck doctor
+    on one without a name: En ese equipo ya hay datos, pero no se pueden leer. Por eso no se ha reemplazado nada.
+        help: Deja que CortexKit se revise a sí mismo para saber cuál es el problema.
+        command: ck doctor
+
+in_use
+    all: Los datos todavía están en uso, así que no se ha reemplazado nada.
+        help: Vuelve a intentarlo en un momento.
+
+no_destination
+    all: CortexKit no sabe dónde van los datos de la copia de seguridad, así que no se ha reemplazado nada. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+no_room
+    all: No hay suficiente espacio libre en el disco para los datos de la copia de seguridad.
+        help: Hacen falta 5 MB y quedan 5 MB. Libera espacio y vuelve a intentarlo.
+    without needs_bytes: No hay suficiente espacio libre en el disco para los datos de la copia de seguridad.
+        help: Libera espacio y vuelve a intentarlo.
+    without free_bytes: No hay suficiente espacio libre en el disco para los datos de la copia de seguridad.
+        help: Hacen falta 5 MB. Libera espacio y vuelve a intentarlo.
+
+other_module
+    all: Lo que vino de la copia de seguridad es de otra parte de CortexKit, así que no se ha usado. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+plan_changed
+    all: Algo ha cambiado en este equipo desde que confirmaste lo que se va a eliminar. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
+    on studio: Algo ha cambiado en studio desde que confirmaste lo que se va a eliminar. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
+    on one without a name: Algo ha cambiado en ese equipo desde que confirmaste lo que se va a eliminar. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
+
+run_unknown
+    all: CortexKit no encuentra la restauración a la que pertenece este paso, así que no se ha reemplazado nada. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+undelivered
+    all: En este equipo hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: Espera a que llegue y vuelve a intentarlo.
+    on studio: En studio hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: Espera a que llegue y vuelve a intentarlo.
+    on one without a name: En ese equipo hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: Espera a que llegue y vuelve a intentarlo.
+
+update_required
+    all: La copia de seguridad viene de una versión de CortexKit más reciente que la de este equipo, así que estos datos aún no se pueden restaurar.
+        help: Mira si hay actualizaciones.
+    on studio: La copia de seguridad viene de una versión de CortexKit más reciente que la de studio, así que estos datos aún no se pueden restaurar.
+        help: Mira si hay actualizaciones.
+    on one without a name: La copia de seguridad viene de una versión de CortexKit más reciente que la de ese equipo, así que estos datos aún no se pueden restaurar.
+        help: Mira si hay actualizaciones.
+
+would_delete
+    all: En este equipo hay datos que se eliminarían, y aún no lo has confirmado. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría y confírmalo si ya no necesitas nada de eso.
+    on studio: En studio hay datos que se eliminarían, y aún no lo has confirmado. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría y confírmalo si ya no necesitas nada de eso.
+    on one without a name: En ese equipo hay datos que se eliminarían, y aún no lo has confirmado. Por eso no se ha eliminado nada.
+        help: Mira lo que se eliminaría y confírmalo si ya no necesitas nada de eso.
+

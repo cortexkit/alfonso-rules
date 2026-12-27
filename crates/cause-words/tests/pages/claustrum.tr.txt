@@ -90,6 +90,10 @@ key_store_unavailable
     on one without a name: Bir bilgisayarın parola deposu kilitli veya yanıt vermiyor.
         help: Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
 
+needs_recovery_key
+    all: Kasa, bu yedeğin kurtarma anahtarını istiyor.
+        help: Yedek alındığında kullandığınız kurtarma anahtarını girin.
+
 needs_sign_in
     all: Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
         help: Hangi anahtarı değiştirmeniz veya hangi hesapta yeniden oturum açmanız gerektiğine bakın.
@@ -131,6 +135,10 @@ recovery_key_unreadable
     all: Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
         help: Kurtarma anahtarına güvenmeden önce onu kontrol edin.
 
+recovery_key_wrong
+    all: Bu kurtarma anahtarı yedeği açmıyor.
+        help: Bu yedek alındığında kullandığınız anahtarı girin. Şimdi kullandığınızdan daha eski olabilir.
+
 recovery_write_failed
     all: Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
         help: Diskteki boş yeri ve klasör izinlerini kontrol edin, ardından Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
@@ -146,6 +154,64 @@ renewal_failing
 renewal_interrupted
     all: Kimlik Bilgileri Kasası bir oturumu yenilerken durdu.
         help: Yeniden oturum açın. Hizmet eski oturumu çoktan yenisiyle değiştirmiş olabilir.
+
+restore_chat_key_conflict
+    all: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından 2 tanesi yedekten alınamadı.
+        help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+    count 0: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından 0 tanesi yedekten alınamadı.
+        help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+    count 1: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından biri yedekten alınamadı.
+        help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+    count 5: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından 5 tanesi yedekten alınamadı.
+        help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+    count 1000000: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından 1000000 tanesi yedekten alınamadı.
+        help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+
+restore_not_accepted
+    all: Kasa, yedekteki 2 kayıtlı öğeyi alamadı.
+        help: Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 0: Kasa, yedekteki 0 kayıtlı öğeyi alamadı.
+        help: Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 1: Kasa, yedekteki kayıtlı bir öğeyi alamadı.
+        help: Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 5: Kasa, yedekteki 5 kayıtlı öğeyi alamadı.
+        help: Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 1000000: Kasa, yedekteki 1000000 kayıtlı öğeyi alamadı.
+        help: Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+
+restore_sign_in_again
+    all: Yedekteki 2 oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilirler.
+        help: Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+    count 0: Yedekteki 0 oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilirler.
+        help: Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+    count 1: Yedekteki bir oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilir.
+        help: Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+    count 5: Yedekteki 5 oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilirler.
+        help: Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+    count 1000000: Yedekteki 1000000 oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilirler.
+        help: Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+
+restore_unreadable
+    all: Kasa, yedekteki 2 kayıtlı öğeyi okuyamadı. Onları atlayıp diğerleriyle devam etti.
+        help: Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 0: Kasa, yedekteki 0 kayıtlı öğeyi okuyamadı. Onları atlayıp diğerleriyle devam etti.
+        help: Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 1: Kasa, yedekteki kayıtlı bir öğeyi okuyamadı. Onu atlayıp diğerleriyle devam etti.
+        help: Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 5: Kasa, yedekteki 5 kayıtlı öğeyi okuyamadı. Onları atlayıp diğerleriyle devam etti.
+        help: Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    count 1000000: Kasa, yedekteki 1000000 kayıtlı öğeyi okuyamadı. Onları atlayıp diğerleriyle devam etti.
+        help: Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
 
 saved_account_unknown
     all: Kasa, kayıtlı oturumun hangi hesaba ait olduğunu anlayamıyor.

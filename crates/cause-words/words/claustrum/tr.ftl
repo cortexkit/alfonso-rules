@@ -47,6 +47,8 @@ key_store_unavailable = { $computer ->
        *[other] { $computer } bilgisayarının parola deposu kilitli veya yanıt vermiyor.
     }
     .help = Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
+needs_recovery_key = Kasa, bu yedeğin kurtarma anahtarını istiyor.
+    .help = Yedek alındığında kullandığınız kurtarma anahtarını girin.
 needs_sign_in = Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
     .help = Hangi anahtarı değiştirmeniz veya hangi hesapta yeniden oturum açmanız gerektiğine bakın.
 password_needed = Kasa için parola gerekiyor.
@@ -69,6 +71,8 @@ recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadı
     }
 recovery_key_unreadable = Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
     .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
+recovery_key_wrong = Bu kurtarma anahtarı yedeği açmıyor.
+    .help = Bu yedek alındığında kullandığınız anahtarı girin. Şimdi kullandığınızdan daha eski olabilir.
 recovery_write_failed = Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
     .help = Diskteki boş yeri ve klasör izinlerini kontrol edin, ardından { -credential-vault } bölümünü yeniden başlatın.
 renewal_delayed = Bir oturumun yenilenmesi çok uzun sürüyor.
@@ -77,6 +81,26 @@ renewal_failing = Kasa bir oturumu bir günden uzun süredir yenileyemiyor.
     .help = Oturum artık çalışmıyorsa yeniden oturum açın.
 renewal_interrupted = { -credential-vault } bir oturumu yenilerken durdu.
     .help = Yeniden oturum açın. Hizmet eski oturumu çoktan yenisiyle değiştirmiş olabilir.
+restore_chat_key_conflict = { $count ->
+        [one] Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından biri yedekten alınamadı.
+       *[other] Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından { $count } tanesi yedekten alınamadı.
+    }
+    .help = Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+restore_not_accepted = { $count ->
+        [one] Kasa, yedekteki kayıtlı bir öğeyi alamadı.
+       *[other] Kasa, yedekteki { $count } kayıtlı öğeyi alamadı.
+    }
+    .help = Yedeği saklayın. Bir hizmet artık çalışmıyorsa ayarlarına bakın veya cortexkit.io/support adresinden yardım isteyin.
+restore_sign_in_again = { $count ->
+        [one] Yedekteki bir oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilir.
+       *[other] Yedekteki { $count } oturum güvenli bir şekilde alınamadı, çünkü o zamandan beri sona ermiş veya değişmiş olabilirler.
+    }
+    .help = Oturumlarınızda ve anahtarlarınızda hangi hizmetlerin eksik olduğuna bakın ve onlarda yeniden oturum açın.
+restore_unreadable = { $count ->
+        [one] Kasa, yedekteki kayıtlı bir öğeyi okuyamadı. Onu atlayıp diğerleriyle devam etti.
+       *[other] Kasa, yedekteki { $count } kayıtlı öğeyi okuyamadı. Onları atlayıp diğerleriyle devam etti.
+    }
+    .help = Yedeği saklayın. İhtiyacınız olan bir şey eksikse cortexkit.io/support adresinden yardım isteyin.
 saved_account_unknown = Kasa, kayıtlı oturumun hangi hesaba ait olduğunu anlayamıyor.
     .help = Yerine yenisini koymadan önce kontrol edin. Hiçbir şey değiştirilmedi.
 saved_item_unreadable = Kasa, kayıtlı bir öğeyi okuyamıyor.

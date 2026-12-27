@@ -98,6 +98,34 @@ rate_paused = { -automations } paused this automation because it repeatedly reac
 restarting_after_error = { -automations } stopped after an error and needs to restart.
     .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
     .command = ck doctor
+# After this restore or an earlier one. Automations that the person had paused before aren't counted.
+restore_automations_paused = { $count ->
+        [one] After a restore, one automation is paused, so that you can look at it first.
+       *[other] After a restore, { $count } automations are paused, so that you can look at them first.
+    }
+    .help = { $count ->
+        [one] It stays paused until you turn it back on.
+       *[other] They stay paused until you turn them back on.
+    }
+# Nobody knows whether they came: the backup has no start for them, but the old computer may have sent them later.
+restore_reminders_due = { $count ->
+        [one] One reminder was due before the restore, and it may never have come.
+       *[other] { $count } reminders were due before the restore, and they may never have come.
+    }
+    .help = { $count ->
+        [one] Check whether you got it before you ask for it again.
+       *[other] Check which of them you got before you ask for one again.
+    }
+restore_reminders_unfinished = { $count ->
+        [one] The backup shows that one reminder was started, but not whether it was finished. It may never have come.
+       *[other] The backup shows that { $count } reminders were started, but not whether they were finished. They may never have come.
+    }
+    .help = { $count ->
+        [one] Check whether you got it before you ask for it again.
+       *[other] Check which of them you got before you ask for one again.
+    }
+restore_stage_failed = The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
+    .help = Check that the disk works and has free space, then try again.
 # A run is one time that the automation does its work.
 run_cancelled = The run was cancelled. Some steps may have finished.
 run_engine_mismatch = This run can’t continue because the program that runs it has changed.

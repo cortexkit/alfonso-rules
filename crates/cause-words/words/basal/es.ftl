@@ -93,6 +93,35 @@ rate_paused = Esta automatización está en pausa porque alcanzó su límite var
     .help = Seguirá en pausa hasta que vuelvas a activarla.
 restarting_after_error = «{ -automations }» se detuvo por un error y tiene que reiniciarse.
     .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+restore_automations_paused = { $count ->
+        [one] Tras una restauración hay una automatización en pausa, para que puedas revisarla antes.
+        [many] Tras una restauración hay { $count } de automatizaciones en pausa, para que puedas revisarlas antes.
+       *[other] Tras una restauración hay { $count } automatizaciones en pausa, para que puedas revisarlas antes.
+    }
+    .help = { $count ->
+        [one] Seguirá en pausa hasta que vuelvas a activarla.
+       *[other] Seguirán en pausa hasta que vuelvas a activarlas.
+    }
+restore_reminders_due = { $count ->
+        [one] Un recordatorio estaba previsto para antes de la restauración, y es posible que nunca te llegara.
+        [many] { $count } de recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+       *[other] { $count } recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
+    }
+    .help = { $count ->
+        [one] Comprueba si te llegó antes de volver a pedirlo.
+       *[other] Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    }
+restore_reminders_unfinished = { $count ->
+        [one] Según la copia de seguridad, un recordatorio se inició, pero no consta si terminó. Es posible que nunca te llegara.
+        [many] Según la copia de seguridad, { $count } de recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+       *[other] Según la copia de seguridad, { $count } recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
+    }
+    .help = { $count ->
+        [one] Comprueba si te llegó antes de volver a pedirlo.
+       *[other] Comprueba cuáles te llegaron antes de volver a pedir alguno.
+    }
+restore_stage_failed = No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
+    .help = Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.
 run_cancelled = La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
 run_engine_mismatch = Esta ejecución no puede continuar porque ha cambiado el programa que la lleva a cabo.
 run_failed = La ejecución falló. Es posible que algunos pasos ya se hayan completado.

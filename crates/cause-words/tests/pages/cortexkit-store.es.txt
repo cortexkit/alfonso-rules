@@ -1,0 +1,58 @@
+database_damaged
+    all: La base de datos de «Bóveda de credenciales» está dañada.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+    module without a name: La base de datos de «newer-than-this» está dañada.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+database_foreign
+    all: La base de datos que hay en la carpeta de «Bóveda de credenciales» es de otra parte de CortexKit o de otra instalación.
+        help: Si moviste o copiaste archivos allí, vuelve a poner los correctos. Si no, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    module without a name: La base de datos que hay en la carpeta de «newer-than-this» es de otra parte de CortexKit o de otra instalación.
+        help: Si moviste o copiaste archivos allí, vuelve a poner los correctos. Si no, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+database_in_use
+    all: Otro programa está usando la base de datos de «Bóveda de credenciales».
+        help: Vuelve a intentarlo en un momento.
+    module without a name: Otro programa está usando la base de datos de «newer-than-this».
+        help: Vuelve a intentarlo en un momento.
+
+database_internal
+    all: «Bóveda de credenciales» no puede abrir su base de datos. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+    module without a name: «newer-than-this» no puede abrir su base de datos. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+database_newer
+    all: Una versión más reciente de «Bóveda de credenciales» ya ha modificado sus datos, así que esta no puede leerlos.
+        help: Mira si hay actualizaciones.
+    module without a name: Una versión más reciente de «newer-than-this» ya ha modificado sus datos, así que esta no puede leerlos.
+        help: Mira si hay actualizaciones.
+
+database_unavailable
+    all: «Bóveda de credenciales» no puede abrir su base de datos.
+        help: Comprueba que el disco funcione y que quede espacio libre. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    module without a name: «newer-than-this» no puede abrir su base de datos.
+        help: Comprueba que el disco funcione y que quede espacio libre. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+deletions_unreadable
+    all: «Bóveda de credenciales» no puede leer la lista de lo que has eliminado. Para que no reaparezca nada eliminado, por ahora no muestra nada en absoluto.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+    module without a name: «newer-than-this» no puede leer la lista de lo que has eliminado. Para que no reaparezca nada eliminado, por ahora no muestra nada en absoluto.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué hacer.
+        command: ck doctor
+
+disk_full
+    all: El disco está lleno, así que «Bóveda de credenciales» no puede guardar nada.
+        help: Libera espacio y vuelve a intentarlo.
+    module without a name: El disco está lleno, así que «newer-than-this» no puede guardar nada.
+        help: Libera espacio y vuelve a intentarlo.
+

@@ -475,3 +475,19 @@ words_wrong = 输入的词与手机上显示的不一致。
     .help = 请用新的配对码重新开始。
 wrong_kind_of_device = 该设备与你选择的类型不同。
     .help = 请选择正确的类型，然后重新开始。
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+ask_until_then = 在此之前，{ $target } 上的 Fonso 每次都会询问你
+back_in_account = { $target }，自 { DAY($since) } 起重新加入你的账户
+could_not_reach = 无法连接
+go_on_asking = { $target } 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
+removed_allowed_again = 这段时间里你在另一台电脑上撤销的权限，会在 { $target } 上重新生效，直到那台电脑开机
+stop_asking = 对于你已允许用于所有电脑的事项，{ $target } 上的 Fonso 不再询问你
+this_computer = 这台电脑
+unreached_computers = { $computers }
+use_permissions_again = 要重新使用适用于你所有电脑的权限吗？
+use_permissions_here = 要允许 { $target } 上的 Fonso 使用适用于你所有电脑的权限吗？
+use_them_now = 立即使用
+wait_for_others = 等待其他电脑
+what_can_happen = 可能发生的情况

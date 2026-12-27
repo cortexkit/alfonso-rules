@@ -589,3 +589,55 @@ wrong_kind_of_device
     all: L’appareil n’est pas du type que vous avez choisi.
         help: Choisissez le bon type et recommencez.
 
+Phrases
+
+ask_until_then (sentence)
+    all: D’ici là, les Fonsos sur c1 vous demandent votre accord à chaque fois
+    target without a name: D’ici là, les Fonsos sur c2 vous demandent votre accord à chaque fois
+
+back_in_account (value)
+    all: c1, de retour dans votre compte depuis le 15/01/2027
+    target without a name: c2, de retour dans votre compte depuis le 15/01/2027
+
+could_not_reach (label)
+    all: Connexion impossible avec
+
+go_on_asking (sentence)
+    all: Les Fonsos sur c1 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+    target without a name: Les Fonsos sur c2 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+removed_allowed_again (value)
+    all: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur sont à nouveau valables sur c1, jusqu’à ce que cet autre ordinateur soit allumé
+    target without a name: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur sont à nouveau valables sur c2, jusqu’à ce que cet autre ordinateur soit allumé
+
+stop_asking (sentence)
+    all: Les Fonsos sur c1 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+    target without a name: Les Fonsos sur c2 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+
+this_computer (label)
+    all: Cet ordinateur
+
+unreached_computers (value)
+    all: a.txt, b.txt et c.txt
+    computers 1 of 1: a.txt
+    computers 2 of 2: a.txt et b.txt
+    computers 2 of 3: a.txt, b.txt et 1 autre
+    computers 2 of 7: a.txt, b.txt et 5 autres
+    computers 2 of 1000002: a.txt, b.txt et 1000000 d’autres
+
+use_permissions_again (title)
+    all: Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+use_permissions_here (sentence)
+    all: Autoriser les Fonsos sur c1 à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+    target without a name: Autoriser les Fonsos sur c2 à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+use_them_now (button)
+    all: Les utiliser maintenant
+
+wait_for_others (button)
+    all: Attendre les autres
+
+what_can_happen (label)
+    all: Ce qui peut arriver
+

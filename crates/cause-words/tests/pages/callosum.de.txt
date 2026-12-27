@@ -593,3 +593,55 @@ wrong_kind_of_device
     all: Das Gerät ist von anderer Art, als du gewählt hast.
         help: Wähle die richtige Art und fang neu an.
 
+Phrases
+
+ask_until_then (sentence)
+    all: Fonsos auf c1 fragen dich bis dahin jedes Mal
+    target without a name: Fonsos auf c2 fragen dich bis dahin jedes Mal
+
+back_in_account (value)
+    all: c1, seit dem 15/01/2027 wieder in deinem Konto
+    target without a name: c2, seit dem 15/01/2027 wieder in deinem Konto
+
+could_not_reach (label)
+    all: Nicht erreichbar
+
+go_on_asking (sentence)
+    all: Fonsos auf c1 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+    target without a name: Fonsos auf c2 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+removed_allowed_again (value)
+    all: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, gelten auf c1 wieder, bis der andere Computer eingeschaltet ist
+    target without a name: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, gelten auf c2 wieder, bis der andere Computer eingeschaltet ist
+
+stop_asking (sentence)
+    all: Fonsos auf c1 fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    target without a name: Fonsos auf c2 fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+
+this_computer (label)
+    all: Dieser Computer
+
+unreached_computers (value)
+    all: a.txt, b.txt und c.txt
+    computers 1 of 1: a.txt
+    computers 2 of 2: a.txt und b.txt
+    computers 2 of 3: a.txt, b.txt und noch 1
+    computers 2 of 7: a.txt, b.txt und noch 5
+    computers 2 of 1000002: a.txt, b.txt und noch 1000000
+
+use_permissions_again (title)
+    all: Die Berechtigungen für alle deine Computer wieder nutzen?
+
+use_permissions_here (sentence)
+    all: Dürfen Fonsos auf c1 nutzen, was du für alle deine Computer erlaubt hast?
+    target without a name: Dürfen Fonsos auf c2 nutzen, was du für alle deine Computer erlaubt hast?
+
+use_them_now (button)
+    all: Jetzt nutzen
+
+wait_for_others (button)
+    all: Auf die anderen warten
+
+what_can_happen (label)
+    all: Was passieren kann
+

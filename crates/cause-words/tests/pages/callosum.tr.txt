@@ -593,3 +593,55 @@ wrong_kind_of_device
     all: Cihaz, seçtiğiniz türden değil.
         help: Doğru türü seçip baştan başlayın.
 
+Phrases
+
+ask_until_then (sentence)
+    all: c1 bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+    target without a name: c2 bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+back_in_account (value)
+    all: c1, 15/01/2027 tarihinden beri yeniden hesabınızda
+    target without a name: c2, 15/01/2027 tarihinden beri yeniden hesabınızda
+
+could_not_reach (label)
+    all: Ulaşılamadı
+
+go_on_asking (sentence)
+    all: c1 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+    target without a name: c2 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+removed_allowed_again (value)
+    all: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c1 bilgisayarında yeniden geçerli olur
+    target without a name: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c2 bilgisayarında yeniden geçerli olur
+
+stop_asking (sentence)
+    all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+    target without a name: c2 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+
+this_computer (label)
+    all: Bu bilgisayar
+
+unreached_computers (value)
+    all: a.txt, b.txt ve c.txt
+    computers 1 of 1: a.txt
+    computers 2 of 2: a.txt ve b.txt
+    computers 2 of 3: a.txt, b.txt ve 1 tane daha
+    computers 2 of 7: a.txt, b.txt ve 5 tane daha
+    computers 2 of 1000002: a.txt, b.txt ve 1000000 tane daha
+
+use_permissions_again (title)
+    all: Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+use_permissions_here (sentence)
+    all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+    target without a name: c2 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+use_them_now (button)
+    all: Şimdi kullan
+
+wait_for_others (button)
+    all: Diğerlerini bekle
+
+what_can_happen (label)
+    all: Ne olabilir
+

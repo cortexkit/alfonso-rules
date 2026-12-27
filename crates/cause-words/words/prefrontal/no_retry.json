@@ -1,6 +1,7 @@
 [
   "answer_without_pictures",
   "app_mixes_up_skills",
+  "computer_starts_nothing",
   "file_not_picture",
   "file_too_large",
   "folder_too_broad",
@@ -33,6 +34,7 @@
   "question_not_yours",
   "release_version_taken",
   "release_without_changes",
+  "restore_cut_off",
   "review_gone",
   "room_cannot_be_repaired",
   "room_closed",

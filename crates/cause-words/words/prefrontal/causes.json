@@ -120,6 +120,11 @@
       "about": "The Fonso went on in another chat meanwhile, so the change wasn't sent."
     },
     {
+      "code": "computer_starts_nothing",
+      "group": "other",
+      "about": "Another computer took this one's place, so no Fonso, worker or import starts here."
+    },
+    {
       "code": "confirmation_not_ready",
       "group": "wait",
       "about": "The computer can't show the question for a confirmation yet."
@@ -1204,6 +1209,11 @@
       "code": "request_slow",
       "group": "wait",
       "about": "A request has been waiting for its answer much longer than usual."
+    },
+    {
+      "code": "restore_cut_off",
+      "group": "other",
+      "about": "A restore stopped while it put the data in place."
     },
     {
       "code": "review_gone",

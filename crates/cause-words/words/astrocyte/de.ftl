@@ -88,3 +88,164 @@ step_position_expired = Die gespeicherte Stelle gibt es im Live-Verlauf nicht me
     .help = Lade die Schritte neu.
 unknown_time_zone = „{ -spending-tracker }“ kennt diese Zeitzone nicht.
     .help = Wähle eine andere Zeitzone.
+
+### Phrases: the texts of the cards that ask whether money may be spent
+
+add_with_reservation = Mit der früheren Reservierung kämen dadurch { $amount } zur Gesamtsumme hinzu.
+allow_once = Einmal erlauben
+allow_run = Bis zu { $extra } extra erlauben
+allow_search = „Einmal erlauben“ startet diese Suche.
+amount = { $amount }
+ask_once = Einmal erlauben?
+blocked_at = Die Ausgabe bleibt gesperrt, solange das Limit erreicht ist.
+blocked_media = Ohne Genehmigung bleibt die Medienanfrage gesperrt.
+blocked_over = Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+blocked_request = Ohne Genehmigung bleibt die Anfrage gesperrt.
+blocked_step = Ohne Genehmigung bleibt der Schritt gesperrt.
+cost = Kosten
+daily_limit = Tageslimit
+deny = Nicht erlauben
+estimated_request = Geschätzte Kosten der Anfrage
+estimated_step = Geschätzte Kosten des Schritts
+exceeds_allowance = Damit würde ein Medienbudget überschritten.
+exceeds_limit = Damit würde ein Ausgabenlimit überschritten.
+extra_run = Extra nur für diesen Durchlauf
+extra_step = Extra nur für diesen Schritt
+limit_balance = Limit { $limit }; angerechnet { $counted }; übrig { $left }
+limit_remaining = { $period ->
+        [day] { $scope ->
+            [overall] Von deinem Tageslimit von { $limit } sind nach Abzug der Reservierungen noch { $left } übrig.
+            [sign_in] Vom Tageslimit von { $limit } für diese Anmeldung sind nach Abzug der Reservierungen noch { $left } übrig.
+            [project] Vom Tageslimit von { $limit } für dieses Projekt sind nach Abzug der Reservierungen noch { $left } übrig.
+           *[alfonso] Vom Tageslimit von { $limit } für diesen Fonso sind nach Abzug der Reservierungen noch { $left } übrig.
+        }
+       *[month] { $scope ->
+            [overall] Von deinem Monatslimit von { $limit } sind nach Abzug der Reservierungen noch { $left } übrig.
+            [sign_in] Vom Monatslimit von { $limit } für diese Anmeldung sind nach Abzug der Reservierungen noch { $left } übrig.
+            [project] Vom Monatslimit von { $limit } für dieses Projekt sind nach Abzug der Reservierungen noch { $left } übrig.
+           *[alfonso] Vom Monatslimit von { $limit } für diesen Fonso sind nach Abzug der Reservierungen noch { $left } übrig.
+        }
+    }
+limit_used = { $period ->
+        [day] { $scope ->
+            [overall] Dein Tageslimit von { $limit } ist aufgebraucht.
+            [sign_in] Das Tageslimit von { $limit } für diese Anmeldung ist aufgebraucht.
+            [project] Das Tageslimit von { $limit } für dieses Projekt ist aufgebraucht.
+           *[alfonso] Das Tageslimit von { $limit } für diesen Fonso ist aufgebraucht.
+        }
+       *[month] { $scope ->
+            [overall] Dein Monatslimit von { $limit } ist aufgebraucht.
+            [sign_in] Das Monatslimit von { $limit } für diese Anmeldung ist aufgebraucht.
+            [project] Das Monatslimit von { $limit } für dieses Projekt ist aufgebraucht.
+           *[alfonso] Das Monatslimit von { $limit } für diesen Fonso ist aufgebraucht.
+        }
+    }
+make_for = „{ $output }“ für { $amount } erstellen?
+make_output = „{ $output }“ erstellen?
+media_allowance = { $kind ->
+        [media] { $media_scope ->
+            [overall] Medienbudget insgesamt
+            [project] Medienbudget des Projekts
+            [alfonso] Medienbudget des Fonso
+           *[workspace] Medienbudget des Arbeitsbereichs
+        }
+        [image] { $media_scope ->
+            [overall] Bilderbudget insgesamt
+            [project] Bilderbudget des Projekts
+            [alfonso] Bilderbudget des Fonso
+           *[workspace] Bilderbudget des Arbeitsbereichs
+        }
+        [video] { $media_scope ->
+            [overall] Videobudget insgesamt
+            [project] Videobudget des Projekts
+            [alfonso] Videobudget des Fonso
+           *[workspace] Videobudget des Arbeitsbereichs
+        }
+        [speech] { $media_scope ->
+            [overall] Sprachausgabe-Budget insgesamt
+            [project] Sprachausgabe-Budget des Projekts
+            [alfonso] Sprachausgabe-Budget des Fonso
+           *[workspace] Sprachausgabe-Budget des Arbeitsbereichs
+        }
+        [transcription] { $media_scope ->
+            [overall] Transkriptionsbudget insgesamt
+            [project] Transkriptionsbudget des Projekts
+            [alfonso] Transkriptionsbudget des Fonso
+           *[workspace] Transkriptionsbudget des Arbeitsbereichs
+        }
+       *[music] { $media_scope ->
+            [overall] Musikbudget insgesamt
+            [project] Musikbudget des Projekts
+            [alfonso] Musikbudget des Fonso
+           *[workspace] Musikbudget des Arbeitsbereichs
+        }
+    }
+media_balance = Limit { $limit }; übrig { $left }
+media_cost = Geschätzt { $estimate }; dafür werden { $reserve } reserviert
+media_limit = { $period ->
+        [day] { $scope ->
+            [overall] Tageslimit insgesamt
+            [sign_in] Tageslimit der Anmeldung
+            [project] Tageslimit des Projekts
+           *[alfonso] Tageslimit des Fonso
+        }
+       *[month] { $scope ->
+            [overall] Monatslimit insgesamt
+            [sign_in] Monatslimit der Anmeldung
+            [project] Monatslimit des Projekts
+           *[alfonso] Monatslimit des Fonso
+        }
+    }
+media_reservation = Geschätzte Kosten: { $estimate }. Dafür werden { $reserve } reserviert.
+media_title = Ausgaben für Medien genehmigen
+model = Modell
+monthly_limit = Monatslimit
+need_approval = Warum eine Genehmigung nötig ist
+no_allowance = Es ist kein Medienbudget festgelegt.
+not_known = Nicht bekannt
+other_limit = { $period ->
+        [day] { $scope ->
+            [overall] Tageslimit insgesamt
+            [sign_in] Tageslimit der Anmeldung
+            [project] Tageslimit des Projekts
+           *[alfonso] Tageslimit des Fonso
+        }
+       *[month] { $scope ->
+            [overall] Monatslimit insgesamt
+            [sign_in] Monatslimit der Anmeldung
+            [project] Monatslimit des Projekts
+           *[alfonso] Monatslimit des Fonso
+        }
+    }
+output = Ergebnis
+paid_month = Diesen Monat bezahlt
+paid_today = Heute bezahlt
+pending_price = Geschätzt, Preis steht noch aus
+price = Preis
+price_unknown = Der Preis dieser Anfrage ist nicht bekannt.
+provider = Anbieter
+request_cost = Diese Anfrage könnte { $amount } kosten.
+reserved = Reserviert
+resume_search = Falls der Fonso nicht mehr darauf wartet, läuft die Suche erst, wenn er sie wieder aufnimmt.
+rule_asks = Eine Medienregel verlangt eine Genehmigung.
+run_above_limit = { $period ->
+        [day] Darf dieser Durchlauf das Limit heute um bis zu { $extra } überschreiten?
+       *[month] Darf dieser Durchlauf das Limit diesen Monat um bis zu { $extra } überschreiten?
+    }
+run_above_total = { $period ->
+        [day] Darf dieser Durchlauf heute bis zu { $extra } über die aktuelle Gesamtsumme von { $total } hinausgehen?
+       *[month] Darf dieser Durchlauf diesen Monat bis zu { $extra } über die aktuelle Gesamtsumme von { $total } hinausgehen?
+    }
+run_title = Bis zu { $extra } extra für diesen Durchlauf erlauben?
+spending_limit = Ausgabenlimit
+step_above_limit = { $period ->
+        [day] Nur diesen Schritt erlauben, auch wenn er das Limit heute um { $extra } überschreitet?
+       *[month] Nur diesen Schritt erlauben, auch wenn er das Limit diesen Monat um { $extra } überschreitet?
+    }
+step_above_total = { $period ->
+        [day] Nur diesen Schritt erlauben, auch wenn er heute { $extra } über die aktuelle Gesamtsumme von { $total } hinausgeht?
+       *[month] Nur diesen Schritt erlauben, auch wenn er diesen Monat { $extra } über die aktuelle Gesamtsumme von { $total } hinausgeht?
+    }
+step_cost = Der nächste Schritt könnte { $amount } kosten.
+step_title = { $extra } extra für diesen Schritt erlauben?
+tracker = { -spending-tracker }

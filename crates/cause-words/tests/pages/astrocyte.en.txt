@@ -131,3 +131,204 @@ unknown_time_zone
     all: Spending Tracker doesn’t recognize this time zone.
         help: Choose another time zone.
 
+Phrases
+
+add_with_reservation (sentence)
+    all: Including the earlier reservation, this would add 20 USD to the total.
+
+allow_once (button)
+    all: Allow once
+
+allow_run (button)
+    all: Allow up to 20 USD extra
+
+allow_search (sentence)
+    all: Allow once runs this search.
+
+amount (value)
+    all: 20 USD
+
+ask_once (sentence)
+    all: Allow it once?
+
+blocked_at (sentence)
+    all: The spend stays blocked while the limit is reached.
+
+blocked_media (sentence)
+    all: The media request stays blocked without approval.
+
+blocked_over (sentence)
+    all: The spend stays blocked while it exceeds the limit.
+
+blocked_request (sentence)
+    all: The request stays blocked without approval.
+
+blocked_step (sentence)
+    all: The step stays blocked without approval.
+
+cost (label)
+    all: Cost
+
+daily_limit (label)
+    all: Daily limit
+
+deny (button)
+    all: Don’t allow
+
+estimated_request (label)
+    all: Estimated request cost
+
+estimated_step (label)
+    all: Estimated step cost
+
+exceeds_allowance (sentence)
+    all: This would exceed a media allowance.
+
+exceeds_limit (sentence)
+    all: This would exceed a spending limit.
+
+extra_run (label)
+    all: Extra for this run only
+
+extra_step (label)
+    all: Extra for this step only
+
+limit_balance (value)
+    all: 20 USD limit, 20 USD counted, 20 USD left
+
+limit_remaining (sentence)
+    all: Your 20 USD daily limit has 20 USD left after reservations.
+    period month: Your 20 USD monthly limit has 20 USD left after reservations.
+    scope sign_in: This sign-in’s 20 USD daily limit has 20 USD left after reservations.
+    scope project: This project’s 20 USD daily limit has 20 USD left after reservations.
+    scope alfonso: This Fonso’s 20 USD daily limit has 20 USD left after reservations.
+
+limit_used (sentence)
+    all: Your 20 USD daily limit is used up.
+    period month: Your 20 USD monthly limit is used up.
+    scope sign_in: This sign-in’s 20 USD daily limit is used up.
+    scope project: This project’s 20 USD daily limit is used up.
+    scope alfonso: This Fonso’s 20 USD daily limit is used up.
+
+make_for (sentence)
+    all: Make model.json for 20 USD?
+
+make_output (sentence)
+    all: Make model.json?
+
+media_allowance (label)
+    all: Overall media allowance
+    kind image: Overall image allowance
+    kind video: Overall video allowance
+    kind speech: Overall speech allowance
+    kind transcription: Overall transcription allowance
+    kind music: Overall music allowance
+    media_scope project: Project media allowance
+    media_scope alfonso: Fonso media allowance
+    media_scope workspace: Workspace media allowance
+
+media_balance (value)
+    all: 20 USD limit, 20 USD left
+
+media_cost (value)
+    all: Estimated 20 USD, 20 USD to reserve
+
+media_limit (label)
+    all: Overall day limit
+    period month: Overall month limit
+    scope sign_in: Sign-in day limit
+    scope project: Project day limit
+    scope alfonso: Fonso day limit
+
+media_reservation (sentence)
+    all: Estimated cost 20 USD, 20 USD to reserve.
+
+media_title (title)
+    all: Approve media spending
+
+model (label)
+    all: Model
+
+monthly_limit (label)
+    all: Monthly limit
+
+need_approval (label)
+    all: Why approval is needed
+
+no_allowance (sentence)
+    all: No allowance set.
+
+not_known (value)
+    all: Not known
+
+other_limit (label)
+    all: Overall daily limit
+    period month: Overall monthly limit
+    scope sign_in: Sign-in daily limit
+    scope project: Project daily limit
+    scope alfonso: Fonso daily limit
+
+output (label)
+    all: Output
+
+paid_month (label)
+    all: Paid this month
+
+paid_today (label)
+    all: Paid today
+
+pending_price (label)
+    all: Estimated, price pending
+
+price (label)
+    all: Price
+
+price_unknown (sentence)
+    all: The price of this request isn’t known.
+
+provider (label)
+    all: Provider
+
+request_cost (sentence)
+    all: This request could cost 20 USD.
+
+reserved (label)
+    all: Reserved
+
+resume_search (sentence)
+    all: If the agent has stopped waiting, it runs when the agent resumes it.
+
+rule_asks (sentence)
+    all: A media rule requires approval.
+
+run_above_limit (sentence)
+    all: Allow this run to go up to 20 USD over the limit today?
+    period month: Allow this run to go up to 20 USD over the limit this month?
+
+run_above_total (sentence)
+    all: Allow this run to go up to 20 USD above the current total of 20 USD today?
+    period month: Allow this run to go up to 20 USD above the current total of 20 USD this month?
+
+run_title (title)
+    all: Allow up to 20 USD extra for this run?
+
+spending_limit (title)
+    all: Spending limit
+
+step_above_limit (sentence)
+    all: Allow only this step, 20 USD over the limit today?
+    period month: Allow only this step, 20 USD over the limit this month?
+
+step_above_total (sentence)
+    all: Allow only this step, 20 USD above the current total of 20 USD today?
+    period month: Allow only this step, 20 USD above the current total of 20 USD this month?
+
+step_cost (sentence)
+    all: The next step could cost 20 USD.
+
+step_title (title)
+    all: Allow 20 USD extra for this step?
+
+tracker (label)
+    all: Spending Tracker
+

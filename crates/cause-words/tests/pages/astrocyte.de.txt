@@ -131,3 +131,204 @@ unknown_time_zone
     all: „Ausgabenübersicht“ kennt diese Zeitzone nicht.
         help: Wähle eine andere Zeitzone.
 
+Phrases
+
+add_with_reservation (sentence)
+    all: Mit der früheren Reservierung kämen dadurch 20 USD zur Gesamtsumme hinzu.
+
+allow_once (button)
+    all: Einmal erlauben
+
+allow_run (button)
+    all: Bis zu 20 USD extra erlauben
+
+allow_search (sentence)
+    all: „Einmal erlauben“ startet diese Suche.
+
+amount (value)
+    all: 20 USD
+
+ask_once (sentence)
+    all: Einmal erlauben?
+
+blocked_at (sentence)
+    all: Die Ausgabe bleibt gesperrt, solange das Limit erreicht ist.
+
+blocked_media (sentence)
+    all: Ohne Genehmigung bleibt die Medienanfrage gesperrt.
+
+blocked_over (sentence)
+    all: Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+blocked_request (sentence)
+    all: Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+blocked_step (sentence)
+    all: Ohne Genehmigung bleibt der Schritt gesperrt.
+
+cost (label)
+    all: Kosten
+
+daily_limit (label)
+    all: Tageslimit
+
+deny (button)
+    all: Nicht erlauben
+
+estimated_request (label)
+    all: Geschätzte Kosten der Anfrage
+
+estimated_step (label)
+    all: Geschätzte Kosten des Schritts
+
+exceeds_allowance (sentence)
+    all: Damit würde ein Medienbudget überschritten.
+
+exceeds_limit (sentence)
+    all: Damit würde ein Ausgabenlimit überschritten.
+
+extra_run (label)
+    all: Extra nur für diesen Durchlauf
+
+extra_step (label)
+    all: Extra nur für diesen Schritt
+
+limit_balance (value)
+    all: Limit 20 USD; angerechnet 20 USD; übrig 20 USD
+
+limit_remaining (sentence)
+    all: Von deinem Tageslimit von 20 USD sind nach Abzug der Reservierungen noch 20 USD übrig.
+    period month: Von deinem Monatslimit von 20 USD sind nach Abzug der Reservierungen noch 20 USD übrig.
+    scope sign_in: Vom Tageslimit von 20 USD für diese Anmeldung sind nach Abzug der Reservierungen noch 20 USD übrig.
+    scope project: Vom Tageslimit von 20 USD für dieses Projekt sind nach Abzug der Reservierungen noch 20 USD übrig.
+    scope alfonso: Vom Tageslimit von 20 USD für diesen Fonso sind nach Abzug der Reservierungen noch 20 USD übrig.
+
+limit_used (sentence)
+    all: Dein Tageslimit von 20 USD ist aufgebraucht.
+    period month: Dein Monatslimit von 20 USD ist aufgebraucht.
+    scope sign_in: Das Tageslimit von 20 USD für diese Anmeldung ist aufgebraucht.
+    scope project: Das Tageslimit von 20 USD für dieses Projekt ist aufgebraucht.
+    scope alfonso: Das Tageslimit von 20 USD für diesen Fonso ist aufgebraucht.
+
+make_for (sentence)
+    all: „model.json“ für 20 USD erstellen?
+
+make_output (sentence)
+    all: „model.json“ erstellen?
+
+media_allowance (label)
+    all: Medienbudget insgesamt
+    kind image: Bilderbudget insgesamt
+    kind video: Videobudget insgesamt
+    kind speech: Sprachausgabe-Budget insgesamt
+    kind transcription: Transkriptionsbudget insgesamt
+    kind music: Musikbudget insgesamt
+    media_scope project: Medienbudget des Projekts
+    media_scope alfonso: Medienbudget des Fonso
+    media_scope workspace: Medienbudget des Arbeitsbereichs
+
+media_balance (value)
+    all: Limit 20 USD; übrig 20 USD
+
+media_cost (value)
+    all: Geschätzt 20 USD; dafür werden 20 USD reserviert
+
+media_limit (label)
+    all: Tageslimit insgesamt
+    period month: Monatslimit insgesamt
+    scope sign_in: Tageslimit der Anmeldung
+    scope project: Tageslimit des Projekts
+    scope alfonso: Tageslimit des Fonso
+
+media_reservation (sentence)
+    all: Geschätzte Kosten: 20 USD. Dafür werden 20 USD reserviert.
+
+media_title (title)
+    all: Ausgaben für Medien genehmigen
+
+model (label)
+    all: Modell
+
+monthly_limit (label)
+    all: Monatslimit
+
+need_approval (label)
+    all: Warum eine Genehmigung nötig ist
+
+no_allowance (sentence)
+    all: Es ist kein Medienbudget festgelegt.
+
+not_known (value)
+    all: Nicht bekannt
+
+other_limit (label)
+    all: Tageslimit insgesamt
+    period month: Monatslimit insgesamt
+    scope sign_in: Tageslimit der Anmeldung
+    scope project: Tageslimit des Projekts
+    scope alfonso: Tageslimit des Fonso
+
+output (label)
+    all: Ergebnis
+
+paid_month (label)
+    all: Diesen Monat bezahlt
+
+paid_today (label)
+    all: Heute bezahlt
+
+pending_price (label)
+    all: Geschätzt, Preis steht noch aus
+
+price (label)
+    all: Preis
+
+price_unknown (sentence)
+    all: Der Preis dieser Anfrage ist nicht bekannt.
+
+provider (label)
+    all: Anbieter
+
+request_cost (sentence)
+    all: Diese Anfrage könnte 20 USD kosten.
+
+reserved (label)
+    all: Reserviert
+
+resume_search (sentence)
+    all: Falls der Fonso nicht mehr darauf wartet, läuft die Suche erst, wenn er sie wieder aufnimmt.
+
+rule_asks (sentence)
+    all: Eine Medienregel verlangt eine Genehmigung.
+
+run_above_limit (sentence)
+    all: Darf dieser Durchlauf das Limit heute um bis zu 20 USD überschreiten?
+    period month: Darf dieser Durchlauf das Limit diesen Monat um bis zu 20 USD überschreiten?
+
+run_above_total (sentence)
+    all: Darf dieser Durchlauf heute bis zu 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgehen?
+    period month: Darf dieser Durchlauf diesen Monat bis zu 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgehen?
+
+run_title (title)
+    all: Bis zu 20 USD extra für diesen Durchlauf erlauben?
+
+spending_limit (title)
+    all: Ausgabenlimit
+
+step_above_limit (sentence)
+    all: Nur diesen Schritt erlauben, auch wenn er das Limit heute um 20 USD überschreitet?
+    period month: Nur diesen Schritt erlauben, auch wenn er das Limit diesen Monat um 20 USD überschreitet?
+
+step_above_total (sentence)
+    all: Nur diesen Schritt erlauben, auch wenn er heute 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgeht?
+    period month: Nur diesen Schritt erlauben, auch wenn er diesen Monat 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgeht?
+
+step_cost (sentence)
+    all: Der nächste Schritt könnte 20 USD kosten.
+
+step_title (title)
+    all: 20 USD extra für diesen Schritt erlauben?
+
+tracker (label)
+    all: Ausgabenübersicht
+

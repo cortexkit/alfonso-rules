@@ -593,3 +593,55 @@ wrong_kind_of_device
     all: El dispositivo es de otro tipo que el que elegiste.
         help: Elige el tipo correcto y empieza de nuevo.
 
+Phrases
+
+ask_until_then (sentence)
+    all: Hasta entonces, los Fonsos en c1 te preguntan cada vez
+    target without a name: Hasta entonces, los Fonsos en c2 te preguntan cada vez
+
+back_in_account (value)
+    all: c1, de vuelta en tu cuenta desde el 15/01/2027
+    target without a name: c2, de vuelta en tu cuenta desde el 15/01/2027
+
+could_not_reach (label)
+    all: No se pudo contactar con
+
+go_on_asking (sentence)
+    all: Los Fonsos en c1 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+    target without a name: Los Fonsos en c2 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+removed_allowed_again (value)
+    all: Los permisos que mientras tanto hayas revocado en otro equipo vuelven a valer en c1 hasta que ese otro equipo esté encendido
+    target without a name: Los permisos que mientras tanto hayas revocado en otro equipo vuelven a valer en c2 hasta que ese otro equipo esté encendido
+
+stop_asking (sentence)
+    all: Los Fonsos en c1 dejan de preguntarte por lo que permitiste para todos tus equipos
+    target without a name: Los Fonsos en c2 dejan de preguntarte por lo que permitiste para todos tus equipos
+
+this_computer (label)
+    all: Este equipo
+
+unreached_computers (value)
+    all: a.txt, b.txt y c.txt
+    computers 1 of 1: a.txt
+    computers 2 of 2: a.txt y b.txt
+    computers 2 of 3: a.txt, b.txt y 1 más
+    computers 2 of 7: a.txt, b.txt y 5 más
+    computers 2 of 1000002: a.txt, b.txt y 1000000 más
+
+use_permissions_again (title)
+    all: ¿Volver a usar los permisos para todos tus equipos?
+
+use_permissions_here (sentence)
+    all: ¿Permitir que los Fonsos en c1 usen lo que permitiste para todos tus equipos?
+    target without a name: ¿Permitir que los Fonsos en c2 usen lo que permitiste para todos tus equipos?
+
+use_them_now (button)
+    all: Usarlos ahora
+
+wait_for_others (button)
+    all: Esperar a los demás
+
+what_can_happen (label)
+    all: Qué puede pasar
+

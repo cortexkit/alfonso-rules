@@ -1,0 +1,305 @@
+=== fleet
+
+Spending limit
+
+Your $10.00 daily limit has $4.10 left after reservations. This request could cost $5.00. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $10.00
+    Paid today | $1.50
+    Reserved | $3.25
+    Estimated, price pending | $1.15
+    Estimated request cost | $5.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== fonso
+
+Spending limit
+
+This Fonso’s $5.00 monthly limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Monthly limit | $5.00
+    Paid this month | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== project
+
+Spending limit
+
+This project’s $5.00 monthly limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Monthly limit | $5.00
+    Paid this month | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== remaining
+
+Spending limit
+
+Your $5.00 daily limit has $2.20 left after reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== restored-run
+
+Spending limit
+
+Your $10.00 daily limit has $5.00 left after reservations. This request could cost $1.00. Including the earlier reservation, this would add $8.00 to the total. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $10.00
+    Paid today | $0.00
+    Reserved | $5.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $1.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== run-once
+
+Allow $5.80 extra for this step?
+
+Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated step cost | $8.00
+    Extra for this step only | $5.80
+
+[ Allow once ]
+[ Don’t allow ]
+
+The step stays blocked without approval.
+
+
+=== run-over
+
+Allow up to $1.00 extra for this run?
+
+Your $5.00 daily limit is used up. The next step could cost $0.08. Allow this run to go up to $1.00 above the current total of $7.00 today?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $6.00
+    Estimated, price pending | $0.00
+    Estimated step cost | $0.08
+    Extra for this run only | $1.00
+
+[ Allow up to $1.00 extra ]
+[ Don’t allow ]
+
+The step stays blocked without approval.
+
+
+=== run-remaining
+
+Allow up to $5.00 extra for this run?
+
+Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $4.00. Allow this run to go up to $5.00 over the limit today?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated step cost | $4.00
+    Extra for this run only | $5.00
+
+[ Allow up to $5.00 extra ]
+[ Don’t allow ]
+
+The step stays blocked without approval.
+
+
+=== run-step-over-total
+
+Allow $9.00 extra for this step?
+
+Your $5.00 monthly limit is used up. The next step could cost $8.00. Including the earlier reservation, this would add $9.00 to the total. Allow only this step, $9.00 above the current total of $7.00 this month?
+
+Spending Tracker
+
+    Monthly limit | $5.00
+    Paid this month | $1.00
+    Reserved | $6.00
+    Estimated, price pending | $0.00
+    Estimated step cost | $8.00
+    Extra for this step only | $9.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== search
+
+Spending limit
+
+Your $5.00 daily limit has $2.20 left after reservations. This request could cost $4.00. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== several-limits
+
+Spending limit
+
+This sign-in’s $5.00 daily limit has $3.00 left after reservations. This request could cost $4.00. This Fonso’s $2.00 monthly limit is used up. This project’s $4.00 daily limit has $2.00 left after reservations. Your $5.00 monthly limit has $1.50 left after reservations. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+    Fonso monthly limit | $2.00 limit, $2.00 counted, $0.00 left
+    Project daily limit | $4.00 limit, $2.00 counted, $2.00 left
+    Overall monthly limit | $5.00 limit, $3.50 counted, $1.50 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== sign-in
+
+Spending limit
+
+This sign-in’s $5.00 daily limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+
+=== unpriced
+
+Spending limit
+
+Your $5.00 daily limit is used up. The price of this request isn’t known. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $5.00
+    Reserved | $0.00
+    Estimated, price pending | $0.00
+    Price | Not known
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while the limit is reached.
+
+
+=== unpriced-increase
+
+Spending limit
+
+Your $5.000000001 daily limit has $2.200000001 left after reservations. The price of this request isn’t known. Including the earlier reservation, this would add $3.000000002 to the total. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.000000001
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Price | Not known
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== used-up
+
+Spending limit
+
+Your $5.00 daily limit is used up. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Daily limit | $5.00
+    Paid today | $5.00
+    Reserved | $0.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The spend stays blocked while it exceeds the limit.
+
+

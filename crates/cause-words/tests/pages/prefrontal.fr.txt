@@ -91,6 +91,14 @@ chat_was_replaced
     all: Ce Fonso a continué dans une autre discussion, donc rien n’a été modifié.
         help: Réessayez.
 
+computer_starts_nothing
+    all: Un autre de vos ordinateurs a remplacé celui-ci, donc rien ne démarre ici.
+        help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui-ci comme nouvel ordinateur.
+    on studio: Un autre de vos ordinateurs a remplacé studio, donc rien n’y démarre.
+        help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez studio comme nouvel ordinateur.
+    on one without a name: Un autre de vos ordinateurs a remplacé l’ordinateur, donc rien n’y démarre.
+        help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui qui a été remplacé comme nouvel ordinateur.
+
 confirmation_not_ready
     all: « Confirmez que c’est vous » ne peut pas encore s’afficher.
         help: Réessayez dans un instant.
@@ -787,6 +795,14 @@ reports_to_not_possible
 
 request_slow
     all: Une demande à « Coordination des agents » prend beaucoup plus de temps que d’habitude.
+
+restore_cut_off
+    all: La restauration s’est arrêtée en cours de route, donc vos Fonsos ne sont pas encore revenus.
+        help: Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur cet ordinateur sont toujours là.
+    on studio: La restauration s’est arrêtée en cours de route, donc vos Fonsos ne sont pas encore revenus.
+        help: Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur studio sont toujours là.
+    on one without a name: La restauration s’est arrêtée en cours de route, donc vos Fonsos ne sont pas encore revenus.
+        help: Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur l’ordinateur sont toujours là.
 
 review_gone
     all: Cette relecture n’existe plus.

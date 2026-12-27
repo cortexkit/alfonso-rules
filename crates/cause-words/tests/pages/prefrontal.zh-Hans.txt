@@ -91,6 +91,14 @@ chat_was_replaced
     all: 这个 Fonso 已转到另一个聊天中继续，因此没有做任何更改。
         help: 请重试。
 
+computer_starts_nothing
+    all: 你的另一台电脑已取代了这台电脑，因此这里不会启动任何内容。
+        help: 请在另一台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
+    on studio: 你的另一台电脑已取代了 studio，因此那里不会启动任何内容。
+        help: 请在另一台电脑上使用你的 Fonso，或把 studio 作为一台新电脑保留下来。
+    on one without a name: 你的另一台电脑已取代了那台电脑，因此那里不会启动任何内容。
+        help: 请在另一台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
+
 confirmation_not_ready
     all: 目前还无法显示“请验证身份”。
         help: 请稍后重试。
@@ -787,6 +795,14 @@ reports_to_not_possible
 
 request_slow
     all: 发给“智能体协调”的一项请求耗时比平时长得多。
+
+restore_cut_off
+    all: 恢复过程中途停止了，因此你的 Fonso 还没有回来。
+        help: 请撤销这次恢复，然后重新开始。这台电脑上原有的数据仍然还在。
+    on studio: 恢复过程中途停止了，因此你的 Fonso 还没有回来。
+        help: 请撤销这次恢复，然后重新开始。studio 上原有的数据仍然还在。
+    on one without a name: 恢复过程中途停止了，因此你的 Fonso 还没有回来。
+        help: 请撤销这次恢复，然后重新开始。那台电脑上原有的数据仍然还在。
 
 review_gone
     all: 这次审阅已不存在。

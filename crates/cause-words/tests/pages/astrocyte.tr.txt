@@ -131,3 +131,204 @@ unknown_time_zone
     all: Harcama Takibi bu saat dilimini tanımıyor.
         help: Başka bir saat dilimi seçin.
 
+Phrases
+
+add_with_reservation (sentence)
+    all: Önceden ayrılan tutarla birlikte bu, güncel toplamı 20 USD artırır.
+
+allow_once (button)
+    all: Bir kez izin ver
+
+allow_run (button)
+    all: En fazla 20 USD ek harcamaya izin ver
+
+allow_search (sentence)
+    all: “Bir kez izin ver” bu aramayı başlatır.
+
+amount (value)
+    all: 20 USD
+
+ask_once (sentence)
+    all: Bir kez izin verilsin mi?
+
+blocked_at (sentence)
+    all: Sınır dolu olduğu sürece harcama engellenmiş olarak kalır.
+
+blocked_media (sentence)
+    all: Onay verilmezse medya isteği engellenmiş olarak kalır.
+
+blocked_over (sentence)
+    all: Sınırı aştığı sürece harcama engellenmiş olarak kalır.
+
+blocked_request (sentence)
+    all: Onay verilmezse istek engellenmiş olarak kalır.
+
+blocked_step (sentence)
+    all: Onay verilmezse adım engellenmiş olarak kalır.
+
+cost (label)
+    all: Maliyet
+
+daily_limit (label)
+    all: Günlük sınır
+
+deny (button)
+    all: İzin verme
+
+estimated_request (label)
+    all: İsteğin tahmini maliyeti
+
+estimated_step (label)
+    all: Adımın tahmini maliyeti
+
+exceeds_allowance (sentence)
+    all: Bu, bir medya bütçesini aşar.
+
+exceeds_limit (sentence)
+    all: Bu, bir harcama sınırını aşar.
+
+extra_run (label)
+    all: Yalnızca bu çalıştırma için ek harcama
+
+extra_step (label)
+    all: Yalnızca bu adım için ek harcama
+
+limit_balance (value)
+    all: Sınır 20 USD; hesaba katılan 20 USD; kalan 20 USD
+
+limit_remaining (sentence)
+    all: 20 USD olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    period month: 20 USD olan aylık sınırınızdan, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    scope sign_in: Bu bağlı hesabın 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    scope project: Bu projenin 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    scope alfonso: Bu Fonsonun 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+
+limit_used (sentence)
+    all: 20 USD olan günlük sınırınız doldu.
+    period month: 20 USD olan aylık sınırınız doldu.
+    scope sign_in: Bu bağlı hesabın 20 USD olan günlük sınırı doldu.
+    scope project: Bu projenin 20 USD olan günlük sınırı doldu.
+    scope alfonso: Bu Fonsonun 20 USD olan günlük sınırı doldu.
+
+make_for (sentence)
+    all: “model.json” 20 USD karşılığında oluşturulsun mu?
+
+make_output (sentence)
+    all: “model.json” oluşturulsun mu?
+
+media_allowance (label)
+    all: Genel medya bütçesi
+    kind image: Genel resim bütçesi
+    kind video: Genel video bütçesi
+    kind speech: Genel seslendirme bütçesi
+    kind transcription: Genel yazıya dökme bütçesi
+    kind music: Genel müzik bütçesi
+    media_scope project: Projenin medya bütçesi
+    media_scope alfonso: Fonsonun medya bütçesi
+    media_scope workspace: Çalışma alanının medya bütçesi
+
+media_balance (value)
+    all: Sınır 20 USD; kalan 20 USD
+
+media_cost (value)
+    all: Tahmini 20 USD; bunun için 20 USD ayrılacak
+
+media_limit (label)
+    all: Genel günlük sınır
+    period month: Genel aylık sınır
+    scope sign_in: Bağlı hesabın günlük sınırı
+    scope project: Projenin günlük sınırı
+    scope alfonso: Fonsonun günlük sınırı
+
+media_reservation (sentence)
+    all: Tahmini maliyet: 20 USD. Bunun için 20 USD ayrılacak.
+
+media_title (title)
+    all: Medya harcamasını onaylayın
+
+model (label)
+    all: Model
+
+monthly_limit (label)
+    all: Aylık sınır
+
+need_approval (label)
+    all: Onay neden gerekiyor
+
+no_allowance (sentence)
+    all: Medya bütçesi belirlenmemiş.
+
+not_known (value)
+    all: Bilinmiyor
+
+other_limit (label)
+    all: Genel günlük sınır
+    period month: Genel aylık sınır
+    scope sign_in: Bağlı hesabın günlük sınırı
+    scope project: Projenin günlük sınırı
+    scope alfonso: Fonsonun günlük sınırı
+
+output (label)
+    all: Oluşturulacak içerik
+
+paid_month (label)
+    all: Bu ay ödenen
+
+paid_today (label)
+    all: Bugün ödenen
+
+pending_price (label)
+    all: Tahmini, kesin fiyatı bekleniyor
+
+price (label)
+    all: Fiyat
+
+price_unknown (sentence)
+    all: Bu isteğin fiyatı bilinmiyor.
+
+provider (label)
+    all: Sağlayıcı
+
+request_cost (sentence)
+    all: Bu isteğin maliyeti 20 USD olabilir.
+
+reserved (label)
+    all: Ayrılan tutar
+
+resume_search (sentence)
+    all: Fonso artık beklemiyorsa arama, Fonso ona geri döndüğünde yapılır.
+
+rule_asks (sentence)
+    all: Bir medya kuralı onay gerektiriyor.
+
+run_above_limit (sentence)
+    all: Bu çalıştırma bugün sınırı en fazla 20 USD aşabilsin mi?
+    period month: Bu çalıştırma bu ay sınırı en fazla 20 USD aşabilsin mi?
+
+run_above_total (sentence)
+    all: Bu çalıştırma bugün 20 USD olan güncel toplamı en fazla 20 USD aşabilsin mi?
+    period month: Bu çalıştırma bu ay 20 USD olan güncel toplamı en fazla 20 USD aşabilsin mi?
+
+run_title (title)
+    all: Bu çalıştırma için en fazla 20 USD ek harcamaya izin verilsin mi?
+
+spending_limit (title)
+    all: Harcama sınırı
+
+step_above_limit (sentence)
+    all: Bugün sınırı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
+    period month: Bu ay sınırı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
+
+step_above_total (sentence)
+    all: Bugün 20 USD olan güncel toplamı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
+    period month: Bu ay 20 USD olan güncel toplamı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
+
+step_cost (sentence)
+    all: Sonraki adımın maliyeti 20 USD olabilir.
+
+step_title (title)
+    all: Bu adım için 20 USD ek harcamaya izin verilsin mi?
+
+tracker (label)
+    all: Harcama Takibi
+

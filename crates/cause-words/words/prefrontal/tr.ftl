@@ -45,6 +45,16 @@ chat_module_unusable = { $module }, sohbetlerinize bakma iznine sahip, ama bunu 
 chat_state_unreadable = Bir Fonso için yazılan mesajlar bekliyor, çünkü programı Fonso meşgul mü değil mi bildirmiyor. Mesajlar saklanıyor.
 chat_was_replaced = Bu Fonso başka bir sohbette devam ettiği için hiçbir şey değiştirilmedi.
     .help = Yeniden deneyin.
+computer_starts_nothing = { $computer ->
+        [here] Bu bilgisayarın yerini başka bir bilgisayarınız aldı, bu yüzden burada hiçbir şey başlatılmıyor.
+        [unnamed] O bilgisayarın yerini başka bir bilgisayarınız aldı, bu yüzden orada hiçbir şey başlatılmıyor.
+       *[other] { $computer } bilgisayarının yerini başka bir bilgisayarınız aldı, bu yüzden orada hiçbir şey başlatılmıyor.
+    }
+    .help = { $computer ->
+        [here] Fonsolarınızı diğer bilgisayarda kullanın veya bunu yeni bir bilgisayar olarak kullanın.
+        [unnamed] Fonsolarınızı diğer bilgisayarda kullanın veya yeri alınan bilgisayarı yeni bir bilgisayar olarak kullanın.
+       *[other] Fonsolarınızı diğer bilgisayarda kullanın veya { $computer } bilgisayarını yeni bir bilgisayar olarak kullanın.
+    }
 confirmation_not_ready = “Siz olduğunuzu doğrulayın” sorusu henüz gösterilemiyor.
     .help = Biraz sonra yeniden deneyin.
 data_check_unfinished = { -agent-coordination } kendi verilerinin denetimini tamamlayamadı. Bu, verilerde bir sorun olduğu anlamına gelmez.
@@ -509,6 +519,12 @@ reports_to_needs_update = Yönetici olarak başka bir Fonso seçmek için daha y
 reports_to_not_possible = Seçtiğiniz Fonso yönetici olamaz.
     .help = Aynı çalışma alanından başka birini seçin.
 request_slow = { -agent-coordination } bölümüne gönderilen bir istek her zamankinden çok daha uzun sürüyor.
+restore_cut_off = Geri yükleme yarıda kaldı, bu yüzden Fonsolarınız henüz geri gelmedi.
+    .help = { $computer ->
+        [here] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce bu bilgisayarda olan veriler hâlâ duruyor.
+        [unnamed] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce o bilgisayarda olan veriler hâlâ duruyor.
+       *[other] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce { $computer } bilgisayarında olan veriler hâlâ duruyor.
+    }
 review_gone = Bu inceleme artık yok.
 review_note_too_long = Bu not çok uzun.
     .help = Notu kısaltın veya iki not yazın.

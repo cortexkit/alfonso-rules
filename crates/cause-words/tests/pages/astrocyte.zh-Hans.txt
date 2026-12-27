@@ -131,3 +131,204 @@ unknown_time_zone
     all: “支出跟踪”不认识这个时区。
         help: 请选择另一个时区。
 
+Phrases
+
+add_with_reservation (sentence)
+    all: 算上之前预留的金额，总额会增加 20 USD。
+
+allow_once (button)
+    all: 允许一次
+
+allow_run (button)
+    all: 允许最多额外支出 20 USD
+
+allow_search (sentence)
+    all: 选择“允许一次”就会运行这次搜索。
+
+amount (value)
+    all: 20 USD
+
+ask_once (sentence)
+    all: 要允许一次吗？
+
+blocked_at (sentence)
+    all: 只要限额已用完，这笔支出就会一直被阻止。
+
+blocked_media (sentence)
+    all: 没有获得批准，这个媒体请求就会一直被阻止。
+
+blocked_over (sentence)
+    all: 只要超出限额，这笔支出就会一直被阻止。
+
+blocked_request (sentence)
+    all: 没有获得批准，这个请求就会一直被阻止。
+
+blocked_step (sentence)
+    all: 没有获得批准，这个步骤就会一直被阻止。
+
+cost (label)
+    all: 费用
+
+daily_limit (label)
+    all: 每日限额
+
+deny (button)
+    all: 不允许
+
+estimated_request (label)
+    all: 请求的预计费用
+
+estimated_step (label)
+    all: 步骤的预计费用
+
+exceeds_allowance (sentence)
+    all: 这会超出一项媒体预算。
+
+exceeds_limit (sentence)
+    all: 这会超出一项支出限额。
+
+extra_run (label)
+    all: 仅限这次运行的额外支出
+
+extra_step (label)
+    all: 仅限这个步骤的额外支出
+
+limit_balance (value)
+    all: 限额 20 USD，已计入 20 USD，剩余 20 USD
+
+limit_remaining (sentence)
+    all: 你的每日限额为 20 USD，扣除预留金额后还剩 20 USD。
+    period month: 你的每月限额为 20 USD，扣除预留金额后还剩 20 USD。
+    scope sign_in: 这个登录的每日限额为 20 USD，扣除预留金额后还剩 20 USD。
+    scope project: 这个项目的每日限额为 20 USD，扣除预留金额后还剩 20 USD。
+    scope alfonso: 这个 Fonso 的每日限额为 20 USD，扣除预留金额后还剩 20 USD。
+
+limit_used (sentence)
+    all: 你的每日限额 20 USD 已用完。
+    period month: 你的每月限额 20 USD 已用完。
+    scope sign_in: 这个登录的每日限额 20 USD 已用完。
+    scope project: 这个项目的每日限额 20 USD 已用完。
+    scope alfonso: 这个 Fonso 的每日限额 20 USD 已用完。
+
+make_for (sentence)
+    all: 要花 20 USD 生成“model.json”吗？
+
+make_output (sentence)
+    all: 要生成“model.json”吗？
+
+media_allowance (label)
+    all: 媒体总预算
+    kind image: 图片总预算
+    kind video: 视频总预算
+    kind speech: 语音总预算
+    kind transcription: 转写总预算
+    kind music: 音乐总预算
+    media_scope project: 项目的媒体预算
+    media_scope alfonso: Fonso 的媒体预算
+    media_scope workspace: 工作区的媒体预算
+
+media_balance (value)
+    all: 限额 20 USD，剩余 20 USD
+
+media_cost (value)
+    all: 预计 20 USD，为此将预留 20 USD
+
+media_limit (label)
+    all: 每日总限额
+    period month: 每月总限额
+    scope sign_in: 登录的每日限额
+    scope project: 项目的每日限额
+    scope alfonso: Fonso 的每日限额
+
+media_reservation (sentence)
+    all: 预计费用为 20 USD，为此将预留 20 USD。
+
+media_title (title)
+    all: 批准媒体支出
+
+model (label)
+    all: 模型
+
+monthly_limit (label)
+    all: 每月限额
+
+need_approval (label)
+    all: 需要批准的原因
+
+no_allowance (sentence)
+    all: 没有设定媒体预算。
+
+not_known (value)
+    all: 未知
+
+other_limit (label)
+    all: 每日总限额
+    period month: 每月总限额
+    scope sign_in: 登录的每日限额
+    scope project: 项目的每日限额
+    scope alfonso: Fonso 的每日限额
+
+output (label)
+    all: 生成内容
+
+paid_month (label)
+    all: 本月已付
+
+paid_today (label)
+    all: 今天已付
+
+pending_price (label)
+    all: 预计金额，价格待定
+
+price (label)
+    all: 价格
+
+price_unknown (sentence)
+    all: 这个请求的价格未知。
+
+provider (label)
+    all: 提供商
+
+request_cost (sentence)
+    all: 这个请求可能要花费 20 USD。
+
+reserved (label)
+    all: 已预留
+
+resume_search (sentence)
+    all: 如果 Fonso 已不再等待，等它重新继续时，这次搜索才会运行。
+
+rule_asks (sentence)
+    all: 一项媒体规则要求批准。
+
+run_above_limit (sentence)
+    all: 要允许这次运行今天最多比限额多花 20 USD 吗？
+    period month: 要允许这次运行本月最多比限额多花 20 USD 吗？
+
+run_above_total (sentence)
+    all: 要允许这次运行今天在目前总额 20 USD 的基础上最多再增加 20 USD 吗？
+    period month: 要允许这次运行本月在目前总额 20 USD 的基础上最多再增加 20 USD 吗？
+
+run_title (title)
+    all: 要允许这次运行最多额外支出 20 USD 吗？
+
+spending_limit (title)
+    all: 支出限额
+
+step_above_limit (sentence)
+    all: 要只允许这个步骤今天比限额多花 20 USD 吗？
+    period month: 要只允许这个步骤本月比限额多花 20 USD 吗？
+
+step_above_total (sentence)
+    all: 要只允许这个步骤今天在目前总额 20 USD 的基础上再增加 20 USD 吗？
+    period month: 要只允许这个步骤本月在目前总额 20 USD 的基础上再增加 20 USD 吗？
+
+step_cost (sentence)
+    all: 下一个步骤可能要花费 20 USD。
+
+step_title (title)
+    all: 要允许这个步骤额外支出 20 USD 吗？
+
+tracker (label)
+    all: 支出跟踪
+

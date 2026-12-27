@@ -485,3 +485,19 @@ words_wrong = Las palabras escritas no coinciden con las del teléfono.
     .help = Empieza de nuevo con otro código.
 wrong_kind_of_device = El dispositivo es de otro tipo que el que elegiste.
     .help = Elige el tipo correcto y empieza de nuevo.
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+ask_until_then = Hasta entonces, los Fonsos en { $target } te preguntan cada vez
+back_in_account = { $target }, de vuelta en tu cuenta desde el { DAY($since) }
+could_not_reach = No se pudo contactar con
+go_on_asking = Los Fonsos en { $target } seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+removed_allowed_again = Los permisos que mientras tanto hayas revocado en otro equipo vuelven a valer en { $target } hasta que ese otro equipo esté encendido
+stop_asking = Los Fonsos en { $target } dejan de preguntarte por lo que permitiste para todos tus equipos
+this_computer = Este equipo
+unreached_computers = { $computers }
+use_permissions_again = ¿Volver a usar los permisos para todos tus equipos?
+use_permissions_here = ¿Permitir que los Fonsos en { $target } usen lo que permitiste para todos tus equipos?
+use_them_now = Usarlos ahora
+wait_for_others = Esperar a los demás
+what_can_happen = Qué puede pasar

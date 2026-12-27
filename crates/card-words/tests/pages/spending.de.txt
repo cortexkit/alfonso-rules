@@ -1,0 +1,305 @@
+=== fleet
+
+Ausgabenlimit
+
+Von deinem Tageslimit von $10.00 sind nach Abzug der Reservierungen noch $4.10 übrig. Diese Anfrage könnte $5.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $10.00
+    Heute bezahlt | $1.50
+    Reserviert | $3.25
+    Geschätzt, Preis steht noch aus | $1.15
+    Geschätzte Kosten der Anfrage | $5.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== fonso
+
+Ausgabenlimit
+
+Vom Monatslimit von $5.00 für diesen Fonso sind nach Abzug der Reservierungen noch $3.00 übrig. Diese Anfrage könnte $4.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Monatslimit | $5.00
+    Diesen Monat bezahlt | $0.00
+    Reserviert | $2.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== project
+
+Ausgabenlimit
+
+Vom Monatslimit von $5.00 für dieses Projekt sind nach Abzug der Reservierungen noch $3.00 übrig. Diese Anfrage könnte $4.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Monatslimit | $5.00
+    Diesen Monat bezahlt | $0.00
+    Reserviert | $2.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== remaining
+
+Ausgabenlimit
+
+Von deinem Tageslimit von $5.00 sind nach Abzug der Reservierungen noch $2.20 übrig. Diese Anfrage könnte $4.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $1.00
+    Reserviert | $1.80
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== restored-run
+
+Ausgabenlimit
+
+Von deinem Tageslimit von $10.00 sind nach Abzug der Reservierungen noch $5.00 übrig. Diese Anfrage könnte $1.00 kosten. Mit der früheren Reservierung kämen dadurch $8.00 zur Gesamtsumme hinzu. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $10.00
+    Heute bezahlt | $0.00
+    Reserviert | $5.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $1.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== run-once
+
+$5.80 extra für diesen Schritt erlauben?
+
+Von deinem Tageslimit von $5.00 sind nach Abzug der Reservierungen noch $2.20 übrig. Der nächste Schritt könnte $8.00 kosten. Nur diesen Schritt erlauben, auch wenn er das Limit heute um $5.80 überschreitet?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $1.00
+    Reserviert | $1.80
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten des Schritts | $8.00
+    Extra nur für diesen Schritt | $5.80
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt der Schritt gesperrt.
+
+
+=== run-over
+
+Bis zu $1.00 extra für diesen Durchlauf erlauben?
+
+Dein Tageslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $0.08 kosten. Darf dieser Durchlauf heute bis zu $1.00 über die aktuelle Gesamtsumme von $7.00 hinausgehen?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $1.00
+    Reserviert | $6.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten des Schritts | $0.08
+    Extra nur für diesen Durchlauf | $1.00
+
+[ Bis zu $1.00 extra erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt der Schritt gesperrt.
+
+
+=== run-remaining
+
+Bis zu $5.00 extra für diesen Durchlauf erlauben?
+
+Von deinem Tageslimit von $5.00 sind nach Abzug der Reservierungen noch $2.20 übrig. Der nächste Schritt könnte $4.00 kosten. Darf dieser Durchlauf das Limit heute um bis zu $5.00 überschreiten?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $1.00
+    Reserviert | $1.80
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten des Schritts | $4.00
+    Extra nur für diesen Durchlauf | $5.00
+
+[ Bis zu $5.00 extra erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt der Schritt gesperrt.
+
+
+=== run-step-over-total
+
+$9.00 extra für diesen Schritt erlauben?
+
+Dein Monatslimit von $5.00 ist aufgebraucht. Der nächste Schritt könnte $8.00 kosten. Mit der früheren Reservierung kämen dadurch $9.00 zur Gesamtsumme hinzu. Nur diesen Schritt erlauben, auch wenn er diesen Monat $9.00 über die aktuelle Gesamtsumme von $7.00 hinausgeht?
+
+Ausgabenübersicht
+
+    Monatslimit | $5.00
+    Diesen Monat bezahlt | $1.00
+    Reserviert | $6.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten des Schritts | $8.00
+    Extra nur für diesen Schritt | $9.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== search
+
+Ausgabenlimit
+
+Von deinem Tageslimit von $5.00 sind nach Abzug der Reservierungen noch $2.20 übrig. Diese Anfrage könnte $4.00 kosten. „Einmal erlauben“ startet diese Suche. Falls der Fonso nicht mehr darauf wartet, läuft die Suche erst, wenn er sie wieder aufnimmt.
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $1.00
+    Reserviert | $1.80
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== several-limits
+
+Ausgabenlimit
+
+Vom Tageslimit von $5.00 für diese Anmeldung sind nach Abzug der Reservierungen noch $3.00 übrig. Diese Anfrage könnte $4.00 kosten. Das Monatslimit von $2.00 für diesen Fonso ist aufgebraucht. Vom Tageslimit von $4.00 für dieses Projekt sind nach Abzug der Reservierungen noch $2.00 übrig. Von deinem Monatslimit von $5.00 sind nach Abzug der Reservierungen noch $1.50 übrig. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $0.00
+    Reserviert | $2.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+    Monatslimit des Fonso | Limit $2.00; angerechnet $2.00; übrig $0.00
+    Tageslimit des Projekts | Limit $4.00; angerechnet $2.00; übrig $2.00
+    Monatslimit insgesamt | Limit $5.00; angerechnet $3.50; übrig $1.50
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== sign-in
+
+Ausgabenlimit
+
+Vom Tageslimit von $5.00 für diese Anmeldung sind nach Abzug der Reservierungen noch $3.00 übrig. Diese Anfrage könnte $4.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $0.00
+    Reserviert | $2.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+
+=== unpriced
+
+Ausgabenlimit
+
+Dein Tageslimit von $5.00 ist aufgebraucht. Der Preis dieser Anfrage ist nicht bekannt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $5.00
+    Reserviert | $0.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Preis | Nicht bekannt
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange das Limit erreicht ist.
+
+
+=== unpriced-increase
+
+Ausgabenlimit
+
+Von deinem Tageslimit von $5.000000001 sind nach Abzug der Reservierungen noch $2.200000001 übrig. Der Preis dieser Anfrage ist nicht bekannt. Mit der früheren Reservierung kämen dadurch $3.000000002 zur Gesamtsumme hinzu. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.000000001
+    Heute bezahlt | $1.00
+    Reserviert | $1.80
+    Geschätzt, Preis steht noch aus | $0.00
+    Preis | Nicht bekannt
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== used-up
+
+Ausgabenlimit
+
+Dein Tageslimit von $5.00 ist aufgebraucht. Diese Anfrage könnte $4.00 kosten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Tageslimit | $5.00
+    Heute bezahlt | $5.00
+    Reserviert | $0.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten der Anfrage | $4.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
+
+

@@ -88,3 +88,164 @@ step_position_expired = La posición guardada ya no está en el historial en dir
     .help = Vuelve a cargar los pasos.
 unknown_time_zone = «{ -spending-tracker }» no reconoce esta zona horaria.
     .help = Elige otra zona horaria.
+
+### Phrases: the texts of the cards that ask whether money may be spent
+
+add_with_reservation = Contando la reserva anterior, esto sumaría { $amount } al total.
+allow_once = Permitir una vez
+allow_run = Permitir hasta { $extra } extra
+allow_search = «Permitir una vez» inicia esta búsqueda.
+amount = { $amount }
+ask_once = ¿Permitirlo una vez?
+blocked_at = El gasto seguirá bloqueado mientras el límite esté agotado.
+blocked_media = Sin aprobación, la solicitud de contenido multimedia seguirá bloqueada.
+blocked_over = El gasto seguirá bloqueado mientras supere el límite.
+blocked_request = Sin aprobación, la solicitud seguirá bloqueada.
+blocked_step = Sin aprobación, el paso seguirá bloqueado.
+cost = Coste
+daily_limit = Límite diario
+deny = No permitir
+estimated_request = Coste estimado de la solicitud
+estimated_step = Coste estimado del paso
+exceeds_allowance = Esto superaría un presupuesto de multimedia.
+exceeds_limit = Esto superaría un límite de gasto.
+extra_run = Extra solo para esta ejecución
+extra_step = Extra solo para este paso
+limit_balance = Límite { $limit }; contabilizado { $counted }; restante { $left }
+limit_remaining = { $period ->
+        [day] { $scope ->
+            [overall] De tu límite diario de { $limit } quedan { $left } tras descontar las reservas.
+            [sign_in] Del límite diario de { $limit } de esta cuenta conectada quedan { $left } tras descontar las reservas.
+            [project] Del límite diario de { $limit } de este proyecto quedan { $left } tras descontar las reservas.
+           *[alfonso] Del límite diario de { $limit } de este Fonso quedan { $left } tras descontar las reservas.
+        }
+       *[month] { $scope ->
+            [overall] De tu límite mensual de { $limit } quedan { $left } tras descontar las reservas.
+            [sign_in] Del límite mensual de { $limit } de esta cuenta conectada quedan { $left } tras descontar las reservas.
+            [project] Del límite mensual de { $limit } de este proyecto quedan { $left } tras descontar las reservas.
+           *[alfonso] Del límite mensual de { $limit } de este Fonso quedan { $left } tras descontar las reservas.
+        }
+    }
+limit_used = { $period ->
+        [day] { $scope ->
+            [overall] Tu límite diario de { $limit } está agotado.
+            [sign_in] El límite diario de { $limit } de esta cuenta conectada está agotado.
+            [project] El límite diario de { $limit } de este proyecto está agotado.
+           *[alfonso] El límite diario de { $limit } de este Fonso está agotado.
+        }
+       *[month] { $scope ->
+            [overall] Tu límite mensual de { $limit } está agotado.
+            [sign_in] El límite mensual de { $limit } de esta cuenta conectada está agotado.
+            [project] El límite mensual de { $limit } de este proyecto está agotado.
+           *[alfonso] El límite mensual de { $limit } de este Fonso está agotado.
+        }
+    }
+make_for = ¿Crear «{ $output }» por { $amount }?
+make_output = ¿Crear «{ $output }»?
+media_allowance = { $kind ->
+        [media] { $media_scope ->
+            [overall] Presupuesto general de multimedia
+            [project] Presupuesto de multimedia del proyecto
+            [alfonso] Presupuesto de multimedia del Fonso
+           *[workspace] Presupuesto de multimedia del espacio de trabajo
+        }
+        [image] { $media_scope ->
+            [overall] Presupuesto general de imágenes
+            [project] Presupuesto de imágenes del proyecto
+            [alfonso] Presupuesto de imágenes del Fonso
+           *[workspace] Presupuesto de imágenes del espacio de trabajo
+        }
+        [video] { $media_scope ->
+            [overall] Presupuesto general de vídeo
+            [project] Presupuesto de vídeo del proyecto
+            [alfonso] Presupuesto de vídeo del Fonso
+           *[workspace] Presupuesto de vídeo del espacio de trabajo
+        }
+        [speech] { $media_scope ->
+            [overall] Presupuesto general de voz
+            [project] Presupuesto de voz del proyecto
+            [alfonso] Presupuesto de voz del Fonso
+           *[workspace] Presupuesto de voz del espacio de trabajo
+        }
+        [transcription] { $media_scope ->
+            [overall] Presupuesto general de transcripción
+            [project] Presupuesto de transcripción del proyecto
+            [alfonso] Presupuesto de transcripción del Fonso
+           *[workspace] Presupuesto de transcripción del espacio de trabajo
+        }
+       *[music] { $media_scope ->
+            [overall] Presupuesto general de música
+            [project] Presupuesto de música del proyecto
+            [alfonso] Presupuesto de música del Fonso
+           *[workspace] Presupuesto de música del espacio de trabajo
+        }
+    }
+media_balance = Límite { $limit }; restante { $left }
+media_cost = Estimado { $estimate }; para ello se reservarán { $reserve }
+media_limit = { $period ->
+        [day] { $scope ->
+            [overall] Límite diario general
+            [sign_in] Límite diario de la cuenta conectada
+            [project] Límite diario del proyecto
+           *[alfonso] Límite diario del Fonso
+        }
+       *[month] { $scope ->
+            [overall] Límite mensual general
+            [sign_in] Límite mensual de la cuenta conectada
+            [project] Límite mensual del proyecto
+           *[alfonso] Límite mensual del Fonso
+        }
+    }
+media_reservation = Coste estimado: { $estimate }. Para ello se reservarán { $reserve }.
+media_title = Aprobar gasto en multimedia
+model = Modelo
+monthly_limit = Límite mensual
+need_approval = Por qué se necesita aprobación
+no_allowance = No hay ningún presupuesto de multimedia fijado.
+not_known = Desconocido
+other_limit = { $period ->
+        [day] { $scope ->
+            [overall] Límite diario general
+            [sign_in] Límite diario de la cuenta conectada
+            [project] Límite diario del proyecto
+           *[alfonso] Límite diario del Fonso
+        }
+       *[month] { $scope ->
+            [overall] Límite mensual general
+            [sign_in] Límite mensual de la cuenta conectada
+            [project] Límite mensual del proyecto
+           *[alfonso] Límite mensual del Fonso
+        }
+    }
+output = Resultado
+paid_month = Pagado este mes
+paid_today = Pagado hoy
+pending_price = Estimado, a la espera del precio
+price = Precio
+price_unknown = No se conoce el precio de esta solicitud.
+provider = Proveedor
+request_cost = Esta solicitud podría costar { $amount }.
+reserved = Reservado
+resume_search = Si el Fonso ya no está esperando, la búsqueda se hará cuando él la retome.
+rule_asks = Una regla de multimedia exige aprobación.
+run_above_limit = { $period ->
+        [day] ¿Permitir que esta ejecución supere hoy el límite hasta en { $extra }?
+       *[month] ¿Permitir que esta ejecución supere este mes el límite hasta en { $extra }?
+    }
+run_above_total = { $period ->
+        [day] ¿Permitir que esta ejecución supere hoy hasta en { $extra } el total actual de { $total }?
+       *[month] ¿Permitir que esta ejecución supere este mes hasta en { $extra } el total actual de { $total }?
+    }
+run_title = ¿Permitir hasta { $extra } extra para esta ejecución?
+spending_limit = Límite de gasto
+step_above_limit = { $period ->
+        [day] ¿Permitir solo este paso, aunque supere hoy el límite en { $extra }?
+       *[month] ¿Permitir solo este paso, aunque supere este mes el límite en { $extra }?
+    }
+step_above_total = { $period ->
+        [day] ¿Permitir solo este paso, aunque supere hoy en { $extra } el total actual de { $total }?
+       *[month] ¿Permitir solo este paso, aunque supere este mes en { $extra } el total actual de { $total }?
+    }
+step_cost = El siguiente paso podría costar { $amount }.
+step_title = ¿Permitir { $extra } extra para este paso?
+tracker = { -spending-tracker }

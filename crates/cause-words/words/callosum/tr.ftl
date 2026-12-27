@@ -484,3 +484,19 @@ words_wrong = Yazılan kelimeler telefondakilerle aynı değil.
     .help = Yeni bir kodla baştan başlayın.
 wrong_kind_of_device = Cihaz, seçtiğiniz türden değil.
     .help = Doğru türü seçip baştan başlayın.
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+ask_until_then = { $target } bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+back_in_account = { $target }, { DAY($since) } tarihinden beri yeniden hesabınızda
+could_not_reach = Ulaşılamadı
+go_on_asking = { $target } bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+removed_allowed_again = Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar { $target } bilgisayarında yeniden geçerli olur
+stop_asking = { $target } bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+this_computer = Bu bilgisayar
+unreached_computers = { $computers }
+use_permissions_again = Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+use_permissions_here = { $target } bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+use_them_now = Şimdi kullan
+wait_for_others = Diğerlerini bekle
+what_can_happen = Ne olabilir

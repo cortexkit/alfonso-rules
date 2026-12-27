@@ -45,6 +45,16 @@ chat_module_unusable = «{ $module }» tiene permiso para mirar tus chats, pero 
 chat_state_unreadable = Los mensajes para un Fonso esperan porque su programa no indica si está ocupado. Se conservan.
 chat_was_replaced = Este Fonso siguió en otro chat, así que no se cambió nada.
     .help = Vuelve a intentarlo.
+computer_starts_nothing = { $computer ->
+        [here] Otro de tus equipos sustituyó a este, así que aquí no se inicia nada.
+        [unnamed] Otro de tus equipos sustituyó a ese equipo, así que allí no se inicia nada.
+       *[other] Otro de tus equipos sustituyó a { $computer }, así que allí no se inicia nada.
+    }
+    .help = { $computer ->
+        [here] Usa tus Fonsos en el otro equipo o conserva este como un equipo nuevo.
+        [unnamed] Usa tus Fonsos en el otro equipo o conserva el sustituido como un equipo nuevo.
+       *[other] Usa tus Fonsos en el otro equipo o conserva { $computer } como un equipo nuevo.
+    }
 confirmation_not_ready = Aún no se puede mostrar «Verifica que eres tú».
     .help = Vuelve a intentarlo en un momento.
 data_check_unfinished = «{ -agent-coordination }» no pudo terminar de comprobar sus datos. Eso no significa que tengan algún problema.
@@ -510,6 +520,12 @@ reports_to_needs_update = Para que un Fonso dependa de otro hace falta una versi
 reports_to_not_possible = Ningún Fonso puede depender del que elegiste.
     .help = Elige otro del mismo espacio de trabajo.
 request_slow = Una solicitud a «{ -agent-coordination }» está tardando mucho más de lo normal.
+restore_cut_off = La restauración se quedó a medias, así que tus Fonsos aún no han vuelto.
+    .help = { $computer ->
+        [here] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en este equipo siguen ahí.
+        [unnamed] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en ese equipo siguen ahí.
+       *[other] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en { $computer } siguen ahí.
+    }
 review_gone = Esta revisión ya no existe.
 review_note_too_long = Esta nota es demasiado larga.
     .help = Acórtala o escribe dos.

@@ -131,3 +131,204 @@ unknown_time_zone
     all: « Suivi des dépenses » ne reconnaît pas ce fuseau horaire.
         help: Choisissez un autre fuseau horaire.
 
+Phrases
+
+add_with_reservation (sentence)
+    all: Avec la réservation précédente, cela ajouterait 20 USD au total.
+
+allow_once (button)
+    all: Autoriser une fois
+
+allow_run (button)
+    all: Autoriser jusqu’à 20 USD de plus
+
+allow_search (sentence)
+    all: « Autoriser une fois » lance cette recherche.
+
+amount (value)
+    all: 20 USD
+
+ask_once (sentence)
+    all: L’autoriser une fois ?
+
+blocked_at (sentence)
+    all: La dépense reste bloquée tant que la limite est atteinte.
+
+blocked_media (sentence)
+    all: Sans approbation, la demande de médias reste bloquée.
+
+blocked_over (sentence)
+    all: La dépense reste bloquée tant qu’elle dépasse la limite.
+
+blocked_request (sentence)
+    all: Sans approbation, la demande reste bloquée.
+
+blocked_step (sentence)
+    all: Sans approbation, l’étape reste bloquée.
+
+cost (label)
+    all: Coût
+
+daily_limit (label)
+    all: Limite quotidienne
+
+deny (button)
+    all: Ne pas autoriser
+
+estimated_request (label)
+    all: Coût estimé de la demande
+
+estimated_step (label)
+    all: Coût estimé de l’étape
+
+exceeds_allowance (sentence)
+    all: Cela dépasserait un budget médias.
+
+exceeds_limit (sentence)
+    all: Cela dépasserait une limite de dépenses.
+
+extra_run (label)
+    all: En plus, pour cette exécution seulement
+
+extra_step (label)
+    all: En plus, pour cette étape seulement
+
+limit_balance (value)
+    all: Limite 20 USD ; comptabilisé 20 USD ; restant 20 USD
+
+limit_remaining (sentence)
+    all: Il reste 20 USD sur votre limite quotidienne de 20 USD, réservations déduites.
+    period month: Il reste 20 USD sur votre limite mensuelle de 20 USD, réservations déduites.
+    scope sign_in: Il reste 20 USD sur la limite quotidienne de 20 USD de ce compte connecté, réservations déduites.
+    scope project: Il reste 20 USD sur la limite quotidienne de 20 USD de ce projet, réservations déduites.
+    scope alfonso: Il reste 20 USD sur la limite quotidienne de 20 USD de ce Fonso, réservations déduites.
+
+limit_used (sentence)
+    all: Votre limite quotidienne de 20 USD est épuisée.
+    period month: Votre limite mensuelle de 20 USD est épuisée.
+    scope sign_in: La limite quotidienne de 20 USD de ce compte connecté est épuisée.
+    scope project: La limite quotidienne de 20 USD de ce projet est épuisée.
+    scope alfonso: La limite quotidienne de 20 USD de ce Fonso est épuisée.
+
+make_for (sentence)
+    all: Créer « model.json » pour 20 USD ?
+
+make_output (sentence)
+    all: Créer « model.json » ?
+
+media_allowance (label)
+    all: Budget médias global
+    kind image: Budget images global
+    kind video: Budget vidéo global
+    kind speech: Budget synthèse vocale global
+    kind transcription: Budget transcription global
+    kind music: Budget musique global
+    media_scope project: Budget médias du projet
+    media_scope alfonso: Budget médias du Fonso
+    media_scope workspace: Budget médias de l’espace de travail
+
+media_balance (value)
+    all: Limite 20 USD ; restant 20 USD
+
+media_cost (value)
+    all: Estimé à 20 USD ; 20 USD seront réservés pour cela
+
+media_limit (label)
+    all: Limite quotidienne globale
+    period month: Limite mensuelle globale
+    scope sign_in: Limite quotidienne du compte connecté
+    scope project: Limite quotidienne du projet
+    scope alfonso: Limite quotidienne du Fonso
+
+media_reservation (sentence)
+    all: Coût estimé : 20 USD. Pour cela, 20 USD seront réservés.
+
+media_title (title)
+    all: Approuver une dépense pour des médias
+
+model (label)
+    all: Modèle
+
+monthly_limit (label)
+    all: Limite mensuelle
+
+need_approval (label)
+    all: Pourquoi une approbation est nécessaire
+
+no_allowance (sentence)
+    all: Aucun budget médias n’est défini.
+
+not_known (value)
+    all: Inconnu
+
+other_limit (label)
+    all: Limite quotidienne globale
+    period month: Limite mensuelle globale
+    scope sign_in: Limite quotidienne du compte connecté
+    scope project: Limite quotidienne du projet
+    scope alfonso: Limite quotidienne du Fonso
+
+output (label)
+    all: Résultat
+
+paid_month (label)
+    all: Payé ce mois-ci
+
+paid_today (label)
+    all: Payé aujourd’hui
+
+pending_price (label)
+    all: Estimé, prix en attente
+
+price (label)
+    all: Prix
+
+price_unknown (sentence)
+    all: Le prix de cette demande n’est pas connu.
+
+provider (label)
+    all: Fournisseur
+
+request_cost (sentence)
+    all: Cette demande pourrait coûter 20 USD.
+
+reserved (label)
+    all: Réservé
+
+resume_search (sentence)
+    all: Si le Fonso n’attend plus, la recherche se fera quand il la reprendra.
+
+rule_asks (sentence)
+    all: Une règle sur les médias exige une approbation.
+
+run_above_limit (sentence)
+    all: Autoriser cette exécution à aller aujourd’hui jusqu’à 20 USD au-dessus de la limite ?
+    period month: Autoriser cette exécution à aller ce mois-ci jusqu’à 20 USD au-dessus de la limite ?
+
+run_above_total (sentence)
+    all: Autoriser cette exécution à aller aujourd’hui jusqu’à 20 USD au-dessus du total actuel de 20 USD ?
+    period month: Autoriser cette exécution à aller ce mois-ci jusqu’à 20 USD au-dessus du total actuel de 20 USD ?
+
+run_title (title)
+    all: Autoriser jusqu’à 20 USD de plus pour cette exécution ?
+
+spending_limit (title)
+    all: Limite de dépenses
+
+step_above_limit (sentence)
+    all: Autoriser seulement cette étape, même si elle va aujourd’hui 20 USD au-dessus de la limite ?
+    period month: Autoriser seulement cette étape, même si elle va ce mois-ci 20 USD au-dessus de la limite ?
+
+step_above_total (sentence)
+    all: Autoriser seulement cette étape, même si elle va aujourd’hui 20 USD au-dessus du total actuel de 20 USD ?
+    period month: Autoriser seulement cette étape, même si elle va ce mois-ci 20 USD au-dessus du total actuel de 20 USD ?
+
+step_cost (sentence)
+    all: La prochaine étape pourrait coûter 20 USD.
+
+step_title (title)
+    all: Autoriser 20 USD de plus pour cette étape ?
+
+tracker (label)
+    all: Suivi des dépenses
+

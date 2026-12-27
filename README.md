@@ -58,6 +58,10 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.24.0
+
+**The Spending Tracker's cards, and the card of a computer that is back in the account, can be read in all six languages.** Their words are in `cause-words` now. An app that calls `card-words::read` gets them without any change of its own.
+
 ### Moving to 0.23.0
 
 **An approval card can speak the person’s language.** `card-words::read` takes the served card, the filing module's id and the app's `Reader`. Draw all `Text::Ours` from the pieces it gives, and keep `Text::AsWritten` in the card's own words, set apart. On `None`, show the whole card as it came, marked English for the screen reader. Do not mix the card's filed English with partial translations. The reader does not decide what an option allows; use the option's `id` and `effect` as before. Use the system's language for a `system_reason`.

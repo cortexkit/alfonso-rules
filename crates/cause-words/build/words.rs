@@ -40,18 +40,6 @@ pub fn build(root: &Path, terms: PathBuf, with_example: bool) -> Result<Words, V
         names: names.parts,
     };
     let mut lists = Vec::new();
-    if with_example {
-        // The recorded approvals can prove their English here before the words are whole in
-        // every language. Production catalogs, read below, take precedence over this English.
-        for path in folders(&root.join("example")) {
-            if let Some(name) = path.file_name().and_then(|name| name.to_str())
-                && path.join("causes.json").is_file()
-                && let Some((folder, _)) = module(&path, name, &mut problems)
-            {
-                sources.folders.push(folder);
-            }
-        }
-    }
     for path in folders(root) {
         let name = path
             .file_name()

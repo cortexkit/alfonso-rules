@@ -91,6 +91,18 @@ chat_state_unreadable = Messages to a Fonso wait, because its program doesn’t 
 chat_was_replaced = This Fonso went on in another chat, so nothing was changed.
     .help = Try again.
 
+# Another computer took this one's place in the account, with its Fonsos. Whoever starts something here (hires a Fonso, imports chats, changes a Fonso's program) reads this.
+computer_starts_nothing = { $computer ->
+        [here] Another of your computers replaced this one, so nothing starts here.
+        [unnamed] Another of your computers replaced that computer, so nothing starts there.
+       *[other] Another of your computers replaced { $computer }, so nothing starts there.
+    }
+    .help = { $computer ->
+        [here] Use your Fonsos on the other computer, or keep this one as a new computer.
+        [unnamed] Use your Fonsos on the other computer, or keep that one as a new computer.
+       *[other] Use your Fonsos on the other computer, or keep { $computer } as a new computer.
+    }
+
 # The computer can't show the question for a confirmation yet.
 confirmation_not_ready = “Verify it’s you” can’t be shown yet.
     .help = Try again in a moment.
@@ -843,6 +855,14 @@ reports_to_not_possible = A Fonso can’t report to the one you chose.
 
 # A request has been waiting for its answer much longer than usual.
 request_slow = A request to { -agent-coordination } is taking much longer than usual.
+
+# The restore of this part was cut off after it had begun to move the folders. Undoing it works from every point; the old data is still there.
+restore_cut_off = The restore stopped halfway, so your Fonsos aren’t back yet.
+    .help = { $computer ->
+        [here] Undo the restore, then start it again. The data that was on this computer before is still there.
+        [unnamed] Undo the restore, then start it again. The data that was on that computer before is still there.
+       *[other] Undo the restore, then start it again. The data that was on { $computer } before is still there.
+    }
 
 # The review or the note isn't there any more.
 review_gone = This review isn’t there any more.

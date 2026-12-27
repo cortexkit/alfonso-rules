@@ -45,6 +45,16 @@ chat_module_unusable = „{ $module }“ hat die Erlaubnis, deine Chats einzuseh
 chat_state_unreadable = Nachrichten an einen Fonso warten, weil sein Programm nicht meldet, ob es gerade beschäftigt ist. Sie bleiben gespeichert.
 chat_was_replaced = Dieser Fonso macht inzwischen in einem anderen Chat weiter, deshalb wurde nichts geändert.
     .help = Versuch es noch einmal.
+computer_starts_nothing = { $computer ->
+        [here] Ein anderer deiner Computer hat diesen ersetzt, deshalb startet hier nichts.
+        [unnamed] Ein anderer deiner Computer hat den Computer ersetzt, deshalb startet dort nichts.
+       *[other] Ein anderer deiner Computer hat { $computer } ersetzt, deshalb startet dort nichts.
+    }
+    .help = { $computer ->
+        [here] Nutze deine Fonsos auf dem anderen Computer oder behalte diesen als neuen Computer.
+        [unnamed] Nutze deine Fonsos auf dem anderen Computer oder behalte den ersetzten als neuen Computer.
+       *[other] Nutze deine Fonsos auf dem anderen Computer oder behalte { $computer } als neuen Computer.
+    }
 confirmation_not_ready = „Bestätige, dass du es bist“ kann noch nicht angezeigt werden.
     .help = Versuch es gleich noch einmal.
 data_check_unfinished = „{ -agent-coordination }“ konnte die Prüfung der eigenen Daten nicht abschließen. Das heißt nicht, dass damit etwas nicht stimmt.
@@ -509,6 +519,12 @@ reports_to_needs_update = Damit ein Fonso an einen anderen berichten kann, ist e
 reports_to_not_possible = An den Fonso, den du gewählt hast, kann niemand berichten.
     .help = Wähle einen anderen aus demselben Arbeitsbereich.
 request_slow = Eine Anfrage an die „{ -agent-coordination }“ dauert viel länger als sonst.
+restore_cut_off = Die Wiederherstellung ist auf halbem Weg stehen geblieben, deshalb sind deine Fonsos noch nicht zurück.
+    .help = { $computer ->
+        [here] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf diesem Computer waren, sind noch da.
+        [unnamed] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf dem Computer waren, sind noch da.
+       *[other] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf { $computer } waren, sind noch da.
+    }
 review_gone = Diese Durchsicht gibt es nicht mehr.
 review_note_too_long = Diese Notiz ist zu lang.
     .help = Kürze sie oder schreib zwei.

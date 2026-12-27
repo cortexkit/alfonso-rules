@@ -88,3 +88,164 @@ step_position_expired = 已保存的位置已不在实时历史记录中。
     .help = 请重新加载步骤。
 unknown_time_zone = “{ -spending-tracker }”不认识这个时区。
     .help = 请选择另一个时区。
+
+### Phrases: the texts of the cards that ask whether money may be spent
+
+add_with_reservation = 算上之前预留的金额，总额会增加 { $amount }。
+allow_once = 允许一次
+allow_run = 允许最多额外支出 { $extra }
+allow_search = 选择“允许一次”就会运行这次搜索。
+amount = { $amount }
+ask_once = 要允许一次吗？
+blocked_at = 只要限额已用完，这笔支出就会一直被阻止。
+blocked_media = 没有获得批准，这个媒体请求就会一直被阻止。
+blocked_over = 只要超出限额，这笔支出就会一直被阻止。
+blocked_request = 没有获得批准，这个请求就会一直被阻止。
+blocked_step = 没有获得批准，这个步骤就会一直被阻止。
+cost = 费用
+daily_limit = 每日限额
+deny = 不允许
+estimated_request = 请求的预计费用
+estimated_step = 步骤的预计费用
+exceeds_allowance = 这会超出一项媒体预算。
+exceeds_limit = 这会超出一项支出限额。
+extra_run = 仅限这次运行的额外支出
+extra_step = 仅限这个步骤的额外支出
+limit_balance = 限额 { $limit }，已计入 { $counted }，剩余 { $left }
+limit_remaining = { $period ->
+        [day] { $scope ->
+            [overall] 你的每日限额为 { $limit }，扣除预留金额后还剩 { $left }。
+            [sign_in] 这个登录的每日限额为 { $limit }，扣除预留金额后还剩 { $left }。
+            [project] 这个项目的每日限额为 { $limit }，扣除预留金额后还剩 { $left }。
+           *[alfonso] 这个 Fonso 的每日限额为 { $limit }，扣除预留金额后还剩 { $left }。
+        }
+       *[month] { $scope ->
+            [overall] 你的每月限额为 { $limit }，扣除预留金额后还剩 { $left }。
+            [sign_in] 这个登录的每月限额为 { $limit }，扣除预留金额后还剩 { $left }。
+            [project] 这个项目的每月限额为 { $limit }，扣除预留金额后还剩 { $left }。
+           *[alfonso] 这个 Fonso 的每月限额为 { $limit }，扣除预留金额后还剩 { $left }。
+        }
+    }
+limit_used = { $period ->
+        [day] { $scope ->
+            [overall] 你的每日限额 { $limit } 已用完。
+            [sign_in] 这个登录的每日限额 { $limit } 已用完。
+            [project] 这个项目的每日限额 { $limit } 已用完。
+           *[alfonso] 这个 Fonso 的每日限额 { $limit } 已用完。
+        }
+       *[month] { $scope ->
+            [overall] 你的每月限额 { $limit } 已用完。
+            [sign_in] 这个登录的每月限额 { $limit } 已用完。
+            [project] 这个项目的每月限额 { $limit } 已用完。
+           *[alfonso] 这个 Fonso 的每月限额 { $limit } 已用完。
+        }
+    }
+make_for = 要花 { $amount } 生成“{ $output }”吗？
+make_output = 要生成“{ $output }”吗？
+media_allowance = { $kind ->
+        [media] { $media_scope ->
+            [overall] 媒体总预算
+            [project] 项目的媒体预算
+            [alfonso] Fonso 的媒体预算
+           *[workspace] 工作区的媒体预算
+        }
+        [image] { $media_scope ->
+            [overall] 图片总预算
+            [project] 项目的图片预算
+            [alfonso] Fonso 的图片预算
+           *[workspace] 工作区的图片预算
+        }
+        [video] { $media_scope ->
+            [overall] 视频总预算
+            [project] 项目的视频预算
+            [alfonso] Fonso 的视频预算
+           *[workspace] 工作区的视频预算
+        }
+        [speech] { $media_scope ->
+            [overall] 语音总预算
+            [project] 项目的语音预算
+            [alfonso] Fonso 的语音预算
+           *[workspace] 工作区的语音预算
+        }
+        [transcription] { $media_scope ->
+            [overall] 转写总预算
+            [project] 项目的转写预算
+            [alfonso] Fonso 的转写预算
+           *[workspace] 工作区的转写预算
+        }
+       *[music] { $media_scope ->
+            [overall] 音乐总预算
+            [project] 项目的音乐预算
+            [alfonso] Fonso 的音乐预算
+           *[workspace] 工作区的音乐预算
+        }
+    }
+media_balance = 限额 { $limit }，剩余 { $left }
+media_cost = 预计 { $estimate }，为此将预留 { $reserve }
+media_limit = { $period ->
+        [day] { $scope ->
+            [overall] 每日总限额
+            [sign_in] 登录的每日限额
+            [project] 项目的每日限额
+           *[alfonso] Fonso 的每日限额
+        }
+       *[month] { $scope ->
+            [overall] 每月总限额
+            [sign_in] 登录的每月限额
+            [project] 项目的每月限额
+           *[alfonso] Fonso 的每月限额
+        }
+    }
+media_reservation = 预计费用为 { $estimate }，为此将预留 { $reserve }。
+media_title = 批准媒体支出
+model = 模型
+monthly_limit = 每月限额
+need_approval = 需要批准的原因
+no_allowance = 没有设定媒体预算。
+not_known = 未知
+other_limit = { $period ->
+        [day] { $scope ->
+            [overall] 每日总限额
+            [sign_in] 登录的每日限额
+            [project] 项目的每日限额
+           *[alfonso] Fonso 的每日限额
+        }
+       *[month] { $scope ->
+            [overall] 每月总限额
+            [sign_in] 登录的每月限额
+            [project] 项目的每月限额
+           *[alfonso] Fonso 的每月限额
+        }
+    }
+output = 生成内容
+paid_month = 本月已付
+paid_today = 今天已付
+pending_price = 预计金额，价格待定
+price = 价格
+price_unknown = 这个请求的价格未知。
+provider = 提供商
+request_cost = 这个请求可能要花费 { $amount }。
+reserved = 已预留
+resume_search = 如果 Fonso 已不再等待，等它重新继续时，这次搜索才会运行。
+rule_asks = 一项媒体规则要求批准。
+run_above_limit = { $period ->
+        [day] 要允许这次运行今天最多比限额多花 { $extra } 吗？
+       *[month] 要允许这次运行本月最多比限额多花 { $extra } 吗？
+    }
+run_above_total = { $period ->
+        [day] 要允许这次运行今天在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
+       *[month] 要允许这次运行本月在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
+    }
+run_title = 要允许这次运行最多额外支出 { $extra } 吗？
+spending_limit = 支出限额
+step_above_limit = { $period ->
+        [day] 要只允许这个步骤今天比限额多花 { $extra } 吗？
+       *[month] 要只允许这个步骤本月比限额多花 { $extra } 吗？
+    }
+step_above_total = { $period ->
+        [day] 要只允许这个步骤今天在目前总额 { $total } 的基础上再增加 { $extra } 吗？
+       *[month] 要只允许这个步骤本月在目前总额 { $total } 的基础上再增加 { $extra } 吗？
+    }
+step_cost = 下一个步骤可能要花费 { $amount }。
+step_title = 要允许这个步骤额外支出 { $extra } 吗？
+tracker = { -spending-tracker }

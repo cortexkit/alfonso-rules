@@ -484,3 +484,19 @@ words_wrong = Die eingegebenen Wörter stimmen nicht mit denen auf dem Telefon �
     .help = Fang noch einmal mit einem neuen Code an.
 wrong_kind_of_device = Das Gerät ist von anderer Art, als du gewählt hast.
     .help = Wähle die richtige Art und fang neu an.
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+ask_until_then = Fonsos auf { $target } fragen dich bis dahin jedes Mal
+back_in_account = { $target }, seit dem { DAY($since) } wieder in deinem Konto
+could_not_reach = Nicht erreichbar
+go_on_asking = Fonsos auf { $target } fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+removed_allowed_again = Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, gelten auf { $target } wieder, bis der andere Computer eingeschaltet ist
+stop_asking = Fonsos auf { $target } fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+this_computer = Dieser Computer
+unreached_computers = { $computers }
+use_permissions_again = Die Berechtigungen für alle deine Computer wieder nutzen?
+use_permissions_here = Dürfen Fonsos auf { $target } nutzen, was du für alle deine Computer erlaubt hast?
+use_them_now = Jetzt nutzen
+wait_for_others = Auf die anderen warten
+what_can_happen = Was passieren kann

@@ -91,6 +91,14 @@ chat_was_replaced
     all: Dieser Fonso macht inzwischen in einem anderen Chat weiter, deshalb wurde nichts geändert.
         help: Versuch es noch einmal.
 
+computer_starts_nothing
+    all: Ein anderer deiner Computer hat diesen ersetzt, deshalb startet hier nichts.
+        help: Nutze deine Fonsos auf dem anderen Computer oder behalte diesen als neuen Computer.
+    on studio: Ein anderer deiner Computer hat studio ersetzt, deshalb startet dort nichts.
+        help: Nutze deine Fonsos auf dem anderen Computer oder behalte studio als neuen Computer.
+    on one without a name: Ein anderer deiner Computer hat den Computer ersetzt, deshalb startet dort nichts.
+        help: Nutze deine Fonsos auf dem anderen Computer oder behalte den ersetzten als neuen Computer.
+
 confirmation_not_ready
     all: „Bestätige, dass du es bist“ kann noch nicht angezeigt werden.
         help: Versuch es gleich noch einmal.
@@ -787,6 +795,14 @@ reports_to_not_possible
 
 request_slow
     all: Eine Anfrage an die „Agentenkoordination“ dauert viel länger als sonst.
+
+restore_cut_off
+    all: Die Wiederherstellung ist auf halbem Weg stehen geblieben, deshalb sind deine Fonsos noch nicht zurück.
+        help: Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf diesem Computer waren, sind noch da.
+    on studio: Die Wiederherstellung ist auf halbem Weg stehen geblieben, deshalb sind deine Fonsos noch nicht zurück.
+        help: Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf studio waren, sind noch da.
+    on one without a name: Die Wiederherstellung ist auf halbem Weg stehen geblieben, deshalb sind deine Fonsos noch nicht zurück.
+        help: Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf dem Computer waren, sind noch da.
 
 review_gone
     all: Diese Durchsicht gibt es nicht mehr.

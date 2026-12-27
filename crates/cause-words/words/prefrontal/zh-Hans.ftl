@@ -45,6 +45,16 @@ chat_module_unusable = “{ $module }”有权查看你的聊天，但在这个�
 chat_state_unreadable = 发给某个 Fonso 的消息正在等待，因为它的程序没有说明自己是否忙碌。这些消息会保留。
 chat_was_replaced = 这个 Fonso 已转到另一个聊天中继续，因此没有做任何更改。
     .help = 请重试。
+computer_starts_nothing = { $computer ->
+        [here] 你的另一台电脑已取代了这台电脑，因此这里不会启动任何内容。
+        [unnamed] 你的另一台电脑已取代了那台电脑，因此那里不会启动任何内容。
+       *[other] 你的另一台电脑已取代了 { $computer }，因此那里不会启动任何内容。
+    }
+    .help = { $computer ->
+        [here] 请在另一台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
+        [unnamed] 请在另一台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
+       *[other] 请在另一台电脑上使用你的 Fonso，或把 { $computer } 作为一台新电脑保留下来。
+    }
 confirmation_not_ready = 目前还无法显示“请验证身份”。
     .help = 请稍后重试。
 data_check_unfinished = “{ -agent-coordination }”未能完成对自身数据的检查。这并不表示数据有问题。
@@ -505,6 +515,12 @@ reports_to_needs_update = 要让一个 Fonso 向另一个 Fonso 汇报，需要�
 reports_to_not_possible = 你选择的 Fonso 不能作为汇报对象。
     .help = 请选择同一工作区中的另一个 Fonso。
 request_slow = 发给“{ -agent-coordination }”的一项请求耗时比平时长得多。
+restore_cut_off = 恢复过程中途停止了，因此你的 Fonso 还没有回来。
+    .help = { $computer ->
+        [here] 请撤销这次恢复，然后重新开始。这台电脑上原有的数据仍然还在。
+        [unnamed] 请撤销这次恢复，然后重新开始。那台电脑上原有的数据仍然还在。
+       *[other] 请撤销这次恢复，然后重新开始。{ $computer } 上原有的数据仍然还在。
+    }
 review_gone = 这次审阅已不存在。
 review_note_too_long = 这条批注太长。
     .help = 请缩短它，或分成两条写。

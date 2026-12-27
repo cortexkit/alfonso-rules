@@ -618,3 +618,44 @@ words_wrong = The words that were typed don’t match the ones on the phone.
 # The device isn't of the kind that was chosen, for example a computer and not a phone.
 wrong_kind_of_device = The device is of another kind than you chose.
     .help = Choose the right kind and start again.
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+# What the answer to wait for the other computers means: until one of them is on, Fonsos on this computer ask each time. A line below the button, without a full stop.
+ask_until_then = Fonsos on { $target } ask you each time until then
+
+# Which computer it is, and the day since which it's in the person's account again.
+back_in_account = { $target }, back in your account since { DAY($since) }
+
+# Stands before the names of the person's other computers that couldn't be reached.
+could_not_reach = Couldn’t reach
+
+# What happens without an answer: until another of the person's computers is on, Fonsos on this computer go on asking each time.
+go_on_asking = Fonsos on { $target } go on asking you each time until another of your computers is on.
+
+# The risk: what the person took away on another computer, while this one was out of the account, is allowed on this one again until that computer is on.
+removed_allowed_again = What you took away on another computer meanwhile is allowed on { $target } again until that computer is on
+
+# What the yes means: Fonsos on this computer stop asking for what the person allowed on all computers. A line below the button, without a full stop.
+stop_asking = Fonsos on { $target } stop asking for what you allowed on all your computers
+
+# Stands before the name of the computer that asks.
+this_computer = This computer
+
+# The names of the computers that couldn't be reached.
+unreached_computers = { $computers }
+
+# The question of the card: may this computer use the permissions for all the person's computers again, before it has heard from the others?
+use_permissions_again = Use the permissions for all your computers again?
+
+# The question with the computer's name: may Fonsos on it use what the person allowed on all computers?
+use_permissions_here = Let Fonsos on { $target } use what you allowed on all your computers?
+
+# The yes. "Them" are the permissions for all the person's computers.
+use_them_now = Use them now
+
+# The no: wait until one of the person's other computers is on.
+wait_for_others = Wait for the others
+
+# Stands before the risk of the yes.
+what_can_happen = What can happen

@@ -91,6 +91,14 @@ chat_was_replaced
     all: Este Fonso siguió en otro chat, así que no se cambió nada.
         help: Vuelve a intentarlo.
 
+computer_starts_nothing
+    all: Otro de tus equipos sustituyó a este, así que aquí no se inicia nada.
+        help: Usa tus Fonsos en el otro equipo o conserva este como un equipo nuevo.
+    on studio: Otro de tus equipos sustituyó a studio, así que allí no se inicia nada.
+        help: Usa tus Fonsos en el otro equipo o conserva studio como un equipo nuevo.
+    on one without a name: Otro de tus equipos sustituyó a ese equipo, así que allí no se inicia nada.
+        help: Usa tus Fonsos en el otro equipo o conserva el sustituido como un equipo nuevo.
+
 confirmation_not_ready
     all: Aún no se puede mostrar «Verifica que eres tú».
         help: Vuelve a intentarlo en un momento.
@@ -787,6 +795,14 @@ reports_to_not_possible
 
 request_slow
     all: Una solicitud a «Coordinación de agentes» está tardando mucho más de lo normal.
+
+restore_cut_off
+    all: La restauración se quedó a medias, así que tus Fonsos aún no han vuelto.
+        help: Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en este equipo siguen ahí.
+    on studio: La restauración se quedó a medias, así que tus Fonsos aún no han vuelto.
+        help: Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en studio siguen ahí.
+    on one without a name: La restauración se quedó a medias, así que tus Fonsos aún no han vuelto.
+        help: Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en ese equipo siguen ahí.
 
 review_gone
     all: Esta revisión ya no existe.

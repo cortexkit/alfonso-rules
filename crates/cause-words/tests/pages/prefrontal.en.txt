@@ -91,6 +91,14 @@ chat_was_replaced
     all: This Fonso went on in another chat, so nothing was changed.
         help: Try again.
 
+computer_starts_nothing
+    all: Another of your computers replaced this one, so nothing starts here.
+        help: Use your Fonsos on the other computer, or keep this one as a new computer.
+    on studio: Another of your computers replaced studio, so nothing starts there.
+        help: Use your Fonsos on the other computer, or keep studio as a new computer.
+    on one without a name: Another of your computers replaced that computer, so nothing starts there.
+        help: Use your Fonsos on the other computer, or keep that one as a new computer.
+
 confirmation_not_ready
     all: “Verify it’s you” can’t be shown yet.
         help: Try again in a moment.
@@ -787,6 +795,14 @@ reports_to_not_possible
 
 request_slow
     all: A request to Agent Coordination is taking much longer than usual.
+
+restore_cut_off
+    all: The restore stopped halfway, so your Fonsos aren’t back yet.
+        help: Undo the restore, then start it again. The data that was on this computer before is still there.
+    on studio: The restore stopped halfway, so your Fonsos aren’t back yet.
+        help: Undo the restore, then start it again. The data that was on studio before is still there.
+    on one without a name: The restore stopped halfway, so your Fonsos aren’t back yet.
+        help: Undo the restore, then start it again. The data that was on that computer before is still there.
 
 review_gone
     all: This review isn’t there any more.

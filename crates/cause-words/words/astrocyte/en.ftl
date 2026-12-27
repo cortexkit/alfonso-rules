@@ -93,3 +93,277 @@ step_position_expired = The saved position is no longer available in the live hi
     .help = Reload the steps.
 unknown_time_zone = { -spending-tracker } doesn’t recognize this time zone.
     .help = Choose another time zone.
+
+### Phrases: the texts of the cards that ask whether money may be spent. These cards are filed with the same English, letter by letter.
+
+# Sentence in the question.
+add_with_reservation = Including the earlier reservation, this would add { $amount } to the total.
+
+# Decision button. Only this request, not the rest of the run.
+allow_once = Allow once
+
+# Decision button. The cap on extra spending for one run, not the price of its next step.
+allow_run = Allow up to { $extra } extra
+
+# Sentence in the question. Allow once is the name of the button.
+allow_search = Allow once runs this search.
+
+# Fact value. Exact money value. Do not round.
+amount = { $amount }
+
+# Sentence in the question.
+ask_once = Allow it once?
+
+# What happens if the person does not answer.
+blocked_at = The spend stays blocked while the limit is reached.
+
+# What happens if the person does not answer.
+blocked_media = The media request stays blocked without approval.
+
+# What happens if the person does not answer.
+blocked_over = The spend stays blocked while it exceeds the limit.
+
+# What happens if the person does not answer.
+blocked_request = The request stays blocked without approval.
+
+# What happens if the person does not answer.
+blocked_step = The step stays blocked without approval.
+
+# Fact label. Price of the media request.
+cost = Cost
+
+# Fact label.
+daily_limit = Daily limit
+
+# Decision button. Declines the spending request.
+deny = Don’t allow
+
+# Fact label.
+estimated_request = Estimated request cost
+
+# Fact label.
+estimated_step = Estimated step cost
+
+# Reason in the question and the value of the reason fact.
+exceeds_allowance = This would exceed a media allowance.
+
+# Reason in the question and the value of the reason fact.
+exceeds_limit = This would exceed a spending limit.
+
+# Fact label. This is a cap on additional spending for this run alone.
+extra_run = Extra for this run only
+
+# Fact label. The extra money covers this one model reply only.
+extra_step = Extra for this step only
+
+# Fact value.
+limit_balance = { $limit } limit, { $counted } counted, { $left } left
+
+# Sentence in the question. The scope says whose limit or allowance this is.
+limit_remaining = { $period ->
+        [day] { $scope ->
+            [overall] Your { $limit } daily limit has { $left } left after reservations.
+            [sign_in] This sign-in’s { $limit } daily limit has { $left } left after reservations.
+            [project] This project’s { $limit } daily limit has { $left } left after reservations.
+           *[alfonso] This Fonso’s { $limit } daily limit has { $left } left after reservations.
+        }
+       *[month] { $scope ->
+            [overall] Your { $limit } monthly limit has { $left } left after reservations.
+            [sign_in] This sign-in’s { $limit } monthly limit has { $left } left after reservations.
+            [project] This project’s { $limit } monthly limit has { $left } left after reservations.
+           *[alfonso] This Fonso’s { $limit } monthly limit has { $left } left after reservations.
+        }
+    }
+
+# Sentence in the question. The scope says whose limit or allowance this is.
+limit_used = { $period ->
+        [day] { $scope ->
+            [overall] Your { $limit } daily limit is used up.
+            [sign_in] This sign-in’s { $limit } daily limit is used up.
+            [project] This project’s { $limit } daily limit is used up.
+           *[alfonso] This Fonso’s { $limit } daily limit is used up.
+        }
+       *[month] { $scope ->
+            [overall] Your { $limit } monthly limit is used up.
+            [sign_in] This sign-in’s { $limit } monthly limit is used up.
+            [project] This project’s { $limit } monthly limit is used up.
+           *[alfonso] This Fonso’s { $limit } monthly limit is used up.
+        }
+    }
+
+# Sentence in the question. The output is a description supplied by the requester.
+make_for = Make { $output } for { $amount }?
+
+# Sentence in the question. The output is a description supplied by the requester.
+make_output = Make { $output }?
+
+# Fact label. The scope says whose limit or allowance this is.
+media_allowance = { $kind ->
+        [media] { $media_scope ->
+            [overall] Overall media allowance
+            [project] Project media allowance
+            [alfonso] Fonso media allowance
+           *[workspace] Workspace media allowance
+        }
+        [image] { $media_scope ->
+            [overall] Overall image allowance
+            [project] Project image allowance
+            [alfonso] Fonso image allowance
+           *[workspace] Workspace image allowance
+        }
+        [video] { $media_scope ->
+            [overall] Overall video allowance
+            [project] Project video allowance
+            [alfonso] Fonso video allowance
+           *[workspace] Workspace video allowance
+        }
+        [speech] { $media_scope ->
+            [overall] Overall speech allowance
+            [project] Project speech allowance
+            [alfonso] Fonso speech allowance
+           *[workspace] Workspace speech allowance
+        }
+        [transcription] { $media_scope ->
+            [overall] Overall transcription allowance
+            [project] Project transcription allowance
+            [alfonso] Fonso transcription allowance
+           *[workspace] Workspace transcription allowance
+        }
+       *[music] { $media_scope ->
+            [overall] Overall music allowance
+            [project] Project music allowance
+            [alfonso] Fonso music allowance
+           *[workspace] Workspace music allowance
+        }
+    }
+
+# Fact value.
+media_balance = { $limit } limit, { $left } left
+
+# Fact value. The amount to reserve is not a second fee.
+media_cost = Estimated { $estimate }, { $reserve } to reserve
+
+# Fact label. The scope says whose limit or allowance this is.
+media_limit = { $period ->
+        [day] { $scope ->
+            [overall] Overall day limit
+            [sign_in] Sign-in day limit
+            [project] Project day limit
+           *[alfonso] Fonso day limit
+        }
+       *[month] { $scope ->
+            [overall] Overall month limit
+            [sign_in] Sign-in month limit
+            [project] Project month limit
+           *[alfonso] Fonso month limit
+        }
+    }
+
+# Sentence in the question. The estimate and the amount reserved are different.
+media_reservation = Estimated cost { $estimate }, { $reserve } to reserve.
+
+# Card title.
+media_title = Approve media spending
+
+# Fact label. The AI model used to make the output.
+model = Model
+
+# Fact label.
+monthly_limit = Monthly limit
+
+# Fact label. Introduces the reason for a media approval.
+need_approval = Why approval is needed
+
+# Reason in the question and the value of the reason fact.
+no_allowance = No allowance set.
+
+# Fact value. No price is known for this request. This does not mean free.
+not_known = Not known
+
+# Fact label. The scope says whose limit or allowance this is.
+other_limit = { $period ->
+        [day] { $scope ->
+            [overall] Overall daily limit
+            [sign_in] Sign-in daily limit
+            [project] Project daily limit
+           *[alfonso] Fonso daily limit
+        }
+       *[month] { $scope ->
+            [overall] Overall monthly limit
+            [sign_in] Sign-in monthly limit
+            [project] Project monthly limit
+           *[alfonso] Fonso monthly limit
+        }
+    }
+
+# Fact label. The item to make, such as a video.
+output = Output
+
+# Fact label.
+paid_month = Paid this month
+
+# Fact label.
+paid_today = Paid today
+
+# Fact label. Estimated charges for reported work that has no final price yet.
+pending_price = Estimated, price pending
+
+# Fact label. The price of this request, not a budget.
+price = Price
+
+# Sentence in the question.
+price_unknown = The price of this request isn’t known.
+
+# Fact label. The service that makes the output.
+provider = Provider
+
+# Sentence in the question.
+request_cost = This request could cost { $amount }.
+
+# Fact label. Money held for open requests, not yet spent.
+reserved = Reserved
+
+# Sentence in the question. The agent is the one waiting for the result of the search.
+resume_search = If the agent has stopped waiting, it runs when the agent resumes it.
+
+# Reason in the question and the value of the reason fact.
+rule_asks = A media rule requires approval.
+
+# Sentence in the question.
+run_above_limit = { $period ->
+        [day] Allow this run to go up to { $extra } over the limit today?
+       *[month] Allow this run to go up to { $extra } over the limit this month?
+    }
+
+# Sentence in the question. Spending already exceeds the limit, so extra is measured from the current total.
+run_above_total = { $period ->
+        [day] Allow this run to go up to { $extra } above the current total of { $total } today?
+       *[month] Allow this run to go up to { $extra } above the current total of { $total } this month?
+    }
+
+# Card title.
+run_title = Allow up to { $extra } extra for this run?
+
+# Card title.
+spending_limit = Spending limit
+
+# Sentence in the question.
+step_above_limit = { $period ->
+        [day] Allow only this step, { $extra } over the limit today?
+       *[month] Allow only this step, { $extra } over the limit this month?
+    }
+
+# Sentence in the question. Spending already exceeds the limit, so extra is measured from the current total.
+step_above_total = { $period ->
+        [day] Allow only this step, { $extra } above the current total of { $total } today?
+       *[month] Allow only this step, { $extra } above the current total of { $total } this month?
+    }
+
+# Sentence in the question.
+step_cost = The next step could cost { $amount }.
+
+# Card title.
+step_title = Allow { $extra } extra for this step?
+
+# Name of the module asking the question.
+tracker = { -spending-tracker }

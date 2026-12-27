@@ -593,3 +593,55 @@ wrong_kind_of_device
     all: The device is of another kind than you chose.
         help: Choose the right kind and start again.
 
+Phrases
+
+ask_until_then (sentence)
+    all: Fonsos on c1 ask you each time until then
+    target without a name: Fonsos on c2 ask you each time until then
+
+back_in_account (value)
+    all: c1, back in your account since 15/01/2027
+    target without a name: c2, back in your account since 15/01/2027
+
+could_not_reach (label)
+    all: Couldn’t reach
+
+go_on_asking (sentence)
+    all: Fonsos on c1 go on asking you each time until another of your computers is on.
+    target without a name: Fonsos on c2 go on asking you each time until another of your computers is on.
+
+removed_allowed_again (value)
+    all: What you took away on another computer meanwhile is allowed on c1 again until that computer is on
+    target without a name: What you took away on another computer meanwhile is allowed on c2 again until that computer is on
+
+stop_asking (sentence)
+    all: Fonsos on c1 stop asking for what you allowed on all your computers
+    target without a name: Fonsos on c2 stop asking for what you allowed on all your computers
+
+this_computer (label)
+    all: This computer
+
+unreached_computers (value)
+    all: a.txt, b.txt and c.txt
+    computers 1 of 1: a.txt
+    computers 2 of 2: a.txt and b.txt
+    computers 2 of 3: a.txt, b.txt and 1 more
+    computers 2 of 7: a.txt, b.txt and 5 more
+    computers 2 of 1000002: a.txt, b.txt and 1000000 more
+
+use_permissions_again (title)
+    all: Use the permissions for all your computers again?
+
+use_permissions_here (sentence)
+    all: Let Fonsos on c1 use what you allowed on all your computers?
+    target without a name: Let Fonsos on c2 use what you allowed on all your computers?
+
+use_them_now (button)
+    all: Use them now
+
+wait_for_others (button)
+    all: Wait for the others
+
+what_can_happen (label)
+    all: What can happen
+

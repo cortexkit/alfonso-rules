@@ -485,3 +485,19 @@ words_wrong = Les mots saisis ne correspondent pas à ceux du téléphone.
     .help = Recommencez avec un nouveau code.
 wrong_kind_of_device = L’appareil n’est pas du type que vous avez choisi.
     .help = Choisissez le bon type et recommencez.
+
+### Phrases: the texts of the card that a computer files after its return into the account
+
+ask_until_then = D’ici là, les Fonsos sur { $target } vous demandent votre accord à chaque fois
+back_in_account = { $target }, de retour dans votre compte depuis le { DAY($since) }
+could_not_reach = Connexion impossible avec
+go_on_asking = Les Fonsos sur { $target } continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+removed_allowed_again = Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur sont à nouveau valables sur { $target }, jusqu’à ce que cet autre ordinateur soit allumé
+stop_asking = Les Fonsos sur { $target } ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+this_computer = Cet ordinateur
+unreached_computers = { $computers }
+use_permissions_again = Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+use_permissions_here = Autoriser les Fonsos sur { $target } à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+use_them_now = Les utiliser maintenant
+wait_for_others = Attendre les autres
+what_can_happen = Ce qui peut arriver

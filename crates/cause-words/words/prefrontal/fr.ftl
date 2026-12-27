@@ -45,6 +45,16 @@ chat_module_unusable = « { $module } » est autorisé à regarder dans vos 
 chat_state_unreadable = Des messages pour un Fonso attendent, car son programme n’indique pas s’il est occupé. Ils sont conservés.
 chat_was_replaced = Ce Fonso a continué dans une autre discussion, donc rien n’a été modifié.
     .help = Réessayez.
+computer_starts_nothing = { $computer ->
+        [here] Un autre de vos ordinateurs a remplacé celui-ci, donc rien ne démarre ici.
+        [unnamed] Un autre de vos ordinateurs a remplacé l’ordinateur, donc rien n’y démarre.
+       *[other] Un autre de vos ordinateurs a remplacé { $computer }, donc rien n’y démarre.
+    }
+    .help = { $computer ->
+        [here] Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui-ci comme nouvel ordinateur.
+        [unnamed] Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui qui a été remplacé comme nouvel ordinateur.
+       *[other] Utilisez vos Fonsos sur l’autre ordinateur, ou gardez { $computer } comme nouvel ordinateur.
+    }
 confirmation_not_ready = « Confirmez que c’est vous » ne peut pas encore s’afficher.
     .help = Réessayez dans un instant.
 data_check_unfinished = « { -agent-coordination } » n’a pas pu terminer la vérification de ses données. Cela ne veut pas dire qu’elles ont un problème.
@@ -510,6 +520,12 @@ reports_to_needs_update = Pour qu’un Fonso dépende d’un autre, il faut une 
 reports_to_not_possible = Aucun Fonso ne peut dépendre de celui que vous avez choisi.
     .help = Choisissez-en un autre du même espace de travail.
 request_slow = Une demande à « { -agent-coordination } » prend beaucoup plus de temps que d’habitude.
+restore_cut_off = La restauration s’est arrêtée en cours de route, donc vos Fonsos ne sont pas encore revenus.
+    .help = { $computer ->
+        [here] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur cet ordinateur sont toujours là.
+        [unnamed] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur l’ordinateur sont toujours là.
+       *[other] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur { $computer } sont toujours là.
+    }
 review_gone = Cette relecture n’existe plus.
 review_note_too_long = Cette note est trop longue.
     .help = Raccourcissez-la ou écrivez-en deux.

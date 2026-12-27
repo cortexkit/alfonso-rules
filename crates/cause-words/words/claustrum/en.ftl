@@ -145,7 +145,7 @@ store_not_private = { $computer ->
         [unnamed] Other accounts on that computer can access some vault files.
        *[other] Other accounts on { $computer } can access some vault files.
     }
-    .help = Restrict access to your account.
+    .help = Make sure that only your own user account can open the vault’s folder and its files.
 store_unreadable = The vault can’t read its data.
     .help = Check that the disk isn’t full, then restart the { -credential-vault }.
 sync_failed = Saved keys aren’t syncing with another computer.

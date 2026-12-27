@@ -118,7 +118,7 @@ store_not_private = { $computer ->
         [unnamed] 那台电脑上的其他账户可以访问保险库的某些文件。
        *[other] { $computer } 上的其他账户可以访问保险库的某些文件。
     }
-    .help = 请把访问权限限制为你自己的账户。
+    .help = 请确保只有你自己的用户账户可以打开保险库的文件夹及其中的文件。
 store_unreadable = 保险库读不出自己的数据。
     .help = 请检查磁盘是否已满，然后重新启动“{ -credential-vault }”。
 sync_failed = 已保存的密钥没有与另一台电脑同步。

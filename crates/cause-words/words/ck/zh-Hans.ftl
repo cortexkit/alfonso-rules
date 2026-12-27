@@ -17,7 +17,7 @@ administrator_needed = { $computer ->
     .help = 在电脑上有管理员账户的人可以完成初始设置。
 agent_bad_command = 诊断助手目前无法这样做。
 agent_busy = 诊断助手还在回答。
-    .help = 请等待它的回答，或停止它。
+    .help = 请等待回答完成，或停止这个回答。
 agent_failed = 诊断助手未能继续。
     .help = 如果你仍然需要帮助，请与它开始新的对话。
 agent_provider_failed = AI 提供商没有回答你向诊断助手提出的问题。
@@ -191,7 +191,7 @@ folder_permissions = { $computer ->
         [unnamed] 那台电脑上的其他账户可能可以访问 { -cortexkit } 的文件。
        *[other] { $computer } 上的其他账户可能可以访问 { -cortexkit } 的文件。
     }
-    .help = 请把访问权限限制为你自己的账户。
+    .help = 请确保只有你自己的用户账户可以打开 { -cortexkit } 的文件和文件夹。
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
                 [missing] 有一个 Fonso 不会一起过来，而是留在原处。
@@ -769,19 +769,19 @@ report_of_another_hub = 这份列表列出的是会一起过来的内容，但�
     .help = 重试之前，请先查看你正在使用哪台主电脑。
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-                [unnamed] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-               *[other] 这台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+                [missing] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受这台电脑。
+                [unnamed] 这台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受这台电脑。
+               *[other] 这台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受这台电脑。
             }
         [unnamed] { $main_computer ->
-                [missing] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-                [unnamed] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-               *[other] 那台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+                [missing] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受那台电脑。
+                [unnamed] 那台电脑现在使用你新的主电脑，但你的其他电脑都还没有接受那台电脑。
+               *[other] 那台电脑现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受那台电脑。
             }
        *[other] { $main_computer ->
-                [missing] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-                [unnamed] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受它。
-               *[other] { $computer } 现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受它。
+                [missing] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受 { $computer }。
+                [unnamed] { $computer } 现在使用你新的主电脑，但你的其他电脑都还没有接受 { $computer }。
+               *[other] { $computer } 现在使用 { $main_computer } 作为主电脑，但你的其他电脑都还没有接受 { $computer }。
             }
     }
     .help = 请检查你的主电脑是否已开机并连接，然后重试。

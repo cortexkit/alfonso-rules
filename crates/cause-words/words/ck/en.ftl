@@ -28,7 +28,7 @@ administrator_needed = { $computer ->
     .help = Somebody with an administrator account on the computer can finish the setup.
 agent_bad_command = The doctor’s assistant can’t do that right now.
 agent_busy = The doctor’s assistant is still answering.
-    .help = Wait for its answer, or stop it.
+    .help = Wait for the answer, or stop it.
 agent_failed = The doctor’s assistant couldn’t go on.
     .help = If you still need help, start a new conversation with it.
 agent_provider_failed = The AI provider didn’t answer your question to the doctor’s assistant.
@@ -231,7 +231,7 @@ folder_permissions = { $computer ->
         [unnamed] Other accounts on that computer may have access to files of { -cortexkit }.
        *[other] Other accounts on { $computer } may have access to files of { -cortexkit }.
     }
-    .help = Restrict access to your account.
+    .help = Make sure that only your own user account can open the files and folders of { -cortexkit }.
 # When a computer is joined with others, its Fonsos come along. One that runs somewhere else doesn't.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
@@ -501,8 +501,8 @@ module_registration_unsupported = { $module ->
     }
     .help = Update it.
 module_release_list_missing = { $module ->
-        [missing] The { -cortexkit } service can’t check a part, because its list of versions isn’t up to date.
-       *[other] The { -cortexkit } service can’t check { $module }, because its list of versions isn’t up to date.
+        [missing] The { -cortexkit } service can’t check a part, because the list of versions isn’t up to date.
+       *[other] The { -cortexkit } service can’t check { $module }, because the list of versions isn’t up to date.
     }
     .help = Check for updates.
 module_release_refused = { $module ->
@@ -852,26 +852,26 @@ release_list_too_old = The list of new versions is out of date, so nothing can b
 release_not_published = Not all of the update is available for this system yet.
     .help = Try again later.
 release_withdrawn = The new version that was waiting isn’t offered any more.
-    .help = The next update brings the current one.
+    .help = The next update brings the newest version that’s offered.
 report_changed = What comes along has changed in the meantime.
     .help = Try again, and look at the new list.
 report_of_another_hub = This list of what comes along is for another main computer than the one that you’re using.
     .help = Check which main computer you’re using before you try again.
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] This computer uses your new main computer now, but none of your other computers has let it in yet.
-                [unnamed] This computer uses your new main computer now, but none of your other computers has let it in yet.
-               *[other] This computer uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+                [missing] This computer uses your new main computer now, but none of your other computers has let this computer in yet.
+                [unnamed] This computer uses your new main computer now, but none of your other computers has let this computer in yet.
+               *[other] This computer uses { $main_computer } as its main computer now, but none of your other computers has let this computer in yet.
             }
         [unnamed] { $main_computer ->
-                [missing] That computer uses your new main computer now, but none of your other computers has let it in yet.
-                [unnamed] That computer uses your new main computer now, but none of your other computers has let it in yet.
-               *[other] That computer uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+                [missing] That computer uses your new main computer now, but none of your other computers has let that computer in yet.
+                [unnamed] That computer uses your new main computer now, but none of your other computers has let that computer in yet.
+               *[other] That computer uses { $main_computer } as its main computer now, but none of your other computers has let that computer in yet.
             }
        *[other] { $main_computer ->
-                [missing] { $computer } uses your new main computer now, but none of your other computers has let it in yet.
-                [unnamed] { $computer } uses your new main computer now, but none of your other computers has let it in yet.
-               *[other] { $computer } uses { $main_computer } as its main computer now, but none of your other computers has let it in yet.
+                [missing] { $computer } uses your new main computer now, but none of your other computers has let { $computer } in yet.
+                [unnamed] { $computer } uses your new main computer now, but none of your other computers has let { $computer } in yet.
+               *[other] { $computer } uses { $main_computer } as its main computer now, but none of your other computers has let { $computer } in yet.
             }
     }
     .help = Check that your main computer is on and connected, then try again.

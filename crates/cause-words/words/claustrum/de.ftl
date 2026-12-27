@@ -130,7 +130,7 @@ store_not_private = { $computer ->
         [unnamed] Andere Benutzerkonten auf dem Computer haben Zugriff auf einige Dateien des Tresors.
        *[other] Andere Benutzerkonten auf { $computer } haben Zugriff auf einige Dateien des Tresors.
     }
-    .help = Beschränke den Zugriff auf dein Benutzerkonto.
+    .help = Sorg dafür, dass nur dein eigenes Benutzerkonto den Ordner des Tresors und seine Dateien öffnen kann.
 store_unreadable = Der Tresor kann seine Daten nicht lesen.
     .help = Prüfe, ob noch Speicherplatz frei ist. Starte dann den „{ -credential-vault }“ neu.
 sync_failed = Gespeicherte Schlüssel werden nicht mit einem anderen Computer synchronisiert.

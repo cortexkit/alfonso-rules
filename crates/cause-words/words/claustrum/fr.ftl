@@ -137,7 +137,7 @@ store_not_private = { $computer ->
         [unnamed] D’autres comptes de l’ordinateur ont accès à certains fichiers du coffre.
        *[other] D’autres comptes de { $computer } ont accès à certains fichiers du coffre.
     }
-    .help = Limitez l’accès à votre compte.
+    .help = Faites en sorte que seul votre propre compte utilisateur puisse ouvrir le dossier du coffre et ses fichiers.
 store_unreadable = Le coffre ne peut pas lire ses données.
     .help = Vérifiez que le disque n’est pas plein, puis redémarrez « { -credential-vault } ».
 sync_failed = Les clés enregistrées ne se synchronisent pas avec un autre ordinateur.

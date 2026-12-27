@@ -133,7 +133,7 @@ store_not_private = { $computer ->
         [unnamed] Otras cuentas de ese equipo pueden acceder a algunos archivos de la bóveda.
        *[other] Otras cuentas de { $computer } pueden acceder a algunos archivos de la bóveda.
     }
-    .help = Limita el acceso a tu cuenta.
+    .help = Asegúrate de que solo tu propia cuenta de usuario pueda abrir la carpeta de la bóveda y sus archivos.
 store_unreadable = La bóveda no puede leer sus datos.
     .help = Comprueba que el disco no esté lleno. Después, reinicia «{ -credential-vault }».
 sync_failed = Las claves de API guardadas no se sincronizan con otro equipo.

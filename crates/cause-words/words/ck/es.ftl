@@ -191,7 +191,7 @@ folder_permissions = { $computer ->
         [unnamed] Es posible que otras cuentas de ese equipo tengan acceso a archivos de { -cortexkit }.
        *[other] Es posible que otras cuentas de { $computer } tengan acceso a archivos de { -cortexkit }.
     }
-    .help = Limita el acceso a tu cuenta.
+    .help = Asegúrate de que solo tu propia cuenta de usuario pueda abrir los archivos y las carpetas de { -cortexkit }.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
                 [missing] Un Fonso se queda en el equipo donde está.
@@ -441,8 +441,8 @@ module_registration_unsupported = { $module ->
     }
     .help = Actualiza esa parte.
 module_release_list_missing = { $module ->
-        [missing] El servicio de { -cortexkit } no puede comprobar una parte, porque su lista de versiones no está al día.
-       *[other] El servicio de { -cortexkit } no puede comprobar «{ $module }», porque su lista de versiones no está al día.
+        [missing] El servicio de { -cortexkit } no puede comprobar una parte, porque la lista de versiones no está al día.
+       *[other] El servicio de { -cortexkit } no puede comprobar «{ $module }», porque la lista de versiones no está al día.
     }
     .help = Mira si hay actualizaciones.
 module_release_refused = { $module ->
@@ -774,26 +774,26 @@ release_list_too_old = La lista de versiones nuevas está anticuada, así que en
 release_not_published = Aún no está disponible toda la actualización para este sistema.
     .help = Vuelve a intentarlo más tarde.
 release_withdrawn = La nueva versión que estaba en espera ya no se ofrece.
-    .help = La próxima actualización traerá la actual.
+    .help = La próxima actualización traerá la versión más reciente que se ofrezca.
 report_changed = Lo que se incorporará al unir los equipos ha cambiado entretanto.
     .help = Vuelve a intentarlo y mira la nueva lista.
 report_of_another_hub = La lista de lo que se incorporará al unir los equipos corresponde a un equipo principal distinto del que estás usando.
     .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-                [unnamed] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-               *[other] Este equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [missing] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía este equipo.
+                [unnamed] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía este equipo.
+               *[other] Este equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía este equipo.
             }
         [unnamed] { $main_computer ->
-                [missing] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-                [unnamed] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-               *[other] Ese equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [missing] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía ese equipo.
+                [unnamed] Ese equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía ese equipo.
+               *[other] Ese equipo ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía ese equipo.
             }
        *[other] { $main_computer ->
-                [missing] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-                [unnamed] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
-               *[other] { $computer } ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+                [missing] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía { $computer }.
+                [unnamed] { $computer } ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía { $computer }.
+               *[other] { $computer } ya usa { $main_computer } como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía { $computer }.
             }
     }
     .help = Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.

@@ -17,7 +17,7 @@ administrator_needed = { $computer ->
     .help = Kurulumu, bilgisayarda yönetici hesabı olan biri tamamlayabilir.
 agent_bad_command = Tanılama asistanı şu anda bunu yapamıyor.
 agent_busy = Tanılama asistanı hâlâ yanıt yazıyor.
-    .help = Yanıtını bekleyin veya durdurun.
+    .help = Yanıtı bekleyin veya durdurun.
 agent_failed = Tanılama asistanı devam edemedi.
     .help = Hâlâ yardıma ihtiyacınız varsa onunla yeni bir konuşma başlatın.
 agent_provider_failed = Yapay zekâ sağlayıcısı, tanılama asistanına sorduğunuz soruya yanıt vermedi.
@@ -191,7 +191,7 @@ folder_permissions = { $computer ->
         [unnamed] O bilgisayardaki başka hesaplar { -cortexkit } dosyalarına erişebiliyor olabilir.
        *[other] { $computer } bilgisayarındaki başka hesaplar { -cortexkit } dosyalarına erişebiliyor olabilir.
     }
-    .help = Erişimi kendi hesabınızla sınırlayın.
+    .help = { -cortexkit } dosyalarını ve klasörlerini yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
                 [missing] Bir Fonso gelmiyor, olduğu yerde kalıyor.
@@ -775,19 +775,19 @@ report_of_another_hub = Birlikte geleceklerin bu listesi, kullandığınızdan b
     .help = Yeniden denemeden önce hangi ana bilgisayarı kullandığınıza bakın.
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-                [unnamed] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-               *[other] Bu bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [missing] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri bu bilgisayarı henüz kabul etmedi.
+                [unnamed] Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri bu bilgisayarı henüz kabul etmedi.
+               *[other] Bu bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri bu bilgisayarı henüz kabul etmedi.
             }
         [unnamed] { $main_computer ->
-                [missing] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-                [unnamed] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-               *[other] O bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [missing] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri o bilgisayarı henüz kabul etmedi.
+                [unnamed] O bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri o bilgisayarı henüz kabul etmedi.
+               *[other] O bilgisayarın ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri o bilgisayarı henüz kabul etmedi.
             }
        *[other] { $main_computer ->
-                [missing] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-                [unnamed] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
-               *[other] { $computer } bilgisayarının ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+                [missing] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri { $computer } bilgisayarını henüz kabul etmedi.
+                [unnamed] { $computer } artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri { $computer } bilgisayarını henüz kabul etmedi.
+               *[other] { $computer } bilgisayarının ana bilgisayarı artık { $main_computer }, ama diğer bilgisayarlarınızdan hiçbiri { $computer } bilgisayarını henüz kabul etmedi.
             }
     }
     .help = Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.

@@ -130,7 +130,7 @@ store_not_private = { $computer ->
         [unnamed] O bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
        *[other] { $computer } bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
     }
-    .help = Erişimi kendi hesabınızla sınırlayın.
+    .help = Kasanın klasörünü ve dosyalarını yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
 store_unreadable = Kasa kendi verilerini okuyamıyor.
     .help = Diskin dolu olup olmadığına bakın, ardından { -credential-vault } bölümünü yeniden başlatın.
 sync_failed = Kayıtlı anahtarlar başka bir bilgisayarla eşitlenmiyor.

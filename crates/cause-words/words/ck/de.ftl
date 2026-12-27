@@ -17,7 +17,7 @@ administrator_needed = { $computer ->
     .help = Wer auf dem Computer ein Administratorkonto hat, kann die Einrichtung abschließen.
 agent_bad_command = Der Diagnoseassistent kann das gerade nicht ausführen.
 agent_busy = Der Diagnoseassistent antwortet noch.
-    .help = Warte auf seine Antwort oder stopp den Assistenten.
+    .help = Warte auf die Antwort oder stopp sie.
 agent_failed = Der Diagnoseassistent konnte nicht weitermachen.
     .help = Wenn du noch Hilfe brauchst, fang ein neues Gespräch mit ihm an.
 agent_provider_failed = Der KI-Anbieter hat deine Frage an den Diagnoseassistenten nicht beantwortet.
@@ -191,7 +191,7 @@ folder_permissions = { $computer ->
         [unnamed] Andere Benutzerkonten auf dem Computer haben vielleicht Zugriff auf Dateien von { -cortexkit }.
        *[other] Andere Benutzerkonten auf { $computer } haben vielleicht Zugriff auf Dateien von { -cortexkit }.
     }
-    .help = Beschränke den Zugriff auf dein Benutzerkonto.
+    .help = Sorg dafür, dass nur dein eigenes Benutzerkonto die Dateien und Ordner von { -cortexkit } öffnen kann.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
                 [missing] Ein Fonso kommt nicht mit.
@@ -441,8 +441,8 @@ module_registration_unsupported = { $module ->
     }
     .help = Aktualisiere den Teil.
 module_release_list_missing = { $module ->
-        [missing] Der { -cortexkit }-Dienst kann einen Teil nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
-       *[other] Der { -cortexkit }-Dienst kann „{ $module }“ nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+        [missing] Der { -cortexkit }-Dienst kann einen Teil nicht prüfen, weil die Liste der Versionen nicht aktuell ist.
+       *[other] Der { -cortexkit }-Dienst kann „{ $module }“ nicht prüfen, weil die Liste der Versionen nicht aktuell ist.
     }
     .help = Sieh nach, ob es Updates gibt.
 module_release_refused = { $module ->
@@ -768,26 +768,26 @@ release_list_too_old = Die Liste der neuen Versionen ist veraltet, deshalb läss
 release_not_published = Für dieses System ist noch nicht das ganze Update verfügbar.
     .help = Versuch es später noch einmal.
 release_withdrawn = Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
-    .help = Das nächste Update bringt die aktuelle.
+    .help = Das nächste Update bringt die neueste Version, die angeboten wird.
 report_changed = Was mitkommt, hat sich inzwischen geändert.
     .help = Versuch es noch einmal und sieh dir dabei die neue Liste an.
 report_of_another_hub = Die Liste mit allem, was beim Zusammenführen mitkommt, gehört zu einem anderen Hauptcomputer als dem, den du verwendest.
     .help = Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-                [unnamed] Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-               *[other] Dieser Computer verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+                [missing] Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat diesen Computer aufgenommen.
+                [unnamed] Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat diesen Computer aufgenommen.
+               *[other] Dieser Computer verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat diesen Computer aufgenommen.
             }
         [unnamed] { $main_computer ->
-                [missing] Der Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-                [unnamed] Der Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-               *[other] Der Computer verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+                [missing] Der Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat den Computer aufgenommen.
+                [unnamed] Der Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat den Computer aufgenommen.
+               *[other] Der Computer verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat den Computer aufgenommen.
             }
        *[other] { $main_computer ->
-                [missing] { $computer } verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-                [unnamed] { $computer } verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
-               *[other] { $computer } verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+                [missing] { $computer } verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat { $computer } aufgenommen.
+                [unnamed] { $computer } verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat { $computer } aufgenommen.
+               *[other] { $computer } verwendet jetzt { $main_computer } als Hauptcomputer, aber noch keiner deiner anderen Computer hat { $computer } aufgenommen.
             }
     }
     .help = Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.

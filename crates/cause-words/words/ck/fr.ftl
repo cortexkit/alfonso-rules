@@ -17,7 +17,7 @@ administrator_needed = { $computer ->
     .help = Une personne qui a un compte administrateur sur l’ordinateur peut terminer la configuration initiale.
 agent_bad_command = L’assistant de diagnostic ne peut pas faire cela en ce moment.
 agent_busy = L’assistant de diagnostic est encore en train de répondre.
-    .help = Attendez sa réponse ou arrêtez l’assistant.
+    .help = Attendez la réponse ou arrêtez-la.
 agent_failed = L’assistant de diagnostic n’a pas pu continuer.
     .help = Si vous avez encore besoin d’aide, commencez une nouvelle conversation avec lui.
 agent_provider_failed = Le fournisseur d’IA n’a pas répondu à la question que vous avez posée à l’assistant de diagnostic.
@@ -191,7 +191,7 @@ folder_permissions = { $computer ->
         [unnamed] D’autres comptes de l’ordinateur ont peut-être accès à des fichiers de { -cortexkit }.
        *[other] D’autres comptes de { $computer } ont peut-être accès à des fichiers de { -cortexkit }.
     }
-    .help = Limitez l’accès à votre compte.
+    .help = Faites en sorte que seul votre propre compte utilisateur puisse ouvrir les fichiers et les dossiers de { -cortexkit }.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
                 [missing] Un Fonso ne fait pas partie du regroupement et reste au même endroit.
@@ -441,8 +441,8 @@ module_registration_unsupported = { $module ->
     }
     .help = Mettez cette partie à jour.
 module_release_list_missing = { $module ->
-        [missing] Le service { -cortexkit } ne peut pas vérifier une partie, car sa liste des versions n’est pas à jour.
-       *[other] Le service { -cortexkit } ne peut pas vérifier « { $module } », car sa liste des versions n’est pas à jour.
+        [missing] Le service { -cortexkit } ne peut pas vérifier une partie, car la liste des versions n’est pas à jour.
+       *[other] Le service { -cortexkit } ne peut pas vérifier « { $module } », car la liste des versions n’est pas à jour.
     }
     .help = Regardez s’il y a des mises à jour.
 module_release_refused = { $module ->
@@ -782,19 +782,19 @@ report_of_another_hub = Cette liste de ce qui vient avec l’ordinateur concerne
     .help = Regardez quel ordinateur principal vous utilisez avant de réessayer.
 report_timeout = { $computer ->
         [here] { $main_computer ->
-                [missing] Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-                [unnamed] Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-               *[other] Cet ordinateur utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+                [missing] Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté cet ordinateur.
+                [unnamed] Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté cet ordinateur.
+               *[other] Cet ordinateur utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté cet ordinateur.
             }
         [unnamed] { $main_computer ->
-                [missing] L’ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-                [unnamed] L’ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-               *[other] L’ordinateur utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+                [missing] L’ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté l’ordinateur.
+                [unnamed] L’ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté l’ordinateur.
+               *[other] L’ordinateur utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté l’ordinateur.
             }
        *[other] { $main_computer ->
-                [missing] { $computer } utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-                [unnamed] { $computer } utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
-               *[other] { $computer } utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+                [missing] { $computer } utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté { $computer }.
+                [unnamed] { $computer } utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté { $computer }.
+               *[other] { $computer } utilise maintenant { $main_computer } comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté { $computer }.
             }
     }
     .help = Vérifiez que votre ordinateur principal est allumé et connecté, puis réessayez.

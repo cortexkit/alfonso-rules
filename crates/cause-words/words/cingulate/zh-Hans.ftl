@@ -68,9 +68,9 @@ run_once = 运行一次
 run_one_command_outside_sandbox = 要在沙盒之外运行一条命令吗？
 runs_command = 运行命令
 runs_outside_sandbox = { $level ->
-        [credentials] 在“仅凭据”沙盒之外运行，可以完全访问你的登录信息和文件。
-        [strict] 在“严格”沙盒之外运行，可以完全访问你的登录信息和文件。
-       *[standard] 在“标准”沙盒之外运行，可以完全访问你的登录信息和文件。
+        [credentials] 在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
+        [strict] 在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
+       *[standard] 在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
     }
 session_permission = 快速聊天的权限
 shell_command = Shell 命令

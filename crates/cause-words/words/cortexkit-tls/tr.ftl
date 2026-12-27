@@ -3,9 +3,9 @@ certificate_expired = { $host ->
        *[other] { $host } sertifikasının süresi dolmuş veya henüz başlamamış.
     }
     .help = { $computer ->
-        [here] Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
-        [unnamed] O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
-       *[other] { $computer } bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+        [here] Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
+        [unnamed] O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
+       *[other] { $computer } bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
     }
 certificate_not_trusted = { $host ->
         [missing] Bir sunucunun sertifikasına güvenilmediği için bağlantı kurulamıyor.

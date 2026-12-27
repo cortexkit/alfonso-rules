@@ -3,9 +3,9 @@ certificate_expired = { $host ->
        *[other] El certificado de { $host } ha caducado o aún no es válido.
     }
     .help = { $computer ->
-        [here] Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
-        [unnamed] Comprueba que la fecha y la hora de ese equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
-       *[other] Comprueba que la fecha y la hora de { $computer } sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
+        [here] Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
+        [unnamed] Comprueba que la fecha y la hora de ese equipo sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
+       *[other] Comprueba que la fecha y la hora de { $computer } sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
     }
 certificate_not_trusted = { $host ->
         [missing] El equipo no confía en el certificado de un servidor, así que no hay conexión.

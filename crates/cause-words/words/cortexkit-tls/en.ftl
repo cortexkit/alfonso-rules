@@ -7,9 +7,9 @@ certificate_expired = { $host ->
        *[other] The certificate of { $host } has expired or isn’t valid yet.
     }
     .help = { $computer ->
-        [here] Check that the date and the time of this computer are right. If they are, whoever runs the server has to renew the certificate.
-        [unnamed] Check that the date and the time of that computer are right. If they are, whoever runs the server has to renew the certificate.
-       *[other] Check that the date and the time of { $computer } are right. If they are, whoever runs the server has to renew the certificate.
+        [here] Check that the date and the time of this computer are right. If they are, whoever runs the server has to replace the certificate.
+        [unnamed] Check that the date and the time of that computer are right. If they are, whoever runs the server has to replace the certificate.
+       *[other] Check that the date and the time of { $computer } are right. If they are, whoever runs the server has to replace the certificate.
     }
 # Company networks and some antivirus programs look into connections and use a certificate of their own for it.
 certificate_not_trusted = { $host ->

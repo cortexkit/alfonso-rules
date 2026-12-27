@@ -164,11 +164,20 @@ tool_returns_secrets = { $tool } gives out passwords or keys, so it can’t be a
 
 # --- Installing or updating a plugin
 
-plugin_conflicts = { $name ->
-        [missing] Another plugin already uses the same name for a tool.
-       *[other] Another plugin already uses the name { $name }.
+plugin_conflicts = { $other ->
+        [missing] { $name ->
+                [missing] A name that this plugin uses is already taken.
+               *[other] This plugin uses the name { $name }, which is already taken.
+            }
+       *[other] { $name ->
+                [missing] { $other } already uses the same name for a tool.
+               *[other] { $other } already uses the name { $name }.
+            }
     }
-    .help = Remove the other plugin first.
+    .help = { $other ->
+        [missing] Only the plugin’s publisher can change the name.
+       *[other] Remove { $other } first.
+    }
 # The signature proves what the publisher wrote.
 plugin_damaged = The files of this plugin aren’t the ones that its publisher signed, so it isn’t installed.
     .help = Try again later.
@@ -297,9 +306,17 @@ repositories_unknown = { $repositories } can’t be watched, because the connect
 repositories_unreadable = The saved GitHub key can’t read { $repositories }, so no notices come from there.
     .help = Give the key access at GitHub, or save another one.
 # { $tools } are names that GitHub or a search service gives its functions.
-service_changed_tools = { $service } has changed something that { -service-connections } needs, so some things don’t work.
+service_changed_tools = { $affects ->
+        [notices] { $service } has changed something that { -service-connections } needs, so some notices from there don’t arrive.
+        [code_search] { $service } has changed something that { -service-connections } needs, so searching in public code doesn’t work.
+       *[other] { $service } has changed something that { -service-connections } needs, so web search with it doesn’t work.
+    }
     .help = Update { -service-connections }.
-service_lost_tools = { $service } doesn’t offer something at the moment that { -service-connections } needs, so some things don’t work.
+service_lost_tools = { $affects ->
+        [notices] { $service } doesn’t offer something at the moment that { -service-connections } needs, so some notices from there don’t arrive.
+        [code_search] { $service } doesn’t offer something at the moment that { -service-connections } needs, so searching in public code doesn’t work.
+       *[other] { $service } doesn’t offer something at the moment that { -service-connections } needs, so web search with it doesn’t work.
+    }
 # A sign-in in the browser or a saved key.
 sign_in_broken = { $services ->
         [one] The sign-in or the key for { $services } doesn’t work any more.

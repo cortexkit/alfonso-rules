@@ -7,5 +7,6 @@
   "flow_removed",
   "managed_copy",
   "persona_unknown",
-  "run_engine_mismatch"
+  "run_engine_mismatch",
+  "worker_needs_native_program"
 ]

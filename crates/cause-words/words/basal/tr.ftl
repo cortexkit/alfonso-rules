@@ -105,5 +105,7 @@ waiting_for_key = Bu otomasyona gereken bir anahtar henüz onaylanmadı.
     .help = Anahtarı eklemeniz gerekip gerekmediğine bakın.
 worker_missing = Otomasyonlarınızı çalıştıran program bulunamıyor.
     .help = Programı yeniden yükleyin.
+worker_needs_native_program = { -automations } çalışamıyor, çünkü Arm işlemcili bir bilgisayarda CortexKit yazılımının x64 sürümü yüklü.
+    .help = O bilgisayara CortexKit yazılımının Arm64 sürümünü yükleyin.
 worker_start_failed = Otomasyonlarınızı çalıştıran program başlatılamadı.
     .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.

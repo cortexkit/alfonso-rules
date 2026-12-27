@@ -336,10 +336,12 @@ permission_outdated
         help: Vuelve a abrirlo y confírmalo otra vez.
 
 plugin_conflicts
-    all: Otro complemento ya usa el nombre model.json.
-        help: Quita primero el otro complemento.
-    without name: Otro complemento ya usa el mismo nombre para una herramienta.
-        help: Quita primero el otro complemento.
+    all: Bike Rides ya usa el nombre model.json.
+        help: Quita primero Bike Rides.
+    without name: Bike Rides ya usa el mismo nombre para una herramienta.
+        help: Quita primero Bike Rides.
+    without other: Este complemento usa el nombre model.json, que ya está ocupado.
+        help: Solo el editor del complemento puede cambiar el nombre.
 
 plugin_damaged
     all: Los archivos de este complemento no son los que firmó su editor, así que no se instala.
@@ -498,11 +500,17 @@ server_name_taken
         help: Elige otro nombre.
 
 service_changed_tools
-    all: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que algunas cosas no funcionan.
+    all: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que no llegan algunas de sus notificaciones.
+        help: Actualiza «Conexiones con servicios».
+    affects code_search: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que la búsqueda en código público no funciona.
+        help: Actualiza «Conexiones con servicios».
+    affects web_search: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que la búsqueda web con ese servicio no funciona.
         help: Actualiza «Conexiones con servicios».
 
 service_lost_tools
-    all: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que algunas cosas no funcionan.
+    all: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que no llegan algunas de sus notificaciones.
+    affects code_search: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que la búsqueda en código público no funciona.
+    affects web_search: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que la búsqueda web con ese servicio no funciona.
 
 shared_permissions_full
     all: No queda sitio para otro permiso que valga en todos tus equipos.

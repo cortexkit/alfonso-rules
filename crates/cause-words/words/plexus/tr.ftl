@@ -150,11 +150,20 @@ tool_off = { $tool ->
     .help = Önce aracı açın.
 tool_returns_secrets = { $tool } aracı parola veya anahtar verdiği için ona izin verilemez.
 
-plugin_conflicts = { $name ->
-        [missing] Başka bir eklenti, bir araç için aynı adı zaten kullanıyor.
-       *[other] { $name } adını başka bir eklenti zaten kullanıyor.
+plugin_conflicts = { $other ->
+        [missing] { $name ->
+                [missing] Bu eklentinin kullandığı bir ad zaten alınmış.
+               *[other] Bu eklentinin kullandığı ad zaten alınmış: { $name }.
+            }
+       *[other] { $name ->
+                [missing] { $other } eklentisi, bir araç için aynı adı zaten kullanıyor.
+               *[other] { $other } eklentisi { $name } adını zaten kullanıyor.
+            }
     }
-    .help = Önce diğer eklentiyi kaldırın.
+    .help = { $other ->
+        [missing] Adı yalnızca eklentinin yayıncısı değiştirebilir.
+       *[other] Önce { $other } eklentisini kaldırın.
+    }
 plugin_damaged = Bu eklentinin dosyaları, yayıncısının imzaladığı dosyalar değil, bu yüzden eklenti yüklenmiyor.
     .help = Daha sonra yeniden deneyin.
 plugin_invalid = Bu eklentide yalnızca yayıncısının düzeltebileceği bir hata var.
@@ -290,9 +299,17 @@ repositories_unreadable = { $repositories ->
        *[other] Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: { $repositories }.
     }
     .help = Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
-service_changed_tools = { $service }, { -service-connections } için gerekli bir şeyi değiştirdi, bu yüzden bazı işlevler çalışmıyor.
+service_changed_tools = { $affects ->
+        [notices] { $service }, { -service-connections } için gerekli bir şeyi değiştirdi, bu yüzden oradan gelen bazı bildirimler ulaşmıyor.
+        [code_search] { $service }, { -service-connections } için gerekli bir şeyi değiştirdi, bu yüzden herkese açık kodda arama çalışmıyor.
+       *[other] { $service }, { -service-connections } için gerekli bir şeyi değiştirdi, bu yüzden onunla web araması çalışmıyor.
+    }
     .help = { -service-connections } bölümünü güncelleyin.
-service_lost_tools = { $service }, { -service-connections } için gerekli bir şeyi şu anda sunmuyor, bu yüzden bazı işlevler çalışmıyor.
+service_lost_tools = { $affects ->
+        [notices] { $service }, { -service-connections } için gerekli bir şeyi şu anda sunmuyor, bu yüzden oradan gelen bazı bildirimler ulaşmıyor.
+        [code_search] { $service }, { -service-connections } için gerekli bir şeyi şu anda sunmuyor, bu yüzden herkese açık kodda arama çalışmıyor.
+       *[other] { $service }, { -service-connections } için gerekli bir şeyi şu anda sunmuyor, bu yüzden onunla web araması çalışmıyor.
+    }
 sign_in_broken = { $services ->
         [one] { $services } oturumu veya anahtarı artık çalışmıyor.
        *[other] Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: { $services }.

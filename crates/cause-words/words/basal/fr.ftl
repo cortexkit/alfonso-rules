@@ -108,5 +108,7 @@ waiting_for_key = Une clé dont cette automatisation a besoin n’est pas encore
     .help = Vérifiez si vous devez ajouter la clé.
 worker_missing = Le programme qui exécute vos automatisations est introuvable.
     .help = Réinstallez-le.
+worker_needs_native_program = « { -automations } » ne peut pas fonctionner, car la version x64 de CortexKit est installée sur un ordinateur à processeur Arm.
+    .help = Installez-y la version Arm64 de CortexKit.
 worker_start_failed = Le programme qui exécute vos automatisations n’a pas pu démarrer.
     .help = CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.

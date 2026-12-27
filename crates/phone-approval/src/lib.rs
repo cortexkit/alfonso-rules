@@ -194,7 +194,7 @@
 //!   such as "A Fonso", "A project", "A sign-in" or "Everyone").
 //! - **Who asks and where:** the Fonso by `agent_id` (from the app's names) and any `project_id`, beside `Page::place` and `target`.
 //! - **That the yes is once:** the `allow_once` grant allows this one media request only and `deny` declines it; the app names
-//!   both choices in its own words (such as "Approve once" and "Deny"). The text of the system's check is the app's, too.
+//!   both choices in its own words (such as "Approve once" and "Decline"). The text of the system's check is the app's, too.
 //!
 //! **When a marked card doesn't fit**, `What::media` is `None`, its served words stay in `What`, `Page::only_decline` is
 //! `Some(OnlyDecline::NotReadable)` and `Page::options` has only its own safe decline: `deny` as an ordinary decline with no

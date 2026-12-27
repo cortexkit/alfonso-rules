@@ -181,6 +181,10 @@ worker_missing
         help: 请重新安装它。
         command: ck setup basal
 
+worker_needs_native_program
+    all: “自动化”无法运行，因为一台使用 Arm 处理器的电脑上安装了 x64 版本的 CortexKit。
+        help: 请在那台电脑上安装 Arm64 版本的 CortexKit。
+
 worker_start_failed
     all: 未能启动运行你的自动化的程序。
         help: CortexKit 会再次尝试启动它。如果仍然失败，请让 CortexKit 自行检查。

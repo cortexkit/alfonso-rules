@@ -336,10 +336,12 @@ permission_outdated
         help: Ouvrez-le à nouveau et confirmez-le encore une fois.
 
 plugin_conflicts
-    all: Une autre extension utilise déjà le nom model.json.
-        help: Retirez d’abord l’autre extension.
-    without name: Une autre extension utilise déjà le même nom pour un outil.
-        help: Retirez d’abord l’autre extension.
+    all: Bike Rides utilise déjà le nom model.json.
+        help: Retirez d’abord Bike Rides.
+    without name: Bike Rides utilise déjà le même nom pour un outil.
+        help: Retirez d’abord Bike Rides.
+    without other: Cette extension utilise le nom model.json, qui est déjà pris.
+        help: Seul l’éditeur de l’extension peut changer ce nom.
 
 plugin_damaged
     all: Les fichiers de cette extension ne sont pas ceux que son éditeur a signés, donc elle n’est pas installée.
@@ -498,11 +500,17 @@ server_name_taken
         help: Choisissez un autre nom.
 
 service_changed_tools
-    all: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc certaines choses ne fonctionnent pas.
+    all: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc certaines de ses notifications n’arrivent pas.
+        help: Mettez « Connexions aux services » à jour.
+    affects code_search: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc la recherche dans le code public ne fonctionne pas.
+        help: Mettez « Connexions aux services » à jour.
+    affects web_search: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc la recherche web avec ce service ne fonctionne pas.
         help: Mettez « Connexions aux services » à jour.
 
 service_lost_tools
-    all: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc certaines choses ne fonctionnent pas.
+    all: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc certaines de ses notifications n’arrivent pas.
+    affects code_search: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc la recherche dans le code public ne fonctionne pas.
+    affects web_search: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc la recherche web avec ce service ne fonctionne pas.
 
 shared_permissions_full
     all: Il n’y a plus de place pour une autre autorisation valable sur tous vos ordinateurs.

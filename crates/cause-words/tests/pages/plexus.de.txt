@@ -336,10 +336,12 @@ permission_outdated
         help: Öffne es neu und bestätige es noch einmal.
 
 plugin_conflicts
-    all: Ein anderes Plugin verwendet schon den Namen model.json.
-        help: Entferne zuerst das andere Plugin.
-    without name: Ein anderes Plugin verwendet schon denselben Namen für ein Werkzeug.
-        help: Entferne zuerst das andere Plugin.
+    all: Bike Rides verwendet schon den Namen model.json.
+        help: Entferne zuerst Bike Rides.
+    without name: Bike Rides verwendet schon denselben Namen für ein Werkzeug.
+        help: Entferne zuerst Bike Rides.
+    without other: Dieses Plugin verwendet den Namen model.json, und der ist schon vergeben.
+        help: Nur der Herausgeber des Plugins kann den Namen ändern.
 
 plugin_damaged
     all: Die Dateien dieses Plugins sind nicht die, die der Herausgeber signiert hat. Deshalb wird es nicht installiert.
@@ -498,11 +500,17 @@ server_name_taken
         help: Wähle einen anderen Namen.
 
 service_changed_tools
-    all: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb funktioniert manches nicht.
+    all: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+        help: Aktualisiere „Dienstverbindungen“.
+    affects code_search: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
+        help: Aktualisiere „Dienstverbindungen“.
+    affects web_search: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Websuche damit nicht.
         help: Aktualisiere „Dienstverbindungen“.
 
 service_lost_tools
-    all: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert manches nicht.
+    all: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+    affects code_search: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
+    affects web_search: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Websuche damit nicht.
 
 shared_permissions_full
     all: Für eine weitere Berechtigung, die auf allen deinen Computern gilt, ist kein Platz mehr.

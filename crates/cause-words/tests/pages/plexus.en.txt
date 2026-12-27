@@ -336,10 +336,12 @@ permission_outdated
         help: Open it again and confirm it once more.
 
 plugin_conflicts
-    all: Another plugin already uses the name model.json.
-        help: Remove the other plugin first.
-    without name: Another plugin already uses the same name for a tool.
-        help: Remove the other plugin first.
+    all: Bike Rides already uses the name model.json.
+        help: Remove Bike Rides first.
+    without name: Bike Rides already uses the same name for a tool.
+        help: Remove Bike Rides first.
+    without other: This plugin uses the name model.json, which is already taken.
+        help: Only the plugin’s publisher can change the name.
 
 plugin_damaged
     all: The files of this plugin aren’t the ones that its publisher signed, so it isn’t installed.
@@ -498,11 +500,17 @@ server_name_taken
         help: Choose another name.
 
 service_changed_tools
-    all: model.json has changed something that Service Connections needs, so some things don’t work.
+    all: model.json has changed something that Service Connections needs, so some notices from there don’t arrive.
+        help: Update Service Connections.
+    affects code_search: model.json has changed something that Service Connections needs, so searching in public code doesn’t work.
+        help: Update Service Connections.
+    affects web_search: model.json has changed something that Service Connections needs, so web search with it doesn’t work.
         help: Update Service Connections.
 
 service_lost_tools
-    all: model.json doesn’t offer something at the moment that Service Connections needs, so some things don’t work.
+    all: model.json doesn’t offer something at the moment that Service Connections needs, so some notices from there don’t arrive.
+    affects code_search: model.json doesn’t offer something at the moment that Service Connections needs, so searching in public code doesn’t work.
+    affects web_search: model.json doesn’t offer something at the moment that Service Connections needs, so web search with it doesn’t work.
 
 shared_permissions_full
     all: There’s no room for another permission that counts on all of your computers.

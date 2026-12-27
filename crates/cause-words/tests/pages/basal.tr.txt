@@ -181,6 +181,10 @@ worker_missing
         help: Programı yeniden yükleyin.
         command: ck setup basal
 
+worker_needs_native_program
+    all: Otomasyonlar çalışamıyor, çünkü Arm işlemcili bir bilgisayarda CortexKit yazılımının x64 sürümü yüklü.
+        help: O bilgisayara CortexKit yazılımının Arm64 sürümünü yükleyin.
+
 worker_start_failed
     all: Otomasyonlarınızı çalıştıran program başlatılamadı.
         help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.

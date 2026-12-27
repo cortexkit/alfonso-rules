@@ -176,7 +176,7 @@ fn a_media_card_says_who_what_how_much_and_that_the_yes_is_once() {
     assert_eq!(row(words.project.as_ref().unwrap()), "Project: Orchard");
     assert_eq!(
         row(&words.asked_by),
-        "Asked by: No allowance set · Ask every time (default)"
+        "Why you’re asked: No allowance set · Ask every time (default)"
     );
     assert_eq!(words.crossed_title, None);
     assert_eq!(
@@ -192,7 +192,7 @@ fn a_media_card_says_who_what_how_much_and_that_the_yes_is_once() {
         .iter()
         .map(|one| text(one.title.as_ref().unwrap()))
         .collect();
-    assert_eq!(buttons, ["Approve once", "Deny"]);
+    assert_eq!(buttons, ["Approve once", "Decline"]);
 }
 
 #[test]

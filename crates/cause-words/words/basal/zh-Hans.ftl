@@ -105,5 +105,7 @@ waiting_for_key = 这个自动化需要的一个密钥还没有得到确认。
     .help = 请查看是否需要添加这个密钥。
 worker_missing = 找不到运行你的自动化的程序。
     .help = 请重新安装它。
+worker_needs_native_program = “{ -automations }”无法运行，因为一台使用 Arm 处理器的电脑上安装了 x64 版本的 CortexKit。
+    .help = 请在那台电脑上安装 Arm64 版本的 CortexKit。
 worker_start_failed = 未能启动运行你的自动化的程序。
     .help = CortexKit 会再次尝试启动它。如果仍然失败，请让 CortexKit 自行检查。

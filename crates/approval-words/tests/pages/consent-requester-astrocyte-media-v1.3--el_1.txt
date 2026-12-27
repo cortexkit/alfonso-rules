@@ -25,7 +25,7 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
 Crossed: This request exceeds two allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
@@ -44,7 +44,7 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
 Crossed: This request exceeds two allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
@@ -58,7 +58,7 @@ Target: Spending Tracker
 End: Expires in <left until 91400000>
 Option: Approve once
 Hint: Verify it’s you to approve
-Option: Deny
+Option: Decline
 
 === default-ask-phone-get-reply.json/result ===
 Who: Juniper asks
@@ -69,13 +69,13 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: No allowance set · Ask every time (default)
+Why you’re asked: No allowance set · Ask every time (default)
 Above the buttons: The provider may charge more than the reserved amount.
 Below the buttons: Approve once covers this request only.
 Target: Spending Tracker
 End: Expires in <left until 91400000>
 Option: Approve once
-Option: Deny
+Option: Decline
 
 === ordinary-limit-only-phone-get-reply.json/result ===
 Who: Juniper asks
@@ -86,7 +86,7 @@ Kind: Video
 Model: example-model · Example Films
 Cost: $1.12
 Project: Orchard
-Asked by: Spending limit
+Why you’re asked: Spending limit
 Crossed: This request exceeds a spending limit.
 Row: Everyone · Spending limit
 Amounts: $1.00 a day · $1.00 left
@@ -95,7 +95,7 @@ Target: Spending Tracker
 End: Expires in <left until 91400000>
 Option: Approve once
 Hint: Verify it’s you to approve
-Option: Deny
+Option: Decline
 
 === rule-ask-phone-answer-reply.json/result/elicitation ===
 Who: Juniper asks
@@ -109,7 +109,7 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Orchard · Video · Ask every time
+Why you’re asked: Orchard · Video · Ask every time
 Target: Spending Tracker
 
 === rule-ask-phone-get-reply.json/result ===
@@ -121,13 +121,13 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Orchard · Video · Ask every time
+Why you’re asked: Orchard · Video · Ask every time
 Above the buttons: The provider may charge more than the reserved amount.
 Below the buttons: Approve once covers this request only.
 Target: Spending Tracker
 End: Expires in <left until 91400000>
 Option: Approve once
-Option: Deny
+Option: Decline
 
 === scoped-limit-phone-get-reply.json/result ===
 Who: Juniper asks
@@ -138,7 +138,7 @@ Kind: Video
 Model: example-model · Example Films
 Cost: $1.12
 Project: Orchard
-Asked by: Spending limit
+Why you’re asked: Spending limit
 Crossed: This request exceeds a spending limit.
 Row: Orchard · Spending limit
 Amounts: $1.00 a day · $1.00 left
@@ -147,7 +147,7 @@ Target: Spending Tracker
 End: Expires in <left until 91400000>
 Option: Approve once
 Hint: Verify it’s you to approve
-Option: Deny
+Option: Decline
 
 === allowance exhausted answer ===
 --- check ---
@@ -165,7 +165,7 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Juniper · Video · One-off $2.00 · $0.12 left
+Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
 Crossed: This request exceeds two allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
@@ -188,5 +188,5 @@ Kind: Video
 Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
-Asked by: Orchard · Video · Ask every time
+Why you’re asked: Orchard · Video · Ask every time
 Target: Spending Tracker

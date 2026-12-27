@@ -348,11 +348,11 @@ table! {
     MediaAllowances ("media_allowances") "{count} allowances" [count];
     MediaAnAllowance ("media_an_allowance") "an allowance" [];
     MediaAskEveryTime ("media_ask_every_time") "Ask every time" [];
-    MediaAskedBy ("media_asked_by") "Asked by" [];
+    MediaAskedBy ("media_asked_by") "Why you’re asked" [];
     MediaCost ("media_cost") "Cost" [];
     MediaCostShort ("media_cost_short") "Cost: {amount}" [amount];
     MediaDefaultAsk ("media_default_ask") "No allowance set · Ask every time (default)" [];
-    MediaDeny ("media_deny") "Deny" [];
+    MediaDeny ("media_deny") "Decline" [];
     MediaEstimateShort ("media_estimate_short") "Estimate: {amount} · To reserve: {reserved}" [amount, reserved];
     MediaEstimatedCost ("media_estimated_cost") "Estimated cost" [];
     MediaEveryone ("media_everyone") "Everyone" [];

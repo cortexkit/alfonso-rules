@@ -118,6 +118,9 @@ waiting_for_key = A key this automation needs hasn’t been confirmed yet.
 worker_missing = The program that runs your automations is missing.
     .help = Install it again.
     .command = ck setup basal
+# Windows only, on a computer with an Arm processor.
+worker_needs_native_program = { -automations } can’t run, because the x64 version of CortexKit is installed on a computer with an Arm processor.
+    .help = Install the Arm64 version of CortexKit there.
 worker_start_failed = { -automations } couldn’t start the program that runs your automations.
     .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
     .command = ck doctor

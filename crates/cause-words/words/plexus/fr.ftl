@@ -149,11 +149,20 @@ tool_off = { $tool ->
     .help = Activez-le d’abord.
 tool_returns_secrets = L’outil { $tool } donne des mots de passe ou des clés, donc il ne peut pas être autorisé.
 
-plugin_conflicts = { $name ->
-        [missing] Une autre extension utilise déjà le même nom pour un outil.
-       *[other] Une autre extension utilise déjà le nom { $name }.
+plugin_conflicts = { $other ->
+        [missing] { $name ->
+                [missing] Un nom que cette extension utilise est déjà pris.
+               *[other] Cette extension utilise le nom { $name }, qui est déjà pris.
+            }
+       *[other] { $name ->
+                [missing] { $other } utilise déjà le même nom pour un outil.
+               *[other] { $other } utilise déjà le nom { $name }.
+            }
     }
-    .help = Retirez d’abord l’autre extension.
+    .help = { $other ->
+        [missing] Seul l’éditeur de l’extension peut changer ce nom.
+       *[other] Retirez d’abord { $other }.
+    }
 plugin_damaged = Les fichiers de cette extension ne sont pas ceux que son éditeur a signés, donc elle n’est pas installée.
     .help = Réessayez plus tard.
 plugin_invalid = Cette extension a un défaut que seul son éditeur peut corriger.
@@ -272,9 +281,17 @@ repositories_unknown = { $repositories ->
     .help = Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
 repositories_unreadable = La clé GitHub enregistrée ne peut pas lire { $repositories }, donc aucune notification n’en arrive.
     .help = Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
-service_changed_tools = { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc certaines choses ne fonctionnent pas.
+service_changed_tools = { $affects ->
+        [notices] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc certaines de ses notifications n’arrivent pas.
+        [code_search] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc la recherche dans le code public ne fonctionne pas.
+       *[other] { $service } a modifié quelque chose dont « { -service-connections } » a besoin, donc la recherche web avec ce service ne fonctionne pas.
+    }
     .help = Mettez « { -service-connections } » à jour.
-service_lost_tools = En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc certaines choses ne fonctionnent pas.
+service_lost_tools = { $affects ->
+        [notices] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc certaines de ses notifications n’arrivent pas.
+        [code_search] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc la recherche dans le code public ne fonctionne pas.
+       *[other] En ce moment, { $service } ne propose pas quelque chose dont « { -service-connections } » a besoin, donc la recherche web avec ce service ne fonctionne pas.
+    }
 sign_in_broken = { $services ->
         [one] La session ou la clé pour { $services } ne fonctionne plus.
        *[other] Les sessions ou les clés pour { $services } ne fonctionnent plus.

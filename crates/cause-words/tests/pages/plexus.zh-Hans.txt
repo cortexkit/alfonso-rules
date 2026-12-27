@@ -336,10 +336,12 @@ permission_outdated
         help: 请重新打开，再确认一次。
 
 plugin_conflicts
-    all: 另一个插件已经使用名称 model.json。
-        help: 请先移除另一个插件。
-    without name: 另一个插件的工具已经使用了相同的名称。
-        help: 请先移除另一个插件。
+    all: Bike Rides 已经使用名称 model.json。
+        help: 请先移除 Bike Rides。
+    without name: Bike Rides 的工具已经使用了相同的名称。
+        help: 请先移除 Bike Rides。
+    without other: 这个插件使用的名称 model.json 已被占用。
+        help: 只有这个插件的发布者可以更改名称。
 
 plugin_damaged
     all: 这个插件的文件与发布者签名的文件不符，因此没有安装。
@@ -498,11 +500,17 @@ server_name_taken
         help: 请选择另一个名称。
 
 service_changed_tools
-    all: model.json 更改了“服务连接”需要的内容，因此有些功能无法使用。
+    all: model.json 更改了“服务连接”需要的内容，因此来自那里的一些通知无法送达。
+        help: 请更新“服务连接”。
+    affects code_search: model.json 更改了“服务连接”需要的内容，因此无法搜索公开代码。
+        help: 请更新“服务连接”。
+    affects web_search: model.json 更改了“服务连接”需要的内容，因此无法用它进行网页搜索。
         help: 请更新“服务连接”。
 
 service_lost_tools
-    all: model.json 目前没有提供“服务连接”需要的内容，因此有些功能无法使用。
+    all: model.json 目前没有提供“服务连接”需要的内容，因此来自那里的一些通知无法送达。
+    affects code_search: model.json 目前没有提供“服务连接”需要的内容，因此无法搜索公开代码。
+    affects web_search: model.json 目前没有提供“服务连接”需要的内容，因此无法用它进行网页搜索。
 
 shared_permissions_full
     all: 适用于你所有电脑的权限已满，无法再添加。

@@ -68,6 +68,9 @@ couldn’t check your message.” by itself, and there's nothing to send again.
 Automations has one cause more, `worker_needs_native_program`, and three of Service Connections say more exactly what doesn't work
 or which plugin has the name.
 
+The card for paid images and video says “Why you’re asked” (it was “Asked by”, and what follows is a limit or a setting, not somebody) and
+“Decline” (it was “Deny”), like every other card.
+
 ### Moving to 0.19.0
 
 One list is new: `prefrontal` (Agent Coordination), with 250 causes: tasks, questions, rooms, hiring, personas, imports, and the change of the

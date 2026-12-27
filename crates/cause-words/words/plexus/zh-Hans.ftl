@@ -143,11 +143,20 @@ tool_off = { $tool ->
     .help = 请先开启它。
 tool_returns_secrets = { $tool } 会给出密码或密钥，因此不能允许它。
 
-plugin_conflicts = { $name ->
-        [missing] 另一个插件的工具已经使用了相同的名称。
-       *[other] 另一个插件已经使用名称 { $name }。
+plugin_conflicts = { $other ->
+        [missing] { $name ->
+                [missing] 这个插件使用的一个名称已被占用。
+               *[other] 这个插件使用的名称 { $name } 已被占用。
+            }
+       *[other] { $name ->
+                [missing] { $other } 的工具已经使用了相同的名称。
+               *[other] { $other } 已经使用名称 { $name }。
+            }
     }
-    .help = 请先移除另一个插件。
+    .help = { $other ->
+        [missing] 只有这个插件的发布者可以更改名称。
+       *[other] 请先移除 { $other }。
+    }
 plugin_damaged = 这个插件的文件与发布者签名的文件不符，因此没有安装。
     .help = 请稍后重试。
 plugin_invalid = 这个插件有一个只有发布者才能修复的错误。
@@ -258,9 +267,17 @@ repositories_unknown = 无法关注 { $repositories } 的动态，因为“GitHu
     .help = 请移除已保存的 GitHub 密钥，然后重新保存。
 repositories_unreadable = 已保存的 GitHub 密钥无法读取 { $repositories }，因此收不到那里的通知。
     .help = 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-service_changed_tools = { $service } 更改了“{ -service-connections }”需要的内容，因此有些功能无法使用。
+service_changed_tools = { $affects ->
+        [notices] { $service } 更改了“{ -service-connections }”需要的内容，因此来自那里的一些通知无法送达。
+        [code_search] { $service } 更改了“{ -service-connections }”需要的内容，因此无法搜索公开代码。
+       *[other] { $service } 更改了“{ -service-connections }”需要的内容，因此无法用它进行网页搜索。
+    }
     .help = 请更新“{ -service-connections }”。
-service_lost_tools = { $service } 目前没有提供“{ -service-connections }”需要的内容，因此有些功能无法使用。
+service_lost_tools = { $affects ->
+        [notices] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此来自那里的一些通知无法送达。
+        [code_search] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此无法搜索公开代码。
+       *[other] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此无法用它进行网页搜索。
+    }
 sign_in_broken = { $services } 的登录或密钥已失效。
     .help = 请重新登录，或重新保存密钥。
 starting = “{ -service-connections }”正在启动。

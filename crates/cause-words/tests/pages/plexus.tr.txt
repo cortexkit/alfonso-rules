@@ -336,10 +336,12 @@ permission_outdated
         help: Yeniden açıp bir kez daha onaylayın.
 
 plugin_conflicts
-    all: model.json adını başka bir eklenti zaten kullanıyor.
-        help: Önce diğer eklentiyi kaldırın.
-    without name: Başka bir eklenti, bir araç için aynı adı zaten kullanıyor.
-        help: Önce diğer eklentiyi kaldırın.
+    all: Bike Rides eklentisi model.json adını zaten kullanıyor.
+        help: Önce Bike Rides eklentisini kaldırın.
+    without name: Bike Rides eklentisi, bir araç için aynı adı zaten kullanıyor.
+        help: Önce Bike Rides eklentisini kaldırın.
+    without other: Bu eklentinin kullandığı ad zaten alınmış: model.json.
+        help: Adı yalnızca eklentinin yayıncısı değiştirebilir.
 
 plugin_damaged
     all: Bu eklentinin dosyaları, yayıncısının imzaladığı dosyalar değil, bu yüzden eklenti yüklenmiyor.
@@ -498,11 +500,17 @@ server_name_taken
         help: Başka bir ad seçin.
 
 service_changed_tools
-    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi değiştirdi, bu yüzden bazı işlevler çalışmıyor.
+    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi değiştirdi, bu yüzden oradan gelen bazı bildirimler ulaşmıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    affects code_search: model.json, Hizmet Bağlantıları için gerekli bir şeyi değiştirdi, bu yüzden herkese açık kodda arama çalışmıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    affects web_search: model.json, Hizmet Bağlantıları için gerekli bir şeyi değiştirdi, bu yüzden onunla web araması çalışmıyor.
         help: Hizmet Bağlantıları bölümünü güncelleyin.
 
 service_lost_tools
-    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi şu anda sunmuyor, bu yüzden bazı işlevler çalışmıyor.
+    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi şu anda sunmuyor, bu yüzden oradan gelen bazı bildirimler ulaşmıyor.
+    affects code_search: model.json, Hizmet Bağlantıları için gerekli bir şeyi şu anda sunmuyor, bu yüzden herkese açık kodda arama çalışmıyor.
+    affects web_search: model.json, Hizmet Bağlantıları için gerekli bir şeyi şu anda sunmuyor, bu yüzden onunla web araması çalışmıyor.
 
 shared_permissions_full
     all: Tüm bilgisayarlarınızda geçerli olan bir izin için daha yer yok.

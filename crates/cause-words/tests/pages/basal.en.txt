@@ -181,6 +181,10 @@ worker_missing
         help: Install it again.
         command: ck setup basal
 
+worker_needs_native_program
+    all: Automations can’t run, because the x64 version of CortexKit is installed on a computer with an Arm processor.
+        help: Install the Arm64 version of CortexKit there.
+
 worker_start_failed
     all: Automations couldn’t start the program that runs your automations.
         help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.

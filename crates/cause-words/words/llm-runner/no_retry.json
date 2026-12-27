@@ -8,5 +8,6 @@
   "message_too_long",
   "model_retired",
   "program_not_allowed",
-  "speed_not_available"
+  "speed_not_available",
+  "spending_placement_changed"
 ]

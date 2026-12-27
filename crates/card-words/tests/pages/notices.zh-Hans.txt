@@ -22,13 +22,13 @@ Studio 上的多个 Fonso 同时被报告在另一台电脑上
 聊天已在 Studio 上，但有些内容没有导入
 Mara 迁移到另一台电脑的过程尚未完成
 消息无法送达“Key Guard”
-CortexKit 的记录退回到了较早的状态
+CortexKit 的记录停留在较早的时间
 支出限额可能不够下一个步骤：每天 $5.00
 支出限额已用完：每月 $5.00
 Mara 的一个辅助智能体卡住了
 工作正在等待空闲的模型
 工作正在等待 Example Model 空出来
-CortexKit 的记录退回到了较早的状态
+CortexKit 的记录停留在较早的时间
 Mara 继续使用 Claude Code
 Mara 更换到 OpenCode 时中途停止了
 OpenCode 还没有为 Mara 准备好
@@ -61,7 +61,7 @@ Studio 没有进入共享聊天室的权限
 支出限额可能不够下一个步骤：每月 $5.00
 支出限额可能不够下一个步骤：每个周期 $5.00
 Mara 的一项研究卡住了
-Mara 的一次 Athena 审阅卡住了
+Mara 的一次多模型审阅卡住了
 Mara 的一项工作卡住了
 
 === chat-module-gone
@@ -236,7 +236,7 @@ Mara 迁移到另一台电脑的过程尚未完成
 
 === records-set-back
 --- on that computer
-CortexKit 的记录退回到了较早的状态
+CortexKit 的记录停留在较早的时间
     27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
     以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
 
@@ -267,7 +267,7 @@ Mara 的一个辅助智能体卡住了
 
 === alert-with-words
 --- on that computer
-CortexKit 的记录退回到了较早的状态
+CortexKit 的记录停留在较早的时间
     27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
     以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
 
@@ -424,15 +424,15 @@ OpenCode 还没有为 Mara 准备好
 === chat-module-gone-needed-by-one
 --- on that computer
 “Key Guard”已在这台电脑上关闭
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
 
 --- on a phone, from Studio
 “Key Guard”已在 Studio 上关闭
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
 
 --- on a phone, from a computer without a name
 “Key Guard”已在一台电脑上关闭
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
 
 === chat-module-gone-needed-by-somebody
 --- on that computer
@@ -563,7 +563,7 @@ Mara 无法回复：最近 4 次回复都因出错而结束
 === message-not-delivered-offline
 --- on that computer
 你的消息未能送达 Mara
-    Mara 在 Laptop 上运行，而那台电脑已有 3 days 无法连接。等它开机后，请重新发送你的消息。
+    Mara 在 Laptop 上运行，而那台电脑已有 3 days 无法连接。等 Laptop 开机后，请重新发送你的消息。
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -781,7 +781,7 @@ Mara 的一项研究卡住了
 
 === work-stuck-review
 --- on that computer
-Mara 的一次 Athena 审阅卡住了
+Mara 的一次多模型审阅卡住了
     已有 2 hours 没有进展，Mara 在两次提醒后仍没有解决。请就此询问 Mara。
 
 === work-stuck-other

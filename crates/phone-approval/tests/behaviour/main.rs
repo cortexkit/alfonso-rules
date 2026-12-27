@@ -32,6 +32,7 @@ mod taps;
 mod texts;
 mod times;
 mod two_layers;
+mod words_beside;
 
 use phone_approval_fakes::{
     ordinary_choices as choice_support, phone as support, signed_cards as signed_support,

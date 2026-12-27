@@ -1,0 +1,586 @@
+=== command
+
+Berechtigung für einen Fonso
+
+Cedar möchte ausführen: ls
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | ls
+    Grund | List the orchard folder.
+    Gilt für | ls
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ausführen dieses Befehls ]
+[ Nicht erlauben ]
+
+
+=== common-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: 2 Dateien oder Ordner in /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== file
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== hidden-path
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard/a�.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/a�.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von a�.txt ]
+[ Nicht erlauben ]
+
+
+=== macos
+
+macOS-Berechtigung
+
+Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orchard
+
+    Ordner | /example/orchard
+    Grund | Open System Settings.
+
+
+
+=== quick-session
+
+Berechtigung für einen Schnellchat
+
+Ein Schnellchat möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== sandbox
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+„Grundwerkzeuge für Agenten“ konnte nicht jeden Teil dieses Befehls lesen. Der Befehl verwendet deshalb vielleicht Dateien, die hier nicht gezeigt werden.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== sandbox-without-note
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== separate-folders
+
+Berechtigung für einen Fonso
+
+Cedar möchte 2 Dateien oder Ordner lesen: C:\orchard\plan.md und D:\inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | C:\orchard\plan.md
+        D:\inventory.txt
+    Grund | Read the inventory.
+    Gilt für | *
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== worker
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | I want to compare this with my notes.
+    Notiz des Fonsos | Please review this read.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+
+=== sandbox-always-get-with-feature
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+[ Immer erlauben: diese Programme für dieses Projekt ]
+
+
+=== sandbox-always-get-without-feature
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== sandbox-partly-read-phone-get
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+„Grundwerkzeuge für Agenten“ konnte nicht jeden Teil dieses Befehls lesen. Der Befehl verwendet deshalb vielleicht Dateien, die hier nicht gezeigt werden.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== change-file
+
+Berechtigung für einen Fonso
+
+Cedar möchte ändern: /example/orchard/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von plan.md ]
+[ Nicht erlauben ]
+
+
+=== change-file-with-a-long-path
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte ändern: /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von inventory-of-the-stored-apples.md ]
+[ Nicht erlauben ]
+
+
+=== change-in-a-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte ändern: 3 Dateien oder Ordner in /example/orchard
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== change-in-separate-folders
+
+Berechtigung für einen Fonso
+
+Cedar möchte 2 Dateien oder Ordner ändern: /example/orchard/plan.md und /sample/garden/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | */plan.md
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== change-unknown
+
+Berechtigung für einen Fonso
+
+Cedar möchte eine Datei ändern, hat aber nicht gesagt, welche
+
+    Aktion | Dateien ändern
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte eine Datei ändern, hat aber nicht gesagt, welche
+
+    Aktion | Dateien ändern
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== read-unknown
+
+Berechtigung für einen Fonso
+
+Cedar möchte eine Datei lesen, hat aber nicht gesagt, welche
+
+    Aktion | Dateien lesen
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== read-unknown-by-a-quick-session
+
+Berechtigung für einen Schnellchat
+
+Ein Schnellchat möchte eine Datei lesen, hat aber nicht gesagt, welche
+
+    Aktion | Dateien lesen
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== quick-session-runs-a-command
+
+Berechtigung für einen Schnellchat
+
+Ein Schnellchat möchte ausführen: ls
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | ls
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== commands-in-a-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte ausführen: sort plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | sort plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ausführen von Befehlen in orchard ]
+[ Nicht erlauben ]
+
+
+=== commands-like-this
+
+Berechtigung für einen Fonso
+
+Cedar möchte ausführen: wc -l plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | wc -l plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | wc *
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ausführen von Befehlen wie wc * ]
+[ Nicht erlauben ]
+
+
+=== every-command
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte ausführen: wc -l plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | wc -l plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | *
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ausführen jedes Befehls ]
+[ Nicht erlauben ]
+
+
+=== worker-reads-a-folder
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte lesen: /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== worker-reads-in-separate-folders
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte 2 Dateien oder Ordner lesen: /example/orchard/plan.md und /sample/garden/plan.md
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | */plan.md
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== worker-changes-a-file
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ändern: /example/orchard/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von plan.md ]
+[ Nicht erlauben ]
+
+
+=== worker-changes-a-folder
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ändern: 2 Dateien oder Ordner in /example/orchard
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /example/orchard/seeds
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== worker-changes-in-separate-folders
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte 2 Dateien oder Ordner ändern: /example/orchard/plan.md und /sample/garden/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | */plan.md
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== worker-runs-this-command
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ausführen: ls
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | ls
+    Grund | Bring the harvest list up to date.
+    Gilt für | ls
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ausführen dieses Befehls ]
+[ Nicht erlauben ]
+
+
+=== worker-runs-commands-in-a-folder
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ausführen: sort plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | sort plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ausführen von Befehlen in orchard ]
+[ Nicht erlauben ]
+
+
+=== worker-runs-commands-like-this
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ausführen: wc -l plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | wc -l plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | wc *
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ausführen von Befehlen wie wc * ]
+[ Nicht erlauben ]
+
+
+=== worker-runs-every-command
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte ausführen: wc -l plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | wc -l plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | *
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ausführen jedes Befehls ]
+[ Nicht erlauben ]
+
+
+=== outside-the-credentials-sandbox
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Nur Zugangsdaten“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== outside-the-strict-sandbox
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Streng“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+

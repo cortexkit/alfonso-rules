@@ -35,3 +35,173 @@ settings_unreadable = « { -approvals } » n’arrive pas à lire ses régla
     .help = Vérifiez les réglages de « { -approvals } ».
 too_many_permissions = Il y a trop d’autorisations à confirmer en une seule fois.
     .help = Choisissez-en moins.
+
+action = Action
+allow_changes_covered_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui figure sous « S’applique à »
+allow_changes_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier { $file }
+allow_changes_in_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui est dans { $folder }
+allow_commands_in_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes dans { $folder }
+allow_commands_like_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes comme { $pattern }
+allow_every_command_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter n’importe quelle commande
+allow_once = Autoriser une fois
+allow_reading_covered_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui figure sous « S’applique à »
+allow_reading_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire { $file }
+allow_reading_in_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans { $folder }
+allow_this_command_for_worker = Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter cette commande
+always_allow_changes = Toujours autoriser : modifier { $file }
+always_allow_changes_covered = Toujours autoriser : modifier tout ce qui figure sous « S’applique à »
+always_allow_changes_in = Toujours autoriser : modifier tout ce qui est dans { $folder }
+always_allow_commands_in = Toujours autoriser : exécuter des commandes dans { $folder }
+always_allow_commands_like = Toujours autoriser : exécuter des commandes comme { $pattern }
+always_allow_every_command = Toujours autoriser : exécuter n’importe quelle commande
+always_allow_programs = Toujours autoriser : ces programmes pour ce projet
+always_allow_reading = Toujours autoriser : lire { $file }
+always_allow_reading_covered = Toujours autoriser : lire tout ce qui figure sous « S’applique à »
+always_allow_reading_in = Toujours autoriser : lire tout ce qui est dans { $folder }
+always_allow_this_command = Toujours autoriser : exécuter cette commande
+changes_files = Modifier des fichiers
+command = Commande
+command_not_read_in_full = « { -agent-foundational-toolkit } » n’a pas pu lire toutes les parties de cette commande, donc elle utilise peut-être des fichiers qui ne sont pas affichés ici.
+covers = S’applique à
+do_not_allow = Ne pas autoriser
+do_not_run = Ne pas exécuter
+folder = Dossier
+folder_and_everything = { $folder } et tout ce qui s’y trouve
+fonso_note = Note du Fonso
+fonso_permission = Autorisation pour un Fonso
+macos_permission = Autorisation macOS
+paths = Fichiers et dossiers
+program_needs_folder = { $program } a besoin de l’autorisation de macOS pour accéder à { $folder }
+reads_files = Lire des fichiers
+reason = Raison
+run_once = Exécuter une fois
+run_one_command_outside_sandbox = Exécuter une commande hors du bac à sable ?
+runs_command = Exécuter une commande
+runs_outside_sandbox = { $level ->
+        [credentials] S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
+        [strict] S’exécute hors du bac à sable « Strict », avec un accès complet à vos identifiants et à vos fichiers.
+       *[standard] S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+    }
+session_permission = Autorisation pour une discussion rapide
+shell_command = Commande shell
+wants_to_change = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut modifier { $path }
+           *[other] { $asker } veut modifier { $path }
+        }
+        [session] Une discussion rapide veut modifier { $path }
+       *[unnamed] Un Fonso veut modifier { $path }
+    }
+wants_to_change_in = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+           *[other] { $asker } veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+        }
+        [session] Une discussion rapide veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+       *[unnamed] Un Fonso veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+    }
+wants_to_change_these = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+           *[other] { $asker } veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+        }
+        [session] Une discussion rapide veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+       *[unnamed] Un Fonso veut modifier { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+    }
+wants_to_change_unknown = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut modifier un fichier, mais n’a pas dit lequel
+           *[other] { $asker } veut modifier un fichier, mais n’a pas dit lequel
+        }
+        [session] Une discussion rapide veut modifier un fichier, mais n’a pas dit lequel
+       *[unnamed] Un Fonso veut modifier un fichier, mais n’a pas dit lequel
+    }
+wants_to_read = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut lire { $path }
+           *[other] { $asker } veut lire { $path }
+        }
+        [session] Une discussion rapide veut lire { $path }
+       *[unnamed] Un Fonso veut lire { $path }
+    }
+wants_to_read_in = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+           *[other] { $asker } veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+        }
+        [session] Une discussion rapide veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+       *[unnamed] Un Fonso veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers dans { $folder }
+               *[other] { $count } fichiers ou dossiers dans { $folder }
+            }
+    }
+wants_to_read_these = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+           *[other] { $asker } veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+        }
+        [session] Une discussion rapide veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+       *[unnamed] Un Fonso veut lire { $count ->
+                [many] { $count } de fichiers ou dossiers : { $paths }
+               *[other] { $count } fichiers ou dossiers : { $paths }
+            }
+    }
+wants_to_read_unknown = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut lire un fichier, mais n’a pas dit lequel
+           *[other] { $asker } veut lire un fichier, mais n’a pas dit lequel
+        }
+        [session] Une discussion rapide veut lire un fichier, mais n’a pas dit lequel
+       *[unnamed] Un Fonso veut lire un fichier, mais n’a pas dit lequel
+    }
+wants_to_run = { $who ->
+        [named] { $asker ->
+            [missing] Un Fonso veut exécuter : { $command }
+           *[other] { $asker } veut exécuter : { $command }
+        }
+        [session] Une discussion rapide veut exécuter : { $command }
+       *[unnamed] Un Fonso veut exécuter : { $command }
+    }
+worker_permission = Autorisation pour un agent auxiliaire

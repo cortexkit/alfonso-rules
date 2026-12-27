@@ -114,6 +114,10 @@ impl Words {
     pub fn prompt(&self) -> Option<&Text> {
         self.get("prompt")
     }
+    /// What Approvals adds below a command outside the sandbox, such as that not all of it could be read.
+    pub fn command_note(&self) -> Option<&Text> {
+        self.get("command_note")
+    }
     /// What happens without an answer, if the card says so.
     pub fn no_answer(&self) -> Option<&Text> {
         self.get("no_answer")
@@ -244,14 +248,17 @@ impl Words {
             .as_deref()
     }
 
-    /// The first text that differs from its filed English in a result from [`explain`] or [`explain_notice`] in English.
+    /// The first text that differs from its filed English. See [`Self::differences`].
+    pub fn first_difference(&self, zone: EnglishZone) -> Option<Difference<'_>> {
+        self.differences(zone).next()
+    }
+
+    /// Each text that differs from its filed English in a result from [`explain`] or [`explain_notice`] in English.
     /// Straight and curly English apostrophes and quotation marks count as the same character.
     /// Stand-alone preview notes and texts shown as written are not compared.
-    pub fn first_difference(&self, zone: EnglishZone) -> Option<Difference<'_>> {
-        if self.language != Language::English {
-            return None;
-        }
-        self.texts.iter().find_map(|at| {
+    pub fn differences(&self, zone: EnglishZone) -> impl Iterator<Item = Difference<'_>> {
+        let texts = (self.language == Language::English).then_some(&self.texts);
+        texts.into_iter().flatten().filter_map(move |at| {
             let filed = at.filed.as_deref()?;
             let Text::Ours(paragraphs) = &at.text else {
                 return None;

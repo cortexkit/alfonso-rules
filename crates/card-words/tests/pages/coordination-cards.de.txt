@@ -102,7 +102,7 @@ Startet im Ordner /workspace/example.
 
 === hire-again
 
-Wren mit der geänderten Installation der Persona einstellen?
+Wren einstellen, obwohl sich geändert hat, was die Persona installiert?
 
 Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
 
@@ -124,7 +124,7 @@ Der Ruhestand ist endgültig. Der Chat des Fonso wird gelöscht, seine Arbeit wi
 
 === install
 
-Wren mit der geänderten Installation der Persona einstellen?
+Wren einstellen, obwohl sich geändert hat, was die Persona installiert?
 
 Persona Triage 1.2.0:
 Sorts new issues.

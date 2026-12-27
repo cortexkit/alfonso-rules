@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
 
 hire_again_approve (title)
-    all: model.json, personanın değişen yüklemesiyle işe alınsın mı?
+    all: Personanın yükledikleri değişmiş olsa da model.json işe alınsın mı?
 
 hire_changed (sentence)
     all: Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 başka bir bilgisayarda çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
 
 message_not_delivered_offline (sentence)
-    all: f1, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
-    fonso without a name: f2, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
-    to without a name: f1, c2 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
-    without to: f1 başka bir bilgisayarda çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+    all: f1, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. c1 bilgisayarı açılınca mesajınızı yeniden gönderin.
+    fonso without a name: f2, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. c1 bilgisayarı açılınca mesajınızı yeniden gönderin.
+    to without a name: f1, c2 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. c2 bilgisayarı açılınca mesajınızı yeniden gönderin.
+    without to: f1 başka bir bilgisayarda çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. O bilgisayar açılınca mesajınızı yeniden gönderin.
 
 module (label)
     all: Modül
@@ -1688,7 +1688,7 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
 
 records_set_back (title)
-    all: CortexKit kayıtları eski bir duruma döndü
+    all: CortexKit kayıtları daha eski bir zamana ait
 
 records_set_back_more (sentence)
     all: Şu iki zaman arasında olanlar eksik: 09:00 ve 09:00. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: f1 için çalışan bir yardımcı ajan takıldı
     fonso without a name: f2 için çalışan bir yardımcı ajan takıldı
     kind research: f1 için yapılan bir araştırma takıldı
-    kind review: f1 için yapılan bir Athena incelemesi takıldı
+    kind review: f1 için birkaç modelin yaptığı bir inceleme takıldı
     kind other: f1 için yapılan bir iş takıldı
 
 work_stuck_more (sentence)

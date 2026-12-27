@@ -13,3 +13,7 @@ The contract is in the Approvals [requester](https://github.com/cortexkit/cingul
 `returned-computer-card-v2/` is from Connected Devices: the requests of a computer that is back in the account, and the answers to them.
 
 `notice-words-v1/` is from Agent Coordination: 30 rows of its list of notices, and two alerts with their opened contents. Its own README says how they were recorded. `tests/notices.rs` names the texts whose English isn't yet what their words say.
+
+`approvals-cards-v1/` has 12 whole cards that Approvals writes itself, as an app gets them: a file, a folder or a command that somebody asks for, a folder that macOS keeps closed, and a command outside the sandbox. They come from the same generator as `card-words-v1/cards.json`, in its later version for Approvals 0.89.0. The reason and the text for no answer belong to the module that asks and are `"as_written"` here. The words are in `cause-words/words/cingulate`, and `tests/pages/approvals-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/approvals-cards.json`.
+
+`sandbox-escape-v1.5/` has two files of the folder `test-vectors/sandbox-escape-v1` of the Approvals repository, as they were before the tag `sandbox-escape-v1.5`: `always.json` with the answer that lasts for some programs, and `partly-read.json` with a command that couldn't be read in full.

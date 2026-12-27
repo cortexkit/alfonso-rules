@@ -1,0 +1,125 @@
+{
+ "argsHash": "example",
+ "asker": {
+  "agent_id": "agent-alf",
+  "scope_epoch": 7,
+  "scope_ref": "sc_head_alf"
+ },
+ "callKey": "hidden-path",
+ "createdAtMs": 10000,
+ "default": "deny",
+ "elicitationId": "acc_8",
+ "facts": [
+  {
+   "label": "Action",
+   "value": "Reads files"
+  },
+  {
+   "label": "Paths",
+   "value": "/example/orchard/a�.txt"
+  },
+  {
+   "label": "Reason",
+   "value": "Read the inventory."
+  }
+ ],
+ "kind": "tool_permission",
+ "operation": "read",
+ "options": [
+  {
+   "effect": "grant",
+   "id": "allow_once",
+   "label": "Allow once"
+  },
+  {
+   "effect": "grant",
+   "id": "allow_scope",
+   "label": "Always allow reading a�.txt"
+  },
+  {
+   "effect": "decline",
+   "id": "deny",
+   "label": "Don't allow"
+  }
+ ],
+ "paths": [
+  "/example/orchard/a‮.txt"
+ ],
+ "pattern": "/example/orchard/a‮.txt",
+ "prompt": "Cedar wants to read /example/orchard/a�.txt",
+ "reason": "Read the inventory.",
+ "requesterLabel": "reserved:aft",
+ "requesterName": "Agent Foundational Toolkit",
+ "state": "pending",
+ "subject": {
+  "agentId": "agent-alf",
+  "headAgentId": "agent-alf",
+  "label": "Cedar"
+ },
+ "title": "Fonso permission",
+ "tool": "read",
+ "words": {
+  "facts": [
+   {
+    "label": {
+     "code": "action",
+     "module": "cingulate"
+    },
+    "value": {
+     "code": "reads_files",
+     "module": "cingulate"
+    }
+   },
+   {
+    "label": {
+     "code": "paths",
+     "module": "cingulate"
+    },
+    "value": "as_written"
+   },
+   {
+    "label": {
+     "code": "reason",
+     "module": "cingulate"
+    },
+    "value": "as_written"
+   }
+  ],
+  "options": {
+   "allow_once": {
+    "label": {
+     "code": "allow_once",
+     "module": "cingulate"
+    }
+   },
+   "allow_scope": {
+    "label": {
+     "code": "always_allow_reading",
+     "module": "cingulate",
+     "values": {
+      "file": "a�.txt"
+     }
+    }
+   },
+   "deny": {
+    "label": {
+     "code": "do_not_allow",
+     "module": "cingulate"
+    }
+   }
+  },
+  "prompt": {
+   "code": "wants_to_read",
+   "module": "cingulate",
+   "values": {
+    "asker": "Cedar",
+    "path": "/example/orchard/a�.txt",
+    "who": "named"
+   }
+  },
+  "title": {
+   "code": "fonso_permission",
+   "module": "cingulate"
+  }
+ }
+}

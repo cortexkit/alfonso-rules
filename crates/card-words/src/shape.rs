@@ -13,6 +13,8 @@ enum Shape {
     Array(&'static Shape),
     Keyed(&'static str, &'static [Field]),
     Notes,
+    /// A text that belongs only to a card about a command outside the sandbox.
+    SandboxText,
     Ignored,
 }
 
@@ -39,10 +41,13 @@ const LABEL: &[Field] = &[leaf("label")];
 const STRINGS: Shape = Shape::Array(&Shape::Text);
 const FACT: Shape = Shape::Fields(&[leaf("label"), leaf("value")]);
 
-// Only these texts belong to v1. The card's bodies, choice effects and metadata are not texts here.
+// Only these texts belong to v1. The card's bodies, choice effects and metadata are not texts here. Neither are the members that an app
+// draws as they are, such as the command, its folder, the paths and the reason of an approval for a tool or for a command outside the
+// sandbox: they're the asker's own, in no known language.
 const CARD: &[Field] = &[
     leaf("title"),
     leaf("prompt"),
+    field("command_note", "commandNote", Shape::SandboxText),
     field("no_answer", "noAnswer", Shape::Text),
     field("facts", "facts", Shape::Array(&FACT)),
     field(
@@ -116,6 +121,8 @@ const CARD: &[Field] = &[
 // The row of a list and an opened alert are the same here. Who sent it and when is for the app.
 const NOTICE: &[Field] = &[leaf("title"), leaf("body")];
 
+const SANDBOX_ESCAPE: &str = "sandbox_escape";
+
 const MAX_WORDS_BYTES: usize = 262_144;
 const MAX_FILED_BYTES: usize = 1_048_576;
 const MAX_NODES: usize = 12_288;
@@ -125,7 +132,15 @@ const MAX_DEPTH: usize = 16;
 pub(crate) fn card(card: &Value, from: Source<'_>, keep_filed: bool) -> Result<Words, Unreadable> {
     let is_known = matches!(
         card.get("kind").and_then(Value::as_str),
-        Some("consent" | "flow_install" | "flow_decision" | "package")
+        Some(
+            "consent"
+                | "flow_install"
+                | "flow_decision"
+                | "package"
+                | "tool_permission"
+                | "macos_permission"
+                | SANDBOX_ESCAPE
+        )
     );
     read(card, CARD, is_known, from, keep_filed)
 }
@@ -281,6 +296,14 @@ impl Walk<'_> {
             }
             let path = below(path, field.word);
             let words = words.and_then(|words| words.get(field.word));
+            if matches!(field.shape, Shape::SandboxText)
+                && card.get("kind").and_then(Value::as_str) != Some(SANDBOX_ESCAPE)
+            {
+                if words.is_some() {
+                    return Err(failure(&path, Why::ExtraText));
+                }
+                continue;
+            }
             if matches!(field.shape, Shape::Notes) {
                 if let Some(words) = words {
                     if !["preview", "transientPreview", "transient_preview"]
@@ -317,7 +340,7 @@ impl Walk<'_> {
         path: &str,
     ) -> Result<(), Unreadable> {
         match shape {
-            Shape::Text => {
+            Shape::Text | Shape::SandboxText => {
                 let english = card.as_str().ok_or_else(|| failure(path, Why::Shape))?;
                 let Some(words) = words else {
                     return if english.is_empty() {

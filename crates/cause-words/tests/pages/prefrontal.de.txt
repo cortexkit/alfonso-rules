@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: a.txt, b.txt und noch 1000000 können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
 
 hire_again_approve (title)
-    all: model.json mit der geänderten Installation der Persona einstellen?
+    all: model.json einstellen, obwohl sich geändert hat, was die Persona installiert?
 
 hire_changed (sentence)
     all: Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 läuft auf einem anderen Computer, und deine Nachricht ist zu lang, um dorthin weitergegeben zu werden. Teile sie auf oder sende sie in Alfonso im Chat von f1.
 
 message_not_delivered_offline (sentence)
-    all: f1 läuft auf c1, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
-    fonso without a name: f2 läuft auf c1, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
-    to without a name: f1 läuft auf c2, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
-    without to: f1 läuft auf einem anderen Computer, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
+    all: f1 läuft auf c1, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald c1 eingeschaltet ist.
+    fonso without a name: f2 läuft auf c1, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald c1 eingeschaltet ist.
+    to without a name: f1 läuft auf c2, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald c2 eingeschaltet ist.
+    without to: f1 läuft auf einem anderen Computer, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald der andere Computer eingeschaltet ist.
 
 module (label)
     all: Modul
@@ -1816,9 +1816,9 @@ runs_scripts (sentence)
     scripts 2 of 1000002: Führt Skripte aus: a.txt, b.txt und noch 1000000
 
 spend_limit_too_little_left (title)
-    all: Ausgabenlimit zu knapp für den nächsten Schritt: 20 USD pro Tag
-    period month: Ausgabenlimit zu knapp für den nächsten Schritt: 20 USD pro Monat
-    period other: Ausgabenlimit zu knapp für den nächsten Schritt: 20 USD pro Zeitraum
+    all: Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: 20 USD pro Tag
+    period month: Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: 20 USD pro Monat
+    period other: Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: 20 USD pro Zeitraum
 
 spend_limit_too_little_left_more (sentence)
     covers fonso: Das Limit zählt, was der Fonso model.json ausgibt. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: Ein Hilfsagent von f1 kommt nicht weiter
     fonso without a name: Ein Hilfsagent von f2 kommt nicht weiter
     kind research: Eine Recherche von f1 kommt nicht weiter
-    kind review: Eine Athena-Durchsicht für f1 kommt nicht weiter
+    kind review: Eine Durchsicht durch mehrere Modelle für f1 kommt nicht weiter
     kind other: Eine Arbeit von f1 kommt nicht weiter
 
 work_stuck_more (sentence)

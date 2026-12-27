@@ -1,0 +1,586 @@
+=== command
+
+Fonso için izin
+
+Cedar şunu çalıştırmak istiyor: ls
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | ls
+    Neden | List the orchard folder.
+    Kapsam | ls
+
+[ Bir kez izin ver ]
+[ Her zaman çalıştırmaya izin ver: bu komut ]
+[ İzin verme ]
+
+
+=== common-folder
+
+Fonso için izin
+
+Cedar şu klasörde 2 dosya veya klasör okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== file
+
+Fonso için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== hidden-path
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard/a�.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/a�.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: a�.txt ]
+[ İzin verme ]
+
+
+=== macos
+
+macOS izni
+
+Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: /example/orchard
+
+    Klasör | /example/orchard
+    Neden | Open System Settings.
+
+
+
+=== quick-session
+
+Hızlı sohbet için izin
+
+Bir hızlı sohbet şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== sandbox
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== sandbox-without-note
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== separate-folders
+
+Fonso için izin
+
+Cedar 2 dosya veya klasör okumak istiyor: C:\orchard\plan.md ve D:\inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | C:\orchard\plan.md
+        D:\inventory.txt
+    Neden | Read the inventory.
+    Kapsam | *
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== worker
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | I want to compare this with my notes.
+    Fonsonun notu | Please review this read.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+
+=== sandbox-always-get-with-feature
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+[ Her zaman bu programlara bu proje için izin ver ]
+
+
+=== sandbox-always-get-without-feature
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== sandbox-partly-read-phone-get
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== change-file
+
+Fonso için izin
+
+Cedar şunu değiştirmek istiyor: /example/orchard/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: plan.md ]
+[ İzin verme ]
+
+
+=== change-file-with-a-long-path
+
+Fonso için izin
+
+Bir Fonso şunu değiştirmek istiyor: /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: inventory-of-the-stored-apples.md ]
+[ İzin verme ]
+
+
+=== change-in-a-folder
+
+Fonso için izin
+
+Cedar şu klasörde 3 dosya veya klasör değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== change-in-separate-folders
+
+Fonso için izin
+
+Cedar 2 dosya veya klasör değiştirmek istiyor: /example/orchard/plan.md ve /sample/garden/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | */plan.md
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== change-unknown
+
+Fonso için izin
+
+Cedar bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi
+
+    İşlem | Dosyaları değiştirmek
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Fonso için izin
+
+Bir Fonso bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi
+
+    İşlem | Dosyaları değiştirmek
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== read-unknown
+
+Fonso için izin
+
+Cedar bir dosya okumak istiyor ama hangisi olduğunu söylemedi
+
+    İşlem | Dosyaları okumak
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== read-unknown-by-a-quick-session
+
+Hızlı sohbet için izin
+
+Bir hızlı sohbet bir dosya okumak istiyor ama hangisi olduğunu söylemedi
+
+    İşlem | Dosyaları okumak
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== quick-session-runs-a-command
+
+Hızlı sohbet için izin
+
+Bir hızlı sohbet şunu çalıştırmak istiyor: ls
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | ls
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== commands-in-a-folder
+
+Fonso için izin
+
+Cedar şunu çalıştırmak istiyor: sort plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | sort plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman çalıştırmaya izin ver: orchard klasöründeki komutlar ]
+[ İzin verme ]
+
+
+=== commands-like-this
+
+Fonso için izin
+
+Cedar şunu çalıştırmak istiyor: wc -l plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | wc -l plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | wc *
+
+[ Bir kez izin ver ]
+[ Her zaman çalıştırmaya izin ver: wc * gibi komutlar ]
+[ İzin verme ]
+
+
+=== every-command
+
+Fonso için izin
+
+Bir Fonso şunu çalıştırmak istiyor: wc -l plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | wc -l plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | *
+
+[ Bir kez izin ver ]
+[ Her zaman çalıştırmaya izin ver: tüm komutlar ]
+[ İzin verme ]
+
+
+=== worker-reads-a-folder
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== worker-reads-in-separate-folders
+
+Yardımcı ajan için izin
+
+Bir Fonso 2 dosya veya klasör okumak istiyor: /example/orchard/plan.md ve /sample/garden/plan.md
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | */plan.md
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== worker-changes-a-file
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu değiştirmek istiyor: /example/orchard/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: plan.md ]
+[ İzin verme ]
+
+
+=== worker-changes-a-folder
+
+Yardımcı ajan için izin
+
+Bir Fonso şu klasörde 2 dosya veya klasör değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /example/orchard/seeds
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== worker-changes-in-separate-folders
+
+Yardımcı ajan için izin
+
+Bir Fonso 2 dosya veya klasör değiştirmek istiyor: /example/orchard/plan.md ve /sample/garden/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | */plan.md
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== worker-runs-this-command
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu çalıştırmak istiyor: ls
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | ls
+    Neden | Bring the harvest list up to date.
+    Kapsam | ls
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: bu komut ]
+[ İzin verme ]
+
+
+=== worker-runs-commands-in-a-folder
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu çalıştırmak istiyor: sort plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | sort plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: orchard klasöründeki komutlar ]
+[ İzin verme ]
+
+
+=== worker-runs-commands-like-this
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu çalıştırmak istiyor: wc -l plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | wc -l plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | wc *
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: wc * gibi komutlar ]
+[ İzin verme ]
+
+
+=== worker-runs-every-command
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu çalıştırmak istiyor: wc -l plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | wc -l plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | *
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: tüm komutlar ]
+[ İzin verme ]
+
+
+=== outside-the-credentials-sandbox
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Yalnızca kimlik bilgileri” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== outside-the-strict-sandbox
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Katı” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+

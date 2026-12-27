@@ -102,7 +102,7 @@ Empieza en la carpeta /workspace/example.
 
 === hire-again
 
-¿Aprobar la contratación de Wren con la instalación modificada de la «persona»?
+¿Contratar a Wren aunque haya cambiado lo que instala la «persona»?
 
 Lo que instala la «persona» cambió después de tu primera aprobación, así que la contratación espera una nueva.
 
@@ -124,7 +124,7 @@ La jubilación es definitiva. El chat del Fonso se elimina, su trabajo se detien
 
 === install
 
-¿Aprobar la contratación de Wren con la instalación modificada de la «persona»?
+¿Contratar a Wren aunque haya cambiado lo que instala la «persona»?
 
 «Persona» Triage 1.2.0:
 Sorts new issues.

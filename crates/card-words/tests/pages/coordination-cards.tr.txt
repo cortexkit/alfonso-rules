@@ -102,7 +102,7 @@ Başlayacağı klasör: /workspace/example.
 
 === hire-again
 
-Wren, personanın değişen yüklemesiyle işe alınsın mı?
+Personanın yükledikleri değişmiş olsa da Wren işe alınsın mı?
 
 Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
 
@@ -124,7 +124,7 @@ Emekliliğin geri dönüşü yok. Fonsonun sohbeti silinir, işleri durur ve sor
 
 === install
 
-Wren, personanın değişen yüklemesiyle işe alınsın mı?
+Personanın yükledikleri değişmiş olsa da Wren işe alınsın mı?
 
 Persona Triage 1.2.0:
 Sorts new issues.

@@ -878,7 +878,7 @@ fonsos_without_chat = { $fonsos ->
         [one] { $fonsos } ne peut pas répondre, car ce Fonso est arrivé après ce moment. Mettez ce Fonso à la retraite, puis recrutez-le à nouveau.
        *[other] { $fonsos } ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
     }
-hire_again_approve = Approuver le recrutement de { $name } avec l’installation modifiée du persona ?
+hire_again_approve = Recruter { $name } même si ce que le persona installe a changé ?
 hire_changed = Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
 hire_fonso = Recruter un nouveau Fonso nommé { $name } ?
 hire_lives_on = Le nouveau Fonso travaillera sur { $on }, l’ordinateur du Fonso qui le propose.
@@ -1011,7 +1011,11 @@ message_not_delivered_offline = { $to ->
         [missing] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
         [unnamed] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
        *[other] { $fonso } travaille sur { $to }, et cet autre ordinateur est injoignable depuis { $waited }.
-    } Renvoyez votre message quand il sera allumé.
+    } Renvoyez votre message quand { $to ->
+        [missing] cet autre ordinateur
+        [unnamed] cet autre ordinateur
+       *[other] { $to }
+    } sera allumé.
 module = Module
 module_as_before_until_answer = Tant que vous n’avez pas répondu, « { $module } » fait seulement ce que vous avez autorisé avant.
 module_unused_until_answer = Tant que vous n’avez pas répondu, « { $module } » n’est utilisé dans aucune discussion.
@@ -1031,7 +1035,7 @@ program_takes_no_messages_more = { $fonsos ->
         [one] { $fonsos } n’en a pas reçu depuis { $stuck }.
        *[other] { $fonsos } n’en ont pas reçu depuis { $stuck }.
     } Les messages attendent et arriveront quand tout fonctionnera à nouveau.
-records_set_back = Les données enregistrées de { -cortexkit } sont revenues à un état antérieur
+records_set_back = Les données enregistrées de { -cortexkit } datent d’un moment antérieur
 records_set_back_more = Il manque ce qui s’est passé entre ces deux moments : { $from } et { $to }. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
 retire_fonso = Mettre à la retraite le Fonso recruté { $fonso } ?
 retire_means = La mise à la retraite est définitive. La discussion du Fonso est supprimée, son travail s’arrête et ses questions sont fermées. Enregistrez donc d’abord ce dont vous avez encore besoin dans la discussion.
@@ -1120,9 +1124,9 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = Le prochain message à envoyer a été écrit par un autre ordinateur.
 runs_scripts = Exécute des scripts : { $scripts }
 spend_limit_too_little_left = { $period ->
-        [day] Limite de dépenses trop juste pour la prochaine étape : { $limit } par jour
-        [month] Limite de dépenses trop juste pour la prochaine étape : { $limit } par mois
-       *[other] Limite de dépenses trop juste pour la prochaine étape : { $limit } par période
+        [day] Limite de dépenses peut-être insuffisante pour la prochaine étape : { $limit } par jour
+        [month] Limite de dépenses peut-être insuffisante pour la prochaine étape : { $limit } par mois
+       *[other] Limite de dépenses peut-être insuffisante pour la prochaine étape : { $limit } par période
     }
 spend_limit_too_little_left_more = { $covers ->
         [everything] La limite compte tout le travail payant.
@@ -1169,7 +1173,7 @@ turn_too_long_unknown = La dernière demande était plus longue que ce que le mo
 work_stuck = { $kind ->
         [worker] Un agent auxiliaire de { $fonso } n’avance plus
         [research] Une recherche de { $fonso } n’avance plus
-        [review] Une relecture d’Athena pour { $fonso } n’avance plus
+        [review] Une relecture par plusieurs modèles pour { $fonso } n’avance plus
        *[other] Un travail de { $fonso } n’avance plus
     }
 work_stuck_more = Rien n’a avancé pendant { $stuck }, et { $fonso } ne l’a pas réglé après deux alertes. Parlez-en à { $fonso }.

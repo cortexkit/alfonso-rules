@@ -27,7 +27,7 @@
 | [`card-words`](crates/card-words) | All the texts an approval card or a notice carries in the person's language, or none | any Alfonso app that draws approval cards or notices |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
 | [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
-| [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from a card's facts with the English on the card | the release of an app |
+| [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from the facts of a card or a notice with the English that came | the release of an app |
 
 [Words in every language](docs/words.md) is for whoever writes a sentence or translates one.
 
@@ -77,6 +77,8 @@ and `task_not_allowed`.
 **The cards and notices of Agent Coordination have their words in all six languages:** modules in chats, hiring and retiring, and everything it puts in the bell. On a card and in a notice, a part of CortexKit is called by its name in the person’s language if the sender filed our English name for that very id.
 
 **A phrase with `as: "system_reason"` has a second form, `.alone`,** and a build stops without it. `cause_words::system_question` (also in `card_words`) reads it for a window in which the text stands by itself: Windows Hello, and polkit on Linux. macOS puts the text into a sentence of its own, so it still takes `system_reason`, and only the English of that one is compared with the English that came along. Neither form has more than 120 characters beside its values. If the whole is still too long for a system, show the filed English and don't cut it. [How to write it](docs/words.md#phrases).
+
+**The cards that Approvals writes itself speak all six languages:** a Fonso, a worker or a quick session wants to read or change a file or to run a command, macOS keeps a folder closed, or a command would run outside the sandbox. `card_words::read` takes `tool_permission`, `macos_permission` and `sandbox_escape` now. On the last one, `Words::command_note()` is the text of `commandNote`. The command, its folder, the paths and the reason of the asker have no words: draw them from the card, as they are. `Words::differences` gives every text that differs from its filed English, and `cause-check --notices` proves recorded notices with it.
 
 ### Moving to 0.24.0
 

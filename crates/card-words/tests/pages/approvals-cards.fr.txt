@@ -1,0 +1,586 @@
+=== command
+
+Autorisation pour un Fonso
+
+Cedar veut exécuter : ls
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | ls
+    Raison | List the orchard folder.
+    S’applique à | ls
+
+[ Autoriser une fois ]
+[ Toujours autoriser : exécuter cette commande ]
+[ Ne pas autoriser ]
+
+
+=== common-folder
+
+Autorisation pour un Fonso
+
+Cedar veut lire 2 fichiers ou dossiers dans /example/orchard
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Raison | Read the inventory.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== file
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire /example/orchard/inventory.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/inventory.txt
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire inventory.txt ]
+[ Ne pas autoriser ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Autorisation pour un Fonso
+
+Cedar veut lire /example/orchard/inventory.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/inventory.txt
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire inventory.txt ]
+[ Ne pas autoriser ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Autorisation pour un Fonso
+
+Cedar veut lire /example/orchard
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | Read the inventory.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== hidden-path
+
+Autorisation pour un Fonso
+
+Cedar veut lire /example/orchard/a�.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/a�.txt
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire a�.txt ]
+[ Ne pas autoriser ]
+
+
+=== macos
+
+Autorisation macOS
+
+Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orchard
+
+    Dossier | /example/orchard
+    Raison | Open System Settings.
+
+
+
+=== quick-session
+
+Autorisation pour une discussion rapide
+
+Une discussion rapide veut lire /example/orchard/inventory.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/inventory.txt
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== sandbox
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+« Outils de base des agents » n’a pas pu lire toutes les parties de cette commande, donc elle utilise peut-être des fichiers qui ne sont pas affichés ici.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== sandbox-without-note
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== separate-folders
+
+Autorisation pour un Fonso
+
+Cedar veut lire 2 fichiers ou dossiers : C:\orchard\plan.md et D:\inventory.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | C:\orchard\plan.md
+        D:\inventory.txt
+    Raison | Read the inventory.
+    S’applique à | *
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui figure sous « S’applique à » ]
+[ Ne pas autoriser ]
+
+
+=== worker
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut lire /example/orchard/inventory.txt
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/inventory.txt
+    Raison | I want to compare this with my notes.
+    Note du Fonso | Please review this read.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire inventory.txt ]
+[ Ne pas autoriser ]
+
+
+=== sandbox-always-get-with-feature
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+[ Toujours autoriser : ces programmes pour ce projet ]
+
+
+=== sandbox-always-get-without-feature
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== sandbox-partly-read-phone-get
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+« Outils de base des agents » n’a pas pu lire toutes les parties de cette commande, donc elle utilise peut-être des fichiers qui ne sont pas affichés ici.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== change-file
+
+Autorisation pour un Fonso
+
+Cedar veut modifier /example/orchard/plan.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier plan.md ]
+[ Ne pas autoriser ]
+
+
+=== change-file-with-a-long-path
+
+Autorisation pour un Fonso
+
+Un Fonso veut modifier /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier inventory-of-the-stored-apples.md ]
+[ Ne pas autoriser ]
+
+
+=== change-in-a-folder
+
+Autorisation pour un Fonso
+
+Cedar veut modifier 3 fichiers ou dossiers dans /example/orchard
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== change-in-separate-folders
+
+Autorisation pour un Fonso
+
+Cedar veut modifier 2 fichiers ou dossiers : /example/orchard/plan.md et /sample/garden/plan.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | */plan.md
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier tout ce qui figure sous « S’applique à » ]
+[ Ne pas autoriser ]
+
+
+=== change-unknown
+
+Autorisation pour un Fonso
+
+Cedar veut modifier un fichier, mais n’a pas dit lequel
+
+    Action | Modifier des fichiers
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Autorisation pour un Fonso
+
+Un Fonso veut modifier un fichier, mais n’a pas dit lequel
+
+    Action | Modifier des fichiers
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== read-unknown
+
+Autorisation pour un Fonso
+
+Cedar veut lire un fichier, mais n’a pas dit lequel
+
+    Action | Lire des fichiers
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== read-unknown-by-a-quick-session
+
+Autorisation pour une discussion rapide
+
+Une discussion rapide veut lire un fichier, mais n’a pas dit lequel
+
+    Action | Lire des fichiers
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== quick-session-runs-a-command
+
+Autorisation pour une discussion rapide
+
+Une discussion rapide veut exécuter : ls
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | ls
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== commands-in-a-folder
+
+Autorisation pour un Fonso
+
+Cedar veut exécuter : sort plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | sort plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Toujours autoriser : exécuter des commandes dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== commands-like-this
+
+Autorisation pour un Fonso
+
+Cedar veut exécuter : wc -l plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | wc -l plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | wc *
+
+[ Autoriser une fois ]
+[ Toujours autoriser : exécuter des commandes comme wc * ]
+[ Ne pas autoriser ]
+
+
+=== every-command
+
+Autorisation pour un Fonso
+
+Un Fonso veut exécuter : wc -l plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | wc -l plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | *
+
+[ Autoriser une fois ]
+[ Toujours autoriser : exécuter n’importe quelle commande ]
+[ Ne pas autoriser ]
+
+
+=== worker-reads-a-folder
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut lire /example/orchard
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | Bring the harvest list up to date.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== worker-reads-in-separate-folders
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut lire 2 fichiers ou dossiers : /example/orchard/plan.md et /sample/garden/plan.md
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | */plan.md
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui figure sous « S’applique à » ]
+[ Ne pas autoriser ]
+
+
+=== worker-changes-a-file
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut modifier /example/orchard/plan.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+    Raison | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier plan.md ]
+[ Ne pas autoriser ]
+
+
+=== worker-changes-a-folder
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut modifier 2 fichiers ou dossiers dans /example/orchard
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+        /example/orchard/seeds
+    Raison | Bring the harvest list up to date.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== worker-changes-in-separate-folders
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut modifier 2 fichiers ou dossiers : /example/orchard/plan.md et /sample/garden/plan.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | */plan.md
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui figure sous « S’applique à » ]
+[ Ne pas autoriser ]
+
+
+=== worker-runs-this-command
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut exécuter : ls
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | ls
+    Raison | Bring the harvest list up to date.
+    S’applique à | ls
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter cette commande ]
+[ Ne pas autoriser ]
+
+
+=== worker-runs-commands-in-a-folder
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut exécuter : sort plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | sort plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | /example/orchard et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== worker-runs-commands-like-this
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut exécuter : wc -l plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | wc -l plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | wc *
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes comme wc * ]
+[ Ne pas autoriser ]
+
+
+=== worker-runs-every-command
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut exécuter : wc -l plan.md
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | wc -l plan.md
+    Raison | Bring the harvest list up to date.
+    S’applique à | *
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter n’importe quelle commande ]
+[ Ne pas autoriser ]
+
+
+=== outside-the-credentials-sandbox
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== outside-the-strict-sandbox
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Strict », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+

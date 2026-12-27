@@ -1274,7 +1274,7 @@ chat_module_gone_needed (title)
 
 chat_module_gone_needed_more (sentence)
     all: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt和c.txt。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 1 of 1: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt。你的其他聊天会在没有这个模块的情况下继续。
+    fonsos 1 of 1: a.txt 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
     fonsos 2 of 2: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt和b.txt。你的其他聊天会在没有这个模块的情况下继续。
     fonsos 2 of 3: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1 个。你的其他聊天会在没有这个模块的情况下继续。
     fonsos 2 of 7: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 5 个。你的其他聊天会在没有这个模块的情况下继续。
@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 1000000 个。请让它们退休，然后重新聘用。
 
 hire_again_approve (title)
-    all: 要批准聘用 model.json，并采用角色设定更改后的安装内容吗？
+    all: 角色设定要安装的内容已更改，仍要聘用 model.json 吗？
 
 hire_changed (sentence)
     all: 角色设定要安装的内容在你第一次批准后有变化，因此这次聘用正在等待新的批准。
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 f1 的聊天里发送。
 
 message_not_delivered_offline (sentence)
-    all: f1 在 c1 上运行，而那台电脑已有 1:30 无法连接。等它开机后，请重新发送你的消息。
-    fonso without a name: f2 在 c1 上运行，而那台电脑已有 1:30 无法连接。等它开机后，请重新发送你的消息。
-    to without a name: f1 在 c2 上运行，而那台电脑已有 1:30 无法连接。等它开机后，请重新发送你的消息。
-    without to: f1 在另一台电脑上运行，而那台电脑已有 1:30 无法连接。等它开机后，请重新发送你的消息。
+    all: f1 在 c1 上运行，而那台电脑已有 1:30 无法连接。等 c1 开机后，请重新发送你的消息。
+    fonso without a name: f2 在 c1 上运行，而那台电脑已有 1:30 无法连接。等 c1 开机后，请重新发送你的消息。
+    to without a name: f1 在 c2 上运行，而那台电脑已有 1:30 无法连接。等 c2 开机后，请重新发送你的消息。
+    without to: f1 在另一台电脑上运行，而那台电脑已有 1:30 无法连接。等那台电脑开机后，请重新发送你的消息。
 
 module (label)
     all: 模块
@@ -1688,7 +1688,7 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 1000002: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 1000000 个。这些消息正在等待，恢复正常后就会送达。
 
 records_set_back (title)
-    all: CortexKit 的记录退回到了较早的状态
+    all: CortexKit 的记录停留在较早的时间
 
 records_set_back_more (sentence)
     all: 09:00 至 09:00 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: f1 的一个辅助智能体卡住了
     fonso without a name: f2 的一个辅助智能体卡住了
     kind research: f1 的一项研究卡住了
-    kind review: f1 的一次 Athena 审阅卡住了
+    kind review: f1 的一次多模型审阅卡住了
     kind other: f1 的一项工作卡住了
 
 work_stuck_more (sentence)

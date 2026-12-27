@@ -1,0 +1,142 @@
+{
+ "argsHash": "example",
+ "asker": {
+  "scope_epoch": 3,
+  "scope_ref": "sc_worker"
+ },
+ "callKey": "worker",
+ "createdAtMs": 10000,
+ "default": "deny",
+ "elicitationId": "acc_6",
+ "escalationNote": "Please review this read.",
+ "facts": [
+  {
+   "label": "Action",
+   "value": "Reads files"
+  },
+  {
+   "label": "Paths",
+   "value": "/example/orchard/inventory.txt"
+  },
+  {
+   "label": "Reason",
+   "value": "I want to compare this with my notes."
+  },
+  {
+   "label": "Fonso's note",
+   "value": "Please review this read."
+  }
+ ],
+ "head": {
+  "agent_id": "agent-alf",
+  "scope_epoch": 7,
+  "scope_ref": "sc_head_alf"
+ },
+ "headPolicy": "not_held",
+ "kind": "tool_permission",
+ "operation": "read",
+ "options": [
+  {
+   "effect": "grant",
+   "id": "allow_once",
+   "label": "Allow once"
+  },
+  {
+   "effect": "grant",
+   "id": "allow_scope",
+   "label": "Allow reading inventory.txt until this worker ends"
+  },
+  {
+   "effect": "decline",
+   "id": "deny",
+   "label": "Don't allow"
+  }
+ ],
+ "paths": [
+  "/example/orchard/inventory.txt"
+ ],
+ "pattern": "/example/orchard/inventory.txt",
+ "prompt": "A Fonso wants to read /example/orchard/inventory.txt",
+ "reason": "I want to compare this with my notes.",
+ "requesterLabel": "reserved:aft",
+ "requesterName": "Agent Foundational Toolkit",
+ "state": "pending",
+ "subject": {
+  "agentId": "agent-alf",
+  "headAgentId": "agent-alf",
+  "label": "Cedar",
+  "viaWorker": true
+ },
+ "title": "Worker permission",
+ "tool": "read",
+ "words": {
+  "facts": [
+   {
+    "label": {
+     "code": "action",
+     "module": "cingulate"
+    },
+    "value": {
+     "code": "reads_files",
+     "module": "cingulate"
+    }
+   },
+   {
+    "label": {
+     "code": "paths",
+     "module": "cingulate"
+    },
+    "value": "as_written"
+   },
+   {
+    "label": {
+     "code": "reason",
+     "module": "cingulate"
+    },
+    "value": "as_written"
+   },
+   {
+    "label": {
+     "code": "fonso_note",
+     "module": "cingulate"
+    },
+    "value": "as_written"
+   }
+  ],
+  "options": {
+   "allow_once": {
+    "label": {
+     "code": "allow_once",
+     "module": "cingulate"
+    }
+   },
+   "allow_scope": {
+    "label": {
+     "code": "allow_reading_for_worker",
+     "module": "cingulate",
+     "values": {
+      "file": "inventory.txt"
+     }
+    }
+   },
+   "deny": {
+    "label": {
+     "code": "do_not_allow",
+     "module": "cingulate"
+    }
+   }
+  },
+  "prompt": {
+   "code": "wants_to_read",
+   "module": "cingulate",
+   "values": {
+    "path": "/example/orchard/inventory.txt",
+    "who": "unnamed"
+   }
+  },
+  "title": {
+   "code": "worker_permission",
+   "module": "cingulate"
+  }
+ }
+}

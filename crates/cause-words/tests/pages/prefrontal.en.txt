@@ -1274,7 +1274,7 @@ chat_module_gone_needed (title)
 
 chat_module_gone_needed_more (sentence)
     all: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and c.txt. Your other chats go on without it.
-    fonsos 1 of 1: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt. Your other chats go on without it.
+    fonsos 1 of 1: a.txt needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
     fonsos 2 of 2: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt and b.txt. Your other chats go on without it.
     fonsos 2 of 3: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and 1 more. Your other chats go on without it.
     fonsos 2 of 7: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and 5 more. Your other chats go on without it.
@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: a.txt, b.txt and 1000000 more can’t answer, because they joined after that time. Retire them and hire them again.
 
 hire_again_approve (title)
-    all: Approve hiring model.json with the persona’s updated installation?
+    all: Hire model.json although what the persona installs has changed?
 
 hire_changed (sentence)
     all: What the persona installs changed after your first yes, so the hire waits for a new one.
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 lives on another computer, and your message is too long to be passed on there. Split it, or send it in f1’s chat in Alfonso instead.
 
 message_not_delivered_offline (sentence)
-    all: f1 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
-    fonso without a name: f2 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
-    to without a name: f1 lives on c2, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
-    without to: f1 lives on another computer, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
+    all: f1 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once c1 is on.
+    fonso without a name: f2 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once c1 is on.
+    to without a name: f1 lives on c2, and that computer hasn’t been reachable for 1:30. Send your message again once c2 is on.
+    without to: f1 lives on another computer, and that computer hasn’t been reachable for 1:30. Send your message again once that computer is on.
 
 module (label)
     all: Module
@@ -1688,7 +1688,7 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 1000002: a.txt, b.txt and 1000000 more got none for 1:30. They wait and arrive once it works again.
 
 records_set_back (title)
-    all: CortexKit’s records were set back.
+    all: CortexKit’s records are from an earlier time.
 
 records_set_back_more (sentence)
     all: What happened between 09:00 and 09:00 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
@@ -1733,18 +1733,18 @@ room_partly_rebuilt (title)
     on one without a name: A computer’s copy of room “model.json” was only partly rebuilt.
 
 room_partly_rebuilt_more (sentence)
-    all: 2 of its 2 posts are back here. The others can’t be read on this computer any more.
-    on studio: 2 of its 2 posts are back there. The others can’t be read on studio any more.
-    on one without a name: 2 of its 2 posts are back there. The others can’t be read on that computer any more.
-    back 0: 0 of its 2 posts are back here. The others can’t be read on this computer any more.
-    back 1: 1 of its 2 posts are back here. The others can’t be read on this computer any more.
-    back 5: 5 of its 2 posts are back here. The others can’t be read on this computer any more.
-    back 1000000: 1000000 of its 2 posts are back here. The others can’t be read on this computer any more.
-    before 0: 2 of its 0 posts are back here. The others can’t be read on this computer any more.
-    before 1: 2 of its 1 posts are back here. The others can’t be read on this computer any more.
-    before 5: 2 of its 5 posts are back here. The others can’t be read on this computer any more.
-    before 1000000: 2 of its 1000000 posts are back here. The others can’t be read on this computer any more.
-    without before: 2 of its posts are back here. The others can’t be read on this computer any more.
+    all: Posts back here: 2 of 2. The others can’t be read on this computer any more.
+    on studio: Posts back on studio: 2 of 2. The others can’t be read on studio any more.
+    on one without a name: Posts back there: 2 of 2. The others can’t be read on that computer any more.
+    back 0: Posts back here: 0 of 2. The others can’t be read on this computer any more.
+    back 1: Posts back here: 1 of 2. The others can’t be read on this computer any more.
+    back 5: Posts back here: 5 of 2. The others can’t be read on this computer any more.
+    back 1000000: Posts back here: 1000000 of 2. The others can’t be read on this computer any more.
+    before 0: Posts back here: 2 of 0. The others can’t be read on this computer any more.
+    before 1: Posts back here: 2 of 1. The others can’t be read on this computer any more.
+    before 5: Posts back here: 2 of 5. The others can’t be read on this computer any more.
+    before 1000000: Posts back here: 2 of 1000000. The others can’t be read on this computer any more.
+    without before: Posts back here: 2. The others can’t be read on this computer any more.
 
 room_paused_damaged (title)
     all: Room “model.json” is paused.
@@ -1816,26 +1816,26 @@ runs_scripts (sentence)
     scripts 2 of 1000002: Runs scripts: a.txt, b.txt and 1000000 more
 
 spend_limit_too_little_left (title)
-    all: The next step can cost more than your spend limit of 20 USD a day has left.
-    period month: The next step can cost more than your spend limit of 20 USD a month has left.
-    period other: The next step can cost more than your spend limit of 20 USD each period has left.
+    all: Your spending limit of 20 USD a day may not be enough for the next step.
+    period month: Your spending limit of 20 USD a month may not be enough for the next step.
+    period other: Your spending limit of 20 USD each period may not be enough for the next step.
 
 spend_limit_too_little_left_more (sentence)
-    covers fonso: It counts what the Fonso model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
-    covers project: It counts what the project model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
-    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
-    without name: It counts all paid work. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
+    covers fonso: It counts what the Fonso model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (09:00).
+    covers project: It counts what the project model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (09:00).
+    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (09:00).
+    without name: It counts all paid work. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (09:00).
 
 spend_limit_used_up (title)
-    all: Your spend limit of 20 USD a day is used up.
-    period month: Your spend limit of 20 USD a month is used up.
-    period other: Your spend limit of 20 USD each period is used up.
+    all: Your spending limit of 20 USD a day is used up.
+    period month: Your spending limit of 20 USD a month is used up.
+    period other: Your spending limit of 20 USD each period is used up.
 
 spend_limit_used_up_more (sentence)
-    covers fonso: It counts what the Fonso model.json spends. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
-    covers project: It counts what the project model.json spends. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
-    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
-    without name: It counts all paid work. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
+    covers fonso: It counts what the Fonso model.json spends. 20 USD is used or held for running work. Paid work is refused until you raise the limit or it resets (09:00).
+    covers project: It counts what the project model.json spends. 20 USD is used or held for running work. Paid work is refused until you raise the limit or it resets (09:00).
+    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is used or held for running work. Paid work is refused until you raise the limit or it resets (09:00).
+    without name: It counts all paid work. 20 USD is used or held for running work. Paid work is refused until you raise the limit or it resets (09:00).
 
 turn_too_long (sentence)
     all: The last request was about 2 tokens, more than the 2 that the model takes.
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: A worker of f1 is stuck.
     fonso without a name: A worker of f2 is stuck.
     kind research: A research task of f1 is stuck.
-    kind review: An Athena review of f1 is stuck.
+    kind review: A review by several models for f1 is stuck.
     kind other: Some work of f1 is stuck.
 
 work_stuck_more (sentence)

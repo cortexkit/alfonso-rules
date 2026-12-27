@@ -102,7 +102,7 @@ It starts in the folder /workspace/example.
 
 === hire-again
 
-Approve hiring Wren with the persona’s updated installation?
+Hire Wren although what the persona installs has changed?
 
 What the persona installs changed after your first yes, so the hire waits for a new one.
 
@@ -124,7 +124,7 @@ Retiring is permanent. The Fonso’s chat is deleted, its work stops and its que
 
 === install
 
-Approve hiring Wren with the persona’s updated installation?
+Hire Wren although what the persona installs has changed?
 
 Persona Triage 1.2.0:
 Sorts new issues.

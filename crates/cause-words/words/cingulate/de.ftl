@@ -31,3 +31,125 @@ settings_unreadable = „{ -approvals }“ kann die eigenen Einstellungen nicht 
     .help = Prüfe die Einstellungen von „{ -approvals }“.
 too_many_permissions = Das sind zu viele Berechtigungen, um sie auf einmal zu bestätigen.
     .help = Wähle weniger aus.
+
+action = Aktion
+allow_changes_covered_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem unter „Gilt für“
+allow_changes_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ändern von { $file }
+allow_changes_in_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem in { $folder }
+allow_commands_in_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ausführen von Befehlen in { $folder }
+allow_commands_like_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ausführen von Befehlen wie { $pattern }
+allow_every_command_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ausführen jedes Befehls
+allow_once = Einmal erlauben
+allow_reading_covered_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem unter „Gilt für“
+allow_reading_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Lesen von { $file }
+allow_reading_in_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in { $folder }
+allow_this_command_for_worker = Bis dieser Hilfsagent fertig ist, erlauben: Ausführen dieses Befehls
+always_allow_changes = Immer erlauben: Ändern von { $file }
+always_allow_changes_covered = Immer erlauben: Ändern von allem unter „Gilt für“
+always_allow_changes_in = Immer erlauben: Ändern von allem in { $folder }
+always_allow_commands_in = Immer erlauben: Ausführen von Befehlen in { $folder }
+always_allow_commands_like = Immer erlauben: Ausführen von Befehlen wie { $pattern }
+always_allow_every_command = Immer erlauben: Ausführen jedes Befehls
+always_allow_programs = Immer erlauben: diese Programme für dieses Projekt
+always_allow_reading = Immer erlauben: Lesen von { $file }
+always_allow_reading_covered = Immer erlauben: Lesen von allem unter „Gilt für“
+always_allow_reading_in = Immer erlauben: Lesen von allem in { $folder }
+always_allow_this_command = Immer erlauben: Ausführen dieses Befehls
+changes_files = Dateien ändern
+command = Befehl
+command_not_read_in_full = „{ -agent-foundational-toolkit }“ konnte nicht jeden Teil dieses Befehls lesen. Der Befehl verwendet deshalb vielleicht Dateien, die hier nicht gezeigt werden.
+covers = Gilt für
+do_not_allow = Nicht erlauben
+do_not_run = Nicht ausführen
+folder = Ordner
+folder_and_everything = { $folder } und alles darin
+fonso_note = Notiz des Fonsos
+fonso_permission = Berechtigung für einen Fonso
+macos_permission = macOS-Berechtigung
+paths = Dateien und Ordner
+program_needs_folder = { $program } braucht die Berechtigung von macOS für den Zugriff auf { $folder }
+reads_files = Dateien lesen
+reason = Grund
+run_once = Einmal ausführen
+run_one_command_outside_sandbox = Einen Befehl außerhalb der Sandbox ausführen?
+runs_command = Einen Befehl ausführen
+runs_outside_sandbox = { $level ->
+        [credentials] Läuft außerhalb der Sandbox „Nur Zugangsdaten“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+        [strict] Läuft außerhalb der Sandbox „Streng“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+       *[standard] Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+    }
+session_permission = Berechtigung für einen Schnellchat
+shell_command = Shell-Befehl
+wants_to_change = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte ändern: { $path }
+           *[other] { $asker } möchte ändern: { $path }
+        }
+        [session] Ein Schnellchat möchte ändern: { $path }
+       *[unnamed] Ein Fonso möchte ändern: { $path }
+    }
+wants_to_change_in = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte ändern: { $count } Dateien oder Ordner in { $folder }
+           *[other] { $asker } möchte ändern: { $count } Dateien oder Ordner in { $folder }
+        }
+        [session] Ein Schnellchat möchte ändern: { $count } Dateien oder Ordner in { $folder }
+       *[unnamed] Ein Fonso möchte ändern: { $count } Dateien oder Ordner in { $folder }
+    }
+wants_to_change_these = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
+           *[other] { $asker } möchte { $count } Dateien oder Ordner ändern: { $paths }
+        }
+        [session] Ein Schnellchat möchte { $count } Dateien oder Ordner ändern: { $paths }
+       *[unnamed] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
+    }
+wants_to_change_unknown = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte eine Datei ändern, hat aber nicht gesagt, welche
+           *[other] { $asker } möchte eine Datei ändern, hat aber nicht gesagt, welche
+        }
+        [session] Ein Schnellchat möchte eine Datei ändern, hat aber nicht gesagt, welche
+       *[unnamed] Ein Fonso möchte eine Datei ändern, hat aber nicht gesagt, welche
+    }
+wants_to_read = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte lesen: { $path }
+           *[other] { $asker } möchte lesen: { $path }
+        }
+        [session] Ein Schnellchat möchte lesen: { $path }
+       *[unnamed] Ein Fonso möchte lesen: { $path }
+    }
+wants_to_read_in = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte lesen: { $count } Dateien oder Ordner in { $folder }
+           *[other] { $asker } möchte lesen: { $count } Dateien oder Ordner in { $folder }
+        }
+        [session] Ein Schnellchat möchte lesen: { $count } Dateien oder Ordner in { $folder }
+       *[unnamed] Ein Fonso möchte lesen: { $count } Dateien oder Ordner in { $folder }
+    }
+wants_to_read_these = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
+           *[other] { $asker } möchte { $count } Dateien oder Ordner lesen: { $paths }
+        }
+        [session] Ein Schnellchat möchte { $count } Dateien oder Ordner lesen: { $paths }
+       *[unnamed] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
+    }
+wants_to_read_unknown = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte eine Datei lesen, hat aber nicht gesagt, welche
+           *[other] { $asker } möchte eine Datei lesen, hat aber nicht gesagt, welche
+        }
+        [session] Ein Schnellchat möchte eine Datei lesen, hat aber nicht gesagt, welche
+       *[unnamed] Ein Fonso möchte eine Datei lesen, hat aber nicht gesagt, welche
+    }
+wants_to_run = { $who ->
+        [named] { $asker ->
+            [missing] Ein Fonso möchte ausführen: { $command }
+           *[other] { $asker } möchte ausführen: { $command }
+        }
+        [session] Ein Schnellchat möchte ausführen: { $command }
+       *[unnamed] Ein Fonso möchte ausführen: { $command }
+    }
+worker_permission = Berechtigung für einen Hilfsagenten

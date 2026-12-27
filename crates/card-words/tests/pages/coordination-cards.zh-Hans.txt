@@ -102,7 +102,7 @@ Triage new issues for this project.
 
 === hire-again
 
-要批准聘用 Wren，并采用角色设定更改后的安装内容吗？
+角色设定要安装的内容已更改，仍要聘用 Wren 吗？
 
 角色设定要安装的内容在你第一次批准后有变化，因此这次聘用正在等待新的批准。
 
@@ -124,7 +124,7 @@ Triage new issues for this project.
 
 === install
 
-要批准聘用 Wren，并采用角色设定更改后的安装内容吗？
+角色设定要安装的内容已更改，仍要聘用 Wren 吗？
 
 角色设定 Triage 1.2.0：
 Sorts new issues.

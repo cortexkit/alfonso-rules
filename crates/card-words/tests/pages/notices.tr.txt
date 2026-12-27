@@ -22,13 +22,13 @@ Bellek kayıtları ve notları aktarılan projeler: 1 / 3
 Sohbet artık Studio bilgisayarında, ama eksik kalanlar var
 Mara için başka bir bilgisayara taşınma tamamlanmadı
 Key Guard mesajları almıyor
-CortexKit kayıtları eski bir duruma döndü
+CortexKit kayıtları daha eski bir zamana ait
 Harcama sınırı sonraki adıma yetmeyebilir: günde $5.00
 Harcama sınırınız doldu: ayda $5.00
 Mara için çalışan bir yardımcı ajan takıldı
 İşler boş bir model bekliyor
 İşler Example Model modelinin boşalmasını bekliyor
-CortexKit kayıtları eski bir duruma döndü
+CortexKit kayıtları daha eski bir zamana ait
 Mara, Claude Code programında kalıyor
 Mara, OpenCode programına geçerken yarı yolda kaldı
 OpenCode, Mara için henüz hazır değil
@@ -61,7 +61,7 @@ Ortak odalardaki mesajlar Studio bilgisayarından çıkamıyor
 Harcama sınırı sonraki adıma yetmeyebilir: ayda $5.00
 Harcama sınırı sonraki adıma yetmeyebilir: her dönem $5.00
 Mara için yapılan bir araştırma takıldı
-Mara için yapılan bir Athena incelemesi takıldı
+Mara için birkaç modelin yaptığı bir inceleme takıldı
 Mara için yapılan bir iş takıldı
 
 === chat-module-gone
@@ -236,7 +236,7 @@ Key Guard mesajları almıyor
 
 === records-set-back
 --- on that computer
-CortexKit kayıtları eski bir duruma döndü
+CortexKit kayıtları daha eski bir zamana ait
     Şu iki zaman arasında olanlar eksik: 27 Dec, 09:50 ve 27 Dec, 10:10. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
     Mara, Sable, Wren ve 4 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
 
@@ -267,7 +267,7 @@ Mara için çalışan bir yardımcı ajan takıldı
 
 === alert-with-words
 --- on that computer
-CortexKit kayıtları eski bir duruma döndü
+CortexKit kayıtları daha eski bir zamana ait
     Şu iki zaman arasında olanlar eksik: 27 Dec, 09:50 ve 27 Dec, 10:10. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
     Mara, Sable, Wren ve 4 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
 
@@ -563,7 +563,7 @@ Mara için yazdığınız mesaj aslında ulaşmış
 === message-not-delivered-offline
 --- on that computer
 Mesajınız Mara adlı Fonsoya ulaşmadı
-    Mara, Laptop bilgisayarında çalışıyor ve o bilgisayara 3 days boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+    Mara, Laptop bilgisayarında çalışıyor ve o bilgisayara 3 days boyunca ulaşılamadı. Laptop bilgisayarı açılınca mesajınızı yeniden gönderin.
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -781,7 +781,7 @@ Mara için yapılan bir araştırma takıldı
 
 === work-stuck-review
 --- on that computer
-Mara için yapılan bir Athena incelemesi takıldı
+Mara için birkaç modelin yaptığı bir inceleme takıldı
     2 hours boyunca hiç ilerleme olmadı ve Mara iki uyarıya rağmen sorunu çözmedi. Bunu Mara ile konuşun.
 
 === work-stuck-other

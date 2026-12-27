@@ -102,7 +102,7 @@ Il démarre dans le dossier /workspace/example.
 
 === hire-again
 
-Approuver le recrutement de Wren avec l’installation modifiée du persona ?
+Recruter Wren même si ce que le persona installe a changé ?
 
 Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
 
@@ -124,7 +124,7 @@ La mise à la retraite est définitive. La discussion du Fonso est supprimée, s
 
 === install
 
-Approuver le recrutement de Wren avec l’installation modifiée du persona ?
+Recruter Wren même si ce que le persona installe a changé ?
 
 Persona Triage 1.2.0 :
 Sorts new issues.

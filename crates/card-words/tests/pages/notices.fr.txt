@@ -22,13 +22,13 @@ Souvenirs et notes repris, par projet : 1 sur 3
 La discussion est maintenant sur Studio, mais tout n’a pas suivi
 Le déplacement de Mara vers un autre ordinateur n’est pas terminé
 Les messages n’arrivent pas à « Key Guard »
-Les données enregistrées de CortexKit sont revenues à un état antérieur
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par jour
+Les données enregistrées de CortexKit datent d’un moment antérieur
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par jour
 Limite de dépenses épuisée : $5.00 par mois
 Un agent auxiliaire de Mara n’avance plus
 Du travail attend qu’un modèle se libère
 Du travail attend, car Example Model n’est pas libre
-Les données enregistrées de CortexKit sont revenues à un état antérieur
+Les données enregistrées de CortexKit datent d’un moment antérieur
 Mara reste sur Claude Code
 Le passage de Mara à OpenCode s’est arrêté à mi-chemin
 OpenCode n’est pas encore prêt pour Mara
@@ -58,10 +58,10 @@ Le salon « Garden plans » est toujours endommagé sur Studio
 Studio n’a pas accès aux salons partagés
 Les salons partagés sont en pause sur Studio
 Les messages des salons partagés ne quittent pas Studio
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par mois
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par période
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par mois
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par période
 Une recherche de Mara n’avance plus
-Une relecture d’Athena pour Mara n’avance plus
+Une relecture par plusieurs modèles pour Mara n’avance plus
 Un travail de Mara n’avance plus
 
 === chat-module-gone
@@ -236,13 +236,13 @@ Les messages n’arrivent pas à « Key Guard »
 
 === records-set-back
 --- on that computer
-Les données enregistrées de CortexKit sont revenues à un état antérieur
+Les données enregistrées de CortexKit datent d’un moment antérieur
     Il manque ce qui s’est passé entre ces deux moments : 27 Dec, 09:50 et 27 Dec, 10:10. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
     Mara, Sable, Wren et 4 autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
 
 === spend-limit-too-little-left
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par jour
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par jour
     La limite compte tout le travail payant. Restant : $1.10. Utilisé ou réservé pour le travail en cours : $3.90. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 10:10.
 
 === spend-limit-used-up
@@ -267,7 +267,7 @@ Du travail attend, car Example Model n’est pas libre
 
 === alert-with-words
 --- on that computer
-Les données enregistrées de CortexKit sont revenues à un état antérieur
+Les données enregistrées de CortexKit datent d’un moment antérieur
     Il manque ce qui s’est passé entre ces deux moments : 27 Dec, 09:50 et 27 Dec, 10:10. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
     Mara, Sable, Wren et 4 autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
 
@@ -563,7 +563,7 @@ Votre message à Mara est finalement arrivé
 === message-not-delivered-offline
 --- on that computer
 Votre message n’est pas arrivé à Mara
-    Mara travaille sur Laptop, et cet autre ordinateur est injoignable depuis 3 days. Renvoyez votre message quand il sera allumé.
+    Mara travaille sur Laptop, et cet autre ordinateur est injoignable depuis 3 days. Renvoyez votre message quand Laptop sera allumé.
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -746,32 +746,32 @@ Les messages des salons partagés ne quittent pas l’un de vos ordinateurs
 
 === spend-limit-too-little-left-project
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par mois
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par mois
     La limite compte ce que dépense le projet Orchard. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par mois
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par mois
     La limite compte ce qui est dépensé avec le compte connecté mara@example.com. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par période
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par période
     La limite compte ce que dépense l’un de vos projets. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par période
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par période
     La limite compte ce que dépense l’un de vos Fonsos. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par période
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par période
     La limite compte ce qui est dépensé avec l’un de vos comptes connectés. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-Limite de dépenses trop juste pour la prochaine étape : $5.00 par période
+Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 par période
     La limite compte une partie de votre travail payant. Restant : $1.00. Utilisé ou réservé pour le travail en cours : $4.00. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 27 Dec, 09:50.
 
 === work-stuck-research
@@ -781,7 +781,7 @@ Une recherche de Mara n’avance plus
 
 === work-stuck-review
 --- on that computer
-Une relecture d’Athena pour Mara n’avance plus
+Une relecture par plusieurs modèles pour Mara n’avance plus
     Rien n’a avancé pendant 2 hours, et Mara ne l’a pas réglé après deux alertes. Parlez-en à Mara.
 
 === work-stuck-other

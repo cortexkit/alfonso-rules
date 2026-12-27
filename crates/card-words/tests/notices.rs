@@ -64,8 +64,9 @@ fn invented() -> Vec<(String, Value)> {
         .collect()
 }
 
-/// Where the English that came isn't yet what its words say: the place, the text that came, and ours. The owner writes times and spans in
-/// forms of his own, and two lists of names differently. A line goes as soon as the owner's recording has the text of its words.
+/// Where the English that came isn't yet what its words say: the place, the text that came, and ours. Agent Coordination, the owner, writes
+/// times and spans in forms of its own, and two lists of names differently. The recording is also older than some of the English that it has
+/// taken over. A line goes as soon as the owner's recording has the text of its words.
 const DIFFERENT: &[(&str, &str, &str)] = &[
     (
         "chat-module-gone-needed/body",
@@ -88,19 +89,34 @@ const DIFFERENT: &[(&str, &str, &str)] = &[
         "Mara and Sable got none for 10 minutes. They wait and arrive once it works again.",
     ),
     (
+        "records-set-back/title",
+        "CortexKit’s records were set back.",
+        "CortexKit’s records are from an earlier time.",
+    ),
+    (
         "records-set-back/body",
         "What happened between 09:50 and 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
         "What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
     ),
     (
+        "spend-limit-too-little-left/title",
+        "The next step can cost more than your spend limit of $5.00 a day has left.",
+        "Your spending limit of $5.00 a day may not be enough for the next step.",
+    ),
+    (
         "spend-limit-too-little-left/body",
         "It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 2026-12-27 10:10 UTC.",
-        "It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 10:10.",
+        "It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 10:10).",
+    ),
+    (
+        "spend-limit-used-up/title",
+        "Your spend limit of $5.00 a month is used up.",
+        "Your spending limit of $5.00 a month is used up.",
     ),
     (
         "spend-limit-used-up/body",
         "It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until 2026-12-27 10:10 UTC, or until you raise the limit.",
-        "It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until 27 Dec, 10:10, or until you raise the limit.",
+        "It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until you raise the limit or it resets (27 Dec, 10:10).",
     ),
     (
         "work-stuck/body",
@@ -116,6 +132,11 @@ const DIFFERENT: &[(&str, &str, &str)] = &[
         "work-waits-for-room/body",
         "2 tasks have waited since 09:50. The next try is at 10:10, and the work goes on by itself.",
         "2 tasks have waited since 27 Dec, 09:50. The next try is at 27 Dec, 10:10, and the work goes on by itself.",
+    ),
+    (
+        "alert-with-words/title",
+        "CortexKit’s records were set back.",
+        "CortexKit’s records are from an earlier time.",
     ),
     (
         "alert-with-words/body",

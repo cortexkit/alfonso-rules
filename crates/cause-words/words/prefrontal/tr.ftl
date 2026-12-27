@@ -869,7 +869,7 @@ fonsos_reported_elsewhere = { $computer ->
     }
 fonsos_reported_elsewhere_more = Bu olağan bir taşınma değil, bu yüzden hiçbirinin sohbeti sonlandırılmadı. Her birinin nerede çalıştığını kendi sayfasında görebilirsiniz. Biri gerçekten taşındıysa, taşınma bitince { -agent-coordination } bölümünü yeniden başlatın.
 fonsos_without_chat = { $fonsos } yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
-hire_again_approve = { $name }, personanın değişen yüklemesiyle işe alınsın mı?
+hire_again_approve = Personanın yükledikleri değişmiş olsa da { $name } işe alınsın mı?
 hire_changed = Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
 hire_fonso = { $name } adlı yeni bir Fonso işe alınsın mı?
 hire_lives_on = Yeni Fonso { $on } bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
@@ -999,7 +999,11 @@ message_not_delivered_offline = { $to ->
         [missing] { $fonso } başka bir bilgisayarda çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
         [unnamed] { $fonso } başka bir bilgisayarda çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
        *[other] { $fonso }, { $to } bilgisayarında çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
-    } Bilgisayar açılınca mesajınızı yeniden gönderin.
+    } { $to ->
+        [missing] O bilgisayar açılınca mesajınızı yeniden gönderin.
+        [unnamed] O bilgisayar açılınca mesajınızı yeniden gönderin.
+       *[other] { $to } bilgisayarı açılınca mesajınızı yeniden gönderin.
+    }
 module = Modül
 module_as_before_until_answer = Siz cevap verene kadar { $module } yalnızca daha önce izin verdiklerinizi yapar.
 module_unused_until_answer = Siz cevap verene kadar { $module } hiçbir sohbette kullanılmaz.
@@ -1016,7 +1020,7 @@ move_unconfirmed_more = Fonso artık orada çalışıyor, ama o bilgisayar tüm 
 program = Program
 program_takes_no_messages = { $module } mesajları almıyor
 program_takes_no_messages_more = { $fonsos } için gelen mesajlar { $stuck } boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
-records_set_back = { -cortexkit } kayıtları eski bir duruma döndü
+records_set_back = { -cortexkit } kayıtları daha eski bir zamana ait
 records_set_back_more = Şu iki zaman arasında olanlar eksik: { $from } ve { $to }. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
 retire_fonso = İşe alınmış Fonso { $fonso } emekli edilsin mi?
 retire_means = Emekliliğin geri dönüşü yok. Fonsonun sohbeti silinir, işleri durur ve soruları kapanır. Bu yüzden sohbetten hâlâ ihtiyaç duyduklarınızı önce kaydedin.
@@ -1151,7 +1155,7 @@ turn_too_long_unknown = Son istek, modelin alabileceğinden uzundu.
 work_stuck = { $kind ->
         [worker] { $fonso } için çalışan bir yardımcı ajan takıldı
         [research] { $fonso } için yapılan bir araştırma takıldı
-        [review] { $fonso } için yapılan bir Athena incelemesi takıldı
+        [review] { $fonso } için birkaç modelin yaptığı bir inceleme takıldı
        *[other] { $fonso } için yapılan bir iş takıldı
     }
 work_stuck_more = { $stuck } boyunca hiç ilerleme olmadı ve { $fonso } iki uyarıya rağmen sorunu çözmedi. Bunu { $fonso } ile konuşun.

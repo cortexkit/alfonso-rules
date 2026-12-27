@@ -1,0 +1,586 @@
+=== command
+
+Fonso permission
+
+Cedar wants to run: ls
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | ls
+    Reason | List the orchard folder.
+    Covers | ls
+
+[ Allow once ]
+[ Always allow this command ]
+[ Don’t allow ]
+
+
+=== common-folder
+
+Fonso permission
+
+Cedar wants to read 2 files or folders in /example/orchard
+
+    Action | Reads files
+    Paths | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow reading in orchard ]
+[ Don’t allow ]
+
+
+=== file
+
+Fonso permission
+
+A Fonso wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Paths | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading inventory.txt ]
+[ Don’t allow ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Fonso permission
+
+Cedar wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Paths | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading inventory.txt ]
+[ Don’t allow ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Fonso permission
+
+Cedar wants to read /example/orchard
+
+    Action | Reads files
+    Paths | /example/orchard
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow reading in orchard ]
+[ Don’t allow ]
+
+
+=== hidden-path
+
+Fonso permission
+
+Cedar wants to read /example/orchard/a�.txt
+
+    Action | Reads files
+    Paths | /example/orchard/a�.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading a�.txt ]
+[ Don’t allow ]
+
+
+=== macos
+
+macOS permission
+
+Cedar Sync needs macOS permission to access /example/orchard
+
+    Folder | /example/orchard
+    Reason | Open System Settings.
+
+
+
+=== quick-session
+
+Session permission
+
+A quick session wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Paths | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== sandbox
+
+Run one command outside the sandbox?
+
+Runs outside the standard sandbox, with full access to your logins and files.
+
+Shell command
+
+AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== sandbox-without-note
+
+Run one command outside the sandbox?
+
+Runs outside the standard sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== separate-folders
+
+Fonso permission
+
+Cedar wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+
+    Action | Reads files
+    Paths | C:\orchard\plan.md
+        D:\inventory.txt
+    Reason | Read the inventory.
+    Covers | *
+
+[ Allow once ]
+[ Always allow reading everything under “Covers” ]
+[ Don’t allow ]
+
+
+=== worker
+
+Worker permission
+
+A Fonso wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Paths | /example/orchard/inventory.txt
+    Reason | I want to compare this with my notes.
+    Fonso’s note | Please review this read.
+
+[ Allow once ]
+[ Allow reading inventory.txt until this worker ends ]
+[ Don’t allow ]
+
+
+=== sandbox-always-get-with-feature
+
+Run one command outside the sandbox?
+
+Runs outside the standard sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+[ Always allow these programs for this project ]
+
+
+=== sandbox-always-get-without-feature
+
+Run one command outside the sandbox?
+
+Runs outside the standard sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== sandbox-partly-read-phone-get
+
+Run one command outside the sandbox?
+
+Runs outside the standard sandbox, with full access to your logins and files.
+
+Shell command
+
+AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== change-file
+
+Fonso permission
+
+Cedar wants to change /example/orchard/plan.md
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Always allow changes to plan.md ]
+[ Don’t allow ]
+
+
+=== change-file-with-a-long-path
+
+Fonso permission
+
+A Fonso wants to change /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    Action | Changes files
+    Paths | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Always allow changes to inventory-of-the-stored-apples.md ]
+[ Don’t allow ]
+
+
+=== change-in-a-folder
+
+Fonso permission
+
+Cedar wants to change 3 files or folders in /example/orchard
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow changes in orchard ]
+[ Don’t allow ]
+
+
+=== change-in-separate-folders
+
+Fonso permission
+
+Cedar wants to change 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | */plan.md
+
+[ Allow once ]
+[ Always allow changes to everything under “Covers” ]
+[ Don’t allow ]
+
+
+=== change-unknown
+
+Fonso permission
+
+Cedar wants to change a file, but didn’t say which one
+
+    Action | Changes files
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Fonso permission
+
+A Fonso wants to change a file, but didn’t say which one
+
+    Action | Changes files
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== read-unknown
+
+Fonso permission
+
+Cedar wants to read a file, but didn’t say which one
+
+    Action | Reads files
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== read-unknown-by-a-quick-session
+
+Session permission
+
+A quick session wants to read a file, but didn’t say which one
+
+    Action | Reads files
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== quick-session-runs-a-command
+
+Session permission
+
+A quick session wants to run: ls
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | ls
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== commands-in-a-folder
+
+Fonso permission
+
+Cedar wants to run: sort plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | sort plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow commands in orchard ]
+[ Don’t allow ]
+
+
+=== commands-like-this
+
+Fonso permission
+
+Cedar wants to run: wc -l plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | wc -l plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | wc *
+
+[ Allow once ]
+[ Always allow commands like wc * ]
+[ Don’t allow ]
+
+
+=== every-command
+
+Fonso permission
+
+A Fonso wants to run: wc -l plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | wc -l plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | *
+
+[ Allow once ]
+[ Always allow every command ]
+[ Don’t allow ]
+
+
+=== worker-reads-a-folder
+
+Worker permission
+
+A Fonso wants to read /example/orchard
+
+    Action | Reads files
+    Paths | /example/orchard
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Allow reading in orchard until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-reads-in-separate-folders
+
+Worker permission
+
+A Fonso wants to read 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md
+
+    Action | Reads files
+    Paths | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | */plan.md
+
+[ Allow once ]
+[ Allow reading everything under “Covers” until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-changes-a-file
+
+Worker permission
+
+A Fonso wants to change /example/orchard/plan.md
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Allow changes to plan.md until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-changes-a-folder
+
+Worker permission
+
+A Fonso wants to change 2 files or folders in /example/orchard
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+        /example/orchard/seeds
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Allow changes in orchard until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-changes-in-separate-folders
+
+Worker permission
+
+A Fonso wants to change 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | */plan.md
+
+[ Allow once ]
+[ Allow changes to everything under “Covers” until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-runs-this-command
+
+Worker permission
+
+A Fonso wants to run: ls
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | ls
+    Reason | Bring the harvest list up to date.
+    Covers | ls
+
+[ Allow once ]
+[ Allow this command until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-runs-commands-in-a-folder
+
+Worker permission
+
+A Fonso wants to run: sort plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | sort plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Allow commands in orchard until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-runs-commands-like-this
+
+Worker permission
+
+A Fonso wants to run: wc -l plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | wc -l plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | wc *
+
+[ Allow once ]
+[ Allow commands like wc * until this worker ends ]
+[ Don’t allow ]
+
+
+=== worker-runs-every-command
+
+Worker permission
+
+A Fonso wants to run: wc -l plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | wc -l plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | *
+
+[ Allow once ]
+[ Allow every command until this worker ends ]
+[ Don’t allow ]
+
+
+=== outside-the-credentials-sandbox
+
+Run one command outside the sandbox?
+
+Runs outside the credentials sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== outside-the-strict-sandbox
+
+Run one command outside the sandbox?
+
+Runs outside the strict sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+
+

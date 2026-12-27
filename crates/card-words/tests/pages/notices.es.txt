@@ -22,13 +22,13 @@ Recuerdos y notas importados: 1 de 3 proyectos
 El chat ya está en Studio, pero falta algo
 El traslado de Mara a otro equipo no ha terminado
 A «Key Guard» no le llegan los mensajes
-Los registros de CortexKit han vuelto a un estado anterior
-Límite de gasto insuficiente para el siguiente paso: $5.00 al día
+Los registros de CortexKit son de un momento anterior
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 al día
 Límite de gasto agotado: $5.00 al mes
 Un agente auxiliar de Mara no avanza
 Hay trabajo esperando un modelo libre
 Hay trabajo esperando a que Example Model quede libre
-Los registros de CortexKit han vuelto a un estado anterior
+Los registros de CortexKit son de un momento anterior
 Mara sigue en Claude Code
 El cambio de Mara a OpenCode se quedó a medias
 OpenCode aún no está listo para Mara
@@ -58,10 +58,10 @@ La sala «Garden plans» sigue dañada en Studio
 Studio no tiene permiso para las salas compartidas
 Las salas compartidas están en pausa en Studio
 Los mensajes de las salas compartidas no salen de Studio
-Límite de gasto insuficiente para el siguiente paso: $5.00 al mes
-Límite de gasto insuficiente para el siguiente paso: $5.00 por periodo
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
 Una investigación de Mara no avanza
-Una revisión de Athena para Mara no avanza
+Una revisión de varios modelos para Mara no avanza
 Un trabajo de Mara no avanza
 
 === chat-module-gone
@@ -236,13 +236,13 @@ A «Key Guard» no le llegan los mensajes
 
 === records-set-back
 --- on that computer
-Los registros de CortexKit han vuelto a un estado anterior
+Los registros de CortexKit son de un momento anterior
     Falta lo que pasó entre estos dos momentos: 27 Dec, 09:50 y 27 Dec, 10:10. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
     Mara, Sable, Wren y 4 más no pueden responder porque se incorporaron después de ese momento. Jubílalos y vuelve a contratarlos.
 
 === spend-limit-too-little-left
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 al día
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 al día
     El límite cuenta todo el trabajo de pago. Queda $1.10. Usado o reservado para trabajo en curso: $3.90. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 10:10.
 
 === spend-limit-used-up
@@ -267,7 +267,7 @@ Hay trabajo esperando a que Example Model quede libre
 
 === alert-with-words
 --- on that computer
-Los registros de CortexKit han vuelto a un estado anterior
+Los registros de CortexKit son de un momento anterior
     Falta lo que pasó entre estos dos momentos: 27 Dec, 09:50 y 27 Dec, 10:10. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
     Mara, Sable, Wren y 4 más no pueden responder porque se incorporaron después de ese momento. Jubílalos y vuelve a contratarlos.
 
@@ -563,7 +563,7 @@ Tu mensaje a Mara al final sí llegó
 === message-not-delivered-offline
 --- on that computer
 Tu mensaje no llegó a Mara
-    Mara funciona en Laptop, y ese equipo lleva 3 days sin estar disponible. Vuelve a enviar tu mensaje cuando esté encendido.
+    Mara funciona en Laptop, y ese equipo lleva 3 days sin estar disponible. Vuelve a enviar tu mensaje cuando Laptop esté encendido.
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -746,32 +746,32 @@ Los mensajes de las salas compartidas no salen de uno de tus equipos
 
 === spend-limit-too-little-left-project
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 al mes
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
     El límite cuenta lo que gasta el proyecto Orchard. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 al mes
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 al mes
     El límite cuenta lo que se gasta con la cuenta conectada mara@example.com. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 por periodo
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
     El límite cuenta lo que gasta uno de tus proyectos. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 por periodo
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
     El límite cuenta lo que gasta uno de tus Fonsos. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 por periodo
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
     El límite cuenta lo que se gasta con una de tus cuentas conectadas. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-Límite de gasto insuficiente para el siguiente paso: $5.00 por periodo
+El límite de gasto quizá no alcance para el siguiente paso: $5.00 por periodo
     El límite cuenta una parte de tu trabajo de pago. Queda $1.00. Usado o reservado para trabajo en curso: $4.00. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 27 Dec, 09:50.
 
 === work-stuck-research
@@ -781,7 +781,7 @@ Una investigación de Mara no avanza
 
 === work-stuck-review
 --- on that computer
-Una revisión de Athena para Mara no avanza
+Una revisión de varios modelos para Mara no avanza
     No hubo ningún avance durante 2 hours, y Mara no lo resolvió después de dos alertas. Pregúntale a Mara por ello.
 
 === work-stuck-other

@@ -873,7 +873,7 @@ fonsos_without_chat = { $fonsos ->
         [one] { $fonsos } kann nicht antworten, weil dieser Fonso erst danach dazugekommen ist. Schick diesen Fonso in den Ruhestand und stell ihn noch einmal ein.
        *[other] { $fonsos } können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
     }
-hire_again_approve = { $name } mit der geänderten Installation der Persona einstellen?
+hire_again_approve = { $name } einstellen, obwohl sich geändert hat, was die Persona installiert?
 hire_changed = Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
 hire_fonso = Neuen Fonso namens { $name } einstellen?
 hire_lives_on = Der neue Fonso läuft auf { $on }, dem Computer des Fonso, der ihn vorschlägt.
@@ -1006,7 +1006,11 @@ message_not_delivered_offline = { $to ->
         [missing] { $fonso } läuft auf einem anderen Computer, und der andere Computer war { $waited } lang nicht erreichbar.
         [unnamed] { $fonso } läuft auf einem anderen Computer, und der andere Computer war { $waited } lang nicht erreichbar.
        *[other] { $fonso } läuft auf { $to }, und der andere Computer war { $waited } lang nicht erreichbar.
-    } Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
+    } Sende deine Nachricht noch einmal, sobald { $to ->
+        [missing] der andere Computer
+        [unnamed] der andere Computer
+       *[other] { $to }
+    } eingeschaltet ist.
 module = Modul
 module_as_before_until_answer = Bis du antwortest, tut „{ $module }“ nur, was du früher erlaubt hast.
 module_unused_until_answer = Bis du antwortest, wird „{ $module }“ in keinem Chat verwendet.
@@ -1115,9 +1119,9 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
 runs_scripts = Führt Skripte aus: { $scripts }
 spend_limit_too_little_left = { $period ->
-        [day] Ausgabenlimit zu knapp für den nächsten Schritt: { $limit } pro Tag
-        [month] Ausgabenlimit zu knapp für den nächsten Schritt: { $limit } pro Monat
-       *[other] Ausgabenlimit zu knapp für den nächsten Schritt: { $limit } pro Zeitraum
+        [day] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Tag
+        [month] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Monat
+       *[other] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Zeitraum
     }
 spend_limit_too_little_left_more = { $covers ->
         [everything] Das Limit zählt alle bezahlte Arbeit.
@@ -1161,7 +1165,7 @@ turn_too_long_unknown = Die letzte Anfrage war länger, als das Modell annimmt.
 work_stuck = { $kind ->
         [worker] Ein Hilfsagent von { $fonso } kommt nicht weiter
         [research] Eine Recherche von { $fonso } kommt nicht weiter
-        [review] Eine Athena-Durchsicht für { $fonso } kommt nicht weiter
+        [review] Eine Durchsicht durch mehrere Modelle für { $fonso } kommt nicht weiter
        *[other] Eine Arbeit von { $fonso } kommt nicht weiter
     }
 work_stuck_more = { $stuck } lang ging nichts voran, und { $fonso } hat es trotz zwei Warnungen nicht behoben. Frag { $fonso } danach.

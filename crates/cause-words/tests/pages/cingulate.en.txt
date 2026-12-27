@@ -62,3 +62,204 @@ too_many_permissions
     all: These are too many permissions to confirm at once.
         help: Choose fewer.
 
+Phrases
+
+action (label)
+    all: Action
+
+allow_changes_covered_for_worker (button)
+    all: Allow changes to everything under “Covers” until this worker ends
+
+allow_changes_for_worker (button)
+    all: Allow changes to model.json until this worker ends
+
+allow_changes_in_for_worker (button)
+    all: Allow changes in model.json until this worker ends
+
+allow_commands_in_for_worker (button)
+    all: Allow commands in model.json until this worker ends
+
+allow_commands_like_for_worker (button)
+    all: Allow commands like model.json until this worker ends
+
+allow_every_command_for_worker (button)
+    all: Allow every command until this worker ends
+
+allow_once (button)
+    all: Allow once
+
+allow_reading_covered_for_worker (button)
+    all: Allow reading everything under “Covers” until this worker ends
+
+allow_reading_for_worker (button)
+    all: Allow reading model.json until this worker ends
+
+allow_reading_in_for_worker (button)
+    all: Allow reading in model.json until this worker ends
+
+allow_this_command_for_worker (button)
+    all: Allow this command until this worker ends
+
+always_allow_changes (button)
+    all: Always allow changes to model.json
+
+always_allow_changes_covered (button)
+    all: Always allow changes to everything under “Covers”
+
+always_allow_changes_in (button)
+    all: Always allow changes in model.json
+
+always_allow_commands_in (button)
+    all: Always allow commands in model.json
+
+always_allow_commands_like (button)
+    all: Always allow commands like model.json
+
+always_allow_every_command (button)
+    all: Always allow every command
+
+always_allow_programs (button)
+    all: Always allow these programs for this project
+
+always_allow_reading (button)
+    all: Always allow reading model.json
+
+always_allow_reading_covered (button)
+    all: Always allow reading everything under “Covers”
+
+always_allow_reading_in (button)
+    all: Always allow reading in model.json
+
+always_allow_this_command (button)
+    all: Always allow this command
+
+changes_files (value)
+    all: Changes files
+
+command (label)
+    all: Command
+
+command_not_read_in_full (sentence)
+    all: AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
+
+covers (label)
+    all: Covers
+
+do_not_allow (button)
+    all: Don’t allow
+
+do_not_run (button)
+    all: Don’t run
+
+folder (label)
+    all: Folder
+
+folder_and_everything (value)
+    all: model.json and everything in it
+
+fonso_note (label)
+    all: Fonso’s note
+
+fonso_permission (title)
+    all: Fonso permission
+
+macos_permission (title)
+    all: macOS permission
+
+paths (label)
+    all: Paths
+
+program_needs_folder (sentence)
+    all: model.json needs macOS permission to access model.json
+
+reads_files (value)
+    all: Reads files
+
+reason (label)
+    all: Reason
+
+run_once (button)
+    all: Run once
+
+run_one_command_outside_sandbox (title)
+    all: Run one command outside the sandbox?
+
+runs_command (value)
+    all: Runs a command
+
+runs_outside_sandbox (sentence)
+    all: Runs outside the credentials sandbox, with full access to your logins and files.
+    level standard: Runs outside the standard sandbox, with full access to your logins and files.
+    level strict: Runs outside the strict sandbox, with full access to your logins and files.
+
+session_permission (title)
+    all: Session permission
+
+shell_command (label)
+    all: Shell command
+
+wants_to_change (sentence)
+    all: model.json wants to change model.json
+    without asker: A Fonso wants to change model.json
+
+wants_to_change_in (sentence)
+    all: model.json wants to change 2 files or folders in model.json
+    without asker: A Fonso wants to change 2 files or folders in model.json
+    count 0: model.json wants to change 0 files or folders in model.json
+    count 1: model.json wants to change 1 files or folders in model.json
+    count 5: model.json wants to change 5 files or folders in model.json
+    count 1000000: model.json wants to change 1000000 files or folders in model.json
+
+wants_to_change_these (sentence)
+    all: model.json wants to change 2 files or folders: a.txt, b.txt and c.txt
+    without asker: A Fonso wants to change 2 files or folders: a.txt, b.txt and c.txt
+    count 0: model.json wants to change 0 files or folders: a.txt, b.txt and c.txt
+    count 1: model.json wants to change 1 files or folders: a.txt, b.txt and c.txt
+    count 5: model.json wants to change 5 files or folders: a.txt, b.txt and c.txt
+    count 1000000: model.json wants to change 1000000 files or folders: a.txt, b.txt and c.txt
+    paths 1 of 1: model.json wants to change 2 files or folders: a.txt
+    paths 2 of 2: model.json wants to change 2 files or folders: a.txt and b.txt
+    paths 2 of 3: model.json wants to change 2 files or folders: a.txt, b.txt and 1 more
+    paths 2 of 7: model.json wants to change 2 files or folders: a.txt, b.txt and 5 more
+    paths 2 of 1000002: model.json wants to change 2 files or folders: a.txt, b.txt and 1000000 more
+
+wants_to_change_unknown (sentence)
+    all: model.json wants to change a file, but didn’t say which one
+    without asker: A Fonso wants to change a file, but didn’t say which one
+
+wants_to_read (sentence)
+    all: model.json wants to read model.json
+    without asker: A Fonso wants to read model.json
+
+wants_to_read_in (sentence)
+    all: model.json wants to read 2 files or folders in model.json
+    without asker: A Fonso wants to read 2 files or folders in model.json
+    count 0: model.json wants to read 0 files or folders in model.json
+    count 1: model.json wants to read 1 files or folders in model.json
+    count 5: model.json wants to read 5 files or folders in model.json
+    count 1000000: model.json wants to read 1000000 files or folders in model.json
+
+wants_to_read_these (sentence)
+    all: model.json wants to read 2 files or folders: a.txt, b.txt and c.txt
+    without asker: A Fonso wants to read 2 files or folders: a.txt, b.txt and c.txt
+    count 0: model.json wants to read 0 files or folders: a.txt, b.txt and c.txt
+    count 1: model.json wants to read 1 files or folders: a.txt, b.txt and c.txt
+    count 5: model.json wants to read 5 files or folders: a.txt, b.txt and c.txt
+    count 1000000: model.json wants to read 1000000 files or folders: a.txt, b.txt and c.txt
+    paths 1 of 1: model.json wants to read 2 files or folders: a.txt
+    paths 2 of 2: model.json wants to read 2 files or folders: a.txt and b.txt
+    paths 2 of 3: model.json wants to read 2 files or folders: a.txt, b.txt and 1 more
+    paths 2 of 7: model.json wants to read 2 files or folders: a.txt, b.txt and 5 more
+    paths 2 of 1000002: model.json wants to read 2 files or folders: a.txt, b.txt and 1000000 more
+
+wants_to_read_unknown (sentence)
+    all: model.json wants to read a file, but didn’t say which one
+    without asker: A Fonso wants to read a file, but didn’t say which one
+
+wants_to_run (sentence)
+    all: model.json wants to run: model.json
+    without asker: A Fonso wants to run: model.json
+
+worker_permission (title)
+    all: Worker permission
+

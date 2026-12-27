@@ -22,13 +22,13 @@ The memories and notes of 1 of 3 projects came over.
 The chat is on Studio now, but not everything came along.
 Mara’s move to another computer hasn’t finished.
 Messages aren’t reaching Key Guard.
-CortexKit’s records were set back.
-The next step can cost more than your spend limit of $5.00 a day has left.
-Your spend limit of $5.00 a month is used up.
+CortexKit’s records are from an earlier time.
+Your spending limit of $5.00 a day may not be enough for the next step.
+Your spending limit of $5.00 a month is used up.
 A worker of Mara is stuck.
 Work waits for room on a model.
 Work waits for room on Example Model.
-CortexKit’s records were set back.
+CortexKit’s records are from an earlier time.
 Mara stays on Claude Code.
 Mara’s change to OpenCode stopped halfway.
 OpenCode isn’t ready for Mara yet.
@@ -58,10 +58,10 @@ Studio’s copy of room “Garden plans” is still damaged.
 Studio isn’t allowed into the rooms that your computers share.
 Rooms that your computers share are paused on Studio.
 Messages in shared rooms don’t leave Studio.
-The next step can cost more than your spend limit of $5.00 a month has left.
-The next step can cost more than your spend limit of $5.00 each period has left.
+Your spending limit of $5.00 a month may not be enough for the next step.
+Your spending limit of $5.00 each period may not be enough for the next step.
 A research task of Mara is stuck.
-An Athena review of Mara is stuck.
+A review by several models for Mara is stuck.
 Some work of Mara is stuck.
 
 === chat-module-gone
@@ -236,19 +236,19 @@ Messages aren’t reaching Key Guard.
 
 === records-set-back
 --- on that computer
-CortexKit’s records were set back.
+CortexKit’s records are from an earlier time.
     What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
     Mara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.
 
 === spend-limit-too-little-left
 --- on that computer
-The next step can cost more than your spend limit of $5.00 a day has left.
-    It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 10:10.
+Your spending limit of $5.00 a day may not be enough for the next step.
+    It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 10:10).
 
 === spend-limit-used-up
 --- on that computer
-Your spend limit of $5.00 a month is used up.
-    It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until 27 Dec, 10:10, or until you raise the limit.
+Your spending limit of $5.00 a month is used up.
+    It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until you raise the limit or it resets (27 Dec, 10:10).
 
 === work-stuck
 --- on that computer
@@ -267,7 +267,7 @@ Work waits for room on Example Model.
 
 === alert-with-words
 --- on that computer
-CortexKit’s records were set back.
+CortexKit’s records are from an earlier time.
     What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
     Mara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.
 
@@ -424,15 +424,15 @@ OpenCode isn’t ready for Mara yet.
 === chat-module-gone-needed-by-one
 --- on that computer
 Key Guard was turned off on this computer.
-    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+    Mara needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
 
 --- on a phone, from Studio
 Key Guard was turned off on Studio.
-    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+    Mara needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
 
 --- on a phone, from a computer without a name
 Key Guard was turned off on a computer.
-    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+    Mara needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
 
 === chat-module-gone-needed-by-somebody
 --- on that computer
@@ -563,7 +563,7 @@ Your message to Mara did arrive after all.
 === message-not-delivered-offline
 --- on that computer
 Your message didn’t reach Mara.
-    Mara lives on Laptop, and that computer hasn’t been reachable for 3 days. Send your message again once it’s on.
+    Mara lives on Laptop, and that computer hasn’t been reachable for 3 days. Send your message again once Laptop is on.
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -651,28 +651,28 @@ Room “Garden plans” lives only on one computer now, with all its history.
 === room-partly-rebuilt
 --- on that computer
 This computer’s copy of room “Garden plans” was only partly rebuilt.
-    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back here. The others can’t be read on this computer any more.
+    A message in the shared history couldn’t be opened or saved. Posts back here: 12 of 40. The others can’t be read on this computer any more.
 
 --- on a phone, from Studio
 Studio’s copy of room “Garden plans” was only partly rebuilt.
-    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back there. The others can’t be read on Studio any more.
+    A message in the shared history couldn’t be opened or saved. Posts back on Studio: 12 of 40. The others can’t be read on Studio any more.
 
 --- on a phone, from a computer without a name
 A computer’s copy of room “Garden plans” was only partly rebuilt.
-    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back there. The others can’t be read on that computer any more.
+    A message in the shared history couldn’t be opened or saved. Posts back there: 12 of 40. The others can’t be read on that computer any more.
 
 === room-partly-rebuilt-unknown-before
 --- on that computer
 This computer’s copy of room “Garden plans” was only partly rebuilt.
-    The shared history arrived incomplete or unreadable. 1 of its posts are back here. The others can’t be read on this computer any more.
+    The shared history arrived incomplete or unreadable. Posts back here: 1. The others can’t be read on this computer any more.
 
 --- on a phone, from Studio
 Studio’s copy of room “Garden plans” was only partly rebuilt.
-    The shared history arrived incomplete or unreadable. 1 of its posts are back there. The others can’t be read on Studio any more.
+    The shared history arrived incomplete or unreadable. Posts back on Studio: 1. The others can’t be read on Studio any more.
 
 --- on a phone, from a computer without a name
 A computer’s copy of room “Garden plans” was only partly rebuilt.
-    The shared history arrived incomplete or unreadable. 1 of its posts are back there. The others can’t be read on that computer any more.
+    The shared history arrived incomplete or unreadable. Posts back there: 1. The others can’t be read on that computer any more.
 
 === room-paused-damaged
 --- on that computer
@@ -746,33 +746,33 @@ Messages in shared rooms don’t leave one of your computers.
 
 === spend-limit-too-little-left-project
 --- on that computer
-The next step can cost more than your spend limit of $5.00 a month has left.
-    It counts what the project Orchard spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 a month may not be enough for the next step.
+    It counts what the project Orchard spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-The next step can cost more than your spend limit of $5.00 a month has left.
-    It counts what is spent through the sign-in mara@example.com. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 a month may not be enough for the next step.
+    It counts what is spent through the sign-in mara@example.com. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-The next step can cost more than your spend limit of $5.00 each period has left.
-    It counts what one of your projects spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 each period may not be enough for the next step.
+    It counts what one of your projects spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-The next step can cost more than your spend limit of $5.00 each period has left.
-    It counts what one of your Fonsos spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 each period may not be enough for the next step.
+    It counts what one of your Fonsos spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-The next step can cost more than your spend limit of $5.00 each period has left.
-    It counts what is spent through one of your sign-ins. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 each period may not be enough for the next step.
+    It counts what is spent through one of your sign-ins. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-The next step can cost more than your spend limit of $5.00 each period has left.
-    It counts a part of your paid work. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+Your spending limit of $5.00 each period may not be enough for the next step.
+    It counts a part of your paid work. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 09:50).
 
 === work-stuck-research
 --- on that computer
@@ -781,7 +781,7 @@ A research task of Mara is stuck.
 
 === work-stuck-review
 --- on that computer
-An Athena review of Mara is stuck.
+A review by several models for Mara is stuck.
     It made no progress for 2 hours, and Mara didn’t fix it after two alerts. Ask Mara about it.
 
 === work-stuck-other

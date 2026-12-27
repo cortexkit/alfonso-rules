@@ -790,6 +790,7 @@ chat_module_gone_needed = { $how ->
     }
 chat_module_gone_needed_more = { $fonsos ->
         [missing] 有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。
+        [1] { $fonsos } 需要这个模块，在模块恢复之前，无法使用由它检查的工具。
        *[other] 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：{ $fonsos }。
     }你的其他聊天会在没有这个模块的情况下继续。
 do_not_allow = 不允许
@@ -850,7 +851,7 @@ fonsos_reported_elsewhere = { $computer ->
     }
 fonsos_reported_elsewhere_more = 这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“{ -agent-coordination }”。
 fonsos_without_chat = 以下 Fonso 无法回复，因为它们是在那之后加入的：{ $fonsos }。请让它们退休，然后重新聘用。
-hire_again_approve = 要批准聘用 { $name }，并采用角色设定更改后的安装内容吗？
+hire_again_approve = 角色设定要安装的内容已更改，仍要聘用 { $name } 吗？
 hire_changed = 角色设定要安装的内容在你第一次批准后有变化，因此这次聘用正在等待新的批准。
 hire_fonso = 要聘用名为 { $name } 的新 Fonso 吗？
 hire_lives_on = 新的 Fonso 会在 { $on } 上运行，也就是提议聘用它的 Fonso 所在的电脑。
@@ -980,7 +981,11 @@ message_not_delivered_offline = { $to ->
         [missing] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
         [unnamed] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
        *[other] { $fonso } 在 { $to } 上运行，而那台电脑已有 { $waited } 无法连接。
-    }等它开机后，请重新发送你的消息。
+    }{ $to ->
+        [missing] 等那台电脑开机后，请重新发送你的消息。
+        [unnamed] 等那台电脑开机后，请重新发送你的消息。
+       *[other] 等 { $to } 开机后，请重新发送你的消息。
+    }
 module = 模块
 module_as_before_until_answer = 在你回答之前，“{ $module }”只会做你之前允许的事。
 module_unused_until_answer = 在你回答之前，“{ $module }”不会用于任何聊天。
@@ -997,7 +1002,7 @@ move_unconfirmed_more = 这个 Fonso 已在那里运行，但那台电脑还没�
 program = 程序
 program_takes_no_messages = 消息无法送达“{ $module }”
 program_takes_no_messages_more = 以下 Fonso 已有 { $stuck } 没有收到消息：{ $fonsos }。这些消息正在等待，恢复正常后就会送达。
-records_set_back = { -cortexkit } 的记录退回到了较早的状态
+records_set_back = { -cortexkit } 的记录停留在较早的时间
 records_set_back_more = { $from } 至 { $to } 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
 retire_fonso = 要让聘用的 Fonso { $fonso } 退休吗？
 retire_means = 退休是永久的。这个 Fonso 的聊天会被删除，它的工作会停止，它的问题会关闭，因此请先保存聊天中你还需要的内容。
@@ -1132,7 +1137,7 @@ turn_too_long_unknown = 上一次请求超过了模型能接收的长度。
 work_stuck = { $kind ->
         [worker] { $fonso } 的一个辅助智能体卡住了
         [research] { $fonso } 的一项研究卡住了
-        [review] { $fonso } 的一次 Athena 审阅卡住了
+        [review] { $fonso } 的一次多模型审阅卡住了
        *[other] { $fonso } 的一项工作卡住了
     }
 work_stuck_more = 已有 { $stuck } 没有进展，{ $fonso } 在两次提醒后仍没有解决。请就此询问 { $fonso }。

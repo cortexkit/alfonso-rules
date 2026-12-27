@@ -1,0 +1,2450 @@
+[
+ {
+  "case": "change-file",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change /example/orchard/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to plan.md",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard/plan.md",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes",
+       "module": "cingulate",
+       "values": {
+        "file": "plan.md"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-file-with-a-long-path",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "A Fonso wants to change /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to inventory-of-the-stored-apples.md",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes",
+       "module": "cingulate",
+       "values": {
+        "file": "inventory-of-the-stored-apples.md"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-in-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change 3 files or folders in /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md\n/example/orchard/seeds\n/example/orchard/tools.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "/example/orchard and everything in it"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_in",
+     "module": "cingulate",
+     "values": {
+      "count": 3,
+      "folder": "/example/orchard",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "folder_and_everything",
+       "module": "cingulate",
+       "values": {
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-in-separate-folders",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md\n/sample/garden/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "*/plan.md"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything under “Covers”",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_these",
+     "module": "cingulate",
+     "values": {
+      "count": 2,
+      "paths": {
+       "names": [
+        "/example/orchard/plan.md",
+        "/sample/garden/plan.md"
+       ],
+       "total": 2
+      },
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes_covered",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-unknown",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change a file, but didn’t say which one",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_unknown",
+     "module": "cingulate",
+     "values": {
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-unknown-by-a-fonso-without-a-name",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "A Fonso wants to change a file, but didn’t say which one",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_unknown",
+     "module": "cingulate",
+     "values": {
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "read-unknown",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to read a file, but didn’t say which one",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read_unknown",
+     "module": "cingulate",
+     "values": {
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "read-unknown-by-a-quick-session",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Session permission",
+   "prompt": "A quick session wants to read a file, but didn’t say which one",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "session_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read_unknown",
+     "module": "cingulate",
+     "values": {
+      "who": "session"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "quick-session-runs-a-command",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Session permission",
+   "prompt": "A quick session wants to run: ls",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "ls"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "session_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "ls",
+      "who": "session"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "commands-in-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to run: sort plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "sort plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "/example/orchard and everything in it"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow commands in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "sort plan.md",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "folder_and_everything",
+       "module": "cingulate",
+       "values": {
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_commands_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "commands-like-this",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to run: wc -l plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "wc -l plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "wc *"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow commands like wc *",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "wc -l plan.md",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_commands_like",
+       "module": "cingulate",
+       "values": {
+        "pattern": "wc *"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "every-command",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Fonso permission",
+   "prompt": "A Fonso wants to run: wc -l plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "wc -l plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "*"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow every command",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "wc -l plan.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_every_command",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-reads-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to read /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "/example/orchard and everything in it"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow reading in orchard until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "folder_and_everything",
+       "module": "cingulate",
+       "values": {
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_reading_in_for_worker",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-reads-in-separate-folders",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to read 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md\n/sample/garden/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "*/plan.md"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow reading everything under “Covers” until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read_these",
+     "module": "cingulate",
+     "values": {
+      "count": 2,
+      "paths": {
+       "names": [
+        "/example/orchard/plan.md",
+        "/sample/garden/plan.md"
+       ],
+       "total": 2
+      },
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_reading_covered_for_worker",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-changes-a-file",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to change /example/orchard/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow changes to plan.md until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard/plan.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_changes_for_worker",
+       "module": "cingulate",
+       "values": {
+        "file": "plan.md"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-changes-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to change 2 files or folders in /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md\n/example/orchard/seeds"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "/example/orchard and everything in it"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow changes in orchard until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_in",
+     "module": "cingulate",
+     "values": {
+      "count": 2,
+      "folder": "/example/orchard",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "folder_and_everything",
+       "module": "cingulate",
+       "values": {
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_changes_in_for_worker",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-changes-in-separate-folders",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to change 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md\n/sample/garden/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "*/plan.md"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow changes to everything under “Covers” until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change_these",
+     "module": "cingulate",
+     "values": {
+      "count": 2,
+      "paths": {
+       "names": [
+        "/example/orchard/plan.md",
+        "/sample/garden/plan.md"
+       ],
+       "total": 2
+      },
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_changes_covered_for_worker",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-runs-this-command",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to run: ls",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "ls"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "ls"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow this command until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "ls",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_this_command_for_worker",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-runs-commands-in-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to run: sort plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "sort plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "/example/orchard and everything in it"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow commands in orchard until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "sort plan.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "folder_and_everything",
+       "module": "cingulate",
+       "values": {
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_commands_in_for_worker",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-runs-commands-like-this",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to run: wc -l plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "wc -l plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "wc *"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow commands like wc * until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "wc -l plan.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_commands_like_for_worker",
+       "module": "cingulate",
+       "values": {
+        "pattern": "wc *"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-runs-every-command",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Worker permission",
+   "prompt": "A Fonso wants to run: wc -l plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "wc -l plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Bring the harvest list up to date."
+    },
+    {
+     "label": "Covers",
+     "value": "*"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Allow every command until this worker ends",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "worker_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "wc -l plan.md",
+      "who": "unnamed"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "covers",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "allow_every_command_for_worker",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "outside-the-credentials-sandbox",
+  "card": {
+   "kind": "sandbox_escape",
+   "title": "Run one command outside the sandbox?",
+   "prompt": "Runs outside the credentials sandbox, with full access to your logins and files.",
+   "facts": [],
+   "target": {
+    "kind": "sandbox_escape",
+    "label": "Shell command"
+   },
+   "sandboxEscape": {
+    "command": "sort plan.md",
+    "cwd": "/example/orchard",
+    "escapes_level": "credentials",
+    "reason": "Sort the list of plants.",
+    "shell": "/bin/sh"
+   },
+   "options": [
+    {
+     "id": "run_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "run_one_command_outside_sandbox",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "runs_outside_sandbox",
+     "module": "cingulate",
+     "values": {
+      "level": "credentials"
+     }
+    },
+    "target": {
+     "label": {
+      "code": "shell_command",
+      "module": "cingulate"
+     }
+    },
+    "options": {
+     "run_once": {
+      "label": {
+       "code": "run_once",
+       "module": "cingulate"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "do_not_run",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "outside-the-strict-sandbox",
+  "card": {
+   "kind": "sandbox_escape",
+   "title": "Run one command outside the sandbox?",
+   "prompt": "Runs outside the strict sandbox, with full access to your logins and files.",
+   "facts": [],
+   "target": {
+    "kind": "sandbox_escape",
+    "label": "Shell command"
+   },
+   "sandboxEscape": {
+    "command": "sort plan.md",
+    "cwd": "/example/orchard",
+    "escapes_level": "strict",
+    "reason": "Sort the list of plants.",
+    "shell": "/bin/sh"
+   },
+   "options": [
+    {
+     "id": "run_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "run_one_command_outside_sandbox",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "runs_outside_sandbox",
+     "module": "cingulate",
+     "values": {
+      "level": "strict"
+     }
+    },
+    "target": {
+     "label": {
+      "code": "shell_command",
+      "module": "cingulate"
+     }
+    },
+    "options": {
+     "run_once": {
+      "label": {
+       "code": "run_once",
+       "module": "cingulate"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "do_not_run",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ }
+]

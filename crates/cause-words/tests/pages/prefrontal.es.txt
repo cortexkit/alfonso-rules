@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: a.txt, b.txt y 1000000 más no pueden responder porque se incorporaron después de ese momento. Jubílalos y vuelve a contratarlos.
 
 hire_again_approve (title)
-    all: ¿Aprobar la contratación de model.json con la instalación modificada de la «persona»?
+    all: ¿Contratar a model.json aunque haya cambiado lo que instala la «persona»?
 
 hire_changed (sentence)
     all: Lo que instala la «persona» cambió después de tu primera aprobación, así que la contratación espera una nueva.
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 funciona en otro equipo, y tu mensaje es demasiado largo para reenviarlo allí. Divídelo o envíalo en el chat de f1 en Alfonso.
 
 message_not_delivered_offline (sentence)
-    all: f1 funciona en c1, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando esté encendido.
-    fonso without a name: f2 funciona en c1, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando esté encendido.
-    to without a name: f1 funciona en c2, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando esté encendido.
-    without to: f1 funciona en otro equipo, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando esté encendido.
+    all: f1 funciona en c1, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando c1 esté encendido.
+    fonso without a name: f2 funciona en c1, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando c1 esté encendido.
+    to without a name: f1 funciona en c2, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando c2 esté encendido.
+    without to: f1 funciona en otro equipo, y ese equipo lleva 1:30 sin estar disponible. Vuelve a enviar tu mensaje cuando ese equipo esté encendido.
 
 module (label)
     all: Módulo
@@ -1688,7 +1688,7 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 1000002: a.txt, b.txt y 1000000 más llevan 1:30 sin recibir mensajes. Los mensajes esperan y llegarán cuando vuelva a funcionar.
 
 records_set_back (title)
-    all: Los registros de CortexKit han vuelto a un estado anterior
+    all: Los registros de CortexKit son de un momento anterior
 
 records_set_back_more (sentence)
     all: Falta lo que pasó entre estos dos momentos: 09:00 y 09:00. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
@@ -1816,9 +1816,9 @@ runs_scripts (sentence)
     scripts 2 of 1000002: Ejecuta scripts: a.txt, b.txt y 1000000 más
 
 spend_limit_too_little_left (title)
-    all: Límite de gasto insuficiente para el siguiente paso: 20 USD al día
-    period month: Límite de gasto insuficiente para el siguiente paso: 20 USD al mes
-    period other: Límite de gasto insuficiente para el siguiente paso: 20 USD por periodo
+    all: El límite de gasto quizá no alcance para el siguiente paso: 20 USD al día
+    period month: El límite de gasto quizá no alcance para el siguiente paso: 20 USD al mes
+    period other: El límite de gasto quizá no alcance para el siguiente paso: 20 USD por periodo
 
 spend_limit_too_little_left_more (sentence)
     covers fonso: El límite cuenta lo que gasta el Fonso model.json. Queda 20 USD. Usado o reservado para trabajo en curso: 20 USD. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: 09:00.
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: Un agente auxiliar de f1 no avanza
     fonso without a name: Un agente auxiliar de f2 no avanza
     kind research: Una investigación de f1 no avanza
-    kind review: Una revisión de Athena para f1 no avanza
+    kind review: Una revisión de varios modelos para f1 no avanza
     kind other: Un trabajo de f1 no avanza
 
 work_stuck_more (sentence)

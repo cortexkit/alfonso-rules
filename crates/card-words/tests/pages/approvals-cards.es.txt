@@ -1,0 +1,586 @@
+=== command
+
+Permiso para un Fonso
+
+Cedar quiere ejecutar: ls
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | ls
+    Motivo | List the orchard folder.
+    Se aplica a | ls
+
+[ Permitir una vez ]
+[ Permitir siempre ejecutar este comando ]
+[ No permitir ]
+
+
+=== common-folder
+
+Permiso para un Fonso
+
+Cedar quiere leer 2 archivos o carpetas en /example/orchard
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Motivo | Read the inventory.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== file
+
+Permiso para un Fonso
+
+Un Fonso quiere leer /example/orchard/inventory.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/inventory.txt
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer inventory.txt ]
+[ No permitir ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Permiso para un Fonso
+
+Cedar quiere leer /example/orchard/inventory.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/inventory.txt
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer inventory.txt ]
+[ No permitir ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Permiso para un Fonso
+
+Cedar quiere leer /example/orchard
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Read the inventory.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== hidden-path
+
+Permiso para un Fonso
+
+Cedar quiere leer /example/orchard/a�.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/a�.txt
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer a�.txt ]
+[ No permitir ]
+
+
+=== macos
+
+Permiso de macOS
+
+Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
+
+    Carpeta | /example/orchard
+    Motivo | Open System Settings.
+
+
+
+=== quick-session
+
+Permiso para un chat rápido
+
+Un chat rápido quiere leer /example/orchard/inventory.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/inventory.txt
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== sandbox
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+«Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== sandbox-without-note
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== separate-folders
+
+Permiso para un Fonso
+
+Cedar quiere leer 2 archivos o carpetas: C:\orchard\plan.md y D:\inventory.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | C:\orchard\plan.md
+        D:\inventory.txt
+    Motivo | Read the inventory.
+    Se aplica a | *
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que figura en «Se aplica a» ]
+[ No permitir ]
+
+
+=== worker
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere leer /example/orchard/inventory.txt
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/inventory.txt
+    Motivo | I want to compare this with my notes.
+    Nota del Fonso | Please review this read.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer inventory.txt ]
+[ No permitir ]
+
+
+=== sandbox-always-get-with-feature
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+[ Permitir siempre estos programas para este proyecto ]
+
+
+=== sandbox-always-get-without-feature
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== sandbox-partly-read-phone-get
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+«Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== change-file
+
+Permiso para un Fonso
+
+Cedar quiere modificar /example/orchard/plan.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ Permitir siempre modificar plan.md ]
+[ No permitir ]
+
+
+=== change-file-with-a-long-path
+
+Permiso para un Fonso
+
+Un Fonso quiere modificar /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ Permitir siempre modificar inventory-of-the-stored-apples.md ]
+[ No permitir ]
+
+
+=== change-in-a-folder
+
+Permiso para un Fonso
+
+Cedar quiere modificar 3 archivos o carpetas en /example/orchard
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Permitir siempre modificar todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== change-in-separate-folders
+
+Permiso para un Fonso
+
+Cedar quiere modificar 2 archivos o carpetas: /example/orchard/plan.md y /sample/garden/plan.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | */plan.md
+
+[ Permitir una vez ]
+[ Permitir siempre modificar todo lo que figura en «Se aplica a» ]
+[ No permitir ]
+
+
+=== change-unknown
+
+Permiso para un Fonso
+
+Cedar quiere modificar un archivo, pero no dijo cuál
+
+    Acción | Modificar archivos
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Permiso para un Fonso
+
+Un Fonso quiere modificar un archivo, pero no dijo cuál
+
+    Acción | Modificar archivos
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== read-unknown
+
+Permiso para un Fonso
+
+Cedar quiere leer un archivo, pero no dijo cuál
+
+    Acción | Leer archivos
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== read-unknown-by-a-quick-session
+
+Permiso para un chat rápido
+
+Un chat rápido quiere leer un archivo, pero no dijo cuál
+
+    Acción | Leer archivos
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== quick-session-runs-a-command
+
+Permiso para un chat rápido
+
+Un chat rápido quiere ejecutar: ls
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | ls
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== commands-in-a-folder
+
+Permiso para un Fonso
+
+Cedar quiere ejecutar: sort plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | sort plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Permitir siempre ejecutar comandos en orchard ]
+[ No permitir ]
+
+
+=== commands-like-this
+
+Permiso para un Fonso
+
+Cedar quiere ejecutar: wc -l plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | wc -l plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | wc *
+
+[ Permitir una vez ]
+[ Permitir siempre ejecutar comandos como wc * ]
+[ No permitir ]
+
+
+=== every-command
+
+Permiso para un Fonso
+
+Un Fonso quiere ejecutar: wc -l plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | wc -l plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | *
+
+[ Permitir una vez ]
+[ Permitir siempre ejecutar cualquier comando ]
+[ No permitir ]
+
+
+=== worker-reads-a-folder
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere leer /example/orchard
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== worker-reads-in-separate-folders
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere leer 2 archivos o carpetas: /example/orchard/plan.md y /sample/garden/plan.md
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | */plan.md
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a» ]
+[ No permitir ]
+
+
+=== worker-changes-a-file
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere modificar /example/orchard/plan.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+    Motivo | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir modificar plan.md ]
+[ No permitir ]
+
+
+=== worker-changes-a-folder
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere modificar 2 archivos o carpetas en /example/orchard
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+        /example/orchard/seeds
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== worker-changes-in-separate-folders
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere modificar 2 archivos o carpetas: /example/orchard/plan.md y /sample/garden/plan.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | */plan.md
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a» ]
+[ No permitir ]
+
+
+=== worker-runs-this-command
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere ejecutar: ls
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | ls
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | ls
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar este comando ]
+[ No permitir ]
+
+
+=== worker-runs-commands-in-a-folder
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere ejecutar: sort plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | sort plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | /example/orchard y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar comandos en orchard ]
+[ No permitir ]
+
+
+=== worker-runs-commands-like-this
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere ejecutar: wc -l plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | wc -l plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | wc *
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar comandos como wc * ]
+[ No permitir ]
+
+
+=== worker-runs-every-command
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere ejecutar: wc -l plan.md
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | wc -l plan.md
+    Motivo | Bring the harvest list up to date.
+    Se aplica a | *
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando ]
+[ No permitir ]
+
+
+=== outside-the-credentials-sandbox
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Solo credenciales», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== outside-the-strict-sandbox
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estricto», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+

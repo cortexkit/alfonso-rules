@@ -23,7 +23,7 @@ Der Chat ist jetzt auf Studio, aber nicht alles kam mit
 Mara ist noch nicht vollständig auf einen anderen Computer verschoben
 Bei „Key Guard“ kommen keine Nachrichten an
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Tag
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Tag
 Ausgabenlimit aufgebraucht: $5.00 pro Monat
 Ein Hilfsagent von Mara kommt nicht weiter
 Arbeit wartet auf ein freies Modell
@@ -58,10 +58,10 @@ Raum „Garden plans“ ist auf Studio immer noch beschädigt
 Studio darf nicht in die gemeinsamen Räume
 Gemeinsame Räume sind auf Studio pausiert
 Nachrichten in gemeinsamen Räumen verlassen Studio nicht
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Monat
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
 Eine Recherche von Mara kommt nicht weiter
-Eine Athena-Durchsicht für Mara kommt nicht weiter
+Eine Durchsicht durch mehrere Modelle für Mara kommt nicht weiter
 Eine Arbeit von Mara kommt nicht weiter
 
 === chat-module-gone
@@ -242,7 +242,7 @@ Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 
 === spend-limit-too-little-left
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Tag
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Tag
     Das Limit zählt alle bezahlte Arbeit. Übrig: $1.10. Verbraucht oder für laufende Arbeit reserviert: $3.90. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 10:10.
 
 === spend-limit-used-up
@@ -563,7 +563,7 @@ Deine Nachricht an Mara ist doch angekommen
 === message-not-delivered-offline
 --- on that computer
 Deine Nachricht hat Mara nicht erreicht
-    Mara läuft auf Laptop, und der andere Computer war 3 days lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
+    Mara läuft auf Laptop, und der andere Computer war 3 days lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald Laptop eingeschaltet ist.
     | Can you look at the draft before
 
 === message-not-delivered-file
@@ -746,32 +746,32 @@ Nachrichten in gemeinsamen Räumen verlassen einen deiner Computer nicht
 
 === spend-limit-too-little-left-project
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Monat
     Das Limit zählt, was das Projekt Orchard ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Monat
     Das Limit zählt, was über die Anmeldung mara@example.com ausgegeben wird. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
     Das Limit zählt, was eines deiner Projekte ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
     Das Limit zählt, was einer deiner Fonsos ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
     Das Limit zählt, was über eine deiner Anmeldungen ausgegeben wird. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
     Das Limit zählt einen Teil deiner bezahlten Arbeit. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === work-stuck-research
@@ -781,7 +781,7 @@ Eine Recherche von Mara kommt nicht weiter
 
 === work-stuck-review
 --- on that computer
-Eine Athena-Durchsicht für Mara kommt nicht weiter
+Eine Durchsicht durch mehrere Modelle für Mara kommt nicht weiter
     2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
 
 === work-stuck-other

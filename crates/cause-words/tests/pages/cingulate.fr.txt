@@ -62,3 +62,204 @@ too_many_permissions
     all: Il y a trop d’autorisations à confirmer en une seule fois.
         help: Choisissez-en moins.
 
+Phrases
+
+action (label)
+    all: Action
+
+allow_changes_covered_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui figure sous « S’applique à »
+
+allow_changes_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier model.json
+
+allow_changes_in_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui est dans model.json
+
+allow_commands_in_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes dans model.json
+
+allow_commands_like_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes comme model.json
+
+allow_every_command_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter n’importe quelle commande
+
+allow_once (button)
+    all: Autoriser une fois
+
+allow_reading_covered_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui figure sous « S’applique à »
+
+allow_reading_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire model.json
+
+allow_reading_in_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans model.json
+
+allow_this_command_for_worker (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter cette commande
+
+always_allow_changes (button)
+    all: Toujours autoriser : modifier model.json
+
+always_allow_changes_covered (button)
+    all: Toujours autoriser : modifier tout ce qui figure sous « S’applique à »
+
+always_allow_changes_in (button)
+    all: Toujours autoriser : modifier tout ce qui est dans model.json
+
+always_allow_commands_in (button)
+    all: Toujours autoriser : exécuter des commandes dans model.json
+
+always_allow_commands_like (button)
+    all: Toujours autoriser : exécuter des commandes comme model.json
+
+always_allow_every_command (button)
+    all: Toujours autoriser : exécuter n’importe quelle commande
+
+always_allow_programs (button)
+    all: Toujours autoriser : ces programmes pour ce projet
+
+always_allow_reading (button)
+    all: Toujours autoriser : lire model.json
+
+always_allow_reading_covered (button)
+    all: Toujours autoriser : lire tout ce qui figure sous « S’applique à »
+
+always_allow_reading_in (button)
+    all: Toujours autoriser : lire tout ce qui est dans model.json
+
+always_allow_this_command (button)
+    all: Toujours autoriser : exécuter cette commande
+
+changes_files (value)
+    all: Modifier des fichiers
+
+command (label)
+    all: Commande
+
+command_not_read_in_full (sentence)
+    all: « Outils de base des agents » n’a pas pu lire toutes les parties de cette commande, donc elle utilise peut-être des fichiers qui ne sont pas affichés ici.
+
+covers (label)
+    all: S’applique à
+
+do_not_allow (button)
+    all: Ne pas autoriser
+
+do_not_run (button)
+    all: Ne pas exécuter
+
+folder (label)
+    all: Dossier
+
+folder_and_everything (value)
+    all: model.json et tout ce qui s’y trouve
+
+fonso_note (label)
+    all: Note du Fonso
+
+fonso_permission (title)
+    all: Autorisation pour un Fonso
+
+macos_permission (title)
+    all: Autorisation macOS
+
+paths (label)
+    all: Fichiers et dossiers
+
+program_needs_folder (sentence)
+    all: model.json a besoin de l’autorisation de macOS pour accéder à model.json
+
+reads_files (value)
+    all: Lire des fichiers
+
+reason (label)
+    all: Raison
+
+run_once (button)
+    all: Exécuter une fois
+
+run_one_command_outside_sandbox (title)
+    all: Exécuter une commande hors du bac à sable ?
+
+runs_command (value)
+    all: Exécuter une commande
+
+runs_outside_sandbox (sentence)
+    all: S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
+    level standard: S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+    level strict: S’exécute hors du bac à sable « Strict », avec un accès complet à vos identifiants et à vos fichiers.
+
+session_permission (title)
+    all: Autorisation pour une discussion rapide
+
+shell_command (label)
+    all: Commande shell
+
+wants_to_change (sentence)
+    all: model.json veut modifier model.json
+    without asker: Un Fonso veut modifier model.json
+
+wants_to_change_in (sentence)
+    all: model.json veut modifier 2 fichiers ou dossiers dans model.json
+    without asker: Un Fonso veut modifier 2 fichiers ou dossiers dans model.json
+    count 0: model.json veut modifier 0 fichiers ou dossiers dans model.json
+    count 1: model.json veut modifier 1 fichiers ou dossiers dans model.json
+    count 5: model.json veut modifier 5 fichiers ou dossiers dans model.json
+    count 1000000: model.json veut modifier 1000000 de fichiers ou dossiers dans model.json
+
+wants_to_change_these (sentence)
+    all: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    without asker: Un Fonso veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: model.json veut modifier 0 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1: model.json veut modifier 1 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 5: model.json veut modifier 5 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1000000: model.json veut modifier 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
+    paths 1 of 1: model.json veut modifier 2 fichiers ou dossiers : a.txt
+    paths 2 of 2: model.json veut modifier 2 fichiers ou dossiers : a.txt et b.txt
+    paths 2 of 3: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
+    paths 2 of 7: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
+    paths 2 of 1000002: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+
+wants_to_change_unknown (sentence)
+    all: model.json veut modifier un fichier, mais n’a pas dit lequel
+    without asker: Un Fonso veut modifier un fichier, mais n’a pas dit lequel
+
+wants_to_read (sentence)
+    all: model.json veut lire model.json
+    without asker: Un Fonso veut lire model.json
+
+wants_to_read_in (sentence)
+    all: model.json veut lire 2 fichiers ou dossiers dans model.json
+    without asker: Un Fonso veut lire 2 fichiers ou dossiers dans model.json
+    count 0: model.json veut lire 0 fichiers ou dossiers dans model.json
+    count 1: model.json veut lire 1 fichiers ou dossiers dans model.json
+    count 5: model.json veut lire 5 fichiers ou dossiers dans model.json
+    count 1000000: model.json veut lire 1000000 de fichiers ou dossiers dans model.json
+
+wants_to_read_these (sentence)
+    all: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    without asker: Un Fonso veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: model.json veut lire 0 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1: model.json veut lire 1 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 5: model.json veut lire 5 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1000000: model.json veut lire 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
+    paths 1 of 1: model.json veut lire 2 fichiers ou dossiers : a.txt
+    paths 2 of 2: model.json veut lire 2 fichiers ou dossiers : a.txt et b.txt
+    paths 2 of 3: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
+    paths 2 of 7: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
+    paths 2 of 1000002: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+
+wants_to_read_unknown (sentence)
+    all: model.json veut lire un fichier, mais n’a pas dit lequel
+    without asker: Un Fonso veut lire un fichier, mais n’a pas dit lequel
+
+wants_to_run (sentence)
+    all: model.json veut exécuter : model.json
+    without asker: Un Fonso veut exécuter : model.json
+
+worker_permission (title)
+    all: Autorisation pour un agent auxiliaire
+

@@ -1,0 +1,586 @@
+=== command
+
+Fonso 的权限
+
+Cedar 想运行：ls
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | ls
+    原因 | List the orchard folder.
+    适用范围 | ls
+
+[ 允许一次 ]
+[ 始终允许运行这条命令 ]
+[ 不允许 ]
+
+
+=== common-folder
+
+Fonso 的权限
+
+Cedar 想读取 2 个文件或文件夹，位于 /example/orchard
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== file
+
+Fonso 的权限
+
+一个 Fonso 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 inventory.txt ]
+[ 不允许 ]
+
+Skip the orchard� report.
+
+
+=== file-after-name
+
+Fonso 的权限
+
+Cedar 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 inventory.txt ]
+[ 不允许 ]
+
+Skip the orchard� report.
+
+
+=== folder
+
+Fonso 的权限
+
+Cedar 想读取 /example/orchard
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== hidden-path
+
+Fonso 的权限
+
+Cedar 想读取 /example/orchard/a�.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/a�.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 a�.txt ]
+[ 不允许 ]
+
+
+=== macos
+
+macOS 权限
+
+Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
+
+    文件夹 | /example/orchard
+    原因 | Open System Settings.
+
+
+
+=== quick-session
+
+快速聊天的权限
+
+一个快速聊天想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== sandbox
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+“智能体基础工具”没能读懂这条命令的每个部分，因此它可能会使用这里没有显示的文件。
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== sandbox-without-note
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== separate-folders
+
+Fonso 的权限
+
+Cedar 想读取 2 个文件或文件夹：C:\orchard\plan.md和D:\inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | C:\orchard\plan.md
+        D:\inventory.txt
+    原因 | Read the inventory.
+    适用范围 | *
+
+[ 允许一次 ]
+[ 始终允许读取“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== worker
+
+辅助智能体的权限
+
+一个 Fonso 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | I want to compare this with my notes.
+    Fonso 的备注 | Please review this read.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 inventory.txt ]
+[ 不允许 ]
+
+
+=== sandbox-always-get-with-feature
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+[ 始终允许这些程序用于此项目 ]
+
+
+=== sandbox-always-get-without-feature
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== sandbox-partly-read-phone-get
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+“智能体基础工具”没能读懂这条命令的每个部分，因此它可能会使用这里没有显示的文件。
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== change-file
+
+Fonso 的权限
+
+Cedar 想更改 /example/orchard/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 始终允许更改 plan.md ]
+[ 不允许 ]
+
+
+=== change-file-with-a-long-path
+
+Fonso 的权限
+
+一个 Fonso 想更改 /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/reports/autumn/north-meadow/harvest-by-variety-and-week/inventory-of-the-stored-apples.md
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 始终允许更改 inventory-of-the-stored-apples.md ]
+[ 不允许 ]
+
+
+=== change-in-a-folder
+
+Fonso 的权限
+
+Cedar 想更改 3 个文件或文件夹，位于 /example/orchard
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许更改 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== change-in-separate-folders
+
+Fonso 的权限
+
+Cedar 想更改 2 个文件或文件夹：/example/orchard/plan.md和/sample/garden/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /sample/garden/plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | */plan.md
+
+[ 允许一次 ]
+[ 始终允许更改“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== change-unknown
+
+Fonso 的权限
+
+Cedar 想更改一个文件，但没有说明是哪一个
+
+    操作 | 更改文件
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== change-unknown-by-a-fonso-without-a-name
+
+Fonso 的权限
+
+一个 Fonso 想更改一个文件，但没有说明是哪一个
+
+    操作 | 更改文件
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== read-unknown
+
+Fonso 的权限
+
+Cedar 想读取一个文件，但没有说明是哪一个
+
+    操作 | 读取文件
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== read-unknown-by-a-quick-session
+
+快速聊天的权限
+
+一个快速聊天想读取一个文件，但没有说明是哪一个
+
+    操作 | 读取文件
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== quick-session-runs-a-command
+
+快速聊天的权限
+
+一个快速聊天想运行：ls
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | ls
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== commands-in-a-folder
+
+Fonso 的权限
+
+Cedar 想运行：sort plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | sort plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许在 orchard 中运行命令 ]
+[ 不允许 ]
+
+
+=== commands-like-this
+
+Fonso 的权限
+
+Cedar 想运行：wc -l plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | wc -l plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | wc *
+
+[ 允许一次 ]
+[ 始终允许运行类似 wc * 的命令 ]
+[ 不允许 ]
+
+
+=== every-command
+
+Fonso 的权限
+
+一个 Fonso 想运行：wc -l plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | wc -l plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | *
+
+[ 允许一次 ]
+[ 始终允许运行任何命令 ]
+[ 不允许 ]
+
+
+=== worker-reads-a-folder
+
+辅助智能体的权限
+
+一个 Fonso 想读取 /example/orchard
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== worker-reads-in-separate-folders
+
+辅助智能体的权限
+
+一个 Fonso 想读取 2 个文件或文件夹：/example/orchard/plan.md和/sample/garden/plan.md
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/plan.md
+        /sample/garden/plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | */plan.md
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== worker-changes-a-file
+
+辅助智能体的权限
+
+一个 Fonso 想更改 /example/orchard/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改 plan.md ]
+[ 不允许 ]
+
+
+=== worker-changes-a-folder
+
+辅助智能体的权限
+
+一个 Fonso 想更改 2 个文件或文件夹，位于 /example/orchard
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /example/orchard/seeds
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== worker-changes-in-separate-folders
+
+辅助智能体的权限
+
+一个 Fonso 想更改 2 个文件或文件夹：/example/orchard/plan.md和/sample/garden/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /sample/garden/plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | */plan.md
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== worker-runs-this-command
+
+辅助智能体的权限
+
+一个 Fonso 想运行：ls
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | ls
+    原因 | Bring the harvest list up to date.
+    适用范围 | ls
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许运行这条命令 ]
+[ 不允许 ]
+
+
+=== worker-runs-commands-in-a-folder
+
+辅助智能体的权限
+
+一个 Fonso 想运行：sort plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | sort plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许在 orchard 中运行命令 ]
+[ 不允许 ]
+
+
+=== worker-runs-commands-like-this
+
+辅助智能体的权限
+
+一个 Fonso 想运行：wc -l plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | wc -l plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | wc *
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许运行类似 wc * 的命令 ]
+[ 不允许 ]
+
+
+=== worker-runs-every-command
+
+辅助智能体的权限
+
+一个 Fonso 想运行：wc -l plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | wc -l plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | *
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许运行任何命令 ]
+[ 不允许 ]
+
+
+=== outside-the-credentials-sandbox
+
+要在沙盒之外运行一条命令吗？
+
+在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== outside-the-strict-sandbox
+
+要在沙盒之外运行一条命令吗？
+
+在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+

@@ -1427,7 +1427,7 @@ fonsos_without_chat (sentence)
     fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
 
 hire_again_approve (title)
-    all: Approuver le recrutement de model.json avec l’installation modifiée du persona ?
+    all: Recruter model.json même si ce que le persona installe a changé ?
 
 hire_changed (sentence)
     all: Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
@@ -1645,10 +1645,10 @@ message_not_delivered_long (sentence)
     without to: f1 travaille sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
 
 message_not_delivered_offline (sentence)
-    all: f1 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
-    fonso without a name: f2 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
-    to without a name: f1 travaille sur c2, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
-    without to: f1 travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
+    all: f1 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
+    fonso without a name: f2 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c1 sera allumé.
+    to without a name: f1 travaille sur c2, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand c2 sera allumé.
+    without to: f1 travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand cet autre ordinateur sera allumé.
 
 module (label)
     all: Module
@@ -1688,7 +1688,7 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
 
 records_set_back (title)
-    all: Les données enregistrées de CortexKit sont revenues à un état antérieur
+    all: Les données enregistrées de CortexKit datent d’un moment antérieur
 
 records_set_back_more (sentence)
     all: Il manque ce qui s’est passé entre ces deux moments : 09:00 et 09:00. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
@@ -1816,9 +1816,9 @@ runs_scripts (sentence)
     scripts 2 of 1000002: Exécute des scripts : a.txt, b.txt et 1000000 d’autres
 
 spend_limit_too_little_left (title)
-    all: Limite de dépenses trop juste pour la prochaine étape : 20 USD par jour
-    period month: Limite de dépenses trop juste pour la prochaine étape : 20 USD par mois
-    period other: Limite de dépenses trop juste pour la prochaine étape : 20 USD par période
+    all: Limite de dépenses peut-être insuffisante pour la prochaine étape : 20 USD par jour
+    period month: Limite de dépenses peut-être insuffisante pour la prochaine étape : 20 USD par mois
+    period other: Limite de dépenses peut-être insuffisante pour la prochaine étape : 20 USD par période
 
 spend_limit_too_little_left_more (sentence)
     covers fonso: La limite compte ce que dépense le Fonso model.json. Restant : 20 USD. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 09:00.
@@ -1855,7 +1855,7 @@ work_stuck (title)
     all: Un agent auxiliaire de f1 n’avance plus
     fonso without a name: Un agent auxiliaire de f2 n’avance plus
     kind research: Une recherche de f1 n’avance plus
-    kind review: Une relecture d’Athena pour f1 n’avance plus
+    kind review: Une relecture par plusieurs modèles pour f1 n’avance plus
     kind other: Un travail de f1 n’avance plus
 
 work_stuck_more (sentence)

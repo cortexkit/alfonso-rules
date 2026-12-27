@@ -73,7 +73,7 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
         })
     };
     writeln!(page, "=== {title}\n").unwrap();
-    for at in ["title", "prompt", "target/label"] {
+    for at in ["title", "prompt", "target/label", "command_note"] {
         if let Some(text) = say(at) {
             writeln!(page, "{text}\n").unwrap();
         }
@@ -81,6 +81,8 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
     for at in 0..card["facts"].as_array().map_or(0, Vec::len) {
         let label = say(&format!("facts/{at}/label")).unwrap();
         let value = say(&format!("facts/{at}/value")).unwrap();
+        // A value of several lines stands below its label.
+        let value = value.replace('\n', "\n        ");
         writeln!(page, "    {label} | {value}").unwrap();
     }
     page.push('\n');

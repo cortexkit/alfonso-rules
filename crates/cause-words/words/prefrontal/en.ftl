@@ -1349,6 +1349,7 @@ chat_module_gone_needed = { $how ->
 # The text below the title of `chat_module_gone_needed`.
 chat_module_gone_needed_more = { $fonsos ->
         [missing] A Fonso needs it, and can’t use the tools that it checks until it’s back.
+        [one] { $fonsos } needs it, and can’t use the tools that it checks until it’s back.
        *[other] These Fonsos need it, and can’t use the tools that it checks until it’s back: { $fonsos }.
     } Your other chats go on without it.
 
@@ -1471,7 +1472,7 @@ fonsos_reported_elsewhere_more = That’s no normal move, so none of their chats
 fonsos_without_chat = { $fonsos } can’t answer, because they joined after that time. Retire them and hire them again.
 
 # The persona's installation changed after the first yes, so the hire needs another one.
-hire_again_approve = Approve hiring { $name } with the persona’s updated installation?
+hire_again_approve = Hire { $name } although what the persona installs has changed?
 
 # Why the question comes a second time.
 hire_changed = What the persona installs changed after your first yes, so the hire waits for a new one.
@@ -1693,7 +1694,11 @@ message_not_delivered_offline = { $fonso } lives on { $to ->
         [missing] another computer
         [unnamed] another computer
        *[other] { $to }
-    }, and that computer hasn’t been reachable for { $waited }. Send your message again once it’s on.
+    }, and that computer hasn’t been reachable for { $waited }. Send your message again once { $to ->
+        [missing] that computer
+        [unnamed] that computer
+       *[other] { $to }
+    } is on.
 
 # Label of the module's name on the card.
 module = Module
@@ -1728,7 +1733,7 @@ program_takes_no_messages = Messages aren’t reaching { $module }.
 program_takes_no_messages_more = { $fonsos } got none for { $stuck }. They wait and arrive once it works again.
 
 # An update was undone or a backup was put back, so what happened in between is missing in the records.
-records_set_back = { -cortexkit }’s records were set back.
+records_set_back = { -cortexkit }’s records are from an earlier time.
 
 # The text below the title of `records_set_back`.
 records_set_back_more = What happened between { $from } and { $to } is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
@@ -1782,16 +1787,16 @@ room_partly_rebuilt = { $computer ->
 # The text below the title of `room_partly_rebuilt`.
 room_partly_rebuilt_more = { $computer ->
         [here] { $before ->
-            [missing] { $back } of its posts are back here. The others can’t be read on this computer any more.
-           *[other] { $back } of its { $before } posts are back here. The others can’t be read on this computer any more.
+            [missing] Posts back here: { $back }. The others can’t be read on this computer any more.
+           *[other] Posts back here: { $back } of { $before }. The others can’t be read on this computer any more.
         }
         [unnamed] { $before ->
-            [missing] { $back } of its posts are back there. The others can’t be read on that computer any more.
-           *[other] { $back } of its { $before } posts are back there. The others can’t be read on that computer any more.
+            [missing] Posts back there: { $back }. The others can’t be read on that computer any more.
+           *[other] Posts back there: { $back } of { $before }. The others can’t be read on that computer any more.
         }
        *[other] { $before ->
-            [missing] { $back } of its posts are back there. The others can’t be read on { $computer } any more.
-           *[other] { $back } of its { $before } posts are back there. The others can’t be read on { $computer } any more.
+            [missing] Posts back on { $computer }: { $back }. The others can’t be read on { $computer } any more.
+           *[other] Posts back on { $computer }: { $back } of { $before }. The others can’t be read on { $computer } any more.
         }
     }
 
@@ -1878,11 +1883,11 @@ rooms_stuck_more = The next one to send was written by another computer.
 runs_scripts = Runs scripts: { $scripts }
 
 # The next paid step can cost more than what a spend limit has left. It goes on by itself when there is room.
-spend_limit_too_little_left = The next step can cost more than your spend limit of { $limit } { $period ->
+spend_limit_too_little_left = Your spending limit of { $limit } { $period ->
         [day] a day
         [month] a month
        *[other] each period
-    } has left.
+    } may not be enough for the next step.
 
 # The text below the title of `spend_limit_too_little_left`.
 spend_limit_too_little_left_more = { $covers ->
@@ -1900,10 +1905,10 @@ spend_limit_too_little_left_more = { $covers ->
            *[other] It counts what is spent through the sign-in { $name }.
         }
        *[other] It counts a part of your paid work.
-    } { $left } is left, and { $used } is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at { $resets }.
+    } { $left } is left, and { $used } is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets ({ $resets }).
 
 # A spend limit that the person set is used up, so paid work is refused until it resets.
-spend_limit_used_up = Your spend limit of { $limit } { $period ->
+spend_limit_used_up = Your spending limit of { $limit } { $period ->
         [day] a day
         [month] a month
        *[other] each period
@@ -1925,7 +1930,7 @@ spend_limit_used_up_more = { $covers ->
            *[other] It counts what is spent through the sign-in { $name }.
         }
        *[other] It counts a part of your paid work.
-    } { $used } is used or held for running work. Paid work is refused until { $resets }, or until you raise the limit.
+    } { $used } is used or held for running work. Paid work is refused until you raise the limit or it resets ({ $resets }).
 
 # The last error below `fonso_turns_fail` when the chat had grown too long for the model.
 turn_too_long = The last request was about { $requested } tokens, more than the { $window } that the model takes.
@@ -1937,7 +1942,7 @@ turn_too_long_unknown = The last request was longer than the model takes.
 work_stuck = { $kind ->
         [worker] A worker of { $fonso } is stuck.
         [research] A research task of { $fonso } is stuck.
-        [review] An Athena review of { $fonso } is stuck.
+        [review] A review by several models for { $fonso } is stuck.
        *[other] Some work of { $fonso } is stuck.
     }
 

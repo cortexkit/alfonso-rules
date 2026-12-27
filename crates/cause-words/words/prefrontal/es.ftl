@@ -878,7 +878,7 @@ fonsos_without_chat = { $fonsos ->
         [one] { $fonsos } no puede responder porque se incorporó después de ese momento. Jubila a este Fonso y vuelve a contratarlo.
        *[other] { $fonsos } no pueden responder porque se incorporaron después de ese momento. Jubílalos y vuelve a contratarlos.
     }
-hire_again_approve = ¿Aprobar la contratación de { $name } con la instalación modificada de la «persona»?
+hire_again_approve = ¿Contratar a { $name } aunque haya cambiado lo que instala la «persona»?
 hire_changed = Lo que instala la «persona» cambió después de tu primera aprobación, así que la contratación espera una nueva.
 hire_fonso = ¿Contratar un nuevo Fonso llamado { $name }?
 hire_lives_on = El nuevo Fonso trabajará en { $on }, el equipo del Fonso que lo propone.
@@ -1011,7 +1011,11 @@ message_not_delivered_offline = { $to ->
         [missing] { $fonso } funciona en otro equipo, y ese equipo lleva { $waited } sin estar disponible.
         [unnamed] { $fonso } funciona en otro equipo, y ese equipo lleva { $waited } sin estar disponible.
        *[other] { $fonso } funciona en { $to }, y ese equipo lleva { $waited } sin estar disponible.
-    } Vuelve a enviar tu mensaje cuando esté encendido.
+    } Vuelve a enviar tu mensaje cuando { $to ->
+        [missing] ese equipo
+        [unnamed] ese equipo
+       *[other] { $to }
+    } esté encendido.
 module = Módulo
 module_as_before_until_answer = Hasta que respondas, «{ $module }» solo hace lo que permitiste antes.
 module_unused_until_answer = Hasta que respondas, «{ $module }» no se usa en ningún chat.
@@ -1031,7 +1035,7 @@ program_takes_no_messages_more = { $fonsos ->
         [one] { $fonsos } lleva { $stuck } sin recibir mensajes.
        *[other] { $fonsos } llevan { $stuck } sin recibir mensajes.
     } Los mensajes esperan y llegarán cuando vuelva a funcionar.
-records_set_back = Los registros de { -cortexkit } han vuelto a un estado anterior
+records_set_back = Los registros de { -cortexkit } son de un momento anterior
 records_set_back_more = Falta lo que pasó entre estos dos momentos: { $from } y { $to }. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
 retire_fonso = ¿Jubilar el Fonso contratado { $fonso }?
 retire_means = La jubilación es definitiva. El chat del Fonso se elimina, su trabajo se detiene y sus preguntas se cierran, así que guarda antes lo que aún necesites del chat.
@@ -1120,9 +1124,9 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = El próximo mensaje por enviar lo escribió otro equipo.
 runs_scripts = Ejecuta scripts: { $scripts }
 spend_limit_too_little_left = { $period ->
-        [day] Límite de gasto insuficiente para el siguiente paso: { $limit } al día
-        [month] Límite de gasto insuficiente para el siguiente paso: { $limit } al mes
-       *[other] Límite de gasto insuficiente para el siguiente paso: { $limit } por periodo
+        [day] El límite de gasto quizá no alcance para el siguiente paso: { $limit } al día
+        [month] El límite de gasto quizá no alcance para el siguiente paso: { $limit } al mes
+       *[other] El límite de gasto quizá no alcance para el siguiente paso: { $limit } por periodo
     }
 spend_limit_too_little_left_more = { $covers ->
         [everything] El límite cuenta todo el trabajo de pago.
@@ -1169,7 +1173,7 @@ turn_too_long_unknown = La última solicitud era más larga de lo que admite el 
 work_stuck = { $kind ->
         [worker] Un agente auxiliar de { $fonso } no avanza
         [research] Una investigación de { $fonso } no avanza
-        [review] Una revisión de Athena para { $fonso } no avanza
+        [review] Una revisión de varios modelos para { $fonso } no avanza
        *[other] Un trabajo de { $fonso } no avanza
     }
 work_stuck_more = No hubo ningún avance durante { $stuck }, y { $fonso } no lo resolvió después de dos alertas. Pregúntale a { $fonso } por ello.

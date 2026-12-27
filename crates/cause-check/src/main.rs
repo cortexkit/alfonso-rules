@@ -4,6 +4,7 @@
 //! cause-check causes-insula.json causes-….json    before a release: every cause for which the words are missing or no longer fit
 //! cause-check --translations                      how much each language has, and what is missing
 //! cause-check --cards <folder> <causes.json> --now-ms <ms> --offset-minutes <minutes>
+//! cause-check --notices <file.json> <causes.json> --now-ms <ms> --offset-minutes <minutes>
 //! ```
 //!
 //! It ends with 0 if everything is right, with 1 if it has found something, and with 2 if it couldn't look.
@@ -21,8 +22,9 @@ fn main() -> ExitCode {
     match arguments.as_slice() {
         [] => {
             eprintln!(
-                "cause-check <causes-….json>…\ncause-check --translations\n{}",
-                cards::USAGE
+                "cause-check <causes-….json>…\ncause-check --translations\n{}\n{}",
+                cards::USAGE,
+                cards::NOTICES_USAGE
             );
             ExitCode::from(2)
         }
@@ -31,6 +33,7 @@ fn main() -> ExitCode {
             ExitCode::SUCCESS
         }
         [option, args @ ..] if option == "--cards" => cards::run(args),
+        [option, args @ ..] if option == "--notices" => cards::run_notices(args),
         files => files
             .iter()
             .map(|file| check(file))

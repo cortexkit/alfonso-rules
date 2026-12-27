@@ -62,3 +62,204 @@ too_many_permissions
     all: Bir kerede onaylanamayacak kadar çok izin seçildi.
         help: Daha az izin seçin.
 
+Phrases
+
+action (label)
+    all: İşlem
+
+allow_changes_covered_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: “Kapsam” altındaki her şey
+
+allow_changes_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: model.json
+
+allow_changes_in_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: model.json içindeki her şey
+
+allow_commands_in_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: model.json klasöründeki komutlar
+
+allow_commands_like_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: model.json gibi komutlar
+
+allow_every_command_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: tüm komutlar
+
+allow_once (button)
+    all: Bir kez izin ver
+
+allow_reading_covered_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: “Kapsam” altındaki her şey
+
+allow_reading_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: model.json
+
+allow_reading_in_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: model.json içindeki her şey
+
+allow_this_command_for_worker (button)
+    all: Bu yardımcı ajanın işi bitene kadar çalıştırmaya izin ver: bu komut
+
+always_allow_changes (button)
+    all: Her zaman değiştirmeye izin ver: model.json
+
+always_allow_changes_covered (button)
+    all: Her zaman değiştirmeye izin ver: “Kapsam” altındaki her şey
+
+always_allow_changes_in (button)
+    all: Her zaman değiştirmeye izin ver: model.json içindeki her şey
+
+always_allow_commands_in (button)
+    all: Her zaman çalıştırmaya izin ver: model.json klasöründeki komutlar
+
+always_allow_commands_like (button)
+    all: Her zaman çalıştırmaya izin ver: model.json gibi komutlar
+
+always_allow_every_command (button)
+    all: Her zaman çalıştırmaya izin ver: tüm komutlar
+
+always_allow_programs (button)
+    all: Her zaman bu programlara bu proje için izin ver
+
+always_allow_reading (button)
+    all: Her zaman okumaya izin ver: model.json
+
+always_allow_reading_covered (button)
+    all: Her zaman okumaya izin ver: “Kapsam” altındaki her şey
+
+always_allow_reading_in (button)
+    all: Her zaman okumaya izin ver: model.json içindeki her şey
+
+always_allow_this_command (button)
+    all: Her zaman çalıştırmaya izin ver: bu komut
+
+changes_files (value)
+    all: Dosyaları değiştirmek
+
+command (label)
+    all: Komut
+
+command_not_read_in_full (sentence)
+    all: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+
+covers (label)
+    all: Kapsam
+
+do_not_allow (button)
+    all: İzin verme
+
+do_not_run (button)
+    all: Çalıştırma
+
+folder (label)
+    all: Klasör
+
+folder_and_everything (value)
+    all: model.json ve içindeki her şey
+
+fonso_note (label)
+    all: Fonsonun notu
+
+fonso_permission (title)
+    all: Fonso için izin
+
+macos_permission (title)
+    all: macOS izni
+
+paths (label)
+    all: Dosyalar ve klasörler
+
+program_needs_folder (sentence)
+    all: model.json programının şu klasöre erişebilmesi için macOS izni gerekiyor: model.json
+
+reads_files (value)
+    all: Dosyaları okumak
+
+reason (label)
+    all: Neden
+
+run_once (button)
+    all: Bir kez çalıştır
+
+run_one_command_outside_sandbox (title)
+    all: Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+runs_command (value)
+    all: Bir komut çalıştırmak
+
+runs_outside_sandbox (sentence)
+    all: “Yalnızca kimlik bilgileri” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+    level standard: “Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+    level strict: “Katı” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+session_permission (title)
+    all: Hızlı sohbet için izin
+
+shell_command (label)
+    all: Kabuk komutu
+
+wants_to_change (sentence)
+    all: model.json şunu değiştirmek istiyor: model.json
+    without asker: Bir Fonso şunu değiştirmek istiyor: model.json
+
+wants_to_change_in (sentence)
+    all: model.json şu klasörde 2 dosya veya klasör değiştirmek istiyor: model.json
+    without asker: Bir Fonso şu klasörde 2 dosya veya klasör değiştirmek istiyor: model.json
+    count 0: model.json şu klasörde 0 dosya veya klasör değiştirmek istiyor: model.json
+    count 1: model.json şu klasörde 1 dosya veya klasör değiştirmek istiyor: model.json
+    count 5: model.json şu klasörde 5 dosya veya klasör değiştirmek istiyor: model.json
+    count 1000000: model.json şu klasörde 1000000 dosya veya klasör değiştirmek istiyor: model.json
+
+wants_to_change_these (sentence)
+    all: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    without asker: Bir Fonso 2 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    count 0: model.json 0 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    count 1: model.json 1 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    count 5: model.json 5 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    count 1000000: model.json 1000000 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve c.txt
+    paths 1 of 1: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt
+    paths 2 of 2: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt ve b.txt
+    paths 2 of 3: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve 1 tane daha
+    paths 2 of 7: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve 5 tane daha
+    paths 2 of 1000002: model.json 2 dosya veya klasör değiştirmek istiyor: a.txt, b.txt ve 1000000 tane daha
+
+wants_to_change_unknown (sentence)
+    all: model.json bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi
+    without asker: Bir Fonso bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi
+
+wants_to_read (sentence)
+    all: model.json şunu okumak istiyor: model.json
+    without asker: Bir Fonso şunu okumak istiyor: model.json
+
+wants_to_read_in (sentence)
+    all: model.json şu klasörde 2 dosya veya klasör okumak istiyor: model.json
+    without asker: Bir Fonso şu klasörde 2 dosya veya klasör okumak istiyor: model.json
+    count 0: model.json şu klasörde 0 dosya veya klasör okumak istiyor: model.json
+    count 1: model.json şu klasörde 1 dosya veya klasör okumak istiyor: model.json
+    count 5: model.json şu klasörde 5 dosya veya klasör okumak istiyor: model.json
+    count 1000000: model.json şu klasörde 1000000 dosya veya klasör okumak istiyor: model.json
+
+wants_to_read_these (sentence)
+    all: model.json 2 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    without asker: Bir Fonso 2 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    count 0: model.json 0 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    count 1: model.json 1 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    count 5: model.json 5 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    count 1000000: model.json 1000000 dosya veya klasör okumak istiyor: a.txt, b.txt ve c.txt
+    paths 1 of 1: model.json 2 dosya veya klasör okumak istiyor: a.txt
+    paths 2 of 2: model.json 2 dosya veya klasör okumak istiyor: a.txt ve b.txt
+    paths 2 of 3: model.json 2 dosya veya klasör okumak istiyor: a.txt, b.txt ve 1 tane daha
+    paths 2 of 7: model.json 2 dosya veya klasör okumak istiyor: a.txt, b.txt ve 5 tane daha
+    paths 2 of 1000002: model.json 2 dosya veya klasör okumak istiyor: a.txt, b.txt ve 1000000 tane daha
+
+wants_to_read_unknown (sentence)
+    all: model.json bir dosya okumak istiyor ama hangisi olduğunu söylemedi
+    without asker: Bir Fonso bir dosya okumak istiyor ama hangisi olduğunu söylemedi
+
+wants_to_run (sentence)
+    all: model.json şunu çalıştırmak istiyor: model.json
+    without asker: Bir Fonso şunu çalıştırmak istiyor: model.json
+
+worker_permission (title)
+    all: Yardımcı ajan için izin
+

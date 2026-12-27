@@ -1,6 +1,6 @@
 [package]
 name = "cause-check"
-description = "Checks a release's cause lists and proves the English of its approval cards"
+description = "Checks a release's cause lists and proves the English of its approval cards and notices"
 version.workspace = true
 license.workspace = true
 repository.workspace = true

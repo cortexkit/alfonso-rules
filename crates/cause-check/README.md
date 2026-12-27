@@ -21,3 +21,14 @@ The list given on the command line identifies the module that sent the card and 
 The program reports the first differing text of each card, with the path in `words`, the character number, and the two texts. Straight and curly English apostrophes and quotation marks count as the same character; nothing else is normalized. `as_written` needs no comparison. Preview notes have no text of their own to compare: check their content against the preview yourself. If a card cannot be read, the program says where and why.
 
 Exit status: `0` if all comparable English matches; `1` for an unreadable card or a difference; `2` if a file, folder or command can't be read, or if the list doesn't match the built words.
+
+## Prove the English of notices
+
+`cause-check --notices <file.json> <causes.json> --now-ms <ms> --offset-minutes <minutes>` does the same for notices, with the same options and exit statuses. The file is a JSON list. Each entry is a notice with `title`, `body` and `words`, or an object with the notice below `row` (from the list) or `plaintext` (an opened alert); `case` names it in the output.
+
+```sh
+cargo run --locked -p cause-check -- --notices ./app.json ./causes.json \
+  --now-ms 1798365600000 --offset-minutes 0
+```
+
+It names every text that differs, not only the first one. The filed English is compared with what the words say on the computer that sent the notice. A notice without `words` is named and doesn't count as a mistake, because older ones and very long alerts have none. If no notice in the file has words, the exit status is `2`.

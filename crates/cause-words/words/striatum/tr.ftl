@@ -70,6 +70,13 @@ engine_unavailable = { $kind ->
         [realtime] Modellerinizden hiçbiri şu anda sesli arama yapamıyor.
        *[other] Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
     }
+history_access = { -ai-model-routing } başlatılamıyor, çünkü geçmiş dosyası okunamadı.
+    .help = Dosyanın ve klasörünün açılabildiğini kontrol edin.
+history_check_due = { -ai-model-routing } bir sonraki başlatılışında geçmiş dosyasını denetleyecek.
+history_copy_found = { -ai-model-routing } için ikinci bir geçmiş dosyası bulundu.
+    .help = Bu, yeni bir geçmişin kullanılmaya başlandığı anlamına gelmez.
+history_repair_pending = { -ai-model-routing } bir sonraki başlatılışında boş bir geçmişle başlayacak.
+    .help = Hiçbir şeyi onarmanız gerekmiyor.
 keys_withheld = { $category ->
         [llm-gateway] { -ai-model-routing } bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         [media-provider] { -ai-model-routing } bölümünün resim, video ve konuşma için hangi anahtarların kayıtlı olduğunu görme izni yok.
@@ -217,6 +224,8 @@ runner_unavailable = { $computer ->
     .help = { -model-runner } bölümünün çalıştığını kontrol edin ve { -ai-model-routing } ayarlarında hangi programlara izin verildiğine bakın.
 runner_update_needed = Bu modeli çalıştıran program, harcama denetimi için çok eski, bu yüzden hiçbir şey gönderilmedi.
     .help = Güncelleme olup olmadığına bakın.
+settings_check_failed = { -ai-model-routing } ayarlarından biri geçerli değil.
+    .help = Bu komut hangisi olduğunu gösterir.
 settings_invalid = { $previous ->
         [kept] { -ai-model-routing } ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
        *[other] { -ai-model-routing } ayarlarında bir hata var, bu yüzden bu bölüm başlatılamıyor.
@@ -230,6 +239,8 @@ settings_not_delivered = { $previous ->
         [kept] Sorun sürerse ayarların neden ulaşmadığına bakın.
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse ayarların neden ulaşmadığına bakın.
     }
+settings_unreadable = { -ai-model-routing } kendi ayar dosyasını okuyamadı.
+    .help = Dosyanın açılabildiğini kontrol edin.
 spending_approval_pending = Bu istek, daha fazla harcama yapma izni bekliyor.
     .help = Bekleyen onay isteğine bakın.
 spending_check_refused = Harcama denetimi bu isteğe izin vermedi.
@@ -249,6 +260,11 @@ task_missing = { -ai-model-routing } bunun ne için olduğunu bilmiyor, bu yüzd
     .help = Biraz sonra yeniden deneyin. Sorun sürerse nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 task_not_allowed = Bir { -cortexkit } bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+unrelated_journal = { $file ->
+        [history] { -ai-model-routing } geçmişi denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+       *[store] { -ai-model-routing } veritabanı denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+    }
+    .help = { -ai-model-routing } bir sonraki başlatılışında bu dosyayı kendiliğinden kenara taşır.
 usage_check_failed = { -ai-model-routing } bölümünde bir hata oluştu, bu yüzden kullanım sınırları okunamıyor.
     .help = { -ai-model-routing } bölümünü yeniden başlatın.
 usage_stale = { -ai-model-routing }, 15 dakikadan uzun süredir { -usage-limits } bölümünden yeni sayı almadı.

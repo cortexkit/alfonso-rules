@@ -68,37 +68,37 @@ action (label)
     all: Acción
 
 allow_changes_covered_for_worker (button)
-    all: Permitir modificar todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a»
 
 allow_changes_for_worker (button)
-    all: Permitir modificar model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir modificar model.json
 
 allow_changes_in_for_worker (button)
-    all: Permitir hacer cambios en model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en model.json
 
 allow_commands_in_for_worker (button)
-    all: Permitir ejecutar comandos en model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos en model.json
 
 allow_commands_like_for_worker (button)
-    all: Permitir ejecutar comandos como model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos como model.json
 
 allow_every_command_for_worker (button)
-    all: Permitir ejecutar cualquier comando hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando
 
 allow_once (button)
     all: Permitir una vez
 
 allow_reading_covered_for_worker (button)
-    all: Permitir leer todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a»
 
 allow_reading_for_worker (button)
-    all: Permitir leer model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir leer model.json
 
 allow_reading_in_for_worker (button)
-    all: Permitir la lectura dentro de model.json hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
 
 allow_this_command_for_worker (button)
-    all: Permitir ejecutar este comando hasta que este agente auxiliar termine su tarea
+    all: Hasta que termine este agente auxiliar, permitir ejecutar este comando
 
 always_allow_changes (button)
     all: Permitir siempre modificar model.json
@@ -107,7 +107,7 @@ always_allow_changes_covered (button)
     all: Permitir siempre modificar todo lo que figura en «Se aplica a»
 
 always_allow_changes_in (button)
-    all: Permitir siempre hacer cambios en model.json
+    all: Permitir siempre modificar todo lo que hay en model.json
 
 always_allow_commands_in (button)
     all: Permitir siempre ejecutar comandos en model.json
@@ -128,7 +128,7 @@ always_allow_reading_covered (button)
     all: Permitir siempre leer todo lo que figura en «Se aplica a»
 
 always_allow_reading_in (button)
-    all: Permitir siempre la lectura dentro de model.json
+    all: Permitir siempre leer todo lo que hay en model.json
 
 always_allow_this_command (button)
     all: Permitir siempre ejecutar este comando

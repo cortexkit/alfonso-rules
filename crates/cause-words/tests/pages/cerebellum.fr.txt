@@ -225,11 +225,11 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur cet ordinateur, car celui-ci ne fait plus partie de ce groupe d’ordinateurs.
-        help: Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+        help: Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
     on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur studio, car studio ne fait plus partie de ce groupe d’ordinateurs.
-        help: Si vous le voulez toujours, désactivez sur studio la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+        help: Si vous le voulez toujours, désactivez sur studio la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
     on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’ordinateur concerné, car il ne fait plus partie du groupe.
-        help: Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+        help: Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
 
 deny_unread
     all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car la version installée de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
 mail_may_still_finish
-    all: L’accès est désactivé. Apple Mail peut encore envoyer un e-mail ou enregistrer un brouillon, mais seulement s’il l’avait déjà reçu.
+    all: Ce que vous avez désactivé ou révoqué ne compte plus. Tout au plus, un e-mail qu’Apple Mail avait déjà reçu sera encore envoyé ou enregistré comme brouillon.
 
 mail_missing
     all: Il n’y a pas d’e-mails dans Apple Mail sur cet ordinateur.
@@ -311,11 +311,11 @@ mail_reader_missing
 
 mail_text_left
     all: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur cet ordinateur, et Alfonso le retirera.
+        help: Ouvrez Mail sur cet ordinateur, et Alfonso retirera la signature.
     on studio: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur studio, et Alfonso le retirera.
+        help: Ouvrez Mail sur studio, et Alfonso retirera la signature.
     on one without a name: Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur l’ordinateur, et Alfonso le retirera.
+        help: Ouvrez Mail sur l’ordinateur, et Alfonso retirera la signature.
 
 mail_text_left_no_permission
     all: Le texte d’un e-mail est peut-être resté dans Mail, et Alfonso n’a pas le droit de le retirer.
@@ -327,11 +327,11 @@ mail_text_left_no_permission
 
 mail_text_may_be_left
     all: Le texte d’un e-mail est peut-être resté dans Mail sur cet ordinateur, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur cet ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+        help: Ouvrez Mail sur cet ordinateur, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
     on studio: Le texte d’un e-mail est peut-être resté dans Mail sur studio, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur studio, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+        help: Ouvrez Mail sur studio, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
     on one without a name: Le texte d’un e-mail est peut-être resté dans Mail sur l’ordinateur, comme signature « Alfonso temporary text ».
-        help: Ouvrez Mail sur l’ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+        help: Ouvrez Mail sur l’ordinateur, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
 
 message_service_unreachable
     all: « Utilisation du navigateur et de l’ordinateur » ne reçoit rien des autres parties de CortexKit en ce moment, donc une autorisation que vous révoquez peut encore s’appliquer un certain temps.
@@ -397,7 +397,7 @@ permission_folder_unsafe
         help: Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
 
 permission_gone
-    all: Cette autorisation n’existe plus, ou elle ne s’applique pas sur plusieurs ordinateurs.
+    all: Cette autorisation n’existe plus, ou elle ne vaut que sur un seul ordinateur.
         help: Regardez à nouveau vos autorisations.
 
 permission_not_removed

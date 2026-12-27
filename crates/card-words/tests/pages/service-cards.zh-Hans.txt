@@ -230,7 +230,7 @@ Cedar 需要更多访问权限
 
 Cedar 中的 Read events
 
-要允许 Read events 在 Cedar 中运行一次吗？要发送的内容太长，这里没有全部显示。有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。这个工具可能会删除或覆盖 Cedar 中的数据，而且可能无法恢复。Cedar 要求你先确认，然后才会回应。
+要允许 Read events 在 Cedar 中运行一次吗？要发送的内容太长，这里没有全部显示。有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。这个工具可能会删除或覆盖 Cedar 中的数据，而且这些更改可能无法撤销。Cedar 要求你先确认，然后才会回应。
 
     操作 | 用“Cedar”执行 Read events
     影响 | 可能会删除数据
@@ -469,7 +469,7 @@ Cedar：已安装，不会改变。
 
 Fir
 不会添加与任何服务的连接。
-技能“Letters”包含脚本文件。它们不会自行运行。
+技能“Letters”包含脚本文件。不会自动运行这些脚本。
 
 Maple
 连接到：mcp_remote · maple.example.com
@@ -485,7 +485,7 @@ Ada
 Willow
 连接到：mcp_remote · willow.example.com
 登录：不需要
-以下技能包含脚本文件：Letters和Invoices。它们不会自行运行。
+以下技能包含脚本文件：Letters和Invoices。不会自动运行这些脚本。
 
 
     要让更多 Fonso 访问 Cedar 吗？

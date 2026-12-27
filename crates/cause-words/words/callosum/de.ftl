@@ -340,11 +340,11 @@ permissions_paused = { $computer ->
     }
     .help = Schalte einen anderen deiner Computer ein.
 permissions_unread = { $computer ->
-        [here] Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf diesem Computer vielleicht noch, weil Änderungen von deinen anderen Computern hier seit { $since } nicht mehr ankommen.
-        [unnamed] Eine Berechtigung, die du anderswo widerrufen hast, gilt auf dem Computer vielleicht noch, weil Änderungen von deinen anderen Computern dort seit { $since } nicht mehr ankommen.
-       *[other] Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf { $computer } vielleicht noch, weil Änderungen von deinen anderen Computern dort seit { $since } nicht mehr ankommen.
+        [here] Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf diesem Computer vielleicht noch, weil Änderungen von deinen anderen Computern hier seit { $since } nicht mehr gelesen werden können.
+        [unnamed] Eine Berechtigung, die du anderswo widerrufen hast, gilt auf dem Computer vielleicht noch, weil Änderungen von deinen anderen Computern dort seit { $since } nicht mehr gelesen werden können.
+       *[other] Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf { $computer } vielleicht noch, weil Änderungen von deinen anderen Computern dort seit { $since } nicht mehr gelesen werden können.
     }
-    .help = Schalte deinen Hauptcomputer ein.
+    .help = Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
 phone_not_verified = { $computer ->
         [here] Das Telefon gilt auf diesem Computer nicht mehr als gekoppelt und überprüft.
         [unnamed] Das Telefon gilt auf dem Computer nicht mehr als gekoppelt und überprüft.
@@ -427,9 +427,9 @@ still_starting = { $target ->
        *[other] CortexKit startet auf { $target } noch.
     }
 store_damaged = { $computer ->
-        [here] Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
-        [unnamed] Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
-       *[other] Die Daten über deine gekoppelten Geräte auf { $computer } sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+        [here] Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
+        [unnamed] Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
+       *[other] Die Daten über deine gekoppelten Geräte auf { $computer } sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
     }
     .help = Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
 store_log_large = Die Datenbank von „{ -connected-devices }“ belegt viel mehr Speicherplatz als nötig.

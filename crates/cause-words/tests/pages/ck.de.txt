@@ -25,7 +25,7 @@ agent_bad_command
 
 agent_busy
     all: Der Diagnoseassistent antwortet noch.
-        help: Warte auf seine Antwort oder stopp den Assistenten.
+        help: Warte auf die Antwort oder stopp sie.
 
 agent_failed
     all: Der Diagnoseassistent konnte nicht weitermachen.
@@ -352,11 +352,11 @@ folder_has_unknown_files
 
 folder_permissions
     all: Andere Benutzerkonten auf diesem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto die Dateien und Ordner von CortexKit öffnen kann.
     on studio: Andere Benutzerkonten auf studio haben vielleicht Zugriff auf Dateien von CortexKit.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto die Dateien und Ordner von CortexKit öffnen kann.
     on one without a name: Andere Benutzerkonten auf dem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto die Dateien und Ordner von CortexKit öffnen kann.
 
 fonso_stays_behind
     all: Lark kommt nicht mit.
@@ -704,11 +704,11 @@ module_registration_unsupported
         help: Aktualisiere den Teil.
 
 module_release_list_missing
-    all: Der CortexKit-Dienst kann „Zugangsdaten-Tresor“ nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+    all: Der CortexKit-Dienst kann „Zugangsdaten-Tresor“ nicht prüfen, weil die Liste der Versionen nicht aktuell ist.
         help: Sieh nach, ob es Updates gibt.
-    module without a name: Der CortexKit-Dienst kann „newer-than-this“ nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+    module without a name: Der CortexKit-Dienst kann „newer-than-this“ nicht prüfen, weil die Liste der Versionen nicht aktuell ist.
         help: Sieh nach, ob es Updates gibt.
-    without module: Der CortexKit-Dienst kann einen Teil nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+    without module: Der CortexKit-Dienst kann einen Teil nicht prüfen, weil die Liste der Versionen nicht aktuell ist.
         help: Sieh nach, ob es Updates gibt.
 
 module_release_refused
@@ -1220,7 +1220,7 @@ release_not_published
 
 release_withdrawn
     all: Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
-        help: Das nächste Update bringt die aktuelle.
+        help: Das nächste Update bringt die neueste Version, die angeboten wird.
 
 report_changed
     all: Was mitkommt, hat sich inzwischen geändert.
@@ -1231,13 +1231,13 @@ report_of_another_hub
         help: Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
 
 report_timeout
-    all: Dieser Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+    all: Dieser Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat diesen Computer aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
-    on studio: studio verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+    on studio: studio verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat studio aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
-    on one without a name: Der Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+    on one without a name: Der Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat den Computer aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
-    main_computer without a name: Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+    main_computer without a name: Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat diesen Computer aufgenommen.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
 report_unreadable

@@ -1,12 +1,12 @@
 certificate_expired
     all: El certificado de model.json ha caducado o aún no es válido.
-        help: Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
     on studio: El certificado de model.json ha caducado o aún no es válido.
-        help: Comprueba que la fecha y la hora de studio sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
+        help: Comprueba que la fecha y la hora de studio sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
     on one without a name: El certificado de model.json ha caducado o aún no es válido.
-        help: Comprueba que la fecha y la hora de ese equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
+        help: Comprueba que la fecha y la hora de ese equipo sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
     without host: El certificado de un servidor ha caducado o aún no es válido.
-        help: Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que sustituir el certificado.
 
 certificate_not_trusted
     all: El equipo no confía en el certificado de model.json, así que no hay conexión.

@@ -1,12 +1,12 @@
 certificate_expired
     all: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
-        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
     on studio: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
-        help: studio bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+        help: studio bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
     on one without a name: model.json sertifikasının süresi dolmuş veya henüz başlamamış.
-        help: O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+        help: O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
     without host: Bir sunucunun sertifikasının süresi dolmuş veya henüz başlamamış.
-        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı yenilemesi gerekir.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin. Doğruysa sunucuyu yöneten kişinin sertifikayı değiştirmesi gerekir.
 
 certificate_not_trusted
     all: model.json sertifikasına güvenilmediği için bağlantı kurulamıyor.

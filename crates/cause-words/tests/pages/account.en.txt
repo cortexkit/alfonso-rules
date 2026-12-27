@@ -103,11 +103,11 @@ key_limit
 
 key_retired
     all: The account no longer accepts this computer’s old key.
-        help: The computer may have been removed from the account, or the account may have been reset. Sign in again to get a new key.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
     on studio: The account no longer accepts the old key of studio.
-        help: The computer may have been removed from the account, or the account may have been reset. Sign in again to get a new key.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
     on one without a name: The account no longer accepts that computer’s old key.
-        help: The computer may have been removed from the account, or the account may have been reset. Sign in again to get a new key.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
 
 missing_machine_name
     all: This computer has no name.
@@ -131,11 +131,11 @@ pair_reply_unconfirmed
 
 pair_request_held
     all: Your request to add this computer is saved but can’t be finished yet.
-        help: Check the request before you continue it. It may have been carried out already.
+        help: Check the request before you continue it. It may have gone through all the same.
     on studio: Your request to add studio is saved but can’t be finished yet.
-        help: Check the request before you continue it. It may have been carried out already.
+        help: Check the request before you continue it. It may have gone through all the same.
     on one without a name: Your request to add a computer is saved but can’t be finished yet.
-        help: Check the request before you continue it. It may have been carried out already.
+        help: Check the request before you continue it. It may have gone through all the same.
 
 rate_limited
     all: The account service is getting too many requests.

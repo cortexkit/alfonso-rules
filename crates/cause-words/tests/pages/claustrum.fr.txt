@@ -251,11 +251,11 @@ store_newer
 
 store_not_private
     all: D’autres comptes de cet ordinateur ont accès à certains fichiers du coffre.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir le dossier du coffre et ses fichiers.
     on studio: D’autres comptes de studio ont accès à certains fichiers du coffre.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir le dossier du coffre et ses fichiers.
     on one without a name: D’autres comptes de l’ordinateur ont accès à certains fichiers du coffre.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir le dossier du coffre et ses fichiers.
 
 store_unreadable
     all: Le coffre ne peut pas lire ses données.

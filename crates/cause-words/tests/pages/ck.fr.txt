@@ -25,7 +25,7 @@ agent_bad_command
 
 agent_busy
     all: L’assistant de diagnostic est encore en train de répondre.
-        help: Attendez sa réponse ou arrêtez l’assistant.
+        help: Attendez la réponse ou arrêtez-la.
 
 agent_failed
     all: L’assistant de diagnostic n’a pas pu continuer.
@@ -352,11 +352,11 @@ folder_has_unknown_files
 
 folder_permissions
     all: D’autres comptes de cet ordinateur ont peut-être accès à des fichiers de CortexKit.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir les fichiers et les dossiers de CortexKit.
     on studio: D’autres comptes de studio ont peut-être accès à des fichiers de CortexKit.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir les fichiers et les dossiers de CortexKit.
     on one without a name: D’autres comptes de l’ordinateur ont peut-être accès à des fichiers de CortexKit.
-        help: Limitez l’accès à votre compte.
+        help: Faites en sorte que seul votre propre compte utilisateur puisse ouvrir les fichiers et les dossiers de CortexKit.
 
 fonso_stays_behind
     all: Lark ne fait pas partie du regroupement et reste au même endroit.
@@ -704,11 +704,11 @@ module_registration_unsupported
         help: Mettez cette partie à jour.
 
 module_release_list_missing
-    all: Le service CortexKit ne peut pas vérifier « Coffre d’identifiants », car sa liste des versions n’est pas à jour.
+    all: Le service CortexKit ne peut pas vérifier « Coffre d’identifiants », car la liste des versions n’est pas à jour.
         help: Regardez s’il y a des mises à jour.
-    module without a name: Le service CortexKit ne peut pas vérifier « newer-than-this », car sa liste des versions n’est pas à jour.
+    module without a name: Le service CortexKit ne peut pas vérifier « newer-than-this », car la liste des versions n’est pas à jour.
         help: Regardez s’il y a des mises à jour.
-    without module: Le service CortexKit ne peut pas vérifier une partie, car sa liste des versions n’est pas à jour.
+    without module: Le service CortexKit ne peut pas vérifier une partie, car la liste des versions n’est pas à jour.
         help: Regardez s’il y a des mises à jour.
 
 module_release_refused
@@ -1231,13 +1231,13 @@ report_of_another_hub
         help: Regardez quel ordinateur principal vous utilisez avant de réessayer.
 
 report_timeout
-    all: Cet ordinateur utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+    all: Cet ordinateur utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté cet ordinateur.
         help: Vérifiez que votre ordinateur principal est allumé et connecté, puis réessayez.
-    on studio: studio utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+    on studio: studio utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté studio.
         help: Vérifiez que votre ordinateur principal est allumé et connecté, puis réessayez.
-    on one without a name: L’ordinateur utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+    on one without a name: L’ordinateur utilise maintenant studio comme ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté l’ordinateur.
         help: Vérifiez que votre ordinateur principal est allumé et connecté, puis réessayez.
-    main_computer without a name: Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs ne l’a encore accepté.
+    main_computer without a name: Cet ordinateur utilise maintenant votre nouvel ordinateur principal, mais aucun de vos autres ordinateurs n’a encore accepté cet ordinateur.
         help: Vérifiez que votre ordinateur principal est allumé et connecté, puis réessayez.
 
 report_unreadable

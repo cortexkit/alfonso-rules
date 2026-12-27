@@ -225,11 +225,11 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Something that you have forbidden on several computers isn’t forbidden on this computer any more, because this computer isn’t in that group of computers any more.
-        help: If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on this computer.
+        help: If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on this computer.
     on studio: Something that you have forbidden on several computers isn’t forbidden on studio any more, because studio isn’t in that group of computers any more.
-        help: If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on studio.
+        help: If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on studio.
     on one without a name: Something that you have forbidden on several computers isn’t forbidden on one of them any more, because it isn’t in that group of computers any more.
-        help: If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on that computer.
+        help: If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on that computer.
 
 deny_unread
     all: Something that you have forbidden on several computers isn’t forbidden on this computer, because this version of Browser and Computer Use can’t read that.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: If this continues, restart Browser and Computer Use.
 
 mail_may_still_finish
-    all: Access is off. At most, Apple Mail still finishes an email or a draft that it already had.
+    all: What you switched off or revoked no longer counts. At most, one email that Apple Mail already had is still sent or saved as a draft.
 
 mail_missing
     all: There is no mail in Apple Mail on this computer.
@@ -311,11 +311,11 @@ mail_reader_missing
 
 mail_text_left
     all: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
-        help: Open Mail on this computer, and Alfonso removes it.
+        help: Open Mail on this computer, and Alfonso removes the signature.
     on studio: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
-        help: Open Mail on studio, and Alfonso removes it.
+        help: Open Mail on studio, and Alfonso removes the signature.
     on one without a name: The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
-        help: Open Mail on that computer, and Alfonso removes it.
+        help: Open Mail on that computer, and Alfonso removes the signature.
 
 mail_text_left_no_permission
     all: The text of an email may be left in Mail, and Alfonso isn’t allowed to remove it.
@@ -327,11 +327,11 @@ mail_text_left_no_permission
 
 mail_text_may_be_left
     all: The text of an email may be left in Mail on this computer, as the signature “Alfonso temporary text”.
-        help: Open Mail on this computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+        help: Open Mail on this computer, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
     on studio: The text of an email may be left in Mail on studio, as the signature “Alfonso temporary text”.
-        help: Open Mail on studio, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+        help: Open Mail on studio, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
     on one without a name: The text of an email may be left in Mail on that computer, as the signature “Alfonso temporary text”.
-        help: Open Mail on that computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+        help: Open Mail on that computer, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
 
 message_service_unreachable
     all: Browser and Computer Use can’t hear from the other parts of CortexKit at the moment, so a permission that you revoke may still count for a while.
@@ -397,7 +397,7 @@ permission_folder_unsafe
         help: Make sure that only your own account can change the folder that they’re saved in. Then restart Browser and Computer Use.
 
 permission_gone
-    all: This permission isn’t there any more, or it doesn’t count on several computers.
+    all: This permission isn’t there any more, or it counts on one computer only.
         help: Look at your permissions again.
 
 permission_not_removed

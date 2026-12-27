@@ -25,7 +25,7 @@ agent_bad_command
 
 agent_busy
     all: Tanılama asistanı hâlâ yanıt yazıyor.
-        help: Yanıtını bekleyin veya durdurun.
+        help: Yanıtı bekleyin veya durdurun.
 
 agent_failed
     all: Tanılama asistanı devam edemedi.
@@ -352,11 +352,11 @@ folder_has_unknown_files
 
 folder_permissions
     all: Bu bilgisayardaki başka hesaplar CortexKit dosyalarına erişebiliyor olabilir.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: CortexKit dosyalarını ve klasörlerini yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
     on studio: studio bilgisayarındaki başka hesaplar CortexKit dosyalarına erişebiliyor olabilir.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: CortexKit dosyalarını ve klasörlerini yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
     on one without a name: O bilgisayardaki başka hesaplar CortexKit dosyalarına erişebiliyor olabilir.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: CortexKit dosyalarını ve klasörlerini yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
 
 fonso_stays_behind
     all: Lark gelmiyor, olduğu yerde kalıyor.
@@ -1231,13 +1231,13 @@ report_of_another_hub
         help: Yeniden denemeden önce hangi ana bilgisayarı kullandığınıza bakın.
 
 report_timeout
-    all: Bu bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+    all: Bu bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri bu bilgisayarı henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
-    on studio: studio bilgisayarının ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+    on studio: studio bilgisayarının ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri studio bilgisayarını henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
-    on one without a name: O bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+    on one without a name: O bilgisayarın ana bilgisayarı artık studio, ama diğer bilgisayarlarınızdan hiçbiri o bilgisayarı henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
-    main_computer without a name: Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri onu henüz kabul etmedi.
+    main_computer without a name: Bu bilgisayar artık yeni ana bilgisayarınızı kullanıyor, ama diğer bilgisayarlarınızdan hiçbiri bu bilgisayarı henüz kabul etmedi.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 
 report_unreadable

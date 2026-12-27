@@ -251,11 +251,11 @@ store_newer
 
 store_not_private
     all: Other accounts on this computer can access some vault files.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the vault’s folder and its files.
     on studio: Other accounts on studio can access some vault files.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the vault’s folder and its files.
     on one without a name: Other accounts on that computer can access some vault files.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the vault’s folder and its files.
 
 store_unreadable
     all: The vault can’t read its data.

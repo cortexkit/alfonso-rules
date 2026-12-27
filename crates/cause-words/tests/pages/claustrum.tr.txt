@@ -251,11 +251,11 @@ store_newer
 
 store_not_private
     all: Bu bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: Kasanın klasörünü ve dosyalarını yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
     on studio: studio bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: Kasanın klasörünü ve dosyalarını yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
     on one without a name: O bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
-        help: Erişimi kendi hesabınızla sınırlayın.
+        help: Kasanın klasörünü ve dosyalarını yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
 
 store_unreadable
     all: Kasa kendi verilerini okuyamıyor.

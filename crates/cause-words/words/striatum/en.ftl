@@ -90,6 +90,16 @@ engine_unavailable = { $kind ->
         [realtime] None of your models can take a voice call right now.
        *[other] None of your models for images, video and speech can do this right now.
     }
+history_access = { -ai-model-routing } can’t start, because it couldn’t read its history file.
+    .help = Check that the file and its folder can be opened.
+# A check that was planned. It doesn’t mean that anything is damaged.
+history_check_due = { -ai-model-routing } checks its history file the next time it starts.
+# Nobody knows which of the two is used, so nothing here may sound like a file that can be deleted.
+history_copy_found = A second history file of { -ai-model-routing } was found.
+    .help = That doesn’t mean that a new history is already in use.
+# The only one of these that says for certain that the old history isn’t used any more.
+history_repair_pending = { -ai-model-routing } will begin with an empty history the next time it starts.
+    .help = You don’t have to repair anything.
 # Nobody knows whether such a key is saved: this part may not even look. So no sentence may say that there is one, or none. The last form is
 # for the companies with models of their own.
 keys_withheld = { $category ->
@@ -259,6 +269,9 @@ runner_unavailable = { $computer ->
 # It’s the program in which the model runs, such as Model Runner, and not the model.
 runner_update_needed = The program that runs this model is too old for the check of your spending, so nothing was sent.
     .help = Check for updates.
+settings_check_failed = One of the settings of { -ai-model-routing } isn’t valid.
+    .help = This command says which one.
+    .command = ck config status
 # Here and in the next one: with [kept] nothing has stopped, and only the last change has no effect. The other form is for a start without any
 # settings.
 settings_invalid = { $previous ->
@@ -276,6 +289,8 @@ settings_not_delivered = { $previous ->
        *[other] Try again in a moment. If this lasts, look why the settings haven’t arrived.
     }
     .command = ck config status
+settings_unreadable = { -ai-model-routing } couldn’t read its settings file.
+    .help = Check that the file can be opened.
 # The request is one to an AI model. What waits is the question whether it may cost more than the limit.
 spending_approval_pending = This request is waiting for permission to spend more.
     .help = Review the pending approval.
@@ -302,6 +317,12 @@ task_missing = { -ai-model-routing } doesn’t know what this is for, so it chos
 task_not_allowed = A part of { -cortexkit } asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
     .help = Send a diagnostic report, so that the cause can be found.
     .command = ck doctor --issue
+# file: which of its two databases was to be checked.
+unrelated_journal = { $file ->
+        [history] The history of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
+       *[store] The database of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
+    }
+    .help = { -ai-model-routing } moves that file aside by itself the next time it starts.
 usage_check_failed = Something in { -ai-model-routing } failed, so it can’t read the usage limits.
     .help = Restart { -ai-model-routing }.
 usage_stale = { -ai-model-routing } has had no new figures from { -usage-limits } for more than 15 minutes.

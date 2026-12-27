@@ -80,7 +80,7 @@ bot_permissions_waiting
         command: ck doctor
 
 bus_unreachable
-    all: „Dienstverbindungen“ kann „Nachrichtenbus“ seit 1:30 nicht erreichen. Deine Fonsos bekommen ihre Hinweise später.
+    all: „Dienstverbindungen“ kann „Nachrichtenbus“ nicht erreichen. Das dauert schon 1:30. Deine Fonsos bekommen ihre Hinweise später.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -232,13 +232,13 @@ github_key_sign_in
         help: Speichere einen neuen Schlüssel.
 
 hub_unreachable
-    all: Hinweise von GitHub erreichen diesen Computer seit 1:30 nicht. Sie kommen später an.
+    all: Hinweise von GitHub erreichen diesen Computer nicht. Das dauert schon 1:30. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
-    on studio: Hinweise von GitHub erreichen studio seit 1:30 nicht. Sie kommen später an.
+    on studio: Hinweise von GitHub erreichen studio nicht. Das dauert schon 1:30. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
-    on one without a name: Hinweise von GitHub erreichen den Computer seit 1:30 nicht. Sie kommen später an.
+    on one without a name: Hinweise von GitHub erreichen den Computer nicht. Das dauert schon 1:30. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 

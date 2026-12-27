@@ -140,6 +140,26 @@
       ]
     },
     {
+      "code": "history_access",
+      "group": "disk",
+      "about": "The history file could not be read, preventing startup. Check that the file and its folder are accessible."
+    },
+    {
+      "code": "history_check_due",
+      "group": "disk",
+      "about": "Routing is scheduled to check its history file at the next start."
+    },
+    {
+      "code": "history_copy_found",
+      "group": "disk",
+      "about": "A separate history file was found. This does not confirm that a new history is in use."
+    },
+    {
+      "code": "history_repair_pending",
+      "group": "disk",
+      "about": "Routing starts with empty history on the next start. No manual repair is needed."
+    },
+    {
       "code": "keys_withheld",
       "group": "permission",
       "about": "Routing lacks permission to list this category of keys. Review permissions.",
@@ -446,6 +466,11 @@
       "about": "The program running the model needs an update before the spending check can continue."
     },
     {
+      "code": "settings_check_failed",
+      "group": "settings",
+      "about": "A setting did not pass validation. Run `ck config status` for details."
+    },
+    {
       "code": "settings_invalid",
       "group": "settings",
       "about": "The settings failed validation. Correct them using `ck config status` for details.",
@@ -474,6 +499,11 @@
           ]
         }
       ]
+    },
+    {
+      "code": "settings_unreadable",
+      "group": "disk",
+      "about": "The settings file could not be read. Check access to the file."
     },
     {
       "code": "spending_approval_pending",
@@ -521,6 +551,21 @@
       "code": "task_not_allowed",
       "group": "permission",
       "about": "This program cannot act for the task it named."
+    },
+    {
+      "code": "unrelated_journal",
+      "group": "disk",
+      "about": "An unrelated journal prevented the check. Routing sets it aside automatically at startup.",
+      "values": [
+        {
+          "name": "file",
+          "type": "choice",
+          "options": [
+            "store",
+            "history"
+          ]
+        }
+      ]
     },
     {
       "code": "usage_check_failed",

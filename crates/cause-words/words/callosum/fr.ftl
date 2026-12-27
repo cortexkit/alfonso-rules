@@ -340,11 +340,11 @@ permissions_paused = { $computer ->
     }
     .help = Allumez un autre de vos ordinateurs.
 permissions_unread = { $computer ->
-        [here] Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur cet ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : { $since }.
-        [unnamed] Une autorisation que vous avez révoquée ailleurs s’applique peut-être encore sur l’ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : { $since }.
-       *[other] Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur { $computer }, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : { $since }.
+        [here] Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur cet ordinateur, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : { $since }.
+        [unnamed] Une autorisation que vous avez révoquée ailleurs s’applique peut-être encore sur l’ordinateur, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : { $since }.
+       *[other] Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur { $computer }, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : { $since }.
     }
-    .help = Allumez votre ordinateur principal.
+    .help = Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
 phone_not_verified = { $computer ->
         [here] Le téléphone n’est plus associé et vérifié sur cet ordinateur.
         [unnamed] Le téléphone n’est plus associé et vérifié sur l’ordinateur.
@@ -427,9 +427,9 @@ still_starting = { $target ->
        *[other] CortexKit est encore en train de démarrer sur { $target }.
     }
 store_damaged = { $computer ->
-        [here] Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
-        [unnamed] Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
-       *[other] Les données sur vos appareils associés sur { $computer } sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+        [here] Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
+        [unnamed] Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
+       *[other] Les données sur vos appareils associés sur { $computer } sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
     }
     .help = Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
 store_log_large = La base de données de « { -connected-devices } » prend beaucoup plus de place que nécessaire.

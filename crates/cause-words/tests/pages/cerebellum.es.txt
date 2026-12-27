@@ -225,11 +225,11 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Algo que has prohibido en varios equipos ya no está prohibido en este equipo, porque este ya no pertenece a ese grupo de equipos.
-        help: Si todavía quieres prohibirlo, desactiva en este equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
+        help: Si todavía quieres prohibirlo, desactiva en este equipo la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
     on studio: Algo que has prohibido en varios equipos ya no está prohibido en studio, porque studio ya no pertenece a ese grupo de equipos.
-        help: Si todavía quieres prohibirlo, desactiva en studio la capacidad de tus Fonsos de escribir correos con Apple Mail.
+        help: Si todavía quieres prohibirlo, desactiva en studio la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
     on one without a name: Algo que has prohibido en varios equipos ya no está prohibido en ese equipo, porque ese equipo ya no pertenece al grupo.
-        help: Si todavía quieres prohibirlo, desactiva en ese equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
+        help: Si todavía quieres prohibirlo, desactiva en ese equipo la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
 
 deny_unread
     all: Algo que has prohibido en varios equipos no está prohibido en este equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede leer la prohibición.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: Si sigue así, reinicia «Uso del navegador y del equipo».
 
 mail_may_still_finish
-    all: El acceso está desactivado. Como mucho, Apple Mail podría terminar de enviar un correo o de guardar un borrador que ya tenía.
+    all: Lo que desactivaste o revocaste ya no vale. Como mucho, todavía se enviará o se guardará como borrador un correo que Apple Mail ya tenía.
 
 mail_missing
     all: En este equipo no hay correos en Apple Mail.
@@ -311,11 +311,11 @@ mail_reader_missing
 
 mail_text_left
     all: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
-        help: Abre Mail en este equipo y Alfonso lo quitará.
+        help: Abre Mail en este equipo y Alfonso quitará la firma.
     on studio: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
-        help: Abre Mail en studio y Alfonso lo quitará.
+        help: Abre Mail en studio y Alfonso quitará la firma.
     on one without a name: Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
-        help: Abre Mail en ese equipo y Alfonso lo quitará.
+        help: Abre Mail en ese equipo y Alfonso quitará la firma.
 
 mail_text_left_no_permission
     all: Es posible que el texto de un correo siga en Mail, y Alfonso no tiene permiso para quitarlo.
@@ -327,11 +327,11 @@ mail_text_left_no_permission
 
 mail_text_may_be_left
     all: Es posible que el texto de un correo siga en Mail en este equipo, como la firma «Alfonso temporary text».
-        help: Abre Mail en este equipo y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
+        help: Abre Mail en este equipo y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
     on studio: Es posible que el texto de un correo siga en Mail en studio, como la firma «Alfonso temporary text».
-        help: Abre Mail en studio y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
+        help: Abre Mail en studio y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
     on one without a name: Es posible que el texto de un correo siga en Mail en ese equipo, como la firma «Alfonso temporary text».
-        help: Abre Mail en ese equipo y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
+        help: Abre Mail en ese equipo y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
 
 message_service_unreachable
     all: «Uso del navegador y del equipo» no recibe nada de las otras partes de CortexKit en este momento, así que un permiso que revoques puede seguir valiendo un tiempo.
@@ -397,7 +397,7 @@ permission_folder_unsafe
         help: Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «Uso del navegador y del equipo».
 
 permission_gone
-    all: Este permiso ya no existe, o no vale en varios equipos.
+    all: Este permiso ya no existe, o solo vale en un equipo.
         help: Vuelve a mirar tus permisos.
 
 permission_not_removed

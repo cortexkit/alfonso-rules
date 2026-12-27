@@ -340,11 +340,11 @@ permissions_paused = { $computer ->
     }
     .help = Enciende otro de tus equipos.
 permissions_unread = { $computer ->
-        [here] Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque los cambios de tus otros equipos no llegan aquí desde: { $since }.
-        [unnamed] Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque los cambios de tus otros equipos no llegan allí desde: { $since }.
-       *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque los cambios de tus otros equipos no llegan allí desde: { $since }.
+        [here] Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque aquí no se pueden leer los cambios de tus otros equipos desde: { $since }.
+        [unnamed] Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque allí no se pueden leer los cambios de tus otros equipos desde: { $since }.
+       *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque allí no se pueden leer los cambios de tus otros equipos desde: { $since }.
     }
-    .help = Enciende tu equipo principal.
+    .help = Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
 phone_not_verified = { $computer ->
         [here] El teléfono ya no está vinculado y verificado en este equipo.
         [unnamed] El teléfono ya no está vinculado y verificado en ese equipo.
@@ -427,9 +427,9 @@ still_starting = { $target ->
        *[other] CortexKit aún se está iniciando en { $target }.
     }
 store_damaged = { $computer ->
-        [here] Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
-        [unnamed] Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
-       *[other] Los datos sobre tus dispositivos vinculados en { $computer } están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+        [here] Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
+        [unnamed] Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
+       *[other] Los datos sobre tus dispositivos vinculados en { $computer } están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
     }
     .help = No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
 store_log_large = La base de datos de «{ -connected-devices }» ocupa mucho más espacio del necesario.

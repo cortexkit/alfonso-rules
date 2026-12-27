@@ -311,7 +311,13 @@ fn with_marked_moments(sentence: &Sentence) -> Sentence {
     let mut marked = sentence.clone();
     marked.pieces = (sentence.pieces.iter().cloned())
         .flat_map(|piece| {
-            let is_moment = matches!(&piece, Piece::Time { form: TimeForm::Moment, .. });
+            let is_moment = matches!(
+                &piece,
+                Piece::Time {
+                    form: TimeForm::Moment,
+                    ..
+                }
+            );
             let mark = is_moment.then(|| Piece::Words(AFTER_A_MOMENT.into()));
             [Some(piece), mark]
         })

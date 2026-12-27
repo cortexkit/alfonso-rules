@@ -1,12 +1,12 @@
 certificate_expired
     all: Le certificat de model.json a expiré ou n’est pas encore valable.
-        help: Vérifiez que la date et l’heure de cet ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit remplacer le certificat.
     on studio: Le certificat de model.json a expiré ou n’est pas encore valable.
-        help: Vérifiez que la date et l’heure de studio sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
+        help: Vérifiez que la date et l’heure de studio sont justes. Si elles le sont, la personne qui gère le serveur doit remplacer le certificat.
     on one without a name: Le certificat de model.json a expiré ou n’est pas encore valable.
-        help: Vérifiez que la date et l’heure de l’ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
+        help: Vérifiez que la date et l’heure de l’ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit remplacer le certificat.
     without host: Le certificat d’un serveur a expiré ou n’est pas encore valable.
-        help: Vérifiez que la date et l’heure de cet ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit remplacer le certificat.
 
 certificate_not_trusted
     all: La connexion à model.json a échoué : l’ordinateur ne fait pas confiance à son certificat.

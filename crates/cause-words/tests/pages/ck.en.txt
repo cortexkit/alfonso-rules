@@ -25,7 +25,7 @@ agent_bad_command
 
 agent_busy
     all: The doctor’s assistant is still answering.
-        help: Wait for its answer, or stop it.
+        help: Wait for the answer, or stop it.
 
 agent_failed
     all: The doctor’s assistant couldn’t go on.
@@ -352,11 +352,11 @@ folder_has_unknown_files
 
 folder_permissions
     all: Other accounts on this computer may have access to files of CortexKit.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the files and folders of CortexKit.
     on studio: Other accounts on studio may have access to files of CortexKit.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the files and folders of CortexKit.
     on one without a name: Other accounts on that computer may have access to files of CortexKit.
-        help: Restrict access to your account.
+        help: Make sure that only your own user account can open the files and folders of CortexKit.
 
 fonso_stays_behind
     all: Lark stays behind.
@@ -704,11 +704,11 @@ module_registration_unsupported
         help: Update it.
 
 module_release_list_missing
-    all: The CortexKit service can’t check Credential Vault, because its list of versions isn’t up to date.
+    all: The CortexKit service can’t check Credential Vault, because the list of versions isn’t up to date.
         help: Check for updates.
-    module without a name: The CortexKit service can’t check newer-than-this, because its list of versions isn’t up to date.
+    module without a name: The CortexKit service can’t check newer-than-this, because the list of versions isn’t up to date.
         help: Check for updates.
-    without module: The CortexKit service can’t check a part, because its list of versions isn’t up to date.
+    without module: The CortexKit service can’t check a part, because the list of versions isn’t up to date.
         help: Check for updates.
 
 module_release_refused
@@ -1220,7 +1220,7 @@ release_not_published
 
 release_withdrawn
     all: The new version that was waiting isn’t offered any more.
-        help: The next update brings the current one.
+        help: The next update brings the newest version that’s offered.
 
 report_changed
     all: What comes along has changed in the meantime.
@@ -1231,13 +1231,13 @@ report_of_another_hub
         help: Check which main computer you’re using before you try again.
 
 report_timeout
-    all: This computer uses studio as its main computer now, but none of your other computers has let it in yet.
+    all: This computer uses studio as its main computer now, but none of your other computers has let this computer in yet.
         help: Check that your main computer is on and connected, then try again.
-    on studio: studio uses studio as its main computer now, but none of your other computers has let it in yet.
+    on studio: studio uses studio as its main computer now, but none of your other computers has let studio in yet.
         help: Check that your main computer is on and connected, then try again.
-    on one without a name: That computer uses studio as its main computer now, but none of your other computers has let it in yet.
+    on one without a name: That computer uses studio as its main computer now, but none of your other computers has let that computer in yet.
         help: Check that your main computer is on and connected, then try again.
-    main_computer without a name: This computer uses your new main computer now, but none of your other computers has let it in yet.
+    main_computer without a name: This computer uses your new main computer now, but none of your other computers has let this computer in yet.
         help: Check that your main computer is on and connected, then try again.
 
 report_unreadable

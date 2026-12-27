@@ -70,6 +70,13 @@ engine_unavailable = { $kind ->
         [realtime] 你的模型目前都无法进行语音通话。
        *[other] 你用于图像、视频和语音的模型目前都做不了这件事。
     }
+history_access = “{ -ai-model-routing }”无法启动，因为无法读取它的历史记录文件。
+    .help = 请检查这个文件及其所在的文件夹能否打开。
+history_check_due = “{ -ai-model-routing }”下次启动时会检查它的历史记录文件。
+history_copy_found = 发现了“{ -ai-model-routing }”的另一个历史记录文件。
+    .help = 这并不表示已经在使用新的历史记录。
+history_repair_pending = “{ -ai-model-routing }”下次启动时会从空的历史记录开始。
+    .help = 你不需要修复任何内容。
 keys_withheld = { $category ->
         [llm-gateway] “{ -ai-model-routing }”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
         [media-provider] “{ -ai-model-routing }”没有权限查看有无已保存的图像、视频和语音密钥，也无权读取其中任何密钥。
@@ -217,6 +224,8 @@ runner_unavailable = { $computer ->
     .help = 请检查“{ -model-runner }”是否正在运行，并在“{ -ai-model-routing }”的设置中查看允许使用哪些程序。
 runner_update_needed = 运行这个模型的程序版本太旧，无法进行支出检查，因此没有发送任何内容。
     .help = 请检查是否有更新。
+settings_check_failed = “{ -ai-model-routing }”的一项设置无效。
+    .help = 这个命令会显示是哪一项。
 settings_invalid = { $previous ->
         [kept] “{ -ai-model-routing }”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
        *[other] “{ -ai-model-routing }”的设置有错误，因此无法启动。
@@ -230,6 +239,8 @@ settings_not_delivered = { $previous ->
         [kept] 如果一直这样，请查看设置为什么没有送达。
        *[other] 请稍后重试。如果一直这样，请查看设置为什么没有送达。
     }
+settings_unreadable = “{ -ai-model-routing }”无法读取自己的设置文件。
+    .help = 请检查这个文件能否打开。
 spending_approval_pending = 这个请求正在等待你批准超出限额的支出。
     .help = 请查看待批准的请求。
 spending_check_refused = 支出检查没有允许这个请求。
@@ -249,6 +260,11 @@ task_missing = “{ -ai-model-routing }”不知道这是用来做什么的，�
     .help = 请稍后重试。如果一直这样，请发送一份诊断报告，以便找出原因。
 task_not_allowed = { -cortexkit } 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。
     .help = 请发送一份诊断报告，以便找出原因。
+unrelated_journal = { $file ->
+        [history] 无法检查“{ -ai-model-routing }”的历史记录，因为另一个数据库遗留的文件妨碍了检查。
+       *[store] 无法检查“{ -ai-model-routing }”的数据库，因为另一个数据库遗留的文件妨碍了检查。
+    }
+    .help = “{ -ai-model-routing }”下次启动时会自动把这个文件移到一边。
 usage_check_failed = “{ -ai-model-routing }”出现错误，因此无法读取用量限额。
     .help = 请重新启动“{ -ai-model-routing }”。
 usage_stale = “{ -ai-model-routing }”已超过 15 分钟没有从“{ -usage-limits }”收到新的数字。

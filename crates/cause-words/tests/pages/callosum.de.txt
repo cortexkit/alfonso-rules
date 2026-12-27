@@ -51,7 +51,7 @@ backup_list_old
         help: Starte „Verbundene Geräte“ neu.
 
 bus_unreachable
-    all: „Verbundene Geräte“ kann „Nachrichtenbus“ seit 1:30 nicht erreichen. Solange das so bleibt, erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
+    all: „Verbundene Geräte“ kann „Nachrichtenbus“ nicht erreichen. Das dauert schon 1:30. Solange das so bleibt, erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
         help: Prüfe, ob „Nachrichtenbus“ läuft.
 
 changes_full

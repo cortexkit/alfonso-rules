@@ -340,11 +340,11 @@ permissions_paused = { $computer ->
     }
     .help = Başka bir bilgisayarınızı açın.
 permissions_unread = { $computer ->
-        [here] Başka bir bilgisayarda geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri buraya ulaşmıyor: { $since }.
-        [unnamed] Başka bir yerde geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: { $since }.
-       *[other] Başka bir bilgisayarda geri aldığınız bir izin { $computer } bilgisayarında hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: { $since }.
+        [here] Başka bir bilgisayarda geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri burada okunamıyor: { $since }.
+        [unnamed] Başka bir yerde geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri orada okunamıyor: { $since }.
+       *[other] Başka bir bilgisayarda geri aldığınız bir izin { $computer } bilgisayarında hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri orada okunamıyor: { $since }.
     }
-    .help = Ana bilgisayarınızı açın.
+    .help = Ana bilgisayarınızın açık olduğundan emin olun. Açıksa bir tanılama raporu gönderin.
 phone_not_verified = { $computer ->
         [here] Telefon artık bu bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
         [unnamed] Telefon artık o bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
@@ -427,9 +427,9 @@ still_starting = { $target ->
        *[other] CortexKit { $target } bilgisayarında hâlâ başlatılıyor.
     }
 store_damaged = { $computer ->
-        [here] Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
-        [unnamed] O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
-       *[other] { $computer } bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+        [here] Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
+        [unnamed] O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
+       *[other] { $computer } bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
     }
     .help = Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
 store_log_large = { -connected-devices } veritabanı, gerekenden çok daha fazla yer kaplıyor.

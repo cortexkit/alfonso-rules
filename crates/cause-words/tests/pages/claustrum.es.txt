@@ -251,11 +251,11 @@ store_newer
 
 store_not_private
     all: Otras cuentas de este equipo pueden acceder a algunos archivos de la bóveda.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir la carpeta de la bóveda y sus archivos.
     on studio: Otras cuentas de studio pueden acceder a algunos archivos de la bóveda.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir la carpeta de la bóveda y sus archivos.
     on one without a name: Otras cuentas de ese equipo pueden acceder a algunos archivos de la bóveda.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir la carpeta de la bóveda y sus archivos.
 
 store_unreadable
     all: La bóveda no puede leer sus datos.

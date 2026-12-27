@@ -438,11 +438,12 @@ permissions_paused = { $computer ->
 # Changes to shared permissions from the person's other computers couldn't be read since the given time, so one that was taken away can still count
 # here. That's the danger, so it stands first. “Elsewhere” in the second form, because “another computer” and “that computer” would sound like one.
 permissions_unread = { $computer ->
-        [here] A permission that you revoked on another computer may still count on this computer, because changes from your other computers haven’t arrived here since { $since }.
-        [unnamed] A permission that you revoked elsewhere may still count on that computer, because changes from your other computers haven’t arrived there since { $since }.
-       *[other] A permission that you revoked on another computer may still count on { $computer }, because changes from your other computers haven’t arrived there since { $since }.
+        [here] A permission that you revoked on another computer may still count on this computer, because it hasn’t been able to read changes from your other computers since { $since }.
+        [unnamed] A permission that you revoked elsewhere may still count on that computer, because it hasn’t been able to read changes from your other computers since { $since }.
+       *[other] A permission that you revoked on another computer may still count on { $computer }, because it hasn’t been able to read changes from your other computers since { $since }.
     }
-    .help = Turn your main computer on.
+    .help = Make sure that your main computer is on. If it is, send a diagnostic report.
+    .command = ck doctor --issue
 # The phone isn't a paired and verified phone here any more.
 phone_not_verified = { $computer ->
         [here] The phone is no longer paired and verified on this computer.
@@ -546,9 +547,9 @@ still_starting = { $target ->
 # The database of Connected Devices with the paired devices and their permissions is damaged or can't be read. A backup doesn't bring it back: the
 # person starts with an empty one and pairs the devices again. The button below the sentence opens the page that says how.
 store_damaged = { $computer ->
-        [here] The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do is gone, too.
-        [unnamed] The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do is gone, too.
-       *[other] The data about your paired devices on { $computer } is damaged or can’t be read. What each device was allowed to do is gone, too.
+        [here] The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
+        [unnamed] The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
+       *[other] The data about your paired devices on { $computer } is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
     }
     .help = A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
     .link = https://docs.cortexkit.io/callosum/#repair-a-damaged-store

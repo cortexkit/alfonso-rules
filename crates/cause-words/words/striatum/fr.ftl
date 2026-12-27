@@ -70,6 +70,13 @@ engine_unavailable = { $kind ->
         [realtime] Aucun de vos modèles ne peut prendre un appel vocal en ce moment.
        *[other] Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
     }
+history_access = « { -ai-model-routing } » ne peut pas démarrer, car son fichier d’historique n’a pas pu être lu.
+    .help = Vérifiez que le fichier et son dossier peuvent être ouverts.
+history_check_due = « { -ai-model-routing } » vérifiera son fichier d’historique au prochain démarrage.
+history_copy_found = Un deuxième fichier d’historique de « { -ai-model-routing } » a été trouvé.
+    .help = Cela ne veut pas dire qu’un nouvel historique est déjà utilisé.
+history_repair_pending = « { -ai-model-routing } » repartira d’un historique vide au prochain démarrage.
+    .help = Vous n’avez rien à réparer.
 keys_withheld = { $category ->
         [llm-gateway] « { -ai-model-routing } » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
         [media-provider] « { -ai-model-routing } » n’a pas l’autorisation de voir quelles clés sont enregistrées pour les images, la vidéo et la voix.
@@ -217,6 +224,8 @@ runner_unavailable = { $computer ->
     .help = Vérifiez que « { -model-runner } » est en marche et regardez dans les réglages de « { -ai-model-routing } » quels programmes sont autorisés.
 runner_update_needed = Le programme qui exécute ce modèle est trop ancien pour le contrôle des dépenses, donc rien n’a été envoyé.
     .help = Regardez s’il y a des mises à jour.
+settings_check_failed = L’un des réglages de « { -ai-model-routing } » n’est pas valable.
+    .help = Cette commande indique lequel.
 settings_invalid = { $previous ->
         [kept] La dernière modification des réglages de « { -ai-model-routing } » contient une erreur, donc elle n’est pas prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
        *[other] « { -ai-model-routing } » ne peut pas démarrer, car ses réglages contiennent une erreur.
@@ -230,6 +239,8 @@ settings_not_delivered = { $previous ->
         [kept] Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
        *[other] Réessayez dans un instant. Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
     }
+settings_unreadable = « { -ai-model-routing } » n’a pas pu lire son fichier de réglages.
+    .help = Vérifiez que le fichier peut être ouvert.
 spending_approval_pending = Cette demande attend l’autorisation de dépenser plus.
     .help = Regardez l’approbation en attente.
 spending_check_refused = Le contrôle des dépenses n’a pas autorisé cette demande.
@@ -249,6 +260,11 @@ task_missing = « { -ai-model-routing } » ne sait pas à quoi cela sert, do
     .help = Réessayez dans un instant. Si cela continue, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 task_not_allowed = Une partie de { -cortexkit } a demandé un modèle pour quelque chose qui ne la concerne pas, donc elle n’en a pas reçu. L’erreur vient de nous, pas de vous.
     .help = Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+unrelated_journal = { $file ->
+        [history] L’historique de « { -ai-model-routing } » n’a pas pu être vérifié, car un fichier laissé par une autre base de données l’empêche.
+       *[store] La base de données de « { -ai-model-routing } » n’a pas pu être vérifiée, car un fichier laissé par une autre base de données l’empêche.
+    }
+    .help = « { -ai-model-routing } » mettra ce fichier de côté automatiquement au prochain démarrage.
 usage_check_failed = Une erreur s’est produite dans « { -ai-model-routing } », les limites d’utilisation ne peuvent donc pas être lues.
     .help = Redémarrez « { -ai-model-routing } ».
 usage_stale = « { -ai-model-routing } » n’a pas reçu de nouveaux chiffres de « { -usage-limits } » depuis plus de 15 minutes.

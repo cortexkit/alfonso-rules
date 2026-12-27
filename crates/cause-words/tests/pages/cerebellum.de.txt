@@ -225,11 +225,11 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Etwas, das du auf mehreren Computern verboten hast, ist auf diesem Computer nicht mehr verboten, weil er nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Falls du das noch willst, schalte auf diesem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
+        help: Falls du das noch willst, schalte auf diesem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben und zu senden.
     on studio: Etwas, das du auf mehreren Computern verboten hast, ist auf studio nicht mehr verboten, weil studio nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Falls du das noch willst, schalte auf studio die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
+        help: Falls du das noch willst, schalte auf studio die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben und zu senden.
     on one without a name: Etwas, das du auf mehreren Computern verboten hast, ist auf einem davon nicht mehr verboten, weil dieser Computer nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Falls du das noch willst, schalte auf dem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
+        help: Falls du das noch willst, schalte auf dem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben und zu senden.
 
 deny_unread
     all: Etwas, das du auf mehreren Computern verboten hast, ist auf diesem Computer nicht verboten, weil diese Version von „Browser- und Computernutzung“ das Verbot nicht lesen kann.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: Falls das so bleibt, starte „Browser- und Computernutzung“ neu.
 
 mail_may_still_finish
-    all: Der Zugriff ist ausgeschaltet. Apple Mail kann höchstens noch eine bereits übergebene E-Mail senden oder einen bereits übergebenen Entwurf speichern.
+    all: Was du ausgeschaltet oder widerrufen hast, gilt nicht mehr. Höchstens eine E-Mail, die Apple Mail schon hatte, wird noch gesendet oder als Entwurf gespeichert.
 
 mail_missing
     all: In Apple Mail auf diesem Computer gibt es keine E-Mails.
@@ -311,11 +311,11 @@ mail_reader_missing
 
 mail_text_left
     all: Der Text einer E-Mail steht vielleicht noch in Mail, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf diesem Computer. Alfonso entfernt ihn dann.
+        help: Öffne Mail auf diesem Computer. Alfonso entfernt die Signatur dann.
     on studio: Der Text einer E-Mail steht vielleicht noch in Mail, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf studio. Alfonso entfernt ihn dann.
+        help: Öffne Mail auf studio. Alfonso entfernt die Signatur dann.
     on one without a name: Der Text einer E-Mail steht vielleicht noch in Mail, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf dem Computer. Alfonso entfernt ihn dann.
+        help: Öffne Mail auf dem Computer. Alfonso entfernt die Signatur dann.
 
 mail_text_left_no_permission
     all: Der Text einer E-Mail steht vielleicht noch in Mail, und Alfonso darf ihn nicht entfernen.
@@ -327,11 +327,11 @@ mail_text_left_no_permission
 
 mail_text_may_be_left
     all: Der Text einer E-Mail steht vielleicht noch in Mail auf diesem Computer, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf diesem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
+        help: Öffne Mail auf diesem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann die Signatur. Sonst lösche sie in den Einstellungen von Mail.
     on studio: Der Text einer E-Mail steht vielleicht noch in Mail auf studio, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf studio. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
+        help: Öffne Mail auf studio. Wenn Alfonso Mail steuern darf, entfernt die App dann die Signatur. Sonst lösche sie in den Einstellungen von Mail.
     on one without a name: Der Text einer E-Mail steht vielleicht noch in Mail auf dem Computer, und zwar als Signatur „Alfonso temporary text“.
-        help: Öffne Mail auf dem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
+        help: Öffne Mail auf dem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann die Signatur. Sonst lösche sie in den Einstellungen von Mail.
 
 message_service_unreachable
     all: „Browser- und Computernutzung“ erfährt im Moment nichts von den anderen Teilen von CortexKit. Eine Berechtigung, die du widerrufst, gilt deshalb vielleicht noch eine Weile.
@@ -397,7 +397,7 @@ permission_folder_unsafe
         help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
 
 permission_gone
-    all: Diese Berechtigung gibt es nicht mehr, oder sie gilt nicht auf mehreren Computern.
+    all: Diese Berechtigung gibt es nicht mehr, oder sie gilt nur auf einem Computer.
         help: Sieh dir deine Berechtigungen noch einmal an.
 
 permission_not_removed

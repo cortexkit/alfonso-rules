@@ -251,11 +251,11 @@ store_newer
 
 store_not_private
     all: Andere Benutzerkonten auf diesem Computer haben Zugriff auf einige Dateien des Tresors.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto den Ordner des Tresors und seine Dateien öffnen kann.
     on studio: Andere Benutzerkonten auf studio haben Zugriff auf einige Dateien des Tresors.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto den Ordner des Tresors und seine Dateien öffnen kann.
     on one without a name: Andere Benutzerkonten auf dem Computer haben Zugriff auf einige Dateien des Tresors.
-        help: Beschränke den Zugriff auf dein Benutzerkonto.
+        help: Sorg dafür, dass nur dein eigenes Benutzerkonto den Ordner des Tresors und seine Dateien öffnen kann.
 
 store_unreadable
     all: Der Tresor kann seine Daten nicht lesen.

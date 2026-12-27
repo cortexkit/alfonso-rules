@@ -15,7 +15,7 @@ Mara 无法回复：最近 3 次回复都因出错而结束
 Mara 在等你回答，已等待 1 minute
 Mara 正在等待“Key Guard”，而你没有允许它用于这些聊天
 Mara 无法运行，因为没有空闲的账户可用于它的模型
-Studio 上的多个 Fonso 同时被报告在另一台电脑上
+Studio 上的多个 Fonso 同时被记录为在另一台电脑上运行
 3 个聊天都没有导入
 3 个聊天中，已导入 1 个
 3 个项目中，已导入 1 个项目的记忆和笔记
@@ -23,7 +23,7 @@ Studio 上的多个 Fonso 同时被报告在另一台电脑上
 Mara 迁移到另一台电脑的过程尚未完成
 消息无法送达“Key Guard”
 CortexKit 的记录停留在较早的时间
-支出限额可能不够下一个步骤：每天 $5.00
+每日支出限额为 $5.00，剩余额度可能不够支付下一步
 支出限额已用完：每月 $5.00
 Mara 的一个辅助智能体卡住了
 工作正在等待空闲的模型
@@ -47,19 +47,19 @@ Mara 无法回复：最近 4 次回复都因出错而结束
 你的消息未能送达 Mara
 Mara 迁移到 Laptop 的过程尚未完成
 消息无法送达“第三方智能体程序”
-聊天室“Garden plans”已不在 Studio 上：副本无法重建
+聊天室“Garden plans”在 Studio 上的副本无法重建，已被移除
 Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消息
 聊天室“Garden plans”有消息暂缓发送
 聊天室“Garden plans”现在只在 Studio 上，历史记录完整保留
-聊天室“Garden plans”在 Studio 上只重建了一部分
+聊天室“Garden plans”在 Studio 上的副本只重建了一部分
 聊天室“Garden plans”已暂停
-聊天室“Garden plans”已在 Studio 上重建
-聊天室“Garden plans”在 Studio 上仍然损坏
+聊天室“Garden plans”在 Studio 上的副本已重建
+聊天室“Garden plans”在 Studio 上的副本仍然损坏
 Studio 没有进入共享聊天室的权限
 共享聊天室在 Studio 上已暂停
 共享聊天室中的消息无法从 Studio 发出
-支出限额可能不够下一个步骤：每月 $5.00
-支出限额可能不够下一个步骤：每个周期 $5.00
+每月支出限额为 $5.00，剩余额度可能不够支付下一步
+每个周期的支出限额为 $5.00，剩余额度可能不够支付下一步
 Mara 的一项研究卡住了
 Mara 的一次多模型审阅卡住了
 Mara 的一项工作卡住了
@@ -67,28 +67,28 @@ Mara 的一项工作卡住了
 === chat-module-gone
 --- on that computer
 “Key Guard”已在这台电脑上关闭
-    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+    你的聊天会继续，但不再使用这个程序。原本由它检查或更改的内容，现在会原样发给模型。
 
 --- on a phone, from Studio
 “Key Guard”已在 Studio 上关闭
-    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+    你的聊天会继续，但不再使用这个程序。原本由它检查或更改的内容，现在会原样发给模型。
 
 --- on a phone, from a computer without a name
-“Key Guard”已在一台电脑上关闭
-    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+“Key Guard”已在那台电脑上关闭
+    你的聊天会继续，但不再使用这个程序。原本由它检查或更改的内容，现在会原样发给模型。
 
 === chat-module-gone-needed
 --- on that computer
 “Key Guard”已从这台电脑上移除
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+    以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from Studio
 “Key Guard”已从 Studio 上移除
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+    以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from a computer without a name
-“Key Guard”已从一台电脑上移除
-    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+“Key Guard”已从那台电脑上移除
+    以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个程序的情况下继续。
 
 === fonso-chat-not-started
 --- on that computer
@@ -123,7 +123,7 @@ Mara 正在等你批准它的文件夹
 === fonso-gets-no-messages
 --- on that computer
 Mara 收不到消息
-    运行这个聊天的程序一直拒收消息。等待中的 2 条消息都会保留，并会重试。
+    运行这个聊天的程序一直拒收消息。等待中的 2 条消息都会保留，系统会再次尝试发送。
     | The runner is shutting down.
 
 === fonso-messages-on-hold
@@ -148,7 +148,7 @@ Mara 需要你登录
 === fonso-needs-spending-check
 --- on that computer
 Mara 正在等待重新检查费用
-    之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 Mara 发消息。届时会重新检查费用。
+    之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 Mara 发消息。届时会重新检查费用。
 
 === fonso-runs-again
 --- on that computer
@@ -177,15 +177,15 @@ Mara 无法运行，因为没有空闲的账户可用于它的模型
 
 === fonsos-reported-elsewhere
 --- on that computer
-这台电脑上的多个 Fonso 同时被报告在另一台电脑上
+这台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
     这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
 
 --- on a phone, from Studio
-Studio 上的多个 Fonso 同时被报告在另一台电脑上
+Studio 上的多个 Fonso 同时被记录为在另一台电脑上运行
     这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
 
 --- on a phone, from a computer without a name
-一台电脑上的多个 Fonso 同时被报告在另一台电脑上
+一台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
     这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
 
 === import-brought-nothing
@@ -237,12 +237,12 @@ Mara 迁移到另一台电脑的过程尚未完成
 === records-set-back
 --- on that computer
 CortexKit 的记录停留在较早的时间
-    27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+    27 Dec, 09:50 至 27 Dec, 10:10 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
     以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
 
 === spend-limit-too-little-left
 --- on that computer
-支出限额可能不够下一个步骤：每天 $5.00
+每日支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计所有付费工作。剩余 $1.10。已使用或为进行中的工作预留 $3.90。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 10:10。
 
 === spend-limit-used-up
@@ -268,7 +268,7 @@ Mara 的一个辅助智能体卡住了
 === alert-with-words
 --- on that computer
 CortexKit 的记录停留在较早的时间
-    27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+    27 Dec, 09:50 至 27 Dec, 10:10 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
     以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
 
 === change-not-possible-unknown-chat
@@ -369,7 +369,7 @@ Mara 继续使用 Claude Code
 === change-part-not-understood
 --- on that computer
 Mara 继续使用 Claude Code
-    “上下文与记忆管理”的回应，这个版本的 CortexKit 读不了，因此放弃了更换到 OpenCode，没有迁移任何内容。
+    “上下文与记忆管理”的回应，当前运行的 CortexKit 版本 读不了，因此放弃了更换到 OpenCode，没有迁移任何内容。
 
 === change-stalled-summary
 --- on that computer
@@ -399,7 +399,7 @@ Mara 继续使用 Claude Code
 === change-turn-paused-sign-in
 --- on that computer
 Mara 继续使用 Claude Code
-    有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请登录，或停止那条回复，然后重试。
+    有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请重新登录，或停止那条回复，然后重试。
 
 === change-turn-paused-other
 --- on that computer
@@ -424,28 +424,28 @@ OpenCode 还没有为 Mara 准备好
 === chat-module-gone-needed-by-one
 --- on that computer
 “Key Guard”已在这台电脑上关闭
-    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+    Mara 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from Studio
 “Key Guard”已在 Studio 上关闭
-    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+    Mara 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from a computer without a name
-“Key Guard”已在一台电脑上关闭
-    Mara 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+“Key Guard”已在那台电脑上关闭
+    Mara 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 === chat-module-gone-needed-by-somebody
 --- on that computer
 “Key Guard”已从这台电脑上移除
-    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+    有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from Studio
 “Key Guard”已从 Studio 上移除
-    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+    有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 --- on a phone, from a computer without a name
-“Key Guard”已从一台电脑上移除
-    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+“Key Guard”已从那台电脑上移除
+    有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 === fonso-files-kept
 --- on that computer
@@ -563,18 +563,18 @@ Mara 无法回复：最近 4 次回复都因出错而结束
 === message-not-delivered-offline
 --- on that computer
 你的消息未能送达 Mara
-    Mara 在 Laptop 上运行，而那台电脑已有 3 days 无法连接。等 Laptop 开机后，请重新发送你的消息。
+    Mara 在 Laptop 上运行，而已有 3 days 无法连接到那台电脑。等 Laptop 开机后，请重新发送你的消息。
     | Can you look at the draft before
 
 === message-not-delivered-file
 --- on that computer
 你的消息未能送达 Mara
-    Mara 在 Laptop 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 Mara 的聊天里发送。
+    Mara 在 Laptop 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 Mara 的聊天，再发送。
 
 === message-not-delivered-long
 --- on that computer
 你的消息未能送达 Mara
-    Mara 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 Mara 的聊天里发送。
+    Mara 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 Mara 的聊天，再发送。
 
 === move-unconfirmed-to-a-named-one
 --- on that computer
@@ -596,15 +596,15 @@ Mara 迁移到 Laptop 的过程尚未完成
 
 === room-copy-removed
 --- on that computer
-聊天室“Garden plans”已不在这台电脑上：副本无法重建
+聊天室“Garden plans”在这台电脑上的副本无法重建，已被移除
     原本只在这台电脑上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
 
 --- on a phone, from Studio
-聊天室“Garden plans”已不在 Studio 上：副本无法重建
+聊天室“Garden plans”在 Studio 上的副本无法重建，已被移除
     原本只在 Studio 上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
 
 --- on a phone, from a computer without a name
-聊天室“Garden plans”已不在一台电脑上：副本无法重建
+聊天室“Garden plans”在那台电脑上的副本无法重建，已被移除
     原本只在那台电脑上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
 
 === room-gets-nothing
@@ -650,28 +650,28 @@ Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消�
 
 === room-partly-rebuilt
 --- on that computer
-聊天室“Garden plans”在这台电脑上只重建了一部分
+聊天室“Garden plans”在这台电脑上的副本只重建了一部分
     共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在这台电脑上已无法读取。
 
 --- on a phone, from Studio
-聊天室“Garden plans”在 Studio 上只重建了一部分
+聊天室“Garden plans”在 Studio 上的副本只重建了一部分
     共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在 Studio 上已无法读取。
 
 --- on a phone, from a computer without a name
-聊天室“Garden plans”在一台电脑上只重建了一部分
+聊天室“Garden plans”在一台电脑上的副本只重建了一部分
     共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在那台电脑上已无法读取。
 
 === room-partly-rebuilt-unknown-before
 --- on that computer
-聊天室“Garden plans”在这台电脑上只重建了一部分
+聊天室“Garden plans”在这台电脑上的副本只重建了一部分
     收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在这台电脑上已无法读取。
 
 --- on a phone, from Studio
-聊天室“Garden plans”在 Studio 上只重建了一部分
+聊天室“Garden plans”在 Studio 上的副本只重建了一部分
     收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在 Studio 上已无法读取。
 
 --- on a phone, from a computer without a name
-聊天室“Garden plans”在一台电脑上只重建了一部分
+聊天室“Garden plans”在一台电脑上的副本只重建了一部分
     收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在那台电脑上已无法读取。
 
 === room-paused-damaged
@@ -681,28 +681,28 @@ Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消�
 
 === room-rebuilt
 --- on that computer
-聊天室“Garden plans”已在这台电脑上重建
+聊天室“Garden plans”在这台电脑上的副本已重建
     你的电脑之间共享的消息都在其中。
 
 --- on a phone, from Studio
-聊天室“Garden plans”已在 Studio 上重建
+聊天室“Garden plans”在 Studio 上的副本已重建
     你的电脑之间共享的消息都在其中。
 
 --- on a phone, from a computer without a name
-聊天室“Garden plans”已在一台电脑上重建
+聊天室“Garden plans”在那台电脑上的副本已重建
     你的电脑之间共享的消息都在其中。
 
 === room-still-damaged
 --- on that computer
-聊天室“Garden plans”在这台电脑上仍然损坏
+聊天室“Garden plans”在这台电脑上的副本仍然损坏
     共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。这里的消息没有变化。
 
 --- on a phone, from Studio
-聊天室“Garden plans”在 Studio 上仍然损坏
+聊天室“Garden plans”在 Studio 上的副本仍然损坏
     共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。Studio 上的消息没有变化。
 
 --- on a phone, from a computer without a name
-聊天室“Garden plans”在一台电脑上仍然损坏
+聊天室“Garden plans”在一台电脑上的副本仍然损坏
     共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。那里的消息没有变化。
 
 === rooms-not-allowed
@@ -746,32 +746,32 @@ Studio 没有进入共享聊天室的权限
 
 === spend-limit-too-little-left-project
 --- on that computer
-支出限额可能不够下一个步骤：每月 $5.00
+每月支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计项目 Orchard 的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === spend-limit-too-little-left-sign-in
 --- on that computer
-支出限额可能不够下一个步骤：每月 $5.00
+每月支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计通过登录 mara@example.com 产生的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === spend-limit-too-little-left-project-nameless
 --- on that computer
-支出限额可能不够下一个步骤：每个周期 $5.00
+每个周期的支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计你的一个项目的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === spend-limit-too-little-left-fonso-nameless
 --- on that computer
-支出限额可能不够下一个步骤：每个周期 $5.00
+每个周期的支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计你的一个 Fonso 的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === spend-limit-too-little-left-sign-in-nameless
 --- on that computer
-支出限额可能不够下一个步骤：每个周期 $5.00
+每个周期的支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计通过你的一个登录产生的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === spend-limit-too-little-left-other-nameless
 --- on that computer
-支出限额可能不够下一个步骤：每个周期 $5.00
+每个周期的支出限额为 $5.00，剩余额度可能不够支付下一步
     这项限额统计你的一部分付费工作。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
 
 === work-stuck-research

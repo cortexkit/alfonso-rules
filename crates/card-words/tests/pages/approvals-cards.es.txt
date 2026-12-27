@@ -28,7 +28,7 @@ Cedar quiere leer 2 archivos o carpetas en /example/orchard
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir siempre la lectura dentro de orchard ]
+[ Permitir siempre leer todo lo que hay en orchard ]
 [ No permitir ]
 
 
@@ -78,7 +78,7 @@ Cedar quiere leer /example/orchard
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir siempre la lectura dentro de orchard ]
+[ Permitir siempre leer todo lo que hay en orchard ]
 [ No permitir ]
 
 
@@ -179,7 +179,7 @@ Un Fonso quiere leer /example/orchard/inventory.txt
     Nota del Fonso | Please review this read.
 
 [ Permitir una vez ]
-[ Permitir leer inventory.txt hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir leer inventory.txt ]
 [ No permitir ]
 
 
@@ -269,7 +269,7 @@ Cedar quiere modificar 3 archivos o carpetas en /example/orchard
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir siempre hacer cambios en orchard ]
+[ Permitir siempre modificar todo lo que hay en orchard ]
 [ No permitir ]
 
 
@@ -420,7 +420,7 @@ Un Fonso quiere leer /example/orchard
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir la lectura dentro de orchard hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que hay en orchard ]
 [ No permitir ]
 
 
@@ -437,7 +437,7 @@ Un Fonso quiere leer 2 archivos o carpetas: /example/orchard/plan.md y /sample/g
     Se aplica a | */plan.md
 
 [ Permitir una vez ]
-[ Permitir leer todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a» ]
 [ No permitir ]
 
 
@@ -452,7 +452,7 @@ Un Fonso quiere modificar /example/orchard/plan.md
     Motivo | Bring the harvest list up to date.
 
 [ Permitir una vez ]
-[ Permitir modificar plan.md hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir modificar plan.md ]
 [ No permitir ]
 
 
@@ -469,7 +469,7 @@ Un Fonso quiere modificar 2 archivos o carpetas en /example/orchard
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir hacer cambios en orchard hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en orchard ]
 [ No permitir ]
 
 
@@ -486,7 +486,7 @@ Un Fonso quiere modificar 2 archivos o carpetas: /example/orchard/plan.md y /sam
     Se aplica a | */plan.md
 
 [ Permitir una vez ]
-[ Permitir modificar todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a» ]
 [ No permitir ]
 
 
@@ -503,7 +503,7 @@ Un Fonso quiere ejecutar: ls
     Se aplica a | ls
 
 [ Permitir una vez ]
-[ Permitir ejecutar este comando hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar este comando ]
 [ No permitir ]
 
 
@@ -520,7 +520,7 @@ Un Fonso quiere ejecutar: sort plan.md
     Se aplica a | /example/orchard y todo lo que hay dentro
 
 [ Permitir una vez ]
-[ Permitir ejecutar comandos en orchard hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar comandos en orchard ]
 [ No permitir ]
 
 
@@ -537,7 +537,7 @@ Un Fonso quiere ejecutar: wc -l plan.md
     Se aplica a | wc *
 
 [ Permitir una vez ]
-[ Permitir ejecutar comandos como wc * hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar comandos como wc * ]
 [ No permitir ]
 
 
@@ -554,7 +554,7 @@ Un Fonso quiere ejecutar: wc -l plan.md
     Se aplica a | *
 
 [ Permitir una vez ]
-[ Permitir ejecutar cualquier comando hasta que este agente auxiliar termine su tarea ]
+[ Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando ]
 [ No permitir ]
 
 

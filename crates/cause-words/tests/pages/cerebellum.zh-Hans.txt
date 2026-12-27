@@ -225,11 +225,11 @@ deny_needs_your_device
 
 deny_of_another_group
     all: 你对多台电脑设置的一项禁止在这台电脑上不再有效，因为这台电脑已不在那组电脑中。
-        help: 如果你仍想禁止，请在这台电脑上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
+        help: 如果你仍想禁止，请在这台电脑上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
     on studio: 你对多台电脑设置的一项禁止在 studio 上不再有效，因为 studio 已不在那组电脑中。
-        help: 如果你仍想禁止，请在 studio 上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
+        help: 如果你仍想禁止，请在 studio 上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
     on one without a name: 你对多台电脑设置的一项禁止在其中一台电脑上不再有效，因为那台电脑已不在这个组中。
-        help: 如果你仍想禁止，请在那台电脑上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
+        help: 如果你仍想禁止，请在那台电脑上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
 
 deny_unread
     all: 你对多台电脑设置的一项禁止在这台电脑上没有生效，因为当前版本的“浏览器与电脑使用”无法读取它。
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: 如果一直这样，请重新启动“浏览器与电脑使用”。
 
 mail_may_still_finish
-    all: 访问权限已关闭。Apple Mail 最多只会处理完之前已收到的一封邮件或一份草稿。
+    all: 你关闭或撤销的内容已不再有效。Apple Mail 最多还会发送一封之前已收到的邮件，或把它存为草稿。
 
 mail_missing
     all: 这台电脑上的 Apple Mail 中没有邮件。
@@ -311,11 +311,11 @@ mail_reader_missing
 
 mail_text_left
     all: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+        help: 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除这个签名。
     on studio: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在 studio 上打开“邮件”应用，Alfonso 随后会移除它。
+        help: 请在 studio 上打开“邮件”应用，Alfonso 随后会移除这个签名。
     on one without a name: 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除它。
+        help: 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除这个签名。
 
 mail_text_left_no_permission
     all: 某封邮件的文字可能还留在“邮件”应用中，而 Alfonso 没有权限移除它。
@@ -327,11 +327,11 @@ mail_text_left_no_permission
 
 mail_text_may_be_left
     all: 某封邮件的文字可能还留在这台电脑的“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在这台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
+        help: 请在这台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
     on studio: 某封邮件的文字可能还留在 studio 的“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在 studio 上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
+        help: 请在 studio 上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
     on one without a name: 某封邮件的文字可能还留在那台电脑的“邮件”应用中，也就是签名“Alfonso temporary text”。
-        help: 请在那台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
+        help: 请在那台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
 
 message_service_unreachable
     all: “浏览器与电脑使用”目前收不到 CortexKit 其他部分的消息，因此你撤销的权限可能还会继续有效一段时间。
@@ -397,7 +397,7 @@ permission_folder_unsafe
         help: 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“浏览器与电脑使用”。
 
 permission_gone
-    all: 这项权限已经不存在，或者它不适用于多台电脑。
+    all: 这项权限已经不存在，或者它只在一台电脑上有效。
         help: 请重新查看你的权限。
 
 permission_not_removed

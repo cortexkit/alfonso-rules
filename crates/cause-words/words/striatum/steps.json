@@ -26,6 +26,7 @@
   "required_feature_missing": "open_settings",
   "runner_unavailable": "open_settings",
   "runner_update_needed": "open_updates",
+  "settings_check_failed": "open_settings",
   "settings_invalid": "open_settings",
   "spending_approval_pending": "open_approvals",
   "spending_limit": "raise_limit",

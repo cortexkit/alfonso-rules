@@ -352,11 +352,11 @@ folder_has_unknown_files
 
 folder_permissions
     all: Es posible que otras cuentas de este equipo tengan acceso a archivos de CortexKit.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir los archivos y las carpetas de CortexKit.
     on studio: Es posible que otras cuentas de studio tengan acceso a archivos de CortexKit.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir los archivos y las carpetas de CortexKit.
     on one without a name: Es posible que otras cuentas de ese equipo tengan acceso a archivos de CortexKit.
-        help: Limita el acceso a tu cuenta.
+        help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir los archivos y las carpetas de CortexKit.
 
 fonso_stays_behind
     all: Lark se queda en el equipo donde está.
@@ -704,11 +704,11 @@ module_registration_unsupported
         help: Actualiza esa parte.
 
 module_release_list_missing
-    all: El servicio de CortexKit no puede comprobar «Bóveda de credenciales», porque su lista de versiones no está al día.
+    all: El servicio de CortexKit no puede comprobar «Bóveda de credenciales», porque la lista de versiones no está al día.
         help: Mira si hay actualizaciones.
-    module without a name: El servicio de CortexKit no puede comprobar «newer-than-this», porque su lista de versiones no está al día.
+    module without a name: El servicio de CortexKit no puede comprobar «newer-than-this», porque la lista de versiones no está al día.
         help: Mira si hay actualizaciones.
-    without module: El servicio de CortexKit no puede comprobar una parte, porque su lista de versiones no está al día.
+    without module: El servicio de CortexKit no puede comprobar una parte, porque la lista de versiones no está al día.
         help: Mira si hay actualizaciones.
 
 module_release_refused
@@ -1220,7 +1220,7 @@ release_not_published
 
 release_withdrawn
     all: La nueva versión que estaba en espera ya no se ofrece.
-        help: La próxima actualización traerá la actual.
+        help: La próxima actualización traerá la versión más reciente que se ofrezca.
 
 report_changed
     all: Lo que se incorporará al unir los equipos ha cambiado entretanto.
@@ -1231,13 +1231,13 @@ report_of_another_hub
         help: Mira qué equipo principal estás usando antes de volver a intentarlo.
 
 report_timeout
-    all: Este equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    all: Este equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía este equipo.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
-    on studio: studio ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    on studio: studio ya usa studio como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía studio.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
-    on one without a name: Ese equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    on one without a name: Ese equipo ya usa studio como equipo principal, pero ninguno de tus otros equipos ha aceptado todavía ese equipo.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
-    main_computer without a name: Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    main_computer without a name: Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos ha aceptado todavía este equipo.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 
 report_unreadable

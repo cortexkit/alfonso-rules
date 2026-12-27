@@ -1,14 +1,14 @@
 === module-may-look-into-chats
 
-要允许“Key Guard”用于你在 Studio 上的聊天吗？
+要允许“Key Guard”访问你在 Studio 上的聊天吗？
 
 可以读取你的消息。
 可以读取模型的回复。
-可以读取工具返回的结果。仅限：bash和read。
-可以在工具调用运行之前停止它。仅限：bash。
-如果这个模块没有运行，你的消息就无法发送。
-如果这个模块没有运行，这些工具调用就不会运行。
-如果这个模块没有运行，模型就收不到这些工具返回的结果。
+可以读取工具返回的结果。仅限 bash和read。
+可以在工具调用开始前阻止它。仅限 bash。
+如果这个程序没有运行，你的消息就无法发送。
+如果这个程序没有运行，这些工具调用就不会运行。
+如果这个程序没有运行，模型就收不到这些工具返回的结果。
 这项权限适用于你在 Studio 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
 
     模块 | Key Guard
@@ -22,7 +22,7 @@
 
 === module-may-change-everything
 
-要允许“Key Guard”用于你在 Studio 上的聊天吗？
+要允许“Key Guard”访问你在 Studio 上的聊天吗？
 
 可以读取你的消息，并在模型看到之前更改它们。
 可以读取模型的回复，并添加文字。
@@ -34,7 +34,7 @@
     模块 | Key Guard
     程序 | /workspace/example/key-guard
     它可以停止的工具调用 | bash, edit, glob, grep, read, write, webfetch
-    它可以询问你的工具调用 | bash, edit, glob, grep, read, write, webfetch
+    它可以在执行前向你询问的工具调用 | bash, edit, glob, grep, read, write, webfetch
     它可以更改的工具调用 | bash, edit, glob, grep, read, write, webfetch
     它可以读取并更改结果的工具 | bash, edit, glob, grep, read, write, webfetch
     它可以读取结果并添加文字的工具 | bash, edit, glob, grep, read, write, webfetch
@@ -48,7 +48,7 @@
 
 === module-wants-more
 
-要允许“Key Guard”在你在 Studio 上的聊天中做更多事吗？
+要允许“Key Guard”对你在 Studio 上的聊天执行更多操作吗？
 
 可以读取你的消息。
 新增：可以读取你的消息，并添加文字。

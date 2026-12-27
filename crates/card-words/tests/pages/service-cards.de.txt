@@ -2,7 +2,7 @@
 
 Cedar braucht eine Berechtigung bei Google
 
-Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Alle deine Google Drive-Dateien ansehen und herunterladen“ und „Deine E-Mails lesen“. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Google angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Alle deine Google Drive-Dateien ansehen und herunterladen“ und „Deine E-Mails lesen“. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | „Alle deine Google Drive-Dateien ansehen und herunterladen“ und „Deine E-Mails lesen“
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -11,7 +11,7 @@ Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Al
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-hosted-before-sign-in
@@ -27,7 +27,7 @@ Birch möchte „Read events“ in Cedar verwenden. Deine Anmeldung bei Google e
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-mcp
@@ -39,29 +39,29 @@ Birch möchte „Read events“ in Cedar verwenden. Die Anmeldung erlaubt das no
     Was fehlt | events:read
         events:write
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
-    Auf der Seite dort | Setz bei den 2 fehlenden Berechtigungen das Häkchen; Cedar macht das vielleicht nicht für dich
+    Auf der Seite dort | Setz bei den 2 fehlenden Berechtigungen jeweils ein Häkchen; Cedar macht das vielleicht nicht für dich
 
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-mcp-missing
 
 Cedar braucht mehr Zugriff
 
-Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: events:read und events:write. Ein Fonso möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Cedar angemeldet, aber Folgendes ist dort noch nicht angekreuzt: events:read und events:write. Ein Fonso möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | events:read
         events:write
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
-    Auf der Seite dort | Setz bei den 2 fehlenden Berechtigungen das Häkchen; Cedar macht das vielleicht nicht für dich
+    Auf der Seite dort | Setz bei den 2 fehlenden Berechtigungen jeweils ein Häkchen; Cedar macht das vielleicht nicht für dich
 
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-mcp-overflow
@@ -103,19 +103,19 @@ Birch möchte „Read events“ in Cedar verwenden. Die Anmeldung erlaubt das no
         s30
         und noch 4
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
-    Auf der Seite dort | Setz bei den 35 fehlenden Berechtigungen das Häkchen; Cedar macht das vielleicht nicht für dich
+    Auf der Seite dort | Setz bei den 35 fehlenden Berechtigungen jeweils ein Häkchen; Cedar macht das vielleicht nicht für dich
 
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-mcp-tools
 
 Cedar braucht mehr Zugriff
 
-Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: events:read, events:write und Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Cedar angemeldet, aber Folgendes ist dort noch nicht angekreuzt: events:read, events:write und Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | Read calendar
         events:read
@@ -126,14 +126,14 @@ Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: events
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-no-asker
 
 Cedar braucht mehr Zugriff
 
-Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read calendar. Ein Fonso möchte Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Cedar angemeldet, aber Folgendes ist dort noch nicht angekreuzt: Read calendar. Ein Fonso möchte Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | Read calendar
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -142,14 +142,14 @@ Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read c
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-one-tool
 
 Cedar braucht mehr Zugriff
 
-Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Cedar angemeldet, aber Folgendes ist dort noch nicht angekreuzt: Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | Read calendar
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -159,7 +159,7 @@ Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read c
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-slack
@@ -175,14 +175,14 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Nach
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-waiting
 
 Cedar braucht mehr Zugriff
 
-Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Cedar angemeldet, aber Folgendes ist dort noch nicht angekreuzt: Read calendar. Birch möchte „Read events“ in Cedar verwenden. Du entscheidest auf der Seite von Cedar selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | Read calendar
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -192,7 +192,7 @@ Du hast dich bei Cedar angemeldet, aber dort fehlt noch das Häkchen bei: Read c
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === email-lasting
@@ -240,7 +240,7 @@ Erlauben, dass Read events einmal in Cedar ausgeführt wird? Hier ist nicht alle
         Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
 
 [ Einmal erlauben ]
-[ Birch dieses Werkzeug immer erlauben ]
+[ Birch immer erlauben, dieses Werkzeug zu verwenden ]
 [ Nicht erlauben ]
 
 
@@ -272,8 +272,8 @@ Erlauben, dass Read events mit den gezeigten Angaben einmal in Cedar ausgeführt
     Wird gesendet
 
 [ Einmal erlauben ]
-[ Diesem Fonso dieses Werkzeug immer erlauben ]
-    Diesem Fonso dieses Werkzeug auf diesem Computer immer erlauben
+[ Diesem Fonso immer erlauben, dieses Werkzeug zu verwenden ]
+    Diesem Fonso immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
 [ Nicht erlauben ]
 
 
@@ -289,7 +289,7 @@ Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zue
 Cedar
 Verbindet sich mit: mcp_remote · cedar.example.com
 Anmeldung: OAuth (mcp)
-Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: Create draft.
+Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft.
 
 Fir
 Verbindet sich mit: mcp_remote · fir.example.com
@@ -318,7 +318,7 @@ Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zue
 Cedar
 Verbindet sich mit: mcp_remote · cedar.example.com
 Anmeldung: OAuth (mcp)
-Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: Create draft.
+Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft.
 
 Fir
 Verbindet sich mit: mcp_remote · fir.example.com
@@ -349,7 +349,7 @@ Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zue
 
 Cedar braucht eine Berechtigung bei Google
 
-Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“. Birch möchte „Look it up“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Google angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“. Birch möchte „Look it up“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“ und „Deine Präsentationen ansehen“
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -358,14 +358,14 @@ Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Da
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === permissions-calendar-and-chat
 
 Cedar braucht eine Berechtigung bei Google
 
-Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“ und „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“. Birch möchte „Look it up“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
+Du hast dich bei Google angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“ und „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“. Birch möchte „Look it up“ in Cedar verwenden. Du entscheidest auf der Seite von Google selbst, und nur dort kommt eine Berechtigung hinzu.
 
     Was fehlt | „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“, „Deine Chatnachrichten lesen und Reaktionen ansehen“, „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“ und „Deine persönlichen und öffentlichen Profilinformationen ansehen“
     Gilt für | Alle Fonsos, die Cedar verwenden dürfen
@@ -374,7 +374,7 @@ Du hast dich bei Google angemeldet, aber dort fehlt noch das Häkchen bei: „Se
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === permissions-slack-messages
@@ -390,7 +390,7 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Canv
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === permissions-slack-people
@@ -406,7 +406,7 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Deta
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === access-one-missing
@@ -425,7 +425,7 @@ Birch möchte „Read events“ in Cedar verwenden. Die Anmeldung erlaubt das no
 [ Zugriff hinzufügen… ]
 [ Nicht jetzt ]
 [ Nicht mehr fragen ]
-    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 
 === tool-changes-on-this-computer
@@ -440,7 +440,7 @@ Erlauben, dass Create issue mit den gezeigten Angaben einmal in Linear ausgefüh
     Wird gesendet
 
 [ Einmal erlauben ]
-[ Birch dieses Werkzeug auf diesem Computer immer erlauben ]
+[ Birch immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden ]
 [ Nicht erlauben ]
 
 
@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 Cedar: schon installiert, bleibt unverändert.
-Fonsos, die es schon verwenden, behalten ihren Zugriff.
+Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.
 
 Fir
 Fügt keine Verbindung zu einem Dienst hinzu.
@@ -475,7 +475,7 @@ Maple
 Verbindet sich mit: mcp_remote · maple.example.com
 Anmeldung: OAuth
 Berechtigungen der Anmeldung: „Deine E-Mails lesen“ und „Deine Aufgaben ansehen“
-Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: Create draft und Add label.
+Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft und Add label.
 
 Ada
 Verbindet sich mit: mcp_remote · ada.example.com

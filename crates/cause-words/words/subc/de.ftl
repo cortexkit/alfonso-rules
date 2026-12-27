@@ -9,21 +9,21 @@ part_not_installed = { $computer ->
         [unnamed] „{ $module }“ ist auf dem Computer nicht installiert.
        *[other] „{ $module }“ ist auf { $computer } nicht installiert.
     }
-    .help = Installiere es, wenn du es verwenden willst.
+    .help = Installiere diesen Teil, wenn du ihn verwenden willst.
 part_settings_unreadable = { -cortexkit } kann deine genehmigten Einstellungen nicht lesen, deshalb kann „{ $module }“ nicht starten.
     .help = Genehmige die Einstellungen noch einmal oder lass { -cortexkit } sich selbst prüfen.
 part_starting = „{ $module }“ startet noch.
     .help = Versuch es gleich noch einmal.
 part_stopped = „{ $module }“ läuft nicht.
-    .help = Starte es noch einmal. Falls es danach wieder nicht läuft, lass { -cortexkit } sich selbst prüfen.
+    .help = Starte diesen Teil erneut. Falls er wieder stoppt, lass { -cortexkit } sich selbst prüfen.
 part_switched_off = „{ $module }“ ist ausgeschaltet.
-    .help = Schalte es ein, wenn du es verwenden willst.
+    .help = Schalte diesen Teil ein, wenn du ihn verwenden willst.
 part_waits_for_settings = „{ $module }“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
     .help = Sieh dir die Änderungen an, die auf deine Genehmigung warten.
 update_cut_off = Das letzte Update ist zu Ende gegangen, ohne ein Ergebnis zu melden.
     .help = Starte das Update noch einmal. Es bringt zu Ende, was noch offen ist, oder macht es rückgängig.
-verify_another_open = Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
-    .help = Beantworte oder schließ diese Frage und versuch es dann noch einmal.
+verify_another_open = { -cortexkit } wartet noch auf eine frühere Antwort auf „Bestätige, dass du es bist“.
+    .help = Beantworte die Frage oder schließ sie und versuch es dann noch einmal.
 verify_declined = Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
 verify_failed = { -cortexkit } konnte nicht prüfen, ob du es bist.
     .help = Versuch es noch einmal. Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
@@ -40,9 +40,9 @@ verify_no_password = { $computer ->
     }
     .help = Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
 verify_nobody_here = { $computer ->
-        [here] An diesem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
-        [unnamed] An dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
-       *[other] An { $computer } ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+        [here] Auf diesem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+        [unnamed] Auf dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+       *[other] Auf { $computer } ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
     }
     .help = Melde dich direkt am Computer an und versuch es dann noch einmal.
 verify_not_for_root = { $computer ->
@@ -62,7 +62,7 @@ verify_timed_out = Auf „Bestätige, dass du es bist“ hat niemand rechtzeitig
     .help = Versuch es noch einmal und beantworte dann die Frage.
 verify_wait_a_moment = Bei „Bestätige, dass du es bist“ wurde mehrmals mit Nein geantwortet, deshalb muss die nächste Frage warten.
     .help = Versuch es in { LEFT($until) } noch einmal.
-verify_withdrawn = „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort zählte.
+verify_withdrawn = „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort wirksam wurde.
     .help = Versuch es noch einmal, falls du es noch willst.
 verify_wrong_password = Das Passwort wurde nicht bestätigt.
     .help = Versuch es noch einmal mit dem Passwort, mit dem du dich am Computer anmeldest.
@@ -189,39 +189,7 @@ ask_control_parts = bis zu 30 Minuten erlauben: Teile von { -cortexkit } stoppen
     }
 ask_delete_account = dein { -cortexkit }-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen
     .alone = Dein { -cortexkit }-Konto löschen? Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen.
-ask_keep_level = die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. { $who ->
-        [alfonso] Angefordert von Alfonso
-        [unknown] Achtung: Das will ein unbekanntes Programm
-       *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm
-           *[other] Angefordert vom Programm „{ $program }“
-        }
-    }
-    .alone = Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. { $who ->
-        [alfonso] Angefordert von Alfonso.
-        [unknown] Achtung: Das will ein unbekanntes Programm.
-       *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm.
-           *[other] Angefordert vom Programm „{ $program }“.
-        }
-    }
-ask_prepare_update = ein Update des { -cortexkit }-Dienstes vorbereiten und vor dem Start prüfen. { $who ->
-        [alfonso] Angefordert von Alfonso
-        [unknown] Achtung: Das will ein unbekanntes Programm
-       *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm
-           *[other] Angefordert vom Programm „{ $program }“
-        }
-    }
-    .alone = Ein Update des { -cortexkit }-Dienstes vorbereiten und vor dem Start prüfen? { $who ->
-        [alfonso] Angefordert von Alfonso.
-        [unknown] Achtung: Das will ein unbekanntes Programm.
-       *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm.
-           *[other] Angefordert vom Programm „{ $program }“.
-        }
-    }
-ask_protection_off = den Schutz der { -cortexkit }-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. { $who ->
+ask_keep_level = die Sicherheitsstufe auch nach Updates beibehalten. Jetzt ändert sich keine Einstellung. { $who ->
         [alfonso] Angefordert von Alfonso
         [unknown] Achtung: unbekanntes Programm
        *[program] { $program ->
@@ -229,7 +197,7 @@ ask_protection_off = den Schutz der { -cortexkit }-Einstellungen ausschalten. Je
            *[other] Angefordert vom Programm „{ $program }“
         }
     }
-    .alone = Den Schutz der { -cortexkit }-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. { $who ->
+    .alone = Die Sicherheitsstufe auch nach Updates beibehalten? Jetzt ändert sich keine Einstellung. { $who ->
         [alfonso] Angefordert von Alfonso.
         [unknown] Achtung: unbekanntes Programm.
        *[program] { $program ->
@@ -237,7 +205,39 @@ ask_protection_off = den Schutz der { -cortexkit }-Einstellungen ausschalten. Je
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_protection_on = den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. { $who ->
+ask_prepare_update = ein Update für den { -cortexkit }-Dienst vorbereiten. Vor dem Start wird der Dienst geprüft. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Ein Update für den { -cortexkit }-Dienst vorbereiten? Vor dem Start wird der Dienst geprüft. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_protection_off = Schutz der { -cortexkit }-Einstellungen abschalten. Jedes Programm, das du startest, kann sie ändern. { $who ->
+        [alfonso] Alfonso fragt
+        [unknown] Unbekanntes Programm!
+       *[program] { $program ->
+            [missing] Unbekanntes Programm!
+           *[other] Programm „{ $program }“ fragt
+        }
+    }
+    .alone = Schutz der { -cortexkit }-Einstellungen abschalten? Jedes Programm, das du startest, kann sie ändern. { $who ->
+        [alfonso] Alfonso fragt.
+        [unknown] Unbekanntes Programm!
+       *[program] { $program ->
+            [missing] Unbekanntes Programm!
+           *[other] Programm „{ $program }“ fragt.
+        }
+    }
+ask_protection_on = den Einstellungsschutz einschalten. Änderungen brauchen deine Genehmigung. { $who ->
         [alfonso] Angefordert von Alfonso
         [unknown] Achtung: Das will ein unbekanntes Programm
        *[program] { $program ->
@@ -245,7 +245,7 @@ ask_protection_on = den Schutz der Einstellungen einschalten. Änderungen brauch
            *[other] Angefordert vom Programm „{ $program }“
         }
     }
-    .alone = Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. { $who ->
+    .alone = Den Einstellungsschutz einschalten? Änderungen brauchen deine Genehmigung. { $who ->
         [alfonso] Angefordert von Alfonso.
         [unknown] Achtung: Das will ein unbekanntes Programm.
        *[program] { $program ->

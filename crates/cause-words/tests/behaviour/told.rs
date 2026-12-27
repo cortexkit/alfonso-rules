@@ -327,7 +327,7 @@ fn a_part_of_cortexkit_has_its_name_in_the_language_of_the_sentence() {
     let german = told(Language::German, &entry);
     assert_eq!(
         text(&german.says),
-        "Der Zugangsdaten-Tresor ist gesperrt, deshalb fehlen Limits oder sind veraltet."
+        "„Zugangsdaten-Tresor“ ist gesperrt, deshalb fehlen Limits oder sind veraltet."
     );
     assert_eq!(german.says.language, Language::German);
     let entry = json!({"code": "x", "group": "limit"});

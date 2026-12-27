@@ -1,7 +1,7 @@
 answered_slowly
     all: Lark hat für eine Antwort in garden 1:30 gebraucht. garden ist groß.
     fonso without a name: Ein Fonso hat für eine Antwort in garden 1:30 gebraucht. garden ist groß.
-    project without a name: Lark hat für eine Antwort in einem Projekt 1:30 gebraucht. Ein Projekt ist groß.
+    project without a name: Lark hat für eine Antwort in einem Projekt 1:30 gebraucht. Das Projekt ist groß.
 
 backup_away
     all: studio ist nicht erreichbar.
@@ -38,7 +38,7 @@ refused
 spent
     all: Das Limit von 20 USD ist aufgebraucht.
         short: Limit aufgebraucht
-        help: Es beginnt neu in 2:30.
+        help: In 2:30 steht das Limit wieder zur Verfügung.
 
 two_keys_stored
     all: Für Z.AI sind zwei Schlüssel gespeichert, und „Zugangsdaten-Tresor“ weiß nicht, welcher wem gehört.
@@ -192,7 +192,7 @@ report_interval (sentence)
     all: Der Bericht läuft jetzt alle 1:30.
 
 run_over_daily_limit (sentence)
-    all: Diesem Lauf 20 USD über dem heutigen Limit erlauben?
+    all: Für diesen Lauf Ausgaben von 20 USD über dem heutigen Limit erlauben?
 
 send (button)
     all: Senden

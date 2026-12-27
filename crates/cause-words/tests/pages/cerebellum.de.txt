@@ -52,7 +52,7 @@ action_doesnt_end
         help: Falls das länger als ein paar Minuten dauert, starte „Browser- und Computernutzung“ neu.
 
 action_takes_long
-    all: Eine Aktion eines Fonso in einer App oder einem Browser dauert ungewöhnlich lange, deshalb müssen andere vielleicht warten.
+    all: Eine Aktion eines Fonsos in einer App oder einem Browser dauert ungewöhnlich lange, deshalb müssen andere vielleicht warten.
         help: Falls sie nicht endet, starte „Browser- und Computernutzung“ neu.
 
 activity_not_saved

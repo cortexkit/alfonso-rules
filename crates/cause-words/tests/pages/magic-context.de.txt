@@ -26,7 +26,7 @@ chats_unreadable
         command: ck doctor
 
 function_unknown
-    all: Diese Version von „Kontext- und Gedächtnisverwaltung“ kann das noch nicht.
+    all: Die laufende Version von „Kontext- und Gedächtnisverwaltung“ kann das noch nicht.
         help: Aktualisiere „Kontext- und Gedächtnisverwaltung“.
 
 head_changed_meanwhile

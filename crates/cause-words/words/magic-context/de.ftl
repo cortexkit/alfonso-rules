@@ -23,5 +23,5 @@ head_changed_meanwhile = Der Kontext dieses Chats hat sich inzwischen geändert.
     .help = Öffne ihn noch einmal, um den aktuellen Stand zu sehen.
 answer_too_large = Das ist zu groß, um es anzuzeigen.
 chat_being_deleted = Dieser Chat wird gerade gelöscht.
-function_unknown = Diese Version von „{ -context-and-memory-manager }“ kann das noch nicht.
+function_unknown = Die laufende Version von „{ -context-and-memory-manager }“ kann das noch nicht.
     .help = Aktualisiere „{ -context-and-memory-manager }“.

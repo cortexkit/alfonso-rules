@@ -213,7 +213,7 @@ Ausgabenübersicht
     Reserviert | $2.00
     Geschätzt, Preis steht noch aus | $0.00
     Geschätzte Kosten der Anfrage | $4.00
-    Monatslimit des Fonso | Limit $2.00; angerechnet $2.00; übrig $0.00
+    Monatslimit des Fonsos | Limit $2.00; angerechnet $2.00; übrig $0.00
     Tageslimit des Projekts | Limit $4.00; angerechnet $2.00; übrig $2.00
     Monatslimit insgesamt | Limit $5.00; angerechnet $3.50; übrig $1.50
 

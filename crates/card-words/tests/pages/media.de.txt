@@ -11,7 +11,7 @@ Ausgabenübersicht
     Modell | example-model
     Kosten | Geschätzt $1.12; vorgesehene Reservierung: $1.68
     Warum eine Genehmigung nötig ist | Damit würde ein Medienbudget überschritten.
-    Videobudget des Fonso | Limit $2.00; übrig $0.12
+    Videobudget des Fonsos | Limit $2.00; übrig $0.12
     Medienbudget des Projekts | Limit $3.00; übrig $1.12
     Tageslimit insgesamt | Limit $2.00; übrig $0.12
 

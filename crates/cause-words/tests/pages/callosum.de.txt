@@ -1,6 +1,6 @@
 account_deleted
     all: Dieser Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
-    on studio: studio ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
+    on studio: Auf studio ist die Anmeldung beendet, weil das CortexKit-Konto des Computers gelöscht wurde. Die Kopplungen bleiben bestehen.
     on one without a name: Der Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
 
 account_key_changed
@@ -51,8 +51,8 @@ backup_list_old
         help: Starte „Verbundene Geräte“ neu.
 
 bus_unreachable
-    all: „Verbundene Geräte“ kann den Nachrichtenbus nicht erreichen. Das dauert schon 1:30. So lange erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
-        help: Prüfe, ob der Nachrichtenbus läuft.
+    all: „Verbundene Geräte“ kann „Nachrichtenbus“ seit 1:30 nicht erreichen. Solange das so bleibt, erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
+        help: Prüfe, ob „Nachrichtenbus“ läuft.
 
 changes_full
     all: Ein gekoppeltes Gerät kann auf diesem Computer nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
@@ -92,8 +92,8 @@ codes_differ
         help: Versuch es noch einmal in einem Netzwerk, dem du vertraust.
 
 computer_away
-    all: studio ist seit 09:00 nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
-    without since: studio ist nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+    all: studio ist seit 09:00 nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
+    without since: studio ist nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
     target without a name: Der Computer ist seit 09:00 nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
 
 computer_hung_up
@@ -125,21 +125,21 @@ computer_removed
         help: Um ihn wieder hinzuzufügen, melde dich hier an und kopple ihn dann.
         command: ck account login --pair
     on studio: studio wurde aus deinem Konto entfernt.
-        help: Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
+        help: Melde dich auf studio an, um den Computer wieder hinzuzufügen. Kopple ihn anschließend.
         command: ck account login --pair
     on one without a name: Der Computer wurde aus deinem Konto entfernt.
         help: Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
         command: ck account login --pair
 
 computer_replaced
-    all: Ein anderer deiner Computer hat diesen am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
-        help: Du kannst diesen Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+    all: Dieser Computer wurde am 15/01/2027 durch einen anderen deiner Computer ersetzt. Die Fonsos von diesem Computer arbeiten jetzt auf dem Ersatzcomputer.
+        help: Du kannst diesen Computer auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
         command: ck callosum keep-as-new
-    on studio: Ein anderer deiner Computer hat studio am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
-        help: Du kannst studio auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+    on studio: studio wurde am 15/01/2027 durch einen anderen deiner Computer ersetzt. Die Fonsos des ersetzten Computers arbeiten jetzt auf dem Ersatzcomputer.
+        help: Du kannst studio auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
         command: ck callosum keep-as-new
-    on one without a name: Ein anderer deiner Computer hat den Computer am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
-        help: Du kannst den Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+    on one without a name: Der Computer wurde am 15/01/2027 durch einen anderen deiner Computer ersetzt. Die Fonsos des ersetzten Computers arbeiten jetzt auf dem Ersatzcomputer.
+        help: Du kannst den ersetzten Computer auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
         command: ck callosum keep-as-new
 
 computer_restarting
@@ -173,7 +173,7 @@ device_list_missing
         help: Prüfe die Internetverbindung und warte einen Moment.
 
 device_needs_update
-    all: Diese Version von Alfonso ist zu alt dafür.
+    all: Die laufende Version von Alfonso ist zu alt dafür.
         help: Aktualisiere Alfonso.
 
 device_not_pairable
@@ -237,7 +237,7 @@ identity_of_another_computer
         help: Stell die eigenen Tresordaten des Computers wieder her.
 
 identity_waiting
-    all: „Verbundene Geräte“ wartet auf den Zugangsdaten-Tresor. Bis er antwortet, kann sich kein Gerät verbinden.
+    all: „Verbundene Geräte“ wartet auf „Zugangsdaten-Tresor“. Bis der Tresor antwortet, kann sich kein Gerät verbinden.
 
 internal_fault
     all: In „Verbundene Geräte“ ist ein Fehler aufgetreten.
@@ -253,7 +253,7 @@ no_network
 no_network_address
     all: Die Netzwerkadressen dieses Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
         help: Prüfe die Netzwerkverbindung des Computers.
-    on studio: Die Netzwerkadressen von studio konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
+    on studio: Die Netzwerkadressen von studio konnten nicht gelesen werden. Vielleicht finden Geräte den Computer deshalb nicht direkt.
         help: Prüfe die Netzwerkverbindung des Computers.
     on one without a name: Die Netzwerkadressen des Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
         help: Prüfe die Netzwerkverbindung des Computers.
@@ -330,9 +330,9 @@ pairing_busy
 
 pairing_changed_meanwhile
     all: An der Kopplung mit studio hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
-        help: Sieh dir das Gerät noch einmal an und wiederhole es dann.
+        help: Sieh dir das Gerät noch einmal an und wiederhole dann deine ursprüngliche Anfrage.
     target without a name: An der Kopplung mit dem Computer hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
-        help: Sieh dir das Gerät noch einmal an und wiederhole es dann.
+        help: Sieh dir das Gerät noch einmal an und wiederhole dann deine ursprüngliche Anfrage.
 
 pairing_declined
     all: Du hast die Kopplung abgelehnt.
@@ -384,9 +384,9 @@ part_not_offered
     target without a name: Der Computer bietet „Zugangsdaten-Tresor“ nicht an.
 
 part_restoring
-    all: „Zugangsdaten-Tresor“ wird auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
-    part without a name: „newer-than-this“ wird auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
-    target without a name: „Zugangsdaten-Tresor“ wird auf dem Computer gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+    all: Die Daten von „Zugangsdaten-Tresor“ werden auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+    part without a name: Die Daten von „newer-than-this“ werden auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+    target without a name: Die Daten von „Zugangsdaten-Tresor“ werden auf dem Computer gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
 
 part_starting
     all: „Zugangsdaten-Tresor“ startet gerade auf studio.
@@ -478,13 +478,13 @@ sharing_switch_gone
 
 sign_in_ending
     all: Die Anmeldung bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
-        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich neu an.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich neu an.
         command: ck account login --pair
     on studio: Die Anmeldung von studio bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
-        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich dort neu an.
         command: ck account login --pair
     on one without a name: Die Anmeldung des Computers bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
-        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich dort neu an.
         command: ck account login --pair
 
 sign_in_needed
@@ -582,15 +582,15 @@ unpaired_record_damaged
         help: Schick einen Diagnosebericht, damit sie repariert werden kann.
 
 vault_too_old
-    all: „Verbundene Geräte“ kann nicht starten, weil der Zugangsdaten-Tresor zu alt ist.
-        help: Aktualisiere den Zugangsdaten-Tresor.
+    all: „Verbundene Geräte“ kann nicht starten, weil „Zugangsdaten-Tresor“ zu alt ist.
+        help: Aktualisiere „Zugangsdaten-Tresor“.
 
 words_wrong
     all: Die eingegebenen Wörter stimmen nicht mit denen auf dem Telefon überein.
         help: Fang noch einmal mit einem neuen Code an.
 
 wrong_kind_of_device
-    all: Das Gerät ist von anderer Art, als du gewählt hast.
+    all: Das Gerät gehört nicht zur ausgewählten Geräteart.
         help: Wähle die richtige Art und fang neu an.
 
 Phrases
@@ -615,8 +615,8 @@ removed_allowed_again (value)
     target without a name: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf c2 wieder gelten, bis der andere Computer eingeschaltet ist
 
 stop_asking (sentence)
-    all: Fonsos auf c1 fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
-    target without a name: Fonsos auf c2 fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    all: Fonsos auf c1 fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
+    target without a name: Fonsos auf c2 fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 
 this_computer (label)
     all: Dieser Computer
@@ -633,8 +633,8 @@ use_permissions_again (title)
     all: Die Berechtigungen für alle deine Computer wieder nutzen?
 
 use_permissions_here (sentence)
-    all: Dürfen Fonsos auf c1 nutzen, was du für alle deine Computer erlaubt hast?
-    target without a name: Dürfen Fonsos auf c2 nutzen, was du für alle deine Computer erlaubt hast?
+    all: Dürfen Fonsos auf c1 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
+    target without a name: Dürfen Fonsos auf c2 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 use_them_now (button)
     all: Jetzt nutzen

@@ -31,7 +31,7 @@ automation_change_open
         help: Sieh gleich noch einmal nach.
 
 automation_conflict
-    all: Eine Automatisierung wurde angehalten, weil sich zwei Versionen von ihr widersprechen.
+    all: Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
 
 automation_needs_own_change
     all: Diese Automatisierung lässt sich nicht zusammen mit anderen Änderungen einschalten.
@@ -59,7 +59,7 @@ background_work_failing
         command: ck doctor
 
 bus_unreachable
-    all: „Agentenkoordination“ kann den Nachrichtenbus nicht erreichen. Die Apps und deine anderen Computer zeigen deshalb vielleicht etwas Veraltetes.
+    all: „Agentenkoordination“ kann „Nachrichtenbus“ nicht erreichen. Die Apps und deine anderen Computer zeigen deshalb vielleicht etwas Veraltetes.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -79,10 +79,10 @@ chat_already_here
         help: Lass ihn weg und versuch es dann noch einmal.
 
 chat_module_unusable
-    all: „Zugangsdaten-Tresor“ hat die Erlaubnis, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
-        help: Aktualisiere „Zugangsdaten-Tresor“ oder schalte es aus.
-    module without a name: „newer-than-this“ hat die Erlaubnis, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
-        help: Aktualisiere „newer-than-this“ oder schalte es aus.
+    all: „Zugangsdaten-Tresor“ hat die Berechtigung, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
+        help: Aktualisiere oder deaktiviere „Zugangsdaten-Tresor“.
+    module without a name: „newer-than-this“ hat die Berechtigung, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
+        help: Aktualisiere oder deaktiviere „newer-than-this“.
 
 chat_state_unreadable
     all: Nachrichten an einen Fonso warten, weil sein Programm nicht meldet, ob es gerade beschäftigt ist. Sie bleiben gespeichert.
@@ -216,7 +216,7 @@ hire_chat_not_started
 
 hire_choices_open
     all: Auf dieser Karte ist noch nicht alles ausgewählt.
-        help: Triff die offenen Entscheidungen und genehmige dann den neuen Fonso.
+        help: Triff die offenen Entscheidungen und genehmige dann die Einstellung.
 
 hire_first_message_unsent
     all: Der Chat ist gestartet, aber die erste Nachricht konnte nicht gesendet werden.
@@ -264,9 +264,9 @@ hire_model_not_offered
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen mit einem anderen Modell ein.
 
 hire_own_folder_unavailable
-    all: Der eigene Ordner dieses Fonso lässt sich nicht öffnen.
+    all: Der eigene Ordner dieses Fonsos lässt sich nicht öffnen.
         help: Prüfe, ob der Datenträger funktioniert und noch Platz hat. Der Start wird automatisch noch einmal versucht.
-    again no: Der eigene Ordner dieses Fonso lässt sich nicht öffnen.
+    again no: Der eigene Ordner dieses Fonsos lässt sich nicht öffnen.
         help: Prüfe, ob der Datenträger funktioniert und noch Platz hat. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
 
 hire_persona_changed
@@ -278,9 +278,9 @@ hire_persona_not_allowed
         help: Wähle eine von CortexKit.
 
 hire_persona_not_ready
-    all: Die Persona dieses Fonso ist noch nicht bereit.
+    all: Die Persona dieses Fonsos ist noch nicht bereit.
         help: Es wird automatisch noch einmal versucht.
-    again no: Die Persona dieses Fonso ist noch nicht bereit.
+    again no: Die Persona dieses Fonsos ist noch nicht bereit.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
 
 hire_place_not_possible
@@ -288,21 +288,21 @@ hire_place_not_possible
         help: Wähle ein anderes Projekt oder einen anderen Arbeitsbereich.
 
 hire_program_busy
-    all: Das Programm, in dem der Chat dieses Fonso läuft, ist beschäftigt.
+    all: Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
         help: Es wird automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonso läuft, ist beschäftigt.
+    again no: Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
 
 hire_program_too_old
-    all: Das Programm, in dem der Chat dieses Fonso läuft, kann keine neuen Chats starten.
+    all: Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
         help: Installiere die Updates. Dann wird es automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonso läuft, kann keine neuen Chats starten.
+    again no: Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
         help: Installiere die Updates. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
 
 hire_program_unreachable
-    all: Das Programm, in dem der Chat dieses Fonso läuft, antwortet nicht.
+    all: Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
         help: Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonso läuft, antwortet nicht.
+    again no: Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
 
 hire_proposal_closed
@@ -369,23 +369,23 @@ import_old_folder
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
 
 import_persona_missing
-    all: Die Persona dieses Fonso ist auf diesem Computer nicht installiert.
+    all: Die Persona dieses Fonsos ist auf diesem Computer nicht installiert.
         help: Installiere sie und versuch es dann noch einmal. Der Fonso und der Chat bleiben, wie sie sind.
-    on studio: Die Persona dieses Fonso ist auf studio nicht installiert.
+    on studio: Die Persona dieses Fonsos ist auf studio nicht installiert.
         help: Installiere sie und versuch es dann noch einmal. Der Fonso und der Chat bleiben, wie sie sind.
-    on one without a name: Die Persona dieses Fonso ist auf dem Computer nicht installiert.
+    on one without a name: Die Persona dieses Fonsos ist auf dem Computer nicht installiert.
         help: Installiere sie und versuch es dann noch einmal. Der Fonso und der Chat bleiben, wie sie sind.
 
 import_persona_needs_choices
-    all: Bei der Persona dieses Fonso musst du Optionen wählen, deshalb wurde für diesen Chat noch nichts angelegt.
+    all: Bei der Persona dieses Fonsos musst du Optionen wählen, deshalb wurde für diesen Chat noch nichts angelegt.
         help: Installiere die Persona zuerst selbst und versuch es dann noch einmal.
 
 import_persona_not_installed
-    all: Die Persona dieses Fonso konnte nicht installiert werden, deshalb wurde für diesen Chat noch nichts angelegt.
+    all: Die Persona dieses Fonsos konnte nicht installiert werden, deshalb wurde für diesen Chat noch nichts angelegt.
         help: Prüfe die Internetverbindung und versuch es dann noch einmal.
 
 import_persona_refused
-    all: Ein Teil von CortexKit hat die Persona dieses Fonso abgelehnt, deshalb wurde für diesen Chat noch nichts angelegt.
+    all: Ein Teil von CortexKit hat die Persona dieses Fonsos abgelehnt, deshalb wurde für diesen Chat noch nichts angelegt.
         help: Versuch es noch einmal. Falls der Import wieder stehen bleibt, aktualisiere CortexKit.
 
 import_program_missing
@@ -400,7 +400,7 @@ import_project_memories_stopped
     all: Das Gedächtnis und die Notizen dieses Projekts konnten nicht übernommen werden.
 
 import_publisher_unconfirmed
-    all: Die Persona dieses Fonso bringt Skills von einem Herausgeber mit, den du nicht bestätigt hast. Deshalb wurde für diesen Chat noch nichts angelegt.
+    all: Die Persona dieses Fonsos bringt Skills von einem Herausgeber mit, den du nicht bestätigt hast. Deshalb wurde für diesen Chat noch nichts angelegt.
         help: Installiere die Persona zuerst selbst, damit du dir die Skills ansehen kannst. Versuch es dann noch einmal.
 
 import_running
@@ -455,7 +455,7 @@ model_not_offered
         help: Wähle ein anderes Modell.
 
 needed_by_persona
-    all: Die Persona dieses Fonso braucht das, deshalb bleibt es eingeschaltet.
+    all: Die Persona dieses Fonsos braucht das, deshalb bleibt es eingeschaltet.
 
 no_account_usable
     all: Für die Modelle dieser Aufgabe lässt sich kein Konto verwenden.
@@ -470,7 +470,7 @@ no_model_fits
         help: Erlaube mehr Modelle oder melde dich bei einem weiteren Konto an.
 
 no_model_free
-    all: Alle Modelle, die diese Aufgabe erledigen könnten, sind gerade beschäftigt oder aufgebraucht.
+    all: Alle Modelle, die diese Aufgabe erledigen könnten, sind gerade beschäftigt oder haben ihr Limit erreicht.
         help: Bitte den Fonso dieser Aufgabe, sie später noch einmal zu starten.
 
 no_program_fits
@@ -482,18 +482,18 @@ no_program_fits
         help: Prüfe, ob die „Modellausführung“ läuft, oder installiere ein weiteres Agentenprogramm.
 
 no_program_for_messages
-    all: Nachrichten an einen Fonso konnten nicht zugestellt werden, weil kein Programm da war, das sie annimmt. Sie bleiben gespeichert und gehen hinaus, sobald ein Programm da ist.
+    all: Nachrichten an einen Fonso konnten nicht zugestellt werden, weil kein Programm da war, das sie annimmt. Sie bleiben gespeichert und werden gesendet, sobald ein Programm da ist.
 
 older_messages_need_update
     all: Die älteren Nachrichten von Lark lassen sich noch nicht in das andere Programm mitnehmen.
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
-    fonso without a name: Die älteren Nachrichten dieses Fonso lassen sich noch nicht in das andere Programm mitnehmen.
+    fonso without a name: Die älteren Nachrichten dieses Fonsos lassen sich noch nicht in das andere Programm mitnehmen.
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
 
 older_messages_not_readable_there
     all: Claude Code kann die älteren Nachrichten von Lark nicht lesen, deshalb würden sie dort fehlen.
         help: Wähle ein anderes Programm.
-    fonso without a name: Claude Code kann die älteren Nachrichten dieses Fonso nicht lesen, deshalb würden sie dort fehlen.
+    fonso without a name: Claude Code kann die älteren Nachrichten dieses Fonsos nicht lesen, deshalb würden sie dort fehlen.
         help: Wähle ein anderes Programm.
     program without a name: newer-than-this kann die älteren Nachrichten von Lark nicht lesen, deshalb würden sie dort fehlen.
         help: Wähle ein anderes Programm.
@@ -501,7 +501,7 @@ older_messages_not_readable_there
 older_messages_not_ready
     all: Die älteren Nachrichten von Lark wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
         help: Versuch es gleich noch einmal.
-    fonso without a name: Die älteren Nachrichten dieses Fonso wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
+    fonso without a name: Die älteren Nachrichten dieses Fonsos wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
         help: Versuch es gleich noch einmal.
 
 only_from_your_apps
@@ -618,7 +618,7 @@ plan_being_reviewed
         help: Antworte, wenn die neue Version da ist.
 
 plugins_unread
-    all: Die Plugins dieses Fonso konnten nicht geprüft werden.
+    all: Die Plugins dieses Fonsos konnten nicht geprüft werden.
         help: Versuch es noch einmal.
 
 program_already_used
@@ -627,9 +627,9 @@ program_already_used
     program without a name: Lark läuft schon in newer-than-this.
 
 program_cannot_host
-    all: Claude Code kann den Chat dieses Fonso nicht ausführen.
+    all: Claude Code kann den Chat dieses Fonsos nicht ausführen.
         help: Wähle ein anderes Programm.
-    program without a name: newer-than-this kann den Chat dieses Fonso nicht ausführen.
+    program without a name: newer-than-this kann den Chat dieses Fonsos nicht ausführen.
         help: Wähle ein anderes Programm.
 
 program_change_gone
@@ -653,7 +653,7 @@ program_change_running
 program_change_unchecked
     all: Es ließ sich nicht prüfen, ob das Gedächtnis von Lark in das andere Programm mitkommt.
         help: Versuch es gleich noch einmal.
-    fonso without a name: Es ließ sich nicht prüfen, ob das Gedächtnis dieses Fonso in das andere Programm mitkommt.
+    fonso without a name: Es ließ sich nicht prüfen, ob das Gedächtnis dieses Fonsos in das andere Programm mitkommt.
         help: Versuch es gleich noch einmal.
 
 program_keeps_model
@@ -687,9 +687,9 @@ project_has_fonso
         help: Gib beim Einstellen an, dass der neue Fonso an die Projektleitung berichtet.
 
 project_has_unfinished_hire
-    all: Lark wurde für dieses Projekt eingestellt, aber das wurde nicht abgeschlossen.
+    all: Die Einstellung von Lark für dieses Projekt wurde begonnen, aber nicht abgeschlossen.
         help: Schick Lark in den Ruhestand und stell dann einen neuen Fonso ein.
-    fonso without a name: Für dieses Projekt wurde ein Fonso eingestellt, aber das wurde nicht abgeschlossen.
+    fonso without a name: Die Einstellung eines Fonsos für dieses Projekt wurde begonnen, aber nicht abgeschlossen.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
 
 project_unknown_here
@@ -716,11 +716,11 @@ purpose_missing
     all: Sag, wofür dieser Fonso da ist.
 
 purpose_too_long
-    all: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens 2 Zeichen sind möglich.
-    most 0: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens 0 Zeichen sind möglich.
-    most 1: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens 1 Zeichen ist möglich.
-    most 5: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens 5 Zeichen sind möglich.
-    most 1000000: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens 1000000 Zeichen sind möglich.
+    all: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens 2 Zeichen haben.
+    most 0: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens 0 Zeichen haben.
+    most 1: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens 1 Zeichen haben.
+    most 5: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens 5 Zeichen haben.
+    most 1000000: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens 1000000 Zeichen haben.
     without most: Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang.
 
 question_answered
@@ -878,7 +878,7 @@ room_member_stays
     who leader: Der Fonso, der einen Raum leitet, lässt sich nicht daraus entfernen.
 
 room_members_only_here
-    all: Du kannst nur die Mitglieder einer Besprechung ändern, an der du teilnimmst.
+    all: Die Mitgliederliste einer Besprechung kannst du nur ändern, wenn du selbst daran teilnimmst.
         help: Tritt ihr zuerst bei.
 
 room_messages_stuck
@@ -895,7 +895,7 @@ room_only_on_this_computer
         help: Leg einen neuen Raum für beide an.
     on studio: Diesen Raum gibt es nur auf studio, und Lark ist auf einem anderen Computer.
         help: Leg einen neuen Raum für beide an.
-    on one without a name: Diesen Raum gibt es nur auf einem Computer, und Lark ist auf einem anderen.
+    on one without a name: Diesen Raum gibt es nur auf dem betroffenen Computer, und Lark ist auf einem anderen.
         help: Leg einen neuen Raum für beide an.
     fonso without a name: Diesen Raum gibt es nur auf diesem Computer, und dieser Fonso ist auf einem anderen.
         help: Leg einen neuen Raum für beide an.
@@ -965,13 +965,13 @@ starts_failed
         command: ck doctor
 
 switch_check_stalled
-    all: Die Prüfung des Gedächtnisses dieses Fonso war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
+    all: Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
         help: Versuch es später noch einmal.
 
 switch_part_not_understood
-    all: „Zugangsdaten-Tresor“ hat etwas geantwortet, das diese Version von CortexKit nicht lesen kann.
+    all: Die laufende Version von CortexKit kann die Antwort von „Zugangsdaten-Tresor“ nicht lesen.
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
-    module without a name: „newer-than-this“ hat etwas geantwortet, das diese Version von CortexKit nicht lesen kann.
+    module without a name: Die laufende Version von CortexKit kann die Antwort von „newer-than-this“ nicht lesen.
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
 
 switch_part_refused
@@ -980,12 +980,12 @@ switch_part_refused
 
 switch_part_silent
     all: „Zugangsdaten-Tresor“ hat zehn Minuten lang nicht geantwortet, deshalb wurde der Wechsel in ein anderes Programm abgebrochen.
-        help: Prüfe, ob „Zugangsdaten-Tresor“ läuft, und versuch es dann noch einmal.
+        help: Prüfe, ob „Zugangsdaten-Tresor“ läuft, und versuch dann erneut, das Programm zu wechseln.
     module without a name: „newer-than-this“ hat zehn Minuten lang nicht geantwortet, deshalb wurde der Wechsel in ein anderes Programm abgebrochen.
-        help: Prüfe, ob „newer-than-this“ läuft, und versuch es dann noch einmal.
+        help: Prüfe, ob „newer-than-this“ läuft, und versuch dann erneut, das Programm zu wechseln.
 
 switch_saving_stalled
-    all: Beim Speichern der älteren Nachrichten dieses Fonso ging es eine Stunde lang nicht voran, deshalb hat sich nichts geändert.
+    all: Beim Speichern der älteren Nachrichten dieses Fonsos ging es eine Stunde lang nicht voran, deshalb hat sich nichts geändert.
         help: Versuch es später noch einmal.
 
 switch_stopped
@@ -997,8 +997,8 @@ switch_summary_stalled
         help: Versuch es später noch einmal.
 
 switch_turn_paused
-    all: Dieser Fonso steckt mitten in einer Antwort, die pausiert ist.
-        help: Stoppe diese Antwort und versuch es dann noch einmal.
+    all: Bei diesem Fonso ist eine begonnene Antwort pausiert.
+        help: Stoppe diese Antwort und versuch dann erneut, das Programm zu wechseln.
 
 switch_turn_too_long
     all: Dieser Fonso war nach 15 Minuten noch am Antworten, deshalb hat sich nichts geändert.
@@ -1006,15 +1006,15 @@ switch_turn_too_long
 
 switch_turn_waits_for_limit
     all: Dieser Fonso steckt mitten in einer Antwort, die darauf wartet, dass das Limit des Kontos zurückgesetzt wird.
-        help: Stoppe diese Antwort und versuch es dann noch einmal.
+        help: Stoppe diese Antwort und versuch dann erneut, das Programm zu wechseln.
 
 switch_turn_waits_for_sign_in
     all: Dieser Fonso steckt mitten in einer Antwort, die darauf wartet, dass du dich neu anmeldest.
-        help: Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
+        help: Melde dich an oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
 
 switch_turn_waits_for_spending
     all: Dieser Fonso steckt mitten in einer Antwort, die auf deine Entscheidung zu einem Ausgabenlimit wartet.
-        help: Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
+        help: Entscheide über das Ausgabenlimit oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
 
 task_account_used_up
     all: Das Limit des Kontos für diese Aufgabe ist aufgebraucht.
@@ -1103,15 +1103,15 @@ too_many_chats
 
 too_many_skills_at_hand
     all: Für einen Fonso lassen sich höchstens 2 Skills anheften.
-        help: Lass den Fonso nach einigen davon stattdessen suchen.
+        help: Lass den Fonso stattdessen nach einigen davon suchen.
     most 0: Für einen Fonso lassen sich höchstens 0 Skills anheften.
-        help: Lass den Fonso nach einigen davon stattdessen suchen.
+        help: Lass den Fonso stattdessen nach einigen davon suchen.
     most 1: Für einen Fonso lässt sich höchstens 1 Skill anheften.
-        help: Lass den Fonso nach einigen davon stattdessen suchen.
+        help: Lass den Fonso stattdessen nach einigen davon suchen.
     most 5: Für einen Fonso lassen sich höchstens 5 Skills anheften.
-        help: Lass den Fonso nach einigen davon stattdessen suchen.
+        help: Lass den Fonso stattdessen nach einigen davon suchen.
     most 1000000: Für einen Fonso lassen sich höchstens 1000000 Skills anheften.
-        help: Lass den Fonso nach einigen davon stattdessen suchen.
+        help: Lass den Fonso stattdessen nach einigen davon suchen.
 
 tools_with_same_name
     all: Zwei Werkzeuge heißen model.json, deshalb können nicht beide eingeschaltet sein.
@@ -1136,15 +1136,15 @@ upload_gone
 
 wake_fonsos
     all: Nach der Wiederherstellung schlafen 2 Fonsos, damit alte Arbeit nicht einfach weiterläuft.
-        help: Weck die Fonsos einzeln auf, wenn sie wieder arbeiten sollen.
+        help: Weck jeden Fonso auf, sobald er wieder arbeiten soll.
     count 0: Nach der Wiederherstellung schlafen 0 Fonsos, damit alte Arbeit nicht einfach weiterläuft.
-        help: Weck die Fonsos einzeln auf, wenn sie wieder arbeiten sollen.
+        help: Weck jeden Fonso auf, sobald er wieder arbeiten soll.
     count 1: Nach der Wiederherstellung schläft ein Fonso, damit alte Arbeit nicht einfach weiterläuft.
         help: Weck den Fonso auf, wenn die Arbeit weitergehen soll.
     count 5: Nach der Wiederherstellung schlafen 5 Fonsos, damit alte Arbeit nicht einfach weiterläuft.
-        help: Weck die Fonsos einzeln auf, wenn sie wieder arbeiten sollen.
+        help: Weck jeden Fonso auf, sobald er wieder arbeiten soll.
     count 1000000: Nach der Wiederherstellung schlafen 1000000 Fonsos, damit alte Arbeit nicht einfach weiterläuft.
-        help: Weck die Fonsos einzeln auf, wenn sie wieder arbeiten sollen.
+        help: Weck jeden Fonso auf, sobald er wieder arbeiten soll.
 
 wakeups_stuck
     all: Automatisierungen können deine Fonsos gerade nicht aufwecken. Die Weckrufe bleiben gespeichert.
@@ -1182,14 +1182,14 @@ allow (button)
     all: Erlauben
 
 allow_module (title)
-    all: „claustrum“ in deinen Chats auf c1 erlauben?
-    module without a name: „newer-than-this“ in deinen Chats auf c1 erlauben?
-    on without a name: „claustrum“ in deinen Chats auf c2 erlauben?
+    all: „claustrum“ Zugriff auf deine Chats auf c1 erlauben?
+    module without a name: „newer-than-this“ Zugriff auf deine Chats auf c1 erlauben?
+    on without a name: „claustrum“ Zugriff auf deine Chats auf c2 erlauben?
 
 allow_module_more (title)
-    all: „claustrum“ in deinen Chats auf c1 mehr erlauben?
-    module without a name: „newer-than-this“ in deinen Chats auf c1 mehr erlauben?
-    on without a name: „claustrum“ in deinen Chats auf c2 mehr erlauben?
+    all: „claustrum“ mehr Zugriff auf deine Chats auf c1 erlauben?
+    module without a name: „newer-than-this“ mehr Zugriff auf deine Chats auf c1 erlauben?
+    on without a name: „claustrum“ mehr Zugriff auf deine Chats auf c2 erlauben?
 
 change_given_up (title)
     all: f1 bleibt bei claude-code
@@ -1197,31 +1197,31 @@ change_given_up (title)
     from without a name: f1 bleibt bei newer-than-this
 
 change_not_possible (sentence)
-    all: Der Wechsel von claude-code zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
-    why memory_moving: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonso wird schon übertragen.
-    why memory_moved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonso wurde schon an eine andere Stelle übertragen.
-    why busy: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Chat des Fonso war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
+    all: Der Wechsel von claude-code zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    why memory_moving: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonsos wird schon übertragen.
+    why memory_moved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonsos wurde schon an eine andere Stelle übertragen.
+    why busy: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Chat des Fonsos war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
     why needs_an_answer: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Fonso muss im Chat einmal antworten, bevor das Gedächtnis mitkommen kann. Sende eine Nachricht und versuch es dann noch einmal.
-    why memory_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonso. Versuch es in ein paar Minuten noch einmal.
-    why summaries_off: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Für den Chat des Fonso sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
-    why other_change_open: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Am Chat des Fonso ist schon eine andere Änderung offen.
-    why no_cut: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Verlauf des Fonso lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
-    why no_history: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Chat des Fonso hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
-    why memory_not_ready: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonso war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
-    why memory_refused: Der Wechsel von claude-code zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ hat im Gedächtnis des Fonso etwas gefunden, das noch nicht mitkommen kann.
-    why older_messages_differ: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Die Liste der älteren Nachrichten des Fonso passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
-    why older_messages_not_saved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonso noch nicht für claude-code speichern.
-    why older_messages_not_read: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonso noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
-    why memory_left_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code hat das Gedächtnis des Fonso nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht claude-code ein Update.
-    why other: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonso steht mehr dazu.
-    from without a name: Der Wechsel von newer-than-this zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
-    to without a name: Der Wechsel von claude-code zu newer-than-this wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    why memory_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonsos. Versuch es in ein paar Minuten noch einmal.
+    why summaries_off: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Für den Chat des Fonsos sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
+    why other_change_open: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Am Chat des Fonsos ist schon eine andere Änderung offen.
+    why no_cut: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Verlauf des Fonsos lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
+    why no_history: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Chat des Fonsos hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
+    why memory_not_ready: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonsos war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
+    why memory_refused: Der Wechsel von claude-code zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ hat im Gedächtnis des Fonsos etwas gefunden, das noch nicht mitkommen kann.
+    why older_messages_differ: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
+    why older_messages_not_saved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonsos noch nicht für claude-code speichern.
+    why older_messages_not_read: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
+    why memory_left_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht claude-code ein Update.
+    why other: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.
+    from without a name: Der Wechsel von newer-than-this zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    to without a name: Der Wechsel von claude-code zu newer-than-this wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
 
 change_part_failed (sentence)
     all: „claustrum“ hat einen Schritt des Wechsels zu claude-code abgelehnt, deshalb wurde nichts übertragen.
     module without a name: „newer-than-this“ hat einen Schritt des Wechsels zu claude-code abgelehnt, deshalb wurde nichts übertragen.
     how silent: „claustrum“ hat zehn Minuten lang nicht geantwortet. Deshalb wurde der Wechsel zu claude-code abgebrochen und nichts übertragen.
-    how not_understood: „claustrum“ hat etwas geantwortet, das diese Version von CortexKit nicht lesen kann. Deshalb wurde der Wechsel zu claude-code abgebrochen und nichts übertragen.
+    how not_understood: Die laufende Version von CortexKit kann die Antwort von „claustrum“ nicht lesen. Deshalb wurde der Wechsel zu claude-code abgebrochen und nichts übertragen.
     to without a name: „claustrum“ hat einen Schritt des Wechsels zu newer-than-this abgelehnt, deshalb wurde nichts übertragen.
 
 change_stalled (sentence)
@@ -1240,10 +1240,10 @@ change_stuck_more (sentence)
     fonso without a name: Nachrichten warten, bis der Wechsel abgeschlossen ist. Öffne die Seite von f2, um zu sehen, woran es liegt, und versuch es dort noch einmal.
 
 change_turn_paused (sentence)
-    all: Eine angefangene Antwort wartet darauf, dass das Limit des Kontos zurückgesetzt wird, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
-    why spending: Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel kann erst nach einer Antwort beginnen. Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
-    why sign_in: Eine angefangene Antwort wartet darauf, dass du dich neu anmeldest, und ein Wechsel kann erst nach einer Antwort beginnen. Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
-    why other: Eine angefangene Antwort ist pausiert, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+    all: Eine angefangene Antwort wartet darauf, dass das Limit des Kontos für das Modell zurückgesetzt wird, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
+    why spending: Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Entscheide über das Limit oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
+    why sign_in: Eine angefangene Antwort wartet darauf, dass du dich beim Konto für das Modell neu anmeldest, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Melde dich an oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
+    why other: Eine angefangene Antwort ist pausiert, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
 
 change_turn_too_long (sentence)
     all: Nach 15 Minuten lief noch eine Antwort, deshalb wurde der Wechsel zu claude-code abgebrochen. Versuch es noch einmal, wenn die Antwort fertig ist.
@@ -1266,7 +1266,7 @@ chat_module_gone (title)
     how removed: „claustrum“ wurde von diesem Computer entfernt
 
 chat_module_gone_more (sentence)
-    all: Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+    all: Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
 
 chat_module_gone_needed (title)
     all: „claustrum“ wurde auf diesem Computer ausgeschaltet
@@ -1276,13 +1276,13 @@ chat_module_gone_needed (title)
     how removed: „claustrum“ wurde von diesem Computer entfernt
 
 chat_module_gone_needed_more (sentence)
-    all: a.txt, b.txt und c.txt brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    fonsos 1 of 1: a.txt braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    fonsos 2 of 2: a.txt und b.txt brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    fonsos 2 of 3: a.txt, b.txt und noch 1 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    fonsos 2 of 7: a.txt, b.txt und noch 5 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    fonsos 2 of 1000002: a.txt, b.txt und noch 1000000 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
-    without fonsos: Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    all: a.txt, b.txt und c.txt brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    fonsos 1 of 1: a.txt braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    fonsos 2 of 2: a.txt und b.txt brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    fonsos 2 of 3: a.txt, b.txt und noch 1 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    fonsos 2 of 7: a.txt, b.txt und noch 5 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    fonsos 2 of 1000002: a.txt, b.txt und noch 1000000 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
+    without fonsos: Ein Fonso braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 do_not_allow (button)
     all: Nicht erlauben
@@ -1331,34 +1331,34 @@ fonso_folder_not_approved (title)
     fonso without a name: f2 wartet, bis du den Ordner genehmigst
 
 fonso_folder_not_approved_more (sentence)
-    all: Alle 2 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
-    waiting 0: Alle 0 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
-    waiting 1: Die wartende Nachricht bleibt gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
-    waiting 5: Alle 5 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
-    waiting 1000000: Alle 1000000 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
+    all: Alle 2 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
+    waiting 0: Alle 0 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
+    waiting 1: Die wartende Nachricht bleibt gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
+    waiting 5: Alle 5 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
+    waiting 1000000: Alle 1000000 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
 
 fonso_gets_no_messages (title)
     all: f1 bekommt keine Nachrichten
     fonso without a name: f2 bekommt keine Nachrichten
 
 fonso_gets_no_messages_more (sentence)
-    all: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 2 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
-    waiting 0: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 0 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
-    waiting 1: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Die wartende Nachricht bleibt gespeichert und wird noch einmal versucht.
-    waiting 5: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 5 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
-    waiting 1000000: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 1000000 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
+    all: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
+    waiting 0: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 0 wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
+    waiting 1: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Die wartende Nachricht bleibt gespeichert. Es wird erneut versucht, sie zuzustellen.
+    waiting 5: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 5 wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
+    waiting 1000000: Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 1000000 wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
 
 fonso_messages_on_hold (title)
     all: Nachrichten an f1 werden zurückgehalten
     fonso without a name: Nachrichten an f2 werden zurückgehalten
 
 fonso_messages_on_hold_more (sentence)
-    all: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
-    fonso without a name: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f2 in ein anderes Programm wechselt.
-    waiting 0: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 0 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
-    waiting 1: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Die wartende Nachricht bleibt gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
-    waiting 5: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 5 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
-    waiting 1000000: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 1000000 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
+    all: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
+    fonso without a name: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f2 in ein anderes Programm wechselt.
+    waiting 0: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 0 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
+    waiting 1: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Die wartende Nachricht bleibt gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
+    waiting 5: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 5 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
+    waiting 1000000: Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 1000000 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn f1 in ein anderes Programm wechselt.
 
 fonso_needs_sign_in (title)
     all: f1 braucht eine Anmeldung
@@ -1379,8 +1379,8 @@ fonso_needs_spending_check_more (sentence)
     fonso without a name: Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib f2, um weiterzumachen. Die Kosten werden dann neu geprüft.
 
 fonso_runs_again (title)
-    all: f1 läuft wieder, und die wartenden Nachrichten gehen hinaus
-    fonso without a name: f2 läuft wieder, und die wartenden Nachrichten gehen hinaus
+    all: f1 läuft wieder, und die wartenden Nachrichten werden gesendet
+    fonso without a name: f2 läuft wieder, und die wartenden Nachrichten werden gesendet
 
 fonso_turns_fail (title)
     all: f1 kann nicht antworten: Die letzten 2 Antworten endeten mit einem Fehler
@@ -1398,20 +1398,20 @@ fonso_waits_for_answer (title)
     fonso without a name: f2 wartet schon 1:30 auf deine Antwort
 
 fonso_waits_for_module (title)
-    all: f1 braucht „claustrum“, das in diesen Chats nicht erlaubt ist
-    fonso without a name: f2 braucht „claustrum“, das in diesen Chats nicht erlaubt ist
-    module without a name: f1 braucht „newer-than-this“, das in diesen Chats nicht erlaubt ist
+    all: f1 wartet auf „claustrum“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
+    fonso without a name: f2 wartet auf „claustrum“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
+    module without a name: f1 wartet auf „newer-than-this“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
 
 fonso_waits_for_module_more (sentence)
-    all: Erlaube es dort oder gib f1 eine andere Persona.
-    fonso without a name: Erlaube es dort oder gib f2 eine andere Persona.
+    all: Erlaube den Teil dort oder gib f1 eine andere Persona.
+    fonso without a name: Erlaube den Teil dort oder gib f2 eine andere Persona.
 
 fonso_without_account (title)
     all: f1 kann nicht laufen: Kein Konto für das Modell ist frei
     fonso without a name: f2 kann nicht laufen: Kein Konto für das Modell ist frei
 
 fonso_without_account_more (sentence)
-    all: Die Nachrichten bleiben gespeichert und gehen hinaus, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
+    all: Die Nachrichten bleiben gespeichert und werden gesendet, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
 
 fonsos_reported_elsewhere (title)
     all: Mehrere Fonsos dieses Computers wurden gleichzeitig auf einem anderen gemeldet
@@ -1419,7 +1419,7 @@ fonsos_reported_elsewhere (title)
     on one without a name: Mehrere Fonsos eines Computers wurden gleichzeitig auf einem anderen gemeldet
 
 fonsos_reported_elsewhere_more (sentence)
-    all: Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+    all: Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh bei jedem Fonso auf der Seite nach, auf welchem Computer er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
 
 fonsos_without_chat (sentence)
     all: a.txt, b.txt und c.txt können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
@@ -1433,14 +1433,14 @@ hire_again_approve (title)
     all: model.json einstellen, obwohl sich geändert hat, was die Persona installiert?
 
 hire_changed (sentence)
-    all: Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
+    all: Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet die Einstellung auf eine neue Genehmigung.
 
 hire_fonso (title)
     all: Neuen Fonso namens model.json einstellen?
 
 hire_lives_on (sentence)
-    all: Der neue Fonso läuft auf c1, dem Computer des Fonso, der ihn vorschlägt.
-    on without a name: Der neue Fonso läuft auf c2, dem Computer des Fonso, der ihn vorschlägt.
+    all: Der neue Fonso wird auf c1 laufen. Dort läuft auch der Fonso, der ihn vorschlägt.
+    on without a name: Der neue Fonso wird auf c2 laufen. Dort läuft auch der Fonso, der ihn vorschlägt.
 
 hire_model (sentence)
     all: Modell: Claude Opus 5.
@@ -1465,7 +1465,7 @@ hire_workspace_head (title)
     all: Neue Leitung des Arbeitsbereichs namens model.json einstellen?
 
 hook_answer_add (sentence)
-    all: Kann die Antworten des Modells lesen und Text hinzufügen.
+    all: Kann die Antworten des Modells lesen und sie mit Text ergänzen.
 
 hook_answer_read (sentence)
     all: Kann die Antworten des Modells lesen.
@@ -1480,7 +1480,7 @@ hook_call_stop (sentence)
     all: Kann einen Werkzeugaufruf stoppen, bevor er ausgeführt wird.
 
 hook_message_add (sentence)
-    all: Kann deine Nachrichten lesen und Text hinzufügen.
+    all: Kann deine Nachrichten lesen und sie mit Text ergänzen.
 
 hook_message_change (sentence)
     all: Kann deine Nachrichten lesen und ändern, bevor das Modell sie sieht.
@@ -1507,7 +1507,7 @@ hook_only_tools (sentence)
     tools 2 of 1000002: Nur für a.txt, b.txt und noch 1000000.
 
 hook_result_add (sentence)
-    all: Kann die Ergebnisse von Werkzeugen lesen und Text hinzufügen.
+    all: Kann die Ergebnisse von Werkzeugen lesen und sie mit Text ergänzen.
 
 hook_result_change (sentence)
     all: Kann die Ergebnisse von Werkzeugen lesen und ändern, bevor das Modell oder ein Programm sie sieht.
@@ -1516,25 +1516,25 @@ hook_result_read (sentence)
     all: Kann die Ergebnisse von Werkzeugen lesen.
 
 hook_tools (label)
-    all: Werkzeugaufrufe, die das Modul stoppen kann
-    what call_ask: Werkzeugaufrufe, zu denen das Modul dich fragen kann
-    what call_change: Werkzeugaufrufe, die das Modul ändern kann
-    what result_change: Werkzeuge, deren Ergebnisse das Modul lesen und ändern kann
-    what result_add: Werkzeuge, deren Ergebnisse das Modul lesen und mit Text ergänzen kann
-    what result_read: Werkzeuge, deren Ergebnisse das Modul lesen kann
+    all: Werkzeugaufrufe, die dieser Teil stoppen kann
+    what call_ask: Werkzeugaufrufe, zu denen dieser Teil dich fragen kann
+    what call_change: Werkzeugaufrufe, die dieser Teil ändern kann
+    what result_change: Werkzeuge, deren Ergebnisse dieser Teil lesen und ändern kann
+    what result_add: Werkzeuge, deren Ergebnisse dieser Teil lesen und mit Text ergänzen kann
+    what result_read: Werkzeuge, deren Ergebnisse dieser Teil lesen kann
 
 hook_until_removed (sentence)
     all: Diese Berechtigung gilt für alle deine Fonsos auf c1 und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
     on without a name: Diese Berechtigung gilt für alle deine Fonsos auf c2 und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
 
 hook_waits_calls (sentence)
-    all: Wenn das Modul nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
+    all: Wenn dieser Teil nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
 
 hook_waits_messages (sentence)
-    all: Wenn das Modul nicht läuft, können deine Nachrichten nicht gesendet werden.
+    all: Wenn dieser Teil nicht läuft, können deine Nachrichten nicht gesendet werden.
 
 hook_waits_results (sentence)
-    all: Wenn das Modul nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
+    all: Wenn dieser Teil nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
 
 import_brought_nothing (title)
     all: Keiner der 2 Chats wurde übernommen
@@ -1654,7 +1654,7 @@ message_not_delivered_offline (sentence)
     without to: f1 läuft auf einem anderen Computer, und der andere Computer war 1:30 lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald der andere Computer eingeschaltet ist.
 
 module (label)
-    all: Modul
+    all: Teil von CortexKit
 
 module_as_before_until_answer (sentence)
     all: Bis du antwortest, tut „claustrum“ nur, was du früher erlaubt hast.
@@ -1665,10 +1665,10 @@ module_unused_until_answer (sentence)
     module without a name: Bis du antwortest, wird „newer-than-this“ in keinem Chat verwendet.
 
 move_unconfirmed (title)
-    all: f1 ist noch nicht vollständig auf c1 verschoben
-    fonso without a name: f2 ist noch nicht vollständig auf c1 verschoben
-    to without a name: f1 ist noch nicht vollständig auf c2 verschoben
-    without to: f1 ist noch nicht vollständig auf einen anderen Computer verschoben
+    all: Der Umzug von f1 auf c1 ist noch nicht bestätigt
+    fonso without a name: Der Umzug von f2 auf c1 ist noch nicht bestätigt
+    to without a name: Der Umzug von f1 auf c2 ist noch nicht bestätigt
+    without to: Der Umzug von f1 auf einen anderen Computer ist noch nicht bestätigt
 
 move_unconfirmed_more (sentence)
     all: Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie hier bleibt, wie sie ist.
@@ -1701,12 +1701,12 @@ retire_fonso (title)
     fonso without a name: Eingestellten Fonso f2 in den Ruhestand schicken?
 
 retire_means (sentence)
-    all: Der Ruhestand ist endgültig. Der Chat des Fonso wird gelöscht, seine Arbeit wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
+    all: Der Ruhestand ist endgültig. Der Chat wird gelöscht, die Arbeit dieses Fonsos wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
 
 room_copy_removed (title)
-    all: Raum „model.json“ ist nicht mehr auf diesem Computer: Die Kopie ließ sich nicht wiederherstellen
-    on studio: Raum „model.json“ ist nicht mehr auf studio: Die Kopie ließ sich nicht wiederherstellen
-    on one without a name: Raum „model.json“ ist nicht mehr auf einem Computer: Die Kopie ließ sich nicht wiederherstellen
+    all: Die Kopie von Raum „model.json“ wurde auf diesem Computer entfernt: Sie ließ sich nicht wiederherstellen
+    on studio: Die Kopie von Raum „model.json“ wurde auf studio entfernt: Sie ließ sich nicht wiederherstellen
+    on one without a name: Die Kopie von Raum „model.json“ wurde auf einem Computer entfernt: Sie ließ sich nicht wiederherstellen
 
 room_flows_again (sentence)
     all: Die Nachrichten kommen wieder an.
@@ -1720,7 +1720,7 @@ room_holds_posts (title)
     all: Raum „model.json“ hält Nachrichten zurück
 
 room_holds_posts_more (sentence)
-    all: Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, gehen die Nachrichten hinaus.
+    all: Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, werden die Nachrichten gesendet.
 
 room_only_here (title)
     all: Raum „model.json“ gibt es jetzt nur noch auf diesem Computer, mit dem ganzen Verlauf
@@ -1753,7 +1753,7 @@ room_paused_damaged (title)
     all: Raum „model.json“ ist pausiert
 
 room_paused_damaged_more (sentence)
-    all: Eine Nachricht von einem anderen Computer ist beschädigt, und die danach warten.
+    all: Eine Nachricht von einem anderen Computer ist beschädigt. Die nachfolgenden Nachrichten warten.
 
 room_posts_carried (sentence)
     all: Die Nachrichten, die nur dieser Computer hatte, sind jetzt auch auf deinen anderen Computern.
@@ -1827,7 +1827,7 @@ spend_limit_too_little_left_more (sentence)
     covers fonso: Das Limit zählt, was der Fonso model.json ausgibt. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
     covers project: Das Limit zählt, was das Projekt model.json ausgibt. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
     covers sign_in: Das Limit zählt, was über die Anmeldung model.json ausgegeben wird. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
-    without name: Das Limit zählt alle bezahlte Arbeit. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
+    without name: Das Limit gilt für alle kostenpflichtigen Arbeiten. Übrig: 20 USD. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 09:00.
 
 spend_limit_used_up (title)
     all: Ausgabenlimit aufgebraucht: 20 USD pro Tag
@@ -1835,10 +1835,10 @@ spend_limit_used_up (title)
     period other: Ausgabenlimit aufgebraucht: 20 USD pro Zeitraum
 
 spend_limit_used_up_more (sentence)
-    covers fonso: Das Limit zählt, was der Fonso model.json ausgibt. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
-    covers project: Das Limit zählt, was das Projekt model.json ausgibt. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
-    covers sign_in: Das Limit zählt, was über die Anmeldung model.json ausgegeben wird. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
-    without name: Das Limit zählt alle bezahlte Arbeit. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
+    covers fonso: Das Limit zählt, was der Fonso model.json ausgibt. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
+    covers project: Das Limit zählt, was das Projekt model.json ausgibt. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
+    covers sign_in: Das Limit zählt, was über die Anmeldung model.json ausgegeben wird. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
+    without name: Das Limit gilt für alle kostenpflichtigen Arbeiten. Verbraucht oder für laufende Arbeit reserviert: 20 USD. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 09:00.
 
 turn_too_long (sentence)
     all: Die letzte Anfrage hatte etwa 2 Token, mehr als die 2, die das Modell annimmt.
@@ -1862,18 +1862,18 @@ work_stuck (title)
     kind other: Eine Arbeit von f1 kommt nicht weiter
 
 work_stuck_more (sentence)
-    all: 1:30 lang ging nichts voran, und f1 hat es trotz zwei Warnungen nicht behoben. Frag f1 danach.
-    fonso without a name: 1:30 lang ging nichts voran, und f2 hat es trotz zwei Warnungen nicht behoben. Frag f2 danach.
+    all: 1:30 lang ging nichts voran. Auch nach zwei Warnungen hat f1 das Problem nicht behoben. Frag f1 danach.
+    fonso without a name: 1:30 lang ging nichts voran. Auch nach zwei Warnungen hat f2 das Problem nicht behoben. Frag f2 danach.
 
 work_waits_for_any_room (title)
     all: Arbeit wartet auf ein freies Modell
 
 work_waits_for_any_room_more (sentence)
-    all: 2 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
-    count 0: 0 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
-    count 1: Eine Aufgabe wartet seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
-    count 5: 5 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
-    count 1000000: 1000000 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+    all: 2 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+    count 0: 0 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+    count 1: Eine Aufgabe wartet seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+    count 5: 5 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+    count 1000000: 1000000 Aufgaben warten seit 09:00. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
 
 work_waits_for_room (title)
     all: Arbeit wartet, bis Claude Opus 5 wieder frei ist

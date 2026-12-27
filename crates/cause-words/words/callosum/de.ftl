@@ -1,7 +1,7 @@
 account_deleted = { $computer ->
         [here] Dieser Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
         [unnamed] Der Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
-       *[other] { $computer } ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
+       *[other] Auf { $computer } ist die Anmeldung beendet, weil das CortexKit-Konto des Computers gelöscht wurde. Die Kopplungen bleiben bestehen.
     }
 account_key_changed = { $computer ->
         [here] Dein Konto weist sich mit einem anderen Signaturschlüssel aus als mit dem, den dieser Computer kennt. Deshalb verbindet sich der Computer nicht mit dem Konto.
@@ -53,8 +53,8 @@ app_proof_missing = Das Telefon konnte nicht nachweisen, dass darauf eine veröf
     .help = Installiere Alfonso aus dem App-Store des Telefons und fang dann neu an.
 backup_list_old = Die Liste, was von „{ -connected-devices }“ gesichert werden soll, fehlt oder ist veraltet. In Sicherungen, die seitdem gemacht wurden, fehlen vielleicht deine gekoppelten Geräte.
     .help = Starte „{ -connected-devices }“ neu.
-bus_unreachable = „{ -connected-devices }“ kann den { -message-bus } nicht erreichen. Das dauert schon { $for }. So lange erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
-    .help = Prüfe, ob der { -message-bus } läuft.
+bus_unreachable = „{ -connected-devices }“ kann „{ -message-bus }“ nicht erreichen. Das dauert schon { $for }. Solange das so bleibt, erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
+    .help = Prüfe, ob „{ -message-bus }“ läuft.
 changes_full = { $computer ->
         [here] Ein gekoppeltes Gerät kann auf diesem Computer nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
         [unnamed] Ein gekoppeltes Gerät kann auf dem Computer nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
@@ -81,8 +81,8 @@ computer_away = { $target ->
                *[other] Der Computer ist seit { $since } nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
             }
        *[other] { $since ->
-                [missing] { $target } ist nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
-               *[other] { $target } ist seit { $since } nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+                [missing] { $target } ist nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
+               *[other] { $target } ist seit { $since } nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
             }
     }
 computer_hung_up = { $target ->
@@ -122,17 +122,17 @@ computer_removed = { $computer ->
     .help = { $computer ->
         [here] Um ihn wieder hinzuzufügen, melde dich hier an und kopple ihn dann.
         [unnamed] Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
-       *[other] Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
+       *[other] Melde dich auf { $computer } an, um den Computer wieder hinzuzufügen. Kopple ihn anschließend.
     }
 computer_replaced = { $computer ->
-        [here] Ein anderer deiner Computer hat diesen am { DAY($at) } ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
-        [unnamed] Ein anderer deiner Computer hat den Computer am { DAY($at) } ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
-       *[other] Ein anderer deiner Computer hat { $computer } am { DAY($at) } ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
+        [here] Dieser Computer wurde am { DAY($at) } durch einen anderen deiner Computer ersetzt. Die Fonsos von diesem Computer arbeiten jetzt auf dem Ersatzcomputer.
+        [unnamed] Der Computer wurde am { DAY($at) } durch einen anderen deiner Computer ersetzt. Die Fonsos des ersetzten Computers arbeiten jetzt auf dem Ersatzcomputer.
+       *[other] { $computer } wurde am { DAY($at) } durch einen anderen deiner Computer ersetzt. Die Fonsos des ersetzten Computers arbeiten jetzt auf dem Ersatzcomputer.
     }
     .help = { $computer ->
-        [here] Du kannst diesen Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
-        [unnamed] Du kannst den Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
-       *[other] Du kannst { $computer } auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+        [here] Du kannst diesen Computer auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
+        [unnamed] Du kannst den ersetzten Computer auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
+       *[other] Du kannst { $computer } auch als neuen Computer behalten. Die Fonsos bleiben auf dem Ersatzcomputer.
     }
 computer_restarting = { $target ->
         [unnamed] CortexKit startet auf dem Computer gerade neu.
@@ -153,7 +153,7 @@ device_link_failed = Die Verbindung zu einem gekoppelten Gerät wurde durch eine
     .help = Falls das so bleibt, aktualisiere CortexKit auf beiden Geräten.
 device_list_missing = Die Liste deiner Geräte ist noch nicht angekommen.
     .help = Prüfe die Internetverbindung und warte einen Moment.
-device_needs_update = Diese Version von Alfonso ist zu alt dafür.
+device_needs_update = Die laufende Version von Alfonso ist zu alt dafür.
     .help = Aktualisiere Alfonso.
 device_not_pairable = Das Gerät, das du gewählt hast, kann im Moment nicht gekoppelt werden.
     .help = Sieh dir die Liste noch einmal an und wähle es dann neu.
@@ -197,7 +197,7 @@ identity_of_another_computer = { $computer ->
         [unnamed] Stell die eigenen Tresordaten des Computers wieder her.
        *[other] Stell die eigenen Tresordaten von { $computer } wieder her.
     }
-identity_waiting = „{ -connected-devices }“ wartet auf den { -credential-vault }. Bis er antwortet, kann sich kein Gerät verbinden.
+identity_waiting = „{ -connected-devices }“ wartet auf „{ -credential-vault }“. Bis der Tresor antwortet, kann sich kein Gerät verbinden.
 internal_fault = In „{ -connected-devices }“ ist ein Fehler aufgetreten.
     .help = Falls es noch einmal passiert, schick einen Diagnosebericht.
 no_answer_in_time = { $target ->
@@ -208,7 +208,7 @@ no_network = Dieses Gerät ist mit keinem Netzwerk verbunden.
 no_network_address = { $computer ->
         [here] Die Netzwerkadressen dieses Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
         [unnamed] Die Netzwerkadressen des Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
-       *[other] Die Netzwerkadressen von { $computer } konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
+       *[other] Die Netzwerkadressen von { $computer } konnten nicht gelesen werden. Vielleicht finden Geräte den Computer deshalb nicht direkt.
     }
     .help = Prüfe die Netzwerkverbindung des Computers.
 no_way_to_computer = Es ließ sich keine Verbindung zum Computer herstellen.
@@ -292,7 +292,7 @@ pairing_changed_meanwhile = { $target ->
         [unnamed] An der Kopplung mit dem Computer hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
        *[other] An der Kopplung mit { $target } hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
     }
-    .help = Sieh dir das Gerät noch einmal an und wiederhole es dann.
+    .help = Sieh dir das Gerät noch einmal an und wiederhole dann deine ursprüngliche Anfrage.
 pairing_declined = { $where ->
         [here] Du hast die Kopplung abgelehnt.
         [there] Die Kopplung wurde auf dem anderen Gerät abgelehnt.
@@ -326,8 +326,8 @@ part_not_offered = { $target ->
        *[other] { $target } bietet „{ $part }“ nicht an.
     }
 part_restoring = { $target ->
-        [unnamed] „{ $part }“ wird auf dem Computer gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
-       *[other] „{ $part }“ wird auf { $target } gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+        [unnamed] Die Daten von „{ $part }“ werden auf dem Computer gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+       *[other] Die Daten von „{ $part }“ werden auf { $target } gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
     }
 part_starting = { $target ->
         [unnamed] „{ $part }“ startet gerade auf dem Computer.
@@ -403,9 +403,9 @@ sign_in_ending = { $computer ->
        *[other] Die Anmeldung von { $computer } bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am { DAY($at) }.
     }
     .help = { $computer ->
-        [here] Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich neu an.
-        [unnamed] Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
-       *[other] Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
+        [here] Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich neu an.
+        [unnamed] Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich dort neu an.
+       *[other] Es wird automatisch noch einmal versucht. Falls die Anmeldung nicht mehr gilt, melde dich dort neu an.
     }
 sign_in_needed = { $computer ->
         [here] Dieser Computer muss sich neu bei deinem CortexKit-Konto anmelden.
@@ -478,11 +478,11 @@ unpaired_device_fault = Ein Gerät, das noch nicht gekoppelt ist, kann sich nich
     .help = Sieh dir das Gerät an. Dort steht, warum.
 unpaired_record_damaged = Die Aufzeichnung der Geräte, die du entkoppelt hast, ist beschädigt oder nicht lesbar. Bis sie repariert ist, lassen sich gekoppelte Geräte nicht aus einer Sicherung zurückholen. Alles andere funktioniert.
     .help = Schick einen Diagnosebericht, damit sie repariert werden kann.
-vault_too_old = „{ -connected-devices }“ kann nicht starten, weil der { -credential-vault } zu alt ist.
-    .help = Aktualisiere den { -credential-vault }.
+vault_too_old = „{ -connected-devices }“ kann nicht starten, weil „{ -credential-vault }“ zu alt ist.
+    .help = Aktualisiere „{ -credential-vault }“.
 words_wrong = Die eingegebenen Wörter stimmen nicht mit denen auf dem Telefon überein.
     .help = Fang noch einmal mit einem neuen Code an.
-wrong_kind_of_device = Das Gerät ist von anderer Art, als du gewählt hast.
+wrong_kind_of_device = Das Gerät gehört nicht zur ausgewählten Geräteart.
     .help = Wähle die richtige Art und fang neu an.
 
 ### Phrases: the texts of the card that a computer files after its return into the account
@@ -492,11 +492,11 @@ back_in_account = { $target }, seit dem { DAY($since) } wieder in deinem Konto
 could_not_reach = Nicht erreichbar
 go_on_asking = Fonsos auf { $target } fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
 removed_allowed_again = Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf { $target } wieder gelten, bis der andere Computer eingeschaltet ist
-stop_asking = Fonsos auf { $target } fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+stop_asking = Fonsos auf { $target } fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 this_computer = Dieser Computer
 unreached_computers = { $computers }
 use_permissions_again = Die Berechtigungen für alle deine Computer wieder nutzen?
-use_permissions_here = Dürfen Fonsos auf { $target } nutzen, was du für alle deine Computer erlaubt hast?
+use_permissions_here = Dürfen Fonsos auf { $target } die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 use_them_now = Jetzt nutzen
 wait_for_others = Auf die anderen warten
 what_can_happen = Was passieren kann

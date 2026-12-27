@@ -30,6 +30,8 @@ It can also have `no_retry.json`: the codes for which another try never helps, a
 - **It's whole.** Never build a sentence from halves. If two forms differ, write both.
 - **A name doesn't change its form.** Nobody can put an ending on "studio" or "Claude Code". So build the sentence around the name: in Turkish "studio bilgisayarında" and not "studio'da", in German "Einstellung in model.json" and not "model.jsons Einstellung".
 - **A time stands where any time can stand.** The app writes "14:05" today and a date with a time on other days. "Prochaine lecture : …" works with both, "à 14:05" doesn't.
+- **A length of time stands in its basic form.** The app writes "2 hours" or "3 days" and never changes the ending. Where the language changes words by their place, say it so that this form is right: "Das dauert schon 3 Tage", not "seit 3 Tage".
+- **A count of zero doesn't mean that there is nothing.** A cause is only sent when it's true, so a zero says that nobody has counted. If the language needs a form for it, it says "some", never "none".
 - **The same word for the same thing.** The names of the parts, and words such as "saved key", have one translation.
 - **"This goes on by itself" is a promise.** People wait because of it. It stands only where the program has recorded that it goes on without them, each language has one form for it, and no other sentence sounds like it. "It’s tried again by itself" is something else, so it has other words. The test `goes_on.rs` has the form of each language.
 - **How the app addresses the person:** "du" in German, "vous" in French, "tú" in Spanish, "siz" in Turkish, "你" in Chinese.

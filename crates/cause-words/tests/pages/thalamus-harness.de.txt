@@ -8,7 +8,7 @@ backup_waits
     without since: 2 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
 
 bus_not_reachable
-    all: Der Nachrichtenbus ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
+    all: „Nachrichtenbus“ ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
 
 cleanup_waits
     all: Die Kopien gelöschter Chats in Claude Code sind noch nicht entfernt. Es wird automatisch noch einmal versucht.
@@ -20,7 +20,7 @@ clock_wrong
         help: Stell Datum und Uhrzeit richtig ein.
     on studio: Die Uhr von studio geht anscheinend falsch. Sie zeigt 09:00.
         help: Stell Datum und Uhrzeit richtig ein.
-    on one without a name: Die Uhr eines Computers geht anscheinend falsch. Sie zeigt 09:00.
+    on one without a name: Die Uhr auf dem betroffenen Computer geht anscheinend falsch. Sie zeigt 09:00.
         help: Stell Datum und Uhrzeit richtig ein.
 
 company_forbids
@@ -30,8 +30,8 @@ company_forbids
         help: Frag die Person, die den Computer verwaltet.
 
 data_from_much_older
-    all: Diese Chats kommen aus einer Version, die für diese hier zu alt ist.
-        help: Installiere zuerst eine Version dazwischen, dann diese. Deine Chats bleiben erhalten.
+    all: Diese Chats stammen aus einer Version, die für die laufende Version zu alt ist.
+        help: Installiere zuerst eine Version dazwischen und dann wieder die Version, die jetzt läuft. Deine Chats bleiben erhalten.
 
 data_not_open
     all: Die Chats sind noch nicht geöffnet. Nach einem Update kann das einen Moment dauern.
@@ -44,13 +44,13 @@ download_damaged
 
 download_failed
     all: Claude Code konnte nicht heruntergeladen werden.
-        help: Prüfe die Internetverbindung dieses Computers und versuch es dann noch einmal.
+        help: Prüfe die Internetverbindung dieses Computers und starte dann den Download noch einmal.
     on studio: Claude Code konnte nicht heruntergeladen werden.
-        help: Prüfe die Internetverbindung von studio und versuch es dann noch einmal.
+        help: Prüfe die Internetverbindung von studio und starte dann den Download noch einmal.
     on one without a name: Claude Code konnte nicht heruntergeladen werden.
-        help: Prüfe die Internetverbindung des Computers und versuch es dann noch einmal.
+        help: Prüfe die Internetverbindung des Computers und starte dann den Download noch einmal.
     program without a name: newer-than-this konnte nicht heruntergeladen werden.
-        help: Prüfe die Internetverbindung dieses Computers und versuch es dann noch einmal.
+        help: Prüfe die Internetverbindung dieses Computers und starte dann den Download noch einmal.
 
 events_not_kept
     all: Einige Neuigkeiten über Chats konnten nicht aufgezeichnet werden. Eine Liste zeigt vielleicht etwas Veraltetes.
@@ -69,7 +69,7 @@ extension_not_loaded
 
 folder_closed
     all: Der Ordner mit deinen Chats lässt sich mit deinem Benutzerkonto nicht öffnen: model.json.
-        help: Gib deinem Benutzerkonto das Recht, dort zu lesen und zu schreiben.
+        help: Gib deinem Benutzerkonto die Berechtigung, dort zu lesen und zu schreiben.
 
 install_already_running
     all: Claude Code wird schon installiert oder entfernt.
@@ -79,7 +79,7 @@ install_already_running
 
 install_folder_unsafe
     all: Andere Personen dürfen in den Ordner für installierte Programme schreiben, deshalb verwendet CortexKit ihn nicht: model.json.
-        help: Nimm allen außer dir das Recht, dort zu schreiben.
+        help: Entzieh allen außer dir die Berechtigung, dort zu schreiben.
 
 install_records_damaged
     all: Die Aufzeichnungen über die installierten Agentenprogramme sind beschädigt.
@@ -93,7 +93,7 @@ install_took_too_long
 
 installation_damaged
     all: Ein Teil von „Agentenprogramme von Drittanbietern“ fehlt oder wurde verändert.
-        help: Installiere es noch einmal. Deine Chats bleiben erhalten.
+        help: Installiere „Agentenprogramme von Drittanbietern“ noch einmal. Deine Chats bleiben erhalten.
 
 login_part_failed
     all: Claude Code konnte sich bei Z.AI nicht anmelden.
@@ -113,17 +113,17 @@ machine_settings_in_way
 
 moved_chats_differ
     all: 2 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
     chats 0: 0 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
     chats 1: Ein verschobener Chat ist anders angekommen, als er gesendet wurde. Deshalb bleibt er geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
     chats 5: 5 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
     chats 1000000: 1000000 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
     without chats: Einige verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
-        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+        help: Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
 
 newer_cortexkit_needed
     all: Claude Code braucht eine neuere Version von CortexKit.
@@ -138,11 +138,11 @@ older_programs_running
 
 others_can_read
     all: Andere Personen, die diesen Computer verwenden, können deine Chats lesen: model.json.
-        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+        help: Entzieh allen außer dir die Berechtigung, diesen Ordner zu lesen.
     on studio: Andere Personen, die studio verwenden, können deine Chats lesen: model.json.
-        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+        help: Entzieh allen außer dir die Berechtigung, diesen Ordner zu lesen.
     on one without a name: Andere Personen, die den Computer verwenden, können deine Chats lesen: model.json.
-        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+        help: Entzieh allen außer dir die Berechtigung, diesen Ordner zu lesen.
 
 pi_from_npm_needed
     all: Pi musst du selbst installieren. CortexKit kann das nicht für dich tun.
@@ -156,9 +156,9 @@ program_does_not_start
         help: Installiere es noch einmal.
 
 program_has_fault
-    all: Claude Code model.json hat einen bekannten Fehler und wird deshalb nicht verwendet.
+    all: Version model.json von Claude Code hat einen bekannten Fehler und wird deshalb nicht verwendet.
         help: Installiere eine andere Version von Claude Code.
-    program without a name: newer-than-this model.json hat einen bekannten Fehler und wird deshalb nicht verwendet.
+    program without a name: Version model.json von newer-than-this hat einen bekannten Fehler und wird deshalb nicht verwendet.
         help: Installiere eine andere Version von newer-than-this.
 
 program_in_use
@@ -233,9 +233,9 @@ program_switched_off
         help: Schalte es ein, um damit zu chatten.
 
 program_too_old
-    all: Claude Code ist zu alt für CortexKit. Nötig ist model.json oder neuer.
+    all: Claude Code ist zu alt für CortexKit. Du brauchst Version model.json oder eine neuere.
         help: Aktualisiere Claude Code.
-    program without a name: newer-than-this ist zu alt für CortexKit. Nötig ist model.json oder neuer.
+    program without a name: newer-than-this ist zu alt für CortexKit. Du brauchst Version model.json oder eine neuere.
         help: Aktualisiere newer-than-this.
     without needed: Claude Code ist zu alt für CortexKit.
         help: Aktualisiere Claude Code.
@@ -262,7 +262,7 @@ service_not_connected
     all: „Agentenprogramme von Drittanbietern“ hat die Verbindung zu CortexKit verloren. Sie wird automatisch wiederhergestellt.
 
 service_too_old
-    all: CortexKit ist zu alt für diese Version von „Agentenprogramme von Drittanbietern“.
+    all: CortexKit ist zu alt für die laufende Version von „Agentenprogramme von Drittanbietern“.
         help: Installiere die Updates.
 
 setting_unusable
@@ -291,17 +291,17 @@ start_unclear
 
 steps_refused
     all: 2 Chats sind mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
     chats 0: 0 Chats sind mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
     chats 1: Ein Chat ist mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
     chats 5: 5 Chats sind mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
     chats 1000000: 1000000 Chats sind mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
     without chats: Einige Chats sind mehrmals hintereinander nicht vorangekommen.
-        help: Sieh im Chat nach. Dort steht, warum.
+        help: Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
 
 usage_records_closed
     all: Was die Antworten der Agentenprogramme kosten, kann gerade nicht aufgezeichnet werden. „Ausgabenübersicht“ zeigt vielleicht zu wenig.
@@ -311,7 +311,7 @@ usage_reports_wait
     all: Berichte über deine Konten warten auf „KI-Modell-Routing“. Sie werden später automatisch gesendet.
 
 vault_not_answering
-    all: „Agentenprogramme von Drittanbietern“ wartet auf den Zugangsdaten-Tresor, deshalb startet in den Agentenprogrammen noch kein Chat.
+    all: „Agentenprogramme von Drittanbietern“ wartet auf „Zugangsdaten-Tresor“, deshalb startet in den Agentenprogrammen noch kein Chat.
         help: Falls der Tresor gesperrt ist, entsperre ihn.
 
 version_list_damaged

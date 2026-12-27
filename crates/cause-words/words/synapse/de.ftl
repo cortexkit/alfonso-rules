@@ -2,7 +2,7 @@ busy = „{ -local-ai-engine }“ hat gerade zu viel zu tun.
     .help = Versuch es gleich noch einmal.
 could_not_start = „{ -local-ai-engine }“ kann nicht starten.
     .help = Es wird automatisch noch einmal versucht. Falls das nicht hilft, lass { -cortexkit } sich selbst prüfen.
-data_from_newer_version = Eine neuere Version von „{ -local-ai-engine }“ hat die Daten schon verändert, deshalb kann diese nicht starten.
+data_from_newer_version = Eine neuere Version von „{ -local-ai-engine }“ hat die Daten schon verändert. Die installierte Version kann deshalb nicht starten.
     .help = Aktualisiere { -cortexkit }.
 data_in_use = „{ -local-ai-engine }“ kann nicht starten, weil ein anderes Programm die Daten verwendet.
     .help = Es wird automatisch noch einmal versucht. Falls das so bleibt, starte den Computer neu.
@@ -10,7 +10,7 @@ data_replaced = Die Datenbank von „{ -local-ai-engine }“ war beschädigt und
     .help = Deine heruntergeladenen Modelle wurden wiedergefunden. Was gerade noch lief, zum Beispiel ein Download, musst du neu starten. Falls das noch einmal passiert, lass das Laufwerk prüfen.
 data_unusable = „{ -local-ai-engine }“ kann nicht starten, weil die Datenbank nicht verwendet werden kann.
     .help = Prüfe, ob dein Benutzerkonto die Dateien von { -cortexkit } ändern darf und ob das Laufwerk funktioniert. Es wird automatisch noch einmal versucht.
-disk_full = „{ -local-ai-engine }“ kann nicht starten, weil der Speicher voll ist.
+disk_full = „{ -local-ai-engine }“ kann nicht starten, weil kein Speicherplatz mehr frei ist.
     .help = Schaff etwas Platz. Danach startet „{ -local-ai-engine }“ automatisch.
 download_certificate_refused = { $computer ->
         [here] Dieser Computer vertraut dem Zertifikat nicht, das beim Herunterladen von { $model } zurückkam.
@@ -87,7 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $model } ist noch nicht auf { $computer }.
     }
     .help = Lade das Modell zuerst herunter.
-model_paused = Die Modelle auf der Neural Engine pausieren bis { $until }.
+model_paused = Die Modelle auf der Neural Engine sind bis { $until } pausiert.
     .help = Die Pause endet automatisch.
 model_resting = { $model ->
         [missing] Das Modell ist zweimal hintereinander abgestürzt und macht jetzt eine Pause.
@@ -143,7 +143,7 @@ no_usable_gpu = { $computer ->
         [unnamed] Der Computer hat keine Grafikkarte, die „{ -local-ai-engine }“ verwenden kann.
        *[other] { $computer } hat keine Grafikkarte, die „{ -local-ai-engine }“ verwenden kann.
     }
-    .help = Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
+    .help = Hat der betroffene Computer eine Grafikkarte von NVIDIA, AMD oder Intel, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
 recordings_folder_unusable = „{ -local-ai-engine }“ kann nicht starten, weil der Ordner für Aufnahmen nicht verwendet werden kann.
     .help = Prüfe, ob dein Benutzerkonto die Dateien von { -cortexkit } ändern darf und ob das Laufwerk funktioniert. Es wird automatisch noch einmal versucht.
 text_too_long = Dieser Text ist zu lang für das Modell.

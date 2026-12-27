@@ -14,7 +14,7 @@ automation_being_set_up = Diese Automatisierung wird noch eingerichtet.
     .help = Sieh gleich noch einmal nach.
 automation_change_open = Deine Änderung ist gespeichert, aber die Automatisierung ist noch nicht eingerichtet.
     .help = Sieh gleich noch einmal nach.
-automation_conflict = Eine Automatisierung wurde angehalten, weil sich zwei Versionen von ihr widersprechen.
+automation_conflict = Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
 automation_needs_own_change = Diese Automatisierung lässt sich nicht zusammen mit anderen Änderungen einschalten.
     .help = Schalte sie zuerst ein und ändere dann den Rest.
 automation_not_installed = { $computer ->
@@ -31,7 +31,7 @@ automation_not_possible_here = { $computer ->
 automation_refused = Diese Automatisierung konnte nicht eingeschaltet werden.
 background_work_failing = Einige der regelmäßigen Arbeiten, die „{ -agent-coordination }“ im Hintergrund erledigt, schlagen immer wieder fehl. Es wird automatisch noch einmal versucht.
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
-bus_unreachable = „{ -agent-coordination }“ kann den { -message-bus } nicht erreichen. Die Apps und deine anderen Computer zeigen deshalb vielleicht etwas Veraltetes.
+bus_unreachable = „{ -agent-coordination }“ kann „{ -message-bus }“ nicht erreichen. Die Apps und deine anderen Computer zeigen deshalb vielleicht etwas Veraltetes.
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 change_not_confirmed = Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
 change_not_made = Ein Teil von { -cortexkit } war nicht erreichbar, deshalb wurde nichts geändert.
@@ -40,8 +40,8 @@ change_unknown = Es ist noch nicht bekannt, ob diese Änderung gemacht wurde.
     .help = Sieh in einer Minute nach, bevor du es noch einmal versuchst.
 chat_already_here = Einer dieser Chats wurde schon importiert.
     .help = Lass ihn weg und versuch es dann noch einmal.
-chat_module_unusable = „{ $module }“ hat die Erlaubnis, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
-    .help = Aktualisiere „{ $module }“ oder schalte es aus.
+chat_module_unusable = „{ $module }“ hat die Berechtigung, deine Chats einzusehen, kann das in diesem aber nicht. Deshalb hat der Chat nicht begonnen.
+    .help = Aktualisiere oder deaktiviere „{ $module }“.
 chat_state_unreadable = Nachrichten an einen Fonso warten, weil sein Programm nicht meldet, ob es gerade beschäftigt ist. Sie bleiben gespeichert.
 chat_was_replaced = Dieser Fonso macht inzwischen in einem anderen Chat weiter, deshalb wurde nichts geändert.
     .help = Versuch es noch einmal.
@@ -140,7 +140,7 @@ hire_chat_not_started = Der Chat konnte nicht gestartet werden.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
     }
 hire_choices_open = Auf dieser Karte ist noch nicht alles ausgewählt.
-    .help = Triff die offenen Entscheidungen und genehmige dann den neuen Fonso.
+    .help = Triff die offenen Entscheidungen und genehmige dann die Einstellung.
 hire_first_message_unsent = Der Chat ist gestartet, aber die erste Nachricht konnte nicht gesendet werden.
     .help = { $again ->
         [by_itself] Es wird automatisch noch einmal versucht.
@@ -175,7 +175,7 @@ hire_model_not_offered = { $computer ->
         [by_itself] Es wird automatisch noch einmal versucht. Falls das Modell nicht wiederkommt, schick diesen Fonso in den Ruhestand und stell einen neuen mit einem anderen Modell ein.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen mit einem anderen Modell ein.
     }
-hire_own_folder_unavailable = Der eigene Ordner dieses Fonso lässt sich nicht öffnen.
+hire_own_folder_unavailable = Der eigene Ordner dieses Fonsos lässt sich nicht öffnen.
     .help = { $again ->
         [by_itself] Prüfe, ob der Datenträger funktioniert und noch Platz hat. Der Start wird automatisch noch einmal versucht.
        *[other] Prüfe, ob der Datenträger funktioniert und noch Platz hat. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
@@ -184,24 +184,24 @@ hire_persona_changed = Diese Persona wurde nach dem Vorschlag geändert, deshalb
     .help = Lass dir den Fonso noch einmal vorschlagen, damit du die neue Version siehst.
 hire_persona_not_allowed = Mit dieser Persona kann kein Fonso eingestellt werden.
     .help = Wähle eine von { -cortexkit }.
-hire_persona_not_ready = Die Persona dieses Fonso ist noch nicht bereit.
+hire_persona_not_ready = Die Persona dieses Fonsos ist noch nicht bereit.
     .help = { $again ->
         [by_itself] Es wird automatisch noch einmal versucht.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
     }
 hire_place_not_possible = Ein solcher Fonso kann hier nicht eingestellt werden.
     .help = Wähle ein anderes Projekt oder einen anderen Arbeitsbereich.
-hire_program_busy = Das Programm, in dem der Chat dieses Fonso läuft, ist beschäftigt.
+hire_program_busy = Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
     .help = { $again ->
         [by_itself] Es wird automatisch noch einmal versucht.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
     }
-hire_program_too_old = Das Programm, in dem der Chat dieses Fonso läuft, kann keine neuen Chats starten.
+hire_program_too_old = Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
     .help = { $again ->
         [by_itself] Installiere die Updates. Dann wird es automatisch noch einmal versucht.
        *[other] Installiere die Updates. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
     }
-hire_program_unreachable = Das Programm, in dem der Chat dieses Fonso läuft, antwortet nicht.
+hire_program_unreachable = Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
     .help = { $again ->
         [by_itself] Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
@@ -255,16 +255,16 @@ import_not_stopped = Der Import dieses Chats ist nicht stehen geblieben, deshalb
 import_old_folder = Dieser Chat kann in seinem neuen Ordner noch nicht starten, weil sein Programm noch den alten sucht.
     .help = Aktualisiere { -cortexkit } und versuch es dann noch einmal.
 import_persona_missing = { $computer ->
-        [here] Die Persona dieses Fonso ist auf diesem Computer nicht installiert.
-        [unnamed] Die Persona dieses Fonso ist auf dem Computer nicht installiert.
-       *[other] Die Persona dieses Fonso ist auf { $computer } nicht installiert.
+        [here] Die Persona dieses Fonsos ist auf diesem Computer nicht installiert.
+        [unnamed] Die Persona dieses Fonsos ist auf dem Computer nicht installiert.
+       *[other] Die Persona dieses Fonsos ist auf { $computer } nicht installiert.
     }
     .help = Installiere sie und versuch es dann noch einmal. Der Fonso und der Chat bleiben, wie sie sind.
-import_persona_needs_choices = Bei der Persona dieses Fonso musst du Optionen wählen, deshalb wurde für diesen Chat noch nichts angelegt.
+import_persona_needs_choices = Bei der Persona dieses Fonsos musst du Optionen wählen, deshalb wurde für diesen Chat noch nichts angelegt.
     .help = Installiere die Persona zuerst selbst und versuch es dann noch einmal.
-import_persona_not_installed = Die Persona dieses Fonso konnte nicht installiert werden, deshalb wurde für diesen Chat noch nichts angelegt.
+import_persona_not_installed = Die Persona dieses Fonsos konnte nicht installiert werden, deshalb wurde für diesen Chat noch nichts angelegt.
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
-import_persona_refused = Ein Teil von { -cortexkit } hat die Persona dieses Fonso abgelehnt, deshalb wurde für diesen Chat noch nichts angelegt.
+import_persona_refused = Ein Teil von { -cortexkit } hat die Persona dieses Fonsos abgelehnt, deshalb wurde für diesen Chat noch nichts angelegt.
     .help = Versuch es noch einmal. Falls der Import wieder stehen bleibt, aktualisiere { -cortexkit }.
 import_program_missing = { $computer ->
         [here] Das Programm, aus dem dieser Chat kommt, ist auf diesem Computer nicht installiert.
@@ -273,7 +273,7 @@ import_program_missing = { $computer ->
     }
     .help = Installiere es und versuch es dann noch einmal.
 import_project_memories_stopped = Das Gedächtnis und die Notizen dieses Projekts konnten nicht übernommen werden.
-import_publisher_unconfirmed = Die Persona dieses Fonso bringt Skills von einem Herausgeber mit, den du nicht bestätigt hast. Deshalb wurde für diesen Chat noch nichts angelegt.
+import_publisher_unconfirmed = Die Persona dieses Fonsos bringt Skills von einem Herausgeber mit, den du nicht bestätigt hast. Deshalb wurde für diesen Chat noch nichts angelegt.
     .help = Installiere die Persona zuerst selbst, damit du dir die Skills ansehen kannst. Versuch es dann noch einmal.
 import_running = Es läuft schon ein Import.
     .help = Warte, bis er fertig ist, und versuch es dann noch einmal.
@@ -304,14 +304,14 @@ model_not_offered = { $computer ->
        *[other] { $model } ist auf { $computer } nicht verfügbar.
     }
     .help = Wähle ein anderes Modell.
-needed_by_persona = Die Persona dieses Fonso braucht das, deshalb bleibt es eingeschaltet.
+needed_by_persona = Die Persona dieses Fonsos braucht das, deshalb bleibt es eingeschaltet.
 no_account_usable = Für die Modelle dieser Aufgabe lässt sich kein Konto verwenden.
     .help = Prüfe deine Anmeldungen.
 no_model_available = Für diese Aufgabe war kein Modell verfügbar.
     .help = Bitte den Fonso dieser Aufgabe, sie später noch einmal zu starten.
 no_model_fits = Keines der Modelle, die du erlaubst, kann diese Aufgabe erledigen.
     .help = Erlaube mehr Modelle oder melde dich bei einem weiteren Konto an.
-no_model_free = Alle Modelle, die diese Aufgabe erledigen könnten, sind gerade beschäftigt oder aufgebraucht.
+no_model_free = Alle Modelle, die diese Aufgabe erledigen könnten, sind gerade beschäftigt oder haben ihr Limit erreicht.
     .help = Bitte den Fonso dieser Aufgabe, sie später noch einmal zu starten.
 no_program_fits = { $computer ->
         [here] Kein Programm auf diesem Computer kann diese Aufgabe ausführen.
@@ -319,19 +319,19 @@ no_program_fits = { $computer ->
        *[other] Kein Programm auf { $computer } kann diese Aufgabe ausführen.
     }
     .help = Prüfe, ob die „{ -model-runner }“ läuft, oder installiere ein weiteres Agentenprogramm.
-no_program_for_messages = Nachrichten an einen Fonso konnten nicht zugestellt werden, weil kein Programm da war, das sie annimmt. Sie bleiben gespeichert und gehen hinaus, sobald ein Programm da ist.
+no_program_for_messages = Nachrichten an einen Fonso konnten nicht zugestellt werden, weil kein Programm da war, das sie annimmt. Sie bleiben gespeichert und werden gesendet, sobald ein Programm da ist.
 older_messages_need_update = { $fonso ->
-        [unnamed] Die älteren Nachrichten dieses Fonso lassen sich noch nicht in das andere Programm mitnehmen.
+        [unnamed] Die älteren Nachrichten dieses Fonsos lassen sich noch nicht in das andere Programm mitnehmen.
        *[other] Die älteren Nachrichten von { $fonso } lassen sich noch nicht in das andere Programm mitnehmen.
     }
     .help = Aktualisiere { -cortexkit } und versuch es dann noch einmal.
 older_messages_not_readable_there = { $fonso ->
-        [unnamed] { $program } kann die älteren Nachrichten dieses Fonso nicht lesen, deshalb würden sie dort fehlen.
+        [unnamed] { $program } kann die älteren Nachrichten dieses Fonsos nicht lesen, deshalb würden sie dort fehlen.
        *[other] { $program } kann die älteren Nachrichten von { $fonso } nicht lesen, deshalb würden sie dort fehlen.
     }
     .help = Wähle ein anderes Programm.
 older_messages_not_ready = { $fonso ->
-        [unnamed] Die älteren Nachrichten dieses Fonso wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
+        [unnamed] Die älteren Nachrichten dieses Fonsos wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
        *[other] Die älteren Nachrichten von { $fonso } wären zurückgeblieben, deshalb hat der Wechsel in das andere Programm nicht begonnen.
     }
     .help = Versuch es gleich noch einmal.
@@ -393,13 +393,13 @@ persona_too_many_layers = Diese Persona baut auf zu vielen anderen auf.
     .help = Wähle als Grundlage eine, die näher am Original ist.
 plan_being_reviewed = Dieser Plan wird gerade noch einmal geprüft.
     .help = Antworte, wenn die neue Version da ist.
-plugins_unread = Die Plugins dieses Fonso konnten nicht geprüft werden.
+plugins_unread = Die Plugins dieses Fonsos konnten nicht geprüft werden.
     .help = Versuch es noch einmal.
 program_already_used = { $fonso ->
         [unnamed] Dieser Fonso läuft schon in { $program }.
        *[other] { $fonso } läuft schon in { $program }.
     }
-program_cannot_host = { $program } kann den Chat dieses Fonso nicht ausführen.
+program_cannot_host = { $program } kann den Chat dieses Fonsos nicht ausführen.
     .help = Wähle ein anderes Programm.
 program_change_gone = Diesen Wechsel gibt es nicht mehr.
 program_change_needs_part = { $module ->
@@ -416,7 +416,7 @@ program_change_running = { $fonso ->
        *[other] { $fonso } wechselt schon in ein anderes Programm.
     }
 program_change_unchecked = { $fonso ->
-        [unnamed] Es ließ sich nicht prüfen, ob das Gedächtnis dieses Fonso in das andere Programm mitkommt.
+        [unnamed] Es ließ sich nicht prüfen, ob das Gedächtnis dieses Fonsos in das andere Programm mitkommt.
        *[other] Es ließ sich nicht prüfen, ob das Gedächtnis von { $fonso } in das andere Programm mitkommt.
     }
     .help = Versuch es gleich noch einmal.
@@ -454,8 +454,8 @@ project_has_fonso = { $fonso ->
        *[other] Gib beim Einstellen an, dass der neue Fonso an { $fonso } berichtet.
     }
 project_has_unfinished_hire = { $fonso ->
-        [unnamed] Für dieses Projekt wurde ein Fonso eingestellt, aber das wurde nicht abgeschlossen.
-       *[other] { $fonso } wurde für dieses Projekt eingestellt, aber das wurde nicht abgeschlossen.
+        [unnamed] Die Einstellung eines Fonsos für dieses Projekt wurde begonnen, aber nicht abgeschlossen.
+       *[other] Die Einstellung von { $fonso } für dieses Projekt wurde begonnen, aber nicht abgeschlossen.
     }
     .help = { $fonso ->
         [unnamed] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
@@ -476,8 +476,8 @@ projects_unreadable = Deine Projekte können gerade nicht gelesen werden, deshal
 purpose_missing = Sag, wofür dieser Fonso da ist.
 purpose_too_long = { $most ->
         [missing] Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang.
-        [one] Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens { $most } Zeichen ist möglich.
-       *[other] Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Höchstens { $most } Zeichen sind möglich.
+        [one] Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens { $most } Zeichen haben.
+       *[other] Deine Beschreibung, wofür dieser Fonso da ist, ist zu lang. Sie darf höchstens { $most } Zeichen haben.
     }
 question_answered = Diese Frage ist schon beantwortet.
 question_changed = Diese Frage hat sich geändert, während du geantwortet hast.
@@ -573,7 +573,7 @@ room_member_stays = { $who ->
         [person] Aus einem Raum lassen sich nur Fonsos entfernen.
        *[other] Der Fonso, der einen Raum leitet, lässt sich nicht daraus entfernen.
     }
-room_members_only_here = Du kannst nur die Mitglieder einer Besprechung ändern, an der du teilnimmst.
+room_members_only_here = Die Mitgliederliste einer Besprechung kannst du nur ändern, wenn du selbst daran teilnimmst.
     .help = Tritt ihr zuerst bei.
 room_messages_stuck = Nachrichten in Räumen kommen gerade nicht bei deinen Fonsos an. Sie bleiben gespeichert.
 room_not_damaged = Dieser Raum ist nicht beschädigt, deshalb gibt es nichts zu reparieren.
@@ -585,9 +585,9 @@ room_only_on_this_computer = { $computer ->
                *[other] Diesen Raum gibt es nur auf diesem Computer, und { $fonso } ist auf einem anderen.
             }
         [unnamed] { $fonso ->
-                [missing] Diesen Raum gibt es nur auf einem Computer, und dieser Fonso ist auf einem anderen.
-                [unnamed] Diesen Raum gibt es nur auf einem Computer, und dieser Fonso ist auf einem anderen.
-               *[other] Diesen Raum gibt es nur auf einem Computer, und { $fonso } ist auf einem anderen.
+                [missing] Diesen Raum gibt es nur auf dem betroffenen Computer, und dieser Fonso ist auf einem anderen.
+                [unnamed] Diesen Raum gibt es nur auf dem betroffenen Computer, und dieser Fonso ist auf einem anderen.
+               *[other] Diesen Raum gibt es nur auf dem betroffenen Computer, und { $fonso } ist auf einem anderen.
             }
        *[other] { $fonso ->
                 [missing] Diesen Raum gibt es nur auf { $computer }, und dieser Fonso ist auf einem anderen Computer.
@@ -626,29 +626,29 @@ skill_unreadable = Dieser Skill kann gerade nicht gelesen werden.
     .help = Versuch es noch einmal.
 starts_failed = „{ -agent-coordination }“ konnte mehrmals nicht richtig starten, deshalb wird nur noch gelesen und nichts geändert.
     .help = Installiere eine neuere Version oder lass { -cortexkit } sich selbst prüfen.
-switch_check_stalled = Die Prüfung des Gedächtnisses dieses Fonso war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
+switch_check_stalled = Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
     .help = Versuch es später noch einmal.
-switch_part_not_understood = „{ $module }“ hat etwas geantwortet, das diese Version von { -cortexkit } nicht lesen kann.
+switch_part_not_understood = Die laufende Version von { -cortexkit } kann die Antwort von „{ $module }“ nicht lesen.
     .help = Aktualisiere { -cortexkit } und versuch es dann noch einmal.
 switch_part_refused = „{ $module }“ hat einen Schritt des Wechsels in ein anderes Programm abgelehnt.
 switch_part_silent = „{ $module }“ hat zehn Minuten lang nicht geantwortet, deshalb wurde der Wechsel in ein anderes Programm abgebrochen.
-    .help = Prüfe, ob „{ $module }“ läuft, und versuch es dann noch einmal.
-switch_saving_stalled = Beim Speichern der älteren Nachrichten dieses Fonso ging es eine Stunde lang nicht voran, deshalb hat sich nichts geändert.
+    .help = Prüfe, ob „{ $module }“ läuft, und versuch dann erneut, das Programm zu wechseln.
+switch_saving_stalled = Beim Speichern der älteren Nachrichten dieses Fonsos ging es eine Stunde lang nicht voran, deshalb hat sich nichts geändert.
     .help = Versuch es später noch einmal.
 switch_stopped = Der Wechsel in ein anderes Programm ist stehen geblieben, bevor er fertig war.
     .help = Versuch es später noch einmal.
 switch_summary_stalled = Bei der Zusammenfassung dieses Chats ging es eine Stunde lang nicht voran, deshalb hat sich nichts geändert.
     .help = Versuch es später noch einmal.
-switch_turn_paused = Dieser Fonso steckt mitten in einer Antwort, die pausiert ist.
-    .help = Stoppe diese Antwort und versuch es dann noch einmal.
+switch_turn_paused = Bei diesem Fonso ist eine begonnene Antwort pausiert.
+    .help = Stoppe diese Antwort und versuch dann erneut, das Programm zu wechseln.
 switch_turn_too_long = Dieser Fonso war nach 15 Minuten noch am Antworten, deshalb hat sich nichts geändert.
     .help = Versuch es noch einmal, wenn die Antwort fertig ist.
 switch_turn_waits_for_limit = Dieser Fonso steckt mitten in einer Antwort, die darauf wartet, dass das Limit des Kontos zurückgesetzt wird.
-    .help = Stoppe diese Antwort und versuch es dann noch einmal.
+    .help = Stoppe diese Antwort und versuch dann erneut, das Programm zu wechseln.
 switch_turn_waits_for_sign_in = Dieser Fonso steckt mitten in einer Antwort, die darauf wartet, dass du dich neu anmeldest.
-    .help = Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
+    .help = Melde dich an oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
 switch_turn_waits_for_spending = Dieser Fonso steckt mitten in einer Antwort, die auf deine Entscheidung zu einem Ausgabenlimit wartet.
-    .help = Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
+    .help = Entscheide über das Ausgabenlimit oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
 task_account_used_up = Das Limit des Kontos für diese Aufgabe ist aufgebraucht.
     .help = Es kann weitergehen, sobald das Limit zurückgesetzt ist, oder schon vorher mit einem anderen Modell.
 task_changed_at_start = Diese Aufgabe wurde geändert, während ein Modell für sie ausgesucht wurde. Deshalb ist sie nicht gestartet.
@@ -692,7 +692,7 @@ too_many_skills_at_hand = { $most ->
         [one] Für einen Fonso lässt sich höchstens { $most } Skill anheften.
        *[other] Für einen Fonso lassen sich höchstens { $most } Skills anheften.
     }
-    .help = Lass den Fonso nach einigen davon stattdessen suchen.
+    .help = Lass den Fonso stattdessen nach einigen davon suchen.
 tools_with_same_name = { $tool ->
         [missing] Zwei Werkzeuge haben denselben Namen, deshalb können nicht beide eingeschaltet sein.
        *[other] Zwei Werkzeuge heißen { $tool }, deshalb können nicht beide eingeschaltet sein.
@@ -711,7 +711,7 @@ wake_fonsos = { $count ->
     }
     .help = { $count ->
         [one] Weck den Fonso auf, wenn die Arbeit weitergehen soll.
-       *[other] Weck die Fonsos einzeln auf, wenn sie wieder arbeiten sollen.
+       *[other] Weck jeden Fonso auf, sobald er wieder arbeiten soll.
     }
 wakeups_stuck = Automatisierungen können deine Fonsos gerade nicht aufwecken. Die Weckrufe bleiben gespeichert.
 work_records_differ = Was „{ -agent-coordination }“ über laufende Arbeit weiß, stimmt nicht mit dem überein, was gespeichert ist.
@@ -736,32 +736,32 @@ worker_waits_for_fonso = { $fonso ->
 worker_without_pause = Diese Art von Aufgabe lässt sich nicht pausieren.
     .help = Lass sie fertig werden oder stoppe sie.
 allow = Erlauben
-allow_module = „{ $module }“ in deinen Chats auf { $on } erlauben?
-allow_module_more = „{ $module }“ in deinen Chats auf { $on } mehr erlauben?
+allow_module = „{ $module }“ Zugriff auf deine Chats auf { $on } erlauben?
+allow_module_more = „{ $module }“ mehr Zugriff auf deine Chats auf { $on } erlauben?
 change_given_up = { $fonso } bleibt bei { $from }
 change_not_possible = Der Wechsel von { $from } zu { $to } wurde abgebrochen. { $why ->
-        [unknown_chat] „{ -context-and-memory-manager }“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
-        [memory_moving] Das Gedächtnis des Fonso wird schon übertragen.
-        [memory_moved] Das Gedächtnis des Fonso wurde schon an eine andere Stelle übertragen.
-        [busy] Der Chat des Fonso war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
+        [unknown_chat] „{ -context-and-memory-manager }“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
+        [memory_moving] Das Gedächtnis des Fonsos wird schon übertragen.
+        [memory_moved] Das Gedächtnis des Fonsos wurde schon an eine andere Stelle übertragen.
+        [busy] Der Chat des Fonsos war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
         [needs_an_answer] Der Fonso muss im Chat einmal antworten, bevor das Gedächtnis mitkommen kann. Sende eine Nachricht und versuch es dann noch einmal.
-        [memory_behind] Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonso. Versuch es in ein paar Minuten noch einmal.
-        [summaries_off] Für den Chat des Fonso sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
-        [other_change_open] Am Chat des Fonso ist schon eine andere Änderung offen.
-        [no_cut] Der Verlauf des Fonso lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
-        [no_history] Der Chat des Fonso hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
-        [memory_not_ready] Das Gedächtnis des Fonso war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
-        [memory_refused] „{ -context-and-memory-manager }“ hat im Gedächtnis des Fonso etwas gefunden, das noch nicht mitkommen kann.
-        [older_messages_differ] Die Liste der älteren Nachrichten des Fonso passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
-        [older_messages_not_saved] { $from } kann die älteren Nachrichten des Fonso noch nicht für { $to } speichern.
-        [older_messages_not_read] { $to } kann die älteren Nachrichten des Fonso noch nicht lesen. Aktualisiere { -cortexkit } und versuch es dann noch einmal.
-        [memory_left_behind] { $to } hat das Gedächtnis des Fonso nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht { $from } ein Update.
-       *[other] Es wurde nichts übertragen. Auf der Seite des Fonso steht mehr dazu.
+        [memory_behind] Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonsos. Versuch es in ein paar Minuten noch einmal.
+        [summaries_off] Für den Chat des Fonsos sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
+        [other_change_open] Am Chat des Fonsos ist schon eine andere Änderung offen.
+        [no_cut] Der Verlauf des Fonsos lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
+        [no_history] Der Chat des Fonsos hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
+        [memory_not_ready] Das Gedächtnis des Fonsos war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
+        [memory_refused] „{ -context-and-memory-manager }“ hat im Gedächtnis des Fonsos etwas gefunden, das noch nicht mitkommen kann.
+        [older_messages_differ] Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
+        [older_messages_not_saved] { $from } kann die älteren Nachrichten des Fonsos noch nicht für { $to } speichern.
+        [older_messages_not_read] { $to } kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere { -cortexkit } und versuch es dann noch einmal.
+        [memory_left_behind] { $to } hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht { $from } ein Update.
+       *[other] Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.
     }
 change_part_failed = { $how ->
         [refused] „{ $module }“ hat einen Schritt des Wechsels zu { $to } abgelehnt, deshalb wurde nichts übertragen.
         [silent] „{ $module }“ hat zehn Minuten lang nicht geantwortet. Deshalb wurde der Wechsel zu { $to } abgebrochen und nichts übertragen.
-       *[not_understood] „{ $module }“ hat etwas geantwortet, das diese Version von { -cortexkit } nicht lesen kann. Deshalb wurde der Wechsel zu { $to } abgebrochen und nichts übertragen.
+       *[not_understood] Die laufende Version von { -cortexkit } kann die Antwort von „{ $module }“ nicht lesen. Deshalb wurde der Wechsel zu { $to } abgebrochen und nichts übertragen.
     }
 change_stalled = { $step ->
         [summary] Bei der Zusammenfassung des Verlaufs ging es eine Stunde lang nicht voran, deshalb wurde der Wechsel zu { $to } abgebrochen.
@@ -771,10 +771,10 @@ change_stalled = { $step ->
 change_stuck = { $fonso } steckt beim Wechsel zu { $to } fest
 change_stuck_more = Nachrichten warten, bis der Wechsel abgeschlossen ist. Öffne die Seite von { $fonso }, um zu sehen, woran es liegt, und versuch es dort noch einmal.
 change_turn_paused = { $why ->
-        [limit] Eine angefangene Antwort wartet darauf, dass das Limit des Kontos zurückgesetzt wird, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
-        [spending] Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel kann erst nach einer Antwort beginnen. Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
-        [sign_in] Eine angefangene Antwort wartet darauf, dass du dich neu anmeldest, und ein Wechsel kann erst nach einer Antwort beginnen. Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
-       *[other] Eine angefangene Antwort ist pausiert, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+        [limit] Eine angefangene Antwort wartet darauf, dass das Limit des Kontos für das Modell zurückgesetzt wird, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
+        [spending] Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Entscheide über das Limit oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
+        [sign_in] Eine angefangene Antwort wartet darauf, dass du dich beim Konto für das Modell neu anmeldest, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Melde dich an oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
+       *[other] Eine angefangene Antwort ist pausiert, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
     }
 change_turn_too_long = Nach 15 Minuten lief noch eine Antwort, deshalb wurde der Wechsel zu { $to } abgebrochen. Versuch es noch einmal, wenn die Antwort fertig ist.
 change_waits = { $to } ist noch nicht bereit für { $fonso }
@@ -791,7 +791,7 @@ chat_module_gone = { $how ->
            *[other] „{ $module }“ wurde auf { $computer } ausgeschaltet
         }
     }
-chat_module_gone_more = Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+chat_module_gone_more = Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
 chat_module_gone_needed = { $how ->
         [removed] { $computer ->
             [here] „{ $module }“ wurde von diesem Computer entfernt
@@ -805,10 +805,10 @@ chat_module_gone_needed = { $how ->
         }
     }
 chat_module_gone_needed_more = { $fonsos ->
-        [missing] Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist.
-        [one] { $fonsos } braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist.
-       *[other] { $fonsos } brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist.
-    } Deine anderen Chats laufen ohne das Modul weiter.
+        [missing] Ein Fonso braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist.
+        [one] { $fonsos } braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist.
+       *[other] { $fonsos } brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist.
+    } Deine anderen Chats laufen ohne diesen Teil weiter.
 do_not_allow = Nicht erlauben
 fonso_chat_not_started = Der Chat von { $fonso } ist nicht gestartet
 fonso_chat_not_started_more = Die wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt innerhalb einer Stunde, oder sofort, wenn du das Modell oder den Projektordner änderst.
@@ -833,17 +833,17 @@ fonso_folder_not_approved = { $fonso } wartet, bis du den Ordner genehmigst
 fonso_folder_not_approved_more = { $waiting ->
         [1] Die wartende Nachricht bleibt gespeichert.
        *[other] Alle { $waiting } wartenden Nachrichten bleiben gespeichert.
-    } Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
+    } Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
 fonso_gets_no_messages = { $fonso } bekommt keine Nachrichten
 fonso_gets_no_messages_more = Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. { $waiting ->
-        [1] Die wartende Nachricht bleibt gespeichert und wird noch einmal versucht.
-       *[other] Alle { $waiting } wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
+        [1] Die wartende Nachricht bleibt gespeichert. Es wird erneut versucht, sie zuzustellen.
+       *[other] Alle { $waiting } wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
     }
 fonso_messages_on_hold = Nachrichten an { $fonso } werden zurückgehalten
 fonso_messages_on_hold_more = Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. { $waiting ->
         [1] Die wartende Nachricht bleibt gespeichert.
        *[other] Alle { $waiting } wartenden Nachrichten bleiben gespeichert.
-    } Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn { $fonso } in ein anderes Programm wechselt.
+    } Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn { $fonso } in ein anderes Programm wechselt.
 fonso_needs_sign_in = { $fonso } braucht eine Anmeldung
 fonso_needs_sign_in_more = { $computer ->
         [here] Das Modell ist von { $company }, und auf diesem Computer ist niemand bei { $company } angemeldet.
@@ -852,31 +852,31 @@ fonso_needs_sign_in_more = { $computer ->
     } Melde dich an oder wähle ein anderes Modell. Bis dahin warten die Nachrichten.
 fonso_needs_spending_check = { $fonso } wartet auf eine neue Prüfung der Kosten
 fonso_needs_spending_check_more = Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib { $fonso }, um weiterzumachen. Die Kosten werden dann neu geprüft.
-fonso_runs_again = { $fonso } läuft wieder, und die wartenden Nachrichten gehen hinaus
+fonso_runs_again = { $fonso } läuft wieder, und die wartenden Nachrichten werden gesendet
 fonso_turns_fail = { $count ->
         [1] { $fonso } kann nicht antworten: Die letzte Antwort endete mit einem Fehler
        *[other] { $fonso } kann nicht antworten: Die letzten { $count } Antworten endeten mit einem Fehler
     }
 fonso_turns_fail_more = Beginn: { $since }. Die Nachrichten warten, bis eine Antwort wieder gelingt.
 fonso_waits_for_answer = { $fonso } wartet schon { $waited } auf deine Antwort
-fonso_waits_for_module = { $fonso } braucht „{ $module }“, das in diesen Chats nicht erlaubt ist
-fonso_waits_for_module_more = Erlaube es dort oder gib { $fonso } eine andere Persona.
+fonso_waits_for_module = { $fonso } wartet auf „{ $module }“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
+fonso_waits_for_module_more = Erlaube den Teil dort oder gib { $fonso } eine andere Persona.
 fonso_without_account = { $fonso } kann nicht laufen: Kein Konto für das Modell ist frei
-fonso_without_account_more = Die Nachrichten bleiben gespeichert und gehen hinaus, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
+fonso_without_account_more = Die Nachrichten bleiben gespeichert und werden gesendet, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
 fonsos_reported_elsewhere = { $computer ->
         [here] Mehrere Fonsos dieses Computers wurden gleichzeitig auf einem anderen gemeldet
         [unnamed] Mehrere Fonsos eines Computers wurden gleichzeitig auf einem anderen gemeldet
        *[other] Mehrere Fonsos von { $computer } wurden gleichzeitig auf einem anderen Computer gemeldet
     }
-fonsos_reported_elsewhere_more = Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „{ -agent-coordination }“ neu, sobald das abgeschlossen ist.
+fonsos_reported_elsewhere_more = Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh bei jedem Fonso auf der Seite nach, auf welchem Computer er läuft. Falls einer wirklich verschoben wurde, starte „{ -agent-coordination }“ neu, sobald das abgeschlossen ist.
 fonsos_without_chat = { $fonsos ->
         [one] { $fonsos } kann nicht antworten, weil dieser Fonso erst danach dazugekommen ist. Schick diesen Fonso in den Ruhestand und stell ihn noch einmal ein.
        *[other] { $fonsos } können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
     }
 hire_again_approve = { $name } einstellen, obwohl sich geändert hat, was die Persona installiert?
-hire_changed = Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
+hire_changed = Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet die Einstellung auf eine neue Genehmigung.
 hire_fonso = Neuen Fonso namens { $name } einstellen?
-hire_lives_on = Der neue Fonso läuft auf { $on }, dem Computer des Fonso, der ihn vorschlägt.
+hire_lives_on = Der neue Fonso wird auf { $on } laufen. Dort läuft auch der Fonso, der ihn vorschlägt.
 hire_model = Modell: { $model }.
 hire_persona = Persona: { $persona }.
 hire_program = Programm: { $program }.
@@ -884,12 +884,12 @@ hire_purpose = Zweck:
 hire_starts_in = Startet im Ordner { $folder }.
 hire_tag = Kürzel: { $tag }.
 hire_workspace_head = Neue Leitung des Arbeitsbereichs namens { $name } einstellen?
-hook_answer_add = Kann die Antworten des Modells lesen und Text hinzufügen.
+hook_answer_add = Kann die Antworten des Modells lesen und sie mit Text ergänzen.
 hook_answer_read = Kann die Antworten des Modells lesen.
 hook_call_ask = Kann dich fragen, bevor ein Werkzeugaufruf ausgeführt wird.
 hook_call_change = Kann einen Werkzeugaufruf ändern, bevor er ausgeführt wird.
 hook_call_stop = Kann einen Werkzeugaufruf stoppen, bevor er ausgeführt wird.
-hook_message_add = Kann deine Nachrichten lesen und Text hinzufügen.
+hook_message_add = Kann deine Nachrichten lesen und sie mit Text ergänzen.
 hook_message_change = Kann deine Nachrichten lesen und ändern, bevor das Modell sie sieht.
 hook_message_read = Kann deine Nachrichten lesen.
 hook_new = Neu:
@@ -898,21 +898,21 @@ hook_only_count = { $count ->
        *[other] Nur für { $count } Werkzeuge.
     }
 hook_only_tools = Nur für { $tools }.
-hook_result_add = Kann die Ergebnisse von Werkzeugen lesen und Text hinzufügen.
+hook_result_add = Kann die Ergebnisse von Werkzeugen lesen und sie mit Text ergänzen.
 hook_result_change = Kann die Ergebnisse von Werkzeugen lesen und ändern, bevor das Modell oder ein Programm sie sieht.
 hook_result_read = Kann die Ergebnisse von Werkzeugen lesen.
 hook_tools = { $what ->
-        [call_stop] Werkzeugaufrufe, die das Modul stoppen kann
-        [call_ask] Werkzeugaufrufe, zu denen das Modul dich fragen kann
-        [call_change] Werkzeugaufrufe, die das Modul ändern kann
-        [result_change] Werkzeuge, deren Ergebnisse das Modul lesen und ändern kann
-        [result_add] Werkzeuge, deren Ergebnisse das Modul lesen und mit Text ergänzen kann
-       *[result_read] Werkzeuge, deren Ergebnisse das Modul lesen kann
+        [call_stop] Werkzeugaufrufe, die dieser Teil stoppen kann
+        [call_ask] Werkzeugaufrufe, zu denen dieser Teil dich fragen kann
+        [call_change] Werkzeugaufrufe, die dieser Teil ändern kann
+        [result_change] Werkzeuge, deren Ergebnisse dieser Teil lesen und ändern kann
+        [result_add] Werkzeuge, deren Ergebnisse dieser Teil lesen und mit Text ergänzen kann
+       *[result_read] Werkzeuge, deren Ergebnisse dieser Teil lesen kann
     }
 hook_until_removed = Diese Berechtigung gilt für alle deine Fonsos auf { $on } und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
-hook_waits_calls = Wenn das Modul nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
-hook_waits_messages = Wenn das Modul nicht läuft, können deine Nachrichten nicht gesendet werden.
-hook_waits_results = Wenn das Modul nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
+hook_waits_calls = Wenn dieser Teil nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
+hook_waits_messages = Wenn dieser Teil nicht läuft, können deine Nachrichten nicht gesendet werden.
+hook_waits_results = Wenn dieser Teil nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
 import_brought_nothing = { $chats ->
         [0] Nicht übernommen: Gedächtnis und Notizen deiner Projekte
         [1] Der Chat konnte nicht übernommen werden
@@ -1011,13 +1011,13 @@ message_not_delivered_offline = { $to ->
         [unnamed] der andere Computer
        *[other] { $to }
     } eingeschaltet ist.
-module = Modul
+module = Teil von CortexKit
 module_as_before_until_answer = Bis du antwortest, tut „{ $module }“ nur, was du früher erlaubt hast.
 module_unused_until_answer = Bis du antwortest, wird „{ $module }“ in keinem Chat verwendet.
 move_unconfirmed = { $to ->
-        [missing] { $fonso } ist noch nicht vollständig auf einen anderen Computer verschoben
-        [unnamed] { $fonso } ist noch nicht vollständig auf einen anderen Computer verschoben
-       *[other] { $fonso } ist noch nicht vollständig auf { $to } verschoben
+        [missing] Der Umzug von { $fonso } auf einen anderen Computer ist noch nicht bestätigt
+        [unnamed] Der Umzug von { $fonso } auf einen anderen Computer ist noch nicht bestätigt
+       *[other] Der Umzug von { $fonso } auf { $to } ist noch nicht bestätigt
     }
 move_unconfirmed_more = Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. { $computer ->
         [here] Die Kopie hier bleibt, wie sie ist.
@@ -1033,11 +1033,11 @@ program_takes_no_messages_more = { $fonsos ->
 records_set_back = Die Aufzeichnungen von { -cortexkit } sind auf einem älteren Stand
 records_set_back_more = Was von { $from } bis { $to } passiert ist, fehlt: Nachrichten können verloren sein oder zweimal ankommen, fertige Arbeit kann offen aussehen, und Fragen, die du beantwortet hast, sind wieder offen.
 retire_fonso = Eingestellten Fonso { $fonso } in den Ruhestand schicken?
-retire_means = Der Ruhestand ist endgültig. Der Chat des Fonso wird gelöscht, seine Arbeit wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
+retire_means = Der Ruhestand ist endgültig. Der Chat wird gelöscht, die Arbeit dieses Fonsos wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
 room_copy_removed = { $computer ->
-        [here] Raum „{ $room }“ ist nicht mehr auf diesem Computer: Die Kopie ließ sich nicht wiederherstellen
-        [unnamed] Raum „{ $room }“ ist nicht mehr auf einem Computer: Die Kopie ließ sich nicht wiederherstellen
-       *[other] Raum „{ $room }“ ist nicht mehr auf { $computer }: Die Kopie ließ sich nicht wiederherstellen
+        [here] Die Kopie von Raum „{ $room }“ wurde auf diesem Computer entfernt: Sie ließ sich nicht wiederherstellen
+        [unnamed] Die Kopie von Raum „{ $room }“ wurde auf einem Computer entfernt: Sie ließ sich nicht wiederherstellen
+       *[other] Die Kopie von Raum „{ $room }“ wurde auf { $computer } entfernt: Sie ließ sich nicht wiederherstellen
     }
 room_flows_again = Die Nachrichten kommen wieder an.
 room_gets_nothing = { $computer ->
@@ -1046,7 +1046,7 @@ room_gets_nothing = { $computer ->
        *[other] Raum „{ $room }“ bekommt auf { $computer } keine Nachrichten mehr von deinen anderen Computern
     }
 room_holds_posts = Raum „{ $room }“ hält Nachrichten zurück
-room_holds_posts_more = Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, gehen die Nachrichten hinaus.
+room_holds_posts_more = Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, werden die Nachrichten gesendet.
 room_only_here = { $computer ->
         [here] Raum „{ $room }“ gibt es jetzt nur noch auf diesem Computer, mit dem ganzen Verlauf
         [unnamed] Raum „{ $room }“ gibt es jetzt nur noch auf einem einzigen Computer, mit dem ganzen Verlauf
@@ -1067,7 +1067,7 @@ room_partly_rebuilt_more = { $before ->
        *[other] Die übrigen sind auf { $computer } nicht mehr lesbar.
     }
 room_paused_damaged = Raum „{ $room }“ ist pausiert
-room_paused_damaged_more = Eine Nachricht von einem anderen Computer ist beschädigt, und die danach warten.
+room_paused_damaged_more = Eine Nachricht von einem anderen Computer ist beschädigt. Die nachfolgenden Nachrichten warten.
 room_posts_carried = { $computer ->
         [here] Die Nachrichten, die nur dieser Computer hatte, sind jetzt auch auf deinen anderen Computern.
         [unnamed] Die Nachrichten, die nur der eine Computer hatte, sind jetzt auch auf deinen anderen Computern.
@@ -1124,7 +1124,7 @@ spend_limit_too_little_left = { $period ->
        *[other] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Zeitraum
     }
 spend_limit_too_little_left_more = { $covers ->
-        [everything] Das Limit zählt alle bezahlte Arbeit.
+        [everything] Das Limit gilt für alle kostenpflichtigen Arbeiten.
         [fonso] { $name ->
             [missing] Das Limit zählt, was einer deiner Fonsos ausgibt.
            *[other] Das Limit zählt, was der Fonso { $name } ausgibt.
@@ -1137,7 +1137,7 @@ spend_limit_too_little_left_more = { $covers ->
             [missing] Das Limit zählt, was über eine deiner Anmeldungen ausgegeben wird.
            *[other] Das Limit zählt, was über die Anmeldung { $name } ausgegeben wird.
         }
-       *[other] Das Limit zählt einen Teil deiner bezahlten Arbeit.
+       *[other] Das Limit gilt für einen Teil deiner kostenpflichtigen Arbeiten.
     } Übrig: { $left }. Verbraucht oder für laufende Arbeit reserviert: { $used }. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: { $resets }.
 spend_limit_used_up = { $period ->
         [day] Ausgabenlimit aufgebraucht: { $limit } pro Tag
@@ -1145,7 +1145,7 @@ spend_limit_used_up = { $period ->
        *[other] Ausgabenlimit aufgebraucht: { $limit } pro Zeitraum
     }
 spend_limit_used_up_more = { $covers ->
-        [everything] Das Limit zählt alle bezahlte Arbeit.
+        [everything] Das Limit gilt für alle kostenpflichtigen Arbeiten.
         [fonso] { $name ->
             [missing] Das Limit zählt, was einer deiner Fonsos ausgibt.
            *[other] Das Limit zählt, was der Fonso { $name } ausgibt.
@@ -1158,8 +1158,8 @@ spend_limit_used_up_more = { $covers ->
             [missing] Das Limit zählt, was über eine deiner Anmeldungen ausgegeben wird.
            *[other] Das Limit zählt, was über die Anmeldung { $name } ausgegeben wird.
         }
-       *[other] Das Limit zählt einen Teil deiner bezahlten Arbeit.
-    } Verbraucht oder für laufende Arbeit reserviert: { $used }. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: { $resets }.
+       *[other] Das Limit gilt für einen Teil deiner kostenpflichtigen Arbeiten.
+    } Verbraucht oder für laufende Arbeit reserviert: { $used }. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: { $resets }.
 turn_too_long = Die letzte Anfrage hatte etwa { $requested } Token, mehr als die { $window }, die das Modell annimmt.
 turn_too_long_unknown = Die letzte Anfrage war länger, als das Modell annimmt.
 work_stuck = { $kind ->
@@ -1168,12 +1168,12 @@ work_stuck = { $kind ->
         [review] Eine Durchsicht durch mehrere Modelle für { $fonso } kommt nicht weiter
        *[other] Eine Arbeit von { $fonso } kommt nicht weiter
     }
-work_stuck_more = { $stuck } lang ging nichts voran, und { $fonso } hat es trotz zwei Warnungen nicht behoben. Frag { $fonso } danach.
+work_stuck_more = { $stuck } lang ging nichts voran. Auch nach zwei Warnungen hat { $fonso } das Problem nicht behoben. Frag { $fonso } danach.
 work_waits_for_any_room = Arbeit wartet auf ein freies Modell
 work_waits_for_any_room_more = { $count ->
         [1] Eine Aufgabe wartet seit { $since }.
        *[other] { $count } Aufgaben warten seit { $since }.
-    } Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: { $next }. Die Arbeit geht von selbst weiter.
+    } Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: { $next }. Die Arbeit geht von selbst weiter.
 work_waits_for_room = Arbeit wartet, bis { $model } wieder frei ist
 work_waits_for_room_more = { $count ->
         [1] Eine Aufgabe wartet seit { $since }.

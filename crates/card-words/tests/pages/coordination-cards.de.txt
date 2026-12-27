@@ -1,17 +1,17 @@
 === module-may-look-into-chats
 
-„Key Guard“ in deinen Chats auf Studio erlauben?
+„Key Guard“ Zugriff auf deine Chats auf Studio erlauben?
 
 Kann deine Nachrichten lesen.
 Kann die Antworten des Modells lesen.
 Kann die Ergebnisse von Werkzeugen lesen. Nur für bash und read.
 Kann einen Werkzeugaufruf stoppen, bevor er ausgeführt wird. Nur für bash.
-Wenn das Modul nicht läuft, können deine Nachrichten nicht gesendet werden.
-Wenn das Modul nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
-Wenn das Modul nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
+Wenn dieser Teil nicht läuft, können deine Nachrichten nicht gesendet werden.
+Wenn dieser Teil nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
+Wenn dieser Teil nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
 Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
 
-    Modul | Key Guard
+    Teil von CortexKit | Key Guard
     Programm | /workspace/example/key-guard
 
 [ Erlauben ]
@@ -22,23 +22,23 @@ Bis du antwortest, wird „Key Guard“ in keinem Chat verwendet.
 
 === module-may-change-everything
 
-„Key Guard“ in deinen Chats auf Studio erlauben?
+„Key Guard“ Zugriff auf deine Chats auf Studio erlauben?
 
 Kann deine Nachrichten lesen und ändern, bevor das Modell sie sieht.
-Kann die Antworten des Modells lesen und Text hinzufügen.
+Kann die Antworten des Modells lesen und sie mit Text ergänzen.
 Kann die Ergebnisse von Werkzeugen lesen und ändern, bevor das Modell oder ein Programm sie sieht. Nur für 7 Werkzeuge.
 Kann einen Werkzeugaufruf ändern, bevor er ausgeführt wird. Nur für 6 Werkzeuge.
 Kann dich fragen, bevor ein Werkzeugaufruf ausgeführt wird.
 Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
 
-    Modul | Key Guard
+    Teil von CortexKit | Key Guard
     Programm | /workspace/example/key-guard
-    Werkzeugaufrufe, die das Modul stoppen kann | bash, edit, glob, grep, read, write, webfetch
-    Werkzeugaufrufe, zu denen das Modul dich fragen kann | bash, edit, glob, grep, read, write, webfetch
-    Werkzeugaufrufe, die das Modul ändern kann | bash, edit, glob, grep, read, write, webfetch
-    Werkzeuge, deren Ergebnisse das Modul lesen und ändern kann | bash, edit, glob, grep, read, write, webfetch
-    Werkzeuge, deren Ergebnisse das Modul lesen und mit Text ergänzen kann | bash, edit, glob, grep, read, write, webfetch
-    Werkzeuge, deren Ergebnisse das Modul lesen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeugaufrufe, die dieser Teil stoppen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeugaufrufe, zu denen dieser Teil dich fragen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeugaufrufe, die dieser Teil ändern kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse dieser Teil lesen und ändern kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse dieser Teil lesen und mit Text ergänzen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse dieser Teil lesen kann | bash, edit, glob, grep, read, write, webfetch
 
 [ Erlauben ]
 [ Nicht erlauben ]
@@ -48,14 +48,14 @@ Bis du antwortest, wird „Key Guard“ in keinem Chat verwendet.
 
 === module-wants-more
 
-„Key Guard“ in deinen Chats auf Studio mehr erlauben?
+„Key Guard“ mehr Zugriff auf deine Chats auf Studio erlauben?
 
 Kann deine Nachrichten lesen.
-Neu: Kann deine Nachrichten lesen und Text hinzufügen.
-Neu: Kann die Ergebnisse von Werkzeugen lesen und Text hinzufügen.
+Neu: Kann deine Nachrichten lesen und sie mit Text ergänzen.
+Neu: Kann die Ergebnisse von Werkzeugen lesen und sie mit Text ergänzen.
 Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
 
-    Modul | Key Guard
+    Teil von CortexKit | Key Guard
     Programm | /workspace/example/key-guard
 
 [ Erlauben ]
@@ -74,7 +74,7 @@ Kürzel: issue-triage.
 Persona: @example/persona-triage.
 Programm: OpenCode.
 Modell: Example Model.
-Der neue Fonso läuft auf Studio, dem Computer des Fonso, der ihn vorschlägt.
+Der neue Fonso wird auf Studio laufen. Dort läuft auch der Fonso, der ihn vorschlägt.
 Startet im Ordner /workspace/example.
 
 
@@ -92,7 +92,7 @@ Kürzel: issue-triage.
 Persona: @example/persona-triage.
 Programm: OpenCode.
 Modell: Example Model.
-Der neue Fonso läuft auf Studio, dem Computer des Fonso, der ihn vorschlägt.
+Der neue Fonso wird auf Studio laufen. Dort läuft auch der Fonso, der ihn vorschlägt.
 Startet im Ordner /workspace/example.
 
 
@@ -104,7 +104,7 @@ Startet im Ordner /workspace/example.
 
 Wren einstellen, obwohl sich geändert hat, was die Persona installiert?
 
-Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
+Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet die Einstellung auf eine neue Genehmigung.
 
 
 [ Approve ]
@@ -115,7 +115,7 @@ Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. 
 
 Eingestellten Fonso Mara in den Ruhestand schicken?
 
-Der Ruhestand ist endgültig. Der Chat des Fonso wird gelöscht, seine Arbeit wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
+Der Ruhestand ist endgültig. Der Chat wird gelöscht, die Arbeit dieses Fonsos wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
 
 
 [ Approve ]

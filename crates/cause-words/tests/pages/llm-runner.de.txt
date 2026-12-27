@@ -27,7 +27,7 @@ chat_elsewhere
 
 chat_moving
     all: Dieser Chat wird gerade verschoben.
-        help: Sende deine Nachricht noch einmal, wenn er angekommen ist.
+        help: Sende deine Nachricht noch einmal, sobald der Chat verschoben ist.
 
 chat_on_hold
     all: Dieser Chat ist angehalten. Deine Nachricht wartet, bis er wieder läuft.
@@ -97,11 +97,11 @@ file_kind_not_read
         help: Wähle ein anderes Modell oder sende die Nachricht ohne die Datei.
 
 file_too_large
-    all: Diese Datei ist zu groß. Sie hat 5 MB, und höchstens 5 MB können gesendet werden.
+    all: Diese Datei ist 5 MB groß. Du kannst höchstens 5 MB senden.
         help: Sende eine kleinere.
-    without size: Diese Datei ist zu groß. Höchstens 5 MB können gesendet werden.
+    without size: Diese Datei ist zu groß. Du kannst höchstens 5 MB senden.
         help: Sende eine kleinere.
-    without limit: Diese Datei ist zu groß. Sie hat 5 MB.
+    without limit: Diese Datei ist zu groß. Sie ist 5 MB groß.
         help: Sende eine kleinere.
 
 file_unreadable
@@ -140,7 +140,7 @@ message_not_delivered
         help: Sende sie noch einmal.
 
 message_too_long
-    all: Diese Nachricht ist zu lang. Höchstens 5 MB können gesendet werden.
+    all: Diese Nachricht ist zu lang. Du kannst höchstens 5 MB senden.
         help: Sende eine kürzere oder schreib den Text in eine Datei.
     without limit: Diese Nachricht ist zu lang.
         help: Sende eine kürzere oder schreib den Text in eine Datei.
@@ -239,14 +239,14 @@ plan_used_up
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
     window monthly: Dein Monatslimit für Z.AI ist aufgebraucht.
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    window other: Dein Abo für Z.AI ist vorerst aufgebraucht.
+    window other: Das Limit deines Abos für Z.AI ist vorerst aufgebraucht.
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
 
 program_broken
-    all: Dieser Chat läuft in Claude Code, aber das startet nicht.
+    all: Das Programm für diesen Chat, Claude Code, startet nicht.
         help: Lass CortexKit sich selbst prüfen. Es sagt dir, was nicht stimmt.
         command: ck doctor
-    program without a name: Dieser Chat läuft in newer-than-this, aber das startet nicht.
+    program without a name: Das Programm für diesen Chat, newer-than-this, startet nicht.
         help: Lass CortexKit sich selbst prüfen. Es sagt dir, was nicht stimmt.
         command: ck doctor
 
@@ -265,19 +265,19 @@ program_not_allowed
         help: Frag die Person, die den Computer verwaltet, oder beginne einen Chat in einem anderen Programm.
 
 program_not_there
-    all: Dieser Chat läuft in Claude Code, aber das ist auf diesem Computer nicht installiert.
+    all: Das Programm für diesen Chat, Claude Code, ist auf diesem Computer nicht installiert.
         help: Installiere es und sende deine Nachricht dann noch einmal.
-    on studio: Dieser Chat läuft in Claude Code, aber das ist auf studio nicht installiert.
+    on studio: Das Programm für diesen Chat, Claude Code, ist auf studio nicht installiert.
         help: Installiere es und sende deine Nachricht dann noch einmal.
-    on one without a name: Dieser Chat läuft in Claude Code, aber das ist auf dem Computer nicht installiert.
+    on one without a name: Das Programm für diesen Chat, Claude Code, ist auf dem Computer nicht installiert.
         help: Installiere es und sende deine Nachricht dann noch einmal.
-    program without a name: Dieser Chat läuft in newer-than-this, aber das ist auf diesem Computer nicht installiert.
+    program without a name: Das Programm für diesen Chat, newer-than-this, ist auf diesem Computer nicht installiert.
         help: Installiere es und sende deine Nachricht dann noch einmal.
 
 program_off
-    all: Dieser Chat läuft in Claude Code, aber das ist ausgeschaltet.
+    all: Das Programm für diesen Chat, Claude Code, ist ausgeschaltet.
         help: Schalte es ein und sende deine Nachricht dann noch einmal.
-    program without a name: Dieser Chat läuft in newer-than-this, aber das ist ausgeschaltet.
+    program without a name: Das Programm für diesen Chat, newer-than-this, ist ausgeschaltet.
         help: Schalte es ein und sende deine Nachricht dann noch einmal.
 
 program_starting
@@ -358,16 +358,16 @@ speed_not_available
         help: Wähle eine andere Geschwindigkeit.
 
 spending_approval_pending
-    all: Das wartet auf deine Antwort zum Ausgabenlimit.
+    all: Die Anfrage wartet auf deine Antwort zum Ausgabenlimit.
 
 spending_check_away
     all: Das kostet Geld, und „Ausgabenübersicht“ antwortet nicht, deshalb wurde noch nichts gesendet. Es wird automatisch noch einmal versucht.
 
 spending_limit
     all: Dein Ausgabenlimit ist erreicht.
-        help: Erhöhe das Limit oder warte bis 09:00, dann beginnt es neu.
+        help: Erhöhe das Limit oder warte, bis es zurückgesetzt wird: 09:00.
     without until: Dein Ausgabenlimit ist erreicht.
-        help: Erhöhe das Limit oder warte, bis es neu beginnt.
+        help: Erhöhe das Limit oder warte, bis es zurückgesetzt wird.
 
 spending_placement_changed
     all: Nach der Prüfung des Ausgabenlimits hat sich der Preis oder der Schlüssel geändert, deshalb wurde nichts gesendet.
@@ -428,7 +428,7 @@ tool_not_run
     without tool: Das Werkzeug wurde nicht verwendet.
 
 tool_uncertain
-    all: Es ist nicht sicher, ob model.json seine Arbeit getan hat.
+    all: Es ist nicht sicher, ob das Werkzeug model.json die Aufgabe erledigt hat.
         help: Sieh dir das Ergebnis an, bevor das noch einmal gemacht wird.
     without tool: Es ist nicht sicher, ob das Werkzeug seine Arbeit getan hat.
         help: Sieh dir das Ergebnis an, bevor das noch einmal gemacht wird.
@@ -440,13 +440,13 @@ waits_for_place
     all: Von diesem Modell laufen gerade zu viele Antworten gleichzeitig. Das geht von selbst weiter, sobald ein Platz frei ist.
 
 waits_for_plan
-    all: Dein Abo für Z.AI ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
+    all: Das Limit deines Abos für Z.AI ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
         help: Das Limit wird zu diesem Zeitpunkt zurückgesetzt: 09:00. Du kannst auch ein Modell aus einem anderen Abo wählen.
-    provider without a name: Dein Abo für Newer Than This ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
+    provider without a name: Das Limit deines Abos für Newer Than This ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
         help: Das Limit wird zu diesem Zeitpunkt zurückgesetzt: 09:00. Du kannst auch ein Modell aus einem anderen Abo wählen.
     without provider: Das Limit deines Abos ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
         help: Das Limit wird zu diesem Zeitpunkt zurückgesetzt: 09:00. Du kannst auch ein Modell aus einem anderen Abo wählen.
-    without until: Dein Abo für Z.AI ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
+    without until: Das Limit deines Abos für Z.AI ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
         help: Du kannst auch ein Modell aus einem anderen Abo wählen.
 
 waits_for_sign_in

@@ -41,7 +41,7 @@ bot_has_several_apps
 bot_has_several_owners
     all: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
         help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
-    fonso without a name: Der GitHub-Bot eines Fonso hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
+    fonso without a name: Der GitHub-Bot eines Fonsos hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
         help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 1 of 1: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt), deshalb ändert sich bei ihm nichts.
         help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
@@ -80,7 +80,7 @@ bot_permissions_waiting
         command: ck doctor
 
 bus_unreachable
-    all: „Dienstverbindungen“ erreicht den Nachrichtenbus nicht. Das dauert schon 1:30. Bei deinen Fonsos kommen Meldungen später an.
+    all: „Dienstverbindungen“ kann „Nachrichtenbus“ seit 1:30 nicht erreichen. Deine Fonsos bekommen ihre Hinweise später.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -122,24 +122,24 @@ certificate_expired
         help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
 
 certificate_untrusted
-    all: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    on studio: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss studio auch dessen Zertifikat vertrauen.
-    on one without a name: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
-    services 1 of 1: a.txt ist nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    services 2 of 2: a.txt und b.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    services 2 of 3: a.txt, b.txt und noch 1 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    services 2 of 7: a.txt, b.txt und noch 5 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    services 2 of 1000002: a.txt, b.txt und noch 1000000 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-    without services: Zu diesem Dienst gibt es keine Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    all: a.txt, b.txt und c.txt sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    on studio: a.txt, b.txt und c.txt sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss studio auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    on one without a name: a.txt, b.txt und c.txt sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss der Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    services 1 of 1: a.txt ist nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    services 2 of 2: a.txt und b.txt sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    services 2 of 3: a.txt, b.txt und noch 1 sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    services 2 of 7: a.txt, b.txt und noch 5 sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    services 2 of 1000002: a.txt, b.txt und noch 1000000 sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+    without services: Zu diesem Dienst gibt es keine Verbindung, weil der Computer seinem Zertifikat nicht vertraut.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
 
 certificate_wrong_host
     all: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein anderer Server geantwortet hat.
@@ -211,7 +211,7 @@ forbidden_here
         help: Heb das Verbot zuerst auf.
 
 github_app_sign_in
-    all: Von GitHub kommen keine Meldungen, weil die GitHub-App von CortexKit nicht mehr verbunden ist.
+    all: Von GitHub kommen keine Hinweise, weil die GitHub-App von CortexKit nicht mehr verbunden ist.
         help: Verbinde GitHub noch einmal.
         command: ck account relay connect github
 
@@ -232,13 +232,13 @@ github_key_sign_in
         help: Speichere einen neuen Schlüssel.
 
 hub_unreachable
-    all: Meldungen von GitHub erreichen diesen Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+    all: Hinweise von GitHub erreichen diesen Computer seit 1:30 nicht. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
-    on studio: Meldungen von GitHub erreichen studio nicht. Das dauert schon 1:30. Sie kommen später an.
+    on studio: Hinweise von GitHub erreichen studio seit 1:30 nicht. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
-    on one without a name: Meldungen von GitHub erreichen den Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+    on one without a name: Hinweise von GitHub erreichen den Computer seit 1:30 nicht. Sie kommen später an.
         help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -251,22 +251,22 @@ keys_not_allowed
         help: Sieh dir die Berechtigungen von „Dienstverbindungen“ an.
 
 keys_unavailable
-    all: Der Zugangsdaten-Tresor antwortet nicht, deshalb können deine Schlüssel nicht gelesen werden.
+    all: „Zugangsdaten-Tresor“ antwortet nicht, deshalb können deine Schlüssel nicht gelesen werden.
         help: Versuch es gleich noch einmal.
 
 list_damaged
     all: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und c.txt).
-        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigten Dateien aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 1 of 1: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt).
-        help: Nimm die beschädigte Datei aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigte Datei aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 2: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt und b.txt).
-        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigten Dateien aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 3: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1).
-        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigten Dateien aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 7: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 5).
-        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigten Dateien aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 1000002: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1000000).
-        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        help: Verschiebe die beschädigten Dateien aus dem Ordner model.json an einen anderen Ort und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
 
 local_program_changed
     all: Die Einstellungen dieses Programms haben sich geändert, seit du sie dir angesehen hast.
@@ -296,7 +296,7 @@ newer_version_for_denial
         help: Aktualisiere „Dienstverbindungen“.
     on studio: Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf studio nicht lesen und ist deshalb dort nicht verboten.
         help: Aktualisiere „Dienstverbindungen“.
-    on one without a name: Etwas, das du verboten hast, lässt sich auf einem Computer nicht lesen und ist deshalb dort nicht verboten.
+    on one without a name: Etwas, das du verboten hast, lässt sich auf dem betroffenen Computer nicht lesen und ist deshalb dort nicht verboten.
         help: Aktualisiere „Dienstverbindungen“.
 
 newer_version_for_device
@@ -308,22 +308,22 @@ newer_version_for_device
         help: Aktualisiere „Dienstverbindungen“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
 
 not_watching
-    all: Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Meldungen.
+    all: Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Hinweise.
         help: Falls das länger als eine Minute so bleibt, wähle den Computer, der GitHub beobachten soll, und führe den Befehl auf genau diesem Computer aus.
         command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
-    all: Im Moment können keine Meldungen an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
+    all: Im Moment können keine Hinweise an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
 
 notices_skipped
-    all: 2 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
-    count 0: 0 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
-    count 1: Eine Meldung konnte nicht weitergegeben werden und wurde ausgelassen.
-    count 5: 5 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
-    count 1000000: 1000000 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+    all: 2 Hinweise konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 0: 0 Hinweise konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 1: Ein Hinweis konnte nicht weitergegeben werden und wurde ausgelassen.
+    count 5: 5 Hinweise konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 1000000: 1000000 Hinweise konnten nicht weitergegeben werden und wurden ausgelassen.
 
 notices_stopped
-    all: Es werden keine Meldungen mehr an deine Fonsos weitergegeben.
+    all: Es werden keine Hinweise mehr an deine Fonsos weitergegeben.
         help: Starte „Dienstverbindungen“ neu.
 
 only_on_this_computer
@@ -419,46 +419,46 @@ public_mail_domain
         help: Erlaube stattdessen einzelne Adressen.
 
 reading_fails
-    all: Die Issues von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    all: Die Issues von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    repositories 1 of 1: Die Issues von a.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    repositories 1 of 1: Die Issues von a.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    repositories 2 of 2: Die Issues von a.txt und b.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    repositories 2 of 2: Die Issues von a.txt und b.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    repositories 2 of 3: Die Issues von a.txt, b.txt und noch 1 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    repositories 2 of 3: Die Issues von a.txt, b.txt und noch 1 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    repositories 2 of 7: Die Issues von a.txt, b.txt und noch 5 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    repositories 2 of 7: Die Issues von a.txt, b.txt und noch 5 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    repositories 2 of 1000002: Die Issues von a.txt, b.txt und noch 1000000 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    repositories 2 of 1000002: Die Issues von a.txt, b.txt und noch 1000000 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject pull_requests: Die Pull Requests von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    subject pull_requests: Die Pull Requests von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject builds: Die Builds von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    subject builds: Die Builds von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject releases: Die Releases von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    subject releases: Die Releases von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject something: Etwas von a.txt, b.txt und c.txt lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+    subject something: Etwas von a.txt, b.txt und c.txt lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
 
 relay_not_for_account
-    all: Dein Konto bekommt über CortexKit keine Meldungen von GitHub.
+    all: Dein Konto bekommt über CortexKit keine Hinweise von GitHub.
         help: Verbinde GitHub noch einmal.
         command: ck account relay connect github
 
 relay_replaced
-    all: Ein anderer deiner Computer hat die Meldungen von GitHub übernommen.
+    all: Ein anderer deiner Computer hat die Hinweise von GitHub übernommen.
 
 relay_sign_in
-    all: CortexKit akzeptiert die Anmeldung für Meldungen von GitHub nicht mehr.
+    all: CortexKit akzeptiert die Anmeldung für Hinweise von GitHub nicht mehr.
         help: Verbinde GitHub noch einmal.
         command: ck account relay connect github
 
 relay_silent
-    all: Meldungen von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
+    all: Hinweise von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
 
 relay_unreachable
-    all: Im Moment kommen keine Meldungen von GitHub an.
-        help: Es wird automatisch noch einmal versucht. Meldungen warten bis zu 7 Tage. Danach gehen sie verloren.
+    all: Im Moment kommen keine Hinweise von GitHub an.
+        help: Es wird automatisch noch einmal versucht. Hinweise bleiben bis zu 7 Tage in der Warteschlange. Danach gehen sie verloren.
 
 removal_not_passed_on
     all: Eine Berechtigung, die du widerrufen hast, gilt auf deinen anderen Computern vielleicht noch, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
@@ -479,17 +479,17 @@ repositories_unknown
         help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
 
 repositories_unreadable
-    all: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und c.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+    all: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und c.txt nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
-    repositories 1 of 1: Der gespeicherte GitHub-Schlüssel kann a.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+    repositories 1 of 1: Der gespeicherte GitHub-Schlüssel kann a.txt nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
-    repositories 2 of 2: Der gespeicherte GitHub-Schlüssel kann a.txt und b.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+    repositories 2 of 2: Der gespeicherte GitHub-Schlüssel kann a.txt und b.txt nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
-    repositories 2 of 3: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1 nicht lesen, deshalb kommen von dort keine Meldungen.
+    repositories 2 of 3: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1 nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
-    repositories 2 of 7: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 5 nicht lesen, deshalb kommen von dort keine Meldungen.
+    repositories 2 of 7: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 5 nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
-    repositories 2 of 1000002: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1000000 nicht lesen, deshalb kommen von dort keine Meldungen.
+    repositories 2 of 1000002: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1000000 nicht lesen, deshalb kommen von dort keine Hinweise.
         help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
 
 server_already_added
@@ -500,7 +500,7 @@ server_name_taken
         help: Wähle einen anderen Namen.
 
 service_changed_tools
-    all: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+    all: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb kommen manche Hinweise von dort nicht an.
         help: Aktualisiere „Dienstverbindungen“.
     affects code_search: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
         help: Aktualisiere „Dienstverbindungen“.
@@ -508,7 +508,7 @@ service_changed_tools
         help: Aktualisiere „Dienstverbindungen“.
 
 service_lost_tools
-    all: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+    all: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb kommen manche Hinweise von dort nicht an.
     affects code_search: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
     affects web_search: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert die Websuche damit nicht.
 
@@ -566,23 +566,23 @@ too_many_rules
 
 tool_changed
     all: Der Dienst hat model.json inzwischen geändert.
-        help: Sieh es dir noch einmal an, bevor du es erlaubst.
+        help: Sieh dir das Werkzeug noch einmal an, bevor du seine Nutzung erlaubst.
 
 tool_gone
     all: Der Dienst bietet model.json nicht mehr an.
 
 tool_off
     all: model.json ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
-        help: Schalte es zuerst ein.
+        help: Schalte das Werkzeug zuerst ein.
     without tool: Dieses Werkzeug ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
-        help: Schalte es zuerst ein.
+        help: Schalte das Werkzeug zuerst ein.
 
 tool_returns_secrets
     all: model.json gibt Passwörter oder Schlüssel heraus und kann deshalb nicht erlaubt werden.
 
 vault_too_old
-    all: GitHub-Bots funktionieren nicht, weil der Zugangsdaten-Tresor für diese Version von „Dienstverbindungen“ zu alt ist.
-        help: Aktualisiere den Zugangsdaten-Tresor.
+    all: GitHub-Bots funktionieren nicht, weil „Zugangsdaten-Tresor“ für die laufende Version von „Dienstverbindungen“ zu alt ist.
+        help: Aktualisiere „Zugangsdaten-Tresor“.
 
 watched_elsewhere
     all: studio beobachtet GitHub für alle deine Computer.
@@ -631,7 +631,7 @@ add_permission (button)
     all: Berechtigung hinzufügen…
 
 after_do_not_ask (sentence)
-    all: „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+    all: „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 allow_once (button)
     all: Einmal erlauben
@@ -653,13 +653,13 @@ always_allow_emails (button)
     without where: E-Mails an model.json immer erlauben
 
 always_allow_this (button)
-    all: f1 dieses Werkzeug auf diesem Computer immer erlauben
-    fonso without a name: f2 dieses Werkzeug auf diesem Computer immer erlauben
-    without where: f1 dieses Werkzeug immer erlauben
+    all: f1 immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
+    fonso without a name: f2 immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
+    without where: f1 immer erlauben, dieses Werkzeug zu verwenden
 
 always_allow_this_fonso (button)
-    all: Diesem Fonso dieses Werkzeug auf diesem Computer immer erlauben
-    without where: Diesem Fonso dieses Werkzeug immer erlauben
+    all: Diesem Fonso immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
+    without where: Diesem Fonso immer erlauben, dieses Werkzeug zu verwenden
 
 and_more (value)
     all: und noch 2
@@ -711,7 +711,7 @@ every_fonso_with (value)
     all: Alle Fonsos, die Bike Rides verwenden dürfen
 
 keep_their_access (sentence)
-    all: Fonsos, die es schon verwenden, behalten ihren Zugriff.
+    all: Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.
 
 missing (label)
     all: Was fehlt
@@ -772,12 +772,12 @@ server_tools_ask_first (sentence)
     all: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 server_tools_with_exceptions (sentence)
-    all: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und c.txt.
-    tools 1 of 1: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt.
-    tools 2 of 2: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt und b.txt.
-    tools 2 of 3: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 1.
-    tools 2 of 7: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 5.
-    tools 2 of 1000002: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 1000000.
+    all: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt, b.txt und c.txt.
+    tools 1 of 1: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt.
+    tools 2 of 2: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt und b.txt.
+    tools 2 of 3: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt, b.txt und noch 1.
+    tools 2 of 7: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt, b.txt und noch 5.
+    tools 2 of 1000002: Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: a.txt, b.txt und noch 1000000.
 
 service_asks_too (sentence)
     all: Bike Rides verlangt deine Bestätigung, bevor eine Antwort kommt.
@@ -810,20 +810,20 @@ signature (label)
     all: Signatur
 
 signed_in_without (sentence)
-    all: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und c.txt.
-    missing 1 of 1: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt.
-    missing 2 of 2: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt und b.txt.
-    missing 2 of 3: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 1.
-    missing 2 of 7: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 5.
-    missing 2 of 1000002: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 1000000.
+    all: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt, b.txt und c.txt.
+    missing 1 of 1: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt.
+    missing 2 of 2: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt und b.txt.
+    missing 2 of 3: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt, b.txt und noch 1.
+    missing 2 of 7: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt, b.txt und noch 5.
+    missing 2 of 1000002: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: a.txt, b.txt und noch 1000000.
 
 signed_in_without_permissions (sentence)
-    all: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
+    all: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
     how allow: Du hast dich bei model.json angemeldet, aber das ist dort noch nicht erlaubt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
-    permissions from chat_spaces: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“.
-    permissions from groups_write: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“.
-    permissions from todos_write: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“.
-    permissions cut: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1.
+    permissions from chat_spaces: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“.
+    permissions from groups_write: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“.
+    permissions from todos_write: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“.
+    permissions cut: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1.
 
 skill_has_scripts (sentence)
     all: Der Skill „model.json“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
@@ -846,11 +846,11 @@ tick_each_box (value)
     all: Setz bei jeder Berechtigung das Häkchen; model.json macht das vielleicht nicht für dich
 
 tick_the_missing (value)
-    all: Setz bei den 2 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
-    count 0: Setz bei den 0 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+    all: Setz bei den 2 fehlenden Berechtigungen jeweils ein Häkchen; model.json macht das vielleicht nicht für dich
+    count 0: Setz bei den 0 fehlenden Berechtigungen jeweils ein Häkchen; model.json macht das vielleicht nicht für dich
     count 1: Setz bei der fehlenden Berechtigung das Häkchen; model.json macht das vielleicht nicht für dich
-    count 5: Setz bei den 5 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
-    count 1000000: Setz bei den 1000000 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+    count 5: Setz bei den 5 fehlenden Berechtigungen jeweils ein Häkchen; model.json macht das vielleicht nicht für dich
+    count 1000000: Setz bei den 1000000 fehlenden Berechtigungen jeweils ein Häkchen; model.json macht das vielleicht nicht für dich
 
 tool_in_plugin (label)
     all: model.json in Bike Rides

@@ -7,7 +7,7 @@ chat_unavailable
 
 module_stopping
     all: „Chatansichten“ wird gerade beendet.
-        help: Versuch es noch einmal, wenn es wieder läuft.
+        help: Versuch es noch einmal, sobald „Chatansichten“ wieder läuft.
 
 session_unknown
     all: Die App hat diesen Chat auf dem Computer nicht gefunden.

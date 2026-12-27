@@ -1,7 +1,10 @@
 answered_slowly = { $fonso } hat für eine Antwort in { $project ->
         [unnamed] einem Projekt
        *[other] { $project }
-    } { $took } gebraucht. { $project } ist groß.
+    } { $took } gebraucht. { $project ->
+        [unnamed] Das Projekt ist groß.
+       *[other] { $project } ist groß.
+    }
 backup_away = { $computer ->
         [unnamed] Einer deiner Computer ist nicht erreichbar.
        *[other] { $computer } ist nicht erreichbar.
@@ -24,7 +27,7 @@ refused = { $why ->
        *[other] { $company } hat es abgelehnt, { $model } zu verwenden: „{ $said }“
     }
 spent = Das Limit von { $amount } ist aufgebraucht.
-    .help = Es beginnt neu in { LEFT($ends) }.
+    .help = In { LEFT($ends) } steht das Limit wieder zur Verfügung.
     .short = Limit aufgebraucht
 two_keys_stored = { $count ->
         [missing] Für { $provider } sind mehrere Schlüssel gespeichert
@@ -82,7 +85,7 @@ not_now = Nicht jetzt
 over_daily_limit = Das Tageslimit um { $amount } überschreiten?
 password_opens_for_this_command = Das Passwort wird nur für diesen Befehl geöffnet.
 report_interval = Der Bericht läuft jetzt alle { $interval }.
-run_over_daily_limit = Diesem Lauf { $amount } über dem heutigen Limit erlauben?
+run_over_daily_limit = Für diesen Lauf Ausgaben von { $amount } über dem heutigen Limit erlauben?
 send = Senden
 send_email = Eine E-Mail senden
 send_one_email = Eine E-Mail an { $recipient } senden

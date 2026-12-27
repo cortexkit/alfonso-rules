@@ -10,17 +10,17 @@ Mara bekommt keine Nachrichten
 Nachrichten an Mara werden zurückgehalten
 Mara braucht eine Anmeldung
 Mara wartet auf eine neue Prüfung der Kosten
-Mara läuft wieder, und die wartenden Nachrichten gehen hinaus
+Mara läuft wieder, und die wartenden Nachrichten werden gesendet
 Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
 Mara wartet schon 1 minute auf deine Antwort
-Mara braucht „Key Guard“, das in diesen Chats nicht erlaubt ist
+Mara wartet auf „Key Guard“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
 Mara kann nicht laufen: Kein Konto für das Modell ist frei
 Mehrere Fonsos von Studio wurden gleichzeitig auf einem anderen Computer gemeldet
 Keiner der 3 Chats wurde übernommen
 1 von 3 Chats übernommen
 Gedächtnis und Notizen übernommen: 1 von 3 Projekten
 Der Chat ist jetzt auf Studio, aber nicht alles kam mit
-Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+Der Umzug von Mara auf einen anderen Computer ist noch nicht bestätigt
 Bei „Key Guard“ kommen keine Nachrichten an
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Tag
@@ -45,9 +45,9 @@ Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
 Alle 12 Chats sind jetzt auf Studio, aber nicht alles kam mit
 Deine Nachricht an Mara ist doch angekommen
 Deine Nachricht hat Mara nicht erreicht
-Mara ist noch nicht vollständig auf Laptop verschoben
+Der Umzug von Mara auf Laptop ist noch nicht bestätigt
 Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
-Raum „Garden plans“ ist nicht mehr auf Studio: Die Kopie ließ sich nicht wiederherstellen
+Die Kopie von Raum „Garden plans“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
 Raum „Garden plans“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
 Raum „Garden plans“ hält Nachrichten zurück
 Raum „Garden plans“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
@@ -67,28 +67,28 @@ Eine Arbeit von Mara kommt nicht weiter
 === chat-module-gone
 --- on that computer
 „Key Guard“ wurde auf diesem Computer ausgeschaltet
-    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+    Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
 
 --- on a phone, from Studio
 „Key Guard“ wurde auf Studio ausgeschaltet
-    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+    Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
 
 --- on a phone, from a computer without a name
 „Key Guard“ wurde auf einem Computer ausgeschaltet
-    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+    Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
 
 === chat-module-gone-needed
 --- on that computer
 „Key Guard“ wurde von diesem Computer entfernt
-    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara, Sable, Wren und noch 4 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from Studio
 „Key Guard“ wurde von Studio entfernt
-    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara, Sable, Wren und noch 4 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from a computer without a name
 „Key Guard“ wurde von einem Computer entfernt
-    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara, Sable, Wren und noch 4 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 === fonso-chat-not-started
 --- on that computer
@@ -118,18 +118,18 @@ Eigene Dateien von Mara sind auf dem alten Computer geblieben
 === fonso-folder-not-approved
 --- on that computer
 Mara wartet, bis du den Ordner genehmigst
-    Alle 2 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
+    Alle 2 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, werden die wartenden Nachrichten gesendet.
 
 === fonso-gets-no-messages
 --- on that computer
 Mara bekommt keine Nachrichten
-    Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 2 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
+    Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird erneut versucht, sie zuzustellen.
     | The runner is shutting down.
 
 === fonso-messages-on-hold
 --- on that computer
 Nachrichten an Mara werden zurückgehalten
-    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
+    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
     | The runner is shutting down.
 
 === fonso-needs-sign-in
@@ -152,7 +152,7 @@ Mara wartet auf eine neue Prüfung der Kosten
 
 === fonso-runs-again
 --- on that computer
-Mara läuft wieder, und die wartenden Nachrichten gehen hinaus
+Mara läuft wieder, und die wartenden Nachrichten werden gesendet
 
 === fonso-turns-fail
 --- on that computer
@@ -167,26 +167,26 @@ Mara wartet schon 1 minute auf deine Antwort
 
 === fonso-waits-for-module
 --- on that computer
-Mara braucht „Key Guard“, das in diesen Chats nicht erlaubt ist
-    Erlaube es dort oder gib Mara eine andere Persona.
+Mara wartet auf „Key Guard“: Du hast diesen Teil in den Chats des Fonsos noch nicht erlaubt
+    Erlaube den Teil dort oder gib Mara eine andere Persona.
 
 === fonso-without-account
 --- on that computer
 Mara kann nicht laufen: Kein Konto für das Modell ist frei
-    Die Nachrichten bleiben gespeichert und gehen hinaus, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
+    Die Nachrichten bleiben gespeichert und werden gesendet, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
 
 === fonsos-reported-elsewhere
 --- on that computer
 Mehrere Fonsos dieses Computers wurden gleichzeitig auf einem anderen gemeldet
-    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh bei jedem Fonso auf der Seite nach, auf welchem Computer er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
 
 --- on a phone, from Studio
 Mehrere Fonsos von Studio wurden gleichzeitig auf einem anderen Computer gemeldet
-    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh bei jedem Fonso auf der Seite nach, auf welchem Computer er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
 
 --- on a phone, from a computer without a name
 Mehrere Fonsos eines Computers wurden gleichzeitig auf einem anderen gemeldet
-    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh bei jedem Fonso auf der Seite nach, auf welchem Computer er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
 
 === import-brought-nothing
 --- on that computer
@@ -218,15 +218,15 @@ Der Chat wurde übernommen, aber nicht alles kam mit
 
 === move-unconfirmed
 --- on that computer
-Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+Der Umzug von Mara auf einen anderen Computer ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie hier bleibt, wie sie ist.
 
 --- on a phone, from Studio
-Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+Der Umzug von Mara auf einen anderen Computer ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf Studio bleibt, wie sie ist.
 
 --- on a phone, from a computer without a name
-Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+Der Umzug von Mara auf einen anderen Computer ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf dem alten Computer bleibt, wie sie ist.
 
 === program-takes-no-messages
@@ -243,22 +243,22 @@ Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 === spend-limit-too-little-left
 --- on that computer
 Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Tag
-    Das Limit zählt alle bezahlte Arbeit. Übrig: $1.10. Verbraucht oder für laufende Arbeit reserviert: $3.90. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 10:10.
+    Das Limit gilt für alle kostenpflichtigen Arbeiten. Übrig: $1.10. Verbraucht oder für laufende Arbeit reserviert: $3.90. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 10:10.
 
 === spend-limit-used-up
 --- on that computer
 Ausgabenlimit aufgebraucht: $5.00 pro Monat
-    Das Limit zählt, was der Fonso Mara ausgibt. Verbraucht oder für laufende Arbeit reserviert: $5.00. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 27 Dec, 10:10.
+    Das Limit zählt, was der Fonso Mara ausgibt. Verbraucht oder für laufende Arbeit reserviert: $5.00. Kostenpflichtige Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 27 Dec, 10:10.
 
 === work-stuck
 --- on that computer
 Ein Hilfsagent von Mara kommt nicht weiter
-    1 minute lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+    1 minute lang ging nichts voran. Auch nach zwei Warnungen hat Mara das Problem nicht behoben. Frag Mara danach.
 
 === work-waits-for-any-room
 --- on that computer
 Arbeit wartet auf ein freies Modell
-    Eine Aufgabe wartet seit 27 Dec, 09:50. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
+    Eine Aufgabe wartet seit 27 Dec, 09:50. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
 
 === work-waits-for-room
 --- on that computer
@@ -274,22 +274,22 @@ Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 === change-not-possible-unknown-chat
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
 
 === change-not-possible-memory-moving
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso wird schon übertragen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonsos wird schon übertragen.
 
 === change-not-possible-memory-moved
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso wurde schon an eine andere Stelle übertragen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonsos wurde schon an eine andere Stelle übertragen.
 
 === change-not-possible-busy
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonso war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonsos war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
 
 === change-not-possible-needs-an-answer
 --- on that computer
@@ -299,62 +299,62 @@ Mara bleibt bei Claude Code
 === change-not-possible-memory-behind
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonso. Versuch es in ein paar Minuten noch einmal.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonsos. Versuch es in ein paar Minuten noch einmal.
 
 === change-not-possible-summaries-off
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Für den Chat des Fonso sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Für den Chat des Fonsos sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
 
 === change-not-possible-other-change-open
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Am Chat des Fonso ist schon eine andere Änderung offen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Am Chat des Fonsos ist schon eine andere Änderung offen.
 
 === change-not-possible-no-cut
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Verlauf des Fonso lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Verlauf des Fonsos lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
 
 === change-not-possible-no-history
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonso hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonsos hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
 
 === change-not-possible-memory-not-ready
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonsos war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
 
 === change-not-possible-memory-refused
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ hat im Gedächtnis des Fonso etwas gefunden, das noch nicht mitkommen kann.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ hat im Gedächtnis des Fonsos etwas gefunden, das noch nicht mitkommen kann.
 
 === change-not-possible-older-messages-differ
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die Liste der älteren Nachrichten des Fonso passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
 
 === change-not-possible-older-messages-not-saved
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Claude Code kann die älteren Nachrichten des Fonso noch nicht für OpenCode speichern.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Claude Code kann die älteren Nachrichten des Fonsos noch nicht für OpenCode speichern.
 
 === change-not-possible-older-messages-not-read
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode kann die älteren Nachrichten des Fonso noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
 
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode hat das Gedächtnis des Fonso nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht Claude Code ein Update.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht Claude Code ein Update.
 
 === change-not-possible-other
 --- on that computer
 Mara bleibt bei Claude Code
-    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonso steht mehr dazu.
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.
 
 === change-part-refused
 --- on that computer
@@ -369,7 +369,7 @@ Mara bleibt bei Claude Code
 === change-part-not-understood
 --- on that computer
 Mara bleibt bei Claude Code
-    „Kontext- und Gedächtnisverwaltung“ hat etwas geantwortet, das diese Version von CortexKit nicht lesen kann. Deshalb wurde der Wechsel zu OpenCode abgebrochen und nichts übertragen.
+    Die laufende Version von CortexKit kann die Antwort von „Kontext- und Gedächtnisverwaltung“ nicht lesen. Deshalb wurde der Wechsel zu OpenCode abgebrochen und nichts übertragen.
 
 === change-stalled-summary
 --- on that computer
@@ -389,22 +389,22 @@ Mara bleibt bei Claude Code
 === change-turn-paused-limit
 --- on that computer
 Mara bleibt bei Claude Code
-    Eine angefangene Antwort wartet darauf, dass das Limit des Kontos zurückgesetzt wird, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+    Eine angefangene Antwort wartet darauf, dass das Limit des Kontos für das Modell zurückgesetzt wird, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
 
 === change-turn-paused-spending
 --- on that computer
 Mara bleibt bei Claude Code
-    Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel kann erst nach einer Antwort beginnen. Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
+    Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Entscheide über das Limit oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
 
 === change-turn-paused-sign-in
 --- on that computer
 Mara bleibt bei Claude Code
-    Eine angefangene Antwort wartet darauf, dass du dich neu anmeldest, und ein Wechsel kann erst nach einer Antwort beginnen. Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
+    Eine angefangene Antwort wartet darauf, dass du dich beim Konto für das Modell neu anmeldest, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Melde dich an oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
 
 === change-turn-paused-other
 --- on that computer
 Mara bleibt bei Claude Code
-    Eine angefangene Antwort ist pausiert, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+    Eine angefangene Antwort ist pausiert, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Stoppe diese Antwort und versuch dann den Wechsel noch einmal.
 
 === change-turn-too-long
 --- on that computer
@@ -424,28 +424,28 @@ OpenCode ist noch nicht bereit für Mara
 === chat-module-gone-needed-by-one
 --- on that computer
 „Key Guard“ wurde auf diesem Computer ausgeschaltet
-    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from Studio
 „Key Guard“ wurde auf Studio ausgeschaltet
-    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from a computer without a name
 „Key Guard“ wurde auf einem Computer ausgeschaltet
-    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Mara braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 === chat-module-gone-needed-by-somebody
 --- on that computer
 „Key Guard“ wurde von diesem Computer entfernt
-    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Ein Fonso braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from Studio
 „Key Guard“ wurde von Studio entfernt
-    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Ein Fonso braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 --- on a phone, from a computer without a name
 „Key Guard“ wurde von einem Computer entfernt
-    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+    Ein Fonso braucht diesen Teil und kann die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
 === fonso-files-kept
 --- on that computer
@@ -463,7 +463,7 @@ Eigene Dateien von Mara sind noch auf einem Computer
 === fonso-messages-on-hold-one
 --- on that computer
 Nachrichten an Mara werden zurückgehalten
-    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Die wartende Nachricht bleibt gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
+    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Die wartende Nachricht bleibt gespeichert. Die wartenden Nachrichten werden gesendet, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
 
 === fonso-turns-fail-chat-too-long
 --- on that computer
@@ -578,15 +578,15 @@ Deine Nachricht hat Mara nicht erreicht
 
 === move-unconfirmed-to-a-named-one
 --- on that computer
-Mara ist noch nicht vollständig auf Laptop verschoben
+Der Umzug von Mara auf Laptop ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie hier bleibt, wie sie ist.
 
 --- on a phone, from Studio
-Mara ist noch nicht vollständig auf Laptop verschoben
+Der Umzug von Mara auf Laptop ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf Studio bleibt, wie sie ist.
 
 --- on a phone, from a computer without a name
-Mara ist noch nicht vollständig auf Laptop verschoben
+Der Umzug von Mara auf Laptop ist noch nicht bestätigt
     Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf dem alten Computer bleibt, wie sie ist.
 
 === our-own-program-takes-no-messages
@@ -596,15 +596,15 @@ Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
 
 === room-copy-removed
 --- on that computer
-Raum „Garden plans“ ist nicht mehr auf diesem Computer: Die Kopie ließ sich nicht wiederherstellen
+Die Kopie von Raum „Garden plans“ wurde auf diesem Computer entfernt: Sie ließ sich nicht wiederherstellen
     Die Nachrichten, die nur dieser Computer hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
 
 --- on a phone, from Studio
-Raum „Garden plans“ ist nicht mehr auf Studio: Die Kopie ließ sich nicht wiederherstellen
+Die Kopie von Raum „Garden plans“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
     Die Nachrichten, die nur Studio hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
 
 --- on a phone, from a computer without a name
-Raum „Garden plans“ ist nicht mehr auf einem Computer: Die Kopie ließ sich nicht wiederherstellen
+Die Kopie von Raum „Garden plans“ wurde auf einem Computer entfernt: Sie ließ sich nicht wiederherstellen
     Die Nachrichten, die nur der eine Computer hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
 
 === room-gets-nothing
@@ -633,7 +633,7 @@ Raum „Garden plans“ bekommt auf einem Computer keine Nachrichten mehr von de
 === room-holds-posts
 --- on that computer
 Raum „Garden plans“ hält Nachrichten zurück
-    Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, gehen die Nachrichten hinaus.
+    Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, werden die Nachrichten gesendet.
 
 === room-only-here
 --- on that computer
@@ -677,7 +677,7 @@ Raum „Garden plans“ ist auf einem Computer nur teilweise wiederhergestellt
 === room-paused-damaged
 --- on that computer
 Raum „Garden plans“ ist pausiert
-    Eine Nachricht von einem anderen Computer ist beschädigt, und die danach warten.
+    Eine Nachricht von einem anderen Computer ist beschädigt. Die nachfolgenden Nachrichten warten.
 
 === room-rebuilt
 --- on that computer
@@ -772,20 +772,20 @@ Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeit
 === spend-limit-too-little-left-other-nameless
 --- on that computer
 Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Zeitraum
-    Das Limit zählt einen Teil deiner bezahlten Arbeit. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+    Das Limit gilt für einen Teil deiner kostenpflichtigen Arbeiten. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
 
 === work-stuck-research
 --- on that computer
 Eine Recherche von Mara kommt nicht weiter
-    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+    2 hours lang ging nichts voran. Auch nach zwei Warnungen hat Mara das Problem nicht behoben. Frag Mara danach.
 
 === work-stuck-review
 --- on that computer
 Eine Durchsicht durch mehrere Modelle für Mara kommt nicht weiter
-    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+    2 hours lang ging nichts voran. Auch nach zwei Warnungen hat Mara das Problem nicht behoben. Frag Mara danach.
 
 === work-stuck-other
 --- on that computer
 Eine Arbeit von Mara kommt nicht weiter
-    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+    2 hours lang ging nichts voran. Auch nach zwei Warnungen hat Mara das Problem nicht behoben. Frag Mara danach.
 

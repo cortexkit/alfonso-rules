@@ -224,7 +224,7 @@ media_allowance (label)
     kind transcription: Transkriptionsbudget insgesamt
     kind music: Musikbudget insgesamt
     media_scope project: Medienbudget des Projekts
-    media_scope alfonso: Medienbudget des Fonso
+    media_scope alfonso: Medienbudget des Fonsos
     media_scope workspace: Medienbudget des Arbeitsbereichs
 
 media_balance (value)
@@ -238,7 +238,7 @@ media_limit (label)
     period month: Monatslimit insgesamt
     scope sign_in: Tageslimit der Anmeldung
     scope project: Tageslimit des Projekts
-    scope alfonso: Tageslimit des Fonso
+    scope alfonso: Tageslimit des Fonsos
 
 media_reservation (sentence)
     all: Geschätzte Kosten: 20 USD. Dafür sollen 20 USD reserviert werden.
@@ -266,7 +266,7 @@ other_limit (label)
     period month: Monatslimit insgesamt
     scope sign_in: Tageslimit der Anmeldung
     scope project: Tageslimit des Projekts
-    scope alfonso: Tageslimit des Fonso
+    scope alfonso: Tageslimit des Fonsos
 
 output (label)
     all: Ergebnis

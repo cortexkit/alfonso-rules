@@ -5,12 +5,12 @@ account_check_pending = „{ -ai-model-routing }“ hat deine Konten noch nicht 
     }
 account_choice_changed = Dafür konnte gerade kein Konto gewählt werden. Der Fehler liegt bei uns, nicht bei dir.
     .help = Versuch es noch einmal.
-account_lists_differ = Kein Konto ist sowohl in den Einstellungen von „{ -ai-model-routing }“ als auch für das Programm erlaubt, mit dem das läuft.
+account_lists_differ = Es gibt kein Konto, das sowohl in den Einstellungen von „{ -ai-model-routing }“ als auch für das zuständige Programm erlaubt ist.
     .help = Erlaube an beiden Stellen dasselbe Konto.
-account_paused = Das Konto, das dafür vorgesehen ist, pausiert für kurze Zeit.
+account_paused = Das Konto, das dafür vorgesehen ist, ist kurzzeitig pausiert.
     .help = { $delay ->
-        [missing] Versuch es später noch einmal.
-       *[other] Versuch es in { $delay } noch einmal.
+        [missing] Stell die Anfrage später noch einmal.
+       *[other] Stell die Anfrage in { $delay } noch einmal.
     }
 account_unavailable = Keines deiner Konten lässt sich dafür mit dem gewählten Modell verwenden.
     .help = Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
@@ -71,9 +71,9 @@ engine_unavailable = { $kind ->
        *[other] Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
     }
 keys_withheld = { $category ->
-        [llm-gateway] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
-        [media-provider] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Bilder, Videos und Sprache gespeichert sind.
-       *[other] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für KI-Anbieter wie Anthropic gespeichert sind.
+        [llm-gateway] „{ -ai-model-routing }“ darf nicht nachsehen, ob Schlüssel für Dienste wie OpenRouter gespeichert sind. Solche Dienste leiten Anfragen an viele KI-Anbieter weiter.
+        [media-provider] „{ -ai-model-routing }“ darf nicht nachsehen, ob Schlüssel für Bilder, Videos und Sprache gespeichert sind.
+       *[other] „{ -ai-model-routing }“ darf nicht nachsehen, ob Schlüssel für KI-Anbieter wie Anthropic gespeichert sind.
     }
     .help = { $computer ->
         [here] Erlaube es auf diesem Computer in den Einstellungen von „{ -ai-model-routing }“.
@@ -96,9 +96,9 @@ logins_refresh_delayed = „{ -ai-model-routing }“ wartet auf neue Angaben zu 
     .help = Es wird automatisch noch einmal versucht.
 logins_stale = „{ -ai-model-routing }“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
     .help = { $computer ->
-        [here] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf diesem Computer läuft und entsperrt ist.
-        [unnamed] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf dem Computer läuft und entsperrt ist.
-       *[other] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf { $computer } läuft und entsperrt ist.
+        [here] Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „{ -credential-vault }“ auf diesem Computer läuft und entsperrt ist.
+        [unnamed] Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „{ -credential-vault }“ auf dem Computer läuft und entsperrt ist.
+       *[other] Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „{ -credential-vault }“ auf { $computer } läuft und entsperrt ist.
     }
 logins_unreadable = „{ -ai-model-routing }“ konnte nicht alle Einträge im „{ -credential-vault }“ lesen.
     .help = Was gelesen werden konnte, lässt sich weiter verwenden.
@@ -132,12 +132,12 @@ model_not_in_plan = { $provider ->
     }
     .help = Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
 model_paused = { $provider ->
-        [missing] Das Modell, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
-       *[other] Das Modell von { $provider }, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
+        [missing] Beim vorgesehenen Modell sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
+       *[other] Beim vorgesehenen Modell von { $provider } sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
     }
     .help = { $delay ->
-        [missing] Versuch es später noch einmal oder wähle ein anderes Modell.
-       *[other] Versuch es in { $delay } noch einmal oder wähle ein anderes Modell.
+        [missing] Stell die Anfrage später noch einmal oder wähle ein anderes Modell.
+       *[other] Stell die Anfrage in { $delay } noch einmal oder wähle ein anderes Modell.
     }
 model_retired = { $company ->
         [missing] Das gewählte Modell wird nicht mehr angeboten.
@@ -145,15 +145,15 @@ model_retired = { $company ->
     }
     .help = Wähle ein anderes Modell.
 no_matching_login = { $provider ->
-        [missing] Keine deiner Anmeldungen und keiner deiner Schlüssel funktioniert mit dem gewählten Programm.
-       *[other] Keine deiner Anmeldungen und keiner deiner Schlüssel für { $provider } funktioniert mit dem gewählten Programm.
+        [missing] Mit dem gewählten Programm funktioniert keine deiner Anmeldungen und auch keiner deiner Schlüssel.
+       *[other] Mit dem gewählten Programm kannst du für { $provider } weder eine deiner Anmeldungen noch einen deiner Schlüssel verwenden.
     }
     .help = Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
 no_suitable_model = Keines der Modelle, die das könnten, lässt sich gerade verwenden.
     .help = Erlaube in den Einstellungen von „{ -ai-model-routing }“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 paid_use_not_allowed = { $provider ->
         [missing] Ein Modell, das dafür geeignet ist, braucht einen Schlüssel, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
-       *[other] Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für { $provider }, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+       *[other] Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für { $provider }. Jede Nutzung dieses Schlüssels kostet Geld. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
     }
     .help = Wenn du das möchtest, erlaube es in den Einstellungen von „{ -ai-model-routing }“.
 prices_pending = Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
@@ -208,7 +208,7 @@ reset_in_progress = { $provider ->
         [missing] Das Limit für dieses Modell ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
        *[other] Das Limit für dieses Modell in deinem Abo für { $provider } ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
     }
-    .help = Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+    .help = Damit werden die Limits zurückgesetzt. Stell die Anfrage gleich noch einmal.
 runner_unavailable = { $computer ->
         [here] Keines der erlaubten Programme auf diesem Computer kann das übernehmen.
         [unnamed] Keines der erlaubten Programme auf dem Computer kann das übernehmen.
@@ -230,8 +230,8 @@ settings_not_delivered = { $previous ->
         [kept] Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
        *[other] Versuch es gleich noch einmal. Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
     }
-spending_approval_pending = Diese Anfrage wartet auf die Erlaubnis, mehr auszugeben.
-    .help = Sieh dir die offene Genehmigungsanfrage an.
+spending_approval_pending = Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
+    .help = Sieh dir die ausstehende Genehmigung an.
 spending_check_refused = Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.
     .help = Prüfe die Einstellungen für Ausgaben.
 spending_limit = { $until ->

@@ -8,7 +8,7 @@ could_not_start
         command: ck doctor
 
 data_from_newer_version
-    all: Eine neuere Version von „Lokale KI-Engine“ hat die Daten schon verändert, deshalb kann diese nicht starten.
+    all: Eine neuere Version von „Lokale KI-Engine“ hat die Daten schon verändert. Die installierte Version kann deshalb nicht starten.
         help: Aktualisiere CortexKit.
 
 data_in_use
@@ -24,7 +24,7 @@ data_unusable
         help: Prüfe, ob dein Benutzerkonto die Dateien von CortexKit ändern darf und ob das Laufwerk funktioniert. Es wird automatisch noch einmal versucht.
 
 disk_full
-    all: „Lokale KI-Engine“ kann nicht starten, weil der Speicher voll ist.
+    all: „Lokale KI-Engine“ kann nicht starten, weil kein Speicherplatz mehr frei ist.
         help: Schaff etwas Platz. Danach startet „Lokale KI-Engine“ automatisch.
 
 download_certificate_refused
@@ -123,7 +123,7 @@ model_not_downloaded
         help: Lade das Modell zuerst herunter.
 
 model_paused
-    all: Die Modelle auf der Neural Engine pausieren bis 09:00.
+    all: Die Modelle auf der Neural Engine sind bis 09:00 pausiert.
         help: Die Pause endet automatisch.
 
 model_resting
@@ -174,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: Dieser Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
+        help: Hat der betroffene Computer eine Grafikkarte von NVIDIA, AMD oder Intel, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
     on studio: studio hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
+        help: Hat der betroffene Computer eine Grafikkarte von NVIDIA, AMD oder Intel, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
     on one without a name: Der Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
+        help: Hat der betroffene Computer eine Grafikkarte von NVIDIA, AMD oder Intel, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
 
 recordings_folder_unusable
     all: „Lokale KI-Engine“ kann nicht starten, weil der Ordner für Aufnahmen nicht verwendet werden kann.

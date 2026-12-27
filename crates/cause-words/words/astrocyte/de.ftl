@@ -146,37 +146,37 @@ media_allowance = { $kind ->
         [media] { $media_scope ->
             [overall] Medienbudget insgesamt
             [project] Medienbudget des Projekts
-            [alfonso] Medienbudget des Fonso
+            [alfonso] Medienbudget des Fonsos
            *[workspace] Medienbudget des Arbeitsbereichs
         }
         [image] { $media_scope ->
             [overall] Bilderbudget insgesamt
             [project] Bilderbudget des Projekts
-            [alfonso] Bilderbudget des Fonso
+            [alfonso] Bilderbudget des Fonsos
            *[workspace] Bilderbudget des Arbeitsbereichs
         }
         [video] { $media_scope ->
             [overall] Videobudget insgesamt
             [project] Videobudget des Projekts
-            [alfonso] Videobudget des Fonso
+            [alfonso] Videobudget des Fonsos
            *[workspace] Videobudget des Arbeitsbereichs
         }
         [speech] { $media_scope ->
             [overall] Sprachausgabe-Budget insgesamt
             [project] Sprachausgabe-Budget des Projekts
-            [alfonso] Sprachausgabe-Budget des Fonso
+            [alfonso] Sprachausgabe-Budget des Fonsos
            *[workspace] Sprachausgabe-Budget des Arbeitsbereichs
         }
         [transcription] { $media_scope ->
             [overall] Transkriptionsbudget insgesamt
             [project] Transkriptionsbudget des Projekts
-            [alfonso] Transkriptionsbudget des Fonso
+            [alfonso] Transkriptionsbudget des Fonsos
            *[workspace] Transkriptionsbudget des Arbeitsbereichs
         }
        *[music] { $media_scope ->
             [overall] Musikbudget insgesamt
             [project] Musikbudget des Projekts
-            [alfonso] Musikbudget des Fonso
+            [alfonso] Musikbudget des Fonsos
            *[workspace] Musikbudget des Arbeitsbereichs
         }
     }
@@ -187,13 +187,13 @@ media_limit = { $period ->
             [overall] Tageslimit insgesamt
             [sign_in] Tageslimit der Anmeldung
             [project] Tageslimit des Projekts
-           *[alfonso] Tageslimit des Fonso
+           *[alfonso] Tageslimit des Fonsos
         }
        *[month] { $scope ->
             [overall] Monatslimit insgesamt
             [sign_in] Monatslimit der Anmeldung
             [project] Monatslimit des Projekts
-           *[alfonso] Monatslimit des Fonso
+           *[alfonso] Monatslimit des Fonsos
         }
     }
 media_reservation = Geschätzte Kosten: { $estimate }. Dafür sollen { $reserve } reserviert werden.
@@ -208,13 +208,13 @@ other_limit = { $period ->
             [overall] Tageslimit insgesamt
             [sign_in] Tageslimit der Anmeldung
             [project] Tageslimit des Projekts
-           *[alfonso] Tageslimit des Fonso
+           *[alfonso] Tageslimit des Fonsos
         }
        *[month] { $scope ->
             [overall] Monatslimit insgesamt
             [sign_in] Monatslimit der Anmeldung
             [project] Monatslimit des Projekts
-           *[alfonso] Monatslimit des Fonso
+           *[alfonso] Monatslimit des Fonsos
         }
     }
 output = Ergebnis

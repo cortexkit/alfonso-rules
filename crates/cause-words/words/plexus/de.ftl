@@ -9,14 +9,14 @@ certificate_expired = { $services ->
        *[other] Prüfe, ob Datum und Uhrzeit von { $computer } stimmen.
     }
 certificate_untrusted = { $services ->
-        [missing] Zu diesem Dienst gibt es keine Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
-        [one] { $services } ist nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
-       *[other] { $services } sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        [missing] Zu diesem Dienst gibt es keine Verbindung, weil der Computer seinem Zertifikat nicht vertraut.
+        [one] { $services } ist nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
+       *[other] { $services } sind nicht erreichbar, weil der Computer einem Zertifikat nicht vertraut.
     }
     .help = { $computer ->
-        [here] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
-        [unnamed] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
-       *[other] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss { $computer } auch dessen Zertifikat vertrauen.
+        [here] Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss dieser Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+        [unnamed] Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss der Computer auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
+       *[other] Falls dein Netzwerk oder ein Virenschutzprogramm Verbindungen überprüft, muss { $computer } auch dem Zertifikat des Netzwerks oder des Virenschutzprogramms vertrauen.
     }
 certificate_wrong_host = { $services ->
         [missing] Statt dieses Dienstes hat ein anderer Server geantwortet.
@@ -102,7 +102,7 @@ keys_not_allowed = „{ -service-connections }“ darf deine Schlüssel im Treso
     .help = Sieh dir die Berechtigungen von „{ -service-connections }“ an.
 key_gone = Den Schlüssel, den du gewählt hast, gibt es nicht mehr.
     .help = Wähle einen anderen oder speichere ihn noch einmal.
-keys_unavailable = Der { -credential-vault } antwortet nicht, deshalb können deine Schlüssel nicht gelesen werden.
+keys_unavailable = „{ -credential-vault }“ antwortet nicht, deshalb können deine Schlüssel nicht gelesen werden.
     .help = Versuch es gleich noch einmal.
 local_program_changed = Die Einstellungen dieses Programms haben sich geändert, seit du sie dir angesehen hast.
     .help = Sieh sie dir noch einmal an, bevor du das Programm erlaubst.
@@ -140,13 +140,13 @@ shared_permissions_full = Für eine weitere Berechtigung, die auf allen deinen C
 too_many_rules = Für diesen Dienst gibt es mehr Regeln, als angezeigt werden können.
     .help = Entferne einige, die du nicht mehr brauchst.
 tool_changed = Der Dienst hat { $tool } inzwischen geändert.
-    .help = Sieh es dir noch einmal an, bevor du es erlaubst.
+    .help = Sieh dir das Werkzeug noch einmal an, bevor du seine Nutzung erlaubst.
 tool_gone = Der Dienst bietet { $tool } nicht mehr an.
 tool_off = { $tool ->
         [missing] Dieses Werkzeug ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
        *[other] { $tool } ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
     }
-    .help = Schalte es zuerst ein.
+    .help = Schalte das Werkzeug zuerst ein.
 tool_returns_secrets = { $tool } gibt Passwörter oder Schlüssel heraus und kann deshalb nicht erlaubt werden.
 
 plugin_conflicts = { $other ->
@@ -190,7 +190,7 @@ bot_has_several_apps = { $fonso ->
     }
     .help = Lösche die, die du nicht willst.
 bot_has_several_owners = { $fonso ->
-        [unnamed] Der GitHub-Bot eines Fonso hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
+        [unnamed] Der GitHub-Bot eines Fonsos hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
        *[other] Der GitHub-Bot von { $fonso } hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
     }
     .help = Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
@@ -211,12 +211,12 @@ bot_permissions_waiting = { $computer ->
        *[other] Neue Berechtigungen für GitHub-Bots gelten auf { $computer } noch nicht.
     }
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen. Was du vorher erlaubt hast, gilt weiterhin.
-bus_unreachable = „{ -service-connections }“ erreicht den { -message-bus } nicht. Das dauert schon { $for }. Bei deinen Fonsos kommen Meldungen später an.
+bus_unreachable = „{ -service-connections }“ kann „{ -message-bus }“ nicht erreichen. Das dauert schon { $for }. Deine Fonsos bekommen ihre Hinweise später.
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 denial_not_passed_on = Etwas, das du verboten hast, ist auf deinen anderen Computern vielleicht noch nicht verboten, weil „{ -connected-devices }“ es nicht weitergegeben hat.
     .help = Prüfe, ob „{ -connected-devices }“ läuft. Solange das nicht weitergegeben ist, verbiete es direkt auf den anderen Computern.
 fault_recovered = „{ -service-connections }“ hatte einen Fehler und hat ihn selbst behoben.
-github_app_sign_in = Von GitHub kommen keine Meldungen, weil die GitHub-App von { -cortexkit } nicht mehr verbunden ist.
+github_app_sign_in = Von GitHub kommen keine Hinweise, weil die GitHub-App von { -cortexkit } nicht mehr verbunden ist.
     .help = Verbinde GitHub noch einmal.
 github_key_sign_in = { $repositories ->
         [missing] GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb können Fonsos das Protokoll eines fehlgeschlagenen Builds nicht lesen.
@@ -224,14 +224,14 @@ github_key_sign_in = { $repositories ->
     }
     .help = Speichere einen neuen Schlüssel.
 hub_unreachable = { $computer ->
-        [here] Meldungen von GitHub erreichen diesen Computer nicht. Das dauert schon { $for }. Sie kommen später an.
-        [unnamed] Meldungen von GitHub erreichen den Computer nicht. Das dauert schon { $for }. Sie kommen später an.
-       *[other] Meldungen von GitHub erreichen { $computer } nicht. Das dauert schon { $for }. Sie kommen später an.
+        [here] Hinweise von GitHub erreichen diesen Computer nicht. Das dauert schon { $for }. Sie kommen später an.
+        [unnamed] Hinweise von GitHub erreichen den Computer nicht. Das dauert schon { $for }. Sie kommen später an.
+       *[other] Hinweise von GitHub erreichen { $computer } nicht. Das dauert schon { $for }. Sie kommen später an.
     }
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 newer_version_for_denial = { $computer ->
         [here] Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf diesem nicht lesen und ist deshalb hier nicht verboten.
-        [unnamed] Etwas, das du verboten hast, lässt sich auf einem Computer nicht lesen und ist deshalb dort nicht verboten.
+        [unnamed] Etwas, das du verboten hast, lässt sich auf dem betroffenen Computer nicht lesen und ist deshalb dort nicht verboten.
        *[other] Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf { $computer } nicht lesen und ist deshalb dort nicht verboten.
     }
     .help = Aktualisiere „{ -service-connections }“.
@@ -245,31 +245,31 @@ newer_version_for_device = { $computer ->
         [unnamed] Aktualisiere „{ -service-connections }“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
        *[other] Aktualisiere „{ -service-connections }“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
     }
-not_watching = Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Meldungen.
+not_watching = Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Hinweise.
     .help = Falls das länger als eine Minute so bleibt, wähle den Computer, der GitHub beobachten soll, und führe den Befehl auf genau diesem Computer aus.
-notices_failing = Im Moment können keine Meldungen an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
+notices_failing = Im Moment können keine Hinweise an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
 notices_skipped = { $count ->
-        [one] Eine Meldung konnte nicht weitergegeben werden und wurde ausgelassen.
-       *[other] { $count } Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+        [one] Ein Hinweis konnte nicht weitergegeben werden und wurde ausgelassen.
+       *[other] { $count } Hinweise konnten nicht weitergegeben werden und wurden ausgelassen.
     }
-notices_stopped = Es werden keine Meldungen mehr an deine Fonsos weitergegeben.
+notices_stopped = Es werden keine Hinweise mehr an deine Fonsos weitergegeben.
     .help = Starte „{ -service-connections }“ neu.
 reading_fails = { $subject ->
-        [builds] Die Builds von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
-        [issues] Die Issues von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
-        [pull_requests] Die Pull Requests von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
-        [releases] Die Releases von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
-       *[other] Etwas von { $repositories } lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        [builds] Die Builds von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        [issues] Die Issues von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        [pull_requests] Die Pull Requests von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        [releases] Die Releases von { $repositories } lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+       *[other] Etwas von { $repositories } lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
     }
     .help = Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-relay_not_for_account = Dein Konto bekommt über { -cortexkit } keine Meldungen von GitHub.
+relay_not_for_account = Dein Konto bekommt über { -cortexkit } keine Hinweise von GitHub.
     .help = Verbinde GitHub noch einmal.
-relay_replaced = Ein anderer deiner Computer hat die Meldungen von GitHub übernommen.
-relay_sign_in = { -cortexkit } akzeptiert die Anmeldung für Meldungen von GitHub nicht mehr.
+relay_replaced = Ein anderer deiner Computer hat die Hinweise von GitHub übernommen.
+relay_sign_in = { -cortexkit } akzeptiert die Anmeldung für Hinweise von GitHub nicht mehr.
     .help = Verbinde GitHub noch einmal.
-relay_silent = Meldungen von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
-relay_unreachable = Im Moment kommen keine Meldungen von GitHub an.
-    .help = Es wird automatisch noch einmal versucht. Meldungen warten bis zu 7 Tage. Danach gehen sie verloren.
+relay_silent = Hinweise von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
+relay_unreachable = Im Moment kommen keine Hinweise von GitHub an.
+    .help = Es wird automatisch noch einmal versucht. Hinweise bleiben bis zu 7 Tage in der Warteschlange. Danach gehen sie verloren.
 removal_not_passed_on = Eine Berechtigung, die du widerrufen hast, gilt auf deinen anderen Computern vielleicht noch, weil „{ -connected-devices }“ das seit mehr als einer Stunde nicht weitergegeben hat.
     .help = Prüfe, ob „{ -connected-devices }“ läuft. Solange das nicht weitergegeben ist, widerrufe die Berechtigung direkt auf den anderen Computern.
 repositories_unknown = { $repositories ->
@@ -277,16 +277,16 @@ repositories_unknown = { $repositories ->
        *[other] { $repositories } können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
     }
     .help = Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
-repositories_unreadable = Der gespeicherte GitHub-Schlüssel kann { $repositories } nicht lesen, deshalb kommen von dort keine Meldungen.
+repositories_unreadable = Der gespeicherte GitHub-Schlüssel kann { $repositories } nicht lesen, deshalb kommen von dort keine Hinweise.
     .help = Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
 service_changed_tools = { $affects ->
-        [notices] { $service } hat etwas geändert, das „{ -service-connections }“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+        [notices] { $service } hat etwas geändert, das „{ -service-connections }“ braucht. Deshalb kommen manche Hinweise von dort nicht an.
         [code_search] { $service } hat etwas geändert, das „{ -service-connections }“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
        *[other] { $service } hat etwas geändert, das „{ -service-connections }“ braucht. Deshalb funktioniert die Websuche damit nicht.
     }
     .help = Aktualisiere „{ -service-connections }“.
 service_lost_tools = { $affects ->
-        [notices] { $service } bietet im Moment etwas nicht an, das „{ -service-connections }“ braucht. Deshalb kommen manche Mitteilungen von dort nicht an.
+        [notices] { $service } bietet im Moment etwas nicht an, das „{ -service-connections }“ braucht. Deshalb kommen manche Hinweise von dort nicht an.
         [code_search] { $service } bietet im Moment etwas nicht an, das „{ -service-connections }“ braucht. Deshalb funktioniert die Suche in öffentlichem Code nicht.
        *[other] { $service } bietet im Moment etwas nicht an, das „{ -service-connections }“ braucht. Deshalb funktioniert die Websuche damit nicht.
     }
@@ -296,8 +296,8 @@ sign_in_broken = { $services ->
     }
     .help = Melde dich neu an oder speichere den Schlüssel noch einmal.
 starting = „{ -service-connections }“ startet gerade.
-vault_too_old = GitHub-Bots funktionieren nicht, weil der { -credential-vault } für diese Version von „{ -service-connections }“ zu alt ist.
-    .help = Aktualisiere den { -credential-vault }.
+vault_too_old = GitHub-Bots funktionieren nicht, weil „{ -credential-vault }“ für die laufende Version von „{ -service-connections }“ zu alt ist.
+    .help = Aktualisiere „{ -credential-vault }“.
 watched_elsewhere = { $watcher ->
         [missing] Ein anderer deiner Computer beobachtet GitHub.
         [unnamed] Ein anderer deiner Computer beobachtet GitHub.
@@ -342,8 +342,8 @@ catalog_unreadable = „{ -service-connections }“ kann nicht starten, weil die
     .help = Lass { -cortexkit } diese Dateien neu anlegen.
 list_damaged = „{ -service-connections }“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist ({ $files }).
     .help = { $files ->
-        [one] Nimm die beschädigte Datei aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
-       *[other] Nimm die beschädigten Dateien aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+        [one] Verschiebe die beschädigte Datei aus dem Ordner { $folder } an einen anderen Ort und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+       *[other] Verschiebe die beschädigten Dateien aus dem Ordner { $folder } an einen anderen Ort und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     }
 
 tool_on_plugin = { $tool } in { $plugin }
@@ -363,12 +363,12 @@ effect_deletes = Kann Daten löschen
 allow_once = Einmal erlauben
 do_not_allow = Nicht erlauben
 always_allow_this = { $where ->
-        [missing] { $fonso } dieses Werkzeug immer erlauben
-       *[this_computer] { $fonso } dieses Werkzeug auf diesem Computer immer erlauben
+        [missing] { $fonso } immer erlauben, dieses Werkzeug zu verwenden
+       *[this_computer] { $fonso } immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
     }
 always_allow_this_fonso = { $where ->
-        [missing] Diesem Fonso dieses Werkzeug immer erlauben
-       *[this_computer] Diesem Fonso dieses Werkzeug auf diesem Computer immer erlauben
+        [missing] Diesem Fonso immer erlauben, dieses Werkzeug zu verwenden
+       *[this_computer] Diesem Fonso immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
     }
 will_send = Wird gesendet
 what_it_sends = Was gesendet wird
@@ -397,9 +397,9 @@ a_fonso_wants_tool = Ein Fonso möchte „{ $tool }“ in { $plugin } verwenden.
 a_fonso_wants_plugin = Ein Fonso möchte { $plugin } verwenden.
 sign_in_lacks_it = Die Anmeldung erlaubt das noch nicht.
 your_sign_in_lacks_it = Deine Anmeldung bei { $service } erlaubt das noch nicht.
-signed_in_without = Du hast dich bei { $service } angemeldet, aber dort fehlt noch das Häkchen bei: { $missing }.
+signed_in_without = Du hast dich bei { $service } angemeldet, aber Folgendes ist dort noch nicht angekreuzt: { $missing }.
 signed_in_without_permissions = { $how ->
-        [tick] Du hast dich bei { $service } angemeldet, aber dort fehlt noch das Häkchen bei: { WORDS($permissions, -plexus-permission) }.
+        [tick] Du hast dich bei { $service } angemeldet, aber Folgendes ist dort noch nicht angekreuzt: { WORDS($permissions, -plexus-permission) }.
        *[allow] Du hast dich bei { $service } angemeldet, aber das ist dort noch nicht erlaubt: { WORDS($permissions, -plexus-permission) }.
     }
 you_decide_there = Du entscheidest auf der Seite von { $service } selbst, und nur dort kommt eine Berechtigung hinzu.
@@ -413,7 +413,7 @@ tick_each_box = Setz bei jeder Berechtigung das Häkchen; { $service } macht das
 choose_allow = Wähle „Erlauben“
 tick_the_missing = { $count ->
         [1] Setz bei der fehlenden Berechtigung das Häkchen; { $service } macht das vielleicht nicht für dich
-       *[other] Setz bei den { $count } fehlenden Berechtigungen das Häkchen; { $service } macht das vielleicht nicht für dich
+       *[other] Setz bei den { $count } fehlenden Berechtigungen jeweils ein Häkchen; { $service } macht das vielleicht nicht für dich
     }
 tick_again = Setz das Häkchen bei „{ $missing }“ und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
 tick_all_again = Setz das Häkchen bei allem, was fehlt, und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
@@ -427,7 +427,7 @@ add_permission = Berechtigung hinzufügen…
 add_access = Zugriff hinzufügen…
 not_now = Nicht jetzt
 do_not_ask_again = Nicht mehr fragen
-after_do_not_ask = „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+after_do_not_ask = „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
 calls_service = Verbindet sich mit: mcp_remote · { $host }
 sign_in_with = { $how ->
@@ -439,7 +439,7 @@ sign_in_with = { $how ->
         [none] Anmeldung: nicht nötig
     }
 server_tools_ask_first = Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
-server_tools_with_exceptions = Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: { $tools }.
+server_tools_with_exceptions = Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: { $tools }.
 sign_in_access = Berechtigungen der Anmeldung: { WORDS($permissions, -plexus-permission) }
 sign_in_access_names = Berechtigungen der Anmeldung: { $names }
 already_installed = { $plugin }: schon installiert, bleibt unverändert.
@@ -449,4 +449,4 @@ skills_have_scripts = Diese Skills enthalten Skriptdateien: { $skills }. Sie wer
 which_fonsos_may_use = Welche Fonsos dürfen { $plugins } verwenden?
 which_fonsos_after_update = Welche Fonsos dürfen { $plugins } nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
 more_fonsos_may_use = Weiteren Fonsos Zugriff auf { $plugin } geben?
-keep_their_access = Fonsos, die es schon verwenden, behalten ihren Zugriff.
+keep_their_access = Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.

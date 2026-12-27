@@ -18,13 +18,13 @@ part_needs_update
 
 part_not_installed
     all: „Zugangsdaten-Tresor“ ist auf diesem Computer nicht installiert.
-        help: Installiere es, wenn du es verwenden willst.
+        help: Installiere diesen Teil, wenn du ihn verwenden willst.
     on studio: „Zugangsdaten-Tresor“ ist auf studio nicht installiert.
-        help: Installiere es, wenn du es verwenden willst.
+        help: Installiere diesen Teil, wenn du ihn verwenden willst.
     on one without a name: „Zugangsdaten-Tresor“ ist auf dem Computer nicht installiert.
-        help: Installiere es, wenn du es verwenden willst.
+        help: Installiere diesen Teil, wenn du ihn verwenden willst.
     module without a name: „newer-than-this“ ist auf diesem Computer nicht installiert.
-        help: Installiere es, wenn du es verwenden willst.
+        help: Installiere diesen Teil, wenn du ihn verwenden willst.
 
 part_settings_unreadable
     all: CortexKit kann deine genehmigten Einstellungen nicht lesen, deshalb kann „Zugangsdaten-Tresor“ nicht starten.
@@ -42,17 +42,17 @@ part_starting
 
 part_stopped
     all: „Zugangsdaten-Tresor“ läuft nicht.
-        help: Starte es noch einmal. Falls es danach wieder nicht läuft, lass CortexKit sich selbst prüfen.
+        help: Starte diesen Teil erneut. Falls er wieder stoppt, lass CortexKit sich selbst prüfen.
         command: ck doctor
     module without a name: „newer-than-this“ läuft nicht.
-        help: Starte es noch einmal. Falls es danach wieder nicht läuft, lass CortexKit sich selbst prüfen.
+        help: Starte diesen Teil erneut. Falls er wieder stoppt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
 part_switched_off
     all: „Zugangsdaten-Tresor“ ist ausgeschaltet.
-        help: Schalte es ein, wenn du es verwenden willst.
+        help: Schalte diesen Teil ein, wenn du ihn verwenden willst.
     module without a name: „newer-than-this“ ist ausgeschaltet.
-        help: Schalte es ein, wenn du es verwenden willst.
+        help: Schalte diesen Teil ein, wenn du ihn verwenden willst.
 
 part_waits_for_settings
     all: „Zugangsdaten-Tresor“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
@@ -65,8 +65,8 @@ update_cut_off
         help: Starte das Update noch einmal. Es bringt zu Ende, was noch offen ist, oder macht es rückgängig.
 
 verify_another_open
-    all: Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
-        help: Beantworte oder schließ diese Frage und versuch es dann noch einmal.
+    all: CortexKit wartet noch auf eine frühere Antwort auf „Bestätige, dass du es bist“.
+        help: Beantworte die Frage oder schließ sie und versuch es dann noch einmal.
 
 verify_declined
     all: Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
@@ -96,11 +96,11 @@ verify_no_password
         help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
 
 verify_nobody_here
-    all: An diesem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+    all: Auf diesem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
         help: Melde dich direkt am Computer an und versuch es dann noch einmal.
-    on studio: An studio ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+    on studio: Auf studio ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
         help: Melde dich direkt am Computer an und versuch es dann noch einmal.
-    on one without a name: An dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
+    on one without a name: Auf dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
         help: Melde dich direkt am Computer an und versuch es dann noch einmal.
 
 verify_not_for_root
@@ -129,7 +129,7 @@ verify_wait_a_moment
         help: Versuch es in 2:30 noch einmal.
 
 verify_withdrawn
-    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort zählte.
+    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort wirksam wurde.
         help: Versuch es noch einmal, falls du es noch willst.
 
 verify_wrong_password
@@ -200,36 +200,36 @@ ask_delete_account (system_reason)
         alone: Dein CortexKit-Konto löschen? Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen.
 
 ask_keep_level (system_reason)
-    all: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Angefordert von Alfonso
-        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Angefordert von Alfonso.
-    who program: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Achtung: Das will ein unbekanntes Programm
-        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Achtung: Das will ein unbekanntes Programm.
+    all: die Sicherheitsstufe auch nach Updates beibehalten. Jetzt ändert sich keine Einstellung. Angefordert von Alfonso
+        alone: Die Sicherheitsstufe auch nach Updates beibehalten? Jetzt ändert sich keine Einstellung. Angefordert von Alfonso.
+    who program: die Sicherheitsstufe auch nach Updates beibehalten. Jetzt ändert sich keine Einstellung. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die Sicherheitsstufe auch nach Updates beibehalten? Jetzt ändert sich keine Einstellung. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Sicherheitsstufe auch nach Updates beibehalten. Jetzt ändert sich keine Einstellung. Achtung: unbekanntes Programm
+        alone: Die Sicherheitsstufe auch nach Updates beibehalten? Jetzt ändert sich keine Einstellung. Achtung: unbekanntes Programm.
 
 ask_prepare_update (system_reason)
-    all: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Angefordert von Alfonso
-        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Angefordert von Alfonso.
-    who program: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Achtung: Das will ein unbekanntes Programm
-        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Achtung: Das will ein unbekanntes Programm.
+    all: ein Update für den CortexKit-Dienst vorbereiten. Vor dem Start wird der Dienst geprüft. Angefordert von Alfonso
+        alone: Ein Update für den CortexKit-Dienst vorbereiten? Vor dem Start wird der Dienst geprüft. Angefordert von Alfonso.
+    who program: ein Update für den CortexKit-Dienst vorbereiten. Vor dem Start wird der Dienst geprüft. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Ein Update für den CortexKit-Dienst vorbereiten? Vor dem Start wird der Dienst geprüft. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: ein Update für den CortexKit-Dienst vorbereiten. Vor dem Start wird der Dienst geprüft. Achtung: unbekanntes Programm
+        alone: Ein Update für den CortexKit-Dienst vorbereiten? Vor dem Start wird der Dienst geprüft. Achtung: unbekanntes Programm.
 
 ask_protection_off (system_reason)
-    all: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Angefordert von Alfonso
-        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Angefordert von Alfonso.
-    who program: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Achtung: unbekanntes Programm
-        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Achtung: unbekanntes Programm.
+    all: Schutz der CortexKit-Einstellungen abschalten. Jedes Programm, das du startest, kann sie ändern. Alfonso fragt
+        alone: Schutz der CortexKit-Einstellungen abschalten? Jedes Programm, das du startest, kann sie ändern. Alfonso fragt.
+    who program: Schutz der CortexKit-Einstellungen abschalten. Jedes Programm, das du startest, kann sie ändern. Programm „~/bin/alfonso-helper“ fragt
+        alone: Schutz der CortexKit-Einstellungen abschalten? Jedes Programm, das du startest, kann sie ändern. Programm „~/bin/alfonso-helper“ fragt.
+    who unknown: Schutz der CortexKit-Einstellungen abschalten. Jedes Programm, das du startest, kann sie ändern. Unbekanntes Programm!
+        alone: Schutz der CortexKit-Einstellungen abschalten? Jedes Programm, das du startest, kann sie ändern. Unbekanntes Programm!
 
 ask_protection_on (system_reason)
-    all: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Angefordert von Alfonso
-        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Angefordert von Alfonso.
-    who program: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Achtung: Das will ein unbekanntes Programm
-        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Achtung: Das will ein unbekanntes Programm.
+    all: den Einstellungsschutz einschalten. Änderungen brauchen deine Genehmigung. Angefordert von Alfonso
+        alone: Den Einstellungsschutz einschalten? Änderungen brauchen deine Genehmigung. Angefordert von Alfonso.
+    who program: den Einstellungsschutz einschalten. Änderungen brauchen deine Genehmigung. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Den Einstellungsschutz einschalten? Änderungen brauchen deine Genehmigung. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: den Einstellungsschutz einschalten. Änderungen brauchen deine Genehmigung. Achtung: Das will ein unbekanntes Programm
+        alone: Den Einstellungsschutz einschalten? Änderungen brauchen deine Genehmigung. Achtung: Das will ein unbekanntes Programm.
 
 ask_release_name (system_reason)
     all: den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben. Angefordert von Alfonso

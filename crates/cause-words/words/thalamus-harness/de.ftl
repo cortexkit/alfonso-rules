@@ -19,13 +19,13 @@ setting_unusable = { $effect ->
     .help = Korrigiere sie in den Einstellungen.
 settings_not_approved = Die Einstellungen von „{ -third-party-harnesses }“ warten auf deine Genehmigung. Bis dahin gelten die Standardwerte.
     .help = Sieh sie dir an und genehmige sie.
-vault_not_answering = „{ -third-party-harnesses }“ wartet auf den { -credential-vault }, deshalb startet in den Agentenprogrammen noch kein Chat.
+vault_not_answering = „{ -third-party-harnesses }“ wartet auf „{ -credential-vault }“, deshalb startet in den Agentenprogrammen noch kein Chat.
     .help = Falls der Tresor gesperrt ist, entsperre ihn.
-data_from_much_older = Diese Chats kommen aus einer Version, die für diese hier zu alt ist.
-    .help = Installiere zuerst eine Version dazwischen, dann diese. Deine Chats bleiben erhalten.
+data_from_much_older = Diese Chats stammen aus einer Version, die für die laufende Version zu alt ist.
+    .help = Installiere zuerst eine Version dazwischen und dann wieder die Version, die jetzt läuft. Deine Chats bleiben erhalten.
 older_programs_running = Agentenprogramme, die eine frühere Version gestartet hat, arbeiten noch. Neue Chats starten automatisch, wenn diese Programme fertig sind.
 folder_closed = Der Ordner mit deinen Chats lässt sich mit deinem Benutzerkonto nicht öffnen: { $folder }.
-    .help = Gib deinem Benutzerkonto das Recht, dort zu lesen und zu schreiben.
+    .help = Gib deinem Benutzerkonto die Berechtigung, dort zu lesen und zu schreiben.
 restore_unfinished = Das Wiederherstellen der Chats aus der Sicherung ist auf halbem Weg stehen geblieben. Kein Chat ist verloren.
     .help = Starte dieselbe Wiederherstellung noch einmal.
 data_not_open = Die Chats sind noch nicht geöffnet. Nach einem Update kann das einen Moment dauern.
@@ -34,9 +34,9 @@ start_unclear = „{ -third-party-harnesses }“ startet nicht, und der Grund is
 start_failed = „{ -third-party-harnesses }“ konnte nicht starten. Es wird automatisch noch einmal versucht.
     .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 service_not_connected = „{ -third-party-harnesses }“ hat die Verbindung zu { -cortexkit } verloren. Sie wird automatisch wiederhergestellt.
-service_too_old = { -cortexkit } ist zu alt für diese Version von „{ -third-party-harnesses }“.
+service_too_old = { -cortexkit } ist zu alt für die laufende Version von „{ -third-party-harnesses }“.
     .help = Installiere die Updates.
-bus_not_reachable = Der { -message-bus } ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
+bus_not_reachable = „{ -message-bus }“ ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
 program_not_ready = { $program ->
         [missing] Eines der Agentenprogramme läuft noch nicht. Es wird automatisch noch einmal versucht.
        *[other] { $program } läuft noch nicht. Es wird automatisch noch einmal versucht.
@@ -72,7 +72,7 @@ moved_chats_differ = { $chats ->
         [one] Ein verschobener Chat ist anders angekommen, als er gesendet wurde. Deshalb bleibt er geschlossen.
        *[other] { $chats } verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
     }
-    .help = Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    .help = Am alten Ort sind die Chats noch vollständig. Verschiebe die betroffenen Chats noch einmal.
 backup_waits = { $since ->
         [missing] { $chats ->
                 [missing] Einige Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
@@ -100,7 +100,7 @@ steps_refused = { $chats ->
         [one] Ein Chat ist mehrmals hintereinander nicht vorangekommen.
        *[other] { $chats } Chats sind mehrmals hintereinander nicht vorangekommen.
     }
-    .help = Sieh im Chat nach. Dort steht, warum.
+    .help = Öffne jeden betroffenen Chat. Dort steht, warum er nicht weiterlief.
 
 program_missing = { $program } ist nicht installiert.
     .help = Installiere es, um damit zu chatten.
@@ -115,10 +115,10 @@ pi_from_npm_needed = Pi musst du selbst installieren. { -cortexkit } kann das ni
     .help = Installiere Pi und versuch es dann noch einmal.
 program_too_old = { $needed ->
         [missing] { $program } ist zu alt für { -cortexkit }.
-       *[other] { $program } ist zu alt für { -cortexkit }. Nötig ist { $needed } oder neuer.
+       *[other] { $program } ist zu alt für { -cortexkit }. Du brauchst Version { $needed } oder eine neuere.
     }
     .help = Aktualisiere { $program }.
-program_has_fault = { $program } { $version } hat einen bekannten Fehler und wird deshalb nicht verwendet.
+program_has_fault = Version { $version } von { $program } hat einen bekannten Fehler und wird deshalb nicht verwendet.
     .help = Installiere eine andere Version von { $program }.
 program_does_not_start = { $program } ist installiert, startet aber nicht.
     .help = Installiere es noch einmal.
@@ -135,9 +135,9 @@ machine_settings_in_way = { $program } wird nicht gestartet, weil Einstellungen 
     .help = Leg diese Datei an einen anderen Ort oder frag die Person, die den Computer verwaltet.
 download_failed = { $program } konnte nicht heruntergeladen werden.
     .help = { $computer ->
-        [here] Prüfe die Internetverbindung dieses Computers und versuch es dann noch einmal.
-        [unnamed] Prüfe die Internetverbindung des Computers und versuch es dann noch einmal.
-       *[other] Prüfe die Internetverbindung von { $computer } und versuch es dann noch einmal.
+        [here] Prüfe die Internetverbindung dieses Computers und starte dann den Download noch einmal.
+        [unnamed] Prüfe die Internetverbindung des Computers und starte dann den Download noch einmal.
+       *[other] Prüfe die Internetverbindung von { $computer } und starte dann den Download noch einmal.
     }
 download_damaged = Was für { $program } heruntergeladen wurde, ist nicht die geprüfte Datei. Deshalb wurde es nicht verwendet.
     .help = Versuch es noch einmal. In einem Firmennetzwerk ändert vielleicht etwas unterwegs die Dateien.
@@ -146,7 +146,7 @@ install_took_too_long = Das Installieren von { $program } hat zu lange gedauert 
 install_already_running = { $program } wird schon installiert oder entfernt.
     .help = Warte, bis das fertig ist.
 install_folder_unsafe = Andere Personen dürfen in den Ordner für installierte Programme schreiben, deshalb verwendet { -cortexkit } ihn nicht: { $folder }.
-    .help = Nimm allen außer dir das Recht, dort zu schreiben.
+    .help = Entzieh allen außer dir die Berechtigung, dort zu schreiben.
 install_records_damaged = Die Aufzeichnungen über die installierten Agentenprogramme sind beschädigt.
     .help = Installiere die Programme noch einmal. Deine Chats bleiben erhalten.
 program_in_use = { $program } kann noch nicht entfernt werden, weil Chats es verwenden.
@@ -159,7 +159,7 @@ version_list_damaged = Der Liste der geprüften Agentenprogramme ist nicht zu tr
     .help = Versuch es später noch einmal.
 clock_wrong = { $computer ->
         [here] Die Uhr dieses Computers geht anscheinend falsch. Sie zeigt { $shown }.
-        [unnamed] Die Uhr eines Computers geht anscheinend falsch. Sie zeigt { $shown }.
+        [unnamed] Die Uhr auf dem betroffenen Computer geht anscheinend falsch. Sie zeigt { $shown }.
        *[other] Die Uhr von { $computer } geht anscheinend falsch. Sie zeigt { $shown }.
     }
     .help = Stell Datum und Uhrzeit richtig ein.
@@ -169,10 +169,10 @@ newer_cortexkit_needed = { $program ->
     }
     .help = Installiere die Updates.
 installation_damaged = Ein Teil von „{ -third-party-harnesses }“ fehlt oder wurde verändert.
-    .help = Installiere es noch einmal. Deine Chats bleiben erhalten.
+    .help = Installiere „{ -third-party-harnesses }“ noch einmal. Deine Chats bleiben erhalten.
 others_can_read = { $computer ->
         [here] Andere Personen, die diesen Computer verwenden, können deine Chats lesen: { $folder }.
         [unnamed] Andere Personen, die den Computer verwenden, können deine Chats lesen: { $folder }.
        *[other] Andere Personen, die { $computer } verwenden, können deine Chats lesen: { $folder }.
     }
-    .help = Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+    .help = Entzieh allen außer dir die Berechtigung, diesen Ordner zu lesen.

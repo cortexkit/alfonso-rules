@@ -2,7 +2,7 @@
 
 Die Berechtigungen für alle deine Computer wieder nutzen?
 
-Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+Dürfen Fonsos auf Studio die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 Studio
 
@@ -10,7 +10,7 @@ Studio
     Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
 
 [ Jetzt nutzen ]
-    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    Fonsos auf Studio fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 [ Auf die anderen warten ]
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 
@@ -21,7 +21,7 @@ Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer 
 
 Die Berechtigungen für alle deine Computer wieder nutzen?
 
-Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+Dürfen Fonsos auf Studio die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 Studio
 
@@ -30,7 +30,7 @@ Studio
     Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
 
 [ Jetzt nutzen ]
-    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    Fonsos auf Studio fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 [ Auf die anderen warten ]
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 
@@ -41,7 +41,7 @@ Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer 
 
 Die Berechtigungen für alle deine Computer wieder nutzen?
 
-Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+Dürfen Fonsos auf Studio die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 Studio
 
@@ -50,7 +50,7 @@ Studio
     Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
 
 [ Jetzt nutzen ]
-    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    Fonsos auf Studio fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 [ Auf die anderen warten ]
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 
@@ -61,7 +61,7 @@ Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer 
 
 Die Berechtigungen für alle deine Computer wieder nutzen?
 
-Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+Dürfen Fonsos auf Studio die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 Studio
 
@@ -70,7 +70,7 @@ Studio
     Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
 
 [ Jetzt nutzen ]
-    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    Fonsos auf Studio fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 [ Auf die anderen warten ]
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 
@@ -81,7 +81,7 @@ Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer 
 
 Die Berechtigungen für alle deine Computer wieder nutzen?
 
-Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+Dürfen Fonsos auf Studio die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
 
 Studio
 
@@ -90,7 +90,7 @@ Studio
     Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
 
 [ Jetzt nutzen ]
-    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+    Fonsos auf Studio fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
 [ Auf die anderen warten ]
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 

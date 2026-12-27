@@ -5,13 +5,13 @@ address_not_allowed = Die Adresse für { $provider } in den Einstellungen kann n
         [unnamed] Eine Adresse außerhalb des Computers muss mit https:// beginnen.
        *[other] Eine Adresse außerhalb von { $computer } muss mit https:// beginnen.
     }
-answer_not_understood = { $company } hat auf eine Weise geantwortet, die diese Version von „{ -usage-limits }“ nicht lesen kann.
+answer_not_understood = Die laufende Version von „{ -usage-limits }“ kann die Antwort von { $company } nicht lesen.
     .help = Aktualisiere „{ -usage-limits }“.
 failed_inside = In „{ -usage-limits }“ ist ein Fehler aufgetreten, deshalb können die Zahlen falsch sein.
     .help = { -cortexkit } startet diesen Teil von selbst neu.
 internal_fault = „{ -usage-limits }“ konnte dieses Konto nicht lesen. Es wird automatisch noch einmal versucht.
 key_lacks_right = Dieser Schlüssel für { $provider } darf keine Limits lesen.
-    .help = Gib ihm dieses Recht bei { $provider } oder speichere einen anderen Schlüssel.
+    .help = Gib ihm diese Berechtigung bei { $provider } oder speichere einen anderen Schlüssel.
 key_refused = { $company } akzeptiert diesen Schlüssel nicht.
     .help = Speichere einen neuen Schlüssel.
 key_unreadable = Der für { $provider } gespeicherte Schlüssel kann nicht verwendet werden. Vielleicht wurde etwas anderes eingefügt.
@@ -81,13 +81,13 @@ settings_incomplete = { $setting ->
     .help = Ergänze sie.
 sign_in_ended = Die Anmeldung für { $provider } gilt nicht mehr.
     .help = Melde dich neu an.
-vault_locked = Der { -credential-vault } ist gesperrt, deshalb fehlen Limits oder sind veraltet.
+vault_locked = „{ -credential-vault }“ ist gesperrt, deshalb fehlen Limits oder sind veraltet.
     .help = Entsperre ihn.
-vault_no_access = Der { -credential-vault } lässt „{ -usage-limits }“ keine Anmeldung lesen.
+vault_no_access = „{ -credential-vault }“ lässt „{ -usage-limits }“ keine Anmeldung lesen.
     .help = Sieh dir die Berechtigungen von „{ -usage-limits }“ an.
-vault_refused = Der { -credential-vault } gibt nicht heraus, was für { $provider } gespeichert ist.
+vault_refused = „{ -credential-vault }“ gibt nicht heraus, was für { $provider } gespeichert ist.
     .help = Melde dich neu an oder speichere den Schlüssel noch einmal.
-vault_silent = Der { -credential-vault } antwortet nicht, deshalb fehlen Limits oder sind veraltet.
+vault_silent = „{ -credential-vault }“ antwortet nicht, deshalb fehlen Limits oder sind veraltet.
 web_login_ended = Die Web-Anmeldung für { $provider } gilt nicht mehr.
     .help = Melde dich auf der Website an und speichere die Anmeldung erneut.
 workspace_closed = Dieser Arbeitsbereich bei { $provider } ist geschlossen.

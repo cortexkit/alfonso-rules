@@ -9,14 +9,14 @@ account_choice_changed
         help: Versuch es noch einmal.
 
 account_lists_differ
-    all: Kein Konto ist sowohl in den Einstellungen von „KI-Modell-Routing“ als auch für das Programm erlaubt, mit dem das läuft.
+    all: Es gibt kein Konto, das sowohl in den Einstellungen von „KI-Modell-Routing“ als auch für das zuständige Programm erlaubt ist.
         help: Erlaube an beiden Stellen dasselbe Konto.
 
 account_paused
-    all: Das Konto, das dafür vorgesehen ist, pausiert für kurze Zeit.
-        help: Versuch es in 1:30 noch einmal.
-    without delay: Das Konto, das dafür vorgesehen ist, pausiert für kurze Zeit.
-        help: Versuch es später noch einmal.
+    all: Das Konto, das dafür vorgesehen ist, ist kurzzeitig pausiert.
+        help: Stell die Anfrage in 1:30 noch einmal.
+    without delay: Das Konto, das dafür vorgesehen ist, ist kurzzeitig pausiert.
+        help: Stell die Anfrage später noch einmal.
 
 account_unavailable
     all: Keines deiner Konten lässt sich dafür mit dem gewählten Modell verwenden.
@@ -103,15 +103,15 @@ engine_unavailable
     without kind: Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
 
 keys_withheld
-    all: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+    all: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für Dienste wie OpenRouter gespeichert sind. Solche Dienste leiten Anfragen an viele KI-Anbieter weiter.
         help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
-    on studio: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+    on studio: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für Dienste wie OpenRouter gespeichert sind. Solche Dienste leiten Anfragen an viele KI-Anbieter weiter.
         help: Erlaube es auf studio in den Einstellungen von „KI-Modell-Routing“.
-    on one without a name: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
+    on one without a name: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für Dienste wie OpenRouter gespeichert sind. Solche Dienste leiten Anfragen an viele KI-Anbieter weiter.
         help: Erlaube es auf dem Computer in den Einstellungen von „KI-Modell-Routing“.
-    category llm-provider: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für KI-Anbieter wie Anthropic gespeichert sind.
+    category llm-provider: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für KI-Anbieter wie Anthropic gespeichert sind.
         help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
-    category media-provider: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Bilder, Videos und Sprache gespeichert sind.
+    category media-provider: „KI-Modell-Routing“ darf nicht nachsehen, ob Schlüssel für Bilder, Videos und Sprache gespeichert sind.
         help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
 
 loading_data
@@ -144,11 +144,11 @@ logins_refresh_delayed
 
 logins_stale
     all: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf diesem Computer läuft und entsperrt ist.
+        help: Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „Zugangsdaten-Tresor“ auf diesem Computer läuft und entsperrt ist.
     on studio: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf studio läuft und entsperrt ist.
+        help: Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „Zugangsdaten-Tresor“ auf studio läuft und entsperrt ist.
     on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
-        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft und entsperrt ist.
+        help: Stell die Anfrage gleich noch einmal. Falls das so bleibt, prüfe, ob „Zugangsdaten-Tresor“ auf dem Computer läuft und entsperrt ist.
 
 logins_unreadable
     all: „KI-Modell-Routing“ konnte nicht alle Einträge im „Zugangsdaten-Tresor“ lesen.
@@ -191,14 +191,14 @@ model_not_in_plan
         help: Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
 
 model_paused
-    all: Das Modell von Z.AI, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
-        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
-    without delay: Das Modell von Z.AI, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
-        help: Versuch es später noch einmal oder wähle ein anderes Modell.
-    provider without a name: Das Modell von Newer Than This, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
-        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
-    without provider: Das Modell, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
-        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
+    all: Beim vorgesehenen Modell von Z.AI sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
+        help: Stell die Anfrage in 1:30 noch einmal oder wähle ein anderes Modell.
+    without delay: Beim vorgesehenen Modell von Z.AI sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
+        help: Stell die Anfrage später noch einmal oder wähle ein anderes Modell.
+    provider without a name: Beim vorgesehenen Modell von Newer Than This sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
+        help: Stell die Anfrage in 1:30 noch einmal oder wähle ein anderes Modell.
+    without provider: Beim vorgesehenen Modell sind Fehler aufgetreten. Es wird deshalb eine Weile nicht eingesetzt.
+        help: Stell die Anfrage in 1:30 noch einmal oder wähle ein anderes Modell.
 
 model_retired
     all: Z.AI bietet das gewählte Modell nicht mehr an.
@@ -209,11 +209,11 @@ model_retired
         help: Wähle ein anderes Modell.
 
 no_matching_login
-    all: Keine deiner Anmeldungen und keiner deiner Schlüssel für Z.AI funktioniert mit dem gewählten Programm.
+    all: Mit dem gewählten Programm kannst du für Z.AI weder eine deiner Anmeldungen noch einen deiner Schlüssel verwenden.
         help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
-    provider without a name: Keine deiner Anmeldungen und keiner deiner Schlüssel für Newer Than This funktioniert mit dem gewählten Programm.
+    provider without a name: Mit dem gewählten Programm kannst du für Newer Than This weder eine deiner Anmeldungen noch einen deiner Schlüssel verwenden.
         help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
-    without provider: Keine deiner Anmeldungen und keiner deiner Schlüssel funktioniert mit dem gewählten Programm.
+    without provider: Mit dem gewählten Programm funktioniert keine deiner Anmeldungen und auch keiner deiner Schlüssel.
         help: Füge eine andere Anmeldung oder einen anderen Schlüssel hinzu oder wähle ein anderes Programm.
 
 no_suitable_model
@@ -221,9 +221,9 @@ no_suitable_model
         help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 
 paid_use_not_allowed
-    all: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Z.AI, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+    all: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Z.AI. Jede Nutzung dieses Schlüssels kostet Geld. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
         help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
-    provider without a name: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Newer Than This, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+    provider without a name: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Newer Than This. Jede Nutzung dieses Schlüssels kostet Geld. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
         help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
     without provider: Ein Modell, das dafür geeignet ist, braucht einen Schlüssel, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
         help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
@@ -300,11 +300,11 @@ required_feature_missing
 
 reset_in_progress
     all: Das Limit für dieses Modell in deinem Abo für Z.AI ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
-        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+        help: Damit werden die Limits zurückgesetzt. Stell die Anfrage gleich noch einmal.
     provider without a name: Das Limit für dieses Modell in deinem Abo für Newer Than This ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
-        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+        help: Damit werden die Limits zurückgesetzt. Stell die Anfrage gleich noch einmal.
     without provider: Das Limit für dieses Modell ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
-        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+        help: Damit werden die Limits zurückgesetzt. Stell die Anfrage gleich noch einmal.
 
 runner_unavailable
     all: Keines der erlaubten Programme auf diesem Computer kann das übernehmen.
@@ -335,8 +335,8 @@ settings_not_delivered
         command: ck config status
 
 spending_approval_pending
-    all: Diese Anfrage wartet auf die Erlaubnis, mehr auszugeben.
-        help: Sieh dir die offene Genehmigungsanfrage an.
+    all: Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
+        help: Sieh dir die ausstehende Genehmigung an.
 
 spending_check_refused
     all: Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.

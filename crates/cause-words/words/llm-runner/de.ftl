@@ -1,7 +1,7 @@
 plan_used_up = { $window ->
         [missing] { $provider ->
                 [missing] Das Limit deines Abos ist aufgebraucht.
-               *[other] Dein Abo für { $provider } ist vorerst aufgebraucht.
+               *[other] Das Limit deines Abos für { $provider } ist vorerst aufgebraucht.
             }
         [five_hour] { $provider ->
                 [missing] Dein Fünf-Stunden-Limit ist aufgebraucht.
@@ -17,7 +17,7 @@ plan_used_up = { $window ->
             }
        *[other] { $provider ->
                 [missing] Das Limit deines Abos ist aufgebraucht.
-               *[other] Dein Abo für { $provider } ist vorerst aufgebraucht.
+               *[other] Das Limit deines Abos für { $provider } ist vorerst aufgebraucht.
             }
     }
     .help = { $until ->
@@ -26,7 +26,7 @@ plan_used_up = { $window ->
     }
 waits_for_plan = { $provider ->
         [missing] Das Limit deines Abos ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
-       *[other] Dein Abo für { $provider } ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
+       *[other] Das Limit deines Abos für { $provider } ist aufgebraucht. Das geht von selbst weiter, sobald das Limit zurückgesetzt ist.
     }
     .help = { $until ->
         [missing] Du kannst auch ein Modell aus einem anderen Abo wählen.
@@ -77,10 +77,10 @@ no_account_fits = { $provider ->
     .help = Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
 spending_limit = Dein Ausgabenlimit ist erreicht.
     .help = { $until ->
-        [missing] Erhöhe das Limit oder warte, bis es neu beginnt.
-       *[other] Erhöhe das Limit oder warte bis { $until }, dann beginnt es neu.
+        [missing] Erhöhe das Limit oder warte, bis es zurückgesetzt wird.
+       *[other] Erhöhe das Limit oder warte, bis es zurückgesetzt wird: { $until }.
     }
-spending_approval_pending = Das wartet auf deine Antwort zum Ausgabenlimit.
+spending_approval_pending = Die Anfrage wartet auf deine Antwort zum Ausgabenlimit.
 spending_placement_changed = Nach der Prüfung des Ausgabenlimits hat sich der Preis oder der Schlüssel geändert, deshalb wurde nichts gesendet.
     .help = Sende deine Nachricht noch einmal. Das Limit wird dann neu geprüft.
 spending_check_away = Das kostet Geld, und „{ -spending-tracker }“ antwortet nicht, deshalb wurde noch nichts gesendet. Es wird automatisch noch einmal versucht.
@@ -190,11 +190,11 @@ file_kind_not_read = { $kind ->
 file_too_large = { $limit ->
         [missing] { $size ->
                 [missing] Diese Datei ist zu groß.
-               *[other] Diese Datei ist zu groß. Sie hat { $size }.
+               *[other] Diese Datei ist zu groß. Sie ist { $size } groß.
             }
        *[other] { $size ->
-                [missing] Diese Datei ist zu groß. Höchstens { $limit } können gesendet werden.
-               *[other] Diese Datei ist zu groß. Sie hat { $size }, und höchstens { $limit } können gesendet werden.
+                [missing] Diese Datei ist zu groß. Du kannst höchstens { $limit } senden.
+               *[other] Diese Datei ist { $size } groß. Du kannst höchstens { $limit } senden.
             }
     }
     .help = Sende eine kleinere.
@@ -202,12 +202,12 @@ file_unreadable = Eine Datei in diesem Chat kann nicht mehr gelesen werden.
     .help = Sende die Datei noch einmal.
 message_too_long = { $limit ->
         [missing] Diese Nachricht ist zu lang.
-       *[other] Diese Nachricht ist zu lang. Höchstens { $limit } können gesendet werden.
+       *[other] Diese Nachricht ist zu lang. Du kannst höchstens { $limit } senden.
     }
     .help = Sende eine kürzere oder schreib den Text in eine Datei.
 
 chat_moving = Dieser Chat wird gerade verschoben.
-    .help = Sende deine Nachricht noch einmal, wenn er angekommen ist.
+    .help = Sende deine Nachricht noch einmal, sobald der Chat verschoben ist.
 chat_elsewhere = { $place ->
         [missing] Dieser Chat läuft jetzt auf einem anderen deiner Computer.
         [unnamed] Dieser Chat läuft jetzt auf einem anderen deiner Computer.
@@ -242,16 +242,16 @@ message_uncertain = Es ist nicht sicher, ob diese Nachricht angekommen ist. Sie 
     .help = Sieh im Chat nach, bevor du sie noch einmal sendest.
 
 program_not_there = { $computer ->
-        [here] Dieser Chat läuft in { $program }, aber das ist auf diesem Computer nicht installiert.
-        [unnamed] Dieser Chat läuft in { $program }, aber das ist auf dem Computer nicht installiert.
-       *[other] Dieser Chat läuft in { $program }, aber das ist auf { $computer } nicht installiert.
+        [here] Das Programm für diesen Chat, { $program }, ist auf diesem Computer nicht installiert.
+        [unnamed] Das Programm für diesen Chat, { $program }, ist auf dem Computer nicht installiert.
+       *[other] Das Programm für diesen Chat, { $program }, ist auf { $computer } nicht installiert.
     }
     .help = Installiere es und sende deine Nachricht dann noch einmal.
-program_off = Dieser Chat läuft in { $program }, aber das ist ausgeschaltet.
+program_off = Das Programm für diesen Chat, { $program }, ist ausgeschaltet.
     .help = Schalte es ein und sende deine Nachricht dann noch einmal.
 program_not_allowed = Nach den Regeln deiner Firma darf { $program } für diesen Chat nicht laufen.
     .help = Frag die Person, die den Computer verwaltet, oder beginne einen Chat in einem anderen Programm.
-program_broken = Dieser Chat läuft in { $program }, aber das startet nicht.
+program_broken = Das Programm für diesen Chat, { $program }, startet nicht.
     .help = Lass { -cortexkit } sich selbst prüfen. Es sagt dir, was nicht stimmt.
 program_starting = { $program ->
         [missing] Das Programm, in dem dieser Chat läuft, startet gerade. Das geht von selbst weiter.
@@ -299,7 +299,7 @@ tool_not_run = { $tool ->
     }
 tool_uncertain = { $tool ->
         [missing] Es ist nicht sicher, ob das Werkzeug seine Arbeit getan hat.
-       *[other] Es ist nicht sicher, ob { $tool } seine Arbeit getan hat.
+       *[other] Es ist nicht sicher, ob das Werkzeug { $tool } die Aufgabe erledigt hat.
     }
     .help = Sieh dir das Ergebnis an, bevor das noch einmal gemacht wird.
 newer_part_needed = { $part ->

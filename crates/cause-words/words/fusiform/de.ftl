@@ -20,7 +20,7 @@ checks_stopped = „{ -model-catalog }“ sucht nicht mehr nach neuen Modellen u
     .help = Starte „{ -model-catalog }“ neu.
 clock_behind = { $computer ->
         [here] Die Uhr dieses Computers geht { $behind } nach, deshalb gelten neue Preise hier vielleicht zu spät.
-        [unnamed] Die Uhr eines Computers geht { $behind } nach, deshalb gelten neue Preise dort vielleicht zu spät.
+        [unnamed] Die Uhr auf dem betroffenen Computer geht { $behind } nach, deshalb gelten neue Preise dort vielleicht zu spät.
        *[other] Die Uhr von { $computer } geht { $behind } nach, deshalb gelten neue Preise dort vielleicht zu spät.
     }
     .help = Stell die Uhr richtig.
@@ -31,7 +31,7 @@ clock_or_certificate_date = { $computer ->
     }
     .help = Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
 connection_not_secure = „{ -model-catalog }“ kann keine sichere Verbindung herstellen.
-    .help = Falls dieses Netzwerk eine Anmeldeseite hat, öffne sie im Browser. In einem Firmennetzwerk hilft dir die IT-Abteilung.
+    .help = Falls dieses Netzwerk eine Anmeldeseite hat, öffne sie im Browser. In einem Firmennetzwerk kann dir die IT-Abteilung helfen.
 could_not_start = „{ -model-catalog }“ konnte nicht starten, deshalb gibt es keine Modelle.
     .help = Starte „{ -model-catalog }“ neu.
 data_damaged = Die Daten von „{ -model-catalog }“ sind vielleicht beschädigt.
@@ -53,8 +53,8 @@ news_delayed = Neuigkeiten zu Modellen und Preisen kommen in anderen Teilen von 
 own_entries_not_backed_up = Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment vielleicht nicht gesichert.
     .help = Prüfe, ob noch Speicherplatz frei ist und ob dein Benutzerkonto die Dateien von „{ -model-catalog }“ ändern darf. Starte dann „{ -model-catalog }“ neu.
 proxy_unreachable = „{ -model-catalog }“ kommt nicht durch den Proxy dieses Netzwerks.
-    .help = Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk hilft dir die IT-Abteilung.
-restore_needs_update = Die Daten aus der Sicherung stammen von einer neueren Version von „{ -model-catalog }“, deshalb kann diese sie nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
+    .help = Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk kann dir die IT-Abteilung helfen.
+restore_needs_update = Die Daten aus der Sicherung stammen von einer neueren Version von „{ -model-catalog }“. Die laufende Version kann sie nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
     .help = Installiere die neueste Version und starte die Wiederherstellung dann noch einmal.
 restore_not_confirmed = „{ -model-catalog }“ hat die Daten aus der Sicherung übernommen, kann die Wiederherstellung aber nicht abschließen. Es wird automatisch weiter versucht.
     .help = Prüfe, ob dein Benutzerkonto die Dateien von „{ -model-catalog }“ ändern darf.

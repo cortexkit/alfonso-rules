@@ -1,137 +1,108 @@
 cannot_read_data
-    all: Model Catalog isn’t allowed to open its data, so it offers no models.
-        help: Check that your account may open and change its files. Then restart Model Catalog.
-        in English
+    all: “模型目录”无权打开自己的数据，因此没有可用的模型。
+        help: 请确认你的用户账户可以打开和修改这些文件，然后重新启动“模型目录”。
 
 catalog_installing
-    all: Model Catalog is checking and loading its catalog. Until that is done, it offers no models.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: “模型目录”正在检查并加载目录。完成之前没有可用的模型。
+        help: 如果超过 15 分钟仍未完成，请重新启动“模型目录”。
 
 catalog_rechecking
-    all: Model Catalog is checking its catalog again. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: “模型目录”正在重新检查目录。你的模型仍可使用。
+        help: 如果超过 15 分钟仍未完成，请重新启动“模型目录”。
 
 catalog_reloaded
-    all: Model Catalog found a fault in its data and loaded the catalog again.
-        help: Check that your own grades are complete.
-        in English
+    all: “模型目录”发现自己的数据有错误，已重新加载目录。
+        help: 请检查你自己的评分是否完整。
 
 catalog_update_slow
-    all: An update of the catalog takes longer than usual. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: 这次目录更新比平时慢。你的模型仍可使用。
+        help: 如果超过 15 分钟仍未完成，请重新启动“模型目录”。
 
 catalog_update_unusable
-    all: Model Catalog couldn’t use the newest update of the catalog. It keeps trying by itself.
-        help: If this lasts for more than a day, look for a newer version.
-        in English
+    all: “模型目录”无法使用最新的目录更新，会继续自动重试。
+        help: 如果超过一天还是这样，请查看有没有新版本。
 
 catalog_withdrawn
-    all: This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-        help: Look for a newer version.
-        in English
+    all: 出于安全原因，这份目录已被撤回，因此没有可用的模型。修正后的目录一发布就会自动加载。
+        help: 请查看有没有新版本。
 
 checking
-    all: Model Catalog is looking for new models and prices. The ones you have stay available.
-        in English
+    all: “模型目录”正在查找新的模型和价格。现有的仍可使用。
 
 checks_stopped
-    all: Model Catalog has stopped looking for new models and prices. The ones you have stay available.
-        help: Restart Model Catalog.
-        in English
+    all: “模型目录”已停止查找新的模型和价格。现有的仍可使用。
+        help: 请重新启动“模型目录”。
 
 clock_behind
-    all: The clock of this computer is 1:30 behind, so new prices can start too late here.
-        help: Set the clock.
-        in English
-    on studio: The clock of studio is 1:30 behind, so new prices can start too late there.
-        help: Set the clock.
-        in English
+    all: 这台电脑的时钟慢了 1:30，因此新价格在这里可能会晚生效。
+        help: 请校准时钟。
+    on studio: studio 的时钟慢了 1:30，因此新价格在那里可能会晚生效。
+        help: 请校准时钟。
 
 clock_or_certificate_date
-    all: Model Catalog can’t connect, because the date or time of this computer may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
-    on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
+    all: “模型目录”无法连接。这台电脑的日期或时间可能不对。
+        help: 请校准时钟，之后会自动连接。
+    on studio: “模型目录”无法连接。studio 的日期或时间可能不对。
+        help: 请校准时钟，之后会自动连接。
 
 connection_not_secure
-    all: Model Catalog can’t connect securely.
-        help: If this network has a sign-in page, open it in your browser. On a company network, your IT department can help.
-        in English
+    all: “模型目录”无法建立安全连接。
+        help: 如果这个网络有登录页面，请在浏览器中打开。如果是公司网络，可以找 IT 部门帮忙。
 
 could_not_start
-    all: Model Catalog couldn’t start, so it offers no models.
-        help: Restart Model Catalog.
-        in English
+    all: “模型目录”未能启动，因此没有可用的模型。
+        help: 请重新启动“模型目录”。
 
 data_damaged
-    all: The data of Model Catalog may be damaged.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: “模型目录”的数据可能已损坏。
+        help: 请恢复一份备份，或从空数据重新开始。目录会自动重新加载，只有你自己的评分、标记和更正来自备份。
 
 data_damaged_closed
-    all: The data of Model Catalog is damaged, so it offers no models.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: “模型目录”的数据已损坏，因此没有可用的模型。
+        help: 请恢复一份备份，或从空数据重新开始。目录会自动重新加载，只有你自己的评分、标记和更正来自备份。
 
 data_from_newer_version
-    all: Model Catalog is older than its data, so it offers no models.
-        help: Install the newest version.
-        in English
+    all: “模型目录”的版本比它的数据旧，因此没有可用的模型。
+        help: 请安装最新版本。
 
 data_wont_open
-    all: Model Catalog can’t open its data at the moment, so it offers no models. It keeps trying by itself.
-        help: If this lasts, check that the disk has free space, or restart the computer.
-        in English
+    all: “模型目录”目前打不开自己的数据，因此没有可用的模型。它会继续自动重试。
+        help: 如果一直这样，请检查磁盘是否还有空间，或重新启动电脑。
 
 disk_full
-    all: The disk is too full for new models and prices.
-        help: Make some room. Model Catalog then goes on by itself.
-        in English
+    all: 磁盘空间不足，无法保存新的模型和价格。
+        help: 请腾出一些空间，“模型目录”随后会自动继续。
 
 disk_full_closed
-    all: The disk is full, so Model Catalog can’t start and offers no models.
-        help: Make some room. It then starts by itself within a minute.
-        in English
+    all: 磁盘已满，“模型目录”无法启动，因此没有可用的模型。
+        help: 请腾出一些空间，它会在一分钟内自动启动。
 
 file_not_saved
-    all: Model Catalog can’t save one of its files. It keeps trying by itself.
-        help: Check that your account may change the files in its data folder.
-        in English
+    all: “模型目录”有一个文件无法保存，会继续自动重试。
+        help: 请确认你的用户账户可以修改它的数据文件夹中的文件。
 
 first_catalog_loading
-    all: Model Catalog is loading its first catalog. The models are usually there within a minute.
-        in English
+    all: “模型目录”正在首次加载目录。模型通常一分钟内就能使用。
 
 news_delayed
-    all: News about models and prices can reach other parts of CortexKit a little later at the moment.
-        in English
+    all: 目前，模型和价格的变动可能会稍晚才传到 CortexKit 的其他部分。
 
 own_entries_not_backed_up
-    all: Your own grades, marks and corrections aren’t backed up at the moment.
-        help: Check that the disk has free space. Then restart Model Catalog.
-        in English
+    all: 你自己的评分、标记和更正目前没有备份。
+        help: 请检查磁盘是否还有空间，然后重新启动“模型目录”。
 
 proxy_unreachable
-    all: Model Catalog can’t get through this network’s proxy.
-        help: Check the proxy address in the settings. On a company network, your IT department can help.
-        in English
+    all: “模型目录”无法通过这个网络的代理服务器。
+        help: 请检查设置中的代理地址。如果是公司网络，可以找 IT 部门帮忙。
 
 server_answer_unusable
-    all: Model Catalog gets no usable answer from its server. It keeps trying by itself.
-        help: If this network has a sign-in page, open it in your browser. Otherwise just wait.
-        in English
+    all: “模型目录”没有收到服务器的有效回应，会继续自动重试。
+        help: 如果这个网络有登录页面，请在浏览器中打开。否则等一等就好。
 
 server_unreachable
-    all: Model Catalog can’t reach its server. It keeps trying by itself.
-        help: Check your internet connection. If other websites work, just wait.
-        in English
+    all: “模型目录”连接不上服务器，会继续自动重试。
+        help: 请检查网络连接。如果能打开其他网站，等一等就好。
 
 starting
-    all: Model Catalog is starting. Its models are there in a moment.
-        in English
+    all: “模型目录”正在启动，模型马上就能使用。
 

@@ -14,7 +14,7 @@ use serde_json::Value;
 use cortexkit_causes::{CauseList, Group, ThingOf};
 
 use super::{
-    listed::{COMPANY, Note, Step, known_group, wants},
+    listed::{COMPANY, COMPUTER, Note, Step, known_group, wants},
     lists,
 };
 
@@ -176,6 +176,7 @@ fn general(path: &Path) -> Folder {
         .collect();
     let names = vec![value("names", Kind::Names), value("count", Kind::Count)];
     all.push(listed("names_and_more", names));
+    all.push(listed("command_title", vec![value(COMPUTER, Kind::Place)]));
     for id in [
         "doubt",
         "a_fonso",

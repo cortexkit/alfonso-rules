@@ -33,3 +33,6 @@ over = { $at ->
         [missing] It’s over.
        *[other] It’s over since { DAY($at) }.
     }
+unreachable = The other computer can’t be reached.
+    .help = Let CortexKit check itself.
+    .command = ck doctor

@@ -19,6 +19,11 @@ names_and_more = { $names } et { $count ->
        *[other] { $count } autres
     }
 doubt = C’est peut-être fait malgré tout. Vérifiez avant de réessayer.
+command_title = { $computer ->
+        [here] Dans un terminal sur cet ordinateur :
+        [unnamed] Dans un terminal sur l’ordinateur :
+       *[other] Dans un terminal sur { $computer } :
+    }
 a_fonso = un Fonso
 a_fonso_first = Un Fonso
 a_computer = un ordinateur

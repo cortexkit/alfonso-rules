@@ -1,137 +1,108 @@
 cannot_read_data
-    all: Model Catalog isn’t allowed to open its data, so it offers no models.
-        help: Check that your account may open and change its files. Then restart Model Catalog.
-        in English
+    all: Model Kataloğu kendi verilerini açmaya yetkili değil, bu yüzden model sunamıyor.
+        help: Kullanıcı hesabınızın bu dosyaları açıp değiştirebildiğini kontrol edin. Ardından Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_installing
-    all: Model Catalog is checking and loading its catalog. Until that is done, it offers no models.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: Katalog kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
+        help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_rechecking
-    all: Model Catalog is checking its catalog again. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: Katalog yeniden kontrol ediliyor. Modellerinizi kullanmaya devam edebilirsiniz.
+        help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_reloaded
-    all: Model Catalog found a fault in its data and loaded the catalog again.
-        help: Check that your own grades are complete.
-        in English
+    all: Model Kataloğu kendi verilerinde bir hata buldu ve kataloğu yeniden yükledi.
+        help: Kendi verdiğiniz puanlarda eksik olup olmadığına bakın.
 
 catalog_update_slow
-    all: An update of the catalog takes longer than usual. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: Katalog güncellemesi her zamankinden uzun sürüyor. Modellerinizi kullanmaya devam edebilirsiniz.
+        help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_update_unusable
-    all: Model Catalog couldn’t use the newest update of the catalog. It keeps trying by itself.
-        help: If this lasts for more than a day, look for a newer version.
-        in English
+    all: Model Kataloğu en son katalog güncellemesini kullanamadı. Kendiliğinden denemeye devam ediyor.
+        help: Bir günden uzun sürerse daha yeni bir sürüm olup olmadığına bakın.
 
 catalog_withdrawn
-    all: This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-        help: Look for a newer version.
-        in English
+    all: Bu katalog güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş katalog çıkınca kendiliğinden yüklenir.
+        help: Daha yeni bir sürüm olup olmadığına bakın.
 
 checking
-    all: Model Catalog is looking for new models and prices. The ones you have stay available.
-        in English
+    all: Model Kataloğu yeni model ve fiyat olup olmadığına bakıyor. Mevcut modellerinizi kullanmaya devam edebilirsiniz.
 
 checks_stopped
-    all: Model Catalog has stopped looking for new models and prices. The ones you have stay available.
-        help: Restart Model Catalog.
-        in English
+    all: Model Kataloğu artık yeni model ve fiyat olup olmadığına bakmıyor. Mevcut modellerinizi kullanmaya devam edebilirsiniz.
+        help: Model Kataloğu bölümünü yeniden başlatın.
 
 clock_behind
-    all: The clock of this computer is 1:30 behind, so new prices can start too late here.
-        help: Set the clock.
-        in English
-    on studio: The clock of studio is 1:30 behind, so new prices can start too late there.
-        help: Set the clock.
-        in English
+    all: Bu bilgisayarın saati 1:30 geri kalmış, bu yüzden yeni fiyatlar burada geç uygulanabilir.
+        help: Saati ayarlayın.
+    on studio: studio bilgisayarının saati 1:30 geri kalmış, bu yüzden yeni fiyatlar orada geç uygulanabilir.
+        help: Saati ayarlayın.
 
 clock_or_certificate_date
-    all: Model Catalog can’t connect, because the date or time of this computer may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
-    on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
+    all: Model Kataloğu bağlanamıyor. Bu bilgisayarın tarihi veya saati yanlış olabilir.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
+    on studio: Model Kataloğu bağlanamıyor. studio bilgisayarının tarihi veya saati yanlış olabilir.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
 
 connection_not_secure
-    all: Model Catalog can’t connect securely.
-        help: If this network has a sign-in page, open it in your browser. On a company network, your IT department can help.
-        in English
+    all: Model Kataloğu güvenli bir bağlantı kuramıyor.
+        help: Bu ağın bir oturum açma sayfası varsa onu tarayıcınızda açın. Şirket ağındaysanız bilgi işlem ekibiniz yardımcı olabilir.
 
 could_not_start
-    all: Model Catalog couldn’t start, so it offers no models.
-        help: Restart Model Catalog.
-        in English
+    all: Model Kataloğu başlatılamadı, bu yüzden model sunamıyor.
+        help: Model Kataloğu bölümünü yeniden başlatın.
 
 data_damaged
-    all: The data of Model Catalog may be damaged.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: Model Kataloğu verileri bozulmuş olabilir.
+        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog kendiliğinden yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
 
 data_damaged_closed
-    all: The data of Model Catalog is damaged, so it offers no models.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: Model Kataloğu verileri bozulmuş, bu yüzden model sunulamıyor.
+        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog kendiliğinden yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
 
 data_from_newer_version
-    all: Model Catalog is older than its data, so it offers no models.
-        help: Install the newest version.
-        in English
+    all: Model Kataloğu sürümü verilerinden daha eski, bu yüzden model sunamıyor.
+        help: En yeni sürümü yükleyin.
 
 data_wont_open
-    all: Model Catalog can’t open its data at the moment, so it offers no models. It keeps trying by itself.
-        help: If this lasts, check that the disk has free space, or restart the computer.
-        in English
+    all: Model Kataloğu şu anda verilerini açamıyor, bu yüzden model sunamıyor. Kendiliğinden denemeye devam ediyor.
+        help: Sorun sürerse diskte boş yer olup olmadığına bakın veya bilgisayarı yeniden başlatın.
 
 disk_full
-    all: The disk is too full for new models and prices.
-        help: Make some room. Model Catalog then goes on by itself.
-        in English
+    all: Diskte yeni modeller ve fiyatlar için yeterli yer yok.
+        help: Biraz yer açın. Model Kataloğu kendiliğinden devam eder.
 
 disk_full_closed
-    all: The disk is full, so Model Catalog can’t start and offers no models.
-        help: Make some room. It then starts by itself within a minute.
-        in English
+    all: Disk dolu, bu yüzden Model Kataloğu başlayamıyor ve model sunamıyor.
+        help: Biraz yer açın. Bir dakika içinde kendiliğinden başlar.
 
 file_not_saved
-    all: Model Catalog can’t save one of its files. It keeps trying by itself.
-        help: Check that your account may change the files in its data folder.
-        in English
+    all: Model Kataloğu dosyalarından birini kaydedemiyor. Kendiliğinden denemeye devam ediyor.
+        help: Kullanıcı hesabınızın veri klasöründeki dosyaları değiştirebildiğini kontrol edin.
 
 first_catalog_loading
-    all: Model Catalog is loading its first catalog. The models are usually there within a minute.
-        in English
+    all: Katalog ilk kez yükleniyor. Modeller genellikle bir dakika içinde hazır olur.
 
 news_delayed
-    all: News about models and prices can reach other parts of CortexKit a little later at the moment.
-        in English
+    all: Modeller ve fiyatlarla ilgili yenilikler şu anda diğer CortexKit bölümlerine biraz geç ulaşabilir.
 
 own_entries_not_backed_up
-    all: Your own grades, marks and corrections aren’t backed up at the moment.
-        help: Check that the disk has free space. Then restart Model Catalog.
-        in English
+    all: Kendi puanlarınız, işaretleriniz ve düzeltmeleriniz şu anda yedeklenmiyor.
+        help: Diskte boş yer olup olmadığına bakın. Ardından Model Kataloğu bölümünü yeniden başlatın.
 
 proxy_unreachable
-    all: Model Catalog can’t get through this network’s proxy.
-        help: Check the proxy address in the settings. On a company network, your IT department can help.
-        in English
+    all: Model Kataloğu bu ağın proxy sunucusundan geçemiyor.
+        help: Ayarlardaki proxy adresini kontrol edin. Şirket ağındaysanız bilgi işlem ekibiniz yardımcı olabilir.
 
 server_answer_unusable
-    all: Model Catalog gets no usable answer from its server. It keeps trying by itself.
-        help: If this network has a sign-in page, open it in your browser. Otherwise just wait.
-        in English
+    all: Model Kataloğu sunucudan işe yarar bir yanıt alamıyor. Kendiliğinden denemeye devam ediyor.
+        help: Bu ağın bir oturum açma sayfası varsa onu tarayıcınızda açın. Yoksa beklemeniz yeterli.
 
 server_unreachable
-    all: Model Catalog can’t reach its server. It keeps trying by itself.
-        help: Check your internet connection. If other websites work, just wait.
-        in English
+    all: Model Kataloğu sunucuya ulaşamıyor. Kendiliğinden denemeye devam ediyor.
+        help: İnternet bağlantınızı kontrol edin. Başka web siteleri açılıyorsa beklemeniz yeterli.
 
 starting
-    all: Model Catalog is starting. Its models are there in a moment.
-        in English
+    all: Model Kataloğu başlatılıyor. Modeller birazdan hazır olur.
 

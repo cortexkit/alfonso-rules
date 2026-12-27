@@ -84,3 +84,8 @@ other
 
 doubt
     Es posible que se haya hecho de todos modos. Compruébalo antes de volver a intentarlo.
+
+command_title
+    En un terminal de este equipo:
+    En un terminal de studio:
+    En un terminal del equipo:

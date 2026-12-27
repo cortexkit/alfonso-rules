@@ -15,6 +15,11 @@ other = “{ $module }”出了问题。
 
 names_and_more = { $names }以及另外 { $count } 个
 doubt = 这件事可能已经完成了。请先查看一下，再决定是否重试。
+command_title = { $computer ->
+        [here] 在这台电脑的终端中：
+        [unnamed] 在电脑的终端中：
+       *[other] 在 { $computer } 的终端中：
+    }
 a_fonso = 一个 Fonso
 a_fonso_first = 一个 Fonso
 a_computer = 一台电脑

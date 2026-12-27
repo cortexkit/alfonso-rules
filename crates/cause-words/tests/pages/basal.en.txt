@@ -1,0 +1,152 @@
+agent_archived
+    all: The Fonso that owns this automation is archived.
+        help: Bring the Fonso back before changing its automations.
+
+agent_moved
+    all: The Fonso has moved to another computer.
+        help: Manage this automation on that computer.
+
+agent_moving
+    all: The Fonso is moving to another computer.
+        help: Try again when the move is complete.
+
+agent_retired
+    all: This automation needs a Fonso that has been retired.
+
+approval_declined
+    all: You declined the request to run this automation.
+        help: If you want it now, ask the Fonso to install a new version.
+
+approval_expired
+    all: The approval request ended without an answer.
+        help: Ask the Fonso to install the automation again to get a new request.
+
+bus_unreachable
+    all: Automations has been unable to receive events for 1:30.
+    without duration: Automations can’t receive events.
+
+event_reader_retrying
+    all: Automations is trying to receive events again. Some automations may start late.
+
+flow_change_unknown
+    all: Automations couldn’t confirm whether the change took effect.
+        help: Check the automation before you try again.
+
+flow_needs_reconcile
+    all: Automations can’t tell whether a step of this automation finished.
+        help: Review the request before repeating the step.
+
+flow_not_found
+    all: Automations couldn’t find this automation.
+
+flow_read_failed
+    all: Automations couldn’t read the requested information.
+
+flow_removed
+    all: This automation has been removed.
+
+key_not_granted
+    all: This automation didn’t get permission to use a key it needs.
+        help: Add the key and ask the Fonso to install a new version of the automation.
+
+managed_copy
+    all: You can’t remove this automation from the list of automations.
+
+module_not_running
+    all: Credential Vault isn’t running on this computer.
+        help: Check that it’s installed here.
+    on studio: Credential Vault isn’t running on studio.
+        help: Check that it’s installed on studio.
+    module without a name: newer-than-this isn’t running on this computer.
+        help: Check that it’s installed here.
+
+move_check_pending
+    all: Automations couldn’t finish checking this automation on the new computer.
+        help: It will try again.
+
+move_install_failed
+    all: This automation couldn’t be installed on the new computer.
+        help: Automations will try again within an hour.
+
+move_not_checked
+    all: Automations hasn’t checked this automation on the new computer yet.
+
+move_package_missing
+    all: This computer has no approved version of the package this automation needs.
+        help: Install the package on this computer.
+    on studio: studio has no approved version of the package this automation needs.
+        help: Install the package on studio.
+
+move_reason_unknown
+    all: Automations couldn’t tell why this automation is still waiting after the move.
+
+move_settings_invalid
+    all: The settings of this automation don’t work on the new computer.
+        help: Ask the Fonso to start it with different settings.
+
+move_version_mismatch
+    all: The same package version contains different instructions on this computer.
+        help: Update the package.
+    on studio: The same package version contains different instructions on studio.
+        help: Update the package.
+
+permission_lost
+    all: This automation lost a permission it needs.
+
+permissions_refused
+    all: This computer refused 2 requests for automation permissions.
+    on studio: studio refused 2 requests for automation permissions.
+    count 0: This computer refused 0 requests for automation permissions.
+    count 1: This computer refused one request for automation permissions.
+    count 5: This computer refused 5 requests for automation permissions.
+    count 1000000: This computer refused 1000000 requests for automation permissions.
+    without count: This computer refused a request for automation permissions.
+
+persona_off
+    all: The persona that provides this automation is off.
+
+persona_unknown
+    all: This package has no automation for that persona.
+
+rate_paused
+    all: Automations paused this automation because it repeatedly reached its limit.
+
+restarting_after_error
+    all: Automations stopped after an error and needs to restart.
+
+run_cancelled
+    all: The run was cancelled. Some steps may have finished.
+
+run_engine_mismatch
+    all: This run can’t continue because the program that runs it has changed.
+
+run_failed
+    all: The run failed. Some steps may have finished.
+
+run_log_damaged
+    all: Automations can’t start because its record of unfinished runs is damaged.
+
+start_failed
+    all: Automations couldn’t start.
+
+starting
+    all: Automations is starting.
+
+stopping
+    all: Automations is stopping.
+
+waiting_for_card
+    all: This automation needs your approval.
+        help: Review the approval request.
+
+waiting_for_key
+    all: A key this automation needs hasn’t been confirmed yet.
+
+worker_missing
+    all: The program that runs your automations is missing.
+        help: Install it again.
+        command: ck setup basal
+
+worker_start_failed
+    all: Automations couldn’t start the program that runs your automations.
+

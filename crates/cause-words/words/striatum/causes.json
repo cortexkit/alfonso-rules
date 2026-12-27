@@ -1,0 +1,16 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "striatum",
+  "causes": [
+    {
+      "code": "spending_approval_pending",
+      "group": "wait",
+      "about": "A spending limit stopped this request and a decision is pending. Review the existing approval request."
+    },
+    {
+      "code": "spending_limit",
+      "group": "limit",
+      "about": "A spending limit prevents this request. Review the limit or wait for the next period."
+    }
+  ]
+}

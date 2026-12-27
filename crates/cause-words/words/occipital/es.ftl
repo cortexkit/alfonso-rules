@@ -1,0 +1,9 @@
+chat_not_readable = Este chat no permite que la aplicación lea sus mensajes.
+chat_unavailable = No se pudo cargar el chat.
+    .help = Vuelve a intentarlo en un momento.
+module_stopping = «{ -chat-views }» se está cerrando.
+    .help = Vuelve a intentarlo cuando se inicie.
+session_unknown = La aplicación no encontró este chat en el equipo.
+    .help = Vuelve a abrir el chat desde la lista.
+watch_capacity = Hay demasiados chats abiertos a la vez.
+    .help = Cierra otro chat y vuelve a intentarlo.

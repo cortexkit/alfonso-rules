@@ -1,0 +1,239 @@
+account_changed
+    all: El nuevo inicio de sesión es de otra cuenta, organización, espacio de trabajo o persona.
+        help: Mira qué inicio de sesión quieres conservar. No se ha reemplazado nada.
+
+account_deletion_requested
+    all: Alguien ha pedido eliminar tu cuenta.
+        help: Si no fuiste tú, cancela la solicitud ahora.
+
+account_device_requested
+    all: Un dispositivo nuevo quiere unirse a tu cuenta.
+        help: Si no lo reconoces, detén la solicitud.
+
+account_link_requested
+    all: Alguien ha pedido vincular otra cuenta a la tuya.
+        help: Si no fuiste tú, detén la solicitud.
+
+account_removal_requested
+    all: Alguien ha pedido quitar un dispositivo de tu cuenta.
+        help: Si no fuiste tú, detén la solicitud.
+
+approval_declined
+    all: Rechazaste la confirmación.
+
+approval_unavailable
+    all: La bóveda no pudo obtener la confirmación.
+        help: Comprueba si el cambio se hizo antes de volver a intentarlo.
+
+bus_unreachable
+    all: Tus equipos no pueden compartir cambios en este momento.
+        help: Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+claude_ended
+    all: Una sesión de Claude ya no es válida.
+        help: Vuelve a iniciar sesión para seguir usándola.
+
+claude_ending
+    all: Una sesión de Claude caducará pronto.
+        help: Vuelve a iniciar sesión para seguir usándola.
+
+earlier_recovery_key
+    all: Se está usando otra vez una clave de recuperación anterior.
+        help: Comprueba qué clave de recuperación abre esta bóveda. Es posible que una más reciente ya no funcione.
+
+empty_vault_key_missing
+    all: Falta la clave de esta bóveda vacía.
+        help: Empieza de nuevo con otra bóveda.
+        command: ck auth bootstrap --replace-empty
+
+grant_revocations_pending
+    all: La Bóveda de credenciales está comprobando los permisos que se revocaron mientras estaba apagada.
+        help: Los permisos nuevos tienen que esperar. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+key_file_missing
+    all: El archivo de clave de la bóveda falta o no abre esta bóveda.
+        help: Vuelve a poner el archivo de clave original en su sitio.
+
+key_file_recoverable
+    all: El archivo de clave de la bóveda falta o no abre esta bóveda.
+        help: Vuelve a poner el archivo de clave original en su sitio o usa tu clave de recuperación.
+
+key_missing_recoverable
+    all: Este equipo no encuentra ninguna clave que abra la bóveda.
+        help: Abre la bóveda con tu clave de recuperación.
+        command: ck auth recover
+    on studio: studio no encuentra ninguna clave que abra la bóveda.
+        help: Abre la bóveda con tu clave de recuperación.
+        command: ck auth recover
+
+key_missing_without_recovery
+    all: Este equipo no puede abrir la bóveda y no hay clave de recuperación.
+        help: Sin la clave original, no se puede abrir lo que hay guardado en ella.
+    on studio: studio no puede abrir la bóveda y no hay clave de recuperación.
+        help: Sin la clave original, no se puede abrir lo que hay guardado en ella.
+
+key_source_unreadable
+    all: La bóveda no puede leer dónde se guarda su clave.
+        help: Envía un informe de diagnóstico para que se pueda reparar.
+
+key_store_unavailable
+    all: El almacén de contraseñas de este equipo está bloqueado o no responde.
+        help: Desbloquéalo. La bóveda se abrirá automáticamente en cuanto pueda leer la clave.
+    on studio: El almacén de contraseñas de studio está bloqueado o no responde.
+        help: Desbloquéalo. La bóveda se abrirá automáticamente en cuanto pueda leer la clave.
+
+needs_sign_in
+    all: Hay un problema con una clave guardada o un inicio de sesión.
+        help: Mira qué clave tienes que reemplazar o en qué cuenta tienes que volver a iniciar sesión.
+
+password_needed
+    all: La bóveda necesita su contraseña.
+        help: Escribe la contraseña de la bóveda, no la de un archivo de recuperación.
+
+recovery_busy
+    all: La bóveda está ocupada con otra recuperación.
+        help: Espera a que termine.
+
+recovery_change_unfinished
+    all: El cambio de la clave de recuperación no se completó.
+        help: Comprueba la clave de recuperación antes de confiar en ella.
+
+recovery_file_invalid
+    all: La bóveda no puede leer este archivo de recuperación.
+        help: Elige el archivo de recuperación original.
+
+recovery_input_invalid
+    all: La bóveda no pudo abrir los datos de recuperación.
+        help: Revisa tus palabras de recuperación, la contraseña del archivo o la llave de acceso. También es posible que el archivo haya cambiado.
+
+recovery_key_absent
+    all: Esta bóveda no tiene clave de recuperación.
+        help: Crea una antes de que necesites restaurar la bóveda.
+
+recovery_key_elsewhere
+    all: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
+        help: Usa aquí la misma clave de recuperación.
+    on studio: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
+        help: Usa en studio la misma clave de recuperación.
+
+recovery_key_unreadable
+    all: La bóveda no puede leer la clave de recuperación que tiene guardada.
+        help: Comprueba la clave de recuperación antes de confiar en ella.
+
+recovery_write_failed
+    all: La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
+        help: Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la Bóveda de credenciales.
+
+renewal_delayed
+    all: La renovación de un inicio de sesión está tardando demasiado.
+        help: Reinicia la Bóveda de credenciales para ver si tienes que volver a iniciar sesión.
+
+renewal_failing
+    all: La bóveda lleva más de un día sin poder renovar un inicio de sesión.
+        help: Si deja de funcionar, vuelve a iniciar sesión.
+
+renewal_interrupted
+    all: La Bóveda de credenciales se detuvo mientras renovaba un inicio de sesión.
+        help: Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
+
+saved_account_unknown
+    all: La bóveda no sabe de qué cuenta es el inicio de sesión guardado.
+        help: Compruébalo antes de reemplazarlo. No se ha reemplazado nada.
+
+saved_item_unreadable
+    all: La bóveda no puede leer un elemento guardado.
+        help: Mira qué elemento hay que reemplazar.
+
+secret_key_placeholder
+    all: Esto parece más un texto de ejemplo que una clave.
+        help: Pega la clave que te dio el servicio.
+
+secret_key_too_short
+    all: Esta clave es demasiado corta.
+        help: Pega la clave completa que te dio el servicio.
+
+secret_key_unsendable
+    all: La clave contiene un carácter que no se puede enviar al servicio.
+        help: Vuelve a copiar la clave y comprueba que no sobren caracteres.
+
+shared_login_update_needed
+    all: En este equipo faltan algunos inicios de sesión compartidos o no están al día.
+        help: Actualiza CortexKit en este equipo.
+    on studio: En studio faltan algunos inicios de sesión compartidos o no están al día.
+        help: Actualiza CortexKit en studio.
+
+store_damaged
+    all: Los datos de la bóveda están dañados.
+        help: Envía un informe de diagnóstico antes de cambiar nada. Una clave de recuperación no puede reparar datos dañados.
+
+store_newer
+    all: Estos datos se guardaron con una versión más reciente de la Bóveda de credenciales.
+        help: Actualiza CortexKit para abrirlos.
+
+store_not_private
+    all: Otras cuentas de este equipo pueden acceder a algunos archivos de la bóveda.
+        help: Limita el acceso a tu cuenta.
+    on studio: Otras cuentas de studio pueden acceder a algunos archivos de la bóveda.
+        help: Limita el acceso a tu cuenta.
+
+store_unreadable
+    all: La bóveda no puede leer sus datos.
+        help: Comprueba que el disco no esté lleno. Después, reinicia la Bóveda de credenciales.
+
+sync_failed
+    all: Las claves guardadas no se sincronizan con otro equipo.
+        help: Mira el estado de la sincronización para saber por qué.
+        command: ck auth sync status
+
+sync_item_unreadable
+    all: Una clave guardada no se puede abrir aquí, así que este equipo no envía cambios.
+        help: Mira el estado de la sincronización para ver cuál es el problema.
+        command: ck auth sync status
+    on studio: Una clave guardada no se puede abrir en studio, así que desde allí no se envían cambios.
+        help: Mira el estado de la sincronización para ver cuál es el problema.
+        command: ck auth sync status
+
+sync_key_unverified
+    all: La bóveda no puede verificar la clave que se usa para sincronizar con otro equipo.
+        help: Actualiza CortexKit en los dos equipos.
+
+sync_too_many_keys
+    all: Este equipo tiene demasiadas claves guardadas para sincronizarlas.
+        help: Mira qué claves ya no necesitas.
+    on studio: studio tiene demasiadas claves guardadas para sincronizarlas.
+        help: Mira qué claves ya no necesitas.
+
+sync_update_needed
+    all: Esta bóveda no puede leer un cambio hecho en otro equipo.
+        help: Actualiza CortexKit en este equipo.
+    on studio: Esta bóveda no puede leer un cambio hecho en otro equipo.
+        help: Actualiza CortexKit en studio.
+
+vault_folder_moved
+    all: La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
+        help: Devuelve la carpeta a su ubicación original. Un acceso directo no sirve.
+
+vault_folder_moved_recoverable
+    all: La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
+        help: Devuelve la carpeta a su ubicación original o usa tu clave de recuperación.
+
+vault_in_roaming_folder
+    all: La bóveda sigue en la carpeta Roaming de Windows.
+        help: Muévela a la carpeta Local antes de iniciar la Bóveda de credenciales.
+
+vault_locked
+    all: La bóveda está bloqueada.
+        help: Mira el estado de la bóveda en este equipo.
+    on studio: La bóveda está bloqueada.
+        help: Mira el estado de la bóveda en studio.
+
+vault_stalled
+    all: La Bóveda de credenciales ha dejado de comprobar su propio estado.
+        help: Reinicia la Bóveda de credenciales.
+
+writer_changed
+    all: Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.
+        help: Reinicia la Bóveda de credenciales.
+

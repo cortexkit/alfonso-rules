@@ -1,0 +1,239 @@
+account_changed
+    all: La nouvelle identification concerne un autre compte, une autre organisation, un autre espace de travail ou une autre personne.
+        help: Regardez laquelle vous voulez garder. Rien n’a été remplacé.
+
+account_deletion_requested
+    all: Quelqu’un a demandé la suppression de votre compte.
+        help: Si ce n’était pas vous, annulez la demande maintenant.
+
+account_device_requested
+    all: Un nouvel appareil veut rejoindre votre compte.
+        help: Si vous ne le reconnaissez pas, arrêtez la demande.
+
+account_link_requested
+    all: Quelqu’un a demandé à lier un autre compte au vôtre.
+        help: Si ce n’était pas vous, arrêtez la demande.
+
+account_removal_requested
+    all: Quelqu’un a demandé à retirer un appareil de votre compte.
+        help: Si ce n’était pas vous, arrêtez la demande.
+
+approval_declined
+    all: Vous avez refusé la confirmation.
+
+approval_unavailable
+    all: Le coffre n’a pas pu obtenir de confirmation.
+        help: Vérifiez si la modification a été faite avant de réessayer.
+
+bus_unreachable
+    all: Vos ordinateurs ne peuvent pas échanger leurs modifications en ce moment.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+claude_ended
+    all: Une identification Claude n’est plus valable.
+        help: Reconnectez-vous pour continuer à l’utiliser.
+
+claude_ending
+    all: Une identification Claude va bientôt expirer.
+        help: Reconnectez-vous pour continuer à l’utiliser.
+
+earlier_recovery_key
+    all: Une ancienne clé de récupération est de nouveau utilisée.
+        help: Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
+
+empty_vault_key_missing
+    all: La clé de ce coffre vide est introuvable.
+        help: Recommencez avec un nouveau coffre.
+        command: ck auth bootstrap --replace-empty
+
+grant_revocations_pending
+    all: Le Coffre d’identifiants vérifie les autorisations révoquées pendant qu’il était arrêté.
+        help: Les nouvelles autorisations doivent attendre. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+key_file_missing
+    all: Le fichier de clé du coffre est introuvable ou n’ouvre pas ce coffre.
+        help: Remettez le fichier de clé d’origine à sa place.
+
+key_file_recoverable
+    all: Le fichier de clé du coffre est introuvable ou n’ouvre pas ce coffre.
+        help: Remettez le fichier de clé d’origine à sa place ou utilisez votre clé de récupération.
+
+key_missing_recoverable
+    all: Cet ordinateur ne trouve aucune clé qui ouvre le coffre.
+        help: Ouvrez le coffre avec votre clé de récupération.
+        command: ck auth recover
+    on studio: studio ne trouve aucune clé qui ouvre le coffre.
+        help: Ouvrez le coffre avec votre clé de récupération.
+        command: ck auth recover
+
+key_missing_without_recovery
+    all: Cet ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
+        help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
+    on studio: studio ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
+        help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
+
+key_source_unreadable
+    all: Le coffre n’arrive pas à lire où sa clé est gardée.
+        help: Envoyez un rapport de diagnostic pour que cela puisse être réparé.
+
+key_store_unavailable
+    all: Le trousseau de mots de passe de cet ordinateur est verrouillé ou ne répond pas.
+        help: Déverrouillez-le. Le coffre s’ouvrira automatiquement dès qu’il pourra lire la clé.
+    on studio: Le trousseau de mots de passe de studio est verrouillé ou ne répond pas.
+        help: Déverrouillez-le. Le coffre s’ouvrira automatiquement dès qu’il pourra lire la clé.
+
+needs_sign_in
+    all: Il y a un problème avec une clé ou une identification enregistrée.
+        help: Regardez quelle clé remplacer ou à quel compte vous reconnecter.
+
+password_needed
+    all: Le coffre a besoin de son mot de passe.
+        help: Saisissez le mot de passe du coffre, pas celui d’un fichier de récupération.
+
+recovery_busy
+    all: Le coffre est occupé par une autre récupération.
+        help: Attendez qu’elle soit terminée.
+
+recovery_change_unfinished
+    all: Le changement de clé de récupération n’est pas terminé.
+        help: Vérifiez la clé de récupération avant de compter dessus.
+
+recovery_file_invalid
+    all: Le coffre ne peut pas lire ce fichier de récupération.
+        help: Choisissez le fichier de récupération d’origine.
+
+recovery_input_invalid
+    all: Le coffre n’a pas pu ouvrir les données de récupération.
+        help: Vérifiez vos mots de récupération, le mot de passe du fichier ou la clé d’accès. Le fichier a peut-être aussi été modifié.
+
+recovery_key_absent
+    all: Ce coffre n’a pas de clé de récupération.
+        help: Créez-en une avant d’avoir à restaurer le coffre.
+
+recovery_key_elsewhere
+    all: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
+        help: Utilisez la même clé de récupération ici.
+    on studio: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
+        help: Utilisez la même clé de récupération sur studio.
+
+recovery_key_unreadable
+    all: Le coffre ne peut pas lire sa clé de récupération enregistrée.
+        help: Vérifiez la clé de récupération avant de compter dessus.
+
+recovery_write_failed
+    all: Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
+        help: Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le Coffre d’identifiants.
+
+renewal_delayed
+    all: Le renouvellement d’une identification prend trop de temps.
+        help: Redémarrez le Coffre d’identifiants pour savoir si vous devez vous reconnecter.
+
+renewal_failing
+    all: Depuis plus d’un jour, le coffre n’arrive pas à renouveler une identification.
+        help: Si elle ne fonctionne plus, reconnectez-vous.
+
+renewal_interrupted
+    all: Le Coffre d’identifiants s’est arrêté pendant le renouvellement d’une identification.
+        help: Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne identification.
+
+saved_account_unknown
+    all: Le coffre ne sait pas à quel compte appartient l’identification enregistrée.
+        help: Vérifiez avant de la remplacer. Rien n’a été remplacé.
+
+saved_item_unreadable
+    all: Le coffre ne peut pas lire un élément enregistré.
+        help: Regardez quel élément il faut remplacer.
+
+secret_key_placeholder
+    all: Cela ressemble plus à un texte d’exemple qu’à une clé.
+        help: Collez la clé fournie par le service.
+
+secret_key_too_short
+    all: Cette clé est trop courte.
+        help: Collez la clé complète fournie par le service.
+
+secret_key_unsendable
+    all: La clé contient un caractère qui ne peut pas être envoyé au service.
+        help: Copiez à nouveau la clé et vérifiez qu’il n’y a pas de caractères en trop.
+
+shared_login_update_needed
+    all: Des identifications partagées manquent ici ou ne sont pas à jour.
+        help: Mettez CortexKit à jour sur cet ordinateur.
+    on studio: Des identifications partagées manquent sur studio ou ne sont pas à jour.
+        help: Mettez CortexKit à jour sur studio.
+
+store_damaged
+    all: Les données du coffre sont endommagées.
+        help: Envoyez un rapport de diagnostic avant de changer quoi que ce soit. Une clé de récupération ne peut pas réparer des données endommagées.
+
+store_newer
+    all: Ces données ont été enregistrées par une version plus récente du Coffre d’identifiants.
+        help: Mettez CortexKit à jour pour les ouvrir.
+
+store_not_private
+    all: D’autres comptes de cet ordinateur ont accès à certains fichiers du coffre.
+        help: Limitez l’accès à votre compte.
+    on studio: D’autres comptes de studio ont accès à certains fichiers du coffre.
+        help: Limitez l’accès à votre compte.
+
+store_unreadable
+    all: Le coffre ne peut pas lire ses données.
+        help: Vérifiez que le disque n’est pas plein, puis redémarrez le Coffre d’identifiants.
+
+sync_failed
+    all: Les clés enregistrées ne se synchronisent pas avec un autre ordinateur.
+        help: Regardez l’état de la synchronisation pour savoir pourquoi.
+        command: ck auth sync status
+
+sync_item_unreadable
+    all: Une clé enregistrée ne peut pas être ouverte ici, donc cet ordinateur n’envoie pas de modifications.
+        help: Regardez l’état de la synchronisation pour trouver le problème.
+        command: ck auth sync status
+    on studio: Une clé enregistrée ne peut pas être ouverte sur studio, donc aucune modification n’en part.
+        help: Regardez l’état de la synchronisation pour trouver le problème.
+        command: ck auth sync status
+
+sync_key_unverified
+    all: Le coffre ne peut pas vérifier la clé qui sert à la synchronisation avec un autre ordinateur.
+        help: Mettez CortexKit à jour sur les deux ordinateurs.
+
+sync_too_many_keys
+    all: Cet ordinateur a trop de clés enregistrées pour les synchroniser.
+        help: Regardez de quelles clés vous n’avez plus besoin.
+    on studio: studio a trop de clés enregistrées pour les synchroniser.
+        help: Regardez de quelles clés vous n’avez plus besoin.
+
+sync_update_needed
+    all: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+        help: Mettez CortexKit à jour sur cet ordinateur.
+    on studio: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+        help: Mettez CortexKit à jour sur studio.
+
+vault_folder_moved
+    all: La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
+        help: Remettez le dossier à son emplacement d’origine. Un raccourci ne suffit pas.
+
+vault_folder_moved_recoverable
+    all: La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
+        help: Remettez le dossier à son emplacement d’origine ou utilisez votre clé de récupération.
+
+vault_in_roaming_folder
+    all: Le coffre est encore dans le dossier Roaming de Windows.
+        help: Déplacez-le dans le dossier Local avant de démarrer le Coffre d’identifiants.
+
+vault_locked
+    all: Le coffre est verrouillé.
+        help: Regardez l’état du coffre sur cet ordinateur.
+    on studio: Le coffre est verrouillé.
+        help: Regardez l’état du coffre sur studio.
+
+vault_stalled
+    all: Le Coffre d’identifiants ne vérifie plus son propre état.
+        help: Redémarrez le Coffre d’identifiants.
+
+writer_changed
+    all: Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.
+        help: Redémarrez le Coffre d’identifiants.
+

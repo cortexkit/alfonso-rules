@@ -1,0 +1,152 @@
+agent_archived
+    all: Bu otomasyonun sahibi olan Fonso arşivlenmiş.
+        help: Otomasyonlarını değiştirmeden önce Fonso arşivden çıkarılmalı.
+
+agent_moved
+    all: Fonso başka bir bilgisayara taşındı.
+        help: Bu otomasyonu o bilgisayarda yönetin.
+
+agent_moving
+    all: Fonso başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+
+agent_retired
+    all: Bu otomasyona gereken Fonso emekli edilmiş.
+
+approval_declined
+    all: Bu otomasyonu çalıştırma isteğini reddettiniz.
+        help: Fikriniz değiştiyse Fonso ile konuşup yeni bir sürüm yüklemesini isteyin.
+
+approval_expired
+    all: Onay isteği cevaplanmadan sona erdi.
+        help: Yeni bir istek almak için Fonso ile konuşup otomasyonu yeniden yüklemesini isteyin.
+
+bus_unreachable
+    all: Otomasyonlar olay alamıyor. Geçen süre: 1:30.
+    without duration: Otomasyonlar olay alamıyor.
+
+event_reader_retrying
+    all: Otomasyonlar yeniden olay almaya çalışıyor. Bazı otomasyonlar geç başlayabilir.
+
+flow_change_unknown
+    all: Otomasyonlar değişikliğin yapılıp yapılmadığını doğrulayamadı.
+        help: Yeniden denemeden önce otomasyona bakın.
+
+flow_needs_reconcile
+    all: Bu otomasyonun bir adımının tamamlanıp tamamlanmadığı bilinmiyor.
+        help: Adımı tekrarlamadan önce isteğe bakın.
+
+flow_not_found
+    all: Bu otomasyon bulunamadı.
+
+flow_read_failed
+    all: Otomasyonlar istenen bilgileri okuyamadı.
+
+flow_removed
+    all: Bu otomasyon kaldırıldı.
+
+key_not_granted
+    all: Bu otomasyona, gereken bir anahtarı kullanma izni verilmedi.
+        help: Anahtarı ekleyin, sonra Fonso ile konuşup otomasyonun yeni bir sürümünü yüklemesini isteyin.
+
+managed_copy
+    all: Bu otomasyonu otomasyon listesinden kaldıramazsınız.
+
+module_not_running
+    all: Kimlik Bilgileri Kasası bu bilgisayarda çalışmıyor.
+        help: Burada yüklü olup olmadığına bakın.
+    on studio: Kimlik Bilgileri Kasası, studio bilgisayarında çalışmıyor.
+        help: studio bilgisayarında yüklü olup olmadığına bakın.
+    module without a name: newer-than-this bu bilgisayarda çalışmıyor.
+        help: Burada yüklü olup olmadığına bakın.
+
+move_check_pending
+    all: Bu otomasyonun yeni bilgisayardaki kontrolü tamamlanamadı.
+        help: Kontrol yeniden denenecek.
+
+move_install_failed
+    all: Bu otomasyon yeni bilgisayara yüklenemedi.
+        help: Otomasyonlar bir saat içinde yeniden deneyecek.
+
+move_not_checked
+    all: Bu otomasyon yeni bilgisayarda henüz kontrol edilmedi.
+
+move_package_missing
+    all: Bu otomasyona gereken paketin onaylanmış bir sürümü bu bilgisayarda yok.
+        help: Paketi bu bilgisayara yükleyin.
+    on studio: Bu otomasyona gereken paketin onaylanmış bir sürümü studio bilgisayarında yok.
+        help: Paketi studio bilgisayarına yükleyin.
+
+move_reason_unknown
+    all: Bu otomasyonun taşındıktan sonra neden hâlâ beklediği anlaşılamadı.
+
+move_settings_invalid
+    all: Bu otomasyonun ayarları yeni bilgisayarda çalışmıyor.
+        help: Fonso ile konuşup otomasyonu başka ayarlarla başlatmasını isteyin.
+
+move_version_mismatch
+    all: Paketin aynı sürümü bu bilgisayarda farklı talimatlar içeriyor.
+        help: Paketi güncelleyin.
+    on studio: Paketin aynı sürümü studio bilgisayarında farklı talimatlar içeriyor.
+        help: Paketi güncelleyin.
+
+permission_lost
+    all: Bu otomasyon, gereken izinlerden birini kaybetti.
+
+permissions_refused
+    all: Bu bilgisayar, otomasyon izinleriyle ilgili 2 isteği reddetti.
+    on studio: studio bilgisayarı, otomasyon izinleriyle ilgili 2 isteği reddetti.
+    count 0: Bu bilgisayar, otomasyon izinleriyle ilgili 0 isteği reddetti.
+    count 1: Bu bilgisayar, otomasyon izinleriyle ilgili 1 isteği reddetti.
+    count 5: Bu bilgisayar, otomasyon izinleriyle ilgili 5 isteği reddetti.
+    count 1000000: Bu bilgisayar, otomasyon izinleriyle ilgili 1000000 isteği reddetti.
+    without count: Bu bilgisayar, otomasyon izinleriyle ilgili bir isteği reddetti.
+
+persona_off
+    all: Bu otomasyonun geldiği persona kapalı.
+
+persona_unknown
+    all: Bu pakette o persona için otomasyon yok.
+
+rate_paused
+    all: Bu otomasyon, sınırına tekrar tekrar ulaştığı için duraklatıldı.
+
+restarting_after_error
+    all: Otomasyonlar bir hatadan sonra durdu, yeniden başlatılması gerekiyor.
+
+run_cancelled
+    all: Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
+
+run_engine_mismatch
+    all: Otomasyonu çalıştıran program değiştiği için bu çalıştırma devam edemiyor.
+
+run_failed
+    all: Çalıştırma başarısız oldu. Bazı adımlar tamamlanmış olabilir.
+
+run_log_damaged
+    all: Yarım kalan çalıştırmaların kaydı bozulduğu için Otomasyonlar başlatılamıyor.
+
+start_failed
+    all: Otomasyonlar başlatılamadı.
+
+starting
+    all: Otomasyonlar başlatılıyor.
+
+stopping
+    all: Otomasyonlar kapanıyor.
+
+waiting_for_card
+    all: Bu otomasyon onayınızı bekliyor.
+        help: Onay isteğine bakın.
+
+waiting_for_key
+    all: Bu otomasyona gereken bir anahtar henüz onaylanmadı.
+
+worker_missing
+    all: Otomasyonlarınızı çalıştıran program bulunamıyor.
+        help: Programı yeniden yükleyin.
+        command: ck setup basal
+
+worker_start_failed
+    all: Otomasyonlarınızı çalıştıran program başlatılamadı.
+

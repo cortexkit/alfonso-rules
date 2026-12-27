@@ -1,0 +1,8 @@
+spending_approval_pending
+    all: This request is waiting for permission to spend more.
+        help: Review the pending approval.
+
+spending_limit
+    all: A spending limit prevents this request.
+        help: Check the limit or wait for the next spending period.
+

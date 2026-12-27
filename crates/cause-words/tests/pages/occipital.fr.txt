@@ -1,0 +1,19 @@
+chat_not_readable
+    all: Cette discussion ne permet pas à l’application de lire ses messages.
+
+chat_unavailable
+    all: La discussion n’a pas pu être chargée.
+        help: Réessayez dans un instant.
+
+module_stopping
+    all: « Affichage des discussions » est en train de s’arrêter.
+        help: Réessayez quand il aura redémarré.
+
+session_unknown
+    all: L’application n’a pas trouvé cette discussion sur l’ordinateur.
+        help: Rouvrez la discussion depuis la liste.
+
+watch_capacity
+    all: Trop de discussions sont ouvertes en même temps.
+        help: Fermez une autre discussion et réessayez.
+

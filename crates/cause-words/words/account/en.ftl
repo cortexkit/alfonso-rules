@@ -1,0 +1,88 @@
+account_deleted = This CortexKit account no longer exists.
+account_deletion_pending = This account is waiting to be deleted.
+    .help = Check the deletion request before continuing.
+# The account signs with a key of its own. A new key is right only if the person has reset the account.
+account_key_mismatch = { $computer ->
+        [here] This computer doesn’t recognize the account’s signing key.
+       *[other] { $computer } doesn’t recognize the account’s signing key.
+    }
+    .help = Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+account_mismatch = You signed in to a different account.
+    .help = { $computer ->
+        [here] Use the account you added this computer to.
+       *[other] Use the account you added { $computer } to.
+    }
+# The email address that the person has typed.
+address_has_account = This address already has a CortexKit account.
+    .help = Use the method you used to sign in before.
+already_waiting = { $computer ->
+        [here] Another request from this computer is still open.
+       *[other] Another request from { $computer } is still open.
+    }
+    .help = Check that request before starting another one.
+binding_pending = The GitHub connection is still being confirmed.
+    .help = Check again in a minute.
+connected_devices_unavailable = { -connected-devices } isn’t ready or didn’t answer.
+    .help = Wait a moment and check the connection again.
+credential_limit = This account has reached its limit for GitHub connections.
+    .help = Check which connections you still use.
+enroll_limit = There’s no room for another connected device.
+    .help = Remove a device you no longer use, then sign in again.
+enrollment_cancelled = { $computer ->
+        [here] The request to add this computer ended.
+       *[other] The request to add { $computer } ended.
+    }
+    .help = Check the request before signing in again.
+github_not_linked = Your CortexKit account isn’t linked to GitHub.
+    .help = Link GitHub to your account first.
+github_unavailable = GitHub isn’t available right now.
+    .help = Check again in a minute.
+installation_not_authorized = Your GitHub account can’t manage this organization.
+    .help = Ask an owner of the organization to connect it.
+invalid_machine_name = { $computer ->
+        [here] This computer’s name can’t be used for your account.
+       *[other] The name of { $computer } can’t be used for your account.
+    }
+    .help = Rename the computer in system settings, then sign in again.
+key_limit = There’s no room for another computer in your CortexKit account.
+    .help = Remove a computer you no longer use from your account, then sign in again.
+key_retired = { $computer ->
+        [here] The account no longer accepts this computer’s old key.
+       *[other] The account no longer accepts the old key of { $computer }.
+    }
+    .help = Sign in again to get a new key.
+# The app itself may still know a name for the other computer.
+missing_machine_name = { $computer ->
+        [here] This computer has no name.
+       *[other] { $computer } has no name in its system settings.
+    }
+    .help = Give the computer a name in system settings, then sign in again.
+nothing_to_resume = There’s no saved request to continue.
+    .help = Start a new sign-in.
+pair_reply_unconfirmed = { $computer ->
+        [here] The request to add this computer may have gone through.
+       *[other] The request to add { $computer } may have gone through.
+    }
+    .help = Continue the saved request to check what happened.
+pair_request_held = { $computer ->
+        [here] Your request to add this computer is saved but can’t be finished yet.
+       *[other] Your request to add { $computer } is saved but can’t be finished yet.
+    }
+    .help = Continue the saved request later.
+rate_limited = The account service is getting too many requests.
+    .help = Wait a little before continuing.
+signin_context_required = This sign-in is too old or can’t add a computer.
+    .help = Sign in again.
+too_many_waiting = Too many devices are waiting to join your account.
+    .help = Approve or cancel a waiting request from one of your other computers.
+# A code that came by email.
+unsupported_method = { $computer ->
+        [here] An email code alone can’t add this computer.
+       *[other] An email code alone can’t add { $computer }.
+    }
+    .help = Use GitHub, Google, Apple or a passkey linked to your account.
+vault_key_gone = { $computer ->
+        [here] The vault no longer has this computer’s account key.
+       *[other] The vault no longer has the account key of { $computer }.
+    }
+    .help = Sign in again.

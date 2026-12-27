@@ -32,3 +32,4 @@ two_keys_stored = { $count ->
     .help = Supprimez celle que vous n’utilisez pas.
     .short = Plusieurs clés, un fournisseur
 wrong_setting = { $program } ne connaît pas un réglage de { $file }.
+    .help = Laissez CortexKit chercher ce qui ne va pas.

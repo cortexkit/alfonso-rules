@@ -31,6 +31,24 @@ fn a_known_code_has_its_own_sentence_and_step() {
 }
 
 #[test]
+fn a_sentence_can_bring_a_command_along() {
+    let command = |language, module: &str, code: &str| {
+        let entry = json!({"code": code, "group": "settings", "module": module, "values": {
+            "file": "model.json", "program": {"id": "pi"},
+        }});
+        told(language, &entry).command
+    };
+    for language in Language::ALL {
+        assert_eq!(
+            command(language, "example", "wrong_setting"),
+            Some("ck doctor")
+        );
+        assert_eq!(command(language, "insula", "vault_locked"), None);
+        assert_eq!(command(language, "insula", "nobody_knows_it"), None);
+    }
+}
+
+#[test]
 fn an_unknown_code_has_the_sentence_of_its_group_and_no_button() {
     let entry = json!({"code": "sign_in_melted", "group": "sign_in", "module": "claustrum", "values": {"x": 1}});
     let told_here = told(ENGLISH, &entry);

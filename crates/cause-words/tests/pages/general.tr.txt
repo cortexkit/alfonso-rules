@@ -84,3 +84,8 @@ other
 
 doubt
     Yine de gerçekleşmiş olabilir. Yeniden denemeden önce kontrol edin.
+
+command_title
+    Bu bilgisayardaki bir terminalde:
+    studio bilgisayarındaki bir terminalde:
+    Bilgisayardaki bir terminalde:

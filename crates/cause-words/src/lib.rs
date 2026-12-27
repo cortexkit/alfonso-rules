@@ -31,6 +31,7 @@
 //! - **An error:** show the first entry. If the next one is known, it can stand below as the reason. **The health of a part:** each
 //!   entry is a line of its own. Two entries are never joined into one sentence.
 //! - Draw the pieces of a sentence as [`sentences`] says, and [`Told::quotes`] below the sentence, each as a quote.
+//! - Where a [`Told::command`] is there, show it with a button that copies it, below [`command_title`]. The app never runs it.
 //! - Offer [`Told::can_try_again`] as a harmless button, and only then. Where a [`Told::doubt`] is there, show it.
 //! - Where [`Told::is_known`] is false, show the code small, with a button that copies [`details`].
 
@@ -119,6 +120,8 @@ pub struct Told {
     pub short: Option<Sentence>,
     /// What the person can do.
     pub help: Option<Sentence>,
+    /// A command for a terminal that does what [`Told::help`] says. It's the same in every language.
+    pub command: Option<&'static str>,
     /// What somebody else said about it and none of the sentences has.
     pub quotes: Vec<Quote>,
     /// What a button can do about it.
@@ -156,13 +159,24 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
     let module = module.unwrap_or(asked.module);
     let is_known = known.is_some();
     let started = cause.started.as_ref().map(Started::as_str);
-    let (note, said, quotes) = known.unwrap_or_else(|| {
+    let known::Words {
+        note,
+        said,
+        command,
+        quotes,
+    } = known.unwrap_or_else(|| {
         let note = Note {
             group: known_group(cause.group.as_str()),
             step: None,
             is_retired: false,
         };
-        (note, general(note.group, module, reader), Vec::new())
+        let said = general(note.group, module, reader);
+        known::Words {
+            note,
+            said,
+            command: None,
+            quotes: Vec::new(),
+        }
     });
     Told {
         module: module.to_owned(),
@@ -172,6 +186,7 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         says: said.says,
         short: said.short,
         help: said.help,
+        command,
         quotes,
         step: note.step,
         // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
@@ -201,6 +216,7 @@ fn general(group: &str, module: &str, reader: &Reader<'_>) -> Said {
         },
         short: None,
         help: None,
+        command: None,
         shows: Vec::new(),
     })
 }
@@ -236,6 +252,31 @@ pub fn details(told: &Told, cause: &Cause, message: Option<&str>) -> String {
         lines.push(format!("Message: {message}"));
     }
     lines.join("\n")
+}
+
+/// What stands above a [`Told::command`]: "In a terminal on this computer:", or the same with the name of the other one.
+///
+/// ```
+/// use cause_words::{command_title, on_computer};
+/// use sentences::{Language, text};
+///
+/// let studio = on_computer("studio", None, Language::English);
+/// assert_eq!(text(&command_title(Language::English, &studio)), "In a terminal on studio:");
+/// ```
+pub fn command_title(language: Language, on: &Where) -> Sentence {
+    known::general(
+        "command_title",
+        language,
+        &[Some(Filling::place(on.clone()))],
+    )
+    // Only a filling that shows nothing comes here, and no computer from [`on_computer`] is one.
+    .map_or(
+        Sentence {
+            language,
+            pieces: Vec::new(),
+        },
+        |said| said.says,
+    )
 }
 
 /// Another computer than the one that the person sits at, for [`Asked::on`]. Without a name that can be shown it's "a computer".

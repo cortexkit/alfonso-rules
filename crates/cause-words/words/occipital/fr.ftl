@@ -1,0 +1,9 @@
+chat_not_readable = Cette discussion ne permet pas à l’application de lire ses messages.
+chat_unavailable = La discussion n’a pas pu être chargée.
+    .help = Réessayez dans un instant.
+module_stopping = « { -chat-views } » est en train de s’arrêter.
+    .help = Réessayez quand il aura redémarré.
+session_unknown = L’application n’a pas trouvé cette discussion sur l’ordinateur.
+    .help = Rouvrez la discussion depuis la liste.
+watch_capacity = Trop de discussions sont ouvertes en même temps.
+    .help = Fermez une autre discussion et réessayez.

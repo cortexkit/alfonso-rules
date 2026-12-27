@@ -1,0 +1,8 @@
+spending_approval_pending
+    all: Cette demande attend l’autorisation de dépenser plus.
+        help: Regardez l’approbation en attente.
+
+spending_limit
+    all: Une limite de dépenses empêche cette demande.
+        help: Vérifiez la limite ou attendez la prochaine période de dépenses.
+

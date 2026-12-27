@@ -68,6 +68,14 @@ fn a_function_takes_what_its_sentence_needs() {
 }
 
 #[test]
+fn a_command_comes_along_and_only_where_there_is_one() {
+    let said = page::unreachable(Language::Turkish);
+    assert_eq!(said.command.as_deref(), Some("ck doctor"));
+    let said = page::keys_saved(Language::Turkish, 3, name("OpenAI"));
+    assert_eq!(said.command, None);
+}
+
+#[test]
 fn the_arguments_keep_their_order_when_a_translation_turns_the_sentence_around() {
     let (who, whom) = (name("Ada"), name("Bob"));
     assert_eq!(

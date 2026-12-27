@@ -1,137 +1,108 @@
 cannot_read_data
-    all: Model Catalog isn’t allowed to open its data, so it offers no models.
-        help: Check that your account may open and change its files. Then restart Model Catalog.
-        in English
+    all: „Modellkatalog“ darf die eigenen Daten nicht öffnen und bietet deshalb keine Modelle an.
+        help: Prüfe, ob dein Benutzerkonto diese Dateien öffnen und ändern darf. Starte dann „Modellkatalog“ neu.
 
 catalog_installing
-    all: Model Catalog is checking and loading its catalog. Until that is done, it offers no models.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: „Modellkatalog“ prüft und lädt gerade den Katalog. So lange gibt es keine Modelle.
+        help: Dauert das länger als 15 Minuten, starte „Modellkatalog“ neu.
 
 catalog_rechecking
-    all: Model Catalog is checking its catalog again. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: „Modellkatalog“ prüft den Katalog noch einmal. Deine Modelle bleiben verfügbar.
+        help: Dauert das länger als 15 Minuten, starte „Modellkatalog“ neu.
 
 catalog_reloaded
-    all: Model Catalog found a fault in its data and loaded the catalog again.
-        help: Check that your own grades are complete.
-        in English
+    all: „Modellkatalog“ hat einen Fehler in den eigenen Daten gefunden und den Katalog neu geladen.
+        help: Prüfe, ob deine eigenen Bewertungen vollständig sind.
 
 catalog_update_slow
-    all: An update of the catalog takes longer than usual. Your models stay available.
-        help: If this lasts for more than 15 minutes, restart Model Catalog.
-        in English
+    all: Ein Update des Katalogs dauert länger als sonst. Deine Modelle bleiben verfügbar.
+        help: Dauert das länger als 15 Minuten, starte „Modellkatalog“ neu.
 
 catalog_update_unusable
-    all: Model Catalog couldn’t use the newest update of the catalog. It keeps trying by itself.
-        help: If this lasts for more than a day, look for a newer version.
-        in English
+    all: „Modellkatalog“ konnte das neueste Update des Katalogs nicht verwenden und versucht es automatisch weiter.
+        help: Dauert das länger als einen Tag, sieh nach, ob es eine neuere Version gibt.
 
 catalog_withdrawn
-    all: This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
-        help: Look for a newer version.
-        in English
+    all: Dieser Katalog wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald ein korrigierter da ist, wird er automatisch geladen.
+        help: Sieh nach, ob es eine neuere Version gibt.
 
 checking
-    all: Model Catalog is looking for new models and prices. The ones you have stay available.
-        in English
+    all: „Modellkatalog“ sucht nach neuen Modellen und Preisen. Was du schon hast, bleibt verfügbar.
 
 checks_stopped
-    all: Model Catalog has stopped looking for new models and prices. The ones you have stay available.
-        help: Restart Model Catalog.
-        in English
+    all: „Modellkatalog“ sucht nicht mehr nach neuen Modellen und Preisen. Was du schon hast, bleibt verfügbar.
+        help: Starte „Modellkatalog“ neu.
 
 clock_behind
-    all: The clock of this computer is 1:30 behind, so new prices can start too late here.
-        help: Set the clock.
-        in English
-    on studio: The clock of studio is 1:30 behind, so new prices can start too late there.
-        help: Set the clock.
-        in English
+    all: Die Uhr dieses Computers geht 1:30 nach, deshalb gelten neue Preise hier vielleicht zu spät.
+        help: Stell die Uhr richtig.
+    on studio: Die Uhr von studio geht 1:30 nach, deshalb gelten neue Preise dort vielleicht zu spät.
+        help: Stell die Uhr richtig.
 
 clock_or_certificate_date
-    all: Model Catalog can’t connect, because the date or time of this computer may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
-    on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
-        help: Set the clock. It then connects by itself.
-        in English
+    all: „Modellkatalog“ kann keine Verbindung herstellen. Vielleicht stimmt auf diesem Computer das Datum oder die Uhrzeit nicht.
+        help: Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
+    on studio: „Modellkatalog“ kann keine Verbindung herstellen. Vielleicht stimmt auf studio das Datum oder die Uhrzeit nicht.
+        help: Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
 
 connection_not_secure
-    all: Model Catalog can’t connect securely.
-        help: If this network has a sign-in page, open it in your browser. On a company network, your IT department can help.
-        in English
+    all: „Modellkatalog“ kann keine sichere Verbindung herstellen.
+        help: Falls dieses Netzwerk eine Anmeldeseite hat, öffne sie im Browser. In einem Firmennetzwerk hilft dir die IT-Abteilung.
 
 could_not_start
-    all: Model Catalog couldn’t start, so it offers no models.
-        help: Restart Model Catalog.
-        in English
+    all: „Modellkatalog“ konnte nicht starten, deshalb gibt es keine Modelle.
+        help: Starte „Modellkatalog“ neu.
 
 data_damaged
-    all: The data of Model Catalog may be damaged.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: Die Daten von „Modellkatalog“ sind vielleicht beschädigt.
+        help: Spiel eine Sicherung ein oder beginne mit leeren Daten. Der Katalog wird dann automatisch neu geladen. Aus der Sicherung kommen nur deine eigenen Bewertungen, Markierungen und Korrekturen.
 
 data_damaged_closed
-    all: The data of Model Catalog is damaged, so it offers no models.
-        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
-        in English
+    all: Die Daten von „Modellkatalog“ sind beschädigt, deshalb gibt es keine Modelle.
+        help: Spiel eine Sicherung ein oder beginne mit leeren Daten. Der Katalog wird dann automatisch neu geladen. Aus der Sicherung kommen nur deine eigenen Bewertungen, Markierungen und Korrekturen.
 
 data_from_newer_version
-    all: Model Catalog is older than its data, so it offers no models.
-        help: Install the newest version.
-        in English
+    all: „Modellkatalog“ ist älter als die eigenen Daten, deshalb gibt es keine Modelle.
+        help: Installiere die neueste Version.
 
 data_wont_open
-    all: Model Catalog can’t open its data at the moment, so it offers no models. It keeps trying by itself.
-        help: If this lasts, check that the disk has free space, or restart the computer.
-        in English
+    all: „Modellkatalog“ kann die eigenen Daten gerade nicht öffnen, deshalb gibt es keine Modelle. Es wird automatisch weiter versucht.
+        help: Falls das so bleibt, prüfe, ob noch Speicherplatz frei ist, oder starte den Computer neu.
 
 disk_full
-    all: The disk is too full for new models and prices.
-        help: Make some room. Model Catalog then goes on by itself.
-        in English
+    all: Für neue Modelle und Preise ist zu wenig Speicherplatz frei.
+        help: Schaff etwas Platz. „Modellkatalog“ macht dann automatisch weiter.
 
 disk_full_closed
-    all: The disk is full, so Model Catalog can’t start and offers no models.
-        help: Make some room. It then starts by itself within a minute.
-        in English
+    all: Der Speicher ist voll. Deshalb kann „Modellkatalog“ nicht starten, und es gibt keine Modelle.
+        help: Schaff etwas Platz. „Modellkatalog“ startet dann innerhalb einer Minute automatisch.
 
 file_not_saved
-    all: Model Catalog can’t save one of its files. It keeps trying by itself.
-        help: Check that your account may change the files in its data folder.
-        in English
+    all: „Modellkatalog“ kann eine Datei nicht speichern und versucht es automatisch weiter.
+        help: Prüfe, ob dein Benutzerkonto die Dateien im Datenordner von „Modellkatalog“ ändern darf.
 
 first_catalog_loading
-    all: Model Catalog is loading its first catalog. The models are usually there within a minute.
-        in English
+    all: „Modellkatalog“ lädt zum ersten Mal den Katalog. Die Modelle sind meist innerhalb einer Minute da.
 
 news_delayed
-    all: News about models and prices can reach other parts of CortexKit a little later at the moment.
-        in English
+    all: Neuigkeiten zu Modellen und Preisen kommen in anderen Teilen von CortexKit im Moment vielleicht etwas später an.
 
 own_entries_not_backed_up
-    all: Your own grades, marks and corrections aren’t backed up at the moment.
-        help: Check that the disk has free space. Then restart Model Catalog.
-        in English
+    all: Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment nicht gesichert.
+        help: Prüfe, ob noch Speicherplatz frei ist. Starte dann „Modellkatalog“ neu.
 
 proxy_unreachable
-    all: Model Catalog can’t get through this network’s proxy.
-        help: Check the proxy address in the settings. On a company network, your IT department can help.
-        in English
+    all: „Modellkatalog“ kommt nicht durch den Proxy dieses Netzwerks.
+        help: Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk hilft dir die IT-Abteilung.
 
 server_answer_unusable
-    all: Model Catalog gets no usable answer from its server. It keeps trying by itself.
-        help: If this network has a sign-in page, open it in your browser. Otherwise just wait.
-        in English
+    all: „Modellkatalog“ bekommt vom Server keine brauchbare Antwort und versucht es automatisch weiter.
+        help: Falls dieses Netzwerk eine Anmeldeseite hat, öffne sie im Browser. Ansonsten warte einfach ab.
 
 server_unreachable
-    all: Model Catalog can’t reach its server. It keeps trying by itself.
-        help: Check your internet connection. If other websites work, just wait.
-        in English
+    all: „Modellkatalog“ erreicht den Server nicht und versucht es automatisch weiter.
+        help: Prüfe deine Internetverbindung. Wenn andere Websites funktionieren, warte einfach ab.
 
 starting
-    all: Model Catalog is starting. Its models are there in a moment.
-        in English
+    all: „Modellkatalog“ startet gerade. Die Modelle sind gleich da.
 

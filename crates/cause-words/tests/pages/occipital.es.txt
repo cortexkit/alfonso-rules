@@ -1,0 +1,19 @@
+chat_not_readable
+    all: Este chat no permite que la aplicación lea sus mensajes.
+
+chat_unavailable
+    all: No se pudo cargar el chat.
+        help: Vuelve a intentarlo en un momento.
+
+module_stopping
+    all: «Vistas de chats» se está cerrando.
+        help: Vuelve a intentarlo cuando se inicie.
+
+session_unknown
+    all: La aplicación no encontró este chat en el equipo.
+        help: Vuelve a abrir el chat desde la lista.
+
+watch_capacity
+    all: Hay demasiados chats abiertos a la vez.
+        help: Cierra otro chat y vuelve a intentarlo.
+

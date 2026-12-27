@@ -35,3 +35,5 @@ two_keys_stored = { $count ->
     .help = Remove the one that you don’t use.
     .short = Several keys, one provider
 wrong_setting = { $program } doesn’t know a setting in { $file }.
+    .help = Let CortexKit look for what is wrong.
+    .command = ck doctor

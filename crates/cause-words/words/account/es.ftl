@@ -1,0 +1,84 @@
+account_deleted = Esta cuenta de CortexKit ya no existe.
+account_deletion_pending = Esta cuenta está pendiente de eliminarse.
+    .help = Revisa la solicitud de eliminación antes de continuar.
+account_key_mismatch = { $computer ->
+        [here] Este equipo no reconoce la clave de firma de la cuenta.
+       *[other] { $computer } no reconoce la clave de firma de la cuenta.
+    }
+    .help = Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+account_mismatch = Has iniciado sesión en otra cuenta.
+    .help = { $computer ->
+        [here] Usa la cuenta a la que añadiste este equipo.
+       *[other] Usa la cuenta a la que añadiste { $computer }.
+    }
+address_has_account = Esta dirección ya tiene una cuenta de CortexKit.
+    .help = Inicia sesión del mismo modo que antes.
+already_waiting = { $computer ->
+        [here] Otra solicitud de este equipo sigue abierta.
+       *[other] Otra solicitud de { $computer } sigue abierta.
+    }
+    .help = Revísala antes de empezar una nueva.
+binding_pending = La conexión con GitHub aún se está confirmando.
+    .help = Vuelve a mirar en un minuto.
+connected_devices_unavailable = «{ -connected-devices }» no está listo o no respondió.
+    .help = Espera un momento y vuelve a comprobar la conexión.
+credential_limit = Esta cuenta ha llegado a su límite de conexiones con GitHub.
+    .help = Mira qué conexiones sigues usando.
+enroll_limit = No hay sitio para otro dispositivo conectado.
+    .help = Quita un dispositivo que ya no uses y vuelve a iniciar sesión.
+enrollment_cancelled = { $computer ->
+        [here] La solicitud para añadir este equipo ya no está activa.
+       *[other] La solicitud para añadir { $computer } ya no está activa.
+    }
+    .help = Revisa la solicitud antes de volver a iniciar sesión.
+github_not_linked = Tu cuenta de CortexKit no está vinculada a GitHub.
+    .help = Vincula primero GitHub a tu cuenta.
+github_unavailable = GitHub no está disponible en este momento.
+    .help = Vuelve a mirar en un minuto.
+installation_not_authorized = Tu cuenta de GitHub no puede administrar esta organización.
+    .help = Pídele a un propietario de la organización que la conecte.
+invalid_machine_name = { $computer ->
+        [here] El nombre de este equipo no se puede usar en tu cuenta.
+       *[other] El nombre de { $computer } no se puede usar en tu cuenta.
+    }
+    .help = Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
+key_limit = No hay sitio para otro equipo en tu cuenta de CortexKit.
+    .help = Quita de tu cuenta un equipo que ya no uses y vuelve a iniciar sesión.
+key_retired = { $computer ->
+        [here] La cuenta ya no acepta la clave antigua de este equipo.
+       *[other] La cuenta ya no acepta la clave antigua de { $computer }.
+    }
+    .help = Vuelve a iniciar sesión para obtener una clave nueva.
+missing_machine_name = { $computer ->
+        [here] Este equipo no tiene nombre.
+       *[other] En los ajustes del sistema de { $computer } falta el nombre del equipo.
+    }
+    .help = Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
+nothing_to_resume = No hay ninguna solicitud guardada con la que continuar.
+    .help = Inicia sesión desde el principio.
+pair_reply_unconfirmed = { $computer ->
+        [here] Es posible que la solicitud para añadir este equipo haya llegado.
+       *[other] Es posible que la solicitud para añadir { $computer } haya llegado.
+    }
+    .help = Continúa con la solicitud guardada para ver qué pasó.
+pair_request_held = { $computer ->
+        [here] Tu solicitud para añadir este equipo está guardada, pero aún no se puede completar.
+       *[other] Tu solicitud para añadir { $computer } está guardada, pero aún no se puede completar.
+    }
+    .help = Continúa más tarde con la solicitud guardada.
+rate_limited = El servicio de cuentas está recibiendo demasiadas solicitudes.
+    .help = Espera un poco antes de continuar.
+signin_context_required = Este inicio de sesión es demasiado antiguo o no sirve para añadir un equipo.
+    .help = Vuelve a iniciar sesión.
+too_many_waiting = Hay demasiados dispositivos esperando para unirse a tu cuenta.
+    .help = Aprueba o cancela una solicitud pendiente desde otro de tus equipos.
+unsupported_method = { $computer ->
+        [here] Un código por correo electrónico no basta para añadir este equipo.
+       *[other] Un código por correo electrónico no basta para añadir { $computer }.
+    }
+    .help = Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
+vault_key_gone = { $computer ->
+        [here] La clave de cuenta de este equipo ya no está en la bóveda.
+       *[other] La clave de cuenta de { $computer } ya no está en la bóveda.
+    }
+    .help = Vuelve a iniciar sesión.

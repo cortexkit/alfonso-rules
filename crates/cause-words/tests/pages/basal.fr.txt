@@ -1,0 +1,152 @@
+agent_archived
+    all: Le Fonso à qui appartient cette automatisation est archivé.
+        help: Faites revenir le Fonso avant de modifier ses automatisations.
+
+agent_moved
+    all: Le Fonso a été déplacé vers un autre ordinateur.
+        help: Gérez cette automatisation sur cet autre ordinateur.
+
+agent_moving
+    all: Le Fonso est en cours de déplacement vers un autre ordinateur.
+        help: Réessayez quand le déplacement sera terminé.
+
+agent_retired
+    all: Cette automatisation a besoin d’un Fonso qui est à la retraite.
+
+approval_declined
+    all: Vous avez refusé que cette automatisation s’exécute.
+        help: Si vous la voulez maintenant, demandez au Fonso d’installer une nouvelle version.
+
+approval_expired
+    all: La demande d’approbation s’est terminée sans réponse.
+        help: Demandez au Fonso de réinstaller l’automatisation pour recevoir une nouvelle demande.
+
+bus_unreachable
+    all: « Automatisations » n’arrive plus à recevoir d’événements depuis 1:30.
+    without duration: « Automatisations » n’arrive pas à recevoir d’événements.
+
+event_reader_retrying
+    all: « Automatisations » essaie à nouveau de recevoir des événements. Certaines automatisations démarreront peut-être en retard.
+
+flow_change_unknown
+    all: « Automatisations » n’a pas pu confirmer que la modification a été appliquée.
+        help: Regardez l’automatisation avant de réessayer.
+
+flow_needs_reconcile
+    all: On ne sait pas si une étape de cette automatisation est terminée.
+        help: Regardez la demande avant de recommencer l’étape.
+
+flow_not_found
+    all: Cette automatisation est introuvable.
+
+flow_read_failed
+    all: « Automatisations » n’a pas pu lire les informations demandées.
+
+flow_removed
+    all: Cette automatisation a été retirée.
+
+key_not_granted
+    all: Cette automatisation n’a pas reçu l’autorisation d’utiliser une clé dont elle a besoin.
+        help: Ajoutez la clé et demandez au Fonso d’installer une nouvelle version de l’automatisation.
+
+managed_copy
+    all: Vous ne pouvez pas retirer cette automatisation de la liste des automatisations.
+
+module_not_running
+    all: « Coffre d’identifiants » n’est pas lancé sur cet ordinateur.
+        help: Vérifiez qu’il est bien installé ici.
+    on studio: « Coffre d’identifiants » n’est pas lancé sur studio.
+        help: Vérifiez qu’il est bien installé sur studio.
+    module without a name: « newer-than-this » n’est pas lancé sur cet ordinateur.
+        help: Vérifiez qu’il est bien installé ici.
+
+move_check_pending
+    all: La vérification de cette automatisation sur le nouvel ordinateur n’a pas pu se terminer.
+        help: « Automatisations » réessaiera.
+
+move_install_failed
+    all: Cette automatisation n’a pas pu être installée sur le nouvel ordinateur.
+        help: « Automatisations » réessaiera dans l’heure.
+
+move_not_checked
+    all: Cette automatisation n’a pas encore été vérifiée sur le nouvel ordinateur.
+
+move_package_missing
+    all: Cet ordinateur n’a pas de version approuvée du paquet dont cette automatisation a besoin.
+        help: Installez le paquet sur cet ordinateur.
+    on studio: studio n’a pas de version approuvée du paquet dont cette automatisation a besoin.
+        help: Installez le paquet sur studio.
+
+move_reason_unknown
+    all: On ne sait pas pourquoi cette automatisation attend encore après le déplacement.
+
+move_settings_invalid
+    all: Les réglages de cette automatisation ne fonctionnent pas sur le nouvel ordinateur.
+        help: Demandez au Fonso de la démarrer avec d’autres réglages.
+
+move_version_mismatch
+    all: La même version du paquet contient d’autres instructions sur cet ordinateur.
+        help: Mettez le paquet à jour.
+    on studio: La même version du paquet contient d’autres instructions sur studio.
+        help: Mettez le paquet à jour.
+
+permission_lost
+    all: Cette automatisation a perdu une autorisation dont elle a besoin.
+
+permissions_refused
+    all: Cet ordinateur a refusé 2 demandes d’autorisations pour des automatisations.
+    on studio: studio a refusé 2 demandes d’autorisations pour des automatisations.
+    count 0: Cet ordinateur a refusé 0 demande d’autorisations pour des automatisations.
+    count 1: Cet ordinateur a refusé 1 demande d’autorisations pour des automatisations.
+    count 5: Cet ordinateur a refusé 5 demandes d’autorisations pour des automatisations.
+    count 1000000: Cet ordinateur a refusé 1000000 demandes d’autorisations pour des automatisations.
+    without count: Cet ordinateur a refusé une demande d’autorisations pour des automatisations.
+
+persona_off
+    all: Le persona d’où vient cette automatisation est désactivé.
+
+persona_unknown
+    all: Ce paquet n’a pas d’automatisation pour ce persona.
+
+rate_paused
+    all: Cette automatisation est en pause, car elle a atteint sa limite plusieurs fois.
+
+restarting_after_error
+    all: « Automatisations » s’est arrêté après une erreur et doit redémarrer.
+
+run_cancelled
+    all: L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.
+
+run_engine_mismatch
+    all: Cette exécution ne peut pas continuer, car le programme qui s’en charge a changé.
+
+run_failed
+    all: L’exécution a échoué. Certaines étapes sont peut-être déjà terminées.
+
+run_log_damaged
+    all: « Automatisations » ne peut pas démarrer, car son registre des exécutions inachevées est endommagé.
+
+start_failed
+    all: « Automatisations » n’a pas pu démarrer.
+
+starting
+    all: « Automatisations » démarre.
+
+stopping
+    all: « Automatisations » est en train de s’arrêter.
+
+waiting_for_card
+    all: Cette automatisation a besoin de votre approbation.
+        help: Regardez la demande d’approbation.
+
+waiting_for_key
+    all: Une clé dont cette automatisation a besoin n’est pas encore confirmée.
+
+worker_missing
+    all: Le programme qui exécute vos automatisations est introuvable.
+        help: Réinstallez-le.
+        command: ck setup basal
+
+worker_start_failed
+    all: Le programme qui exécute vos automatisations n’a pas pu démarrer.
+

@@ -34,6 +34,12 @@ other = { $module } has a problem.
 names_and_more = { $names } and { $count } more
 # Below a sentence, when nobody knows whether the request was carried out.
 doubt = It may have gone through. Look before you try again.
+# Above a command that the person copies into a terminal. The command stands on its own line below.
+command_title = { $computer ->
+        [here] In a terminal on this computer:
+        [unnamed] In a terminal on the computer:
+       *[other] In a terminal on { $computer }:
+    }
 # For somebody or something whose name the app doesn’t know, inside of a sentence and at its beginning.
 a_fonso = a Fonso
 a_fonso_first = A Fonso

@@ -31,3 +31,4 @@ two_keys_stored = { $count ->
     .help = Kullanmadığınızı kaldırın.
     .short = Birkaç anahtar, tek sağlayıcı
 wrong_setting = { $file } dosyasındaki bir ayarı { $program } tanımıyor.
+    .help = Sorunun nerede olduğuna CortexKit baksın.

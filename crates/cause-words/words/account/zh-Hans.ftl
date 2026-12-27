@@ -1,0 +1,84 @@
+account_deleted = 这个 CortexKit 账户已不存在。
+account_deletion_pending = 这个账户正在等待删除。
+    .help = 继续之前，请先查看删除请求。
+account_key_mismatch = { $computer ->
+        [here] 这台电脑不认识该账户的签名密钥。
+       *[other] { $computer } 不认识该账户的签名密钥。
+    }
+    .help = 只有在你重置过账户时，才接受新密钥。否则请停下来寻求帮助。
+account_mismatch = 你登录了另一个账户。
+    .help = { $computer ->
+        [here] 请使用你添加这台电脑时所用的账户。
+       *[other] 请使用你添加 { $computer } 时所用的账户。
+    }
+address_has_account = 这个地址已有 CortexKit 账户。
+    .help = 请使用你以前的登录方式。
+already_waiting = { $computer ->
+        [here] 这台电脑还有另一个请求没有处理完。
+       *[other] { $computer } 还有另一个请求没有处理完。
+    }
+    .help = 请先查看那个请求，再发起新的请求。
+binding_pending = 与 GitHub 的连接仍在确认中。
+    .help = 请一分钟后再查看。
+connected_devices_unavailable = “{ -connected-devices }”尚未就绪，或没有回应。
+    .help = 请稍等片刻，再检查一次连接。
+credential_limit = 这个账户的 GitHub 连接数已达到上限。
+    .help = 请看看哪些连接你还在使用。
+enroll_limit = 无法再连接更多设备了。
+    .help = 请移除一台不再使用的设备，然后重新登录。
+enrollment_cancelled = { $computer ->
+        [here] 添加这台电脑的请求已结束。
+       *[other] 添加 { $computer } 的请求已结束。
+    }
+    .help = 重新登录之前，请先查看这个请求。
+github_not_linked = 你的 CortexKit 账户没有关联 GitHub。
+    .help = 请先将 GitHub 关联到你的账户。
+github_unavailable = GitHub 目前不可用。
+    .help = 请一分钟后再查看。
+installation_not_authorized = 你的 GitHub 账户无权管理这个组织。
+    .help = 请让组织的所有者来连接。
+invalid_machine_name = { $computer ->
+        [here] 这台电脑的名称不能用于你的账户。
+       *[other] { $computer } 的名称不能用于你的账户。
+    }
+    .help = 请在系统设置中更改电脑名称，然后重新登录。
+key_limit = 你的 CortexKit 账户无法再添加更多电脑了。
+    .help = 请从账户中移除一台不再使用的电脑，然后重新登录。
+key_retired = { $computer ->
+        [here] 账户不再接受这台电脑的旧密钥。
+       *[other] 账户不再接受 { $computer } 的旧密钥。
+    }
+    .help = 请重新登录，以获取新密钥。
+missing_machine_name = { $computer ->
+        [here] 这台电脑没有名称。
+       *[other] { $computer } 的系统设置中没有电脑名称。
+    }
+    .help = 请在系统设置中为电脑设置名称，然后重新登录。
+nothing_to_resume = 没有可以继续的已保存请求。
+    .help = 请从头开始登录。
+pair_reply_unconfirmed = { $computer ->
+        [here] 添加这台电脑的请求可能已经成功。
+       *[other] 添加 { $computer } 的请求可能已经成功。
+    }
+    .help = 请继续已保存的请求，看看结果如何。
+pair_request_held = { $computer ->
+        [here] 你添加这台电脑的请求已保存，但暂时还无法完成。
+       *[other] 你添加 { $computer } 的请求已保存，但暂时还无法完成。
+    }
+    .help = 请稍后继续这个已保存的请求。
+rate_limited = 账户服务收到的请求过多。
+    .help = 请稍等一会儿再继续。
+signin_context_required = 这次登录已经太旧，或不能用来添加电脑。
+    .help = 请重新登录。
+too_many_waiting = 等待加入你账户的设备太多。
+    .help = 请在你的另一台电脑上批准或取消一个等待中的请求。
+unsupported_method = { $computer ->
+        [here] 仅凭电子邮件验证码无法添加这台电脑。
+       *[other] 仅凭电子邮件验证码无法添加 { $computer }。
+    }
+    .help = 请使用与你的账户关联的 GitHub、Google、Apple 或通行密钥。
+vault_key_gone = { $computer ->
+        [here] 保险库中已没有这台电脑的账户密钥。
+       *[other] 保险库中已没有 { $computer } 的账户密钥。
+    }
+    .help = 请重新登录。

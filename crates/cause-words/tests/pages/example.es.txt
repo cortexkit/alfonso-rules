@@ -68,5 +68,9 @@ two_keys_stored
 
 wrong_setting
     all: Claude Code no conoce un ajuste de model.json.
+        help: Deja que CortexKit busque qué falla.
+        command: ck doctor
     program without a name: newer-than-this no conoce un ajuste de model.json.
+        help: Deja que CortexKit busque qué falla.
+        command: ck doctor
 

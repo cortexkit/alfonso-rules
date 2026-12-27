@@ -18,7 +18,8 @@ pub struct Table<'a> {
 /// `index` has the place of each entry in `code`, sorted by the entries' keys. An entry is
 ///
 /// ```text
-/// key: start, length · note · how many values · for each language: the place of its message, or 0
+/// key: start, length · note · how many values · command: start, length (0 if there is none)
+/// for each language: the place of its message, or 0
 /// then for each value: start of its name · length | kind << 16 | of << 24 | optional << 31
 ///      and for a choice: how many words, and for each word: start, length
 /// ```
@@ -26,8 +27,10 @@ pub struct Table<'a> {
 /// A message is three patterns: the sentence, its short form and what to do. Each begins with its length, and 0 means that it
 /// isn't there. A pattern is a row of the steps below; the highest four bits say which one.
 pub mod layout {
-    /// The numbers of an entry before its values: key, note, how many values, and six languages.
-    pub const HEAD: usize = 10;
+    /// The numbers of an entry before its languages: key, note, how many values, and command.
+    pub const LANGUAGES: usize = 6;
+    /// The numbers of an entry before its values: those, and six languages.
+    pub const HEAD: usize = LANGUAGES + 6;
     /// Set in a value's numbers when it can be missing.
     pub const OPTIONAL: u32 = 1 << 31;
     /// Where the kind of step stands.
@@ -80,6 +83,7 @@ pub struct Entry<'a> {
 pub struct Message<'a> {
     /// The language of these words.
     pub language: Language,
+    command: Option<&'a str>,
     table: Table<'a>,
     at: usize,
 }
@@ -93,6 +97,8 @@ pub struct Said {
     pub short: Option<Sentence>,
     /// What the person can do.
     pub help: Option<Sentence>,
+    /// A command for a terminal that does what `help` says. It's the same in every language.
+    pub command: Option<String>,
     /// For each value, in the order of [`Entry::wants`], whether one of the three shows it.
     pub shows: Vec<bool>,
 }
@@ -201,6 +207,7 @@ impl<'a> Table<'a> {
                 },
                 short: None,
                 help: None,
+                command: None,
                 shows: Vec::new(),
             })
     }
@@ -260,6 +267,13 @@ impl<'a> Entry<'a> {
         self.table.number(self.at + 2).unwrap_or_default()
     }
 
+    /// A command for a terminal that belongs to these words. It's the same in every language.
+    pub fn command(&self) -> Option<&'a str> {
+        let start = self.table.number(self.at + 4)?;
+        let command = self.table.words(start, self.table.number(self.at + 5)?)?;
+        (!command.is_empty()).then_some(command)
+    }
+
     /// The values, in the order in which [`Message::say`] takes them.
     pub fn wants(&self) -> Vec<Wanted<&'a str>> {
         self.read_wants().unwrap_or_default()
@@ -277,9 +291,10 @@ impl<'a> Entry<'a> {
 
     fn own(&self, language: Language) -> Option<Message<'a>> {
         let column = Language::ALL.iter().position(|one| *one == language)?;
-        let at = self.table.number(self.at + 4 + column)?;
+        let at = self.table.number(self.at + layout::LANGUAGES + column)?;
         (at != 0).then_some(Message {
             language,
+            command: self.command(),
             table: self.table,
             at: usize::try_from(at).ok()?,
         })
@@ -361,6 +376,7 @@ impl Message<'_> {
             says,
             short,
             help,
+            command: self.command.map(str::to_owned),
             shows,
         })
     }

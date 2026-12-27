@@ -5,7 +5,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use fluent_syntax::ast::{
     Expression, InlineExpression, Message, Pattern, PatternElement, Variant, VariantKey,
 };
-use sentences::{Kind, Plural, Wanted, layout};
+use sentences::{Kind, Language, Plural, Wanted, layout};
 
 use crate::{Problem, files::File, marks, terms::Terms};
 
@@ -15,6 +15,8 @@ pub(crate) struct Compiled {
     pub(crate) says: Vec<Node>,
     pub(crate) short: Option<Vec<Node>>,
     pub(crate) help: Option<Vec<Node>>,
+    /// Only English has it, because a command is the same in every language.
+    pub(crate) command: Option<String>,
     /// Which values it uses, each with the place where it's first written.
     pub(crate) uses: BTreeMap<usize, &'static str>,
 }
@@ -79,16 +81,29 @@ pub(crate) fn compile(
     let mut seen = BTreeSet::new();
     for attribute in &message.attributes {
         let name = attribute.id.name;
+        if !seen.insert(name) {
+            writer.report(name, format!("`.{name}` is there twice"));
+            continue;
+        }
+        if name == "command" {
+            compiled.command = writer.command(&attribute.value, name);
+            continue;
+        }
         let nodes = writer.pattern(&attribute.value, name, &States::new(), 0);
         match name {
-            _ if !seen.insert(name) => writer.report(name, format!("`.{name}` is there twice")),
             "short" => compiled.short = Some(nodes),
             "help" => compiled.help = Some(nodes),
             _ => writer.report(
                 name,
-                format!("a sentence has `.short` and `.help`, and no `.{name}`"),
+                format!("a sentence has `.short`, `.help` and `.command`, and no `.{name}`"),
             ),
         }
+    }
+    if compiled.command.is_some() && compiled.help.is_none() {
+        writer.report(
+            message.id.name,
+            "a command needs a `.help` that says what it does",
+        );
     }
     compiled.uses = writer.uses;
     compiled
@@ -119,6 +134,31 @@ impl Writer<'_> {
             at: self.file.place(at),
             says: says.into(),
         });
+    }
+
+    /// A command is copied as it stands here, so it has only characters that a terminal takes as they are.
+    fn command(&mut self, pattern: &Pattern<&'static str>, at: &'static str) -> Option<String> {
+        if self.file.language != Language::English {
+            self.report(
+                at,
+                "a command is the same in every language, so it stands only in en.ftl",
+            );
+            return None;
+        }
+        match pattern.elements.as_slice() {
+            [PatternElement::TextElement { value }]
+                if value.bytes().all(|byte| matches!(byte, b' '..=b'~')) =>
+            {
+                Some((*value).to_owned())
+            }
+            _ => {
+                self.report(
+                    at,
+                    "a command is one line without values, in the plain characters of a terminal",
+                );
+                None
+            }
+        }
     }
 
     /// `at` is where the pattern belongs, for a message about something that has no place of its own.

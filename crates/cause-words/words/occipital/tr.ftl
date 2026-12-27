@@ -1,0 +1,9 @@
+chat_not_readable = Uygulamanın bu sohbetteki mesajları okumasına izin verilmiyor.
+chat_unavailable = Sohbet yüklenemedi.
+    .help = Biraz sonra yeniden deneyin.
+module_stopping = { -chat-views } kapanıyor.
+    .help = Yeniden başladığında tekrar deneyin.
+session_unknown = Uygulama bu sohbeti bilgisayarda bulamadı.
+    .help = Sohbeti listeden yeniden açın.
+watch_capacity = Aynı anda çok fazla sohbet açık.
+    .help = Başka bir sohbeti kapatıp yeniden deneyin.

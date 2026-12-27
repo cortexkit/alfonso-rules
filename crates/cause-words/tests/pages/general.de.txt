@@ -84,3 +84,8 @@ other
 
 doubt
     Vielleicht hat es trotzdem geklappt. Sieh nach, bevor du es noch einmal versuchst.
+
+command_title
+    In einem Terminal auf diesem Computer:
+    In einem Terminal auf studio:
+    In einem Terminal auf dem Computer:

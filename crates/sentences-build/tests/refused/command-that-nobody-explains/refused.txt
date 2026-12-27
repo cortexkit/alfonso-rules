@@ -1,0 +1,1 @@
+en.ftl:1: a command needs a `.help` that says what it does

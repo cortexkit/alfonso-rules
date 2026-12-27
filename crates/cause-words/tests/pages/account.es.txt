@@ -1,0 +1,125 @@
+account_deleted
+    all: Esta cuenta de CortexKit ya no existe.
+
+account_deletion_pending
+    all: Esta cuenta está pendiente de eliminarse.
+        help: Revisa la solicitud de eliminación antes de continuar.
+
+account_key_mismatch
+    all: Este equipo no reconoce la clave de firma de la cuenta.
+        help: Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+    on studio: studio no reconoce la clave de firma de la cuenta.
+        help: Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+
+account_mismatch
+    all: Has iniciado sesión en otra cuenta.
+        help: Usa la cuenta a la que añadiste este equipo.
+    on studio: Has iniciado sesión en otra cuenta.
+        help: Usa la cuenta a la que añadiste studio.
+
+address_has_account
+    all: Esta dirección ya tiene una cuenta de CortexKit.
+        help: Inicia sesión del mismo modo que antes.
+
+already_waiting
+    all: Otra solicitud de este equipo sigue abierta.
+        help: Revísala antes de empezar una nueva.
+    on studio: Otra solicitud de studio sigue abierta.
+        help: Revísala antes de empezar una nueva.
+
+binding_pending
+    all: La conexión con GitHub aún se está confirmando.
+        help: Vuelve a mirar en un minuto.
+
+connected_devices_unavailable
+    all: «Dispositivos conectados» no está listo o no respondió.
+        help: Espera un momento y vuelve a comprobar la conexión.
+
+credential_limit
+    all: Esta cuenta ha llegado a su límite de conexiones con GitHub.
+        help: Mira qué conexiones sigues usando.
+
+enroll_limit
+    all: No hay sitio para otro dispositivo conectado.
+        help: Quita un dispositivo que ya no uses y vuelve a iniciar sesión.
+
+enrollment_cancelled
+    all: La solicitud para añadir este equipo ya no está activa.
+        help: Revisa la solicitud antes de volver a iniciar sesión.
+    on studio: La solicitud para añadir studio ya no está activa.
+        help: Revisa la solicitud antes de volver a iniciar sesión.
+
+github_not_linked
+    all: Tu cuenta de CortexKit no está vinculada a GitHub.
+        help: Vincula primero GitHub a tu cuenta.
+
+github_unavailable
+    all: GitHub no está disponible en este momento.
+        help: Vuelve a mirar en un minuto.
+
+installation_not_authorized
+    all: Tu cuenta de GitHub no puede administrar esta organización.
+        help: Pídele a un propietario de la organización que la conecte.
+
+invalid_machine_name
+    all: El nombre de este equipo no se puede usar en tu cuenta.
+        help: Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
+    on studio: El nombre de studio no se puede usar en tu cuenta.
+        help: Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
+
+key_limit
+    all: No hay sitio para otro equipo en tu cuenta de CortexKit.
+        help: Quita de tu cuenta un equipo que ya no uses y vuelve a iniciar sesión.
+
+key_retired
+    all: La cuenta ya no acepta la clave antigua de este equipo.
+        help: Vuelve a iniciar sesión para obtener una clave nueva.
+    on studio: La cuenta ya no acepta la clave antigua de studio.
+        help: Vuelve a iniciar sesión para obtener una clave nueva.
+
+missing_machine_name
+    all: Este equipo no tiene nombre.
+        help: Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
+    on studio: En los ajustes del sistema de studio falta el nombre del equipo.
+        help: Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
+
+nothing_to_resume
+    all: No hay ninguna solicitud guardada con la que continuar.
+        help: Inicia sesión desde el principio.
+
+pair_reply_unconfirmed
+    all: Es posible que la solicitud para añadir este equipo haya llegado.
+        help: Continúa con la solicitud guardada para ver qué pasó.
+    on studio: Es posible que la solicitud para añadir studio haya llegado.
+        help: Continúa con la solicitud guardada para ver qué pasó.
+
+pair_request_held
+    all: Tu solicitud para añadir este equipo está guardada, pero aún no se puede completar.
+        help: Continúa más tarde con la solicitud guardada.
+    on studio: Tu solicitud para añadir studio está guardada, pero aún no se puede completar.
+        help: Continúa más tarde con la solicitud guardada.
+
+rate_limited
+    all: El servicio de cuentas está recibiendo demasiadas solicitudes.
+        help: Espera un poco antes de continuar.
+
+signin_context_required
+    all: Este inicio de sesión es demasiado antiguo o no sirve para añadir un equipo.
+        help: Vuelve a iniciar sesión.
+
+too_many_waiting
+    all: Hay demasiados dispositivos esperando para unirse a tu cuenta.
+        help: Aprueba o cancela una solicitud pendiente desde otro de tus equipos.
+
+unsupported_method
+    all: Un código por correo electrónico no basta para añadir este equipo.
+        help: Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
+    on studio: Un código por correo electrónico no basta para añadir studio.
+        help: Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
+
+vault_key_gone
+    all: La clave de cuenta de este equipo ya no está en la bóveda.
+        help: Vuelve a iniciar sesión.
+    on studio: La clave de cuenta de studio ya no está en la bóveda.
+        help: Vuelve a iniciar sesión.
+

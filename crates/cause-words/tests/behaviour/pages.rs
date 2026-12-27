@@ -4,7 +4,7 @@
 
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
-use cause_words::{Asked, Group, Told, Where};
+use cause_words::{Asked, Group, Told, Where, command_title};
 use cortexkit_causes::{CauseList, ThingOf, ValueSpec, ValueType};
 use sentences::{Language, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
@@ -17,8 +17,13 @@ fn all_sentences_read_as_they_did() {
     for language in Language::ALL {
         for (module, page) in [
             ("general", general(language)),
+            ("account", module("account", language)),
+            ("basal", module("basal", language)),
+            ("claustrum", module("claustrum", language)),
             ("fusiform", module("fusiform", language)),
             ("insula", module("insula", language)),
+            ("occipital", module("occipital", language)),
+            ("striatum", module("striatum", language)),
             ("example", module("example", language)),
         ] {
             let name = format!("{module}.{}.txt", language.tag());
@@ -92,7 +97,14 @@ fn general(language: Language) -> String {
         on: Where::Here,
     };
     let doubt = told_when(language, &unsure, &asked).doubt.unwrap();
-    let _ = writeln!(page, "doubt\n    {}", shown(&doubt));
+    let _ = writeln!(page, "doubt\n    {}\n\ncommand_title", shown(&doubt));
+    for on in [
+        Where::Here,
+        cause_words::on_computer("studio", Some("c1"), language),
+        cause_words::on_computer("", None, language),
+    ] {
+        let _ = writeln!(page, "    {}", shown(&command_title(language, &on)));
+    }
     page
 }
 
@@ -110,6 +122,9 @@ fn write(
         if let Some(part) = part {
             let _ = writeln!(lines, "        {name}: {}", shown(part));
         }
+    }
+    if let Some(command) = told.command {
+        let _ = writeln!(lines, "        command: {command}");
     }
     for quote in &told.quotes {
         let _ = writeln!(lines, "        quote: {} ({:?})", quote.text, quote.from);

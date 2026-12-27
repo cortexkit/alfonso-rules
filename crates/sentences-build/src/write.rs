@@ -34,6 +34,9 @@ impl Writer {
         let count = number(entry.values.len());
         self.code
             .extend([start, number(key.len()), entry.note, count]);
+        let command = entry.command.as_deref().unwrap_or_default();
+        let start = self.words(command);
+        self.code.extend([start, number(command.len())]);
         let languages = self.code.len();
         self.code.extend(Language::ALL.map(|_| 0));
         for value in &entry.values {

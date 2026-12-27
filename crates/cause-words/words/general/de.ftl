@@ -15,6 +15,11 @@ other = „{ $module }“ hat ein Problem.
 
 names_and_more = { $names } und noch { $count }
 doubt = Vielleicht hat es trotzdem geklappt. Sieh nach, bevor du es noch einmal versuchst.
+command_title = { $computer ->
+        [here] In einem Terminal auf diesem Computer:
+        [unnamed] In einem Terminal auf dem Computer:
+       *[other] In einem Terminal auf { $computer }:
+    }
 a_fonso = ein Fonso
 a_fonso_first = Ein Fonso
 a_computer = ein Computer

@@ -1,0 +1,9 @@
+chat_not_readable = 这个聊天不允许应用读取其中的消息。
+chat_unavailable = 未能加载聊天。
+    .help = 请稍后重试。
+module_stopping = “{ -chat-views }”正在停止。
+    .help = 请等它启动后再试。
+session_unknown = 应用在电脑上找不到这个聊天。
+    .help = 请从列表中重新打开这个聊天。
+watch_capacity = 同时打开的聊天太多。
+    .help = 请关闭另一个聊天，然后重试。

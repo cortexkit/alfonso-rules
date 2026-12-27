@@ -1,0 +1,239 @@
+account_changed
+    all: Yeni oturum başka bir hesaba, kuruluşa, çalışma alanına veya kişiye ait.
+        help: Hangi oturumu tutmak istediğinize bakın. Hiçbir şey değiştirilmedi.
+
+account_deletion_requested
+    all: Biri hesabınızın silinmesini istedi.
+        help: Bu siz değilseniz isteği hemen iptal edin.
+
+account_device_requested
+    all: Yeni bir cihaz hesabınıza katılmak istiyor.
+        help: Cihazı tanımıyorsanız isteği durdurun.
+
+account_link_requested
+    all: Biri hesabınıza başka bir hesap bağlamak istedi.
+        help: Bu siz değilseniz isteği durdurun.
+
+account_removal_requested
+    all: Biri hesabınızdan bir cihazı kaldırmak istedi.
+        help: Bu siz değilseniz isteği durdurun.
+
+approval_declined
+    all: Onaylamayı reddettiniz.
+
+approval_unavailable
+    all: Kasa onay alamadı.
+        help: Yeniden denemeden önce değişikliğin yapılıp yapılmadığına bakın.
+
+bus_unreachable
+    all: Bilgisayarlarınız şu anda değişiklikleri birbirine iletemiyor.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+claude_ended
+    all: Bir Claude oturumu sona erdi.
+        help: Kullanmaya devam etmek için yeniden oturum açın.
+
+claude_ending
+    all: Bir Claude oturumu yakında sona erecek.
+        help: Kullanmaya devam etmek için yeniden oturum açın.
+
+earlier_recovery_key
+    all: Önceki bir kurtarma anahtarı yeniden kullanılıyor.
+        help: Bu kasayı hangi kurtarma anahtarının açtığına bakın. Daha yeni olan artık çalışmıyor olabilir.
+
+empty_vault_key_missing
+    all: Bu boş kasanın anahtarı bulunamıyor.
+        help: Yeni bir kasayla baştan başlayın.
+        command: ck auth bootstrap --replace-empty
+
+grant_revocations_pending
+    all: Kimlik Bilgileri Kasası, kapalıyken geri alınan izinleri kontrol ediyor.
+        help: Yeni izinler bu sırada bekliyor. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+key_file_missing
+    all: Kasanın anahtar dosyası bulunamıyor veya bu kasayı açmıyor.
+        help: Asıl anahtar dosyasını yerine geri koyun.
+
+key_file_recoverable
+    all: Kasanın anahtar dosyası bulunamıyor veya bu kasayı açmıyor.
+        help: Asıl anahtar dosyasını yerine geri koyun veya kurtarma anahtarınızı kullanın.
+
+key_missing_recoverable
+    all: Bu bilgisayar kasayı açan bir anahtar bulamıyor.
+        help: Kasayı kurtarma anahtarınızla açın.
+        command: ck auth recover
+    on studio: studio bilgisayarı kasayı açan bir anahtar bulamıyor.
+        help: Kasayı kurtarma anahtarınızla açın.
+        command: ck auth recover
+
+key_missing_without_recovery
+    all: Bu bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
+        help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
+    on studio: studio bilgisayarı kasayı açamıyor ve kurtarma anahtarı da yok.
+        help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
+
+key_source_unreadable
+    all: Kasa, anahtarının nerede saklandığını gösteren kaydı okuyamıyor.
+        help: Kaydın onarılabilmesi için bir tanılama raporu gönderin.
+
+key_store_unavailable
+    all: Bu bilgisayarın parola deposu kilitli veya yanıt vermiyor.
+        help: Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+    on studio: studio bilgisayarının parola deposu kilitli veya yanıt vermiyor.
+        help: Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+
+needs_sign_in
+    all: Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
+        help: Hangi anahtarı değiştirmeniz veya hangi hesapta yeniden oturum açmanız gerektiğine bakın.
+
+password_needed
+    all: Kasa için parola gerekiyor.
+        help: Kurtarma dosyasının parolasını değil, kasanın parolasını girin.
+
+recovery_busy
+    all: Kasada şu anda başka bir kurtarma sürüyor.
+        help: Bitmesini bekleyin.
+
+recovery_change_unfinished
+    all: Kurtarma anahtarının değiştirilmesi tamamlanmadı.
+        help: Kurtarma anahtarına güvenmeden önce onu kontrol edin.
+
+recovery_file_invalid
+    all: Kasa bu kurtarma dosyasını okuyamıyor.
+        help: Asıl kurtarma dosyasını seçin.
+
+recovery_input_invalid
+    all: Kasa kurtarma verilerini açamadı.
+        help: Kurtarma kelimelerinizi, dosyanın parolasını veya geçiş anahtarını kontrol edin. Dosya da değişmiş olabilir.
+
+recovery_key_absent
+    all: Bu kasanın kurtarma anahtarı yok.
+        help: Kasayı geri yüklemeniz gerekmeden bir tane oluşturun.
+
+recovery_key_elsewhere
+    all: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
+        help: Aynı kurtarma anahtarını burada da kullanın.
+    on studio: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
+        help: Aynı kurtarma anahtarını studio bilgisayarında da kullanın.
+
+recovery_key_unreadable
+    all: Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
+        help: Kurtarma anahtarına güvenmeden önce onu kontrol edin.
+
+recovery_write_failed
+    all: Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
+        help: Diskteki boş yeri ve klasör izinlerini kontrol edin, ardından Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+
+renewal_delayed
+    all: Bir oturumun yenilenmesi çok uzun sürüyor.
+        help: Yeniden oturum açmanız gerekip gerekmediğini görmek için Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+
+renewal_failing
+    all: Kasa bir oturumu bir günden uzun süredir yenileyemiyor.
+        help: Oturum artık çalışmıyorsa yeniden oturum açın.
+
+renewal_interrupted
+    all: Kimlik Bilgileri Kasası bir oturumu yenilerken durdu.
+        help: Yeniden oturum açın. Hizmet eski oturumu çoktan yenisiyle değiştirmiş olabilir.
+
+saved_account_unknown
+    all: Kasa, kayıtlı oturumun hangi hesaba ait olduğunu anlayamıyor.
+        help: Yerine yenisini koymadan önce kontrol edin. Hiçbir şey değiştirilmedi.
+
+saved_item_unreadable
+    all: Kasa, kayıtlı bir öğeyi okuyamıyor.
+        help: Hangi öğeyi değiştirmeniz gerektiğine bakın.
+
+secret_key_placeholder
+    all: Bu, anahtardan çok örnek bir metne benziyor.
+        help: Hizmetten aldığınız anahtarı yapıştırın.
+
+secret_key_too_short
+    all: Bu anahtar çok kısa.
+        help: Hizmetten aldığınız anahtarın tamamını yapıştırın.
+
+secret_key_unsendable
+    all: Anahtarda, hizmete gönderilemeyen bir karakter var.
+        help: Anahtarı yeniden kopyalayın ve fazladan karakter olup olmadığına bakın.
+
+shared_login_update_needed
+    all: Paylaşılan bazı oturumlar bu bilgisayarda eksik veya güncel değil.
+        help: Bu bilgisayarda CortexKit yazılımını güncelleyin.
+    on studio: Paylaşılan bazı oturumlar studio bilgisayarında eksik veya güncel değil.
+        help: studio bilgisayarında CortexKit yazılımını güncelleyin.
+
+store_damaged
+    all: Kasanın verileri bozulmuş.
+        help: Hiçbir şeyi değiştirmeden önce bir tanılama raporu gönderin. Kurtarma anahtarı bozulmuş verileri onaramaz.
+
+store_newer
+    all: Bu veriler daha yeni bir Kimlik Bilgileri Kasası sürümüyle kaydedilmiş.
+        help: Açmak için CortexKit yazılımını güncelleyin.
+
+store_not_private
+    all: Bu bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+        help: Erişimi kendi hesabınızla sınırlayın.
+    on studio: studio bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+        help: Erişimi kendi hesabınızla sınırlayın.
+
+store_unreadable
+    all: Kasa kendi verilerini okuyamıyor.
+        help: Diskin dolu olup olmadığına bakın, ardından Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+
+sync_failed
+    all: Kayıtlı anahtarlar başka bir bilgisayarla eşitlenmiyor.
+        help: Nedenini görmek için eşitleme durumuna bakın.
+        command: ck auth sync status
+
+sync_item_unreadable
+    all: Kayıtlı bir anahtar burada açılamıyor, bu yüzden bu bilgisayar değişiklik göndermiyor.
+        help: Sorunu görmek için eşitleme durumuna bakın.
+        command: ck auth sync status
+    on studio: Kayıtlı bir anahtar studio bilgisayarında açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
+        help: Sorunu görmek için eşitleme durumuna bakın.
+        command: ck auth sync status
+
+sync_key_unverified
+    all: Kasa, başka bir bilgisayarla eşitlemede kullanılan anahtarı doğrulayamıyor.
+        help: CortexKit yazılımını her iki bilgisayarda da güncelleyin.
+
+sync_too_many_keys
+    all: Bu bilgisayarda eşitlenemeyecek kadar çok kayıtlı anahtar var.
+        help: Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
+    on studio: studio bilgisayarında eşitlenemeyecek kadar çok kayıtlı anahtar var.
+        help: Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
+
+sync_update_needed
+    all: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+        help: Bu bilgisayarda CortexKit yazılımını güncelleyin.
+    on studio: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+        help: studio bilgisayarında CortexKit yazılımını güncelleyin.
+
+vault_folder_moved
+    all: Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
+        help: Klasörü ilk yerine geri taşıyın. Kısayol işe yaramaz.
+
+vault_folder_moved_recoverable
+    all: Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
+        help: Klasörü ilk yerine geri taşıyın veya kurtarma anahtarınızı kullanın.
+
+vault_in_roaming_folder
+    all: Kasa hâlâ Windows sisteminin Roaming klasöründe.
+        help: Kimlik Bilgileri Kasası bölümünü başlatmadan önce kasayı Local klasörüne taşıyın.
+
+vault_locked
+    all: Kasa kilitli.
+        help: Bu bilgisayarda kasanın durumuna bakın.
+    on studio: Kasa kilitli.
+        help: studio bilgisayarında kasanın durumuna bakın.
+
+vault_stalled
+    all: Kimlik Bilgileri Kasası kendi durumunu kontrol etmeyi bıraktı.
+        help: Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+
+writer_changed
+    all: Kasanın verilerini başka bir program devraldı. Bu kasa artık değişiklikleri kaydetmiyor.
+        help: Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+

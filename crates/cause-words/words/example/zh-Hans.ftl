@@ -27,3 +27,4 @@ two_keys_stored = { $count ->
     .help = 请移除你不用的那个。
     .short = 多个密钥，一个提供商
 wrong_setting = { $program } 不认识 { $file } 中的一项设置。
+    .help = 让 CortexKit 检查哪里出了问题。

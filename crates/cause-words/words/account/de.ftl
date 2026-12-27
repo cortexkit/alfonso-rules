@@ -1,0 +1,84 @@
+account_deleted = Dieses CortexKit-Konto gibt es nicht mehr.
+account_deletion_pending = Dieses Konto ist zum Löschen vorgemerkt.
+    .help = Sieh dir die Löschanfrage an, bevor du weitermachst.
+account_key_mismatch = { $computer ->
+        [here] Dieser Computer kennt den Signaturschlüssel des Kontos nicht.
+       *[other] { $computer } kennt den Signaturschlüssel des Kontos nicht.
+    }
+    .help = Akzeptiere den neuen Schlüssel nur, wenn du das Konto zurückgesetzt hast. Sonst brich ab und hol dir Hilfe.
+account_mismatch = Du hast dich bei einem anderen Konto angemeldet.
+    .help = { $computer ->
+        [here] Verwende das Konto, zu dem du diesen Computer hinzugefügt hast.
+       *[other] Verwende das Konto, zu dem du { $computer } hinzugefügt hast.
+    }
+address_has_account = Zu dieser Adresse gibt es schon ein CortexKit-Konto.
+    .help = Melde dich so an, wie du es bisher getan hast.
+already_waiting = { $computer ->
+        [here] Eine andere Anfrage von diesem Computer ist noch offen.
+       *[other] Eine andere Anfrage von { $computer } ist noch offen.
+    }
+    .help = Sieh sie dir an, bevor du eine neue stellst.
+binding_pending = Die Verbindung mit GitHub wird noch bestätigt.
+    .help = Sieh in einer Minute noch einmal nach.
+connected_devices_unavailable = „{ -connected-devices }“ ist nicht bereit oder hat nicht geantwortet.
+    .help = Warte kurz und prüfe die Verbindung noch einmal.
+credential_limit = Dieses Konto hat das Limit für GitHub-Verbindungen erreicht.
+    .help = Sieh nach, welche Verbindungen du noch verwendest.
+enroll_limit = Für ein weiteres verbundenes Gerät ist kein Platz mehr.
+    .help = Entferne ein Gerät, das du nicht mehr verwendest, und melde dich dann neu an.
+enrollment_cancelled = { $computer ->
+        [here] Die Anfrage, diesen Computer hinzuzufügen, gilt nicht mehr.
+       *[other] Die Anfrage, { $computer } hinzuzufügen, gilt nicht mehr.
+    }
+    .help = Sieh dir die Anfrage an, bevor du dich neu anmeldest.
+github_not_linked = Dein CortexKit-Konto ist nicht mit GitHub verknüpft.
+    .help = Verknüpfe es zuerst mit GitHub.
+github_unavailable = GitHub ist im Moment nicht verfügbar.
+    .help = Sieh in einer Minute noch einmal nach.
+installation_not_authorized = Dein GitHub-Konto darf diese Organisation nicht verwalten.
+    .help = Bitte die Inhaber der Organisation, sie zu verbinden.
+invalid_machine_name = { $computer ->
+        [here] Der Name dieses Computers kann für dein Konto nicht verwendet werden.
+       *[other] Der Name von { $computer } kann für dein Konto nicht verwendet werden.
+    }
+    .help = Gib dem Computer in den Systemeinstellungen einen anderen Namen und melde dich dann neu an.
+key_limit = In deinem CortexKit-Konto ist kein Platz für einen weiteren Computer.
+    .help = Entferne einen Computer, den du nicht mehr verwendest, aus deinem Konto und melde dich dann neu an.
+key_retired = { $computer ->
+        [here] Das Konto akzeptiert den alten Schlüssel dieses Computers nicht mehr.
+       *[other] Das Konto akzeptiert den alten Schlüssel von { $computer } nicht mehr.
+    }
+    .help = Melde dich neu an, um einen neuen Schlüssel zu bekommen.
+missing_machine_name = { $computer ->
+        [here] Dieser Computer hat keinen Namen.
+       *[other] In den Systemeinstellungen von { $computer } fehlt der Name des Computers.
+    }
+    .help = Gib dem Computer in den Systemeinstellungen einen Namen und melde dich dann neu an.
+nothing_to_resume = Es gibt keine gespeicherte Anfrage, mit der du weitermachen kannst.
+    .help = Fang mit der Anmeldung neu an.
+pair_reply_unconfirmed = { $computer ->
+        [here] Die Anfrage, diesen Computer hinzuzufügen, ist vielleicht angekommen.
+       *[other] Die Anfrage, { $computer } hinzuzufügen, ist vielleicht angekommen.
+    }
+    .help = Mach mit der gespeicherten Anfrage weiter, um zu sehen, was passiert ist.
+pair_request_held = { $computer ->
+        [here] Deine Anfrage, diesen Computer hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
+       *[other] Deine Anfrage, { $computer } hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
+    }
+    .help = Mach später mit der gespeicherten Anfrage weiter.
+rate_limited = Der Kontodienst bekommt gerade zu viele Anfragen.
+    .help = Warte etwas, bevor du weitermachst.
+signin_context_required = Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.
+    .help = Melde dich neu an.
+too_many_waiting = Zu viele Geräte warten darauf, zu deinem Konto hinzugefügt zu werden.
+    .help = Genehmige auf einem deiner anderen Computer eine wartende Anfrage oder brich eine ab.
+unsupported_method = { $computer ->
+        [here] Ein Code per E-Mail allein reicht nicht, um diesen Computer hinzuzufügen.
+       *[other] Ein Code per E-Mail allein reicht nicht, um { $computer } hinzuzufügen.
+    }
+    .help = Verwende GitHub, Google, Apple oder einen Passkey, der mit deinem Konto verknüpft ist.
+vault_key_gone = { $computer ->
+        [here] Der Kontoschlüssel dieses Computers liegt nicht mehr im Tresor.
+       *[other] Der Kontoschlüssel von { $computer } liegt nicht mehr im Tresor.
+    }
+    .help = Melde dich neu an.

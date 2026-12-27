@@ -15,6 +15,11 @@ other = { $module } bir sorun yaşıyor.
 
 names_and_more = { $names } ve { $count } tane daha
 doubt = Yine de gerçekleşmiş olabilir. Yeniden denemeden önce kontrol edin.
+command_title = { $computer ->
+        [here] Bu bilgisayardaki bir terminalde:
+        [unnamed] Bilgisayardaki bir terminalde:
+       *[other] { $computer } bilgisayarındaki bir terminalde:
+    }
 a_fonso = bir Fonso
 a_fonso_first = Bir Fonso
 a_computer = bir bilgisayar

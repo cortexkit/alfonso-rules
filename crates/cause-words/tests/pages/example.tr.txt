@@ -68,5 +68,9 @@ two_keys_stored
 
 wrong_setting
     all: model.json dosyasındaki bir ayarı Claude Code tanımıyor.
+        help: Sorunun nerede olduğuna CortexKit baksın.
+        command: ck doctor
     program without a name: model.json dosyasındaki bir ayarı newer-than-this tanımıyor.
+        help: Sorunun nerede olduğuna CortexKit baksın.
+        command: ck doctor
 

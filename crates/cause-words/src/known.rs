@@ -25,13 +25,17 @@ pub fn lists() -> &'static [&'static str] {
     include!(concat!(env!("OUT_DIR"), "/lists.rs"))
 }
 
+/// Everything that this crate has for a cause.
+pub(crate) struct Words {
+    pub(crate) note: Note,
+    pub(crate) said: Said,
+    pub(crate) command: Option<&'static str>,
+    /// What came with the cause from outside and stands in none of the sentences.
+    pub(crate) quotes: Vec<Quote>,
+}
+
 /// The words for a cause, if this crate has them and all values fit.
-pub(crate) fn words(
-    module: &str,
-    cause: &Cause,
-    on: &Where,
-    reader: &Reader<'_>,
-) -> Option<(Note, Said, Vec<Quote>)> {
+pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>) -> Option<Words> {
     let entry = words::TABLE.find(&format!("{module}/{}", cause.code))?;
     let message = entry.message(reader.language)?;
     let language = message.language;
@@ -63,7 +67,12 @@ pub(crate) fn words(
         .filter(|(wanted, is_shown)| wanted.kind == Kind::Quote && !**is_shown)
         .filter_map(|(wanted, _)| fill::quote(cause.values.get(wanted.name)?))
         .collect();
-    Some((Note::from_number(entry.note()), said, quotes))
+    Some(Words {
+        note: Note::from_number(entry.note()),
+        said,
+        command: entry.command(),
+        quotes,
+    })
 }
 
 /// One of the general sentences.

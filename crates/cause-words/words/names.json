@@ -1,5 +1,6 @@
 {
   "module": {
+    "account": "cortexkit",
     "aft": "agent-foundational-toolkit",
     "astrocyte": "spending-tracker",
     "basal": "automations",

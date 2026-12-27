@@ -28,7 +28,7 @@ A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`,
 - **A time stands where any time can stand.** The app writes "14:05" today and a date with a time on other days. "Prochaine lecture : …" works with both, "à 14:05" doesn't.
 - **The same word for the same thing.** The names of the parts, and words such as "saved key", have one translation.
 - **How the app addresses the person:** "du" in German, "vous" in French, "tú" in Spanish, "siz" in Turkish, "你" in Chinese.
-- **What stays as it is:** CortexKit, Alfonso, Fonso, names such as Claude, commands and ids. Where a sentence names a command, the English command stands beside the translated name.
+- **What stays as it is:** CortexKit, Alfonso, Fonso, names such as Claude, and ids. A command for a terminal has a line of its own, as `.command`.
 
 ## How a sentence is written
 
@@ -44,6 +44,16 @@ two_keys_stored = Two keys are saved for one provider.
 ```
 
 A translation has the same parts as the English. If one of them is missing, all of them come in English, because nobody wants to read half and half.
+
+**A command for a terminal** stands by itself in `.command`, so that an app can show it as something to copy. `.help` says what the command does and doesn't name it. The app writes "In a terminal on this computer:" above it, or the name of the other computer.
+
+```
+bus_unreachable = Your computers can’t reach each other.
+    .help = If this continues, let CortexKit check itself.
+    .command = ck doctor
+```
+
+A command is one line in plain characters and has no values. It's the same in every language, so it stands only in `en.ftl`. Use one only if there's no other way, because nobody can run it on a phone.
 
 **A value** is what differs each time. The list says which ones there are.
 
@@ -157,6 +167,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a value that can be missing, outside of a choice with `[missing]`
 - `{ $computer }` outside of a choice with `[here]`
 - a translation that uses a value or has a part that the English doesn't have
+- a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`
 - a choice without `*[other]`, or with the plural word of another language
 - a sentence inside of a sentence, or anything else of Fluent that isn't on this page
 - quotation marks of another language, words from outside without them, or a mark without its partner

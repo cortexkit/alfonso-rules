@@ -1,0 +1,151 @@
+agent_archived
+    all: Der Fonso, dem diese Automatisierung gehört, ist archiviert.
+        help: Hol den Fonso zurück, bevor du seine Automatisierungen änderst.
+
+agent_moved
+    all: Der Fonso wurde auf einen anderen Computer verschoben.
+        help: Verwalte diese Automatisierung dort.
+
+agent_moving
+    all: Der Fonso wird gerade auf einen anderen Computer verschoben.
+        help: Versuch es noch einmal, sobald er dort ist.
+
+agent_retired
+    all: Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
+
+approval_declined
+    all: Du hast es abgelehnt, diese Automatisierung auszuführen.
+        help: Wenn du sie jetzt doch willst, bitte den Fonso, eine neue Version zu installieren.
+
+approval_expired
+    all: Die Genehmigungsanfrage ist ohne Antwort zu Ende gegangen.
+        help: Bitte den Fonso, die Automatisierung noch einmal zu installieren. Dann bekommst du eine neue Anfrage.
+
+bus_unreachable
+    all: „Automatisierungen“ kann keine Ereignisse empfangen. Das dauert schon 1:30.
+    without duration: „Automatisierungen“ kann keine Ereignisse empfangen.
+
+event_reader_retrying
+    all: „Automatisierungen“ versucht wieder, Ereignisse zu empfangen. Einige Automatisierungen starten vielleicht verspätet.
+
+flow_change_unknown
+    all: „Automatisierungen“ konnte nicht feststellen, ob die Änderung angekommen ist.
+        help: Sieh dir die Automatisierung an, bevor du es noch einmal versuchst.
+
+flow_needs_reconcile
+    all: Es ist unklar, ob ein Schritt dieser Automatisierung fertig geworden ist.
+        help: Sieh dir die Anfrage an, bevor du den Schritt wiederholst.
+
+flow_not_found
+    all: Diese Automatisierung wurde nicht gefunden.
+
+flow_read_failed
+    all: „Automatisierungen“ konnte die angeforderten Informationen nicht lesen.
+
+flow_removed
+    all: Diese Automatisierung wurde entfernt.
+
+key_not_granted
+    all: Diese Automatisierung darf einen Schlüssel nicht verwenden, den sie braucht.
+        help: Füge den Schlüssel hinzu und bitte den Fonso, eine neue Version der Automatisierung zu installieren.
+
+managed_copy
+    all: Du kannst diese Automatisierung nicht aus der Liste der Automatisierungen entfernen.
+
+module_not_running
+    all: „Zugangsdaten-Tresor“ läuft auf diesem Computer nicht.
+        help: Sieh nach, ob es hier installiert ist.
+    on studio: „Zugangsdaten-Tresor“ läuft auf studio nicht.
+        help: Sieh nach, ob es auf studio installiert ist.
+    module without a name: „newer-than-this“ läuft auf diesem Computer nicht.
+        help: Sieh nach, ob es hier installiert ist.
+
+move_check_pending
+    all: Diese Automatisierung konnte auf dem neuen Computer nicht fertig geprüft werden.
+        help: „Automatisierungen“ versucht es noch einmal.
+
+move_install_failed
+    all: Diese Automatisierung konnte auf dem neuen Computer nicht installiert werden.
+        help: „Automatisierungen“ versucht es innerhalb einer Stunde noch einmal.
+
+move_not_checked
+    all: Diese Automatisierung wurde auf dem neuen Computer noch nicht geprüft.
+
+move_package_missing
+    all: Auf diesem Computer gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
+        help: Installiere das Paket auf diesem Computer.
+    on studio: Auf studio gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
+        help: Installiere das Paket auf studio.
+
+move_reason_unknown
+    all: Es ist unklar, warum diese Automatisierung nach dem Verschieben noch wartet.
+
+move_settings_invalid
+    all: Die Einstellungen dieser Automatisierung funktionieren auf dem neuen Computer nicht.
+        help: Bitte den Fonso, sie mit anderen Einstellungen zu starten.
+
+move_version_mismatch
+    all: Dieselbe Version des Pakets enthält auf diesem Computer andere Anweisungen.
+        help: Aktualisiere das Paket.
+    on studio: Dieselbe Version des Pakets enthält auf studio andere Anweisungen.
+        help: Aktualisiere das Paket.
+
+permission_lost
+    all: Diese Automatisierung hat eine Berechtigung verloren, die sie braucht.
+
+permissions_refused
+    all: Dieser Computer hat 2 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+    on studio: studio hat 2 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+    count 0: Dieser Computer hat 0 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+    count 1: Dieser Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
+    count 5: Dieser Computer hat 5 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+    count 1000000: Dieser Computer hat 1000000 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+
+persona_off
+    all: Die Persona, zu der diese Automatisierung gehört, ist ausgeschaltet.
+
+persona_unknown
+    all: In diesem Paket gibt es für diese Persona keine Automatisierung.
+
+rate_paused
+    all: Diese Automatisierung wurde angehalten, weil sie ihr Limit wiederholt erreicht hat.
+
+restarting_after_error
+    all: „Automatisierungen“ wurde nach einem Fehler beendet und muss neu starten.
+
+run_cancelled
+    all: Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
+
+run_engine_mismatch
+    all: Dieser Durchlauf kann nicht weitergehen, weil sich das Programm dafür geändert hat.
+
+run_failed
+    all: Der Durchlauf ist fehlgeschlagen. Einige Schritte sind vielleicht schon erledigt.
+
+run_log_damaged
+    all: „Automatisierungen“ kann nicht starten, weil die Aufzeichnung der unvollendeten Durchläufe beschädigt ist.
+
+start_failed
+    all: „Automatisierungen“ konnte nicht starten.
+
+starting
+    all: „Automatisierungen“ startet gerade.
+
+stopping
+    all: „Automatisierungen“ wird gerade beendet.
+
+waiting_for_card
+    all: Diese Automatisierung braucht deine Genehmigung.
+        help: Sieh dir die Anfrage an.
+
+waiting_for_key
+    all: Ein Schlüssel, den diese Automatisierung braucht, ist noch nicht bestätigt.
+
+worker_missing
+    all: Das Programm, das deine Automatisierungen ausführt, fehlt.
+        help: Installiere es noch einmal.
+        command: ck setup basal
+
+worker_start_failed
+    all: Das Programm, das deine Automatisierungen ausführt, konnte nicht gestartet werden.
+

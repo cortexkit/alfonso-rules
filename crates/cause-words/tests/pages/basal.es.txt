@@ -1,0 +1,151 @@
+agent_archived
+    all: El Fonso al que pertenece esta automatización está archivado.
+        help: Recupera el Fonso antes de cambiar sus automatizaciones.
+
+agent_moved
+    all: El Fonso se ha trasladado a otro equipo.
+        help: Gestiona esta automatización en ese equipo.
+
+agent_moving
+    all: El Fonso se está trasladando a otro equipo.
+        help: Vuelve a intentarlo cuando termine el traslado.
+
+agent_retired
+    all: Esta automatización necesita un Fonso que está jubilado.
+
+approval_declined
+    all: Rechazaste la solicitud para ejecutar esta automatización.
+        help: Si ahora la quieres, pídele al Fonso que instale una versión nueva.
+
+approval_expired
+    all: La solicitud de aprobación terminó sin respuesta.
+        help: Pídele al Fonso que vuelva a instalar la automatización para recibir una solicitud nueva.
+
+bus_unreachable
+    all: «Automatizaciones» lleva 1:30 sin poder recibir eventos.
+    without duration: «Automatizaciones» no puede recibir eventos.
+
+event_reader_retrying
+    all: «Automatizaciones» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
+
+flow_change_unknown
+    all: «Automatizaciones» no pudo confirmar si el cambio se aplicó.
+        help: Mira la automatización antes de volver a intentarlo.
+
+flow_needs_reconcile
+    all: No se sabe si un paso de esta automatización terminó.
+        help: Revisa la solicitud antes de repetir el paso.
+
+flow_not_found
+    all: No se encontró esta automatización.
+
+flow_read_failed
+    all: «Automatizaciones» no pudo leer la información solicitada.
+
+flow_removed
+    all: Esta automatización se ha quitado.
+
+key_not_granted
+    all: Esta automatización no obtuvo permiso para usar una clave que necesita.
+        help: Añade la clave y pídele al Fonso que instale una versión nueva de la automatización.
+
+managed_copy
+    all: No puedes quitar esta automatización de la lista de automatizaciones.
+
+module_not_running
+    all: «Bóveda de credenciales» no está en marcha en este equipo.
+        help: Comprueba que esté instalado aquí.
+    on studio: «Bóveda de credenciales» no está en marcha en studio.
+        help: Comprueba que esté instalado en studio.
+    module without a name: «newer-than-this» no está en marcha en este equipo.
+        help: Comprueba que esté instalado aquí.
+
+move_check_pending
+    all: No se pudo terminar de comprobar esta automatización en el equipo nuevo.
+        help: «Automatizaciones» lo volverá a intentar.
+
+move_install_failed
+    all: Esta automatización no se pudo instalar en el equipo nuevo.
+        help: «Automatizaciones» lo volverá a intentar en menos de una hora.
+
+move_not_checked
+    all: Esta automatización aún no se ha comprobado en el equipo nuevo.
+
+move_package_missing
+    all: En este equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
+        help: Instala el paquete en este equipo.
+    on studio: En studio no hay ninguna versión aprobada del paquete que necesita esta automatización.
+        help: Instala el paquete en studio.
+
+move_reason_unknown
+    all: No se sabe por qué esta automatización sigue esperando después del traslado.
+
+move_settings_invalid
+    all: Los ajustes de esta automatización no funcionan en el equipo nuevo.
+        help: Pídele al Fonso que la inicie con otros ajustes.
+
+move_version_mismatch
+    all: La misma versión del paquete contiene otras instrucciones en este equipo.
+        help: Actualiza el paquete.
+    on studio: La misma versión del paquete contiene otras instrucciones en studio.
+        help: Actualiza el paquete.
+
+permission_lost
+    all: Esta automatización ha perdido un permiso que necesita.
+
+permissions_refused
+    all: Este equipo rechazó 2 solicitudes de permisos para automatizaciones.
+    on studio: studio rechazó 2 solicitudes de permisos para automatizaciones.
+    count 0: Este equipo rechazó 0 solicitudes de permisos para automatizaciones.
+    count 1: Este equipo rechazó una solicitud de permisos para automatizaciones.
+    count 5: Este equipo rechazó 5 solicitudes de permisos para automatizaciones.
+    count 1000000: Este equipo rechazó 1000000 solicitudes de permisos para automatizaciones.
+
+persona_off
+    all: La «persona» de la que viene esta automatización está desactivada.
+
+persona_unknown
+    all: Este paquete no tiene ninguna automatización para esa «persona».
+
+rate_paused
+    all: Esta automatización está en pausa porque alcanzó su límite varias veces.
+
+restarting_after_error
+    all: «Automatizaciones» se detuvo por un error y tiene que reiniciarse.
+
+run_cancelled
+    all: La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
+
+run_engine_mismatch
+    all: Esta ejecución no puede continuar porque ha cambiado el programa que la lleva a cabo.
+
+run_failed
+    all: La ejecución falló. Es posible que algunos pasos ya se hayan completado.
+
+run_log_damaged
+    all: «Automatizaciones» no puede iniciarse porque su registro de ejecuciones sin terminar está dañado.
+
+start_failed
+    all: «Automatizaciones» no pudo iniciarse.
+
+starting
+    all: «Automatizaciones» se está iniciando.
+
+stopping
+    all: «Automatizaciones» se está cerrando.
+
+waiting_for_card
+    all: Esta automatización necesita tu aprobación.
+        help: Revisa la solicitud de aprobación.
+
+waiting_for_key
+    all: Una clave que necesita esta automatización aún no se ha confirmado.
+
+worker_missing
+    all: Falta el programa que ejecuta tus automatizaciones.
+        help: Vuelve a instalarlo.
+        command: ck setup basal
+
+worker_start_failed
+    all: No se pudo iniciar el programa que ejecuta tus automatizaciones.
+

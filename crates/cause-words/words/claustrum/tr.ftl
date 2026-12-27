@@ -1,0 +1,138 @@
+account_changed = Yeni oturum başka bir hesaba, kuruluşa, çalışma alanına veya kişiye ait.
+    .help = Hangi oturumu tutmak istediğinize bakın. Hiçbir şey değiştirilmedi.
+account_deletion_requested = Biri hesabınızın silinmesini istedi.
+    .help = Bu siz değilseniz isteği hemen iptal edin.
+account_device_requested = Yeni bir cihaz hesabınıza katılmak istiyor.
+    .help = Cihazı tanımıyorsanız isteği durdurun.
+account_link_requested = Biri hesabınıza başka bir hesap bağlamak istedi.
+    .help = Bu siz değilseniz isteği durdurun.
+account_removal_requested = Biri hesabınızdan bir cihazı kaldırmak istedi.
+    .help = Bu siz değilseniz isteği durdurun.
+approval_declined = Onaylamayı reddettiniz.
+approval_unavailable = Kasa onay alamadı.
+    .help = Yeniden denemeden önce değişikliğin yapılıp yapılmadığına bakın.
+bus_unreachable = Bilgisayarlarınız şu anda değişiklikleri birbirine iletemiyor.
+    .help = Sorun sürerse CortexKit kendini denetlesin.
+claude_ended = Bir Claude oturumu sona erdi.
+    .help = Kullanmaya devam etmek için yeniden oturum açın.
+claude_ending = Bir Claude oturumu yakında sona erecek.
+    .help = Kullanmaya devam etmek için yeniden oturum açın.
+earlier_recovery_key = Önceki bir kurtarma anahtarı yeniden kullanılıyor.
+    .help = Bu kasayı hangi kurtarma anahtarının açtığına bakın. Daha yeni olan artık çalışmıyor olabilir.
+empty_vault_key_missing = Bu boş kasanın anahtarı bulunamıyor.
+    .help = Yeni bir kasayla baştan başlayın.
+grant_revocations_pending = { -credential-vault }, kapalıyken geri alınan izinleri kontrol ediyor.
+    .help = Yeni izinler bu sırada bekliyor. Sorun sürerse CortexKit kendini denetlesin.
+key_file_missing = Kasanın anahtar dosyası bulunamıyor veya bu kasayı açmıyor.
+    .help = Asıl anahtar dosyasını yerine geri koyun.
+key_file_recoverable = Kasanın anahtar dosyası bulunamıyor veya bu kasayı açmıyor.
+    .help = Asıl anahtar dosyasını yerine geri koyun veya kurtarma anahtarınızı kullanın.
+key_missing_recoverable = { $computer ->
+        [here] Bu bilgisayar kasayı açan bir anahtar bulamıyor.
+       *[other] { $computer } bilgisayarı kasayı açan bir anahtar bulamıyor.
+    }
+    .help = Kasayı kurtarma anahtarınızla açın.
+key_missing_without_recovery = { $computer ->
+        [here] Bu bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
+       *[other] { $computer } bilgisayarı kasayı açamıyor ve kurtarma anahtarı da yok.
+    }
+    .help = Asıl anahtar olmadan kayıtlı öğeler açılamaz.
+key_source_unreadable = Kasa, anahtarının nerede saklandığını gösteren kaydı okuyamıyor.
+    .help = Kaydın onarılabilmesi için bir tanılama raporu gönderin.
+key_store_unavailable = { $computer ->
+        [here] Bu bilgisayarın parola deposu kilitli veya yanıt vermiyor.
+       *[other] { $computer } bilgisayarının parola deposu kilitli veya yanıt vermiyor.
+    }
+    .help = Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+needs_sign_in = Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
+    .help = Hangi anahtarı değiştirmeniz veya hangi hesapta yeniden oturum açmanız gerektiğine bakın.
+password_needed = Kasa için parola gerekiyor.
+    .help = Kurtarma dosyasının parolasını değil, kasanın parolasını girin.
+recovery_busy = Kasada şu anda başka bir kurtarma sürüyor.
+    .help = Bitmesini bekleyin.
+recovery_change_unfinished = Kurtarma anahtarının değiştirilmesi tamamlanmadı.
+    .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
+recovery_file_invalid = Kasa bu kurtarma dosyasını okuyamıyor.
+    .help = Asıl kurtarma dosyasını seçin.
+recovery_input_invalid = Kasa kurtarma verilerini açamadı.
+    .help = Kurtarma kelimelerinizi, dosyanın parolasını veya geçiş anahtarını kontrol edin. Dosya da değişmiş olabilir.
+recovery_key_absent = Bu kasanın kurtarma anahtarı yok.
+    .help = Kasayı geri yüklemeniz gerekmeden bir tane oluşturun.
+recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
+    .help = { $computer ->
+        [here] Aynı kurtarma anahtarını burada da kullanın.
+       *[other] Aynı kurtarma anahtarını { $computer } bilgisayarında da kullanın.
+    }
+recovery_key_unreadable = Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
+    .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
+recovery_write_failed = Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
+    .help = Diskteki boş yeri ve klasör izinlerini kontrol edin, ardından { -credential-vault } bölümünü yeniden başlatın.
+renewal_delayed = Bir oturumun yenilenmesi çok uzun sürüyor.
+    .help = Yeniden oturum açmanız gerekip gerekmediğini görmek için { -credential-vault } bölümünü yeniden başlatın.
+renewal_failing = Kasa bir oturumu bir günden uzun süredir yenileyemiyor.
+    .help = Oturum artık çalışmıyorsa yeniden oturum açın.
+renewal_interrupted = { -credential-vault } bir oturumu yenilerken durdu.
+    .help = Yeniden oturum açın. Hizmet eski oturumu çoktan yenisiyle değiştirmiş olabilir.
+saved_account_unknown = Kasa, kayıtlı oturumun hangi hesaba ait olduğunu anlayamıyor.
+    .help = Yerine yenisini koymadan önce kontrol edin. Hiçbir şey değiştirilmedi.
+saved_item_unreadable = Kasa, kayıtlı bir öğeyi okuyamıyor.
+    .help = Hangi öğeyi değiştirmeniz gerektiğine bakın.
+secret_key_placeholder = Bu, anahtardan çok örnek bir metne benziyor.
+    .help = Hizmetten aldığınız anahtarı yapıştırın.
+secret_key_too_short = Bu anahtar çok kısa.
+    .help = Hizmetten aldığınız anahtarın tamamını yapıştırın.
+secret_key_unsendable = Anahtarda, hizmete gönderilemeyen bir karakter var.
+    .help = Anahtarı yeniden kopyalayın ve fazladan karakter olup olmadığına bakın.
+shared_login_update_needed = { $computer ->
+        [here] Paylaşılan bazı oturumlar bu bilgisayarda eksik veya güncel değil.
+       *[other] Paylaşılan bazı oturumlar { $computer } bilgisayarında eksik veya güncel değil.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
+       *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
+    }
+store_damaged = Kasanın verileri bozulmuş.
+    .help = Hiçbir şeyi değiştirmeden önce bir tanılama raporu gönderin. Kurtarma anahtarı bozulmuş verileri onaramaz.
+store_newer = Bu veriler daha yeni bir { -credential-vault } sürümüyle kaydedilmiş.
+    .help = Açmak için CortexKit yazılımını güncelleyin.
+store_not_private = { $computer ->
+        [here] Bu bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+       *[other] { $computer } bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+    }
+    .help = Erişimi kendi hesabınızla sınırlayın.
+store_unreadable = Kasa kendi verilerini okuyamıyor.
+    .help = Diskin dolu olup olmadığına bakın, ardından { -credential-vault } bölümünü yeniden başlatın.
+sync_failed = Kayıtlı anahtarlar başka bir bilgisayarla eşitlenmiyor.
+    .help = Nedenini görmek için eşitleme durumuna bakın.
+sync_item_unreadable = { $computer ->
+        [here] Kayıtlı bir anahtar burada açılamıyor, bu yüzden bu bilgisayar değişiklik göndermiyor.
+       *[other] Kayıtlı bir anahtar { $computer } bilgisayarında açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
+    }
+    .help = Sorunu görmek için eşitleme durumuna bakın.
+sync_key_unverified = Kasa, başka bir bilgisayarla eşitlemede kullanılan anahtarı doğrulayamıyor.
+    .help = CortexKit yazılımını her iki bilgisayarda da güncelleyin.
+sync_too_many_keys = { $computer ->
+        [here] Bu bilgisayarda eşitlenemeyecek kadar çok kayıtlı anahtar var.
+       *[other] { $computer } bilgisayarında eşitlenemeyecek kadar çok kayıtlı anahtar var.
+    }
+    .help = Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
+sync_update_needed = Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+    .help = { $computer ->
+        [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
+       *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
+    }
+vault_folder_moved = Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
+    .help = Klasörü ilk yerine geri taşıyın. Kısayol işe yaramaz.
+vault_folder_moved_recoverable = Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
+    .help = Klasörü ilk yerine geri taşıyın veya kurtarma anahtarınızı kullanın.
+vault_in_roaming_folder = Kasa hâlâ Windows sisteminin Roaming klasöründe.
+    .help = { -credential-vault } bölümünü başlatmadan önce kasayı Local klasörüne taşıyın.
+vault_locked = Kasa kilitli.
+    .help = { $computer ->
+        [here] Bu bilgisayarda kasanın durumuna bakın.
+       *[other] { $computer } bilgisayarında kasanın durumuna bakın.
+    }
+vault_stalled = { -credential-vault } kendi durumunu kontrol etmeyi bıraktı.
+    .help = { -credential-vault } bölümünü yeniden başlatın.
+writer_changed = Kasanın verilerini başka bir program devraldı. Bu kasa artık değişiklikleri kaydetmiyor.
+    .help = { -credential-vault } bölümünü yeniden başlatın.

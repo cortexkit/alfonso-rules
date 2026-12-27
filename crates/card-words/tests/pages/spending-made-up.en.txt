@@ -1,0 +1,21 @@
+=== made-up-run-from-total
+
+Allow this run up to $1.00 above $7.00?
+
+Your daily limit is $5.00. Today’s total is already $7.00, including reservations. The next step could cost $0.08.
+
+Spending Tracker
+
+    Approval ceiling today | $8.00
+    Paid today | $1.00
+    Reserved | $6.00
+    Estimated, price pending | $0.00
+    Estimated step cost | $0.08
+    Extra for this run only | $1.00
+
+[ Allow up to $1.00 above $7.00 ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+

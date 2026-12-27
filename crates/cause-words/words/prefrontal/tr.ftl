@@ -658,6 +658,8 @@ skill_unreadable = Bu beceri şu anda okunamıyor.
     .help = Yeniden deneyin.
 spending_not_checked = { -cortexkit } harcama sınırlarınızı şu anda kontrol edemediği için hiçbir şey başlatılmadı.
     .help = Birkaç dakika sonra yeniden deneyin.
+spending_unsettled = { -spending-tracker } şimdiye kadarki harcamalarınızı hâlâ topluyor, bu yüzden hiçbir şey başlatılmadı.
+    .help = Bir dakika sonra yeniden deneyin.
 starts_failed = { -agent-coordination } birkaç kez başlatılamadı, bu yüzden yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
     .help = Daha yeni bir sürüm yükleyin veya { -cortexkit } kendini denetlesin.
 switch_check_stalled = Bu Fonso için bellek denetimi bir saat içinde bitmedi, bu yüzden hiçbir şey değişmedi.
@@ -845,6 +847,8 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] { $fonsos } bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor.
     } Diğer sohbetleriniz bu modül olmadan devam ediyor.
 do_not_allow = İzin verme
+fonso_chat_missing = { $fonso } için sohbet yedekte yok.
+fonso_chat_missing_more = Panosu, işleri ve mesajları burada, ama sohbeti olmadan yanıt veremez. Sohbetin içinde olduğu başka bir yedeği geri yükleyin veya işi için yeni bir Fonso işe alın.
 fonso_chat_not_started = { $fonso } için sohbet başlamadı
 fonso_chat_not_started_more = Bekleyen mesajlar saklanıyor. Bir saat içinde yeniden denenecek. Modeli veya proje klasörünü değiştirirseniz hemen denenir.
 fonso_chat_refuses_messages = { $fonso } için sohbet mesajları reddediyor

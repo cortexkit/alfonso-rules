@@ -4,6 +4,7 @@ Only the titles, on a phone, from Studio
 «Key Guard» se quitó de Studio
 El chat de Mara no se inició
 El chat de Mara rechaza los mensajes
+Los archivos propios de Mara siguen en Studio
 Los archivos propios de Mara se quedaron en Studio
 Mara espera a que apruebes su carpeta
 Mara no recibe mensajes
@@ -17,6 +18,8 @@ Mara espera a «Key Guard», que no has permitido en sus chats
 Mara no puede funcionar porque no hay ninguna cuenta libre para su modelo
 Varios Fonsos de Studio se detectaron a la vez en otro equipo
 No se trajo ninguno de los 3 chats
+Los 3 chats ya están en Studio
+Ya están en Studio los recuerdos y las notas de tus proyectos
 Chats importados: 1 de 3
 Proyectos con recuerdos y notas importados: 1 de 3
 El chat ya está en Studio, pero falta algo
@@ -28,6 +31,11 @@ Límite de gasto agotado: $5.00 al mes
 Un agente auxiliar de Mara no avanza
 Hay trabajo esperando un modelo libre
 Hay trabajo esperando a que Example Model quede libre
+El cambio de Mara a Claude Code se quedó a medias
+Claude Code aún no puede recibir a Mara
+Mara sigue en OpenCode 2
+Tu mensaje no llegó a Mara
+Tu mensaje a Mara al final sí llegó
 Los registros de CortexKit son de un momento anterior
 Mara sigue en Claude Code
 El cambio de Mara a OpenCode se quedó a medias
@@ -47,6 +55,7 @@ Tu mensaje a Mara al final sí llegó
 Tu mensaje no llegó a Mara
 El traslado de Mara a Laptop no ha terminado
 A «Programas de agentes de terceros» no le llegan los mensajes
+El chat de Mara no está en la copia de seguridad.
 Se quitó de Studio la copia de la sala «Garden plans» porque no se pudo reconstruir
 Sala «Garden plans»: a Studio ya no le llegan mensajes de tus otros equipos
 La sala «Garden plans» retiene mensajes
@@ -101,6 +110,19 @@ El chat de Mara no se inició
 El chat de Mara rechaza los mensajes
     Se conservan todos los mensajes en espera (2). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de Mara.
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Los archivos propios de Mara siguen en este equipo
+    Mara se jubiló, pero sus archivos no se han eliminado. Están en /workspace/example. Copia lo que quieras conservar. Después puedes eliminar la carpeta.
+
+--- on a phone, from Studio
+Los archivos propios de Mara siguen en Studio
+    Mara se jubiló, pero sus archivos no se han eliminado. Están en /workspace/example. Copia lo que quieras conservar. Después puedes eliminar la carpeta.
+
+--- on a phone, from a computer without a name
+Los archivos propios de Mara siguen en un equipo
+    Mara se jubiló, pero sus archivos no se han eliminado. Están en /workspace/example. Copia lo que quieras conservar. Después puedes eliminar la carpeta.
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Varios Fonsos de un equipo se detectaron a la vez en otro
 No se trajo ninguno de los 3 chats
     No se pudieron traer los recuerdos y las notas de un proyecto. Mira en la importación qué la detuvo y vuelve a intentarlo.
 
+=== import-finished
+--- on that computer
+Los 3 chats ya están aquí
+    Un chat largo puede tardar unos minutos en mostrar todos sus mensajes.
+
+--- on a phone, from Studio
+Los 3 chats ya están en Studio
+    Un chat largo puede tardar unos minutos en mostrar todos sus mensajes.
+
+--- on a phone, from a computer without a name
+Se han traído los 3 chats
+    Un chat largo puede tardar unos minutos en mostrar todos sus mensajes.
+
+=== import-finished-projects-alone
+--- on that computer
+Ya están aquí los recuerdos y las notas de tus proyectos
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
+
+--- on a phone, from Studio
+Ya están en Studio los recuerdos y las notas de tus proyectos
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
+
+--- on a phone, from a computer without a name
+Se han traído los recuerdos y las notas de tus proyectos
+    Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
+
 === import-finished-in-part
 --- on that computer
 Chats importados: 1 de 3
@@ -264,6 +312,70 @@ Hay trabajo esperando un modelo libre
 --- on that computer
 Hay trabajo esperando a que Example Model quede libre
     Hay 2 tareas en espera. Inicio de la espera: 27 Dec, 09:50. Próximo intento: 27 Dec, 10:10. El trabajo continuará por sí solo.
+
+=== change-stuck
+--- on that computer
+El cambio de Mara a Claude Code se quedó a medias
+    Los mensajes esperan hasta que termine el cambio. Abre la página de Mara para ver por qué se detuvo y vuelve a intentarlo allí.
+
+=== change-waits
+--- on that computer
+Claude Code aún no puede recibir a Mara
+    El chat está guardado y el cambio continuará por sí solo en cuanto Claude Code responda. No tienes que hacer nada.
+
+=== change-stalled
+--- on that computer
+Mara sigue en OpenCode 2
+    El guardado de los mensajes antiguos no avanzó en una hora, así que se abandonó el cambio a Claude Code. Vuelve a intentarlo más tarde.
+
+=== change-turn-paused
+--- on that computer
+Mara sigue en OpenCode 2
+    Hay una respuesta a medias que espera tu decisión sobre un límite de gasto, y el cambio solo puede empezar cuando termine la respuesta en curso. Decide o detén esa respuesta, y vuelve a intentarlo.
+
+=== change-turn-too-long
+--- on that computer
+Mara sigue en OpenCode 2
+    Después de 15 minutos aún había una respuesta en curso, así que se abandonó el cambio a Claude Code. Vuelve a intentarlo cuando haya terminado.
+
+=== change-part-failed
+--- on that computer
+Mara sigue en OpenCode 2
+    «Key Guard» no respondió durante diez minutos, así que se abandonó el cambio a Claude Code y no se trasladó nada.
+
+=== change-not-possible
+--- on that computer
+Mara sigue en OpenCode 2
+    Se abandonó el cambio de OpenCode 2 a Claude Code. La lista de mensajes antiguos del Fonso no coincide con la de su último cambio. Volver a intentarlo no servirá hasta que haya una actualización.
+
+=== message-not-delivered-offline
+--- on that computer
+Tu mensaje no llegó a Mara
+    Mara funciona en Laptop, y ese equipo lleva 7 days sin estar disponible. Vuelve a enviar tu mensaje cuando Laptop esté encendido.
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+Tu mensaje no llegó a Mara
+    Mara funciona en otro equipo, y un mensaje con un archivo todavía no se puede reenviar allí. Envíalo mejor en el chat de Mara en Alfonso.
+
+=== message-not-delivered-long
+--- on that computer
+Tu mensaje no llegó a Mara
+    Mara funciona en Laptop, y tu mensaje es demasiado largo para reenviarlo allí. Divídelo o envíalo en el chat de Mara en Alfonso.
+
+=== message-delivered-late
+--- on that computer
+Tu mensaje a Mara al final sí llegó
+    El otro equipo lo aceptó a tiempo, pero este equipo no se ha enterado hasta ahora. No lo envíes otra vez.
+
+--- on a phone, from Studio
+Tu mensaje a Mara al final sí llegó
+    El otro equipo lo aceptó a tiempo, pero Studio no se ha enterado hasta ahora. No lo envíes otra vez.
+
+--- on a phone, from a computer without a name
+Tu mensaje a Mara al final sí llegó
+    El otro equipo lo aceptó a tiempo, pero el equipo que lo reenvió no se ha enterado hasta ahora. No lo envíes otra vez.
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ El traslado de Mara a Laptop no ha terminado
 --- on that computer
 A «Programas de agentes de terceros» no le llegan los mensajes
     Mara lleva 10 minutes sin recibir mensajes. Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
+
+=== restored-without-its-chat
+--- on that computer
+El chat de Mara no está en la copia de seguridad.
+    El tablero, las tareas y los mensajes están aquí, pero sin el chat no puede responder. Restaura otra copia de seguridad que tenga el chat o contrata a un nuevo Fonso para su trabajo.
 
 === room-copy-removed
 --- on that computer

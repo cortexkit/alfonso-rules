@@ -157,7 +157,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -171,7 +171,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -478,7 +530,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -492,7 +544,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -801,7 +905,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -815,7 +919,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -1122,7 +1278,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -1136,7 +1292,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -1445,7 +1653,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -1459,7 +1667,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -1766,7 +2026,7 @@
                   },
                   {
                     "label": "Settings file",
-                    "value": "Accepts .cortexkit/a.jsonc in /home/example/repos/project as it is now"
+                    "value": "Accept .cortexkit/a.jsonc in /home/example/repos/project as it was then"
                   }
                 ],
                 "id": "el_1",
@@ -1780,7 +2040,59 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "a",
+                            "name": "a"
+                          },
+                          "project": "A",
+                          "setting": "Lines"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "code": "settings_file",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "settings_file_accepted",
+                        "module": "cingulate",
+                        "values": {
+                          "file": ".cortexkit/a.jsonc",
+                          "folder": "/home/example/repos/project"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "a",
+                        "name": "a"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},

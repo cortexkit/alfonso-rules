@@ -1,6 +1,6 @@
 === allowance-exhausted
 
-Approuver une dépense pour des médias
+Autoriser une dépense pour des médias ?
 
 Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Cela dépasserait un budget médias. L’autoriser une fois ?
 
@@ -21,7 +21,7 @@ Créer « one 10-second video » ? Coût estimé : $1.12. Montant à rés
 
 === default-ask
 
-Approuver une dépense pour des médias
+Autoriser une dépense pour des médias ?
 
 Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Aucun budget médias n’est défini. L’autoriser une fois ?
 
@@ -39,7 +39,7 @@ Créer « one 10-second video » ? Coût estimé : $1.12. Montant à rés
 
 === ordinary-limit-only
 
-Approuver une dépense pour des médias
+Autoriser une dépense pour des médias ?
 
 Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
 
@@ -58,7 +58,7 @@ Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite
 
 === rule-ask
 
-Approuver une dépense pour des médias
+Autoriser une dépense pour des médias ?
 
 Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Une règle sur les médias exige une approbation. L’autoriser une fois ?
 
@@ -76,7 +76,7 @@ Créer « one 10-second video » ? Coût estimé : $1.12. Montant à rés
 
 === scoped-limit
 
-Approuver une dépense pour des médias
+Autoriser une dépense pour des médias ?
 
 Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
 

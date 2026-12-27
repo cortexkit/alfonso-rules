@@ -98,6 +98,23 @@ fn a_sentence_never_has_a_hole() {
 }
 
 #[test]
+fn a_french_clock_has_no_space_before_its_colon() {
+    let english =
+        "sample = { $hour }:{ $minute }:{ $second }\n    .help = See https://example.com.\n";
+    let french =
+        "sample = { $hour }:{ $minute }:{ $second }\n    .help = Voir https://example.com.\n";
+    let built = made(
+        "clock",
+        &[("en", english), ("fr", french)],
+        ["hour", "minute", "second"]
+            .map(|name| wanted(name, Kind::Name, false))
+            .into(),
+    );
+    let values = ["14", "06", "05"].map(|digits| Filling::name(digits, Of::Other, None));
+    assert_eq!(says(&built, Language::French, &values).unwrap(), "14:06:05");
+}
+
+#[test]
 fn a_translation_counts_only_as_a_whole() {
     let english = "sample = Two keys\n    .short = Keys\n    .help = Remove one.\n";
     let german = "sample = Zwei Schlüssel\n    .short = Schlüssel\n";

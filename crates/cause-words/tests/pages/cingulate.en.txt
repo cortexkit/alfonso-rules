@@ -64,6 +64,10 @@ too_many_permissions
 
 Phrases
 
+a_permission_in (value)
+    all: a permission in Credential Vault
+    module without a name: a permission in newer-than-this
+
 a_worker_wants_to_change (sentence)
     all: One of model.json’s workers wants to change model.json
 
@@ -117,8 +121,14 @@ a_worker_wants_to_read_unnamed_file (sentence)
 a_worker_wants_to_run (sentence)
     all: One of model.json’s workers wants to run: model.json
 
+about (label)
+    all: About
+
 action (label)
     all: Action
+
+all_computers (value)
+    all: All computers
 
 all_settings (value)
     all: Credential Vault: all settings
@@ -157,8 +167,18 @@ always_let_programs_run_outside (button)
 always_programs (label)
     all: Always allowed programs
 
+and_more (value)
+    all: and 2 more
+    count 0: and 0 more
+    count 1: and 1 more
+    count 5: and 5 more
+    count 1000000: and 1000000 more
+
 answer_allowed (value)
     all: Allowed
+
+answer_allowed_again (value)
+    all: Allowed again
 
 answer_always (value)
     all: Always allowed
@@ -190,16 +210,36 @@ answer_not_allowed (value)
 answer_once (value)
     all: Allowed once
 
+answer_removed (value)
+    all: Removed
+
+answer_revoked (value)
+    all: Revoked
+
 automation_version (value)
-    all: Version 2 on studio
-    computer without a name: Version 2 on c2
-    version 0: Version 0 on studio
-    version 1: Version 1 on studio
-    version 5: Version 5 on studio
-    version 1000000: Version 1000000 on studio
+    all: Version model.json on studio
+    computer without a name: Version model.json on c2
 
 back_to_version (label)
     all: Goes back to version
+
+by_ability_off (value)
+    all: Switching the ability off
+
+by_ability_reduced (value)
+    all: Keeping fewer choices for the ability
+
+by_command_line (value)
+    all: Using the command line
+
+by_plugin_off (value)
+    all: Switching the plugin off
+
+by_server (value)
+    all: Removing the tool server
+
+by_server_change (value)
+    all: Accepting a change to the tool server
 
 can_change (value)
     all: Can change: Read issues, Close issues
@@ -243,8 +283,17 @@ covers_workers (value)
 do_not_allow (button)
     all: Don’t allow
 
+do_not_allow_rule (label)
+    all: Don’t allow
+
 do_not_run (button)
     all: Don’t run
+
+every_fonso (value)
+    all: Every Fonso
+
+everyone_in (value)
+    all: Everyone in garden
 
 everything (value)
     all: Everything
@@ -271,18 +320,18 @@ for_an_hour (value)
     all: For an hour
 
 history_change_files (title)
-    all: Change 2 files
-    count 0: Change 0 files
-    count 1: Change 1 files
-    count 5: Change 5 files
-    count 1000000: Change 1000000 files
+    all: Change 2 files or folders
+    count 0: Change 0 files or folders
+    count 1: Change 1 files or folders
+    count 5: Change 5 files or folders
+    count 1000000: Change 1000000 files or folders
 
 history_change_files_in (title)
-    all: Change 2 files under /Users/zoe/garden
-    count 0: Change 0 files under /Users/zoe/garden
-    count 1: Change 1 files under /Users/zoe/garden
-    count 5: Change 5 files under /Users/zoe/garden
-    count 1000000: Change 1000000 files under /Users/zoe/garden
+    all: Change 2 files or folders in /Users/zoe/garden
+    count 0: Change 0 files or folders in /Users/zoe/garden
+    count 1: Change 1 files or folders in /Users/zoe/garden
+    count 5: Change 5 files or folders in /Users/zoe/garden
+    count 1000000: Change 1000000 files or folders in /Users/zoe/garden
 
 history_change_path (title)
     all: Change /Users/zoe/garden/plan.md
@@ -291,6 +340,10 @@ history_change_service_settings (title)
     all: Change settings of the CortexKit service
 
 history_change_settings (title)
+    all: Change settings of Credential Vault
+    module without a name: Change settings of newer-than-this
+
+history_change_settings_of_several (title)
     all: Change settings of Approvals, Usage Limits
 
 history_change_unnamed_file (title)
@@ -298,6 +351,16 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: History deleted
+
+history_denial_removed (title)
+    all: Removed a “Don’t allow”
+
+history_denials_lifted (title)
+    all: Took back 2 “Don’t allow” rules on all computers
+    count 0: Took back 0 “Don’t allow” rules on all computers
+    count 1: Took back a “Don’t allow” on all computers
+    count 5: Took back 5 “Don’t allow” rules on all computers
+    count 1000000: Took back 1000000 “Don’t allow” rules on all computers
 
 history_give_program_more_access (title)
     all: Give harbour-cli more access to the vault
@@ -320,13 +383,12 @@ history_permission (title)
     named, in, read_change, fonso_and_workers, computers 2: GitHub in example/shop: read and change. For Juniper and its workers, on 2 computers.
     named, in, read_change, fonso, computers 1: Gmail in work: read and change. For Cedar, on Study.
     named, to, send, fonso, computers 1: Gmail to anna@example.com: send. For Cedar, on Studio.
-    named, on, all_three, project, computers 1: Browser on example.com: read, change and send. For garden, on Studio.
+    named, on, all_three, project, computers 1: Browser on example.com: read, change and send. For the project garden, on Studio.
     named, in, named, automation, computers 1: GitHub in example/shop: Read issues, Close issues. For the automation Morning report, on Studio.
-    named, in, change, package, computers 1: Files in /Users/zoe/garden: change. For toolbox, on Studio.
+    named, in, change, package, computers 1: Files in /Users/zoe/garden: change. For the package toolbox, on Studio.
     named, none, nothing, computer, computers 1: Calendar. For the whole computer, on Studio.
     secret, none, sign_in_to, fonso, computers 1: Secret shop-login, to sign in to example.com, shop.example.com. For Cedar, on Studio.
     secret, none, sudo_on, fonso, computers 1: Secret admin-password, used by sudo on Studio. For Cedar, on Studio.
-    secret, none, ssh_for, fonso_and_workers, computers 1: Secret server-key, used by SSH for anna@server.example.com:22. For Cedar and its workers, on Studio.
     named, none, nothing, fonso, computers 1: Gmail. For Juniper, on studio.
     named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. For Juniper, on studio.
     named, none, read, fonso, computers 1: Gmail: read. For Juniper, on studio.
@@ -339,7 +401,6 @@ history_permission (title)
     named, none, sent_only_to, fonso, computers 1: Gmail, sent only to api.example.com, files.example.com. For Juniper, on studio.
     named, none, sign_in_to, fonso, computers 1: Gmail, to sign in to example.com, shop.example.com. For Juniper, on studio.
     named, none, sudo_on, fonso, computers 1: Gmail, used by sudo on studio. For Juniper, on studio.
-    named, none, ssh_for, fonso, computers 1: Gmail, used by SSH for anna@server.example.com:22. For Juniper, on studio.
     secret, none, read, fonso, computers 1: Secret weather-key: read. For Juniper, on studio.
     named, in, read, fonso, computers 1: GitHub in example/shop: read. For Juniper, on studio.
     secret, in, read, fonso, computers 1: Secret weather-key in example/shop: read. For Juniper, on studio.
@@ -351,17 +412,16 @@ history_permission (title)
     named, in, read_change, fonso, computers 5: GitHub in example/shop: read and change. For Juniper, on 5 computers.
     named, in, read_change, fonso_and_workers, computers 1: GitHub in example/shop: read and change. For Juniper and its workers, on studio.
     named, in, read_change, fonso_and_workers, computers 5: GitHub in example/shop: read and change. For Juniper and its workers, on 5 computers.
-    named, in, read_change, project, computers 1: GitHub in example/shop: read and change. For garden, on studio.
-    named, in, read_change, project, computers 5: GitHub in example/shop: read and change. For garden, on 5 computers.
-    named, in, read_change, package, computers 1: GitHub in example/shop: read and change. For toolbox, on studio.
-    named, in, read_change, package, computers 5: GitHub in example/shop: read and change. For toolbox, on 5 computers.
+    named, in, read_change, project, computers 1: GitHub in example/shop: read and change. For the project garden, on studio.
+    named, in, read_change, project, computers 5: GitHub in example/shop: read and change. For the project garden, on 5 computers.
+    named, in, read_change, package, computers 1: GitHub in example/shop: read and change. For the package toolbox, on studio.
+    named, in, read_change, package, computers 5: GitHub in example/shop: read and change. For the package toolbox, on 5 computers.
     named, in, read_change, automation, computers 1: GitHub in example/shop: read and change. For the automation Morning report, on studio.
     named, in, read_change, automation, computers 5: GitHub in example/shop: read and change. For the automation Morning report, on 5 computers.
     named, in, read_change, computer, computers 1: GitHub in example/shop: read and change. For the whole computer, on studio.
     named, in, read_change, computer, computers 5: GitHub in example/shop: read and change. For the whole computer, on 5 computers.
     named, none, read, fonso, computers 1, but no computer: Gmail: read. For Juniper, on a computer.
     named, none, read, computer, computers 1, but no computer: Gmail: read. For the whole computer, on a computer.
-    secret, none, ssh_for, fonso, computers 1, but no host: Secret weather-key, used by SSH for one account on another computer. For Juniper, on studio.
     secret, none, sent_only_to, fonso, computers 1, but no places: Secret weather-key, sent only to certain places. For Juniper, on studio.
     secret, none, sign_in_to, fonso, computers 1, but no places: Secret weather-key, to sign in to certain places. For Juniper, on studio.
     named, in, read, fonso, computers 1, but no resource: GitHub in one place: read. For Juniper, on studio.
@@ -391,18 +451,18 @@ history_permissions (title)
     count 5, computers 1, but no computer: 5 permissions, on a computer.
 
 history_read_files (title)
-    all: Read 2 files
-    count 0: Read 0 files
-    count 1: Read 1 files
-    count 5: Read 5 files
-    count 1000000: Read 1000000 files
+    all: Read 2 files or folders
+    count 0: Read 0 files or folders
+    count 1: Read 1 files or folders
+    count 5: Read 5 files or folders
+    count 1000000: Read 1000000 files or folders
 
 history_read_files_in (title)
-    all: Read 2 files under /Users/zoe/garden
-    count 0: Read 0 files under /Users/zoe/garden
-    count 1: Read 1 files under /Users/zoe/garden
-    count 5: Read 5 files under /Users/zoe/garden
-    count 1000000: Read 1000000 files under /Users/zoe/garden
+    all: Read 2 files or folders in /Users/zoe/garden
+    count 0: Read 0 files or folders in /Users/zoe/garden
+    count 1: Read 1 files or folders in /Users/zoe/garden
+    count 5: Read 5 files or folders in /Users/zoe/garden
+    count 1000000: Read 1000000 files or folders in /Users/zoe/garden
 
 history_read_path (title)
     all: Read /Users/zoe/garden/plan.md
@@ -413,6 +473,9 @@ history_read_unnamed_file (title)
 history_recovery_file (title)
     all: Make a recovery passkey file for studio
     computer without a name: Make a recovery passkey file for c2
+
+history_revoked (title)
+    all: Revoked
 
 history_run_command (title)
     all: Run: npm test
@@ -443,10 +506,15 @@ history_use_secrets (title)
     count 1000000: Use 1000000 saved secrets
 
 holder_computer (label)
-    all: This computer
+    all: studio
+    computer without a name: c2
+    without computer: This computer
 
 how_long (label)
     all: How long
+
+kept_by (label)
+    all: Kept by
 
 macos_permission (title)
     all: macOS permission
@@ -468,6 +536,10 @@ module_declares (value)
     module without a name: newer-than-this: what the module declares
     without module: what the module declares
 
+module_name (value)
+    all: Credential Vault
+    module without a name: newer-than-this
+
 named_in (value)
     all: GitHub in example/shop
 
@@ -483,8 +555,14 @@ named_to (value)
 new_program (label)
     all: New program
 
+no_longer_counts (label)
+    all: No longer counts
+
 once (value)
     all: Once
+
+permission (label)
+    all: Permission
 
 program (value)
     all: Credential Vault: program /usr/local/bin/harbour
@@ -506,10 +584,27 @@ reads_files (value)
 reason (label)
     all: Reason
 
+removed_on (label)
+    all: Removed on
+
+removed_with (label)
+    all: Removed with
+
 reviewed_program (value)
-    all: Credential Vault: the reviewed program
-    module without a name: newer-than-this: the reviewed program
-    without module: the reviewed program
+    all: Credential Vault: the approved program
+    module without a name: newer-than-this: the approved program
+    without module: the approved program
+
+revoke_only_here (sentence)
+    all: This may also count on your other computers. This version of CortexKit can only revoke it on this computer.
+    on studio: This may also count on your other computers. The version of CortexKit on studio can only revoke it there.
+    on one without a name: This may also count on your other computers. Its version of CortexKit can only revoke it on that computer.
+
+revoked_on (label)
+    all: Revoked on
+
+revoked_with (label)
+    all: Revoked with
 
 run_once (button)
     all: Run once
@@ -551,13 +646,13 @@ settings_file (label)
     all: Settings file
 
 settings_file_accepted (value)
-    all: Accepts settings.json in /Users/zoe/garden as it is now
+    all: Accept settings.json in /Users/zoe/garden as it was then
 
 settings_file_changes (value)
-    all: Changes settings.json in /Users/zoe/garden
+    all: Change settings.json in /Users/zoe/garden
 
 settings_file_deletion_accepted (value)
-    all: Accepts that settings.json in /Users/zoe/garden was deleted
+    all: Accept that settings.json in /Users/zoe/garden was deleted
 
 settings_file_only (value)
     all: Credential Vault: settings file changed; no setting changed
@@ -569,6 +664,14 @@ shell_command (label)
 
 sign_in_with_this_login (value)
     all: Sign in with this login
+
+stopped_by_a_denial (sentence)
+    all: Has no effect now: a “Don’t allow” stops it.
+
+this_computer (value)
+    all: This computer
+    on studio: studio
+    on one without a name: That computer
 
 until_revoked (value)
     all: Until you revoke it
@@ -592,11 +695,7 @@ until_worker_ends_reading_everything_in (button)
     all: Until this worker ends, allow reading everything in model.json
 
 used_by_ssh_for (value)
-    all: Used by SSH for anna@server.example.com:2
-    port 0: Used by SSH for anna@server.example.com:0
-    port 1: Used by SSH for anna@server.example.com:1
-    port 5: Used by SSH for anna@server.example.com:5
-    port 1000000: Used by SSH for anna@server.example.com:1000000
+    all: Used by SSH for anna@server.example.com:model.json
 
 used_by_sudo_on (value)
     all: Used by sudo on studio
@@ -678,4 +777,7 @@ what_for (label)
 
 worker_permission (title)
     all: Worker permission
+
+you (value)
+    all: You
 

@@ -92,10 +92,20 @@ unknown_time_zone = „{ -spending-tracker }“ kennt diese Zeitzone nicht.
 ### Phrases: the texts of the cards that ask whether money may be spent
 
 add_with_reservation = Mit der früheren Reservierung kämen dadurch { $amount } zur Gesamtsumme hinzu.
+allow_from_total = Bis zu { $extra } über den bisherigen { $total } erlauben
 allow_once = Einmal erlauben
+allow_over_limit = Bis zu { $extra } über dem Limit erlauben
 allow_run = Bis zu { $extra } extra erlauben
 allow_search = „Einmal erlauben“ startet diese Suche.
+already_counted = { $period ->
+        [day] Heute liegt die Gesamtsumme einschließlich Reservierungen schon bei { $total }.
+       *[month] Diesen Monat liegt die Gesamtsumme einschließlich Reservierungen schon bei { $total }.
+    }
 amount = { $amount }
+approval_ceiling = { $period ->
+        [day] Höchste Gesamtsumme heute mit dieser Genehmigung
+       *[month] Höchste Gesamtsumme diesen Monat mit dieser Genehmigung
+    }
 ask_once = Einmal erlauben?
 blocked_at = Die Ausgabe bleibt gesperrt, solange das Limit erreicht ist.
 blocked_media = Ohne Genehmigung bleibt die Medienanfrage gesperrt.
@@ -111,6 +121,20 @@ exceeds_allowance = Damit würde ein Medienbudget überschritten.
 exceeds_limit = Damit würde ein Ausgabenlimit überschritten.
 extra_run = Extra nur für diesen Durchlauf
 extra_step = Extra nur für diesen Schritt
+limit_amount = { $period ->
+        [day] { $scope ->
+            [overall] Dein Tageslimit beträgt { $limit }.
+            [sign_in] Das Tageslimit für diese Anmeldung beträgt { $limit }.
+            [project] Das Tageslimit für dieses Projekt beträgt { $limit }.
+           *[alfonso] Das Tageslimit für diesen Fonso beträgt { $limit }.
+        }
+       *[month] { $scope ->
+            [overall] Dein Monatslimit beträgt { $limit }.
+            [sign_in] Das Monatslimit für diese Anmeldung beträgt { $limit }.
+            [project] Das Monatslimit für dieses Projekt beträgt { $limit }.
+           *[alfonso] Das Monatslimit für diesen Fonso beträgt { $limit }.
+        }
+    }
 limit_balance = Limit { $limit }; angerechnet { $counted }; übrig { $left }
 limit_remaining = { $period ->
         [day] { $scope ->
@@ -197,7 +221,7 @@ media_limit = { $period ->
         }
     }
 media_reservation = Geschätzte Kosten: { $estimate }. Dafür sollen { $reserve } reserviert werden.
-media_title = Ausgaben für Medien genehmigen
+media_title = Ausgaben für Medien erlauben?
 model = Modell
 monthly_limit = Monatslimit
 need_approval = Warum eine Genehmigung nötig ist
@@ -225,7 +249,9 @@ price = Preis
 price_unknown = Der Preis dieser Anfrage ist nicht bekannt.
 provider = Anbieter
 request_cost = Diese Anfrage könnte { $amount } kosten.
+request_title = Darf diese Anfrage ein Ausgabenlimit überschreiten?
 reserved = Reserviert
+restored_reservation = Zusammen mit der früheren Reservierung für diese Arbeit würde die Gesamtsumme um { $amount } steigen.
 resume_search = Falls der Fonso nicht mehr darauf wartet, läuft die Suche erst, wenn er sie wieder aufnimmt.
 rule_asks = Eine Medienregel verlangt eine Genehmigung.
 run_above_limit = { $period ->
@@ -236,7 +262,11 @@ run_above_total = { $period ->
         [day] Darf dieser Durchlauf die aktuelle Gesamtsumme von { $total } heute um bis zu { $extra } erhöhen?
        *[month] Darf dieser Durchlauf die aktuelle Gesamtsumme von { $total } diesen Monat um bis zu { $extra } erhöhen?
     }
+run_from_total = Darf dieser Durchlauf bis zu { $extra } über die bisherigen { $total } gehen?
+run_over_limit = Darf dieser Durchlauf bis zu { $extra } über das Limit gehen?
 run_title = Bis zu { $extra } extra für diesen Durchlauf erlauben?
+search_resume = Andernfalls muss dieses Programm dieselbe Suche wieder aufnehmen.
+search_waiting = „Einmal erlauben“ startet diese Suche, falls das Programm, das sie angefordert hat, noch darauf wartet.
 spending_limit = Ausgabenlimit
 step_above_limit = { $period ->
         [day] Nur diesen Schritt erlauben, auch wenn er das Limit heute um { $extra } überschreitet?
@@ -247,5 +277,7 @@ step_above_total = { $period ->
        *[month] Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von { $total } diesen Monat um { $extra } erhöht?
     }
 step_cost = Der nächste Schritt könnte { $amount } kosten.
+step_from_total = Darf dieser Schritt bis zu { $extra } über die bisherigen { $total } gehen?
+step_over_limit = Darf dieser Schritt bis zu { $extra } über das Limit gehen?
 step_title = { $extra } extra für diesen Schritt erlauben?
 tracker = { -spending-tracker }

@@ -307,3 +307,40 @@ fn a_refusal_whose_words_dont_fit_each_other_stays_english() {
         json!({"holder": "every_fonso", "to": "anyone", "address": anna})
     ));
 }
+
+/// Approvals writes two sentences of its own on the rows of other services: that a "Don't allow" stops a permission, and that this version
+/// can revoke it on one computer only. The three services and their phrases were invented for the recording, so theirs stay as written.
+#[test]
+fn what_approvals_adds_to_a_row_says_exactly_what_its_words_say() {
+    let recording = include_str!("../fixtures/permissions-last-read-v1.3/row-words.json");
+    let recording: Value = serde_json::from_str(recording).unwrap();
+    let mut said_by_approvals = Vec::new();
+    for reply in ["live", "one_stopped"] {
+        for service in recording[reply]["reply"]["modules"].as_array().unwrap() {
+            let listed = service.get("grants");
+            let rows = listed.unwrap_or_else(|| &service["last_read"]["grants"]);
+            for row in rows.as_array().unwrap() {
+                let mut row = row.clone();
+                for words in row["words"].as_object_mut().unwrap().values_mut() {
+                    if words.is_object() && words.get("module") != Some(&json!("cingulate")) {
+                        *words = json!("as_written");
+                    }
+                }
+                let keeper = service["module"].as_str().unwrap();
+                let words = explain_row(&row, keeper, &Where::Here, &reader(Language::English));
+                let words = words.unwrap_or_else(|wrong| panic!("{keeper}: {wrong:?}"));
+                assert_eq!(words.first_difference(zone()), None, "{keeper}");
+                let studio = on_computer("Studio", Some("c-studio"), Language::German);
+                let words = read_row(&row, keeper, &studio, &reader(Language::German)).unwrap();
+                for path in ["problem", "removal_note"] {
+                    if words.get(path).is_some() {
+                        said_by_approvals.push(said(words.get(path)));
+                    }
+                }
+            }
+        }
+    }
+    let stops = "Hat gerade keine Wirkung: Ein „Nicht erlauben“ verhindert das.";
+    let only_there = "Das gilt vielleicht auch auf deinen anderen Computern. Die Version von CortexKit auf Studio kann es nur dort widerrufen.";
+    assert_eq!(said_by_approvals, [stops, only_there, stops, only_there]);
+}

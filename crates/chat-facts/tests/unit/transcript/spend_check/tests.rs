@@ -8,7 +8,7 @@ const START: i64 = 1_797_940_800_000;
 const AT_MINUTE: i64 = START + 60_000;
 const SHORT: &str = "Waiting: your spending can’t be checked right now.";
 const LONG: &str = "Waiting: your spending can’t be checked right now. The Spending Tracker may \
-                    need attention. While it’s switched off, work goes on without limits.";
+                    need attention. If it’s switched off, work goes on without spending limits.";
 const BOUNDED: &str = "Waiting: your spending can’t be checked right now. It gives up at 12:01.";
 const PAUSED: &str = fixture!("spend-check-wait-v1/paused.json");
 const WITH_DEADLINE: &str = fixture!("spend-check-wait-v1/bounded.json");
@@ -66,7 +66,7 @@ fn spend_check_opened_late_already_shows_the_longer_line() {
         &bounded,
         now,
         "Waiting: your spending can’t be checked right now. It gives up at 12:02. The Spending \
-         Tracker may need attention. While it’s switched off, work goes on without limits.",
+         Tracker may need attention. If it’s switched off, work goes on without spending limits.",
         Some(deadline),
     );
 }

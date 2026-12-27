@@ -21,7 +21,7 @@
 use std::collections::HashMap;
 use std::sync::Arc;
 
-use chat_words::{Language, Sentence, digits, text, times};
+use chat_words::{Language, Sentence, decimal, digits, text, times};
 
 use crate::transcript::CallFacts;
 
@@ -476,7 +476,10 @@ pub(crate) fn duration(ms: i64, language: Language) -> Sentence {
     if ms < 1_000 {
         times::span_milliseconds(language, digits(ms))
     } else if ms < 10_000 {
-        times::span_seconds(language, digits(format_args!("{:.1}", ms as f64 / 1_000.)))
+        times::span_seconds(
+            language,
+            decimal(language, format_args!("{:.1}", ms as f64 / 1_000.)),
+        )
     } else if ms < 60_000 {
         times::span_seconds(language, digits(format_args!("{:.0}", ms as f64 / 1_000.)))
     } else if ms < 3_600_000 {
@@ -498,17 +501,9 @@ pub(crate) fn duration(ms: i64, language: Language) -> Sentence {
     }
 }
 
-/// A count with a comma between its thousands: "12,480".
-pub fn thousands(n: u64) -> String {
-    let digits = n.to_string();
-    let mut out = String::new();
-    for (at, digit) in digits.chars().enumerate() {
-        if at > 0 && (digits.len() - at).is_multiple_of(3) {
-            out.push(',');
-        }
-        out.push(digit);
-    }
-    out
+/// A count with its thousands apart: "12,480", and "12.480" in German.
+pub fn thousands(n: u64, language: Language) -> String {
+    language.grouped(&n.to_string())
 }
 
 /// A replay has only entries, so it leaves the private mix of items and

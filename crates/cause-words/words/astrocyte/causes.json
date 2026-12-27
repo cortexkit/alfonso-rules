@@ -175,12 +175,39 @@
           "name": "amount",
           "type": "money"
         }
+      ],
+      "retired": true
+    },
+    {
+      "code": "allow_from_total",
+      "as": "button",
+      "about": "Allow up to {extra} above {total}",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        },
+        {
+          "name": "total",
+          "type": "money"
+        }
       ]
     },
     {
       "code": "allow_once",
       "as": "button",
       "about": "Allow once"
+    },
+    {
+      "code": "allow_over_limit",
+      "as": "button",
+      "about": "Allow up to {extra} over the limit",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        }
+      ]
     },
     {
       "code": "allow_run",
@@ -191,12 +218,33 @@
           "name": "extra",
           "type": "money"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "code": "allow_search",
       "as": "sentence",
-      "about": "Allow once runs this search."
+      "about": "Allow once runs this search.",
+      "retired": true
+    },
+    {
+      "code": "already_counted",
+      "as": "sentence",
+      "about": "{period} total is already {total}, including reservations.",
+      "values": [
+        {
+          "name": "period",
+          "type": "choice",
+          "options": [
+            "day",
+            "month"
+          ]
+        },
+        {
+          "name": "total",
+          "type": "money"
+        }
+      ]
     },
     {
       "code": "amount",
@@ -210,6 +258,21 @@
       ]
     },
     {
+      "code": "approval_ceiling",
+      "as": "label",
+      "about": "Approval ceiling {period}",
+      "values": [
+        {
+          "name": "period",
+          "type": "choice",
+          "options": [
+            "day",
+            "month"
+          ]
+        }
+      ]
+    },
+    {
       "code": "ask_once",
       "as": "sentence",
       "about": "Allow it once?"
@@ -217,17 +280,20 @@
     {
       "code": "blocked_at",
       "as": "sentence",
-      "about": "The spend stays blocked while the limit is reached."
+      "about": "The spend stays blocked while the limit is reached.",
+      "retired": true
     },
     {
       "code": "blocked_media",
       "as": "sentence",
-      "about": "The media request stays blocked without approval."
+      "about": "The media request stays blocked without approval.",
+      "retired": true
     },
     {
       "code": "blocked_over",
       "as": "sentence",
-      "about": "The spend stays blocked while it exceeds the limit."
+      "about": "The spend stays blocked while it exceeds the limit.",
+      "retired": true
     },
     {
       "code": "blocked_request",
@@ -237,7 +303,8 @@
     {
       "code": "blocked_step",
       "as": "sentence",
-      "about": "The step stays blocked without approval."
+      "about": "The step stays blocked without approval.",
+      "retired": true
     },
     {
       "code": "cost",
@@ -247,7 +314,8 @@
     {
       "code": "daily_limit",
       "as": "label",
-      "about": "Daily limit"
+      "about": "Daily limit",
+      "retired": true
     },
     {
       "code": "deny",
@@ -285,6 +353,35 @@
       "about": "Extra for this step only"
     },
     {
+      "code": "limit_amount",
+      "as": "sentence",
+      "about": "{scope} {period} limit is {limit}.",
+      "values": [
+        {
+          "name": "limit",
+          "type": "money"
+        },
+        {
+          "name": "period",
+          "type": "choice",
+          "options": [
+            "day",
+            "month"
+          ]
+        },
+        {
+          "name": "scope",
+          "type": "choice",
+          "options": [
+            "overall",
+            "sign_in",
+            "project",
+            "alfonso"
+          ]
+        }
+      ]
+    },
+    {
       "code": "limit_balance",
       "as": "value",
       "about": "{limit} limit, {counted} counted, {left} left",
@@ -306,7 +403,7 @@
     {
       "code": "limit_remaining",
       "as": "sentence",
-      "about": "{scope} {limit} {period} limit has {left} left after reservations.",
+      "about": "{scope} {limit} {period} limit has {left} left, counting reservations.",
       "values": [
         {
           "name": "left",
@@ -493,7 +590,7 @@
     {
       "code": "media_title",
       "as": "title",
-      "about": "Approve media spending"
+      "about": "Allow spending for media?"
     },
     {
       "code": "model",
@@ -503,7 +600,8 @@
     {
       "code": "monthly_limit",
       "as": "label",
-      "about": "Monthly limit"
+      "about": "Monthly limit",
+      "retired": true
     },
     {
       "code": "need_approval",
@@ -592,14 +690,31 @@
       ]
     },
     {
+      "code": "request_title",
+      "as": "title",
+      "about": "Allow this request to exceed a spending limit?"
+    },
+    {
       "code": "reserved",
       "as": "label",
       "about": "Reserved"
     },
     {
+      "code": "restored_reservation",
+      "as": "sentence",
+      "about": "Counting the earlier reservation for this work, the total would rise by {amount}.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
       "code": "resume_search",
       "as": "sentence",
-      "about": "If the agent has stopped waiting, it runs when the agent resumes it."
+      "about": "If the agent has stopped waiting, it runs when the agent resumes it.",
+      "retired": true
     },
     {
       "code": "rule_asks",
@@ -623,7 +738,8 @@
             "month"
           ]
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "code": "run_above_total",
@@ -646,6 +762,33 @@
           "name": "total",
           "type": "money"
         }
+      ],
+      "retired": true
+    },
+    {
+      "code": "run_from_total",
+      "as": "title",
+      "about": "Allow this run up to {extra} above {total}?",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        },
+        {
+          "name": "total",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "run_over_limit",
+      "as": "title",
+      "about": "Allow this run up to {extra} over the limit?",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        }
       ]
     },
     {
@@ -657,12 +800,24 @@
           "name": "extra",
           "type": "money"
         }
-      ]
+      ],
+      "retired": true
+    },
+    {
+      "code": "search_resume",
+      "as": "sentence",
+      "about": "Otherwise, that program must resume the same search."
+    },
+    {
+      "code": "search_waiting",
+      "as": "sentence",
+      "about": "“Allow once” runs this search if the program that requested it is still waiting."
     },
     {
       "code": "spending_limit",
       "as": "title",
-      "about": "Spending limit"
+      "about": "Spending limit",
+      "retired": true
     },
     {
       "code": "step_above_limit",
@@ -681,7 +836,8 @@
             "month"
           ]
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "code": "step_above_total",
@@ -704,7 +860,8 @@
           "name": "total",
           "type": "money"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "code": "step_cost",
@@ -718,6 +875,32 @@
       ]
     },
     {
+      "code": "step_from_total",
+      "as": "title",
+      "about": "Allow this step up to {extra} above {total}?",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        },
+        {
+          "name": "total",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "step_over_limit",
+      "as": "title",
+      "about": "Allow this step up to {extra} over the limit?",
+      "values": [
+        {
+          "name": "extra",
+          "type": "money"
+        }
+      ]
+    },
+    {
       "code": "step_title",
       "as": "title",
       "about": "Allow {extra} extra for this step?",
@@ -726,7 +909,8 @@
           "name": "extra",
           "type": "money"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "code": "tracker",

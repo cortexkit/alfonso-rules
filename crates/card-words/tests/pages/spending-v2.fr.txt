@@ -1,0 +1,309 @@
+=== fleet
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $4.10 sur votre limite quotidienne de $10.00, réservations déduites. Cette demande pourrait coûter $5.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $10.00
+    Payé aujourd’hui | $1.50
+    Réservé | $3.25
+    Estimé, prix en attente | $1.15
+    Coût estimé de la demande | $5.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== fonso
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $3.00 sur la limite mensuelle de $5.00 de ce Fonso, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite mensuelle du Fonso | $5.00
+    Payé ce mois-ci | $0.00
+    Réservé | $2.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== project
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $3.00 sur la limite mensuelle de $5.00 de ce projet, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite mensuelle du projet | $5.00
+    Payé ce mois-ci | $0.00
+    Réservé | $2.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== remaining
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $1.00
+    Réservé | $1.80
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== restored-run
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $5.00 sur votre limite quotidienne de $10.00, réservations déduites. Cette demande pourrait coûter $1.00. En comptant la réservation précédente pour ce travail, le total augmenterait de $8.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $10.00
+    Payé aujourd’hui | $0.00
+    Réservé | $5.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $1.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== run-once
+
+Autoriser cette étape jusqu’à $5.80 au-dessus de la limite ?
+
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $8.00. Autoriser cette étape jusqu’à $5.80 au-dessus de la limite ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $1.00
+    Réservé | $1.80
+    Estimé, prix en attente | $0.00
+    Coût estimé de l’étape | $8.00
+    En plus, pour cette étape seulement | $5.80
+    Total maximal aujourd’hui avec cette approbation | $10.80
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== run-over
+
+Autoriser cette exécution jusqu’à $1.00 au-dessus des $7.00 actuels ?
+
+Votre limite quotidienne est de $5.00. Le total d’aujourd’hui est déjà de $7.00, réservations comprises. La prochaine étape pourrait coûter $0.08. Autoriser cette exécution jusqu’à $1.00 au-dessus des $7.00 actuels ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $1.00
+    Réservé | $6.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de l’étape | $0.08
+    En plus, pour cette exécution seulement | $1.00
+    Total maximal aujourd’hui avec cette approbation | $8.00
+
+[ Autoriser jusqu’à $1.00 au-dessus des $7.00 actuels ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== run-remaining
+
+Autoriser cette exécution jusqu’à $5.00 au-dessus de la limite ?
+
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. La prochaine étape pourrait coûter $4.00. Autoriser cette exécution jusqu’à $5.00 au-dessus de la limite ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $1.00
+    Réservé | $1.80
+    Estimé, prix en attente | $0.00
+    Coût estimé de l’étape | $4.00
+    En plus, pour cette exécution seulement | $5.00
+    Total maximal aujourd’hui avec cette approbation | $10.00
+
+[ Autoriser jusqu’à $5.00 au-dessus de la limite ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== run-step-over-total
+
+Autoriser cette étape jusqu’à $9.00 au-dessus des $7.00 actuels ?
+
+Votre limite mensuelle est de $5.00. Le total de ce mois-ci est déjà de $7.00, réservations comprises. La prochaine étape pourrait coûter $8.00. En comptant la réservation précédente pour ce travail, le total augmenterait de $9.00. Autoriser cette étape jusqu’à $9.00 au-dessus des $7.00 actuels ?
+
+« Suivi des dépenses »
+
+    Limite mensuelle globale | $5.00
+    Payé ce mois-ci | $1.00
+    Réservé | $6.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de l’étape | $8.00
+    En plus, pour cette étape seulement | $9.00
+    Total maximal ce mois-ci avec cette approbation | $16.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== search
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $2.20 sur votre limite quotidienne de $5.00, réservations déduites. Cette demande pourrait coûter $4.00. « Autoriser une fois » lance cette recherche si le programme qui l’a demandée attend encore. Sinon, ce programme devra reprendre la même recherche.
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $1.00
+    Réservé | $1.80
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== several-limits
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $3.00 sur la limite quotidienne de $5.00 de cette session, réservations déduites. Cette demande pourrait coûter $4.00. La limite mensuelle de $2.00 de ce Fonso est épuisée. Il reste $2.00 sur la limite quotidienne de $4.00 de ce projet, réservations déduites. Il reste $1.50 sur votre limite mensuelle de $5.00, réservations déduites. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne de la session | $5.00
+    Payé aujourd’hui | $0.00
+    Réservé | $2.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+    Limite mensuelle du Fonso | Limite $2.00 ; comptabilisé $2.00 ; restant $0.00
+    Limite quotidienne du projet | Limite $4.00 ; comptabilisé $2.00 ; restant $2.00
+    Limite mensuelle globale | Limite $5.00 ; comptabilisé $3.50 ; restant $1.50
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== sign-in
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $3.00 sur la limite quotidienne de $5.00 de cette session, réservations déduites. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne de la session | $5.00
+    Payé aujourd’hui | $0.00
+    Réservé | $2.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== unpriced
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Votre limite quotidienne de $5.00 est épuisée. Le prix de cette demande n’est pas connu. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $5.00
+    Réservé | $0.00
+    Estimé, prix en attente | $0.00
+    Prix | Inconnu
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== unpriced-increase
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Il reste $2.200000001 sur votre limite quotidienne de $5.000000001, réservations déduites. Le prix de cette demande n’est pas connu. En comptant la réservation précédente pour ce travail, le total augmenterait de $3.000000002. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.000000001
+    Payé aujourd’hui | $1.00
+    Réservé | $1.80
+    Estimé, prix en attente | $0.00
+    Prix | Inconnu
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== used-up
+
+Autoriser cette demande à dépasser une limite de dépenses ?
+
+Votre limite quotidienne de $5.00 est épuisée. Cette demande pourrait coûter $4.00. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Limite quotidienne globale | $5.00
+    Payé aujourd’hui | $5.00
+    Réservé | $0.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de la demande | $4.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+

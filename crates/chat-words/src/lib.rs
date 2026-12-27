@@ -42,7 +42,16 @@ pub fn name(text: &str, of: Of) -> Filling {
     Filling::name(text, of, None).unwrap_or_else(|| Filling::unnamed("", ""))
 }
 
-/// An already formatted number, such as a zero-padded minute or a fraction of a second.
+/// A number with a fraction, written with a point, in the language's own form: "3.2", "3,2".
+pub fn decimal(language: Language, number: impl std::fmt::Display) -> Filling {
+    digits(
+        number
+            .to_string()
+            .replace('.', language.decimal_mark().encode_utf8(&mut [0; 4])),
+    )
+}
+
+/// An already formatted number, such as a zero-padded minute.
 pub fn digits(number: impl std::fmt::Display) -> Filling {
     name(&number.to_string(), Of::Other)
 }

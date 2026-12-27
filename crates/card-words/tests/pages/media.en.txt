@@ -1,6 +1,6 @@
 === allowance-exhausted
 
-Approve media spending
+Allow spending for media?
 
 Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. This would exceed a media allowance. Allow it once?
 
@@ -13,7 +13,7 @@ Spending Tracker
     Why approval is needed | This would exceed a media allowance.
     Fonso video allowance | $2.00 limit, $0.12 left
     Project media allowance | $3.00 limit, $1.12 left
-    Overall day limit | $2.00 limit, $0.12 left
+    Overall daily limit | $2.00 limit, $0.12 left
 
 [ Allow once ]
 [ Don’t allow ]
@@ -21,7 +21,7 @@ Spending Tracker
 
 === default-ask
 
-Approve media spending
+Allow spending for media?
 
 Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. No allowance set. Allow it once?
 
@@ -39,7 +39,7 @@ Spending Tracker
 
 === ordinary-limit-only
 
-Approve media spending
+Allow spending for media?
 
 Make one 10-second video for $1.12? This would exceed a spending limit. Allow it once?
 
@@ -50,7 +50,7 @@ Spending Tracker
     Model | example-model
     Cost | $1.12
     Why approval is needed | This would exceed a spending limit.
-    Overall day limit | $1.00 limit, $1.00 left
+    Overall daily limit | $1.00 limit, $1.00 left
 
 [ Allow once ]
 [ Don’t allow ]
@@ -58,7 +58,7 @@ Spending Tracker
 
 === rule-ask
 
-Approve media spending
+Allow spending for media?
 
 Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. A media rule requires approval. Allow it once?
 
@@ -76,7 +76,7 @@ Spending Tracker
 
 === scoped-limit
 
-Approve media spending
+Allow spending for media?
 
 Make one 10-second video for $1.12? This would exceed a spending limit. Allow it once?
 
@@ -87,7 +87,7 @@ Spending Tracker
     Model | example-model
     Cost | $1.12
     Why approval is needed | This would exceed a spending limit.
-    Project day limit | $1.00 limit, $1.00 left
+    Project daily limit | $1.00 limit, $1.00 left
 
 [ Allow once ]
 [ Don’t allow ]

@@ -1318,6 +1318,23 @@
   }
  },
  {
+  "case": "restored-without-its-chat",
+  "words": {
+   "title": {
+    "code": "fonso_chat_missing",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_chat_missing_more"
+   }
+  }
+ },
+ {
   "case": "room-copy-removed",
   "words": {
    "title": {

@@ -181,19 +181,58 @@ fn recorded(recording: &str) -> Vec<(String, Value)> {
     found
 }
 
+/// The service whose permissions ended was invented for the recording, and so were its two phrases. No list has them.
+fn as_the_maker_wrote_it(words: &mut Value, in_a_join: bool) {
+    match words {
+        Value::Object(fields) if fields.get("module") == Some(&json!("orchard-tools")) => {
+            let text = match fields["code"].as_str() {
+                Some("read_notes") => "Read the orchard notes.",
+                Some("send_notes") => "Send the orchard notes.",
+                other => panic!("{other:?}"),
+            };
+            *words = if in_a_join {
+                json!({ "written": text })
+            } else {
+                json!("as_written")
+            };
+        }
+        Value::Object(fields) => {
+            for (name, value) in fields {
+                as_the_maker_wrote_it(value, name == "of");
+            }
+        }
+        Value::Array(all) => {
+            for one in all {
+                as_the_maker_wrote_it(one, in_a_join);
+            }
+        }
+        _ => {}
+    }
+}
+
 /// Every recorded entry with words reads whole in every language, and its English is the one that came.
 #[test]
 fn the_recorded_entries_say_exactly_what_their_words_say() {
-    for (recording, with_words) in [("answer-history-words-v1", 33), ("answer-history-v1.5", 10)] {
+    let mut named = Vec::new();
+    for (recording, with_words) in [("answer-history-words-v1", 44), ("answer-history-v1.5", 13)] {
         let mut read = 0;
-        for (name, entry) in recorded(recording) {
-            if entry.get("words").is_none() {
+        for (name, mut entry) in recorded(recording) {
+            let Some(words) = entry.get_mut("words") else {
                 assert_eq!(german(&entry), None, "{name}");
                 continue;
-            }
+            };
+            as_the_maker_wrote_it(words, false);
             let words = explain_entry(&entry, KEEPER, &Where::Here, &reader(Language::English));
             let words = words.unwrap_or_else(|wrong| panic!("{name}: {wrong:?}"));
-            assert_eq!(words.first_difference(zone()), None, "{name}");
+            let different: Vec<_> = (words.differences(zone()))
+                .map(|one| (one.filed, one.rendered.clone()))
+                .collect();
+            // Approvals wrote "This computer" for itself, and its words name that computer, because they are read on phones, too.
+            match different.as_slice() {
+                [] => {}
+                [("This computer", ours)] if ours == "Studio" => named.push(name.clone()),
+                other => panic!("{name}: {other:?}"),
+            }
             for language in Language::ALL {
                 let has = read_entry(&entry, KEEPER, &Where::Here, &reader(language)).is_some();
                 assert_eq!(has, language != Language::English, "{name}");
@@ -202,4 +241,26 @@ fn the_recorded_entries_say_exactly_what_their_words_say() {
         }
         assert_eq!(read, with_words, "{recording}");
     }
+    assert_eq!(named, ["saved-answers \"el_orchard_15\""]);
+}
+
+/// "This computer" in a removal is the one that keeps the history, and a phone says its name.
+#[test]
+fn a_phone_says_on_which_computer_a_permission_was_revoked() {
+    let all = recorded("answer-history-words-v1");
+    let (_, entry) = all
+        .iter()
+        .find(|(name, _)| name.ends_with("\"rm_1799827200000_1\""))
+        .unwrap();
+    let on = |language, on: &Where| {
+        let words = explain_entry(entry, KEEPER, on, &reader(language)).unwrap();
+        ["details/1/label", "details/1/value"].map(|path| said(words.get(path)))
+    };
+    let studio = on_computer("Studio", Some("c-studio"), Language::English);
+    assert_eq!(
+        on(Language::English, &Where::Here),
+        ["Revoked on", "This computer"]
+    );
+    assert_eq!(on(Language::English, &studio), ["Revoked on", "Studio"]);
+    assert_eq!(on(Language::German, &studio), ["Widerrufen auf", "Studio"]);
 }

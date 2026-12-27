@@ -1,5 +1,7 @@
 //! The languages, how each counts, and which one a device asks for.
 
+use crate::Piece;
+
 /// A language that the apps speak.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Hash, PartialOrd, Ord)]
 pub enum Language {
@@ -68,6 +70,36 @@ impl Language {
             (Self::French, JoinMark::Semicolons) => " ; ",
             (_, JoinMark::Semicolons) => "; ",
         }
+    }
+
+    /// What stands before a fraction: "3.2" in English and Chinese, "3,2" in the others.
+    pub const fn decimal_mark(self) -> char {
+        match self {
+            Self::English | Self::SimplifiedChinese => '.',
+            Self::Turkish | Self::Spanish | Self::German | Self::French => ',',
+        }
+    }
+
+    /// The digits of a whole number in groups of three: "1,234", "1.234" in German and Turkish, with a narrow space in French.
+    ///
+    /// Spanish leaves four digits together and begins to group at five. The digits come as text, because an amount that somebody else
+    /// counted can be larger than any number here.
+    pub fn grouped(self, digits: &str) -> String {
+        let (mark, from) = match self {
+            Self::English | Self::SimplifiedChinese => (',', 4),
+            Self::Turkish | Self::German => ('.', 4),
+            Self::Spanish => ('.', 5),
+            Self::French => ('\u{202f}', 4),
+        };
+        let count = digits.chars().count();
+        let mut out = String::new();
+        for (index, digit) in digits.chars().enumerate() {
+            if index != 0 && count >= from && (count - index).is_multiple_of(3) {
+                out.push(mark);
+            }
+            out.push(digit);
+        }
+        out
     }
 
     /// All languages, English first. The table keeps its columns in this order.
@@ -213,6 +245,49 @@ impl Language {
             words.push(' ');
         }
         words
+    }
+
+    /// Takes out the space beside a name that is written in Chinese itself. The word files have one there, because most names aren't:
+    /// "在 studio 上", but "在书房电脑上".
+    pub(crate) fn close_up(self, pieces: &mut [Piece]) {
+        if self != Self::SimplifiedChinese {
+            return;
+        }
+        let name_ends = |piece: Option<&Piece>, last: bool| match piece {
+            Some(Piece::Name { text, .. }) => {
+                let mut chars = text.chars();
+                let end = if last {
+                    chars.next_back()
+                } else {
+                    chars.next()
+                };
+                end.is_some_and(is_han)
+            }
+            _ => false,
+        };
+        for at in 0..pieces.len() {
+            let before = at.checked_sub(1).and_then(|before| pieces.get(before));
+            let (opens, closes) = (
+                name_ends(before, true),
+                name_ends(pieces.get(at + 1), false),
+            );
+            if let Some(Piece::Words(words)) = pieces.get_mut(at) {
+                if opens
+                    && words
+                        .strip_prefix(' ')
+                        .is_some_and(|rest| rest.starts_with(is_han))
+                {
+                    words.remove(0);
+                }
+                if closes
+                    && words
+                        .strip_suffix(' ')
+                        .is_some_and(|rest| rest.ends_with(is_han))
+                {
+                    words.pop();
+                }
+            }
+        }
     }
 
     /// What surrounds the number of unlisted members of a translated set.

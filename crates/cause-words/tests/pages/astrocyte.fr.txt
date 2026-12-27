@@ -133,44 +133,34 @@ unknown_time_zone
 
 Phrases
 
-add_with_reservation (sentence)
-    all: Avec la réservation précédente, cela ajouterait 20 USD au total.
+allow_from_total (button)
+    all: Autoriser jusqu’à 20 USD au-dessus des 20 USD actuels
 
 allow_once (button)
     all: Autoriser une fois
 
-allow_run (button)
-    all: Autoriser jusqu’à 20 USD de plus
+allow_over_limit (button)
+    all: Autoriser jusqu’à 20 USD au-dessus de la limite
 
-allow_search (sentence)
-    all: « Autoriser une fois » lance cette recherche.
+already_counted (sentence)
+    all: Le total d’aujourd’hui est déjà de 20 USD, réservations comprises.
+    period month: Le total de ce mois-ci est déjà de 20 USD, réservations comprises.
 
 amount (value)
     all: 20 USD
 
+approval_ceiling (label)
+    all: Total maximal aujourd’hui avec cette approbation
+    period month: Total maximal ce mois-ci avec cette approbation
+
 ask_once (sentence)
     all: L’autoriser une fois ?
-
-blocked_at (sentence)
-    all: La dépense reste bloquée tant que la limite est atteinte.
-
-blocked_media (sentence)
-    all: Sans approbation, la demande de médias reste bloquée.
-
-blocked_over (sentence)
-    all: La dépense reste bloquée tant qu’elle dépasse la limite.
 
 blocked_request (sentence)
     all: Sans approbation, la demande reste bloquée.
 
-blocked_step (sentence)
-    all: Sans approbation, l’étape reste bloquée.
-
 cost (label)
     all: Coût
-
-daily_limit (label)
-    all: Limite quotidienne
 
 deny (button)
     all: Ne pas autoriser
@@ -193,6 +183,16 @@ extra_run (label)
 extra_step (label)
     all: En plus, pour cette étape seulement
 
+limit_amount (sentence)
+    all: Votre limite quotidienne est de 20 USD.
+    period month: Votre limite mensuelle est de 20 USD.
+    scope sign_in: La limite quotidienne de cette session est de 20 USD.
+    scope project: La limite quotidienne de ce projet est de 20 USD.
+    scope alfonso: La limite quotidienne de ce Fonso est de 20 USD.
+    period month, scope sign_in: La limite mensuelle de cette session est de 20 USD.
+    period month, scope project: La limite mensuelle de ce projet est de 20 USD.
+    period month, scope alfonso: La limite mensuelle de ce Fonso est de 20 USD.
+
 limit_balance (value)
     all: Limite 20 USD ; comptabilisé 20 USD ; restant 20 USD
 
@@ -202,6 +202,9 @@ limit_remaining (sentence)
     scope sign_in: Il reste 20 USD sur la limite quotidienne de 20 USD de cette session, réservations déduites.
     scope project: Il reste 20 USD sur la limite quotidienne de 20 USD de ce projet, réservations déduites.
     scope alfonso: Il reste 20 USD sur la limite quotidienne de 20 USD de ce Fonso, réservations déduites.
+    period month, scope sign_in: Il reste 20 USD sur la limite mensuelle de 20 USD de cette session, réservations déduites.
+    period month, scope project: Il reste 20 USD sur la limite mensuelle de 20 USD de ce projet, réservations déduites.
+    period month, scope alfonso: Il reste 20 USD sur la limite mensuelle de 20 USD de ce Fonso, réservations déduites.
 
 limit_used (sentence)
     all: Votre limite quotidienne de 20 USD est épuisée.
@@ -209,6 +212,9 @@ limit_used (sentence)
     scope sign_in: La limite quotidienne de 20 USD de cette session est épuisée.
     scope project: La limite quotidienne de 20 USD de ce projet est épuisée.
     scope alfonso: La limite quotidienne de 20 USD de ce Fonso est épuisée.
+    period month, scope sign_in: La limite mensuelle de 20 USD de cette session est épuisée.
+    period month, scope project: La limite mensuelle de 20 USD de ce projet est épuisée.
+    period month, scope alfonso: La limite mensuelle de 20 USD de ce Fonso est épuisée.
 
 make_for (sentence)
     all: Créer « model.json » pour 20 USD ?
@@ -239,18 +245,18 @@ media_limit (label)
     scope sign_in: Limite quotidienne de la session
     scope project: Limite quotidienne du projet
     scope alfonso: Limite quotidienne du Fonso
+    period month, scope sign_in: Limite mensuelle de la session
+    period month, scope project: Limite mensuelle du projet
+    period month, scope alfonso: Limite mensuelle du Fonso
 
 media_reservation (sentence)
     all: Coût estimé : 20 USD. Montant à réserver pour cette demande : 20 USD.
 
 media_title (title)
-    all: Approuver une dépense pour des médias
+    all: Autoriser une dépense pour des médias ?
 
 model (label)
     all: Modèle
-
-monthly_limit (label)
-    all: Limite mensuelle
 
 need_approval (label)
     all: Pourquoi une approbation est nécessaire
@@ -267,6 +273,9 @@ other_limit (label)
     scope sign_in: Limite quotidienne de la session
     scope project: Limite quotidienne du projet
     scope alfonso: Limite quotidienne du Fonso
+    period month, scope sign_in: Limite mensuelle de la session
+    period month, scope project: Limite mensuelle du projet
+    period month, scope alfonso: Limite mensuelle du Fonso
 
 output (label)
     all: Résultat
@@ -292,42 +301,38 @@ provider (label)
 request_cost (sentence)
     all: Cette demande pourrait coûter 20 USD.
 
+request_title (title)
+    all: Autoriser cette demande à dépasser une limite de dépenses ?
+
 reserved (label)
     all: Réservé
 
-resume_search (sentence)
-    all: Si l’agent n’attend plus le résultat, la recherche sera lancée quand il la reprendra.
+restored_reservation (sentence)
+    all: En comptant la réservation précédente pour ce travail, le total augmenterait de 20 USD.
 
 rule_asks (sentence)
     all: Une règle sur les médias exige une approbation.
 
-run_above_limit (sentence)
-    all: Autoriser cette exécution à dépasser la limite d’au plus 20 USD aujourd’hui ?
-    period month: Autoriser cette exécution à dépasser la limite d’au plus 20 USD ce mois-ci ?
+run_from_total (title)
+    all: Autoriser cette exécution jusqu’à 20 USD au-dessus des 20 USD actuels ?
 
-run_above_total (sentence)
-    all: Autoriser une hausse du total actuel (20 USD) d’au plus 20 USD aujourd’hui pour cette exécution ?
-    period month: Autoriser une hausse du total actuel (20 USD) d’au plus 20 USD ce mois-ci pour cette exécution ?
+run_over_limit (title)
+    all: Autoriser cette exécution jusqu’à 20 USD au-dessus de la limite ?
 
-run_title (title)
-    all: Autoriser jusqu’à 20 USD de plus pour cette exécution ?
+search_resume (sentence)
+    all: Sinon, ce programme devra reprendre la même recherche.
 
-spending_limit (title)
-    all: Limite de dépenses
-
-step_above_limit (sentence)
-    all: Autoriser seulement cette étape, qui dépasserait la limite de 20 USD aujourd’hui ?
-    period month: Autoriser seulement cette étape, qui dépasserait la limite de 20 USD ce mois-ci ?
-
-step_above_total (sentence)
-    all: Autoriser seulement cette étape, qui ajouterait 20 USD au total actuel (20 USD) aujourd’hui ?
-    period month: Autoriser seulement cette étape, qui ajouterait 20 USD au total actuel (20 USD) ce mois-ci ?
+search_waiting (sentence)
+    all: « Autoriser une fois » lance cette recherche si le programme qui l’a demandée attend encore.
 
 step_cost (sentence)
     all: La prochaine étape pourrait coûter 20 USD.
 
-step_title (title)
-    all: Autoriser 20 USD de plus pour cette étape ?
+step_from_total (title)
+    all: Autoriser cette étape jusqu’à 20 USD au-dessus des 20 USD actuels ?
+
+step_over_limit (title)
+    all: Autoriser cette étape jusqu’à 20 USD au-dessus de la limite ?
 
 tracker (label)
     all: « Suivi des dépenses »

@@ -20,26 +20,20 @@ pub fn cents(nanos: u64) -> u64 {
 
 /// An amount in cents as the page writes it: "$1,234.50".
 pub fn dollars(cents: u64, language: chat_words::Language) -> String {
-    use chat_words::{digits, text, times};
+    use chat_words::{Filling, digits, text, times};
     let whole = (cents / 100).to_string();
+    let whole = Filling::grouped(&whole, language).unwrap_or_else(|| digits(&whole));
     text(&times::dollar_amount(
         language,
         digits(format_args!("{:02}", cents % 100)),
-        digits(group_digits(&whole)),
+        whole,
     ))
 }
 
-/// Group a decimal string without first converting a reported count to a
-/// machine integer. The vault's allowance amounts have no integer-size cap.
-pub fn group_digits(whole: &str) -> String {
-    let mut grouped = String::new();
-    for (i, digit) in whole.chars().enumerate() {
-        if i > 0 && (whole.len() - i).is_multiple_of(3) {
-            grouped.push(',');
-        }
-        grouped.push(digit);
-    }
-    grouped
+/// Groups the digits of a whole number as the language does. They stay text, because the vault's allowance amounts can be larger than
+/// any number here.
+pub fn group_digits(whole: &str, language: chat_words::Language) -> String {
+    language.grouped(whole)
 }
 
 /// An amount of nanodollars as the page writes it, a part of a cent dropped.

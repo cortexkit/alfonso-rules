@@ -133,44 +133,34 @@ unknown_time_zone
 
 Phrases
 
-add_with_reservation (sentence)
-    all: Önceden ayrılan tutarla birlikte bu, güncel toplamı 20 USD artırır.
+allow_from_total (button)
+    all: 20 USD olan toplamı en fazla 20 USD aşmasına izin ver
 
 allow_once (button)
     all: Bir kez izin ver
 
-allow_run (button)
-    all: En fazla 20 USD ek harcamaya izin ver
+allow_over_limit (button)
+    all: Sınırı en fazla 20 USD aşmasına izin ver
 
-allow_search (sentence)
-    all: “Bir kez izin ver” bu aramayı başlatır.
+already_counted (sentence)
+    all: Bugünkü toplam, ayrılan tutarlar dahil, şimdiden 20 USD oldu.
+    period month: Bu ayki toplam, ayrılan tutarlar dahil, şimdiden 20 USD oldu.
 
 amount (value)
     all: 20 USD
 
+approval_ceiling (label)
+    all: Bu onayla bugün izin verilen en yüksek toplam
+    period month: Bu onayla bu ay izin verilen en yüksek toplam
+
 ask_once (sentence)
     all: Bir kez izin verilsin mi?
-
-blocked_at (sentence)
-    all: Sınır dolu olduğu sürece harcama engellenmiş olarak kalır.
-
-blocked_media (sentence)
-    all: Onay verilmezse medya isteği engellenmiş olarak kalır.
-
-blocked_over (sentence)
-    all: Sınırı aştığı sürece harcama engellenmiş olarak kalır.
 
 blocked_request (sentence)
     all: Onay verilmezse istek engellenmiş olarak kalır.
 
-blocked_step (sentence)
-    all: Onay verilmezse adım engellenmiş olarak kalır.
-
 cost (label)
     all: Maliyet
-
-daily_limit (label)
-    all: Günlük sınır
 
 deny (button)
     all: İzin verme
@@ -193,6 +183,16 @@ extra_run (label)
 extra_step (label)
     all: Yalnızca bu adım için ek harcama
 
+limit_amount (sentence)
+    all: Günlük sınırınız 20 USD.
+    period month: Aylık sınırınız 20 USD.
+    scope sign_in: Bu bağlı hesabın günlük sınırı 20 USD.
+    scope project: Bu projenin günlük sınırı 20 USD.
+    scope alfonso: Bu Fonsonun günlük sınırı 20 USD.
+    period month, scope sign_in: Bu bağlı hesabın aylık sınırı 20 USD.
+    period month, scope project: Bu projenin aylık sınırı 20 USD.
+    period month, scope alfonso: Bu Fonsonun aylık sınırı 20 USD.
+
 limit_balance (value)
     all: Sınır 20 USD; hesaba katılan 20 USD; kalan 20 USD
 
@@ -202,6 +202,9 @@ limit_remaining (sentence)
     scope sign_in: Bu bağlı hesabın 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
     scope project: Bu projenin 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
     scope alfonso: Bu Fonsonun 20 USD olan günlük sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    period month, scope sign_in: Bu bağlı hesabın 20 USD olan aylık sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    period month, scope project: Bu projenin 20 USD olan aylık sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
+    period month, scope alfonso: Bu Fonsonun 20 USD olan aylık sınırından, ayrılan tutarlar düşüldükten sonra 20 USD kalıyor.
 
 limit_used (sentence)
     all: 20 USD olan günlük sınırınız doldu.
@@ -209,6 +212,9 @@ limit_used (sentence)
     scope sign_in: Bu bağlı hesabın 20 USD olan günlük sınırı doldu.
     scope project: Bu projenin 20 USD olan günlük sınırı doldu.
     scope alfonso: Bu Fonsonun 20 USD olan günlük sınırı doldu.
+    period month, scope sign_in: Bu bağlı hesabın 20 USD olan aylık sınırı doldu.
+    period month, scope project: Bu projenin 20 USD olan aylık sınırı doldu.
+    period month, scope alfonso: Bu Fonsonun 20 USD olan aylık sınırı doldu.
 
 make_for (sentence)
     all: “model.json” 20 USD karşılığında oluşturulsun mu?
@@ -239,18 +245,18 @@ media_limit (label)
     scope sign_in: Bağlı hesabın günlük sınırı
     scope project: Projenin günlük sınırı
     scope alfonso: Fonsonun günlük sınırı
+    period month, scope sign_in: Bağlı hesabın aylık sınırı
+    period month, scope project: Projenin aylık sınırı
+    period month, scope alfonso: Fonsonun aylık sınırı
 
 media_reservation (sentence)
     all: Tahmini maliyet: 20 USD. Bunun için 20 USD ayrılacak.
 
 media_title (title)
-    all: Medya harcaması için onay
+    all: Medya harcamasına izin verilsin mi?
 
 model (label)
     all: Model
-
-monthly_limit (label)
-    all: Aylık sınır
 
 need_approval (label)
     all: Onay neden gerekiyor
@@ -267,6 +273,9 @@ other_limit (label)
     scope sign_in: Bağlı hesabın günlük sınırı
     scope project: Projenin günlük sınırı
     scope alfonso: Fonsonun günlük sınırı
+    period month, scope sign_in: Bağlı hesabın aylık sınırı
+    period month, scope project: Projenin aylık sınırı
+    period month, scope alfonso: Fonsonun aylık sınırı
 
 output (label)
     all: Oluşturulacak içerik
@@ -292,42 +301,38 @@ provider (label)
 request_cost (sentence)
     all: Bu isteğin maliyeti 20 USD olabilir.
 
+request_title (title)
+    all: Bu istek bir harcama sınırını aşabilsin mi?
+
 reserved (label)
     all: Ayrılan tutar
 
-resume_search (sentence)
-    all: Fonso artık beklemiyorsa arama, Fonso ona geri döndüğünde yapılır.
+restored_reservation (sentence)
+    all: Bu iş için önceden ayrılan tutar da hesaba katıldığında güncel toplam 20 USD artar.
 
 rule_asks (sentence)
     all: Bir medya kuralı onay gerektiriyor.
 
-run_above_limit (sentence)
-    all: Bu çalıştırma bugün sınırı en fazla 20 USD aşabilsin mi?
-    period month: Bu çalıştırma bu ay sınırı en fazla 20 USD aşabilsin mi?
+run_from_total (title)
+    all: Bu çalıştırma, 20 USD olan toplamı en fazla 20 USD aşabilsin mi?
 
-run_above_total (sentence)
-    all: Bu çalıştırma bugün 20 USD olan güncel toplamı en fazla 20 USD aşabilsin mi?
-    period month: Bu çalıştırma bu ay 20 USD olan güncel toplamı en fazla 20 USD aşabilsin mi?
+run_over_limit (title)
+    all: Bu çalıştırma, sınırı en fazla 20 USD aşabilsin mi?
 
-run_title (title)
-    all: Bu çalıştırma için en fazla 20 USD ek harcamaya izin verilsin mi?
+search_resume (sentence)
+    all: Aksi hâlde o programın aynı aramaya geri dönmesi gerekir.
 
-spending_limit (title)
-    all: Harcama sınırı
-
-step_above_limit (sentence)
-    all: Bugün sınırı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
-    period month: Bu ay sınırı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
-
-step_above_total (sentence)
-    all: Bugün 20 USD olan güncel toplamı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
-    period month: Bu ay 20 USD olan güncel toplamı 20 USD aşacak olsa da yalnızca bu adıma izin verilsin mi?
+search_waiting (sentence)
+    all: Aramayı isteyen program hâlâ bekliyorsa “Bir kez izin ver” bu aramayı başlatır.
 
 step_cost (sentence)
     all: Sonraki adımın maliyeti 20 USD olabilir.
 
-step_title (title)
-    all: Bu adım için 20 USD ek harcamaya izin verilsin mi?
+step_from_total (title)
+    all: Bu adım, 20 USD olan toplamı en fazla 20 USD aşabilsin mi?
+
+step_over_limit (title)
+    all: Bu adım, sınırı en fazla 20 USD aşabilsin mi?
 
 tracker (label)
     all: Harcama Takibi

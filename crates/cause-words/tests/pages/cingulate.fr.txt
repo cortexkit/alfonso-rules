@@ -64,6 +64,10 @@ too_many_permissions
 
 Phrases
 
+a_permission_in (value)
+    all: une autorisation dans « Coffre d’identifiants »
+    module without a name: une autorisation dans « newer-than-this »
+
 a_worker_wants_to_change (sentence)
     all: Un agent auxiliaire lancé par model.json veut modifier model.json
 
@@ -117,8 +121,14 @@ a_worker_wants_to_read_unnamed_file (sentence)
 a_worker_wants_to_run (sentence)
     all: Un agent auxiliaire lancé par model.json veut exécuter cette commande : model.json
 
+about (label)
+    all: Concerne
+
 action (label)
     all: Action
+
+all_computers (value)
+    all: Tous les ordinateurs
 
 all_settings (value)
     all: « Coffre d’identifiants » : tous les réglages
@@ -157,8 +167,18 @@ always_let_programs_run_outside (button)
 always_programs (label)
     all: Programmes toujours autorisés
 
+and_more (value)
+    all: et 2 autres
+    count 0: et 0 autre
+    count 1: et 1 autre
+    count 5: et 5 autres
+    count 1000000: et 1000000 d’autres
+
 answer_allowed (value)
     all: Autorisé
+
+answer_allowed_again (value)
+    all: De nouveau autorisé
 
 answer_always (value)
     all: Toujours autorisé
@@ -190,16 +210,36 @@ answer_not_allowed (value)
 answer_once (value)
     all: Autorisé une fois
 
+answer_removed (value)
+    all: Retiré
+
+answer_revoked (value)
+    all: Révoqué
+
 automation_version (value)
-    all: Version 2 sur studio
-    computer without a name: Version 2 sur c2
-    version 0: Version 0 sur studio
-    version 1: Version 1 sur studio
-    version 5: Version 5 sur studio
-    version 1000000: Version 1000000 sur studio
+    all: Version model.json sur studio
+    computer without a name: Version model.json sur c2
 
 back_to_version (label)
     all: Retour à la version
+
+by_ability_off (value)
+    all: Désactivation de la capacité
+
+by_ability_reduced (value)
+    all: Réduction des choix de la capacité
+
+by_command_line (value)
+    all: Utilisation de la ligne de commande
+
+by_plugin_off (value)
+    all: Désactivation de l’extension
+
+by_server (value)
+    all: Retrait du serveur d’outils
+
+by_server_change (value)
+    all: Acceptation d’une modification du serveur d’outils
 
 can_change (value)
     all: Peut modifier : Read issues, Close issues
@@ -243,8 +283,17 @@ covers_workers (value)
 do_not_allow (button)
     all: Ne pas autoriser
 
+do_not_allow_rule (label)
+    all: Ne pas autoriser
+
 do_not_run (button)
     all: Ne pas exécuter
+
+every_fonso (value)
+    all: Tous les Fonsos
+
+everyone_in (value)
+    all: Tout le monde dans « garden »
 
 everything (value)
     all: Tout
@@ -271,18 +320,18 @@ for_an_hour (value)
     all: Pendant une heure
 
 history_change_files (title)
-    all: Modifier 2 fichiers
-    count 0: Modifier 0 fichier
-    count 1: Modifier 1 fichier
-    count 5: Modifier 5 fichiers
-    count 1000000: Modifier 1000000 de fichiers
+    all: Modifier 2 fichiers ou dossiers
+    count 0: Modifier 0 fichier ou dossier
+    count 1: Modifier 1 fichier ou dossier
+    count 5: Modifier 5 fichiers ou dossiers
+    count 1000000: Modifier 1000000 de fichiers ou dossiers
 
 history_change_files_in (title)
-    all: Modifier 2 fichiers dans /Users/zoe/garden
-    count 0: Modifier 0 fichier dans /Users/zoe/garden
-    count 1: Modifier 1 fichier dans /Users/zoe/garden
-    count 5: Modifier 5 fichiers dans /Users/zoe/garden
-    count 1000000: Modifier 1000000 de fichiers dans /Users/zoe/garden
+    all: Modifier 2 fichiers ou dossiers dans /Users/zoe/garden
+    count 0: Modifier 0 fichier ou dossier dans /Users/zoe/garden
+    count 1: Modifier 1 fichier ou dossier dans /Users/zoe/garden
+    count 5: Modifier 5 fichiers ou dossiers dans /Users/zoe/garden
+    count 1000000: Modifier 1000000 de fichiers ou dossiers dans /Users/zoe/garden
 
 history_change_path (title)
     all: Modifier /Users/zoe/garden/plan.md
@@ -291,6 +340,10 @@ history_change_service_settings (title)
     all: Modifier des réglages du service CortexKit
 
 history_change_settings (title)
+    all: Modifier des réglages de « Coffre d’identifiants »
+    module without a name: Modifier des réglages de « newer-than-this »
+
+history_change_settings_of_several (title)
     all: Modifier des réglages : Approvals, Usage Limits
 
 history_change_unnamed_file (title)
@@ -298,6 +351,16 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: Historique supprimé
+
+history_denial_removed (title)
+    all: Un « Ne pas autoriser » retiré
+
+history_denials_lifted (title)
+    all: 2 règles « Ne pas autoriser » annulées sur tous les ordinateurs
+    count 0: 0 règles « Ne pas autoriser » annulées sur tous les ordinateurs
+    count 1: Un « Ne pas autoriser » annulé sur tous les ordinateurs
+    count 5: 5 règles « Ne pas autoriser » annulées sur tous les ordinateurs
+    count 1000000: 1000000 de règles « Ne pas autoriser » annulées sur tous les ordinateurs
 
 history_give_program_more_access (title)
     all: Donner au programme « harbour-cli » plus d’accès au coffre
@@ -326,7 +389,6 @@ history_permission (title)
     named, none, nothing, computer, computers 1: Calendar · Pour tout l’ordinateur Studio.
     secret, none, sign_in_to, fonso, computers 1: Secret « shop-login » : pour se connecter à example.com, shop.example.com. Pour Cedar, sur Studio.
     secret, none, sudo_on, fonso, computers 1: Secret « admin-password » : pour sudo sur Studio. Pour Cedar, sur Studio.
-    secret, none, ssh_for, fonso_and_workers, computers 1: Secret « server-key » : pour les connexions SSH à anna@server.example.com (port 22). Pour Cedar et tous ses agents auxiliaires, sur Studio.
     named, none, nothing, fonso, computers 1: Gmail · Pour Juniper, sur studio.
     named, none, named, fonso, computers 1: Gmail : Read issues, Close issues. Pour Juniper, sur studio.
     named, none, read, fonso, computers 1: Gmail : lire. Pour Juniper, sur studio.
@@ -339,7 +401,6 @@ history_permission (title)
     named, none, sent_only_to, fonso, computers 1: Gmail : envoi uniquement à api.example.com, files.example.com. Pour Juniper, sur studio.
     named, none, sign_in_to, fonso, computers 1: Gmail : pour se connecter à example.com, shop.example.com. Pour Juniper, sur studio.
     named, none, sudo_on, fonso, computers 1: Gmail : pour sudo sur studio. Pour Juniper, sur studio.
-    named, none, ssh_for, fonso, computers 1: Gmail : pour les connexions SSH à anna@server.example.com (port 22). Pour Juniper, sur studio.
     secret, none, read, fonso, computers 1: Secret « weather-key » : lire. Pour Juniper, sur studio.
     named, in, read, fonso, computers 1: GitHub (example/shop) : lire. Pour Juniper, sur studio.
     secret, in, read, fonso, computers 1: Secret « weather-key » (example/shop) : lire. Pour Juniper, sur studio.
@@ -367,7 +428,6 @@ history_permission (title)
     named, in, read_change, computer, computers 1000000: GitHub (example/shop) : lire et modifier. Pour 1000000 d’ordinateurs entiers.
     named, none, read, fonso, computers 1, but no computer: Gmail : lire. Pour Juniper, sur un ordinateur.
     named, none, read, computer, computers 1, but no computer: Gmail : lire. Pour un ordinateur entier.
-    secret, none, ssh_for, fonso, computers 1, but no host: Secret « weather-key » : pour les connexions SSH à un autre ordinateur. Pour Juniper, sur studio.
     secret, none, sent_only_to, fonso, computers 1, but no places: Secret « weather-key » : envoi uniquement à certains destinataires. Pour Juniper, sur studio.
     secret, none, sign_in_to, fonso, computers 1, but no places: Secret « weather-key » : pour se connecter à certains sites web. Pour Juniper, sur studio.
     named, in, read, fonso, computers 1, but no resource: GitHub (à un seul endroit) : lire. Pour Juniper, sur studio.
@@ -401,18 +461,18 @@ history_permissions (title)
     count 5, computers 1, but no computer: 5 autorisations, sur un ordinateur
 
 history_read_files (title)
-    all: Lire 2 fichiers
-    count 0: Lire 0 fichier
-    count 1: Lire 1 fichier
-    count 5: Lire 5 fichiers
-    count 1000000: Lire 1000000 de fichiers
+    all: Lire 2 fichiers ou dossiers
+    count 0: Lire 0 fichier ou dossier
+    count 1: Lire 1 fichier ou dossier
+    count 5: Lire 5 fichiers ou dossiers
+    count 1000000: Lire 1000000 de fichiers ou dossiers
 
 history_read_files_in (title)
-    all: Lire 2 fichiers dans /Users/zoe/garden
-    count 0: Lire 0 fichier dans /Users/zoe/garden
-    count 1: Lire 1 fichier dans /Users/zoe/garden
-    count 5: Lire 5 fichiers dans /Users/zoe/garden
-    count 1000000: Lire 1000000 de fichiers dans /Users/zoe/garden
+    all: Lire 2 fichiers ou dossiers dans /Users/zoe/garden
+    count 0: Lire 0 fichier ou dossier dans /Users/zoe/garden
+    count 1: Lire 1 fichier ou dossier dans /Users/zoe/garden
+    count 5: Lire 5 fichiers ou dossiers dans /Users/zoe/garden
+    count 1000000: Lire 1000000 de fichiers ou dossiers dans /Users/zoe/garden
 
 history_read_path (title)
     all: Lire /Users/zoe/garden/plan.md
@@ -423,6 +483,9 @@ history_read_unnamed_file (title)
 history_recovery_file (title)
     all: Créer un fichier de récupération avec clé d’accès pour studio
     computer without a name: Créer un fichier de récupération avec clé d’accès pour c2
+
+history_revoked (title)
+    all: Révoqué
 
 history_run_command (title)
     all: Exécuter : npm test
@@ -453,10 +516,15 @@ history_use_secrets (title)
     count 1000000: Utiliser 1000000 de secrets enregistrés
 
 holder_computer (label)
-    all: Cet ordinateur
+    all: studio
+    computer without a name: c2
+    without computer: Cet ordinateur
 
 how_long (label)
     all: Durée
+
+kept_by (label)
+    all: Conservé par
 
 macos_permission (title)
     all: Autorisation macOS
@@ -478,6 +546,10 @@ module_declares (value)
     module without a name: « newer-than-this » : ce dont le module dit avoir besoin
     without module: Ce dont le module dit avoir besoin
 
+module_name (value)
+    all: Coffre d’identifiants
+    module without a name: newer-than-this
+
 named_in (value)
     all: GitHub (example/shop)
 
@@ -493,8 +565,14 @@ named_to (value)
 new_program (label)
     all: Nouveau programme
 
+no_longer_counts (label)
+    all: Ne s’applique plus
+
 once (value)
     all: Une fois
+
+permission (label)
+    all: Autorisation
 
 program (value)
     all: « Coffre d’identifiants » : programme /usr/local/bin/harbour
@@ -516,10 +594,27 @@ reads_files (value)
 reason (label)
     all: Raison
 
+removed_on (label)
+    all: Retiré sur
+
+removed_with (label)
+    all: Retiré par
+
 reviewed_program (value)
-    all: « Coffre d’identifiants » : le programme vérifié
-    module without a name: « newer-than-this » : le programme vérifié
-    without module: Le programme vérifié
+    all: « Coffre d’identifiants » : le programme approuvé
+    module without a name: « newer-than-this » : le programme approuvé
+    without module: Le programme approuvé
+
+revoke_only_here (sentence)
+    all: Cela s’applique peut-être aussi sur vos autres ordinateurs. Cette version de CortexKit ne peut le révoquer que sur cet ordinateur.
+    on studio: Cela s’applique peut-être aussi sur vos autres ordinateurs. La version de CortexKit sur studio ne peut le révoquer que là-bas.
+    on one without a name: Cela s’applique peut-être aussi sur vos autres ordinateurs. La version de CortexKit de cet autre ordinateur ne peut le révoquer que là-bas.
+
+revoked_on (label)
+    all: Révoqué sur
+
+revoked_with (label)
+    all: Révoqué par
 
 run_once (button)
     all: Exécuter une fois
@@ -561,7 +656,7 @@ settings_file (label)
     all: Fichier de réglages
 
 settings_file_accepted (value)
-    all: Accepter settings.json dans /Users/zoe/garden en l’état
+    all: Accepter settings.json dans /Users/zoe/garden tel qu’il était alors
 
 settings_file_changes (value)
     all: Modifier settings.json dans /Users/zoe/garden
@@ -579,6 +674,14 @@ shell_command (label)
 
 sign_in_with_this_login (value)
     all: Se connecter avec cet identifiant
+
+stopped_by_a_denial (sentence)
+    all: Sans effet pour le moment : un « Ne pas autoriser » l’empêche.
+
+this_computer (value)
+    all: Cet ordinateur
+    on studio: studio
+    on one without a name: L’autre ordinateur
 
 until_revoked (value)
     all: Jusqu’à ce que vous la révoquiez
@@ -602,11 +705,7 @@ until_worker_ends_reading_everything_in (button)
     all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans model.json
 
 used_by_ssh_for (value)
-    all: Utilisé par SSH pour anna@server.example.com (port 2)
-    port 0: Utilisé par SSH pour anna@server.example.com (port 0)
-    port 1: Utilisé par SSH pour anna@server.example.com (port 1)
-    port 5: Utilisé par SSH pour anna@server.example.com (port 5)
-    port 1000000: Utilisé par SSH pour anna@server.example.com (port 1000000)
+    all: Utilisé par SSH pour anna@server.example.com (port model.json)
 
 used_by_sudo_on (value)
     all: Utilisé par sudo sur studio
@@ -688,4 +787,7 @@ what_for (label)
 
 worker_permission (title)
     all: Autorisation pour un agent auxiliaire
+
+you (value)
+    all: Vous
 

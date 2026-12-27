@@ -1,0 +1,309 @@
+=== fleet
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+De tu límite diario de $10.00 quedan $4.10 tras descontar las reservas. Esta solicitud podría costar $5.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $10.00
+    Pagado hoy | $1.50
+    Reservado | $3.25
+    Estimación, a la espera del precio definitivo | $1.15
+    Coste estimado de la solicitud | $5.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== fonso
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Del límite mensual de $5.00 de este Fonso quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite mensual del Fonso | $5.00
+    Pagado este mes | $0.00
+    Reservado | $2.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== project
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Del límite mensual de $5.00 de este proyecto quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite mensual del proyecto | $5.00
+    Pagado este mes | $0.00
+    Reservado | $2.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== remaining
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $1.00
+    Reservado | $1.80
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== restored-run
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+De tu límite diario de $10.00 quedan $5.00 tras descontar las reservas. Esta solicitud podría costar $1.00. Contando la reserva anterior para este trabajo, el total aumentaría en $8.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $10.00
+    Pagado hoy | $0.00
+    Reservado | $5.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $1.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== run-once
+
+¿Permitir a este paso hasta $5.80 por encima del límite?
+
+De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. El siguiente paso podría costar $8.00. ¿Permitir a este paso hasta $5.80 por encima del límite?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $1.00
+    Reservado | $1.80
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado del paso | $8.00
+    Extra solo para este paso | $5.80
+    Total máximo hoy con esta aprobación | $10.80
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== run-over
+
+¿Permitir a esta ejecución hasta $1.00 por encima de los $7.00 actuales?
+
+Tu límite diario es de $5.00. El total de hoy ya es de $7.00, contando las reservas. El siguiente paso podría costar $0.08. ¿Permitir a esta ejecución hasta $1.00 por encima de los $7.00 actuales?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $1.00
+    Reservado | $6.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado del paso | $0.08
+    Extra solo para esta ejecución | $1.00
+    Total máximo hoy con esta aprobación | $8.00
+
+[ Permitir hasta $1.00 por encima de los $7.00 actuales ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== run-remaining
+
+¿Permitir a esta ejecución hasta $5.00 por encima del límite?
+
+De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. El siguiente paso podría costar $4.00. ¿Permitir a esta ejecución hasta $5.00 por encima del límite?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $1.00
+    Reservado | $1.80
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado del paso | $4.00
+    Extra solo para esta ejecución | $5.00
+    Total máximo hoy con esta aprobación | $10.00
+
+[ Permitir hasta $5.00 por encima del límite ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== run-step-over-total
+
+¿Permitir a este paso hasta $9.00 por encima de los $7.00 actuales?
+
+Tu límite mensual es de $5.00. El total de este mes ya es de $7.00, contando las reservas. El siguiente paso podría costar $8.00. Contando la reserva anterior para este trabajo, el total aumentaría en $9.00. ¿Permitir a este paso hasta $9.00 por encima de los $7.00 actuales?
+
+Control de gastos
+
+    Límite mensual general | $5.00
+    Pagado este mes | $1.00
+    Reservado | $6.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado del paso | $8.00
+    Extra solo para este paso | $9.00
+    Total máximo este mes con esta aprobación | $16.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== search
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+De tu límite diario de $5.00 quedan $2.20 tras descontar las reservas. Esta solicitud podría costar $4.00. «Permitir una vez» inicia esta búsqueda si el programa que la solicitó sigue esperando. De lo contrario, ese programa tendrá que retomar la misma búsqueda.
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $1.00
+    Reservado | $1.80
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== several-limits
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Del límite diario de $5.00 de esta sesión quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. El límite mensual de $2.00 de este Fonso está agotado. Del límite diario de $4.00 de este proyecto quedan $2.00 tras descontar las reservas. De tu límite mensual de $5.00 quedan $1.50 tras descontar las reservas. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario de la sesión | $5.00
+    Pagado hoy | $0.00
+    Reservado | $2.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+    Límite mensual del Fonso | Límite $2.00; contabilizado $2.00; restante $0.00
+    Límite diario del proyecto | Límite $4.00; contabilizado $2.00; restante $2.00
+    Límite mensual general | Límite $5.00; contabilizado $3.50; restante $1.50
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== sign-in
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Del límite diario de $5.00 de esta sesión quedan $3.00 tras descontar las reservas. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario de la sesión | $5.00
+    Pagado hoy | $0.00
+    Reservado | $2.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== unpriced
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Tu límite diario de $5.00 está agotado. No se conoce el precio de esta solicitud. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $5.00
+    Reservado | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Precio | Desconocido
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== unpriced-increase
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+De tu límite diario de $5.000000001 quedan $2.200000001 tras descontar las reservas. No se conoce el precio de esta solicitud. Contando la reserva anterior para este trabajo, el total aumentaría en $3.000000002. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $5.000000001
+    Pagado hoy | $1.00
+    Reservado | $1.80
+    Estimación, a la espera del precio definitivo | $0.00
+    Precio | Desconocido
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== used-up
+
+¿Permitir que esta solicitud supere un límite de gasto?
+
+Tu límite diario de $5.00 está agotado. Esta solicitud podría costar $4.00. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Límite diario general | $5.00
+    Pagado hoy | $5.00
+    Reservado | $0.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado de la solicitud | $4.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+

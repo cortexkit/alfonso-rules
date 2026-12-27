@@ -1,6 +1,6 @@
 === allowance-exhausted
 
-Ausgaben für Medien genehmigen
+Ausgaben für Medien erlauben?
 
 „one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Damit würde ein Medienbudget überschritten. Einmal erlauben?
 
@@ -21,7 +21,7 @@ Ausgabenübersicht
 
 === default-ask
 
-Ausgaben für Medien genehmigen
+Ausgaben für Medien erlauben?
 
 „one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Es ist kein Medienbudget festgelegt. Einmal erlauben?
 
@@ -39,7 +39,7 @@ Ausgabenübersicht
 
 === ordinary-limit-only
 
-Ausgaben für Medien genehmigen
+Ausgaben für Medien erlauben?
 
 „one 10-second video“ für $1.12 erstellen? Damit würde ein Ausgabenlimit überschritten. Einmal erlauben?
 
@@ -58,7 +58,7 @@ Ausgabenübersicht
 
 === rule-ask
 
-Ausgaben für Medien genehmigen
+Ausgaben für Medien erlauben?
 
 „one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür sollen $1.68 reserviert werden. Eine Medienregel verlangt eine Genehmigung. Einmal erlauben?
 
@@ -76,7 +76,7 @@ Ausgabenübersicht
 
 === scoped-limit
 
-Ausgaben für Medien genehmigen
+Ausgaben für Medien erlauben?
 
 „one 10-second video“ für $1.12 erstellen? Damit würde ein Ausgabenlimit überschritten. Einmal erlauben?
 

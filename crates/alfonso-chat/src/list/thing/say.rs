@@ -5,7 +5,7 @@ use super::*;
 use crate::rows::items::{Changes, Sent};
 use crate::transcript::{SayMedia, SayReply};
 
-use chat_words::digits;
+use chat_words::{decimal, digits};
 
 impl One<'_> {
     pub(super) fn say(&self) -> Made {
@@ -105,7 +105,7 @@ fn size(bytes: u64, language: Language) -> String {
         1_000..1_000_000 => list::file_size_kilobytes(language, digits((bytes + 500) / 1_000)),
         _ => list::file_size_megabytes(
             language,
-            digits(format_args!("{:.1}", bytes as f64 / 1_000_000.)),
+            decimal(language, format_args!("{:.1}", bytes as f64 / 1_000_000.)),
         ),
     })
 }

@@ -64,6 +64,10 @@ too_many_permissions
 
 Phrases
 
+a_permission_in (value)
+    all: “凭据保险库”中的一项权限
+    module without a name: “newer-than-this”中的一项权限
+
 a_worker_wants_to_change (sentence)
     all: model.json 的一个辅助智能体想更改 model.json
 
@@ -117,8 +121,14 @@ a_worker_wants_to_read_unnamed_file (sentence)
 a_worker_wants_to_run (sentence)
     all: model.json 的一个辅助智能体想运行：model.json
 
+about (label)
+    all: 相关内容
+
 action (label)
     all: 操作
+
+all_computers (value)
+    all: 所有电脑
 
 all_settings (value)
     all: “凭据保险库”：所有设置
@@ -157,8 +167,18 @@ always_let_programs_run_outside (button)
 always_programs (label)
     all: 始终允许的程序
 
+and_more (value)
+    all: 以及另外 2 项
+    count 0: 以及另外 0 项
+    count 1: 以及另外 1 项
+    count 5: 以及另外 5 项
+    count 1000000: 以及另外 1000000 项
+
 answer_allowed (value)
     all: 已允许
+
+answer_allowed_again (value)
+    all: 已重新允许
 
 answer_always (value)
     all: 始终允许
@@ -190,16 +210,36 @@ answer_not_allowed (value)
 answer_once (value)
     all: 已允许一次
 
+answer_removed (value)
+    all: 已移除
+
+answer_revoked (value)
+    all: 已撤销
+
 automation_version (value)
-    all: studio 上的版本 2
-    computer without a name: c2 上的版本 2
-    version 0: studio 上的版本 0
-    version 1: studio 上的版本 1
-    version 5: studio 上的版本 5
-    version 1000000: studio 上的版本 1000000
+    all: studio 上的版本 model.json
+    computer without a name: c2 上的版本 model.json
 
 back_to_version (label)
     all: 恢复到版本
+
+by_ability_off (value)
+    all: 关闭该能力
+
+by_ability_reduced (value)
+    all: 为该能力保留更少的选项
+
+by_command_line (value)
+    all: 使用命令行
+
+by_plugin_off (value)
+    all: 关闭该插件
+
+by_server (value)
+    all: 移除工具服务器
+
+by_server_change (value)
+    all: 接受工具服务器的更改
 
 can_change (value)
     all: 可以更改：Read issues, Close issues
@@ -243,8 +283,17 @@ covers_workers (value)
 do_not_allow (button)
     all: 不允许
 
+do_not_allow_rule (label)
+    all: 不允许
+
 do_not_run (button)
     all: 不运行
+
+every_fonso (value)
+    all: 所有 Fonso
+
+everyone_in (value)
+    all: “garden”中的所有成员
 
 everything (value)
     all: 所有内容
@@ -271,18 +320,18 @@ for_an_hour (value)
     all: 一小时内
 
 history_change_files (title)
-    all: 更改 2 个文件
-    count 0: 更改 0 个文件
-    count 1: 更改 1 个文件
-    count 5: 更改 5 个文件
-    count 1000000: 更改 1000000 个文件
+    all: 更改 2 个文件或文件夹
+    count 0: 更改 0 个文件或文件夹
+    count 1: 更改 1 个文件或文件夹
+    count 5: 更改 5 个文件或文件夹
+    count 1000000: 更改 1000000 个文件或文件夹
 
 history_change_files_in (title)
-    all: 更改 /Users/zoe/garden 中的 2 个文件
-    count 0: 更改 /Users/zoe/garden 中的 0 个文件
-    count 1: 更改 /Users/zoe/garden 中的 1 个文件
-    count 5: 更改 /Users/zoe/garden 中的 5 个文件
-    count 1000000: 更改 /Users/zoe/garden 中的 1000000 个文件
+    all: 更改 /Users/zoe/garden 中的 2 个文件或文件夹
+    count 0: 更改 /Users/zoe/garden 中的 0 个文件或文件夹
+    count 1: 更改 /Users/zoe/garden 中的 1 个文件或文件夹
+    count 5: 更改 /Users/zoe/garden 中的 5 个文件或文件夹
+    count 1000000: 更改 /Users/zoe/garden 中的 1000000 个文件或文件夹
 
 history_change_path (title)
     all: 更改 /Users/zoe/garden/plan.md
@@ -291,6 +340,10 @@ history_change_service_settings (title)
     all: 更改 CortexKit 服务的设置
 
 history_change_settings (title)
+    all: 更改“凭据保险库”的设置
+    module without a name: 更改“newer-than-this”的设置
+
+history_change_settings_of_several (title)
     all: 更改以下部分的设置：Approvals, Usage Limits
 
 history_change_unnamed_file (title)
@@ -298,6 +351,16 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: 历史记录已删除
+
+history_denial_removed (title)
+    all: 已移除一条“不允许”规则
+
+history_denials_lifted (title)
+    all: 已在所有电脑上收回 2 条“不允许”规则
+    count 0: 已在所有电脑上收回 0 条“不允许”规则
+    count 1: 已在所有电脑上收回一条“不允许”规则
+    count 5: 已在所有电脑上收回 5 条“不允许”规则
+    count 1000000: 已在所有电脑上收回 1000000 条“不允许”规则
 
 history_give_program_more_access (title)
     all: 给程序“harbour-cli”更多保险库访问权限
@@ -326,7 +389,6 @@ history_permission (title)
     named, none, nothing, computer, computers 1: Calendar。适用于整台电脑 Studio。
     secret, none, sign_in_to, fonso, computers 1: 机密信息“shop-login”：用于登录 example.com, shop.example.com。适用于 Cedar，在 Studio 上。
     secret, none, sudo_on, fonso, computers 1: 机密信息“admin-password”：供 Studio 上的 sudo 使用。适用于 Cedar，在 Studio 上。
-    secret, none, ssh_for, fonso_and_workers, computers 1: 机密信息“server-key”：用于通过 SSH 连接 anna@server.example.com:22。适用于 Cedar 及其辅助智能体，在 Studio 上。
     named, none, nothing, fonso, computers 1: Gmail。适用于 Juniper，在 studio 上。
     named, none, named, fonso, computers 1: Gmail：Read issues, Close issues。适用于 Juniper，在 studio 上。
     named, none, read, fonso, computers 1: Gmail：读取。适用于 Juniper，在 studio 上。
@@ -339,7 +401,6 @@ history_permission (title)
     named, none, sent_only_to, fonso, computers 1: Gmail：仅发送给 api.example.com, files.example.com。适用于 Juniper，在 studio 上。
     named, none, sign_in_to, fonso, computers 1: Gmail：用于登录 example.com, shop.example.com。适用于 Juniper，在 studio 上。
     named, none, sudo_on, fonso, computers 1: Gmail：供 studio 上的 sudo 使用。适用于 Juniper，在 studio 上。
-    named, none, ssh_for, fonso, computers 1: Gmail：用于通过 SSH 连接 anna@server.example.com:22。适用于 Juniper，在 studio 上。
     secret, none, read, fonso, computers 1: 机密信息“weather-key”：读取。适用于 Juniper，在 studio 上。
     named, in, read, fonso, computers 1: GitHub（example/shop）：读取。适用于 Juniper，在 studio 上。
     secret, in, read, fonso, computers 1: 机密信息“weather-key”（example/shop）：读取。适用于 Juniper，在 studio 上。
@@ -361,7 +422,6 @@ history_permission (title)
     named, in, read_change, computer, computers 5: GitHub（example/shop）：读取和更改。适用于整台电脑，共 5 台。
     named, none, read, fonso, computers 1, but no computer: Gmail：读取。适用于 Juniper，在一台电脑上。
     named, none, read, computer, computers 1, but no computer: Gmail：读取。适用于一整台电脑。
-    secret, none, ssh_for, fonso, computers 1, but no host: 机密信息“weather-key”：用于通过 SSH 连接另一台电脑。适用于 Juniper，在 studio 上。
     secret, none, sent_only_to, fonso, computers 1, but no places: 机密信息“weather-key”：仅发送给特定的接收方。适用于 Juniper，在 studio 上。
     secret, none, sign_in_to, fonso, computers 1, but no places: 机密信息“weather-key”：用于登录特定的网站。适用于 Juniper，在 studio 上。
     named, in, read, fonso, computers 1, but no resource: GitHub（在一个位置）：读取。适用于 Juniper，在 studio 上。
@@ -391,18 +451,18 @@ history_permissions (title)
     count 5, computers 1, but no computer: 5 项权限，在一台电脑上
 
 history_read_files (title)
-    all: 读取 2 个文件
-    count 0: 读取 0 个文件
-    count 1: 读取 1 个文件
-    count 5: 读取 5 个文件
-    count 1000000: 读取 1000000 个文件
+    all: 读取 2 个文件或文件夹
+    count 0: 读取 0 个文件或文件夹
+    count 1: 读取 1 个文件或文件夹
+    count 5: 读取 5 个文件或文件夹
+    count 1000000: 读取 1000000 个文件或文件夹
 
 history_read_files_in (title)
-    all: 读取 /Users/zoe/garden 中的 2 个文件
-    count 0: 读取 /Users/zoe/garden 中的 0 个文件
-    count 1: 读取 /Users/zoe/garden 中的 1 个文件
-    count 5: 读取 /Users/zoe/garden 中的 5 个文件
-    count 1000000: 读取 /Users/zoe/garden 中的 1000000 个文件
+    all: 读取 /Users/zoe/garden 中的 2 个文件或文件夹
+    count 0: 读取 /Users/zoe/garden 中的 0 个文件或文件夹
+    count 1: 读取 /Users/zoe/garden 中的 1 个文件或文件夹
+    count 5: 读取 /Users/zoe/garden 中的 5 个文件或文件夹
+    count 1000000: 读取 /Users/zoe/garden 中的 1000000 个文件或文件夹
 
 history_read_path (title)
     all: 读取 /Users/zoe/garden/plan.md
@@ -413,6 +473,9 @@ history_read_unnamed_file (title)
 history_recovery_file (title)
     all: 为 studio 创建用于恢复的通行密钥文件
     computer without a name: 为 c2 创建用于恢复的通行密钥文件
+
+history_revoked (title)
+    all: 已撤销
 
 history_run_command (title)
     all: 运行：npm test
@@ -443,10 +506,15 @@ history_use_secrets (title)
     count 1000000: 使用 1000000 个已保存的机密信息
 
 holder_computer (label)
-    all: 这台电脑
+    all: studio
+    computer without a name: c2
+    without computer: 这台电脑
 
 how_long (label)
     all: 有效时长
+
+kept_by (label)
+    all: 保存方
 
 macos_permission (title)
     all: macOS 权限
@@ -468,6 +536,10 @@ module_declares (value)
     module without a name: “newer-than-this”：模块声明的需求
     without module: 模块声明的需求
 
+module_name (value)
+    all: 凭据保险库
+    module without a name: newer-than-this
+
 named_in (value)
     all: GitHub（example/shop）
 
@@ -483,8 +555,14 @@ named_to (value)
 new_program (label)
     all: 新程序
 
+no_longer_counts (label)
+    all: 不再生效
+
 once (value)
     all: 一次
+
+permission (label)
+    all: 权限
 
 program (value)
     all: “凭据保险库”：程序 /usr/local/bin/harbour
@@ -506,10 +584,27 @@ reads_files (value)
 reason (label)
     all: 原因
 
+removed_on (label)
+    all: 移除位置
+
+removed_with (label)
+    all: 移除方式
+
 reviewed_program (value)
-    all: “凭据保险库”：审阅过的程序
-    module without a name: “newer-than-this”：审阅过的程序
-    without module: 审阅过的程序
+    all: “凭据保险库”：已批准的程序
+    module without a name: “newer-than-this”：已批准的程序
+    without module: 已批准的程序
+
+revoke_only_here (sentence)
+    all: 这可能也适用于你的其他电脑。这个版本的 CortexKit 只能在这台电脑上撤销它。
+    on studio: 这可能也适用于你的其他电脑。studio 上的 CortexKit 版本只能在那里撤销它。
+    on one without a name: 这可能也适用于你的其他电脑。那台电脑上的 CortexKit 版本只能在那里撤销它。
+
+revoked_on (label)
+    all: 撤销位置
+
+revoked_with (label)
+    all: 撤销方式
 
 run_once (button)
     all: 运行一次
@@ -551,7 +646,7 @@ settings_file (label)
     all: 设置文件
 
 settings_file_accepted (value)
-    all: 按原样接受 /Users/zoe/garden 中的 settings.json
+    all: 接受 /Users/zoe/garden 中 settings.json 当时的内容
 
 settings_file_changes (value)
     all: 更改 /Users/zoe/garden 中的 settings.json
@@ -569,6 +664,14 @@ shell_command (label)
 
 sign_in_with_this_login (value)
     all: 用这个登录信息登录
+
+stopped_by_a_denial (sentence)
+    all: 目前不起作用：有一条“不允许”规则阻止了它。
+
+this_computer (value)
+    all: 这台电脑
+    on studio: studio
+    on one without a name: 那台电脑
 
 until_revoked (value)
     all: 直到你撤销
@@ -592,11 +695,7 @@ until_worker_ends_reading_everything_in (button)
     all: 在这个辅助智能体结束工作之前允许读取 model.json 中的所有内容
 
 used_by_ssh_for (value)
-    all: 供 SSH 用于 anna@server.example.com:2
-    port 0: 供 SSH 用于 anna@server.example.com:0
-    port 1: 供 SSH 用于 anna@server.example.com:1
-    port 5: 供 SSH 用于 anna@server.example.com:5
-    port 1000000: 供 SSH 用于 anna@server.example.com:1000000
+    all: 供 SSH 用于 anna@server.example.com:model.json
 
 used_by_sudo_on (value)
     all: 供 studio 上的 sudo 使用
@@ -678,4 +777,7 @@ what_for (label)
 
 worker_permission (title)
     all: 辅助智能体的权限
+
+you (value)
+    all: 你
 

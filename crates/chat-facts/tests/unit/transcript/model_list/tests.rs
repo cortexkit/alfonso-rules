@@ -27,7 +27,7 @@ fn with_cause(cause: &str) -> LastRun {
 /// never as withdrawn.
 #[test]
 fn a_stopped_reply_says_what_is_wrong_with_the_model_list_and_stays_calm() {
-    let unchecked = "The reply stopped: Studio couldn\u{2019}t check the list of AI models.";
+    let unchecked = "The reply stopped. Studio couldn\u{2019}t check the list of AI models.";
     for (run, words) in [
         (
             recorded_run(WITHDRAWN_PAGE),
@@ -115,7 +115,7 @@ fn a_computer_without_a_name_is_this_one_or_the_other_one() {
         run.ending(0, Zone::Utc, crate::Language::English)
             .unwrap()
             .words,
-        "The reply stopped: This computer couldn\u{2019}t check the list of AI models."
+        "The reply stopped. This computer couldn\u{2019}t check the list of AI models."
     );
 }
 

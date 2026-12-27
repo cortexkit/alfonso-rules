@@ -1,0 +1,21 @@
+=== made-up-run-from-total
+
+Darf dieser Durchlauf bis zu $1.00 über die bisherigen $7.00 gehen?
+
+Dein Tageslimit beträgt $5.00. Heute liegt die Gesamtsumme einschließlich Reservierungen schon bei $7.00. Der nächste Schritt könnte $0.08 kosten.
+
+Ausgabenübersicht
+
+    Höchste Gesamtsumme heute mit dieser Genehmigung | $8.00
+    Heute bezahlt | $1.00
+    Reserviert | $6.00
+    Geschätzt, Preis steht noch aus | $0.00
+    Geschätzte Kosten des Schritts | $0.08
+    Extra nur für diesen Durchlauf | $1.00
+
+[ Bis zu $1.00 über den bisherigen $7.00 erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+

@@ -1,0 +1,309 @@
+=== fleet
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$10.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $4.10 kalıyor. Bu isteğin maliyeti $5.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $10.00
+    Bugün ödenen | $1.50
+    Ayrılan tutar | $3.25
+    Tahmini, kesin fiyatı bekleniyor | $1.15
+    İsteğin tahmini maliyeti | $5.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== fonso
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+Bu Fonsonun $5.00 olan aylık sınırından, ayrılan tutarlar düşüldükten sonra $3.00 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Fonsonun aylık sınırı | $5.00
+    Bu ay ödenen | $0.00
+    Ayrılan tutar | $2.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== project
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+Bu projenin $5.00 olan aylık sınırından, ayrılan tutarlar düşüldükten sonra $3.00 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Projenin aylık sınırı | $5.00
+    Bu ay ödenen | $0.00
+    Ayrılan tutar | $2.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== remaining
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$5.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $2.20 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $1.80
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== restored-run
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$10.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $5.00 kalıyor. Bu isteğin maliyeti $1.00 olabilir. Bu iş için önceden ayrılan tutar da hesaba katıldığında güncel toplam $8.00 artar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $10.00
+    Bugün ödenen | $0.00
+    Ayrılan tutar | $5.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $1.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== run-once
+
+Bu adım, sınırı en fazla $5.80 aşabilsin mi?
+
+$5.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $2.20 kalıyor. Sonraki adımın maliyeti $8.00 olabilir. Bu adım, sınırı en fazla $5.80 aşabilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $1.80
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Adımın tahmini maliyeti | $8.00
+    Yalnızca bu adım için ek harcama | $5.80
+    Bu onayla bugün izin verilen en yüksek toplam | $10.80
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== run-over
+
+Bu çalıştırma, $7.00 olan toplamı en fazla $1.00 aşabilsin mi?
+
+Günlük sınırınız $5.00. Bugünkü toplam, ayrılan tutarlar dahil, şimdiden $7.00 oldu. Sonraki adımın maliyeti $0.08 olabilir. Bu çalıştırma, $7.00 olan toplamı en fazla $1.00 aşabilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $6.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Adımın tahmini maliyeti | $0.08
+    Yalnızca bu çalıştırma için ek harcama | $1.00
+    Bu onayla bugün izin verilen en yüksek toplam | $8.00
+
+[ $7.00 olan toplamı en fazla $1.00 aşmasına izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== run-remaining
+
+Bu çalıştırma, sınırı en fazla $5.00 aşabilsin mi?
+
+$5.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $2.20 kalıyor. Sonraki adımın maliyeti $4.00 olabilir. Bu çalıştırma, sınırı en fazla $5.00 aşabilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $1.80
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Adımın tahmini maliyeti | $4.00
+    Yalnızca bu çalıştırma için ek harcama | $5.00
+    Bu onayla bugün izin verilen en yüksek toplam | $10.00
+
+[ Sınırı en fazla $5.00 aşmasına izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== run-step-over-total
+
+Bu adım, $7.00 olan toplamı en fazla $9.00 aşabilsin mi?
+
+Aylık sınırınız $5.00. Bu ayki toplam, ayrılan tutarlar dahil, şimdiden $7.00 oldu. Sonraki adımın maliyeti $8.00 olabilir. Bu iş için önceden ayrılan tutar da hesaba katıldığında güncel toplam $9.00 artar. Bu adım, $7.00 olan toplamı en fazla $9.00 aşabilsin mi?
+
+Harcama Takibi
+
+    Genel aylık sınır | $5.00
+    Bu ay ödenen | $1.00
+    Ayrılan tutar | $6.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Adımın tahmini maliyeti | $8.00
+    Yalnızca bu adım için ek harcama | $9.00
+    Bu onayla bu ay izin verilen en yüksek toplam | $16.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== search
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$5.00 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $2.20 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Aramayı isteyen program hâlâ bekliyorsa “Bir kez izin ver” bu aramayı başlatır. Aksi hâlde o programın aynı aramaya geri dönmesi gerekir.
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $1.80
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== several-limits
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+Bu bağlı hesabın $5.00 olan günlük sınırından, ayrılan tutarlar düşüldükten sonra $3.00 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Bu Fonsonun $2.00 olan aylık sınırı doldu. Bu projenin $4.00 olan günlük sınırından, ayrılan tutarlar düşüldükten sonra $2.00 kalıyor. $5.00 olan aylık sınırınızdan, ayrılan tutarlar düşüldükten sonra $1.50 kalıyor. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Bağlı hesabın günlük sınırı | $5.00
+    Bugün ödenen | $0.00
+    Ayrılan tutar | $2.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+    Fonsonun aylık sınırı | Sınır $2.00; hesaba katılan $2.00; kalan $0.00
+    Projenin günlük sınırı | Sınır $4.00; hesaba katılan $2.00; kalan $2.00
+    Genel aylık sınır | Sınır $5.00; hesaba katılan $3.50; kalan $1.50
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== sign-in
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+Bu bağlı hesabın $5.00 olan günlük sınırından, ayrılan tutarlar düşüldükten sonra $3.00 kalıyor. Bu isteğin maliyeti $4.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Bağlı hesabın günlük sınırı | $5.00
+    Bugün ödenen | $0.00
+    Ayrılan tutar | $2.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== unpriced
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$5.00 olan günlük sınırınız doldu. Bu isteğin fiyatı bilinmiyor. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $5.00
+    Ayrılan tutar | $0.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Fiyat | Bilinmiyor
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== unpriced-increase
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$5.000000001 olan günlük sınırınızdan, ayrılan tutarlar düşüldükten sonra $2.200000001 kalıyor. Bu isteğin fiyatı bilinmiyor. Bu iş için önceden ayrılan tutar da hesaba katıldığında güncel toplam $3.000000002 artar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.000000001
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $1.80
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Fiyat | Bilinmiyor
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== used-up
+
+Bu istek bir harcama sınırını aşabilsin mi?
+
+$5.00 olan günlük sınırınız doldu. Bu isteğin maliyeti $4.00 olabilir. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Genel günlük sınır | $5.00
+    Bugün ödenen | $5.00
+    Ayrılan tutar | $0.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    İsteğin tahmini maliyeti | $4.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+

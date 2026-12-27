@@ -36,7 +36,7 @@ fn a_restore_is_named_only_when_the_computer_says_so() {
                 matched += 1;
                 assert_eq!(
                     said(&failure),
-                    "Workshop is being brought back. You can go on writing when it’s done."
+                    "Bringing Workshop back. You can go on writing when it’s done."
                 );
                 assert_eq!(
                     over_rows(None, Some(&failure), crate::Language::English),

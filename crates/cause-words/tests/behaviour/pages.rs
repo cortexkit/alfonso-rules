@@ -128,6 +128,9 @@ fn module(module: &str, language: Language) -> String {
         if module == "plexus" {
             samples.extend(rows(definition));
         }
+        if module == "astrocyte" {
+            samples.extend(monthly_scopes(definition));
+        }
         for (label, mut values, on) in samples {
             if module == "cingulate" && !is_permission {
                 for (name, value) in &mut values {
@@ -344,6 +347,26 @@ fn rows(definition: &PhraseDefinition) -> Vec<(String, Map<String, Value>, Where
         }
     }
     rows
+}
+
+/// The Spending Tracker's limits have a sentence for each owner of the limit in each period. The samples of single values have the other
+/// owners only with the day, so these have them with the month.
+fn monthly_scopes(definition: &PhraseDefinition) -> Vec<(String, Map<String, Value>, Where)> {
+    let named = |name: &str| definition.values.iter().find(|value| value.name == name);
+    let (Some(_), Some(scope)) = (named("period"), named("scope")) else {
+        return Vec::new();
+    };
+    let mut full: Map<String, Value> = (definition.values.iter())
+        .map(|value| (value.name.clone(), forms(value).remove(0).1))
+        .collect();
+    full.insert("period".to_owned(), json!("month"));
+    let others = forms(scope).into_iter().skip(1);
+    let samples = others.map(|(word, chosen)| {
+        let mut values = full.clone();
+        values.insert("scope".to_owned(), chosen);
+        (format!("period month, scope {word}"), values, Where::Here)
+    });
+    samples.collect()
 }
 
 /// The label of a set of parts of CortexKit with one that somebody else made.

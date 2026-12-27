@@ -991,6 +991,10 @@ spending_not_checked
     all: CortexKit can’t check your spending limits right now, so nothing was started.
         help: Try again in a few minutes.
 
+spending_unsettled
+    all: Spending Tracker is still adding up what you’ve spent so far, so nothing was started.
+        help: Try again in a minute.
+
 starts_failed
     all: Agent Coordination failed to start several times, so it only reads and changes nothing.
         help: Install a newer version, or let CortexKit check itself.
@@ -1322,6 +1326,13 @@ chat_module_gone_needed_more (sentence)
 
 do_not_allow (button)
     all: Don’t allow
+
+fonso_chat_missing (title)
+    all: f1’s chat isn’t in the backup.
+    fonso without a name: f2’s chat isn’t in the backup.
+
+fonso_chat_missing_more (sentence)
+    all: Its board, tasks and messages are here, but it can’t answer without its chat. Bring back another backup that has the chat, or hire a new Fonso for its work.
 
 fonso_chat_not_started (title)
     all: f1’s chat didn’t start.

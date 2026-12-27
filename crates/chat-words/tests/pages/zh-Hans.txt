@@ -1,0 +1,4792 @@
+facts/account_limit
+    No answer: the Fonso’s account is at its 5-hour limit.
+    没有回复：这个 Fonso 的账户已达到 5 小时用量限额。
+
+    No answer: the Fonso’s account is at its weekly limit.
+    没有回复：这个 Fonso 的账户已达到每周用量限额。
+
+    No answer: the Fonso’s account is at its monthly limit.
+    没有回复：这个 Fonso 的账户已达到每月用量限额。
+
+    No answer: the Fonso’s account has used up its credits.
+    没有回复：这个 Fonso 的账户余额已用完。
+
+    No answer: the Fonso’s account is at its usage limit.
+    没有回复：这个 Fonso 的账户已达到用量限额。
+
+
+facts/account_reset_days
+    It resets in 3 days, on ‹reset_day› at ‹clock›.
+    限额将在 3 天后重置，时间是‹reset_day› ‹clock›。
+
+    It resets in 1 day, on ‹reset_day› at ‹clock›.
+    限额将在 1 天后重置，时间是‹reset_day› ‹clock›。
+
+    It resets in 2 days, on ‹reset_day› at ‹clock›.
+    限额将在 2 天后重置，时间是‹reset_day› ‹clock›。
+
+    It resets in 5 days, on ‹reset_day› at ‹clock›.
+    限额将在 5 天后重置，时间是‹reset_day› ‹clock›。
+
+
+facts/account_reset_hours
+    It resets in 3 h 3 min, at ‹clock›.
+    限额将在 3 小时 3 分后重置，时间是 ‹clock›。
+
+    It resets in 3 h 1 min, at ‹clock›.
+    限额将在 3 小时 1 分后重置，时间是 ‹clock›。
+
+    It resets in 3 h 2 min, at ‹clock›.
+    限额将在 3 小时 2 分后重置，时间是 ‹clock›。
+
+    It resets in 3 h 5 min, at ‹clock›.
+    限额将在 3 小时 5 分后重置，时间是 ‹clock›。
+
+    It resets in 1 h 3 min, at ‹clock›.
+    限额将在 1 小时 3 分后重置，时间是 ‹clock›。
+
+    It resets in 1 h 1 min, at ‹clock›.
+    限额将在 1 小时 1 分后重置，时间是 ‹clock›。
+
+    It resets in 1 h 2 min, at ‹clock›.
+    限额将在 1 小时 2 分后重置，时间是 ‹clock›。
+
+    It resets in 1 h 5 min, at ‹clock›.
+    限额将在 1 小时 5 分后重置，时间是 ‹clock›。
+
+    It resets in 2 h 3 min, at ‹clock›.
+    限额将在 2 小时 3 分后重置，时间是 ‹clock›。
+
+    It resets in 2 h 1 min, at ‹clock›.
+    限额将在 2 小时 1 分后重置，时间是 ‹clock›。
+
+    It resets in 2 h 2 min, at ‹clock›.
+    限额将在 2 小时 2 分后重置，时间是 ‹clock›。
+
+    It resets in 2 h 5 min, at ‹clock›.
+    限额将在 2 小时 5 分后重置，时间是 ‹clock›。
+
+    It resets in 5 h 3 min, at ‹clock›.
+    限额将在 5 小时 3 分后重置，时间是 ‹clock›。
+
+    It resets in 5 h 1 min, at ‹clock›.
+    限额将在 5 小时 1 分后重置，时间是 ‹clock›。
+
+    It resets in 5 h 2 min, at ‹clock›.
+    限额将在 5 小时 2 分后重置，时间是 ‹clock›。
+
+    It resets in 5 h 5 min, at ‹clock›.
+    限额将在 5 小时 5 分后重置，时间是 ‹clock›。
+
+
+facts/account_reset_minutes
+    It resets in 3 min.
+    限额将在 3 分钟后重置。
+
+    It resets in 1 min.
+    限额将在 1 分钟后重置。
+
+    It resets in 2 min.
+    限额将在 2 分钟后重置。
+
+    It resets in 5 min.
+    限额将在 5 分钟后重置。
+
+
+facts/account_reset_past
+    It reset on ‹reset_day› at ‹clock›.
+    限额已于‹reset_day› ‹clock› 重置。
+
+
+facts/account_reset_soon
+    It resets in under a minute.
+    限额将在一分钟内重置。
+
+
+facts/account_reset_today
+    It reset at ‹clock›.
+    限额已于 ‹clock› 重置。
+
+
+facts/ask_cancelled
+    Cancelled
+    已取消
+
+
+facts/ask_checking
+    Checking…
+    正在检查…
+
+
+facts/ask_dismissed
+    Dismissed
+    已关闭，未回答
+
+
+facts/ask_form_default
+    No answer · went ahead with the recommended answers
+    没有回答 · 已按推荐的回答继续
+
+
+facts/ask_not_filed
+    This ask wasn’t filed.
+    这个问题没有提交成功。
+
+
+facts/ask_not_yours
+    ‹asker› asked ‹recipient›, not you. ‹recipient› answers it.
+    ‹asker› 问的是 ‹recipient›，不是你。由 ‹recipient› 来回答。
+
+    ‹asker› asked another Fonso, not you. That Fonso answers it.
+    ‹asker› 问的是另一个 Fonso，不是你。由那个 Fonso 来回答。
+
+
+facts/ask_open
+    Waiting for your answer
+    等待你回答
+
+
+facts/ask_person_answered
+    You answered · ‹option›
+    你已回答 · ‹option›
+
+    You answered
+    你已回答
+
+
+facts/ask_pruned
+    Closed
+    已关闭
+
+
+facts/ask_question_default
+    No answer · went ahead with ‹option›
+    没有回答 · 已按 ‹option› 继续
+
+    No answer · went ahead
+    没有回答 · 已继续
+
+
+facts/ask_recipient_answered
+    ‹recipient› answered · ‹option›
+    ‹recipient› 已回答 · ‹option›
+
+    It answered · ‹option›
+    另一个 Fonso 已回答 · ‹option›
+
+    ‹recipient› answered
+    ‹recipient› 已回答
+
+    It answered
+    另一个 Fonso 已回答
+
+
+facts/ask_recipient_asked
+    Asked ‹recipient›
+    已向 ‹recipient› 提问
+
+    Asked another Fonso
+    已向另一个 Fonso 提问
+
+
+facts/ask_recipient_waits
+    Waits for ‹recipient›
+    等待 ‹recipient› 回答
+
+    Waits for its answer
+    等待另一个 Fonso 回答
+
+
+facts/chat_archived
+    ‹agent› is archived.
+    ‹agent› 已归档。
+
+
+facts/chat_kind
+    What arrives from others
+    从别处收到的内容
+
+    Commentary
+    过程说明
+
+    Edits
+    编辑
+
+    Housekeeping
+    日常整理
+
+    Other tools
+    其他工具
+
+    Reading and searching
+    读取和搜索
+
+    What comes with a result
+    随结果收到的内容
+
+    Messages to other Fonsos
+    发给其他 Fonso 的消息
+
+    Commands
+    命令
+
+    Thinking
+    思考
+
+    Workers
+    辅助智能体
+
+
+facts/chat_level
+    Activity
+    活动
+
+    Conversation
+    对话
+
+    Everything
+    所有内容
+
+    Work
+    工作
+
+
+facts/chat_level_activity
+    Messages, and between them one line for each stretch of work. A press opens it.
+    显示消息。两条消息之间的每段工作显示为一行，点一下即可展开。
+
+
+facts/chat_level_conversation
+    Messages only. While ‹agent› works, one line says what it is doing.
+    仅显示消息。‹agent› 工作时，会用一行文字说明它正在做什么。
+
+
+facts/chat_level_everything
+    Every call, housekeeping too, with all thinking, times, token costs and what arrived, in full.
+    完整显示每次工具调用，包括日常整理，以及所有思考、时间、token 用量和收到的内容。
+
+
+facts/chat_level_work
+    The newest stretch open, call by call, with thinking and the mark of what is to be dropped. Older stretches are one line.
+    展开最近一段工作，逐次显示工具调用，并显示思考过程和“即将移出”标记。更早的每段工作显示为一行。
+
+
+facts/chat_level_work_no_drops
+    The newest stretch open, call by call, with thinking. Older stretches are one line.
+    展开最近一段工作，逐次显示工具调用，并显示思考过程。更早的每段工作显示为一行。
+
+
+facts/chat_looking
+    Looking for this chat…
+    正在查找这段聊天…
+
+
+facts/chat_not_backed_up
+    This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+    这台电脑上找不到这段聊天的消息，备份中也没有。
+
+
+facts/chat_not_kept
+    This chat is no longer kept.
+    这段聊天已不再保留。
+
+
+facts/chat_not_readable
+    This chat can’t be shown in the app.
+    这段聊天无法在应用中显示。
+
+
+facts/chat_restore_folder
+    This chat comes back once its folder is chosen on this computer. It was ‹path›.
+    在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 ‹path›。
+
+    This chat comes back once its folder is chosen on this computer.
+    在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。
+
+
+facts/chat_restore_in_use
+    The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
+    备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+
+
+facts/chat_restore_needs_owner
+    This chat can be read here, but nobody on this computer answers for its account yet.
+    可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+
+
+facts/chat_restore_retrying
+    This chat couldn’t be brought back from the backup yet. CortexKit keeps trying.
+    还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+
+
+facts/chat_restoring
+    This chat is being brought back from the backup.
+    正在从备份恢复这段聊天。
+
+
+facts/chat_short_commentary
+    One line
+    显示一行
+
+
+facts/chat_short_messages
+    One line each
+    每条显示一行
+
+
+facts/chat_short_rides
+    A sign on the call
+    在工具调用上显示标记
+
+
+facts/chat_short_shell
+    Without their output
+    不显示输出
+
+
+facts/chat_short_thinking
+    Three lines of each piece
+    每段显示三行
+
+
+facts/chat_stretches
+    One line each
+    每段一行
+
+    Not shown
+    不显示
+
+    Newest open, older one line
+    展开最近一段，更早的每段一行
+
+    All open
+    全部展开
+
+
+facts/chat_unlocking
+    This chat is still unlocking after a restart. It tries again by itself.
+    重新启动后，这段聊天仍在解锁。应用会自动重试。
+
+
+facts/chat_unsupported
+    This chat runs on a server this app can’t read.
+    这个应用无法从服务器读取这段聊天。
+
+
+facts/chat_width
+    Comfortable
+    舒适
+
+    Focused
+    专注
+
+    Wide
+    宽
+
+
+facts/choose_model
+    Choose a model…
+    选择模型…
+
+
+facts/computer_other_start
+    The other computer
+    另一台电脑
+
+
+facts/computer_other_within
+    the other computer
+    另一台电脑
+
+
+facts/computer_this_start
+    This computer
+    这台电脑
+
+
+facts/computer_this_within
+    this computer
+    这台电脑
+
+
+facts/context_unreadable
+    a Context and Memory Manager reply this app cannot read: ‹error›
+    应用无法读取“上下文与记忆管理”的响应：‹error›
+
+
+facts/decimal_with_point
+    Write it with a point: ‹number›
+    请使用小数点：‹number›
+
+
+facts/explanation_host
+    its host program
+    宿主程序
+
+
+facts/explanation_other
+    its ‹source›
+    ‹source›
+
+
+facts/explanation_plugin
+    its sign-in plugin
+    登录插件
+
+
+facts/explanation_provider
+    the model’s provider
+    模型提供商
+
+
+facts/explanation_runner
+    its runner
+    运行程序
+
+
+facts/file_image
+    Image
+    图片
+
+
+facts/file_markdown
+    Markdown file
+    Markdown 文件
+
+
+facts/file_pdf
+    PDF
+    PDF
+
+
+facts/file_text
+    Text file
+    文本文件
+
+
+facts/file_unknown
+    File
+    文件
+
+
+facts/full_call_missing
+    The host did not return the full call.
+    宿主程序没有返回完整的工具调用。
+
+
+facts/full_call_unreadable
+    The full call could not be read.
+    无法读取完整的工具调用。
+
+
+facts/full_message_missing
+    The host did not return this message.
+    宿主程序没有返回这条消息。
+
+
+facts/host_note_continued_after_interruption
+    The reply was cut off, so the Fonso was asked to go on.
+    回复中断了，因此已要求这个 Fonso 继续。
+
+
+facts/host_note_continued_after_output_limit
+    The reply reached its length limit, so the Fonso was asked to go on.
+    回复达到长度上限，因此已要求这个 Fonso 继续。
+
+
+facts/host_note_continued_after_restart
+    The Fonso’s host restarted, so the Fonso was asked to go on.
+    这个 Fonso 的宿主程序重新启动了，因此已要求它继续。
+
+
+facts/host_note_interrupted
+    You stopped the previous reply.
+    你停止了上一条回复。
+
+
+facts/host_note_tool_interrupted
+    You stopped the reply during a tool call.
+    你在工具调用期间停止了回复。
+
+
+facts/message_error_auth
+    The model’s provider needs signing in again.
+    需要重新登录模型提供商的账户。
+
+
+facts/message_error_length
+    The reply stopped at the model’s output limit.
+    回复达到模型的输出上限，已停止。
+
+
+facts/message_error_refused
+    The model’s provider refused this request (3).
+    模型提供商拒绝了这个请求（3）。
+
+    The model’s provider refused this request (1).
+    模型提供商拒绝了这个请求（1）。
+
+    The model’s provider refused this request (2).
+    模型提供商拒绝了这个请求（2）。
+
+    The model’s provider refused this request (5).
+    模型提供商拒绝了这个请求（5）。
+
+    The model’s provider refused this request.
+    模型提供商拒绝了这个请求。
+
+
+facts/message_error_retry
+    The model’s provider couldn’t answer just now (3). Sending again may work.
+    模型提供商刚才无法回复（3）。再次发送也许能成功。
+
+    The model’s provider couldn’t answer just now (1). Sending again may work.
+    模型提供商刚才无法回复（1）。再次发送也许能成功。
+
+    The model’s provider couldn’t answer just now (2). Sending again may work.
+    模型提供商刚才无法回复（2）。再次发送也许能成功。
+
+    The model’s provider couldn’t answer just now (5). Sending again may work.
+    模型提供商刚才无法回复（5）。再次发送也许能成功。
+
+
+facts/message_error_unknown
+    The reply failed.
+    这条回复失败了。
+
+
+facts/model_fallback_earlier
+    ‹answering› answered after ‹requested› refused an earlier request on cybersecurity grounds.
+    ‹requested› 出于网络安全考虑拒绝了先前的一项请求，之后由 ‹answering› 回复。
+
+    ‹answering› answered after ‹requested› refused an earlier request.
+    ‹requested› 拒绝了先前的一项请求，之后由 ‹answering› 回复。
+
+
+facts/model_fallback_label
+    Answered by ‹answering› instead of ‹requested›
+    由 ‹answering› 代替 ‹requested› 回复
+
+
+facts/model_fallback_this
+    ‹answering› answered after ‹requested› refused this request on cybersecurity grounds.
+    ‹requested› 出于网络安全考虑拒绝了这项请求，之后由 ‹answering› 回复。
+
+    ‹answering› answered after ‹requested› refused this request.
+    ‹requested› 拒绝了这项请求，之后由 ‹answering› 回复。
+
+
+facts/model_fallback_unspecified
+    Answered by ‹answering› instead of ‹requested›.
+    由 ‹answering› 代替 ‹requested› 回复。
+
+
+facts/model_gone_sign_in_fonso
+    No answer: no key or sign-in is left for this Fonso’s model.
+    没有回复：这个 Fonso 的模型已经没有可用的密钥或登录。
+
+    no key or sign-in is left for this Fonso’s model
+    这个 Fonso 的模型已经没有可用的密钥或登录
+
+    No key or sign-in is left for this Fonso’s model.
+    这个 Fonso 的模型已经没有可用的密钥或登录。
+
+
+facts/model_gone_sign_in_provider
+    No answer: no key or sign-in for ‹provider› is left on ‹computer›.
+    没有回复：‹computer› 上已经没有 ‹provider› 的密钥或登录。
+
+    no key or sign-in for ‹provider› is left on ‹computer›
+    ‹computer› 上已经没有 ‹provider› 的密钥或登录
+
+    No key or sign-in for ‹provider› is left on ‹computer›.
+    ‹computer› 上已经没有 ‹provider› 的密钥或登录。
+
+    No answer: no key or sign-in for ‹provider› is left.
+    没有回复：已经没有 ‹provider› 的密钥或登录。
+
+    no key or sign-in for ‹provider› is left
+    已经没有 ‹provider› 的密钥或登录
+
+    No key or sign-in for ‹provider› is left.
+    已经没有 ‹provider› 的密钥或登录。
+
+
+facts/model_gone_sign_in_session
+    No answer: no key or sign-in is left for this session’s model.
+    没有回复：这个快速聊天的模型已经没有可用的密钥或登录。
+
+    no key or sign-in is left for this session’s model
+    这个快速聊天的模型已经没有可用的密钥或登录
+
+    No key or sign-in is left for this session’s model.
+    这个快速聊天的模型已经没有可用的密钥或登录。
+
+
+facts/model_gone_unknown_fonso
+    No answer: this Fonso’s model isn’t available any more.
+    没有回复：这个 Fonso 的模型已不可用。
+
+    this Fonso’s model isn’t available any more
+    这个 Fonso 的模型已不可用
+
+    This Fonso’s model isn’t available any more.
+    这个 Fonso 的模型已不可用。
+
+
+facts/model_gone_unknown_model
+    No answer: ‹model› isn’t available on ‹computer› any more.
+    没有回复：‹model› 在 ‹computer› 上已不可用。
+
+    ‹model› isn’t available on ‹computer› any more
+    ‹model› 在 ‹computer› 上已不可用
+
+    ‹model› isn’t available on ‹computer› any more.
+    ‹model› 在 ‹computer› 上已不可用。
+
+    No answer: ‹model› isn’t available any more.
+    没有回复：‹model› 已不可用。
+
+    ‹model› isn’t available any more
+    ‹model› 已不可用
+
+    ‹model› isn’t available any more.
+    ‹model› 已不可用。
+
+
+facts/model_gone_unknown_session
+    No answer: this session’s model isn’t available any more.
+    没有回复：这个快速聊天的模型已不可用。
+
+    this session’s model isn’t available any more
+    这个快速聊天的模型已不可用
+
+    This session’s model isn’t available any more.
+    这个快速聊天的模型已不可用。
+
+
+facts/model_list_changed_before_send
+    The list of AI models changed, so this message wasn’t sent.
+    AI 模型列表有变化，这条消息未发送。
+
+
+facts/model_list_not_sent
+    ‹computer› couldn’t check the list of AI models.
+    ‹computer› 未能检查 AI 模型列表。
+
+
+facts/model_list_run_replaced
+    The reply stopped because the list of AI models changed. Send a message to continue.
+    AI 模型列表有变化，因此回复已停止。请发送一条新消息继续聊天。
+
+
+facts/model_list_run_stopped
+    The reply stopped: CortexKit no longer trusts its list of AI models.
+    回复已停止：CortexKit 不再信任当前的 AI 模型列表。
+
+
+facts/model_list_run_unchecked
+    The reply stopped. ‹computer› couldn’t check the list of AI models.
+    回复已停止。‹computer› 未能检查 AI 模型列表。
+
+
+facts/model_list_waiting
+    ‹computer› can’t check the list of AI models right now.
+    ‹computer› 目前无法检查 AI 模型列表。
+
+
+facts/model_list_withdrawn
+    CortexKit no longer trusts its list of AI models.
+    CortexKit 不再信任当前的 AI 模型列表。
+
+
+facts/module_name
+    Agent Foundational Toolkit
+    智能体基础工具
+
+    Spending Tracker
+    支出跟踪
+
+    Automations
+    自动化
+
+    Model Runner
+    模型运行器
+
+    Connected Devices
+    已连接的设备
+
+    Browser and Computer Use
+    浏览器与电脑使用
+
+    Approvals
+    批准
+
+    Credential Vault
+    凭据保险库
+
+    Voice and Media
+    语音与媒体
+
+    CortexKit
+    CortexKit
+
+    Backup and Restore
+    备份与恢复
+
+    Fonsos and Projects
+    Fonso 与项目
+
+    Model Catalog
+    模型目录
+
+    Usage Limits
+    用量限额
+
+    Context and Memory Manager
+    上下文与记忆管理
+
+    Chat Views
+    聊天视图
+
+    Service Connections
+    服务连接
+
+    Agent Coordination
+    智能体协调
+
+    AI Model Routing
+    AI 模型路由
+
+    Local AI Engine
+    本地 AI 引擎
+
+    Third-Party Harnesses
+    第三方智能体程序
+
+
+facts/open_approval
+    Open the approval
+    打开批准请求
+
+
+facts/open_ask
+    Open the ask
+    打开问题
+
+
+facts/open_command_report
+    Read the command report
+    查看命令报告
+
+
+facts/open_conversation
+    Open the conversation with ‹peer›
+    打开与 ‹peer› 的对话
+
+    Open the conversation
+    打开对话
+
+
+facts/open_notice
+    Read the notice
+    查看提示
+
+
+facts/open_room
+    Open #‹room› at post 3
+    打开 #‹room› 的第 3 条消息
+
+    Open #‹room› at post 1
+    打开 #‹room› 的第 1 条消息
+
+    Open #‹room› at post 2
+    打开 #‹room› 的第 2 条消息
+
+    Open #‹room› at post 5
+    打开 #‹room› 的第 5 条消息
+
+    Open the room at post 3
+    打开聊天室的第 3 条消息
+
+    Open the room at post 1
+    打开聊天室的第 1 条消息
+
+    Open the room at post 2
+    打开聊天室的第 2 条消息
+
+    Open the room at post 5
+    打开聊天室的第 5 条消息
+
+
+facts/open_worker
+    Open the worker’s window
+    打开辅助智能体的窗口
+
+
+facts/read_refused_busy
+    ‹service› is busy right now. The app tries again.
+    “‹service›”目前正忙。应用会自动重试。
+
+
+facts/read_refused_gone
+    ‹service› doesn’t have ‹item› anymore.
+    “‹service›”中已经没有‹item›。
+
+    ‹service› doesn’t have this chat anymore.
+    “‹service›”中已经没有这段聊天。
+
+
+facts/read_refused_other
+    ‹service› couldn’t give ‹item›.
+    “‹service›”未能提供‹item›。
+
+    ‹service› couldn’t give this chat.
+    “‹service›”未能提供这段聊天。
+
+
+facts/read_refused_permission
+    This computer didn’t let this app read ‹item›.
+    这台电脑不允许这个应用读取‹item›。
+
+    This computer didn’t let this app read this chat.
+    这台电脑不允许这个应用读取这段聊天。
+
+
+facts/read_refused_unsupported
+    ‹service› on this computer doesn’t give ‹item› yet.
+    这台电脑上的“‹service›”还无法提供‹item›。
+
+    ‹service› on this computer doesn’t give this chat yet.
+    这台电脑上的“‹service›”还无法提供这段聊天。
+
+
+facts/reply_was_stopped
+    The reply was stopped before it finished.
+    回复没有完成就被停止了。
+
+
+facts/retry_after
+    Retrying in ‹span›. Attempt 3.
+    ‹span›后重试。第 3 次尝试。
+
+    Retrying in ‹span›. Attempt 1.
+    ‹span›后重试。第 1 次尝试。
+
+    Retrying in ‹span›. Attempt 2.
+    ‹span›后重试。第 2 次尝试。
+
+    Retrying in ‹span›. Attempt 5.
+    ‹span›后重试。第 5 次尝试。
+
+    Retrying in ‹span›.
+    ‹span›后重试。
+
+
+facts/retry_now
+    Retrying now…
+    正在重试…
+
+
+facts/run_attachment_limit
+    The reply stopped: an attachment is more than this model can take.
+    回复已停止：有附件超出了这个模型能处理的范围。
+
+
+facts/run_compaction_failed
+    The Fonso couldn’t make room in its context, so the reply never started.
+    这个 Fonso 无法在上下文中腾出空间，因此回复没有开始。
+
+
+facts/run_concurrency_full
+    No answer yet: this Fonso’s model account is busy with other replies. It’s checked again at ‹time›.
+    还没有回复：这个 Fonso 的模型账户正忙着处理其他回复。会在 ‹time› 再次检查账户。
+
+    No answer yet: this Fonso’s model account is busy with other replies.
+    还没有回复：这个 Fonso 的模型账户正忙着处理其他回复。
+
+
+facts/run_context_full
+    The Fonso’s context is full, so the reply ended here.
+    这个 Fonso 的上下文已满，因此回复在这里结束。
+
+
+facts/run_context_overflow
+    The reply didn’t fit in the Fonso’s context.
+    这个 Fonso 的上下文容纳不下这条回复。
+
+
+facts/run_gives_up
+    It gives up at ‹time›.
+    到 ‹time› 就会停止尝试。
+
+
+facts/run_interrupted
+    The reply was interrupted before it finished.
+    回复没有完成就中断了。
+
+
+facts/run_no_account
+    No answer: none of the Fonso’s accounts can take this turn.
+    没有回复：这个 Fonso 的账户都无法用于这次回复。
+
+
+facts/run_no_account_yet
+    No answer yet: no account could take this turn.
+    还没有回复：暂时没有账户可用于这次回复。
+
+
+facts/run_no_vault
+    No answer: the Credential Vault on the Fonso’s computer couldn’t be reached.
+    没有回复：未能连接这个 Fonso 所在电脑上的“凭据保险库”。
+
+
+facts/run_not_checked
+    No answer: a part of CortexKit couldn’t check your message.
+    没有回复：CortexKit 的某个部分未能检查你的消息。
+
+
+facts/run_out_of_credit
+    No answer: the Fonso’s account is out of credit.
+    没有回复：这个 Fonso 的账户余额已用完。
+
+
+facts/run_output_limit
+    The reply stopped: the model hit its output limit three times in a row.
+    回复已停止：模型连续三次达到输出上限。
+
+
+facts/run_plain_failure
+    The reply stopped because of an error.
+    因为出错，回复已停止。
+
+
+facts/run_provider_auth
+    The model’s provider needs you to sign in again.
+    模型提供商要求你重新登录。
+
+
+facts/run_provider_refused
+    The model’s provider refused the request.
+    模型提供商拒绝了请求。
+
+
+facts/run_provider_unavailable
+    The model’s provider isn’t available until ‹time›.
+    到 ‹time› 之前，模型提供商的服务都不可用。
+
+    The model’s provider isn’t available right now.
+    模型提供商的服务目前不可用。
+
+
+facts/run_proxy_refused
+    No answer: the proxy of the Fonso’s computer doesn’t let it reach the model’s provider. Whoever runs that network can allow it.
+    没有回复：这个 Fonso 所在电脑的代理服务器不允许连接模型提供商。网络管理员可以允许连接。
+
+
+facts/run_proxy_sign_in
+    No answer: the proxy of the Fonso’s computer wants a sign-in. Add it to the proxy settings of that computer.
+    没有回复：这个 Fonso 所在电脑的代理服务器要求登录。请在那台电脑的代理设置中添加登录信息。
+
+
+facts/run_proxy_unreachable
+    No answer: the proxy of the Fonso’s computer doesn’t answer. Check the network of that computer, or its proxy settings.
+    没有回复：这个 Fonso 所在电脑的代理服务器没有响应。请检查那台电脑的网络或代理设置。
+
+
+facts/run_reasoning_deadline
+    The reply stopped: the model reached its time limit.
+    回复已停止：模型达到了时间上限。
+
+
+facts/run_runner_crash
+    The Fonso’s runner restarted during this reply, so it didn’t finish.
+    回复过程中，这个 Fonso 的运行程序重新启动了，因此回复没有完成。
+
+
+facts/run_scope_ended
+    The reply stopped because this chat’s connection to CortexKit ended. Send a message to go on.
+    这段聊天与 CortexKit 的连接已结束，因此回复已停止。请发送一条新消息继续聊天。
+
+
+facts/run_sending_again
+    Sending again may work.
+    再次发送也许能成功。
+
+
+facts/run_sending_again_after
+    No answer yet. You can send again from ‹time›.
+    还没有回复。‹time› 起可以再次发送。
+
+
+facts/run_spending_paused
+    Paused: a spending limit was reached.
+    已暂停：已达到支出限额。
+
+
+facts/run_spending_unchecked
+    Stopped: your spending couldn’t be checked.
+    已停止：无法检查你的支出。
+
+
+facts/run_step_limit
+    The Fonso reached its step limit, so the reply ended here.
+    这个 Fonso 达到了步骤上限，因此回复在这里结束。
+
+
+facts/run_temporary_failure
+    A temporary error stopped the reply.
+    因为暂时出错，回复已停止。
+
+
+facts/run_tls_expired
+    No answer: the certificate on the connection to the model’s provider has expired. Check the date and time of the Fonso’s computer.
+    没有回复：连接模型提供商时使用的证书已过期。请检查这个 Fonso 所在电脑的日期和时间。
+
+
+facts/run_tls_untrusted
+    No answer: the connection to the model’s provider isn’t trusted. A company network or an antivirus program may be inspecting it.
+    没有回复：无法信任与模型提供商的连接。公司网络或杀毒软件可能正在检查这个连接。
+
+
+facts/run_tls_wrong_host
+    No answer: something else answered in place of the model’s provider. Check the network of the Fonso’s computer, for example for a sign-in page.
+    没有回复：响应来自别处，而非模型提供商。请检查这个 Fonso 所在电脑的网络，例如看看是否有需要登录的页面。
+
+
+facts/run_tool_loop
+    The reply stopped: the Fonso kept repeating the same action with the same result.
+    回复已停止：这个 Fonso 一直重复同一个操作，得到的结果也一样。
+
+
+facts/run_wait_answer
+    Waiting for your answer.
+    等待你回答。
+
+
+facts/run_wait_approval
+    Waiting for your approval.
+    等待你批准。
+
+
+facts/run_wait_context_room
+    Waiting for room in its context.
+    正在等待上下文腾出空间。
+
+
+facts/run_wait_person
+    Waiting for you.
+    等待你操作。
+
+
+facts/run_wait_summary
+    Waiting while its context is summarized.
+    正在等待上下文摘要完成。
+
+
+facts/run_wait_unknown
+    Waiting.
+    正在等待。
+
+
+facts/run_wait_until
+    Waiting until ‹time›.
+    正在等待，直到 ‹time›。
+
+
+facts/send_folder_gone
+    This chat works in ‹path›, and that folder isn’t there any more. Put it back, then send again.
+    这段聊天使用的文件夹 ‹path› 已不存在。请将文件夹放回原处，然后再次发送。
+
+    This chat’s folder isn’t there any more. Put it back, then send again.
+    这段聊天的文件夹已不存在。请将文件夹放回原处，然后再次发送。
+
+
+facts/send_hold_account
+    this Fonso’s last reply is paused until a model account has room
+    这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续
+
+    This Fonso’s last reply is paused until a model account has room.
+    这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+
+
+facts/send_hold_auth
+    this Fonso’s last reply is paused until its sign-in or key works again
+    这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续
+
+    This Fonso’s last reply is paused until its sign-in or key works again.
+    这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
+
+
+facts/send_hold_line
+    Waiting for the Credential Vault
+    正在等待“凭据保险库”
+
+    Waiting for this chat to come back
+    正在等待这段聊天恢复
+
+    Waiting for the reply before it
+    正在等待上一条回复
+
+
+facts/send_hold_restart
+    this Fonso’s last reply goes on after a restart
+    重新启动后，这个 Fonso 的上一条回复会继续
+
+    This Fonso’s last reply goes on after a restart.
+    重新启动后，这个 Fonso 的上一条回复会继续。
+
+
+facts/send_hold_spend_check
+    this Fonso’s last reply waits until your spending can be checked
+    这个 Fonso 的上一条回复正在等待，直到可以检查你的支出
+
+    This Fonso’s last reply waits until your spending can be checked.
+    这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+
+
+facts/send_hold_spending
+    a spending limit pauses this Fonso’s last reply
+    由于支出限额，这个 Fonso 的上一条回复已暂停
+
+    A spending limit pauses this Fonso’s last reply.
+    由于支出限额，这个 Fonso 的上一条回复已暂停。
+
+
+facts/send_hold_spending_unsettled
+    this Fonso’s last reply waits until earlier spending is added up
+    这个 Fonso 的上一条回复正在等待，直到之前的支出汇总完成
+
+    This Fonso’s last reply waits until earlier spending is added up.
+    这个 Fonso 的上一条回复正在等待，直到之前的支出汇总完成。
+
+
+facts/send_hold_tool
+    this Fonso’s last reply waits for an approval
+    这个 Fonso 的上一条回复正在等待你批准
+
+    This Fonso’s last reply waits for an approval.
+    这个 Fonso 的上一条回复正在等待你批准。
+
+
+facts/send_hold_unknown
+    this Fonso’s last reply is paused
+    这个 Fonso 的上一条回复已暂停
+
+    This Fonso’s last reply is paused.
+    这个 Fonso 的上一条回复已暂停。
+
+
+facts/send_hold_vault
+    It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+    保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。
+
+
+facts/send_waits_for_runner
+    The runner is restarting. Your message will start when it’s ready.
+    运行程序正在重新启动。准备好后，就会开始处理你的消息。
+
+
+facts/send_waits_for_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. Your message will start when it’s back.
+    目前无法连接这个 Fonso 所在电脑上的“凭据保险库”。恢复后，就会开始处理你的消息。
+
+
+facts/send_waits_for_wake
+    This waits until ‹agent› wakes up.
+    这条消息会等到 ‹agent› 结束休眠。
+
+
+facts/spend_agent_daily_reached
+    Paused: the Fonso reached its ‹limit› daily spending limit.
+    已暂停：这个 Fonso 已达到 ‹limit› 的每日支出限额。
+
+
+facts/spend_agent_daily_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› daily spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。这个 Fonso 的每日支出限额为 ‹limit›。
+
+
+facts/spend_agent_monthly_reached
+    Paused: the Fonso reached its ‹limit› monthly spending limit.
+    已暂停：这个 Fonso 已达到 ‹limit› 的每月支出限额。
+
+
+facts/spend_agent_monthly_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› monthly spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。这个 Fonso 的每月支出限额为 ‹limit›。
+
+
+facts/spend_check_attention
+    The Spending Tracker may need attention. If it’s switched off, work goes on without spending limits.
+    可能需要查看一下“支出跟踪”的状态。如果停用它，工作会继续，但不受支出限额限制。
+
+
+facts/spend_check_unsent
+    Your spending couldn’t be checked, so this wasn’t sent.
+    无法检查你的支出，因此没有发送。
+
+
+facts/spend_check_wait
+    Waiting: your spending can’t be checked right now. It gives up at ‹time›.
+    正在等待：目前无法检查你的支出。到 ‹time› 就会停止尝试。
+
+    Waiting: your spending can’t be checked right now.
+    正在等待：目前无法检查你的支出。
+
+
+facts/spend_counted_month
+    ‹total› counted this month.
+    本月已计入 ‹total›。
+
+    ‹total› counted this month, including less than $0.01 set aside.
+    本月已计入 ‹total›，其中预留不到 $0.01。
+
+    ‹total› is spent or held back this month.
+    本月的支出和预留金额合计 ‹total›。
+
+
+facts/spend_counted_month_reserved
+    ‹total› counted this month, including ‹reserved› set aside.
+    本月已计入 ‹total›，其中预留 ‹reserved›。
+
+
+facts/spend_counted_today
+    ‹total› counted today.
+    今天已计入 ‹total›。
+
+    ‹total› counted today, including less than $0.01 set aside.
+    今天已计入 ‹total›，其中预留不到 $0.01。
+
+    ‹total› is spent or held back today.
+    今天的支出和预留金额合计 ‹total›。
+
+
+facts/spend_counted_today_reserved
+    ‹total› counted today, including ‹reserved› set aside.
+    今天已计入 ‹total›，其中预留 ‹reserved›。
+
+
+facts/spend_dictation_limit
+    Dictation stopped: a spending limit was reached.
+    听写已停止：已达到支出限额。
+
+
+facts/spend_dictation_offline
+    Dictation stopped: what your other computers have spent can’t be checked right now.
+    听写已停止：目前无法检查你其他电脑的支出。
+
+
+facts/spend_dictation_unknown
+    Dictation stopped: a spending limit holds it back for now.
+    听写已停止：目前受支出限额限制。
+
+
+facts/spend_overall_daily_reached
+    Paused: your ‹limit› daily spending limit is reached.
+    已暂停：总支出已达到你设置的每日支出限额 ‹limit›。
+
+
+facts/spend_overall_daily_short
+    Paused: the next step could cost more than your ‹limit› daily spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。你的每日总支出限额为 ‹limit›。
+
+
+facts/spend_overall_monthly_reached
+    Paused: your ‹limit› monthly spending limit is reached.
+    已暂停：总支出已达到你设置的每月支出限额 ‹limit›。
+
+
+facts/spend_overall_monthly_short
+    Paused: the next step could cost more than your ‹limit› monthly spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。你的每月总支出限额为 ‹limit›。
+
+
+facts/spend_pause_offline
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then, or when you approve the card.
+    已暂停：CortexKit 无法查看你其他电脑的支出。按你的设置，在它们重新连接之前，付费工作会停下。重新连接后会自动继续，你也可以在卡片上批准，让它继续。
+
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then.
+    已暂停：CortexKit 无法查看你其他电脑的支出。按你的设置，在它们重新连接之前，付费工作会停下。重新连接后会自动继续。
+
+
+facts/spend_pause_unknown
+    Paused: a spending limit holds this work for now. It goes on by itself, or when you approve the card.
+    已暂停：这项工作目前受支出限额限制。之后会自动继续，你也可以在卡片上批准，让它继续。
+
+    Paused: a spending limit holds this work for now. It goes on by itself.
+    已暂停：这项工作目前受支出限额限制。之后会自动继续。
+
+
+facts/spend_project_daily_reached
+    Paused: the project reached its ‹limit› daily spending limit.
+    已暂停：这个项目已达到 ‹limit› 的每日支出限额。
+
+
+facts/spend_project_daily_short
+    Paused: the next step could cost more than the project’s ‹limit› daily spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。这个项目的每日支出限额为 ‹limit›。
+
+
+facts/spend_project_monthly_reached
+    Paused: the project reached its ‹limit› monthly spending limit.
+    已暂停：这个项目已达到 ‹limit› 的每月支出限额。
+
+
+facts/spend_project_monthly_short
+    Paused: the next step could cost more than the project’s ‹limit› monthly spending limit has left.
+    已暂停：下一步费用可能超过剩余额度。这个项目的每月支出限额为 ‹limit›。
+
+
+facts/spend_reset_days
+    The limit resets in 3 days, on ‹reset_day› at ‹clock›.
+    限额将在 3 天后重置，时间是‹reset_day› ‹clock›。
+
+    The limit resets in 1 day, on ‹reset_day› at ‹clock›.
+    限额将在 1 天后重置，时间是‹reset_day› ‹clock›。
+
+    The limit resets in 2 days, on ‹reset_day› at ‹clock›.
+    限额将在 2 天后重置，时间是‹reset_day› ‹clock›。
+
+    The limit resets in 5 days, on ‹reset_day› at ‹clock›.
+    限额将在 5 天后重置，时间是‹reset_day› ‹clock›。
+
+
+facts/spend_reset_hours
+    The limit resets in 3 h 3 min, at ‹clock›.
+    限额将在 3 小时 3 分后重置，时间是 ‹clock›。
+
+    The limit resets in 3 h 1 min, at ‹clock›.
+    限额将在 3 小时 1 分后重置，时间是 ‹clock›。
+
+    The limit resets in 3 h 2 min, at ‹clock›.
+    限额将在 3 小时 2 分后重置，时间是 ‹clock›。
+
+    The limit resets in 3 h 5 min, at ‹clock›.
+    限额将在 3 小时 5 分后重置，时间是 ‹clock›。
+
+    The limit resets in 1 h 3 min, at ‹clock›.
+    限额将在 1 小时 3 分后重置，时间是 ‹clock›。
+
+    The limit resets in 1 h 1 min, at ‹clock›.
+    限额将在 1 小时 1 分后重置，时间是 ‹clock›。
+
+    The limit resets in 1 h 2 min, at ‹clock›.
+    限额将在 1 小时 2 分后重置，时间是 ‹clock›。
+
+    The limit resets in 1 h 5 min, at ‹clock›.
+    限额将在 1 小时 5 分后重置，时间是 ‹clock›。
+
+    The limit resets in 2 h 3 min, at ‹clock›.
+    限额将在 2 小时 3 分后重置，时间是 ‹clock›。
+
+    The limit resets in 2 h 1 min, at ‹clock›.
+    限额将在 2 小时 1 分后重置，时间是 ‹clock›。
+
+    The limit resets in 2 h 2 min, at ‹clock›.
+    限额将在 2 小时 2 分后重置，时间是 ‹clock›。
+
+    The limit resets in 2 h 5 min, at ‹clock›.
+    限额将在 2 小时 5 分后重置，时间是 ‹clock›。
+
+    The limit resets in 5 h 3 min, at ‹clock›.
+    限额将在 5 小时 3 分后重置，时间是 ‹clock›。
+
+    The limit resets in 5 h 1 min, at ‹clock›.
+    限额将在 5 小时 1 分后重置，时间是 ‹clock›。
+
+    The limit resets in 5 h 2 min, at ‹clock›.
+    限额将在 5 小时 2 分后重置，时间是 ‹clock›。
+
+    The limit resets in 5 h 5 min, at ‹clock›.
+    限额将在 5 小时 5 分后重置，时间是 ‹clock›。
+
+
+facts/spend_reset_minutes
+    The limit resets in 3 min.
+    限额将在 3 分钟后重置。
+
+    The limit resets in 1 min.
+    限额将在 1 分钟后重置。
+
+    The limit resets in 2 min.
+    限额将在 2 分钟后重置。
+
+    The limit resets in 5 min.
+    限额将在 5 分钟后重置。
+
+
+facts/spend_reset_past
+    The limit reset on ‹reset_day› at ‹clock›.
+    限额已于‹reset_day› ‹clock› 重置。
+
+
+facts/spend_reset_soon
+    The limit resets in under a minute.
+    限额将在一分钟内重置。
+
+
+facts/spend_reset_today
+    The limit reset at ‹clock›.
+    限额已于 ‹clock› 重置。
+
+
+facts/spend_resume_card
+    It resumes when you approve the card or there’s room under the limit.
+    在卡片上批准后，或剩余额度足够时，就会继续。
+
+
+facts/spend_resume_room
+    It resumes when there’s room under the limit.
+    剩余额度足够时会继续。
+
+
+facts/spend_run_changed
+    No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
+    没有回复：先前核对支出时用的是另一个密钥或不同的费用。请发送一条新消息，核对当前费用。
+
+
+facts/spend_send_changed
+    The spending check was for a different key or cost. Send it again to check the current cost.
+    先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
+
+
+facts/spend_sign_in_daily_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› daily spending limit.
+    已暂停：这个 Fonso 所用的登录已达到 ‹limit› 的每日支出限额。
+
+
+facts/spend_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the Fonso’s sign-in has left.
+    已暂停：下一步费用可能超过剩余额度。这个 Fonso 所用登录的每日支出限额为 ‹limit›。
+
+
+facts/spend_sign_in_monthly_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› monthly spending limit.
+    已暂停：这个 Fonso 所用的登录已达到 ‹limit› 的每月支出限额。
+
+
+facts/spend_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the Fonso’s sign-in has left.
+    已暂停：下一步费用可能超过剩余额度。这个 Fonso 所用登录的每月支出限额为 ‹limit›。
+
+
+facts/spend_voice_card
+    Not turned into text: a spending limit was reached. Approve the card, then try again.
+    未转换为文字：已达到支出限额。请先在卡片上批准，再试一次。
+
+
+facts/spend_voice_key
+    Not turned into text: the key that would pay for it has reached its spending limit.
+    未转换为文字：用来付费的密钥已达到它的支出限额。
+
+
+facts/spend_voice_limit
+    Not turned into text: a spending limit was reached.
+    未转换为文字：已达到支出限额。
+
+
+facts/spend_voice_offline
+    Not turned into text: what your other computers have spent can’t be checked right now.
+    未转换为文字：目前无法检查你其他电脑的支出。
+
+
+facts/spend_voice_unknown
+    Not turned into text: a spending limit holds it back for now.
+    未转换为文字：目前受支出限额限制。
+
+
+facts/spend_worker
+    Paused: spending limit
+    已暂停：支出限额
+
+
+facts/spending_unsettled_wait
+    Waiting: earlier spending is still being added up.
+    正在等待：之前的支出仍在汇总。
+
+
+facts/spoken_about
+    ‹action›: ‹target›
+    ‹action›：‹target›
+
+
+facts/spoken_on
+    ‹action› ‹target›
+    ‹action› ‹target›
+
+
+facts/step_error_auth
+    Failed: The model’s provider needs signing in again.
+    失败：需要重新登录模型提供商的账户。
+
+
+facts/step_error_length
+    Failed: The reply stopped at the model’s output limit.
+    失败：回复达到模型的输出上限，已停止。
+
+
+facts/step_error_refused
+    Failed: The model’s provider refused this request (3).
+    失败：模型提供商拒绝了这个请求（3）。
+
+    Failed: The model’s provider refused this request (1).
+    失败：模型提供商拒绝了这个请求（1）。
+
+    Failed: The model’s provider refused this request (2).
+    失败：模型提供商拒绝了这个请求（2）。
+
+    Failed: The model’s provider refused this request (5).
+    失败：模型提供商拒绝了这个请求（5）。
+
+    Failed: The model’s provider refused this request.
+    失败：模型提供商拒绝了这个请求。
+
+
+facts/step_error_retry
+    Failed: The model’s provider couldn’t answer just now (3). Sending again may work.
+    失败：模型提供商刚才无法回复（3）。再次发送也许能成功。
+
+    Failed: The model’s provider couldn’t answer just now (1). Sending again may work.
+    失败：模型提供商刚才无法回复（1）。再次发送也许能成功。
+
+    Failed: The model’s provider couldn’t answer just now (2). Sending again may work.
+    失败：模型提供商刚才无法回复（2）。再次发送也许能成功。
+
+    Failed: The model’s provider couldn’t answer just now (5). Sending again may work.
+    失败：模型提供商刚才无法回复（5）。再次发送也许能成功。
+
+
+facts/step_error_stopped
+    Failed: The reply was stopped before it finished.
+    失败：回复没有完成就被停止了。
+
+
+facts/step_error_unknown
+    Failed. The reason isn’t known.
+    失败，原因不明。
+
+
+facts/step_failed_no_reply
+    Failed, no reply
+    失败，没有回复
+
+
+facts/step_no_reply_saved
+    No reply saved
+    没有已保存的回复
+
+
+facts/step_no_reply_saved_detail
+    The host saved no reply for this step, so the runner wrote this empty entry.
+    宿主程序没有为这个步骤保存回复，因此运行程序写入了这条空记录。
+
+
+facts/step_written_by_runner
+    Written by the runner
+    由运行程序写入
+
+
+facts/step_written_by_runner_detail
+    The runner wrote this empty entry. Its reason: ‹code›.
+    这条空记录由运行程序写入。原因：‹code›。
+
+
+facts/voice_call_heading
+    ‹began› · ‹duration› · Camera on
+    ‹began› · ‹duration› · 摄像头已打开
+
+    ‹began› · ‹duration›
+    ‹began› · ‹duration›
+
+    ‹duration› · Camera on
+    ‹duration› · 摄像头已打开
+
+    ‹duration›
+    ‹duration›
+
+
+facts/voice_call_not_kept
+    ‹began› · What was said on this call wasn’t kept.
+    ‹began› · 这次通话的内容没有保留。
+
+    What was said on this call wasn’t kept.
+    这次通话的内容没有保留。
+
+
+facts/voice_call_opens
+    ‹began› · Read the whole conversation
+    ‹began› · 阅读完整对话
+
+    Read the whole conversation
+    阅读完整对话
+
+
+facts/voice_call_start_missing
+    The start of this call isn’t here. Only the last part of a long call is kept.
+    这次通话的开头未保留。较长的通话只保留最后一段。
+
+
+facts/voice_call_title
+    Call · ‹duration›
+    通话 · ‹duration›
+
+
+facts/wait_account
+    Waiting for the Fonso’s account. Trying again at ‹time›.
+    正在等待这个 Fonso 的账户可用。会在 ‹time› 重试。
+
+    Waiting for the Fonso’s account.
+    正在等待这个 Fonso 的账户可用。
+
+
+facts/wait_account_search
+    Waiting for one of the Fonso’s accounts…
+    正在等待可供这个 Fonso 使用的账户…
+
+
+facts/wait_automatic
+    The Fonso is waiting and continues by itself at ‹time›.
+    这个 Fonso 正在等待，‹time› 会自动继续。
+
+    The Fonso is waiting and continues by itself.
+    这个 Fonso 正在等待，之后会自动继续。
+
+
+facts/wait_compaction
+    Making room in the Fonso’s context…
+    正在为这个 Fonso 的上下文腾出空间…
+
+
+facts/wait_concurrency
+    Waiting for the Fonso’s account, which is busy with other replies. Trying again at ‹time›.
+    这个 Fonso 的账户正忙着处理其他回复。正在等待账户可用，会在 ‹time› 重试。
+
+    Waiting for the Fonso’s account, which is busy with other replies.
+    这个 Fonso 的账户正忙着处理其他回复。正在等待账户可用。
+
+
+facts/wait_context_room
+    Waiting for room in the Fonso’s context…
+    正在等待这个 Fonso 的上下文腾出空间…
+
+
+facts/wait_key_refused
+    The provider refused the key. Check it in Sign-ins & keys.
+    提供商拒绝了密钥。请在“登录与密钥”中检查。
+
+
+facts/wait_network
+    The Fonso’s computer has no internet right now. It continues by itself.
+    这个 Fonso 所在的电脑目前没有连接互联网。恢复连接后会自动继续。
+
+
+facts/wait_restart
+    Waiting for the Fonso’s runner to restart.
+    正在等待这个 Fonso 的运行程序重新启动。
+
+
+facts/wait_retry
+    Waiting to try again at ‹time›.
+    正在等待，会在 ‹time› 重试。
+
+    Waiting to try again.
+    正在等待重试。
+
+
+facts/wait_sign_in
+    Waiting for you to sign in to “‹account›”.
+    等待你登录“‹account›”。
+
+    Waiting for you to sign in to the model’s provider.
+    等待你登录模型提供商的账户。
+
+
+facts/wait_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. It continues by itself.
+    目前无法连接这个 Fonso 所在电脑上的“凭据保险库”。恢复连接后会自动继续。
+
+
+list/account_busy
+    This Fonso’s model account was busy with other replies when its turn came.
+    轮到这个 Fonso 回复时，它的模型账户正忙着处理其他回复。
+
+
+list/account_limited
+    This Fonso’s model accounts were at their limit when its turn came.
+    轮到这个 Fonso 回复时，它的模型账户都已达到限额。
+
+
+list/another_session
+    Another session
+    另一个会话
+
+
+list/ask_default_applied
+    The default applied.
+    已按默认方式处理。
+
+
+list/ask_filed
+    Asked
+    已提问
+
+
+list/ask_name_missing
+    A question
+    一个问题
+
+
+list/ask_no_answer
+    No answer
+    没有回答
+
+
+list/ask_not_filed
+    Not filed
+    未提交
+
+
+list/ask_part_count
+    3 questions
+    3 个问题
+
+    1 question
+    1 个问题
+
+    2 questions
+    2 个问题
+
+    5 questions
+    5 个问题
+
+
+list/attachment_unreadable
+    The Fonso’s host can’t read a file in this message.
+    这个 Fonso 的宿主程序无法读取这条消息中的一个文件。
+
+
+list/backup_restoring
+    This chat is being brought back from the backup.
+    正在从备份恢复这段聊天。
+
+
+list/cannot_reach_views
+    Chat Views can’t be reached right now.
+    目前无法连接“聊天视图”。
+
+
+list/command_ended
+    Ended
+    已结束
+
+
+list/command_exit
+    Exit ‹code›
+    退出代码 ‹code›
+
+
+list/command_printed
+    Printed “‹output›”
+    输出“‹output›”
+
+
+list/computer_restoring
+    Bringing ‹computer› back. You can go on writing when it’s done.
+    正在恢复 ‹computer›。恢复完成后，你可以继续写消息。
+
+
+list/delete_message
+    Delete
+    删除
+
+
+list/edit_message
+    Edit
+    编辑
+
+
+list/elapsed_so_far
+    ‹duration› so far
+    已用时 ‹duration›
+
+
+list/failed_no_reply
+    Failed, no reply
+    失败，没有回复
+
+
+list/file_gone
+    A file it carried is gone.
+    这条消息附带的一个文件已不存在。
+
+
+list/file_size_bytes
+    ‹number› B
+    ‹number› B
+
+
+list/file_size_kilobytes
+    ‹number› KB
+    ‹number› KB
+
+
+list/file_size_megabytes
+    ‹number› MB
+    ‹number› MB
+
+
+list/form_answered
+    Answered 3 of 3 questions
+    已回答 3 个问题中的 3 个
+
+    Answered 3 of 1 question
+    已回答 1 个问题中的 3 个
+
+    Answered 3 of 2 questions
+    已回答 2 个问题中的 3 个
+
+    Answered 3 of 5 questions
+    已回答 5 个问题中的 3 个
+
+    Answered 1 of 3 questions
+    已回答 3 个问题中的 1 个
+
+    Answered 1 of 1 question
+    已回答 1 个问题中的 1 个
+
+    Answered 1 of 2 questions
+    已回答 2 个问题中的 1 个
+
+    Answered 1 of 5 questions
+    已回答 5 个问题中的 1 个
+
+    Answered 2 of 3 questions
+    已回答 3 个问题中的 2 个
+
+    Answered 2 of 1 question
+    已回答 1 个问题中的 2 个
+
+    Answered 2 of 2 questions
+    已回答 2 个问题中的 2 个
+
+    Answered 2 of 5 questions
+    已回答 5 个问题中的 2 个
+
+    Answered 5 of 3 questions
+    已回答 3 个问题中的 5 个
+
+    Answered 5 of 1 question
+    已回答 1 个问题中的 5 个
+
+    Answered 5 of 2 questions
+    已回答 2 个问题中的 5 个
+
+    Answered 5 of 5 questions
+    已回答 5 个问题中的 5 个
+
+
+list/from_your_call
+    From your call
+    来自你的通话
+
+
+list/host_handover
+    This Fonso’s host didn’t come back in time.
+    这个 Fonso 的宿主程序没能及时恢复。
+
+
+list/host_policy
+    A policy on the Fonso’s host doesn’t allow this message.
+    这个 Fonso 的宿主程序设有规则，不允许这条消息通过。
+
+
+list/host_setup
+    The Fonso’s host isn’t set up correctly.
+    这个 Fonso 的宿主程序没有正确设置。
+
+
+list/host_version
+    The Fonso’s host runs a version that isn’t supported.
+    这个 Fonso 的宿主程序版本不受支持。
+
+
+list/message_expired
+    It waited too long to be delivered.
+    这条消息等待超时，未能送达。
+
+
+list/message_superseded
+    Another message took its place.
+    另一条消息取代了这条消息。
+
+
+list/message_withdrawn
+    It was withdrawn before it reached this Fonso.
+    这条消息在送达这个 Fonso 之前已撤回。
+
+
+list/moved
+    This Fonso now lives on another computer, and this app can’t read its chat there yet.
+    这个 Fonso 现已在另一台电脑上，这个应用还无法在那里读取它的聊天。
+
+
+list/no_allowed_account
+    There is no model account this Fonso may use.
+    没有这个 Fonso 可以使用的模型账户。
+
+
+list/no_chosen_account
+    No model account could be chosen for this Fonso when its turn came.
+    轮到这个 Fonso 回复时，没能为它选出模型账户。
+
+
+list/not_checked
+    A part of CortexKit couldn’t check your message.
+    CortexKit 的某个部分未能检查你的消息。
+
+
+list/not_deleted
+    Not deleted: ‹reason›
+    未删除：‹reason›
+
+
+list/on_ask
+    On an ask
+    在问题中写的
+
+
+list/program_not_running
+    ‹program› isn’t running right now. The chat goes on when it’s back.
+    ‹program› 目前没有运行。程序恢复运行后，聊天会继续。
+
+
+list/program_switched_off
+    The program for this chat was switched off.
+    这段聊天所用的程序已停用。
+
+
+list/resend_message
+    Send again
+    再次发送
+
+
+list/room_posts
+    3 posts
+    3 条消息
+
+    1 post
+    1 条消息
+
+    2 posts
+    2 条消息
+
+    5 posts
+    5 条消息
+
+
+list/runner_restarting
+    This Fonso was restarting and didn’t come back in time.
+    这个 Fonso 当时正在重新启动，没能及时恢复。
+
+
+list/said_on_call
+    Said on a call
+    在通话中说的
+
+
+list/send_failed
+    Couldn’t be sent
+    无法发送
+
+
+list/send_queued
+    Queued: sends when ‹recipient› finishes this turn
+    已排队：‹recipient› 完成这一轮后，消息会自动发送
+
+
+list/send_sending
+    Sending…
+    正在发送…
+
+
+list/send_unconfirmed
+    May not have arrived
+    可能没有送达
+
+
+list/sender_unknown
+    Unknown
+    未知
+
+
+list/session_ended
+    The chat ended before it was delivered.
+    这条消息还没送达，聊天就结束了。
+
+
+list/session_moving
+    This Fonso was still moving or changing its program.
+    这个 Fonso 当时仍在迁移或更换程序。
+
+
+list/stands_still
+    New messages aren’t coming in right now. The app tries again.
+    目前收不到新消息。应用会自动重试。
+
+
+list/steering_expired
+    The turn it was meant for ended first.
+    这条消息还没送达，对应的那轮回复就结束了。
+
+
+list/still_running
+    Still running
+    仍在运行
+
+
+list/stopped_without_part
+    Stopped. The model didn’t get this part of the reply.
+    已停止。模型没有收到这部分回复。
+
+
+list/unreadable_part
+    This part of the chat can’t be read.
+    无法读取聊天的这一部分。
+
+
+list/unsupported_part
+    This version of Alfonso can’t show this.
+    这个版本的 Alfonso 无法显示这项内容。
+
+
+list/update_computer
+    Update CortexKit on ‹computer› to read this chat.
+    要读取这段聊天，请更新 ‹computer› 上的 CortexKit。
+
+
+list/vault_unreachable
+    The Credential Vault on the Fonso’s computer couldn’t be reached.
+    未能连接这个 Fonso 所在电脑上的“凭据保险库”。
+
+
+list/views_not_running
+    Chat Views isn’t running right now.
+    “聊天视图”目前没有运行。
+
+
+list/watch_matched
+    Watch matched
+    等待的内容已出现
+
+
+list/withdraw_asking
+    Taking back…
+    正在撤回…
+
+
+list/withdraw_checking
+    Checking whether the message was taken back…
+    正在检查这条消息是否已撤回…
+
+
+list/withdraw_delivered
+    Too late: the message was already delivered.
+    消息已送达，无法撤回。
+
+
+list/withdraw_not_saved
+    Couldn’t save the change. The message is still waiting.
+    无法保存更改。这条消息仍在等待。
+
+
+list/withdraw_removed
+    Taken back
+    已撤回
+
+
+list/withdraw_unavailable
+    The message is still waiting. Try again.
+    这条消息仍在等待。请再试一次。
+
+
+list/withdraw_unsupported
+    This chat can’t take the message back.
+    这段聊天不支持撤回这条消息。
+
+
+list/worker_failed
+    Failed
+    失败
+
+
+list/worker_pending
+    Pending
+    等待开始
+
+
+list/worker_running
+    Running
+    正在运行
+
+
+list/worker_stopped
+    Stopped
+    已停止
+
+
+rows/approval_closed
+    This approval is no longer waiting.
+    这条批准请求已不再等待回答。
+
+
+rows/ask_past_person
+    Asked you
+    已向你提问
+
+
+rows/ask_present_person
+    Asks you
+    正在向你提问
+
+
+rows/ask_stub_fonso
+    Asked ‹recipient›: ‹question›
+    问 ‹recipient›：‹question›
+
+    Asked another Fonso: ‹question›
+    问另一个 Fonso：‹question›
+
+
+rows/ask_stub_person
+    Asked you: ‹question›
+    问你：‹question›
+
+
+rows/ask_unavailable
+    The ask can’t be opened.
+    无法打开这个问题。
+
+
+rows/call_failed
+    Failed
+    失败
+
+
+rows/call_no_answer
+    No answer
+    没有响应
+
+
+rows/call_not_run
+    Not run
+    没有运行
+
+
+rows/call_refused
+    Refused
+    已拒绝
+
+
+rows/call_stopped
+    Stopped
+    已停止
+
+
+rows/command_ended
+    Ended · took ‹time›
+    已结束 · 用时 ‹time›
+
+    Ended
+    已结束
+
+
+rows/command_exit
+    Exit ‹code› · took ‹time›
+    退出代码 ‹code› · 用时 ‹time›
+
+    Exit ‹code›
+    退出代码 ‹code›
+
+
+rows/command_failed
+    Failed · took ‹time›
+    失败 · 用时 ‹time›
+
+    Failed
+    失败
+
+
+rows/command_killed
+    Killed after ‹time›
+    运行 ‹time›后被强制终止
+
+    Killed
+    已强制终止
+
+
+rows/command_output_cut
+    The record holds only the end of the output.
+    这里只保留了输出的最后一部分。
+
+
+rows/command_running
+    Still running, ‹time› so far
+    仍在运行，已用时 ‹time›
+
+    Still running
+    仍在运行
+
+
+rows/command_timed_out
+    Timed out after ‹time›
+    运行 ‹time›后超时
+
+    Timed out
+    已超时
+
+
+rows/command_watch_matched
+    Watch matched · Still running, ‹time› so far
+    等待的内容已出现 · 仍在运行，已用时 ‹time›
+
+    Watch matched · Still running
+    等待的内容已出现 · 仍在运行
+
+
+rows/copy_card
+    Copy
+    复制
+
+
+rows/delivery_arrived
+    Arrived ‹clock›
+    ‹clock› 收到
+
+    Arrived
+    已收到
+
+
+rows/delivery_with_result
+    Arrived with a result ‹clock›
+    ‹clock› 随结果一起收到
+
+    Arrived with a result
+    随结果一起收到
+
+
+rows/delivery_woken
+    Woken ‹clock›
+    ‹clock› 被唤醒
+
+    Woken
+    被唤醒
+
+
+rows/event_answered
+    Answered ‹clock›
+    ‹clock› 回答
+
+
+rows/event_asked
+    Asked ‹clock›
+    ‹clock› 提问
+
+
+rows/event_delivered
+    Delivered ‹clock›
+    ‹clock› 交付
+
+
+rows/event_posted
+    Posted ‹clock›
+    ‹clock› 发布
+
+
+rows/event_requested
+    Requested ‹clock›
+    ‹clock› 请求
+
+
+rows/event_sent
+    Sent ‹clock›
+    ‹clock› 发送
+
+
+rows/mark_approval
+    Approval
+    批准
+
+
+rows/mark_ask
+    Your ask
+    给你的问题
+
+
+rows/mark_automation
+    Automation
+    自动化
+
+
+rows/mark_command
+    Command
+    命令
+
+
+rows/mark_message
+    Message
+    消息
+
+
+rows/mark_notice
+    Notice
+    提示
+
+
+rows/mark_rooms
+    Rooms
+    聊天室
+
+
+rows/mark_sidekick
+    Sidekick
+    Sidekick
+
+
+rows/mark_worker
+    Work delivered
+    工作已交付
+
+
+rows/mark_worker_asks
+    Worker asks
+    辅助智能体有事询问
+
+
+rows/message_changed_by
+    Changed by ‹modules›
+    更改来源：‹modules›
+
+
+rows/notice_excerpt
+    This is the start of the notice; the chat holds no more of it.
+    这里只有提示的开头部分；聊天中没有保存其余内容。
+
+
+rows/notice_others
+    This arrived together with 3 other things; all of it is shown.
+    收到这条提示时还收到另外 3 项内容。这里一并显示。
+
+    This arrived together with 1 other thing; both are shown.
+    收到这条提示时还收到另外 1 项内容。这里一并显示。
+
+    This arrived together with 2 other things; all of it is shown.
+    收到这条提示时还收到另外 2 项内容。这里一并显示。
+
+    This arrived together with 5 other things; all of it is shown.
+    收到这条提示时还收到另外 5 项内容。这里一并显示。
+
+
+rows/stretch_arrived
+    3 arrived
+    收到 3 项
+
+    1 arrived
+    收到 1 项
+
+    2 arrived
+    收到 2 项
+
+    5 arrived
+    收到 5 项
+
+
+rows/stretch_more
+    and 3 more
+    另有 3 类
+
+    and 1 more
+    另有 1 类
+
+    and 2 more
+    另有 2 类
+
+    and 5 more
+    另有 5 类
+
+
+rows/stretch_thought
+    Thought
+    进行了思考
+
+
+rows/thinking
+    Thinking
+    正在思考
+
+
+rows/woke_line
+    Woke ‹agent› at ‹clock›
+    ‹clock› 唤醒了 ‹agent›
+
+
+rows/working
+    Working
+    正在工作
+
+
+rows/writing
+    Writing
+    正在写回复
+
+
+served/change_automation_did
+    Changed 3 automations
+    更改了 3 项自动化
+
+    Changed 3 flows
+    更改了 3 项自动化
+
+    Changed 1 automation
+    更改了 1 项自动化
+
+    Changed 1 flow
+    更改了 1 项自动化
+
+    Changed 2 automations
+    更改了 2 项自动化
+
+    Changed 2 flows
+    更改了 2 项自动化
+
+    Changed 5 automations
+    更改了 5 项自动化
+
+    Changed 5 flows
+    更改了 5 项自动化
+
+
+served/change_automation_now
+    Changing ‹thing›
+    正在更改 ‹thing›
+
+    Changing
+    正在更改自动化
+
+
+served/check_automation_did
+    Checked automations 3 times
+    查看了 3 次自动化
+
+    Checked flows 3 times
+    查看了 3 次自动化
+
+    Checked automations
+    查看了自动化
+
+    Checked flows
+    查看了自动化
+
+    Checked automations 2 times
+    查看了 2 次自动化
+
+    Checked flows 2 times
+    查看了 2 次自动化
+
+    Checked automations 5 times
+    查看了 5 次自动化
+
+    Checked flows 5 times
+    查看了 5 次自动化
+
+
+served/check_automation_now
+    Checking automations ‹thing›
+    正在查看自动化：‹thing›
+
+    Checking automations
+    正在查看自动化
+
+    Checking flows ‹thing›
+    正在查看自动化：‹thing›
+
+    Checking flows
+    正在查看自动化
+
+
+served/check_command_did
+    Checked on 3 commands
+    查看了 3 条命令的状态
+
+    Checked on 1 command
+    查看了 1 条命令的状态
+
+    Checked on 2 commands
+    查看了 2 条命令的状态
+
+    Checked on 5 commands
+    查看了 5 条命令的状态
+
+
+served/check_command_now
+    Checking on ‹thing›
+    正在查看命令状态：‹thing›
+
+    Checking on a command
+    正在查看命令状态
+
+
+served/list_folder_did
+    Listed 3 folders
+    列出了 3 个文件夹的内容
+
+    Listed 1 folder
+    列出了 1 个文件夹的内容
+
+    Listed 2 folders
+    列出了 2 个文件夹的内容
+
+    Listed 5 folders
+    列出了 5 个文件夹的内容
+
+
+served/list_folder_now
+    Reading ‹thing›
+    正在读取 ‹thing›
+
+    Reading
+    正在读取文件夹
+
+
+served/preview_automation_did
+    Previewed 3 automations
+    预览了 3 项自动化
+
+    Previewed 3 flows
+    预览了 3 项自动化
+
+    Previewed 1 automation
+    预览了 1 项自动化
+
+    Previewed 1 flow
+    预览了 1 项自动化
+
+    Previewed 2 automations
+    预览了 2 项自动化
+
+    Previewed 2 flows
+    预览了 2 项自动化
+
+    Previewed 5 automations
+    预览了 5 项自动化
+
+    Previewed 5 flows
+    预览了 5 项自动化
+
+
+served/preview_automation_now
+    Previewing ‹thing›
+    正在预览 ‹thing›
+
+    Previewing
+    正在预览自动化
+
+
+served/read_file_did
+    Read 3 files
+    读取了 3 个文件
+
+    Read 1 file
+    读取了 1 个文件
+
+    Read 2 files
+    读取了 2 个文件
+
+    Read 5 files
+    读取了 5 个文件
+
+
+served/read_file_now
+    Reading ‹thing›
+    正在读取 ‹thing›
+
+    Reading
+    正在读取文件
+
+
+served/read_issue_did
+    Read 3 issues
+    读取了 3 个议题
+
+    Read 1 issue
+    读取了 1 个议题
+
+    Read 2 issues
+    读取了 2 个议题
+
+    Read 5 issues
+    读取了 5 个议题
+
+
+served/read_issue_now
+    Reading ‹thing›
+    正在读取 ‹thing›
+
+    Reading
+    正在读取议题
+
+
+served/read_pull_request_did
+    Read 3 pull requests
+    读取了 3 个拉取请求
+
+    Read 1 pull request
+    读取了 1 个拉取请求
+
+    Read 2 pull requests
+    读取了 2 个拉取请求
+
+    Read 5 pull requests
+    读取了 5 个拉取请求
+
+
+served/read_pull_request_now
+    Reading ‹thing›
+    正在读取 ‹thing›
+
+    Reading
+    正在读取拉取请求
+
+
+served/read_result_did
+    Read 3 result parts
+    读取了 3 段结果
+
+    Read 1 result part
+    读取了 1 段结果
+
+    Read 2 result parts
+    读取了 2 段结果
+
+    Read 5 result parts
+    读取了 5 段结果
+
+
+served/read_result_now
+    Reading ‹thing›
+    正在读取下一段结果：‹thing›
+
+    Reading
+    正在读取下一段程序结果
+
+
+served/run_program_did
+    Ran 3 programs
+    运行了 3 个程序
+
+    Ran 1 program
+    运行了 1 个程序
+
+    Ran 2 programs
+    运行了 2 个程序
+
+    Ran 5 programs
+    运行了 5 个程序
+
+
+served/run_program_now
+    Running ‹thing›
+    正在运行 ‹thing›
+
+    Running
+    正在运行程序
+
+
+served/search_code_did
+    Searched code 3 times
+    搜索了 3 次代码
+
+    Searched code
+    搜索了代码
+
+    Searched code 2 times
+    搜索了 2 次代码
+
+    Searched code 5 times
+    搜索了 5 次代码
+
+
+served/search_code_now
+    Searching code ‹thing›
+    正在搜索代码：‹thing›
+
+    Searching code
+    正在搜索代码
+
+
+served/search_did
+    Searched 3 times
+    搜索了 3 次
+
+    Searched
+    搜索了 1 次
+
+    Searched 2 times
+    搜索了 2 次
+
+    Searched 5 times
+    搜索了 5 次
+
+
+served/search_now
+    Searching ‹thing›
+    正在搜索 ‹thing›
+
+    Searching
+    正在搜索
+
+
+served/search_web_did
+    Searched the web 3 times
+    搜索了 3 次网页
+
+    Searched the web
+    搜索了网页
+
+    Searched the web 2 times
+    搜索了 2 次网页
+
+    Searched the web 5 times
+    搜索了 5 次网页
+
+
+served/search_web_now
+    Searching the web ‹thing›
+    正在搜索网页：‹thing›
+
+    Searching the web
+    正在搜索网页
+
+
+served/stop_command_did
+    Stopped 3 commands
+    停止了 3 条命令
+
+    Stopped 1 command
+    停止了 1 条命令
+
+    Stopped 2 commands
+    停止了 2 条命令
+
+    Stopped 5 commands
+    停止了 5 条命令
+
+
+served/stop_command_now
+    Stopping ‹thing›
+    正在停止 ‹thing›
+
+    Stopping
+    正在停止命令
+
+
+served/try_read_file_did
+    Tried to read 3 files
+    尝试读取 3 个文件
+
+    Tried to read 1 file
+    尝试读取 1 个文件
+
+    Tried to read 2 files
+    尝试读取 2 个文件
+
+    Tried to read 5 files
+    尝试读取 5 个文件
+
+
+served/try_read_file_now
+    Reading ‹thing›
+    正在读取 ‹thing›
+
+    Reading
+    正在读取文件
+
+
+served/try_stop_command_did
+    Tried to stop 3 commands
+    尝试停止 3 条命令
+
+    Tried to stop 1 command
+    尝试停止 1 条命令
+
+    Tried to stop 2 commands
+    尝试停止 2 条命令
+
+    Tried to stop 5 commands
+    尝试停止 5 条命令
+
+
+served/try_stop_command_now
+    Stopping ‹thing›
+    正在停止 ‹thing›
+
+    Stopping
+    正在停止命令
+
+
+served/wait_command_did
+    Waited for 3 commands
+    等待了 3 条命令
+
+    Waited for 1 command
+    等待了 1 条命令
+
+    Waited for 2 commands
+    等待了 2 条命令
+
+    Waited for 5 commands
+    等待了 5 条命令
+
+
+served/wait_command_now
+    Waiting for ‹thing›
+    正在等待 ‹thing›
+
+    Waiting for a command
+    正在等待命令
+
+
+steps/answer_review_now
+    Answering a note
+    正在回复批注
+
+
+steps/ask_closed_now
+    Closing the ask
+    正在关闭问题
+
+
+steps/ask_closed_title
+    Closed the ask
+    关闭问题
+
+
+steps/ask_fonso_now
+    Asking ‹recipient›
+    正在向 ‹recipient› 提问
+
+    Asking its Fonso
+    正在向所属的 Fonso 提问
+
+
+steps/ask_fonso_replied_now
+    Answering ‹recipient›’s note
+    正在回复 ‹recipient› 的备注
+
+    Answering its Fonso’s note
+    正在回复所属 Fonso 的备注
+
+
+steps/ask_fonso_replied_title
+    Answered ‹recipient›’s note
+    回复 ‹recipient› 的备注
+
+    Answered its Fonso’s note
+    回复所属 Fonso 的备注
+
+
+steps/ask_fonso_title
+    Asked ‹recipient›
+    向 ‹recipient› 提问
+
+    Asked its Fonso
+    向所属的 Fonso 提问
+
+
+steps/ask_listed_now
+    Listing asks
+    正在列出问题
+
+
+steps/ask_listed_title
+    Listed asks
+    列出问题
+
+
+steps/ask_made_did
+    Asked 3 questions
+    提出了 3 个问题
+
+    Asked 1 question
+    提出了 1 个问题
+
+    Asked 2 questions
+    提出了 2 个问题
+
+    Asked 5 questions
+    提出了 5 个问题
+
+
+steps/ask_person_now
+    Asking you
+    正在向你提问
+
+
+steps/ask_person_replied_now
+    Answering your note on the ask
+    正在回复你在问题中的备注
+
+
+steps/ask_person_replied_title
+    Answered your note on the ask
+    回复你在问题中的备注
+
+
+steps/ask_person_title
+    Asked you
+    向你提问
+
+
+steps/ask_read_now
+    Reading an ask
+    正在读取问题
+
+
+steps/ask_read_title
+    Read an ask
+    读取问题
+
+
+steps/ask_updated_did
+    Updated 3 asks
+    更新了 3 个问题
+
+    Updated 1 ask
+    更新了 1 个问题
+
+    Updated 2 asks
+    更新了 2 个问题
+
+    Updated 5 asks
+    更新了 5 个问题
+
+
+steps/ask_updated_now
+    Updating the ask
+    正在更新问题
+
+
+steps/ask_updated_title
+    Updated the ask
+    更新问题
+
+
+steps/automation_now
+    Managing automations
+    正在管理自动化
+
+
+steps/automation_title
+    Automation: ‹action›
+    自动化：‹action›
+
+
+steps/board_changes
+    3 changes
+    3 处更改
+
+    1 change
+    1 处更改
+
+    2 changes
+    2 处更改
+
+    5 changes
+    5 处更改
+
+
+steps/board_read_did
+    Read the board 3 times
+    读取了 3 次看板
+
+    Read the board
+    读取了看板
+
+    Read the board 2 times
+    读取了 2 次看板
+
+    Read the board 5 times
+    读取了 5 次看板
+
+
+steps/board_read_now
+    Reading the board
+    正在读取看板
+
+
+steps/board_read_title
+    Read the board
+    读取看板
+
+
+steps/board_update_did
+    Updated the board 3 times
+    更新了 3 次看板
+
+    Updated the board
+    更新了看板
+
+    Updated the board 2 times
+    更新了 2 次看板
+
+    Updated the board 5 times
+    更新了 5 次看板
+
+
+steps/board_update_now
+    Updating the board
+    正在更新看板
+
+
+steps/board_update_title
+    Update the board
+    更新看板
+
+
+steps/browser_now
+    Using the browser
+    正在使用浏览器
+
+
+steps/command_check_now
+    Checking a background command
+    正在查看后台命令状态
+
+
+steps/command_check_title
+    Check a background command
+    查看后台命令状态
+
+
+steps/command_stop_did
+    Stopped 3 commands
+    停止了 3 条命令
+
+    Stopped 1 command
+    停止了 1 条命令
+
+    Stopped 2 commands
+    停止了 2 条命令
+
+    Stopped 5 commands
+    停止了 5 条命令
+
+
+steps/command_stop_now
+    Stopping a background command
+    正在停止后台命令
+
+
+steps/command_stop_title
+    Stop a background command
+    停止后台命令
+
+
+steps/command_wait_did
+    Waited on 3 commands
+    等待了 3 条命令
+
+    Waited on 1 command
+    等待了 1 条命令
+
+    Waited on 2 commands
+    等待了 2 条命令
+
+    Waited on 5 commands
+    等待了 5 条命令
+
+
+steps/command_wait_now
+    Waiting for a background command
+    正在等待后台命令
+
+
+steps/command_wait_title
+    Wait for a background command
+    等待后台命令
+
+
+steps/computer_drag_title
+    Drag
+    拖移
+
+
+steps/computer_keys_title
+    Press keys
+    按键
+
+
+steps/computer_list_title
+    List apps
+    列出应用
+
+
+steps/computer_move_title
+    Move pointer
+    移动指针
+
+
+steps/computer_now
+    Using the computer
+    正在使用电脑
+
+
+steps/computer_open_title
+    Open app
+    打开应用
+
+
+steps/computer_press_title
+    Press
+    点按
+
+
+steps/computer_read_now
+    Reading app
+    正在读取应用界面
+
+
+steps/computer_read_title
+    Read app
+    读取应用界面
+
+
+steps/computer_scroll_title
+    Scroll
+    滚动
+
+
+steps/computer_type_title
+    Type
+    输入文字
+
+
+steps/computer_wait_title
+    Wait
+    等待
+
+
+steps/edit_file_now
+    Editing ‹file›
+    正在编辑 ‹file›
+
+
+steps/edit_file_title
+    ‹file›
+    ‹file›
+
+
+steps/edit_files_did
+    Edited 3 files
+    编辑了 3 个文件
+
+    Edited 1 file
+    编辑了 1 个文件
+
+    Edited 2 files
+    编辑了 2 个文件
+
+    Edited 5 files
+    编辑了 5 个文件
+
+
+steps/fonsos_list_now
+    Listing Fonsos
+    正在列出 Fonso
+
+
+steps/fonsos_list_title
+    List Fonsos
+    列出 Fonso
+
+
+steps/generic_calls_did
+    Made 3 calls
+    进行了 3 次工具调用
+
+    Made 1 call
+    进行了 1 次工具调用
+
+    Made 2 calls
+    进行了 2 次工具调用
+
+    Made 5 calls
+    进行了 5 次工具调用
+
+
+steps/how_to_now
+    Looking up a how-to
+    正在查找操作指南
+
+
+steps/how_to_title
+    Look up a how-to
+    查找操作指南
+
+
+steps/memory_accept_did
+    Accepted 3 memory changes
+    接受了 3 处记忆更改
+
+    Accepted 1 memory change
+    接受了 1 处记忆更改
+
+    Accepted 2 memory changes
+    接受了 2 处记忆更改
+
+    Accepted 5 memory changes
+    接受了 5 处记忆更改
+
+
+steps/memory_accept_now
+    Accepting a proposed memory change
+    正在接受提议的记忆更改
+
+
+steps/memory_accept_title
+    Accept a proposed memory change
+    接受提议的记忆更改
+
+
+steps/memory_archive_did
+    Archived 3 memories
+    归档了 3 条记忆
+
+    Archived 1 memory
+    归档了 1 条记忆
+
+    Archived 2 memories
+    归档了 2 条记忆
+
+    Archived 5 memories
+    归档了 5 条记忆
+
+
+steps/memory_archive_now
+    Archiving a memory
+    正在归档记忆
+
+
+steps/memory_archive_title
+    Archive a memory
+    归档记忆
+
+
+steps/memory_keep_did
+    Kept 3 memories unchanged
+    保持了 3 条记忆不变
+
+    Kept 1 memory unchanged
+    保持了 1 条记忆不变
+
+    Kept 2 memories unchanged
+    保持了 2 条记忆不变
+
+    Kept 5 memories unchanged
+    保持了 5 条记忆不变
+
+
+steps/memory_keep_now
+    Keeping a memory unchanged
+    正在保持记忆不变
+
+
+steps/memory_keep_title
+    Keep a memory unchanged
+    保持记忆不变
+
+
+steps/memory_merge_did
+    Merged memories
+    合并了记忆
+
+
+steps/memory_merge_now
+    Merging memories
+    正在合并记忆
+
+
+steps/memory_merge_title
+    Merge memories
+    合并记忆
+
+
+steps/memory_other_did
+    Managed memories
+    管理了记忆
+
+
+steps/memory_other_now
+    Managing memories
+    正在管理记忆
+
+
+steps/memory_other_title
+    Manage memories
+    管理记忆
+
+
+steps/memory_read_did
+    Looked up memories
+    查找了记忆
+
+
+steps/memory_read_now
+    Looking up memories
+    正在查找记忆
+
+
+steps/memory_read_title
+    Look up memories
+    查找记忆
+
+
+steps/memory_update_did
+    Updated 3 memories
+    更新了 3 条记忆
+
+    Updated 1 memory
+    更新了 1 条记忆
+
+    Updated 2 memories
+    更新了 2 条记忆
+
+    Updated 5 memories
+    更新了 5 条记忆
+
+
+steps/memory_update_now
+    Updating a memory
+    正在更新记忆
+
+
+steps/memory_update_title
+    Update a memory
+    更新记忆
+
+
+steps/memory_write_did
+    Saved 3 memories
+    保存了 3 条记忆
+
+    Saved 1 memory
+    保存了 1 条记忆
+
+    Saved 2 memories
+    保存了 2 条记忆
+
+    Saved 5 memories
+    保存了 5 条记忆
+
+
+steps/memory_write_now
+    Saving a memory
+    正在保存记忆
+
+
+steps/memory_write_title
+    Save a memory
+    保存记忆
+
+
+steps/message_discard_now
+    Discarding a message
+    正在舍弃消息
+
+
+steps/message_discard_title
+    Discard a message
+    舍弃消息
+
+
+steps/messages_read_now
+    Reading messages
+    正在读取消息
+
+
+steps/messages_read_title
+    Read messages
+    读取消息
+
+
+steps/name_missing
+    a Fonso
+    一个 Fonso
+
+
+steps/note_dismiss_now
+    Dismissing notes
+    正在清除笔记
+
+
+steps/note_dismiss_title
+    Dismiss notes
+    清除笔记
+
+
+steps/note_read_now
+    Reading notes
+    正在读取笔记
+
+
+steps/note_read_title
+    Read notes
+    读取笔记
+
+
+steps/note_update_now
+    Updating a note
+    正在更新笔记
+
+
+steps/note_update_title
+    Update a note
+    更新笔记
+
+
+steps/note_write_now
+    Writing a note
+    正在写笔记
+
+
+steps/note_write_title
+    Note
+    写笔记
+
+
+steps/notice_send_did
+    Sent 3 notices
+    发送了 3 条提示
+
+    Sent 1 notice
+    发送了 1 条提示
+
+    Sent 2 notices
+    发送了 2 条提示
+
+    Sent 5 notices
+    发送了 5 条提示
+
+
+steps/notice_send_now
+    Sending a notice
+    正在发送提示
+
+
+steps/notice_send_title
+    Notify
+    发送提示
+
+
+steps/outputs_stamp_count
+    3 outputs
+    3 项输出
+
+    1 output
+    1 项输出
+
+    2 outputs
+    2 项输出
+
+    5 outputs
+    5 项输出
+
+
+steps/outputs_stamp_did
+    Stamped old outputs
+    标记了先前的输出
+
+
+steps/outputs_stamp_now
+    Stamping old outputs
+    正在标记先前的输出
+
+
+steps/outputs_stamp_title
+    Stamp old outputs
+    标记先前的输出
+
+
+steps/panel_ask_now
+    Asking the panel
+    正在咨询顾问组
+
+
+steps/panel_ask_title
+    Ask the panel
+    咨询顾问组
+
+
+steps/panel_list_now
+    Listing consults
+    正在列出咨询记录
+
+
+steps/panel_list_title
+    List consults
+    列出咨询记录
+
+
+steps/panel_pause_now
+    Pausing a consult
+    正在暂停咨询
+
+
+steps/panel_pause_title
+    Pause a consult
+    暂停咨询
+
+
+steps/panel_read_now
+    Reading a consult
+    正在读取咨询内容
+
+
+steps/panel_read_title
+    Read a consult
+    读取咨询内容
+
+
+steps/panel_resume_now
+    Resuming a consult
+    正在继续咨询
+
+
+steps/panel_resume_title
+    Resume a consult
+    继续咨询
+
+
+steps/panel_stop_now
+    Stopping a consult
+    正在停止咨询
+
+
+steps/panel_stop_title
+    Stop a consult
+    停止咨询
+
+
+steps/patch_many_now
+    Editing 3 files
+    正在编辑 3 个文件
+
+    Editing 1 file
+    正在编辑 1 个文件
+
+    Editing 2 files
+    正在编辑 2 个文件
+
+    Editing 5 files
+    正在编辑 5 个文件
+
+
+steps/patch_many_title
+    3 files
+    3 个文件
+
+    1 file
+    1 个文件
+
+    2 files
+    2 个文件
+
+    5 files
+    5 个文件
+
+
+steps/patch_now
+    Applying a patch
+    正在应用补丁
+
+
+steps/patch_title
+    Patch
+    应用补丁
+
+
+steps/pm_send_did
+    Sent 3 PMs
+    发送了 3 条私信
+
+    Sent 1 PM
+    发送了 1 条私信
+
+    Sent 2 PMs
+    发送了 2 条私信
+
+    Sent 5 PMs
+    发送了 5 条私信
+
+
+steps/program_more_did
+    Read 3 result parts
+    读取了 3 段结果
+
+    Read 1 result part
+    读取了 1 段结果
+
+    Read 2 result parts
+    读取了 2 段结果
+
+    Read 5 result parts
+    读取了 5 段结果
+
+
+steps/program_more_now
+    Reading more of a program’s result
+    正在读取下一段程序结果
+
+
+steps/program_more_title
+    Read more of a program’s result
+    读取下一段程序结果
+
+
+steps/program_run_did
+    Ran 3 programs
+    运行了 3 个程序
+
+    Ran 1 program
+    运行了 1 个程序
+
+    Ran 2 programs
+    运行了 2 个程序
+
+    Ran 5 programs
+    运行了 5 个程序
+
+
+steps/program_run_now
+    Running a program
+    正在运行程序
+
+
+steps/program_run_title
+    Run a program
+    运行程序
+
+
+steps/read_file_now
+    Reading ‹file›
+    正在读取 ‹file›
+
+
+steps/read_file_title
+    ‹file›
+    ‹file›
+
+
+steps/read_files_did
+    Read 3 files
+    读取了 3 个文件
+
+    Read 1 file
+    读取了 1 个文件
+
+    Read 2 files
+    读取了 2 个文件
+
+    Read 5 files
+    读取了 5 个文件
+
+
+steps/read_history_now
+    Reading older history
+    正在读取较早的历史记录
+
+
+steps/read_history_title
+    Read older history
+    读取较早的历史记录
+
+
+steps/read_lines
+    lines 3–3
+    第 3–3 行
+
+    lines 3–1
+    第 3–1 行
+
+    lines 3–2
+    第 3–2 行
+
+    lines 3–5
+    第 3–5 行
+
+    lines 3–
+    第 3 行起
+
+    lines 1–3
+    第 1–3 行
+
+    lines 1–1
+    第 1–1 行
+
+    lines 1–2
+    第 1–2 行
+
+    lines 1–5
+    第 1–5 行
+
+    lines 1–
+    第 1 行起
+
+    lines 2–3
+    第 2–3 行
+
+    lines 2–1
+    第 2–1 行
+
+    lines 2–2
+    第 2–2 行
+
+    lines 2–5
+    第 2–5 行
+
+    lines 2–
+    第 2 行起
+
+    lines 5–3
+    第 5–3 行
+
+    lines 5–1
+    第 5–1 行
+
+    lines 5–2
+    第 5–2 行
+
+    lines 5–5
+    第 5–5 行
+
+    lines 5–
+    第 5 行起
+
+
+steps/read_symbol_now
+    Reading a symbol
+    正在读取代码符号
+
+
+steps/read_symbol_title
+    Read a symbol
+    读取代码符号
+
+
+steps/reminder_did
+    Set 3 reminders
+    设置了 3 个提醒
+
+    Set 1 reminder
+    设置了 1 个提醒
+
+    Set 2 reminders
+    设置了 2 个提醒
+
+    Set 5 reminders
+    设置了 5 个提醒
+
+
+steps/reminder_now
+    Setting a reminder
+    正在设置提醒
+
+
+steps/reminder_title
+    Set a reminder
+    设置提醒
+
+
+steps/research_now
+    Asking sidekick
+    正在询问 Sidekick
+
+
+steps/research_tasks
+    3 tasks
+    3 项任务
+
+    1 task
+    1 项任务
+
+    2 tasks
+    2 项任务
+
+    5 tasks
+    5 项任务
+
+
+steps/research_title
+    Research
+    查找资料
+
+
+steps/room_close_now
+    Closing a room
+    正在关闭聊天室
+
+
+steps/room_close_title
+    Closed a room
+    关闭聊天室
+
+
+steps/room_create_now
+    Opening a room
+    正在新建聊天室
+
+
+steps/room_create_title
+    Opened a room
+    新建聊天室
+
+
+steps/room_invite_now
+    Inviting to a room
+    正在邀请加入聊天室
+
+
+steps/room_invite_title
+    Invited to a room
+    邀请加入聊天室
+
+
+steps/room_join_now
+    Joining a room
+    正在加入聊天室
+
+
+steps/room_join_title
+    Joined a room
+    加入聊天室
+
+
+steps/room_leave_now
+    Managing rooms
+    正在管理聊天室
+
+
+steps/room_leave_title
+    Left a room
+    退出聊天室
+
+
+steps/room_list_now
+    Listing rooms
+    正在列出聊天室
+
+
+steps/room_list_title
+    Listed rooms
+    列出聊天室
+
+
+steps/room_mute_now
+    Muting a room
+    正在将聊天室静音
+
+
+steps/room_mute_title
+    Muted a room
+    将聊天室静音
+
+
+steps/room_post_did
+    Wrote to 3 rooms
+    在 3 个聊天室发了消息
+
+    Wrote to 1 room
+    在 1 个聊天室发了消息
+
+    Wrote to 2 rooms
+    在 2 个聊天室发了消息
+
+    Wrote to 5 rooms
+    在 5 个聊天室发了消息
+
+
+steps/room_post_now
+    Posting in a room
+    正在发聊天室消息
+
+
+steps/room_post_title
+    Room post
+    发聊天室消息
+
+
+steps/room_read_did
+    Read 3 rooms
+    读取了 3 个聊天室的消息
+
+    Read 1 room
+    读取了 1 个聊天室的消息
+
+    Read 2 rooms
+    读取了 2 个聊天室的消息
+
+    Read 5 rooms
+    读取了 5 个聊天室的消息
+
+
+steps/room_read_now
+    Reading a room
+    正在读取聊天室消息
+
+
+steps/room_read_title
+    Read a room
+    读取聊天室消息
+
+
+steps/room_unmute_now
+    Unmuting a room
+    正在取消聊天室静音
+
+
+steps/room_unmute_title
+    Unmuted a room
+    取消聊天室静音
+
+
+steps/room_urgent_now
+    Posting in a room
+    正在发聊天室消息
+
+
+steps/room_urgent_title
+    Room post · urgent
+    发聊天室消息 · 紧急
+
+
+steps/rooms_manage_did
+    Managed rooms
+    管理了聊天室
+
+
+steps/run_commands_did
+    Ran 3 commands
+    运行了 3 条命令
+
+    Ran 1 command
+    运行了 1 条命令
+
+    Ran 2 commands
+    运行了 2 条命令
+
+    Ran 5 commands
+    运行了 5 条命令
+
+
+steps/search_did
+    Searched 3 times
+    搜索了 3 次
+
+    Searched 1 time
+    搜索了 1 次
+
+    Searched 2 times
+    搜索了 2 次
+
+    Searched 5 times
+    搜索了 5 次
+
+
+steps/search_now
+    Searching ‹query›
+    正在搜索 ‹query›
+
+
+steps/search_pattern_now
+    Searching ‹pattern›
+    正在搜索 ‹pattern›
+
+
+steps/search_web_did
+    Searched the web 3 times
+    搜索了 3 次网页
+
+    Searched the web
+    搜索了网页
+
+    Searched the web 2 times
+    搜索了 2 次网页
+
+    Searched the web 5 times
+    搜索了 5 次网页
+
+
+steps/sidekick_did
+    Asked sidekick 3 times
+    询问了 3 次 Sidekick
+
+    Asked sidekick
+    询问了 Sidekick
+
+    Asked sidekick 2 times
+    询问了 2 次 Sidekick
+
+    Asked sidekick 5 times
+    询问了 5 次 Sidekick
+
+
+steps/trace_symbol_now
+    Tracing ‹symbol›
+    正在追踪 ‹symbol›
+
+
+steps/unknown_tool_did
+    Called ‹tool› 3 times
+    调用了 3 次 ‹tool›
+
+    Called ‹tool›
+    调用了 ‹tool›
+
+    Called ‹tool› 2 times
+    调用了 2 次 ‹tool›
+
+    Called ‹tool› 5 times
+    调用了 5 次 ‹tool›
+
+
+steps/unknown_tool_now
+    Calling ‹tool›
+    正在调用 ‹tool›
+
+
+steps/unseen_tool_now
+    Using ‹tool›
+    正在使用 ‹tool›
+
+
+steps/use_browser_did
+    Used the browser 3 times
+    使用了 3 次浏览器
+
+    Used the browser
+    使用了浏览器
+
+    Used the browser 2 times
+    使用了 2 次浏览器
+
+    Used the browser 5 times
+    使用了 5 次浏览器
+
+
+steps/use_computer_did
+    Used the computer 3 times
+    使用了 3 次电脑
+
+    Used the computer
+    使用了电脑
+
+    Used the computer 2 times
+    使用了 2 次电脑
+
+    Used the computer 5 times
+    使用了 5 次电脑
+
+
+steps/web_search_now
+    Searching the web
+    正在搜索网页
+
+
+steps/web_search_title
+    Web search
+    搜索网页
+
+
+steps/work_accept_now
+    Accepting a worker’s delivery
+    正在接受辅助智能体交付的结果
+
+
+steps/work_accept_title
+    Accept a worker’s delivery
+    接受辅助智能体交付的结果
+
+
+steps/work_answer_now
+    Answering a worker
+    正在回答辅助智能体
+
+
+steps/work_answer_title
+    Answer a worker
+    回答辅助智能体
+
+
+steps/work_list_now
+    Listing delegated work
+    正在列出已委派的工作
+
+
+steps/work_list_title
+    List delegated work
+    列出已委派的工作
+
+
+steps/work_other_did
+    Managed workers
+    管理了辅助智能体
+
+
+steps/work_other_now
+    Managing workers
+    正在管理辅助智能体
+
+
+steps/work_other_title
+    Work: ‹action›
+    工作：‹action›
+
+
+steps/work_read_now
+    Reading a worker’s delivery
+    正在读取辅助智能体交付的结果
+
+
+steps/work_read_title
+    Read a worker’s delivery
+    读取辅助智能体交付的结果
+
+
+steps/work_reject_now
+    Rejecting a worker’s delivery
+    正在退回辅助智能体交付的结果
+
+
+steps/work_reject_title
+    Reject a worker’s delivery
+    退回辅助智能体交付的结果
+
+
+steps/work_run_did
+    Started 3 workers
+    启动了 3 个辅助智能体
+
+    Started 1 worker
+    启动了 1 个辅助智能体
+
+    Started 2 workers
+    启动了 2 个辅助智能体
+
+    Started 5 workers
+    启动了 5 个辅助智能体
+
+
+steps/work_run_now
+    Starting a worker
+    正在启动辅助智能体
+
+
+steps/work_run_title
+    Start a worker
+    启动辅助智能体
+
+
+steps/work_stop_now
+    Stopping a worker
+    正在停止辅助智能体
+
+
+steps/work_stop_title
+    Stop a worker
+    停止辅助智能体
+
+
+steps/work_wait_now
+    Waiting for a worker
+    正在等待辅助智能体
+
+
+steps/work_wait_title
+    Wait for a worker
+    等待辅助智能体
+
+
+steps/write_file_now
+    Writing ‹file›
+    正在写入 ‹file›
+
+
+steps/write_file_title
+    ‹file›
+    ‹file›
+
+
+steps/write_files_did
+    Wrote 3 files
+    写入了 3 个文件
+
+    Wrote 1 file
+    写入了 1 个文件
+
+    Wrote 2 files
+    写入了 2 个文件
+
+    Wrote 5 files
+    写入了 5 个文件
+
+
+times/call_dated_clock
+    ‹date›, ‹clock›
+    ‹date› ‹clock›
+
+
+times/clock_minute
+    ‹hour_digits›:‹minute_digits›
+    ‹hour_digits›:‹minute_digits›
+
+
+times/clock_second
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+
+
+times/date
+    3 Apr
+    4月3日
+
+    3 Aug
+    8月3日
+
+    3 Dec
+    12月3日
+
+    3 Feb
+    2月3日
+
+    3 Jan
+    1月3日
+
+    3 Jul
+    7月3日
+
+    3 Jun
+    6月3日
+
+    3 Mar
+    3月3日
+
+    3 May
+    5月3日
+
+    3 Nov
+    11月3日
+
+    3 Oct
+    10月3日
+
+    3 Sep
+    9月3日
+
+    1 Apr
+    4月1日
+
+    1 Aug
+    8月1日
+
+    1 Dec
+    12月1日
+
+    1 Feb
+    2月1日
+
+    1 Jan
+    1月1日
+
+    1 Jul
+    7月1日
+
+    1 Jun
+    6月1日
+
+    1 Mar
+    3月1日
+
+    1 May
+    5月1日
+
+    1 Nov
+    11月1日
+
+    1 Oct
+    10月1日
+
+    1 Sep
+    9月1日
+
+    2 Apr
+    4月2日
+
+    2 Aug
+    8月2日
+
+    2 Dec
+    12月2日
+
+    2 Feb
+    2月2日
+
+    2 Jan
+    1月2日
+
+    2 Jul
+    7月2日
+
+    2 Jun
+    6月2日
+
+    2 Mar
+    3月2日
+
+    2 May
+    5月2日
+
+    2 Nov
+    11月2日
+
+    2 Oct
+    10月2日
+
+    2 Sep
+    9月2日
+
+    5 Apr
+    4月5日
+
+    5 Aug
+    8月5日
+
+    5 Dec
+    12月5日
+
+    5 Feb
+    2月5日
+
+    5 Jan
+    1月5日
+
+    5 Jul
+    7月5日
+
+    5 Jun
+    6月5日
+
+    5 Mar
+    3月5日
+
+    5 May
+    5月5日
+
+    5 Nov
+    11月5日
+
+    5 Oct
+    10月5日
+
+    5 Sep
+    9月5日
+
+
+times/date_with_year
+    3 Apr ‹year›
+    ‹year›年4月3日
+
+    3 Aug ‹year›
+    ‹year›年8月3日
+
+    3 Dec ‹year›
+    ‹year›年12月3日
+
+    3 Feb ‹year›
+    ‹year›年2月3日
+
+    3 Jan ‹year›
+    ‹year›年1月3日
+
+    3 Jul ‹year›
+    ‹year›年7月3日
+
+    3 Jun ‹year›
+    ‹year›年6月3日
+
+    3 Mar ‹year›
+    ‹year›年3月3日
+
+    3 May ‹year›
+    ‹year›年5月3日
+
+    3 Nov ‹year›
+    ‹year›年11月3日
+
+    3 Oct ‹year›
+    ‹year›年10月3日
+
+    3 Sep ‹year›
+    ‹year›年9月3日
+
+    1 Apr ‹year›
+    ‹year›年4月1日
+
+    1 Aug ‹year›
+    ‹year›年8月1日
+
+    1 Dec ‹year›
+    ‹year›年12月1日
+
+    1 Feb ‹year›
+    ‹year›年2月1日
+
+    1 Jan ‹year›
+    ‹year›年1月1日
+
+    1 Jul ‹year›
+    ‹year›年7月1日
+
+    1 Jun ‹year›
+    ‹year›年6月1日
+
+    1 Mar ‹year›
+    ‹year›年3月1日
+
+    1 May ‹year›
+    ‹year›年5月1日
+
+    1 Nov ‹year›
+    ‹year›年11月1日
+
+    1 Oct ‹year›
+    ‹year›年10月1日
+
+    1 Sep ‹year›
+    ‹year›年9月1日
+
+    2 Apr ‹year›
+    ‹year›年4月2日
+
+    2 Aug ‹year›
+    ‹year›年8月2日
+
+    2 Dec ‹year›
+    ‹year›年12月2日
+
+    2 Feb ‹year›
+    ‹year›年2月2日
+
+    2 Jan ‹year›
+    ‹year›年1月2日
+
+    2 Jul ‹year›
+    ‹year›年7月2日
+
+    2 Jun ‹year›
+    ‹year›年6月2日
+
+    2 Mar ‹year›
+    ‹year›年3月2日
+
+    2 May ‹year›
+    ‹year›年5月2日
+
+    2 Nov ‹year›
+    ‹year›年11月2日
+
+    2 Oct ‹year›
+    ‹year›年10月2日
+
+    2 Sep ‹year›
+    ‹year›年9月2日
+
+    5 Apr ‹year›
+    ‹year›年4月5日
+
+    5 Aug ‹year›
+    ‹year›年8月5日
+
+    5 Dec ‹year›
+    ‹year›年12月5日
+
+    5 Feb ‹year›
+    ‹year›年2月5日
+
+    5 Jan ‹year›
+    ‹year›年1月5日
+
+    5 Jul ‹year›
+    ‹year›年7月5日
+
+    5 Jun ‹year›
+    ‹year›年6月5日
+
+    5 Mar ‹year›
+    ‹year›年3月5日
+
+    5 May ‹year›
+    ‹year›年5月5日
+
+    5 Nov ‹year›
+    ‹year›年11月5日
+
+    5 Oct ‹year›
+    ‹year›年10月5日
+
+    5 Sep ‹year›
+    ‹year›年9月5日
+
+
+times/dated_clock
+    ‹date› ‹clock›
+    ‹date› ‹clock›
+
+
+times/dollar_amount
+    $‹dollars›.‹cents›
+    $‹dollars›.‹cents›
+
+
+times/retry_minutes_seconds
+    3 min 3 s
+    3 分 3 秒
+
+    3 min 1 s
+    3 分 1 秒
+
+    3 min 2 s
+    3 分 2 秒
+
+    3 min 5 s
+    3 分 5 秒
+
+    1 min 3 s
+    1 分 3 秒
+
+    1 min 1 s
+    1 分 1 秒
+
+    1 min 2 s
+    1 分 2 秒
+
+    1 min 5 s
+    1 分 5 秒
+
+    2 min 3 s
+    2 分 3 秒
+
+    2 min 1 s
+    2 分 1 秒
+
+    2 min 2 s
+    2 分 2 秒
+
+    2 min 5 s
+    2 分 5 秒
+
+    5 min 3 s
+    5 分 3 秒
+
+    5 min 1 s
+    5 分 1 秒
+
+    5 min 2 s
+    5 分 2 秒
+
+    5 min 5 s
+    5 分 5 秒
+
+
+times/size
+    ‹amount› B
+    ‹amount› B
+
+    ‹amount› GB
+    ‹amount› GB
+
+    ‹amount› KB
+    ‹amount› KB
+
+    ‹amount› MB
+    ‹amount› MB
+
+    ‹amount› TB
+    ‹amount› TB
+
+
+times/size_suffix
+    B
+    B
+
+    GB
+    GB
+
+    KB
+    KB
+
+    MB
+    MB
+
+    TB
+    TB
+
+
+times/span_hours_minutes
+    3 h ‹minute_digits› m
+    3 小时 ‹minute_digits› 分
+
+    1 h ‹minute_digits› m
+    1 小时 ‹minute_digits› 分
+
+    2 h ‹minute_digits› m
+    2 小时 ‹minute_digits› 分
+
+    5 h ‹minute_digits› m
+    5 小时 ‹minute_digits› 分
+
+
+times/span_milliseconds
+    ‹milliseconds› ms
+    ‹milliseconds› 毫秒
+
+
+times/span_minutes_seconds
+    3 m ‹second_digits› s
+    3 分 ‹second_digits› 秒
+
+    1 m ‹second_digits› s
+    1 分 ‹second_digits› 秒
+
+    2 m ‹second_digits› s
+    2 分 ‹second_digits› 秒
+
+    5 m ‹second_digits› s
+    5 分 ‹second_digits› 秒
+
+
+times/span_seconds
+    ‹seconds› s
+    ‹seconds› 秒
+
+
+times/today
+    Today
+    今天
+
+
+times/voice_hours
+    3 h
+    3 小时
+
+    1 h
+    1 小时
+
+    2 h
+    2 小时
+
+    5 h
+    5 小时
+
+
+times/voice_hours_minutes
+    3 h 3 min
+    3 小时 3 分
+
+    3 h 1 min
+    3 小时 1 分
+
+    3 h 2 min
+    3 小时 2 分
+
+    3 h 5 min
+    3 小时 5 分
+
+    1 h 3 min
+    1 小时 3 分
+
+    1 h 1 min
+    1 小时 1 分
+
+    1 h 2 min
+    1 小时 2 分
+
+    1 h 5 min
+    1 小时 5 分
+
+    2 h 3 min
+    2 小时 3 分
+
+    2 h 1 min
+    2 小时 1 分
+
+    2 h 2 min
+    2 小时 2 分
+
+    2 h 5 min
+    2 小时 5 分
+
+    5 h 3 min
+    5 小时 3 分
+
+    5 h 1 min
+    5 小时 1 分
+
+    5 h 2 min
+    5 小时 2 分
+
+    5 h 5 min
+    5 小时 5 分
+
+
+times/voice_minutes
+    3 min
+    3 分钟
+
+    1 min
+    1 分钟
+
+    2 min
+    2 分钟
+
+    5 min
+    5 分钟
+
+
+times/weekday_name
+    Fri
+    周五
+
+    Mon
+    周一
+
+    Sat
+    周六
+
+    Sun
+    周日
+
+    Thu
+    周四
+
+    Tue
+    周二
+
+    Wed
+    周三
+
+
+times/yesterday
+    Yesterday
+    昨天
+
+

@@ -132,15 +132,14 @@ fn spaces(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
 
 /// French has a space before some marks. It's one at which no line breaks, or the mark would begin a line.
 fn french(signs: &[Sign], wrong: &mut Vec<String>) {
-    for pair in signs.windows(2) {
+    for (at, pair) in signs.windows(2).enumerate() {
         let [before, behind] = pair else { continue };
         let (mark, space, is_right) = match (before, behind) {
             (before, Sign::Letter(mark @ (';' | '!' | '?' | '»'))) => {
                 (mark, NARROW, *before == Sign::Letter(NARROW))
             }
             (Sign::Letter(mark @ '«'), behind) => (mark, NARROW, *behind == Sign::Letter(NARROW)),
-            // A colon in an address such as https:// is no colon of the sentence.
-            (before, Sign::Letter(mark @ ':')) if !matches!(before, Sign::Letter(letter) if letter.is_ascii_alphanumeric()) => {
+            (before, Sign::Letter(mark @ ':')) if !is_inside(before, signs.get(at + 2)) => {
                 (mark, NO_BREAK, *before == Sign::Letter(NO_BREAK))
             }
             _ => continue,
@@ -151,5 +150,19 @@ fn french(signs: &[Sign], wrong: &mut Vec<String>) {
                 u32::from(space)
             ));
         }
+    }
+}
+
+/// Whether a colon between these two is part of a time or an address, and not the colon of a sentence.
+fn is_inside(before: &Sign, behind: Option<&Sign>) -> bool {
+    match (before, behind) {
+        // A clock, such as 14:06, has a value on each side.
+        (Sign::Unknown, Some(Sign::Unknown)) => true,
+        // In an address, such as https://, something follows at once.
+        (Sign::Letter(before), Some(behind)) => {
+            before.is_ascii_alphanumeric()
+                && !matches!(behind, Sign::Letter(behind) if behind.is_whitespace())
+        }
+        _ => false,
     }
 }

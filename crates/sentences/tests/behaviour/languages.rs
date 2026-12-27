@@ -71,3 +71,28 @@ fn each_language_counts_as_unicode_says() {
         }
     }
 }
+
+#[test]
+fn a_number_is_written_as_the_language_writes_it() {
+    for (language, mark, four, seven) in [
+        (Language::English, '.', "1,234", "1,234,567"),
+        (Language::Turkish, ',', "1.234", "1.234.567"),
+        (Language::Spanish, ',', "1234", "1.234.567"),
+        (Language::German, ',', "1.234", "1.234.567"),
+        (
+            Language::French,
+            ',',
+            "1\u{202f}234",
+            "1\u{202f}234\u{202f}567",
+        ),
+        (Language::SimplifiedChinese, '.', "1,234", "1,234,567"),
+    ] {
+        assert_eq!(language.decimal_mark(), mark, "{language:?}");
+        assert_eq!(language.grouped("1234"), four, "{language:?}");
+        assert_eq!(language.grouped("1234567"), seven, "{language:?}");
+        for short in ["", "7", "234"] {
+            assert_eq!(language.grouped(short), short, "{language:?}");
+        }
+    }
+    assert_eq!(Language::Spanish.grouped("12345"), "12.345");
+}

@@ -991,6 +991,10 @@ spending_not_checked
     all: CortexKit harcama sınırlarınızı şu anda kontrol edemediği için hiçbir şey başlatılmadı.
         help: Birkaç dakika sonra yeniden deneyin.
 
+spending_unsettled
+    all: Harcama Takibi şimdiye kadarki harcamalarınızı hâlâ topluyor, bu yüzden hiçbir şey başlatılmadı.
+        help: Bir dakika sonra yeniden deneyin.
+
 starts_failed
     all: Ajan Koordinasyonu birkaç kez başlatılamadı, bu yüzden yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
         help: Daha yeni bir sürüm yükleyin veya CortexKit kendini denetlesin.
@@ -1322,6 +1326,13 @@ chat_module_gone_needed_more (sentence)
 
 do_not_allow (button)
     all: İzin verme
+
+fonso_chat_missing (title)
+    all: f1 için sohbet yedekte yok.
+    fonso without a name: f2 için sohbet yedekte yok.
+
+fonso_chat_missing_more (sentence)
+    all: Panosu, işleri ve mesajları burada, ama sohbeti olmadan yanıt veremez. Sohbetin içinde olduğu başka bir yedeği geri yükleyin veya işi için yeni bir Fonso işe alın.
 
 fonso_chat_not_started (title)
     all: f1 için sohbet başlamadı

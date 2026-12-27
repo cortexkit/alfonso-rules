@@ -1,6 +1,6 @@
 === allowance-exhausted
 
-Medya harcaması için onay
+Medya harcamasına izin verilsin mi?
 
 “one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Bu, bir medya bütçesini aşar. Bir kez izin verilsin mi?
 
@@ -21,7 +21,7 @@ Harcama Takibi
 
 === default-ask
 
-Medya harcaması için onay
+Medya harcamasına izin verilsin mi?
 
 “one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
 
@@ -39,7 +39,7 @@ Harcama Takibi
 
 === ordinary-limit-only
 
-Medya harcaması için onay
+Medya harcamasına izin verilsin mi?
 
 “one 10-second video” $1.12 karşılığında oluşturulsun mu? Bu, bir harcama sınırını aşar. Bir kez izin verilsin mi?
 
@@ -58,7 +58,7 @@ Harcama Takibi
 
 === rule-ask
 
-Medya harcaması için onay
+Medya harcamasına izin verilsin mi?
 
 “one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Bir medya kuralı onay gerektiriyor. Bir kez izin verilsin mi?
 
@@ -76,7 +76,7 @@ Harcama Takibi
 
 === scoped-limit
 
-Medya harcaması için onay
+Medya harcamasına izin verilsin mi?
 
 “one 10-second video” $1.12 karşılığında oluşturulsun mu? Bu, bir harcama sınırını aşar. Bir kez izin verilsin mi?
 

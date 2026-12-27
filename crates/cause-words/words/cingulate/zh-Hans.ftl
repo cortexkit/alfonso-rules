@@ -219,11 +219,12 @@ covers_fonso_only = 仅适用于这个 Fonso，不包括它的辅助智能体
 covers_workers = 适用于这个 Fonso 和它的所有辅助智能体
 for_a_day = 一天内
 for_an_hour = 一小时内
-history_change_files = 更改 { $count } 个文件
-history_change_files_in = 更改 { $folder } 中的 { $count } 个文件
+history_change_files = 更改 { $count } 个文件或文件夹
+history_change_files_in = 更改 { $folder } 中的 { $count } 个文件或文件夹
 history_change_path = 更改 { $path }
 history_change_service_settings = 更改 CortexKit 服务的设置
-history_change_settings = 更改以下部分的设置：{ $modules }
+history_change_settings = 更改“{ $module }”的设置
+history_change_settings_of_several = 更改以下部分的设置：{ $modules }
 history_change_unnamed_file = 更改一个文件
 history_deleted = 历史记录已删除
 history_give_program_more_access = 给程序“{ $program }”更多保险库访问权限
@@ -274,20 +275,10 @@ history_permission = { $place ->
                 [missing] ：用于登录特定的网站。
                *[other] ：用于登录 { $places }。
             }
-        [sudo_on] { $sudo_computer ->
+       *[sudo_on] { $sudo_computer ->
                 [missing] ：供一台电脑上的 sudo 使用。
                 [unnamed] ：供一台电脑上的 sudo 使用。
                *[other] ：供 { $sudo_computer } 上的 sudo 使用。
-            }
-       *[ssh_for] { $user ->
-                [missing] ：用于通过 SSH 连接另一台电脑。
-               *[other] { $host ->
-                    [missing] ：用于通过 SSH 连接另一台电脑。
-                   *[other] { $port ->
-                        [missing] ：用于通过 SSH 连接另一台电脑。
-                       *[other] ：用于通过 SSH 连接 { $user }@{ $host }:{ $port }。
-                    }
-                }
             }
     }{ $holder ->
         [fonso] { $who ->
@@ -392,8 +383,8 @@ history_permissions = { $fonsos ->
             }
         }
     }
-history_read_files = 读取 { $count } 个文件
-history_read_files_in = 读取 { $folder } 中的 { $count } 个文件
+history_read_files = 读取 { $count } 个文件或文件夹
+history_read_files_in = 读取 { $folder } 中的 { $count } 个文件或文件夹
 history_read_path = 读取 { $path }
 history_read_unnamed_file = 读取一个文件
 history_recovery_file = 为 { $computer } 创建用于恢复的通行密钥文件
@@ -405,7 +396,11 @@ history_use_secret = 将“{ $secret }”用于 { $places }
 history_use_secret_for_ssh = 用“{ $secret }”通过 SSH 连接 { $user }@{ $host }
 history_use_secret_for_sudo = 将“{ $secret }”用于 sudo
 history_use_secrets = 使用 { $count } 个已保存的机密信息
-holder_computer = 这台电脑
+holder_computer = { $computer ->
+    [missing] 这台电脑
+    [unnamed] 那台电脑
+   *[other] { $computer }
+}
 how_long = 有效时长
 may_read_category = 读取“{ $category }”中所有机密信息的内容
 may_read_entry = 读取“{ $entry }”的内容
@@ -425,9 +420,9 @@ program = “{ $module }”：程序 { $program }
 program_changed = “{ $module }”：它的程序有变化
 project = 项目
 reviewed_program = { $module ->
-        [missing] 审阅过的程序
-       *[other] “{ $module }”：审阅过的程序
-    }
+    [missing] 已批准的程序
+   *[other] “{ $module }”：已批准的程序
+}
 safety_level = 安全级别
 sent_to = 仅发送给 { $places }
 service_settings = { $module ->
@@ -440,7 +435,7 @@ setting_name = { $project ->
        *[other] “{ $module }”：{ $setting }（项目“{ $project }”）
     }
 settings_file = 设置文件
-settings_file_accepted = 按原样接受 { $folder } 中的 { $file }
+settings_file_accepted = 接受 { $folder } 中 { $file } 当时的内容
 settings_file_changes = 更改 { $folder } 中的 { $file }
 settings_file_deletion_accepted = 接受 { $folder } 中的 { $file } 已被删除
 settings_file_only = { $module ->
@@ -452,3 +447,45 @@ until_revoked = 直到你撤销
 used_by_ssh_for = 供 SSH 用于 { $user }@{ $host }:{ $port }
 used_by_sudo_on = 供 { $computer } 上的 sudo 使用
 what_for = 用途
+a_permission_in = “{ $module }”中的一项权限
+about = 相关内容
+all_computers = 所有电脑
+and_more = 以及另外 { $count } 项
+answer_allowed_again = 已重新允许
+answer_removed = 已移除
+answer_revoked = 已撤销
+by_ability_off = 关闭该能力
+by_ability_reduced = 为该能力保留更少的选项
+by_command_line = 使用命令行
+by_plugin_off = 关闭该插件
+by_server = 移除工具服务器
+by_server_change = 接受工具服务器的更改
+do_not_allow_rule = 不允许
+every_fonso = 所有 Fonso
+everyone_in = “{ $project }”中的所有成员
+history_denial_removed = 已移除一条“不允许”规则
+history_denials_lifted = { $count ->
+    [1] 已在所有电脑上收回一条“不允许”规则
+   *[other] 已在所有电脑上收回 { $count } 条“不允许”规则
+}
+history_revoked = 已撤销
+kept_by = 保存方
+module_name = { $module }
+no_longer_counts = 不再生效
+permission = 权限
+removed_on = 移除位置
+removed_with = 移除方式
+revoke_only_here = { $computer ->
+    [here] 这可能也适用于你的其他电脑。这个版本的 CortexKit 只能在这台电脑上撤销它。
+    [unnamed] 这可能也适用于你的其他电脑。那台电脑上的 CortexKit 版本只能在那里撤销它。
+   *[other] 这可能也适用于你的其他电脑。{ $computer } 上的 CortexKit 版本只能在那里撤销它。
+}
+revoked_on = 撤销位置
+revoked_with = 撤销方式
+stopped_by_a_denial = 目前不起作用：有一条“不允许”规则阻止了它。
+this_computer = { $computer ->
+    [here] 这台电脑
+    [unnamed] 那台电脑
+   *[other] { $computer }
+}
+you = 你

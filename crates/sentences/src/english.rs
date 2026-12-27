@@ -4,7 +4,7 @@ use std::fmt::Write as _;
 
 use chrono::{DateTime, Datelike, FixedOffset, Offset as _, Utc};
 
-use crate::{Millis, Piece, Sentence, TimeForm};
+use crate::{Language, Millis, Piece, Sentence, TimeForm};
 
 /// The clock and fixed offset used to write an English time. No system time or zone is read.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -36,25 +36,13 @@ pub fn english(sentence: &Sentence, zone: EnglishZone) -> String {
             Piece::Words(text) | Piece::Name { text, .. } | Piece::Quote { text, .. } => {
                 out.write_str(text)
             }
-            Piece::Count(count) => out.write_str(&grouped(*count)),
+            Piece::Count(count) => out.write_str(&Language::English.grouped(&count.to_string())),
             Piece::Size(bytes) => out.write_str(&size(*bytes)),
             Piece::Money { nanos, currency } => out.write_str(&money(*nanos, currency)),
             Piece::Time { at, form } => out.write_str(&moment(*at, *form, zone)),
             Piece::Duration(millis) => out.write_str(&span(*millis)),
             Piece::Countdown { until } => write!(out, "<left until {until}>"),
         };
-    }
-    out
-}
-
-fn grouped(count: u64) -> String {
-    let digits = count.to_string();
-    let mut out = String::new();
-    for (index, digit) in digits.bytes().enumerate() {
-        if index != 0 && (digits.len() - index).is_multiple_of(3) {
-            out.push(',');
-        }
-        out.push(char::from(digit));
     }
     out
 }
@@ -147,7 +135,8 @@ fn span(millis: Millis) -> String {
         let count = left / unit;
         if count != 0 {
             let plural = if count == 1 { "" } else { "s" };
-            parts.push(format!("{} {name}{plural}", grouped(count)));
+            let count = Language::English.grouped(&count.to_string());
+            parts.push(format!("{count} {name}{plural}"));
             if parts.len() == 2 {
                 break;
             }

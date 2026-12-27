@@ -1,0 +1,21 @@
+=== made-up-run-from-total
+
+Autoriser cette exécution jusqu’à $1.00 au-dessus des $7.00 actuels ?
+
+Votre limite quotidienne est de $5.00. Le total d’aujourd’hui est déjà de $7.00, réservations comprises. La prochaine étape pourrait coûter $0.08.
+
+« Suivi des dépenses »
+
+    Total maximal aujourd’hui avec cette approbation | $8.00
+    Payé aujourd’hui | $1.00
+    Réservé | $6.00
+    Estimé, prix en attente | $0.00
+    Coût estimé de l’étape | $0.08
+    En plus, pour cette exécution seulement | $1.00
+
+[ Autoriser jusqu’à $1.00 au-dessus des $7.00 actuels ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+

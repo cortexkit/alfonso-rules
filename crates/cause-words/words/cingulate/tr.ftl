@@ -222,11 +222,12 @@ covers_fonso_only = Yalnızca bu Fonso için geçerli, yardımcı ajanları içi
 covers_workers = Fonso ve tüm yardımcı ajanları için geçerli
 for_a_day = Bir günlüğüne
 for_an_hour = Bir saatliğine
-history_change_files = { $count } dosyayı değiştirmek
-history_change_files_in = { $folder } içindeki { $count } dosyayı değiştirmek
+history_change_files = { $count } dosya veya klasörü değiştirmek
+history_change_files_in = { $folder } içindeki { $count } dosya veya klasörü değiştirmek
 history_change_path = Şunu değiştirmek: { $path }
 history_change_service_settings = CortexKit hizmetinin ayarlarını değiştirmek
-history_change_settings = Ayarları değiştirmek: { $modules }
+history_change_settings = { $module } bölümünün ayarlarını değiştirmek
+history_change_settings_of_several = Ayarları değiştirmek: { $modules }
 history_change_unnamed_file = Bir dosyayı değiştirmek
 history_deleted = Geçmiş silindi
 history_give_program_more_access = “{ $program }” programına kasaya daha fazla erişim vermek
@@ -277,20 +278,10 @@ history_permission = { $place ->
                 [missing] , belirli sitelerde oturum açmak için.
                *[other] , şurada oturum açmak için: { $places }.
             }
-        [sudo_on] { $sudo_computer ->
+       *[sudo_on] { $sudo_computer ->
                 [missing] , bir bilgisayardaki sudo için.
                 [unnamed] , bir bilgisayardaki sudo için.
                *[other] , { $sudo_computer } bilgisayarındaki sudo için.
-            }
-       *[ssh_for] { $user ->
-                [missing] , başka bir bilgisayara SSH bağlantısı için.
-               *[other] { $host ->
-                    [missing] , başka bir bilgisayara SSH bağlantısı için.
-                   *[other] { $port ->
-                        [missing] , başka bir bilgisayara SSH bağlantısı için.
-                       *[other] , şuraya SSH bağlantısı için: { $user }@{ $host }:{ $port }.
-                    }
-                }
             }
     } { $holder ->
         [fonso] { $who ->
@@ -395,8 +386,8 @@ history_permissions = { $fonsos ->
             }
         }
     }
-history_read_files = { $count } dosyayı okumak
-history_read_files_in = { $folder } içindeki { $count } dosyayı okumak
+history_read_files = { $count } dosya veya klasörü okumak
+history_read_files_in = { $folder } içindeki { $count } dosya veya klasörü okumak
 history_read_path = Şunu okumak: { $path }
 history_read_unnamed_file = Bir dosyayı okumak
 history_recovery_file = { $computer } bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
@@ -408,7 +399,11 @@ history_use_secret = “{ $secret }” gizli bilgisini şunun için kullanmak: {
 history_use_secret_for_ssh = “{ $secret }” ile şuraya SSH bağlantısı kurmak: { $user }@{ $host }
 history_use_secret_for_sudo = “{ $secret }” parolasını sudo için kullanmak
 history_use_secrets = { $count } kayıtlı gizli bilgiyi kullanmak
-holder_computer = Bu bilgisayar
+holder_computer = { $computer ->
+    [missing] Bu bilgisayar
+    [unnamed] O bilgisayar
+   *[other] { $computer }
+}
 how_long = Geçerlilik süresi
 may_read_category = Şu gruptaki tüm gizli bilgileri okumak: “{ $category }”
 may_read_entry = Şu gizli bilgiyi okumak: “{ $entry }”
@@ -428,9 +423,9 @@ program = { $module }: program { $program }
 program_changed = { $module }: programı değişti
 project = Proje
 reviewed_program = { $module ->
-        [missing] İncelenen program
-       *[other] { $module }: incelenen program
-    }
+    [missing] Onaylanan program
+   *[other] { $module }: onaylanan program
+}
 safety_level = Güvenlik düzeyi
 sent_to = Yalnızca şuraya gönderilir: { $places }
 service_settings = { $module ->
@@ -443,7 +438,7 @@ setting_name = { $project ->
        *[other] { $module }: { $setting } (“{ $project }” projesi)
     }
 settings_file = Ayar dosyası
-settings_file_accepted = { $folder } içindeki { $file } dosyasını olduğu gibi kabul etmek
+settings_file_accepted = { $folder } içindeki { $file } dosyasını o zamanki hâliyle kabul etmek
 settings_file_changes = { $folder } içindeki { $file } dosyasını değiştirmek
 settings_file_deletion_accepted = { $folder } içindeki { $file } dosyasının silinmiş olduğunu kabul etmek
 settings_file_only = { $module ->
@@ -455,3 +450,45 @@ until_revoked = Siz geri alana kadar
 used_by_ssh_for = SSH şunun için kullanır: { $user }@{ $host }:{ $port }
 used_by_sudo_on = { $computer } bilgisayarındaki sudo programı kullanır
 what_for = Ne için
+a_permission_in = { $module } bölümündeki bir izin
+about = İlgili öğe
+all_computers = Tüm bilgisayarlar
+and_more = ve { $count } tane daha
+answer_allowed_again = Yeniden izin verildi
+answer_removed = Kaldırıldı
+answer_revoked = Geri alındı
+by_ability_off = Yetenek kapatılarak
+by_ability_reduced = Yetenek için daha az seçenek bırakılarak
+by_command_line = Komut satırı kullanılarak
+by_plugin_off = Eklenti kapatılarak
+by_server = Araç sunucusu kaldırılarak
+by_server_change = Araç sunucusundaki bir değişiklik kabul edilerek
+do_not_allow_rule = İzin verme
+every_fonso = Her Fonso
+everyone_in = { $project } projesindeki herkes
+history_denial_removed = Bir “İzin verme” kuralı kaldırıldı
+history_denials_lifted = { $count ->
+    [1] Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı
+   *[other] Tüm bilgisayarlarda { $count } “İzin verme” kuralı geri alındı
+}
+history_revoked = Geri alındı
+kept_by = Saklandığı bölüm
+module_name = { $module }
+no_longer_counts = Artık geçerli değil
+permission = İzin
+removed_on = Kaldırıldığı yer
+removed_with = Nasıl kaldırıldı
+revoke_only_here = { $computer ->
+    [here] Bu, diğer bilgisayarlarınızda da geçerli olabilir. CortexKit’in bu sürümü izni yalnızca bu bilgisayarda geri alabilir.
+    [unnamed] Bu, diğer bilgisayarlarınızda da geçerli olabilir. O bilgisayardaki CortexKit sürümü izni yalnızca orada geri alabilir.
+   *[other] Bu, diğer bilgisayarlarınızda da geçerli olabilir. { $computer } bilgisayarındaki CortexKit sürümü izni yalnızca orada geri alabilir.
+}
+revoked_on = Geri alındığı yer
+revoked_with = Nasıl geri alındı
+stopped_by_a_denial = Şu anda etkisi yok: bir “İzin verme” kuralı bunu engelliyor.
+this_computer = { $computer ->
+    [here] Bu bilgisayar
+    [unnamed] O bilgisayar
+   *[other] { $computer }
+}
+you = Siz

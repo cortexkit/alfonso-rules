@@ -368,10 +368,10 @@ for_a_day = For a day
 for_an_hour = For an hour
 
 # Title. A request to change files or folders in different places. count is how many.
-history_change_files = Change { $count } files
+history_change_files = Change { $count } files or folders
 
 # Title. A request to change several files or folders in one folder. count is how many, and folder is the parent folder they share.
-history_change_files_in = Change { $count } files under { $folder }
+history_change_files_in = Change { $count } files or folders in { $folder }
 
 # Title. A request to change one file or folder. path is its full path.
 history_change_path = Change { $path }
@@ -379,8 +379,11 @@ history_change_path = Change { $path }
 # Title. A request to change settings of the CortexKit service itself, not settings of an installed module.
 history_change_service_settings = Change settings of the CortexKit service
 
-# Title. A request to change settings. modules are the names of the installed modules whose settings are affected, several with commas.
-history_change_settings = Change settings of { $modules }
+# Title. A request to change the settings of one part of CortexKit.
+history_change_settings = Change settings of { $module }
+
+# Several parts of CortexKit at once. $modules: their English names, with commas.
+history_change_settings_of_several = Change settings of { $modules }
 
 # Title. A request to change a file when the request named no file.
 history_change_unnamed_file = Change a file
@@ -400,7 +403,7 @@ history_install_package = Install { $package } v{ $version }
 # Title. A request to add a new program to the vault. program is its name in the vault.
 history_let_program_use_vault = Let the new program { $program } use the vault
 
-# Title. One permission. subject is what's being used: is=named is an ability, account or credential; is=secret adds the word Secret. place says how resource relates to the subject: none has no resource; in is a folder, repository or account; to is an email destination; on is a website. what=nothing gives no action clause; named names one or two actions in named, with a comma; read, change, send and their combinations summarize the actions. sent_only_to limits use to places; sign_in_to uses places as login sites; sudo_on names sudo_computer; ssh_for names the account, host and port. holder says who may use it: a Fonso alone, that Fonso and its workers, a project, an automation or package (who), or the whole computer (no who). computers counts where the permission applies; computer names the single computer when the count is one.
+# Title. One permission. subject is what's being used: is=named is an ability, account or credential; is=secret adds the word Secret. place says how resource relates to the subject: none has no resource; in is a folder, repository or account; to is an email destination; on is a website. what=nothing gives no action clause; named names one or two actions in named, with a comma; read, change, send and their combinations summarize the actions. sent_only_to limits use to places; sign_in_to uses places as login sites; sudo_on names sudo_computer. holder says who may use it: a Fonso alone, that Fonso and its workers, a project, an automation or package (who), or the whole computer (no who). computers counts where the permission applies; computer names the single computer when the count is one.
 history_permission = { $place ->
         [none] { $is ->
                 [secret] Secret { $subject }
@@ -445,20 +448,10 @@ history_permission = { $place ->
                 [missing] , to sign in to certain places.
                *[other] , to sign in to { $places }.
             }
-        [sudo_on] { $sudo_computer ->
+       *[sudo_on] { $sudo_computer ->
                 [missing] , used by sudo on a computer.
                 [unnamed] , used by sudo on a computer.
                *[other] , used by sudo on { $sudo_computer }.
-            }
-       *[ssh_for] { $user ->
-                [missing] , used by SSH for one account on another computer.
-               *[other] { $host ->
-                    [missing] , used by SSH for one account on another computer.
-                   *[other] { $port ->
-                        [missing] , used by SSH for one account on another computer.
-                       *[other] , used by SSH for { $user }@{ $host }:{ $port }.
-                    }
-                }
             }
     } { $holder ->
         [fonso] { $who ->
@@ -471,11 +464,11 @@ history_permission = { $place ->
             }
         [project] { $who ->
                 [missing] For a project
-               *[other] For { $who }
+               *[other] For the project { $who }
             }
         [package] { $who ->
                 [missing] For a package
-               *[other] For { $who }
+               *[other] For the package { $who }
             }
         [automation] { $who ->
                 [missing] For an automation
@@ -544,10 +537,10 @@ history_permissions = { $fonsos ->
 }
 
 # Title. A request to read files or folders in different places. count is how many.
-history_read_files = Read { $count } files
+history_read_files = Read { $count } files or folders
 
 # Title. A request to read several files or folders in one folder. count is how many, and folder is the parent folder they share.
-history_read_files_in = Read { $count } files under { $folder }
+history_read_files_in = Read { $count } files or folders in { $folder }
 
 # Title. A request to read one file or folder. path is its full path.
 history_read_path = Read { $path }
@@ -582,8 +575,12 @@ history_use_secret_for_sudo = Use “{ $secret }” for sudo
 # Title. A request to use several saved secrets at once. count is how many.
 history_use_secrets = Use { $count } saved secrets
 
-# Label. The permission is held by this computer rather than by a particular Fonso or automation.
-holder_computer = This computer
+# Label. The permission is for a whole computer rather than for a Fonso or an automation. $computer is named when a phone shows the history of another computer.
+holder_computer = { $computer ->
+    [missing] This computer
+    [unnamed] That computer
+   *[other] { $computer }
+}
 
 # Label. Beside the duration of a permission.
 how_long = How long
@@ -633,10 +630,10 @@ program_changed = { $module }: its program changed
 # Label. Beside the project's folder, where this permission counts.
 project = Project
 
-# Value. A change to the program that was reviewed. If supplied, module is the installed module it belongs to.
+# Value. A change to the program that somebody has approved before. If supplied, module is the installed module it belongs to.
 reviewed_program = { $module ->
-    [missing] the reviewed program
-   *[other] { $module }: the reviewed program
+    [missing] the approved program
+   *[other] { $module }: the approved program
 }
 
 # Value. The setting that decides which restrictions apply when a Fonso runs a command.
@@ -663,14 +660,14 @@ setting_name = { $project ->
 # Label. Beside a description of a settings file change.
 settings_file = Settings file
 
-# Value. The request adopts a settings file without changing it. file is its name and folder is the folder containing it.
-settings_file_accepted = Accepts { $file } in { $folder } as it is now
+# Value. The request accepts a settings file as it was at that moment, without changing it. The line also stands beside “Not allowed”, so it must not sound done. file is its name and folder is the folder containing it.
+settings_file_accepted = Accept { $file } in { $folder } as it was then
 
 # Value. The request changes a settings file. file is its name and folder is the folder containing it.
-settings_file_changes = Changes { $file } in { $folder }
+settings_file_changes = Change { $file } in { $folder }
 
-# Value. The request accepts that a settings file was deleted. file is its name and folder is where it was kept.
-settings_file_deletion_accepted = Accepts that { $file } in { $folder } was deleted
+# Value. The request accepts that a settings file was deleted. The line also stands beside “Not allowed”. file is its name and folder is where it was kept.
+settings_file_deletion_accepted = Accept that { $file } in { $folder } was deleted
 
 # Value. A change to the settings file but not to a setting. If supplied, module is the affected installed module.
 settings_file_only = { $module ->
@@ -775,3 +772,107 @@ wants_to_read_unknown = { $who ->
     [session] A quick session wants to read a file, but didn’t say which one
    *[unnamed] A Fonso wants to read a file, but didn’t say which one
 }
+
+# Value. A permission whose listing supplied no display text. module is the part that kept the permission.
+a_permission_in = a permission in { $module }
+
+# Label. Introduces what the removed permission concerned, such as a saved key or an account.
+about = About
+
+# Value. The permission or rule was removed on all the person's computers.
+all_computers = All computers
+
+# Value. A separate part of a history summary or detail reporting count other permissions.
+and_more = and { $count } more
+
+# Value. The finished answer after a shared Don't allow rule was lifted.
+answer_allowed_again = Allowed again
+
+# Value. The finished answer for removal of a local Don't allow rule.
+answer_removed = Removed
+
+# Value. The finished answer for a revoked permission.
+answer_revoked = Revoked
+
+# Value. A permission or rule ended when the person switched off an ability.
+by_ability_off = Switching the ability off
+
+# Value. A permission or rule ended when the person kept fewer choices for an ability.
+by_ability_reduced = Keeping fewer choices for the ability
+
+# Value. A permission or rule ended when the person used a command in the terminal.
+by_command_line = Using the command line
+
+# Value. A permission or rule ended when the person switched off a plugin.
+by_plugin_off = Switching the plugin off
+
+# Value. A permission or rule ended when the person removed a tool server.
+by_server = Removing the tool server
+
+# Value. A permission or rule ended when the person accepted a change to a tool server.
+by_server_change = Accepting a change to the tool server
+
+# Label. Introduces a Don't allow rule in a history entry about several removals.
+do_not_allow_rule = Don’t allow
+
+# Value. A lifted rule had applied to every Fonso. Used as a separate part of the summary.
+every_fonso = Every Fonso
+
+# Value. The holder of the removed permission was everyone in the named project.
+everyone_in = Everyone in { $project }
+
+# Title. Starts a history summary when a person removed a local Don't allow rule.
+history_denial_removed = Removed a “Don’t allow”
+
+# Title. Starts a history summary when a person took back one or more Don't allow rules everywhere. Use the singular form when count is one.
+history_denials_lifted = { $count ->
+    [1] Took back a “Don’t allow” on all computers
+   *[other] Took back { $count } “Don’t allow” rules on all computers
+}
+
+# Title. Starts a history summary when a person revoked a permission. The text of the permission follows separately.
+history_revoked = Revoked
+
+# Label. Introduces the part of CortexKit that kept the permission.
+kept_by = Kept by
+
+# Value. The name of the part of CortexKit that kept a removed permission. Use your own name for that part if you know it.
+module_name = { $module }
+
+# Label. Introduces the sentence of a lifted Don't allow rule. The rule no longer applies.
+no_longer_counts = No longer counts
+
+# Label. Introduces the description of a permission that was revoked.
+permission = Permission
+
+# Label. Introduces the computer or computers where a Don't allow rule was removed.
+removed_on = Removed on
+
+# Label. Introduces the action that also removed a Don't allow rule.
+removed_with = Removed with
+
+# Sentence. On the Permissions page, Approvals cannot read which computers a permission covers and can offer to revoke it only on this computer.
+revoke_only_here = { $computer ->
+    [here] This may also count on your other computers. This version of CortexKit can only revoke it on this computer.
+    [unnamed] This may also count on your other computers. Its version of CortexKit can only revoke it on that computer.
+   *[other] This may also count on your other computers. The version of CortexKit on { $computer } can only revoke it there.
+}
+
+# Label. Introduces the computer or computers where a permission was revoked.
+revoked_on = Revoked on
+
+# Label. Introduces the action that also revoked a permission, such as switching off a plugin.
+revoked_with = Revoked with
+
+# Sentence. On the Permissions page, a permission has no effect because a Don't allow rule that isn't in the list stops it.
+stopped_by_a_denial = Has no effect now: a “Don’t allow” stops it.
+
+# Value. Only the computer the history entry comes from. A phone may name that computer instead.
+this_computer = { $computer ->
+    [here] This computer
+    [unnamed] That computer
+   *[other] { $computer }
+}
+
+# Value. The removed permission belonged to the person looking at the history.
+you = You

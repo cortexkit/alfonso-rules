@@ -1,0 +1,4792 @@
+facts/account_limit
+    No answer: the Fonso’s account is at its 5-hour limit.
+    Sin respuesta: la cuenta del Fonso ha alcanzado su límite de 5 horas.
+
+    No answer: the Fonso’s account is at its weekly limit.
+    Sin respuesta: la cuenta del Fonso ha alcanzado su límite semanal.
+
+    No answer: the Fonso’s account is at its monthly limit.
+    Sin respuesta: la cuenta del Fonso ha alcanzado su límite mensual.
+
+    No answer: the Fonso’s account has used up its credits.
+    Sin respuesta: la cuenta del Fonso se quedó sin saldo.
+
+    No answer: the Fonso’s account is at its usage limit.
+    Sin respuesta: la cuenta del Fonso ha alcanzado su límite de uso.
+
+
+facts/account_reset_days
+    It resets in 3 days, on ‹reset_day› at ‹clock›.
+    Se restablece dentro de 3 días (‹reset_day›, ‹clock›).
+
+    It resets in 1 day, on ‹reset_day› at ‹clock›.
+    Se restablece dentro de 1 día (‹reset_day›, ‹clock›).
+
+    It resets in 2 days, on ‹reset_day› at ‹clock›.
+    Se restablece dentro de 2 días (‹reset_day›, ‹clock›).
+
+    It resets in 5 days, on ‹reset_day› at ‹clock›.
+    Se restablece dentro de 5 días (‹reset_day›, ‹clock›).
+
+
+facts/account_reset_hours
+    It resets in 3 h 3 min, at ‹clock›.
+    Se restablece dentro de 3 h 3 min (‹clock›).
+
+    It resets in 3 h 1 min, at ‹clock›.
+    Se restablece dentro de 3 h 1 min (‹clock›).
+
+    It resets in 3 h 2 min, at ‹clock›.
+    Se restablece dentro de 3 h 2 min (‹clock›).
+
+    It resets in 3 h 5 min, at ‹clock›.
+    Se restablece dentro de 3 h 5 min (‹clock›).
+
+    It resets in 1 h 3 min, at ‹clock›.
+    Se restablece dentro de 1 h 3 min (‹clock›).
+
+    It resets in 1 h 1 min, at ‹clock›.
+    Se restablece dentro de 1 h 1 min (‹clock›).
+
+    It resets in 1 h 2 min, at ‹clock›.
+    Se restablece dentro de 1 h 2 min (‹clock›).
+
+    It resets in 1 h 5 min, at ‹clock›.
+    Se restablece dentro de 1 h 5 min (‹clock›).
+
+    It resets in 2 h 3 min, at ‹clock›.
+    Se restablece dentro de 2 h 3 min (‹clock›).
+
+    It resets in 2 h 1 min, at ‹clock›.
+    Se restablece dentro de 2 h 1 min (‹clock›).
+
+    It resets in 2 h 2 min, at ‹clock›.
+    Se restablece dentro de 2 h 2 min (‹clock›).
+
+    It resets in 2 h 5 min, at ‹clock›.
+    Se restablece dentro de 2 h 5 min (‹clock›).
+
+    It resets in 5 h 3 min, at ‹clock›.
+    Se restablece dentro de 5 h 3 min (‹clock›).
+
+    It resets in 5 h 1 min, at ‹clock›.
+    Se restablece dentro de 5 h 1 min (‹clock›).
+
+    It resets in 5 h 2 min, at ‹clock›.
+    Se restablece dentro de 5 h 2 min (‹clock›).
+
+    It resets in 5 h 5 min, at ‹clock›.
+    Se restablece dentro de 5 h 5 min (‹clock›).
+
+
+facts/account_reset_minutes
+    It resets in 3 min.
+    Se restablece dentro de 3 min.
+
+    It resets in 1 min.
+    Se restablece dentro de 1 min.
+
+    It resets in 2 min.
+    Se restablece dentro de 2 min.
+
+    It resets in 5 min.
+    Se restablece dentro de 5 min.
+
+
+facts/account_reset_past
+    It reset on ‹reset_day› at ‹clock›.
+    Ya se restableció: ‹reset_day›, ‹clock›.
+
+
+facts/account_reset_soon
+    It resets in under a minute.
+    Se restablece en menos de un minuto.
+
+
+facts/account_reset_today
+    It reset at ‹clock›.
+    Ya se restableció: ‹clock›.
+
+
+facts/ask_cancelled
+    Cancelled
+    Cancelada
+
+
+facts/ask_checking
+    Checking…
+    Comprobando…
+
+
+facts/ask_dismissed
+    Dismissed
+    Descartada
+
+
+facts/ask_form_default
+    No answer · went ahead with the recommended answers
+    Sin respuesta · continuó con las respuestas recomendadas
+
+
+facts/ask_not_filed
+    This ask wasn’t filed.
+    Esta pregunta no se registró.
+
+
+facts/ask_not_yours
+    ‹asker› asked ‹recipient›, not you. ‹recipient› answers it.
+    ‹asker› preguntó a ‹recipient›, no a ti. La respuesta la da ‹recipient›.
+
+    ‹asker› asked another Fonso, not you. That Fonso answers it.
+    ‹asker› preguntó a otro Fonso, no a ti. La respuesta la da ese Fonso.
+
+
+facts/ask_open
+    Waiting for your answer
+    Esperando tu respuesta
+
+
+facts/ask_person_answered
+    You answered · ‹option›
+    Respondiste · ‹option›
+
+    You answered
+    Respondiste
+
+
+facts/ask_pruned
+    Closed
+    Cerrada
+
+
+facts/ask_question_default
+    No answer · went ahead with ‹option›
+    Sin respuesta · continuó con ‹option›
+
+    No answer · went ahead
+    Sin respuesta · continuó
+
+
+facts/ask_recipient_answered
+    ‹recipient› answered · ‹option›
+    ‹recipient› respondió · ‹option›
+
+    It answered · ‹option›
+    El otro Fonso respondió · ‹option›
+
+    ‹recipient› answered
+    ‹recipient› respondió
+
+    It answered
+    El otro Fonso respondió
+
+
+facts/ask_recipient_asked
+    Asked ‹recipient›
+    Preguntó a ‹recipient›
+
+    Asked another Fonso
+    Preguntó a otro Fonso
+
+
+facts/ask_recipient_waits
+    Waits for ‹recipient›
+    En espera de la respuesta de ‹recipient›
+
+    Waits for its answer
+    En espera de su respuesta
+
+
+facts/chat_archived
+    ‹agent› is archived.
+    El Fonso ‹agent› está archivado.
+
+
+facts/chat_kind
+    What arrives from others
+    Lo que llega de otros
+
+    Commentary
+    Comentarios
+
+    Edits
+    Edición de archivos
+
+    Housekeeping
+    Mantenimiento
+
+    Other tools
+    Otras herramientas
+
+    Reading and searching
+    Lectura y búsqueda
+
+    What comes with a result
+    Lo que llega con un resultado
+
+    Messages to other Fonsos
+    Mensajes a otros Fonsos
+
+    Commands
+    Comandos
+
+    Thinking
+    Razonamiento
+
+    Workers
+    Agentes auxiliares
+
+
+facts/chat_level
+    Activity
+    Actividad
+
+    Conversation
+    Conversación
+
+    Everything
+    Todo
+
+    Work
+    Trabajo
+
+
+facts/chat_level_activity
+    Messages, and between them one line for each stretch of work. A press opens it.
+    Los mensajes y, entre ellos, una línea por cada tramo de trabajo, que se abre al pulsarla.
+
+
+facts/chat_level_conversation
+    Messages only. While ‹agent› works, one line says what it is doing.
+    Solo los mensajes. Mientras ‹agent› trabaja, una línea dice qué está haciendo.
+
+
+facts/chat_level_everything
+    Every call, housekeeping too, with all thinking, times, token costs and what arrived, in full.
+    Todas las llamadas a herramientas, también las de mantenimiento, con todo el razonamiento, las horas, el coste en tokens y lo recibido, todo completo.
+
+
+facts/chat_level_work
+    The newest stretch open, call by call, with thinking and the mark of what is to be dropped. Older stretches are one line.
+    El tramo más reciente se despliega y muestra cada llamada a una herramienta, el razonamiento y la marca de lo que saldrá del contexto. Cada tramo anterior ocupa una línea.
+
+
+facts/chat_level_work_no_drops
+    The newest stretch open, call by call, with thinking. Older stretches are one line.
+    El tramo más reciente se despliega y muestra cada llamada a una herramienta y el razonamiento. Cada tramo anterior ocupa una línea.
+
+
+facts/chat_looking
+    Looking for this chat…
+    Buscando este chat…
+
+
+facts/chat_not_backed_up
+    This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+    Faltan los mensajes de este chat en este equipo. Tampoco están en la copia de seguridad.
+
+
+facts/chat_not_kept
+    This chat is no longer kept.
+    Este chat ya no se conserva.
+
+
+facts/chat_not_readable
+    This chat can’t be shown in the app.
+    Este chat no se puede mostrar en la aplicación.
+
+
+facts/chat_restore_folder
+    This chat comes back once its folder is chosen on this computer. It was ‹path›.
+    Este chat volverá cuando se elija su carpeta en este equipo. Carpeta anterior: ‹path›.
+
+    This chat comes back once its folder is chosen on this computer.
+    Este chat volverá cuando se elija su carpeta en este equipo.
+
+
+facts/chat_restore_in_use
+    The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
+    El equipo del que salió la copia de seguridad todavía usa este chat. El chat volverá aquí unos minutos después de que CortexKit se detenga allí.
+
+
+facts/chat_restore_needs_owner
+    This chat can be read here, but nobody on this computer answers for its account yet.
+    Este chat se puede leer aquí, pero en este equipo todavía nadie se hace cargo de su cuenta.
+
+
+facts/chat_restore_retrying
+    This chat couldn’t be brought back from the backup yet. CortexKit keeps trying.
+    CortexKit todavía no ha podido recuperar este chat de la copia de seguridad. Lo sigue intentando.
+
+
+facts/chat_restoring
+    This chat is being brought back from the backup.
+    Este chat se está recuperando de la copia de seguridad.
+
+
+facts/chat_short_commentary
+    One line
+    Una línea
+
+
+facts/chat_short_messages
+    One line each
+    Una línea de cada mensaje
+
+
+facts/chat_short_rides
+    A sign on the call
+    Una marca en la llamada a la herramienta
+
+
+facts/chat_short_shell
+    Without their output
+    Sin su salida
+
+
+facts/chat_short_thinking
+    Three lines of each piece
+    Tres líneas de cada fragmento
+
+
+facts/chat_stretches
+    One line each
+    Una línea por tramo
+
+    Not shown
+    Sin mostrar
+
+    Newest open, older one line
+    El último desplegado; una línea por tramo anterior
+
+    All open
+    Todos desplegados
+
+
+facts/chat_unlocking
+    This chat is still unlocking after a restart. It tries again by itself.
+    Este chat todavía se está desbloqueando tras un reinicio. Se volverá a intentar automáticamente.
+
+
+facts/chat_unsupported
+    This chat runs on a server this app can’t read.
+    Este chat funciona en un servidor que esta aplicación no puede leer.
+
+
+facts/chat_width
+    Comfortable
+    Cómodo
+
+    Focused
+    Estrecho
+
+    Wide
+    Ancho
+
+
+facts/choose_model
+    Choose a model…
+    Elegir un modelo…
+
+
+facts/computer_other_start
+    The other computer
+    El otro equipo
+
+
+facts/computer_other_within
+    the other computer
+    el otro equipo
+
+
+facts/computer_this_start
+    This computer
+    Este equipo
+
+
+facts/computer_this_within
+    this computer
+    este equipo
+
+
+facts/context_unreadable
+    a Context and Memory Manager reply this app cannot read: ‹error›
+    una respuesta de «Gestor de contexto y memoria» que esta aplicación no puede leer: ‹error›
+
+
+facts/decimal_with_point
+    Write it with a point: ‹number›
+    Escríbelo con punto: ‹number›
+
+
+facts/explanation_host
+    its host program
+    su programa anfitrión
+
+
+facts/explanation_other
+    its ‹source›
+    su ‹source›
+
+
+facts/explanation_plugin
+    its sign-in plugin
+    su complemento de inicio de sesión
+
+
+facts/explanation_provider
+    the model’s provider
+    el proveedor del modelo
+
+
+facts/explanation_runner
+    its runner
+    su programa de agentes
+
+
+facts/file_image
+    Image
+    Imagen
+
+
+facts/file_markdown
+    Markdown file
+    Archivo Markdown
+
+
+facts/file_pdf
+    PDF
+    PDF
+
+
+facts/file_text
+    Text file
+    Archivo de texto
+
+
+facts/file_unknown
+    File
+    Archivo
+
+
+facts/full_call_missing
+    The host did not return the full call.
+    El programa anfitrión no devolvió la llamada completa a la herramienta.
+
+
+facts/full_call_unreadable
+    The full call could not be read.
+    No se pudo leer la llamada completa a la herramienta.
+
+
+facts/full_message_missing
+    The host did not return this message.
+    El programa anfitrión no devolvió este mensaje.
+
+
+facts/host_note_continued_after_interruption
+    The reply was cut off, so the Fonso was asked to go on.
+    La respuesta se cortó, así que se le pidió al Fonso que continuara.
+
+
+facts/host_note_continued_after_output_limit
+    The reply reached its length limit, so the Fonso was asked to go on.
+    La respuesta alcanzó su límite de longitud, así que se le pidió al Fonso que continuara.
+
+
+facts/host_note_continued_after_restart
+    The Fonso’s host restarted, so the Fonso was asked to go on.
+    El programa anfitrión del Fonso se reinició, así que se le pidió al Fonso que continuara.
+
+
+facts/host_note_interrupted
+    You stopped the previous reply.
+    Detuviste la respuesta anterior.
+
+
+facts/host_note_tool_interrupted
+    You stopped the reply during a tool call.
+    Detuviste la respuesta durante una llamada a una herramienta.
+
+
+facts/message_error_auth
+    The model’s provider needs signing in again.
+    Hay que volver a iniciar sesión con el proveedor del modelo.
+
+
+facts/message_error_length
+    The reply stopped at the model’s output limit.
+    La respuesta se detuvo al alcanzar el límite de longitud del modelo.
+
+
+facts/message_error_refused
+    The model’s provider refused this request (3).
+    El proveedor del modelo rechazó esta solicitud (3).
+
+    The model’s provider refused this request (1).
+    El proveedor del modelo rechazó esta solicitud (1).
+
+    The model’s provider refused this request (2).
+    El proveedor del modelo rechazó esta solicitud (2).
+
+    The model’s provider refused this request (5).
+    El proveedor del modelo rechazó esta solicitud (5).
+
+    The model’s provider refused this request.
+    El proveedor del modelo rechazó esta solicitud.
+
+
+facts/message_error_retry
+    The model’s provider couldn’t answer just now (3). Sending again may work.
+    El proveedor del modelo no pudo responder en ese momento (3). Puede que funcione si lo envías de nuevo.
+
+    The model’s provider couldn’t answer just now (1). Sending again may work.
+    El proveedor del modelo no pudo responder en ese momento (1). Puede que funcione si lo envías de nuevo.
+
+    The model’s provider couldn’t answer just now (2). Sending again may work.
+    El proveedor del modelo no pudo responder en ese momento (2). Puede que funcione si lo envías de nuevo.
+
+    The model’s provider couldn’t answer just now (5). Sending again may work.
+    El proveedor del modelo no pudo responder en ese momento (5). Puede que funcione si lo envías de nuevo.
+
+
+facts/message_error_unknown
+    The reply failed.
+    La respuesta falló.
+
+
+facts/model_fallback_earlier
+    ‹answering› answered after ‹requested› refused an earlier request on cybersecurity grounds.
+    ‹answering› respondió después de que ‹requested› rechazara una solicitud anterior por motivos de ciberseguridad.
+
+    ‹answering› answered after ‹requested› refused an earlier request.
+    ‹answering› respondió después de que ‹requested› rechazara una solicitud anterior.
+
+
+facts/model_fallback_label
+    Answered by ‹answering› instead of ‹requested›
+    Respondió ‹answering› en lugar de ‹requested›
+
+
+facts/model_fallback_this
+    ‹answering› answered after ‹requested› refused this request on cybersecurity grounds.
+    ‹answering› respondió después de que ‹requested› rechazara esta solicitud por motivos de ciberseguridad.
+
+    ‹answering› answered after ‹requested› refused this request.
+    ‹answering› respondió después de que ‹requested› rechazara esta solicitud.
+
+
+facts/model_fallback_unspecified
+    Answered by ‹answering› instead of ‹requested›.
+    Respondió ‹answering› en lugar de ‹requested›.
+
+
+facts/model_gone_sign_in_fonso
+    No answer: no key or sign-in is left for this Fonso’s model.
+    Sin respuesta: no queda ninguna clave de API ni sesión para el modelo de este Fonso.
+
+    no key or sign-in is left for this Fonso’s model
+    no queda ninguna clave de API ni sesión para el modelo de este Fonso
+
+    No key or sign-in is left for this Fonso’s model.
+    No queda ninguna clave de API ni sesión para el modelo de este Fonso.
+
+
+facts/model_gone_sign_in_provider
+    No answer: no key or sign-in for ‹provider› is left on ‹computer›.
+    Sin respuesta: en ‹computer› no queda ninguna clave de API ni sesión de ‹provider›.
+
+    no key or sign-in for ‹provider› is left on ‹computer›
+    en ‹computer› no queda ninguna clave de API ni sesión de ‹provider›
+
+    No key or sign-in for ‹provider› is left on ‹computer›.
+    En ‹computer› no queda ninguna clave de API ni sesión de ‹provider›.
+
+    No answer: no key or sign-in for ‹provider› is left.
+    Sin respuesta: no queda ninguna clave de API ni sesión de ‹provider›.
+
+    no key or sign-in for ‹provider› is left
+    no queda ninguna clave de API ni sesión de ‹provider›
+
+    No key or sign-in for ‹provider› is left.
+    No queda ninguna clave de API ni sesión de ‹provider›.
+
+
+facts/model_gone_sign_in_session
+    No answer: no key or sign-in is left for this session’s model.
+    Sin respuesta: no queda ninguna clave de API ni sesión para el modelo de este chat.
+
+    no key or sign-in is left for this session’s model
+    no queda ninguna clave de API ni sesión para el modelo de este chat
+
+    No key or sign-in is left for this session’s model.
+    No queda ninguna clave de API ni sesión para el modelo de este chat.
+
+
+facts/model_gone_unknown_fonso
+    No answer: this Fonso’s model isn’t available any more.
+    Sin respuesta: el modelo de este Fonso ya no está disponible.
+
+    this Fonso’s model isn’t available any more
+    el modelo de este Fonso ya no está disponible
+
+    This Fonso’s model isn’t available any more.
+    El modelo de este Fonso ya no está disponible.
+
+
+facts/model_gone_unknown_model
+    No answer: ‹model› isn’t available on ‹computer› any more.
+    Sin respuesta: ‹model› ya no está disponible en ‹computer›.
+
+    ‹model› isn’t available on ‹computer› any more
+    ‹model› ya no está disponible en ‹computer›
+
+    ‹model› isn’t available on ‹computer› any more.
+    ‹model› ya no está disponible en ‹computer›.
+
+    No answer: ‹model› isn’t available any more.
+    Sin respuesta: ‹model› ya no está disponible.
+
+    ‹model› isn’t available any more
+    ‹model› ya no está disponible
+
+    ‹model› isn’t available any more.
+    ‹model› ya no está disponible.
+
+
+facts/model_gone_unknown_session
+    No answer: this session’s model isn’t available any more.
+    Sin respuesta: el modelo de este chat ya no está disponible.
+
+    this session’s model isn’t available any more
+    el modelo de este chat ya no está disponible
+
+    This session’s model isn’t available any more.
+    El modelo de este chat ya no está disponible.
+
+
+facts/model_list_changed_before_send
+    The list of AI models changed, so this message wasn’t sent.
+    La lista de modelos de IA cambió, por eso no se envió este mensaje.
+
+
+facts/model_list_not_sent
+    ‹computer› couldn’t check the list of AI models.
+    ‹computer› no pudo comprobar la lista de modelos de IA.
+
+
+facts/model_list_run_replaced
+    The reply stopped because the list of AI models changed. Send a message to continue.
+    La respuesta se detuvo porque cambió la lista de modelos de IA. Envía un mensaje para continuar.
+
+
+facts/model_list_run_stopped
+    The reply stopped: CortexKit no longer trusts its list of AI models.
+    La respuesta se detuvo: CortexKit ya no confía en su lista de modelos de IA.
+
+
+facts/model_list_run_unchecked
+    The reply stopped. ‹computer› couldn’t check the list of AI models.
+    La respuesta se detuvo. ‹computer› no pudo comprobar la lista de modelos de IA.
+
+
+facts/model_list_waiting
+    ‹computer› can’t check the list of AI models right now.
+    ‹computer› no puede comprobar la lista de modelos de IA en este momento.
+
+
+facts/model_list_withdrawn
+    CortexKit no longer trusts its list of AI models.
+    CortexKit ya no confía en su lista de modelos de IA.
+
+
+facts/module_name
+    Agent Foundational Toolkit
+    Herramientas básicas de agentes
+
+    Spending Tracker
+    Control de gastos
+
+    Automations
+    Automatizaciones
+
+    Model Runner
+    Ejecutor de modelos
+
+    Connected Devices
+    Dispositivos conectados
+
+    Browser and Computer Use
+    Uso del navegador y del equipo
+
+    Approvals
+    Aprobaciones
+
+    Credential Vault
+    Bóveda de credenciales
+
+    Voice and Media
+    Voz y multimedia
+
+    CortexKit
+    CortexKit
+
+    Backup and Restore
+    Copia de seguridad y restauración
+
+    Fonsos and Projects
+    Fonsos y proyectos
+
+    Model Catalog
+    Catálogo de modelos
+
+    Usage Limits
+    Límites de uso
+
+    Context and Memory Manager
+    Gestor de contexto y memoria
+
+    Chat Views
+    Vistas de chats
+
+    Service Connections
+    Conexiones con servicios
+
+    Agent Coordination
+    Coordinación de agentes
+
+    AI Model Routing
+    Enrutamiento de modelos de IA
+
+    Local AI Engine
+    Motor de IA local
+
+    Third-Party Harnesses
+    Programas de agentes de terceros
+
+
+facts/open_approval
+    Open the approval
+    Abrir la solicitud de aprobación
+
+
+facts/open_ask
+    Open the ask
+    Abrir la pregunta
+
+
+facts/open_command_report
+    Read the command report
+    Leer el informe del comando
+
+
+facts/open_conversation
+    Open the conversation with ‹peer›
+    Abrir la conversación con ‹peer›
+
+    Open the conversation
+    Abrir la conversación
+
+
+facts/open_notice
+    Read the notice
+    Leer el aviso
+
+
+facts/open_room
+    Open #‹room› at post 3
+    Abrir #‹room› en el mensaje 3
+
+    Open #‹room› at post 1
+    Abrir #‹room› en el mensaje 1
+
+    Open #‹room› at post 2
+    Abrir #‹room› en el mensaje 2
+
+    Open #‹room› at post 5
+    Abrir #‹room› en el mensaje 5
+
+    Open the room at post 3
+    Abrir la sala en el mensaje 3
+
+    Open the room at post 1
+    Abrir la sala en el mensaje 1
+
+    Open the room at post 2
+    Abrir la sala en el mensaje 2
+
+    Open the room at post 5
+    Abrir la sala en el mensaje 5
+
+
+facts/open_worker
+    Open the worker’s window
+    Abrir la ventana del agente auxiliar
+
+
+facts/read_refused_busy
+    ‹service› is busy right now. The app tries again.
+    El servicio «‹service›» está ocupado en este momento. La aplicación volverá a intentarlo.
+
+
+facts/read_refused_gone
+    ‹service› doesn’t have ‹item› anymore.
+    «‹service›» ya no tiene ‹item›.
+
+    ‹service› doesn’t have this chat anymore.
+    «‹service›» ya no tiene este chat.
+
+
+facts/read_refused_other
+    ‹service› couldn’t give ‹item›.
+    No se pudo obtener ‹item› de «‹service›».
+
+    ‹service› couldn’t give this chat.
+    No se pudo obtener este chat de «‹service›».
+
+
+facts/read_refused_permission
+    This computer didn’t let this app read ‹item›.
+    Este equipo no permitió que esta aplicación leyera ‹item›.
+
+    This computer didn’t let this app read this chat.
+    Este equipo no permitió que esta aplicación leyera este chat.
+
+
+facts/read_refused_unsupported
+    ‹service› on this computer doesn’t give ‹item› yet.
+    En este equipo, «‹service›» todavía no ofrece ‹item›.
+
+    ‹service› on this computer doesn’t give this chat yet.
+    En este equipo, «‹service›» todavía no ofrece este chat.
+
+
+facts/reply_was_stopped
+    The reply was stopped before it finished.
+    La respuesta fue detenida antes de completarse.
+
+
+facts/retry_after
+    Retrying in ‹span›. Attempt 3.
+    Se intentará de nuevo dentro de ‹span›. Intento 3.
+
+    Retrying in ‹span›. Attempt 1.
+    Se intentará de nuevo dentro de ‹span›. Intento 1.
+
+    Retrying in ‹span›. Attempt 2.
+    Se intentará de nuevo dentro de ‹span›. Intento 2.
+
+    Retrying in ‹span›. Attempt 5.
+    Se intentará de nuevo dentro de ‹span›. Intento 5.
+
+    Retrying in ‹span›.
+    Se intentará de nuevo dentro de ‹span›.
+
+
+facts/retry_now
+    Retrying now…
+    Se está intentando de nuevo…
+
+
+facts/run_attachment_limit
+    The reply stopped: an attachment is more than this model can take.
+    La respuesta se detuvo: un archivo adjunto supera lo que admite este modelo.
+
+
+facts/run_compaction_failed
+    The Fonso couldn’t make room in its context, so the reply never started.
+    El Fonso no pudo hacer sitio en su contexto, así que la respuesta no llegó a empezar.
+
+
+facts/run_concurrency_full
+    No answer yet: this Fonso’s model account is busy with other replies. It’s checked again at ‹time›.
+    Todavía sin respuesta: la cuenta para modelos de este Fonso está ocupada con otras respuestas. Próxima comprobación: ‹time›.
+
+    No answer yet: this Fonso’s model account is busy with other replies.
+    Todavía sin respuesta: la cuenta para modelos de este Fonso está ocupada con otras respuestas.
+
+
+facts/run_context_full
+    The Fonso’s context is full, so the reply ended here.
+    El contexto del Fonso está lleno, así que la respuesta terminó aquí.
+
+
+facts/run_context_overflow
+    The reply didn’t fit in the Fonso’s context.
+    La respuesta no cabía en el contexto del Fonso.
+
+
+facts/run_gives_up
+    It gives up at ‹time›.
+    Dejará de intentarlo a esta hora: ‹time›.
+
+
+facts/run_interrupted
+    The reply was interrupted before it finished.
+    La respuesta se interrumpió antes de completarse.
+
+
+facts/run_no_account
+    No answer: none of the Fonso’s accounts can take this turn.
+    Sin respuesta: ninguna de las cuentas del Fonso puede encargarse de este turno.
+
+
+facts/run_no_account_yet
+    No answer yet: no account could take this turn.
+    Todavía sin respuesta: ninguna cuenta pudo encargarse de este turno.
+
+
+facts/run_no_vault
+    No answer: the Credential Vault on the Fonso’s computer couldn’t be reached.
+    Sin respuesta: no se pudo conectar con la «Bóveda de credenciales» del equipo del Fonso.
+
+
+facts/run_not_checked
+    No answer: a part of CortexKit couldn’t check your message.
+    Sin respuesta: una parte de CortexKit no pudo comprobar tu mensaje.
+
+
+facts/run_out_of_credit
+    No answer: the Fonso’s account is out of credit.
+    Sin respuesta: la cuenta del Fonso se quedó sin saldo.
+
+
+facts/run_output_limit
+    The reply stopped: the model hit its output limit three times in a row.
+    La respuesta se detuvo: el modelo alcanzó su límite de longitud tres veces seguidas.
+
+
+facts/run_plain_failure
+    The reply stopped because of an error.
+    La respuesta se detuvo por un error.
+
+
+facts/run_provider_auth
+    The model’s provider needs you to sign in again.
+    El proveedor del modelo necesita que vuelvas a iniciar sesión.
+
+
+facts/run_provider_refused
+    The model’s provider refused the request.
+    El proveedor del modelo rechazó la solicitud.
+
+
+facts/run_provider_unavailable
+    The model’s provider isn’t available until ‹time›.
+    El proveedor del modelo no estará disponible hasta esta hora: ‹time›.
+
+    The model’s provider isn’t available right now.
+    El proveedor del modelo no está disponible en este momento.
+
+
+facts/run_proxy_refused
+    No answer: the proxy of the Fonso’s computer doesn’t let it reach the model’s provider. Whoever runs that network can allow it.
+    Sin respuesta: el proxy del equipo del Fonso no le permite conectarse con el proveedor del modelo. Quien administra esa red puede permitirlo.
+
+
+facts/run_proxy_sign_in
+    No answer: the proxy of the Fonso’s computer wants a sign-in. Add it to the proxy settings of that computer.
+    Sin respuesta: el proxy del equipo del Fonso pide iniciar sesión. Añade los datos de acceso a los ajustes de proxy de ese equipo.
+
+
+facts/run_proxy_unreachable
+    No answer: the proxy of the Fonso’s computer doesn’t answer. Check the network of that computer, or its proxy settings.
+    Sin respuesta: el proxy del equipo del Fonso no responde. Comprueba la red de ese equipo o sus ajustes de proxy.
+
+
+facts/run_reasoning_deadline
+    The reply stopped: the model reached its time limit.
+    La respuesta se detuvo: el modelo alcanzó su límite de tiempo.
+
+
+facts/run_runner_crash
+    The Fonso’s runner restarted during this reply, so it didn’t finish.
+    La respuesta quedó incompleta porque se reinició el programa de agentes del Fonso.
+
+
+facts/run_scope_ended
+    The reply stopped because this chat’s connection to CortexKit ended. Send a message to go on.
+    La respuesta se detuvo porque terminó la conexión de este chat con CortexKit. Envía un mensaje para continuar.
+
+
+facts/run_sending_again
+    Sending again may work.
+    Puede que funcione si lo envías de nuevo.
+
+
+facts/run_sending_again_after
+    No answer yet. You can send again from ‹time›.
+    Todavía sin respuesta. Podrás enviar de nuevo a partir de esta hora: ‹time›.
+
+
+facts/run_spending_paused
+    Paused: a spending limit was reached.
+    En pausa: se alcanzó un límite de gasto.
+
+
+facts/run_spending_unchecked
+    Stopped: your spending couldn’t be checked.
+    La respuesta se detuvo: no se pudieron comprobar tus gastos.
+
+
+facts/run_step_limit
+    The Fonso reached its step limit, so the reply ended here.
+    El Fonso alcanzó su límite de pasos, así que la respuesta terminó aquí.
+
+
+facts/run_temporary_failure
+    A temporary error stopped the reply.
+    Un error temporal detuvo la respuesta.
+
+
+facts/run_tls_expired
+    No answer: the certificate on the connection to the model’s provider has expired. Check the date and time of the Fonso’s computer.
+    Sin respuesta: el certificado de la conexión con el proveedor del modelo ha caducado. Comprueba la fecha y la hora del equipo del Fonso.
+
+
+facts/run_tls_untrusted
+    No answer: the connection to the model’s provider isn’t trusted. A company network or an antivirus program may be inspecting it.
+    Sin respuesta: no se pudo verificar la conexión con el proveedor del modelo. Puede que la esté inspeccionando una red de empresa o un programa antivirus.
+
+
+facts/run_tls_wrong_host
+    No answer: something else answered in place of the model’s provider. Check the network of the Fonso’s computer, for example for a sign-in page.
+    Sin respuesta: algo respondió en lugar del proveedor del modelo. Comprueba la red del equipo del Fonso. Por ejemplo, mira si aparece una página para iniciar sesión.
+
+
+facts/run_tool_loop
+    The reply stopped: the Fonso kept repeating the same action with the same result.
+    La respuesta se detuvo: el Fonso repetía una y otra vez la misma acción con el mismo resultado.
+
+
+facts/run_wait_answer
+    Waiting for your answer.
+    Esperando tu respuesta.
+
+
+facts/run_wait_approval
+    Waiting for your approval.
+    Esperando tu aprobación.
+
+
+facts/run_wait_context_room
+    Waiting for room in its context.
+    Esperando a que haya sitio en el contexto del Fonso.
+
+
+facts/run_wait_person
+    Waiting for you.
+    Esperándote.
+
+
+facts/run_wait_summary
+    Waiting while its context is summarized.
+    En espera mientras se resume el contexto del Fonso.
+
+
+facts/run_wait_unknown
+    Waiting.
+    En espera.
+
+
+facts/run_wait_until
+    Waiting until ‹time›.
+    En espera hasta esta hora: ‹time›.
+
+
+facts/send_folder_gone
+    This chat works in ‹path›, and that folder isn’t there any more. Put it back, then send again.
+    Ya no está la carpeta en la que trabaja este chat: ‹path›. Vuelve a ponerla en su sitio y envía el mensaje de nuevo.
+
+    This chat’s folder isn’t there any more. Put it back, then send again.
+    La carpeta de este chat ya no está. Vuelve a ponerla en su sitio y envía el mensaje de nuevo.
+
+
+facts/send_hold_account
+    this Fonso’s last reply is paused until a model account has room
+    la última respuesta de este Fonso está en pausa hasta que una cuenta para modelos tenga margen
+
+    This Fonso’s last reply is paused until a model account has room.
+    La última respuesta de este Fonso está en pausa hasta que una cuenta para modelos tenga margen.
+
+
+facts/send_hold_auth
+    this Fonso’s last reply is paused until its sign-in or key works again
+    la última respuesta de este Fonso está en pausa hasta que su sesión o su clave de API vuelva a funcionar
+
+    This Fonso’s last reply is paused until its sign-in or key works again.
+    La última respuesta de este Fonso está en pausa hasta que su sesión o su clave de API vuelva a funcionar.
+
+
+facts/send_hold_line
+    Waiting for the Credential Vault
+    Esperando la «Bóveda de credenciales»
+
+    Waiting for this chat to come back
+    Esperando a que se restaure el chat
+
+    Waiting for the reply before it
+    Esperando la respuesta anterior
+
+
+facts/send_hold_restart
+    this Fonso’s last reply goes on after a restart
+    la última respuesta de este Fonso continuará después de un reinicio
+
+    This Fonso’s last reply goes on after a restart.
+    La última respuesta de este Fonso continuará después de un reinicio.
+
+
+facts/send_hold_spend_check
+    this Fonso’s last reply waits until your spending can be checked
+    la última respuesta de este Fonso está en espera hasta que se puedan comprobar tus gastos
+
+    This Fonso’s last reply waits until your spending can be checked.
+    La última respuesta de este Fonso está en espera hasta que se puedan comprobar tus gastos.
+
+
+facts/send_hold_spending
+    a spending limit pauses this Fonso’s last reply
+    un límite de gasto mantiene en pausa la última respuesta de este Fonso
+
+    A spending limit pauses this Fonso’s last reply.
+    Un límite de gasto mantiene en pausa la última respuesta de este Fonso.
+
+
+facts/send_hold_spending_unsettled
+    this Fonso’s last reply waits until earlier spending is added up
+    la última respuesta de este Fonso está en espera hasta que se sumen los gastos anteriores
+
+    This Fonso’s last reply waits until earlier spending is added up.
+    La última respuesta de este Fonso está en espera hasta que se sumen los gastos anteriores.
+
+
+facts/send_hold_tool
+    this Fonso’s last reply waits for an approval
+    la última respuesta de este Fonso está en espera de una aprobación
+
+    This Fonso’s last reply waits for an approval.
+    La última respuesta de este Fonso está en espera de una aprobación.
+
+
+facts/send_hold_unknown
+    this Fonso’s last reply is paused
+    la última respuesta de este Fonso está en pausa
+
+    This Fonso’s last reply is paused.
+    La última respuesta de este Fonso está en pausa.
+
+
+facts/send_hold_vault
+    It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+    Está bloqueada o todavía se está iniciando en el equipo del Fonso. Tu mensaje se enviará automáticamente cuando la bóveda esté lista.
+
+
+facts/send_waits_for_runner
+    The runner is restarting. Your message will start when it’s ready.
+    El programa de agentes se está reiniciando. Tu mensaje se procesará cuando el programa esté listo.
+
+
+facts/send_waits_for_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. Your message will start when it’s back.
+    No se puede conectar con la «Bóveda de credenciales» del equipo del Fonso en este momento. Tu mensaje se procesará cuando la bóveda vuelva a estar disponible.
+
+
+facts/send_waits_for_wake
+    This waits until ‹agent› wakes up.
+    En espera hasta que ‹agent› despierte.
+
+
+facts/spend_agent_daily_reached
+    Paused: the Fonso reached its ‹limit› daily spending limit.
+    En pausa: el Fonso alcanzó su límite de gasto diario de ‹limit›.
+
+
+facts/spend_agent_daily_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› daily spending limit has left.
+    En pausa: el siguiente paso del Fonso podría costar más de lo que queda de su límite de gasto diario de ‹limit›.
+
+
+facts/spend_agent_monthly_reached
+    Paused: the Fonso reached its ‹limit› monthly spending limit.
+    En pausa: el Fonso alcanzó su límite de gasto mensual de ‹limit›.
+
+
+facts/spend_agent_monthly_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› monthly spending limit has left.
+    En pausa: el siguiente paso del Fonso podría costar más de lo que queda de su límite de gasto mensual de ‹limit›.
+
+
+facts/spend_check_attention
+    The Spending Tracker may need attention. If it’s switched off, work goes on without spending limits.
+    Puede que haya que revisar «Control de gastos». Si se desactiva, se trabaja sin límites de gasto hasta que se vuelva a activar.
+
+
+facts/spend_check_unsent
+    Your spending couldn’t be checked, so this wasn’t sent.
+    No se pudieron comprobar tus gastos, así que esto no se envió.
+
+
+facts/spend_check_wait
+    Waiting: your spending can’t be checked right now. It gives up at ‹time›.
+    En espera: tus gastos no se pueden comprobar en este momento. Dejará de intentarlo a esta hora: ‹time›.
+
+    Waiting: your spending can’t be checked right now.
+    En espera: tus gastos no se pueden comprobar en este momento.
+
+
+facts/spend_counted_month
+    ‹total› counted this month.
+    Contabilizado este mes: ‹total›.
+
+    ‹total› counted this month, including less than $0.01 set aside.
+    Contabilizado este mes: ‹total›. Incluye una reserva de menos de 0,01 $.
+
+    ‹total› is spent or held back this month.
+    Gastado o reservado este mes: ‹total›.
+
+
+facts/spend_counted_month_reserved
+    ‹total› counted this month, including ‹reserved› set aside.
+    Contabilizado este mes: ‹total›. Incluye una reserva de ‹reserved›.
+
+
+facts/spend_counted_today
+    ‹total› counted today.
+    Contabilizado hoy: ‹total›.
+
+    ‹total› counted today, including less than $0.01 set aside.
+    Contabilizado hoy: ‹total›. Incluye una reserva de menos de 0,01 $.
+
+    ‹total› is spent or held back today.
+    Gastado o reservado hoy: ‹total›.
+
+
+facts/spend_counted_today_reserved
+    ‹total› counted today, including ‹reserved› set aside.
+    Contabilizado hoy: ‹total›. Incluye una reserva de ‹reserved›.
+
+
+facts/spend_dictation_limit
+    Dictation stopped: a spending limit was reached.
+    El dictado se detuvo: se alcanzó un límite de gasto.
+
+
+facts/spend_dictation_offline
+    Dictation stopped: what your other computers have spent can’t be checked right now.
+    El dictado se detuvo: en este momento no se puede comprobar lo que han gastado tus otros equipos.
+
+
+facts/spend_dictation_unknown
+    Dictation stopped: a spending limit holds it back for now.
+    El dictado se detuvo: un límite de gasto lo impide por ahora.
+
+
+facts/spend_overall_daily_reached
+    Paused: your ‹limit› daily spending limit is reached.
+    En pausa: se alcanzó tu límite de gasto diario de ‹limit›.
+
+
+facts/spend_overall_daily_short
+    Paused: the next step could cost more than your ‹limit› daily spending limit has left.
+    En pausa: el siguiente paso podría costar más de lo que queda de tu límite de gasto diario de ‹limit›.
+
+
+facts/spend_overall_monthly_reached
+    Paused: your ‹limit› monthly spending limit is reached.
+    En pausa: se alcanzó tu límite de gasto mensual de ‹limit›.
+
+
+facts/spend_overall_monthly_short
+    Paused: the next step could cost more than your ‹limit› monthly spending limit has left.
+    En pausa: el siguiente paso podría costar más de lo que queda de tu límite de gasto mensual de ‹limit›.
+
+
+facts/spend_pause_offline
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then, or when you approve the card.
+    En pausa: CortexKit no puede ver lo que han gastado tus otros equipos. Elegiste detener el trabajo que tiene coste hasta que vuelvan a estar conectados. Entonces continuará por sí solo, o cuando des tu aprobación en la tarjeta.
+
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then.
+    En pausa: CortexKit no puede ver lo que han gastado tus otros equipos. Elegiste detener el trabajo que tiene coste hasta que vuelvan a estar conectados. Entonces continuará por sí solo.
+
+
+facts/spend_pause_unknown
+    Paused: a spending limit holds this work for now. It goes on by itself, or when you approve the card.
+    En pausa: un límite de gasto no permite seguir por ahora. Continuará por sí solo, o cuando des tu aprobación en la tarjeta.
+
+    Paused: a spending limit holds this work for now. It goes on by itself.
+    En pausa: un límite de gasto no permite seguir por ahora. Continuará por sí solo.
+
+
+facts/spend_project_daily_reached
+    Paused: the project reached its ‹limit› daily spending limit.
+    En pausa: el proyecto alcanzó su límite de gasto diario de ‹limit›.
+
+
+facts/spend_project_daily_short
+    Paused: the next step could cost more than the project’s ‹limit› daily spending limit has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto diario de ‹limit› del proyecto.
+
+
+facts/spend_project_monthly_reached
+    Paused: the project reached its ‹limit› monthly spending limit.
+    En pausa: el proyecto alcanzó su límite de gasto mensual de ‹limit›.
+
+
+facts/spend_project_monthly_short
+    Paused: the next step could cost more than the project’s ‹limit› monthly spending limit has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto mensual de ‹limit› del proyecto.
+
+
+facts/spend_reset_days
+    The limit resets in 3 days, on ‹reset_day› at ‹clock›.
+    El límite se restablece dentro de 3 días (‹reset_day›, ‹clock›).
+
+    The limit resets in 1 day, on ‹reset_day› at ‹clock›.
+    El límite se restablece dentro de 1 día (‹reset_day›, ‹clock›).
+
+    The limit resets in 2 days, on ‹reset_day› at ‹clock›.
+    El límite se restablece dentro de 2 días (‹reset_day›, ‹clock›).
+
+    The limit resets in 5 days, on ‹reset_day› at ‹clock›.
+    El límite se restablece dentro de 5 días (‹reset_day›, ‹clock›).
+
+
+facts/spend_reset_hours
+    The limit resets in 3 h 3 min, at ‹clock›.
+    El límite se restablece dentro de 3 h 3 min (‹clock›).
+
+    The limit resets in 3 h 1 min, at ‹clock›.
+    El límite se restablece dentro de 3 h 1 min (‹clock›).
+
+    The limit resets in 3 h 2 min, at ‹clock›.
+    El límite se restablece dentro de 3 h 2 min (‹clock›).
+
+    The limit resets in 3 h 5 min, at ‹clock›.
+    El límite se restablece dentro de 3 h 5 min (‹clock›).
+
+    The limit resets in 1 h 3 min, at ‹clock›.
+    El límite se restablece dentro de 1 h 3 min (‹clock›).
+
+    The limit resets in 1 h 1 min, at ‹clock›.
+    El límite se restablece dentro de 1 h 1 min (‹clock›).
+
+    The limit resets in 1 h 2 min, at ‹clock›.
+    El límite se restablece dentro de 1 h 2 min (‹clock›).
+
+    The limit resets in 1 h 5 min, at ‹clock›.
+    El límite se restablece dentro de 1 h 5 min (‹clock›).
+
+    The limit resets in 2 h 3 min, at ‹clock›.
+    El límite se restablece dentro de 2 h 3 min (‹clock›).
+
+    The limit resets in 2 h 1 min, at ‹clock›.
+    El límite se restablece dentro de 2 h 1 min (‹clock›).
+
+    The limit resets in 2 h 2 min, at ‹clock›.
+    El límite se restablece dentro de 2 h 2 min (‹clock›).
+
+    The limit resets in 2 h 5 min, at ‹clock›.
+    El límite se restablece dentro de 2 h 5 min (‹clock›).
+
+    The limit resets in 5 h 3 min, at ‹clock›.
+    El límite se restablece dentro de 5 h 3 min (‹clock›).
+
+    The limit resets in 5 h 1 min, at ‹clock›.
+    El límite se restablece dentro de 5 h 1 min (‹clock›).
+
+    The limit resets in 5 h 2 min, at ‹clock›.
+    El límite se restablece dentro de 5 h 2 min (‹clock›).
+
+    The limit resets in 5 h 5 min, at ‹clock›.
+    El límite se restablece dentro de 5 h 5 min (‹clock›).
+
+
+facts/spend_reset_minutes
+    The limit resets in 3 min.
+    El límite se restablece dentro de 3 min.
+
+    The limit resets in 1 min.
+    El límite se restablece dentro de 1 min.
+
+    The limit resets in 2 min.
+    El límite se restablece dentro de 2 min.
+
+    The limit resets in 5 min.
+    El límite se restablece dentro de 5 min.
+
+
+facts/spend_reset_past
+    The limit reset on ‹reset_day› at ‹clock›.
+    El límite ya se restableció: ‹reset_day›, ‹clock›.
+
+
+facts/spend_reset_soon
+    The limit resets in under a minute.
+    El límite se restablece en menos de un minuto.
+
+
+facts/spend_reset_today
+    The limit reset at ‹clock›.
+    El límite ya se restableció: ‹clock›.
+
+
+facts/spend_resume_card
+    It resumes when you approve the card or there’s room under the limit.
+    Se reanudará cuando des tu aprobación en la tarjeta o cuando haya margen en el límite.
+
+
+facts/spend_resume_room
+    It resumes when there’s room under the limit.
+    Se reanudará cuando haya margen en el límite.
+
+
+facts/spend_run_changed
+    No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
+    Sin respuesta: la comprobación del gasto era para otra clave de API u otro coste. Envía un mensaje nuevo para comprobar el coste actual.
+
+
+facts/spend_send_changed
+    The spending check was for a different key or cost. Send it again to check the current cost.
+    La comprobación del gasto era para otra clave de API u otro coste. Envía el mensaje de nuevo para comprobar el coste actual.
+
+
+facts/spend_sign_in_daily_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› daily spending limit.
+    En pausa: la sesión del Fonso alcanzó su límite de gasto diario de ‹limit›.
+
+
+facts/spend_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the Fonso’s sign-in has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto diario de ‹limit› de la sesión del Fonso.
+
+
+facts/spend_sign_in_monthly_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› monthly spending limit.
+    En pausa: la sesión del Fonso alcanzó su límite de gasto mensual de ‹limit›.
+
+
+facts/spend_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the Fonso’s sign-in has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto mensual de ‹limit› de la sesión del Fonso.
+
+
+facts/spend_voice_card
+    Not turned into text: a spending limit was reached. Approve the card, then try again.
+    No se convirtió en texto: se alcanzó un límite de gasto. Da tu aprobación en la tarjeta y vuelve a intentarlo.
+
+
+facts/spend_voice_key
+    Not turned into text: the key that would pay for it has reached its spending limit.
+    No se convirtió en texto: la clave de API con la que se pagaría ha alcanzado su límite de gasto.
+
+
+facts/spend_voice_limit
+    Not turned into text: a spending limit was reached.
+    No se convirtió en texto: se alcanzó un límite de gasto.
+
+
+facts/spend_voice_offline
+    Not turned into text: what your other computers have spent can’t be checked right now.
+    No se convirtió en texto: en este momento no se puede comprobar lo que han gastado tus otros equipos.
+
+
+facts/spend_voice_unknown
+    Not turned into text: a spending limit holds it back for now.
+    No se convirtió en texto: un límite de gasto lo impide por ahora.
+
+
+facts/spend_worker
+    Paused: spending limit
+    En pausa: límite de gasto
+
+
+facts/spending_unsettled_wait
+    Waiting: earlier spending is still being added up.
+    En espera: todavía se están sumando los gastos anteriores.
+
+
+facts/spoken_about
+    ‹action›: ‹target›
+    ‹action›: ‹target›
+
+
+facts/spoken_on
+    ‹action› ‹target›
+    ‹action›: ‹target›
+
+
+facts/step_error_auth
+    Failed: The model’s provider needs signing in again.
+    Falló: hay que volver a iniciar sesión con el proveedor del modelo.
+
+
+facts/step_error_length
+    Failed: The reply stopped at the model’s output limit.
+    Falló: la respuesta se detuvo al alcanzar el límite de longitud del modelo.
+
+
+facts/step_error_refused
+    Failed: The model’s provider refused this request (3).
+    Falló: el proveedor del modelo rechazó esta solicitud (3).
+
+    Failed: The model’s provider refused this request (1).
+    Falló: el proveedor del modelo rechazó esta solicitud (1).
+
+    Failed: The model’s provider refused this request (2).
+    Falló: el proveedor del modelo rechazó esta solicitud (2).
+
+    Failed: The model’s provider refused this request (5).
+    Falló: el proveedor del modelo rechazó esta solicitud (5).
+
+    Failed: The model’s provider refused this request.
+    Falló: el proveedor del modelo rechazó esta solicitud.
+
+
+facts/step_error_retry
+    Failed: The model’s provider couldn’t answer just now (3). Sending again may work.
+    Falló: el proveedor del modelo no pudo responder en ese momento (3). Puede que funcione si lo envías de nuevo.
+
+    Failed: The model’s provider couldn’t answer just now (1). Sending again may work.
+    Falló: el proveedor del modelo no pudo responder en ese momento (1). Puede que funcione si lo envías de nuevo.
+
+    Failed: The model’s provider couldn’t answer just now (2). Sending again may work.
+    Falló: el proveedor del modelo no pudo responder en ese momento (2). Puede que funcione si lo envías de nuevo.
+
+    Failed: The model’s provider couldn’t answer just now (5). Sending again may work.
+    Falló: el proveedor del modelo no pudo responder en ese momento (5). Puede que funcione si lo envías de nuevo.
+
+
+facts/step_error_stopped
+    Failed: The reply was stopped before it finished.
+    Falló: la respuesta fue detenida antes de completarse.
+
+
+facts/step_error_unknown
+    Failed. The reason isn’t known.
+    Falló. No se conoce el motivo.
+
+
+facts/step_failed_no_reply
+    Failed, no reply
+    Falló, sin respuesta
+
+
+facts/step_no_reply_saved
+    No reply saved
+    No se guardó ninguna respuesta
+
+
+facts/step_no_reply_saved_detail
+    The host saved no reply for this step, so the runner wrote this empty entry.
+    El programa anfitrión no guardó ninguna respuesta para este paso, así que el programa de agentes escribió esta entrada vacía.
+
+
+facts/step_written_by_runner
+    Written by the runner
+    Escrito por el programa de agentes
+
+
+facts/step_written_by_runner_detail
+    The runner wrote this empty entry. Its reason: ‹code›.
+    El programa de agentes escribió esta entrada vacía. Su motivo: ‹code›.
+
+
+facts/voice_call_heading
+    ‹began› · ‹duration› · Camera on
+    ‹began› · ‹duration› · Cámara activada
+
+    ‹began› · ‹duration›
+    ‹began› · ‹duration›
+
+    ‹duration› · Camera on
+    ‹duration› · Cámara activada
+
+    ‹duration›
+    ‹duration›
+
+
+facts/voice_call_not_kept
+    ‹began› · What was said on this call wasn’t kept.
+    ‹began› · No se conservó lo que se dijo en esta llamada.
+
+    What was said on this call wasn’t kept.
+    No se conservó lo que se dijo en esta llamada.
+
+
+facts/voice_call_opens
+    ‹began› · Read the whole conversation
+    ‹began› · Leer toda la conversación
+
+    Read the whole conversation
+    Leer toda la conversación
+
+
+facts/voice_call_start_missing
+    The start of this call isn’t here. Only the last part of a long call is kept.
+    Falta el inicio de esta llamada. De las llamadas largas solo se conserva la última parte.
+
+
+facts/voice_call_title
+    Call · ‹duration›
+    Llamada · ‹duration›
+
+
+facts/wait_account
+    Waiting for the Fonso’s account. Trying again at ‹time›.
+    Esperando a que esté disponible la cuenta del Fonso. Próxima comprobación: ‹time›.
+
+    Waiting for the Fonso’s account.
+    Esperando a que esté disponible la cuenta del Fonso.
+
+
+facts/wait_account_search
+    Waiting for one of the Fonso’s accounts…
+    Esperando una de las cuentas del Fonso…
+
+
+facts/wait_automatic
+    The Fonso is waiting and continues by itself at ‹time›.
+    El Fonso está en espera y continuará por sí solo a esta hora: ‹time›.
+
+    The Fonso is waiting and continues by itself.
+    El Fonso está en espera y continuará por sí solo.
+
+
+facts/wait_compaction
+    Making room in the Fonso’s context…
+    Haciendo sitio en el contexto del Fonso…
+
+
+facts/wait_concurrency
+    Waiting for the Fonso’s account, which is busy with other replies. Trying again at ‹time›.
+    Esperando la cuenta del Fonso, que está ocupada con otras respuestas. Próxima comprobación: ‹time›.
+
+    Waiting for the Fonso’s account, which is busy with other replies.
+    Esperando la cuenta del Fonso, que está ocupada con otras respuestas.
+
+
+facts/wait_context_room
+    Waiting for room in the Fonso’s context…
+    Esperando a que haya sitio en el contexto del Fonso…
+
+
+facts/wait_key_refused
+    The provider refused the key. Check it in Sign-ins & keys.
+    El proveedor rechazó la clave de API. Revísala en «Sesiones y claves de API».
+
+
+facts/wait_network
+    The Fonso’s computer has no internet right now. It continues by itself.
+    El equipo del Fonso no tiene internet en este momento. La respuesta continuará por sí sola.
+
+
+facts/wait_restart
+    Waiting for the Fonso’s runner to restart.
+    Esperando a que se reinicie el programa de agentes del Fonso.
+
+
+facts/wait_retry
+    Waiting to try again at ‹time›.
+    Esperando para intentarlo de nuevo. Próximo intento: ‹time›.
+
+    Waiting to try again.
+    Esperando para intentarlo de nuevo.
+
+
+facts/wait_sign_in
+    Waiting for you to sign in to “‹account›”.
+    Esperando a que inicies sesión en «‹account›».
+
+    Waiting for you to sign in to the model’s provider.
+    Esperando a que inicies sesión con el proveedor del modelo.
+
+
+facts/wait_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. It continues by itself.
+    No se puede conectar con la «Bóveda de credenciales» del equipo del Fonso en este momento. La respuesta continuará por sí sola.
+
+
+list/account_busy
+    This Fonso’s model account was busy with other replies when its turn came.
+    La cuenta para modelos de este Fonso estaba ocupada con otras respuestas cuando le llegó el turno.
+
+
+list/account_limited
+    This Fonso’s model accounts were at their limit when its turn came.
+    Las cuentas para modelos de este Fonso habían alcanzado su límite cuando le llegó el turno.
+
+
+list/another_session
+    Another session
+    Otro chat
+
+
+list/ask_default_applied
+    The default applied.
+    Se aplicó la opción predeterminada.
+
+
+list/ask_filed
+    Asked
+    Preguntó
+
+
+list/ask_name_missing
+    A question
+    Una pregunta
+
+
+list/ask_no_answer
+    No answer
+    Sin respuesta
+
+
+list/ask_not_filed
+    Not filed
+    No se registró
+
+
+list/ask_part_count
+    3 questions
+    3 preguntas
+
+    1 question
+    1 pregunta
+
+    2 questions
+    2 preguntas
+
+    5 questions
+    5 preguntas
+
+
+list/attachment_unreadable
+    The Fonso’s host can’t read a file in this message.
+    El programa anfitrión del Fonso no puede leer un archivo de este mensaje.
+
+
+list/backup_restoring
+    This chat is being brought back from the backup.
+    Este chat se está recuperando de la copia de seguridad.
+
+
+list/cannot_reach_views
+    Chat Views can’t be reached right now.
+    No se puede conectar con «Vistas de chats» en este momento.
+
+
+list/command_ended
+    Ended
+    Terminó
+
+
+list/command_exit
+    Exit ‹code›
+    Código de salida ‹code›
+
+
+list/command_printed
+    Printed “‹output›”
+    Mostró «‹output›»
+
+
+list/computer_restoring
+    Bringing ‹computer› back. You can go on writing when it’s done.
+    Se está restaurando ‹computer›. Podrás seguir escribiendo cuando termine.
+
+
+list/delete_message
+    Delete
+    Eliminar
+
+
+list/edit_message
+    Edit
+    Editar
+
+
+list/elapsed_so_far
+    ‹duration› so far
+    ‹duration› hasta ahora
+
+
+list/failed_no_reply
+    Failed, no reply
+    Falló, sin respuesta
+
+
+list/file_gone
+    A file it carried is gone.
+    Uno de los archivos del mensaje ya no está.
+
+
+list/file_size_bytes
+    ‹number› B
+    ‹number› B
+
+
+list/file_size_kilobytes
+    ‹number› KB
+    ‹number› KB
+
+
+list/file_size_megabytes
+    ‹number› MB
+    ‹number› MB
+
+
+list/form_answered
+    Answered 3 of 3 questions
+    Preguntas respondidas: 3 de 3
+
+    Answered 3 of 1 question
+    Preguntas respondidas: 3 de 1
+
+    Answered 3 of 2 questions
+    Preguntas respondidas: 3 de 2
+
+    Answered 3 of 5 questions
+    Preguntas respondidas: 3 de 5
+
+    Answered 1 of 3 questions
+    Preguntas respondidas: 1 de 3
+
+    Answered 1 of 1 question
+    Preguntas respondidas: 1 de 1
+
+    Answered 1 of 2 questions
+    Preguntas respondidas: 1 de 2
+
+    Answered 1 of 5 questions
+    Preguntas respondidas: 1 de 5
+
+    Answered 2 of 3 questions
+    Preguntas respondidas: 2 de 3
+
+    Answered 2 of 1 question
+    Preguntas respondidas: 2 de 1
+
+    Answered 2 of 2 questions
+    Preguntas respondidas: 2 de 2
+
+    Answered 2 of 5 questions
+    Preguntas respondidas: 2 de 5
+
+    Answered 5 of 3 questions
+    Preguntas respondidas: 5 de 3
+
+    Answered 5 of 1 question
+    Preguntas respondidas: 5 de 1
+
+    Answered 5 of 2 questions
+    Preguntas respondidas: 5 de 2
+
+    Answered 5 of 5 questions
+    Preguntas respondidas: 5 de 5
+
+
+list/from_your_call
+    From your call
+    De tu llamada
+
+
+list/host_handover
+    This Fonso’s host didn’t come back in time.
+    El programa anfitrión de este Fonso no volvió a tiempo.
+
+
+list/host_policy
+    A policy on the Fonso’s host doesn’t allow this message.
+    Una norma del programa anfitrión del Fonso no permite este mensaje.
+
+
+list/host_setup
+    The Fonso’s host isn’t set up correctly.
+    El programa anfitrión del Fonso no está bien configurado.
+
+
+list/host_version
+    The Fonso’s host runs a version that isn’t supported.
+    El programa anfitrión del Fonso usa una versión no compatible.
+
+
+list/message_expired
+    It waited too long to be delivered.
+    Pasó demasiado tiempo en espera de entrega.
+
+
+list/message_superseded
+    Another message took its place.
+    Otro mensaje ocupó su lugar.
+
+
+list/message_withdrawn
+    It was withdrawn before it reached this Fonso.
+    Se retiró antes de llegar a este Fonso.
+
+
+list/moved
+    This Fonso now lives on another computer, and this app can’t read its chat there yet.
+    Este Fonso está ahora en otro equipo, y esta aplicación todavía no puede leer su chat allí.
+
+
+list/no_allowed_account
+    There is no model account this Fonso may use.
+    No hay ninguna cuenta para modelos que este Fonso pueda usar.
+
+
+list/no_chosen_account
+    No model account could be chosen for this Fonso when its turn came.
+    No se pudo elegir ninguna cuenta para modelos cuando le llegó el turno a este Fonso.
+
+
+list/not_checked
+    A part of CortexKit couldn’t check your message.
+    Una parte de CortexKit no pudo comprobar tu mensaje.
+
+
+list/not_deleted
+    Not deleted: ‹reason›
+    No se eliminó: ‹reason›
+
+
+list/on_ask
+    On an ask
+    En una pregunta
+
+
+list/program_not_running
+    ‹program› isn’t running right now. The chat goes on when it’s back.
+    «‹program›» no está en funcionamiento en este momento. El chat continuará cuando vuelva a funcionar.
+
+
+list/program_switched_off
+    The program for this chat was switched off.
+    El programa de este chat estaba desactivado.
+
+
+list/resend_message
+    Send again
+    Enviar de nuevo
+
+
+list/room_posts
+    3 posts
+    3 mensajes
+
+    1 post
+    1 mensaje
+
+    2 posts
+    2 mensajes
+
+    5 posts
+    5 mensajes
+
+
+list/runner_restarting
+    This Fonso was restarting and didn’t come back in time.
+    Este Fonso se estaba reiniciando y no volvió a tiempo.
+
+
+list/said_on_call
+    Said on a call
+    Dicho en una llamada
+
+
+list/send_failed
+    Couldn’t be sent
+    No se pudo enviar
+
+
+list/send_queued
+    Queued: sends when ‹recipient› finishes this turn
+    En espera: se enviará cuando ‹recipient› termine este turno
+
+
+list/send_sending
+    Sending…
+    Enviando…
+
+
+list/send_unconfirmed
+    May not have arrived
+    Puede que no haya llegado
+
+
+list/sender_unknown
+    Unknown
+    Remitente desconocido
+
+
+list/session_ended
+    The chat ended before it was delivered.
+    El chat terminó antes de que se entregara.
+
+
+list/session_moving
+    This Fonso was still moving or changing its program.
+    Este Fonso todavía se estaba trasladando o cambiando de programa.
+
+
+list/stands_still
+    New messages aren’t coming in right now. The app tries again.
+    En este momento no llegan mensajes nuevos. La aplicación volverá a intentarlo.
+
+
+list/steering_expired
+    The turn it was meant for ended first.
+    El turno al que iba dirigido terminó antes.
+
+
+list/still_running
+    Still running
+    Todavía en curso
+
+
+list/stopped_without_part
+    Stopped. The model didn’t get this part of the reply.
+    Respuesta detenida. El modelo no recibió esta parte de la respuesta.
+
+
+list/unreadable_part
+    This part of the chat can’t be read.
+    Esta parte del chat no se puede leer.
+
+
+list/unsupported_part
+    This version of Alfonso can’t show this.
+    Esta versión de Alfonso no puede mostrar esto.
+
+
+list/update_computer
+    Update CortexKit on ‹computer› to read this chat.
+    Para leer este chat, actualiza CortexKit en ‹computer›.
+
+
+list/vault_unreachable
+    The Credential Vault on the Fonso’s computer couldn’t be reached.
+    No se pudo conectar con la «Bóveda de credenciales» del equipo del Fonso.
+
+
+list/views_not_running
+    Chat Views isn’t running right now.
+    «Vistas de chats» no está en funcionamiento en este momento.
+
+
+list/watch_matched
+    Watch matched
+    Apareció el texto esperado
+
+
+list/withdraw_asking
+    Taking back…
+    Recuperando el mensaje…
+
+
+list/withdraw_checking
+    Checking whether the message was taken back…
+    Comprobando si se recuperó el mensaje…
+
+
+list/withdraw_delivered
+    Too late: the message was already delivered.
+    Demasiado tarde: el mensaje ya se entregó.
+
+
+list/withdraw_not_saved
+    Couldn’t save the change. The message is still waiting.
+    No se pudo guardar el cambio. El mensaje sigue en espera.
+
+
+list/withdraw_removed
+    Taken back
+    Mensaje recuperado
+
+
+list/withdraw_unavailable
+    The message is still waiting. Try again.
+    El mensaje sigue en espera. Inténtalo de nuevo.
+
+
+list/withdraw_unsupported
+    This chat can’t take the message back.
+    En este chat no se puede recuperar el mensaje.
+
+
+list/worker_failed
+    Failed
+    Falló
+
+
+list/worker_pending
+    Pending
+    Pendiente
+
+
+list/worker_running
+    Running
+    En curso
+
+
+list/worker_stopped
+    Stopped
+    Detenido
+
+
+rows/approval_closed
+    This approval is no longer waiting.
+    Esta solicitud de aprobación ya no está en espera.
+
+
+rows/ask_past_person
+    Asked you
+    Te preguntó
+
+
+rows/ask_present_person
+    Asks you
+    Te pregunta
+
+
+rows/ask_stub_fonso
+    Asked ‹recipient›: ‹question›
+    Preguntó a ‹recipient›: ‹question›
+
+    Asked another Fonso: ‹question›
+    Preguntó a otro Fonso: ‹question›
+
+
+rows/ask_stub_person
+    Asked you: ‹question›
+    Te preguntó: ‹question›
+
+
+rows/ask_unavailable
+    The ask can’t be opened.
+    No se puede abrir la pregunta.
+
+
+rows/call_failed
+    Failed
+    Falló
+
+
+rows/call_no_answer
+    No answer
+    Sin respuesta
+
+
+rows/call_not_run
+    Not run
+    No se ejecutó
+
+
+rows/call_refused
+    Refused
+    Se rechazó
+
+
+rows/call_stopped
+    Stopped
+    Se detuvo
+
+
+rows/command_ended
+    Ended · took ‹time›
+    Terminó · duró ‹time›
+
+    Ended
+    Terminó
+
+
+rows/command_exit
+    Exit ‹code› · took ‹time›
+    Código de salida ‹code› · duró ‹time›
+
+    Exit ‹code›
+    Código de salida ‹code›
+
+
+rows/command_failed
+    Failed · took ‹time›
+    Falló · duró ‹time›
+
+    Failed
+    Falló
+
+
+rows/command_killed
+    Killed after ‹time›
+    Detenido a la fuerza después de ‹time›
+
+    Killed
+    Detenido a la fuerza
+
+
+rows/command_output_cut
+    The record holds only the end of the output.
+    Solo se guardó el final de la salida.
+
+
+rows/command_running
+    Still running, ‹time› so far
+    Todavía en curso, ‹time› hasta ahora
+
+    Still running
+    Todavía en curso
+
+
+rows/command_timed_out
+    Timed out after ‹time›
+    Se detuvo al agotarse el tiempo · duró ‹time›
+
+    Timed out
+    Se detuvo al agotarse el tiempo
+
+
+rows/command_watch_matched
+    Watch matched · Still running, ‹time› so far
+    Apareció el texto esperado · Todavía en curso, ‹time› hasta ahora
+
+    Watch matched · Still running
+    Apareció el texto esperado · Todavía en curso
+
+
+rows/copy_card
+    Copy
+    Copiar
+
+
+rows/delivery_arrived
+    Arrived ‹clock›
+    Recibido: ‹clock›
+
+    Arrived
+    Recibido
+
+
+rows/delivery_with_result
+    Arrived with a result ‹clock›
+    Recibido con un resultado: ‹clock›
+
+    Arrived with a result
+    Recibido con un resultado
+
+
+rows/delivery_woken
+    Woken ‹clock›
+    Se despertó al Fonso: ‹clock›
+
+    Woken
+    Se despertó al Fonso
+
+
+rows/event_answered
+    Answered ‹clock›
+    Respondido: ‹clock›
+
+
+rows/event_asked
+    Asked ‹clock›
+    Pregunta hecha: ‹clock›
+
+
+rows/event_delivered
+    Delivered ‹clock›
+    Entregado: ‹clock›
+
+
+rows/event_posted
+    Posted ‹clock›
+    Publicado: ‹clock›
+
+
+rows/event_requested
+    Requested ‹clock›
+    Solicitado: ‹clock›
+
+
+rows/event_sent
+    Sent ‹clock›
+    Enviado: ‹clock›
+
+
+rows/mark_approval
+    Approval
+    Aprobación
+
+
+rows/mark_ask
+    Your ask
+    Pregunta para ti
+
+
+rows/mark_automation
+    Automation
+    Automatización
+
+
+rows/mark_command
+    Command
+    Comando
+
+
+rows/mark_message
+    Message
+    Mensaje
+
+
+rows/mark_notice
+    Notice
+    Aviso
+
+
+rows/mark_rooms
+    Rooms
+    Salas
+
+
+rows/mark_sidekick
+    Sidekick
+    Sidekick
+
+
+rows/mark_worker
+    Work delivered
+    Trabajo entregado
+
+
+rows/mark_worker_asks
+    Worker asks
+    Pregunta de un agente auxiliar
+
+
+rows/message_changed_by
+    Changed by ‹modules›
+    Modificado por: ‹modules›
+
+
+rows/notice_excerpt
+    This is the start of the notice; the chat holds no more of it.
+    Este es solo el comienzo del aviso. El chat no guarda el resto.
+
+
+rows/notice_others
+    This arrived together with 3 other things; all of it is shown.
+    Esto llegó junto con 3 elementos más. Se muestra todo.
+
+    This arrived together with 1 other thing; both are shown.
+    Esto llegó junto con 1 elemento más. Se muestran ambos.
+
+    This arrived together with 2 other things; all of it is shown.
+    Esto llegó junto con 2 elementos más. Se muestra todo.
+
+    This arrived together with 5 other things; all of it is shown.
+    Esto llegó junto con 5 elementos más. Se muestra todo.
+
+
+rows/stretch_arrived
+    3 arrived
+    3 elementos recibidos
+
+    1 arrived
+    1 elemento recibido
+
+    2 arrived
+    2 elementos recibidos
+
+    5 arrived
+    5 elementos recibidos
+
+
+rows/stretch_more
+    and 3 more
+    y 3 más
+
+    and 1 more
+    y 1 más
+
+    and 2 more
+    y 2 más
+
+    and 5 more
+    y 5 más
+
+
+rows/stretch_thought
+    Thought
+    Razonamiento
+
+
+rows/thinking
+    Thinking
+    Pensando
+
+
+rows/woke_line
+    Woke ‹agent› at ‹clock›
+    Despertó a ‹agent›: ‹clock›
+
+
+rows/working
+    Working
+    Trabajando
+
+
+rows/writing
+    Writing
+    Escribiendo
+
+
+served/change_automation_did
+    Changed 3 automations
+    3 automatizaciones modificadas
+
+    Changed 3 flows
+    3 automatizaciones modificadas
+
+    Changed 1 automation
+    1 automatización modificada
+
+    Changed 1 flow
+    1 automatización modificada
+
+    Changed 2 automations
+    2 automatizaciones modificadas
+
+    Changed 2 flows
+    2 automatizaciones modificadas
+
+    Changed 5 automations
+    5 automatizaciones modificadas
+
+    Changed 5 flows
+    5 automatizaciones modificadas
+
+
+served/change_automation_now
+    Changing ‹thing›
+    Modificando ‹thing›
+
+    Changing
+    Modificando una automatización
+
+
+served/check_automation_did
+    Checked automations 3 times
+    Automatizaciones comprobadas 3 veces
+
+    Checked flows 3 times
+    Automatizaciones comprobadas 3 veces
+
+    Checked automations
+    Automatizaciones comprobadas
+
+    Checked flows
+    Automatizaciones comprobadas
+
+    Checked automations 2 times
+    Automatizaciones comprobadas 2 veces
+
+    Checked flows 2 times
+    Automatizaciones comprobadas 2 veces
+
+    Checked automations 5 times
+    Automatizaciones comprobadas 5 veces
+
+    Checked flows 5 times
+    Automatizaciones comprobadas 5 veces
+
+
+served/check_automation_now
+    Checking automations ‹thing›
+    Comprobando automatizaciones: ‹thing›
+
+    Checking automations
+    Comprobando automatizaciones
+
+    Checking flows ‹thing›
+    Comprobando automatizaciones: ‹thing›
+
+    Checking flows
+    Comprobando automatizaciones
+
+
+served/check_command_did
+    Checked on 3 commands
+    Consulta del estado de 3 comandos
+
+    Checked on 1 command
+    Consulta del estado de 1 comando
+
+    Checked on 2 commands
+    Consulta del estado de 2 comandos
+
+    Checked on 5 commands
+    Consulta del estado de 5 comandos
+
+
+served/check_command_now
+    Checking on ‹thing›
+    Consultando el estado del comando: ‹thing›
+
+    Checking on a command
+    Consultando el estado de un comando
+
+
+served/list_folder_did
+    Listed 3 folders
+    Listado del contenido de 3 carpetas
+
+    Listed 1 folder
+    Listado del contenido de 1 carpeta
+
+    Listed 2 folders
+    Listado del contenido de 2 carpetas
+
+    Listed 5 folders
+    Listado del contenido de 5 carpetas
+
+
+served/list_folder_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo una carpeta
+
+
+served/preview_automation_did
+    Previewed 3 automations
+    3 automatizaciones previsualizadas
+
+    Previewed 3 flows
+    3 automatizaciones previsualizadas
+
+    Previewed 1 automation
+    1 automatización previsualizada
+
+    Previewed 1 flow
+    1 automatización previsualizada
+
+    Previewed 2 automations
+    2 automatizaciones previsualizadas
+
+    Previewed 2 flows
+    2 automatizaciones previsualizadas
+
+    Previewed 5 automations
+    5 automatizaciones previsualizadas
+
+    Previewed 5 flows
+    5 automatizaciones previsualizadas
+
+
+served/preview_automation_now
+    Previewing ‹thing›
+    Previsualizando ‹thing›
+
+    Previewing
+    Previsualizando una automatización
+
+
+served/read_file_did
+    Read 3 files
+    3 archivos leídos
+
+    Read 1 file
+    1 archivo leído
+
+    Read 2 files
+    2 archivos leídos
+
+    Read 5 files
+    5 archivos leídos
+
+
+served/read_file_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo un archivo
+
+
+served/read_issue_did
+    Read 3 issues
+    3 issues leídos
+
+    Read 1 issue
+    1 issue leído
+
+    Read 2 issues
+    2 issues leídos
+
+    Read 5 issues
+    5 issues leídos
+
+
+served/read_issue_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo un issue
+
+
+served/read_pull_request_did
+    Read 3 pull requests
+    3 pull requests leídos
+
+    Read 1 pull request
+    1 pull request leído
+
+    Read 2 pull requests
+    2 pull requests leídos
+
+    Read 5 pull requests
+    5 pull requests leídos
+
+
+served/read_pull_request_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo un pull request
+
+
+served/read_result_did
+    Read 3 result parts
+    3 partes de resultados leídas
+
+    Read 1 result part
+    1 parte de un resultado leída
+
+    Read 2 result parts
+    2 partes de resultados leídas
+
+    Read 5 result parts
+    5 partes de resultados leídas
+
+
+served/read_result_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo otra parte de un resultado
+
+
+served/run_program_did
+    Ran 3 programs
+    3 programas ejecutados
+
+    Ran 1 program
+    1 programa ejecutado
+
+    Ran 2 programs
+    2 programas ejecutados
+
+    Ran 5 programs
+    5 programas ejecutados
+
+
+served/run_program_now
+    Running ‹thing›
+    Ejecutando ‹thing›
+
+    Running
+    Ejecutando un programa
+
+
+served/search_code_did
+    Searched code 3 times
+    3 búsquedas en el código
+
+    Searched code
+    Búsqueda en el código
+
+    Searched code 2 times
+    2 búsquedas en el código
+
+    Searched code 5 times
+    5 búsquedas en el código
+
+
+served/search_code_now
+    Searching code ‹thing›
+    Buscando en el código: ‹thing›
+
+    Searching code
+    Buscando en el código
+
+
+served/search_did
+    Searched 3 times
+    3 búsquedas
+
+    Searched
+    1 búsqueda
+
+    Searched 2 times
+    2 búsquedas
+
+    Searched 5 times
+    5 búsquedas
+
+
+served/search_now
+    Searching ‹thing›
+    Buscando ‹thing›
+
+    Searching
+    Buscando
+
+
+served/search_web_did
+    Searched the web 3 times
+    3 búsquedas en la web
+
+    Searched the web
+    Búsqueda en la web
+
+    Searched the web 2 times
+    2 búsquedas en la web
+
+    Searched the web 5 times
+    5 búsquedas en la web
+
+
+served/search_web_now
+    Searching the web ‹thing›
+    Buscando en la web: ‹thing›
+
+    Searching the web
+    Buscando en la web
+
+
+served/stop_command_did
+    Stopped 3 commands
+    3 comandos detenidos
+
+    Stopped 1 command
+    1 comando detenido
+
+    Stopped 2 commands
+    2 comandos detenidos
+
+    Stopped 5 commands
+    5 comandos detenidos
+
+
+served/stop_command_now
+    Stopping ‹thing›
+    Deteniendo ‹thing›
+
+    Stopping
+    Deteniendo un comando
+
+
+served/try_read_file_did
+    Tried to read 3 files
+    Se intentó leer 3 archivos
+
+    Tried to read 1 file
+    Se intentó leer 1 archivo
+
+    Tried to read 2 files
+    Se intentó leer 2 archivos
+
+    Tried to read 5 files
+    Se intentó leer 5 archivos
+
+
+served/try_read_file_now
+    Reading ‹thing›
+    Leyendo ‹thing›
+
+    Reading
+    Leyendo un archivo
+
+
+served/try_stop_command_did
+    Tried to stop 3 commands
+    Se intentó detener 3 comandos
+
+    Tried to stop 1 command
+    Se intentó detener 1 comando
+
+    Tried to stop 2 commands
+    Se intentó detener 2 comandos
+
+    Tried to stop 5 commands
+    Se intentó detener 5 comandos
+
+
+served/try_stop_command_now
+    Stopping ‹thing›
+    Deteniendo ‹thing›
+
+    Stopping
+    Deteniendo un comando
+
+
+served/wait_command_did
+    Waited for 3 commands
+    Espera de 3 comandos
+
+    Waited for 1 command
+    Espera de 1 comando
+
+    Waited for 2 commands
+    Espera de 2 comandos
+
+    Waited for 5 commands
+    Espera de 5 comandos
+
+
+served/wait_command_now
+    Waiting for ‹thing›
+    Esperando a ‹thing›
+
+    Waiting for a command
+    Esperando a un comando
+
+
+steps/answer_review_now
+    Answering a note
+    Respondiendo a una nota
+
+
+steps/ask_closed_now
+    Closing the ask
+    Cerrando la pregunta
+
+
+steps/ask_closed_title
+    Closed the ask
+    Cerrar la pregunta
+
+
+steps/ask_fonso_now
+    Asking ‹recipient›
+    Preguntando a ‹recipient›
+
+    Asking its Fonso
+    Preguntando a su Fonso
+
+
+steps/ask_fonso_replied_now
+    Answering ‹recipient›’s note
+    Respondiendo a la nota de ‹recipient›
+
+    Answering its Fonso’s note
+    Respondiendo a la nota de su Fonso
+
+
+steps/ask_fonso_replied_title
+    Answered ‹recipient›’s note
+    Responder a la nota de ‹recipient›
+
+    Answered its Fonso’s note
+    Responder a la nota de su Fonso
+
+
+steps/ask_fonso_title
+    Asked ‹recipient›
+    Preguntar a ‹recipient›
+
+    Asked its Fonso
+    Preguntar a su Fonso
+
+
+steps/ask_listed_now
+    Listing asks
+    Viendo la lista de preguntas
+
+
+steps/ask_listed_title
+    Listed asks
+    Ver la lista de preguntas
+
+
+steps/ask_made_did
+    Asked 3 questions
+    3 preguntas hechas
+
+    Asked 1 question
+    1 pregunta hecha
+
+    Asked 2 questions
+    2 preguntas hechas
+
+    Asked 5 questions
+    5 preguntas hechas
+
+
+steps/ask_person_now
+    Asking you
+    Haciéndote una pregunta
+
+
+steps/ask_person_replied_now
+    Answering your note on the ask
+    Respondiendo a tu nota en la pregunta
+
+
+steps/ask_person_replied_title
+    Answered your note on the ask
+    Responder a tu nota en la pregunta
+
+
+steps/ask_person_title
+    Asked you
+    Hacerte una pregunta
+
+
+steps/ask_read_now
+    Reading an ask
+    Leyendo una pregunta
+
+
+steps/ask_read_title
+    Read an ask
+    Leer una pregunta
+
+
+steps/ask_updated_did
+    Updated 3 asks
+    3 preguntas actualizadas
+
+    Updated 1 ask
+    1 pregunta actualizada
+
+    Updated 2 asks
+    2 preguntas actualizadas
+
+    Updated 5 asks
+    5 preguntas actualizadas
+
+
+steps/ask_updated_now
+    Updating the ask
+    Actualizando la pregunta
+
+
+steps/ask_updated_title
+    Updated the ask
+    Actualizar la pregunta
+
+
+steps/automation_now
+    Managing automations
+    Gestionando automatizaciones
+
+
+steps/automation_title
+    Automation: ‹action›
+    Automatización: ‹action›
+
+
+steps/board_changes
+    3 changes
+    3 cambios
+
+    1 change
+    1 cambio
+
+    2 changes
+    2 cambios
+
+    5 changes
+    5 cambios
+
+
+steps/board_read_did
+    Read the board 3 times
+    Tablero leído 3 veces
+
+    Read the board
+    Tablero leído
+
+    Read the board 2 times
+    Tablero leído 2 veces
+
+    Read the board 5 times
+    Tablero leído 5 veces
+
+
+steps/board_read_now
+    Reading the board
+    Leyendo el tablero
+
+
+steps/board_read_title
+    Read the board
+    Leer el tablero
+
+
+steps/board_update_did
+    Updated the board 3 times
+    Tablero actualizado 3 veces
+
+    Updated the board
+    Tablero actualizado
+
+    Updated the board 2 times
+    Tablero actualizado 2 veces
+
+    Updated the board 5 times
+    Tablero actualizado 5 veces
+
+
+steps/board_update_now
+    Updating the board
+    Actualizando el tablero
+
+
+steps/board_update_title
+    Update the board
+    Actualizar el tablero
+
+
+steps/browser_now
+    Using the browser
+    Usando el navegador
+
+
+steps/command_check_now
+    Checking a background command
+    Consultando el estado de un comando en segundo plano
+
+
+steps/command_check_title
+    Check a background command
+    Ver el estado de un comando en segundo plano
+
+
+steps/command_stop_did
+    Stopped 3 commands
+    3 comandos detenidos
+
+    Stopped 1 command
+    1 comando detenido
+
+    Stopped 2 commands
+    2 comandos detenidos
+
+    Stopped 5 commands
+    5 comandos detenidos
+
+
+steps/command_stop_now
+    Stopping a background command
+    Deteniendo un comando en segundo plano
+
+
+steps/command_stop_title
+    Stop a background command
+    Detener un comando en segundo plano
+
+
+steps/command_wait_did
+    Waited on 3 commands
+    Espera de 3 comandos
+
+    Waited on 1 command
+    Espera de 1 comando
+
+    Waited on 2 commands
+    Espera de 2 comandos
+
+    Waited on 5 commands
+    Espera de 5 comandos
+
+
+steps/command_wait_now
+    Waiting for a background command
+    Esperando a un comando en segundo plano
+
+
+steps/command_wait_title
+    Wait for a background command
+    Esperar a un comando en segundo plano
+
+
+steps/computer_drag_title
+    Drag
+    Arrastrar
+
+
+steps/computer_keys_title
+    Press keys
+    Pulsar teclas
+
+
+steps/computer_list_title
+    List apps
+    Ver la lista de aplicaciones
+
+
+steps/computer_move_title
+    Move pointer
+    Mover el puntero
+
+
+steps/computer_now
+    Using the computer
+    Usando el equipo
+
+
+steps/computer_open_title
+    Open app
+    Abrir una aplicación
+
+
+steps/computer_press_title
+    Press
+    Hacer clic
+
+
+steps/computer_read_now
+    Reading app
+    Leyendo el contenido de una aplicación
+
+
+steps/computer_read_title
+    Read app
+    Leer el contenido de una aplicación
+
+
+steps/computer_scroll_title
+    Scroll
+    Desplazarse
+
+
+steps/computer_type_title
+    Type
+    Escribir texto
+
+
+steps/computer_wait_title
+    Wait
+    Esperar
+
+
+steps/edit_file_now
+    Editing ‹file›
+    Editando ‹file›
+
+
+steps/edit_file_title
+    ‹file›
+    ‹file›
+
+
+steps/edit_files_did
+    Edited 3 files
+    3 archivos editados
+
+    Edited 1 file
+    1 archivo editado
+
+    Edited 2 files
+    2 archivos editados
+
+    Edited 5 files
+    5 archivos editados
+
+
+steps/fonsos_list_now
+    Listing Fonsos
+    Viendo la lista de Fonsos
+
+
+steps/fonsos_list_title
+    List Fonsos
+    Ver la lista de Fonsos
+
+
+steps/generic_calls_did
+    Made 3 calls
+    3 llamadas a herramientas
+
+    Made 1 call
+    1 llamada a una herramienta
+
+    Made 2 calls
+    2 llamadas a herramientas
+
+    Made 5 calls
+    5 llamadas a herramientas
+
+
+steps/how_to_now
+    Looking up a how-to
+    Consultando una guía
+
+
+steps/how_to_title
+    Look up a how-to
+    Consultar una guía
+
+
+steps/memory_accept_did
+    Accepted 3 memory changes
+    3 cambios aceptados en los recuerdos
+
+    Accepted 1 memory change
+    1 cambio aceptado en los recuerdos
+
+    Accepted 2 memory changes
+    2 cambios aceptados en los recuerdos
+
+    Accepted 5 memory changes
+    5 cambios aceptados en los recuerdos
+
+
+steps/memory_accept_now
+    Accepting a proposed memory change
+    Aceptando un cambio propuesto en un recuerdo
+
+
+steps/memory_accept_title
+    Accept a proposed memory change
+    Aceptar un cambio propuesto en un recuerdo
+
+
+steps/memory_archive_did
+    Archived 3 memories
+    3 recuerdos archivados
+
+    Archived 1 memory
+    1 recuerdo archivado
+
+    Archived 2 memories
+    2 recuerdos archivados
+
+    Archived 5 memories
+    5 recuerdos archivados
+
+
+steps/memory_archive_now
+    Archiving a memory
+    Archivando un recuerdo
+
+
+steps/memory_archive_title
+    Archive a memory
+    Archivar un recuerdo
+
+
+steps/memory_keep_did
+    Kept 3 memories unchanged
+    3 recuerdos dejados sin cambios
+
+    Kept 1 memory unchanged
+    1 recuerdo dejado sin cambios
+
+    Kept 2 memories unchanged
+    2 recuerdos dejados sin cambios
+
+    Kept 5 memories unchanged
+    5 recuerdos dejados sin cambios
+
+
+steps/memory_keep_now
+    Keeping a memory unchanged
+    Dejando un recuerdo sin cambios
+
+
+steps/memory_keep_title
+    Keep a memory unchanged
+    Dejar un recuerdo sin cambios
+
+
+steps/memory_merge_did
+    Merged memories
+    Recuerdos combinados
+
+
+steps/memory_merge_now
+    Merging memories
+    Combinando recuerdos
+
+
+steps/memory_merge_title
+    Merge memories
+    Combinar recuerdos
+
+
+steps/memory_other_did
+    Managed memories
+    Gestión de recuerdos
+
+
+steps/memory_other_now
+    Managing memories
+    Gestionando recuerdos
+
+
+steps/memory_other_title
+    Manage memories
+    Gestionar recuerdos
+
+
+steps/memory_read_did
+    Looked up memories
+    Búsqueda de recuerdos
+
+
+steps/memory_read_now
+    Looking up memories
+    Buscando recuerdos
+
+
+steps/memory_read_title
+    Look up memories
+    Buscar recuerdos
+
+
+steps/memory_update_did
+    Updated 3 memories
+    3 recuerdos actualizados
+
+    Updated 1 memory
+    1 recuerdo actualizado
+
+    Updated 2 memories
+    2 recuerdos actualizados
+
+    Updated 5 memories
+    5 recuerdos actualizados
+
+
+steps/memory_update_now
+    Updating a memory
+    Actualizando un recuerdo
+
+
+steps/memory_update_title
+    Update a memory
+    Actualizar un recuerdo
+
+
+steps/memory_write_did
+    Saved 3 memories
+    3 recuerdos guardados
+
+    Saved 1 memory
+    1 recuerdo guardado
+
+    Saved 2 memories
+    2 recuerdos guardados
+
+    Saved 5 memories
+    5 recuerdos guardados
+
+
+steps/memory_write_now
+    Saving a memory
+    Guardando un recuerdo
+
+
+steps/memory_write_title
+    Save a memory
+    Guardar un recuerdo
+
+
+steps/message_discard_now
+    Discarding a message
+    Descartando un mensaje
+
+
+steps/message_discard_title
+    Discard a message
+    Descartar un mensaje
+
+
+steps/messages_read_now
+    Reading messages
+    Leyendo mensajes
+
+
+steps/messages_read_title
+    Read messages
+    Leer mensajes
+
+
+steps/name_missing
+    a Fonso
+    un Fonso
+
+
+steps/note_dismiss_now
+    Dismissing notes
+    Descartando notas
+
+
+steps/note_dismiss_title
+    Dismiss notes
+    Descartar notas
+
+
+steps/note_read_now
+    Reading notes
+    Leyendo notas
+
+
+steps/note_read_title
+    Read notes
+    Leer notas
+
+
+steps/note_update_now
+    Updating a note
+    Actualizando una nota
+
+
+steps/note_update_title
+    Update a note
+    Actualizar una nota
+
+
+steps/note_write_now
+    Writing a note
+    Escribiendo una nota
+
+
+steps/note_write_title
+    Note
+    Escribir una nota
+
+
+steps/notice_send_did
+    Sent 3 notices
+    3 avisos enviados
+
+    Sent 1 notice
+    1 aviso enviado
+
+    Sent 2 notices
+    2 avisos enviados
+
+    Sent 5 notices
+    5 avisos enviados
+
+
+steps/notice_send_now
+    Sending a notice
+    Enviando un aviso
+
+
+steps/notice_send_title
+    Notify
+    Enviar un aviso
+
+
+steps/outputs_stamp_count
+    3 outputs
+    3 resultados
+
+    1 output
+    1 resultado
+
+    2 outputs
+    2 resultados
+
+    5 outputs
+    5 resultados
+
+
+steps/outputs_stamp_did
+    Stamped old outputs
+    Resultados antiguos marcados
+
+
+steps/outputs_stamp_now
+    Stamping old outputs
+    Marcando resultados antiguos
+
+
+steps/outputs_stamp_title
+    Stamp old outputs
+    Marcar resultados antiguos
+
+
+steps/panel_ask_now
+    Asking the panel
+    Preguntando al panel
+
+
+steps/panel_ask_title
+    Ask the panel
+    Preguntar al panel
+
+
+steps/panel_list_now
+    Listing consults
+    Viendo la lista de consultas
+
+
+steps/panel_list_title
+    List consults
+    Ver la lista de consultas
+
+
+steps/panel_pause_now
+    Pausing a consult
+    Pausando una consulta
+
+
+steps/panel_pause_title
+    Pause a consult
+    Pausar una consulta
+
+
+steps/panel_read_now
+    Reading a consult
+    Leyendo una consulta
+
+
+steps/panel_read_title
+    Read a consult
+    Leer una consulta
+
+
+steps/panel_resume_now
+    Resuming a consult
+    Reanudando una consulta
+
+
+steps/panel_resume_title
+    Resume a consult
+    Reanudar una consulta
+
+
+steps/panel_stop_now
+    Stopping a consult
+    Deteniendo una consulta
+
+
+steps/panel_stop_title
+    Stop a consult
+    Detener una consulta
+
+
+steps/patch_many_now
+    Editing 3 files
+    Editando 3 archivos
+
+    Editing 1 file
+    Editando 1 archivo
+
+    Editing 2 files
+    Editando 2 archivos
+
+    Editing 5 files
+    Editando 5 archivos
+
+
+steps/patch_many_title
+    3 files
+    3 archivos
+
+    1 file
+    1 archivo
+
+    2 files
+    2 archivos
+
+    5 files
+    5 archivos
+
+
+steps/patch_now
+    Applying a patch
+    Aplicando un parche
+
+
+steps/patch_title
+    Patch
+    Aplicar un parche
+
+
+steps/pm_send_did
+    Sent 3 PMs
+    3 mensajes privados enviados
+
+    Sent 1 PM
+    1 mensaje privado enviado
+
+    Sent 2 PMs
+    2 mensajes privados enviados
+
+    Sent 5 PMs
+    5 mensajes privados enviados
+
+
+steps/program_more_did
+    Read 3 result parts
+    3 partes de resultados leídas
+
+    Read 1 result part
+    1 parte de un resultado leída
+
+    Read 2 result parts
+    2 partes de resultados leídas
+
+    Read 5 result parts
+    5 partes de resultados leídas
+
+
+steps/program_more_now
+    Reading more of a program’s result
+    Leyendo más del resultado de un programa
+
+
+steps/program_more_title
+    Read more of a program’s result
+    Leer más del resultado de un programa
+
+
+steps/program_run_did
+    Ran 3 programs
+    3 programas ejecutados
+
+    Ran 1 program
+    1 programa ejecutado
+
+    Ran 2 programs
+    2 programas ejecutados
+
+    Ran 5 programs
+    5 programas ejecutados
+
+
+steps/program_run_now
+    Running a program
+    Ejecutando un programa
+
+
+steps/program_run_title
+    Run a program
+    Ejecutar un programa
+
+
+steps/read_file_now
+    Reading ‹file›
+    Leyendo ‹file›
+
+
+steps/read_file_title
+    ‹file›
+    ‹file›
+
+
+steps/read_files_did
+    Read 3 files
+    3 archivos leídos
+
+    Read 1 file
+    1 archivo leído
+
+    Read 2 files
+    2 archivos leídos
+
+    Read 5 files
+    5 archivos leídos
+
+
+steps/read_history_now
+    Reading older history
+    Leyendo el historial anterior
+
+
+steps/read_history_title
+    Read older history
+    Leer el historial anterior
+
+
+steps/read_lines
+    lines 3–3
+    líneas 3–3
+
+    lines 3–1
+    líneas 3–1
+
+    lines 3–2
+    líneas 3–2
+
+    lines 3–5
+    líneas 3–5
+
+    lines 3–
+    desde la línea 3
+
+    lines 1–3
+    líneas 1–3
+
+    lines 1–1
+    líneas 1–1
+
+    lines 1–2
+    líneas 1–2
+
+    lines 1–5
+    líneas 1–5
+
+    lines 1–
+    desde la línea 1
+
+    lines 2–3
+    líneas 2–3
+
+    lines 2–1
+    líneas 2–1
+
+    lines 2–2
+    líneas 2–2
+
+    lines 2–5
+    líneas 2–5
+
+    lines 2–
+    desde la línea 2
+
+    lines 5–3
+    líneas 5–3
+
+    lines 5–1
+    líneas 5–1
+
+    lines 5–2
+    líneas 5–2
+
+    lines 5–5
+    líneas 5–5
+
+    lines 5–
+    desde la línea 5
+
+
+steps/read_symbol_now
+    Reading a symbol
+    Leyendo un símbolo
+
+
+steps/read_symbol_title
+    Read a symbol
+    Leer un símbolo
+
+
+steps/reminder_did
+    Set 3 reminders
+    3 recordatorios creados
+
+    Set 1 reminder
+    1 recordatorio creado
+
+    Set 2 reminders
+    2 recordatorios creados
+
+    Set 5 reminders
+    5 recordatorios creados
+
+
+steps/reminder_now
+    Setting a reminder
+    Creando un recordatorio
+
+
+steps/reminder_title
+    Set a reminder
+    Crear un recordatorio
+
+
+steps/research_now
+    Asking sidekick
+    Encargando trabajo a Sidekick
+
+
+steps/research_tasks
+    3 tasks
+    3 tareas
+
+    1 task
+    1 tarea
+
+    2 tasks
+    2 tareas
+
+    5 tasks
+    5 tareas
+
+
+steps/research_title
+    Research
+    Investigar
+
+
+steps/room_close_now
+    Closing a room
+    Finalizando una sala
+
+
+steps/room_close_title
+    Closed a room
+    Finalizar una sala
+
+
+steps/room_create_now
+    Opening a room
+    Creando una sala
+
+
+steps/room_create_title
+    Opened a room
+    Crear una sala
+
+
+steps/room_invite_now
+    Inviting to a room
+    Invitando a una sala
+
+
+steps/room_invite_title
+    Invited to a room
+    Invitar a una sala
+
+
+steps/room_join_now
+    Joining a room
+    Uniéndose a una sala
+
+
+steps/room_join_title
+    Joined a room
+    Unirse a una sala
+
+
+steps/room_leave_now
+    Managing rooms
+    Gestionando salas
+
+
+steps/room_leave_title
+    Left a room
+    Salir de una sala
+
+
+steps/room_list_now
+    Listing rooms
+    Viendo la lista de salas
+
+
+steps/room_list_title
+    Listed rooms
+    Ver la lista de salas
+
+
+steps/room_mute_now
+    Muting a room
+    Silenciando una sala
+
+
+steps/room_mute_title
+    Muted a room
+    Silenciar una sala
+
+
+steps/room_post_did
+    Wrote to 3 rooms
+    Envío de mensajes a 3 salas
+
+    Wrote to 1 room
+    Envío de mensajes a 1 sala
+
+    Wrote to 2 rooms
+    Envío de mensajes a 2 salas
+
+    Wrote to 5 rooms
+    Envío de mensajes a 5 salas
+
+
+steps/room_post_now
+    Posting in a room
+    Escribiendo en una sala
+
+
+steps/room_post_title
+    Room post
+    Escribir en una sala
+
+
+steps/room_read_did
+    Read 3 rooms
+    3 salas leídas
+
+    Read 1 room
+    1 sala leída
+
+    Read 2 rooms
+    2 salas leídas
+
+    Read 5 rooms
+    5 salas leídas
+
+
+steps/room_read_now
+    Reading a room
+    Leyendo una sala
+
+
+steps/room_read_title
+    Read a room
+    Leer una sala
+
+
+steps/room_unmute_now
+    Unmuting a room
+    Dejando de silenciar una sala
+
+
+steps/room_unmute_title
+    Unmuted a room
+    Dejar de silenciar una sala
+
+
+steps/room_urgent_now
+    Posting in a room
+    Escribiendo en una sala
+
+
+steps/room_urgent_title
+    Room post · urgent
+    Urgente: escribir en una sala
+
+
+steps/rooms_manage_did
+    Managed rooms
+    Gestión de salas
+
+
+steps/run_commands_did
+    Ran 3 commands
+    3 comandos ejecutados
+
+    Ran 1 command
+    1 comando ejecutado
+
+    Ran 2 commands
+    2 comandos ejecutados
+
+    Ran 5 commands
+    5 comandos ejecutados
+
+
+steps/search_did
+    Searched 3 times
+    3 búsquedas
+
+    Searched 1 time
+    1 búsqueda
+
+    Searched 2 times
+    2 búsquedas
+
+    Searched 5 times
+    5 búsquedas
+
+
+steps/search_now
+    Searching ‹query›
+    Buscando ‹query›
+
+
+steps/search_pattern_now
+    Searching ‹pattern›
+    Buscando ‹pattern› en el código
+
+
+steps/search_web_did
+    Searched the web 3 times
+    3 búsquedas en la web
+
+    Searched the web
+    Búsqueda en la web
+
+    Searched the web 2 times
+    2 búsquedas en la web
+
+    Searched the web 5 times
+    5 búsquedas en la web
+
+
+steps/sidekick_did
+    Asked sidekick 3 times
+    3 encargos a Sidekick
+
+    Asked sidekick
+    1 encargo a Sidekick
+
+    Asked sidekick 2 times
+    2 encargos a Sidekick
+
+    Asked sidekick 5 times
+    5 encargos a Sidekick
+
+
+steps/trace_symbol_now
+    Tracing ‹symbol›
+    Rastreando ‹symbol› en el código
+
+
+steps/unknown_tool_did
+    Called ‹tool› 3 times
+    3 llamadas a la herramienta ‹tool›
+
+    Called ‹tool›
+    Llamada a la herramienta ‹tool›
+
+    Called ‹tool› 2 times
+    2 llamadas a la herramienta ‹tool›
+
+    Called ‹tool› 5 times
+    5 llamadas a la herramienta ‹tool›
+
+
+steps/unknown_tool_now
+    Calling ‹tool›
+    Llamando a la herramienta ‹tool›
+
+
+steps/unseen_tool_now
+    Using ‹tool›
+    Usando la herramienta ‹tool›
+
+
+steps/use_browser_did
+    Used the browser 3 times
+    3 acciones en el navegador
+
+    Used the browser
+    1 acción en el navegador
+
+    Used the browser 2 times
+    2 acciones en el navegador
+
+    Used the browser 5 times
+    5 acciones en el navegador
+
+
+steps/use_computer_did
+    Used the computer 3 times
+    3 acciones en el equipo
+
+    Used the computer
+    1 acción en el equipo
+
+    Used the computer 2 times
+    2 acciones en el equipo
+
+    Used the computer 5 times
+    5 acciones en el equipo
+
+
+steps/web_search_now
+    Searching the web
+    Buscando en la web
+
+
+steps/web_search_title
+    Web search
+    Buscar en la web
+
+
+steps/work_accept_now
+    Accepting a worker’s delivery
+    Aceptando la entrega de un agente auxiliar
+
+
+steps/work_accept_title
+    Accept a worker’s delivery
+    Aceptar una entrega
+
+
+steps/work_answer_now
+    Answering a worker
+    Respondiendo a un agente auxiliar
+
+
+steps/work_answer_title
+    Answer a worker
+    Responder a un agente auxiliar
+
+
+steps/work_list_now
+    Listing delegated work
+    Viendo la lista de trabajos delegados
+
+
+steps/work_list_title
+    List delegated work
+    Ver la lista de trabajos delegados
+
+
+steps/work_other_did
+    Managed workers
+    Gestión de agentes auxiliares
+
+
+steps/work_other_now
+    Managing workers
+    Gestionando agentes auxiliares
+
+
+steps/work_other_title
+    Work: ‹action›
+    Trabajo: ‹action›
+
+
+steps/work_read_now
+    Reading a worker’s delivery
+    Leyendo la entrega de un agente auxiliar
+
+
+steps/work_read_title
+    Read a worker’s delivery
+    Leer una entrega
+
+
+steps/work_reject_now
+    Rejecting a worker’s delivery
+    Rechazando la entrega de un agente auxiliar
+
+
+steps/work_reject_title
+    Reject a worker’s delivery
+    Rechazar una entrega
+
+
+steps/work_run_did
+    Started 3 workers
+    3 agentes auxiliares iniciados
+
+    Started 1 worker
+    1 agente auxiliar iniciado
+
+    Started 2 workers
+    2 agentes auxiliares iniciados
+
+    Started 5 workers
+    5 agentes auxiliares iniciados
+
+
+steps/work_run_now
+    Starting a worker
+    Iniciando un agente auxiliar
+
+
+steps/work_run_title
+    Start a worker
+    Iniciar un agente auxiliar
+
+
+steps/work_stop_now
+    Stopping a worker
+    Deteniendo un agente auxiliar
+
+
+steps/work_stop_title
+    Stop a worker
+    Detener un agente auxiliar
+
+
+steps/work_wait_now
+    Waiting for a worker
+    Esperando a un agente auxiliar
+
+
+steps/work_wait_title
+    Wait for a worker
+    Esperar a un agente auxiliar
+
+
+steps/write_file_now
+    Writing ‹file›
+    Escribiendo ‹file›
+
+
+steps/write_file_title
+    ‹file›
+    ‹file›
+
+
+steps/write_files_did
+    Wrote 3 files
+    3 archivos escritos
+
+    Wrote 1 file
+    1 archivo escrito
+
+    Wrote 2 files
+    2 archivos escritos
+
+    Wrote 5 files
+    5 archivos escritos
+
+
+times/call_dated_clock
+    ‹date›, ‹clock›
+    ‹date›, ‹clock›
+
+
+times/clock_minute
+    ‹hour_digits›:‹minute_digits›
+    ‹hour_digits›:‹minute_digits›
+
+
+times/clock_second
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+
+
+times/date
+    3 Apr
+    3 abr
+
+    3 Aug
+    3 ago
+
+    3 Dec
+    3 dic
+
+    3 Feb
+    3 feb
+
+    3 Jan
+    3 ene
+
+    3 Jul
+    3 jul
+
+    3 Jun
+    3 jun
+
+    3 Mar
+    3 mar
+
+    3 May
+    3 may
+
+    3 Nov
+    3 nov
+
+    3 Oct
+    3 oct
+
+    3 Sep
+    3 sept
+
+    1 Apr
+    1 abr
+
+    1 Aug
+    1 ago
+
+    1 Dec
+    1 dic
+
+    1 Feb
+    1 feb
+
+    1 Jan
+    1 ene
+
+    1 Jul
+    1 jul
+
+    1 Jun
+    1 jun
+
+    1 Mar
+    1 mar
+
+    1 May
+    1 may
+
+    1 Nov
+    1 nov
+
+    1 Oct
+    1 oct
+
+    1 Sep
+    1 sept
+
+    2 Apr
+    2 abr
+
+    2 Aug
+    2 ago
+
+    2 Dec
+    2 dic
+
+    2 Feb
+    2 feb
+
+    2 Jan
+    2 ene
+
+    2 Jul
+    2 jul
+
+    2 Jun
+    2 jun
+
+    2 Mar
+    2 mar
+
+    2 May
+    2 may
+
+    2 Nov
+    2 nov
+
+    2 Oct
+    2 oct
+
+    2 Sep
+    2 sept
+
+    5 Apr
+    5 abr
+
+    5 Aug
+    5 ago
+
+    5 Dec
+    5 dic
+
+    5 Feb
+    5 feb
+
+    5 Jan
+    5 ene
+
+    5 Jul
+    5 jul
+
+    5 Jun
+    5 jun
+
+    5 Mar
+    5 mar
+
+    5 May
+    5 may
+
+    5 Nov
+    5 nov
+
+    5 Oct
+    5 oct
+
+    5 Sep
+    5 sept
+
+
+times/date_with_year
+    3 Apr ‹year›
+    3 abr ‹year›
+
+    3 Aug ‹year›
+    3 ago ‹year›
+
+    3 Dec ‹year›
+    3 dic ‹year›
+
+    3 Feb ‹year›
+    3 feb ‹year›
+
+    3 Jan ‹year›
+    3 ene ‹year›
+
+    3 Jul ‹year›
+    3 jul ‹year›
+
+    3 Jun ‹year›
+    3 jun ‹year›
+
+    3 Mar ‹year›
+    3 mar ‹year›
+
+    3 May ‹year›
+    3 may ‹year›
+
+    3 Nov ‹year›
+    3 nov ‹year›
+
+    3 Oct ‹year›
+    3 oct ‹year›
+
+    3 Sep ‹year›
+    3 sept ‹year›
+
+    1 Apr ‹year›
+    1 abr ‹year›
+
+    1 Aug ‹year›
+    1 ago ‹year›
+
+    1 Dec ‹year›
+    1 dic ‹year›
+
+    1 Feb ‹year›
+    1 feb ‹year›
+
+    1 Jan ‹year›
+    1 ene ‹year›
+
+    1 Jul ‹year›
+    1 jul ‹year›
+
+    1 Jun ‹year›
+    1 jun ‹year›
+
+    1 Mar ‹year›
+    1 mar ‹year›
+
+    1 May ‹year›
+    1 may ‹year›
+
+    1 Nov ‹year›
+    1 nov ‹year›
+
+    1 Oct ‹year›
+    1 oct ‹year›
+
+    1 Sep ‹year›
+    1 sept ‹year›
+
+    2 Apr ‹year›
+    2 abr ‹year›
+
+    2 Aug ‹year›
+    2 ago ‹year›
+
+    2 Dec ‹year›
+    2 dic ‹year›
+
+    2 Feb ‹year›
+    2 feb ‹year›
+
+    2 Jan ‹year›
+    2 ene ‹year›
+
+    2 Jul ‹year›
+    2 jul ‹year›
+
+    2 Jun ‹year›
+    2 jun ‹year›
+
+    2 Mar ‹year›
+    2 mar ‹year›
+
+    2 May ‹year›
+    2 may ‹year›
+
+    2 Nov ‹year›
+    2 nov ‹year›
+
+    2 Oct ‹year›
+    2 oct ‹year›
+
+    2 Sep ‹year›
+    2 sept ‹year›
+
+    5 Apr ‹year›
+    5 abr ‹year›
+
+    5 Aug ‹year›
+    5 ago ‹year›
+
+    5 Dec ‹year›
+    5 dic ‹year›
+
+    5 Feb ‹year›
+    5 feb ‹year›
+
+    5 Jan ‹year›
+    5 ene ‹year›
+
+    5 Jul ‹year›
+    5 jul ‹year›
+
+    5 Jun ‹year›
+    5 jun ‹year›
+
+    5 Mar ‹year›
+    5 mar ‹year›
+
+    5 May ‹year›
+    5 may ‹year›
+
+    5 Nov ‹year›
+    5 nov ‹year›
+
+    5 Oct ‹year›
+    5 oct ‹year›
+
+    5 Sep ‹year›
+    5 sept ‹year›
+
+
+times/dated_clock
+    ‹date› ‹clock›
+    ‹date›, ‹clock›
+
+
+times/dollar_amount
+    $‹dollars›.‹cents›
+    ‹dollars›,‹cents› $
+
+
+times/retry_minutes_seconds
+    3 min 3 s
+    3 min 3 s
+
+    3 min 1 s
+    3 min 1 s
+
+    3 min 2 s
+    3 min 2 s
+
+    3 min 5 s
+    3 min 5 s
+
+    1 min 3 s
+    1 min 3 s
+
+    1 min 1 s
+    1 min 1 s
+
+    1 min 2 s
+    1 min 2 s
+
+    1 min 5 s
+    1 min 5 s
+
+    2 min 3 s
+    2 min 3 s
+
+    2 min 1 s
+    2 min 1 s
+
+    2 min 2 s
+    2 min 2 s
+
+    2 min 5 s
+    2 min 5 s
+
+    5 min 3 s
+    5 min 3 s
+
+    5 min 1 s
+    5 min 1 s
+
+    5 min 2 s
+    5 min 2 s
+
+    5 min 5 s
+    5 min 5 s
+
+
+times/size
+    ‹amount› B
+    ‹amount› B
+
+    ‹amount› GB
+    ‹amount› GB
+
+    ‹amount› KB
+    ‹amount› KB
+
+    ‹amount› MB
+    ‹amount› MB
+
+    ‹amount› TB
+    ‹amount› TB
+
+
+times/size_suffix
+    B
+    B
+
+    GB
+    GB
+
+    KB
+    KB
+
+    MB
+    MB
+
+    TB
+    TB
+
+
+times/span_hours_minutes
+    3 h ‹minute_digits› m
+    3 h ‹minute_digits› min
+
+    1 h ‹minute_digits› m
+    1 h ‹minute_digits› min
+
+    2 h ‹minute_digits› m
+    2 h ‹minute_digits› min
+
+    5 h ‹minute_digits› m
+    5 h ‹minute_digits› min
+
+
+times/span_milliseconds
+    ‹milliseconds› ms
+    ‹milliseconds› ms
+
+
+times/span_minutes_seconds
+    3 m ‹second_digits› s
+    3 min ‹second_digits› s
+
+    1 m ‹second_digits› s
+    1 min ‹second_digits› s
+
+    2 m ‹second_digits› s
+    2 min ‹second_digits› s
+
+    5 m ‹second_digits› s
+    5 min ‹second_digits› s
+
+
+times/span_seconds
+    ‹seconds› s
+    ‹seconds› s
+
+
+times/today
+    Today
+    Hoy
+
+
+times/voice_hours
+    3 h
+    3 h
+
+    1 h
+    1 h
+
+    2 h
+    2 h
+
+    5 h
+    5 h
+
+
+times/voice_hours_minutes
+    3 h 3 min
+    3 h 3 min
+
+    3 h 1 min
+    3 h 1 min
+
+    3 h 2 min
+    3 h 2 min
+
+    3 h 5 min
+    3 h 5 min
+
+    1 h 3 min
+    1 h 3 min
+
+    1 h 1 min
+    1 h 1 min
+
+    1 h 2 min
+    1 h 2 min
+
+    1 h 5 min
+    1 h 5 min
+
+    2 h 3 min
+    2 h 3 min
+
+    2 h 1 min
+    2 h 1 min
+
+    2 h 2 min
+    2 h 2 min
+
+    2 h 5 min
+    2 h 5 min
+
+    5 h 3 min
+    5 h 3 min
+
+    5 h 1 min
+    5 h 1 min
+
+    5 h 2 min
+    5 h 2 min
+
+    5 h 5 min
+    5 h 5 min
+
+
+times/voice_minutes
+    3 min
+    3 min
+
+    1 min
+    1 min
+
+    2 min
+    2 min
+
+    5 min
+    5 min
+
+
+times/weekday_name
+    Fri
+    vie
+
+    Mon
+    lun
+
+    Sat
+    sáb
+
+    Sun
+    dom
+
+    Thu
+    jue
+
+    Tue
+    mar
+
+    Wed
+    mié
+
+
+times/yesterday
+    Yesterday
+    Ayer
+
+

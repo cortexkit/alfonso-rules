@@ -1,7 +1,7 @@
 //! How much data something holds, in words. Every place that says a size
 //! says it this way, except a form that states a limit in units of 1,024.
 
-use chat_words::{Language, SizeUnit, digits, text, times};
+use chat_words::{Language, SizeUnit, decimal, digits, text, times};
 
 const UNITS: [(f64, SizeUnit); 4] = [
     (1e12, SizeUnit::Tera),
@@ -48,7 +48,7 @@ pub fn size(bytes: u64, language: Language) -> String {
         } else {
             tenths(amount)
         };
-        return text(&times::size(language, digits(amount), kind));
+        return text(&times::size(language, decimal(language, amount), kind));
     }
     text(&times::size(language, digits(bytes), SizeUnit::Bytes))
 }

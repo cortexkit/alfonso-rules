@@ -64,98 +64,8 @@ fn invented() -> Vec<(String, Value)> {
         .collect()
 }
 
-/// Where the English that came isn't yet what its words say: the place, the text that came, and ours. Agent Coordination, the owner, writes
-/// times and spans in forms of its own, and two lists of names differently. The recording is also older than some of the English that it has
-/// taken over. A line goes as soon as the owner's recording has the text of its words.
-const DIFFERENT: &[(&str, &str, &str)] = &[
-    (
-        "chat-module-gone-needed/body",
-        "These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more Fonsos. Your other chats go on without it.",
-        "These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.",
-    ),
-    (
-        "fonso-chat-refuses-messages/body",
-        "All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change Mara’s setup.\n\nThe runner is shutting down.",
-        "All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change Mara’s setup.\n\nThe runner is shutting down.",
-    ),
-    (
-        "fonso-turns-fail/body",
-        "This began at 09:50. Its messages wait until a turn works again.\n\nThe provider did not answer.",
-        "This began at 27 Dec, 09:50. Its messages wait until a turn works again.\n\nThe provider did not answer.",
-    ),
-    (
-        "fonso-waits-for-answer/title",
-        "Mara has waited a minute for your answer.",
-        "Mara has waited 1 minute for your answer.",
-    ),
-    (
-        "program-takes-no-messages/body",
-        "Mara, Sable got none for 10 minutes. They wait and arrive once it works again.",
-        "Mara and Sable got none for 10 minutes. They wait and arrive once it works again.",
-    ),
-    (
-        "records-set-back/title",
-        "CortexKit’s records were set back.",
-        "CortexKit’s records are from an earlier time.",
-    ),
-    (
-        "records-set-back/body",
-        "What happened between 09:50 and 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
-        "What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
-    ),
-    (
-        "spend-limit-too-little-left/title",
-        "The next step can cost more than your spend limit of $5.00 a day has left.",
-        "Your spending limit of $5.00 a day may not be enough for the next step.",
-    ),
-    (
-        "spend-limit-too-little-left/body",
-        "It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 2026-12-27 10:10 UTC.",
-        "It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or when the limit resets (27 Dec, 10:10).",
-    ),
-    (
-        "spend-limit-used-up/title",
-        "Your spend limit of $5.00 a month is used up.",
-        "Your spending limit of $5.00 a month is used up.",
-    ),
-    (
-        "spend-limit-used-up/body",
-        "It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until 2026-12-27 10:10 UTC, or until you raise the limit.",
-        "It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until you raise the limit or it resets (27 Dec, 10:10).",
-    ),
-    (
-        "work-stuck/body",
-        "It made no progress for a minute, and Mara didn’t fix it after two alerts. Ask Mara about it.",
-        "It made no progress for 1 minute, and Mara didn’t fix it after two alerts. Ask Mara about it.",
-    ),
-    (
-        "work-waits-for-any-room/body",
-        "One task has waited since 09:50, because every model that this work may use is used up or busy. The next try is at 10:10, and the work goes on by itself.",
-        "One task has waited since 27 Dec, 09:50, because every model that this work may use is used up or busy. The next try is at 27 Dec, 10:10, and the work goes on by itself.",
-    ),
-    (
-        "work-waits-for-room/body",
-        "2 tasks have waited since 09:50. The next try is at 10:10, and the work goes on by itself.",
-        "2 tasks have waited since 27 Dec, 09:50. The next try is at 27 Dec, 10:10, and the work goes on by itself.",
-    ),
-    (
-        "alert-with-words/title",
-        "CortexKit’s records were set back.",
-        "CortexKit’s records are from an earlier time.",
-    ),
-    (
-        "alert-with-words/body",
-        "What happened between 09:50 and 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
-        "What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.\n\nMara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.",
-    ),
-];
-
-/// A row that stays as it came: it gives a phrase a number that the phrase has no words for.
-const STAYS_ENGLISH: &str = "import-finished";
-
 #[test]
 fn the_english_of_every_recorded_notice_is_what_its_words_say() {
-    let mut different = Vec::new();
     let mut texts = 0;
     for (name, notice) in recorded() {
         let words = explain_notice(&notice, OWNER, &Where::Here, &reader(Language::English));
@@ -163,38 +73,17 @@ fn the_english_of_every_recorded_notice_is_what_its_words_say() {
             assert_eq!(words.unwrap_err().reason, Why::MissingWords, "{name}");
             continue;
         }
-        if name == STAYS_ENGLISH {
-            let why = Why::Phrase(PhraseProblem::Value("chats".to_owned()));
-            assert_eq!(words.unwrap_err().reason, why);
-            continue;
-        }
         let words = words.unwrap_or_else(|why| panic!("{name}: {why}"));
         for (path, text) in words.all() {
             let filed = words.filed(path).unwrap();
             let Text::Ours(_) = text else { continue };
             texts += 1;
-            let ours = said(text, filed);
-            if ours != filed {
-                different.push((format!("{name}/{path}"), filed.to_owned(), ours));
-            }
+            assert_eq!(said(text, filed), filed, "{name}/{path}");
         }
-        // The crate's own comparison finds the same place.
-        assert_eq!(
-            words
-                .first_difference(zone())
-                .map(|one| format!("{name}/{}", one.path)),
-            different
-                .iter()
-                .find(|(at, ..)| at.starts_with(&format!("{name}/")))
-                .map(|(at, ..)| at.clone())
-        );
+        // The crate's own comparison agrees.
+        assert_eq!(words.first_difference(zone()), None, "{name}");
     }
-    let known: Vec<_> = DIFFERENT
-        .iter()
-        .map(|(at, filed, ours)| ((*at).to_owned(), (*filed).to_owned(), (*ours).to_owned()))
-        .collect();
-    assert_eq!(different, known);
-    assert_eq!(texts, 56);
+    assert_eq!(texts, 84);
 }
 
 /// A text as it's drawn, with an empty line between two paragraphs.
@@ -255,7 +144,7 @@ fn every_notice_reads_whole_on_its_computer_and_on_a_phone() {
         let mut titles = String::new();
         let mut page = String::new();
         for (name, notice) in recorded().into_iter().chain(invented()) {
-            if notice.get("words").is_none() || name == STAYS_ENGLISH {
+            if notice.get("words").is_none() {
                 continue;
             }
             collect(&notice["words"], &mut codes);

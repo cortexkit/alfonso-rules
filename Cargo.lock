@@ -25,7 +25,7 @@ dependencies = [
 
 [[package]]
 name = "alfonso-chat"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "alfonso-chat-facts",
  "alfonso-chat-rows",
@@ -38,7 +38,7 @@ dependencies = [
 
 [[package]]
 name = "alfonso-chat-facts"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "chrono",
  "cortexkit-occipital-chat-list",
@@ -53,7 +53,7 @@ dependencies = [
 
 [[package]]
 name = "alfonso-chat-rows"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "alfonso-chat-facts",
  "cortexkit-occipital-call-view",
@@ -71,7 +71,7 @@ dependencies = [
 
 [[package]]
 name = "approval-words"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "fluent-syntax",
  "phone-approval",
@@ -130,7 +130,7 @@ checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
 
 [[package]]
 name = "card-words"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "cause-words",
  "chrono",
@@ -141,7 +141,7 @@ dependencies = [
 
 [[package]]
 name = "cause-check"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "card-words",
  "cause-words",
@@ -153,7 +153,7 @@ dependencies = [
 
 [[package]]
 name = "cause-words"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "cause-words",
  "cortexkit-causes",
@@ -181,7 +181,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "chat-outbox"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -783,7 +783,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "link-words"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "psl",
  "url",
@@ -836,7 +836,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "phone-approval"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -851,7 +851,7 @@ dependencies = [
 
 [[package]]
 name = "phone-approval-fakes"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -866,7 +866,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -880,7 +880,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -892,7 +892,7 @@ dependencies = [
 
 [[package]]
 name = "phone-worker"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "serde_json",
 ]
@@ -1086,14 +1086,14 @@ checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
 
 [[package]]
 name = "sentences"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "chrono",
 ]
 
 [[package]]
 name = "sentences-build"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "fluent-syntax",
  "sentences",
@@ -1158,7 +1158,7 @@ dependencies = [
 
 [[package]]
 name = "service-answers"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -1193,7 +1193,7 @@ dependencies = [
 
 [[package]]
 name = "signed-answers"
-version = "0.27.0"
+version = "0.28.0"
 dependencies = [
  "phone-signed-fakes",
  "serde",
@@ -1327,7 +1327,7 @@ dependencies = [
 
 [[package]]
 name = "tick-list"
-version = "0.27.0"
+version = "0.28.0"
 
 [[package]]
 name = "tinystr"

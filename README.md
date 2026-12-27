@@ -60,8 +60,11 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 
 ### Moving to 0.28.0
 
-**The page of an approval is there in all six languages.** Pass the app's language as before; nothing else changes. Where a value goes into a
-Chinese list, a space stands beside Latin letters now: "studio 和 laptop".
+**The page of an approval is there in all six languages.** Pass the app's language as before; nothing else changes. **Don't switch a language on for
+people yet:** a person who speaks it reads the sentences that protect somebody first, and the first five translations are read a second time at the
+moment. Until then an app passes English for this page.
+
+A list of names in Chinese has a space beside Latin letters now: "studio 和 laptop". Some English sentences of the page are clearer: "The worker’s task: “…”", "All Fonsos", "… may not know it yet" where the way to the Fonso wasn't confirmed.
 
 **A refused key isn't a missing sign-in.** The line of a reply that waits, and that of a queued message with the same wait, says "The provider refused the key. Check it in Sign-ins & keys." `PersonAction` has `cause` for it. A message *behind* such a reply can't tell the two apart: its line says "until its sign-in or key works again", and an app that has its own words for `PausedBy::SignIn` should say something that is true for both, too.
 

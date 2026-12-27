@@ -48,6 +48,7 @@ fn what_this_version_declares() {
         "secret-use-approval",
         "secret-use-envelope",
         "secret-hour",
+        "grant-hour",
         "secret-sign-in",
         "flow-install-grants",
         "flow-install-entry-statements",

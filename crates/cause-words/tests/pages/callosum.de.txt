@@ -637,9 +637,9 @@ allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
     computers no, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
     computers no, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen?
-    computers yes, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    computers yes, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    computers yes, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    computers yes, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
     computers yes, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
 
 ask_until_then (sentence)
@@ -683,23 +683,23 @@ give_future_devices_more_operations (sentence)
     class app, count 5: Desktop-Apps, die ein anderer Computer hinzufügt, über die Gruppe „Family“ Zugriff auf 5 weitere Aktionen geben?
 
 give_group_operation (sentence)
-    grant operation, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad.
-    grant operation, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant operation, used_by future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
-    grant operation, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
-    grant operation, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant operation, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
-    grant operation, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant share_sheet, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad.
-    grant share_sheet, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant share_sheet, used_by future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
-    grant share_sheet, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
-    grant share_sheet, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant share_sheet, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
-    grant share_sheet, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant operation, used_by current, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für einige deiner Geräte.
-    grant operation, used_by current_and_future, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für einige deiner Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
-    grant operation, has_more yes, used_by current, but no more: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und weitere Geräte.
+    grant operation, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, used_by future: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
+    grant operation, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
+    grant operation, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, used_by future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben: Read files? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, used_by current, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für einige deiner Geräte.
+    grant operation, used_by current_and_future, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für einige deiner Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, used_by current, but no more: Der Gruppe „Family“ 1 weitere Aktion geben: Read files? Die Gruppe gilt für Pixel 9, iPad und weitere Geräte.
 
 go_on_asking (sentence)
     all: Fonsos auf c1 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
@@ -789,25 +789,25 @@ pair_qr_device (sentence)
     access none, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
     access none, approves yes, class app, proof verified: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Die veröffentlichte Version der App ist überprüft. Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
     access none, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-    access declared, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof waiting: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät kann nichts genehmigen, bis Googles Schlüsselliste geladen ist. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof unlocked: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Bootloader ist entsperrt, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof no_hardware: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es gibt keine sichere Hardware, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof other_app: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das ist nicht unsere App, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof withdrawn: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Schlüssel des Geräts wurde widerrufen, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves no, class sim, proof not_proven: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es ist nicht nachgewiesen, dass die App echt ist, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
-    access declared, approves yes, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-    access declared, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-    access declared, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-    access declared, approves yes, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof waiting: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät kann nichts genehmigen, bis Googles Schlüsselliste geladen ist. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof unlocked: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Bootloader ist entsperrt, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof no_hardware: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es gibt keine sichere Hardware, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof other_app: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das ist nicht unsere App, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof withdrawn: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Schlüssel des Geräts wurde widerrufen, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Standardzugriff.
+    access declared, approves no, class sim, proof not_proven: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es ist nicht nachgewiesen, dass die App echt ist, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Standardzugriff.
+    access declared, approves yes, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
     access group, approves no, class phone, proof none, but no group: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Zugriff einer Gruppe.
 
 record_phone_release_build (sentence)
-    verification waiting: Für „Pixel 9“ (Schlüssel 4f7k) eine veröffentlichte Version der App festhalten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
-    verification verified: Für „Pixel 9“ (Schlüssel 4f7k) eine überprüfte veröffentlichte Version der App festhalten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    verification waiting: Soll „Pixel 9“ (Schlüssel 4f7k) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+    verification verified: Soll „Pixel 9“ (Schlüssel 4f7k) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
 
 remove_account_device (sentence)
     all: „Pixel 9“ (Android) aus deinem Konto entfernen?
@@ -834,7 +834,7 @@ set_device_class (sentence)
     class computer: „Pixel 9“ als Computer festlegen?
 
 set_local_approval_key (sentence)
-    change register: Darf Alfonso mit diesem Schlüssel Anfragen von diesem Computer genehmigen?
+    change register: Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von diesem Computer genehmigen?
     change replace: Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von diesem Computer genehmigt?
 
 stop_asking (sentence)

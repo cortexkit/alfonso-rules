@@ -637,9 +637,9 @@ allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。
     computers no, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。
     computers no, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？
-    computers yes, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
-    computers yes, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
-    computers yes, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+    computers yes, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
     computers yes, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
 
 ask_until_then (sentence)
@@ -683,23 +683,23 @@ give_future_devices_more_operations (sentence)
     class app, count 5: 要通过“Family”组，让其他电脑添加的桌面应用再多使用 5 项操作吗？
 
 give_group_operation (sentence)
-    grant operation, has_more no, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad。
-    grant operation, has_more no, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
-    grant operation, used_by future: 要为“Family”组再增加 1 项操作吗？使用该组的是其他电脑添加的设备。
-    grant operation, has_more yes, more 1, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
-    grant operation, has_more yes, more 1, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
-    grant operation, has_more yes, more 5, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
-    grant operation, has_more yes, more 5, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
-    grant share_sheet, has_more no, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad。
-    grant share_sheet, has_more no, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
-    grant share_sheet, used_by future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的是其他电脑添加的设备。
-    grant share_sheet, has_more yes, more 1, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
-    grant share_sheet, has_more yes, more 1, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
-    grant share_sheet, has_more yes, more 5, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
-    grant share_sheet, has_more yes, more 5, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
-    grant operation, used_by current, but no devices: 要为“Family”组再增加 1 项操作吗？使用该组的设备：你的一些设备。
-    grant operation, used_by current_and_future, but no devices: 要为“Family”组再增加 1 项操作吗？使用该组的设备：你的一些设备，以及其他电脑添加的设备。
-    grant operation, has_more yes, used_by current, but no more: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及更多设备。
+    grant operation, has_more no, used_by current: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad。
+    grant operation, has_more no, used_by current_and_future: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
+    grant operation, used_by future: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的是其他电脑添加的设备。
+    grant operation, has_more yes, more 1, used_by current: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
+    grant operation, has_more yes, more 1, used_by current_and_future: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
+    grant operation, has_more yes, more 5, used_by current: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
+    grant operation, has_more yes, more 5, used_by current_and_future: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
+    grant share_sheet, has_more no, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad。
+    grant share_sheet, has_more no, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
+    grant share_sheet, used_by future: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的是其他电脑添加的设备。
+    grant share_sheet, has_more yes, more 1, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
+    grant share_sheet, has_more yes, more 5, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
+    grant operation, used_by current, but no devices: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：你的一些设备。
+    grant operation, used_by current_and_future, but no devices: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：你的一些设备，以及其他电脑添加的设备。
+    grant operation, has_more yes, used_by current, but no more: 要为“Family”组再增加 1 项操作吗：Read files？使用该组的设备：Pixel 9, iPad，以及更多设备。
 
 go_on_asking (sentence)
     all: c1 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
@@ -789,25 +789,25 @@ pair_qr_device (sentence)
     access none, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
     access none, approves yes, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
     access none, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备可以使用其模块声明的操作。
-    access declared, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof waiting: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof unlocked: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？引导加载程序已解锁，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof no_hardware: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？没有安全硬件，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？这不是我们的应用，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves no, class sim, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
-    access declared, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。
+    access declared, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof waiting: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof unlocked: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？引导加载程序已解锁，因此该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof no_hardware: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？没有安全硬件，因此该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？这不是我们的应用，因此该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves no, class sim, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备会获得标准访问权限。
+    access declared, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
     access group, approves no, class phone, proof none, but no group: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得一个组的访问权限。
 
 record_phone_release_build (sentence)
-    verification waiting: 要为“Pixel 9”（密钥 4f7k）记录该应用的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
-    verification verified: 要为“Pixel 9”（密钥 4f7k）记录该应用已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
+    verification waiting: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
+    verification verified: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
 
 remove_account_device (sentence)
     all: 要从你的账户中移除“Pixel 9”（Android）吗？
@@ -834,7 +834,7 @@ set_device_class (sentence)
     class computer: 要把“Pixel 9”设为电脑吗？
 
 set_local_approval_key (sentence)
-    change register: 要允许 Alfonso 使用这个密钥批准来自这台电脑的请求吗？
+    change register: 要允许 Alfonso 使用新的批准密钥来批准来自这台电脑的请求吗？
     change replace: 要更换 Alfonso 用来批准来自这台电脑的请求的批准密钥吗？
 
 stop_asking (sentence)

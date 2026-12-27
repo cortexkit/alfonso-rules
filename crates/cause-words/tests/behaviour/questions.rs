@@ -170,6 +170,7 @@ fn forms(value: &ValueSpec, language: Language) -> Option<Vec<Value>> {
         "key" => "4f7k",
         "left" => "studio",
         "local_computer" => "garden",
+        "operation" => "Read files",
         "platform" => "Android",
         "right" => "attic",
         "switch" => "Files",

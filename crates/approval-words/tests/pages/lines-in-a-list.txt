@@ -742,14 +742,14 @@ Above: A worker asks
 Line: Sign in to login.example.test with the saved login “example-login”?
 Place: On studio
 
-=== secret-hour-v1/main-agent-card.json/local-desktop/answer/reply/result/elicitation ===
-Above: Credential Vault asks
-Line: Allow this access?
-Place: On studio
-
 === secret-hour-v1/worker-card.json/local-desktop/answer/reply/result/elicitation ===
 Above: A worker asks
 Line: One of a Fonso’s workers wants to use a secret
+Place: On studio
+
+=== grant-hour-v1-pretag/key-card.json/local-desktop/another_time/reply/result/elicitation ===
+Above: Credential Vault asks
+Line: Allow this access?
 Place: On studio
 
 === secret-use-approval-v2/single-phone-get.json/result ===

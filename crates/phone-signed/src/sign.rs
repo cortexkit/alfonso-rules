@@ -172,6 +172,16 @@ impl SignedCard {
         let (things, form) = match &offer.what {
             What::Single(entry) => (vec![permission(entry, key)], Form::One),
             What::Chosen(entry) => (vec![permission(entry, key)], named(entry)),
+            What::Hour(hour) => {
+                let begins = hour.begins(now.ms);
+                let (record, digest) = hour.at(begins)?;
+                answer.insert("issuedAtMs".to_owned(), whole(begins)?.into());
+                let thing = Thing {
+                    digest,
+                    alone: signing_input(&record, &signer(key)),
+                };
+                (vec![thing], Form::Named(hour.grant_id().to_owned()))
+            }
             What::Each(entries) => {
                 let form = match entries.as_slice() {
                     [only] => named(only),

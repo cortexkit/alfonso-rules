@@ -1238,6 +1238,8 @@ change_given_up (title)
 
 change_not_possible (sentence)
     all: claude-code programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+    from without a name: newer-than-this programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+    to without a name: claude-code programından newer-than-this programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
     why memory_moving: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği zaten aktarılıyor.
     why memory_moved: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği daha önce başka bir yere aktarılmış.
     why busy: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun sohbeti başka bir işle meşguldü. Daha sonra yeniden deneyin.
@@ -1254,14 +1256,12 @@ change_not_possible (sentence)
     why older_messages_not_read: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz okuyamıyor. CortexKit yazılımını güncelleyip yeniden deneyin.
     why memory_left_behind: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği claude-code programına ulaşmadı. Yeniden deneyin. Yine orada durursa claude-code için bir güncelleme gerekiyor.
     why other: claude-code programından claude-code programına geçişten vazgeçildi. Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.
-    from without a name: newer-than-this programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
-    to without a name: claude-code programından newer-than-this programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
 
 change_part_failed (sentence)
     all: claustrum, claude-code programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
-    module without a name: newer-than-this, claude-code programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
     how silent: claustrum on dakika boyunca yanıt vermedi. Bu yüzden claude-code programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
     how not_understood: claustrum, bu CortexKit sürümünün okuyamadığı bir yanıt verdi. Bu yüzden claude-code programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+    module without a name: newer-than-this, claude-code programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
     to without a name: claustrum, newer-than-this programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
 
 change_stalled (sentence)
@@ -1302,8 +1302,8 @@ chat_module_gone (title)
     all: claustrum bu bilgisayarda kapatıldı
     on studio: claustrum, studio bilgisayarında kapatıldı
     on one without a name: claustrum bir bilgisayarda kapatıldı
-    module without a name: newer-than-this bu bilgisayarda kapatıldı
     how removed: claustrum bu bilgisayardan kaldırıldı
+    module without a name: newer-than-this bu bilgisayarda kapatıldı
 
 chat_module_gone_more (sentence)
     all: Sohbetleriniz bu modül olmadan devam ediyor. Modülün kontrol edeceği veya değiştireceği her şey artık modele olduğu gibi gidiyor.
@@ -1312,8 +1312,8 @@ chat_module_gone_needed (title)
     all: claustrum bu bilgisayarda kapatıldı
     on studio: claustrum, studio bilgisayarında kapatıldı
     on one without a name: claustrum bir bilgisayarda kapatıldı
-    module without a name: newer-than-this bu bilgisayarda kapatıldı
     how removed: claustrum bu bilgisayardan kaldırıldı
+    module without a name: newer-than-this bu bilgisayarda kapatıldı
 
 chat_module_gone_needed_more (sentence)
     all: a.txt, b.txt ve c.txt bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
@@ -1431,11 +1431,11 @@ fonso_runs_again (title)
 
 fonso_turns_fail (title)
     all: f1 yanıt veremiyor: son 2 yanıt hatayla bitti
-    fonso without a name: f2 yanıt veremiyor: son 2 yanıt hatayla bitti
     count 0: f1 yanıt veremiyor: son 0 yanıt hatayla bitti
     count 1: f1 yanıt veremiyor: son yanıt bir hatayla bitti
     count 5: f1 yanıt veremiyor: son 5 yanıt hatayla bitti
     count 1000000: f1 yanıt veremiyor: son 1000000 yanıt hatayla bitti
+    fonso without a name: f2 yanıt veremiyor: son 2 yanıt hatayla bitti
 
 fonso_turns_fail_more (sentence)
     all: Başlangıç: 09:00. Bir yanıt yeniden başarılı olana kadar mesajlar bekliyor.
@@ -1614,14 +1614,14 @@ import_finished (title)
 
 import_finished_in_part (title)
     all: 2 sohbetten 2 tanesi aktarıldı
-    ready 0: 2 sohbetten 0 tanesi aktarıldı
-    ready 1: 2 sohbetten 1 tanesi aktarıldı
-    ready 5: 2 sohbetten 5 tanesi aktarıldı
-    ready 1000000: 2 sohbetten 1000000 tanesi aktarıldı
     chats 0: 0 sohbetten 2 tanesi aktarıldı
     chats 1: 1 sohbetten 2 tanesi aktarıldı
     chats 5: 5 sohbetten 2 tanesi aktarıldı
     chats 1000000: 1000000 sohbetten 2 tanesi aktarıldı
+    ready 0: 2 sohbetten 0 tanesi aktarıldı
+    ready 1: 2 sohbetten 1 tanesi aktarıldı
+    ready 5: 2 sohbetten 5 tanesi aktarıldı
+    ready 1000000: 2 sohbetten 1000000 tanesi aktarıldı
 
 import_finished_in_part_more (sentence)
     all: Diğerlerinin neden kaldığını içe aktarma sayfasında görüp onları yeniden deneyin.
@@ -1642,14 +1642,14 @@ import_projects_failed (sentence)
 
 import_projects_in_part (title)
     all: Bellek kayıtları ve notları aktarılan projeler: 2 / 2
-    ready 0: Bellek kayıtları ve notları aktarılan projeler: 0 / 2
-    ready 1: Bellek kayıtları ve notları aktarılan projeler: 1 / 2
-    ready 5: Bellek kayıtları ve notları aktarılan projeler: 5 / 2
-    ready 1000000: Bellek kayıtları ve notları aktarılan projeler: 1000000 / 2
     projects 0: Bellek kayıtları ve notları aktarılan projeler: 2 / 0
     projects 1: Bellek kayıtları ve notları aktarılan projeler: 2 / 1
     projects 5: Bellek kayıtları ve notları aktarılan projeler: 2 / 5
     projects 1000000: Bellek kayıtları ve notları aktarılan projeler: 2 / 1000000
+    ready 0: Bellek kayıtları ve notları aktarılan projeler: 0 / 2
+    ready 1: Bellek kayıtları ve notları aktarılan projeler: 1 / 2
+    ready 5: Bellek kayıtları ve notları aktarılan projeler: 5 / 2
+    ready 1000000: Bellek kayıtları ve notları aktarılan projeler: 1000000 / 2
 
 import_projects_missing (title)
     all: 2 sohbetin hepsi artık burada, ama eksik kalanlar var

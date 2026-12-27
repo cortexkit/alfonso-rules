@@ -21,6 +21,7 @@ and devices in them are invented.
 | `option-grant-v1` | `cingulate` | `20c59d5babc4f2f2eb3ccdc9e07652d890853299`, with the stories of a tap. Its own `SHA256SUMS` has a SHA-256 that begins with `d9f99f20` |
 | `secret-rule-port-v1` | `cingulate` | the tag of the same name. Its own `SHA256SUMS` has a SHA-256 that begins with `4fd447fc` |
 | `secret-hour-v1`, `secret-sign-in-v1` | `cingulate` | the tags of the same names, whole |
+| `grant-hour-v1-pretag` | `cingulate`, there `grant-hour-v1` | taken **before its tag**, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `ed236949` |
 | `grant-project-folders-v1` | `cingulate` | made at `cb2a8b5e`, the commit of `cingulate-grant` 0.6.1, and taken before the tag of the same name. Its own `SHA256SUMS` has a SHA-256 that begins with `8bcd099f` |
 | `catalog-option-grants-v1` | `entorhinal` | `94df0195`, the tag of the same name. `phone-install` reads these files, too |
 | `grant-payload-v1` | `cingulate` | `9a34ca4e9a380bccd27a76f0275909130a160baa` |

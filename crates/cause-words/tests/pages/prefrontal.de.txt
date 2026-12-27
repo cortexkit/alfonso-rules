@@ -1238,6 +1238,8 @@ change_given_up (title)
 
 change_not_possible (sentence)
     all: Der Wechsel von claude-code zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    from without a name: Der Wechsel von newer-than-this zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
+    to without a name: Der Wechsel von claude-code zu newer-than-this wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
     why memory_moving: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonsos wird schon übertragen.
     why memory_moved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Das Gedächtnis des Fonsos wurde schon an eine andere Stelle übertragen.
     why busy: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Der Chat des Fonsos war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
@@ -1254,14 +1256,12 @@ change_not_possible (sentence)
     why older_messages_not_read: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
     why memory_left_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht claude-code ein Update.
     why other: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.
-    from without a name: Der Wechsel von newer-than-this zu claude-code wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
-    to without a name: Der Wechsel von claude-code zu newer-than-this wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonsos nicht, deshalb kann das Gedächtnis nicht mitkommen.
 
 change_part_failed (sentence)
     all: „claustrum“ hat einen Schritt des Wechsels zu claude-code abgelehnt, deshalb wurde nichts übertragen.
-    module without a name: „newer-than-this“ hat einen Schritt des Wechsels zu claude-code abgelehnt, deshalb wurde nichts übertragen.
     how silent: „claustrum“ hat zehn Minuten lang nicht geantwortet. Deshalb wurde der Wechsel zu claude-code abgebrochen und nichts übertragen.
     how not_understood: Die laufende Version von CortexKit kann die Antwort von „claustrum“ nicht lesen. Deshalb wurde der Wechsel zu claude-code abgebrochen und nichts übertragen.
+    module without a name: „newer-than-this“ hat einen Schritt des Wechsels zu claude-code abgelehnt, deshalb wurde nichts übertragen.
     to without a name: „claustrum“ hat einen Schritt des Wechsels zu newer-than-this abgelehnt, deshalb wurde nichts übertragen.
 
 change_stalled (sentence)
@@ -1302,8 +1302,8 @@ chat_module_gone (title)
     all: „claustrum“ wurde auf diesem Computer ausgeschaltet
     on studio: „claustrum“ wurde auf studio ausgeschaltet
     on one without a name: „claustrum“ wurde auf einem Computer ausgeschaltet
-    module without a name: „newer-than-this“ wurde auf diesem Computer ausgeschaltet
     how removed: „claustrum“ wurde von diesem Computer entfernt
+    module without a name: „newer-than-this“ wurde auf diesem Computer ausgeschaltet
 
 chat_module_gone_more (sentence)
     all: Deine Chats laufen ohne diesen Teil weiter. Was er geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
@@ -1312,8 +1312,8 @@ chat_module_gone_needed (title)
     all: „claustrum“ wurde auf diesem Computer ausgeschaltet
     on studio: „claustrum“ wurde auf studio ausgeschaltet
     on one without a name: „claustrum“ wurde auf einem Computer ausgeschaltet
-    module without a name: „newer-than-this“ wurde auf diesem Computer ausgeschaltet
     how removed: „claustrum“ wurde von diesem Computer entfernt
+    module without a name: „newer-than-this“ wurde auf diesem Computer ausgeschaltet
 
 chat_module_gone_needed_more (sentence)
     all: a.txt, b.txt und c.txt brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
@@ -1431,11 +1431,11 @@ fonso_runs_again (title)
 
 fonso_turns_fail (title)
     all: f1 kann nicht antworten: Die letzten 2 Antworten endeten mit einem Fehler
-    fonso without a name: f2 kann nicht antworten: Die letzten 2 Antworten endeten mit einem Fehler
     count 0: f1 kann nicht antworten: Die letzten 0 Antworten endeten mit einem Fehler
     count 1: f1 kann nicht antworten: Die letzte Antwort endete mit einem Fehler
     count 5: f1 kann nicht antworten: Die letzten 5 Antworten endeten mit einem Fehler
     count 1000000: f1 kann nicht antworten: Die letzten 1000000 Antworten endeten mit einem Fehler
+    fonso without a name: f2 kann nicht antworten: Die letzten 2 Antworten endeten mit einem Fehler
 
 fonso_turns_fail_more (sentence)
     all: Beginn: 09:00. Die Nachrichten warten, bis eine Antwort wieder gelingt.
@@ -1614,14 +1614,14 @@ import_finished (title)
 
 import_finished_in_part (title)
     all: 2 von 2 Chats übernommen
-    ready 0: 0 von 2 Chats übernommen
-    ready 1: 1 von 2 Chats übernommen
-    ready 5: 5 von 2 Chats übernommen
-    ready 1000000: 1000000 von 2 Chats übernommen
     chats 0: 2 von 0 Chats übernommen
     chats 1: 2 von 1 Chats übernommen
     chats 5: 2 von 5 Chats übernommen
     chats 1000000: 2 von 1000000 Chats übernommen
+    ready 0: 0 von 2 Chats übernommen
+    ready 1: 1 von 2 Chats übernommen
+    ready 5: 5 von 2 Chats übernommen
+    ready 1000000: 1000000 von 2 Chats übernommen
 
 import_finished_in_part_more (sentence)
     all: Sieh im Import nach, woran es bei den anderen lag, und versuch es mit ihnen noch einmal.
@@ -1642,14 +1642,14 @@ import_projects_failed (sentence)
 
 import_projects_in_part (title)
     all: Gedächtnis und Notizen übernommen: 2 von 2 Projekten
-    ready 0: Gedächtnis und Notizen übernommen: 0 von 2 Projekten
-    ready 1: Gedächtnis und Notizen übernommen: 1 von 2 Projekten
-    ready 5: Gedächtnis und Notizen übernommen: 5 von 2 Projekten
-    ready 1000000: Gedächtnis und Notizen übernommen: 1000000 von 2 Projekten
     projects 0: Gedächtnis und Notizen übernommen: 2 von 0 Projekten
     projects 1: Gedächtnis und Notizen übernommen: 2 von 1 Projekten
     projects 5: Gedächtnis und Notizen übernommen: 2 von 5 Projekten
     projects 1000000: Gedächtnis und Notizen übernommen: 2 von 1000000 Projekten
+    ready 0: Gedächtnis und Notizen übernommen: 0 von 2 Projekten
+    ready 1: Gedächtnis und Notizen übernommen: 1 von 2 Projekten
+    ready 5: Gedächtnis und Notizen übernommen: 5 von 2 Projekten
+    ready 1000000: Gedächtnis und Notizen übernommen: 1000000 von 2 Projekten
 
 import_projects_missing (title)
     all: Alle 2 Chats sind jetzt hier, aber nicht alles kam mit

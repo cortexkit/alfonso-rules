@@ -8,6 +8,7 @@ use crate::{
     checks::MAX_THINGS,
     entry::{Entry, Served, facts},
     hidden::hides,
+    hour::{self, Hour},
     json::{Json, has_twice},
     permission::{Holder, Permission, SubjectKind, VaultRequest},
     statement,
@@ -212,7 +213,7 @@ fn alternatives(frame: &mut Frame<'_>, grant: &Json, place: &Place) -> Read {
     let grant = grant
         .closed(
             &["alternatives"],
-            &["local_choices", "local_statement_b64url"],
+            &["local_choices", "local_statement_b64url", hour::PART],
         )
         .ok_or(unreadable)?;
     let bodies = grant
@@ -261,6 +262,9 @@ fn alternatives(frame: &mut Frame<'_>, grant: &Json, place: &Place) -> Read {
             what: What::Chosen(entry.clone()),
         });
     }
+    let made_from: Vec<Entry> = entries.iter().map(|(entry, _)| entry.clone()).collect();
+    let hour = Hour::read(grant, &made_from)?;
+
     // Two choices that say the same would leave the person to guess.
     let rank = |offer: &Offer| {
         let revoked = offer.choice.lasts == Some(Lasts::UntilRevoked);
@@ -284,11 +288,6 @@ fn alternatives(frame: &mut Frame<'_>, grant: &Json, place: &Place) -> Read {
             .map(|record| record.issued_at_ms)
             .max()
             .unwrap_or(0);
-        // Two hours that begin at different moments would read the same.
-        let is_hour = |offer: &Offer| matches!(offer.choice.lasts, Some(Lasts::Hour { .. }));
-        if durations.contains(&Duration::Hour) && offers.iter().any(is_hour) {
-            return Err(OnlyNo::Contradiction("local_choices"));
-        }
         for duration in durations {
             all_offers.push(Offer {
                 option: duration.as_str().to_owned(),
@@ -316,6 +315,12 @@ fn alternatives(frame: &mut Frame<'_>, grant: &Json, place: &Place) -> Read {
         permission.request = Some(request);
     }
     all_offers.append(&mut offers);
+    // A person reads them from the shortest to the longest.
+    if let Some(hour) = hour {
+        let is_once = |offer: &Offer| offer.choice.lasts == Some(Lasts::Once);
+        let at = usize::from(all_offers.first().is_some_and(is_once));
+        all_offers.insert(at, hour.offer());
+    }
     permission.records = records;
 
     let mut expected: Vec<Expected> = (all_offers.iter())
@@ -361,7 +366,7 @@ fn take_workers(permission: &mut Permission) -> Option<bool> {
 
 type Local = Option<(VaultRequest, Vec<Duration>, StatementSet)>;
 
-/// The lengths that the vault gives by itself, if the card offers any: once, an hour and a day, each from the yes on.
+/// The lengths that the vault gives by itself, if the card offers any: once and a day, each from the yes on.
 fn local(grant: &Json, entries: &[(Entry, Served)]) -> Result<Local, OnlyNo> {
     let (choices, statement) = match (grant.member("local_choices"), grant.member(PART)) {
         (None, None) => return Ok(None),

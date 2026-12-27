@@ -640,9 +640,9 @@ allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
     computers no, devices phones_and_desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
     computers no, devices none: Autoriser l’ordinateur avec la clé 4f7k à ajouter d’autres ordinateurs ici ?
-    computers yes, devices phones: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
-    computers yes, devices desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
-    computers yes, devices phones_and_desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    computers yes, devices phones: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+    computers yes, devices desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+    computers yes, devices phones_and_desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
     computers yes, devices none: Autoriser l’ordinateur avec la clé 4f7k à ajouter d’autres ordinateurs ici ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
 
 ask_until_then (sentence)
@@ -689,27 +689,27 @@ give_future_devices_more_operations (sentence)
     class app, count 1000000: Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « Family », l’accès à 1000000 d’actions supplémentaires ?
 
 give_group_operation (sentence)
-    grant operation, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad.
-    grant operation, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant operation, used_by future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
-    grant operation, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
-    grant operation, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant operation, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
-    grant operation, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant operation, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
-    grant operation, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant share_sheet, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad.
-    grant share_sheet, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant share_sheet, used_by future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
-    grant share_sheet, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
-    grant share_sheet, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant share_sheet, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
-    grant share_sheet, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant share_sheet, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
-    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant operation, used_by current, but no devices: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par certains de vos appareils.
-    grant operation, used_by current_and_future, but no devices: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par certains de vos appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
-    grant operation, has_more yes, used_by current, but no more: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et d’autres appareils.
+    grant operation, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, used_by future: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
+    grant operation, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
+    grant operation, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
+    grant operation, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, used_by future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
+    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, used_by current, but no devices: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par certains de vos appareils.
+    grant operation, used_by current_and_future, but no devices: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par certains de vos appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, used_by current, but no more: Donner au groupe « Family » 1 action supplémentaire : Read files ? Ce groupe est utilisé par : Pixel 9, iPad et d’autres appareils.
 
 go_on_asking (sentence)
     all: Les Fonsos sur c1 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
@@ -807,25 +807,25 @@ pair_qr_device (sentence)
     access none, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
     access none, approves yes, class app, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Il a été vérifié que l’application est une version publiée. Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
     access none, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
-    access declared, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof waiting: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof unlocked: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof no_hardware: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof other_app: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Ce n’est pas notre application, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof withdrawn: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves no, class sim, proof not_proven: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
-    access declared, approves yes, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
-    access declared, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
-    access declared, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
-    access declared, approves yes, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès standard.
+    access declared, approves no, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof waiting: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof unlocked: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof no_hardware: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof other_app: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Ce n’est pas notre application, donc l’appareil ne peut rien approuver. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof withdrawn: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver. L’appareil aura l’accès standard.
+    access declared, approves no, class sim, proof not_proven: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver. L’appareil aura l’accès standard.
+    access declared, approves yes, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
     access group, approves no, class phone, proof none, but no group: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès d’un groupe.
 
 record_phone_release_build (sentence)
-    verification waiting: Enregistrer une version publiée de l’application pour « Pixel 9 » (clé 4f7k) ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
-    verification verified: Enregistrer une version publiée et vérifiée de l’application pour « Pixel 9 » (clé 4f7k) ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    verification waiting: Considérer que « Pixel 9 » (clé 4f7k) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
+    verification verified: Considérer que « Pixel 9 » (clé 4f7k) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
 
 remove_account_device (sentence)
     all: Retirer « Pixel 9 » (Android) de votre compte ?
@@ -855,7 +855,7 @@ set_device_class (sentence)
     class computer: Définir « Pixel 9 » comme ordinateur ?
 
 set_local_approval_key (sentence)
-    change register: Autoriser Alfonso à utiliser cette clé pour approuver les demandes de cet ordinateur ?
+    change register: Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de cet ordinateur ?
     change replace: Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
 
 stop_asking (sentence)

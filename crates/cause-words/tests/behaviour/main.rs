@@ -4,7 +4,6 @@ mod details;
 mod goes_on;
 mod history;
 mod hostile;
-mod joined;
 mod pages;
 mod questions;
 mod refused;

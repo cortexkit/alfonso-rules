@@ -637,9 +637,9 @@ allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
     computers no, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
     computers no, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi?
-    computers yes, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
-    computers yes, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
-    computers yes, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    computers yes, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
     computers yes, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
 
 ask_until_then (sentence)
@@ -683,23 +683,23 @@ give_future_devices_more_operations (sentence)
     class app, count 5: Başka bir bilgisayarın eklediği masaüstü uygulamalarına “Family” grubuyla 5 ek işlem için erişim verilsin mi?
 
 give_group_operation (sentence)
-    grant operation, has_more no, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad.
-    grant operation, has_more no, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
-    grant operation, used_by future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
-    grant operation, has_more yes, more 1, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
-    grant operation, has_more yes, more 1, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
-    grant operation, has_more yes, more 5, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
-    grant operation, has_more yes, more 5, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
-    grant share_sheet, has_more no, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad.
-    grant share_sheet, has_more no, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
-    grant share_sheet, used_by future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
-    grant share_sheet, has_more yes, more 1, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
-    grant share_sheet, has_more yes, more 1, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
-    grant share_sheet, has_more yes, more 5, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
-    grant share_sheet, has_more yes, more 5, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
-    grant operation, used_by current, but no devices: “Family” grubuna 1 işlem daha verilsin mi? Grup, bazı cihazlarınız için geçerli.
-    grant operation, used_by current_and_future, but no devices: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve bazı cihazlarınız için geçerli.
-    grant operation, has_more yes, used_by current, but no more: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve başka cihazlar.
+    grant operation, has_more no, used_by current: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
+    grant operation, used_by future: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
+    grant operation, has_more yes, more 1, used_by current: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant operation, has_more yes, more 1, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant operation, has_more yes, more 5, used_by current: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant operation, has_more yes, more 5, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant share_sheet, has_more no, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
+    grant share_sheet, used_by future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
+    grant share_sheet, has_more yes, more 1, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant share_sheet, has_more yes, more 5, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant operation, used_by current, but no devices: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, bazı cihazlarınız için geçerli.
+    grant operation, used_by current_and_future, but no devices: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup, başka bir bilgisayarın eklediği cihazlar için ve bazı cihazlarınız için geçerli.
+    grant operation, has_more yes, used_by current, but no more: “Family” grubuna 1 işlem daha verilsin mi: Read files? Grup şu cihazlar için geçerli: Pixel 9, iPad ve başka cihazlar.
 
 go_on_asking (sentence)
     all: c1 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
@@ -789,25 +789,25 @@ pair_qr_device (sentence)
     access none, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
     access none, approves yes, class app, proof verified: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
     access none, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-    access declared, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof waiting: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Google’ın anahtar listesi yüklenene kadar cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof unlocked: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Önyükleyicinin kilidi açık, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof no_hardware: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Güvenli donanım yok, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof other_app: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Bu bizim uygulamamız değil, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof withdrawn: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazın anahtarı geçersiz kılınmış, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves no, class sim, proof not_proven: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın gerçek olduğu kanıtlanmadı, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
-    access declared, approves yes, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-    access declared, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-    access declared, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-    access declared, approves yes, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz standart erişimi alır.
+    access declared, approves no, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof waiting: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Google’ın anahtar listesi yüklenene kadar cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof unlocked: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Önyükleyicinin kilidi açık, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof no_hardware: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Güvenli donanım yok, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof other_app: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Bu bizim uygulamamız değil, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof withdrawn: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazın anahtarı geçersiz kılınmış, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves no, class sim, proof not_proven: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın gerçek olduğu kanıtlanmadı, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz standart erişimi alır.
+    access declared, approves yes, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz standart erişimi alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz standart erişimi alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz standart erişimi alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz standart erişimi alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
     access group, approves no, class phone, proof none, but no group: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz bir grubun erişimini alır.
 
 record_phone_release_build (sentence)
-    verification waiting: “Pixel 9” telefonu (anahtarı: 4f7k) için uygulamanın yayımlanmış bir sürümü kaydedilsin mi? Telefon ancak Google’ın geçersiz kılınmış anahtarlar listesi yüklendikten sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-    verification verified: “Pixel 9” telefonu (anahtarı: 4f7k) için uygulamanın yayımlanmış ve doğrulanmış bir sürümü kaydedilsin mi? Telefon bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    verification waiting: “Pixel 9” telefonunda (anahtarı: 4f7k) Alfonso’nun yayımlanmış bir sürümü çalışıyor sayılsın mı? Telefon ancak Google’ın geçersiz kılınmış anahtarlar listesi yüklendikten sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    verification verified: “Pixel 9” telefonunda (anahtarı: 4f7k) Alfonso’nun yayımlanmış ve doğrulanmış bir sürümü çalışıyor sayılsın mı? Telefon bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
 
 remove_account_device (sentence)
     all: “Pixel 9” cihazı (Android) hesabınızdan kaldırılsın mı?
@@ -834,7 +834,7 @@ set_device_class (sentence)
     class computer: “Pixel 9” bilgisayar olarak ayarlansın mı?
 
 set_local_approval_key (sentence)
-    change register: Alfonso, bu bilgisayardan gelen istekleri onaylamak için bu anahtarı kullanabilsin mi?
+    change register: Alfonso, bu bilgisayardan gelen istekleri onaylamak için yeni bir onay anahtarı kullanabilsin mi?
     change replace: Alfonso uygulamasının bu bilgisayardan gelen istekleri onaylamak için kullandığı onay anahtarı değiştirilsin mi?
 
 stop_asking (sentence)

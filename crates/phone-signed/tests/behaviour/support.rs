@@ -259,6 +259,12 @@ pub fn alternatives_card(filed: &Value) -> Value {
     for choice in filed["local_choices"].as_array().into_iter().flatten() {
         options.push(json!({"id": choice, "label": "", "effect": "grant"}));
     }
+    if let Some(id) = filed["hour"]["grant_id"].as_str() {
+        options.push(json!({
+            "id": format!("grant:{id}"), "label": "", "effect": "grant", "grant_id": id,
+            "duration": "hour", "workers": false,
+        }));
+    }
     let entries = filed["alternatives"]
         .as_array()
         .cloned()

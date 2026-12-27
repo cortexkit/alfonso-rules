@@ -556,15 +556,15 @@ allow_unnamed_computer_to_add_devices = { $devices ->
                *[no] Darf der Computer mit dem Schlüssel { $key } hier andere Computer hinzufügen?
             }
         [phones] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                *[no] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
             }
         [desktops] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [yes] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                *[no] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
             }
        *[phones_and_desktops] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                *[no] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
             }
     }
@@ -601,8 +601,8 @@ give_future_devices_more_operations = { $class ->
             }
     }
 give_group_operation = { $grant ->
-        [share_sheet] Der Gruppe „{ $group }“ 1 weitere Aktion im Teilen-Menü geben?
-       *[operation] Der Gruppe „{ $group }“ 1 weitere Aktion geben?
+        [share_sheet] Der Gruppe „{ $group }“ 1 weitere Aktion im Teilen-Menü geben: { $operation }?
+       *[operation] Der Gruppe „{ $group }“ 1 weitere Aktion geben: { $operation }?
     } { $used_by ->
         [future] Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
         [current_and_future] { $devices ->
@@ -747,13 +747,13 @@ pair_qr_device = { $proof ->
                *[no] Für das Gerät werden keine Aktionen freigegeben.
             }
        *[declared] { $approves ->
-                [yes] Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-               *[no] Das Gerät bekommt die Aktionen, die seine Module angeben.
+                [yes] Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+               *[no] Das Gerät bekommt den Standardzugriff.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] Für „{ $phone }“ (Schlüssel { $key }) eine veröffentlichte Version der App festhalten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
-       *[verified] Für „{ $phone }“ (Schlüssel { $key }) eine überprüfte veröffentlichte Version der App festhalten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+        [waiting] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+       *[verified] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
     }
 remove_account_device = „{ $device }“ ({ $platform }) aus deinem Konto entfernen?
 restore_device_access = { $shows_count ->
@@ -776,6 +776,6 @@ set_device_class = { $class ->
     }
 set_local_approval_key = { $change ->
         [replace] Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von diesem Computer genehmigt?
-       *[register] Darf Alfonso mit diesem Schlüssel Anfragen von diesem Computer genehmigen?
+       *[register] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von diesem Computer genehmigen?
     }
 use_shared_permissions_before_sync = Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.

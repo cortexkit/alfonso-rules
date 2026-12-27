@@ -762,8 +762,8 @@ fn replay_signed_cards(pages: &mut Snapshots) {
         ("config-plan-v5", "desktop-key-removed-get-reply.json", HERE),
         ("secret-sign-in-v1", "permission-card.json", HERE),
         ("secret-sign-in-v1", "worker-card.json", HERE),
-        ("secret-hour-v1", "main-agent-card.json", HERE),
         ("secret-hour-v1", "worker-card.json", HERE),
+        ("grant-hour-v1-pretag", "key-card.json", HERE),
         ("secret-use-approval-v2", "single-phone-get.json", HOME),
         ("flow-install-secrets-v2", "phone-get.json", HOME),
         (

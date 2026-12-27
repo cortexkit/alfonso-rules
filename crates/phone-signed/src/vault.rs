@@ -1,6 +1,6 @@
-//! "Once", "for an hour" and "for a day": the vault's own request behind a card with a choice of how long.
+//! "Once" and "for a day": the vault's own request behind a card with a choice of how long.
 //!
-//! These three don't become a signed permission that travels to every computer. The vault that has filed the card gives them
+//! These two don't become a signed permission that travels to every computer. The vault that has filed the card gives them
 //! itself, against an envelope over its request. `cingulate-statements`, the library of the request's owner, reads the
 //! request and writes the envelope. What is left here is the question whether the request is about the same thing as the
 //! rows of the card, because the page shows that thing once for all choices.
@@ -16,8 +16,8 @@ use crate::{
     statement::{ends_at_ms, unreadable},
 };
 
-/// What the vault gives by itself beside a permission, the narrowest first. The lasting one is a signed permission there.
-pub(crate) const LENGTHS: [Duration; 3] = [Duration::Once, Duration::Hour, Duration::Session];
+/// What the vault gives by itself beside a permission, the narrowest first. An hour and the lasting one are signed permissions there.
+pub(crate) const LENGTHS: [Duration; 2] = [Duration::Once, Duration::Session];
 
 /// What the one row of the card says, in its signed words.
 pub(crate) struct Shown<'a> {

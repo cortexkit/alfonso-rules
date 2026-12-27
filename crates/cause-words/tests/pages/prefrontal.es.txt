@@ -1238,6 +1238,8 @@ change_given_up (title)
 
 change_not_possible (sentence)
     all: Se abandonó el cambio de claude-code a claude-code. «Gestor de contexto y memoria» no conoce el chat del Fonso, así que la memoria no puede acompañarlo.
+    from without a name: Se abandonó el cambio de newer-than-this a claude-code. «Gestor de contexto y memoria» no conoce el chat del Fonso, así que la memoria no puede acompañarlo.
+    to without a name: Se abandonó el cambio de claude-code a newer-than-this. «Gestor de contexto y memoria» no conoce el chat del Fonso, así que la memoria no puede acompañarlo.
     why memory_moving: Se abandonó el cambio de claude-code a claude-code. La memoria del Fonso ya se está trasladando.
     why memory_moved: Se abandonó el cambio de claude-code a claude-code. La memoria del Fonso ya se trasladó a otro sitio.
     why busy: Se abandonó el cambio de claude-code a claude-code. El chat del Fonso estaba ocupado con otro trabajo. Vuelve a intentarlo más tarde.
@@ -1254,14 +1256,12 @@ change_not_possible (sentence)
     why older_messages_not_read: Se abandonó el cambio de claude-code a claude-code. claude-code aún no puede leer los mensajes antiguos del Fonso. Actualiza CortexKit y vuelve a intentarlo.
     why memory_left_behind: Se abandonó el cambio de claude-code a claude-code. claude-code no recibió la memoria del Fonso. Vuelve a intentarlo. Si se detiene otra vez ahí, claude-code necesita una actualización.
     why other: Se abandonó el cambio de claude-code a claude-code. No se trasladó nada. En la página del Fonso hay más información.
-    from without a name: Se abandonó el cambio de newer-than-this a claude-code. «Gestor de contexto y memoria» no conoce el chat del Fonso, así que la memoria no puede acompañarlo.
-    to without a name: Se abandonó el cambio de claude-code a newer-than-this. «Gestor de contexto y memoria» no conoce el chat del Fonso, así que la memoria no puede acompañarlo.
 
 change_part_failed (sentence)
     all: «claustrum» rechazó un paso del cambio a claude-code, así que no se trasladó nada.
-    module without a name: «newer-than-this» rechazó un paso del cambio a claude-code, así que no se trasladó nada.
     how silent: «claustrum» no respondió durante diez minutos, así que se abandonó el cambio a claude-code y no se trasladó nada.
     how not_understood: «claustrum» dio una respuesta que la versión en uso de CortexKit no puede leer, así que se abandonó el cambio a claude-code y no se trasladó nada.
+    module without a name: «newer-than-this» rechazó un paso del cambio a claude-code, así que no se trasladó nada.
     to without a name: «claustrum» rechazó un paso del cambio a newer-than-this, así que no se trasladó nada.
 
 change_stalled (sentence)
@@ -1302,8 +1302,8 @@ chat_module_gone (title)
     all: «claustrum» se desactivó en este equipo
     on studio: «claustrum» se desactivó en studio
     on one without a name: «claustrum» se desactivó en un equipo
-    module without a name: «newer-than-this» se desactivó en este equipo
     how removed: «claustrum» se quitó de este equipo
+    module without a name: «newer-than-this» se desactivó en este equipo
 
 chat_module_gone_more (sentence)
     all: Tus chats siguen sin este módulo. Lo que habría comprobado o modificado llega ahora al modelo tal como está.
@@ -1312,8 +1312,8 @@ chat_module_gone_needed (title)
     all: «claustrum» se desactivó en este equipo
     on studio: «claustrum» se desactivó en studio
     on one without a name: «claustrum» se desactivó en un equipo
-    module without a name: «newer-than-this» se desactivó en este equipo
     how removed: «claustrum» se quitó de este equipo
+    module without a name: «newer-than-this» se desactivó en este equipo
 
 chat_module_gone_needed_more (sentence)
     all: a.txt, b.txt y c.txt necesitan este módulo y, hasta que vuelva, no pueden usar las herramientas que el módulo comprueba. Tus otros chats siguen sin él.
@@ -1431,11 +1431,11 @@ fonso_runs_again (title)
 
 fonso_turns_fail (title)
     all: f1 no puede responder: las últimas 2 respuestas terminaron con un error
-    fonso without a name: f2 no puede responder: las últimas 2 respuestas terminaron con un error
     count 0: f1 no puede responder: las últimas 0 respuestas terminaron con un error
     count 1: f1 no puede responder: la última respuesta terminó con un error
     count 5: f1 no puede responder: las últimas 5 respuestas terminaron con un error
     count 1000000: f1 no puede responder: las últimas 1000000 de respuestas terminaron con un error
+    fonso without a name: f2 no puede responder: las últimas 2 respuestas terminaron con un error
 
 fonso_turns_fail_more (sentence)
     all: Inicio: 09:00. Los mensajes esperan hasta que una respuesta vuelva a funcionar.
@@ -1614,14 +1614,14 @@ import_finished (title)
 
 import_finished_in_part (title)
     all: Chats importados: 2 de 2
-    ready 0: Chats importados: 0 de 2
-    ready 1: Chats importados: 1 de 2
-    ready 5: Chats importados: 5 de 2
-    ready 1000000: Chats importados: 1000000 de 2
     chats 0: Chats importados: 2 de 0
     chats 1: Chats importados: 2 de 1
     chats 5: Chats importados: 2 de 5
     chats 1000000: Chats importados: 2 de 1000000
+    ready 0: Chats importados: 0 de 2
+    ready 1: Chats importados: 1 de 2
+    ready 5: Chats importados: 5 de 2
+    ready 1000000: Chats importados: 1000000 de 2
 
 import_finished_in_part_more (sentence)
     all: Mira en la importación qué detuvo los demás y vuelve a intentarlo con ellos.
@@ -1642,14 +1642,14 @@ import_projects_failed (sentence)
 
 import_projects_in_part (title)
     all: Proyectos con recuerdos y notas importados: 2 de 2
-    ready 0: Proyectos con recuerdos y notas importados: 0 de 2
-    ready 1: Proyectos con recuerdos y notas importados: 1 de 2
-    ready 5: Proyectos con recuerdos y notas importados: 5 de 2
-    ready 1000000: Proyectos con recuerdos y notas importados: 1000000 de 2
     projects 0: Proyectos con recuerdos y notas importados: 2 de 0
     projects 1: Proyectos con recuerdos y notas importados: 2 de 1
     projects 5: Proyectos con recuerdos y notas importados: 2 de 5
     projects 1000000: Proyectos con recuerdos y notas importados: 2 de 1000000
+    ready 0: Proyectos con recuerdos y notas importados: 0 de 2
+    ready 1: Proyectos con recuerdos y notas importados: 1 de 2
+    ready 5: Proyectos con recuerdos y notas importados: 5 de 2
+    ready 1000000: Proyectos con recuerdos y notas importados: 1000000 de 2
 
 import_projects_missing (title)
     all: Los 2 chats ya están aquí, pero falta algo

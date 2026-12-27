@@ -9,7 +9,7 @@ publish.workspace = true
 
 [dependencies]
 base64 = "0.22"
-cingulate-grant = "0.6.6"
+cingulate-grant = "0.6.8"
 cingulate-statements = "0.3.0"
 cortexkit-fleet-records = "0.2.5"
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }

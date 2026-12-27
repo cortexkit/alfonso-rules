@@ -553,15 +553,15 @@ allow_unnamed_computer_to_add_devices = { $devices ->
                *[no] Anahtarı { $key } olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi?
             }
         [phones] { $computers ->
-                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                *[no] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
             }
         [desktops] { $computers ->
-                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                *[no] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
             }
        *[phones_and_desktops] { $computers ->
-                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+                [yes] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                *[no] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
             }
     }
@@ -589,8 +589,8 @@ give_future_devices_more_operations = { $class ->
        *[app] Başka bir bilgisayarın eklediği masaüstü uygulamalarına “{ $group }” grubuyla { $count } ek işlem için erişim verilsin mi?
     }
 give_group_operation = { $grant ->
-        [share_sheet] “{ $group }” grubuna Paylaş menüsünde 1 işlem daha verilsin mi?
-       *[operation] “{ $group }” grubuna 1 işlem daha verilsin mi?
+        [share_sheet] “{ $group }” grubuna Paylaş menüsünde 1 işlem daha verilsin mi: { $operation }?
+       *[operation] “{ $group }” grubuna 1 işlem daha verilsin mi: { $operation }?
     } { $used_by ->
         [future] Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
         [current_and_future] { $devices ->
@@ -733,13 +733,13 @@ pair_qr_device = { $proof ->
                *[no] Cihazla hiçbir işlem paylaşılmaz.
             }
        *[declared] { $approves ->
-                [yes] Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-               *[no] Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+                [yes] Cihaz standart erişimi alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+               *[no] Cihaz standart erişimi alır.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] “{ $phone }” telefonu (anahtarı: { $key }) için uygulamanın yayımlanmış bir sürümü kaydedilsin mi? Telefon ancak Google’ın geçersiz kılınmış anahtarlar listesi yüklendikten sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
-       *[verified] “{ $phone }” telefonu (anahtarı: { $key }) için uygulamanın yayımlanmış ve doğrulanmış bir sürümü kaydedilsin mi? Telefon bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+        [waiting] “{ $phone }” telefonunda (anahtarı: { $key }) Alfonso’nun yayımlanmış bir sürümü çalışıyor sayılsın mı? Telefon ancak Google’ın geçersiz kılınmış anahtarlar listesi yüklendikten sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+       *[verified] “{ $phone }” telefonunda (anahtarı: { $key }) Alfonso’nun yayımlanmış ve doğrulanmış bir sürümü çalışıyor sayılsın mı? Telefon bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
     }
 remove_account_device = “{ $device }” cihazı ({ $platform }) hesabınızdan kaldırılsın mı?
 restore_device_access = { $shows_count ->
@@ -761,6 +761,6 @@ set_device_class = { $class ->
     }
 set_local_approval_key = { $change ->
         [replace] Alfonso uygulamasının bu bilgisayardan gelen istekleri onaylamak için kullandığı onay anahtarı değiştirilsin mi?
-       *[register] Alfonso, bu bilgisayardan gelen istekleri onaylamak için bu anahtarı kullanabilsin mi?
+       *[register] Alfonso, bu bilgisayardan gelen istekleri onaylamak için yeni bir onay anahtarı kullanabilsin mi?
     }
 use_shared_permissions_before_sync = Tüm bilgisayarlarınız için verdiğiniz izinler burada yeniden kullanılsın mı? Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar burada yeniden geçerli olur.

@@ -17,7 +17,7 @@ tick-list.workspace = true
 # For the tests, which file cards of their own and sign them.
 [dev-dependencies]
 base64 = "0.22"
-cingulate-grant = "0.6.6"
+cingulate-grant = "0.6.8"
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
 phone-approval-fakes.workspace = true
 

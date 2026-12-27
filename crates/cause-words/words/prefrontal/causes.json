@@ -308,18 +308,18 @@
       "about": "The new Fonso's chat couldn't be started, and nothing more exact is known.",
       "values": [
         {
-          "name": "module",
-          "type": "thing",
-          "of": "module",
-          "optional": true
-        },
-        {
           "name": "again",
           "type": "choice",
           "options": [
             "by_itself",
             "no"
           ]
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module",
+          "optional": true
         }
       ]
     },
@@ -334,18 +334,18 @@
       "about": "The new Fonso's chat is there, but its first message couldn't be sent. It's tried again.",
       "values": [
         {
-          "name": "module",
-          "type": "thing",
-          "of": "module",
-          "optional": true
-        },
-        {
           "name": "again",
           "type": "choice",
           "options": [
             "by_itself",
             "no"
           ]
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module",
+          "optional": true
         }
       ]
     },
@@ -1522,7 +1522,7 @@
     {
       "code": "spending_unsettled",
       "group": "connection",
-      "about": "A new Fonso or a quick session wasn't started, because earlier spending is still being added up. It's no limit."
+      "about": "What was spent so far isn't added up yet, so CortexKit couldn't check the person's spending limits. Nothing was started, and no limit was reached."
     },
     {
       "code": "starts_failed",
@@ -1904,6 +1904,16 @@
       "about": "Why the change couldn't begin or go on. Nothing moved.",
       "values": [
         {
+          "name": "from",
+          "type": "thing",
+          "of": "program"
+        },
+        {
+          "name": "to",
+          "type": "thing",
+          "of": "program"
+        },
+        {
           "name": "why",
           "type": "choice",
           "options": [
@@ -1925,16 +1935,6 @@
             "memory_left_behind",
             "other"
           ]
-        },
-        {
-          "name": "from",
-          "type": "thing",
-          "of": "program"
-        },
-        {
-          "name": "to",
-          "type": "thing",
-          "of": "program"
         }
       ]
     },
@@ -1944,11 +1944,6 @@
       "about": "A part of CortexKit refused a step, gave no answer for ten minutes, or gave one that this version can't read.",
       "values": [
         {
-          "name": "module",
-          "type": "thing",
-          "of": "module"
-        },
-        {
           "name": "how",
           "type": "choice",
           "options": [
@@ -1956,6 +1951,11 @@
             "silent",
             "not_understood"
           ]
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
         },
         {
           "name": "to",
@@ -2078,17 +2078,17 @@
       "about": "The person turned off or removed a module that may look into chats. The chats go on without it.",
       "values": [
         {
-          "name": "module",
-          "type": "thing",
-          "of": "module"
-        },
-        {
           "name": "how",
           "type": "choice",
           "options": [
             "stopped",
             "removed"
           ]
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
         }
       ]
     },
@@ -2103,17 +2103,17 @@
       "about": "The person turned off or removed a module that some Fonsos' personas need. Those can't use the tools that it checks. All other chats go on without it.",
       "values": [
         {
-          "name": "module",
-          "type": "thing",
-          "of": "module"
-        },
-        {
           "name": "how",
           "type": "choice",
           "options": [
             "stopped",
             "removed"
           ]
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
         }
       ]
     },
@@ -2214,13 +2214,13 @@
       "about": "The text below the title of `fonso_files_kept`.",
       "values": [
         {
+          "name": "folder",
+          "type": "name"
+        },
+        {
           "name": "fonso",
           "type": "thing",
           "of": "fonso"
-        },
-        {
-          "name": "folder",
-          "type": "name"
         }
       ]
     },
@@ -2242,13 +2242,13 @@
       "about": "The text below the title of `fonso_files_stayed`.",
       "values": [
         {
+          "name": "folder",
+          "type": "name"
+        },
+        {
           "name": "fonso",
           "type": "thing",
           "of": "fonso"
-        },
-        {
-          "name": "folder",
-          "type": "name"
         }
       ]
     },
@@ -2392,13 +2392,13 @@
       "about": "Three or more turns of a Fonso in a row ended with an error. The last one's own cause follows if it gave one.",
       "values": [
         {
+          "name": "count",
+          "type": "count"
+        },
+        {
           "name": "fonso",
           "type": "thing",
           "of": "fonso"
-        },
-        {
-          "name": "count",
-          "type": "count"
         }
       ]
     },
@@ -2794,11 +2794,11 @@
       "about": "An import ended, and some of its chats didn't come over.",
       "values": [
         {
-          "name": "ready",
+          "name": "chats",
           "type": "count"
         },
         {
-          "name": "chats",
+          "name": "ready",
           "type": "count"
         }
       ]
@@ -2845,11 +2845,11 @@
       "about": "An import of nothing but memories and notes ended, and only some projects' came over.",
       "values": [
         {
-          "name": "ready",
+          "name": "projects",
           "type": "count"
         },
         {
-          "name": "projects",
+          "name": "ready",
           "type": "count"
         }
       ]
@@ -3512,18 +3512,6 @@
       "about": "The text below the title of `spend_limit_too_little_left`.",
       "values": [
         {
-          "name": "left",
-          "type": "money"
-        },
-        {
-          "name": "used",
-          "type": "money"
-        },
-        {
-          "name": "resets",
-          "type": "time"
-        },
-        {
           "name": "covers",
           "type": "choice",
           "options": [
@@ -3535,9 +3523,21 @@
           ]
         },
         {
+          "name": "left",
+          "type": "money"
+        },
+        {
           "name": "name",
           "type": "name",
           "optional": true
+        },
+        {
+          "name": "resets",
+          "type": "time"
+        },
+        {
+          "name": "used",
+          "type": "money"
         }
       ]
     },
@@ -3567,14 +3567,6 @@
       "about": "The text below the title of `spend_limit_used_up`.",
       "values": [
         {
-          "name": "used",
-          "type": "money"
-        },
-        {
-          "name": "resets",
-          "type": "time"
-        },
-        {
           "name": "covers",
           "type": "choice",
           "options": [
@@ -3589,6 +3581,14 @@
           "name": "name",
           "type": "name",
           "optional": true
+        },
+        {
+          "name": "resets",
+          "type": "time"
+        },
+        {
+          "name": "used",
+          "type": "money"
         }
       ]
     },
@@ -3665,11 +3665,11 @@
           "type": "count"
         },
         {
-          "name": "since",
+          "name": "next",
           "type": "time"
         },
         {
-          "name": "next",
+          "name": "since",
           "type": "time"
         }
       ]
@@ -3696,11 +3696,11 @@
           "type": "count"
         },
         {
-          "name": "since",
+          "name": "next",
           "type": "time"
         },
         {
-          "name": "next",
+          "name": "since",
           "type": "time"
         }
       ]

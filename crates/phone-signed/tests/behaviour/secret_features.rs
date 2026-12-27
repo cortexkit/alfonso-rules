@@ -17,39 +17,42 @@ use crate::{
 const ISSUED: i64 = 1_700_000_000_000;
 const VAULT: &str = "fed-computer:11111111111111111111111111111111";
 const GRANT: &str = "grant:37373737373737373737373737373737";
-const WORKERS: &str = "grant:38383838383838383838383838383838";
 const ORIGIN: &str = "https://login.example.test";
 const ROUTES: [&str; 3] = ["paired-phone", "paired-desktop", "local-desktop"];
 
 #[test]
 fn recorded_hour_counts_from_the_signature() {
-    for (name, permission) in [("main-agent-card", true), ("worker-card", false)] {
-        let corpus = sample(&format!("secret-hour-v1/{name}.json"));
-        for route in ROUTES {
-            let case = &corpus[route];
-            let card = read_case(case);
-            let (choice, wire_choice) = if permission {
-                check_permission(&card, false);
-                ("hour", "hour")
-            } else {
-                check_worker(&card, false);
-                ("hour", "allow")
-            };
-            let answer = &case["answer"];
-            assert_eq!(answer["params"]["choiceId"], wire_choice);
-            check_answer(&card, answer, choice, route);
-            check_featureless(case, answer, "secret-hour");
+    let corpus = sample("secret-hour-v1/worker-card.json");
+    for route in ROUTES {
+        let case = &corpus[route];
+        let card = read_case(case);
+        check_worker(&card, false);
+        let answer = &case["answer"];
+        assert_eq!(answer["params"]["choiceId"], "allow");
+        check_answer(&card, answer, "hour", route);
+        check_featureless(case, answer, "secret-hour");
 
-            // A card can wait before it is answered; its filing time must not shorten the hour.
-            let yes_at = ISSUED + 90_000;
-            let to_sign = card
-                .prepare(choice, bare(&Phone::new(7).key()), at(yes_at))
-                .unwrap();
-            let envelope: Value = serde_json::from_slice(to_sign.bytes()).unwrap();
-            assert_eq!(envelope["duration"], "hour");
-            assert_eq!(envelope["issued_at_ms"], yes_at);
-            assert_eq!(envelope["grant_expires_at_ms"], yes_at + 3_600_000);
-        }
+        // A card can wait before it is answered; its filing time must not shorten the hour.
+        let yes_at = ISSUED + 90_000;
+        let to_sign = card
+            .prepare("hour", bare(&Phone::new(7).key()), at(yes_at))
+            .unwrap();
+        let envelope: Value = serde_json::from_slice(to_sign.bytes()).unwrap();
+        assert_eq!(envelope["duration"], "hour");
+        assert_eq!(envelope["issued_at_ms"], yes_at);
+        assert_eq!(envelope["grant_expires_at_ms"], yes_at + 3_600_000);
+    }
+}
+
+/// This form was recorded, but no vault has ever filed it. It would count for the Fonso's chat of that moment and read like the hour that
+/// counts for all of its chats on that computer.
+#[test]
+fn an_hour_that_the_vault_would_give_a_fonso_itself_is_not_offered() {
+    let corpus = sample("secret-hour-v1/main-agent-card.json");
+    for route in ROUTES {
+        let card = signed(&corpus[route]["get"]["reply"]["result"]);
+        assert_eq!(card.only_no(), [OnlyNo::Unreadable("local_choices")]);
+        assert!(card.decline().is_some());
     }
 }
 
@@ -61,7 +64,7 @@ fn recorded_sign_in_is_shown_on_each_route() {
             let case = &corpus[route];
             let card = read_case(case);
             if permission {
-                check_permission(&card, true);
+                check_permission(&card);
                 check_answer(
                     &card,
                     &case["answers"]["until-you-revoke-it"]["answer"],
@@ -160,7 +163,7 @@ fn check_featureless(case: &Value, yes: &Value, feature: &str) {
     assert!(message.contains(feature) && message.contains("Decline-only"));
 }
 
-fn check_permission(card: &SignedCard, signs_in: bool) {
+fn check_permission(card: &SignedCard) {
     let Some(Facts::Permission(permission)) = card.facts() else {
         panic!("expected a permission, got {:?}", card.facts());
     };
@@ -172,26 +175,21 @@ fn check_permission(card: &SignedCard, signs_in: bool) {
     };
     assert_eq!(permission.decision, Decision::Use);
     assert!(matches!(&row.holder, Holder::Fonso { name, workers: None } if name.id == "agent-A"));
-    assert_eq!(row.signs_in, signs_in);
+    assert!(row.signs_in);
     assert_eq!(ability.effect, Effect::Send);
-    assert_eq!(ability.id, if signs_in { "sign_in" } else { "use" });
+    assert_eq!(ability.id, "sign_in");
     check_secret(
         &row.subject.name.id,
         row.subject.destination.as_ref().unwrap(),
-        signs_in,
+        true,
     );
     let request = permission.request.as_ref().unwrap();
     assert_eq!(request.vault, VAULT);
     assert_eq!(request.chat, "H");
     assert_eq!(request.ends_at_ms, ISSUED + 600_000);
 
-    let mut local = vec![("once", Lasts::Once), ("session", Lasts::Day)];
-    if signs_in {
-        assert_eq!(request.durations, ["once", "session"]);
-    } else {
-        assert_eq!(request.durations, ["once", "hour", "session"]);
-        local.insert(1, ("hour", Lasts::HourFromNow));
-    }
+    assert_eq!(request.durations, ["once", "session"]);
+    let local = [("once", Lasts::Once), ("session", Lasts::Day)];
     let vault = Reach::OnlyVault {
         vault: VAULT.to_owned(),
     };
@@ -200,9 +198,6 @@ fn check_permission(card: &SignedCard, signs_in: bool) {
         .map(|(id, lasts)| (id, lasts, false, vault.clone()))
         .collect();
     expected.push((GRANT, Lasts::UntilRevoked, false, Reach::ListedComputers));
-    if !signs_in {
-        expected.push((WORKERS, Lasts::UntilRevoked, true, Reach::ListedComputers));
-    }
     assert_choices(card, &expected);
 }
 
@@ -346,7 +341,7 @@ fn refuses_invalid_sign_in_actions_and_statements() {
 #[test]
 fn refuses_two_hours_with_different_starts() {
     let refusal = sample("secret-hour-v1/refusal.json");
-    assert_refusal(&refusal, OnlyNo::Contradiction("local_choices"));
+    assert_refusal(&refusal, OnlyNo::Unreadable("local_choices"));
 
     // The prepared hour still works alone, and ends at the recorded time.
     let mut filed = refusal["params"]["grant"].clone();

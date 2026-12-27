@@ -640,9 +640,9 @@ allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices desktops: ¿Permitir que el equipo con la clave 4f7k confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
     computers no, devices phones_and_desktops: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
     computers no, devices none: ¿Permitir que el equipo con la clave 4f7k añada aquí otros equipos?
-    computers yes, devices phones: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
-    computers yes, devices desktops: ¿Permitir que el equipo con la clave 4f7k confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
-    computers yes, devices phones_and_desktops: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+    computers yes, devices phones: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+    computers yes, devices desktops: ¿Permitir que el equipo con la clave 4f7k confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+    computers yes, devices phones_and_desktops: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
     computers yes, devices none: ¿Permitir que el equipo con la clave 4f7k añada aquí otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
 
 ask_until_then (sentence)
@@ -689,27 +689,27 @@ give_future_devices_more_operations (sentence)
     class app, count 1000000: ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «Family», acceso a 1000000 de acciones más?
 
 give_group_operation (sentence)
-    grant operation, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad.
-    grant operation, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
-    grant operation, used_by future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo los dispositivos que añada otro equipo.
-    grant operation, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
-    grant operation, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
-    grant operation, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
-    grant operation, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
-    grant operation, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
-    grant operation, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
-    grant share_sheet, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad.
-    grant share_sheet, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
-    grant share_sheet, used_by future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo los dispositivos que añada otro equipo.
-    grant share_sheet, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
-    grant share_sheet, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
-    grant share_sheet, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
-    grant share_sheet, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
-    grant share_sheet, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
-    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
-    grant operation, used_by current, but no devices: ¿Dar al grupo «Family» 1 acción más? Usan este grupo algunos de tus dispositivos.
-    grant operation, used_by current_and_future, but no devices: ¿Dar al grupo «Family» 1 acción más? Usan este grupo algunos de tus dispositivos, además de los dispositivos que añada otro equipo.
-    grant operation, has_more yes, used_by current, but no more: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y más dispositivos.
+    grant operation, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
+    grant operation, used_by future: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
+    grant operation, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
+    grant operation, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
+    grant operation, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
+    grant share_sheet, used_by future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
+    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir: Read files? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
+    grant operation, used_by current, but no devices: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo algunos de tus dispositivos.
+    grant operation, used_by current_and_future, but no devices: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo algunos de tus dispositivos, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, used_by current, but no more: ¿Dar al grupo «Family» 1 acción más: Read files? Usan este grupo: Pixel 9, iPad y más dispositivos.
 
 go_on_asking (sentence)
     all: Los Fonsos en c1 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
@@ -807,25 +807,25 @@ pair_qr_device (sentence)
     access none, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
     access none, approves yes, class app, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? Se ha verificado que la aplicación es una versión publicada. No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
     access none, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
-    access declared, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof waiting: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof unlocked: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof no_hardware: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No hay hardware seguro, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof other_app: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No es nuestra aplicación, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof withdrawn: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves no, class sim, proof not_proven: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
-    access declared, approves yes, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
-    access declared, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
-    access declared, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
-    access declared, approves yes, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof waiting: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof unlocked: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof no_hardware: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No hay hardware seguro, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof other_app: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No es nuestra aplicación, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof withdrawn: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso estándar.
+    access declared, approves no, class sim, proof not_proven: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso estándar.
+    access declared, approves yes, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
     access group, approves no, class phone, proof none, but no group: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso de un grupo.
 
 record_phone_release_build (sentence)
-    verification waiting: ¿Registrar una versión publicada de la aplicación para «Pixel 9» (clave 4f7k)? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
-    verification verified: ¿Registrar una versión publicada y verificada de la aplicación para «Pixel 9» (clave 4f7k)? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    verification waiting: ¿Considerar que «Pixel 9» (clave 4f7k) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
+    verification verified: ¿Considerar que «Pixel 9» (clave 4f7k) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
 
 remove_account_device (sentence)
     all: ¿Quitar «Pixel 9» (Android) de tu cuenta?
@@ -855,7 +855,7 @@ set_device_class (sentence)
     class computer: ¿Definir «Pixel 9» como equipo?
 
 set_local_approval_key (sentence)
-    change register: ¿Permitir que Alfonso use esta clave para aprobar las solicitudes de este equipo?
+    change register: ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de este equipo?
     change replace: ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
 
 stop_asking (sentence)

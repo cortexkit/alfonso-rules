@@ -59,6 +59,27 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.34.0
+
+**“For an hour” on a Fonso's card for a saved key counts from the yes.** `phone-signed` builds the permission at that moment and signs it, as
+the computer and the vault do from the same card. The choice comes with `Lasts::HourFromNow`, as before, and `ToSign::answer` puts the time
+(`issuedAtMs`) into the answer. Nothing changes in how an app signs or sends. Two things it has to have right, or the computer asks again:
+
+- **The time is that of the computer.** Give `Signing::clock` from `servedAtMs`, also from the one in a refusal (`signed_before_card`,
+  `signed_ahead`, `hour_over`). The card stays open then, and the next yes goes by the new time.
+- **The same answer again is the same bytes.** An app that isn't sure whether its answer arrived sends what it has, and never signs anew for it.
+
+`phone_approval::CLIENT_FEATURES` has one more, `grant-hour`. **Every call that names features names all of them,** in an app's test programs,
+too: the vault offers the new hour only when none of the person's apps lacks it, and one that names fewer holds it back for all.
+
+The choices of a card stand from the shortest to the longest now. A Fonso's own card with the hour in `local_choices` can only be declined.
+Nobody has ever filed one.
+
+**A request that no device can allow says so in its headline:** “This request can only be declined.” And no reading from before a card left the
+list opens it once more.
+
+**The questions of “Verify it’s you” are those of Connected Devices' next version.** Thirteen of them say more exactly what is given to whom.
+
 ### Moving to 0.33.0
 
 **The clearer card for more money can be read in all six languages.** The Spending Tracker says from where the extra counts now: “Allow this run up to $1.00 above $7.00?” or “… over the limit?”, and names the highest total that the yes allows. An app that calls `card_words::read` gets it without any change of its own, and cards with the earlier phrases read as before.

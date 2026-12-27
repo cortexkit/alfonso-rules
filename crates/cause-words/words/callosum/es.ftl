@@ -558,15 +558,15 @@ allow_unnamed_computer_to_add_devices = { $devices ->
                *[no] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos?
             }
         [phones] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
                *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí.
             }
         [desktops] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
                *[no] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
             }
        *[phones_and_desktops] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
                *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
             }
     }
@@ -606,8 +606,8 @@ give_future_devices_more_operations = { $class ->
             }
     }
 give_group_operation = { $grant ->
-        [share_sheet] ¿Dar al grupo «{ $group }» 1 acción más en el menú Compartir?
-       *[operation] ¿Dar al grupo «{ $group }» 1 acción más?
+        [share_sheet] ¿Dar al grupo «{ $group }» 1 acción más en el menú Compartir: { $operation }?
+       *[operation] ¿Dar al grupo «{ $group }» 1 acción más: { $operation }?
     } { $used_by ->
         [future] Usan este grupo los dispositivos que añada otro equipo.
         [current_and_future] { $devices ->
@@ -755,13 +755,13 @@ pair_qr_device = { $proof ->
                *[no] No se compartirá ninguna acción con el dispositivo.
             }
        *[declared] { $approves ->
-                [yes] El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
-               *[no] El dispositivo tendrá las acciones que declaran sus módulos.
+                [yes] El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+               *[no] El dispositivo tendrá el acceso estándar.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] ¿Registrar una versión publicada de la aplicación para «{ $phone }» (clave { $key })? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
-       *[verified] ¿Registrar una versión publicada y verificada de la aplicación para «{ $phone }» (clave { $key })? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+        [waiting] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
+       *[verified] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
     }
 remove_account_device = ¿Quitar «{ $device }» ({ $platform }) de tu cuenta?
 restore_device_access = { $shows_count ->
@@ -793,6 +793,6 @@ set_device_class = { $class ->
     }
 set_local_approval_key = { $change ->
         [replace] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
-       *[register] ¿Permitir que Alfonso use esta clave para aprobar las solicitudes de este equipo?
+       *[register] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de este equipo?
     }
 use_shared_permissions_before_sync = ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.

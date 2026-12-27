@@ -1238,6 +1238,8 @@ change_given_up (title)
 
 change_not_possible (sentence)
     all: The change from claude-code to claude-code was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+    from without a name: The change from newer-than-this to claude-code was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+    to without a name: The change from claude-code to newer-than-this was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
     why memory_moving: The change from claude-code to claude-code was given up. The Fonso’s memory is already being moved.
     why memory_moved: The change from claude-code to claude-code was given up. The Fonso’s memory was already moved somewhere else.
     why busy: The change from claude-code to claude-code was given up. The Fonso’s chat was busy with another job. Try again later.
@@ -1254,14 +1256,12 @@ change_not_possible (sentence)
     why older_messages_not_read: The change from claude-code to claude-code was given up. claude-code can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
     why memory_left_behind: The change from claude-code to claude-code was given up. claude-code didn’t get the Fonso’s memory. Try again. If it stops there again, claude-code needs an update.
     why other: The change from claude-code to claude-code was given up. Nothing moved. The Fonso’s page says more.
-    from without a name: The change from newer-than-this to claude-code was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
-    to without a name: The change from claude-code to newer-than-this was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
 
 change_part_failed (sentence)
     all: claustrum refused a step of the change to claude-code, so nothing moved.
-    module without a name: newer-than-this refused a step of the change to claude-code, so nothing moved.
     how silent: claustrum gave no answer for ten minutes, so the change to claude-code was given up and nothing moved.
     how not_understood: claustrum gave an answer that this version of CortexKit can’t read, so the change to claude-code was given up and nothing moved.
+    module without a name: newer-than-this refused a step of the change to claude-code, so nothing moved.
     to without a name: claustrum refused a step of the change to newer-than-this, so nothing moved.
 
 change_stalled (sentence)
@@ -1302,8 +1302,8 @@ chat_module_gone (title)
     all: claustrum was turned off on this computer.
     on studio: claustrum was turned off on studio.
     on one without a name: claustrum was turned off on a computer.
-    module without a name: newer-than-this was turned off on this computer.
     how removed: claustrum was removed from this computer.
+    module without a name: newer-than-this was turned off on this computer.
 
 chat_module_gone_more (sentence)
     all: Your chats go on without it. What it would have checked or changed now goes to the model as it is.
@@ -1312,8 +1312,8 @@ chat_module_gone_needed (title)
     all: claustrum was turned off on this computer.
     on studio: claustrum was turned off on studio.
     on one without a name: claustrum was turned off on a computer.
-    module without a name: newer-than-this was turned off on this computer.
     how removed: claustrum was removed from this computer.
+    module without a name: newer-than-this was turned off on this computer.
 
 chat_module_gone_needed_more (sentence)
     all: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and c.txt. Your other chats go on without it.
@@ -1431,11 +1431,11 @@ fonso_runs_again (title)
 
 fonso_turns_fail (title)
     all: f1 can’t answer: its last 2 turns ended with an error.
-    fonso without a name: f2 can’t answer: its last 2 turns ended with an error.
     count 0: f1 can’t answer: its last 0 turns ended with an error.
     count 1: f1 can’t answer: its last 1 turns ended with an error.
     count 5: f1 can’t answer: its last 5 turns ended with an error.
     count 1000000: f1 can’t answer: its last 1000000 turns ended with an error.
+    fonso without a name: f2 can’t answer: its last 2 turns ended with an error.
 
 fonso_turns_fail_more (sentence)
     all: This began at 09:00. Its messages wait until a turn works again.
@@ -1614,14 +1614,14 @@ import_finished (title)
 
 import_finished_in_part (title)
     all: 2 of 2 chats came over.
-    ready 0: 0 of 2 chats came over.
-    ready 1: 1 of 2 chats came over.
-    ready 5: 5 of 2 chats came over.
-    ready 1000000: 1000000 of 2 chats came over.
     chats 0: 2 of 0 chats came over.
     chats 1: 2 of 1 chats came over.
     chats 5: 2 of 5 chats came over.
     chats 1000000: 2 of 1000000 chats came over.
+    ready 0: 0 of 2 chats came over.
+    ready 1: 1 of 2 chats came over.
+    ready 5: 5 of 2 chats came over.
+    ready 1000000: 1000000 of 2 chats came over.
 
 import_finished_in_part_more (sentence)
     all: See in the import what stopped the others, and try them again.
@@ -1642,14 +1642,14 @@ import_projects_failed (sentence)
 
 import_projects_in_part (title)
     all: The memories and notes of 2 of 2 projects came over.
-    ready 0: The memories and notes of 0 of 2 projects came over.
-    ready 1: The memories and notes of 1 of 2 projects came over.
-    ready 5: The memories and notes of 5 of 2 projects came over.
-    ready 1000000: The memories and notes of 1000000 of 2 projects came over.
     projects 0: The memories and notes of 2 of 0 projects came over.
     projects 1: The memories and notes of 2 of 1 projects came over.
     projects 5: The memories and notes of 2 of 5 projects came over.
     projects 1000000: The memories and notes of 2 of 1000000 projects came over.
+    ready 0: The memories and notes of 0 of 2 projects came over.
+    ready 1: The memories and notes of 1 of 2 projects came over.
+    ready 5: The memories and notes of 5 of 2 projects came over.
+    ready 1000000: The memories and notes of 1000000 of 2 projects came over.
 
 import_projects_missing (title)
     all: All 2 chats are here, but not everything came along.

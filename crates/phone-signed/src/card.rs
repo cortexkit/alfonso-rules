@@ -10,6 +10,7 @@ use crate::{
     access::VaultAccess,
     checks::MAX_THINGS,
     entry::Entry,
+    hour::Hour,
     install::Install,
     json::{Json, Members},
     permission::Permission,
@@ -249,6 +250,8 @@ pub(crate) enum What {
     Single(Entry),
     /// One of several.
     Chosen(Entry),
+    /// One that is made from another one at the yes.
+    Hour(Hour),
     /// All of them.
     Each(Vec<Entry>),
     /// Statements of the vault, all of them in one envelope.
@@ -319,6 +322,7 @@ impl What {
         let statements = self.statements().iter().map(|one| one.bytes().to_vec());
         match self {
             Self::Single(entry) | Self::Chosen(entry) => vec![permission(entry)],
+            Self::Hour(hour) => vec![permission(hour.from()), hour.grant_id().as_bytes().to_vec()],
             Self::Each(entries) => entries.iter().map(permission).collect(),
             Self::Vault { duration, .. } => statements
                 .chain([duration.as_str().as_bytes().to_vec()])
@@ -585,6 +589,8 @@ impl SignedCard {
         };
         let state = match &offer.what {
             What::Single(entry) | What::Chosen(entry) => TimeState::of_record(&entry.facts, now.ms),
+            // Its own times begin only at the yes. The end of the card comes below.
+            What::Hour(hour) => TimeState::of_making(Some(hour.from().facts.issued_at_ms), now.ms),
             What::Each(entries) => permissions(entries),
             What::Vault {
                 set, made_at_ms, ..

@@ -1238,6 +1238,8 @@ change_given_up (title)
 
 change_not_possible (sentence)
     all: claude-code reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    from without a name: newer-than-this reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    to without a name: claude-code reste en place, car le passage à newer-than-this a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
     why memory_moving: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
     why memory_moved: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
     why busy: claude-code reste en place, car le passage à claude-code a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
@@ -1254,14 +1256,12 @@ change_not_possible (sentence)
     why older_messages_not_read: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
     why memory_left_behind: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, claude-code a besoin d’une mise à jour.
     why other: claude-code reste en place, car le passage à claude-code a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
-    from without a name: newer-than-this reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
-    to without a name: claude-code reste en place, car le passage à newer-than-this a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
 
 change_part_failed (sentence)
     all: « claustrum » a refusé une étape du passage à claude-code, donc rien n’a été transféré.
-    module without a name: « newer-than-this » a refusé une étape du passage à claude-code, donc rien n’a été transféré.
     how silent: « claustrum » n’a pas répondu pendant dix minutes, donc le passage à claude-code a été abandonné et rien n’a été transféré.
     how not_understood: « claustrum » a donné une réponse que cette version de CortexKit ne peut pas lire, donc le passage à claude-code a été abandonné et rien n’a été transféré.
+    module without a name: « newer-than-this » a refusé une étape du passage à claude-code, donc rien n’a été transféré.
     to without a name: « claustrum » a refusé une étape du passage à newer-than-this, donc rien n’a été transféré.
 
 change_stalled (sentence)
@@ -1302,8 +1302,8 @@ chat_module_gone (title)
     all: La fonction « claustrum » a été désactivée sur cet ordinateur
     on studio: La fonction « claustrum » a été désactivée sur studio
     on one without a name: La fonction « claustrum » a été désactivée sur un ordinateur
-    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
     how removed: La fonction « claustrum » a été retirée de cet ordinateur
+    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
 
 chat_module_gone_more (sentence)
     all: Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
@@ -1312,8 +1312,8 @@ chat_module_gone_needed (title)
     all: La fonction « claustrum » a été désactivée sur cet ordinateur
     on studio: La fonction « claustrum » a été désactivée sur studio
     on one without a name: La fonction « claustrum » a été désactivée sur un ordinateur
-    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
     how removed: La fonction « claustrum » a été retirée de cet ordinateur
+    module without a name: La fonction « newer-than-this » a été désactivée sur cet ordinateur
 
 chat_module_gone_needed_more (sentence)
     all: a.txt, b.txt et c.txt ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
@@ -1431,11 +1431,11 @@ fonso_runs_again (title)
 
 fonso_turns_fail (title)
     all: f1 ne peut pas répondre : les 2 dernières réponses se sont terminées par une erreur
-    fonso without a name: f2 ne peut pas répondre : les 2 dernières réponses se sont terminées par une erreur
     count 0: f1 ne peut pas répondre : les 0 dernières réponses se sont terminées par une erreur
     count 1: f1 ne peut pas répondre : la dernière réponse s’est terminée par une erreur
     count 5: f1 ne peut pas répondre : les 5 dernières réponses se sont terminées par une erreur
     count 1000000: f1 ne peut pas répondre : les 1000000 dernières réponses se sont terminées par une erreur
+    fonso without a name: f2 ne peut pas répondre : les 2 dernières réponses se sont terminées par une erreur
 
 fonso_turns_fail_more (sentence)
     all: Début : 09:00. Les messages attendent qu’une réponse aboutisse à nouveau.
@@ -1614,14 +1614,14 @@ import_finished (title)
 
 import_finished_in_part (title)
     all: Discussions reprises : 2 sur 2
-    ready 0: Discussions reprises : 0 sur 2
-    ready 1: Discussions reprises : 1 sur 2
-    ready 5: Discussions reprises : 5 sur 2
-    ready 1000000: Discussions reprises : 1000000 sur 2
     chats 0: Discussions reprises : 2 sur 0
     chats 1: Discussions reprises : 2 sur 1
     chats 5: Discussions reprises : 2 sur 5
     chats 1000000: Discussions reprises : 2 sur 1000000
+    ready 0: Discussions reprises : 0 sur 2
+    ready 1: Discussions reprises : 1 sur 2
+    ready 5: Discussions reprises : 5 sur 2
+    ready 1000000: Discussions reprises : 1000000 sur 2
 
 import_finished_in_part_more (sentence)
     all: Regardez dans l’importation ce qui a arrêté les autres, puis réessayez-les.
@@ -1642,14 +1642,14 @@ import_projects_failed (sentence)
 
 import_projects_in_part (title)
     all: Souvenirs et notes repris, par projet : 2 sur 2
-    ready 0: Souvenirs et notes repris, par projet : 0 sur 2
-    ready 1: Souvenirs et notes repris, par projet : 1 sur 2
-    ready 5: Souvenirs et notes repris, par projet : 5 sur 2
-    ready 1000000: Souvenirs et notes repris, par projet : 1000000 sur 2
     projects 0: Souvenirs et notes repris, par projet : 2 sur 0
     projects 1: Souvenirs et notes repris, par projet : 2 sur 1
     projects 5: Souvenirs et notes repris, par projet : 2 sur 5
     projects 1000000: Souvenirs et notes repris, par projet : 2 sur 1000000
+    ready 0: Souvenirs et notes repris, par projet : 0 sur 2
+    ready 1: Souvenirs et notes repris, par projet : 1 sur 2
+    ready 5: Souvenirs et notes repris, par projet : 5 sur 2
+    ready 1000000: Souvenirs et notes repris, par projet : 1000000 sur 2
 
 import_projects_missing (title)
     all: Les 2 discussions sont toutes ici, mais tout n’a pas suivi

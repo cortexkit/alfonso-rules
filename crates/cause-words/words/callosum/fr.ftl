@@ -567,15 +567,15 @@ allow_unnamed_computer_to_add_devices = { $devices ->
                *[no] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ?
             }
         [phones] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
                *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
             }
         [desktops] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
                *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
             }
        *[phones_and_desktops] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
                *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
             }
     }
@@ -615,8 +615,8 @@ give_future_devices_more_operations = { $class ->
             }
     }
 give_group_operation = { $grant ->
-        [share_sheet] Donner au groupe « { $group } » 1 action supplémentaire dans le menu Partager ?
-       *[operation] Donner au groupe « { $group } » 1 action supplémentaire ?
+        [share_sheet] Donner au groupe « { $group } » 1 action supplémentaire dans le menu Partager : { $operation } ?
+       *[operation] Donner au groupe « { $group } » 1 action supplémentaire : { $operation } ?
     } { $used_by ->
         [future] Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
         [current_and_future] { $devices ->
@@ -764,13 +764,13 @@ pair_qr_device = { $proof ->
                *[no] Aucune action ne sera partagée avec l’appareil.
             }
        *[declared] { $approves ->
-                [yes] L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
-               *[no] L’appareil aura les actions que ses modules déclarent.
+                [yes] L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+               *[no] L’appareil aura l’accès standard.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] Enregistrer une version publiée de l’application pour « { $phone } » (clé { $key }) ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
-       *[verified] Enregistrer une version publiée et vérifiée de l’application pour « { $phone } » (clé { $key }) ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+        [waiting] Considérer que « { $phone } » (clé { $key }) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
+       *[verified] Considérer que « { $phone } » (clé { $key }) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
     }
 remove_account_device = Retirer « { $device } » ({ $platform }) de votre compte ?
 restore_device_access = { $shows_count ->
@@ -802,6 +802,6 @@ set_device_class = { $class ->
     }
 set_local_approval_key = { $change ->
         [replace] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
-       *[register] Autoriser Alfonso à utiliser cette clé pour approuver les demandes de cet ordinateur ?
+       *[register] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de cet ordinateur ?
     }
 use_shared_permissions_before_sync = Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.

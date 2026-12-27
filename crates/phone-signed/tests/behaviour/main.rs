@@ -6,6 +6,7 @@ mod choices;
 mod deleting;
 mod facts;
 mod folders;
+mod hours;
 mod installs;
 mod keeping;
 mod lists;

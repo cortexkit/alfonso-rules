@@ -151,6 +151,9 @@ pub(crate) fn refused(code: &str, card: Option<Json>, section: Option<String>) -
         | "elicitation_preview_required" => Meaning::Changed(card),
         // The statement has counted before. Another one needs a new decision of the person.
         "statement_reused" => Meaning::ReadAgain(card),
+        // The hour that begins with the yes would begin at a time that the computer doesn't take, or it would be over. The card comes
+        // back with the computer's time, and by that one the next try is right.
+        "signed_before_card" | "signed_ahead" | "hour_over" => Meaning::ReadAgain(card),
         "elicitation_pick_invalid" => Meaning::WrongChoices { section, card },
         "elicitation_presence_required" => Meaning::NoPresence(card),
         "elicitation_option_group_required"

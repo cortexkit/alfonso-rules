@@ -5,13 +5,13 @@
 use std::collections::BTreeMap;
 
 use p256::ecdsa::Signature;
-use phone_approval::{Action, SignEnd, Signer, SigningHere};
+use phone_approval::{Action, Line, SignEnd, Signer, SigningHere, State};
 use phone_approval_fakes::sample;
 use phone_signed::{Facts, PublicKey};
 use serde_json::{Map, Value, json};
 
 use crate::signed_support::{
-    decode, digest, encode, handed_of, own_key, pairing, parts, recorded, session, sign_of,
+    Key, decode, digest, encode, handed_of, own_key, pairing, parts, recorded, session, sign_of,
 };
 use crate::support::{Phone, SECOND, START, answer_of, id};
 
@@ -514,4 +514,75 @@ fn cards_with_one_signature_for_several_things_are_answered_as_recorded() {
     }
     assert_eq!(over_the_vault, 3);
     assert_eq!(yeses.len(), 2, "both names of a yes: {yeses:?}");
+}
+
+/// "For an hour" is a permission that this phone finishes at the yes. The answer names the time instead of the record.
+#[test]
+fn an_hour_from_the_yes_is_answered_as_recorded() {
+    let keys: BTreeMap<String, PublicKey> = [7, 8]
+        .map(|seed| Key::new(seed).public())
+        .map(|key| (key.fingerprint().as_str().to_owned(), key))
+        .into();
+    for file in ["key-card", "login-card-in-its-last-hour"] {
+        let all = recorded(&format!("grant-hour-v1-pretag/{file}.json"));
+        for route in ["paired-phone", "paired-desktop", "local-desktop"] {
+            let card = &all[route]["get"]["reply"]["result"];
+            for answer in ["answer", "another_time"] {
+                let params = &all[route][answer]["params"];
+                let now = params["issuedAtMs"].as_i64().unwrap();
+                assert_eq!(
+                    answers(card, params, &keys, now),
+                    Some(()),
+                    "{file} {route}"
+                );
+            }
+        }
+    }
+}
+
+/// The computer doesn't take a time that can't be right, and the card stays open. The reply has the computer's time, by which the app
+/// sets its clock for this computer, and the next yes goes by that one.
+#[test]
+fn an_hour_with_a_refused_time_is_signed_again_by_the_clock_of_the_computer() {
+    let hour = "grant:39393939393939393939393939393939";
+    let all = recorded("grant-hour-v1-pretag/time-refusals.json");
+    let first = recorded("grant-hour-v1-pretag/key-card.json");
+    let card = &first["paired-phone"]["get"]["reply"]["result"];
+    for code in ["signed_before_card", "signed_ahead", "hour_over"] {
+        let mut phone = Phone::new();
+        phone.now.real = 1_700_000_000_000 + 5 * 60_000;
+        phone.vault = home_of(card);
+        phone.opens(Some(card), id(card));
+        phone.reads(card);
+        phone.may_sign(ready(&own_key().public()));
+        phone.waits(SECOND);
+        phone.chooses(hour);
+        phone.waits(SECOND);
+        let signs = |phone: &mut Phone| {
+            let sign = sign_of(&phone.allows()).unwrap_or_else(|| panic!("{:?}", phone.page()));
+            let signature = own_key().sign(&sign.bytes);
+            let actions = phone.is_signed(sign.id, SignEnd::Signature(signature));
+            answer_of(&actions).expect("the answer goes out")
+        };
+        let (number, sent) = signs(&mut phone);
+        assert_eq!(sent["choiceId"], hour);
+
+        let reply = &all[code]["refused"]["reply"];
+        assert_eq!(reply["result"]["code"], code);
+        let served = &reply["result"]["elicitation"]["servedAtMs"];
+        let served = served.as_i64().unwrap();
+        phone.is_answered(number, serde_json::to_vec(reply).unwrap());
+        assert_eq!(phone.state(), State::Open { without: None }, "{code}");
+        assert_eq!(phone.page().line, Some(Line::NotAnswered));
+        let clock = served - phone.now.steady;
+        phone.may_sign_at(ready(&own_key().public()), Some(clock));
+        phone.waits(SECOND);
+        assert_eq!(phone.yes().choice.id, hour, "the choice is still there");
+        let (_, sent) = signs(&mut phone);
+        let issued = sent["issuedAtMs"].as_i64().unwrap();
+        assert!(
+            (served..served + 10_000).contains(&issued),
+            "{code}: {issued}"
+        );
+    }
 }

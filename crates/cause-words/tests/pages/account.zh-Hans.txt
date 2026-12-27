@@ -21,7 +21,7 @@ account_mismatch
         help: 请检查账户，然后重新登录。
 
 address_has_account
-    all: 这个地址已有 CortexKit 账户。
+    all: 这个邮箱地址已有 CortexKit 账户。
         help: 请使用你以前的登录方式。
 
 already_waiting
@@ -142,7 +142,7 @@ rate_limited
         help: 请稍等一会儿再继续。
 
 signin_context_required
-    all: 这次登录已经太旧，或不能用来添加电脑。
+    all: 这次登录距今太久，或不能用来添加电脑。
         help: 请重新登录。
 
 too_many_waiting

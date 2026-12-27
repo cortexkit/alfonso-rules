@@ -14,7 +14,7 @@ call_not_found
     all: “支出跟踪”找不到这个请求。
 
 combined_read_unavailable
-    all: “支出跟踪”未能汇总你所有电脑的数据。
+    all: “支出跟踪”未能获取你所有电脑的数据。
         help: 请只选择一台电脑，或稍后重试。
 
 filter_empty
@@ -27,7 +27,7 @@ freshness_unknown
         command: ck doctor
 
 history_not_supported
-    all: 这个版本的“支出跟踪”无法显示该程序的缓存历史记录。
+    all: 当前运行的“支出跟踪”版本无法显示该程序的缓存历史记录。
 
 hour_offset_unsupported
     all: 只有整个时段内与 UTC 的时差都是整小时，才有按小时的数据。
@@ -40,11 +40,11 @@ limits_not_updated
     all: “支出跟踪”未能更新总额。支出可能会超出某项限额。
 
 limits_use_utc
-    all: 这台电脑的时区未知。每日和每月的支出限额在 UTC 午夜重新开始。
+    all: 这台电脑的时区未知。每日和每月的支出限额在 UTC 时间的午夜重置。
         help: 请检查这台电脑的时区。
-    on studio: studio 的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
+    on studio: studio 的时区未知。那里每日和每月的支出限额在 UTC 时间的午夜重置。
         help: 请检查 studio 的时区。
-    on one without a name: 那台电脑的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
+    on one without a name: 那台电脑的时区未知。那里每日和每月的支出限额在 UTC 时间的午夜重置。
         help: 请检查那台电脑的时区。
 
 period_too_long
@@ -76,15 +76,15 @@ records_late
     without program: “支出跟踪”最近没有收到来自“凭据保险库”的新数据。它会继续尝试。
 
 records_skipped
-    all: “支出跟踪”未能读取来自“凭据保险库”中 Claude Code 的一些新记录。支出可能不完整。
+    all: “支出跟踪”未能读取来自“凭据保险库”中 Claude Code 的一些新记录。支出记录可能不完整。
         help: 请查看 CortexKit 有没有更新。
-    module without a name: “支出跟踪”未能读取来自“newer-than-this”中 Claude Code 的一些新记录。支出可能不完整。
+    module without a name: “支出跟踪”未能读取来自“newer-than-this”中 Claude Code 的一些新记录。支出记录可能不完整。
         help: 请查看 CortexKit 有没有更新。
-    without module: “支出跟踪”未能读取来自 Claude Code 的一些新记录。支出可能不完整。
+    without module: “支出跟踪”未能读取来自 Claude Code 的一些新记录。支出记录可能不完整。
         help: 请查看 CortexKit 有没有更新。
-    program without a name: “支出跟踪”未能读取来自“凭据保险库”中 newer-than-this 的一些新记录。支出可能不完整。
+    program without a name: “支出跟踪”未能读取来自“凭据保险库”中 newer-than-this 的一些新记录。支出记录可能不完整。
         help: 请查看 CortexKit 有没有更新。
-    without program: “支出跟踪”未能读取来自“凭据保险库”的一些新记录。支出可能不完整。
+    without program: “支出跟踪”未能读取来自“凭据保险库”的一些新记录。支出记录可能不完整。
         help: 请查看 CortexKit 有没有更新。
 
 reply_too_large
@@ -296,7 +296,7 @@ reserved (label)
     all: 已预留
 
 resume_search (sentence)
-    all: 如果 Fonso 已不再等待，等它重新继续时，这次搜索才会运行。
+    all: 如果 Fonso 已不再等待，等它继续这次搜索时，搜索才会运行。
 
 rule_asks (sentence)
     all: 一项媒体规则要求批准。
@@ -330,5 +330,5 @@ step_title (title)
     all: 要允许这个步骤额外支出 20 USD 吗？
 
 tracker (label)
-    all: 支出跟踪
+    all: “支出跟踪”
 

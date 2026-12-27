@@ -29,10 +29,10 @@ not_checked_maybe_in_use
         command: ck doctor --full
 
 not_checked_needs_start
-    all: “凭据保险库”的数据库要等它再启动一次之后才能检查。
+    all: “凭据保险库”要再启动一次，之后才能检查其数据库。
         help: 请启动这个部分。之后要检查数据库，CortexKit 需要让它停止一段时间。它会先询问你。
         command: ck doctor --full
-    module without a name: “newer-than-this”的数据库要等它再启动一次之后才能检查。
+    module without a name: “newer-than-this”要再启动一次，之后才能检查其数据库。
         help: 请启动这个部分。之后要检查数据库，CortexKit 需要让它停止一段时间。它会先询问你。
         command: ck doctor --full
     without module: CortexKit 某个部分的数据库要等那个部分再启动一次之后才能检查。

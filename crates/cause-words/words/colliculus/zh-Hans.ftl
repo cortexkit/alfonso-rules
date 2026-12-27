@@ -1,6 +1,6 @@
 account_not_confirmed = 未能及时确认所需的账户。
     .help = 请重试。
-app_request_unusable = 应用请求了这个版本的“{ -voice-and-media }”无法完成的操作。
+app_request_unusable = 应用请求了当前运行的“{ -voice-and-media }”版本无法完成的操作。
     .help = 请更新 { -cortexkit } 和应用。
 bus_unreachable = “{ -voice-and-media }”连接不上“{ -message-bus }”。
     .help = 一切仍可正常使用，但支出可能会晚一些显示。
@@ -8,10 +8,10 @@ call_dropped = { $company ->
         [missing] 这次通话的连接已中断。
        *[other] 这次通话与 { $company } 的连接已中断。
     }
-    .help = 请重新通话。
-call_model_needs_app_update = 这个版本的应用无法使用所选的通话模型。
+    .help = 请再发起一次通话。
+call_model_needs_app_update = 当前运行的应用版本无法使用所选的通话模型。
     .help = 请更新应用，或选择另一个通话模型。
-call_model_needs_update = 通话已关闭，因为这个版本的 { -cortexkit } 无法使用所选的通话模型。
+call_model_needs_update = 通话已关闭，因为当前运行的 { -cortexkit } 版本无法使用所选的通话模型。
     .help = 请更新 { -cortexkit }，或选择默认的通话模型。
 call_model_not_ready = 所选的通话模型还没有准备好。
     .help = 通常用不了一分钟。
@@ -19,8 +19,8 @@ call_over = 这次通话已经结束。
 calls_full = 同时进行的通话和听写太多。
     .help = 请结束其中一个，然后重试。
 certificate_untrusted = { $company ->
-        [missing] 无法与这个提供商建立安全连接，因为它的证书不受信任。
-       *[other] 无法与 { $company } 建立安全连接，因为它的证书不受信任。
+        [missing] 发起连接的电脑不信任这个提供商的证书，因此无法建立安全连接。
+       *[other] 发起连接的电脑不信任 { $company } 的证书，因此无法建立安全连接。
     }
     .help = 请检查电脑的日期和时间。如果你的网络或杀毒软件会查看连接内容，电脑必须信任它的证书。
 engine_switched_off = { $model ->
@@ -36,14 +36,14 @@ fonso_cannot_take_calls = { $fonso ->
     }
 fonso_has_no_chat = { $fonso ->
         [missing] { $computer ->
-            [here] 这个 Fonso 在这里没有可以加入通话的聊天。
-            [unnamed] 这个 Fonso 在那台电脑上没有可以加入通话的聊天。
-           *[other] 这个 Fonso 在 { $computer } 上没有可以加入通话的聊天。
+            [here] 这个 Fonso 在这里没有可供通话加入的聊天。
+            [unnamed] 这个 Fonso 在那台电脑上没有可供通话加入的聊天。
+           *[other] 这个 Fonso 在 { $computer } 上没有可供通话加入的聊天。
         }
        *[other] { $computer ->
-            [here] { $fonso } 在这里没有可以加入通话的聊天。
-            [unnamed] { $fonso } 在那台电脑上没有可以加入通话的聊天。
-           *[other] { $fonso } 在 { $computer } 上没有可以加入通话的聊天。
+            [here] { $fonso } 在这里没有可供通话加入的聊天。
+            [unnamed] { $fonso } 在那台电脑上没有可供通话加入的聊天。
+           *[other] { $fonso } 在 { $computer } 上没有可供通话加入的聊天。
         }
     }
 fonso_not_ready_for_call = { $fonso ->
@@ -66,7 +66,7 @@ key_refused = { $company ->
 key_spending_limit_reached = 这个密钥的支出限额已用完。
     .help = { $resets_at ->
         [missing] 请提高限额，等待下一个周期，或选择其他提供商的模型。
-       *[other] 请提高限额，选择其他提供商的模型，或等到 { $resets_at } 限额重新开始。
+       *[other] 请提高限额，选择其他提供商的模型，或等待限额重置（{ $resets_at }）。
     }
 keys_unreadable = 目前无法读取已保存的密钥。
     .help = 如果保险库已锁定，请将它解锁。
@@ -109,13 +109,13 @@ provider_refused = { $company ->
     }
     .help = 请修改你的请求，或选择另一个模型。
 provider_too_slow = { $company ->
-        [missing] 提供商用时太长，因此已停止。
-       *[other] { $company } 用时太长，因此已停止。
+        [missing] 提供商响应时间太长，因此这个请求已停止。
+       *[other] { $company } 响应时间太长，因此这个请求已停止。
     }
     .help = 这可能已经产生费用。
 provider_unavailable = { $company ->
-        [missing] 提供商连接不上，或目前出了问题。
-       *[other] { $company } 连接不上，或目前出了问题。
+        [missing] 无法连接到提供商，或者提供商目前服务异常。
+       *[other] 无法连接到 { $company }，或者对方目前服务异常。
     }
     .help = 请几分钟后重试，或选择其他提供商的模型。
 proxy_refused = { $company ->
@@ -148,7 +148,7 @@ spending_approval_open = 这会超出你的一项支出限额，正在等待你�
 spending_limit_reached = 你的一项支出限额已用完。
     .help = { $resets_at ->
         [missing] 请提高限额，或等待下一个周期。
-       *[other] 请提高限额，或等到 { $resets_at } 限额重新开始。
+       *[other] 请提高限额，或等待限额重置（{ $resets_at }）。
     }
 spending_not_checked = 未能检查你的支出限额。
     .help = 请稍后重试。

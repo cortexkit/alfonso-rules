@@ -29,9 +29,9 @@ database_internal
         command: ck doctor --issue
 
 database_newer
-    all: 更新版本的“凭据保险库”已经更改了数据，因此当前版本无法读取。
+    all: 更新版本的“凭据保险库”已经更改了数据，因此正在运行的版本无法读取这些数据。
         help: 请检查是否有更新。
-    module without a name: 更新版本的“newer-than-this”已经更改了数据，因此当前版本无法读取。
+    module without a name: 更新版本的“newer-than-this”已经更改了数据，因此正在运行的版本无法读取这些数据。
         help: 请检查是否有更新。
 
 database_unavailable

@@ -96,12 +96,12 @@ app_not_placed
         help: 请重新开始更新。
 
 app_only
-    all: 安全级别不允许用这种方式把你的电脑合并到一起。
+    all: 安全级别不允许用这种方式让你的电脑加入同一组。
         help: 请在 Alfonso 中操作。
 
 app_state_unknown
     all: 无法确定应用是否打开着，因此更新没有动它。
-        help: 应用的新版本会随下一次更新一起安装。
+        help: 下一次更新会包含应用的新版本。
 
 approval_timed_out
     all: 没有人及时回答“请验证身份”。
@@ -122,7 +122,7 @@ backup_not_possible
         help: 在决定不备份就更新之前，请先检查磁盘是否已满。
 
 bad_args
-    all: 这个版本的 CortexKit 看不懂这个请求，因此无法合并你的电脑。
+    all: 当前运行的 CortexKit 版本无法识别这个请求，所以不能让你的电脑加入同一组。
         help: 请更新 CortexKit。
 
 bootstrap_release_mismatch
@@ -130,24 +130,24 @@ bootstrap_release_mismatch
         help: 请下载最新的安装程序，然后运行那一个。
 
 cancel_hub_unavailable
-    all: 还不能取消合并，因为连接不上你的主电脑。
+    all: 还不能取消加入，因为连接不上你的主电脑。
         help: 请稍后重试。
 
 cancel_unconfirmed
-    all: 无法确定合并是否已取消。
+    all: 无法确定是否已取消加入。
         help: 重试之前，请先查看你正在使用哪台主电脑。
 
 cancel_verify_declined
-    all: 合并没有取消，因为没有确认是你本人。
+    all: 没有取消加入，因为没有确认是你本人。
         help: 如果你想取消，请重试并回答问题。
 
 cancel_verify_unavailable
-    all: 合并没有取消，因为未能在这台电脑上显示“请验证身份”。
-        help: 当你在那台电脑旁时，请重试。
-    on studio: 合并没有取消，因为未能在 studio 上显示“请验证身份”。
-        help: 当你在那台电脑旁时，请重试。
-    on one without a name: 合并没有取消，因为未能在那台电脑上显示“请验证身份”。
-        help: 当你在那台电脑旁时，请重试。
+    all: 没有取消加入，因为未能在这台电脑上显示“请验证身份”。
+        help: 请到无法显示验证提示的那台电脑前重试。
+    on studio: 没有取消加入，因为未能在 studio 上显示“请验证身份”。
+        help: 请到无法显示验证提示的那台电脑前重试。
+    on one without a name: 没有取消加入，因为未能在那台电脑上显示“请验证身份”。
+        help: 请到无法显示验证提示的那台电脑前重试。
 
 cannot_verify
     all: 未能在这台电脑上显示“请验证身份”，因此没有批准任何内容。
@@ -196,7 +196,7 @@ check_timed_out
         command: ck doctor
 
 ckni
-    all: 合并你的电脑需要你回答一些问题，而这个程序无法向你提问。
+    all: 让你的电脑加入同一组，需要你回答一些问题，而这个程序无法向你提问。
         help: 请在 Alfonso 中操作。
 
 computer_not_supported
@@ -240,7 +240,7 @@ daemon_override_not_answering
         help: 请检查选择的服务是否正确。
 
 declined
-    all: 没有合并你的电脑，因为没有确认是你本人。
+    all: 你的电脑没有加入同一组，因为没有确认是你本人。
         help: 请重试并回答问题。
 
 devices_unavailable
@@ -316,7 +316,7 @@ fix_not_safe_to_run
         command: ck doctor
 
 fix_not_verified
-    all: 未能为修复停止这个部分，因为没有确认是你本人。
+    all: 修复前未能停止这个部分，因为没有确认是你本人。
         help: 请重试并回答问题。
 
 fix_plan_changed
@@ -343,7 +343,7 @@ fix_risky_not_allowed
         help: 允许之前，请先阅读它会做什么。
 
 fix_stop_failed
-    all: 未能为修复停止这个部分。
+    all: 修复前未能停止这个部分。
         help: 再次尝试修复之前，请让 CortexKit 再次自行检查。
         command: ck doctor
 
@@ -379,9 +379,9 @@ hub_change_unconfirmed
         help: 重试之前，请先查看一下。
 
 hub_changed
-    all: 在你合并两台电脑时，studio 换了主电脑。
+    all: 在你把两台电脑加入同一组时，studio 换了主电脑。
         help: 请重试，并再看一下会一起过来的内容。
-    computer without a name: 在你合并两台电脑时，另一台电脑换了主电脑。
+    computer without a name: 在你把两台电脑加入同一组时，另一台电脑换了主电脑。
         help: 请重试，并再看一下会一起过来的内容。
 
 hub_not_named
@@ -519,7 +519,7 @@ join_agent_archived_in_fleet
         help: 请先在那里恢复这个 Fonso，然后重试。
 
 join_agent_conflict
-    all: 一个本应一起过来的 Fonso，在你的其他电脑上职责不同，或向另一个 Fonso 汇报。
+    all: 一个本应一起过来的 Fonso 在你的其他电脑上职责不同，或向另一个 Fonso 汇报。
         help: 请发送一份诊断报告，以便找出原因。
 
 join_agent_held_in_fleet
@@ -535,11 +535,11 @@ join_agent_name_unavailable
         help: 请给它换一个名称，然后重试。
 
 join_agent_retired_in_fleet
-    all: 一个在这台电脑上工作的 Fonso，在你的其他电脑上已退休。
+    all: 一个在这台电脑上工作的 Fonso 在你的其他电脑上已退休。
         help: 请让它在这台电脑上也退休，然后重试。
-    on studio: 一个在 studio 上工作的 Fonso，在你的其他电脑上已退休。
+    on studio: 一个在 studio 上工作的 Fonso 在你的其他电脑上已退休。
         help: 请让它在 studio 上也退休，然后重试。
-    on one without a name: 一个在那台电脑上工作的 Fonso，在你的其他电脑上已退休。
+    on one without a name: 一个在那台电脑上工作的 Fonso 在你的其他电脑上已退休。
         help: 请让它在那台电脑上也退休，然后重试。
 
 join_archived_agents_present
@@ -551,19 +551,19 @@ join_archived_agents_present
         help: 请先恢复这个 Fonso，然后重试。
 
 join_hub_replaced
-    all: 你现在使用的主电脑与开始合并时不同。
+    all: 你现在使用的主电脑与开始加入时不同。
         help: 请重新选择之前的主电脑，然后再试一次。
 
 join_member_removed
-    all: 这台电脑早些时候已从你的其他电脑中移除。
+    all: 这台电脑早些时候已从你的电脑组中移除。
         help: 请在其中一台上再次允许它，然后重试。
-    on studio: studio 早些时候已从你的其他电脑中移除。
+    on studio: studio 早些时候已从你的电脑组中移除。
         help: 请在其中一台上再次允许它，然后重试。
-    on one without a name: 那台电脑早些时候已从你的其他电脑中移除。
+    on one without a name: 那台电脑早些时候已从你的电脑组中移除。
         help: 请在其中一台上再次允许它，然后重试。
 
 join_not_cancellable
-    all: 你的电脑已经开始合并，不能再取消。
+    all: 让你的电脑加入同一组的流程已经开始，不能再取消。
 
 join_record_refused
     all: 你的其他电脑没有接受某项本应一起过来的内容。
@@ -578,7 +578,7 @@ join_residence_unknown
         help: 请稍后重试。
 
 join_unconfirmed
-    all: 无法确定你的电脑是否已开始合并。
+    all: 无法确定是否已开始让你的电脑加入同一组。
         help: 重试之前，请先查看你正在使用哪台主电脑。
 
 list_not_usable
@@ -586,8 +586,8 @@ list_not_usable
         help: 请稍后重试。
 
 lists_parted
-    all: studio 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但这个版本的 CortexKit 无法把这些列表重新合在一起。
-    computer without a name: 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但这个版本的 CortexKit 无法把这些列表重新合在一起。
+    all: studio 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 CortexKit 版本无法把这些列表重新合在一起。
+    computer without a name: 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 CortexKit 版本无法把这些列表重新合在一起。
 
 message_hub_missing
     all: 还不能共享聊天室、文件夹和记忆，因为你的电脑中还没有主电脑。
@@ -731,19 +731,19 @@ module_restarting
     without module: CortexKit 的一个部分正在重新启动。
 
 module_setting_invalid
-    all: “凭据保险库”已保存的设置中有一项的值，这个版本不接受。
+    all: “凭据保险库”已保存的设置中有一项的值，当前运行的版本不接受。
         help: 请更正这个值，或移除这项设置。
-    module without a name: “newer-than-this”已保存的设置中有一项的值，这个版本不接受。
+    module without a name: “newer-than-this”已保存的设置中有一项的值，当前运行的版本不接受。
         help: 请更正这个值，或移除这项设置。
-    without module: 已保存的设置中有一项的值，这个版本不接受。
+    without module: 已保存的设置中有一项的值，当前运行的版本不接受。
         help: 请更正这个值，或移除这项设置。
 
 module_setting_unknown
-    all: 已保存的设置中有一项，这个版本的“凭据保险库”不认识。
+    all: 当前运行的“凭据保险库”版本无法识别一项已保存的设置。
         help: 请更正它的名称，或移除这项设置。
-    module without a name: 已保存的设置中有一项，这个版本的“newer-than-this”不认识。
+    module without a name: 当前运行的“newer-than-this”版本无法识别一项已保存的设置。
         help: 请更正它的名称，或移除这项设置。
-    without module: 已保存的设置中有一项，这个版本不认识。
+    without module: 当前运行的版本无法识别一项已保存的设置。
         help: 请更正它的名称，或移除这项设置。
 
 module_settings_problems_partial
@@ -792,13 +792,13 @@ module_unknown_state
         help: 请检查是否有更新。
 
 module_unrecognized
-    all: CortexKit 不认识已安装的这个“凭据保险库”。
+    all: CortexKit 无法识别已安装的“凭据保险库”。
         help: 请再次运行初始设置，它会装回正确的部分。
         command: ck setup
-    module without a name: CortexKit 不认识已安装的这个“newer-than-this”。
+    module without a name: CortexKit 无法识别已安装的“newer-than-this”。
         help: 请再次运行初始设置，它会装回正确的部分。
         command: ck setup
-    without module: 有一个已安装的部分，这个 CortexKit 不认识。
+    without module: 有一个已安装的部分，但此处运行的 CortexKit 无法识别它。
         help: 请再次运行初始设置，它会装回正确的部分。
         command: ck setup
 
@@ -822,13 +822,13 @@ modules_unavailable
         command: ck stack restart
 
 move_wait_expired
-    all: 更换主电脑花的时间比预期长。它并没有停止。
+    all: 更换主电脑花的时间比预期长。更换仍在进行。
         help: 请稍后查看你正在使用哪台主电脑。
 
 move_waits_for_join
-    all: 主电脑的更换无法完成，因为新的主电脑还不知道你的这些电脑是一起的。
+    all: 主电脑的更换无法完成，因为新的主电脑还没有识别出这些电脑属于同一组。
         help: 你可以把 studio 重新设为主电脑。
-    computer without a name: 主电脑的更换无法完成，因为新的主电脑还不知道你的这些电脑是一起的。
+    computer without a name: 主电脑的更换无法完成，因为新的主电脑还没有识别出这些电脑属于同一组。
         help: 你可以把之前那台重新设为主电脑。
 
 needs_pairing_again
@@ -841,11 +841,11 @@ network_inspected
     all: 你的网络中有程序或设备会查看加密连接的内容。CortexKit 仍然可以连接。
 
 network_inspection_blocks
-    all: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而它的证书不受信任。
+    all: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而发起连接的电脑不信任它的证书。
         help: 这台电脑必须信任这个证书。请询问管理你网络的人。
-    on studio: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而它的证书不受信任。
+    on studio: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而发起连接的电脑不信任它的证书。
         help: studio 必须信任这个证书。请询问管理你网络的人。
-    on one without a name: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而它的证书不受信任。
+    on one without a name: CortexKit 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而发起连接的电脑不信任它的证书。
         help: 那台电脑必须信任这个证书。请询问管理你网络的人。
 
 new_version_not_proved
@@ -872,8 +872,8 @@ new_version_put_back
         help: 有更新的版本时，请再次更新。
 
 no_join_pending
-    all: 已经没有等待你回答的电脑合并请求。
-        help: 如果你仍想合并它们，请从头开始。
+    all: 已经没有等待你回答的加入请求。
+        help: 如果你仍想让这些电脑加入同一组，请从头开始。
 
 no_module_checks
     all: 目前还没有针对“凭据保险库”的检查。
@@ -904,7 +904,7 @@ not_paired
         help: 请先将这两台电脑配对，然后重试。
 
 nothing_to_cancel
-    all: 没有电脑在等待合并，因此没有什么可取消的。
+    all: 没有电脑在等待加入，因此没有什么可取消的。
 
 old_hub_unknown
     all: CortexKit 未能查明你现在使用的是哪台主电脑。
@@ -1005,25 +1005,25 @@ parts_cannot_be_chosen
 
 pending_writes
     all: 有 2 项更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     computer without a name: 有 2 项更改还没有送达你之前的主电脑。
-        help: 请重新选择之前的主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择之前的主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     count 0: 有 0 项更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     count 1: 有 1 项更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     count 5: 有 5 项更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     count 1000000: 有 1000000 项更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     without count: 有一些更改还没有送达你之前的主电脑。
-        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
 
 permissions_not_checked
     all: 在 Windows 上，CortexKit 还不检查谁可以访问它的文件夹。
 
 permissions_went_back
-    all: 更新恢复了你权限的一份较早副本。你撤销过的一些权限可能又生效了。
+    all: 更新恢复了较早保存的一份权限副本。你撤销过的一些权限可能又生效了。
         help: 请仔细查看你的权限，并撤销你不想要的权限。
 
 plan_changed
@@ -1192,9 +1192,9 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: 你网络的代理服务器要求登录，因此无法连接。
-        help: 请检查设置 model.json 中的名称和密码。
+        help: 请检查设置 model.json 中的用户名和密码。
     without setting: 你网络的代理服务器要求登录，因此无法连接。
-        help: 请检查代理设置中的名称和密码。
+        help: 请检查代理设置中的用户名和密码。
 
 proxy_sign_in_unsupported
     all: 你网络的代理服务器要求的登录方式，CortexKit 不支持，因此无法连接。
@@ -1215,12 +1215,12 @@ release_list_too_old
         help: 请稍后重试。
 
 release_not_published
-    all: 适用于这个系统的更新还不完整。
+    all: 适用于这个系统的更新还有一部分尚未提供。
         help: 请稍后重试。
 
 release_withdrawn
     all: 等待安装的新版本已不再提供。
-        help: 下一次更新会带来当前的版本。
+        help: 下一次更新会提供届时可用的版本。
 
 report_changed
     all: 会一起过来的内容在此期间有了变化。
@@ -1363,9 +1363,9 @@ signature_not_accepted
         command: ck setup
 
 stack_container_unproven
-    all: 没有停止 Claude Code，因为无法确定它是否属于这个 CortexKit。
-    program without a name: 没有停止 newer-than-this，因为无法确定它是否属于这个 CortexKit。
-    without program: 没有停止一个程序，因为无法确定它是否属于这个 CortexKit。
+    all: 没有停止 Claude Code，因为无法确定它是否属于此次安装的 CortexKit。
+    program without a name: 没有停止 newer-than-this，因为无法确定它是否属于此次安装的 CortexKit。
+    without program: 没有停止一个程序，因为无法确定它是否属于此次安装的 CortexKit。
 
 stack_executable_changed
     all: 没有停止 Claude Code，因为它已经不是 CortexKit 启动的那个程序。
@@ -1388,7 +1388,7 @@ stack_presence_declined
 
 stack_presence_unavailable
     all: 没有启动或停止 CortexKit，因为“请验证身份”无法使用。
-        help: 请在电脑自己的屏幕上重试。
+        help: 请到那台电脑前重试。
 
 stack_roster_malformed
     all: CortexKit 所启动程序的记录已损坏。
@@ -1396,7 +1396,7 @@ stack_roster_malformed
         command: ck doctor
 
 stack_roster_unknown_version
-    all: 这个版本的 CortexKit 读不了它所启动程序的记录。
+    all: 当前运行的 CortexKit 版本读不了它所启动程序的记录。
         help: 请检查是否有更新。
 
 stack_roster_unreadable
@@ -1405,7 +1405,7 @@ stack_roster_unreadable
         command: ck doctor
 
 status_unread
-    all: CortexKit 未能查明是否有电脑在等待合并。
+    all: CortexKit 未能查明是否有电脑在等待加入。
         help: 请稍后重试。
 
 still_connecting
@@ -1470,13 +1470,13 @@ unfinished_confirm_not_set_up
         command: ck setup
 
 unfinished_confirm_outdated
-    all: 只能在这台电脑自己的屏幕上回答“请验证身份”，不能从别处回答。
+    all: 只能在这台电脑前回答“请验证身份”，不能从别处回答。
         help: 如果你也想从其他设备上回答，请再次运行初始设置。
         command: ck setup
-    on studio: 只能在 studio 自己的屏幕上回答“请验证身份”，不能从别处回答。
+    on studio: 只能在 studio 前回答“请验证身份”，不能从别处回答。
         help: 如果你也想从其他设备上回答，请再次运行初始设置。
         command: ck setup
-    on one without a name: 只能在那台电脑自己的屏幕上回答“请验证身份”，不能从别处回答。
+    on one without a name: 只能在那台电脑前回答“请验证身份”，不能从别处回答。
         help: 如果你也想从其他设备上回答，请再次运行初始设置。
         command: ck setup
 
@@ -1501,7 +1501,7 @@ unfinished_recovery_key_change
         help: 在依靠恢复密钥之前，请先检查它。
 
 unfinished_recovery_key_conflict
-    all: 你的电脑上有不同的恢复密钥。
+    all: 你的电脑各自使用的恢复密钥不同。
         help: 请查看每台电脑上是哪个恢复密钥。
 
 unfinished_recovery_key_elsewhere
@@ -1742,7 +1742,7 @@ vault_waits_for_password
         command: ck auth unlock
 
 verify_cancelled
-    all: 还没有得到有效的回答，“请验证身份”就关闭了。
+    all: 还没有任何回答生效，“请验证身份”就关闭了。
         help: 如果你仍想继续，请重试。
 
 verify_declined

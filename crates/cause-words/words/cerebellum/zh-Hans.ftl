@@ -4,13 +4,13 @@ removal_refused = { $computer ->
        *[other] 你撤销的一项权限在 { $computer } 上仍然有效，因为这次撤销未能保存。
     }
     .help = { $computer ->
-        [here] 请暂时关闭“{ -browser-and-computer-use }”，这样就没有任何程序能使用这项权限。然后到 cortexkit.io/support 寻求帮助。
-        [unnamed] 请在那台电脑上暂时关闭“{ -browser-and-computer-use }”，这样就没有任何程序能使用这项权限。然后到 cortexkit.io/support 寻求帮助。
-       *[other] 请在 { $computer } 上暂时关闭“{ -browser-and-computer-use }”，这样就没有任何程序能使用这项权限。然后到 cortexkit.io/support 寻求帮助。
+        [here] 请暂时关闭“{ -browser-and-computer-use }”，关闭期间，这项权限就无法使用。然后到 cortexkit.io/support 寻求帮助。
+        [unnamed] 请在那台电脑上暂时关闭“{ -browser-and-computer-use }”，关闭期间，这项权限就无法使用。然后到 cortexkit.io/support 寻求帮助。
+       *[other] 请在 { $computer } 上暂时关闭“{ -browser-and-computer-use }”，关闭期间，这项权限就无法使用。然后到 cortexkit.io/support 寻求帮助。
     }
 shared_change_not_saved = { $computer ->
         [here] 你的电脑之间共享的权限有一项更改未能保存，因此在这台电脑上仍然适用旧的权限。
-        [unnamed] 你的电脑之间共享的权限有一项更改未能保存，因此在其中一台电脑上仍然适用旧的权限。
+        [unnamed] 你的电脑之间共享的权限有一项更改未能保存，因此在那台电脑上仍然适用旧的权限。
        *[other] 你的电脑之间共享的权限有一项更改未能保存，因此在 { $computer } 上仍然适用旧的权限。
     }
     .help = { $computer ->
@@ -19,9 +19,9 @@ shared_change_not_saved = { $computer ->
        *[other] 请检查 { $computer } 的磁盘是否已满。
     }
 removal_unfinished = { $computer ->
-        [here] 你撤销的一项权限在这台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
-        [unnamed] 你撤销的一项权限在那台电脑上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
-       *[other] 你撤销的一项权限在 { $computer } 上可能仍然有效，因为撤销还没有完成。你在批准卡片上允许的内容也要等撤销完成后才生效。
+        [here] 你撤销的一项权限在这台电脑上可能仍然有效，因为撤销还没有完成。在撤销完成前，你在批准卡片上允许的内容暂不生效。
+        [unnamed] 你撤销的一项权限在那台电脑上可能仍然有效，因为撤销还没有完成。在撤销完成前，你在批准卡片上允许的内容暂不生效。
+       *[other] 你撤销的一项权限在 { $computer } 上可能仍然有效，因为撤销还没有完成。在撤销完成前，你在批准卡片上允许的内容暂不生效。
     }
     .help = { $computer ->
         [here] 在撤销完成之前，请关闭“{ -browser-and-computer-use }”。如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
@@ -30,7 +30,7 @@ removal_unfinished = { $computer ->
     }
 deny_unread = { $computer ->
         [here] 你对多台电脑设置的一项禁止在这台电脑上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
-        [unnamed] 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
+        [unnamed] 你对多台电脑设置的一项禁止在那台电脑上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
        *[other] 你对多台电脑设置的一项禁止在 { $computer } 上没有生效，因为当前版本的“{ -browser-and-computer-use }”无法读取它。
     }
     .help = { $computer ->
@@ -50,7 +50,7 @@ deny_of_another_group = { $computer ->
     }
 deny_without_effect = { $computer ->
         [here] 你对多台电脑设置的一项禁止在这台电脑上没有生效，或只有一部分生效。
-        [unnamed] 你对多台电脑设置的一项禁止在其中一台电脑上没有生效，或只有一部分生效。
+        [unnamed] 你对多台电脑设置的一项禁止在那台电脑上没有生效，或只有一部分生效。
        *[other] 你对多台电脑设置的一项禁止在 { $computer } 上没有生效，或只有一部分生效。
     }
     .help = { $computer ->
@@ -66,7 +66,7 @@ permissions_were_open = { $computer ->
     .help = 请仔细查看你的权限，因为其他账户可能改动过它们。
 signer_unread = { $computer ->
         [here] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在这台电脑上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
-        [unnamed] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在你的其中一台电脑上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
+        [unnamed] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在那台电脑上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
        *[other] 如果你用自己的某部手机或某台电脑允许、禁止或撤销某项内容，这在 { $computer } 上可能还没有生效，因为当前版本的“{ -browser-and-computer-use }”无法验证。
     }
     .help = { $computer ->
@@ -131,36 +131,36 @@ removals_still_checked = 你在批准卡片上允许的内容暂时不生效，�
 permission_change_interrupted = 你的权限有一项更改中断了，因此暂时无法为网站和应用授予或撤销权限。
     .help = 请重新启动“{ -browser-and-computer-use }”以完成更改。如果不起作用，请到 cortexkit.io/support 寻求帮助。
 shared_permissions_unreadable = { $computer ->
-        [here] 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-        [unnamed] 无法读取你的电脑之间共享的权限，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-       *[other] 无法读取你的电脑之间共享的权限，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
+        [here] 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+        [unnamed] 无法读取你的电脑之间共享的权限，因此这些权限在那台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+       *[other] 无法读取你的电脑之间共享的权限，因此这些权限在 { $computer } 上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
     }
     .help = 请重新启动“{ -browser-and-computer-use }”。如果不起作用，请到 cortexkit.io/support 寻求帮助。
 shared_permissions_newer = { $computer ->
-        [here] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-        [unnamed] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-       *[other] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
+        [here] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在这台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+        [unnamed] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在那台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+       *[other] 你的电脑之间共享的权限是由更新版本的“{ -browser-and-computer-use }”保存的，因此这些权限在 { $computer } 上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
     }
     .help = 请更新“{ -browser-and-computer-use }”。
 shared_permissions_not_opened = { $computer ->
-        [here] 你的电脑之间共享的权限未能保存，因此这些权限在这台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-        [unnamed] 你的电脑之间共享的权限未能保存，因此这些权限在其中一台电脑上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-       *[other] 你的电脑之间共享的权限未能保存，因此这些权限在 { $computer } 上都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
+        [here] 你的电脑之间共享的权限未能保存，因此这些权限在这台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+        [unnamed] 你的电脑之间共享的权限未能保存，因此这些权限在那台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+       *[other] 你的电脑之间共享的权限未能保存，因此这些权限在 { $computer } 上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
     }
     .help = { $computer ->
-        [here] 请检查这台电脑的磁盘是否已满。它会自动重试。
-        [unnamed] 请检查那台电脑的磁盘是否已满。它会自动重试。
-       *[other] 请检查 { $computer } 的磁盘是否已满。它会自动重试。
+        [here] 请检查这台电脑的磁盘是否已满。系统会自动再次尝试保存权限。
+        [unnamed] 请检查那台电脑的磁盘是否已满。系统会自动再次尝试保存权限。
+       *[other] 请检查 { $computer } 的磁盘是否已满。系统会自动再次尝试保存权限。
     }
 shared_permissions_missing = { $computer ->
-        [here] 你的电脑之间共享的权限在这台电脑上缺失，因此在这里都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-        [unnamed] 你的电脑之间共享的权限在其中一台电脑上缺失，因此在那里都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
-       *[other] 你的电脑之间共享的权限在 { $computer } 上缺失，因此在那里都不生效。如果它是 Mac，Fonso 也无法用它发送邮件。你设置的禁止仍然有效。
+        [here] 你的电脑之间共享的权限在这台电脑上缺失，因此在这里都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+        [unnamed] 你的电脑之间共享的权限在那台电脑上缺失，因此在那里都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
+       *[other] 你的电脑之间共享的权限在 { $computer } 上缺失，因此在那里都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
     }
     .help = 如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
 shared_permissions_paused = { $computer ->
         [here] 在收到你的所有撤销之前，你的电脑之间共享的权限在这台电脑上不生效，因此你的 Fonso 会再次询问。
-        [unnamed] 在收到你的所有撤销之前，你的电脑之间共享的权限在其中一台电脑上不生效，因此你的 Fonso 会再次询问。
+        [unnamed] 在收到你的所有撤销之前，你的电脑之间共享的权限在那台电脑上不生效，因此你的 Fonso 会再次询问。
        *[other] 在收到你的所有撤销之前，你的电脑之间共享的权限在 { $computer } 上不生效，因此你的 Fonso 会再次询问。
     }
     .help = { $computer ->
@@ -260,11 +260,11 @@ ability_changed = 这项能力或它的可选内容在此期间有了变化。
     .help = 请先重新查看，再开启它。
 ability_copy_invalid = 这项能力无法使用，因为它的文件缺失或被改动过。
     .help = 请移除这项能力，然后重新安装。
-ability_host_unavailable = 当前版本的“{ -browser-and-computer-use }”只能使用内置能力，不能使用另外安装的能力。
+ability_host_unavailable = 当前运行的“{ -browser-and-computer-use }”版本只能使用内置能力，不能使用另外安装的能力。
     .help = 请使用内置能力，或更新“{ -browser-and-computer-use }”。
 ability_not_installed = 这项能力现在没有安装。
     .help = 如果你还想使用它，请重新安装。
-ability_permissions_newer = 更新版本的“{ -browser-and-computer-use }”保存了哪些能力已开启，当前版本无法读取。
+ability_permissions_newer = 更新版本的“{ -browser-and-computer-use }”保存了哪些能力已开启，正在运行的版本无法读取这份记录。
     .help = 请更新“{ -browser-and-computer-use }”。
 ability_permissions_not_saved = 更改未能保存。
     .help = { $computer ->
@@ -284,8 +284,8 @@ ability_version_revoked = 发布者撤回了这项能力的这个版本。
     .help = 请移除这项能力，或安装修复后的版本。
 address_invalid = 这不是单个完整的邮箱地址。
     .help = 请只输入一个邮箱地址，例如 billing@example.com。
-address_taken = 另一个 Fonso 已经在使用这个地址。
-    .help = 请输入另一个地址，或先为那个 Fonso 关闭这项能力。
+address_taken = 另一个 Fonso 已经在使用这个邮箱地址。
+    .help = 请输入另一个邮箱地址，或先为那个 Fonso 关闭这项能力。
 nothing_to_pick = { $computer ->
         [here] 这台电脑上没有可以为这项能力选择的内容。
         [unnamed] 那台电脑上没有可以为这项能力选择的内容。
@@ -386,12 +386,12 @@ store_failed = { $store ->
     }
     .help = 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
 reader_unverified = { $store ->
-        [calendar] 无法读取你的日历，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
-        [contacts] 无法读取你的联系人，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
-        [mail] 无法读取你的邮件，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
-        [messages] 无法读取你在“信息”应用中的聊天，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
-        [reminders] 无法读取你的提醒，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
-       *[other] 无法读取这些内容，因为“{ -browser-and-computer-use }”的一个组件不属于当前版本。
+        [calendar] 无法读取你的日历，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [contacts] 无法读取你的联系人，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [mail] 无法读取你的邮件，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [messages] 无法读取你在“信息”应用中的聊天，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [reminders] 无法读取你的提醒，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+       *[other] 无法读取这些内容，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
     }
     .help = 请更新“{ -browser-and-computer-use }”，或重新安装它。
 mail_missing = { $computer ->
@@ -466,7 +466,7 @@ permission_not_removed = 撤销未能保存，因此这项权限可能仍然有�
     }
 shared_permission_unusable = { $computer ->
         [here] 你的电脑之间共享这项权限，但这台电脑无法使用它。
-        [unnamed] 你的电脑之间共享这项权限，但其中一台电脑无法使用它。
+        [unnamed] 你的电脑之间共享这项权限，但那台电脑无法使用它。
        *[other] 你的电脑之间共享这项权限，但 { $computer } 无法使用它。
     }
     .help = { $computer ->
@@ -475,9 +475,9 @@ shared_permission_unusable = { $computer ->
        *[other] 请检查 { $computer } 是否仍与你的其他电脑相连。
     }
 data_newer = { $computer ->
-        [here] “{ -browser-and-computer-use }”在这台电脑上的数据是由更新版本保存的，当前版本无法打开。
-        [unnamed] “{ -browser-and-computer-use }”在那台电脑上的数据是由更新版本保存的，当前版本无法打开。
-       *[other] “{ -browser-and-computer-use }”在 { $computer } 上的数据是由更新版本保存的，当前版本无法打开。
+        [here] “{ -browser-and-computer-use }”在这台电脑上的数据是由更新版本保存的，正在运行的版本无法打开这些数据。
+        [unnamed] “{ -browser-and-computer-use }”在那台电脑上的数据是由更新版本保存的，正在运行的版本无法打开这些数据。
+       *[other] “{ -browser-and-computer-use }”在 { $computer } 上的数据是由更新版本保存的，正在运行的版本无法打开这些数据。
     }
     .help = 请更新“{ -browser-and-computer-use }”。
 data_unreadable = { $computer ->
@@ -534,16 +534,16 @@ chrome_folder_open = { $computer ->
         [unnamed] 那台电脑上的其他程序可以更改你的 Fonso 使用的 Chrome。Alfonso 只检查 Chrome 的主文件，因此未必能发现所有更改。
        *[other] { $computer } 上的其他程序可以更改你的 Fonso 使用的 Chrome。Alfonso 只检查 Chrome 的主文件，因此未必能发现所有更改。
     }
-    .help = 请为电脑的所有用户安装 Chrome，这样它就会受到保护。
+    .help = 请为电脑的所有用户安装 Chrome，这样其他程序就无法随意更改 Chrome。
 chrome_folder_not_checked = { $computer ->
         [here] 未能检查这台电脑上的其他程序能否更改你的 Fonso 使用的 Chrome。这并不表示有问题。
         [unnamed] 未能检查那台电脑上的其他程序能否更改你的 Fonso 使用的 Chrome。这并不表示有问题。
        *[other] 未能检查 { $computer } 上的其他程序能否更改你的 Fonso 使用的 Chrome。这并不表示有问题。
     }
 chrome_for_everyone_not_used = { $computer ->
-        [here] 这台电脑上有一个受到保护、不会被更改的 Chrome，但你的 Fonso 使用的是另一个。
-        [unnamed] 那台电脑上有一个受到保护、不会被更改的 Chrome，但你的 Fonso 使用的是另一个。
-       *[other] { $computer } 上有一个受到保护、不会被更改的 Chrome，但你的 Fonso 使用的是另一个。
+        [here] 这台电脑上有一个受保护、不易被其他程序改动的 Chrome，但你的 Fonso 使用的是另一个。
+        [unnamed] 那台电脑上有一个受保护、不易被其他程序改动的 Chrome，但你的 Fonso 使用的是另一个。
+       *[other] { $computer } 上有一个受保护、不易被其他程序改动的 Chrome，但你的 Fonso 使用的是另一个。
     }
     .help = 请选择为所有用户安装的那个 Chrome。
 fonso_chrome_left_open = { $computer ->

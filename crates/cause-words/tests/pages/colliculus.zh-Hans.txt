@@ -3,7 +3,7 @@ account_not_confirmed
         help: 请重试。
 
 app_request_unusable
-    all: 应用请求了这个版本的“语音与媒体”无法完成的操作。
+    all: 应用请求了当前运行的“语音与媒体”版本无法完成的操作。
         help: 请更新 CortexKit 和应用。
 
 bus_unreachable
@@ -12,18 +12,18 @@ bus_unreachable
 
 call_dropped
     all: 这次通话与 Z.AI 的连接已中断。
-        help: 请重新通话。
+        help: 请再发起一次通话。
     provider without a name: 这次通话与 Newer Than This 的连接已中断。
-        help: 请重新通话。
+        help: 请再发起一次通话。
     without provider: 这次通话的连接已中断。
-        help: 请重新通话。
+        help: 请再发起一次通话。
 
 call_model_needs_app_update
-    all: 这个版本的应用无法使用所选的通话模型。
+    all: 当前运行的应用版本无法使用所选的通话模型。
         help: 请更新应用，或选择另一个通话模型。
 
 call_model_needs_update
-    all: 通话已关闭，因为这个版本的 CortexKit 无法使用所选的通话模型。
+    all: 通话已关闭，因为当前运行的 CortexKit 版本无法使用所选的通话模型。
         help: 请更新 CortexKit，或选择默认的通话模型。
 
 call_model_not_ready
@@ -38,11 +38,11 @@ calls_full
         help: 请结束其中一个，然后重试。
 
 certificate_untrusted
-    all: 无法与 Z.AI 建立安全连接，因为它的证书不受信任。
+    all: 发起连接的电脑不信任 Z.AI 的证书，因此无法建立安全连接。
         help: 请检查电脑的日期和时间。如果你的网络或杀毒软件会查看连接内容，电脑必须信任它的证书。
-    provider without a name: 无法与 Newer Than This 建立安全连接，因为它的证书不受信任。
+    provider without a name: 发起连接的电脑不信任 Newer Than This 的证书，因此无法建立安全连接。
         help: 请检查电脑的日期和时间。如果你的网络或杀毒软件会查看连接内容，电脑必须信任它的证书。
-    without provider: 无法与这个提供商建立安全连接，因为它的证书不受信任。
+    without provider: 发起连接的电脑不信任这个提供商的证书，因此无法建立安全连接。
         help: 请检查电脑的日期和时间。如果你的网络或杀毒软件会查看连接内容，电脑必须信任它的证书。
 
 engine_switched_off
@@ -61,11 +61,11 @@ fonso_cannot_take_calls
     without fonso: 这个 Fonso 还不能接听通话。
 
 fonso_has_no_chat
-    all: Lark 在这里没有可以加入通话的聊天。
-    on studio: Lark 在 studio 上没有可以加入通话的聊天。
-    on one without a name: Lark 在那台电脑上没有可以加入通话的聊天。
-    fonso without a name: 一个 Fonso 在这里没有可以加入通话的聊天。
-    without fonso: 这个 Fonso 在这里没有可以加入通话的聊天。
+    all: Lark 在这里没有可供通话加入的聊天。
+    on studio: Lark 在 studio 上没有可供通话加入的聊天。
+    on one without a name: Lark 在那台电脑上没有可供通话加入的聊天。
+    fonso without a name: 一个 Fonso 在这里没有可供通话加入的聊天。
+    without fonso: 这个 Fonso 在这里没有可供通话加入的聊天。
 
 fonso_not_ready_for_call
     all: Lark 目前无法接听通话。
@@ -98,7 +98,7 @@ key_refused
 
 key_spending_limit_reached
     all: 这个密钥的支出限额已用完。
-        help: 请提高限额，选择其他提供商的模型，或等到 09:00 限额重新开始。
+        help: 请提高限额，选择其他提供商的模型，或等待限额重置（09:00）。
     without resets_at: 这个密钥的支出限额已用完。
         help: 请提高限额，等待下一个周期，或选择其他提供商的模型。
 
@@ -177,19 +177,19 @@ provider_refused
         help: 请修改你的请求，或选择另一个模型。
 
 provider_too_slow
-    all: Z.AI 用时太长，因此已停止。
+    all: Z.AI 响应时间太长，因此这个请求已停止。
         help: 这可能已经产生费用。
-    provider without a name: Newer Than This 用时太长，因此已停止。
+    provider without a name: Newer Than This 响应时间太长，因此这个请求已停止。
         help: 这可能已经产生费用。
-    without provider: 提供商用时太长，因此已停止。
+    without provider: 提供商响应时间太长，因此这个请求已停止。
         help: 这可能已经产生费用。
 
 provider_unavailable
-    all: Z.AI 连接不上，或目前出了问题。
+    all: 无法连接到 Z.AI，或者对方目前服务异常。
         help: 请几分钟后重试，或选择其他提供商的模型。
-    provider without a name: Newer Than This 连接不上，或目前出了问题。
+    provider without a name: 无法连接到 Newer Than This，或者对方目前服务异常。
         help: 请几分钟后重试，或选择其他提供商的模型。
-    without provider: 提供商连接不上，或目前出了问题。
+    without provider: 无法连接到提供商，或者提供商目前服务异常。
         help: 请几分钟后重试，或选择其他提供商的模型。
 
 proxy_refused
@@ -239,7 +239,7 @@ spending_approval_open
 
 spending_limit_reached
     all: 你的一项支出限额已用完。
-        help: 请提高限额，或等到 09:00 限额重新开始。
+        help: 请提高限额，或等待限额重置（09:00）。
     without resets_at: 你的一项支出限额已用完。
         help: 请提高限额，或等待下一个周期。
 

@@ -8,8 +8,8 @@ certificate_expired = { $host ->
        *[other] 请检查 { $computer } 的日期和时间是否正确。如果正确，就需要由管理服务器的人更新证书。
     }
 certificate_not_trusted = { $host ->
-        [missing] 无法建立连接，因为某台服务器的证书不受信任。
-       *[other] 无法与 { $host } 建立连接，因为它的证书不受信任。
+        [missing] 发起连接的电脑不信任服务器的证书，因此无法连接。
+       *[other] 发起连接的电脑不信任 { $host } 的证书，因此无法连接。
     }
     .help = { $computer ->
         [here] 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。管理你网络的人可以完成设置。
@@ -30,7 +30,7 @@ proxy_needs_sign_in = { $host ->
         [missing] 你网络的代理服务器要求登录，因此无法连接。
        *[other] 代理服务器 { $host } 要求登录，因此无法连接。
     }
-    .help = 请检查代理设置中的名称和密码，或询问管理你网络的人。
+    .help = 请检查代理设置中的用户名和密码，或询问管理你网络的人。
 proxy_not_usable = { $host ->
         [missing] { -cortexkit } 无法使用已保存的代理设置。
        *[other] { -cortexkit } 无法使用为代理服务器 { $host } 保存的设置。

@@ -13,7 +13,7 @@ account_key_mismatch = { $computer ->
     }
 account_mismatch = 这次登录与预期的账户不符。
     .help = 请检查账户，然后重新登录。
-address_has_account = 这个地址已有 CortexKit 账户。
+address_has_account = 这个邮箱地址已有 CortexKit 账户。
     .help = 请使用你以前的登录方式。
 already_waiting = { $computer ->
         [here] 这台电脑还有另一个请求没有处理完。
@@ -91,7 +91,7 @@ pair_request_held = { $computer ->
     .help = 继续之前，请先查看这个请求。它可能已经成功。
 rate_limited = 账户服务收到的请求过多。
     .help = 请稍等一会儿再继续。
-signin_context_required = 这次登录已经太旧，或不能用来添加电脑。
+signin_context_required = 这次登录距今太久，或不能用来添加电脑。
     .help = 请重新登录。
 too_many_waiting = 等待加入你账户的设备太多。
     .help = 请在你的另一台电脑上批准或取消一个等待中的请求。

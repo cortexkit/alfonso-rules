@@ -14,11 +14,11 @@ defect = “{ $module }”出了错。这是我们的问题，不是你的问题
 other = “{ $module }”出了问题。
 
 names_and_more = { $names }以及另外 { $count } 个
-doubt = 这件事可能已经完成了。请先查看一下，再决定是否重试。
-doubt_same_again = 这件事可能已经完成了。你可以放心重试：不会重复执行。
+doubt = 这个请求可能已经处理成功。请先确认结果，再决定是否重试。
+doubt_same_again = 这个请求可能已经处理成功。你可以放心重试同一个请求：不会执行两次。
 command_title = { $computer ->
         [here] 在这台电脑的终端中：
-        [unnamed] 在电脑的终端中：
+        [unnamed] 在那台电脑的终端中：
        *[other] 在 { $computer } 的终端中：
     }
 link_title = 打开页面

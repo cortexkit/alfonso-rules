@@ -1,0 +1,61 @@
+cannot_read_data = { -model-catalog } isn’t allowed to open its data, so it offers no models.
+    .help = Check that your account may open and change its files. Then restart { -model-catalog }.
+catalog_installing = { -model-catalog } is checking and loading its catalog. Until that is done, it offers no models.
+    .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
+catalog_rechecking = { -model-catalog } is checking its catalog again. Your models stay available.
+    .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
+# Grades are what the person thinks of a model, such as "good for code".
+catalog_reloaded = { -model-catalog } found a fault in its data and loaded the catalog again.
+    .help = Check that your own grades are complete.
+catalog_update_slow = An update of the catalog takes longer than usual. Your models stay available.
+    .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
+catalog_update_unusable = { -model-catalog } couldn’t use the newest update of the catalog. It keeps trying by itself.
+    .help = If this lasts for more than a day, look for a newer version.
+catalog_withdrawn = This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
+    .help = Look for a newer version.
+checking = { -model-catalog } is looking for new models and prices. The ones you have stay available.
+checks_stopped = { -model-catalog } has stopped looking for new models and prices. The ones you have stay available.
+    .help = Restart { -model-catalog }.
+clock_behind = { $computer ->
+        [here] The clock of this computer is { $behind } behind, so new prices can start too late here.
+       *[other] The clock of { $computer } is { $behind } behind, so new prices can start too late there.
+    }
+    .help = Set the clock.
+clock_or_certificate_date = { $computer ->
+        [here] { -model-catalog } can’t connect, because the date or time of this computer may be wrong.
+       *[other] { -model-catalog } can’t connect, because the date or time of { $computer } may be wrong.
+    }
+    .help = Set the clock. It then connects by itself.
+# "Securely": nobody can say for sure that it's the right server at the other end.
+connection_not_secure = { -model-catalog } can’t connect securely.
+    .help = If this network has a sign-in page, open it in your browser. On a company network, your IT department can help.
+could_not_start = { -model-catalog } couldn’t start, so it offers no models.
+    .help = Restart { -model-catalog }.
+# The models still work.
+data_damaged = The data of { -model-catalog } may be damaged.
+    .help = Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
+# The same, but nothing can be opened, so there are no models.
+data_damaged_closed = The data of { -model-catalog } is damaged, so it offers no models.
+    .help = Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
+data_from_newer_version = { -model-catalog } is older than its data, so it offers no models.
+    .help = Install the newest version.
+data_wont_open = { -model-catalog } can’t open its data at the moment, so it offers no models. It keeps trying by itself.
+    .help = If this lasts, check that the disk has free space, or restart the computer.
+disk_full = The disk is too full for new models and prices.
+    .help = Make some room. { -model-catalog } then goes on by itself.
+disk_full_closed = The disk is full, so { -model-catalog } can’t start and offers no models.
+    .help = Make some room. It then starts by itself within a minute.
+file_not_saved = { -model-catalog } can’t save one of its files. It keeps trying by itself.
+    .help = Check that your account may change the files in its data folder.
+first_catalog_loading = { -model-catalog } is loading its first catalog. The models are usually there within a minute.
+news_delayed = News about models and prices can reach other parts of CortexKit a little later at the moment.
+own_entries_not_backed_up = Your own grades, marks and corrections aren’t backed up at the moment.
+    .help = Check that the disk has free space. Then restart { -model-catalog }.
+# A proxy is a computer through which a network sends everything to the internet.
+proxy_unreachable = { -model-catalog } can’t get through this network’s proxy.
+    .help = Check the proxy address in the settings. On a company network, your IT department can help.
+server_answer_unusable = { -model-catalog } gets no usable answer from its server. It keeps trying by itself.
+    .help = If this network has a sign-in page, open it in your browser. Otherwise just wait.
+server_unreachable = { -model-catalog } can’t reach its server. It keeps trying by itself.
+    .help = Check your internet connection. If other websites work, just wait.
+starting = { -model-catalog } is starting. Its models are there in a moment.

@@ -53,10 +53,10 @@ local_login_ended
         help: Sign in again in Claude Code on this computer.
     on studio: The sign-in of Claude Code for Z.AI has ended.
         help: Sign in again in Claude Code on studio.
-    provider without a name: The sign-in of Claude Code for Newer Than This has ended.
-        help: Sign in again in Claude Code on this computer.
     program without a name: The sign-in of newer-than-this for Z.AI has ended.
         help: Sign in again in newer-than-this on this computer.
+    provider without a name: The sign-in of Claude Code for Newer Than This has ended.
+        help: Sign in again in Claude Code on this computer.
 
 needs_owner
     all: This account isn’t allowed to see the billing of Z.AI.

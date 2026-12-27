@@ -53,10 +53,10 @@ local_login_ended
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
     on studio: La connexion à Z.AI dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur studio.
-    provider without a name: La connexion à Newer Than This dans Claude Code n’est plus valable.
-        help: Reconnectez-vous dans Claude Code sur cet ordinateur.
     program without a name: La connexion à Z.AI dans newer-than-this n’est plus valable.
         help: Reconnectez-vous dans newer-than-this sur cet ordinateur.
+    provider without a name: La connexion à Newer Than This dans Claude Code n’est plus valable.
+        help: Reconnectez-vous dans Claude Code sur cet ordinateur.
 
 needs_owner
     all: Ce compte n’a pas le droit de voir la facturation de Z.AI.

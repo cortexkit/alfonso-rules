@@ -1,0 +1,137 @@
+cannot_read_data
+    all: Model Catalog isn’t allowed to open its data, so it offers no models.
+        help: Check that your account may open and change its files. Then restart Model Catalog.
+        in English
+
+catalog_installing
+    all: Model Catalog is checking and loading its catalog. Until that is done, it offers no models.
+        help: If this lasts for more than 15 minutes, restart Model Catalog.
+        in English
+
+catalog_rechecking
+    all: Model Catalog is checking its catalog again. Your models stay available.
+        help: If this lasts for more than 15 minutes, restart Model Catalog.
+        in English
+
+catalog_reloaded
+    all: Model Catalog found a fault in its data and loaded the catalog again.
+        help: Check that your own grades are complete.
+        in English
+
+catalog_update_slow
+    all: An update of the catalog takes longer than usual. Your models stay available.
+        help: If this lasts for more than 15 minutes, restart Model Catalog.
+        in English
+
+catalog_update_unusable
+    all: Model Catalog couldn’t use the newest update of the catalog. It keeps trying by itself.
+        help: If this lasts for more than a day, look for a newer version.
+        in English
+
+catalog_withdrawn
+    all: This catalog was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
+        help: Look for a newer version.
+        in English
+
+checking
+    all: Model Catalog is looking for new models and prices. The ones you have stay available.
+        in English
+
+checks_stopped
+    all: Model Catalog has stopped looking for new models and prices. The ones you have stay available.
+        help: Restart Model Catalog.
+        in English
+
+clock_behind
+    all: The clock of this computer is 1:30 behind, so new prices can start too late here.
+        help: Set the clock.
+        in English
+    on studio: The clock of studio is 1:30 behind, so new prices can start too late there.
+        help: Set the clock.
+        in English
+
+clock_or_certificate_date
+    all: Model Catalog can’t connect, because the date or time of this computer may be wrong.
+        help: Set the clock. It then connects by itself.
+        in English
+    on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
+        help: Set the clock. It then connects by itself.
+        in English
+
+connection_not_secure
+    all: Model Catalog can’t connect securely.
+        help: If this network has a sign-in page, open it in your browser. On a company network, your IT department can help.
+        in English
+
+could_not_start
+    all: Model Catalog couldn’t start, so it offers no models.
+        help: Restart Model Catalog.
+        in English
+
+data_damaged
+    all: The data of Model Catalog may be damaged.
+        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
+        in English
+
+data_damaged_closed
+    all: The data of Model Catalog is damaged, so it offers no models.
+        help: Put a backup in its place, or start with empty data. The catalog loads again by itself. Only your own grades, marks and corrections come from the backup.
+        in English
+
+data_from_newer_version
+    all: Model Catalog is older than its data, so it offers no models.
+        help: Install the newest version.
+        in English
+
+data_wont_open
+    all: Model Catalog can’t open its data at the moment, so it offers no models. It keeps trying by itself.
+        help: If this lasts, check that the disk has free space, or restart the computer.
+        in English
+
+disk_full
+    all: The disk is too full for new models and prices.
+        help: Make some room. Model Catalog then goes on by itself.
+        in English
+
+disk_full_closed
+    all: The disk is full, so Model Catalog can’t start and offers no models.
+        help: Make some room. It then starts by itself within a minute.
+        in English
+
+file_not_saved
+    all: Model Catalog can’t save one of its files. It keeps trying by itself.
+        help: Check that your account may change the files in its data folder.
+        in English
+
+first_catalog_loading
+    all: Model Catalog is loading its first catalog. The models are usually there within a minute.
+        in English
+
+news_delayed
+    all: News about models and prices can reach other parts of CortexKit a little later at the moment.
+        in English
+
+own_entries_not_backed_up
+    all: Your own grades, marks and corrections aren’t backed up at the moment.
+        help: Check that the disk has free space. Then restart Model Catalog.
+        in English
+
+proxy_unreachable
+    all: Model Catalog can’t get through this network’s proxy.
+        help: Check the proxy address in the settings. On a company network, your IT department can help.
+        in English
+
+server_answer_unusable
+    all: Model Catalog gets no usable answer from its server. It keeps trying by itself.
+        help: If this network has a sign-in page, open it in your browser. Otherwise just wait.
+        in English
+
+server_unreachable
+    all: Model Catalog can’t reach its server. It keeps trying by itself.
+        help: Check your internet connection. If other websites work, just wait.
+        in English
+
+starting
+    all: Model Catalog is starting. Its models are there in a moment.
+        in English
+

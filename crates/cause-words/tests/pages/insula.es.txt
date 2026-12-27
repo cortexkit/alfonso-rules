@@ -53,10 +53,10 @@ local_login_ended
         help: Vuelve a iniciar sesión en Claude Code en este equipo.
     on studio: La sesión de Z.AI en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en studio.
-    provider without a name: La sesión de Newer Than This en Claude Code ya no es válida.
-        help: Vuelve a iniciar sesión en Claude Code en este equipo.
     program without a name: La sesión de Z.AI en newer-than-this ya no es válida.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
+    provider without a name: La sesión de Newer Than This en Claude Code ya no es válida.
+        help: Vuelve a iniciar sesión en Claude Code en este equipo.
 
 needs_owner
     all: Esta cuenta no tiene permiso para ver la facturación de Z.AI.

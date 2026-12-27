@@ -17,6 +17,7 @@ fn all_sentences_read_as_they_did() {
     for language in Language::ALL {
         for (module, page) in [
             ("general", general(language)),
+            ("fusiform", module("fusiform", language)),
             ("insula", module("insula", language)),
             ("example", module("example", language)),
         ] {

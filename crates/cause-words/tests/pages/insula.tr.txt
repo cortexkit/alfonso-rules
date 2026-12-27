@@ -53,10 +53,10 @@ local_login_ended
         help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
     on studio: Claude Code programındaki Z.AI oturumu sona erdi.
         help: studio bilgisayarında Claude Code programında yeniden oturum açın.
-    provider without a name: Claude Code programındaki Newer Than This oturumu sona erdi.
-        help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
     program without a name: newer-than-this programındaki Z.AI oturumu sona erdi.
         help: Bu bilgisayarda newer-than-this programında yeniden oturum açın.
+    provider without a name: Claude Code programındaki Newer Than This oturumu sona erdi.
+        help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
 
 needs_owner
     all: Bu hesabın Z.AI faturalarını görme izni yok.

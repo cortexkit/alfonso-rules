@@ -53,10 +53,10 @@ local_login_ended
         help: Melde dich auf diesem Computer in Claude Code neu an.
     on studio: Die Anmeldung für Z.AI in Claude Code gilt nicht mehr.
         help: Melde dich auf studio in Claude Code neu an.
-    provider without a name: Die Anmeldung für Newer Than This in Claude Code gilt nicht mehr.
-        help: Melde dich auf diesem Computer in Claude Code neu an.
     program without a name: Die Anmeldung für Z.AI in newer-than-this gilt nicht mehr.
         help: Melde dich auf diesem Computer in newer-than-this neu an.
+    provider without a name: Die Anmeldung für Newer Than This in Claude Code gilt nicht mehr.
+        help: Melde dich auf diesem Computer in Claude Code neu an.
 
 needs_owner
     all: Dieses Konto darf die Abrechnung von Z.AI nicht sehen.

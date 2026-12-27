@@ -60,6 +60,10 @@ part_waits_for_settings
     module without a name: «newer-than-this» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
         help: Revisa los cambios que esperan tu aprobación.
 
+update_cut_off
+    all: La última actualización terminó sin comunicar el resultado.
+        help: Vuelve a iniciar la actualización. Terminará lo que falte o lo deshará.
+
 verify_another_open
     all: CortexKit sigue esperando la respuesta a un «Verifica que eres tú» anterior.
         help: Responde a esa pregunta o ciérrala, y vuelve a intentarlo.
@@ -99,13 +103,18 @@ verify_nobody_here
     on one without a name: Nadie ha iniciado sesión en ese equipo, así que no se pudo mostrar «Verifica que eres tú».
         help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
 
+verify_not_for_root
+    all: CortexKit funciona en este equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+        help: Instala y usa CortexKit con tu propia cuenta de usuario.
+    on studio: CortexKit funciona en studio con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+        help: Instala y usa CortexKit con tu propia cuenta de usuario.
+    on one without a name: CortexKit funciona en ese equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+        help: Instala y usa CortexKit con tu propia cuenta de usuario.
+
 verify_not_possible
-    all: «Verifica que eres tú» no funciona en este equipo, o al menos no con la cuenta de usuario que se utilizó.
-        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
-    on studio: «Verifica que eres tú» no funciona en studio, o al menos no con la cuenta de usuario que se utilizó.
-        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
-    on one without a name: «Verifica que eres tú» no funciona en ese equipo, o al menos no con la cuenta de usuario que se utilizó.
-        help: Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
+    all: «Verifica que eres tú» no funciona en este equipo.
+    on studio: «Verifica que eres tú» no funciona en studio.
+    on one without a name: «Verifica que eres tú» no funciona en ese equipo.
 
 verify_only_in_app
     all: Esto no se puede confirmar desde un terminal.

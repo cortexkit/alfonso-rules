@@ -17,6 +17,10 @@ answer_not_understood
     provider without a name: Newer Than This hat auf eine Weise geantwortet, die diese Version von „Nutzungslimits“ nicht lesen kann.
         help: Aktualisiere „Nutzungslimits“.
 
+failed_inside
+    all: In „Nutzungslimits“ ist ein Fehler aufgetreten, deshalb können die Zahlen falsch sein.
+        help: CortexKit startet diesen Teil von selbst neu.
+
 internal_fault
     all: „Nutzungslimits“ konnte dieses Konto nicht lesen. Es wird automatisch noch einmal versucht.
 
@@ -94,6 +98,10 @@ not_from_here
 not_set_up
     all: Für Z.AI ist weder eine Anmeldung noch ein Schlüssel gespeichert.
     provider without a name: Für Newer Than This ist weder eine Anmeldung noch ein Schlüssel gespeichert.
+
+old_settings_file
+    all: Eine Einstellungsdatei aus einer alten Version ist noch da. Sie wird nicht mehr verwendet.
+        help: Du kannst sie löschen.
 
 payment_method_missing
     all: Z.AI verlangt zuerst eine Zahlungsmethode.

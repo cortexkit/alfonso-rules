@@ -346,7 +346,11 @@ older_data_here = { $computer ->
         [unnamed] A paired device knows newer keys of that computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
        *[other] A paired device knows newer keys of { $computer } than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
     }
-    .help = Unpair the two, then pair them again.
+    .help = { $device ->
+        [missing] Unpair the two, then pair them again.
+        [unnamed] Unpair the two, then pair them again.
+       *[other] Unpair { $device }, then pair it again.
+    }
 # The computer no longer knows how an earlier change ended.
 outcome_forgotten = { $target ->
         [unnamed] That computer no longer knows how this ended.

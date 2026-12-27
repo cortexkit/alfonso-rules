@@ -7,6 +7,8 @@ address_not_allowed = La dirección de { $provider } en los ajustes no se puede 
     }
 answer_not_understood = { $company } respondió de una forma que esta versión de «{ -usage-limits }» no puede leer.
     .help = Actualiza «{ -usage-limits }».
+failed_inside = Se produjo un error en «{ -usage-limits }», así que las cifras pueden ser incorrectas.
+    .help = { -cortexkit } reinicia esa parte automáticamente.
 internal_fault = «{ -usage-limits }» no pudo leer esta cuenta. Se volverá a intentar automáticamente.
 key_lacks_right = Esta clave de API de { $provider } no tiene permiso para leer los límites.
     .help = Dale ese permiso en { $provider } o guarda otra clave.
@@ -40,6 +42,8 @@ no_recent_reading = No hay datos recientes de { $program }.
 no_reset_left = A esta cuenta de { $provider } no le quedan restablecimientos guardados.
 not_from_here = Los restablecimientos guardados solo se pueden usar en Alfonso.
 not_set_up = No hay ninguna sesión ni ninguna clave de API de { $provider }.
+old_settings_file = Todavía hay un archivo de ajustes de una versión antigua. Ya no se usa.
+    .help = Puedes eliminarlo.
 payment_method_missing = { $company } pide primero un método de pago.
     .help = Añade uno en { $company }.
 person_needed = Varias personas comparten este espacio de trabajo.

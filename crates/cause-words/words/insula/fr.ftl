@@ -7,6 +7,8 @@ address_not_allowed = L’adresse de { $provider } dans les réglages ne peut pa
     }
 answer_not_understood = { $company } a répondu d’une façon que cette version de « { -usage-limits } » ne sait pas lire.
     .help = Mettez « { -usage-limits } » à jour.
+failed_inside = Une erreur s’est produite dans « { -usage-limits } », les chiffres peuvent donc être faux.
+    .help = { -cortexkit } redémarre cette partie automatiquement.
 internal_fault = « { -usage-limits } » n’a pas pu lire ce compte. Un nouvel essai se fera automatiquement.
 key_lacks_right = Cette clé de { $provider } n’a pas le droit de lire les limites.
     .help = Donnez-lui ce droit chez { $provider } ou enregistrez une autre clé.
@@ -40,6 +42,8 @@ no_recent_reading = Il n’y a pas de chiffres récents de { $program }.
 no_reset_left = Ce compte { $provider } n’a plus de réinitialisation en réserve.
 not_from_here = Les réinitialisations en réserve ne peuvent être utilisées que dans Alfonso.
 not_set_up = Aucune session ni clé n’est enregistrée pour { $provider }.
+old_settings_file = Un fichier de réglages d’une ancienne version est encore là. Il n’est plus utilisé.
+    .help = Vous pouvez le supprimer.
 payment_method_missing = { $company } demande d’abord un moyen de paiement.
     .help = Ajoutez-en un chez { $company }.
 person_needed = Plusieurs personnes partagent cet espace de travail.

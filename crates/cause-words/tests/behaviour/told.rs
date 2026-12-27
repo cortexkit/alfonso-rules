@@ -147,6 +147,22 @@ fn a_button_that_restarts_is_for_the_part_that_has_stopped_and_never_for_the_ser
         assert!(itself.help.is_some() && itself.command.is_some());
         assert_eq!(itself.step, None);
     }
+    // `ck` finds what is wrong with other parts. If it can't say with which one, there's nothing to restart.
+    let of_a_part = stopped(
+        "ck",
+        "module_unhealthy",
+        json!({"module": {"id": "insula"}}),
+    );
+    assert_eq!(
+        (of_a_part.step, of_a_part.about.as_str()),
+        (Some(Step::RestartModule), "insula")
+    );
+    let of_none = stopped("ck", "module_unhealthy", json!({}));
+    assert_eq!(
+        text(&of_none.says),
+        "A part of CortexKit reports that it isn’t working."
+    );
+    assert_eq!(of_none.step, None);
     // Without the part, only the sentence of the group is true, and that one has no button.
     for nobody in [
         json!({}),

@@ -20,6 +20,8 @@ part_switched_off = « { $module } » est désactivé.
     .help = Activez-le si vous voulez l’utiliser.
 part_waits_for_settings = « { $module } » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
     .help = Regardez les modifications qui attendent votre approbation.
+update_cut_off = La dernière mise à jour s’est terminée sans indiquer son résultat.
+    .help = Relancez la mise à jour. Elle terminera ce qui reste à faire ou l’annulera.
 verify_another_open = Une question « Confirmez que c’est vous » posée plus tôt attend encore une réponse.
     .help = Répondez à cette question ou fermez-la, puis réessayez.
 verify_declined = La réponse à « Confirmez que c’est vous » a été non.
@@ -43,12 +45,17 @@ verify_nobody_here = { $computer ->
        *[other] Personne n’a ouvert de session sur { $computer }, donc « Confirmez que c’est vous » n’a pas pu s’afficher.
     }
     .help = Ouvrez une session directement sur l’ordinateur, puis réessayez.
-verify_not_possible = { $computer ->
-        [here] « Confirmez que c’est vous » ne fonctionne pas sur cet ordinateur, ou du moins pas avec le compte utilisateur employé.
-        [unnamed] « Confirmez que c’est vous » ne fonctionne pas sur l’ordinateur, ou du moins pas avec le compte utilisateur employé.
-       *[other] « Confirmez que c’est vous » ne fonctionne pas sur { $computer }, ou du moins pas avec le compte utilisateur employé.
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } fonctionne sur cet ordinateur avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
+        [unnamed] { -cortexkit } fonctionne sur l’ordinateur avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
+       *[other] { -cortexkit } fonctionne sur { $computer } avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
     }
-    .help = Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
+    .help = Installez et utilisez { -cortexkit } avec votre propre compte utilisateur.
+verify_not_possible = { $computer ->
+        [here] « Confirmez que c’est vous » ne fonctionne pas sur cet ordinateur.
+        [unnamed] « Confirmez que c’est vous » ne fonctionne pas sur l’ordinateur.
+       *[other] « Confirmez que c’est vous » ne fonctionne pas sur { $computer }.
+    }
 verify_only_in_app = Cela ne peut pas être confirmé depuis un terminal.
     .help = Faites-le dans Alfonso.
 verify_timed_out = Personne n’a répondu à temps à « Confirmez que c’est vous ».

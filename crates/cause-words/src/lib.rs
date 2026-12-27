@@ -72,8 +72,9 @@ pub use sentences::Where;
 
 use listed::{Note, known_group};
 
-/// The ids of the CortexKit service itself, which starts all the other parts.
-const SERVICE: [&str; 2] = ["subc", "daemon"];
+/// The ids of the CortexKit service itself, which starts all the other parts, and of the program `ck`, which installs and checks them. The
+/// causes of `ck` are about other parts, so one that names no part leaves nothing that a button could restart.
+const SERVICE: [&str; 3] = ["subc", "daemon", "ck"];
 
 /// What the app asked for when it got the causes.
 #[derive(Clone, Debug)]

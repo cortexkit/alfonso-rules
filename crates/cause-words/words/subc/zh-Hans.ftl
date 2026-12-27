@@ -20,6 +20,8 @@ part_switched_off = “{ $module }”已关闭。
     .help = 如果你想使用它，请将它开启。
 part_waits_for_settings = “{ $module }”的设置或程序有一项更改需要批准，批准后它才能启动。
     .help = 请查看正在等待你批准的更改。
+update_cut_off = 上一次更新结束时没有报告结果。
+    .help = 请重新开始更新。它会完成剩下的部分，或将其撤销。
 verify_another_open = { -cortexkit } 还在等待之前一次“请验证身份”的回答。
     .help = 请先回答或关闭那个问题，然后重试。
 verify_declined = 对“请验证身份”的回答是“否”。
@@ -43,12 +45,17 @@ verify_nobody_here = { $computer ->
        *[other] { $computer } 上没有人登录，因此无法显示“请验证身份”。
     }
     .help = 请直接在电脑上登录，然后重试。
-verify_not_possible = { $computer ->
-        [here] “请验证身份”无法在这台电脑上使用，或者至少不适用于所用的用户账户。
-        [unnamed] “请验证身份”无法在那台电脑上使用，或者至少不适用于所用的用户账户。
-       *[other] “请验证身份”无法在 { $computer } 上使用，或者至少不适用于所用的用户账户。
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } 在这台电脑上以“root”账户运行，而“请验证身份”不适用于这个账户。
+        [unnamed] { -cortexkit } 在那台电脑上以“root”账户运行，而“请验证身份”不适用于这个账户。
+       *[other] { -cortexkit } 在 { $computer } 上以“root”账户运行，而“请验证身份”不适用于这个账户。
     }
-    .help = 如果用的是“root”账户，请改用你自己在电脑上的用户账户。
+    .help = 请用你自己的用户账户安装并使用 { -cortexkit }。
+verify_not_possible = { $computer ->
+        [here] “请验证身份”无法在这台电脑上使用。
+        [unnamed] “请验证身份”无法在那台电脑上使用。
+       *[other] “请验证身份”无法在 { $computer } 上使用。
+    }
 verify_only_in_app = 这无法在终端中确认。
     .help = 请在 Alfonso 中操作。
 verify_timed_out = 没有人及时回答“请验证身份”。

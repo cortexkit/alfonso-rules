@@ -60,6 +60,10 @@ part_waits_for_settings
     module without a name: Ayarlarındaki veya programındaki bir değişiklik onaylanana kadar newer-than-this başlatılamıyor.
         help: Onayınızı bekleyen değişikliklere bakın.
 
+update_cut_off
+    all: Son güncelleme, nasıl sonuçlandığını bildirmeden sona erdi.
+        help: Güncellemeyi yeniden başlatın. Kalan işleri tamamlar veya geri alır.
+
 verify_another_open
     all: CortexKit hâlâ önceki bir “Siz olduğunuzu doğrulayın” sorusuna cevap bekliyor.
         help: O soruyu cevaplayın veya kapatın, sonra yeniden deneyin.
@@ -99,13 +103,18 @@ verify_nobody_here
     on one without a name: O bilgisayarda kimse oturum açmamış, bu yüzden “Siz olduğunuzu doğrulayın” sorusu gösterilemedi.
         help: Bilgisayarın başında oturum açın, sonra yeniden deneyin.
 
+verify_not_for_root
+    all: CortexKit bu bilgisayarda “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
+        help: CortexKit yazılımını kendi kullanıcı hesabınızla kurun ve kullanın.
+    on studio: CortexKit studio bilgisayarında “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
+        help: CortexKit yazılımını kendi kullanıcı hesabınızla kurun ve kullanın.
+    on one without a name: CortexKit o bilgisayarda “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
+        help: CortexKit yazılımını kendi kullanıcı hesabınızla kurun ve kullanın.
+
 verify_not_possible
-    all: “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
-        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
-    on studio: “Siz olduğunuzu doğrulayın”, studio bilgisayarında çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
-        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
-    on one without a name: “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
-        help: “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
+    all: “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor.
+    on studio: “Siz olduğunuzu doğrulayın”, studio bilgisayarında çalışmıyor.
+    on one without a name: “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
 
 verify_only_in_app
     all: Bu, terminalden onaylanamaz.

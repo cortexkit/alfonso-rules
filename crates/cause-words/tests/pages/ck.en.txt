@@ -1,0 +1,1651 @@
+account_deletion_pending
+    all: Your CortexKit account is waiting to be deleted. That happens on 15/01/2027 at the earliest.
+        help: Cancel the deletion if you want to keep your account.
+    without at: Your CortexKit account is waiting to be deleted.
+        help: Cancel the deletion if you want to keep your account.
+
+account_has_no_password
+    all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on studio: Your account on studio has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on one without a name: Your account on that computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+
+administrator_needed
+    all: Your account on this computer isn’t allowed to make this change.
+        help: Somebody with an administrator account on the computer can finish the setup.
+    on studio: Your account on studio isn’t allowed to make this change.
+        help: Somebody with an administrator account on the computer can finish the setup.
+    on one without a name: Your account on that computer isn’t allowed to make this change.
+        help: Somebody with an administrator account on the computer can finish the setup.
+
+agent_bad_command
+    all: The doctor’s assistant can’t do that right now.
+
+agent_busy
+    all: The doctor’s assistant is still answering.
+        help: Wait for its answer, or stop it.
+
+agent_failed
+    all: The doctor’s assistant couldn’t go on.
+        help: If you still need help, start a new conversation with it.
+
+agent_provider_failed
+    all: The AI provider didn’t answer your question to the doctor’s assistant.
+        help: Try again later.
+
+agent_setup_failed
+    all: The doctor’s assistant couldn’t be installed.
+        help: Check the internet connection, then try again.
+
+agent_sign_in_failed
+    all: The doctor’s assistant couldn’t use the new sign-in.
+        help: Check that the account or the key is the right one, then try again.
+
+agent_sign_in_needed
+    all: The doctor’s assistant needs a sign-in of its own.
+        help: Sign in for it, or give it an API key.
+
+already_opened
+    all: Setup has already opened the app once and can’t check it a second time.
+        help: Open the app yourself.
+
+app_being_placed
+    all: The new version of the app is being installed right now.
+
+app_changed
+    all: model.json was changed after it was installed.
+        help: Install it again.
+    without app: An app was changed after it was installed.
+        help: Install it again.
+
+app_did_not_open
+    all: The app passed its check, but it didn’t open.
+        help: Try to open it once more.
+
+app_files_differ
+    all: The app’s files aren’t the ones that were downloaded and checked, so the app wasn’t opened.
+        help: Install the app again before you open it.
+
+app_is_open
+    all: The app or a part of it is still running, so the new version isn’t installed yet.
+        help: Quit the app. Then the new version can be installed.
+
+app_link_changed
+    all: model.json opens a different program now than the one that was installed.
+        help: Install it again.
+    without app: An app opens a different program now than the one that was installed.
+        help: Install it again.
+
+app_missing
+    all: model.json was installed, but it’s missing now.
+        help: Install it again.
+    without app: An app that was installed is missing now.
+        help: Install it again.
+
+app_not_placed
+    all: The new version of the app was downloaded, but it couldn’t be installed.
+        help: Start the update again.
+
+app_only
+    all: The safety level doesn’t allow joining your computers in this way.
+        help: Do it in Alfonso.
+
+app_state_unknown
+    all: It wasn’t clear whether the app was open, so the update left it as it is.
+        help: The new version of the app comes with the next update.
+
+approval_timed_out
+    all: Nobody answered “Verify it’s you” in time.
+        help: Try again and answer the question.
+
+approved_settings_unreadable
+    all: CortexKit can’t read your approved settings.
+        help: Approve the settings again.
+
+asked_too_often
+    all: “Verify it’s you” was answered with no a moment ago, so the next question has to wait.
+        help: Try again in 1:30.
+    without wait: “Verify it’s you” was answered with no a moment ago, so the next question has to wait.
+        help: Try again in a moment.
+
+backup_not_possible
+    all: CortexKit couldn’t make a backup before the update.
+        help: Check that the disk isn’t full before you decide to update without a backup.
+
+bad_args
+    all: This version of CortexKit doesn’t understand what was asked for, so it can’t join your computers.
+        help: Update CortexKit.
+
+bootstrap_release_mismatch
+    all: This setup program doesn’t fit the version of CortexKit that it should install.
+        help: Download the newest setup program and start that one.
+
+cancel_hub_unavailable
+    all: Joining can’t be cancelled yet, because there’s no connection to your main computer.
+        help: Try again in a moment.
+
+cancel_unconfirmed
+    all: It isn’t clear whether joining was cancelled.
+        help: Check which main computer you’re using before you try again.
+
+cancel_verify_declined
+    all: Joining wasn’t cancelled, because it wasn’t confirmed that it’s you.
+        help: If you want to cancel it, try again and answer the question.
+
+cancel_verify_unavailable
+    all: Joining wasn’t cancelled, because “Verify it’s you” couldn’t be shown on this computer.
+        help: Try again when you’re at that computer.
+    on studio: Joining wasn’t cancelled, because “Verify it’s you” couldn’t be shown on studio.
+        help: Try again when you’re at that computer.
+    on one without a name: Joining wasn’t cancelled, because “Verify it’s you” couldn’t be shown on that computer.
+        help: Try again when you’re at that computer.
+
+cannot_verify
+    all: “Verify it’s you” couldn’t be shown on this computer, so nothing was approved.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+    on studio: “Verify it’s you” couldn’t be shown on studio, so nothing was approved.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+    on one without a name: “Verify it’s you” couldn’t be shown on that computer, so nothing was approved.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+
+check_diagnostic
+    all: The check has noted details about Credential Vault that can help if you ask for support.
+    module without a name: The check has noted details about newer-than-this that can help if you ask for support.
+    without module: The check has noted details that can help if you ask for support.
+
+check_failed
+    all: The check of Credential Vault couldn’t be finished.
+        help: Let CortexKit check itself again. If that doesn’t help, ask for help at cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+    module without a name: The check of newer-than-this couldn’t be finished.
+        help: Let CortexKit check itself again. If that doesn’t help, ask for help at cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+    without module: A part of the check couldn’t be finished.
+        help: Let CortexKit check itself again. If that doesn’t help, ask for help at cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+
+check_skipped
+    all: The check of Credential Vault wasn’t done completely.
+    module without a name: The check of newer-than-this wasn’t done completely.
+    without module: A part of the check wasn’t done completely.
+
+check_timed_out
+    all: The check of Credential Vault took too long.
+        help: Let CortexKit check itself again in a moment.
+        command: ck doctor
+    module without a name: The check of newer-than-this took too long.
+        help: Let CortexKit check itself again in a moment.
+        command: ck doctor
+    without module: A part of the check took too long.
+        help: Let CortexKit check itself again in a moment.
+        command: ck doctor
+
+ckni
+    all: Joining your computers needs answers from you, and this program can’t ask you.
+        help: Do it in Alfonso.
+
+computer_not_supported
+    all: CortexKit isn’t available for this kind of computer.
+
+computer_unavailable
+    all: studio can’t be reached. It may be off, asleep or offline.
+        help: Check that it’s on and connected, then try again.
+    computer without a name: That computer can’t be reached. It may be off, asleep or offline.
+        help: Check that it’s on and connected, then try again.
+
+contents_unread
+    all: CortexKit couldn’t find out which Fonsos and projects are on this computer.
+        help: Try again in a moment.
+    on studio: CortexKit couldn’t find out which Fonsos and projects are on studio.
+        help: Try again in a moment.
+    on one without a name: CortexKit couldn’t find out which Fonsos and projects are on that computer.
+        help: Try again in a moment.
+
+daemon_busy
+    all: The CortexKit service is running, but it didn’t answer in time.
+        help: Let CortexKit check itself again in a moment.
+        command: ck doctor
+
+daemon_connection_lost
+    all: The connection to the CortexKit service was lost during the check.
+        help: Let CortexKit check itself again.
+        command: ck doctor
+
+daemon_cpu_high
+    all: The CortexKit service is keeping the processor busier than usual.
+        help: If this continues, let CortexKit check itself again.
+        command: ck doctor
+
+daemon_not_answering
+    all: The CortexKit service isn’t answering.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+daemon_override_not_answering
+    all: The CortexKit service that was chosen for this check isn’t answering.
+        help: Check that the right one was chosen.
+
+declined
+    all: Your computers weren’t joined, because it wasn’t confirmed that it’s you.
+        help: Try again and answer the question.
+
+devices_unavailable
+    all: Your paired computers can’t be shown yet, because Connected Devices didn’t answer.
+        help: Try again in a moment.
+
+disk_low_space
+    all: The disk that CortexKit uses is almost full. Only 5 MB are free.
+        help: Free up some space.
+    without free: The disk that CortexKit uses is almost full.
+        help: Free up some space.
+
+disk_too_full
+    all: There isn’t enough free space on the disk. 5 MB are needed.
+        help: Free up some space, then try again.
+    without needed: There isn’t enough free space on the disk.
+        help: Free up some space, then try again.
+
+doctor_context_refused
+    all: The check couldn’t use the extra details that it was given.
+        help: Let CortexKit check itself without them.
+        command: ck doctor
+
+doctor_nested_fix_refused
+    all: The doctor’s assistant can’t start this fix itself.
+        help: Let CortexKit check itself again, and choose the fix there.
+        command: ck doctor
+
+doctor_usage
+    all: The check was started with options that are missing or don’t go together.
+
+download_damaged
+    all: The downloaded file is damaged or isn’t the right one.
+        help: Download it again.
+
+download_failed
+    all: The download didn’t finish.
+        help: Check the internet connection, then try again.
+
+download_missing
+    all: Setup can’t check the app, because the downloaded file isn’t there any more.
+        help: Open the app yourself.
+
+files_not_saved
+    all: Setup couldn’t save a file that it needs.
+        help: Check that the disk isn’t full and that your account is allowed to save files there. Then try again.
+
+fix_applied
+    all: The part reports that the fix is done.
+
+fix_failed
+    all: The part couldn’t carry out the fix.
+        help: Let CortexKit check itself again.
+        command: ck doctor
+
+fix_finding_gone
+    all: The problem that this fix was for isn’t there any more.
+
+fix_no_result
+    all: It isn’t clear whether the fix worked, because the part didn’t report back.
+        help: Let CortexKit check itself again before you try the fix once more.
+        command: ck doctor
+
+fix_not_available
+    all: There’s no fix to choose for this problem.
+        help: Read what the check advises.
+
+fix_not_safe_to_run
+    all: The fix wasn’t carried out, because that wouldn’t have been safe.
+        help: Let CortexKit check itself again before you try the fix once more.
+        command: ck doctor
+
+fix_not_verified
+    all: The part couldn’t be stopped for the fix, because it wasn’t confirmed that it’s you.
+        help: Try again and answer the question.
+
+fix_plan_changed
+    all: The fix would do something else now than what you looked at.
+        help: Let CortexKit check itself again, and look at the new fix.
+        command: ck doctor
+
+fix_program_changed
+    all: The program of the part changed in the meantime, so the fix wasn’t started.
+        help: Let CortexKit check itself again before you try the fix once more.
+        command: ck doctor
+
+fix_refused
+    all: The part refused to carry out the fix.
+        help: Let CortexKit check itself again before you try the fix once more.
+        command: ck doctor
+
+fix_restart_failed
+    all: After the fix, the part couldn’t be put back to how it was before: running or stopped.
+        help: Check whether it’s running, and start it if you need it.
+
+fix_risky_not_allowed
+    all: This fix is risky, so it runs only if you allow it.
+        help: Read what it does before you allow it.
+
+fix_stop_failed
+    all: The part couldn’t be stopped for the fix.
+        help: Let CortexKit check itself again before you try the fix once more.
+        command: ck doctor
+
+folder_has_unknown_files
+    all: The folder for CortexKit isn’t empty, and setup doesn’t know what’s in it.
+
+folder_permissions
+    all: Other accounts on this computer may have access to files of CortexKit.
+        help: Restrict access to your account.
+    on studio: Other accounts on studio may have access to files of CortexKit.
+        help: Restrict access to your account.
+    on one without a name: Other accounts on that computer may have access to files of CortexKit.
+        help: Restrict access to your account.
+
+fonso_stays_behind
+    all: Lark stays behind.
+        help: It runs on studio.
+    fonso without a name: A Fonso stays behind.
+        help: It runs on studio.
+    without fonso: model.json stays behind.
+        help: It runs on studio.
+    computer without a name: Lark stays behind.
+        help: It runs on another computer.
+    without computer: Lark stays behind.
+        help: It runs on model.json.
+
+hub_change_refused
+    all: Connected Devices refused to change to the other main computer.
+        help: Check for updates on all your computers, then try again.
+
+hub_change_unconfirmed
+    all: It isn’t clear which main computer you’re using now.
+        help: Check that before you try again.
+
+hub_changed
+    all: studio changed to another main computer while you were joining the two.
+        help: Try again, and look at what comes along once more.
+    computer without a name: The other computer changed to another main computer while you were joining the two.
+        help: Try again, and look at what comes along once more.
+
+hub_not_named
+    all: studio hasn’t said yet which main computer it uses.
+        help: Check that it’s on and connected, then try again.
+    computer without a name: The other computer hasn’t said yet which main computer it uses.
+        help: Check that it’s on and connected, then try again.
+
+hub_peer_away
+    all: There’s no connection to studio, your main computer. Until it’s back, nothing changes in shared projects.
+        help: Check that your main computer is on and connected.
+    computer without a name: There’s no connection to your main computer. Until it’s back, nothing changes in shared projects.
+        help: Check that your main computer is on and connected.
+
+hub_signed_out
+    all: studio, your main computer, can’t be reached, because the sign-in to your CortexKit account has ended.
+        help: Sign in again.
+    computer without a name: Your main computer can’t be reached, because the sign-in to your CortexKit account has ended.
+        help: Sign in again.
+
+hub_unavailable
+    all: studio, your main computer, didn’t answer.
+        help: Check that it’s on and connected, then try again.
+    computer without a name: Your main computer didn’t answer.
+        help: Check that it’s on and connected, then try again.
+
+hub_unknown
+    all: It isn’t clear which main computer studio uses.
+        help: Check for updates on all your computers, then try again.
+    computer without a name: It isn’t clear which main computer the other computer uses.
+        help: Check for updates on all your computers, then try again.
+
+hub_verify_busy
+    all: CortexKit is still waiting for an earlier “Verify it’s you”.
+        help: Answer or close that question, then try again.
+
+hub_verify_needs_password
+    all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on studio: Your account on studio has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on one without a name: Your account on that computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password, then try again.
+
+hub_verify_needs_service
+    all: “Verify it’s you” doesn’t work on this computer, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it. Then try again.
+    on studio: “Verify it’s you” doesn’t work on studio, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it. Then try again.
+    on one without a name: “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it. Then try again.
+
+hub_verify_needs_setup
+    all: This computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on studio: studio isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on one without a name: That computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+hub_verify_no_presence
+    all: “Verify it’s you” couldn’t be shown on this computer.
+        help: Unlock its screen, then try again there.
+    on studio: “Verify it’s you” couldn’t be shown on studio.
+        help: Unlock its screen, then try again there.
+    on one without a name: “Verify it’s you” couldn’t be shown on that computer.
+        help: Unlock its screen, then try again there.
+
+hub_verify_root_user
+    all: CortexKit runs with the account “root” on this computer, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+    on studio: CortexKit runs with the account “root” on studio, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+    on one without a name: CortexKit runs with the account “root” on that computer, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+
+hub_verify_timed_out
+    all: Nobody answered “Verify it’s you” in time.
+        help: Try again and answer the question.
+
+install_layout_old
+    all: The program “ck” is still in its old place on the disk.
+        help: Run the setup again. It moves the program to its new place.
+        command: ck setup
+
+install_records_unreadable
+    all: CortexKit can’t update, because the record of what’s installed can’t be read.
+        help: Let CortexKit check itself, then try again.
+        command: ck doctor
+
+installation_needs_repair
+    all: Something is wrong with CortexKit on this computer, so setup can’t change it yet.
+        help: Let CortexKit check itself, and use the fixes that it offers. Then try again.
+        command: ck doctor
+    on studio: Something is wrong with CortexKit on studio, so setup can’t change it yet.
+        help: Let CortexKit check itself, and use the fixes that it offers. Then try again.
+        command: ck doctor
+    on one without a name: Something is wrong with CortexKit on that computer, so setup can’t change it yet.
+        help: Let CortexKit check itself, and use the fixes that it offers. Then try again.
+        command: ck doctor
+
+installer_too_new
+    all: The version that can be downloaded at the moment is too old for this setup program.
+        help: Try again later.
+
+issue_no_targets
+    all: There’s no report that can be published on GitHub.
+
+issue_not_confirmed
+    all: It isn’t clear whether the report was published on GitHub.
+        help: Look on GitHub whether it’s there before you try again.
+
+issue_preview_changed
+    all: The report has changed since the preview, or it would go somewhere else now.
+        help: Look at a new preview.
+
+issue_sign_in_unavailable
+    all: The report couldn’t be published, because GitHub CLI isn’t signed in.
+        help: Sign in to GitHub CLI, then try again.
+
+join_agent_archived_in_fleet
+    all: A Fonso that should come along is archived on another of your computers.
+        help: Bring it back from the archive there, then try again.
+
+join_agent_conflict
+    all: A Fonso that should come along has another role on your other computers, or reports to another Fonso there.
+        help: Send a diagnostic report, so that the cause can be found.
+
+join_agent_held_in_fleet
+    all: A Fonso that should come along already runs on another of your computers.
+        help: Send a diagnostic report, so that the cause can be found.
+
+join_agent_name_unavailable
+    all: No free name was found for one of the Fonsos on this computer.
+        help: Give it another name, then try again.
+    on studio: No free name was found for one of the Fonsos on studio.
+        help: Give it another name, then try again.
+    on one without a name: No free name was found for one of the Fonsos on that computer.
+        help: Give it another name, then try again.
+
+join_agent_retired_in_fleet
+    all: A Fonso that works on this computer is retired on your other computers.
+        help: Retire it on this computer, too, then try again.
+    on studio: A Fonso that works on studio is retired on your other computers.
+        help: Retire it on studio, too, then try again.
+    on one without a name: A Fonso that works on that computer is retired on your other computers.
+        help: Retire it on that computer, too, then try again.
+
+join_archived_agents_present
+    all: A Fonso on this computer is archived, so it can’t come along.
+        help: Bring it back from the archive first, then try again.
+    on studio: A Fonso on studio is archived, so it can’t come along.
+        help: Bring it back from the archive first, then try again.
+    on one without a name: A Fonso on that computer is archived, so it can’t come along.
+        help: Bring it back from the archive first, then try again.
+
+join_hub_replaced
+    all: You’re using another main computer now than when you started joining your computers.
+        help: Choose the earlier main computer again, then try once more.
+
+join_member_removed
+    all: This computer was removed from your other computers some time ago.
+        help: Allow it again on one of them, then try again.
+    on studio: studio was removed from your other computers some time ago.
+        help: Allow it again on one of them, then try again.
+    on one without a name: That computer was removed from your other computers some time ago.
+        help: Allow it again on one of them, then try again.
+
+join_not_cancellable
+    all: Joining your computers has already begun and can’t be cancelled any more.
+
+join_record_refused
+    all: Your other computers didn’t accept something that should come along.
+        help: Send a diagnostic report, so that the cause can be found.
+
+join_residence_unknown
+    all: CortexKit doesn’t know yet for certain which Fonsos run on this computer.
+        help: Try again in a moment.
+    on studio: CortexKit doesn’t know yet for certain which Fonsos run on studio.
+        help: Try again in a moment.
+    on one without a name: CortexKit doesn’t know yet for certain which Fonsos run on that computer.
+        help: Try again in a moment.
+
+join_unconfirmed
+    all: It isn’t clear whether joining your computers has begun.
+        help: Check which main computer you’re using before you try again.
+
+list_not_usable
+    all: The list of new versions couldn’t be used.
+        help: Try again later.
+
+lists_parted
+    all: studio and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
+    computer without a name: Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
+
+message_hub_missing
+    all: Rooms, folders and memories can’t be shared yet, because none of your computers is the main computer.
+        help: Choose your main computer.
+
+message_hub_not_chosen
+    all: None of your paired computers is the main computer yet.
+        help: Choose one of them.
+
+module_admission_refused
+    all: The CortexKit service refused to start Credential Vault.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: The CortexKit service refused to start newer-than-this.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: The CortexKit service refused to start a part.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_checks_local_only
+    all: The parts of CortexKit weren’t checked, because that works only on their own computer.
+        help: Let CortexKit check itself there.
+        command: ck doctor
+
+module_crash_loop
+    all: Credential Vault crashed at least three times in ten minutes.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: newer-than-this crashed at least three times in ten minutes.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: A part of CortexKit crashed at least three times in ten minutes.
+        help: Check for updates. If that doesn’t help, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_degraded
+    all: Not everything in Credential Vault works at the moment.
+        help: If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: Not everything in newer-than-this works at the moment.
+        help: If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Not everything in a part of CortexKit works at the moment.
+        help: If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_draining
+    all: Credential Vault is finishing its work before it stops.
+    module without a name: newer-than-this is finishing its work before it stops.
+    without module: A part of CortexKit is finishing its work before it stops.
+
+module_failed
+    all: Credential Vault couldn’t start, or it stopped again.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: newer-than-this couldn’t start, or it stopped again.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: A part of CortexKit couldn’t start, or it stopped again.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_needs_approval
+    all: Credential Vault can’t start until a change to its settings or its program is approved.
+        help: Look at the changes that wait for your approval.
+    module without a name: newer-than-this can’t start until a change to its settings or its program is approved.
+        help: Look at the changes that wait for your approval.
+    without module: A part of CortexKit can’t start until a change to its settings or its program is approved.
+        help: Look at the changes that wait for your approval.
+
+module_needs_service_update
+    all: Credential Vault needs a newer version of the CortexKit service.
+        help: Update CortexKit first.
+    module without a name: newer-than-this needs a newer version of the CortexKit service.
+        help: Update CortexKit first.
+
+module_not_serving
+    all: Credential Vault isn’t ready for work.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: newer-than-this isn’t ready for work.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: A part of CortexKit isn’t ready for work.
+        help: Start it again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_observed_unhealthy
+    all: The CortexKit service has noticed that Credential Vault doesn’t do what it’s asked for.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: The CortexKit service has noticed that newer-than-this doesn’t do what it’s asked for.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: The CortexKit service has noticed that a part doesn’t do what it’s asked for.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_refused
+    all: Credential Vault can’t start with its current settings or its current version.
+        help: Check its settings, and whether there’s an update.
+    module without a name: newer-than-this can’t start with its current settings or its current version.
+        help: Check its settings, and whether there’s an update.
+    without module: A part of CortexKit can’t start with its current settings or its current version.
+        help: Check its settings, and whether there’s an update.
+
+module_registration_unsupported
+    all: This version of Credential Vault doesn’t support settings protection, so it can’t start.
+        help: Update it.
+    module without a name: This version of newer-than-this doesn’t support settings protection, so it can’t start.
+        help: Update it.
+    without module: This version of a part doesn’t support settings protection, so the part can’t start.
+        help: Update it.
+
+module_release_list_missing
+    all: The CortexKit service can’t check Credential Vault, because its list of versions isn’t up to date.
+        help: Check for updates.
+    module without a name: The CortexKit service can’t check newer-than-this, because its list of versions isn’t up to date.
+        help: Check for updates.
+    without module: The CortexKit service can’t check a part, because its list of versions isn’t up to date.
+        help: Check for updates.
+
+module_release_refused
+    all: The CortexKit service doesn’t start this version of Credential Vault, because it’s too old or was withdrawn.
+        help: Install the updates.
+    module without a name: The CortexKit service doesn’t start this version of newer-than-this, because it’s too old or was withdrawn.
+        help: Install the updates.
+    without module: The CortexKit service doesn’t start this version of a part, because it’s too old or was withdrawn.
+        help: Install the updates.
+
+module_release_withdrawn
+    all: The CortexKit service doesn’t start the new version of Credential Vault, because that version was withdrawn.
+        help: Update it when there’s a newer one.
+    module without a name: The CortexKit service doesn’t start the new version of newer-than-this, because that version was withdrawn.
+        help: Update it when there’s a newer one.
+
+module_restarting
+    all: Credential Vault is restarting.
+    module without a name: newer-than-this is restarting.
+    without module: A part of CortexKit is restarting.
+
+module_setting_invalid
+    all: One of the saved settings of Credential Vault has a value that this version doesn’t accept.
+        help: Correct the value, or remove the setting.
+    module without a name: One of the saved settings of newer-than-this has a value that this version doesn’t accept.
+        help: Correct the value, or remove the setting.
+    without module: One of the saved settings has a value that this version doesn’t accept.
+        help: Correct the value, or remove the setting.
+
+module_setting_unknown
+    all: This version of Credential Vault doesn’t know one of the saved settings.
+        help: Correct its name, or remove the setting.
+    module without a name: This version of newer-than-this doesn’t know one of the saved settings.
+        help: Correct its name, or remove the setting.
+    without module: This version doesn’t know one of the saved settings.
+        help: Correct its name, or remove the setting.
+
+module_settings_problems_partial
+    all: There are more problems with settings than can be shown at once.
+        help: Correct the ones that are shown. Then let CortexKit check itself again.
+        command: ck doctor
+
+module_settings_refused
+    all: The saved settings of Credential Vault don’t fit its version.
+        help: Check the settings.
+    module without a name: The saved settings of newer-than-this don’t fit its version.
+        help: Check the settings.
+    without module: The saved settings of a part don’t fit its version.
+        help: Check the settings.
+
+module_starting
+    all: Credential Vault is still starting.
+    module without a name: newer-than-this is still starting.
+    without module: A part of CortexKit is still starting.
+
+module_stopped_by_operator
+    all: Credential Vault was stopped on purpose.
+        help: Start it again when you need it.
+    module without a name: newer-than-this was stopped on purpose.
+        help: Start it again when you need it.
+    without module: A part of CortexKit was stopped on purpose.
+        help: Start it again when you need it.
+
+module_unhealthy
+    all: Credential Vault reports that it isn’t working.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: newer-than-this reports that it isn’t working.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: A part of CortexKit reports that it isn’t working.
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_unknown_state
+    all: The check couldn’t find out how Credential Vault is doing.
+        help: Check for updates.
+    module without a name: The check couldn’t find out how newer-than-this is doing.
+        help: Check for updates.
+    without module: The check couldn’t find out how a part of CortexKit is doing.
+        help: Check for updates.
+
+module_unrecognized
+    all: The installed Credential Vault isn’t one that CortexKit knows.
+        help: Install it again, from a source that you trust.
+    module without a name: The installed newer-than-this isn’t one that CortexKit knows.
+        help: Install it again, from a source that you trust.
+    without module: A part is installed that this CortexKit doesn’t know.
+        help: Install it again, from a source that you trust.
+
+module_unresponsive
+    all: Credential Vault isn’t answering.
+        help: If this continues, restart it.
+    module without a name: newer-than-this isn’t answering.
+        help: If this continues, restart it.
+    without module: A part of CortexKit isn’t answering.
+        help: If this continues, restart it.
+
+module_waits_for_approval
+    all: The new version of Credential Vault can’t start until you approve it.
+        help: Look at the changes that wait for your approval.
+    module without a name: The new version of newer-than-this can’t start until you approve it.
+        help: Look at the changes that wait for your approval.
+
+modules_unavailable
+    all: The parts of CortexKit couldn’t be checked, because its service isn’t answering.
+        help: Restart the service. Then let CortexKit check itself again.
+        command: ck doctor
+
+move_wait_expired
+    all: Changing the main computer is taking longer than expected. It hasn’t stopped.
+        help: Look a little later which main computer you’re using.
+
+move_waits_for_join
+    all: The change of the main computer can’t be finished, because the new one doesn’t know yet that your computers belong together.
+        help: You can make studio your main computer again.
+    computer without a name: The change of the main computer can’t be finished, because the new one doesn’t know yet that your computers belong together.
+        help: You can make the earlier one your main computer again.
+
+needs_pairing_again
+    all: studio was away from your account for a while, so it has to be paired again.
+        help: Pair the two computers.
+    computer without a name: That computer was away from your account for a while, so it has to be paired again.
+        help: Pair the two computers.
+
+network_inspected
+    all: Something in your network looks into encrypted connections. CortexKit can still connect.
+
+network_inspection_blocks
+    all: CortexKit can’t connect, because something in your network looks into encrypted connections, and its certificate isn’t trusted.
+        help: This computer has to trust that certificate. Ask whoever runs your network.
+    on studio: CortexKit can’t connect, because something in your network looks into encrypted connections, and its certificate isn’t trusted.
+        help: studio has to trust that certificate. Ask whoever runs your network.
+    on one without a name: CortexKit can’t connect, because something in your network looks into encrypted connections, and its certificate isn’t trusted.
+        help: That computer has to trust that certificate. Ask whoever runs your network.
+
+new_version_not_proved
+    all: It isn’t certain that the new version of Credential Vault works.
+        help: Start the update again. That checks it once more.
+    module without a name: It isn’t certain that the new version of newer-than-this works.
+        help: Start the update again. That checks it once more.
+
+new_version_not_running
+    all: The new version of Credential Vault isn’t running yet, and the old one can’t read the updated data.
+        help: Let CortexKit check itself to find out what’s wrong.
+        command: ck doctor
+    data_updated no: The new version of Credential Vault is installed, but it doesn’t work properly yet.
+        help: Let CortexKit check itself to find out what’s wrong.
+        command: ck doctor
+    module without a name: The new version of newer-than-this isn’t running yet, and the old one can’t read the updated data.
+        help: Let CortexKit check itself to find out what’s wrong.
+        command: ck doctor
+
+new_version_put_back
+    all: The new version of Credential Vault didn’t work, so the old version is back.
+        help: Update again when there’s a newer version.
+    module without a name: The new version of newer-than-this didn’t work, so the old version is back.
+        help: Update again when there’s a newer version.
+
+no_join_pending
+    all: There’s no request to join computers any more that waits for your answer.
+        help: If you still want to join them, start from the beginning.
+
+no_module_checks
+    all: There are no checks for Credential Vault yet.
+    module without a name: There are no checks for newer-than-this yet.
+    without module: There are no checks for this part yet.
+
+not_approved
+    all: This change isn’t approved yet.
+        help: Look at it, and approve it if you want it.
+
+not_installed
+    all: CortexKit isn’t set up on this computer yet.
+        help: Set it up, then try again.
+        command: ck setup
+    on studio: CortexKit isn’t set up on studio yet.
+        help: Set it up, then try again.
+        command: ck setup
+    on one without a name: CortexKit isn’t set up on that computer yet.
+        help: Set it up, then try again.
+        command: ck setup
+
+not_paired
+    all: The computer that you chose isn’t paired with this computer.
+        help: Pair the two first, then try again.
+    on studio: The computer that you chose isn’t paired with studio.
+        help: Pair the two first, then try again.
+    on one without a name: The computer that you chose isn’t paired with that computer.
+        help: Pair the two first, then try again.
+
+nothing_to_cancel
+    all: No computer is waiting to be joined, so there’s nothing to cancel.
+
+old_hub_unknown
+    all: CortexKit couldn’t find out which main computer you’re using now.
+        help: Try again in a moment.
+
+old_version_kept
+    all: The update stopped, so this part still has its old version.
+
+operator_install_timed_out
+    all: Installing a program that CortexKit needs took too long, so setup stopped.
+        help: Wait a little, then run the setup again. It goes on where it stopped.
+        command: ck setup
+
+operator_setup_left_for_later
+    all: You left the last step of the setup for later.
+        help: Run the setup again when you want to finish it. It goes on where it stopped.
+        command: ck setup
+
+operator_setup_not_finished
+    all: The last step of the setup couldn’t be finished.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+other_app_in_the_way
+    all: There’s already an app in the place where setup wants to install this one.
+        help: Move the other app somewhere else, then try again.
+
+other_ck_in_the_way
+    all: There’s already a program “ck” that doesn’t come from setup.
+        help: Move it somewhere else, then try again.
+
+other_copy_is_open
+    all: Another copy of the app is open, from a different folder.
+        help: Quit that copy, then try again.
+
+other_installation
+    all: Setup has found another CortexKit than the one it had just installed, so it didn’t open the app.
+        help: Open the app yourself.
+
+other_installer_running
+    all: Another setup is changing CortexKit on this computer right now.
+        help: Wait until it’s done, then try again.
+    on studio: Another setup is changing CortexKit on studio right now.
+        help: Wait until it’s done, then try again.
+    on one without a name: Another setup is changing CortexKit on that computer right now.
+        help: Wait until it’s done, then try again.
+
+pair_with_hub
+    all: This computer isn’t paired with studio, the main computer of your other computers.
+        help: Pair the two first, then try again.
+    computer without a name: This computer isn’t paired with your main computer.
+        help: Pair the two first, then try again.
+
+part_cannot_be_used
+    all: An updated part can’t be used yet, because another part that it needs isn’t available.
+        help: Let CortexKit check itself to find out which one.
+        command: ck doctor
+
+part_not_running
+    all: Credential Vault still doesn’t work after the update.
+        help: Let CortexKit check itself to find out what’s wrong.
+        command: ck doctor
+    module without a name: newer-than-this still doesn’t work after the update.
+        help: Let CortexKit check itself to find out what’s wrong.
+        command: ck doctor
+
+parts_are_needed
+    all: Some parts that CortexKit needs aren’t selected.
+        help: Select them, too.
+
+parts_cannot_be_chosen
+    all: This setup doesn’t offer some of the selected parts.
+        help: Leave them out.
+
+pending_writes
+    all: 2 changes haven’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+    computer without a name: 2 changes haven’t reached your earlier main computer yet.
+        help: Choose the earlier main computer again and wait a moment. Then join your computers once more.
+    count 0: 0 changes haven’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+    count 1: One change hasn’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+    count 5: 5 changes haven’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+    count 1000000: 1000000 changes haven’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+    without count: Some changes haven’t reached your earlier main computer yet.
+        help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
+
+permissions_not_checked
+    all: On Windows, CortexKit doesn’t check yet who has access to its folders.
+
+permissions_went_back
+    all: The update brought back an earlier copy of your permissions. Some that you had revoked may count again.
+        help: Look through your permissions, and revoke the ones that you don’t want.
+
+plan_changed
+    all: The earlier update is finished now, so the plan has changed.
+        help: Look at the new plan before you try again.
+    earlier_update put_back: The part where the earlier update stopped has its old version again, so the plan has changed.
+        help: Look at the new plan before you try again.
+    without earlier_update: The plan for the update has changed since you looked at it.
+        help: Look at the new plan before you try again.
+
+program_changed
+    all: Claude Code was changed after it was installed.
+        help: Install it again.
+    program without a name: newer-than-this was changed after it was installed.
+        help: Install it again.
+    without program: A program of CortexKit was changed after it was installed.
+        help: Install it again.
+
+program_missing
+    all: Claude Code was installed, but it’s missing now.
+        help: Install it again.
+    program without a name: newer-than-this was installed, but it’s missing now.
+        help: Install it again.
+    without program: A program of CortexKit was installed, but it’s missing now.
+        help: Install it again.
+
+program_signature_invalid
+    all: It couldn’t be confirmed that Claude Code comes from its publisher.
+        help: Install it again, from a source that you trust.
+    program without a name: It couldn’t be confirmed that newer-than-this comes from its publisher.
+        help: Install it again, from a source that you trust.
+    without program: It couldn’t be confirmed that a program of CortexKit comes from its publisher.
+        help: Install it again, from a source that you trust.
+
+programs_emulated
+    all: CortexKit on this computer was made for another kind of processor, so some parts don’t work.
+        help: Remove CortexKit from the computer, then install it again. Your settings and data stay.
+    on studio: CortexKit on studio was made for another kind of processor, so some parts don’t work.
+        help: Remove CortexKit from the computer, then install it again. Your settings and data stay.
+    on one without a name: CortexKit on that computer was made for another kind of processor, so some parts don’t work.
+        help: Remove CortexKit from the computer, then install it again. Your settings and data stay.
+
+programs_unprotected
+    all: Other programs on this computer can look into running programs, so the vault doesn’t give out any saved keys.
+        help: Turn on the protection for running programs.
+    on studio: Other programs on studio can look into running programs, so the vault doesn’t give out any saved keys.
+        help: Turn on the protection for running programs.
+    on one without a name: Other programs on that computer can look into running programs, so the vault doesn’t give out any saved keys.
+        help: Turn on the protection for running programs.
+
+project_limit_unused
+    all: A limit from the settings of garden has no effect on this computer.
+        help: Don’t rely on this limit. Check the project’s settings.
+    on studio: A limit from the settings of garden has no effect on studio.
+        help: Don’t rely on this limit. Check the project’s settings.
+    on one without a name: A limit from the settings of garden has no effect on that computer.
+        help: Don’t rely on this limit. Check the project’s settings.
+    project without a name: A limit from a project’s settings has no effect on this computer.
+        help: Don’t rely on this limit. Check the project’s settings.
+
+project_setting_unused
+    all: Something in the settings of garden has no effect on this computer.
+        help: Check the project’s settings.
+    on studio: Something in the settings of garden has no effect on studio.
+        help: Check the project’s settings.
+    on one without a name: Something in the settings of garden has no effect on that computer.
+        help: Check the project’s settings.
+    project without a name: Something in a project’s settings has no effect on this computer.
+        help: Check the project’s settings.
+
+project_settings_scan_incomplete
+    all: The settings of some projects couldn’t be checked.
+        help: Let CortexKit check itself again when the folders of the projects are available.
+        command: ck doctor
+
+project_settings_unused_partial
+    all: 2 more project settings have no effect on this computer.
+        help: Check the settings of your projects.
+    on studio: 2 more project settings have no effect on studio.
+        help: Check the settings of your projects.
+    on one without a name: 2 more project settings have no effect on that computer.
+        help: Check the settings of your projects.
+    count 0: 0 more project settings have no effect on this computer.
+        help: Check the settings of your projects.
+    count 1: One more project setting has no effect on this computer.
+        help: Check the settings of your projects.
+    count 5: 5 more project settings have no effect on this computer.
+        help: Check the settings of your projects.
+    count 1000000: 1000000 more project settings have no effect on this computer.
+        help: Check the settings of your projects.
+    without count: Even more project settings have no effect on this computer than can be shown at once.
+        help: Check the settings of your projects.
+
+protection_cannot_confirm
+    all: Settings protection is off, because this computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on studio: Settings protection is off, because studio isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on one without a name: Settings protection is off, because that computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+protection_needs_review
+    all: Settings protection is off, because CortexKit on this computer has to be checked first.
+        help: Let CortexKit check itself.
+        command: ck doctor
+    on studio: Settings protection is off, because CortexKit on studio has to be checked first.
+        help: Let CortexKit check itself.
+        command: ck doctor
+    on one without a name: Settings protection is off, because CortexKit on that computer has to be checked first.
+        help: Let CortexKit check itself.
+        command: ck doctor
+
+protection_not_enabled
+    all: Settings protection couldn’t be turned on.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+
+protection_turned_off
+    all: Settings protection was turned off on this computer.
+        help: Turn it on if changes to the settings should wait for your approval.
+    on studio: Settings protection was turned off on studio.
+        help: Turn it on if changes to the settings should wait for your approval.
+    on one without a name: Settings protection was turned off on that computer.
+        help: Turn it on if changes to the settings should wait for your approval.
+
+proxy_failed
+    all: CortexKit couldn’t connect through your network’s proxy.
+        help: Check the proxy settings, or ask whoever runs your network.
+
+proxy_not_answering
+    all: Your network’s proxy doesn’t answer, so there’s no connection.
+        help: Check its address in the proxy settings, or ask whoever runs your network.
+
+proxy_refused
+    all: Your network’s proxy doesn’t let this connection through.
+        help: Ask whoever runs your network to allow it.
+
+proxy_script_unsupported
+    all: Your network uses a script to choose its proxy. CortexKit can’t use that, and it couldn’t connect without a proxy.
+        help: Enter the address of the proxy yourself. Whoever runs your network knows it.
+
+proxy_setting_invalid
+    all: CortexKit can’t use the proxy setting that’s saved.
+        help: Correct the proxy setting.
+
+proxy_sign_in
+    all: Your network’s proxy wants a sign-in, so there’s no connection.
+        help: Check the name and the password in the proxy settings.
+
+proxy_sign_in_unsupported
+    all: Your network’s proxy wants a kind of sign-in that CortexKit can’t do, so there’s no connection.
+        help: Ask whoever runs your network to let CortexKit through without one.
+
+proxy_terminal_only
+    all: Only this terminal uses a proxy. The parts of CortexKit connect without it.
+        help: Run the setup again if they should use it, too.
+        command: ck setup
+
+release_list_too_old
+    all: The list of new versions is out of date, so nothing can be updated at the moment.
+        help: Try again later.
+
+release_not_published
+    all: Not all of the update is available for this system yet.
+        help: Try again later.
+
+release_withdrawn
+    all: The new version that was waiting isn’t offered any more.
+        help: The next update brings the current one.
+
+report_changed
+    all: What comes along has changed in the meantime.
+        help: Try again, and look at the new list.
+
+report_of_another_hub
+    all: This list of what comes along is for another main computer than the one that you’re using.
+        help: Check which main computer you’re using before you try again.
+
+report_timeout
+    all: This computer uses studio as its main computer now, but none of your other computers has let it in yet.
+        help: Check that your main computer is on and connected, then try again.
+    computer without a name: This computer uses your new main computer now, but none of your other computers has let it in yet.
+        help: Check that your main computer is on and connected, then try again.
+
+report_unreadable
+    all: The list of what comes along couldn’t be read.
+        help: Try again in a moment.
+
+safety_level_failed
+    all: The safety level that you chose couldn’t be saved.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+
+safety_level_not_set
+    all: No safety level is chosen on this computer yet.
+        help: Choose one.
+    on studio: No safety level is chosen on studio yet.
+        help: Choose one.
+    on one without a name: No safety level is chosen on that computer yet.
+        help: Choose one.
+
+safety_level_refused
+    all: CortexKit can’t tell whether you’re allowed to change settings with your account, so no safety level can be set.
+        help: Ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+safety_level_unavailable
+    all: The safety level can’t be changed in this way, because you have to confirm it.
+        help: Change it in Alfonso.
+
+service_not_loaded
+    all: The CortexKit service isn’t set up properly on this computer, so it can’t start.
+        help: Run the setup again. It puts that right.
+        command: ck setup
+    on studio: The CortexKit service isn’t set up properly on studio, so it can’t start.
+        help: Run the setup again. It puts that right.
+        command: ck setup
+    on one without a name: The CortexKit service isn’t set up properly on that computer, so it can’t start.
+        help: Run the setup again. It puts that right.
+        command: ck setup
+
+service_not_running
+    all: The CortexKit service isn’t running on this computer.
+        help: Start it, then try again.
+    on studio: The CortexKit service isn’t running on studio.
+        help: Start it, then try again.
+    on one without a name: The CortexKit service isn’t running on that computer.
+        help: Start it, then try again.
+
+service_port_in_use
+    all: Another program uses the port that the CortexKit service needs.
+        help: Free the port, or choose another one in the settings.
+
+service_start_blocked
+    all: The CortexKit service can’t start, because undoing an update isn’t finished.
+        help: Finish undoing the update first.
+
+service_state_unknown
+    all: The check couldn’t find out whether the CortexKit service is running.
+
+service_stop_marker_stale
+    all: The CortexKit service is running, although it’s still noted down as stopped.
+
+service_stopped
+    all: The CortexKit service was stopped on purpose.
+        help: Start it again when you need it.
+
+settings_change_refused
+    all: CortexKit doesn’t allow this account to change its settings.
+        help: Use the account with which CortexKit runs.
+
+settings_protection_off
+    all: Settings protection is off.
+        help: Turn it on if changes to the settings should wait for your approval.
+
+settings_waiting
+    all: 2 changes to the settings are waiting for your approval.
+        help: Look at what changes before you approve it.
+    count 0: 0 changes to the settings are waiting for your approval.
+        help: Look at what changes before you approve it.
+    count 1: One change to the settings is waiting for your approval.
+        help: Look at what changes before you approve it.
+    count 5: 5 changes to the settings are waiting for your approval.
+        help: Look at what changes before you approve it.
+    count 1000000: 1000000 changes to the settings are waiting for your approval.
+        help: Look at what changes before you approve it.
+    without count: Changes to the settings are waiting for your approval.
+        help: Look at what changes before you approve it.
+
+setup_did_not_start
+    all: Setup couldn’t start on this computer.
+        help: Try again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Setup couldn’t start on studio.
+        help: Try again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Setup couldn’t start on that computer.
+        help: Try again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+setup_part_failed
+    all: Setup couldn’t finish this part.
+        help: The log of the setup says what stopped it.
+
+setup_part_limited
+    all: This part is set up, but not everything in it works yet.
+
+setup_part_skipped
+    all: Setup left this part as it was.
+        help: Let CortexKit check itself, then try again.
+        command: ck doctor
+
+several_computers
+    all: Several of your paired computers have this name.
+        help: Give one of them another name, then try again.
+
+signature_not_accepted
+    all: It couldn’t be confirmed that the app comes from CortexKit, so it wasn’t opened.
+        help: Install the app again before you open it.
+
+stack_container_unproven
+    all: Claude Code wasn’t stopped, because it isn’t certain that it belongs to this installation.
+    program without a name: newer-than-this wasn’t stopped, because it isn’t certain that it belongs to this installation.
+    without program: A program wasn’t stopped, because it isn’t certain that it belongs to this installation.
+
+stack_executable_changed
+    all: Claude Code wasn’t stopped, because it isn’t the one any more that CortexKit started.
+    program without a name: newer-than-this wasn’t stopped, because it isn’t the one any more that CortexKit started.
+    without program: A program wasn’t stopped, because it isn’t the one any more that CortexKit started.
+
+stack_identity_unreadable
+    all: Claude Code wasn’t stopped, because CortexKit couldn’t tell which program it is.
+    program without a name: newer-than-this wasn’t stopped, because CortexKit couldn’t tell which program it is.
+    without program: A program wasn’t stopped, because CortexKit couldn’t tell which one it is.
+
+stack_manager_error
+    all: It isn’t certain that the system did what CortexKit asked it for.
+        help: Let CortexKit check itself before you try again.
+        command: ck doctor
+
+stack_presence_declined
+    all: CortexKit wasn’t started or stopped, because it wasn’t confirmed that it’s you.
+        help: Try again and answer the question.
+
+stack_presence_unavailable
+    all: CortexKit wasn’t started or stopped, because “Verify it’s you” didn’t work.
+        help: Try again at the screen of the computer.
+
+stack_roster_malformed
+    all: The record of the programs that CortexKit has started is damaged.
+        help: Let CortexKit check itself.
+        command: ck doctor
+
+stack_roster_unknown_version
+    all: This version of CortexKit can’t read the record of the programs that it has started.
+        help: Check for updates.
+
+stack_roster_unreadable
+    all: The record of the programs that CortexKit has started can’t be read.
+        help: Let CortexKit check itself.
+        command: ck doctor
+
+status_unread
+    all: CortexKit couldn’t find out whether a computer is waiting to be joined.
+        help: Try again in a moment.
+
+still_connecting
+    all: The connection to studio, your main computer, isn’t ready yet.
+        help: Check that your main computer is on and connected, then try again.
+    computer without a name: The connection to your main computer isn’t ready yet.
+        help: Check that your main computer is on and connected, then try again.
+
+system_too_old
+    all: The installed macOS model.json is too old. CortexKit needs macOS model.json.
+        help: Update the system, or use another computer.
+    without has: The installed macOS is too old. CortexKit needs macOS model.json.
+        help: Update the system, or use another computer.
+    without needs: The installed macOS is too old for CortexKit.
+        help: Update the system, or use another computer.
+    system linux: The installed Linux is too old for the app. It needs model.json, and the computer has model.json.
+        help: Update the system, or use another computer.
+
+took_too_long
+    all: Checking the app took too long, so it wasn’t opened.
+        help: Try again.
+
+unfinished_app_protection
+    all: The app can’t connect, and your Fonsos’ commands can’t use saved keys.
+        help: Run the setup again. It turns on the protection that’s missing for this.
+        command: ck setup
+
+unfinished_command_limits
+    all: Your Fonsos’ commands can use your SSH keys and change CortexKit’s own files, even where they’re limited to certain things.
+        help: Run the setup again. It installs the protection that’s missing.
+        command: ck setup
+
+unfinished_confirm_needs_password
+    all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password.
+    on studio: Your account on studio has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password.
+    on one without a name: Your account on that computer has no password, so CortexKit can’t check that it’s you.
+        help: Give the account a password.
+
+unfinished_confirm_needs_service
+    all: “Verify it’s you” doesn’t work on this computer, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it.
+    on studio: “Verify it’s you” doesn’t work on studio, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it.
+    on one without a name: “Verify it’s you” doesn’t work on that computer, because the part of Linux that asks for passwords is missing.
+        help: Somebody with an administrator account on the computer can install it.
+
+unfinished_confirm_not_set_up
+    all: This computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on studio: studio isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on one without a name: That computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+unfinished_confirm_outdated
+    all: “Verify it’s you” can be answered only at the screen of this computer, and not from anywhere else.
+        help: Run the setup again if you want to answer it from another device, too.
+        command: ck setup
+    on studio: “Verify it’s you” can be answered only at the screen of studio, and not from anywhere else.
+        help: Run the setup again if you want to answer it from another device, too.
+        command: ck setup
+    on one without a name: “Verify it’s you” can be answered only at the screen of that computer, and not from anywhere else.
+        help: Run the setup again if you want to answer it from another device, too.
+        command: ck setup
+
+unfinished_powershell
+    all: Your Fonsos can’t run any commands on this computer.
+        help: Run the setup again. It installs PowerShell 7, which is missing for this.
+        command: ck setup
+    on studio: Your Fonsos can’t run any commands on studio.
+        help: Run the setup again. It installs PowerShell 7, which is missing for this.
+        command: ck setup
+    on one without a name: Your Fonsos can’t run any commands on that computer.
+        help: Run the setup again. It installs PowerShell 7, which is missing for this.
+        command: ck setup
+
+unfinished_ranking_model
+    all: Searching by meaning works, but it can’t put the best results first yet.
+        help: Run the setup again. It downloads the model for this.
+        command: ck setup
+
+unfinished_recovery_key_change
+    all: The change of your recovery key isn’t finished yet.
+        help: Check the recovery key before relying on it.
+
+unfinished_recovery_key_conflict
+    all: Your computers have different recovery keys.
+        help: Check which recovery key each of them has.
+
+unfinished_recovery_key_elsewhere
+    all: This computer has no recovery key, but another of your computers has one.
+        help: Use the same recovery key on this computer, too.
+    on studio: studio has no recovery key, but another of your computers has one.
+        help: Use the same recovery key on studio, too.
+    on one without a name: That computer has no recovery key, but another of your computers has one.
+        help: Use the same recovery key on that computer, too.
+
+unfinished_recovery_key_missing
+    all: None of your computers has a recovery key. If the vault’s own key gets lost, nobody can open the vault.
+        help: Create a recovery key before you need it.
+        command: ck auth recovery-key create
+
+unfinished_recovery_key_unheard
+    all: This computer has no recovery key, and another of your computers hasn’t said yet whether it has one.
+        help: Check your other computers before you create a new one.
+    on studio: studio has no recovery key, and another of your computers hasn’t said yet whether it has one.
+        help: Check your other computers before you create a new one.
+    on one without a name: That computer has no recovery key, and another of your computers hasn’t said yet whether it has one.
+        help: Check your other computers before you create a new one.
+
+unfinished_safety_level
+    all: No safety level is chosen yet, so only the settings of each part limit what your Fonsos can do.
+        help: Run the setup again to choose a safety level.
+        command: ck setup
+
+unfinished_search_models
+    all: Search finds only the exact words, because the models for searching by meaning aren’t downloaded yet.
+        help: Run the setup again. It downloads the models.
+        command: ck setup
+
+unfinished_setup_cut_off
+    all: The setup ended before it was finished, so parts of CortexKit can be missing.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+unfinished_vault_closed
+    all: Your saved keys can’t be used, because the vault is closed. A missing password isn’t the reason.
+        help: Check the vault’s status on this computer.
+        command: ck auth status
+    on studio: Your saved keys can’t be used, because the vault is closed. A missing password isn’t the reason.
+        help: Check the vault’s status on studio.
+        command: ck auth status
+    on one without a name: Your saved keys can’t be used, because the vault is closed. A missing password isn’t the reason.
+        help: Check the vault’s status on that computer.
+        command: ck auth status
+
+unfinished_vault_locked
+    all: Your saved keys can’t be used, because the vault has been locked since this computer started.
+        help: Enter the password for the vault.
+        command: ck auth unlock
+    on studio: Your saved keys can’t be used, because the vault has been locked since studio started.
+        help: Enter the password for the vault.
+        command: ck auth unlock
+    on one without a name: Your saved keys can’t be used, because the vault has been locked since that computer started.
+        help: Enter the password for the vault.
+        command: ck auth unlock
+
+unfinished_vault_missing
+    all: Your Fonsos can’t sign in or use saved keys, because the vault isn’t set up yet.
+        help: Run the setup again. It sets up the vault.
+        command: ck setup
+
+unfinished_vault_protection
+    all: Your Fonsos’ commands can’t use your saved keys.
+        help: Run the setup again. It turns on the protection that’s missing for this.
+        command: ck setup
+
+update_cleanup_blocked
+    all: The disk is almost full, but the saved data of an update can’t be deleted yet.
+        help: Free up some space elsewhere on the disk.
+
+update_closed_low_space
+    all: The disk was almost full, so the saved data of an update was deleted earlier than planned.
+
+update_did_not_start
+    all: It isn’t clear whether the update has started.
+        help: Look at the latest update before you try again.
+
+update_failed
+    all: The update failed, and every part has its old version.
+        help: Try again later.
+
+update_interrupted
+    all: An update stopped at step 2 of 2.
+        help: Look at the update. Maybe you can undo it.
+    step 0: An update stopped at step 0 of 2.
+        help: Look at the update. Maybe you can undo it.
+    step 1: An update stopped at step 1 of 2.
+        help: Look at the update. Maybe you can undo it.
+    step 5: An update stopped at step 5 of 2.
+        help: Look at the update. Maybe you can undo it.
+    step 1000000: An update stopped at step 1000000 of 2.
+        help: Look at the update. Maybe you can undo it.
+    without step: An update stopped before it was finished.
+        help: Look at the update. Maybe you can undo it.
+    total 0: An update stopped at step 2 of 0.
+        help: Look at the update. Maybe you can undo it.
+    total 1: An update stopped at step 2 of 1.
+        help: Look at the update. Maybe you can undo it.
+    total 5: An update stopped at step 2 of 5.
+        help: Look at the update. Maybe you can undo it.
+    total 1000000: An update stopped at step 2 of 1000000.
+        help: Look at the update. Maybe you can undo it.
+    without total: An update stopped at step 2, before it was finished.
+        help: Look at the update. Maybe you can undo it.
+
+update_module_unhealthy
+    all: Credential Vault doesn’t work any more since an update.
+        help: Look at the update. Maybe you can undo it.
+    module without a name: newer-than-this doesn’t work any more since an update.
+        help: Look at the update. Maybe you can undo it.
+    without module: A part of CortexKit doesn’t work any more since an update.
+        help: Look at the update. Maybe you can undo it.
+
+update_not_finished
+    all: The update didn’t finish. Some parts have their new version already, and others still have their old one.
+        help: Start the update again to finish it.
+    without not_updated: The update didn’t finish. Some parts have their new version already.
+        help: Start the update again to finish it.
+    without updated: The update didn’t finish. Some parts still have their old version.
+        help: Start the update again to finish it.
+
+update_plan_not_possible
+    all: CortexKit found no safe way to do this update.
+        help: Let CortexKit check itself, then try again.
+        command: ck doctor
+
+update_record_unreadable
+    all: The record of an update can’t be read.
+        help: Ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+update_recovered
+    all: The earlier update that had stopped is dealt with: it was finished or undone.
+        help: You can go on with the other updates.
+
+update_recovery_failed
+    all: An earlier update stopped, and it could neither be finished nor undone.
+        help: Try again. If this continues, ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+update_run_not_found
+    all: The details of this update aren’t there any more.
+        help: Look at the latest update instead.
+
+update_running
+    all: An update is still running.
+
+update_undo_interrupted
+    all: Undoing an update stopped before it was finished.
+        help: Look at the update. Maybe you can go on undoing it.
+
+update_undo_running
+    all: An update is being undone right now.
+
+update_undo_unconfirmed
+    all: It isn’t clear whether an update is still being undone.
+        help: Look at the update again before you start CortexKit.
+
+vault_did_not_restart
+    all: The Credential Vault was stopped and didn’t start again.
+        help: Start it again. If that doesn’t help, let CortexKit check itself.
+        command: ck doctor
+
+vault_key_missing
+    all: This computer can’t find a key that opens the vault.
+        help: Check the password store of the computer, or open the vault on a device that has the key.
+    on studio: studio can’t find a key that opens the vault.
+        help: Check the password store of the computer, or open the vault on a device that has the key.
+    on one without a name: That computer can’t find a key that opens the vault.
+        help: Check the password store of the computer, or open the vault on a device that has the key.
+
+vault_key_store_unavailable
+    all: The vault can’t get its key, because the password store of this computer is locked or isn’t responding.
+        help: Unlock the password store so that the vault can read its key.
+    on studio: The vault can’t get its key, because the password store of studio is locked or isn’t responding.
+        help: Unlock the password store so that the vault can read its key.
+    on one without a name: The vault can’t get its key, because the password store of that computer is locked or isn’t responding.
+        help: Unlock the password store so that the vault can read its key.
+
+vault_locked
+    all: The vault can’t read your saved keys.
+        help: Check the vault’s status on this computer.
+        command: ck auth status
+    on studio: The vault can’t read your saved keys.
+        help: Check the vault’s status on studio.
+        command: ck auth status
+    on one without a name: The vault can’t read your saved keys.
+        help: Check the vault’s status on that computer.
+        command: ck auth status
+
+vault_password_needed
+    all: The vault can’t read your saved keys until it gets its password.
+        help: Enter the password for the vault.
+        command: ck auth unlock
+
+vault_waits_for_password
+    all: The vault is waiting for its password.
+        help: Unlock the vault, then try again.
+        command: ck auth unlock
+
+verify_cancelled
+    all: “Verify it’s you” was closed before an answer counted.
+        help: Try again if you still want to.
+
+verify_declined
+    all: “Verify it’s you” was answered with no.
+
+verify_setup_needed
+    all: This computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on studio: studio isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+    on one without a name: That computer isn’t set up yet for “Verify it’s you”.
+        help: Run the setup again. It does what’s missing.
+        command: ck setup
+
+verify_unavailable
+    all: “Verify it’s you” didn’t work on this computer.
+        help: Try again, or do it on another paired device.
+    on studio: “Verify it’s you” didn’t work on studio.
+        help: Try again, or do it on another paired device.
+    on one without a name: “Verify it’s you” didn’t work on that computer.
+        help: Try again, or do it on another paired device.
+

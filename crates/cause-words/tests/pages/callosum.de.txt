@@ -306,10 +306,12 @@ not_sent
 
 older_data_here
     all: Ein gekoppeltes Gerät kennt neuere Schlüssel dieses Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
-        help: Entkopple die beiden und kopple sie dann neu.
+        help: Entkopple studio und kopple dieses Gerät dann neu.
     on studio: Ein gekoppeltes Gerät kennt neuere Schlüssel von studio als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
-        help: Entkopple die beiden und kopple sie dann neu.
+        help: Entkopple studio und kopple dieses Gerät dann neu.
     on one without a name: Ein gekoppeltes Gerät kennt neuere Schlüssel des Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
+        help: Entkopple studio und kopple dieses Gerät dann neu.
+    device without a name: Ein gekoppeltes Gerät kennt neuere Schlüssel dieses Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
         help: Entkopple die beiden und kopple sie dann neu.
 
 outcome_forgotten

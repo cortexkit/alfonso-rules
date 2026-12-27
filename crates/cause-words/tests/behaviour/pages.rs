@@ -24,6 +24,7 @@ fn all_sentences_read_as_they_did() {
             ("callosum", module("callosum", language)),
             ("cerebellum", module("cerebellum", language)),
             ("cingulate", module("cingulate", language)),
+            ("ck", module("ck", language)),
             ("claustrum", module("claustrum", language)),
             ("colliculus", module("colliculus", language)),
             ("fusiform", module("fusiform", language)),

@@ -57,6 +57,14 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.22.0
+
+`cause_words::Told` has a new field, `page`: where a button for `Step::OpenProvider` leads. The addresses stand in this crate, and somebody has
+opened each of them. **For a provider without one there's no such step any more,** so an app never has a button that leads nowhere.
+`provider_page` gives the same address for a button that isn't about a cause.
+
+One list is new: `ck` (setup, updates, joining computers, the check of an installation), with 279 causes, and the CortexKit service has two more.
+
 ### Moving to 0.21.0
 
 `phone_approval::Event::Signed` has a third value, the moment at which the device has checked the person for the signature, on the steady

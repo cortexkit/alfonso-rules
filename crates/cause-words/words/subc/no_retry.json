@@ -1,6 +1,7 @@
 [
   "part_needs_update",
   "part_not_installed",
+  "verify_not_for_root",
   "verify_not_possible",
   "verify_only_in_app"
 ]

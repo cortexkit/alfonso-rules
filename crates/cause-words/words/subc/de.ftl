@@ -20,6 +20,8 @@ part_switched_off = „{ $module }“ ist ausgeschaltet.
     .help = Schalte es ein, wenn du es verwenden willst.
 part_waits_for_settings = „{ $module }“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
     .help = Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+update_cut_off = Das letzte Update ist zu Ende gegangen, ohne ein Ergebnis zu melden.
+    .help = Starte das Update noch einmal. Es bringt zu Ende, was noch offen ist, oder macht es rückgängig.
 verify_another_open = Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
     .help = Beantworte oder schließ diese Frage und versuch es dann noch einmal.
 verify_declined = Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
@@ -43,12 +45,17 @@ verify_nobody_here = { $computer ->
        *[other] An { $computer } ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
     }
     .help = Melde dich direkt am Computer an und versuch es dann noch einmal.
-verify_not_possible = { $computer ->
-        [here] „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
-        [unnamed] „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
-       *[other] „Bestätige, dass du es bist“ funktioniert auf { $computer } nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } läuft auf diesem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        [unnamed] { -cortexkit } läuft auf dem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+       *[other] { -cortexkit } läuft auf { $computer } mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
     }
-    .help = Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
+    .help = Installiere und verwende { -cortexkit } mit deinem eigenen Benutzerkonto.
+verify_not_possible = { $computer ->
+        [here] „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht.
+        [unnamed] „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht.
+       *[other] „Bestätige, dass du es bist“ funktioniert auf { $computer } nicht.
+    }
 verify_only_in_app = In einem Terminal lässt sich das nicht bestätigen.
     .help = Mach es in Alfonso.
 verify_timed_out = Auf „Bestätige, dass du es bist“ hat niemand rechtzeitig geantwortet.

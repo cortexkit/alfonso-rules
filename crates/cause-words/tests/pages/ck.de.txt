@@ -1,0 +1,1651 @@
+account_deletion_pending
+    all: Dein CortexKit-Konto ist zum Löschen vorgemerkt. Es wird frühestens am 15/01/2027 gelöscht.
+        help: Stopp die Löschung, wenn du dein Konto behalten willst.
+    without at: Dein CortexKit-Konto ist zum Löschen vorgemerkt.
+        help: Stopp die Löschung, wenn du dein Konto behalten willst.
+
+account_has_no_password
+    all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on studio: Dein Benutzerkonto auf studio hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+
+administrator_needed
+    all: Dein Benutzerkonto auf diesem Computer darf diese Änderung nicht vornehmen.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann die Einrichtung abschließen.
+    on studio: Dein Benutzerkonto auf studio darf diese Änderung nicht vornehmen.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann die Einrichtung abschließen.
+    on one without a name: Dein Benutzerkonto auf dem Computer darf diese Änderung nicht vornehmen.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann die Einrichtung abschließen.
+
+agent_bad_command
+    all: Der Diagnoseassistent kann das gerade nicht ausführen.
+
+agent_busy
+    all: Der Diagnoseassistent antwortet noch.
+        help: Warte auf seine Antwort oder stopp sie.
+
+agent_failed
+    all: Der Diagnoseassistent konnte nicht weitermachen.
+        help: Wenn du noch Hilfe brauchst, fang ein neues Gespräch mit ihm an.
+
+agent_provider_failed
+    all: Der KI-Anbieter hat deine Frage an den Diagnoseassistenten nicht beantwortet.
+        help: Versuch es später noch einmal.
+
+agent_setup_failed
+    all: Der Diagnoseassistent konnte nicht installiert werden.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+agent_sign_in_failed
+    all: Der Diagnoseassistent konnte die neue Anmeldung nicht verwenden.
+        help: Prüfe, ob das Konto oder der Schlüssel stimmt, und versuch es dann noch einmal.
+
+agent_sign_in_needed
+    all: Der Diagnoseassistent braucht eine eigene Anmeldung.
+        help: Melde dich für ihn an oder gib ihm einen API-Schlüssel.
+
+already_opened
+    all: Die Einrichtung hat die App schon einmal geöffnet und kann sie kein zweites Mal prüfen.
+        help: Öffne die App selbst.
+
+app_being_placed
+    all: Die neue Version der App wird gerade installiert.
+
+app_changed
+    all: model.json wurde nach der Installation verändert.
+        help: Installiere die App neu.
+    without app: Eine App wurde nach der Installation verändert.
+        help: Installiere die App neu.
+
+app_did_not_open
+    all: Die App hat die Prüfung bestanden, ließ sich aber nicht öffnen.
+        help: Versuch noch einmal, sie zu öffnen.
+
+app_files_differ
+    all: Die Dateien der App sind nicht die, die heruntergeladen und geprüft wurden. Deshalb wurde die App nicht geöffnet.
+        help: Installiere die App neu, bevor du sie öffnest.
+
+app_is_open
+    all: Die App oder ein Teil davon läuft noch, deshalb ist die neue Version noch nicht installiert.
+        help: Beende die App. Danach kann die neue Version installiert werden.
+
+app_link_changed
+    all: model.json öffnet jetzt ein anderes Programm als das, das installiert wurde.
+        help: Installiere die App neu.
+    without app: Eine App öffnet jetzt ein anderes Programm als das, das installiert wurde.
+        help: Installiere die App neu.
+
+app_missing
+    all: model.json war installiert, fehlt jetzt aber.
+        help: Installiere die App neu.
+    without app: Eine App, die installiert war, fehlt jetzt.
+        help: Installiere die App neu.
+
+app_not_placed
+    all: Die neue Version der App wurde heruntergeladen, konnte aber nicht installiert werden.
+        help: Starte das Update noch einmal.
+
+app_only
+    all: Die Sicherheitsstufe erlaubt es nicht, deine Computer auf diesem Weg zusammenzuführen.
+        help: Mach es in Alfonso.
+
+app_state_unknown
+    all: Es war nicht klar, ob die App offen war. Deshalb hat das Update sie nicht angerührt.
+        help: Die neue Version der App kommt mit dem nächsten Update.
+
+approval_timed_out
+    all: Auf „Bestätige, dass du es bist“ hat niemand rechtzeitig geantwortet.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+approved_settings_unreadable
+    all: CortexKit kann deine genehmigten Einstellungen nicht lesen.
+        help: Genehmige die Einstellungen noch einmal.
+
+asked_too_often
+    all: Bei „Bestätige, dass du es bist“ wurde gerade eben mit Nein geantwortet, deshalb muss die nächste Frage warten.
+        help: Versuch es in 1:30 noch einmal.
+    without wait: Bei „Bestätige, dass du es bist“ wurde gerade eben mit Nein geantwortet, deshalb muss die nächste Frage warten.
+        help: Versuch es gleich noch einmal.
+
+backup_not_possible
+    all: CortexKit konnte vor dem Update keine Sicherung machen.
+        help: Prüfe, ob der Speicher voll ist, bevor du dich für ein Update ohne Sicherung entscheidest.
+
+bad_args
+    all: Diese Version von CortexKit versteht die Anfrage nicht und kann deine Computer deshalb nicht zusammenführen.
+        help: Aktualisiere CortexKit.
+
+bootstrap_release_mismatch
+    all: Dieses Installationsprogramm passt nicht zu der Version von CortexKit, die es installieren soll.
+        help: Lade das neueste Installationsprogramm herunter und starte dieses.
+
+cancel_hub_unavailable
+    all: Das Zusammenführen lässt sich noch nicht abbrechen, weil es keine Verbindung zu deinem Hauptcomputer gibt.
+        help: Versuch es gleich noch einmal.
+
+cancel_unconfirmed
+    all: Es ist nicht klar, ob das Zusammenführen abgebrochen wurde.
+        help: Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
+
+cancel_verify_declined
+    all: Das Zusammenführen wurde nicht abgebrochen, weil nicht bestätigt wurde, dass du es bist.
+        help: Wenn du es abbrechen willst, versuch es noch einmal und beantworte die Frage.
+
+cancel_verify_unavailable
+    all: Das Zusammenführen wurde nicht abgebrochen, weil „Bestätige, dass du es bist“ auf diesem Computer nicht angezeigt werden konnte.
+        help: Versuch es noch einmal, wenn du an dem Computer bist.
+    on studio: Das Zusammenführen wurde nicht abgebrochen, weil „Bestätige, dass du es bist“ auf studio nicht angezeigt werden konnte.
+        help: Versuch es noch einmal, wenn du an dem Computer bist.
+    on one without a name: Das Zusammenführen wurde nicht abgebrochen, weil „Bestätige, dass du es bist“ auf dem Computer nicht angezeigt werden konnte.
+        help: Versuch es noch einmal, wenn du an dem Computer bist.
+
+cannot_verify
+    all: „Bestätige, dass du es bist“ konnte auf diesem Computer nicht angezeigt werden, deshalb wurde nichts genehmigt.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on studio: „Bestätige, dass du es bist“ konnte auf studio nicht angezeigt werden, deshalb wurde nichts genehmigt.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on one without a name: „Bestätige, dass du es bist“ konnte auf dem Computer nicht angezeigt werden, deshalb wurde nichts genehmigt.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+check_diagnostic
+    all: Die Prüfung hat zu „Zugangsdaten-Tresor“ Einzelheiten notiert, die helfen können, wenn du Unterstützung brauchst.
+    module without a name: Die Prüfung hat zu „newer-than-this“ Einzelheiten notiert, die helfen können, wenn du Unterstützung brauchst.
+    without module: Die Prüfung hat Einzelheiten notiert, die helfen können, wenn du Unterstützung brauchst.
+
+check_failed
+    all: Die Prüfung von „Zugangsdaten-Tresor“ konnte nicht abgeschlossen werden.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+    module without a name: Die Prüfung von „newer-than-this“ konnte nicht abgeschlossen werden.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+    without module: Ein Teil der Prüfung konnte nicht abgeschlossen werden.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        command: ck doctor
+        link: https://cortexkit.io/support
+
+check_skipped
+    all: Die Prüfung von „Zugangsdaten-Tresor“ lief nicht vollständig.
+    module without a name: Die Prüfung von „newer-than-this“ lief nicht vollständig.
+    without module: Ein Teil der Prüfung lief nicht vollständig.
+
+check_timed_out
+    all: Die Prüfung von „Zugangsdaten-Tresor“ hat zu lange gedauert.
+        help: Lass CortexKit sich gleich noch einmal selbst prüfen.
+        command: ck doctor
+    module without a name: Die Prüfung von „newer-than-this“ hat zu lange gedauert.
+        help: Lass CortexKit sich gleich noch einmal selbst prüfen.
+        command: ck doctor
+    without module: Ein Teil der Prüfung hat zu lange gedauert.
+        help: Lass CortexKit sich gleich noch einmal selbst prüfen.
+        command: ck doctor
+
+ckni
+    all: Beim Zusammenführen deiner Computer musst du Fragen beantworten, und dieses Programm kann keine stellen.
+        help: Mach es in Alfonso.
+
+computer_not_supported
+    all: Für diese Art von Computer gibt es CortexKit nicht.
+
+computer_unavailable
+    all: studio ist nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    computer without a name: Der Computer ist nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+
+contents_unread
+    all: CortexKit konnte nicht herausfinden, welche Fonsos und Projekte es auf diesem Computer gibt.
+        help: Versuch es gleich noch einmal.
+    on studio: CortexKit konnte nicht herausfinden, welche Fonsos und Projekte es auf studio gibt.
+        help: Versuch es gleich noch einmal.
+    on one without a name: CortexKit konnte nicht herausfinden, welche Fonsos und Projekte es auf dem Computer gibt.
+        help: Versuch es gleich noch einmal.
+
+daemon_busy
+    all: Der CortexKit-Dienst läuft, hat aber nicht rechtzeitig geantwortet.
+        help: Lass CortexKit sich gleich noch einmal selbst prüfen.
+        command: ck doctor
+
+daemon_connection_lost
+    all: Die Verbindung zum CortexKit-Dienst ist während der Prüfung abgebrochen.
+        help: Lass CortexKit sich noch einmal selbst prüfen.
+        command: ck doctor
+
+daemon_cpu_high
+    all: Der CortexKit-Dienst lastet den Prozessor stärker aus als sonst.
+        help: Falls das so bleibt, lass CortexKit sich noch einmal selbst prüfen.
+        command: ck doctor
+
+daemon_not_answering
+    all: Der CortexKit-Dienst antwortet nicht.
+        help: Starte ihn neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+daemon_override_not_answering
+    all: Der CortexKit-Dienst, der für diese Prüfung gewählt wurde, antwortet nicht.
+        help: Prüfe, ob der richtige gewählt wurde.
+
+declined
+    all: Deine Computer wurden nicht zusammengeführt, weil nicht bestätigt wurde, dass du es bist.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+devices_unavailable
+    all: Deine gekoppelten Computer lassen sich noch nicht anzeigen, weil „Verbundene Geräte“ nicht geantwortet hat.
+        help: Versuch es gleich noch einmal.
+
+disk_low_space
+    all: Der Speicher, den CortexKit verwendet, ist fast voll. Nur noch 5 MB sind frei.
+        help: Schaff etwas Platz.
+    without free: Der Speicher, den CortexKit verwendet, ist fast voll.
+        help: Schaff etwas Platz.
+
+disk_too_full
+    all: Es ist nicht genug Speicherplatz frei. Nötig sind 5 MB.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+    without needed: Es ist nicht genug Speicherplatz frei.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+
+doctor_context_refused
+    all: Die Prüfung konnte die zusätzlichen Angaben nicht verwenden, die sie bekommen hat.
+        help: Lass CortexKit sich selbst prüfen, aber ohne diese Angaben.
+        command: ck doctor
+
+doctor_nested_fix_refused
+    all: Der Diagnoseassistent kann diese Reparatur nicht selbst starten.
+        help: Lass CortexKit sich noch einmal selbst prüfen und wähle die Reparatur dort.
+        command: ck doctor
+
+doctor_usage
+    all: Die Prüfung wurde mit Optionen gestartet, die fehlen oder nicht zusammenpassen.
+
+download_damaged
+    all: Die heruntergeladene Datei ist beschädigt oder nicht die richtige.
+        help: Lade sie noch einmal herunter.
+
+download_failed
+    all: Der Download wurde nicht fertig.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+download_missing
+    all: Die Einrichtung kann die App nicht prüfen, weil die heruntergeladene Datei nicht mehr da ist.
+        help: Öffne die App selbst.
+
+files_not_saved
+    all: Die Einrichtung konnte eine Datei nicht speichern, die sie braucht.
+        help: Prüfe, ob der Speicher voll ist und ob dein Benutzerkonto dort Dateien speichern darf. Versuch es dann noch einmal.
+
+fix_applied
+    all: Der Teil meldet, dass die Reparatur ausgeführt ist.
+
+fix_failed
+    all: Der Teil konnte die Reparatur nicht ausführen.
+        help: Lass CortexKit sich noch einmal selbst prüfen.
+        command: ck doctor
+
+fix_finding_gone
+    all: Das Problem, für das diese Reparatur gedacht war, besteht nicht mehr.
+
+fix_no_result
+    all: Es ist nicht klar, ob die Reparatur geklappt hat, weil der Teil nichts gemeldet hat.
+        help: Lass CortexKit sich noch einmal selbst prüfen, bevor du die Reparatur wiederholst.
+        command: ck doctor
+
+fix_not_available
+    all: Für dieses Problem gibt es keine Reparatur zur Auswahl.
+        help: Lies, was die Prüfung dazu rät.
+
+fix_not_safe_to_run
+    all: Die Reparatur wurde nicht ausgeführt, weil das nicht gefahrlos möglich war.
+        help: Lass CortexKit sich noch einmal selbst prüfen, bevor du die Reparatur wiederholst.
+        command: ck doctor
+
+fix_not_verified
+    all: Der Teil konnte für die Reparatur nicht gestoppt werden, weil nicht bestätigt wurde, dass du es bist.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+fix_plan_changed
+    all: Die Reparatur würde jetzt etwas anderes tun als das, was du dir angesehen hast.
+        help: Lass CortexKit sich noch einmal selbst prüfen und sieh dir die neue Reparatur an.
+        command: ck doctor
+
+fix_program_changed
+    all: Das Programm des Teils hat sich inzwischen geändert, deshalb wurde die Reparatur nicht gestartet.
+        help: Lass CortexKit sich noch einmal selbst prüfen, bevor du die Reparatur wiederholst.
+        command: ck doctor
+
+fix_refused
+    all: Der Teil hat die Reparatur abgelehnt.
+        help: Lass CortexKit sich noch einmal selbst prüfen, bevor du die Reparatur wiederholst.
+        command: ck doctor
+
+fix_restart_failed
+    all: Nach der Reparatur ließ sich der Teil nicht in den Zustand von vorher zurückbringen: laufend oder gestoppt.
+        help: Sieh nach, ob er läuft, und starte ihn, wenn du ihn brauchst.
+
+fix_risky_not_allowed
+    all: Diese Reparatur ist riskant, deshalb läuft sie nur, wenn du sie erlaubst.
+        help: Lies, was sie tut, bevor du sie erlaubst.
+
+fix_stop_failed
+    all: Der Teil ließ sich für die Reparatur nicht stoppen.
+        help: Lass CortexKit sich noch einmal selbst prüfen, bevor du die Reparatur wiederholst.
+        command: ck doctor
+
+folder_has_unknown_files
+    all: Der Ordner für CortexKit ist nicht leer, und die Einrichtung kennt den Inhalt nicht.
+
+folder_permissions
+    all: Andere Benutzerkonten auf diesem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
+        help: Beschränke den Zugriff auf dein Benutzerkonto.
+    on studio: Andere Benutzerkonten auf studio haben vielleicht Zugriff auf Dateien von CortexKit.
+        help: Beschränke den Zugriff auf dein Benutzerkonto.
+    on one without a name: Andere Benutzerkonten auf dem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
+        help: Beschränke den Zugriff auf dein Benutzerkonto.
+
+fonso_stays_behind
+    all: Lark kommt nicht mit.
+        help: Er läuft auf studio.
+    fonso without a name: Ein Fonso kommt nicht mit.
+        help: Er läuft auf studio.
+    without fonso: model.json kommt nicht mit.
+        help: Er läuft auf studio.
+    computer without a name: Lark kommt nicht mit.
+        help: Er läuft auf einem anderen Computer.
+    without computer: Lark kommt nicht mit.
+        help: Er läuft auf model.json.
+
+hub_change_refused
+    all: „Verbundene Geräte“ hat den Wechsel zum anderen Hauptcomputer abgelehnt.
+        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+
+hub_change_unconfirmed
+    all: Es ist nicht klar, welchen Hauptcomputer du jetzt verwendest.
+        help: Sieh nach, bevor du es noch einmal versuchst.
+
+hub_changed
+    all: studio hat zu einem anderen Hauptcomputer gewechselt, während du die beiden zusammengeführt hast.
+        help: Versuch es noch einmal und sieh dir dabei neu an, was mitkommt.
+    computer without a name: Der andere Computer hat zu einem anderen Hauptcomputer gewechselt, während du die beiden zusammengeführt hast.
+        help: Versuch es noch einmal und sieh dir dabei neu an, was mitkommt.
+
+hub_not_named
+    all: studio hat noch nicht mitgeteilt, welchen Hauptcomputer er verwendet.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    computer without a name: Der andere Computer hat noch nicht mitgeteilt, welchen Hauptcomputer er verwendet.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+
+hub_peer_away
+    all: Es gibt keine Verbindung zu deinem Hauptcomputer studio. Bis sie wieder da ist, ändert sich in geteilten Projekten nichts.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
+    computer without a name: Es gibt keine Verbindung zu deinem Hauptcomputer. Bis sie wieder da ist, ändert sich in geteilten Projekten nichts.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
+
+hub_signed_out
+    all: Dein Hauptcomputer studio ist nicht erreichbar, weil die Anmeldung bei deinem CortexKit-Konto nicht mehr gilt.
+        help: Melde dich neu an.
+    computer without a name: Dein Hauptcomputer ist nicht erreichbar, weil die Anmeldung bei deinem CortexKit-Konto nicht mehr gilt.
+        help: Melde dich neu an.
+
+hub_unavailable
+    all: Dein Hauptcomputer studio hat nicht geantwortet.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    computer without a name: Dein Hauptcomputer hat nicht geantwortet.
+        help: Prüfe, ob er eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+
+hub_unknown
+    all: Es ist nicht klar, welchen Hauptcomputer studio verwendet.
+        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+    computer without a name: Es ist nicht klar, welchen Hauptcomputer der andere Computer verwendet.
+        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+
+hub_verify_busy
+    all: Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
+        help: Beantworte oder schließ diese Frage und versuch es dann noch einmal.
+
+hub_verify_needs_password
+    all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on studio: Dein Benutzerkonto auf studio hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+
+hub_verify_needs_service
+    all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+    on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+    on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren. Versuch es dann noch einmal.
+
+hub_verify_needs_setup
+    all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on studio: studio ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on one without a name: Der Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+hub_verify_no_presence
+    all: „Bestätige, dass du es bist“ konnte auf diesem Computer nicht angezeigt werden.
+        help: Entsperre dort den Bildschirm und versuch es dann direkt am Computer noch einmal.
+    on studio: „Bestätige, dass du es bist“ konnte auf studio nicht angezeigt werden.
+        help: Entsperre dort den Bildschirm und versuch es dann direkt am Computer noch einmal.
+    on one without a name: „Bestätige, dass du es bist“ konnte auf dem Computer nicht angezeigt werden.
+        help: Entsperre dort den Bildschirm und versuch es dann direkt am Computer noch einmal.
+
+hub_verify_root_user
+    all: CortexKit läuft auf diesem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+    on studio: CortexKit läuft auf studio mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+    on one without a name: CortexKit läuft auf dem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+
+hub_verify_timed_out
+    all: Auf „Bestätige, dass du es bist“ hat niemand rechtzeitig geantwortet.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+install_layout_old
+    all: Das Programm „ck“ liegt noch an seinem alten Ort auf dem Computer.
+        help: Führ die Einrichtung noch einmal aus. Sie legt das Programm an seinen neuen Ort.
+        command: ck setup
+
+install_records_unreadable
+    all: CortexKit kann nicht aktualisiert werden, weil sich nicht lesen lässt, was installiert ist.
+        help: Lass CortexKit sich selbst prüfen und versuch es dann noch einmal.
+        command: ck doctor
+
+installation_needs_repair
+    all: Auf diesem Computer stimmt etwas mit CortexKit nicht, deshalb kann die Einrichtung noch nichts daran ändern.
+        help: Lass CortexKit sich selbst prüfen und führ die Reparaturen aus, die es anbietet. Versuch es dann noch einmal.
+        command: ck doctor
+    on studio: Auf studio stimmt etwas mit CortexKit nicht, deshalb kann die Einrichtung noch nichts daran ändern.
+        help: Lass CortexKit sich selbst prüfen und führ die Reparaturen aus, die es anbietet. Versuch es dann noch einmal.
+        command: ck doctor
+    on one without a name: Auf dem Computer stimmt etwas mit CortexKit nicht, deshalb kann die Einrichtung noch nichts daran ändern.
+        help: Lass CortexKit sich selbst prüfen und führ die Reparaturen aus, die es anbietet. Versuch es dann noch einmal.
+        command: ck doctor
+
+installer_too_new
+    all: Die Version, die sich im Moment herunterladen lässt, ist für dieses Installationsprogramm zu alt.
+        help: Versuch es später noch einmal.
+
+issue_no_targets
+    all: Es gibt keinen Bericht, der sich auf GitHub veröffentlichen lässt.
+
+issue_not_confirmed
+    all: Es ist nicht klar, ob der Bericht auf GitHub veröffentlicht wurde.
+        help: Sieh auf GitHub nach, ob er dort ist, bevor du es noch einmal versuchst.
+
+issue_preview_changed
+    all: Der Bericht hat sich seit der Vorschau geändert, oder er würde jetzt woandershin gehen.
+        help: Sieh dir eine neue Vorschau an.
+
+issue_sign_in_unavailable
+    all: Der Bericht konnte nicht veröffentlicht werden, weil du bei GitHub CLI nicht angemeldet bist.
+        help: Melde dich bei GitHub CLI an und versuch es dann noch einmal.
+
+join_agent_archived_in_fleet
+    all: Ein Fonso, der mitkommen soll, ist auf einem anderen deiner Computer archiviert.
+        help: Hol ihn dort zurück und versuch es dann noch einmal.
+
+join_agent_conflict
+    all: Ein Fonso, der mitkommen soll, hat auf deinen anderen Computern eine andere Aufgabe oder berichtet dort an einen anderen Fonso.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+
+join_agent_held_in_fleet
+    all: Ein Fonso, der mitkommen soll, läuft schon auf einem anderen deiner Computer.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+
+join_agent_name_unavailable
+    all: Für einen der Fonsos auf diesem Computer wurde kein freier Name gefunden.
+        help: Gib ihm einen anderen Namen und versuch es dann noch einmal.
+    on studio: Für einen der Fonsos auf studio wurde kein freier Name gefunden.
+        help: Gib ihm einen anderen Namen und versuch es dann noch einmal.
+    on one without a name: Für einen der Fonsos auf dem Computer wurde kein freier Name gefunden.
+        help: Gib ihm einen anderen Namen und versuch es dann noch einmal.
+
+join_agent_retired_in_fleet
+    all: Ein Fonso, der auf diesem Computer arbeitet, ist auf deinen anderen Computern im Ruhestand.
+        help: Schick ihn auch auf diesem Computer in den Ruhestand und versuch es dann noch einmal.
+    on studio: Ein Fonso, der auf studio arbeitet, ist auf deinen anderen Computern im Ruhestand.
+        help: Schick ihn auch auf studio in den Ruhestand und versuch es dann noch einmal.
+    on one without a name: Ein Fonso, der auf dem Computer arbeitet, ist auf deinen anderen Computern im Ruhestand.
+        help: Schick ihn auch auf dem Computer in den Ruhestand und versuch es dann noch einmal.
+
+join_archived_agents_present
+    all: Ein Fonso auf diesem Computer ist archiviert und kann deshalb nicht mitkommen.
+        help: Hol ihn zuerst zurück und versuch es dann noch einmal.
+    on studio: Ein Fonso auf studio ist archiviert und kann deshalb nicht mitkommen.
+        help: Hol ihn zuerst zurück und versuch es dann noch einmal.
+    on one without a name: Ein Fonso auf dem Computer ist archiviert und kann deshalb nicht mitkommen.
+        help: Hol ihn zuerst zurück und versuch es dann noch einmal.
+
+join_hub_replaced
+    all: Du verwendest jetzt einen anderen Hauptcomputer als zu Beginn des Zusammenführens.
+        help: Wähle wieder den früheren Hauptcomputer und versuch es dann noch einmal.
+
+join_member_removed
+    all: Dieser Computer wurde vor einiger Zeit bei deinen anderen Computern entfernt.
+        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
+    on studio: studio wurde vor einiger Zeit bei deinen anderen Computern entfernt.
+        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
+    on one without a name: Der Computer wurde vor einiger Zeit bei deinen anderen Computern entfernt.
+        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
+
+join_not_cancellable
+    all: Das Zusammenführen deiner Computer hat schon begonnen und lässt sich nicht mehr abbrechen.
+
+join_record_refused
+    all: Deine anderen Computer haben etwas nicht angenommen, das mitkommen soll.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+
+join_residence_unknown
+    all: CortexKit weiß noch nicht sicher, welche Fonsos auf diesem Computer laufen.
+        help: Versuch es gleich noch einmal.
+    on studio: CortexKit weiß noch nicht sicher, welche Fonsos auf studio laufen.
+        help: Versuch es gleich noch einmal.
+    on one without a name: CortexKit weiß noch nicht sicher, welche Fonsos auf dem Computer laufen.
+        help: Versuch es gleich noch einmal.
+
+join_unconfirmed
+    all: Es ist nicht klar, ob das Zusammenführen deiner Computer begonnen hat.
+        help: Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
+
+list_not_usable
+    all: Die Liste der neuen Versionen war nicht verwendbar.
+        help: Versuch es später noch einmal.
+
+lists_parted
+    all: studio und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
+    computer without a name: Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
+
+message_hub_missing
+    all: Räume, Ordner und Gedächtniseinträge lassen sich noch nicht teilen, weil keiner deiner Computer der Hauptcomputer ist.
+        help: Wähle deinen Hauptcomputer.
+
+message_hub_not_chosen
+    all: Noch ist keiner deiner gekoppelten Computer der Hauptcomputer.
+        help: Wähle einen davon.
+
+module_admission_refused
+    all: Der CortexKit-Dienst hat es abgelehnt, „Zugangsdaten-Tresor“ zu starten.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: Der CortexKit-Dienst hat es abgelehnt, „newer-than-this“ zu starten.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Der CortexKit-Dienst hat es abgelehnt, einen Teil zu starten.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_checks_local_only
+    all: Die Teile von CortexKit wurden nicht geprüft, weil das nur auf ihrem eigenen Computer geht.
+        help: Lass CortexKit sich dort selbst prüfen.
+        command: ck doctor
+
+module_crash_loop
+    all: „Zugangsdaten-Tresor“ ist in zehn Minuten mindestens dreimal abgestürzt.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: „newer-than-this“ ist in zehn Minuten mindestens dreimal abgestürzt.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Ein Teil von CortexKit ist in zehn Minuten mindestens dreimal abgestürzt.
+        help: Sieh nach, ob es Updates gibt. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_degraded
+    all: In „Zugangsdaten-Tresor“ funktioniert im Moment nicht alles.
+        help: Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: In „newer-than-this“ funktioniert im Moment nicht alles.
+        help: Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: In einem Teil von CortexKit funktioniert im Moment nicht alles.
+        help: Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_draining
+    all: „Zugangsdaten-Tresor“ schließt noch laufende Arbeit ab und wird dann beendet.
+    module without a name: „newer-than-this“ schließt noch laufende Arbeit ab und wird dann beendet.
+    without module: Ein Teil von CortexKit schließt noch seine Arbeit ab, bevor er beendet wird.
+
+module_failed
+    all: „Zugangsdaten-Tresor“ konnte nicht starten oder wurde wieder beendet.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: „newer-than-this“ konnte nicht starten oder wurde wieder beendet.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Ein Teil von CortexKit konnte nicht starten oder wurde wieder beendet.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_needs_approval
+    all: „Zugangsdaten-Tresor“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+    module without a name: „newer-than-this“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+    without module: Ein Teil von CortexKit kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+
+module_needs_service_update
+    all: „Zugangsdaten-Tresor“ braucht eine neuere Version des CortexKit-Dienstes.
+        help: Aktualisiere zuerst CortexKit.
+    module without a name: „newer-than-this“ braucht eine neuere Version des CortexKit-Dienstes.
+        help: Aktualisiere zuerst CortexKit.
+
+module_not_serving
+    all: „Zugangsdaten-Tresor“ ist nicht einsatzbereit.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: „newer-than-this“ ist nicht einsatzbereit.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Ein Teil von CortexKit ist nicht einsatzbereit.
+        help: Starte den Teil noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_observed_unhealthy
+    all: Der CortexKit-Dienst hat bemerkt, dass „Zugangsdaten-Tresor“ Anfragen nicht erfüllt.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: Der CortexKit-Dienst hat bemerkt, dass „newer-than-this“ Anfragen nicht erfüllt.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Der CortexKit-Dienst hat bemerkt, dass ein Teil Anfragen nicht erfüllt.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_refused
+    all: „Zugangsdaten-Tresor“ kann mit den jetzigen Einstellungen oder der jetzigen Version nicht starten.
+        help: Prüfe die Einstellungen und sieh nach, ob es ein Update gibt.
+    module without a name: „newer-than-this“ kann mit den jetzigen Einstellungen oder der jetzigen Version nicht starten.
+        help: Prüfe die Einstellungen und sieh nach, ob es ein Update gibt.
+    without module: Ein Teil von CortexKit kann mit den jetzigen Einstellungen oder der jetzigen Version nicht starten.
+        help: Prüfe die Einstellungen und sieh nach, ob es ein Update gibt.
+
+module_registration_unsupported
+    all: „Zugangsdaten-Tresor“ kann nicht starten, weil diese Version den Schutz der Einstellungen nicht unterstützt.
+        help: Aktualisiere den Teil.
+    module without a name: „newer-than-this“ kann nicht starten, weil diese Version den Schutz der Einstellungen nicht unterstützt.
+        help: Aktualisiere den Teil.
+    without module: Ein Teil von CortexKit kann nicht starten, weil diese Version den Schutz der Einstellungen nicht unterstützt.
+        help: Aktualisiere den Teil.
+
+module_release_list_missing
+    all: Der CortexKit-Dienst kann „Zugangsdaten-Tresor“ nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+        help: Sieh nach, ob es Updates gibt.
+    module without a name: Der CortexKit-Dienst kann „newer-than-this“ nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+        help: Sieh nach, ob es Updates gibt.
+    without module: Der CortexKit-Dienst kann einen Teil nicht prüfen, weil seine Liste der Versionen nicht aktuell ist.
+        help: Sieh nach, ob es Updates gibt.
+
+module_release_refused
+    all: Der CortexKit-Dienst startet diese Version von „Zugangsdaten-Tresor“ nicht, weil sie zu alt ist oder zurückgezogen wurde.
+        help: Installiere die Updates.
+    module without a name: Der CortexKit-Dienst startet diese Version von „newer-than-this“ nicht, weil sie zu alt ist oder zurückgezogen wurde.
+        help: Installiere die Updates.
+    without module: Der CortexKit-Dienst startet diese Version eines Teils nicht, weil sie zu alt ist oder zurückgezogen wurde.
+        help: Installiere die Updates.
+
+module_release_withdrawn
+    all: Der CortexKit-Dienst startet die neue Version von „Zugangsdaten-Tresor“ nicht, weil sie zurückgezogen wurde.
+        help: Aktualisiere, wenn es eine neuere Version gibt.
+    module without a name: Der CortexKit-Dienst startet die neue Version von „newer-than-this“ nicht, weil sie zurückgezogen wurde.
+        help: Aktualisiere, wenn es eine neuere Version gibt.
+
+module_restarting
+    all: „Zugangsdaten-Tresor“ startet gerade neu.
+    module without a name: „newer-than-this“ startet gerade neu.
+    without module: Ein Teil von CortexKit startet gerade neu.
+
+module_setting_invalid
+    all: Eine der gespeicherten Einstellungen von „Zugangsdaten-Tresor“ hat einen Wert, den diese Version nicht akzeptiert.
+        help: Korrigiere den Wert oder entferne die Einstellung.
+    module without a name: Eine der gespeicherten Einstellungen von „newer-than-this“ hat einen Wert, den diese Version nicht akzeptiert.
+        help: Korrigiere den Wert oder entferne die Einstellung.
+    without module: Eine der gespeicherten Einstellungen hat einen Wert, den diese Version nicht akzeptiert.
+        help: Korrigiere den Wert oder entferne die Einstellung.
+
+module_setting_unknown
+    all: Diese Version von „Zugangsdaten-Tresor“ kennt eine der gespeicherten Einstellungen nicht.
+        help: Korrigiere ihren Namen oder entferne die Einstellung.
+    module without a name: Diese Version von „newer-than-this“ kennt eine der gespeicherten Einstellungen nicht.
+        help: Korrigiere ihren Namen oder entferne die Einstellung.
+    without module: Diese Version kennt eine der gespeicherten Einstellungen nicht.
+        help: Korrigiere ihren Namen oder entferne die Einstellung.
+
+module_settings_problems_partial
+    all: Es gibt mehr Probleme mit Einstellungen, als sich auf einmal anzeigen lassen.
+        help: Behebe die angezeigten. Lass CortexKit sich dann noch einmal selbst prüfen.
+        command: ck doctor
+
+module_settings_refused
+    all: Die gespeicherten Einstellungen passen nicht zu dieser Version von „Zugangsdaten-Tresor“.
+        help: Prüfe die Einstellungen.
+    module without a name: Die gespeicherten Einstellungen passen nicht zu dieser Version von „newer-than-this“.
+        help: Prüfe die Einstellungen.
+    without module: Die gespeicherten Einstellungen eines Teils passen nicht zu seiner Version.
+        help: Prüfe die Einstellungen.
+
+module_starting
+    all: „Zugangsdaten-Tresor“ startet noch.
+    module without a name: „newer-than-this“ startet noch.
+    without module: Ein Teil von CortexKit startet noch.
+
+module_stopped_by_operator
+    all: „Zugangsdaten-Tresor“ wurde absichtlich gestoppt.
+        help: Starte den Teil wieder, wenn du ihn brauchst.
+    module without a name: „newer-than-this“ wurde absichtlich gestoppt.
+        help: Starte den Teil wieder, wenn du ihn brauchst.
+    without module: Ein Teil von CortexKit wurde absichtlich gestoppt.
+        help: Starte den Teil wieder, wenn du ihn brauchst.
+
+module_unhealthy
+    all: „Zugangsdaten-Tresor“ meldet, dass es nicht funktioniert.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    module without a name: „newer-than-this“ meldet, dass es nicht funktioniert.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    without module: Ein Teil von CortexKit meldet, dass er nicht funktioniert.
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+module_unknown_state
+    all: Die Prüfung konnte nicht erkennen, wie es um „Zugangsdaten-Tresor“ steht.
+        help: Sieh nach, ob es Updates gibt.
+    module without a name: Die Prüfung konnte nicht erkennen, wie es um „newer-than-this“ steht.
+        help: Sieh nach, ob es Updates gibt.
+    without module: Die Prüfung konnte nicht erkennen, wie es um einen Teil von CortexKit steht.
+        help: Sieh nach, ob es Updates gibt.
+
+module_unrecognized
+    all: CortexKit erkennt „Zugangsdaten-Tresor“ so, wie es installiert ist, nicht.
+        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+    module without a name: CortexKit erkennt „newer-than-this“ so, wie es installiert ist, nicht.
+        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+    without module: Es ist ein Teil installiert, den dieses CortexKit nicht kennt.
+        help: Installiere den Teil neu, und zwar aus einer Quelle, der du vertraust.
+
+module_unresponsive
+    all: „Zugangsdaten-Tresor“ antwortet nicht.
+        help: Falls das so bleibt, starte den Teil neu.
+    module without a name: „newer-than-this“ antwortet nicht.
+        help: Falls das so bleibt, starte den Teil neu.
+    without module: Ein Teil von CortexKit antwortet nicht.
+        help: Falls das so bleibt, starte den Teil neu.
+
+module_waits_for_approval
+    all: Die neue Version von „Zugangsdaten-Tresor“ kann erst starten, wenn du sie genehmigst.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+    module without a name: Die neue Version von „newer-than-this“ kann erst starten, wenn du sie genehmigst.
+        help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+
+modules_unavailable
+    all: Die Teile von CortexKit konnten nicht geprüft werden, weil der Dienst nicht antwortet.
+        help: Starte den Dienst neu. Lass CortexKit sich dann noch einmal selbst prüfen.
+        command: ck doctor
+
+move_wait_expired
+    all: Der Wechsel des Hauptcomputers dauert länger als erwartet. Er ist nicht abgebrochen.
+        help: Sieh etwas später nach, welchen Hauptcomputer du verwendest.
+
+move_waits_for_join
+    all: Der Wechsel des Hauptcomputers lässt sich nicht abschließen, weil der neue noch nicht weiß, dass deine Computer zusammengehören.
+        help: Du kannst studio wieder zu deinem Hauptcomputer machen.
+    computer without a name: Der Wechsel des Hauptcomputers lässt sich nicht abschließen, weil der neue noch nicht weiß, dass deine Computer zusammengehören.
+        help: Du kannst den früheren wieder zu deinem Hauptcomputer machen.
+
+needs_pairing_again
+    all: studio war eine Zeit lang nicht in deinem Konto und muss deshalb neu gekoppelt werden.
+        help: Kopple die beiden Computer.
+    computer without a name: Der Computer war eine Zeit lang nicht in deinem Konto und muss deshalb neu gekoppelt werden.
+        help: Kopple die beiden Computer.
+
+network_inspected
+    all: Etwas in deinem Netzwerk sieht in verschlüsselte Verbindungen hinein. CortexKit kann sich trotzdem verbinden.
+
+network_inspection_blocks
+    all: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+        help: Dieser Computer muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
+    on studio: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+        help: studio muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
+    on one without a name: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+        help: Der Computer muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
+
+new_version_not_proved
+    all: Es ist nicht sicher, ob die neue Version von „Zugangsdaten-Tresor“ funktioniert.
+        help: Starte das Update noch einmal. Dabei wird das noch einmal geprüft.
+    module without a name: Es ist nicht sicher, ob die neue Version von „newer-than-this“ funktioniert.
+        help: Starte das Update noch einmal. Dabei wird das noch einmal geprüft.
+
+new_version_not_running
+    all: Die neue Version von „Zugangsdaten-Tresor“ läuft noch nicht, und die alte kann die aktualisierten Daten nicht lesen.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, woran es liegt.
+        command: ck doctor
+    data_updated no: Die neue Version von „Zugangsdaten-Tresor“ ist installiert, funktioniert aber noch nicht richtig.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, woran es liegt.
+        command: ck doctor
+    module without a name: Die neue Version von „newer-than-this“ läuft noch nicht, und die alte kann die aktualisierten Daten nicht lesen.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, woran es liegt.
+        command: ck doctor
+
+new_version_put_back
+    all: Die neue Version von „Zugangsdaten-Tresor“ hat nicht funktioniert, deshalb ist die alte wieder da.
+        help: Aktualisiere wieder, wenn es eine neuere Version gibt.
+    module without a name: Die neue Version von „newer-than-this“ hat nicht funktioniert, deshalb ist die alte wieder da.
+        help: Aktualisiere wieder, wenn es eine neuere Version gibt.
+
+no_join_pending
+    all: Es gibt keine Anfrage mehr, Computer zusammenzuführen, die auf deine Antwort wartet.
+        help: Wenn du sie immer noch zusammenführen willst, fang von vorn an.
+
+no_module_checks
+    all: Für „Zugangsdaten-Tresor“ gibt es noch keine Prüfungen.
+    module without a name: Für „newer-than-this“ gibt es noch keine Prüfungen.
+    without module: Für diesen Teil gibt es noch keine Prüfungen.
+
+not_approved
+    all: Diese Änderung ist noch nicht genehmigt.
+        help: Sieh sie dir an und genehmige sie, wenn du sie willst.
+
+not_installed
+    all: CortexKit ist auf diesem Computer noch nicht eingerichtet.
+        help: Richte es ein und versuch es dann noch einmal.
+        command: ck setup
+    on studio: CortexKit ist auf studio noch nicht eingerichtet.
+        help: Richte es ein und versuch es dann noch einmal.
+        command: ck setup
+    on one without a name: CortexKit ist auf dem Computer noch nicht eingerichtet.
+        help: Richte es ein und versuch es dann noch einmal.
+        command: ck setup
+
+not_paired
+    all: Der Computer, den du gewählt hast, ist nicht mit diesem Computer gekoppelt.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+    on studio: Der Computer, den du gewählt hast, ist nicht mit studio gekoppelt.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+    on one without a name: Der Computer, den du gewählt hast, ist nicht mit dem Computer gekoppelt.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+
+nothing_to_cancel
+    all: Kein Computer wartet darauf, zusammengeführt zu werden. Es gibt also nichts abzubrechen.
+
+old_hub_unknown
+    all: CortexKit konnte nicht herausfinden, welchen Hauptcomputer du jetzt verwendest.
+        help: Versuch es gleich noch einmal.
+
+old_version_kept
+    all: Das Update ist stehen geblieben, deshalb hat dieser Teil noch seine alte Version.
+
+operator_install_timed_out
+    all: Die Installation eines Programms, das CortexKit braucht, hat zu lange gedauert. Deshalb hat die Einrichtung aufgehört.
+        help: Warte ein wenig und führ die Einrichtung dann noch einmal aus. Sie macht dort weiter, wo sie aufgehört hat.
+        command: ck setup
+
+operator_setup_left_for_later
+    all: Du hast den letzten Schritt der Einrichtung auf später verschoben.
+        help: Führ die Einrichtung noch einmal aus, wenn du sie abschließen willst. Sie macht dort weiter, wo sie aufgehört hat.
+        command: ck setup
+
+operator_setup_not_finished
+    all: Der letzte Schritt der Einrichtung konnte nicht abgeschlossen werden.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+other_app_in_the_way
+    all: Dort, wo die Einrichtung die App installieren will, liegt schon eine andere.
+        help: Verschieb die andere App an einen anderen Ort und versuch es dann noch einmal.
+
+other_ck_in_the_way
+    all: Es gibt schon ein Programm „ck“, das nicht von der Einrichtung stammt.
+        help: Verschieb es an einen anderen Ort und versuch es dann noch einmal.
+
+other_copy_is_open
+    all: Eine andere Kopie der App aus einem anderen Ordner ist offen.
+        help: Beende diese Kopie und versuch es dann noch einmal.
+
+other_installation
+    all: Die Einrichtung hat ein anderes CortexKit gefunden als das, das sie gerade installiert hatte. Deshalb hat sie die App nicht geöffnet.
+        help: Öffne die App selbst.
+
+other_installer_running
+    all: Eine andere Einrichtung ändert gerade CortexKit auf diesem Computer.
+        help: Warte, bis sie fertig ist, und versuch es dann noch einmal.
+    on studio: Eine andere Einrichtung ändert gerade CortexKit auf studio.
+        help: Warte, bis sie fertig ist, und versuch es dann noch einmal.
+    on one without a name: Eine andere Einrichtung ändert gerade CortexKit auf dem Computer.
+        help: Warte, bis sie fertig ist, und versuch es dann noch einmal.
+
+pair_with_hub
+    all: Dieser Computer ist nicht mit studio gekoppelt, dem Hauptcomputer deiner anderen Computer.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+    computer without a name: Dieser Computer ist nicht mit deinem Hauptcomputer gekoppelt.
+        help: Kopple zuerst die beiden und versuch es dann noch einmal.
+
+part_cannot_be_used
+    all: Ein aktualisierter Teil lässt sich noch nicht verwenden, weil ein anderer Teil nicht verfügbar ist, den er braucht.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, welcher es ist.
+        command: ck doctor
+
+part_not_running
+    all: „Zugangsdaten-Tresor“ funktioniert nach dem Update noch immer nicht.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, woran es liegt.
+        command: ck doctor
+    module without a name: „newer-than-this“ funktioniert nach dem Update noch immer nicht.
+        help: Lass CortexKit sich selbst prüfen, um herauszufinden, woran es liegt.
+        command: ck doctor
+
+parts_are_needed
+    all: Einige Teile, die CortexKit braucht, sind nicht ausgewählt.
+        help: Wähle auch diese aus.
+
+parts_cannot_be_chosen
+    all: Einige der ausgewählten Teile gibt es in dieser Einrichtung nicht.
+        help: Nimm sie aus der Auswahl heraus.
+
+pending_writes
+    all: 2 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    computer without a name: 2 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder den früheren Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    count 0: 0 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    count 1: Eine Änderung ist noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    count 5: 5 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    count 1000000: 1000000 Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+    without count: Einige Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
+        help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
+
+permissions_not_checked
+    all: Unter Windows prüft CortexKit noch nicht, wer Zugriff auf seine Ordner hat.
+
+permissions_went_back
+    all: Das Update hat eine frühere Kopie deiner Berechtigungen zurückgeholt. Einige, die du widerrufen hattest, gelten vielleicht wieder.
+        help: Sieh deine Berechtigungen durch und widerrufe die, die du nicht willst.
+
+plan_changed
+    all: Das frühere Update ist jetzt abgeschlossen, deshalb hat sich der Plan geändert.
+        help: Sieh dir den neuen Plan an, bevor du es noch einmal versuchst.
+    earlier_update put_back: Der Teil, bei dem das frühere Update stehen geblieben ist, hat wieder seine alte Version. Deshalb hat sich der Plan geändert.
+        help: Sieh dir den neuen Plan an, bevor du es noch einmal versuchst.
+    without earlier_update: Der Plan für das Update hat sich geändert, seit du ihn angesehen hast.
+        help: Sieh dir den neuen Plan an, bevor du es noch einmal versuchst.
+
+program_changed
+    all: Claude Code wurde nach der Installation verändert.
+        help: Installiere es neu.
+    program without a name: newer-than-this wurde nach der Installation verändert.
+        help: Installiere es neu.
+    without program: Ein Programm von CortexKit wurde nach der Installation verändert.
+        help: Installiere es neu.
+
+program_missing
+    all: Claude Code war installiert, fehlt jetzt aber.
+        help: Installiere es neu.
+    program without a name: newer-than-this war installiert, fehlt jetzt aber.
+        help: Installiere es neu.
+    without program: Ein Programm von CortexKit war installiert, fehlt jetzt aber.
+        help: Installiere es neu.
+
+program_signature_invalid
+    all: Es ließ sich nicht bestätigen, dass Claude Code wirklich von seinem Herausgeber stammt.
+        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+    program without a name: Es ließ sich nicht bestätigen, dass newer-than-this wirklich von seinem Herausgeber stammt.
+        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+    without program: Es ließ sich nicht bestätigen, dass ein Programm von CortexKit wirklich von seinem Herausgeber stammt.
+        help: Installiere es neu, und zwar aus einer Quelle, der du vertraust.
+
+programs_emulated
+    all: CortexKit auf diesem Computer ist für eine andere Art von Prozessor gemacht, deshalb funktionieren einige Teile nicht.
+        help: Entferne CortexKit vom Computer und installiere es dann neu. Deine Einstellungen und Daten bleiben erhalten.
+    on studio: CortexKit auf studio ist für eine andere Art von Prozessor gemacht, deshalb funktionieren einige Teile nicht.
+        help: Entferne CortexKit vom Computer und installiere es dann neu. Deine Einstellungen und Daten bleiben erhalten.
+    on one without a name: CortexKit auf dem Computer ist für eine andere Art von Prozessor gemacht, deshalb funktionieren einige Teile nicht.
+        help: Entferne CortexKit vom Computer und installiere es dann neu. Deine Einstellungen und Daten bleiben erhalten.
+
+programs_unprotected
+    all: Andere Programme auf diesem Computer können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
+        help: Schalte den Schutz für laufende Programme ein.
+    on studio: Andere Programme auf studio können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
+        help: Schalte den Schutz für laufende Programme ein.
+    on one without a name: Andere Programme auf dem Computer können in laufende Programme hineinsehen, deshalb gibt der Tresor keine gespeicherten Schlüssel heraus.
+        help: Schalte den Schutz für laufende Programme ein.
+
+project_limit_unused
+    all: Ein Limit aus den Einstellungen von garden gilt auf diesem Computer nicht.
+        help: Verlass dich nicht auf dieses Limit. Prüfe die Einstellungen des Projekts.
+    on studio: Ein Limit aus den Einstellungen von garden gilt auf studio nicht.
+        help: Verlass dich nicht auf dieses Limit. Prüfe die Einstellungen des Projekts.
+    on one without a name: Ein Limit aus den Einstellungen von garden gilt auf dem Computer nicht.
+        help: Verlass dich nicht auf dieses Limit. Prüfe die Einstellungen des Projekts.
+    project without a name: Ein Limit aus den Einstellungen eines Projekts gilt auf diesem Computer nicht.
+        help: Verlass dich nicht auf dieses Limit. Prüfe die Einstellungen des Projekts.
+
+project_setting_unused
+    all: Etwas in den Einstellungen von garden hat auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen des Projekts.
+    on studio: Etwas in den Einstellungen von garden hat auf studio keine Wirkung.
+        help: Prüfe die Einstellungen des Projekts.
+    on one without a name: Etwas in den Einstellungen von garden hat auf dem Computer keine Wirkung.
+        help: Prüfe die Einstellungen des Projekts.
+    project without a name: Etwas in den Einstellungen eines Projekts hat auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen des Projekts.
+
+project_settings_scan_incomplete
+    all: Die Einstellungen einiger Projekte konnten nicht geprüft werden.
+        help: Lass CortexKit sich noch einmal selbst prüfen, wenn die Ordner der Projekte verfügbar sind.
+        command: ck doctor
+
+project_settings_unused_partial
+    all: Noch 2 Projekteinstellungen haben auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    on studio: Noch 2 Projekteinstellungen haben auf studio keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    on one without a name: Noch 2 Projekteinstellungen haben auf dem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    count 0: Noch 0 Projekteinstellungen haben auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    count 1: Noch eine Projekteinstellung hat auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    count 5: Noch 5 Projekteinstellungen haben auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    count 1000000: Noch 1000000 Projekteinstellungen haben auf diesem Computer keine Wirkung.
+        help: Prüfe die Einstellungen deiner Projekte.
+    without count: Es gibt noch mehr Projekteinstellungen, die auf diesem Computer keine Wirkung haben, als sich auf einmal anzeigen lassen.
+        help: Prüfe die Einstellungen deiner Projekte.
+
+protection_cannot_confirm
+    all: Der Schutz der Einstellungen ist aus, weil dieser Computer noch nicht für „Bestätige, dass du es bist“ eingerichtet ist.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on studio: Der Schutz der Einstellungen ist aus, weil studio noch nicht für „Bestätige, dass du es bist“ eingerichtet ist.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on one without a name: Der Schutz der Einstellungen ist aus, weil der Computer noch nicht für „Bestätige, dass du es bist“ eingerichtet ist.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+protection_needs_review
+    all: Der Schutz der Einstellungen ist aus, weil CortexKit auf diesem Computer zuerst geprüft werden muss.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on studio: Der Schutz der Einstellungen ist aus, weil CortexKit auf studio zuerst geprüft werden muss.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on one without a name: Der Schutz der Einstellungen ist aus, weil CortexKit auf dem Computer zuerst geprüft werden muss.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+protection_not_enabled
+    all: Der Schutz der Einstellungen ließ sich nicht einschalten.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+protection_turned_off
+    all: Der Schutz der Einstellungen wurde auf diesem Computer ausgeschaltet.
+        help: Schalte ihn ein, wenn Änderungen an den Einstellungen auf deine Genehmigung warten sollen.
+    on studio: Der Schutz der Einstellungen wurde auf studio ausgeschaltet.
+        help: Schalte ihn ein, wenn Änderungen an den Einstellungen auf deine Genehmigung warten sollen.
+    on one without a name: Der Schutz der Einstellungen wurde auf dem Computer ausgeschaltet.
+        help: Schalte ihn ein, wenn Änderungen an den Einstellungen auf deine Genehmigung warten sollen.
+
+proxy_failed
+    all: CortexKit konnte sich nicht über den Proxy deines Netzwerks verbinden.
+        help: Prüfe die Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+
+proxy_not_answering
+    all: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+
+proxy_refused
+    all: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+
+proxy_script_unsupported
+    all: Dein Netzwerk wählt seinen Proxy mit einem Skript. Damit kann CortexKit nicht umgehen, und ohne Proxy kam keine Verbindung zustande.
+        help: Gib die Adresse des Proxys selbst ein. Die Person, die dein Netzwerk verwaltet, kennt sie.
+
+proxy_setting_invalid
+    all: CortexKit kann die gespeicherte Proxy-Einstellung nicht verwenden.
+        help: Korrigiere die Proxy-Einstellung.
+
+proxy_sign_in
+    all: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen.
+
+proxy_sign_in_unsupported
+    all: Der Proxy deines Netzwerks verlangt eine Art der Anmeldung, die CortexKit nicht beherrscht. Deshalb gibt es keine Verbindung.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+
+proxy_terminal_only
+    all: Nur dieses Terminal verwendet einen Proxy. Die Teile von CortexKit verbinden sich ohne ihn.
+        help: Führ die Einrichtung noch einmal aus, wenn auch sie ihn verwenden sollen.
+        command: ck setup
+
+release_list_too_old
+    all: Die Liste der neuen Versionen ist veraltet, deshalb lässt sich im Moment nichts aktualisieren.
+        help: Versuch es später noch einmal.
+
+release_not_published
+    all: Für dieses System ist noch nicht das ganze Update verfügbar.
+        help: Versuch es später noch einmal.
+
+release_withdrawn
+    all: Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
+        help: Das nächste Update bringt die aktuelle.
+
+report_changed
+    all: Was mitkommt, hat sich inzwischen geändert.
+        help: Versuch es noch einmal und sieh dir dabei die neue Liste an.
+
+report_of_another_hub
+    all: Diese Liste, was mitkommt, gilt für einen anderen Hauptcomputer als den, den du verwendest.
+        help: Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
+
+report_timeout
+    all: Dieser Computer verwendet jetzt studio als Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    computer without a name: Dieser Computer verwendet jetzt deinen neuen Hauptcomputer, aber noch keiner deiner anderen Computer hat ihn aufgenommen.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+
+report_unreadable
+    all: Die Liste, was mitkommt, ließ sich nicht lesen.
+        help: Versuch es gleich noch einmal.
+
+safety_level_failed
+    all: Die Sicherheitsstufe, die du gewählt hast, konnte nicht gespeichert werden.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+safety_level_not_set
+    all: Auf diesem Computer ist noch keine Sicherheitsstufe gewählt.
+        help: Wähle eine.
+    on studio: Auf studio ist noch keine Sicherheitsstufe gewählt.
+        help: Wähle eine.
+    on one without a name: Auf dem Computer ist noch keine Sicherheitsstufe gewählt.
+        help: Wähle eine.
+
+safety_level_refused
+    all: CortexKit kann nicht erkennen, ob du mit deinem Benutzerkonto Einstellungen ändern darfst. Deshalb lässt sich keine Sicherheitsstufe festlegen.
+        help: Hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+safety_level_unavailable
+    all: Auf diesem Weg lässt sich die Sicherheitsstufe nicht ändern, weil du die Änderung bestätigen musst.
+        help: Ändere sie in Alfonso.
+
+service_not_loaded
+    all: Der CortexKit-Dienst ist auf diesem Computer nicht richtig eingerichtet und kann deshalb nicht starten.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das in Ordnung.
+        command: ck setup
+    on studio: Der CortexKit-Dienst ist auf studio nicht richtig eingerichtet und kann deshalb nicht starten.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das in Ordnung.
+        command: ck setup
+    on one without a name: Der CortexKit-Dienst ist auf dem Computer nicht richtig eingerichtet und kann deshalb nicht starten.
+        help: Führ die Einrichtung noch einmal aus. Sie bringt das in Ordnung.
+        command: ck setup
+
+service_not_running
+    all: Der CortexKit-Dienst läuft auf diesem Computer nicht.
+        help: Starte ihn und versuch es dann noch einmal.
+    on studio: Der CortexKit-Dienst läuft auf studio nicht.
+        help: Starte ihn und versuch es dann noch einmal.
+    on one without a name: Der CortexKit-Dienst läuft auf dem Computer nicht.
+        help: Starte ihn und versuch es dann noch einmal.
+
+service_port_in_use
+    all: Ein anderes Programm verwendet den Port, den der CortexKit-Dienst braucht.
+        help: Gib den Port frei oder wähle in den Einstellungen einen anderen.
+
+service_start_blocked
+    all: Der CortexKit-Dienst kann nicht starten, weil ein Update noch nicht fertig rückgängig gemacht ist.
+        help: Bring das zuerst zu Ende.
+
+service_state_unknown
+    all: Die Prüfung konnte nicht herausfinden, ob der CortexKit-Dienst läuft.
+
+service_stop_marker_stale
+    all: Der CortexKit-Dienst läuft, obwohl er noch als gestoppt vermerkt ist.
+
+service_stopped
+    all: Der CortexKit-Dienst wurde absichtlich gestoppt.
+        help: Starte ihn wieder, wenn du ihn brauchst.
+
+settings_change_refused
+    all: CortexKit erlaubt diesem Benutzerkonto nicht, seine Einstellungen zu ändern.
+        help: Verwende das Benutzerkonto, mit dem CortexKit läuft.
+
+settings_protection_off
+    all: Der Schutz der Einstellungen ist aus.
+        help: Schalte ihn ein, wenn Änderungen an den Einstellungen auf deine Genehmigung warten sollen.
+
+settings_waiting
+    all: 2 Änderungen an den Einstellungen warten auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+    count 0: 0 Änderungen an den Einstellungen warten auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+    count 1: Eine Änderung an den Einstellungen wartet auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+    count 5: 5 Änderungen an den Einstellungen warten auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+    count 1000000: 1000000 Änderungen an den Einstellungen warten auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+    without count: Änderungen an den Einstellungen warten auf deine Genehmigung.
+        help: Sieh dir an, was sich ändert, bevor du es genehmigst.
+
+setup_did_not_start
+    all: Die Einrichtung konnte auf diesem Computer nicht starten.
+        help: Versuch es noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Die Einrichtung konnte auf studio nicht starten.
+        help: Versuch es noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Die Einrichtung konnte auf dem Computer nicht starten.
+        help: Versuch es noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+setup_part_failed
+    all: Die Einrichtung konnte diesen Teil nicht abschließen.
+        help: Woran es lag, steht im Protokoll der Einrichtung.
+
+setup_part_limited
+    all: Dieser Teil ist eingerichtet, aber noch funktioniert nicht alles darin.
+
+setup_part_skipped
+    all: Die Einrichtung hat diesen Teil gelassen, wie er war.
+        help: Lass CortexKit sich selbst prüfen und versuch es dann noch einmal.
+        command: ck doctor
+
+several_computers
+    all: Mehrere deiner gekoppelten Computer heißen so.
+        help: Gib einem davon einen anderen Namen und versuch es dann noch einmal.
+
+signature_not_accepted
+    all: Es ließ sich nicht bestätigen, dass die App wirklich von CortexKit stammt. Deshalb wurde sie nicht geöffnet.
+        help: Installiere die App neu, bevor du sie öffnest.
+
+stack_container_unproven
+    all: Claude Code wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
+    program without a name: newer-than-this wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
+    without program: Ein Programm wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
+
+stack_executable_changed
+    all: Claude Code wurde nicht gestoppt, weil es nicht mehr das Programm ist, das CortexKit gestartet hat.
+    program without a name: newer-than-this wurde nicht gestoppt, weil es nicht mehr das Programm ist, das CortexKit gestartet hat.
+    without program: Ein Programm wurde nicht gestoppt, weil es nicht mehr das ist, das CortexKit gestartet hat.
+
+stack_identity_unreadable
+    all: Claude Code wurde nicht gestoppt, weil CortexKit nicht erkennen konnte, welches Programm es ist.
+    program without a name: newer-than-this wurde nicht gestoppt, weil CortexKit nicht erkennen konnte, welches Programm es ist.
+    without program: Ein Programm wurde nicht gestoppt, weil CortexKit nicht erkennen konnte, welches es ist.
+
+stack_manager_error
+    all: Es ist nicht sicher, ob das System getan hat, worum CortexKit es gebeten hat.
+        help: Lass CortexKit sich selbst prüfen, bevor du es noch einmal versuchst.
+        command: ck doctor
+
+stack_presence_declined
+    all: CortexKit wurde nicht gestartet oder gestoppt, weil nicht bestätigt wurde, dass du es bist.
+        help: Versuch es noch einmal und beantworte dann die Frage.
+
+stack_presence_unavailable
+    all: CortexKit wurde nicht gestartet oder gestoppt, weil „Bestätige, dass du es bist“ nicht funktioniert hat.
+        help: Versuch es direkt am Bildschirm des Computers noch einmal.
+
+stack_roster_malformed
+    all: Die Aufzeichnung der Programme, die CortexKit gestartet hat, ist beschädigt.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+stack_roster_unknown_version
+    all: Diese Version von CortexKit kann die Aufzeichnung der Programme nicht lesen, die es gestartet hat.
+        help: Sieh nach, ob es Updates gibt.
+
+stack_roster_unreadable
+    all: Die Aufzeichnung der Programme, die CortexKit gestartet hat, lässt sich nicht lesen.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+status_unread
+    all: CortexKit konnte nicht herausfinden, ob ein Computer darauf wartet, zusammengeführt zu werden.
+        help: Versuch es gleich noch einmal.
+
+still_connecting
+    all: Die Verbindung zu deinem Hauptcomputer studio steht noch nicht.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+    computer without a name: Die Verbindung zu deinem Hauptcomputer steht noch nicht.
+        help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
+
+system_too_old
+    all: Das installierte macOS model.json ist zu alt. CortexKit braucht macOS model.json.
+        help: Aktualisiere das System oder verwende einen anderen Computer.
+    without has: Das installierte macOS ist zu alt. CortexKit braucht macOS model.json.
+        help: Aktualisiere das System oder verwende einen anderen Computer.
+    without needs: Das installierte macOS ist zu alt für CortexKit.
+        help: Aktualisiere das System oder verwende einen anderen Computer.
+    system linux: Das installierte Linux ist zu alt für die App. Nötig ist model.json, installiert ist model.json.
+        help: Aktualisiere das System oder verwende einen anderen Computer.
+
+took_too_long
+    all: Die Prüfung der App hat zu lange gedauert, deshalb wurde die App nicht geöffnet.
+        help: Versuch es noch einmal.
+
+unfinished_app_protection
+    all: Die App kann sich nicht verbinden, und die Befehle deiner Fonsos können keine gespeicherten Schlüssel verwenden.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
+        command: ck setup
+
+unfinished_command_limits
+    all: Die Befehle deiner Fonsos können deine SSH-Schlüssel verwenden und Dateien von CortexKit ändern, selbst wenn sie nur Bestimmtes tun dürfen.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert den Schutz, der fehlt.
+        command: ck setup
+
+unfinished_confirm_needs_password
+    all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest.
+    on studio: Dein Benutzerkonto auf studio hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest.
+    on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest.
+
+unfinished_confirm_needs_service
+    all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+    on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+    on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, weil der Teil von Linux fehlt, der nach Passwörtern fragt.
+        help: Wer auf dem Computer ein Administratorkonto hat, kann ihn installieren.
+
+unfinished_confirm_not_set_up
+    all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on studio: studio ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on one without a name: Der Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+unfinished_confirm_outdated
+    all: „Bestätige, dass du es bist“ lässt sich nur direkt an diesem Computer beantworten, nicht von anderswo.
+        help: Führ die Einrichtung noch einmal aus, wenn du die Frage auch auf einem anderen Gerät beantworten willst.
+        command: ck setup
+    on studio: „Bestätige, dass du es bist“ lässt sich nur direkt an studio beantworten, nicht von anderswo.
+        help: Führ die Einrichtung noch einmal aus, wenn du die Frage auch auf einem anderen Gerät beantworten willst.
+        command: ck setup
+    on one without a name: „Bestätige, dass du es bist“ lässt sich nur direkt an dem Computer beantworten, nicht von anderswo.
+        help: Führ die Einrichtung noch einmal aus, wenn du die Frage auch auf einem anderen Gerät beantworten willst.
+        command: ck setup
+
+unfinished_powershell
+    all: Deine Fonsos können auf diesem Computer keine Befehle ausführen.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+        command: ck setup
+    on studio: Deine Fonsos können auf studio keine Befehle ausführen.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+        command: ck setup
+    on one without a name: Deine Fonsos können auf dem Computer keine Befehle ausführen.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+        command: ck setup
+
+unfinished_ranking_model
+    all: Die Suche nach Bedeutung funktioniert, kann die besten Ergebnisse aber noch nicht nach oben stellen.
+        help: Führ die Einrichtung noch einmal aus. Sie lädt das Modell dafür herunter.
+        command: ck setup
+
+unfinished_recovery_key_change
+    all: Der Wechsel deines Wiederherstellungsschlüssels ist noch nicht abgeschlossen.
+        help: Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
+
+unfinished_recovery_key_conflict
+    all: Deine Computer haben verschiedene Wiederherstellungsschlüssel.
+        help: Sieh nach, welcher Computer welchen Wiederherstellungsschlüssel hat.
+
+unfinished_recovery_key_elsewhere
+    all: Dieser Computer hat keinen Wiederherstellungsschlüssel, aber ein anderer deiner Computer hat einen.
+        help: Verwende auf diesem Computer denselben Wiederherstellungsschlüssel.
+    on studio: studio hat keinen Wiederherstellungsschlüssel, aber ein anderer deiner Computer hat einen.
+        help: Verwende auf studio denselben Wiederherstellungsschlüssel.
+    on one without a name: Der Computer hat keinen Wiederherstellungsschlüssel, aber ein anderer deiner Computer hat einen.
+        help: Verwende auf dem Computer denselben Wiederherstellungsschlüssel.
+
+unfinished_recovery_key_missing
+    all: Keiner deiner Computer hat einen Wiederherstellungsschlüssel. Falls der eigene Schlüssel des Tresors verloren geht, kann niemand den Tresor öffnen.
+        help: Erstell einen Wiederherstellungsschlüssel, bevor du ihn brauchst.
+        command: ck auth recovery-key create
+
+unfinished_recovery_key_unheard
+    all: Dieser Computer hat keinen Wiederherstellungsschlüssel, und ein anderer deiner Computer hat noch nicht mitgeteilt, ob er einen hat.
+        help: Sieh auf deinen anderen Computern nach, bevor du einen neuen erstellst.
+    on studio: studio hat keinen Wiederherstellungsschlüssel, und ein anderer deiner Computer hat noch nicht mitgeteilt, ob er einen hat.
+        help: Sieh auf deinen anderen Computern nach, bevor du einen neuen erstellst.
+    on one without a name: Der Computer hat keinen Wiederherstellungsschlüssel, und ein anderer deiner Computer hat noch nicht mitgeteilt, ob er einen hat.
+        help: Sieh auf deinen anderen Computern nach, bevor du einen neuen erstellst.
+
+unfinished_safety_level
+    all: Es ist noch keine Sicherheitsstufe gewählt. Was deine Fonsos tun dürfen, begrenzen deshalb nur die Einstellungen der einzelnen Teile.
+        help: Führ die Einrichtung noch einmal aus, um eine Sicherheitsstufe zu wählen.
+        command: ck setup
+
+unfinished_search_models
+    all: Die Suche findet nur genau die eingegebenen Wörter, weil die Modelle für die Suche nach Bedeutung noch nicht heruntergeladen sind.
+        help: Führ die Einrichtung noch einmal aus. Sie lädt die Modelle herunter.
+        command: ck setup
+
+unfinished_setup_cut_off
+    all: Die Einrichtung ist zu Ende gegangen, bevor sie fertig war. Deshalb fehlen vielleicht Teile von CortexKit.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+unfinished_vault_closed
+    all: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor geschlossen ist. An einem fehlenden Passwort liegt das nicht.
+        help: Sieh dir auf diesem Computer den Zustand des Tresors an.
+        command: ck auth status
+    on studio: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor geschlossen ist. An einem fehlenden Passwort liegt das nicht.
+        help: Sieh dir auf studio den Zustand des Tresors an.
+        command: ck auth status
+    on one without a name: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor geschlossen ist. An einem fehlenden Passwort liegt das nicht.
+        help: Sieh dir auf dem Computer den Zustand des Tresors an.
+        command: ck auth status
+
+unfinished_vault_locked
+    all: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor seit dem Start dieses Computers gesperrt ist.
+        help: Gib das Passwort des Tresors ein.
+        command: ck auth unlock
+    on studio: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor seit dem Start von studio gesperrt ist.
+        help: Gib das Passwort des Tresors ein.
+        command: ck auth unlock
+    on one without a name: Deine gespeicherten Schlüssel sind nicht verfügbar, weil der Tresor seit dem Start des Computers gesperrt ist.
+        help: Gib das Passwort des Tresors ein.
+        command: ck auth unlock
+
+unfinished_vault_missing
+    all: Deine Fonsos können sich nicht anmelden und keine gespeicherten Schlüssel verwenden, weil der Tresor noch nicht eingerichtet ist.
+        help: Führ die Einrichtung noch einmal aus. Sie richtet den Tresor ein.
+        command: ck setup
+
+unfinished_vault_protection
+    all: Die Befehle deiner Fonsos können deine gespeicherten Schlüssel nicht verwenden.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
+        command: ck setup
+
+update_cleanup_blocked
+    all: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen.
+        help: Schaff an anderer Stelle etwas Platz.
+
+update_closed_low_space
+    all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht.
+
+update_did_not_start
+    all: Es ist nicht klar, ob das Update begonnen hat.
+        help: Sieh dir das letzte Update an, bevor du es noch einmal versuchst.
+
+update_failed
+    all: Das Update hat nicht geklappt, und jeder Teil hat seine alte Version.
+        help: Versuch es später noch einmal.
+
+update_interrupted
+    all: Ein Update ist bei Schritt 2 von 2 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    step 0: Ein Update ist bei Schritt 0 von 2 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    step 1: Ein Update ist bei Schritt 1 von 2 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    step 5: Ein Update ist bei Schritt 5 von 2 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    step 1000000: Ein Update ist bei Schritt 1000000 von 2 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    without step: Ein Update ist stehen geblieben, bevor es fertig war.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    total 0: Ein Update ist bei Schritt 2 von 0 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    total 1: Ein Update ist bei Schritt 2 von 1 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    total 5: Ein Update ist bei Schritt 2 von 5 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    total 1000000: Ein Update ist bei Schritt 2 von 1000000 stehen geblieben.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    without total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+
+update_module_unhealthy
+    all: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    module without a name: „newer-than-this“ funktioniert seit einem Update nicht mehr.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+    without module: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr.
+        help: Sieh dir das Update an. Vielleicht kannst du es rückgängig machen.
+
+update_not_finished
+    all: Das Update wurde nicht fertig. Einige Teile haben schon ihre neue Version, andere noch die alte.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without not_updated: Das Update wurde nicht fertig. Einige Teile haben schon ihre neue Version.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without updated: Das Update wurde nicht fertig. Einige Teile haben noch ihre alte Version.
+        help: Starte das Update noch einmal, um es abzuschließen.
+
+update_plan_not_possible
+    all: CortexKit hat keinen sicheren Weg für dieses Update gefunden.
+        help: Lass CortexKit sich selbst prüfen und versuch es dann noch einmal.
+        command: ck doctor
+
+update_record_unreadable
+    all: Die Aufzeichnung eines Updates lässt sich nicht lesen.
+        help: Hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+update_recovered
+    all: Das frühere Update, das stehen geblieben war, ist erledigt: Es wurde abgeschlossen oder rückgängig gemacht.
+        help: Du kannst mit den anderen Updates weitermachen.
+
+update_recovery_failed
+    all: Ein früheres Update ist stehen geblieben und ließ sich weder abschließen noch rückgängig machen.
+        help: Versuch es noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+update_run_not_found
+    all: Die Einzelheiten zu diesem Update gibt es nicht mehr.
+        help: Sieh dir stattdessen das letzte Update an.
+
+update_running
+    all: Ein Update läuft noch.
+
+update_undo_interrupted
+    all: Ein Update sollte rückgängig gemacht werden, aber das ist stehen geblieben, bevor es fertig war.
+        help: Sieh dir das Update an. Vielleicht kannst du damit weitermachen.
+
+update_undo_running
+    all: Ein Update wird gerade rückgängig gemacht.
+
+update_undo_unconfirmed
+    all: Es ist nicht klar, ob ein Update noch rückgängig gemacht wird.
+        help: Sieh dir das Update noch einmal an, bevor du CortexKit startest.
+
+vault_did_not_restart
+    all: Der Zugangsdaten-Tresor wurde beendet und ist nicht wieder gestartet.
+        help: Starte ihn noch einmal. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+vault_key_missing
+    all: Dieser Computer findet keinen Schlüssel, der den Tresor öffnet.
+        help: Sieh im Passwortspeicher des Computers nach oder öffne den Tresor auf einem Gerät, das den Schlüssel hat.
+    on studio: studio findet keinen Schlüssel, der den Tresor öffnet.
+        help: Sieh im Passwortspeicher des Computers nach oder öffne den Tresor auf einem Gerät, das den Schlüssel hat.
+    on one without a name: Der Computer findet keinen Schlüssel, der den Tresor öffnet.
+        help: Sieh im Passwortspeicher des Computers nach oder öffne den Tresor auf einem Gerät, das den Schlüssel hat.
+
+vault_key_store_unavailable
+    all: Der Tresor kommt nicht an seinen Schlüssel, weil der Passwortspeicher dieses Computers gesperrt ist oder nicht antwortet.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+    on studio: Der Tresor kommt nicht an seinen Schlüssel, weil der Passwortspeicher von studio gesperrt ist oder nicht antwortet.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+    on one without a name: Der Tresor kommt nicht an seinen Schlüssel, weil der Passwortspeicher des Computers gesperrt ist oder nicht antwortet.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+
+vault_locked
+    all: Der Tresor kann deine gespeicherten Schlüssel nicht lesen.
+        help: Sieh dir auf diesem Computer den Zustand des Tresors an.
+        command: ck auth status
+    on studio: Der Tresor kann deine gespeicherten Schlüssel nicht lesen.
+        help: Sieh dir auf studio den Zustand des Tresors an.
+        command: ck auth status
+    on one without a name: Der Tresor kann deine gespeicherten Schlüssel nicht lesen.
+        help: Sieh dir auf dem Computer den Zustand des Tresors an.
+        command: ck auth status
+
+vault_password_needed
+    all: Der Tresor kann deine gespeicherten Schlüssel erst lesen, wenn er sein Passwort bekommt.
+        help: Gib das Passwort des Tresors ein.
+        command: ck auth unlock
+
+vault_waits_for_password
+    all: Der Tresor wartet auf sein Passwort.
+        help: Entsperre ihn und versuch es dann noch einmal.
+        command: ck auth unlock
+
+verify_cancelled
+    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort zählte.
+        help: Versuch es noch einmal, falls du es noch willst.
+
+verify_declined
+    all: Bei „Bestätige, dass du es bist“ wurde mit Nein geantwortet.
+
+verify_setup_needed
+    all: Dieser Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on studio: studio ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+    on one without a name: Der Computer ist noch nicht für „Bestätige, dass du es bist“ eingerichtet.
+        help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
+        command: ck setup
+
+verify_unavailable
+    all: „Bestätige, dass du es bist“ hat auf diesem Computer nicht funktioniert.
+        help: Versuch es noch einmal oder mach es auf einem anderen gekoppelten Gerät.
+    on studio: „Bestätige, dass du es bist“ hat auf studio nicht funktioniert.
+        help: Versuch es noch einmal oder mach es auf einem anderen gekoppelten Gerät.
+    on one without a name: „Bestätige, dass du es bist“ hat auf dem Computer nicht funktioniert.
+        help: Versuch es noch einmal oder mach es auf einem anderen gekoppelten Gerät.
+

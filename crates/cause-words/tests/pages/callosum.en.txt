@@ -306,10 +306,12 @@ not_sent
 
 older_data_here
     all: A paired device knows newer keys of this computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
-        help: Unpair the two, then pair them again.
+        help: Unpair studio, then pair it again.
     on studio: A paired device knows newer keys of studio than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
-        help: Unpair the two, then pair them again.
+        help: Unpair studio, then pair it again.
     on one without a name: A paired device knows newer keys of that computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+        help: Unpair studio, then pair it again.
+    device without a name: A paired device knows newer keys of this computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
         help: Unpair the two, then pair them again.
 
 outcome_forgotten

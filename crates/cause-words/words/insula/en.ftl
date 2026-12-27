@@ -7,6 +7,8 @@ address_not_allowed = The address for { $provider } in the settings can’t be u
     }
 answer_not_understood = { $company } answered in a way that this version of { -usage-limits } can’t read.
     .help = Update { -usage-limits }.
+failed_inside = Something in { -usage-limits } failed, so its figures may be wrong.
+    .help = { -cortexkit } restarts it by itself.
 # A fault of ours. Nothing to do.
 internal_fault = { -usage-limits } couldn’t read this account. It’s tried again by itself.
 key_lacks_right = This key for { $provider } isn’t allowed to read limits.
@@ -46,6 +48,8 @@ no_reset_left = This { $provider } account has no saved reset left.
 # Somebody asked for a reset outside of the app, for example with a command.
 not_from_here = Saved resets can be used only in Alfonso.
 not_set_up = No sign-in or key for { $provider } is saved.
+old_settings_file = A settings file from an old version is still there. It isn’t used any more.
+    .help = You can delete it.
 payment_method_missing = { $company } asks for a payment method first.
     .help = Add one at { $company }.
 person_needed = Several people share this workspace.

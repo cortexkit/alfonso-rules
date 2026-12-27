@@ -20,6 +20,8 @@ part_switched_off = «{ $module }» está desactivado.
     .help = Actívalo si quieres usarlo.
 part_waits_for_settings = «{ $module }» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
     .help = Revisa los cambios que esperan tu aprobación.
+update_cut_off = La última actualización terminó sin comunicar el resultado.
+    .help = Vuelve a iniciar la actualización. Terminará lo que falte o lo deshará.
 verify_another_open = { -cortexkit } sigue esperando la respuesta a un «Verifica que eres tú» anterior.
     .help = Responde a esa pregunta o ciérrala, y vuelve a intentarlo.
 verify_declined = Se respondió que no a «Verifica que eres tú».
@@ -43,12 +45,17 @@ verify_nobody_here = { $computer ->
        *[other] Nadie ha iniciado sesión en { $computer }, así que no se pudo mostrar «Verifica que eres tú».
     }
     .help = Inicia sesión directamente en el equipo y vuelve a intentarlo.
-verify_not_possible = { $computer ->
-        [here] «Verifica que eres tú» no funciona en este equipo, o al menos no con la cuenta de usuario que se utilizó.
-        [unnamed] «Verifica que eres tú» no funciona en ese equipo, o al menos no con la cuenta de usuario que se utilizó.
-       *[other] «Verifica que eres tú» no funciona en { $computer }, o al menos no con la cuenta de usuario que se utilizó.
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } funciona en este equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+        [unnamed] { -cortexkit } funciona en ese equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+       *[other] { -cortexkit } funciona en { $computer } con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
     }
-    .help = Si era la cuenta «root», usa tu propia cuenta de usuario del equipo.
+    .help = Instala y usa { -cortexkit } con tu propia cuenta de usuario.
+verify_not_possible = { $computer ->
+        [here] «Verifica que eres tú» no funciona en este equipo.
+        [unnamed] «Verifica que eres tú» no funciona en ese equipo.
+       *[other] «Verifica que eres tú» no funciona en { $computer }.
+    }
 verify_only_in_app = Esto no se puede confirmar desde un terminal.
     .help = Hazlo en Alfonso.
 verify_timed_out = Nadie respondió a tiempo a «Verifica que eres tú».

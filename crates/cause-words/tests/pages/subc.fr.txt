@@ -60,6 +60,10 @@ part_waits_for_settings
     module without a name: « newer-than-this » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
         help: Regardez les modifications qui attendent votre approbation.
 
+update_cut_off
+    all: La dernière mise à jour s’est terminée sans indiquer son résultat.
+        help: Relancez la mise à jour. Elle terminera ce qui reste à faire ou l’annulera.
+
 verify_another_open
     all: Une question « Confirmez que c’est vous » posée plus tôt attend encore une réponse.
         help: Répondez à cette question ou fermez-la, puis réessayez.
@@ -99,13 +103,18 @@ verify_nobody_here
     on one without a name: Personne n’a ouvert de session sur l’ordinateur, donc « Confirmez que c’est vous » n’a pas pu s’afficher.
         help: Ouvrez une session directement sur l’ordinateur, puis réessayez.
 
+verify_not_for_root
+    all: CortexKit fonctionne sur cet ordinateur avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
+        help: Installez et utilisez CortexKit avec votre propre compte utilisateur.
+    on studio: CortexKit fonctionne sur studio avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
+        help: Installez et utilisez CortexKit avec votre propre compte utilisateur.
+    on one without a name: CortexKit fonctionne sur l’ordinateur avec le compte « root », et « Confirmez que c’est vous » ne marche pas avec ce compte.
+        help: Installez et utilisez CortexKit avec votre propre compte utilisateur.
+
 verify_not_possible
-    all: « Confirmez que c’est vous » ne fonctionne pas sur cet ordinateur, ou du moins pas avec le compte utilisateur employé.
-        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
-    on studio: « Confirmez que c’est vous » ne fonctionne pas sur studio, ou du moins pas avec le compte utilisateur employé.
-        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
-    on one without a name: « Confirmez que c’est vous » ne fonctionne pas sur l’ordinateur, ou du moins pas avec le compte utilisateur employé.
-        help: Si c’était le compte « root », utilisez plutôt votre propre compte utilisateur sur l’ordinateur.
+    all: « Confirmez que c’est vous » ne fonctionne pas sur cet ordinateur.
+    on studio: « Confirmez que c’est vous » ne fonctionne pas sur studio.
+    on one without a name: « Confirmez que c’est vous » ne fonctionne pas sur l’ordinateur.
 
 verify_only_in_app
     all: Cela ne peut pas être confirmé depuis un terminal.

@@ -20,6 +20,8 @@ part_switched_off = { $module } kapatılmış.
     .help = Kullanmak istiyorsanız açın.
 part_waits_for_settings = Ayarlarındaki veya programındaki bir değişiklik onaylanana kadar { $module } başlatılamıyor.
     .help = Onayınızı bekleyen değişikliklere bakın.
+update_cut_off = Son güncelleme, nasıl sonuçlandığını bildirmeden sona erdi.
+    .help = Güncellemeyi yeniden başlatın. Kalan işleri tamamlar veya geri alır.
 verify_another_open = { -cortexkit } hâlâ önceki bir “Siz olduğunuzu doğrulayın” sorusuna cevap bekliyor.
     .help = O soruyu cevaplayın veya kapatın, sonra yeniden deneyin.
 verify_declined = “Siz olduğunuzu doğrulayın” sorusuna hayır cevabı verildi.
@@ -43,12 +45,17 @@ verify_nobody_here = { $computer ->
        *[other] { $computer } bilgisayarında kimse oturum açmamış, bu yüzden “Siz olduğunuzu doğrulayın” sorusu gösterilemedi.
     }
     .help = Bilgisayarın başında oturum açın, sonra yeniden deneyin.
-verify_not_possible = { $computer ->
-        [here] “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
-        [unnamed] “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
-       *[other] “Siz olduğunuzu doğrulayın”, { $computer } bilgisayarında çalışmıyor, en azından kullanılan kullanıcı hesabıyla.
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } bu bilgisayarda “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
+        [unnamed] { -cortexkit } o bilgisayarda “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
+       *[other] { -cortexkit } { $computer } bilgisayarında “root” hesabıyla çalışıyor, “Siz olduğunuzu doğrulayın” ise bu hesapla çalışmaz.
     }
-    .help = “root” hesabı kullanıldıysa onun yerine bilgisayardaki kendi kullanıcı hesabınızı kullanın.
+    .help = { -cortexkit } yazılımını kendi kullanıcı hesabınızla kurun ve kullanın.
+verify_not_possible = { $computer ->
+        [here] “Siz olduğunuzu doğrulayın” bu bilgisayarda çalışmıyor.
+        [unnamed] “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmıyor.
+       *[other] “Siz olduğunuzu doğrulayın”, { $computer } bilgisayarında çalışmıyor.
+    }
 verify_only_in_app = Bu, terminalden onaylanamaz.
     .help = Alfonso uygulamasında yapın.
 verify_timed_out = “Siz olduğunuzu doğrulayın” sorusuna zamanında cevap verilmedi.

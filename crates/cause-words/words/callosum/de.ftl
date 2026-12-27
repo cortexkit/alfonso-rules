@@ -272,7 +272,11 @@ older_data_here = { $computer ->
         [unnamed] Ein gekoppeltes Gerät kennt neuere Schlüssel des Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
        *[other] Ein gekoppeltes Gerät kennt neuere Schlüssel von { $computer } als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
     }
-    .help = Entkopple die beiden und kopple sie dann neu.
+    .help = { $device ->
+        [missing] Entkopple die beiden und kopple sie dann neu.
+        [unnamed] Entkopple die beiden und kopple sie dann neu.
+       *[other] Entkopple { $device } und kopple dieses Gerät dann neu.
+    }
 outcome_forgotten = { $target ->
         [unnamed] Der Computer weiß nicht mehr, wie das ausgegangen ist.
        *[other] { $target } weiß nicht mehr, wie das ausgegangen ist.

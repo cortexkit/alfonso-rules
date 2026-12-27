@@ -17,6 +17,10 @@ answer_not_understood
     provider without a name: Newer Than This yanıt verdi, ama Kullanım Sınırları bölümünün bu sürümü yanıtı okuyamıyor.
         help: Kullanım Sınırları bölümünü güncelleyin.
 
+failed_inside
+    all: Kullanım Sınırları bölümünde bir hata oluştu, bu yüzden sayılar yanlış olabilir.
+        help: CortexKit bu bölümü otomatik olarak yeniden başlatır.
+
 internal_fault
     all: Kullanım Sınırları bu hesabı okuyamadı. Otomatik olarak yeniden denenecek.
 
@@ -94,6 +98,10 @@ not_from_here
 not_set_up
     all: Z.AI için kayıtlı bir oturum veya anahtar yok.
     provider without a name: Newer Than This için kayıtlı bir oturum veya anahtar yok.
+
+old_settings_file
+    all: Eski bir sürümden kalan bir ayar dosyası hâlâ duruyor. Artık kullanılmıyor.
+        help: Bu dosyayı silebilirsiniz.
 
 payment_method_missing
     all: Z.AI önce bir ödeme yöntemi istiyor.

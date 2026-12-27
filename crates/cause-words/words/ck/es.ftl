@@ -1,0 +1,1006 @@
+account_deletion_pending = { $at ->
+        [missing] Tu cuenta de { -cortexkit } está pendiente de eliminarse.
+       *[other] Tu cuenta de { -cortexkit } está pendiente de eliminarse. No se eliminará antes del { DAY($at) }.
+    }
+    .help = Detén la eliminación si quieres conservar tu cuenta.
+account_has_no_password = { $computer ->
+        [here] Tu cuenta de usuario en este equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+        [unnamed] Tu cuenta de usuario en ese equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+       *[other] Tu cuenta de usuario en { $computer } no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+    }
+    .help = Ponle una contraseña y vuelve a intentarlo.
+administrator_needed = { $computer ->
+        [here] Tu cuenta de usuario en este equipo no tiene permiso para hacer este cambio.
+        [unnamed] Tu cuenta de usuario en ese equipo no tiene permiso para hacer este cambio.
+       *[other] Tu cuenta de usuario en { $computer } no tiene permiso para hacer este cambio.
+    }
+    .help = Alguien con una cuenta de administrador en el equipo puede terminar la configuración inicial.
+agent_bad_command = El asistente de diagnóstico no puede hacer eso en este momento.
+agent_busy = El asistente de diagnóstico todavía está respondiendo.
+    .help = Espera su respuesta o detenla.
+agent_failed = El asistente de diagnóstico no pudo continuar.
+    .help = Si todavía necesitas ayuda, empieza una nueva conversación con él.
+agent_provider_failed = El proveedor de IA no respondió a tu pregunta para el asistente de diagnóstico.
+    .help = Vuelve a intentarlo más tarde.
+agent_setup_failed = No se pudo instalar el asistente de diagnóstico.
+    .help = Comprueba la conexión a internet y vuelve a intentarlo.
+agent_sign_in_failed = El asistente de diagnóstico no pudo usar la nueva sesión.
+    .help = Comprueba que la cuenta o la clave de API sea la correcta y vuelve a intentarlo.
+agent_sign_in_needed = El asistente de diagnóstico necesita su propia sesión.
+    .help = Inicia sesión para él o dale una clave de API.
+already_opened = La configuración inicial ya abrió la aplicación una vez y no puede comprobarla de nuevo.
+    .help = Abre tú la aplicación.
+app_being_placed = La nueva versión de la aplicación se está instalando ahora mismo.
+app_changed = { $app ->
+        [missing] Una aplicación se modificó después de instalarla.
+       *[other] { $app } se modificó después de la instalación.
+    }
+    .help = Vuelve a instalar la aplicación.
+app_did_not_open = La aplicación pasó la comprobación, pero no se abrió.
+    .help = Prueba a abrirla otra vez.
+app_files_differ = Los archivos de la aplicación no son los que se descargaron y comprobaron, así que la aplicación no se abrió.
+    .help = Vuelve a instalar la aplicación antes de abrirla.
+app_is_open = La aplicación o una parte de ella sigue en marcha, así que la nueva versión aún no está instalada.
+    .help = Cierra la aplicación del todo. Después se podrá instalar la nueva versión.
+app_link_changed = { $app ->
+        [missing] Una aplicación abre ahora un programa distinto del que se instaló.
+       *[other] { $app } abre ahora un programa distinto del que se instaló.
+    }
+    .help = Vuelve a instalar la aplicación.
+app_missing = { $app ->
+        [missing] Falta una aplicación que estaba instalada.
+       *[other] { $app } estaba en el equipo, pero ahora falta.
+    }
+    .help = Vuelve a instalar la aplicación.
+app_not_placed = La nueva versión de la aplicación se descargó, pero no se pudo instalar.
+    .help = Vuelve a iniciar la actualización.
+app_only = El nivel de seguridad no permite unir tus equipos de esta forma.
+    .help = Hazlo en Alfonso.
+app_state_unknown = No estaba claro si la aplicación estaba abierta, así que la actualización no la tocó.
+    .help = La nueva versión de la aplicación llegará con la próxima actualización.
+approval_timed_out = Nadie respondió a tiempo a «Verifica que eres tú».
+    .help = Vuelve a intentarlo y responde a la pregunta.
+approved_settings_unreadable = { -cortexkit } no puede leer los ajustes que aprobaste.
+    .help = Vuelve a aprobar los ajustes.
+asked_too_often = Hace un momento se respondió que no a «Verifica que eres tú», así que la próxima pregunta tiene que esperar.
+    .help = { $wait ->
+        [missing] Vuelve a intentarlo en un momento.
+       *[other] Vuelve a intentarlo dentro de { $wait }.
+    }
+backup_not_possible = { -cortexkit } no pudo hacer una copia de seguridad antes de la actualización.
+    .help = Comprueba que el disco no esté lleno antes de decidir si actualizas sin copia de seguridad.
+bad_args = Esta versión de { -cortexkit } no entiende la solicitud, así que no puede unir tus equipos.
+    .help = Actualiza { -cortexkit }.
+bootstrap_release_mismatch = Este programa de instalación no corresponde a la versión de { -cortexkit } que debe instalar.
+    .help = Descarga el programa de instalación más reciente y abre ese.
+cancel_hub_unavailable = La unión de tus equipos aún no se puede cancelar, porque no hay conexión con tu equipo principal.
+    .help = Vuelve a intentarlo en un momento.
+cancel_unconfirmed = No está claro si la unión de tus equipos se canceló.
+    .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
+cancel_verify_declined = La unión de tus equipos no se canceló, porque no se confirmó que eres tú.
+    .help = Si quieres cancelarla, vuelve a intentarlo y responde a la pregunta.
+cancel_verify_unavailable = { $computer ->
+        [here] La unión de tus equipos no se canceló, porque no se pudo mostrar «Verifica que eres tú» en este equipo.
+        [unnamed] La unión de tus equipos no se canceló, porque no se pudo mostrar «Verifica que eres tú» en ese equipo.
+       *[other] La unión de tus equipos no se canceló, porque no se pudo mostrar «Verifica que eres tú» en { $computer }.
+    }
+    .help = Vuelve a intentarlo cuando estés delante de ese equipo.
+cannot_verify = { $computer ->
+        [here] No se pudo mostrar «Verifica que eres tú» en este equipo, así que no se aprobó nada.
+        [unnamed] No se pudo mostrar «Verifica que eres tú» en ese equipo, así que no se aprobó nada.
+       *[other] No se pudo mostrar «Verifica que eres tú» en { $computer }, así que no se aprobó nada.
+    }
+    .help = Vuelve a intentarlo. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
+check_diagnostic = { $module ->
+        [missing] La revisión ha anotado detalles que pueden servir si pides ayuda.
+       *[other] La revisión ha anotado detalles sobre «{ $module }» que pueden servir si pides ayuda.
+    }
+check_failed = { $module ->
+        [missing] Una parte de la revisión no se pudo terminar.
+       *[other] La revisión de «{ $module }» no se pudo terminar.
+    }
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+check_skipped = { $module ->
+        [missing] Una parte de la revisión no se hizo por completo.
+       *[other] La revisión de «{ $module }» no se hizo por completo.
+    }
+check_timed_out = { $module ->
+        [missing] Una parte de la revisión tardó demasiado.
+       *[other] La revisión de «{ $module }» tardó demasiado.
+    }
+    .help = Dentro de un momento, deja que { -cortexkit } se revise a sí mismo otra vez.
+ckni = Para unir tus equipos hay que responder a unas preguntas, y este programa no puede hacértelas.
+    .help = Hazlo en Alfonso.
+computer_not_supported = { -cortexkit } no está disponible para este tipo de equipo.
+computer_unavailable = { $computer ->
+        [missing] No se puede conectar con ese equipo. Es posible que esté apagado, en reposo o sin conexión.
+        [unnamed] No se puede conectar con ese equipo. Es posible que esté apagado, en reposo o sin conexión.
+       *[other] No se puede conectar con { $computer }. Es posible que esté apagado, en reposo o sin conexión.
+    }
+    .help = Comprueba que esté encendido y conectado, y vuelve a intentarlo.
+contents_unread = { $computer ->
+        [here] { -cortexkit } no pudo averiguar qué Fonsos y proyectos hay en este equipo.
+        [unnamed] { -cortexkit } no pudo averiguar qué Fonsos y proyectos hay en ese equipo.
+       *[other] { -cortexkit } no pudo averiguar qué Fonsos y proyectos hay en { $computer }.
+    }
+    .help = Vuelve a intentarlo en un momento.
+daemon_busy = El servicio de { -cortexkit } está en marcha, pero no respondió a tiempo.
+    .help = Dentro de un momento, deja que { -cortexkit } se revise a sí mismo otra vez.
+daemon_connection_lost = La conexión con el servicio de { -cortexkit } se perdió durante la revisión.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez.
+daemon_cpu_high = El servicio de { -cortexkit } tiene el procesador más ocupado de lo normal.
+    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo otra vez.
+daemon_not_answering = El servicio de { -cortexkit } no responde.
+    .help = Reinícialo. Si sigue así, pide ayuda en cortexkit.io/support.
+daemon_override_not_answering = El servicio de { -cortexkit } elegido para esta revisión no responde.
+    .help = Comprueba que se haya elegido el correcto.
+declined = Tus equipos no se unieron, porque no se confirmó que eres tú.
+    .help = Vuelve a intentarlo y responde a la pregunta.
+devices_unavailable = Tus equipos vinculados aún no se pueden mostrar, porque «{ -connected-devices }» no respondió.
+    .help = Vuelve a intentarlo en un momento.
+disk_low_space = { $free ->
+        [missing] El disco que usa { -cortexkit } está casi lleno.
+       *[other] El disco que usa { -cortexkit } está casi lleno. Solo quedan { $free } libres.
+    }
+    .help = Libera espacio.
+disk_too_full = { $needed ->
+        [missing] No hay suficiente espacio libre en el disco.
+       *[other] No hay suficiente espacio libre en el disco. Se necesitan { $needed }.
+    }
+    .help = Libera espacio y vuelve a intentarlo.
+doctor_context_refused = La revisión no pudo usar los datos adicionales que recibió.
+    .help = Deja que { -cortexkit } se revise a sí mismo sin esos datos.
+doctor_nested_fix_refused = El asistente de diagnóstico no puede iniciar esta reparación por su cuenta.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez y elige allí la reparación.
+doctor_usage = La revisión se inició con opciones que faltan o que no van juntas.
+download_damaged = El archivo descargado está dañado o no es el correcto.
+    .help = Descárgalo otra vez.
+download_failed = La descarga no terminó.
+    .help = Comprueba la conexión a internet y vuelve a intentarlo.
+download_missing = La configuración inicial no puede comprobar la aplicación, porque el archivo descargado ya no está.
+    .help = Abre tú la aplicación.
+files_not_saved = La configuración inicial no pudo guardar un archivo que necesita.
+    .help = Comprueba que el disco no esté lleno y que tu cuenta tenga permiso para guardar archivos allí. Después, vuelve a intentarlo.
+fix_applied = La parte indica que la reparación está hecha.
+fix_failed = La parte no pudo hacer la reparación.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez.
+fix_finding_gone = El problema para el que era esta reparación ya no está.
+fix_no_result = No está claro si la reparación funcionó, porque la parte no comunicó el resultado.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
+fix_not_available = No hay ninguna reparación que se pueda elegir para este problema.
+    .help = Lee lo que aconseja la revisión.
+fix_not_safe_to_run = La reparación no se hizo, porque no habría sido seguro.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
+fix_not_verified = La parte no se pudo detener para la reparación, porque no se confirmó que eres tú.
+    .help = Vuelve a intentarlo y responde a la pregunta.
+fix_plan_changed = La reparación haría ahora algo distinto de lo que miraste.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez y mira la nueva reparación.
+fix_program_changed = El programa de la parte cambió entretanto, así que la reparación no se inició.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
+fix_refused = La parte se negó a hacer la reparación.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
+fix_restart_failed = Después de la reparación, la parte no se pudo dejar como estaba antes: en marcha o detenida.
+    .help = Comprueba si está en marcha e iníciala si la necesitas.
+fix_risky_not_allowed = Esta reparación tiene riesgos, así que solo se hace si la permites.
+    .help = Lee lo que hace antes de permitirla.
+fix_stop_failed = La parte no se pudo detener para la reparación.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
+folder_has_unknown_files = La carpeta para { -cortexkit } no está vacía y la configuración inicial no reconoce lo que contiene.
+folder_permissions = { $computer ->
+        [here] Es posible que otras cuentas de este equipo tengan acceso a archivos de { -cortexkit }.
+        [unnamed] Es posible que otras cuentas de ese equipo tengan acceso a archivos de { -cortexkit }.
+       *[other] Es posible que otras cuentas de { $computer } tengan acceso a archivos de { -cortexkit }.
+    }
+    .help = Limita el acceso a tu cuenta.
+fonso_stays_behind = { $fonso ->
+        [missing] { $name ->
+                [missing] Un Fonso no viene: se queda donde está.
+               *[other] { $name } no viene: se queda donde está.
+            }
+        [unnamed] Un Fonso no viene: se queda donde está.
+       *[other] { $fonso } no viene: se queda donde está.
+    }
+    .help = { $computer ->
+        [missing] { $computer_name ->
+                [missing] Funciona en otro equipo.
+               *[other] Funciona en { $computer_name }.
+            }
+        [unnamed] Funciona en otro equipo.
+       *[other] Funciona en { $computer }.
+    }
+hub_change_refused = «{ -connected-devices }» rechazó el cambio al otro equipo principal.
+    .help = Mira si hay actualizaciones en todos tus equipos y vuelve a intentarlo.
+hub_change_unconfirmed = No está claro qué equipo principal estás usando ahora.
+    .help = Compruébalo antes de volver a intentarlo.
+hub_changed = { $computer ->
+        [missing] El otro equipo cambió a otro equipo principal mientras unías los dos.
+        [unnamed] El otro equipo cambió a otro equipo principal mientras unías los dos.
+       *[other] { $computer } cambió a otro equipo principal mientras unías los dos.
+    }
+    .help = Vuelve a intentarlo y mira otra vez lo que viene con el equipo.
+hub_not_named = { $computer ->
+        [missing] El otro equipo aún no ha dicho qué equipo principal usa.
+        [unnamed] El otro equipo aún no ha dicho qué equipo principal usa.
+       *[other] { $computer } aún no ha dicho qué equipo principal usa.
+    }
+    .help = Comprueba que esté encendido y conectado, y vuelve a intentarlo.
+hub_peer_away = { $computer ->
+        [missing] No hay conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+        [unnamed] No hay conexión con tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+       *[other] No hay conexión con { $computer }, tu equipo principal. Hasta que vuelva, no cambiará nada en los proyectos compartidos.
+    }
+    .help = Comprueba que tu equipo principal esté encendido y conectado.
+hub_signed_out = { $computer ->
+        [missing] No se puede conectar con tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
+        [unnamed] No se puede conectar con tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
+       *[other] No se puede conectar con { $computer }, tu equipo principal, porque la sesión de tu cuenta de { -cortexkit } ya no es válida.
+    }
+    .help = Vuelve a iniciar sesión.
+hub_unavailable = { $computer ->
+        [missing] Tu equipo principal no respondió.
+        [unnamed] Tu equipo principal no respondió.
+       *[other] { $computer }, tu equipo principal, no respondió.
+    }
+    .help = Comprueba que esté encendido y conectado, y vuelve a intentarlo.
+hub_unknown = { $computer ->
+        [missing] No está claro qué equipo principal usa el otro equipo.
+        [unnamed] No está claro qué equipo principal usa el otro equipo.
+       *[other] No está claro qué equipo principal usa { $computer }.
+    }
+    .help = Mira si hay actualizaciones en todos tus equipos y vuelve a intentarlo.
+hub_verify_busy = { -cortexkit } sigue esperando la respuesta a un «Verifica que eres tú» anterior.
+    .help = Responde a esa pregunta o ciérrala, y vuelve a intentarlo.
+hub_verify_needs_password = { $computer ->
+        [here] Tu cuenta de usuario en este equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+        [unnamed] Tu cuenta de usuario en ese equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+       *[other] Tu cuenta de usuario en { $computer } no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+    }
+    .help = Ponle una contraseña y vuelve a intentarlo.
+hub_verify_needs_service = { $computer ->
+        [here] «Verifica que eres tú» no funciona en este equipo, porque falta la parte de Linux que pide las contraseñas.
+        [unnamed] «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
+       *[other] «Verifica que eres tú» no funciona en { $computer }, porque falta la parte de Linux que pide las contraseñas.
+    }
+    .help = Alguien con una cuenta de administrador en el equipo puede instalarla. Después, vuelve a intentarlo.
+hub_verify_needs_setup = { $computer ->
+        [here] Este equipo aún no está configurado para «Verifica que eres tú».
+        [unnamed] Ese equipo aún no está configurado para «Verifica que eres tú».
+       *[other] { $computer } aún no está configurado para «Verifica que eres tú».
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+hub_verify_no_presence = { $computer ->
+        [here] No se pudo mostrar «Verifica que eres tú» en este equipo.
+        [unnamed] No se pudo mostrar «Verifica que eres tú» en ese equipo.
+       *[other] No se pudo mostrar «Verifica que eres tú» en { $computer }.
+    }
+    .help = Desbloquea su pantalla y vuelve a intentarlo allí.
+hub_verify_root_user = { $computer ->
+        [here] { -cortexkit } funciona en este equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+        [unnamed] { -cortexkit } funciona en ese equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+       *[other] { -cortexkit } funciona en { $computer } con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
+    }
+    .help = Instala y usa { -cortexkit } con tu propia cuenta de usuario.
+hub_verify_timed_out = Nadie respondió a tiempo a «Verifica que eres tú».
+    .help = Vuelve a intentarlo y responde a la pregunta.
+install_layout_old = El programa «ck» sigue en su antiguo lugar en el disco.
+    .help = Vuelve a ejecutar la configuración inicial. Moverá el programa a su nuevo lugar.
+install_records_unreadable = { -cortexkit } no se puede actualizar, porque no se puede leer el registro de lo que está instalado.
+    .help = Deja que { -cortexkit } se revise a sí mismo y vuelve a intentarlo.
+installation_needs_repair = { $computer ->
+        [here] En este equipo hay un problema con { -cortexkit }, así que la configuración inicial aún no puede modificarlo.
+        [unnamed] En ese equipo hay un problema con { -cortexkit }, así que la configuración inicial aún no puede modificarlo.
+       *[other] En { $computer } hay un problema con { -cortexkit }, así que la configuración inicial aún no puede modificarlo.
+    }
+    .help = Deja que { -cortexkit } se revise a sí mismo y usa las reparaciones que ofrezca. Después, vuelve a intentarlo.
+installer_too_new = La versión que se puede descargar en este momento es demasiado antigua para este programa de instalación.
+    .help = Vuelve a intentarlo más tarde.
+issue_no_targets = No hay ningún informe que se pueda publicar en GitHub.
+issue_not_confirmed = No está claro si el informe se publicó en GitHub.
+    .help = Mira en GitHub si está allí antes de volver a intentarlo.
+issue_preview_changed = El informe ha cambiado desde la vista previa, o ahora iría a otro sitio.
+    .help = Mira una nueva vista previa.
+issue_sign_in_unavailable = El informe no se pudo publicar, porque no hay ninguna sesión iniciada en GitHub CLI.
+    .help = Inicia sesión en GitHub CLI y vuelve a intentarlo.
+join_agent_archived_in_fleet = Un Fonso que debía venir también está archivado en otro de tus equipos.
+    .help = Recupéralo allí y vuelve a intentarlo.
+join_agent_conflict = Un Fonso que debía venir tiene en tus otros equipos otra función, o allí depende de otro Fonso.
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+join_agent_held_in_fleet = Un Fonso que debía venir ya funciona en otro de tus equipos.
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+join_agent_name_unavailable = { $computer ->
+        [here] No se encontró un nombre libre para uno de los Fonsos de este equipo.
+        [unnamed] No se encontró un nombre libre para uno de los Fonsos de ese equipo.
+       *[other] No se encontró un nombre libre para uno de los Fonsos de { $computer }.
+    }
+    .help = Ponle otro nombre y vuelve a intentarlo.
+join_agent_retired_in_fleet = { $computer ->
+        [here] Un Fonso que trabaja en este equipo está jubilado en tus otros equipos.
+        [unnamed] Un Fonso que trabaja en ese equipo está jubilado en tus otros equipos.
+       *[other] Un Fonso que trabaja en { $computer } está jubilado en tus otros equipos.
+    }
+    .help = { $computer ->
+        [here] Jubílalo también en este equipo y vuelve a intentarlo.
+        [unnamed] Jubílalo también en ese equipo y vuelve a intentarlo.
+       *[other] Jubílalo también en { $computer } y vuelve a intentarlo.
+    }
+join_archived_agents_present = { $computer ->
+        [here] Un Fonso de este equipo está archivado, así que no puede venir.
+        [unnamed] Un Fonso de ese equipo está archivado, así que no puede venir.
+       *[other] Un Fonso de { $computer } está archivado, así que no puede venir.
+    }
+    .help = Primero, recupéralo. Después, vuelve a intentarlo.
+join_hub_replaced = Ahora usas otro equipo principal que cuando empezaste a unir tus equipos.
+    .help = Vuelve a elegir el equipo principal anterior y prueba otra vez.
+join_member_removed = { $computer ->
+        [here] Este equipo se quitó de tus otros equipos hace algún tiempo.
+        [unnamed] Ese equipo se quitó de tus otros equipos hace algún tiempo.
+       *[other] { $computer } se quitó de tus otros equipos hace algún tiempo.
+    }
+    .help = Permítelo de nuevo en uno de ellos y vuelve a intentarlo.
+join_not_cancellable = La unión de tus equipos ya ha empezado y no se puede cancelar.
+join_record_refused = Tus otros equipos no aceptaron algo que debía venir.
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+join_residence_unknown = { $computer ->
+        [here] { -cortexkit } aún no sabe con certeza qué Fonsos funcionan en este equipo.
+        [unnamed] { -cortexkit } aún no sabe con certeza qué Fonsos funcionan en ese equipo.
+       *[other] { -cortexkit } aún no sabe con certeza qué Fonsos funcionan en { $computer }.
+    }
+    .help = Vuelve a intentarlo en un momento.
+join_unconfirmed = No está claro si la unión de tus equipos ha empezado.
+    .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
+list_not_usable = No se pudo usar la lista de versiones nuevas.
+    .help = Vuelve a intentarlo más tarde.
+lists_parted = { $computer ->
+        [missing] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero esta versión de { -cortexkit } no puede volver a juntar las listas.
+        [unnamed] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero esta versión de { -cortexkit } no puede volver a juntar las listas.
+       *[other] { $computer } y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero esta versión de { -cortexkit } no puede volver a juntar las listas.
+    }
+message_hub_missing = Aún no se pueden compartir salas, carpetas ni recuerdos, porque ninguno de tus equipos es el equipo principal.
+    .help = Elige tu equipo principal.
+message_hub_not_chosen = Ninguno de tus equipos vinculados es todavía el equipo principal.
+    .help = Elige uno de ellos.
+module_admission_refused = { $module ->
+        [missing] El servicio de { -cortexkit } se negó a iniciar una parte.
+       *[other] El servicio de { -cortexkit } se negó a iniciar «{ $module }».
+    }
+    .help = Mira si hay actualizaciones. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+module_checks_local_only = Las partes de { -cortexkit } no se revisaron, porque eso solo se puede hacer en su propio equipo.
+    .help = Deja que { -cortexkit } se revise a sí mismo allí.
+module_crash_loop = { $module ->
+        [missing] Una parte de { -cortexkit } falló al menos tres veces en diez minutos.
+       *[other] «{ $module }» falló al menos tres veces en diez minutos.
+    }
+    .help = Mira si hay actualizaciones. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+module_degraded = { $module ->
+        [missing] En una parte de { -cortexkit } no funciona todo en este momento.
+       *[other] En «{ $module }» no funciona todo en este momento.
+    }
+    .help = Si sigue así, pide ayuda en cortexkit.io/support.
+module_draining = { $module ->
+        [missing] Una parte de { -cortexkit } está terminando su trabajo antes de detenerse.
+       *[other] «{ $module }» está terminando su trabajo antes de detenerse.
+    }
+module_failed = { $module ->
+        [missing] Una parte de { -cortexkit } no pudo iniciarse o volvió a detenerse.
+       *[other] «{ $module }» no pudo iniciarse o volvió a detenerse.
+    }
+    .help = Vuelve a iniciar esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
+module_needs_approval = { $module ->
+        [missing] Una parte de { -cortexkit } no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
+       *[other] «{ $module }» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
+    }
+    .help = Revisa los cambios que esperan tu aprobación.
+module_needs_service_update = «{ $module }» necesita una versión más reciente del servicio de { -cortexkit }.
+    .help = Primero, actualiza { -cortexkit }.
+module_not_serving = { $module ->
+        [missing] Una parte de { -cortexkit } no está lista para trabajar.
+       *[other] «{ $module }» no está listo para trabajar.
+    }
+    .help = Vuelve a iniciar esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
+module_observed_unhealthy = { $module ->
+        [missing] El servicio de { -cortexkit } ha notado que una parte no hace lo que se le pide.
+       *[other] El servicio de { -cortexkit } ha notado que «{ $module }» no hace lo que se le pide.
+    }
+    .help = Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
+module_refused = { $module ->
+        [missing] Una parte de { -cortexkit } no puede iniciarse con sus ajustes actuales o su versión actual.
+       *[other] «{ $module }» no puede iniciarse con sus ajustes actuales o su versión actual.
+    }
+    .help = Revisa sus ajustes y mira si hay una actualización.
+module_registration_unsupported = { $module ->
+        [missing] Una parte de { -cortexkit } no puede iniciarse, porque esta versión no admite la protección de los ajustes.
+       *[other] «{ $module }» no puede iniciarse, porque esta versión no admite la protección de los ajustes.
+    }
+    .help = Actualiza esa parte.
+module_release_list_missing = { $module ->
+        [missing] El servicio de { -cortexkit } no puede comprobar una parte, porque su lista de versiones no está al día.
+       *[other] El servicio de { -cortexkit } no puede comprobar «{ $module }», porque su lista de versiones no está al día.
+    }
+    .help = Mira si hay actualizaciones.
+module_release_refused = { $module ->
+        [missing] El servicio de { -cortexkit } no inicia esta versión de una parte, porque es demasiado antigua o se retiró.
+       *[other] El servicio de { -cortexkit } no inicia esta versión de «{ $module }», porque es demasiado antigua o se retiró.
+    }
+    .help = Instala las actualizaciones.
+module_release_withdrawn = El servicio de { -cortexkit } no inicia la nueva versión de «{ $module }», porque esa versión se retiró.
+    .help = Actualiza cuando haya una más reciente.
+module_restarting = { $module ->
+        [missing] Una parte de { -cortexkit } se está reiniciando.
+       *[other] «{ $module }» se está reiniciando.
+    }
+module_setting_invalid = { $module ->
+        [missing] Uno de los ajustes guardados tiene un valor que esta versión no acepta.
+       *[other] Uno de los ajustes guardados de «{ $module }» tiene un valor que esta versión no acepta.
+    }
+    .help = Corrige el valor o quita el ajuste.
+module_setting_unknown = { $module ->
+        [missing] Esta versión no conoce uno de los ajustes guardados.
+       *[other] Esta versión de «{ $module }» no conoce uno de los ajustes guardados.
+    }
+    .help = Corrige su nombre o quita el ajuste.
+module_settings_problems_partial = Hay más problemas con los ajustes de los que se pueden mostrar a la vez.
+    .help = Corrige los que se muestran. Después, deja que { -cortexkit } se revise a sí mismo otra vez.
+module_settings_refused = { $module ->
+        [missing] Los ajustes guardados de una parte no corresponden a su versión.
+       *[other] Los ajustes guardados no corresponden a esta versión de «{ $module }».
+    }
+    .help = Revisa los ajustes.
+module_starting = { $module ->
+        [missing] Una parte de { -cortexkit } todavía se está iniciando.
+       *[other] «{ $module }» todavía se está iniciando.
+    }
+module_stopped_by_operator = { $module ->
+        [missing] Una parte de { -cortexkit } se detuvo a propósito.
+       *[other] «{ $module }» se detuvo a propósito.
+    }
+    .help = Vuelve a iniciar esa parte cuando la necesites.
+module_unhealthy = { $module ->
+        [missing] Una parte de { -cortexkit } indica que no funciona.
+       *[other] «{ $module }» indica que no funciona.
+    }
+    .help = Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
+module_unknown_state = { $module ->
+        [missing] La revisión no pudo averiguar cómo está una parte de { -cortexkit }.
+       *[other] La revisión no pudo averiguar cómo está «{ $module }».
+    }
+    .help = Mira si hay actualizaciones.
+module_unrecognized = { $module ->
+        [missing] Hay instalada una parte que este { -cortexkit } no conoce.
+       *[other] { -cortexkit } no reconoce «{ $module }» tal como está instalado.
+    }
+    .help = Vuelve a instalar esa parte desde una fuente de confianza.
+module_unresponsive = { $module ->
+        [missing] Una parte de { -cortexkit } no responde.
+       *[other] «{ $module }» no responde.
+    }
+    .help = Si sigue así, reinicia esa parte.
+module_waits_for_approval = La nueva versión de «{ $module }» no puede iniciarse hasta que la apruebes.
+    .help = Revisa los cambios que esperan tu aprobación.
+modules_unavailable = Las partes de { -cortexkit } no se pudieron revisar, porque su servicio no responde.
+    .help = Reinicia el servicio. Después, deja que { -cortexkit } se revise a sí mismo otra vez.
+move_wait_expired = El cambio de equipo principal está tardando más de lo esperado. No se ha detenido.
+    .help = Mira un poco más tarde qué equipo principal estás usando.
+move_waits_for_join = El cambio de equipo principal no puede terminar, porque el nuevo aún no sabe que tus equipos van juntos.
+    .help = { $computer ->
+        [missing] Puedes volver a poner el anterior como tu equipo principal.
+        [unnamed] Puedes volver a poner el anterior como tu equipo principal.
+       *[other] Puedes volver a poner { $computer } como tu equipo principal.
+    }
+needs_pairing_again = { $computer ->
+        [missing] Ese equipo estuvo un tiempo fuera de tu cuenta, así que hay que volver a vincularlo.
+        [unnamed] Ese equipo estuvo un tiempo fuera de tu cuenta, así que hay que volver a vincularlo.
+       *[other] { $computer } estuvo un tiempo fuera de tu cuenta, así que hay que volver a vincularlo.
+    }
+    .help = Vincula los dos equipos.
+network_inspected = Algo en tu red inspecciona las conexiones cifradas. Aun así, { -cortexkit } puede conectarse.
+network_inspection_blocks = { -cortexkit } no puede conectarse, porque algo en tu red inspecciona las conexiones cifradas y su certificado no es de confianza.
+    .help = { $computer ->
+        [here] Este equipo tiene que confiar en ese certificado. Pregúntale a quien administra tu red.
+        [unnamed] Ese equipo tiene que confiar en ese certificado. Pregúntale a quien administra tu red.
+       *[other] { $computer } tiene que confiar en ese certificado. Pregúntale a quien administra tu red.
+    }
+new_version_not_proved = No se sabe con certeza si la nueva versión de «{ $module }» funciona.
+    .help = Vuelve a iniciar la actualización. Así se comprobará otra vez.
+new_version_not_running = { $data_updated ->
+        [yes] La nueva versión de «{ $module }» aún no está en marcha, y la antigua no puede leer los datos actualizados.
+       *[other] La nueva versión de «{ $module }» está instalada, pero aún no funciona bien.
+    }
+    .help = Deja que { -cortexkit } se revise a sí mismo para saber cuál es el problema.
+new_version_put_back = La nueva versión de «{ $module }» no funcionó, así que se ha vuelto a la antigua.
+    .help = Actualiza otra vez cuando haya una versión más reciente.
+no_join_pending = Ya no hay ninguna solicitud para unir equipos que espere tu respuesta.
+    .help = Si todavía quieres unirlos, empieza desde el principio.
+no_module_checks = { $module ->
+        [missing] Todavía no hay comprobaciones para esta parte.
+       *[other] Todavía no hay comprobaciones para «{ $module }».
+    }
+not_approved = Este cambio aún no está aprobado.
+    .help = Míralo y apruébalo si lo quieres.
+not_installed = { $computer ->
+        [here] { -cortexkit } aún no está configurado en este equipo.
+        [unnamed] { -cortexkit } aún no está configurado en ese equipo.
+       *[other] { -cortexkit } aún no está configurado en { $computer }.
+    }
+    .help = Configúralo y vuelve a intentarlo.
+not_paired = { $computer ->
+        [here] El equipo que elegiste no está vinculado con este equipo.
+        [unnamed] El equipo que elegiste no está vinculado con ese equipo.
+       *[other] El equipo que elegiste no está vinculado con { $computer }.
+    }
+    .help = Primero vincula los dos y vuelve a intentarlo.
+nothing_to_cancel = Ningún equipo está esperando a unirse, así que no hay nada que cancelar.
+old_hub_unknown = { -cortexkit } no pudo averiguar qué equipo principal estás usando ahora.
+    .help = Vuelve a intentarlo en un momento.
+old_version_kept = La actualización se detuvo, así que esta parte sigue en su versión antigua.
+operator_install_timed_out = La instalación de un programa que { -cortexkit } necesita tardó demasiado, así que la configuración inicial se detuvo.
+    .help = Espera un poco y vuelve a ejecutar la configuración inicial. Continuará donde se quedó.
+operator_setup_left_for_later = Dejaste para más tarde el último paso de la configuración inicial.
+    .help = Vuelve a ejecutar la configuración inicial cuando quieras terminarla. Continuará donde se quedó.
+operator_setup_not_finished = No se pudo terminar el último paso de la configuración inicial.
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+other_app_in_the_way = En el sitio donde la configuración inicial quiere instalar la aplicación ya hay otra.
+    .help = Mueve la otra aplicación a otro sitio y vuelve a intentarlo.
+other_ck_in_the_way = Ya hay un programa «ck» que no viene de la configuración inicial.
+    .help = Muévelo a otro sitio y vuelve a intentarlo.
+other_copy_is_open = Hay otra copia de la aplicación abierta desde otra carpeta.
+    .help = Cierra esa copia y vuelve a intentarlo.
+other_installation = La configuración inicial encontró un { -cortexkit } distinto del que acababa de instalar, así que no abrió la aplicación.
+    .help = Abre tú la aplicación.
+other_installer_running = { $computer ->
+        [here] Otra configuración inicial está modificando { -cortexkit } en este equipo en este momento.
+        [unnamed] Otra configuración inicial está modificando { -cortexkit } en ese equipo en este momento.
+       *[other] Otra configuración inicial está modificando { -cortexkit } en { $computer } en este momento.
+    }
+    .help = Espera a que termine y vuelve a intentarlo.
+pair_with_hub = { $computer ->
+        [missing] Este equipo no está vinculado con tu equipo principal.
+        [unnamed] Este equipo no está vinculado con tu equipo principal.
+       *[other] Este equipo no está vinculado con { $computer }, el equipo principal de tus otros equipos.
+    }
+    .help = Primero vincula los dos y vuelve a intentarlo.
+part_cannot_be_used = Una parte actualizada aún no se puede usar, porque otra parte que necesita no está disponible.
+    .help = Deja que { -cortexkit } se revise a sí mismo para saber cuál es.
+part_not_running = «{ $module }» sigue sin funcionar después de la actualización.
+    .help = Deja que { -cortexkit } se revise a sí mismo para saber cuál es el problema.
+parts_are_needed = Faltan por seleccionar algunas partes que { -cortexkit } necesita.
+    .help = Selecciónalas también.
+parts_cannot_be_chosen = Esta configuración inicial no ofrece algunas de las partes seleccionadas.
+    .help = Quítalas de la selección.
+pending_writes = { $count ->
+        [missing] Algunos cambios aún no han llegado a tu equipo principal anterior.
+        [one] Un cambio aún no ha llegado a tu equipo principal anterior.
+        [many] { $count } de cambios aún no han llegado a tu equipo principal anterior.
+       *[other] { $count } cambios aún no han llegado a tu equipo principal anterior.
+    }
+    .help = { $computer ->
+        [missing] Vuelve a elegir el equipo principal anterior y espera un momento. Después, une tus equipos otra vez.
+        [unnamed] Vuelve a elegir el equipo principal anterior y espera un momento. Después, une tus equipos otra vez.
+       *[other] Vuelve a elegir { $computer } como tu equipo principal y espera un momento. Después, une tus equipos otra vez.
+    }
+permissions_not_checked = En Windows, { -cortexkit } todavía no comprueba quién tiene acceso a sus carpetas.
+permissions_went_back = La actualización recuperó una copia anterior de tus permisos. Es posible que algunos que habías revocado vuelvan a valer.
+    .help = Repasa tus permisos y revoca los que no quieras.
+plan_changed = { $earlier_update ->
+        [missing] El plan de la actualización ha cambiado desde que lo miraste.
+        [finished] La actualización anterior ya ha terminado, así que el plan ha cambiado.
+        [put_back] La parte en la que se detuvo la actualización anterior vuelve a tener su versión antigua, así que el plan ha cambiado.
+       *[other] El plan de la actualización ha cambiado desde que lo miraste.
+    }
+    .help = Mira el nuevo plan antes de volver a intentarlo.
+program_changed = { $program ->
+        [missing] Un programa de { -cortexkit } se modificó después de instalarlo.
+       *[other] { $program } se modificó después de la instalación.
+    }
+    .help = Vuelve a instalarlo.
+program_missing = { $program ->
+        [missing] Un programa de { -cortexkit } estaba instalado, pero ahora falta.
+       *[other] { $program } estaba instalado, pero ahora falta.
+    }
+    .help = Vuelve a instalarlo.
+program_signature_invalid = { $program ->
+        [missing] No se pudo confirmar que un programa de { -cortexkit } venga de verdad de su editor.
+       *[other] No se pudo confirmar que { $program } venga de verdad de su editor.
+    }
+    .help = Vuelve a instalarlo desde una fuente de confianza.
+programs_emulated = { $computer ->
+        [here] El { -cortexkit } instalado en este equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
+        [unnamed] El { -cortexkit } instalado en ese equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
+       *[other] El { -cortexkit } instalado en { $computer } está hecho para otro tipo de procesador, así que algunas partes no funcionan.
+    }
+    .help = Quita { -cortexkit } del equipo y vuelve a instalarlo. Tus ajustes y datos se conservan.
+programs_unprotected = { $computer ->
+        [here] En este equipo, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
+        [unnamed] En ese equipo, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
+       *[other] En { $computer }, otros programas pueden mirar dentro de los programas en marcha, así que la bóveda no entrega ninguna clave de API guardada.
+    }
+    .help = Activa la protección de los programas en marcha.
+project_limit_unused = { $project ->
+        [missing] { $computer ->
+                [here] Un límite de los ajustes de un proyecto no se aplica en este equipo.
+                [unnamed] Un límite de los ajustes de un proyecto no se aplica en ese equipo.
+               *[other] Un límite de los ajustes de un proyecto no se aplica en { $computer }.
+            }
+        [unnamed] { $computer ->
+                [here] Un límite de los ajustes de un proyecto no se aplica en este equipo.
+                [unnamed] Un límite de los ajustes de un proyecto no se aplica en ese equipo.
+               *[other] Un límite de los ajustes de un proyecto no se aplica en { $computer }.
+            }
+       *[other] { $computer ->
+                [here] Un límite de los ajustes de { $project } no se aplica en este equipo.
+                [unnamed] Un límite de los ajustes de { $project } no se aplica en ese equipo.
+               *[other] Un límite de los ajustes de { $project } no se aplica en { $computer }.
+            }
+    }
+    .help = No cuentes con ese límite. Revisa los ajustes del proyecto.
+project_setting_unused = { $project ->
+        [missing] { $computer ->
+                [here] Algo de los ajustes de un proyecto no tiene efecto en este equipo.
+                [unnamed] Algo de los ajustes de un proyecto no tiene efecto en ese equipo.
+               *[other] Algo de los ajustes de un proyecto no tiene efecto en { $computer }.
+            }
+        [unnamed] { $computer ->
+                [here] Algo de los ajustes de un proyecto no tiene efecto en este equipo.
+                [unnamed] Algo de los ajustes de un proyecto no tiene efecto en ese equipo.
+               *[other] Algo de los ajustes de un proyecto no tiene efecto en { $computer }.
+            }
+       *[other] { $computer ->
+                [here] Algo de los ajustes de { $project } no tiene efecto en este equipo.
+                [unnamed] Algo de los ajustes de { $project } no tiene efecto en ese equipo.
+               *[other] Algo de los ajustes de { $project } no tiene efecto en { $computer }.
+            }
+    }
+    .help = Revisa los ajustes del proyecto.
+project_settings_scan_incomplete = No se pudieron revisar los ajustes de algunos proyectos.
+    .help = Deja que { -cortexkit } se revise a sí mismo otra vez cuando las carpetas de los proyectos estén disponibles.
+project_settings_unused_partial = { $count ->
+        [missing] { $computer ->
+                [here] Hay todavía más ajustes de proyectos sin efecto en este equipo de los que se pueden mostrar a la vez.
+                [unnamed] Hay todavía más ajustes de proyectos sin efecto en ese equipo de los que se pueden mostrar a la vez.
+               *[other] Hay todavía más ajustes de proyectos sin efecto en { $computer } de los que se pueden mostrar a la vez.
+            }
+        [one] { $computer ->
+                [here] Hay un ajuste de proyecto más que no tiene efecto en este equipo.
+                [unnamed] Hay un ajuste de proyecto más que no tiene efecto en ese equipo.
+               *[other] Hay un ajuste de proyecto más que no tiene efecto en { $computer }.
+            }
+        [many] { $computer ->
+                [here] Hay { $count } de ajustes de proyectos más que no tienen efecto en este equipo.
+                [unnamed] Hay { $count } de ajustes de proyectos más que no tienen efecto en ese equipo.
+               *[other] Hay { $count } de ajustes de proyectos más que no tienen efecto en { $computer }.
+            }
+       *[other] { $computer ->
+                [here] Hay { $count } ajustes de proyectos más que no tienen efecto en este equipo.
+                [unnamed] Hay { $count } ajustes de proyectos más que no tienen efecto en ese equipo.
+               *[other] Hay { $count } ajustes de proyectos más que no tienen efecto en { $computer }.
+            }
+    }
+    .help = Revisa los ajustes de tus proyectos.
+protection_cannot_confirm = { $computer ->
+        [here] La protección de los ajustes está desactivada, porque este equipo aún no está configurado para «Verifica que eres tú».
+        [unnamed] La protección de los ajustes está desactivada, porque ese equipo aún no está configurado para «Verifica que eres tú».
+       *[other] La protección de los ajustes está desactivada, porque { $computer } aún no está configurado para «Verifica que eres tú».
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+protection_needs_review = { $computer ->
+        [here] La protección de los ajustes está desactivada, porque antes hay que revisar { -cortexkit } en este equipo.
+        [unnamed] La protección de los ajustes está desactivada, porque antes hay que revisar { -cortexkit } en ese equipo.
+       *[other] La protección de los ajustes está desactivada, porque antes hay que revisar { -cortexkit } en { $computer }.
+    }
+    .help = Deja que { -cortexkit } se revise a sí mismo.
+protection_not_enabled = No se pudo activar la protección de los ajustes.
+    .help = Vuelve a intentarlo. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
+protection_turned_off = { $computer ->
+        [here] La protección de los ajustes se desactivó en este equipo.
+        [unnamed] La protección de los ajustes se desactivó en ese equipo.
+       *[other] La protección de los ajustes se desactivó en { $computer }.
+    }
+    .help = Actívala si quieres que los cambios en los ajustes esperen tu aprobación.
+proxy_failed = { -cortexkit } no pudo conectarse a través del proxy de tu red.
+    .help = Revisa los ajustes del proxy o pregúntale a quien administra tu red.
+proxy_not_answering = El proxy de tu red no responde, así que no hay conexión.
+    .help = Comprueba su dirección en los ajustes del proxy o pregúntale a quien administra tu red.
+proxy_refused = El proxy de tu red no deja pasar esta conexión.
+    .help = Pídele a quien administra tu red que lo permita.
+proxy_script_unsupported = Tu red elige el proxy con un script. { -cortexkit } no puede usarlo, y sin proxy tampoco pudo conectarse.
+    .help = Escribe tú la dirección del proxy. Quien administra tu red la conoce.
+proxy_setting_invalid = { -cortexkit } no puede usar el ajuste de proxy que está guardado.
+    .help = Corrige el ajuste del proxy.
+proxy_sign_in = El proxy de tu red pide iniciar sesión, así que no hay conexión.
+    .help = Comprueba el nombre y la contraseña en los ajustes del proxy.
+proxy_sign_in_unsupported = El proxy de tu red pide una forma de iniciar sesión que { -cortexkit } no admite, así que no hay conexión.
+    .help = Pídele a quien administra tu red que deje pasar a { -cortexkit } sin iniciar sesión.
+proxy_terminal_only = Solo este terminal usa un proxy. Las partes de { -cortexkit } se conectan sin él.
+    .help = Vuelve a ejecutar la configuración inicial si también deben usarlo.
+release_list_too_old = La lista de versiones nuevas está anticuada, así que en este momento no se puede actualizar nada.
+    .help = Vuelve a intentarlo más tarde.
+release_not_published = Aún no está disponible toda la actualización para este sistema.
+    .help = Vuelve a intentarlo más tarde.
+release_withdrawn = La nueva versión que estaba en espera ya no se ofrece.
+    .help = La próxima actualización traerá la actual.
+report_changed = Lo que viene con el equipo ha cambiado entretanto.
+    .help = Vuelve a intentarlo y mira la nueva lista.
+report_of_another_hub = Esta lista de lo que viene con el equipo es para otro equipo principal que el que estás usando.
+    .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
+report_timeout = { $computer ->
+        [missing] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+        [unnamed] Este equipo ya usa tu nuevo equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+       *[other] Este equipo ya usa { $computer } como equipo principal, pero ninguno de tus otros equipos lo ha aceptado todavía.
+    }
+    .help = Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+report_unreadable = No se pudo leer la lista de lo que viene con el equipo.
+    .help = Vuelve a intentarlo en un momento.
+safety_level_failed = No se pudo guardar el nivel de seguridad que elegiste.
+    .help = Vuelve a intentarlo. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
+safety_level_not_set = { $computer ->
+        [here] Aún no se ha elegido ningún nivel de seguridad en este equipo.
+        [unnamed] Aún no se ha elegido ningún nivel de seguridad en ese equipo.
+       *[other] Aún no se ha elegido ningún nivel de seguridad en { $computer }.
+    }
+    .help = Elige uno.
+safety_level_refused = { -cortexkit } no puede saber si tu cuenta de usuario tiene permiso para cambiar los ajustes, así que no se puede fijar ningún nivel de seguridad.
+    .help = Pide ayuda en cortexkit.io/support.
+safety_level_unavailable = El nivel de seguridad no se puede cambiar de esta forma, porque tienes que confirmar el cambio.
+    .help = Cámbialo en Alfonso.
+service_not_loaded = { $computer ->
+        [here] El servicio de { -cortexkit } no está bien configurado en este equipo, así que no puede iniciarse.
+        [unnamed] El servicio de { -cortexkit } no está bien configurado en ese equipo, así que no puede iniciarse.
+       *[other] El servicio de { -cortexkit } no está bien configurado en { $computer }, así que no puede iniciarse.
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Lo arreglará.
+service_not_running = { $computer ->
+        [here] El servicio de { -cortexkit } no está en marcha en este equipo.
+        [unnamed] El servicio de { -cortexkit } no está en marcha en ese equipo.
+       *[other] El servicio de { -cortexkit } no está en marcha en { $computer }.
+    }
+    .help = Inícialo y vuelve a intentarlo.
+service_port_in_use = Otro programa usa el puerto que necesita el servicio de { -cortexkit }.
+    .help = Libera el puerto o elige otro en los ajustes.
+service_start_blocked = El servicio de { -cortexkit } no puede iniciarse, porque no se ha terminado de deshacer una actualización.
+    .help = Primero, termina de deshacer la actualización.
+service_state_unknown = La revisión no pudo averiguar si el servicio de { -cortexkit } está en marcha.
+service_stop_marker_stale = El servicio de { -cortexkit } está en marcha, aunque todavía consta como detenido.
+service_stopped = El servicio de { -cortexkit } se detuvo a propósito.
+    .help = Vuelve a iniciarlo cuando lo necesites.
+settings_change_refused = { -cortexkit } no permite que esta cuenta de usuario cambie sus ajustes.
+    .help = Usa la cuenta con la que funciona { -cortexkit }.
+settings_protection_off = La protección de los ajustes está desactivada.
+    .help = Actívala si quieres que los cambios en los ajustes esperen tu aprobación.
+settings_waiting = { $count ->
+        [missing] Hay cambios en los ajustes que esperan tu aprobación.
+        [one] Un cambio en los ajustes espera tu aprobación.
+        [many] { $count } de cambios en los ajustes esperan tu aprobación.
+       *[other] { $count } cambios en los ajustes esperan tu aprobación.
+    }
+    .help = Mira qué cambia antes de aprobarlo.
+setup_did_not_start = { $computer ->
+        [here] La configuración inicial no pudo empezar en este equipo.
+        [unnamed] La configuración inicial no pudo empezar en ese equipo.
+       *[other] La configuración inicial no pudo empezar en { $computer }.
+    }
+    .help = Vuelve a intentarlo. Si sigue así, pide ayuda en cortexkit.io/support.
+setup_part_failed = La configuración inicial no pudo terminar esta parte.
+    .help = El registro de la configuración inicial dice qué la detuvo.
+setup_part_limited = Esta parte está configurada, pero todavía no funciona todo en ella.
+setup_part_skipped = La configuración inicial dejó esta parte como estaba.
+    .help = Deja que { -cortexkit } se revise a sí mismo y vuelve a intentarlo.
+several_computers = Varios de tus equipos vinculados tienen este nombre.
+    .help = Ponle otro nombre a uno de ellos y vuelve a intentarlo.
+signature_not_accepted = No se pudo confirmar que la aplicación venga de verdad de { -cortexkit }, así que no se abrió.
+    .help = Vuelve a instalar la aplicación antes de abrirla.
+stack_container_unproven = { $program ->
+        [missing] Un programa no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
+       *[other] { $program } no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
+    }
+stack_executable_changed = { $program ->
+        [missing] Un programa no se detuvo, porque ya no es el que inició { -cortexkit }.
+       *[other] { $program } no se detuvo, porque ya no es el programa que inició { -cortexkit }.
+    }
+stack_identity_unreadable = { $program ->
+        [missing] Un programa no se detuvo, porque { -cortexkit } no pudo reconocer cuál es.
+       *[other] { $program } no se detuvo, porque { -cortexkit } no pudo reconocer qué programa es.
+    }
+stack_manager_error = No se sabe con certeza si el sistema hizo lo que { -cortexkit } le pidió.
+    .help = Deja que { -cortexkit } se revise a sí mismo antes de volver a intentarlo.
+stack_presence_declined = { -cortexkit } no se inició ni se detuvo, porque no se confirmó que eres tú.
+    .help = Vuelve a intentarlo y responde a la pregunta.
+stack_presence_unavailable = { -cortexkit } no se inició ni se detuvo, porque «Verifica que eres tú» no funcionó.
+    .help = Vuelve a intentarlo en la pantalla del equipo.
+stack_roster_malformed = El registro de los programas que { -cortexkit } ha iniciado está dañado.
+    .help = Deja que { -cortexkit } se revise a sí mismo.
+stack_roster_unknown_version = Esta versión de { -cortexkit } no puede leer el registro de los programas que ha iniciado.
+    .help = Mira si hay actualizaciones.
+stack_roster_unreadable = No se puede leer el registro de los programas que { -cortexkit } ha iniciado.
+    .help = Deja que { -cortexkit } se revise a sí mismo.
+status_unread = { -cortexkit } no pudo averiguar si algún equipo está esperando a unirse.
+    .help = Vuelve a intentarlo en un momento.
+still_connecting = { $computer ->
+        [missing] La conexión con tu equipo principal aún no está lista.
+        [unnamed] La conexión con tu equipo principal aún no está lista.
+       *[other] La conexión con { $computer }, tu equipo principal, aún no está lista.
+    }
+    .help = Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
+system_too_old = { $system ->
+        [macos] { $needs ->
+                [missing] El macOS instalado es demasiado antiguo para { -cortexkit }.
+               *[other] { $has ->
+                        [missing] El macOS instalado es demasiado antiguo. { -cortexkit } necesita macOS { $needs }.
+                       *[other] El macOS { $has } instalado es demasiado antiguo. { -cortexkit } necesita macOS { $needs }.
+                    }
+            }
+       *[other] { $needs ->
+                [missing] El Linux instalado es demasiado antiguo para la aplicación.
+               *[other] { $has ->
+                        [missing] El Linux instalado es demasiado antiguo para la aplicación. Se necesita { $needs }.
+                       *[other] El Linux instalado es demasiado antiguo para la aplicación. Se necesita { $needs } y el equipo tiene { $has }.
+                    }
+            }
+    }
+    .help = Actualiza el sistema o usa otro equipo.
+took_too_long = La comprobación de la aplicación tardó demasiado, así que la aplicación no se abrió.
+    .help = Vuelve a intentarlo.
+unfinished_app_protection = La aplicación no puede conectarse y los comandos de tus Fonsos no pueden usar claves de API guardadas.
+    .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
+unfinished_command_limits = Los comandos de tus Fonsos pueden usar tus claves SSH y modificar archivos de { -cortexkit }, incluso cuando solo deberían poder hacer ciertas cosas.
+    .help = Vuelve a ejecutar la configuración inicial. Instalará la protección que falta.
+unfinished_confirm_needs_password = { $computer ->
+        [here] Tu cuenta de usuario en este equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+        [unnamed] Tu cuenta de usuario en ese equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+       *[other] Tu cuenta de usuario en { $computer } no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
+    }
+    .help = Ponle una contraseña.
+unfinished_confirm_needs_service = { $computer ->
+        [here] «Verifica que eres tú» no funciona en este equipo, porque falta la parte de Linux que pide las contraseñas.
+        [unnamed] «Verifica que eres tú» no funciona en ese equipo, porque falta la parte de Linux que pide las contraseñas.
+       *[other] «Verifica que eres tú» no funciona en { $computer }, porque falta la parte de Linux que pide las contraseñas.
+    }
+    .help = Alguien con una cuenta de administrador en el equipo puede instalarla.
+unfinished_confirm_not_set_up = { $computer ->
+        [here] Este equipo aún no está configurado para «Verifica que eres tú».
+        [unnamed] Ese equipo aún no está configurado para «Verifica que eres tú».
+       *[other] { $computer } aún no está configurado para «Verifica que eres tú».
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+unfinished_confirm_outdated = { $computer ->
+        [here] A «Verifica que eres tú» solo se puede responder en la pantalla de este equipo, no desde otro sitio.
+        [unnamed] A «Verifica que eres tú» solo se puede responder en la pantalla de ese equipo, no desde otro sitio.
+       *[other] A «Verifica que eres tú» solo se puede responder en la pantalla de { $computer }, no desde otro sitio.
+    }
+    .help = Vuelve a ejecutar la configuración inicial si quieres responder también desde otro dispositivo.
+unfinished_powershell = { $computer ->
+        [here] Tus Fonsos no pueden ejecutar comandos en este equipo.
+        [unnamed] Tus Fonsos no pueden ejecutar comandos en ese equipo.
+       *[other] Tus Fonsos no pueden ejecutar comandos en { $computer }.
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que falta para eso.
+unfinished_ranking_model = La búsqueda por significado funciona, pero aún no puede poner primero los mejores resultados.
+    .help = Vuelve a ejecutar la configuración inicial. Descargará el modelo que falta para eso.
+unfinished_recovery_key_change = El cambio de tu clave de recuperación aún no ha terminado.
+    .help = Comprueba la clave de recuperación antes de confiar en ella.
+unfinished_recovery_key_conflict = Tus equipos tienen claves de recuperación distintas.
+    .help = Mira qué clave de recuperación tiene cada uno.
+unfinished_recovery_key_elsewhere = { $computer ->
+        [here] Este equipo no tiene clave de recuperación, pero otro de tus equipos sí.
+        [unnamed] Ese equipo no tiene clave de recuperación, pero otro de tus equipos sí.
+       *[other] { $computer } no tiene clave de recuperación, pero otro de tus equipos sí.
+    }
+    .help = { $computer ->
+        [here] Usa también en este equipo la misma clave de recuperación.
+        [unnamed] Usa también en ese equipo la misma clave de recuperación.
+       *[other] Usa también en { $computer } la misma clave de recuperación.
+    }
+unfinished_recovery_key_missing = Ninguno de tus equipos tiene una clave de recuperación. Si se pierde la clave propia de la bóveda, nadie podrá abrirla.
+    .help = Crea una clave de recuperación antes de que la necesites.
+unfinished_recovery_key_unheard = { $computer ->
+        [here] Este equipo no tiene clave de recuperación, y otro de tus equipos aún no ha dicho si tiene una.
+        [unnamed] Ese equipo no tiene clave de recuperación, y otro de tus equipos aún no ha dicho si tiene una.
+       *[other] { $computer } no tiene clave de recuperación, y otro de tus equipos aún no ha dicho si tiene una.
+    }
+    .help = Mira en tus otros equipos antes de crear una nueva.
+unfinished_safety_level = Aún no se ha elegido ningún nivel de seguridad, así que lo que pueden hacer tus Fonsos solo lo limitan los ajustes de cada parte.
+    .help = Vuelve a ejecutar la configuración inicial para elegir un nivel de seguridad.
+unfinished_search_models = La búsqueda solo encuentra las palabras exactas, porque los modelos para buscar por significado aún no están descargados.
+    .help = Vuelve a ejecutar la configuración inicial. Descargará los modelos.
+unfinished_setup_cut_off = La configuración inicial terminó antes de tiempo, así que es posible que falten partes de { -cortexkit }.
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+unfinished_vault_closed = Tus claves de API guardadas no se pueden usar, porque la bóveda está cerrada. El motivo no es que falte una contraseña.
+    .help = { $computer ->
+        [here] Mira el estado de la bóveda en este equipo.
+        [unnamed] Mira el estado de la bóveda en ese equipo.
+       *[other] Mira el estado de la bóveda en { $computer }.
+    }
+unfinished_vault_locked = { $computer ->
+        [here] Tus claves de API guardadas no se pueden usar, porque la bóveda está bloqueada desde que se encendió este equipo.
+        [unnamed] Tus claves de API guardadas no se pueden usar, porque la bóveda está bloqueada desde que se encendió ese equipo.
+       *[other] Tus claves de API guardadas no se pueden usar, porque la bóveda está bloqueada desde que se encendió { $computer }.
+    }
+    .help = Escribe la contraseña de la bóveda.
+unfinished_vault_missing = Tus Fonsos no pueden iniciar sesión ni usar claves de API guardadas, porque la bóveda aún no está configurada.
+    .help = Vuelve a ejecutar la configuración inicial. Configurará la bóveda.
+unfinished_vault_protection = Los comandos de tus Fonsos no pueden usar tus claves de API guardadas.
+    .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
+update_cleanup_blocked = El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
+    .help = Libera espacio en otra parte del disco.
+update_closed_low_space = El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto.
+update_did_not_start = No está claro si la actualización ha empezado.
+    .help = Mira la última actualización antes de volver a intentarlo.
+update_failed = La actualización falló y todas las partes tienen su versión antigua.
+    .help = Vuelve a intentarlo más tarde.
+update_interrupted = { $step ->
+        [missing] Una actualización se detuvo antes de terminar.
+       *[other] { $total ->
+                [missing] Una actualización se detuvo en el paso { $step }, antes de terminar.
+               *[other] Una actualización se detuvo en el paso { $step } de { $total }.
+            }
+    }
+    .help = Mira la actualización. Quizá puedas deshacerla.
+update_module_unhealthy = { $module ->
+        [missing] Una parte de { -cortexkit } dejó de funcionar después de una actualización.
+       *[other] «{ $module }» dejó de funcionar después de una actualización.
+    }
+    .help = Mira la actualización. Quizá puedas deshacerla.
+update_not_finished = { $updated ->
+        [missing] { $not_updated ->
+                [missing] La actualización no terminó.
+               *[other] La actualización no terminó. Algunas partes siguen en su versión antigua.
+            }
+       *[other] { $not_updated ->
+                [missing] La actualización no terminó. Algunas partes ya tienen su nueva versión.
+               *[other] La actualización no terminó. Algunas partes ya tienen su nueva versión y otras siguen en la antigua.
+            }
+    }
+    .help = Vuelve a iniciar la actualización para terminarla.
+update_plan_not_possible = { -cortexkit } no encontró una forma segura de hacer esta actualización.
+    .help = Deja que { -cortexkit } se revise a sí mismo y vuelve a intentarlo.
+update_record_unreadable = No se puede leer el registro de una actualización.
+    .help = Pide ayuda en cortexkit.io/support.
+update_recovered = La actualización anterior que se había detenido ya está resuelta: se terminó o se deshizo.
+    .help = Puedes seguir con las demás actualizaciones.
+update_recovery_failed = Una actualización anterior se detuvo, y no se pudo terminar ni deshacer.
+    .help = Vuelve a intentarlo. Si sigue así, pide ayuda en cortexkit.io/support.
+update_run_not_found = Los detalles de esta actualización ya no están.
+    .help = Mira en su lugar la última actualización.
+update_running = Una actualización sigue en curso.
+update_undo_interrupted = Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
+    .help = Mira la actualización. Quizá puedas seguir deshaciéndola.
+update_undo_running = Se está deshaciendo una actualización en este momento.
+update_undo_unconfirmed = No está claro si todavía se está deshaciendo una actualización.
+    .help = Vuelve a mirar la actualización antes de iniciar { -cortexkit }.
+vault_did_not_restart = La { -credential-vault } se detuvo y no volvió a iniciarse.
+    .help = Vuelve a iniciarla. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
+vault_key_missing = { $computer ->
+        [here] Este equipo no encuentra ninguna clave que abra la bóveda.
+        [unnamed] Ese equipo no encuentra ninguna clave que abra la bóveda.
+       *[other] { $computer } no encuentra ninguna clave que abra la bóveda.
+    }
+    .help = Mira en el almacén de contraseñas del equipo o abre la bóveda en un dispositivo que tenga la clave.
+vault_key_store_unavailable = { $computer ->
+        [here] La bóveda no puede obtener su clave, porque el almacén de contraseñas de este equipo está bloqueado o no responde.
+        [unnamed] La bóveda no puede obtener su clave, porque el almacén de contraseñas de ese equipo está bloqueado o no responde.
+       *[other] La bóveda no puede obtener su clave, porque el almacén de contraseñas de { $computer } está bloqueado o no responde.
+    }
+    .help = Desbloquéalo para que la bóveda pueda leer su clave.
+vault_locked = La bóveda no puede leer tus claves de API guardadas.
+    .help = { $computer ->
+        [here] Mira el estado de la bóveda en este equipo.
+        [unnamed] Mira el estado de la bóveda en ese equipo.
+       *[other] Mira el estado de la bóveda en { $computer }.
+    }
+vault_password_needed = La bóveda no puede leer tus claves de API guardadas hasta que reciba su contraseña.
+    .help = Escribe la contraseña de la bóveda.
+vault_waits_for_password = La bóveda está esperando su contraseña.
+    .help = Desbloquea la bóveda y vuelve a intentarlo.
+verify_cancelled = «Verifica que eres tú» se cerró antes de que se aceptara una respuesta.
+    .help = Vuelve a intentarlo si todavía quieres hacerlo.
+verify_declined = Se respondió que no a «Verifica que eres tú».
+verify_setup_needed = { $computer ->
+        [here] Este equipo aún no está configurado para «Verifica que eres tú».
+        [unnamed] Ese equipo aún no está configurado para «Verifica que eres tú».
+       *[other] { $computer } aún no está configurado para «Verifica que eres tú».
+    }
+    .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
+verify_unavailable = { $computer ->
+        [here] «Verifica que eres tú» no funcionó en este equipo.
+        [unnamed] «Verifica que eres tú» no funcionó en ese equipo.
+       *[other] «Verifica que eres tú» no funcionó en { $computer }.
+    }
+    .help = Vuelve a intentarlo o hazlo en otro dispositivo vinculado.

@@ -272,7 +272,11 @@ older_data_here = { $computer ->
         [unnamed] Un dispositivo vinculado conoce claves de ese equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
        *[other] Un dispositivo vinculado conoce claves de { $computer } más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
     }
-    .help = Desvincula los dos y vuelve a vincularlos.
+    .help = { $device ->
+        [missing] Desvincula los dos y vuelve a vincularlos.
+        [unnamed] Desvincula los dos y vuelve a vincularlos.
+       *[other] Desvincula { $device } y vuelve a vincular ese dispositivo.
+    }
 outcome_forgotten = { $target ->
         [unnamed] Ese equipo ya no sabe cómo terminó esto.
        *[other] { $target } ya no sabe cómo terminó esto.

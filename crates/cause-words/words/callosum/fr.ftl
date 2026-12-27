@@ -272,7 +272,11 @@ older_data_here = { $computer ->
         [unnamed] Un appareil associé connaît des clés de l’ordinateur plus récentes que celles que l’ordinateur connaît lui-même. Une ancienne sauvegarde a peut-être été restaurée. Pour l’instant, les notifications et les messages de cet appareil n’arrivent peut-être pas jusqu’à l’ordinateur.
        *[other] Un appareil associé connaît des clés de { $computer } plus récentes que celles que l’ordinateur connaît lui-même. Une ancienne sauvegarde a peut-être été restaurée. Pour l’instant, les notifications et les messages de cet appareil n’arrivent peut-être pas jusqu’à l’ordinateur.
     }
-    .help = Dissociez-les, puis associez-les à nouveau.
+    .help = { $device ->
+        [missing] Dissociez-les, puis associez-les à nouveau.
+        [unnamed] Dissociez-les, puis associez-les à nouveau.
+       *[other] Dissociez { $device }, puis associez à nouveau cet appareil.
+    }
 outcome_forgotten = { $target ->
         [unnamed] L’ordinateur ne sait plus comment cela s’est terminé.
        *[other] { $target } ne sait plus comment cela s’est terminé.

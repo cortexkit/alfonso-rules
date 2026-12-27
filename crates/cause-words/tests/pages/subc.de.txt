@@ -60,6 +60,10 @@ part_waits_for_settings
     module without a name: „newer-than-this“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
         help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
 
+update_cut_off
+    all: Das letzte Update ist zu Ende gegangen, ohne ein Ergebnis zu melden.
+        help: Starte das Update noch einmal. Es bringt zu Ende, was noch offen ist, oder macht es rückgängig.
+
 verify_another_open
     all: Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
         help: Beantworte oder schließ diese Frage und versuch es dann noch einmal.
@@ -99,13 +103,18 @@ verify_nobody_here
     on one without a name: An dem Computer ist niemand angemeldet, deshalb konnte „Bestätige, dass du es bist“ nicht angezeigt werden.
         help: Melde dich direkt am Computer an und versuch es dann noch einmal.
 
+verify_not_for_root
+    all: CortexKit läuft auf diesem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+    on studio: CortexKit läuft auf studio mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+    on one without a name: CortexKit läuft auf dem Computer mit dem Benutzerkonto „root“, und dafür funktioniert „Bestätige, dass du es bist“ nicht.
+        help: Installiere und verwende CortexKit mit deinem eigenen Benutzerkonto.
+
 verify_not_possible
-    all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
-        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
-    on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
-        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
-    on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht, oder zumindest nicht mit dem verwendeten Benutzerkonto.
-        help: Falls es das Konto „root“ war, verwende stattdessen dein eigenes Benutzerkonto auf dem Computer.
+    all: „Bestätige, dass du es bist“ funktioniert auf diesem Computer nicht.
+    on studio: „Bestätige, dass du es bist“ funktioniert auf studio nicht.
+    on one without a name: „Bestätige, dass du es bist“ funktioniert auf dem Computer nicht.
 
 verify_only_in_app
     all: In einem Terminal lässt sich das nicht bestätigen.

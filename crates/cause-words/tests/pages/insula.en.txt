@@ -17,6 +17,10 @@ answer_not_understood
     provider without a name: Newer Than This answered in a way that this version of Usage Limits can’t read.
         help: Update Usage Limits.
 
+failed_inside
+    all: Something in Usage Limits failed, so its figures may be wrong.
+        help: CortexKit restarts it by itself.
+
 internal_fault
     all: Usage Limits couldn’t read this account. It’s tried again by itself.
 
@@ -94,6 +98,10 @@ not_from_here
 not_set_up
     all: No sign-in or key for Z.AI is saved.
     provider without a name: No sign-in or key for Newer Than This is saved.
+
+old_settings_file
+    all: A settings file from an old version is still there. It isn’t used any more.
+        help: You can delete it.
 
 payment_method_missing
     all: Z.AI asks for a payment method first.

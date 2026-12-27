@@ -60,6 +60,10 @@ part_waits_for_settings
     module without a name: newer-than-this can’t start until a change to its settings or its program is approved.
         help: Look at the changes that wait for your approval.
 
+update_cut_off
+    all: The last update ended without saying how it went.
+        help: Start the update again. It finishes what’s left, or undoes it.
+
 verify_another_open
     all: CortexKit is still waiting for an earlier “Verify it’s you”.
         help: Answer or close that question, then try again.
@@ -99,13 +103,18 @@ verify_nobody_here
     on one without a name: Nobody is signed in at that computer, so “Verify it’s you” couldn’t be shown.
         help: Sign in at its screen, then try again.
 
+verify_not_for_root
+    all: CortexKit runs with the account “root” on this computer, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+    on studio: CortexKit runs with the account “root” on studio, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+    on one without a name: CortexKit runs with the account “root” on that computer, and “Verify it’s you” doesn’t work for that account.
+        help: Install and use CortexKit with your own account.
+
 verify_not_possible
-    all: “Verify it’s you” doesn’t work on this computer, or at least not for the account that was used.
-        help: If that was the account “root”, use your own account on the computer.
-    on studio: “Verify it’s you” doesn’t work on studio, or at least not for the account that was used.
-        help: If that was the account “root”, use your own account on the computer.
-    on one without a name: “Verify it’s you” doesn’t work on that computer, or at least not for the account that was used.
-        help: If that was the account “root”, use your own account on the computer.
+    all: “Verify it’s you” doesn’t work on this computer.
+    on studio: “Verify it’s you” doesn’t work on studio.
+    on one without a name: “Verify it’s you” doesn’t work on that computer.
 
 verify_only_in_app
     all: This can’t be confirmed from a terminal.

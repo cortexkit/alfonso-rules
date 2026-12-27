@@ -306,10 +306,12 @@ not_sent
 
 older_data_here
     all: Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
-        help: Desvincula los dos y vuelve a vincularlos.
+        help: Desvincula studio y vuelve a vincular ese dispositivo.
     on studio: Un dispositivo vinculado conoce claves de studio más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
-        help: Desvincula los dos y vuelve a vincularlos.
+        help: Desvincula studio y vuelve a vincular ese dispositivo.
     on one without a name: Un dispositivo vinculado conoce claves de ese equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+        help: Desvincula studio y vuelve a vincular ese dispositivo.
+    device without a name: Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
         help: Desvincula los dos y vuelve a vincularlos.
 
 outcome_forgotten

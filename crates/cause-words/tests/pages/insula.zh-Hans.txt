@@ -17,6 +17,10 @@ answer_not_understood
     provider without a name: 这个版本的“用量限额”读不懂 Newer Than This 的回应。
         help: 请更新“用量限额”。
 
+failed_inside
+    all: “用量限额”内部出错，因此数字可能不准确。
+        help: CortexKit 会自动重新启动这个部分。
+
 internal_fault
     all: “用量限额”未能读取这个账户。它会自动重试。
 
@@ -94,6 +98,10 @@ not_from_here
 not_set_up
     all: 没有保存 Z.AI 的登录或密钥。
     provider without a name: 没有保存 Newer Than This 的登录或密钥。
+
+old_settings_file
+    all: 旧版本留下的一个设置文件还在。它已不再使用。
+        help: 你可以删除它。
 
 payment_method_missing
     all: Z.AI 要求先添加付款方式。

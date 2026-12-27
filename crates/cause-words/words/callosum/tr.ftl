@@ -272,7 +272,11 @@ older_data_here = { $computer ->
         [unnamed] Eşleştirilmiş bir cihaz, o bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
        *[other] Eşleştirilmiş bir cihaz, { $computer } bilgisayarının daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
     }
-    .help = İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+    .help = { $device ->
+        [missing] İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+        [unnamed] İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+       *[other] { $device } cihazının eşleştirmesini kaldırın, ardından cihazı yeniden eşleştirin.
+    }
 outcome_forgotten = { $target ->
         [unnamed] O bilgisayar bunun nasıl sonuçlandığını artık bilmiyor.
        *[other] { $target } bilgisayarı bunun nasıl sonuçlandığını artık bilmiyor.

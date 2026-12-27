@@ -7,6 +7,8 @@ address_not_allowed = Ayarlardaki { $provider } adresi kullanılamıyor.
     }
 answer_not_understood = { $company } yanıt verdi, ama { -usage-limits } bölümünün bu sürümü yanıtı okuyamıyor.
     .help = { -usage-limits } bölümünü güncelleyin.
+failed_inside = { -usage-limits } bölümünde bir hata oluştu, bu yüzden sayılar yanlış olabilir.
+    .help = { -cortexkit } bu bölümü otomatik olarak yeniden başlatır.
 internal_fault = { -usage-limits } bu hesabı okuyamadı. Otomatik olarak yeniden denenecek.
 key_lacks_right = Bu { $provider } anahtarının sınırları okuma izni yok.
     .help = { $provider } üzerinde bu izni verin veya başka bir anahtar kaydedin.
@@ -40,6 +42,8 @@ no_recent_reading = { $program } programından yeni veri gelmedi.
 no_reset_left = Bu { $provider } hesabında sıfırlama hakkı kalmadı.
 not_from_here = Sıfırlama hakları yalnızca Alfonso uygulamasında kullanılabilir.
 not_set_up = { $provider } için kayıtlı bir oturum veya anahtar yok.
+old_settings_file = Eski bir sürümden kalan bir ayar dosyası hâlâ duruyor. Artık kullanılmıyor.
+    .help = Bu dosyayı silebilirsiniz.
 payment_method_missing = { $company } önce bir ödeme yöntemi istiyor.
     .help = { $company } üzerinde bir ödeme yöntemi ekleyin.
 person_needed = Bu çalışma alanını birkaç kişi paylaşıyor.

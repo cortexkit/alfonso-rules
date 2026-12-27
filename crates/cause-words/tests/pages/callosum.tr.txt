@@ -306,10 +306,12 @@ not_sent
 
 older_data_here
     all: Eşleştirilmiş bir cihaz, bu bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
-        help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+        help: studio cihazının eşleştirmesini kaldırın, ardından cihazı yeniden eşleştirin.
     on studio: Eşleştirilmiş bir cihaz, studio bilgisayarının daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
-        help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+        help: studio cihazının eşleştirmesini kaldırın, ardından cihazı yeniden eşleştirin.
     on one without a name: Eşleştirilmiş bir cihaz, o bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
+        help: studio cihazının eşleştirmesini kaldırın, ardından cihazı yeniden eşleştirin.
+    device without a name: Eşleştirilmiş bir cihaz, bu bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
         help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
 
 outcome_forgotten

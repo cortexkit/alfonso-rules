@@ -31,6 +31,9 @@ part_switched_off = { $module } is switched off.
 # Settings are protected here, so a change of them waits for the person, and so does a new version of the program.
 part_waits_for_settings = { $module } can’t start until a change to its settings or its program is approved.
     .help = Look at the changes that wait for your approval.
+# An update that ended without a word about its result, for example because the computer was switched off.
+update_cut_off = The last update ended without saying how it went.
+    .help = Start the update again. It finishes what’s left, or undoes it.
 # An earlier question is still open, or too many of them wait.
 verify_another_open = { -cortexkit } is still waiting for an earlier “Verify it’s you”.
     .help = Answer or close that question, then try again.
@@ -60,14 +63,20 @@ verify_nobody_here = { $computer ->
        *[other] Nobody is signed in at { $computer }, so “Verify it’s you” couldn’t be shown.
     }
     .help = Sign in at its screen, then try again.
+# “root” is the name of the administrator's account and stays as it is. Nobody sits in front of it who could be asked.
+verify_not_for_root = { $computer ->
+        [here] { -cortexkit } runs with the account “root” on this computer, and “Verify it’s you” doesn’t work for that account.
+        [unnamed] { -cortexkit } runs with the account “root” on that computer, and “Verify it’s you” doesn’t work for that account.
+       *[other] { -cortexkit } runs with the account “root” on { $computer }, and “Verify it’s you” doesn’t work for that account.
+    }
+    .help = Install and use { -cortexkit } with your own account.
 # Either the system of the computer has no such question, or it was asked for the administrator's account. "root" is the name of that
 # account and stays as it is.
 verify_not_possible = { $computer ->
-        [here] “Verify it’s you” doesn’t work on this computer, or at least not for the account that was used.
-        [unnamed] “Verify it’s you” doesn’t work on that computer, or at least not for the account that was used.
-       *[other] “Verify it’s you” doesn’t work on { $computer }, or at least not for the account that was used.
+        [here] “Verify it’s you” doesn’t work on this computer.
+        [unnamed] “Verify it’s you” doesn’t work on that computer.
+       *[other] “Verify it’s you” doesn’t work on { $computer }.
     }
-    .help = If that was the account “root”, use your own account on the computer.
 # Somebody wanted to do it with a command.
 verify_only_in_app = This can’t be confirmed from a terminal.
     .help = Do it in Alfonso.

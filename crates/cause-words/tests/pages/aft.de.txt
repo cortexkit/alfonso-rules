@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json auf model.json möchte Dateien in model.json lesen und ändern.
 
+permission_row_programs (label)
+    all: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt
+    programs 1 of 1: Darf außerhalb der Sandbox laufen: a.txt
+    programs 2 of 2: Darf außerhalb der Sandbox laufen: a.txt und b.txt
+    programs 2 of 3: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 1
+    programs 2 of 7: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 5
+    programs 2 of 1000002: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 1000000
+
+permission_row_programs_with_checkouts (label)
+    all: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+    checkouts 1 of 1: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt
+    checkouts 2 of 2: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt und b.txt
+    checkouts 2 of 3: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und noch 1
+    checkouts 2 of 7: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und noch 5
+    checkouts 2 of 1000002: Darf außerhalb der Sandbox laufen: a.txt, b.txt und c.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und noch 1000000
+    programs 1 of 1: Darf außerhalb der Sandbox laufen: a.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+    programs 2 of 2: Darf außerhalb der Sandbox laufen: a.txt und b.txt. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+    programs 2 of 3: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 1. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+    programs 2 of 7: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 5. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+    programs 2 of 1000002: Darf außerhalb der Sandbox laufen: a.txt, b.txt und noch 1000000. Auch in diesen Arbeitskopien: a.txt, b.txt und c.txt
+
+permission_row_read_file (label)
+    all: die Datei model.json lesen
+
+permission_row_read_tree (label)
+    all: Dateien in model.json lesen
+
+permission_row_remote_read (label)
+    all: f1 auf model.json
+    agent without a name: f2 auf model.json
+
+permission_row_remote_write (label)
+    all: f1 auf model.json
+    agent without a name: f2 auf model.json
+
+permission_row_write_file (label)
+    all: die Datei model.json lesen und ändern
+
+permission_row_write_tree (label)
+    all: Dateien in model.json lesen und ändern
+
 permission_write_file (sentence)
     all: Gilt nur für das Lesen und Ändern dieser Datei.
 

@@ -307,7 +307,7 @@ here_refused = { WORDS($device, -this-device-first) } can’t approve for this v
 
 # Recipient label in a permission row or the system check line. Access is for one specific installed flow version.
 # $flow: quoted flow name or id, e.g. “daily-briefing”; $version: its version number, e.g. 4.
-holder_automation = The flow “{ $flow }”, version { $version }
+holder_automation = The automation “{ $flow }”, version { $version }
 
 # Recipient label in a permission row or system check when the holder represents each computer, not an individual Fonso.
 holder_computer = Each computer
@@ -353,11 +353,11 @@ install_says_itself = What it says about itself
 
 # Explanation under the installation question. A yes installs this version and gives it the listed access.
 # “It” is the flow. Permission lasts only while that same version is installed.
-install_text = Allowing installs this version of the flow and lets it use everything listed, until it’s uninstalled or its version changes.
+install_text = Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
 
 # Question on the card, in the list and in the system check; keep short. $flow: quoted automation label, e.g. “Daily briefing”.
 # Not a claim that the flow was installed, nor a request to run it just once.
-install_title = Install the flow “{ $flow }”?
+install_title = Install the automation “{ $flow }”?
 
 # Label beside the flow version being installed, e.g. $version = 4. Not the current CortexKit or Alfonso version.
 install_version = Version { $version }
@@ -434,7 +434,7 @@ no_needs_more = This request needs something besides your approval, and this ver
 no_newer = This request needs a newer version of Alfonso. Update the app, or answer it on another device.
 
 # Decline-only reason for a flow set to run on another computer. It cannot be approved from here; it was not installed there by this request.
-no_other_computer = This flow is set to run on another computer, so it can’t be allowed here.
+no_other_computer = This automation is set to run on another computer, so it can’t be allowed here.
 
 # Decline-only reason when the request names another computer’s vault. Do not confuse this with the flow’s running location.
 no_other_vault = This request names the vault of another computer, so you can only decline it.
@@ -451,7 +451,7 @@ no_unreadable = This request can’t be read here, so it can’t be allowed.
 
 # Reason an automation cannot be approved: the app cannot show its author’s description, source, changes or trial.
 # “This flow” is the automation to be installed; it is not the card’s own title that is unreadable.
-no_words_unreadable = What this flow says about itself can’t be read, so it can’t be allowed here.
+no_words_unreadable = What this automation says about itself can’t be read, so it can’t be allowed here.
 
 # Two-sentence status after a vault refusal. $reason: a complete explanation, e.g. “This request was already answered.”
 # Keep the opening assurance that this attempt allowed nothing, separate from the explanation; use the language’s sentence spacing.
@@ -605,7 +605,7 @@ signed_tap_not_set_up = { $home ->
 signed_vault_away = The vault couldn’t be reached in time. Nothing was allowed.
 
 # Failure status when the vault did not allow everything the flow needs. It was not installed; do not claim all access was granted.
-signed_vault_not_all = The vault didn’t allow everything that this flow needs, so it wasn’t installed.
+signed_vault_not_all = The vault didn’t allow everything that this automation needs, so it wasn’t installed.
 
 # Failure status when the vault refused to allow anything needed for the action. “This” is the requested access or installation.
 signed_vault_refused = The vault didn’t allow this. Nothing changed.

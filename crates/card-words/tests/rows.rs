@@ -1,0 +1,180 @@
+//! Rows on the page of the permissions. The invented ones take phrases of another kind; the recorded ones have their keeper's own.
+
+use std::{fs, path::Path};
+
+use card_words::{Reader, Text, Unreadable, Where, Why, Words, explain_row, on_computer, read_row};
+use cause_words::PhraseProblem;
+use sentences::{EnglishZone, Language, english};
+use serde_json::{Value, json};
+
+const KEEPER: &str = "prefrontal";
+
+const fn reader(language: Language) -> Reader<'static> {
+    Reader {
+        language,
+        names: &(),
+    }
+}
+
+fn zone() -> EnglishZone {
+    EnglishZone {
+        offset: chrono::FixedOffset::east_opt(0).unwrap(),
+        now: 1_798_365_600_000,
+    }
+}
+
+/// A row as it comes, with members that are for the app alone.
+fn good() -> Value {
+    json!({
+        "id": "g1", "module": KEEPER, "holder": {"kind": "agent", "agent_id": "agent-a"},
+        "subject_label": "github-token",
+        "scope": "chats", "scope_label": "Messages in shared rooms don’t leave this computer.",
+        "removal_note": "Mara isn’t receiving messages.",
+        "granted_at_ms": 1000, "methods": ["read", "write"], "fleet": null,
+        "words": {
+            "subject_label": "as_written",
+            "scope_label": {"code": "rooms_stuck"},
+            "removal_note": {"code": "fonso_gets_no_messages", "values": {"fonso": {"id": "head-a", "name": "Mara"}}},
+        },
+    })
+}
+
+fn german(row: &Value) -> Option<Words> {
+    read_row(row, KEEPER, &Where::Here, &reader(Language::German))
+}
+
+fn said(text: Option<&Text>) -> String {
+    let Some(Text::Ours(paragraphs)) = text else {
+        panic!("a text of ours, not {text:?}")
+    };
+    let lines = paragraphs.iter().flat_map(|one| &one.lines);
+    lines.map(|line| english(line, zone())).collect()
+}
+
+fn refused(row: &Value, path: &str, reason: Why) {
+    assert_eq!(german(row), None);
+    assert_eq!(
+        explain_row(row, KEEPER, &Where::Here, &reader(Language::German)),
+        Err(Unreadable {
+            path: path.to_owned(),
+            reason
+        })
+    );
+}
+
+#[test]
+fn a_row_is_read_as_a_whole_and_a_name_stays_as_it_is() {
+    let words = german(&good()).unwrap();
+    assert_eq!(words.language, Language::German);
+    assert_eq!(words.subject(), Some(&Text::AsWritten));
+    assert!(said(words.scope()).contains("Computer"));
+    assert!(said(words.removal_note()).contains("Mara"));
+    assert_eq!(words.forbids(), None);
+}
+
+#[test]
+fn its_words_say_in_english_what_came() {
+    let words = explain_row(&good(), KEEPER, &Where::Here, &reader(Language::English)).unwrap();
+    assert_eq!(words.first_difference(zone()), None);
+    let mut other = good();
+    other["scope_label"] = json!("Messages in shared rooms stay on this computer.");
+    let words = explain_row(&other, KEEPER, &Where::Here, &reader(Language::English)).unwrap();
+    assert_eq!(words.first_difference(zone()).unwrap().path, "scope_label");
+}
+
+/// The English that came speaks to somebody who sits at that computer.
+#[test]
+fn a_phone_says_which_computer_it_is_also_in_english() {
+    let english = reader(Language::English);
+    assert_eq!(read_row(&good(), KEEPER, &Where::Here, &english), None);
+    let studio = on_computer("Studio", Some("c-studio"), Language::English);
+    let words = read_row(&good(), KEEPER, &studio, &english).unwrap();
+    assert_eq!(
+        said(words.scope()),
+        "Messages in shared rooms don’t leave Studio."
+    );
+}
+
+#[test]
+fn the_sentence_of_a_dont_allow_counts_like_the_others() {
+    let mut row = good();
+    row["line"] = json!("Mara isn’t receiving messages.");
+    refused(&row, "line", Why::MissingText);
+    row["words"]["line"] = row["words"]["removal_note"].clone();
+    assert!(said(german(&row).unwrap().forbids()).contains("Mara"));
+}
+
+#[test]
+fn the_text_of_a_problem_counts_too_and_its_reason_is_for_the_app() {
+    let mut row = good();
+    row["problem"] = json!({"reason": "not_installed", "text": "Mara isn’t receiving messages."});
+    refused(&row, "problem", Why::MissingText);
+    row["words"]["problem"] = row["words"]["removal_note"].clone();
+    assert!(said(german(&row).unwrap().problem()).contains("Mara"));
+    let words = explain_row(&row, KEEPER, &Where::Here, &reader(Language::English)).unwrap();
+    assert_eq!(words.first_difference(zone()), None);
+}
+
+#[test]
+fn a_row_with_a_gap_stays_english() {
+    let changed = |change: fn(&mut Value)| {
+        let mut row = good();
+        change(&mut row);
+        row
+    };
+    refused(
+        &changed(|row| drop(row.as_object_mut().unwrap().remove("words"))),
+        "",
+        Why::MissingWords,
+    );
+    refused(
+        &changed(|row| drop(row["words"].as_object_mut().unwrap().remove("scope_label"))),
+        "scope_label",
+        Why::MissingText,
+    );
+    refused(
+        &changed(|row| drop(row.as_object_mut().unwrap().remove("removal_note"))),
+        "removal_note",
+        Why::ExtraText,
+    );
+    refused(
+        &changed(|row| row["words"]["methods"] = json!("as_written")),
+        "methods",
+        Why::ExtraText,
+    );
+    refused(
+        &changed(|row| row["words"]["scope_label"]["code"] = json!("from_next_year")),
+        "scope_label",
+        Why::Phrase(PhraseProblem::Unknown),
+    );
+}
+
+/// Every row that a keeper of permissions has recorded reads whole in every language, and its English is the one that came. Only the lists
+/// of programs differ: the recording joins them with a comma, and a sentence with "and".
+#[test]
+fn the_recorded_rows_say_exactly_what_their_words_say() {
+    let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/permission-rows");
+    let mut read = 0;
+    for file in fs::read_dir(folder).unwrap() {
+        let path = file.unwrap().path();
+        let keeper = path.file_stem().unwrap().to_str().unwrap().to_owned();
+        let list: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        for row in list["grants"].as_array().unwrap() {
+            let id = &row["id"];
+            let words = explain_row(row, &keeper, &Where::Here, &reader(Language::English));
+            let words = words.unwrap_or_else(|wrong| panic!("{keeper} {id}: {wrong:?}"));
+            let differs = words.first_difference(zone()).is_some();
+            assert_eq!(
+                differs,
+                id.as_str().unwrap().starts_with("aftg_programs"),
+                "{keeper} {id}"
+            );
+            for language in Language::ALL {
+                let has = read_row(row, &keeper, &Where::Here, &reader(language)).is_some();
+                assert_eq!(has, language != Language::English, "{keeper} {id}");
+            }
+            read += 1;
+        }
+    }
+    assert_eq!(read, 8);
+}

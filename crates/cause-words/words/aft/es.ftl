@@ -39,3 +39,12 @@ permission_remote_read = { $agent }, en { $computer }, quiere leer archivos de {
 permission_remote_write = { $agent }, en { $computer }, quiere leer y modificar archivos de { $folder }.
 permission_write_file = Solo se aplica a la lectura y modificación de este archivo.
 permission_write_tree = Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+
+permission_row_programs = Pueden ejecutarse fuera del entorno aislado: { $programs }
+permission_row_programs_with_checkouts = Pueden ejecutarse fuera del entorno aislado: { $programs }. También en estas copias de trabajo: { $checkouts }
+permission_row_read_file = leer el archivo { $file }
+permission_row_read_tree = leer archivos en { $folder }
+permission_row_remote_read = { $agent } en { $computer }
+permission_row_remote_write = { $agent } en { $computer }
+permission_row_write_file = leer y modificar el archivo { $file }
+permission_row_write_tree = leer y modificar archivos en { $folder }

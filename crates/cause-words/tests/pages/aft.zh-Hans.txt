@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json 上的 model.json 想读取和更改 model.json 中的文件。
 
+permission_row_programs (label)
+    all: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt
+    programs 1 of 1: 可以在沙盒之外运行：a.txt
+    programs 2 of 2: 可以在沙盒之外运行：a.txt 和 b.txt
+    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt以及另外 1 个
+    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt以及另外 5 个
+    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt以及另外 1000000 个
+
+permission_row_programs_with_checkouts (label)
+    all: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    checkouts 1 of 1: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt
+    checkouts 2 of 2: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt 和 b.txt
+    checkouts 2 of 3: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 1 个
+    checkouts 2 of 7: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 5 个
+    checkouts 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 1000000 个
+    programs 1 of 1: 可以在沙盒之外运行：a.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 2: 可以在沙盒之外运行：a.txt 和 b.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt以及另外 1 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt以及另外 5 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt以及另外 1000000 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+
+permission_row_read_file (label)
+    all: 读取文件 model.json
+
+permission_row_read_tree (label)
+    all: 读取 model.json 中的文件
+
+permission_row_remote_read (label)
+    all: model.json 上的 f1
+    agent without a name: model.json 上的 f2
+
+permission_row_remote_write (label)
+    all: model.json 上的 f1
+    agent without a name: model.json 上的 f2
+
+permission_row_write_file (label)
+    all: 读取和更改文件 model.json
+
+permission_row_write_tree (label)
+    all: 读取和更改 model.json 中的文件
+
 permission_write_file (sentence)
     all: 仅适用于读取和更改这个文件。
 

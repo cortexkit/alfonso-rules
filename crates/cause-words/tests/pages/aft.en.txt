@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json on model.json wants to read and edit files in model.json.
 
+permission_row_programs (label)
+    all: Can run outside the sandbox: a.txt, b.txt and c.txt
+    programs 1 of 1: Can run outside the sandbox: a.txt
+    programs 2 of 2: Can run outside the sandbox: a.txt and b.txt
+    programs 2 of 3: Can run outside the sandbox: a.txt, b.txt and 1 more
+    programs 2 of 7: Can run outside the sandbox: a.txt, b.txt and 5 more
+    programs 2 of 1000002: Can run outside the sandbox: a.txt, b.txt and 1000000 more
+
+permission_row_programs_with_checkouts (label)
+    all: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt, b.txt and c.txt
+    checkouts 1 of 1: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt
+    checkouts 2 of 2: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt and b.txt
+    checkouts 2 of 3: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt, b.txt and 1 more
+    checkouts 2 of 7: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt, b.txt and 5 more
+    checkouts 2 of 1000002: Can run outside the sandbox: a.txt, b.txt and c.txt. Also in these checkouts: a.txt, b.txt and 1000000 more
+    programs 1 of 1: Can run outside the sandbox: a.txt. Also in these checkouts: a.txt, b.txt and c.txt
+    programs 2 of 2: Can run outside the sandbox: a.txt and b.txt. Also in these checkouts: a.txt, b.txt and c.txt
+    programs 2 of 3: Can run outside the sandbox: a.txt, b.txt and 1 more. Also in these checkouts: a.txt, b.txt and c.txt
+    programs 2 of 7: Can run outside the sandbox: a.txt, b.txt and 5 more. Also in these checkouts: a.txt, b.txt and c.txt
+    programs 2 of 1000002: Can run outside the sandbox: a.txt, b.txt and 1000000 more. Also in these checkouts: a.txt, b.txt and c.txt
+
+permission_row_read_file (label)
+    all: read the file model.json
+
+permission_row_read_tree (label)
+    all: read files in model.json
+
+permission_row_remote_read (label)
+    all: f1 on model.json
+    agent without a name: f2 on model.json
+
+permission_row_remote_write (label)
+    all: f1 on model.json
+    agent without a name: f2 on model.json
+
+permission_row_write_file (label)
+    all: read and change the file model.json
+
+permission_row_write_tree (label)
+    all: read and change files in model.json
+
 permission_write_file (sentence)
     all: Covers reading and changing this file only.
 

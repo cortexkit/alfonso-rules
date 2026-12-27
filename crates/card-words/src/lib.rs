@@ -1,6 +1,6 @@
-//! The served texts of an approval card or of a notice, either all in the requested language or left as filed.
+//! The served texts of an approval card, of a notice or of a permission, either all in the requested language or left as filed.
 //!
-//! [`read`] takes a card and [`read_notice`] a notice, by the same rules. Where one gives `None`, show the English as it came, with its
+//! [`read`] takes a card, [`read_notice`] a notice and [`read_row`] a row on the page of the permissions, by the same rules. Where one gives `None`, show the English as it came, with its
 //! own screen reader language. This crate neither checks nor answers an approval. A button's effect is still decided by the card.
 
 #![cfg_attr(
@@ -26,7 +26,7 @@ use serde_json::Value;
 use std::fmt;
 use text::Source;
 
-/// Everything that a card or a notice says in its own words, in one language.
+/// Everything that a card, a notice or a permission says in its own words, in one language.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Words {
     /// What language a screen reader should use for our texts.
@@ -41,7 +41,7 @@ struct At {
     filed: Option<String>,
 }
 
-/// What stands in one place on a card or a notice.
+/// What stands in one place on a card, a notice or a permission.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Text {
     /// Somebody's own words: show the filed text itself as it stands, set apart.
@@ -109,6 +109,26 @@ impl Words {
     /// What stands below the title of a notice, if it has a body.
     pub fn body(&self) -> Option<&Text> {
         self.get("body")
+    }
+    /// What a permission is about, such as the name of a saved key: the heading of its row.
+    pub fn subject(&self) -> Option<&Text> {
+        self.get("subject_label")
+    }
+    /// What the permission allows or forbids there: the line below the heading.
+    pub fn scope(&self) -> Option<&Text> {
+        self.get("scope_label")
+    }
+    /// What to know before this permission is revoked.
+    pub fn removal_note(&self) -> Option<&Text> {
+        self.get("removal_note")
+    }
+    /// Why the permission does nothing at the moment, such as that what has it isn't installed any more.
+    pub fn problem(&self) -> Option<&Text> {
+        self.get("problem")
+    }
+    /// What a "Don't allow" forbids, as one sentence, for the question whether to lift it.
+    pub fn forbids(&self) -> Option<&Text> {
+        self.get("line")
     }
     /// The question, if nonempty on the card.
     pub fn prompt(&self) -> Option<&Text> {
@@ -239,7 +259,7 @@ impl Words {
     pub fn all(&self) -> impl Iterator<Item = (&str, &Text)> {
         self.texts.iter().map(|at| (at.path.as_str(), &at.text))
     }
-    /// The filed text in a result from [`explain`] or [`explain_notice`]. A preview note has no matching filed text.
+    /// The filed text in a result from [`explain`], [`explain_notice`] or [`explain_row`]. A preview note has no matching filed text.
     pub fn filed(&self, path: &str) -> Option<&str> {
         self.texts
             .iter()
@@ -253,7 +273,7 @@ impl Words {
         self.differences(zone).next()
     }
 
-    /// Each text that differs from its filed English in a result from [`explain`] or [`explain_notice`] in English.
+    /// Each text that differs from its filed English in a result from [`explain`], [`explain_notice`] or [`explain_row`] in English.
     /// Straight and curly English apostrophes and quotation marks count as the same character.
     /// In a zone without an offset, " UTC" may follow a filed moment: whoever files a card doesn't know the reader's zone,
     /// so the English has to name its own. The apps never write it, because they know the zone.
@@ -460,6 +480,25 @@ pub fn read_notice(
     shape::notice(notice, from, false).ok()
 }
 
+/// Reads one row of a list of permissions in the person's language. `kept_by` is the module that keeps the permission.
+///
+/// `on` is the computer whose list has the row, as in [`read_notice`], and English is read by the same rule. Each row is for itself: `None`
+/// for one says nothing about the next.
+///
+/// Only for showing. Whether two computers have sent the same permission, and what a press revokes, is decided by the row itself, and what a
+/// person signs by its statement.
+pub fn read_row(row: &Value, kept_by: &str, on: &Where, reader: &Reader<'_>) -> Option<Words> {
+    if reader.language == Language::English && *on == Where::Here {
+        return None;
+    }
+    let from = Source {
+        filed_by: kept_by,
+        on: Some(on),
+        reader,
+    };
+    shape::row(row, from, false).ok()
+}
+
 /// Reads for a test or a filer's proof, including in English. Uses only the filed names, and keeps
 /// the filed text with the result so it can be compared letter for letter.
 pub fn explain(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Result<Words, Unreadable> {
@@ -484,6 +523,21 @@ pub fn explain_notice(
         reader: &only_filed(reader),
     };
     shape::notice(notice, from, true)
+}
+
+/// The same for a row of a list of permissions. Filed English is the one for [`Where::Here`].
+pub fn explain_row(
+    row: &Value,
+    kept_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Result<Words, Unreadable> {
+    let from = Source {
+        filed_by: kept_by,
+        on: Some(on),
+        reader: &only_filed(reader),
+    };
+    shape::row(row, from, true)
 }
 
 fn only_filed(reader: &Reader<'_>) -> Reader<'static> {

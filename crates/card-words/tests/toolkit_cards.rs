@@ -38,7 +38,7 @@ fn the_cards_of_the_toolkit_read_whole_in_every_language() {
 }
 
 #[test]
-fn each_phrase_of_the_toolkit_stands_on_a_card() {
+fn each_phrase_of_the_toolkit_stands_on_a_card_or_in_a_row() {
     /// Phrases of Approvals on the same cards name their module.
     fn walk(value: &Value, codes: &mut BTreeSet<String>) {
         match value {
@@ -63,6 +63,11 @@ fn each_phrase_of_the_toolkit_stands_on_a_card() {
     for (_, card) in cards() {
         walk(&card["words"], &mut codes);
     }
-    assert_eq!(listed.len(), 37);
+    let rows = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/permission-rows/aft.json");
+    let rows: Value = serde_json::from_slice(&std::fs::read(rows).unwrap()).unwrap();
+    for row in rows["grants"].as_array().unwrap() {
+        walk(&row["words"], &mut codes);
+    }
+    assert_eq!(listed.len(), 45);
     assert_eq!(codes, listed);
 }

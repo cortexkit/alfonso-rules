@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json bilgisayarındaki model.json, model.json klasöründeki dosyaları okumak ve değiştirmek istiyor.
 
+permission_row_programs (label)
+    all: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt
+    programs 1 of 1: Korumalı alanın dışında çalışabilir: a.txt
+    programs 2 of 2: Korumalı alanın dışında çalışabilir: a.txt ve b.txt
+    programs 2 of 3: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 1 tane daha
+    programs 2 of 7: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 5 tane daha
+    programs 2 of 1000002: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 1000000 tane daha
+
+permission_row_programs_with_checkouts (label)
+    all: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+    checkouts 1 of 1: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt
+    checkouts 2 of 2: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt ve b.txt
+    checkouts 2 of 3: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve 1 tane daha
+    checkouts 2 of 7: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve 5 tane daha
+    checkouts 2 of 1000002: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve c.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve 1000000 tane daha
+    programs 1 of 1: Korumalı alanın dışında çalışabilir: a.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+    programs 2 of 2: Korumalı alanın dışında çalışabilir: a.txt ve b.txt. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+    programs 2 of 3: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 1 tane daha. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+    programs 2 of 7: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 5 tane daha. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+    programs 2 of 1000002: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 1000000 tane daha. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
+
+permission_row_read_file (label)
+    all: model.json dosyasını okuma
+
+permission_row_read_tree (label)
+    all: model.json içindeki dosyaları okuma
+
+permission_row_remote_read (label)
+    all: f1 · model.json
+    agent without a name: f2 · model.json
+
+permission_row_remote_write (label)
+    all: f1 · model.json
+    agent without a name: f2 · model.json
+
+permission_row_write_file (label)
+    all: model.json dosyasını okuma ve değiştirme
+
+permission_row_write_tree (label)
+    all: model.json içindeki dosyaları okuma ve değiştirme
+
 permission_write_file (sentence)
     all: Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
 

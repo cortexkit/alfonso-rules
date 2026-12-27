@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json, en model.json, quiere leer y modificar archivos de model.json.
 
+permission_row_programs (label)
+    all: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt
+    programs 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt
+    programs 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt y b.txt
+    programs 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1 más
+    programs 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 5 más
+    programs 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1000000 más
+
+permission_row_programs_with_checkouts (label)
+    all: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    checkouts 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt
+    checkouts 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt y b.txt
+    checkouts 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1 más
+    checkouts 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 5 más
+    checkouts 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1000000 más
+    programs 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt y b.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 5 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1000000 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+
+permission_row_read_file (label)
+    all: leer el archivo model.json
+
+permission_row_read_tree (label)
+    all: leer archivos en model.json
+
+permission_row_remote_read (label)
+    all: f1 en model.json
+    agent without a name: f2 en model.json
+
+permission_row_remote_write (label)
+    all: f1 en model.json
+    agent without a name: f2 en model.json
+
+permission_row_write_file (label)
+    all: leer y modificar el archivo model.json
+
+permission_row_write_tree (label)
+    all: leer y modificar archivos en model.json
+
 permission_write_file (sentence)
     all: Solo se aplica a la lectura y modificación de este archivo.
 

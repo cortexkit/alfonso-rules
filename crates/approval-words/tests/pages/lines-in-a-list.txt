@@ -5,12 +5,12 @@ Place: On studio
 
 === basal-flow-install-cards-served-v1.2/agent-new-phone-get.json/result ===
 Above: Automations asks
-Line: Install the flow “sample-queue”?
+Line: Install the automation “sample-queue”?
 Place: On studio
 
 === basal-flow-install-cards-served-v1.2/flow-secrets-phone-get.json/result ===
 Above: Approval needed
-Line: Install the flow “sample-vault”?
+Line: Install the automation “sample-vault”?
 Place: On studio
 
 === basal-flow-install-cards-served-v1.2/package-register-phone-get.json/result ===
@@ -91,7 +91,7 @@ Place: On studio
 
 === consent-card-text-v1/flow-install-phone-get.json/result ===
 Above: Agent Coordination asks
-Line: Install the flow “morning-summary”?
+Line: Install the automation “morning-summary”?
 Place: On studio
 
 === consent-card-text-v1/package-phone-get.json/result ===
@@ -132,7 +132,7 @@ Place: On studio
 
 === consent-phone-v1/flow-install-get-pending.json/result ===
 Above: Agent Coordination asks
-Line: Install the flow “morning-summary”?
+Line: Install the automation “morning-summary”?
 Place: On studio
 
 === consent-requester-astrocyte-card-wait-v1/search-answered-phone-answer-reply.json/result/elicitation ===
@@ -533,7 +533,7 @@ Place: On studio
 
 === flow-install-secrets-v1/phone-get.json/reply/result ===
 Above: Approval needed
-Line: Install the flow “daily-fetch”?
+Line: Install the automation “daily-fetch”?
 Place: On studio
 
 === secret-use-approval-v1/single-phone-get.json/result ===
@@ -583,7 +583,7 @@ Place: On studio
 
 === flow-install-secrets-v2/phone-get.json/reply/result ===
 Above: Approval needed
-Line: Install the flow “daily-fetch”?
+Line: Install the automation “daily-fetch”?
 Place: On studio
 
 === local-secret-cards-served-v1.3/ssh-vault-get-pending.json/result ===

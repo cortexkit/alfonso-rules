@@ -3,8 +3,8 @@ Who: Approval needed
 Place: On studio
 End: Expires in <left until 5120000>
 Option: Decline
-Signed question: Install the flow “sample-vault”?
-Explanation: Allowing installs this version of the flow and lets it use everything listed, until it’s uninstalled or its version changes.
+Signed question: Install the automation “sample-vault”?
+Explanation: Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
 Runs on: Runs on another computer
 Version: Version 1
 Allows: What you allow

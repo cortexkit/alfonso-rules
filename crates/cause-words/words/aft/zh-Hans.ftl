@@ -38,3 +38,12 @@ permission_remote_read = { $computer } 上的 { $agent } 想读取 { $folder } �
 permission_remote_write = { $computer } 上的 { $agent } 想读取和更改 { $folder } 中的文件。
 permission_write_file = 仅适用于读取和更改这个文件。
 permission_write_tree = 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+
+permission_row_programs = 可以在沙盒之外运行：{ $programs }
+permission_row_programs_with_checkouts = 可以在沙盒之外运行：{ $programs }。在这些工作树中也可以：{ $checkouts }
+permission_row_read_file = 读取文件 { $file }
+permission_row_read_tree = 读取 { $folder } 中的文件
+permission_row_remote_read = { $computer } 上的 { $agent }
+permission_row_remote_write = { $computer } 上的 { $agent }
+permission_row_write_file = 读取和更改文件 { $file }
+permission_row_write_tree = 读取和更改 { $folder } 中的文件

@@ -106,7 +106,7 @@ fn every_line_says_what_the_page_would() {
             GlanceLine::Install {
                 flow: "queue".into(),
             },
-            "Install the flow “queue”?",
+            "Install the automation “queue”?",
         ),
         (access(plugin(), true), "Add the plugin “notes”?"),
         (

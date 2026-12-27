@@ -214,7 +214,10 @@ fn sign_install_facts() {
         Some(Facts::Install(install)),
         choice(Some(Lasts::WhileInstalled), Reach::EachPart),
     );
-    assert_eq!(app_title(&words), "Install the flow “daily-briefing”?");
+    assert_eq!(
+        app_title(&words),
+        "Install the automation “daily-briefing”?"
+    );
     assert_eq!(
         text(&words.line),
         "As long as this version is installed · on studio"

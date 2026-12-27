@@ -1,4 +1,4 @@
-//! One map from the members of a served card or notice to the text paths in its `words`.
+//! One map from the members of a served card, notice or permission to the text paths in its `words`.
 
 use std::collections::BTreeSet;
 
@@ -21,7 +21,7 @@ enum Shape {
 struct Field {
     word: &'static str,
     card: &'static str,
-    // A named array inside a wrapper object, as in cardPicks.sections.
+    // The one member of a wrapper object that counts here, as in cardPicks.sections.
     inside: Option<&'static str>,
     shape: Shape,
 }
@@ -121,6 +121,21 @@ const CARD: &[Field] = &[
 // The row of a list and an opened alert are the same here. Who sent it and when is for the app.
 const NOTICE: &[Field] = &[leaf("title"), leaf("body")];
 
+// What else stands on the row of a permission is for the app: who has it, since when, on which computers, and what a press does.
+const ROW: &[Field] = &[
+    leaf("subject_label"),
+    leaf("scope_label"),
+    leaf("removal_note"),
+    leaf("line"),
+    // An object there, with a reason for the app beside its text.
+    Field {
+        word: "problem",
+        card: "problem",
+        inside: Some("text"),
+        shape: Shape::Text,
+    },
+];
+
 const SANDBOX_ESCAPE: &str = "sandbox_escape";
 
 const MAX_WORDS_BYTES: usize = 262_144;
@@ -142,7 +157,7 @@ pub(crate) fn card(card: &Value, from: Source<'_>, keep_filed: bool) -> Result<W
                 | SANDBOX_ESCAPE
         )
     );
-    read(card, CARD, is_known, from, keep_filed)
+    read(card, CARD, "title", is_known, from, keep_filed)
 }
 
 pub(crate) fn notice(
@@ -150,12 +165,17 @@ pub(crate) fn notice(
     from: Source<'_>,
     keep_filed: bool,
 ) -> Result<Words, Unreadable> {
-    read(notice, NOTICE, true, from, keep_filed)
+    read(notice, NOTICE, "title", true, from, keep_filed)
+}
+
+pub(crate) fn row(row: &Value, from: Source<'_>, keep_filed: bool) -> Result<Words, Unreadable> {
+    read(row, ROW, "subject_label", true, from, keep_filed)
 }
 
 fn read(
     filed: &Value,
     fields: &[Field],
+    always_there: &str,
     is_known: bool,
     from: Source<'_>,
     keep_filed: bool,
@@ -173,8 +193,8 @@ fn read(
     if !is_known {
         return Err(failure("", Why::UnsupportedKind));
     }
-    if filed.get("title").and_then(Value::as_str).is_none() {
-        return Err(failure("title", Why::Shape));
+    if filed.get(always_there).and_then(Value::as_str).is_none() {
+        return Err(failure(always_there, Why::Shape));
     }
     let mut walk = Walk {
         from,

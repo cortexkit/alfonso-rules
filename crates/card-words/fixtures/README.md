@@ -30,3 +30,5 @@ These six folders are recordings of Approvals 0.90.0, copied before the Approval
 | `session-cards-v1.5` | `8b27c161` | The same from a quick session |
 
 In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.
+
+`permission-rows/` has one invented row for each kind of permission that a service keeps, as it serves them for the page of the permissions: `aft.json` is Agent Foundational Toolkit’s, for its version after 0.76.0. `tests/rows.rs` reads each of them in every language.

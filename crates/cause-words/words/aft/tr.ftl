@@ -38,3 +38,12 @@ permission_remote_read = { $computer } bilgisayarındaki { $agent }, { $folder }
 permission_remote_write = { $computer } bilgisayarındaki { $agent }, { $folder } klasöründeki dosyaları okumak ve değiştirmek istiyor.
 permission_write_file = Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
 permission_write_tree = Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+
+permission_row_programs = Korumalı alanın dışında çalışabilir: { $programs }
+permission_row_programs_with_checkouts = Korumalı alanın dışında çalışabilir: { $programs }. Şu çalışma kopyalarında da: { $checkouts }
+permission_row_read_file = { $file } dosyasını okuma
+permission_row_read_tree = { $folder } içindeki dosyaları okuma
+permission_row_remote_read = { $agent } · { $computer }
+permission_row_remote_write = { $agent } · { $computer }
+permission_row_write_file = { $file } dosyasını okuma ve değiştirme
+permission_row_write_tree = { $folder } içindeki dosyaları okuma ve değiştirme

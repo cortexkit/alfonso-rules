@@ -24,7 +24,7 @@
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
-| [`card-words`](crates/card-words) | All the texts an approval card or a notice carries in the person's language, or none | any Alfonso app that draws approval cards or notices |
+| [`card-words`](crates/card-words) | All the texts an approval card, a notice or a permission carries in the person's language, or none | any Alfonso app that draws approval cards, notices or permissions |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
 | [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
 | [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from the facts of a card or a notice with the English that came | the release of an app |
@@ -57,6 +57,12 @@ id, so a face or symbol can stand beside it. Use the sentence's language to draw
 even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.30.0
+
+**A row on the page of the permissions can be shown in the person’s language.** `card_words::read_row` takes the row as the computer gave it, the part of CortexKit that keeps the permission and the computer it’s on, and gives every text of the row, or nothing. Where it gives nothing, show the English as it came, with its language for a screen reader. It is only for showing: what a press revokes, and whether two computers have the same permission, is decided by the row itself, never by its words. The rows of the Agent Foundational Toolkit are the first ones, in six languages.
+
+**People read “automation” everywhere, no longer “flow”.** Six English sentences on the page of an approval change, such as “Install the automation “…”?”. The translations said it already. Names in the interface, codes and ids stay. An app that compares one of these sentences in a test changes it there. The words of the chat follow in the next version.
 
 ### Moving to 0.29.0
 

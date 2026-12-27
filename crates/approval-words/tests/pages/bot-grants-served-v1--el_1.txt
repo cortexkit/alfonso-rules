@@ -797,7 +797,7 @@ Address: x.test/repos
 Key placement: Key goes in the Authorization header, as a bearer token
 Computers: On another computer · 00000000
 Lasts: Until you revoke it
-Holder: The flow “example-flow-0”, version 1
+Holder: The automation “example-flow-0”, version 1
 Subject: Secret
 Exact subject: review-key
 Send: Use this secret
@@ -807,7 +807,7 @@ Address: x.test/repos
 Key placement: Key goes in the Authorization header, as a bearer token
 Computers: On another computer · 00000000
 Lasts: Until you revoke it
-Holder: The flow “example-flow-1”, version 1
+Holder: The automation “example-flow-1”, version 1
 Subject: Secret
 Exact subject: review-key
 Send: Use this secret
@@ -817,7 +817,7 @@ Address: x.test/repos
 Key placement: Key goes in the Authorization header, as a bearer token
 Computers: On another computer · 00000000
 Lasts: Until you revoke it
-Holder: The flow “example-flow-2”, version 1
+Holder: The automation “example-flow-2”, version 1
 Subject: Secret
 Exact subject: review-key
 Send: Use this secret
@@ -827,7 +827,7 @@ Address: x.test/repos
 Key placement: Key goes in the Authorization header, as a bearer token
 Computers: On another computer · 00000000
 Lasts: Until you revoke it
-Holder: The flow “example-flow-3”, version 1
+Holder: The automation “example-flow-3”, version 1
 Subject: Secret
 Exact subject: review-key
 Send: Use this secret
@@ -837,7 +837,7 @@ Address: x.test/repos
 Key placement: Key goes in the Authorization header, as a bearer token
 Computers: On another computer · 00000000
 Lasts: Until you revoke it
-Holder: The flow “example-flow-4”, version 1
+Holder: The automation “example-flow-4”, version 1
 Subject: Saved key
 Name: OpenAI (example-team)
 Send: Use this secret

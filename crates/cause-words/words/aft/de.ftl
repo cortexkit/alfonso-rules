@@ -38,3 +38,12 @@ permission_remote_read = { $agent } auf { $computer } möchte Dateien in { $fold
 permission_remote_write = { $agent } auf { $computer } möchte Dateien in { $folder } lesen und ändern.
 permission_write_file = Gilt nur für das Lesen und Ändern dieser Datei.
 permission_write_tree = Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+
+permission_row_programs = Darf außerhalb der Sandbox laufen: { $programs }
+permission_row_programs_with_checkouts = Darf außerhalb der Sandbox laufen: { $programs }. Auch in diesen Arbeitskopien: { $checkouts }
+permission_row_read_file = die Datei { $file } lesen
+permission_row_read_tree = Dateien in { $folder } lesen
+permission_row_remote_read = { $agent } auf { $computer }
+permission_row_remote_write = { $agent } auf { $computer }
+permission_row_write_file = die Datei { $file } lesen und ändern
+permission_row_write_tree = Dateien in { $folder } lesen und ändern

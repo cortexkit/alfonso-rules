@@ -109,6 +109,47 @@ permission_remote_read (sentence)
 permission_remote_write (sentence)
     all: model.json sur model.json veut lire et modifier des fichiers dans model.json.
 
+permission_row_programs (label)
+    all: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt
+    programs 1 of 1: Peut s’exécuter hors du bac à sable : a.txt
+    programs 2 of 2: Peut s’exécuter hors du bac à sable : a.txt et b.txt
+    programs 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1 autre
+    programs 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 5 autres
+    programs 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1000000 d’autres
+
+permission_row_programs_with_checkouts (label)
+    all: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    checkouts 1 of 1: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt
+    checkouts 2 of 2: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt et b.txt
+    checkouts 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1 autre
+    checkouts 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 5 autres
+    checkouts 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1000000 d’autres
+    programs 1 of 1: Peut s’exécuter hors du bac à sable : a.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 2: Peut s’exécuter hors du bac à sable : a.txt et b.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1 autre. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 5 autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1000000 d’autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+
+permission_row_read_file (label)
+    all: lire le fichier model.json
+
+permission_row_read_tree (label)
+    all: lire les fichiers dans model.json
+
+permission_row_remote_read (label)
+    all: f1 sur model.json
+    agent without a name: f2 sur model.json
+
+permission_row_remote_write (label)
+    all: f1 sur model.json
+    agent without a name: f2 sur model.json
+
+permission_row_write_file (label)
+    all: lire et modifier le fichier model.json
+
+permission_row_write_tree (label)
+    all: lire et modifier les fichiers dans model.json
+
 permission_write_file (sentence)
     all: S’applique uniquement à la lecture et à la modification de ce fichier.
 

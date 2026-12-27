@@ -40,3 +40,12 @@ permission_remote_read = { $agent } sur { $computer } veut lire des fichiers dan
 permission_remote_write = { $agent } sur { $computer } veut lire et modifier des fichiers dans { $folder }.
 permission_write_file = S’applique uniquement à la lecture et à la modification de ce fichier.
 permission_write_tree = S’applique à la lecture et à la modification de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+
+permission_row_programs = Peut s’exécuter hors du bac à sable : { $programs }
+permission_row_programs_with_checkouts = Peut s’exécuter hors du bac à sable : { $programs }. Aussi dans ces copies de travail : { $checkouts }
+permission_row_read_file = lire le fichier { $file }
+permission_row_read_tree = lire les fichiers dans { $folder }
+permission_row_remote_read = { $agent } sur { $computer }
+permission_row_remote_write = { $agent } sur { $computer }
+permission_row_write_file = lire et modifier le fichier { $file }
+permission_row_write_tree = lire et modifier les fichiers dans { $folder }

@@ -1828,7 +1828,7 @@ signed/here_refused
   $device=iphone → This iPhone can’t approve for this vault. Use a computer.
 
 signed/holder_automation
-  $flow=Daily Briefing, $version=4 → The flow “Daily Briefing”, version 4
+  $flow=Daily Briefing, $version=4 → The automation “Daily Briefing”, version 4
 
 signed/holder_computer
   Each computer
@@ -1870,10 +1870,10 @@ signed/install_says_itself
   What it says about itself
 
 signed/install_text
-  Allowing installs this version of the flow and lets it use everything listed, until it’s uninstalled or its version changes.
+  Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
 
 signed/install_title
-  $flow=Daily Briefing → Install the flow “Daily Briefing”?
+  $flow=Daily Briefing → Install the automation “Daily Briefing”?
 
 signed/install_version
   $version=4 → Version 4
@@ -1951,7 +1951,7 @@ signed/no_newer
   This request needs a newer version of Alfonso. Update the app, or answer it on another device.
 
 signed/no_other_computer
-  This flow is set to run on another computer, so it can’t be allowed here.
+  This automation is set to run on another computer, so it can’t be allowed here.
 
 signed/no_other_vault
   This request names the vault of another computer, so you can only decline it.
@@ -1969,7 +1969,7 @@ signed/no_unreadable
   This request can’t be read here, so it can’t be allowed.
 
 signed/no_words_unreadable
-  What this flow says about itself can’t be read, so it can’t be allowed here.
+  What this automation says about itself can’t be read, so it can’t be allowed here.
 
 signed/nothing_allowed
   $reason=The request has expired. → Nothing was allowed. The request has expired.
@@ -2123,7 +2123,7 @@ signed/signed_vault_away
   The vault couldn’t be reached in time. Nothing was allowed.
 
 signed/signed_vault_not_all
-  The vault didn’t allow everything that this flow needs, so it wasn’t installed.
+  The vault didn’t allow everything that this automation needs, so it wasn’t installed.
 
 signed/signed_vault_refused
   The vault didn’t allow this. Nothing changed.

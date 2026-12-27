@@ -393,7 +393,7 @@ fn each_ordinary_and_signed_line_has_words() {
                 granted: vec!["one".into()],
                 refused: Vec::new(),
             },
-            "The vault didn’t allow everything that this flow needs, so it wasn’t installed.",
+            "The vault didn’t allow everything that this automation needs, so it wasn’t installed.",
         ),
         (
             SignedLine::VaultRefused(VaultCode::Expired),
@@ -514,7 +514,7 @@ fn each_reason_for_having_only_a_no_has_words() {
         ),
         (
             OnlyNo::OtherComputer,
-            "This flow is set to run on another computer, so it can’t be allowed here.",
+            "This automation is set to run on another computer, so it can’t be allowed here.",
         ),
         (
             OnlyNo::OtherVault,
@@ -557,7 +557,7 @@ fn each_reason_a_yes_is_unavailable_has_words() {
         ),
         (
             NoYes::WordsNotReadable,
-            "What this flow says about itself can’t be read, so it can’t be allowed here.",
+            "What this automation says about itself can’t be read, so it can’t be allowed here.",
         ),
         (
             NoYes::NoComputerName,

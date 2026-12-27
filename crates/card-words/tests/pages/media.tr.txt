@@ -1,0 +1,95 @@
+=== allowance-exhausted
+
+Medya harcaması için onay
+
+“one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Bu, bir medya bütçesini aşar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | one 10-second video
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | Tahmini $1.12; bunun için $1.68 ayrılacak
+    Onay neden gerekiyor | Bu, bir medya bütçesini aşar.
+    Fonsonun video bütçesi | Sınır $2.00; kalan $0.12
+    Projenin medya bütçesi | Sınır $3.00; kalan $1.12
+    Genel günlük sınır | Sınır $2.00; kalan $0.12
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== default-ask
+
+Medya harcaması için onay
+
+“one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | one 10-second video
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | Tahmini $1.12; bunun için $1.68 ayrılacak
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== ordinary-limit-only
+
+Medya harcaması için onay
+
+“one 10-second video” $1.12 karşılığında oluşturulsun mu? Bu, bir harcama sınırını aşar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | one 10-second video
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | $1.12
+    Onay neden gerekiyor | Bu, bir harcama sınırını aşar.
+    Genel günlük sınır | Sınır $1.00; kalan $1.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== rule-ask
+
+Medya harcaması için onay
+
+“one 10-second video” oluşturulsun mu? Tahmini maliyet: $1.12. Bunun için $1.68 ayrılacak. Bir medya kuralı onay gerektiriyor. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | one 10-second video
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | Tahmini $1.12; bunun için $1.68 ayrılacak
+    Onay neden gerekiyor | Bir medya kuralı onay gerektiriyor.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== scoped-limit
+
+Medya harcaması için onay
+
+“one 10-second video” $1.12 karşılığında oluşturulsun mu? Bu, bir harcama sınırını aşar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | one 10-second video
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | $1.12
+    Onay neden gerekiyor | Bu, bir harcama sınırını aşar.
+    Projenin günlük sınırı | Sınır $1.00; kalan $1.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+

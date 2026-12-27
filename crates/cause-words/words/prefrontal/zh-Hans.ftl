@@ -719,3 +719,430 @@ worker_waits_for_fonso = { $fonso ->
     .help = 请在聊天中向 Fonso 提出。
 worker_without_pause = 这种任务无法暂停。
     .help = 请让它完成，或将它停止。
+allow = 允许
+allow_module = 要允许“{ $module }”用于你在 { $on } 上的聊天吗？
+allow_module_more = 要允许“{ $module }”在你在 { $on } 上的聊天中做更多事吗？
+change_given_up = { $fonso } 继续使用 { $from }
+change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
+        [unknown_chat] “{ -context-and-memory-manager }”不认识这个 Fonso 的聊天，因此无法带上它的记忆。
+        [memory_moving] 这个 Fonso 的记忆已经在迁移中。
+        [memory_moved] 这个 Fonso 的记忆已经迁移到别处。
+        [busy] 这个 Fonso 的聊天当时正忙于另一项工作。请过一段时间再试。
+        [needs_an_answer] 这个 Fonso 要先在聊天中回复一次，才能带上它的记忆。请给它发一条消息，然后重试。
+        [memory_behind] 这个 Fonso 最新的消息还没有进入它的记忆。请过几分钟再试。
+        [summaries_off] 这个 Fonso 的聊天关闭了摘要，因此无法带上它的记忆。
+        [other_change_open] 这个 Fonso 的聊天已有另一项更改尚未完成。
+        [no_cut] 目前无法安全地拆分这个 Fonso 的历史记录。请等它下一次回复后重试。
+        [no_history] 这个 Fonso 的聊天还没有历史记录，因此没有内容可带。
+        [memory_not_ready] 这个 Fonso 的记忆在 15 分钟内没有准备好。请过一段时间再试。
+        [memory_refused] “{ -context-and-memory-manager }”在这个 Fonso 的记忆中发现了目前还不能带走的内容。
+        [older_messages_differ] 这个 Fonso 的旧消息列表与上次更换时的不一致。在更新之前，重试没有用。
+        [older_messages_not_saved] { $from } 还不能为 { $to } 保存这个 Fonso 的旧消息。
+        [older_messages_not_read] { $to } 还不能读取这个 Fonso 的旧消息。请更新 { -cortexkit }，然后重试。
+        [memory_left_behind] { $to } 没有收到这个 Fonso 的记忆。请重试。如果又停在这里，{ $from } 需要更新。
+       *[other] 没有迁移任何内容。这个 Fonso 的页面上有更多说明。
+    }
+change_part_failed = { $how ->
+        [refused] “{ $module }”拒绝了更换到 { $to } 过程中的一个步骤，因此没有迁移任何内容。
+        [silent] “{ $module }”十分钟没有回应，因此放弃了更换到 { $to }，没有迁移任何内容。
+       *[not_understood] “{ $module }”的回应，这个版本的 { -cortexkit } 读不了，因此放弃了更换到 { $to }，没有迁移任何内容。
+    }
+change_stalled = { $step ->
+        [summary] 总结历史记录时，一小时没有进展，因此放弃了更换到 { $to }。
+        [check] 对记忆的检查一小时内没有完成，因此放弃了更换到 { $to }。
+       *[saving] 保存旧消息时，一小时没有进展，因此放弃了更换到 { $to }。
+    }请过一段时间再试。
+change_stuck = { $fonso } 更换到 { $to } 时中途停止了
+change_stuck_more = 在更换完成之前，消息会一直等待。请打开 { $fonso } 的页面查看停止的原因，并在那里重试。
+change_turn_paused = { $why ->
+        [limit] 有一条没写完的回复正在等待账户的限额重置，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
+        [spending] 有一条没写完的回复正在等待你对支出限额作出决定，而更换程序只能在回复结束后开始。请作出决定，或停止那条回复，然后重试。
+        [sign_in] 有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请登录，或停止那条回复，然后重试。
+       *[other] 有一条回复已暂停，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
+    }
+change_turn_too_long = 15 分钟后仍在回复，因此放弃了更换到 { $to }。请等回复结束后重试。
+change_waits = { $to } 还没有为 { $fonso } 准备好
+change_waits_more = 聊天已保存。{ $to } 一有回应，更换就会自动继续。你不需要做任何事。
+chat_module_gone = { $how ->
+        [removed] { $computer ->
+            [here] “{ $module }”已从这台电脑上移除
+            [unnamed] “{ $module }”已从一台电脑上移除
+           *[other] “{ $module }”已从 { $computer } 上移除
+        }
+       *[stopped] { $computer ->
+            [here] “{ $module }”已在这台电脑上关闭
+            [unnamed] “{ $module }”已在一台电脑上关闭
+           *[other] “{ $module }”已在 { $computer } 上关闭
+        }
+    }
+chat_module_gone_more = 你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+chat_module_gone_needed = { $how ->
+        [removed] { $computer ->
+            [here] “{ $module }”已从这台电脑上移除
+            [unnamed] “{ $module }”已从一台电脑上移除
+           *[other] “{ $module }”已从 { $computer } 上移除
+        }
+       *[stopped] { $computer ->
+            [here] “{ $module }”已在这台电脑上关闭
+            [unnamed] “{ $module }”已在一台电脑上关闭
+           *[other] “{ $module }”已在 { $computer } 上关闭
+        }
+    }
+chat_module_gone_needed_more = { $fonsos ->
+        [missing] 有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。
+       *[other] 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：{ $fonsos }。
+    }你的其他聊天会在没有这个模块的情况下继续。
+do_not_allow = 不允许
+fonso_chat_not_started = { $fonso } 的聊天没有开始
+fonso_chat_not_started_more = 等待中的消息会保留。一小时内会再试一次；如果你更改模型或项目文件夹，会立即重试。
+fonso_chat_refuses_messages = { $fonso } 的聊天拒收消息
+fonso_chat_refuses_messages_more = { $waiting ->
+        [1] 等待中的消息会保留。
+       *[other] 等待中的 { $waiting } 条消息都会保留。
+    }运行这个聊天的程序重新启动后，或你更改 { $fonso } 的设置后，会再试一次。
+fonso_files_kept = { $computer ->
+        [here] { $fonso } 自己的文件仍在这台电脑上
+        [unnamed] { $fonso } 自己的文件仍在一台电脑上
+       *[other] { $fonso } 自己的文件仍在 { $computer } 上
+    }
+fonso_files_kept_more = { $fonso } 已退休，但它的文件没有删除。文件在 { $folder } 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+fonso_files_stayed = { $computer ->
+        [here] { $fonso } 自己的文件留在了这台电脑上
+        [unnamed] { $fonso } 自己的文件留在了原来的电脑上
+       *[other] { $fonso } 自己的文件留在了 { $computer } 上
+    }
+fonso_files_stayed_more = 它们在 { $folder } 中。请把需要的文件复制到新电脑上，并在那里问 { $fonso } 它在哪个文件夹中工作。
+fonso_folder_not_approved = { $fonso } 正在等你批准它的文件夹
+fonso_folder_not_approved_more = { $waiting ->
+        [1] 等待中的消息会保留。
+       *[other] 等待中的 { $waiting } 条消息都会保留。
+    }你在项目中批准这个文件夹后，消息会立即全部送出。
+fonso_gets_no_messages = { $fonso } 收不到消息
+fonso_gets_no_messages_more = 运行这个聊天的程序一直拒收消息。{ $waiting ->
+        [1] 等待中的消息会保留，并会重试。
+       *[other] 等待中的 { $waiting } 条消息都会保留，并会重试。
+    }
+fonso_messages_on_hold = 发给 { $fonso } 的消息已暂缓
+fonso_messages_on_hold_more = 运行这个聊天的程序拒收了这些消息，重试没有用。{ $waiting ->
+        [1] 等待中的消息会保留。
+       *[other] 等待中的 { $waiting } 条消息都会保留。
+    }聊天重新设置后，消息会全部送出，例如在 { $fonso } 更换程序时。
+fonso_needs_sign_in = { $fonso } 需要你登录
+fonso_needs_sign_in_more = { $computer ->
+        [here] 模型来自 { $company }，而这台电脑上没有登录 { $company }。
+        [unnamed] 模型来自 { $company }，而那台电脑上没有登录 { $company }。
+       *[other] 模型来自 { $company }，而 { $computer } 上没有登录 { $company }。
+    }请登录，或换用另一个模型。在此之前，消息会一直等待。
+fonso_needs_spending_check = { $fonso } 正在等待重新检查费用
+fonso_needs_spending_check_more = 之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 { $fonso } 发消息。届时会重新检查费用。
+fonso_runs_again = { $fonso } 已恢复运行，等待中的消息正在送出
+fonso_turns_fail = { $fonso } 无法回复：最近 { $count } 次回复都因出错而结束
+fonso_turns_fail_more = 开始时间：{ $since }。在回复恢复正常之前，消息会一直等待。
+fonso_waits_for_answer = { $fonso } 在等你回答，已等待 { $waited }
+fonso_waits_for_module = { $fonso } 正在等待“{ $module }”，而你没有允许它用于这些聊天
+fonso_waits_for_module_more = 请在那里允许它，或让 { $fonso } 换用另一个角色设定。
+fonso_without_account = { $fonso } 无法运行，因为没有空闲的账户可用于它的模型
+fonso_without_account_more = 消息会保留。一有账户空闲，或你换了另一个模型，消息就会送出。
+fonsos_reported_elsewhere = { $computer ->
+        [here] 这台电脑上的多个 Fonso 同时被报告在另一台电脑上
+        [unnamed] 一台电脑上的多个 Fonso 同时被报告在另一台电脑上
+       *[other] { $computer } 上的多个 Fonso 同时被报告在另一台电脑上
+    }
+fonsos_reported_elsewhere_more = 这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“{ -agent-coordination }”。
+fonsos_without_chat = 以下 Fonso 无法回复，因为它们是在那之后加入的：{ $fonsos }。请让它们退休，然后重新聘用。
+hire_again_approve = 要批准聘用 { $name }，并采用角色设定更改后的安装内容吗？
+hire_changed = 角色设定要安装的内容在你第一次批准后有变化，因此这次聘用正在等待新的批准。
+hire_fonso = 要聘用名为 { $name } 的新 Fonso 吗？
+hire_lives_on = 新的 Fonso 会在 { $on } 上运行，也就是提议聘用它的 Fonso 所在的电脑。
+hire_model = 模型：{ $model }。
+hire_persona = 角色设定：{ $persona }。
+hire_program = 程序：{ $program }。
+hire_purpose = 用途：
+hire_starts_in = 它从文件夹 { $folder } 开始工作。
+hire_tag = 标签：{ $tag }。
+hire_workspace_head = 要聘用名为 { $name } 的新工作区负责人吗？
+hook_answer_add = 可以读取模型的回复，并添加文字。
+hook_answer_read = 可以读取模型的回复。
+hook_call_ask = 可以在工具调用运行之前询问你。
+hook_call_change = 可以在工具调用运行之前更改它。
+hook_call_stop = 可以在工具调用运行之前停止它。
+hook_message_add = 可以读取你的消息，并添加文字。
+hook_message_change = 可以读取你的消息，并在模型看到之前更改它们。
+hook_message_read = 可以读取你的消息。
+hook_new = 新增：
+hook_only_count = 仅限 { $count } 个工具。
+hook_only_tools = 仅限：{ $tools }。
+hook_result_add = 可以读取工具返回的结果，并添加文字。
+hook_result_change = 可以读取工具返回的结果，并在模型或程序看到之前更改它们。
+hook_result_read = 可以读取工具返回的结果。
+hook_tools = { $what ->
+        [call_stop] 它可以停止的工具调用
+        [call_ask] 它可以询问你的工具调用
+        [call_change] 它可以更改的工具调用
+        [result_change] 它可以读取并更改结果的工具
+        [result_add] 它可以读取结果并添加文字的工具
+       *[result_read] 它可以读取结果的工具
+    }
+hook_until_removed = 这项权限适用于你在 { $on } 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
+hook_waits_calls = 如果这个模块没有运行，这些工具调用就不会运行。
+hook_waits_messages = 如果这个模块没有运行，你的消息就无法发送。
+hook_waits_results = 如果这个模块没有运行，模型就收不到这些工具返回的结果。
+import_brought_nothing = { $chats ->
+        [0] 你的项目的记忆和笔记未能导入
+        [1] 聊天未能导入
+       *[other] { $chats } 个聊天都没有导入
+    }
+import_brought_nothing_more = { $again ->
+        [yes] 请在导入页面查看停止的原因，然后重试。
+       *[no] 请在导入页面查看停止的原因。
+    }
+import_finished = { $computer ->
+        [here] { $chats ->
+            [0] 你的项目的记忆和笔记已在这里
+            [1] 聊天已在这里
+           *[other] { $chats } 个聊天已全部在这里
+        }
+        [unnamed] { $chats ->
+            [0] 你的项目的记忆和笔记已导入
+            [1] 聊天已导入
+           *[other] { $chats } 个聊天已全部导入
+        }
+       *[other] { $chats ->
+            [0] 你的项目的记忆和笔记已在 { $computer } 上
+            [1] 聊天已在 { $computer } 上
+           *[other] { $chats } 个聊天已全部在 { $computer } 上
+        }
+    }
+import_finished_in_part = { $chats } 个聊天中，已导入 { $ready } 个
+import_finished_in_part_more = { $again ->
+        [yes] 请在导入页面查看其余聊天停止的原因，然后重试。
+       *[no] 请在导入页面查看其余聊天停止的原因。
+    }
+import_finished_more = 这些项目中的每个 Fonso 都可以使用它们。
+import_long_chats = 较长的聊天可能需要几分钟才能显示全部消息。
+import_projects_failed = { $projects ->
+        [1] 有一个项目的记忆和笔记未能导入。
+       *[other] 有 { $projects } 个项目的记忆和笔记未能导入。
+    }
+import_projects_in_part = { $projects } 个项目中，已导入 { $ready } 个项目的记忆和笔记
+import_projects_missing = { $computer ->
+        [here] { $chats ->
+            [1] 聊天已在这里，但有些内容没有导入
+           *[other] { $chats } 个聊天已全部在这里，但有些内容没有导入
+        }
+        [unnamed] { $chats ->
+            [1] 聊天已导入，但有些内容没有导入
+           *[other] { $chats } 个聊天已全部导入，但有些内容没有导入
+        }
+       *[other] { $chats ->
+            [1] 聊天已在 { $computer } 上，但有些内容没有导入
+           *[other] { $chats } 个聊天已全部在 { $computer } 上，但有些内容没有导入
+        }
+    }
+import_see_why = { $again ->
+        [yes] 请在导入页面查看原因，并在那里重试。
+       *[no] 请在导入页面查看原因。
+    }
+install_persona = 角色设定 { $name } { $version }：
+install_persona_needed = 角色设定 { $name } { $version }，另一个角色设定以它为基础：
+install_role = 辅助智能体角色 { $name } { $version }：
+install_skill = 技能 { $name } { $version }：
+message_delivered_late = 你发给 { $fonso } 的消息其实已送达
+message_delivered_late_more = { $computer ->
+        [here] { $to ->
+            [missing] 另一台电脑及时收到了消息，但这台电脑现在才得知。
+            [unnamed] 另一台电脑及时收到了消息，但这台电脑现在才得知。
+           *[other] { $to } 及时收到了消息，但这台电脑现在才得知。
+        }
+        [unnamed] { $to ->
+            [missing] 另一台电脑及时收到了消息，但转发消息的电脑现在才得知。
+            [unnamed] 另一台电脑及时收到了消息，但转发消息的电脑现在才得知。
+           *[other] { $to } 及时收到了消息，但转发消息的电脑现在才得知。
+        }
+       *[other] { $to ->
+            [missing] 另一台电脑及时收到了消息，但 { $computer } 现在才得知。
+            [unnamed] 另一台电脑及时收到了消息，但 { $computer } 现在才得知。
+           *[other] { $to } 及时收到了消息，但 { $computer } 现在才得知。
+        }
+    }请不要再次发送。
+message_not_delivered = 你的消息未能送达 { $fonso }
+message_not_delivered_file = { $to ->
+        [missing] { $fonso } 在另一台电脑上运行，而带文件的消息还无法转发到那里。
+        [unnamed] { $fonso } 在另一台电脑上运行，而带文件的消息还无法转发到那里。
+       *[other] { $fonso } 在 { $to } 上运行，而带文件的消息还无法转发到那里。
+    }请改为在 Alfonso 中 { $fonso } 的聊天里发送。
+message_not_delivered_long = { $to ->
+        [missing] { $fonso } 在另一台电脑上运行，而你的消息太长，无法转发到那里。
+        [unnamed] { $fonso } 在另一台电脑上运行，而你的消息太长，无法转发到那里。
+       *[other] { $fonso } 在 { $to } 上运行，而你的消息太长，无法转发到那里。
+    }请把它拆开，或在 Alfonso 中 { $fonso } 的聊天里发送。
+message_not_delivered_offline = { $to ->
+        [missing] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
+        [unnamed] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
+       *[other] { $fonso } 在 { $to } 上运行，而那台电脑已有 { $waited } 无法连接。
+    }等它开机后，请重新发送你的消息。
+module = 模块
+module_as_before_until_answer = 在你回答之前，“{ $module }”只会做你之前允许的事。
+module_unused_until_answer = 在你回答之前，“{ $module }”不会用于任何聊天。
+move_unconfirmed = { $to ->
+        [missing] { $fonso } 迁移到另一台电脑的过程尚未完成
+        [unnamed] { $fonso } 迁移到另一台电脑的过程尚未完成
+       *[other] { $fonso } 迁移到 { $to } 的过程尚未完成
+    }
+move_unconfirmed_more = 这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。{ $computer ->
+        [here] 这里的副本会保持原样。
+        [unnamed] 原来电脑上的副本会保持原样。
+       *[other] { $computer } 上的副本会保持原样。
+    }
+program = 程序
+program_takes_no_messages = 消息无法送达“{ $module }”
+program_takes_no_messages_more = 以下 Fonso 已有 { $stuck } 没有收到消息：{ $fonsos }。这些消息正在等待，恢复正常后就会送达。
+records_set_back = { -cortexkit } 的记录退回到了较早的状态
+records_set_back_more = { $from } 至 { $to } 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+retire_fonso = 要让聘用的 Fonso { $fonso } 退休吗？
+retire_means = 退休是永久的。这个 Fonso 的聊天会被删除，它的工作会停止，它的问题会关闭，因此请先保存聊天中你还需要的内容。
+room_copy_removed = { $computer ->
+        [here] 聊天室“{ $room }”已不在这台电脑上：副本无法重建
+        [unnamed] 聊天室“{ $room }”已不在一台电脑上：副本无法重建
+       *[other] 聊天室“{ $room }”已不在 { $computer } 上：副本无法重建
+    }
+room_flows_again = 消息又能正常送达了。
+room_gets_nothing = { $computer ->
+        [here] 聊天室“{ $room }”不再收到你其他电脑发来的消息
+        [unnamed] 一台电脑上的聊天室“{ $room }”不再收到其他电脑发来的消息
+       *[other] { $computer } 上的聊天室“{ $room }”不再收到你其他电脑发来的消息
+    }
+room_holds_posts = 聊天室“{ $room }”有消息暂缓发送
+room_holds_posts_more = 十分钟以来，一直无法确定部分成员在哪台电脑上。一旦确定，消息就会送出。
+room_only_here = { $computer ->
+        [here] 聊天室“{ $room }”现在只在这台电脑上，历史记录完整保留
+        [unnamed] 聊天室“{ $room }”现在只在一台电脑上，历史记录完整保留
+       *[other] 聊天室“{ $room }”现在只在 { $computer } 上，历史记录完整保留
+    }
+room_only_here_more = 聊天室中的新消息不再送达你的其他电脑。
+room_partly_rebuilt = { $computer ->
+        [here] 聊天室“{ $room }”在这台电脑上只重建了一部分
+        [unnamed] 聊天室“{ $room }”在一台电脑上只重建了一部分
+       *[other] 聊天室“{ $room }”在 { $computer } 上只重建了一部分
+    }
+room_partly_rebuilt_more = { $before ->
+        [missing] 已恢复 { $back } 条消息。
+       *[other] { $before } 条消息中已恢复 { $back } 条。
+    }{ $computer ->
+        [here] 其余消息在这台电脑上已无法读取。
+        [unnamed] 其余消息在那台电脑上已无法读取。
+       *[other] 其余消息在 { $computer } 上已无法读取。
+    }
+room_paused_damaged = 聊天室“{ $room }”已暂停
+room_paused_damaged_more = 来自另一台电脑的一条消息已损坏，它之后的消息正在等待。
+room_posts_carried = { $computer ->
+        [here] 原本只在这台电脑上的消息，现在你的其他电脑上也有了。
+        [unnamed] 原本只在那台电脑上的消息，现在你的其他电脑上也有了。
+       *[other] 原本只在 { $computer } 上的消息，现在你的其他电脑上也有了。
+    }
+room_rebuilt = { $computer ->
+        [here] 聊天室“{ $room }”已在这台电脑上重建
+        [unnamed] 聊天室“{ $room }”已在一台电脑上重建
+       *[other] 聊天室“{ $room }”已在 { $computer } 上重建
+    }
+room_rebuilt_more = 你的电脑之间共享的消息都在其中。
+room_still_damaged = { $computer ->
+        [here] 聊天室“{ $room }”在这台电脑上仍然损坏
+        [unnamed] 聊天室“{ $room }”在一台电脑上仍然损坏
+       *[other] 聊天室“{ $room }”在 { $computer } 上仍然损坏
+    }
+room_still_damaged_more = { $computer ->
+        [here] 这里的消息没有变化。
+        [unnamed] 那里的消息没有变化。
+       *[other] { $computer } 上的消息没有变化。
+    }
+room_why = { $why ->
+        [incomplete] 其他电脑上已没有重建所需的全部消息。
+        [gap] 共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。
+        [unreadable] 共享历史记录中的一条消息无法打开或保存。
+       *[not_received] 收到的共享历史记录不完整或无法读取。
+    }
+rooms_not_allowed = { $computer ->
+        [here] 这台电脑没有进入共享聊天室的权限
+        [unnamed] 你的一台电脑没有进入共享聊天室的权限
+       *[other] { $computer } 没有进入共享聊天室的权限
+    }
+rooms_not_allowed_more = 它的共享聊天室收不到其他电脑发来的消息。
+rooms_paused_identity = { $computer ->
+        [here] 共享聊天室在这台电脑上已暂停
+        [unnamed] 共享聊天室在一台电脑上已暂停
+       *[other] 共享聊天室在 { $computer } 上已暂停
+    }
+rooms_paused_identity_more = { $computer ->
+        [here] 聊天室记录的这台电脑的身份与它现在的不同。
+        [unnamed] 聊天室记录的那台电脑的身份与它现在的不同。
+       *[other] 聊天室记录的 { $computer } 的身份与它现在的不同。
+    }
+rooms_stuck = { $computer ->
+        [here] 共享聊天室中的消息无法从这台电脑发出
+        [unnamed] 共享聊天室中的消息无法从你的一台电脑发出
+       *[other] 共享聊天室中的消息无法从 { $computer } 发出
+    }
+rooms_stuck_more = 下一条要发出的消息是由另一台电脑写的。
+runs_scripts = 会运行脚本：{ $scripts }
+spend_limit_too_little_left = { $period ->
+        [day] 支出限额可能不够下一个步骤：每天 { $limit }
+        [month] 支出限额可能不够下一个步骤：每月 { $limit }
+       *[other] 支出限额可能不够下一个步骤：每个周期 { $limit }
+    }
+spend_limit_too_little_left_more = { $covers ->
+        [everything] 这项限额统计所有付费工作。
+        [fonso] { $name ->
+            [missing] 这项限额统计你的一个 Fonso 的支出。
+           *[other] 这项限额统计 Fonso { $name } 的支出。
+        }
+        [project] { $name ->
+            [missing] 这项限额统计你的一个项目的支出。
+           *[other] 这项限额统计项目 { $name } 的支出。
+        }
+        [sign_in] { $name ->
+            [missing] 这项限额统计通过你的一个登录产生的支出。
+           *[other] 这项限额统计通过登录 { $name } 产生的支出。
+        }
+       *[other] 这项限额统计你的一部分付费工作。
+    }剩余 { $left }。已使用或为进行中的工作预留 { $used }。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：{ $resets }。
+spend_limit_used_up = { $period ->
+        [day] 支出限额已用完：每天 { $limit }
+        [month] 支出限额已用完：每月 { $limit }
+       *[other] 支出限额已用完：每个周期 { $limit }
+    }
+spend_limit_used_up_more = { $covers ->
+        [everything] 这项限额统计所有付费工作。
+        [fonso] { $name ->
+            [missing] 这项限额统计你的一个 Fonso 的支出。
+           *[other] 这项限额统计 Fonso { $name } 的支出。
+        }
+        [project] { $name ->
+            [missing] 这项限额统计你的一个项目的支出。
+           *[other] 这项限额统计项目 { $name } 的支出。
+        }
+        [sign_in] { $name ->
+            [missing] 这项限额统计通过你的一个登录产生的支出。
+           *[other] 这项限额统计通过登录 { $name } 产生的支出。
+        }
+       *[other] 这项限额统计你的一部分付费工作。
+    }已使用或为进行中的工作预留 { $used }。在限额重置或你提高限额之前，付费工作会被拒绝。重置时间：{ $resets }。
+turn_too_long = 上一次请求约有 { $requested } 个 token，超过了模型能接收的 { $window } 个。
+turn_too_long_unknown = 上一次请求超过了模型能接收的长度。
+work_stuck = { $kind ->
+        [worker] { $fonso } 的一个辅助智能体卡住了
+        [research] { $fonso } 的一项研究卡住了
+        [review] { $fonso } 的一次 Athena 审阅卡住了
+       *[other] { $fonso } 的一项工作卡住了
+    }
+work_stuck_more = 已有 { $stuck } 没有进展，{ $fonso } 在两次提醒后仍没有解决。请就此询问 { $fonso }。
+work_waits_for_any_room = 工作正在等待空闲的模型
+work_waits_for_any_room_more = { $count ->
+        [1] 有一个任务正在等待。
+       *[other] 有 { $count } 个任务正在等待。
+    }开始等待的时间：{ $since }。这项工作可用的模型都在忙，或限额已用完。下次尝试：{ $next }。工作会自动继续。
+work_waits_for_room = 工作正在等待 { $model } 空出来
+work_waits_for_room_more = { $count ->
+        [1] 有一个任务正在等待。
+       *[other] 有 { $count } 个任务正在等待。
+    }开始等待的时间：{ $since }。下次尝试：{ $next }。工作会自动继续。

@@ -1,0 +1,95 @@
+=== allowance-exhausted
+
+Ausgaben für Medien genehmigen
+
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Damit würde ein Medienbudget überschritten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | one 10-second video
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Warum eine Genehmigung nötig ist | Damit würde ein Medienbudget überschritten.
+    Videobudget des Fonso | Limit $2.00; übrig $0.12
+    Medienbudget des Projekts | Limit $3.00; übrig $1.12
+    Tageslimit insgesamt | Limit $2.00; übrig $0.12
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== default-ask
+
+Ausgaben für Medien genehmigen
+
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | one 10-second video
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== ordinary-limit-only
+
+Ausgaben für Medien genehmigen
+
+„one 10-second video“ für $1.12 erstellen? Damit würde ein Ausgabenlimit überschritten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | one 10-second video
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | $1.12
+    Warum eine Genehmigung nötig ist | Damit würde ein Ausgabenlimit überschritten.
+    Tageslimit insgesamt | Limit $1.00; übrig $1.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== rule-ask
+
+Ausgaben für Medien genehmigen
+
+„one 10-second video“ erstellen? Geschätzte Kosten: $1.12. Dafür werden $1.68 reserviert. Eine Medienregel verlangt eine Genehmigung. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | one 10-second video
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | Geschätzt $1.12; dafür werden $1.68 reserviert
+    Warum eine Genehmigung nötig ist | Eine Medienregel verlangt eine Genehmigung.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== scoped-limit
+
+Ausgaben für Medien genehmigen
+
+„one 10-second video“ für $1.12 erstellen? Damit würde ein Ausgabenlimit überschritten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | one 10-second video
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | $1.12
+    Warum eine Genehmigung nötig ist | Damit würde ein Ausgabenlimit überschritten.
+    Tageslimit des Projekts | Limit $1.00; übrig $1.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+

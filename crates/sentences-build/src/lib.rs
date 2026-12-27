@@ -98,6 +98,17 @@ pub struct Phrase {
     pub usage: String,
     /// Where a step was supplied, if any. A step is only allowed on a cause.
     pub step: Option<Place>,
+    /// Which of its values nobody sends with it, because the app knows them or finds them by another value.
+    pub derived: Vec<Derived>,
+}
+
+/// A value of a phrase that isn't sent with it. A phrase can leave it out.
+#[derive(Clone, Debug)]
+pub struct Derived {
+    /// Its name.
+    pub name: String,
+    /// The value that it's found by. A sentence that shows the found one says the other one, too.
+    pub by: Option<String>,
 }
 
 /// One sentence that has to be there.
@@ -274,7 +285,7 @@ fn read_folder(
         });
         return;
     };
-    let mut phrases = BTreeSet::new();
+    let mut phrases = BTreeMap::new();
     let listed = match &folder.schema {
         Schema::Listed(listed) => listed.clone(),
         Schema::WithPhrases {
@@ -284,7 +295,7 @@ fn read_folder(
             let mut listed = causes.clone();
             for phrase in definitions {
                 phrases::listed(phrase, problems);
-                phrases.insert(phrase.listed.id.clone());
+                phrases.insert(phrase.listed.id.clone(), phrase.derived.clone());
                 listed.push(phrase.listed.clone());
             }
             listed
@@ -316,10 +327,24 @@ fn read_folder(
             }
             continue;
         };
-        let phrase = phrases.contains(&one.id);
-        let compiled = compile(&english, message, &one.values, terms, problems, phrase);
-        if phrase {
-            phrases::check(&english, message, &one, &compiled, None, problems);
+        let derived = phrases.get(&one.id);
+        let compiled = compile(
+            &english,
+            message,
+            &one.values,
+            terms,
+            problems,
+            derived.is_some(),
+        );
+        if let Some(derived) = derived {
+            phrases::check(
+                &english,
+                message,
+                (&one, derived),
+                &compiled,
+                None,
+                problems,
+            );
         }
         known.insert(one.id.clone(), (one, compiled));
     }
@@ -334,10 +359,24 @@ fn read_folder(
                 });
                 continue;
             };
-            let phrase = phrases.contains(&one.id);
-            let compiled = compile(file, message, &one.values, terms, problems, phrase);
-            if phrase {
-                phrases::check(file, message, one, &compiled, Some(english), problems);
+            let derived = phrases.get(&one.id);
+            let compiled = compile(
+                file,
+                message,
+                &one.values,
+                terms,
+                problems,
+                derived.is_some(),
+            );
+            if let Some(derived) = derived {
+                phrases::check(
+                    file,
+                    message,
+                    (one, derived),
+                    &compiled,
+                    Some(english),
+                    problems,
+                );
             }
             compare(
                 file,

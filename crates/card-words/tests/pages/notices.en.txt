@@ -1,0 +1,791 @@
+Only the titles, on a phone, from Studio
+
+Key Guard was turned off on Studio.
+Key Guard was removed from Studio.
+Mara’s chat didn’t start.
+Mara’s chat refuses its messages.
+Mara’s own files stayed on Studio.
+Mara waits until you approve its folder.
+Mara isn’t receiving messages.
+Mara’s messages are on hold.
+Mara needs a sign-in.
+Mara waits for a new check of the cost.
+Mara runs again, and its waiting messages are going out.
+Mara can’t answer: its last 3 turns ended with an error.
+Mara has waited 1 minute for your answer.
+Mara waits for Key Guard, which you haven’t allowed in its chats.
+Mara can’t run, because no account for its model is free.
+Several Fonsos of Studio were reported on another computer at once.
+None of the 3 chats came over.
+1 of 3 chats came over.
+The memories and notes of 1 of 3 projects came over.
+The chat is on Studio now, but not everything came along.
+Mara’s move to another computer hasn’t finished.
+Messages aren’t reaching Key Guard.
+CortexKit’s records were set back.
+The next step can cost more than your spend limit of $5.00 a day has left.
+Your spend limit of $5.00 a month is used up.
+A worker of Mara is stuck.
+Work waits for room on a model.
+Work waits for room on Example Model.
+CortexKit’s records were set back.
+Mara stays on Claude Code.
+Mara’s change to OpenCode stopped halfway.
+OpenCode isn’t ready for Mara yet.
+Key Guard was turned off on Studio.
+Key Guard was removed from Studio.
+Mara’s own files are still on Studio.
+Mara’s messages are on hold.
+Mara can’t answer: its last 3 turns ended with an error.
+Mara can’t answer: its last 4 turns ended with an error.
+The memories and notes of your projects couldn’t be brought over.
+The chat is on Studio now.
+All 3 chats are on Studio now.
+The memories and notes of your projects are on Studio now.
+All 12 chats are on Studio now, but not everything came along.
+Your message to Mara did arrive after all.
+Your message didn’t reach Mara.
+Mara’s move to Laptop hasn’t finished.
+Messages aren’t reaching Third-Party Harnesses.
+Studio’s copy of room “Garden plans” was removed, because it couldn’t be rebuilt.
+Room “Garden plans” on Studio gets no messages from your other computers any more.
+Room “Garden plans” holds messages back.
+Room “Garden plans” lives only on Studio now, with all its history.
+Studio’s copy of room “Garden plans” was only partly rebuilt.
+Room “Garden plans” is paused.
+Studio’s copy of room “Garden plans” was rebuilt.
+Studio’s copy of room “Garden plans” is still damaged.
+Studio isn’t allowed into the rooms that your computers share.
+Rooms that your computers share are paused on Studio.
+Messages in shared rooms don’t leave Studio.
+The next step can cost more than your spend limit of $5.00 a month has left.
+The next step can cost more than your spend limit of $5.00 each period has left.
+A research task of Mara is stuck.
+An Athena review of Mara is stuck.
+Some work of Mara is stuck.
+
+=== chat-module-gone
+--- on that computer
+Key Guard was turned off on this computer.
+    Your chats go on without it. What it would have checked or changed now goes to the model as it is.
+
+--- on a phone, from Studio
+Key Guard was turned off on Studio.
+    Your chats go on without it. What it would have checked or changed now goes to the model as it is.
+
+--- on a phone, from a computer without a name
+Key Guard was turned off on a computer.
+    Your chats go on without it. What it would have checked or changed now goes to the model as it is.
+
+=== chat-module-gone-needed
+--- on that computer
+Key Guard was removed from this computer.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.
+
+--- on a phone, from Studio
+Key Guard was removed from Studio.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.
+
+--- on a phone, from a computer without a name
+Key Guard was removed from a computer.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.
+
+=== fonso-chat-not-started
+--- on that computer
+Mara’s chat didn’t start.
+    Its waiting messages are kept. The next try is within an hour, or at once when you change its model or its project folder.
+    | The runner is shutting down.
+
+=== fonso-chat-refuses-messages
+--- on that computer
+Mara’s chat refuses its messages.
+    All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change Mara’s setup.
+    | The runner is shutting down.
+
+=== fonso-files-stayed
+--- on that computer
+Mara’s own files stayed on this computer.
+    They are in /workspace/example. Copy the ones that it needs to its new computer, and ask Mara there which folder it works in.
+
+--- on a phone, from Studio
+Mara’s own files stayed on Studio.
+    They are in /workspace/example. Copy the ones that it needs to its new computer, and ask Mara there which folder it works in.
+
+--- on a phone, from a computer without a name
+Mara’s own files stayed on the old computer.
+    They are in /workspace/example. Copy the ones that it needs to its new computer, and ask Mara there which folder it works in.
+
+=== fonso-folder-not-approved
+--- on that computer
+Mara waits until you approve its folder.
+    All 2 waiting messages are kept. As soon as you approve the folder in its project, everything goes out.
+
+=== fonso-gets-no-messages
+--- on that computer
+Mara isn’t receiving messages.
+    The program that runs its chat keeps refusing them. All 2 waiting messages are kept and tried again.
+    | The runner is shutting down.
+
+=== fonso-messages-on-hold
+--- on that computer
+Mara’s messages are on hold.
+    The program that runs its chat refused them, and trying again doesn’t help. All 2 waiting messages are kept. Everything goes out once the chat is set up anew, for example when Mara changes to another program.
+    | The runner is shutting down.
+
+=== fonso-needs-sign-in
+--- on that computer
+Mara needs a sign-in.
+    It works with OpenAI, and nobody is signed in there on this computer. Sign in, or give it another model. Its messages wait until then.
+
+--- on a phone, from Studio
+Mara needs a sign-in.
+    It works with OpenAI, and nobody is signed in there on Studio. Sign in, or give it another model. Its messages wait until then.
+
+--- on a phone, from a computer without a name
+Mara needs a sign-in.
+    It works with OpenAI, and nobody is signed in there on its computer. Sign in, or give it another model. Its messages wait until then.
+
+=== fonso-needs-spending-check
+--- on that computer
+Mara waits for a new check of the cost.
+    The approval from before doesn’t fit this work any more, so nothing was sent. Write to Mara to go on. The cost is checked again then.
+
+=== fonso-runs-again
+--- on that computer
+Mara runs again, and its waiting messages are going out.
+
+=== fonso-turns-fail
+--- on that computer
+Mara can’t answer: its last 3 turns ended with an error.
+    This began at 27 Dec, 09:50. Its messages wait until a turn works again.
+    | The provider did not answer.
+
+=== fonso-waits-for-answer
+--- on that computer
+Mara has waited 1 minute for your answer.
+    | Can I ship {this}?
+
+=== fonso-waits-for-module
+--- on that computer
+Mara waits for Key Guard, which you haven’t allowed in its chats.
+    Allow it there, or give Mara another persona.
+
+=== fonso-without-account
+--- on that computer
+Mara can’t run, because no account for its model is free.
+    Its messages are kept and go out as soon as an account is free, or when you give it another model.
+
+=== fonsos-reported-elsewhere
+--- on that computer
+Several Fonsos of this computer were reported on another one at once.
+    That’s no normal move, so none of their chats was ended. Look at each one’s page to see where it runs. If one really moved, restart Agent Coordination after its move has finished.
+
+--- on a phone, from Studio
+Several Fonsos of Studio were reported on another computer at once.
+    That’s no normal move, so none of their chats was ended. Look at each one’s page to see where it runs. If one really moved, restart Agent Coordination after its move has finished.
+
+--- on a phone, from a computer without a name
+Several Fonsos of one computer were reported on another one at once.
+    That’s no normal move, so none of their chats was ended. Look at each one’s page to see where it runs. If one really moved, restart Agent Coordination after its move has finished.
+
+=== import-brought-nothing
+--- on that computer
+None of the 3 chats came over.
+    The memories and notes of one project couldn’t be brought over. See in the import what stopped it, and try again.
+
+=== import-finished-in-part
+--- on that computer
+1 of 3 chats came over.
+    See in the import what stopped the others. A long chat can take a few minutes to show all its messages.
+
+=== import-projects-in-part
+--- on that computer
+The memories and notes of 1 of 3 projects came over.
+    See in the import why.
+
+=== import-projects-missing
+--- on that computer
+The chat is here, but not everything came along.
+    The memories and notes of one project couldn’t be brought over. See in the import why, and try again there. A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from Studio
+The chat is on Studio now, but not everything came along.
+    The memories and notes of one project couldn’t be brought over. See in the import why, and try again there. A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from a computer without a name
+The chat was brought over, but not everything came along.
+    The memories and notes of one project couldn’t be brought over. See in the import why, and try again there. A long chat can take a few minutes to show all its messages.
+
+=== move-unconfirmed
+--- on that computer
+Mara’s move to another computer hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy here stays as it is.
+
+--- on a phone, from Studio
+Mara’s move to another computer hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on Studio stays as it is.
+
+--- on a phone, from a computer without a name
+Mara’s move to another computer hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on the old computer stays as it is.
+
+=== program-takes-no-messages
+--- on that computer
+Messages aren’t reaching Key Guard.
+    Mara and Sable got none for 10 minutes. They wait and arrive once it works again.
+
+=== records-set-back
+--- on that computer
+CortexKit’s records were set back.
+    What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
+    Mara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.
+
+=== spend-limit-too-little-left
+--- on that computer
+The next step can cost more than your spend limit of $5.00 a day has left.
+    It counts all paid work. $1.10 is left, and $3.90 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 10:10.
+
+=== spend-limit-used-up
+--- on that computer
+Your spend limit of $5.00 a month is used up.
+    It counts what the Fonso Mara spends. $5.00 is used or held for running work. Paid work is refused until 27 Dec, 10:10, or until you raise the limit.
+
+=== work-stuck
+--- on that computer
+A worker of Mara is stuck.
+    It made no progress for 1 minute, and Mara didn’t fix it after two alerts. Ask Mara about it.
+
+=== work-waits-for-any-room
+--- on that computer
+Work waits for room on a model.
+    One task has waited since 27 Dec, 09:50, because every model that this work may use is used up or busy. The next try is at 27 Dec, 10:10, and the work goes on by itself.
+
+=== work-waits-for-room
+--- on that computer
+Work waits for room on Example Model.
+    2 tasks have waited since 27 Dec, 09:50. The next try is at 27 Dec, 10:10, and the work goes on by itself.
+
+=== alert-with-words
+--- on that computer
+CortexKit’s records were set back.
+    What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
+    Mara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.
+
+=== change-not-possible-unknown-chat
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+
+=== change-not-possible-memory-moving
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s memory is already being moved.
+
+=== change-not-possible-memory-moved
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s memory was already moved somewhere else.
+
+=== change-not-possible-busy
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s chat was busy with another job. Try again later.
+
+=== change-not-possible-needs-an-answer
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso has to answer once in its chat before its memory can come along. Send it a message, then try again.
+
+=== change-not-possible-memory-behind
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s newest messages aren’t in its memory yet. Try again in a few minutes.
+
+=== change-not-possible-summaries-off
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Summaries are off for the Fonso’s chat, so its memory can’t come along.
+
+=== change-not-possible-other-change-open
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Another change of the Fonso’s chat is already open.
+
+=== change-not-possible-no-cut
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s history can’t be split safely right now. Try again after its next answer.
+
+=== change-not-possible-no-history
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s chat has no history yet, so there’s nothing to take along.
+
+=== change-not-possible-memory-not-ready
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The Fonso’s memory wasn’t ready within 15 minutes. Try again later.
+
+=== change-not-possible-memory-refused
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Context and Memory Manager found something in the Fonso’s memory that can’t come along yet.
+
+=== change-not-possible-older-messages-differ
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. The list of the Fonso’s older messages doesn’t match the one from its last change. Trying again won’t help before an update.
+
+=== change-not-possible-older-messages-not-saved
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Claude Code can’t save the Fonso’s older messages for OpenCode yet.
+
+=== change-not-possible-older-messages-not-read
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. OpenCode can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
+
+=== change-not-possible-memory-left-behind
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. OpenCode didn’t get the Fonso’s memory. Try again. If it stops there again, Claude Code needs an update.
+
+=== change-not-possible-other
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Nothing moved. The Fonso’s page says more.
+
+=== change-part-refused
+--- on that computer
+Mara stays on Claude Code.
+    Context and Memory Manager refused a step of the change to OpenCode, so nothing moved.
+
+=== change-part-silent
+--- on that computer
+Mara stays on Claude Code.
+    Context and Memory Manager gave no answer for ten minutes, so the change to OpenCode was given up and nothing moved.
+
+=== change-part-not-understood
+--- on that computer
+Mara stays on Claude Code.
+    Context and Memory Manager gave an answer that this version of CortexKit can’t read, so the change to OpenCode was given up and nothing moved.
+
+=== change-stalled-summary
+--- on that computer
+Mara stays on Claude Code.
+    The summary of its history made no progress for an hour, so the change to OpenCode was given up. Try again later.
+
+=== change-stalled-check
+--- on that computer
+Mara stays on Claude Code.
+    The check of its memory didn’t finish within an hour, so the change to OpenCode was given up. Try again later.
+
+=== change-stalled-saving
+--- on that computer
+Mara stays on Claude Code.
+    Saving its older messages made no progress for an hour, so the change to OpenCode was given up. Try again later.
+
+=== change-turn-paused-limit
+--- on that computer
+Mara stays on Claude Code.
+    Its answer waits until the limit of its model’s account resets, and a change can only begin after an answer. Stop that answer, then try again.
+
+=== change-turn-paused-spending
+--- on that computer
+Mara stays on Claude Code.
+    Its answer waits for your decision about a spending limit, and a change can only begin after an answer. Decide or stop the answer, then try again.
+
+=== change-turn-paused-sign-in
+--- on that computer
+Mara stays on Claude Code.
+    Its answer waits until you sign in to its model’s account again, and a change can only begin after an answer. Sign in or stop the answer, then try again.
+
+=== change-turn-paused-other
+--- on that computer
+Mara stays on Claude Code.
+    Its answer is paused, and a change can only begin after an answer. Stop that answer, then try again.
+
+=== change-turn-too-long
+--- on that computer
+Mara stays on Claude Code.
+    It was still answering after 15 minutes, so the change to OpenCode was given up. Try again when it has answered.
+
+=== change-stuck
+--- on that computer
+Mara’s change to OpenCode stopped halfway.
+    Its messages wait until the change is finished. Open Mara’s page to see why it stopped, and try again there.
+
+=== change-waits
+--- on that computer
+OpenCode isn’t ready for Mara yet.
+    The chat is saved, and the change goes on by itself as soon as OpenCode answers. You don’t have to do anything.
+
+=== chat-module-gone-needed-by-one
+--- on that computer
+Key Guard was turned off on this computer.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+
+--- on a phone, from Studio
+Key Guard was turned off on Studio.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+
+--- on a phone, from a computer without a name
+Key Guard was turned off on a computer.
+    These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara. Your other chats go on without it.
+
+=== chat-module-gone-needed-by-somebody
+--- on that computer
+Key Guard was removed from this computer.
+    A Fonso needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
+
+--- on a phone, from Studio
+Key Guard was removed from Studio.
+    A Fonso needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
+
+--- on a phone, from a computer without a name
+Key Guard was removed from a computer.
+    A Fonso needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
+
+=== fonso-files-kept
+--- on that computer
+Mara’s own files are still on this computer.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+--- on a phone, from Studio
+Mara’s own files are still on Studio.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+--- on a phone, from a computer without a name
+Mara’s own files are still on a computer.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+=== fonso-messages-on-hold-one
+--- on that computer
+Mara’s messages are on hold.
+    The program that runs its chat refused them, and trying again doesn’t help. The waiting message is kept. Everything goes out once the chat is set up anew, for example when Mara changes to another program.
+
+=== fonso-turns-fail-chat-too-long
+--- on that computer
+Mara can’t answer: its last 3 turns ended with an error.
+    This began at 27 Dec, 09:50. Its messages wait until a turn works again.
+    The last request was about 1,043,000 tokens, more than the 1,000,000 that the model takes.
+
+=== fonso-turns-fail-chat-too-long-unknown
+--- on that computer
+Mara can’t answer: its last 4 turns ended with an error.
+    This began at 27 Dec, 09:50. Its messages wait until a turn works again.
+    The last request was longer than the model takes.
+
+=== import-brought-nothing-of-projects
+--- on that computer
+The memories and notes of your projects couldn’t be brought over.
+    See in the import what stopped it.
+
+=== import-finished-one-chat
+--- on that computer
+The chat is here.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from Studio
+The chat is on Studio now.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from a computer without a name
+The chat was brought over.
+    A long chat can take a few minutes to show all its messages.
+
+=== import-finished-several-chats
+--- on that computer
+All 3 chats are here.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from Studio
+All 3 chats are on Studio now.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from a computer without a name
+All 3 chats were brought over.
+    A long chat can take a few minutes to show all its messages.
+
+=== import-finished-only-projects
+--- on that computer
+The memories and notes of your projects are here.
+    Every Fonso of these projects can use them.
+
+--- on a phone, from Studio
+The memories and notes of your projects are on Studio now.
+    Every Fonso of these projects can use them.
+
+--- on a phone, from a computer without a name
+The memories and notes of your projects were brought over.
+    Every Fonso of these projects can use them.
+
+=== import-projects-missing-of-several
+--- on that computer
+All 12 chats are here, but not everything came along.
+    The memories and notes of 2 projects couldn’t be brought over. See in the import why. A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from Studio
+All 12 chats are on Studio now, but not everything came along.
+    The memories and notes of 2 projects couldn’t be brought over. See in the import why. A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from a computer without a name
+All 12 chats were brought over, but not everything came along.
+    The memories and notes of 2 projects couldn’t be brought over. See in the import why. A long chat can take a few minutes to show all its messages.
+
+=== message-delivered-late
+--- on that computer
+Your message to Mara did arrive after all.
+    Laptop accepted it in time, and this computer only heard of it now. Don’t send it again.
+
+--- on a phone, from Studio
+Your message to Mara did arrive after all.
+    Laptop accepted it in time, and Studio only heard of it now. Don’t send it again.
+
+--- on a phone, from a computer without a name
+Your message to Mara did arrive after all.
+    Laptop accepted it in time, and the computer that passed it on only heard of it now. Don’t send it again.
+
+=== message-delivered-late-nameless
+--- on that computer
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and this computer only heard of it now. Don’t send it again.
+
+--- on a phone, from Studio
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and Studio only heard of it now. Don’t send it again.
+
+--- on a phone, from a computer without a name
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and the computer that passed it on only heard of it now. Don’t send it again.
+
+=== message-not-delivered-offline
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on Laptop, and that computer hasn’t been reachable for 3 days. Send your message again once it’s on.
+    | Can you look at the draft before
+
+=== message-not-delivered-file
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on Laptop, and a message with a file can’t be passed on there yet. Send it in Mara’s chat in Alfonso instead.
+
+=== message-not-delivered-long
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on another computer, and your message is too long to be passed on there. Split it, or send it in Mara’s chat in Alfonso instead.
+
+=== move-unconfirmed-to-a-named-one
+--- on that computer
+Mara’s move to Laptop hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy here stays as it is.
+
+--- on a phone, from Studio
+Mara’s move to Laptop hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on Studio stays as it is.
+
+--- on a phone, from a computer without a name
+Mara’s move to Laptop hasn’t finished.
+    It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on the old computer stays as it is.
+
+=== our-own-program-takes-no-messages
+--- on that computer
+Messages aren’t reaching Third-Party Harnesses.
+    Mara got none for 10 minutes. They wait and arrive once it works again.
+
+=== room-copy-removed
+--- on that computer
+This computer’s copy of room “Garden plans” was removed, because it couldn’t be rebuilt.
+    The posts that only this computer had are with your other computers now. The other computers no longer have all the messages that are needed for it.
+
+--- on a phone, from Studio
+Studio’s copy of room “Garden plans” was removed, because it couldn’t be rebuilt.
+    The posts that only Studio had are with your other computers now. The other computers no longer have all the messages that are needed for it.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Garden plans” was removed, because it couldn’t be rebuilt.
+    The posts that only that computer had are with your other computers now. The other computers no longer have all the messages that are needed for it.
+
+=== room-gets-nothing
+--- on that computer
+Room “Garden plans” gets no messages from your other computers any more.
+
+--- on a phone, from Studio
+Room “Garden plans” on Studio gets no messages from your other computers any more.
+
+--- on a phone, from a computer without a name
+Room “Garden plans” on one computer gets no messages from your other computers any more.
+
+=== room-gets-nothing-over
+--- on that computer
+Room “Garden plans” gets no messages from your other computers any more.
+    Messages are flowing again.
+
+--- on a phone, from Studio
+Room “Garden plans” on Studio gets no messages from your other computers any more.
+    Messages are flowing again.
+
+--- on a phone, from a computer without a name
+Room “Garden plans” on one computer gets no messages from your other computers any more.
+    Messages are flowing again.
+
+=== room-holds-posts
+--- on that computer
+Room “Garden plans” holds messages back.
+    For ten minutes it couldn’t tell on which computer some of its members are. The messages go out as soon as it knows.
+
+=== room-only-here
+--- on that computer
+Room “Garden plans” lives only on this computer now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+--- on a phone, from Studio
+Room “Garden plans” lives only on Studio now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+--- on a phone, from a computer without a name
+Room “Garden plans” lives only on one computer now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+=== room-partly-rebuilt
+--- on that computer
+This computer’s copy of room “Garden plans” was only partly rebuilt.
+    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back here. The others can’t be read on this computer any more.
+
+--- on a phone, from Studio
+Studio’s copy of room “Garden plans” was only partly rebuilt.
+    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back there. The others can’t be read on Studio any more.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Garden plans” was only partly rebuilt.
+    A message in the shared history couldn’t be opened or saved. 12 of its 40 posts are back there. The others can’t be read on that computer any more.
+
+=== room-partly-rebuilt-unknown-before
+--- on that computer
+This computer’s copy of room “Garden plans” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. 1 of its posts are back here. The others can’t be read on this computer any more.
+
+--- on a phone, from Studio
+Studio’s copy of room “Garden plans” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. 1 of its posts are back there. The others can’t be read on Studio any more.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Garden plans” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. 1 of its posts are back there. The others can’t be read on that computer any more.
+
+=== room-paused-damaged
+--- on that computer
+Room “Garden plans” is paused.
+    A message from another computer is damaged, and the ones after it wait.
+
+=== room-rebuilt
+--- on that computer
+This computer’s copy of room “Garden plans” was rebuilt.
+    It has all the posts that your computers share.
+
+--- on a phone, from Studio
+Studio’s copy of room “Garden plans” was rebuilt.
+    It has all the posts that your computers share.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Garden plans” was rebuilt.
+    It has all the posts that your computers share.
+
+=== room-still-damaged
+--- on that computer
+This computer’s copy of room “Garden plans” is still damaged.
+    The shared history has a gap, or another computer claims the same room. Its messages here are unchanged.
+
+--- on a phone, from Studio
+Studio’s copy of room “Garden plans” is still damaged.
+    The shared history has a gap, or another computer claims the same room. Its messages on Studio are unchanged.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Garden plans” is still damaged.
+    The shared history has a gap, or another computer claims the same room. Its messages there are unchanged.
+
+=== rooms-not-allowed
+--- on that computer
+This computer isn’t allowed into the rooms that your computers share.
+    Its shared rooms get no messages from the others.
+
+--- on a phone, from Studio
+Studio isn’t allowed into the rooms that your computers share.
+    Its shared rooms get no messages from the others.
+
+--- on a phone, from a computer without a name
+One of your computers isn’t allowed into the rooms that they share.
+    Its shared rooms get no messages from the others.
+
+=== rooms-paused-identity
+--- on that computer
+Rooms that your computers share are paused on this computer.
+    This computer’s identity isn’t the one that the rooms know.
+
+--- on a phone, from Studio
+Rooms that your computers share are paused on Studio.
+    Studio’s identity isn’t the one that the rooms know.
+
+--- on a phone, from a computer without a name
+Rooms that your computers share are paused on one computer.
+    That computer’s identity isn’t the one that the rooms know.
+
+=== rooms-stuck
+--- on that computer
+Messages in shared rooms don’t leave this computer.
+    The next one to send was written by another computer.
+
+--- on a phone, from Studio
+Messages in shared rooms don’t leave Studio.
+    The next one to send was written by another computer.
+
+--- on a phone, from a computer without a name
+Messages in shared rooms don’t leave one of your computers.
+    The next one to send was written by another computer.
+
+=== spend-limit-too-little-left-project
+--- on that computer
+The next step can cost more than your spend limit of $5.00 a month has left.
+    It counts what the project Orchard spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-sign-in
+--- on that computer
+The next step can cost more than your spend limit of $5.00 a month has left.
+    It counts what is spent through the sign-in mara@example.com. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-project-nameless
+--- on that computer
+The next step can cost more than your spend limit of $5.00 each period has left.
+    It counts what one of your projects spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-fonso-nameless
+--- on that computer
+The next step can cost more than your spend limit of $5.00 each period has left.
+    It counts what one of your Fonsos spends. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-sign-in-nameless
+--- on that computer
+The next step can cost more than your spend limit of $5.00 each period has left.
+    It counts what is spent through one of your sign-ins. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-other-nameless
+--- on that computer
+The next step can cost more than your spend limit of $5.00 each period has left.
+    It counts a part of your paid work. $1.00 is left, and $4.00 is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 27 Dec, 09:50.
+
+=== work-stuck-research
+--- on that computer
+A research task of Mara is stuck.
+    It made no progress for 2 hours, and Mara didn’t fix it after two alerts. Ask Mara about it.
+
+=== work-stuck-review
+--- on that computer
+An Athena review of Mara is stuck.
+    It made no progress for 2 hours, and Mara didn’t fix it after two alerts. Ask Mara about it.
+
+=== work-stuck-other
+--- on that computer
+Some work of Mara is stuck.
+    It made no progress for 2 hours, and Mara didn’t fix it after two alerts. Ask Mara about it.
+

@@ -8,13 +8,15 @@ use std::{
 };
 
 use sentences::{Kind, Of, Wanted};
-use sentences_build::{Built, Folder, Listed, Name, Phrase, Place, Problem, Schema, Sources};
+use sentences_build::{
+    Built, Derived, Folder, Listed, Name, Phrase, Place, Problem, Schema, Sources,
+};
 use serde_json::Value;
 
 use cortexkit_causes::{CauseList, Group, ThingOf};
 
 use super::{
-    listed::{COMPANY, COMPUTER, Note, PAGE, Step, known_group, phrase_wants, wants},
+    listed::{COMPANY, COMPUTER, Note, PAGE, PROVIDER, Step, known_group, wants},
     lists,
 };
 
@@ -124,9 +126,17 @@ pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(F
         },
     });
     let phrases = list.phrases.iter().map(|phrase| Phrase {
+        derived: [(COMPANY, Some(PROVIDER)), (COMPUTER, None)]
+            .into_iter()
+            .filter(|(name, _)| !phrase.values.iter().any(|value| value.name == *name))
+            .map(|(name, by)| Derived {
+                name: name.to_owned(),
+                by: by.map(str::to_owned),
+            })
+            .collect(),
         listed: Listed {
             id: phrase.code.clone(),
-            values: phrase_wants(&phrase.values),
+            values: wants(&phrase.values),
             note: Note {
                 group: Group::OTHER,
                 step: None,

@@ -1,0 +1,95 @@
+=== allowance-exhausted
+
+Approve media spending
+
+Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. This would exceed a media allowance. Allow it once?
+
+Spending Tracker
+
+    Output | one 10-second video
+    Provider | example-provider
+    Model | example-model
+    Cost | Estimated $1.12, $1.68 to reserve
+    Why approval is needed | This would exceed a media allowance.
+    Fonso video allowance | $2.00 limit, $0.12 left
+    Project media allowance | $3.00 limit, $1.12 left
+    Overall day limit | $2.00 limit, $0.12 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== default-ask
+
+Approve media spending
+
+Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | one 10-second video
+    Provider | example-provider
+    Model | example-model
+    Cost | Estimated $1.12, $1.68 to reserve
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== ordinary-limit-only
+
+Approve media spending
+
+Make one 10-second video for $1.12? This would exceed a spending limit. Allow it once?
+
+Spending Tracker
+
+    Output | one 10-second video
+    Provider | example-provider
+    Model | example-model
+    Cost | $1.12
+    Why approval is needed | This would exceed a spending limit.
+    Overall day limit | $1.00 limit, $1.00 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== rule-ask
+
+Approve media spending
+
+Make one 10-second video? Estimated cost $1.12, $1.68 to reserve. A media rule requires approval. Allow it once?
+
+Spending Tracker
+
+    Output | one 10-second video
+    Provider | example-provider
+    Model | example-model
+    Cost | Estimated $1.12, $1.68 to reserve
+    Why approval is needed | A media rule requires approval.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== scoped-limit
+
+Approve media spending
+
+Make one 10-second video for $1.12? This would exceed a spending limit. Allow it once?
+
+Spending Tracker
+
+    Output | one 10-second video
+    Provider | example-provider
+    Model | example-model
+    Cost | $1.12
+    Why approval is needed | This would exceed a spending limit.
+    Project day limit | $1.00 limit, $1.00 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+

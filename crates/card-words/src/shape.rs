@@ -1,10 +1,10 @@
-//! One map from the served card's members to the text paths in its `words`.
+//! One map from the members of a served card or notice to the text paths in its `words`.
 
 use std::collections::BTreeSet;
 
 use serde_json::{Map, Value};
 
-use crate::{At, CardWords, Reader, Text, Unreadable, Why, below, failure, text};
+use crate::{At, Text, Unreadable, Why, Words, below, failure, text, text::Source};
 
 #[derive(Clone, Copy)]
 enum Shape {
@@ -113,46 +113,62 @@ const CARD: &[Field] = &[
     field("preview_notes", "", Shape::Notes),
 ];
 
+// The row of a list and an opened alert are the same here. Who sent it and when is for the app.
+const NOTICE: &[Field] = &[leaf("title"), leaf("body")];
+
 const MAX_WORDS_BYTES: usize = 262_144;
-const MAX_CARD_BYTES: usize = 1_048_576;
+const MAX_FILED_BYTES: usize = 1_048_576;
 const MAX_NODES: usize = 12_288;
 const MAX_MEMBERS: usize = 1_024;
 const MAX_DEPTH: usize = 16;
 
-pub(crate) fn read(
-    card: &Value,
-    filed_by: &str,
-    reader: &Reader<'_>,
+pub(crate) fn card(card: &Value, from: Source<'_>, keep_filed: bool) -> Result<Words, Unreadable> {
+    let is_known = matches!(
+        card.get("kind").and_then(Value::as_str),
+        Some("consent" | "flow_install" | "flow_decision" | "package")
+    );
+    read(card, CARD, is_known, from, keep_filed)
+}
+
+pub(crate) fn notice(
+    notice: &Value,
+    from: Source<'_>,
     keep_filed: bool,
-) -> Result<CardWords, Unreadable> {
+) -> Result<Words, Unreadable> {
+    read(notice, NOTICE, true, from, keep_filed)
+}
+
+fn read(
+    filed: &Value,
+    fields: &[Field],
+    is_known: bool,
+    from: Source<'_>,
+    keep_filed: bool,
+) -> Result<Words, Unreadable> {
     // Bound even the unknown parts before looking up or copying a single text.
-    if !bounded(card, MAX_CARD_BYTES) {
+    if !bounded(filed, MAX_FILED_BYTES) {
         return Err(failure("", Why::TooLarge));
     }
-    let words = card
+    let words = filed
         .get("words")
         .ok_or_else(|| failure("", Why::MissingWords))?;
     if !bounded(words, MAX_WORDS_BYTES) {
         return Err(failure("", Why::TooLarge));
     }
-    if !matches!(
-        card.get("kind").and_then(Value::as_str),
-        Some("consent" | "flow_install" | "flow_decision" | "package")
-    ) {
+    if !is_known {
         return Err(failure("", Why::UnsupportedKind));
     }
-    if card.get("title").and_then(Value::as_str).is_none() {
+    if filed.get("title").and_then(Value::as_str).is_none() {
         return Err(failure("title", Why::Shape));
     }
     let mut walk = Walk {
-        filed_by,
-        reader,
+        from,
         texts: Vec::new(),
         keep_filed,
     };
-    walk.fields(card, Some(words), CARD, "")?;
-    Ok(CardWords {
-        language: reader.language,
+    walk.fields(filed, Some(words), fields, "")?;
+    Ok(Words {
+        language: from.reader.language,
         texts: walk.texts,
     })
 }
@@ -209,8 +225,7 @@ fn string_fits(value: &str, left: &mut usize) -> bool {
 }
 
 struct Walk<'a> {
-    reader: &'a Reader<'a>,
-    filed_by: &'a str,
+    from: Source<'a>,
     texts: Vec<At>,
     keep_filed: bool,
 }
@@ -311,7 +326,7 @@ impl Walk<'_> {
                         Err(failure(path, Why::MissingText))
                     };
                 };
-                let rendered = text::read(words, self.filed_by, self.reader, path)?;
+                let rendered = text::read(words, self.from, path)?;
                 if english.is_empty() && rendered != Text::AsWritten {
                     return Err(failure(path, Why::ExtraText));
                 }
@@ -393,7 +408,7 @@ impl Walk<'_> {
             .ok_or_else(|| failure(path, Why::BadText))?;
         for (at, word) in words.iter().enumerate() {
             let path = below(path, &at.to_string());
-            let rendered = text::note(word, self.filed_by, self.reader, &path)?;
+            let rendered = text::note(word, self.from, &path)?;
             self.save(&path, rendered, None);
         }
         Ok(())

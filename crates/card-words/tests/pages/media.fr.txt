@@ -1,0 +1,95 @@
+=== allowance-exhausted
+
+Approuver une dépense pour des médias
+
+Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Cela dépasserait un budget médias. L’autoriser une fois ?
+
+Suivi des dépenses
+
+    Résultat | one 10-second video
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Pourquoi une approbation est nécessaire | Cela dépasserait un budget médias.
+    Budget vidéo du Fonso | Limite $2.00 ; restant $0.12
+    Budget médias du projet | Limite $3.00 ; restant $1.12
+    Limite quotidienne globale | Limite $2.00 ; restant $0.12
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== default-ask
+
+Approuver une dépense pour des médias
+
+Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+Suivi des dépenses
+
+    Résultat | one 10-second video
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== ordinary-limit-only
+
+Approuver une dépense pour des médias
+
+Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
+
+Suivi des dépenses
+
+    Résultat | one 10-second video
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | $1.12
+    Pourquoi une approbation est nécessaire | Cela dépasserait une limite de dépenses.
+    Limite quotidienne globale | Limite $1.00 ; restant $1.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== rule-ask
+
+Approuver une dépense pour des médias
+
+Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Une règle sur les médias exige une approbation. L’autoriser une fois ?
+
+Suivi des dépenses
+
+    Résultat | one 10-second video
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Pourquoi une approbation est nécessaire | Une règle sur les médias exige une approbation.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== scoped-limit
+
+Approuver une dépense pour des médias
+
+Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
+
+Suivi des dépenses
+
+    Résultat | one 10-second video
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | $1.12
+    Pourquoi une approbation est nécessaire | Cela dépasserait une limite de dépenses.
+    Limite quotidienne du projet | Limite $1.00 ; restant $1.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+

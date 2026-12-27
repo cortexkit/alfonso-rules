@@ -3,7 +3,7 @@
 
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
-use card_words::{CardWords, Reader, Text, Why, explain, read};
+use card_words::{Reader, Text, Why, Words, explain, read};
 use sentences::{EnglishZone, Language, english};
 use serde_json::{Map, Value, json};
 
@@ -254,7 +254,7 @@ fn shown(text: &Text, filed: &str) -> String {
 }
 
 /// The title, the question, the facts, what stands above the preview, the lists to pick from, and the buttons in brackets.
-fn write(page: &mut String, name: &str, card: &Value, words: &CardWords) {
+fn write(page: &mut String, name: &str, card: &Value, words: &Words) {
     let say = |at: &str| Some(shown(words.get(at)?, words.filed(at).unwrap_or_default()));
     writeln!(page, "=== {name}\n").unwrap();
     for at in ["title", "prompt"] {

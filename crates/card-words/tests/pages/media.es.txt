@@ -1,0 +1,95 @@
+=== allowance-exhausted
+
+Aprobar gasto en multimedia
+
+¿Crear «one 10-second video»? Coste estimado: $1.12. Para ello se reservarán $1.68. Esto superaría un presupuesto de multimedia. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | one 10-second video
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | Estimado $1.12; para ello se reservarán $1.68
+    Por qué se necesita aprobación | Esto superaría un presupuesto de multimedia.
+    Presupuesto de vídeo del Fonso | Límite $2.00; restante $0.12
+    Presupuesto de multimedia del proyecto | Límite $3.00; restante $1.12
+    Límite diario general | Límite $2.00; restante $0.12
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== default-ask
+
+Aprobar gasto en multimedia
+
+¿Crear «one 10-second video»? Coste estimado: $1.12. Para ello se reservarán $1.68. No hay ningún presupuesto de multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | one 10-second video
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | Estimado $1.12; para ello se reservarán $1.68
+    Por qué se necesita aprobación | No hay ningún presupuesto de multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== ordinary-limit-only
+
+Aprobar gasto en multimedia
+
+¿Crear «one 10-second video» por $1.12? Esto superaría un límite de gasto. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | one 10-second video
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | $1.12
+    Por qué se necesita aprobación | Esto superaría un límite de gasto.
+    Límite diario general | Límite $1.00; restante $1.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== rule-ask
+
+Aprobar gasto en multimedia
+
+¿Crear «one 10-second video»? Coste estimado: $1.12. Para ello se reservarán $1.68. Una regla de multimedia exige aprobación. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | one 10-second video
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | Estimado $1.12; para ello se reservarán $1.68
+    Por qué se necesita aprobación | Una regla de multimedia exige aprobación.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== scoped-limit
+
+Aprobar gasto en multimedia
+
+¿Crear «one 10-second video» por $1.12? Esto superaría un límite de gasto. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | one 10-second video
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | $1.12
+    Por qué se necesita aprobación | Esto superaría un límite de gasto.
+    Límite diario del proyecto | Límite $1.00; restante $1.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+

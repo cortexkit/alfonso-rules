@@ -2,9 +2,7 @@
 
 #![recursion_limit = "256"]
 
-use card_words::{
-    CardWords, OfOption, Reader, Text, Unreadable, Why, explain, read, system_reason,
-};
+use card_words::{OfOption, Reader, Text, Unreadable, Why, Words, explain, read, system_reason};
 use cause_words::{Names, PhraseProblem};
 use sentences::{EnglishZone, Language, Of, Piece, english, text};
 use serde_json::{Value, json};
@@ -54,7 +52,7 @@ fn good() -> Value {
     })
 }
 
-fn french(card: &Value) -> Option<CardWords> {
+fn french(card: &Value) -> Option<Words> {
     read(card, "example", &reader(Language::French))
 }
 
@@ -548,7 +546,7 @@ fn the_local_label_from_a_served_card_has_only_its_own_scope() {
     let local = &cards["plugin-app-without-signing"]["reply"]["result"];
     let signed = french(signed).unwrap();
     let local = french(local).unwrap();
-    let label = |words: &CardWords| plain(words.option("always_exact", OfOption::Label).unwrap());
+    let label = |words: &Words| plain(words.option("always_exact", OfOption::Label).unwrap());
     assert_eq!(
         label(&signed),
         "Toujours autoriser les e-mails à anna@example.com"

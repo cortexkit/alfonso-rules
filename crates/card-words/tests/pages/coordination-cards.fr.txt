@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+Autoriser « Key Guard » dans vos discussions sur Studio ?
+
+Peut lire vos messages.
+Peut lire les réponses du modèle.
+Peut lire les résultats des outils. Seulement pour bash et read.
+Peut arrêter un appel d’outil avant son exécution. Seulement pour bash.
+Si le module n’est pas en marche, vos messages ne peuvent pas être envoyés.
+Si le module n’est pas en marche, ces appels d’outil ne sont pas exécutés.
+Si le module n’est pas en marche, le modèle ne reçoit pas les résultats de ces outils.
+Cette autorisation vaut pour tous vos Fonsos sur Studio et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+
+    Module | Key Guard
+    Programme | /workspace/example/key-guard
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+Tant que vous n’avez pas répondu, « Key Guard » n’est utilisé dans aucune discussion.
+
+
+=== module-may-change-everything
+
+Autoriser « Key Guard » dans vos discussions sur Studio ?
+
+Peut lire vos messages et les modifier avant que le modèle les voie.
+Peut lire les réponses du modèle et y ajouter du texte.
+Peut lire les résultats des outils et les modifier avant que le modèle ou un programme les voie. Seulement pour 7 outils.
+Peut modifier un appel d’outil avant son exécution. Seulement pour 6 outils.
+Peut vous poser une question avant l’exécution d’un appel d’outil.
+Cette autorisation vaut pour tous vos Fonsos sur Studio et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+
+    Module | Key Guard
+    Programme | /workspace/example/key-guard
+    Appels d’outil que le module peut arrêter | bash, edit, glob, grep, read, write, webfetch
+    Appels d’outil sur lesquels le module peut vous poser une question | bash, edit, glob, grep, read, write, webfetch
+    Appels d’outil que le module peut modifier | bash, edit, glob, grep, read, write, webfetch
+    Outils dont le module peut lire et modifier les résultats | bash, edit, glob, grep, read, write, webfetch
+    Outils dont le module peut lire les résultats et y ajouter du texte | bash, edit, glob, grep, read, write, webfetch
+    Outils dont le module peut lire les résultats | bash, edit, glob, grep, read, write, webfetch
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+Tant que vous n’avez pas répondu, « Key Guard » n’est utilisé dans aucune discussion.
+
+
+=== module-wants-more
+
+Autoriser « Key Guard » à faire plus dans vos discussions sur Studio ?
+
+Peut lire vos messages.
+Nouveau : Peut lire vos messages et y ajouter du texte.
+Nouveau : Peut lire les résultats des outils et y ajouter du texte.
+Cette autorisation vaut pour tous vos Fonsos sur Studio et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+
+    Module | Key Guard
+    Programme | /workspace/example/key-guard
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+Tant que vous n’avez pas répondu, « Key Guard » fait seulement ce que vous avez autorisé avant.
+
+
+=== hire
+
+Recruter un nouveau Fonso nommé Wren ?
+
+Objectif :
+Triage new issues for this project.
+Étiquette : issue-triage.
+Persona : @example/persona-triage.
+Programme : OpenCode.
+Modèle : Example Model.
+Le nouveau Fonso travaillera sur Studio, l’ordinateur du Fonso qui le propose.
+Il démarre dans le dossier /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+Recruter un nouveau responsable de l’espace de travail nommé Sable ?
+
+Objectif :
+Triage new issues for this project.
+Étiquette : issue-triage.
+Persona : @example/persona-triage.
+Programme : OpenCode.
+Modèle : Example Model.
+Le nouveau Fonso travaillera sur Studio, l’ordinateur du Fonso qui le propose.
+Il démarre dans le dossier /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+Approuver le recrutement de Wren avec l’installation modifiée du persona ?
+
+Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+Mettre à la retraite le Fonso recruté Mara ?
+
+La mise à la retraite est définitive. La discussion du Fonso est supprimée, son travail s’arrête et ses questions sont fermées. Enregistrez donc d’abord ce dont vous avez encore besoin dans la discussion.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+Approuver le recrutement de Wren avec l’installation modifiée du persona ?
+
+Persona Triage 1.2.0 :
+Sorts new issues.
+Persona Basics 1.0.3, sur lequel un autre repose :
+What every persona of ours knows.
+Compétence release-notes 0.4.0 :
+Writes release notes.
+Exécute des scripts : collect.sh et draft.py
+Rôle pour agents auxiliaires checker 2.0.0 :
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

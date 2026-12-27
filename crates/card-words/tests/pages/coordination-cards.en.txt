@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+Allow “Key Guard” in your chats on Studio?
+
+Can read your messages.
+Can read the model’s answers.
+Can read what tools return. Only for bash and read.
+Can stop a tool call before it runs. Only for bash.
+If it isn’t running, your messages can’t be sent.
+If it isn’t running, these tool calls don’t run.
+If it isn’t running, the model doesn’t get what these tools return.
+This permission is for all your Fonsos on Studio and for the work they hand out, until you revoke it on the Permissions page.
+
+    Module | Key Guard
+    Program | /workspace/example/key-guard
+
+[ Allow ]
+[ Don’t allow ]
+
+Until you answer, Key Guard isn’t used in any chat.
+
+
+=== module-may-change-everything
+
+Allow “Key Guard” in your chats on Studio?
+
+Can read your messages and change them before the model sees them.
+Can read the model’s answers and add text to them.
+Can read what tools return and change it before the model or a program sees it. Only for 7 tools.
+Can change a tool call before it runs. Only for 6 tools.
+Can ask you before a tool call runs.
+This permission is for all your Fonsos on Studio and for the work they hand out, until you revoke it on the Permissions page.
+
+    Module | Key Guard
+    Program | /workspace/example/key-guard
+    Tool calls that it can stop | bash, edit, glob, grep, read, write, webfetch
+    Tool calls that it can ask you about | bash, edit, glob, grep, read, write, webfetch
+    Tool calls that it can change | bash, edit, glob, grep, read, write, webfetch
+    Tools whose results it can read and change | bash, edit, glob, grep, read, write, webfetch
+    Tools whose results it can read and add text to | bash, edit, glob, grep, read, write, webfetch
+    Tools whose results it can read | bash, edit, glob, grep, read, write, webfetch
+
+[ Allow ]
+[ Don’t allow ]
+
+Until you answer, Key Guard isn’t used in any chat.
+
+
+=== module-wants-more
+
+Allow “Key Guard” to do more in your chats on Studio?
+
+Can read your messages.
+New: Can read your messages and add text to them.
+New: Can read what tools return and add text to it.
+This permission is for all your Fonsos on Studio and for the work they hand out, until you revoke it on the Permissions page.
+
+    Module | Key Guard
+    Program | /workspace/example/key-guard
+
+[ Allow ]
+[ Don’t allow ]
+
+Until you answer, Key Guard does only what you allowed before.
+
+
+=== hire
+
+Hire a new Fonso named Wren?
+
+Purpose:
+Triage new issues for this project.
+Tag: issue-triage.
+Persona: @example/persona-triage.
+Program: OpenCode.
+Model: Example Model.
+The new Fonso lives on Studio, the computer of the Fonso that proposes it.
+It starts in the folder /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+Hire a new workspace head named Sable?
+
+Purpose:
+Triage new issues for this project.
+Tag: issue-triage.
+Persona: @example/persona-triage.
+Program: OpenCode.
+Model: Example Model.
+The new Fonso lives on Studio, the computer of the Fonso that proposes it.
+It starts in the folder /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+Approve hiring Wren with the persona’s updated installation?
+
+What the persona installs changed after your first yes, so the hire waits for a new one.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+Retire the hired Fonso Mara?
+
+Retiring is permanent. The Fonso’s chat is deleted, its work stops and its questions close, so save what you still need from the chat first.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+Approve hiring Wren with the persona’s updated installation?
+
+Persona Triage 1.2.0:
+Sorts new issues.
+Persona Basics 1.0.3, which another one builds on:
+What every persona of ours knows.
+Skill release-notes 0.4.0:
+Writes release notes.
+Runs scripts: collect.sh and draft.py
+Role for workers checker 2.0.0:
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

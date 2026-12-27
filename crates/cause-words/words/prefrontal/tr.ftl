@@ -735,3 +735,433 @@ worker_waits_for_fonso = { $fonso ->
     .help = Bunu Fonso ile sohbette isteyin.
 worker_without_pause = Bu tür görevler duraklatılamaz.
     .help = Bitmesini bekleyin veya görevi durdurun.
+allow = İzin ver
+allow_module = { $on } bilgisayarındaki sohbetlerinizde “{ $module }” modülüne izin verilsin mi?
+allow_module_more = { $on } bilgisayarındaki sohbetlerinizde “{ $module }” modülüne daha fazlası için izin verilsin mi?
+change_given_up = { $fonso }, { $from } programında kalıyor
+change_not_possible = { $from } programından { $to } programına geçişten vazgeçildi. { $why ->
+        [unknown_chat] { -context-and-memory-manager }, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+        [memory_moving] Fonsonun belleği zaten aktarılıyor.
+        [memory_moved] Fonsonun belleği daha önce başka bir yere aktarılmış.
+        [busy] Fonsonun sohbeti başka bir işle meşguldü. Daha sonra yeniden deneyin.
+        [needs_an_answer] Belleğin de geçebilmesi için Fonsonun sohbette bir kez yanıt vermesi gerekiyor. Bir mesaj gönderip yeniden deneyin.
+        [memory_behind] En yeni mesajlar henüz Fonsonun belleğinde değil. Birkaç dakika sonra yeniden deneyin.
+        [summaries_off] Fonsonun sohbetinde özetler kapalı, bu yüzden belleği birlikte geçemiyor.
+        [other_change_open] Fonsonun sohbetinde başka bir değişiklik hâlâ açık.
+        [no_cut] Sohbet geçmişi şu anda güvenle bölünemiyor. Fonsonun bir sonraki yanıtından sonra yeniden deneyin.
+        [no_history] Fonsonun sohbetinde henüz geçmiş yok, bu yüzden aktarılacak bir şey de yok.
+        [memory_not_ready] Fonsonun belleği 15 dakika içinde hazır olmadı. Daha sonra yeniden deneyin.
+        [memory_refused] { -context-and-memory-manager }, Fonsonun belleğinde henüz aktarılamayan bir şey buldu.
+        [older_messages_differ] Eski mesajların listesi, son geçişteki listeyle uyuşmuyor. Bir güncelleme gelmeden yeniden denemek işe yaramaz.
+        [older_messages_not_saved] { $from }, eski mesajları henüz { $to } için kaydedemiyor.
+        [older_messages_not_read] { $to }, eski mesajları henüz okuyamıyor. { -cortexkit } yazılımını güncelleyip yeniden deneyin.
+        [memory_left_behind] Fonsonun belleği { $to } programına ulaşmadı. Yeniden deneyin. Yine orada durursa { $from } için bir güncelleme gerekiyor.
+       *[other] Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.
+    }
+change_part_failed = { $how ->
+        [refused] { $module }, { $to } programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
+        [silent] { $module } on dakika boyunca yanıt vermedi. Bu yüzden { $to } programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+       *[not_understood] { $module }, bu { -cortexkit } sürümünün okuyamadığı bir yanıt verdi. Bu yüzden { $to } programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+    }
+change_stalled = { $step ->
+        [summary] Geçmişin özeti bir saat boyunca ilerlemedi, bu yüzden { $to } programına geçişten vazgeçildi.
+        [check] Belleğin kontrolü bir saat içinde bitmedi, bu yüzden { $to } programına geçişten vazgeçildi.
+       *[saving] Eski mesajların kaydedilmesi bir saat boyunca ilerlemedi, bu yüzden { $to } programına geçişten vazgeçildi.
+    } Daha sonra yeniden deneyin.
+change_stuck = { $fonso }, { $to } programına geçerken yarı yolda kaldı
+change_stuck_more = Mesajlar, geçiş tamamlanana kadar bekliyor. Neden durduğunu görmek için { $fonso } sayfasını açın ve orada yeniden deneyin.
+change_turn_paused = { $why ->
+        [limit] Yarım kalan bir yanıt, hesabın sınırının sıfırlanmasını bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. O yanıtı durdurup yeniden deneyin.
+        [spending] Yarım kalan bir yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. Kararınızı verin veya o yanıtı durdurun, sonra yeniden deneyin.
+        [sign_in] Yarım kalan bir yanıt, yeniden oturum açmanızı bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. Oturum açın veya o yanıtı durdurun, sonra yeniden deneyin.
+       *[other] Bir yanıt duraklatılmış. Geçiş ancak bir yanıt bitince başlayabilir. O yanıtı durdurup yeniden deneyin.
+    }
+change_turn_too_long = 15 dakika sonra hâlâ yanıt yazılıyordu, bu yüzden { $to } programına geçişten vazgeçildi. Yanıt bitince yeniden deneyin.
+change_waits = { $to }, { $fonso } için henüz hazır değil
+change_waits_more = Sohbet kaydedildi. { $to } yanıt verir vermez geçiş kendiliğinden devam edecek. Bir şey yapmanız gerekmiyor.
+chat_module_gone = { $how ->
+        [removed] { $computer ->
+            [here] { $module } bu bilgisayardan kaldırıldı
+            [unnamed] { $module } bir bilgisayardan kaldırıldı
+           *[other] { $module }, { $computer } bilgisayarından kaldırıldı
+        }
+       *[stopped] { $computer ->
+            [here] { $module } bu bilgisayarda kapatıldı
+            [unnamed] { $module } bir bilgisayarda kapatıldı
+           *[other] { $module }, { $computer } bilgisayarında kapatıldı
+        }
+    }
+chat_module_gone_more = Sohbetleriniz bu modül olmadan devam ediyor. Modülün kontrol edeceği veya değiştireceği her şey artık modele olduğu gibi gidiyor.
+chat_module_gone_needed = { $how ->
+        [removed] { $computer ->
+            [here] { $module } bu bilgisayardan kaldırıldı
+            [unnamed] { $module } bir bilgisayardan kaldırıldı
+           *[other] { $module }, { $computer } bilgisayarından kaldırıldı
+        }
+       *[stopped] { $computer ->
+            [here] { $module } bu bilgisayarda kapatıldı
+            [unnamed] { $module } bir bilgisayarda kapatıldı
+           *[other] { $module }, { $computer } bilgisayarında kapatıldı
+        }
+    }
+chat_module_gone_needed_more = { $fonsos ->
+        [missing] Bir Fonsonun bu modüle ihtiyacı var ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor.
+       *[other] { $fonsos } bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor.
+    } Diğer sohbetleriniz bu modül olmadan devam ediyor.
+do_not_allow = İzin verme
+fonso_chat_not_started = { $fonso } için sohbet başlamadı
+fonso_chat_not_started_more = Bekleyen mesajlar saklanıyor. Bir saat içinde yeniden denenecek. Modeli veya proje klasörünü değiştirirseniz hemen denenir.
+fonso_chat_refuses_messages = { $fonso } için sohbet mesajları reddediyor
+fonso_chat_refuses_messages_more = { $waiting ->
+        [1] Bekleyen mesaj saklanıyor.
+       *[other] Bekleyen { $waiting } mesajın hepsi saklanıyor.
+    } Sohbeti yürüten program yeniden başlayınca veya { $fonso } için ayarları değiştirdiğinizde yeniden denenecek.
+fonso_files_kept = { $computer ->
+        [here] { $fonso } adlı Fonsonun kendi dosyaları hâlâ bu bilgisayarda
+        [unnamed] { $fonso } adlı Fonsonun kendi dosyaları hâlâ bir bilgisayarda
+       *[other] { $fonso } adlı Fonsonun kendi dosyaları hâlâ { $computer } bilgisayarında
+    }
+fonso_files_kept_more = { $fonso } emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: { $folder }. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+fonso_files_stayed = { $computer ->
+        [here] { $fonso } taşındı, kendi dosyaları bu bilgisayarda kaldı
+        [unnamed] { $fonso } taşındı, kendi dosyaları eski bilgisayarda kaldı
+       *[other] { $fonso } taşındı, kendi dosyaları { $computer } bilgisayarında kaldı
+    }
+fonso_files_stayed_more = Dosyaların bulunduğu klasör: { $folder }. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada { $fonso } ile sohbet ederek öğrenin.
+fonso_folder_not_approved = { $fonso }, klasörünü onaylamanızı bekliyor
+fonso_folder_not_approved_more = { $waiting ->
+        [1] Bekleyen mesaj saklanıyor.
+       *[other] Bekleyen { $waiting } mesajın hepsi saklanıyor.
+    } Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+fonso_gets_no_messages = { $fonso } mesajları alamıyor
+fonso_gets_no_messages_more = Sohbeti yürüten program mesajları sürekli reddediyor. { $waiting ->
+        [1] Bekleyen mesaj saklanıyor ve yeniden deneniyor.
+       *[other] Bekleyen { $waiting } mesajın hepsi saklanıyor ve yeniden deneniyor.
+    }
+fonso_messages_on_hold = { $fonso } için gelen mesajlar bekletiliyor
+fonso_messages_on_hold_more = Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. { $waiting ->
+        [1] Bekleyen mesaj saklanıyor.
+       *[other] Bekleyen { $waiting } mesajın hepsi saklanıyor.
+    } Sohbet yeniden kurulunca hepsi gönderilecek, örneğin { $fonso } başka bir programa geçince.
+fonso_needs_sign_in = { $fonso } için oturum açmanız gerekiyor
+fonso_needs_sign_in_more = { $computer ->
+        [here] Bir { $company } modeli kullanıyor, ama bu bilgisayarda { $company } için açık oturum yok.
+        [unnamed] Bir { $company } modeli kullanıyor, ama o bilgisayarda { $company } için açık oturum yok.
+       *[other] Bir { $company } modeli kullanıyor, ama { $computer } bilgisayarında { $company } için açık oturum yok.
+    } Oturum açın veya başka bir model seçin. Mesajlar o zamana kadar bekliyor.
+fonso_needs_spending_check = { $fonso }, maliyetin yeniden kontrol edilmesini bekliyor
+fonso_needs_spending_check_more = Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için { $fonso } ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
+fonso_runs_again = { $fonso } yeniden çalışıyor, bekleyen mesajlar gönderiliyor
+fonso_turns_fail = { $count ->
+        [1] { $fonso } yanıt veremiyor: son yanıt bir hatayla bitti
+       *[other] { $fonso } yanıt veremiyor: son { $count } yanıt hatayla bitti
+    }
+fonso_turns_fail_more = Başlangıç: { $since }. Bir yanıt yeniden başarılı olana kadar mesajlar bekliyor.
+fonso_waits_for_answer = { $fonso } cevabınızı bekliyor (geçen süre: { $waited })
+fonso_waits_for_module = { $fonso }, sohbetlerinde izin vermediğiniz { $module } modülünü bekliyor
+fonso_waits_for_module_more = Orada izin verin veya { $fonso } için başka bir persona seçin.
+fonso_without_account = { $fonso } çalışamıyor, çünkü modeli için boş hesap yok
+fonso_without_account_more = Mesajlar saklanıyor. Bir hesap boşalınca veya başka bir model seçtiğinizde hemen gönderilecek.
+fonsos_reported_elsewhere = { $computer ->
+        [here] Bu bilgisayardaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+        [unnamed] Bir bilgisayardaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+       *[other] { $computer } bilgisayarındaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+    }
+fonsos_reported_elsewhere_more = Bu olağan bir taşınma değil, bu yüzden hiçbirinin sohbeti sonlandırılmadı. Her birinin nerede çalıştığını kendi sayfasında görebilirsiniz. Biri gerçekten taşındıysa, taşınma bitince { -agent-coordination } bölümünü yeniden başlatın.
+fonsos_without_chat = { $fonsos } yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+hire_again_approve = { $name }, personanın değişen yüklemesiyle işe alınsın mı?
+hire_changed = Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
+hire_fonso = { $name } adlı yeni bir Fonso işe alınsın mı?
+hire_lives_on = Yeni Fonso { $on } bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
+hire_model = Model: { $model }.
+hire_persona = Persona: { $persona }.
+hire_program = Program: { $program }.
+hire_purpose = Amaç:
+hire_starts_in = Başlayacağı klasör: { $folder }.
+hire_tag = Etiket: { $tag }.
+hire_workspace_head = { $name } adlı yeni bir çalışma alanı sorumlusu işe alınsın mı?
+hook_answer_add = Modelin yanıtlarını okuyabilir ve onlara metin ekleyebilir.
+hook_answer_read = Modelin yanıtlarını okuyabilir.
+hook_call_ask = Bir araç çağrısı çalışmadan önce size sorabilir.
+hook_call_change = Bir araç çağrısını, çalışmadan önce değiştirebilir.
+hook_call_stop = Bir araç çağrısını, çalışmadan önce durdurabilir.
+hook_message_add = Mesajlarınızı okuyabilir ve onlara metin ekleyebilir.
+hook_message_change = Mesajlarınızı okuyabilir ve model görmeden önce değiştirebilir.
+hook_message_read = Mesajlarınızı okuyabilir.
+hook_new = Yeni:
+hook_only_count = Yalnızca { $count } araç için.
+hook_only_tools = Yalnızca şunlar için: { $tools }.
+hook_result_add = Araçların döndürdüğü sonuçları okuyabilir ve onlara metin ekleyebilir.
+hook_result_change = Araçların döndürdüğü sonuçları okuyabilir ve model veya bir program görmeden önce değiştirebilir.
+hook_result_read = Araçların döndürdüğü sonuçları okuyabilir.
+hook_tools = { $what ->
+        [call_stop] Durdurabileceği araç çağrıları
+        [call_ask] Size sorabileceği araç çağrıları
+        [call_change] Değiştirebileceği araç çağrıları
+        [result_change] Sonuçlarını okuyup değiştirebileceği araçlar
+        [result_add] Sonuçlarını okuyup metin ekleyebileceği araçlar
+       *[result_read] Sonuçlarını okuyabileceği araçlar
+    }
+hook_until_removed = Bu izin, { $on } bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+hook_waits_calls = Modül çalışmıyorsa bu araç çağrıları çalışmaz.
+hook_waits_messages = Modül çalışmıyorsa mesajlarınız gönderilemez.
+hook_waits_results = Modül çalışmıyorsa model, bu araçların sonuçlarını alamaz.
+import_brought_nothing = { $chats ->
+        [0] Aktarılamadı: projelerinizin bellek kayıtları ve notları
+        [1] Sohbet aktarılamadı
+       *[other] { $chats } sohbetin hiçbiri aktarılamadı
+    }
+import_brought_nothing_more = { $again ->
+        [yes] Nedenini içe aktarma sayfasında görüp yeniden deneyin.
+       *[no] Nedenini içe aktarma sayfasında görebilirsiniz.
+    }
+import_finished = { $computer ->
+        [here] { $chats ->
+            [0] Artık burada: projelerinizin bellek kayıtları ve notları
+            [1] Sohbet artık burada
+           *[other] { $chats } sohbetin hepsi artık burada
+        }
+        [unnamed] { $chats ->
+            [0] Aktarıldı: projelerinizin bellek kayıtları ve notları
+            [1] Sohbet aktarıldı
+           *[other] { $chats } sohbetin hepsi aktarıldı
+        }
+       *[other] { $chats ->
+            [0] Artık { $computer } bilgisayarında: projelerinizin bellek kayıtları ve notları
+            [1] Sohbet artık { $computer } bilgisayarında
+           *[other] { $chats } sohbetin hepsi artık { $computer } bilgisayarında
+        }
+    }
+import_finished_in_part = { $chats } sohbetten { $ready } tanesi aktarıldı
+import_finished_in_part_more = { $again ->
+        [yes] Diğerlerinin neden kaldığını içe aktarma sayfasında görüp onları yeniden deneyin.
+       *[no] Diğerlerinin neden kaldığını içe aktarma sayfasında görebilirsiniz.
+    }
+import_finished_more = Bu projelerdeki her Fonso bunları kullanabilir.
+import_long_chats = Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
+import_projects_failed = { $projects ->
+        [1] Bir projenin bellek kayıtları ve notları aktarılamadı.
+       *[other] { $projects } projenin bellek kayıtları ve notları aktarılamadı.
+    }
+import_projects_in_part = Bellek kayıtları ve notları aktarılan projeler: { $ready } / { $projects }
+import_projects_missing = { $computer ->
+        [here] { $chats ->
+            [1] Sohbet artık burada, ama eksik kalanlar var
+           *[other] { $chats } sohbetin hepsi artık burada, ama eksik kalanlar var
+        }
+        [unnamed] { $chats ->
+            [1] Sohbet aktarıldı, ama eksik kalanlar var
+           *[other] { $chats } sohbetin hepsi aktarıldı, ama eksik kalanlar var
+        }
+       *[other] { $chats ->
+            [1] Sohbet artık { $computer } bilgisayarında, ama eksik kalanlar var
+           *[other] { $chats } sohbetin hepsi artık { $computer } bilgisayarında, ama eksik kalanlar var
+        }
+    }
+import_see_why = { $again ->
+        [yes] Nedenini içe aktarma sayfasında görüp orada yeniden deneyin.
+       *[no] Nedenini içe aktarma sayfasında görebilirsiniz.
+    }
+install_persona = Persona { $name } { $version }:
+install_persona_needed = Persona { $name } { $version } (başka bir persona bunun üzerine kurulu):
+install_role = Yardımcı ajan rolü { $name } { $version }:
+install_skill = Beceri { $name } { $version }:
+message_delivered_late = { $fonso } için yazdığınız mesaj aslında ulaşmış
+message_delivered_late_more = { $computer ->
+        [here] { $to ->
+            [missing] Diğer bilgisayar mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi.
+            [unnamed] Diğer bilgisayar mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi.
+           *[other] { $to } mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi.
+        }
+        [unnamed] { $to ->
+            [missing] Diğer bilgisayar mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi.
+            [unnamed] Diğer bilgisayar mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi.
+           *[other] { $to } mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi.
+        }
+       *[other] { $to ->
+            [missing] Diğer bilgisayar mesajı zamanında almış, { $computer } ise bunu ancak şimdi öğrendi.
+            [unnamed] Diğer bilgisayar mesajı zamanında almış, { $computer } ise bunu ancak şimdi öğrendi.
+           *[other] { $to } mesajı zamanında almış, { $computer } ise bunu ancak şimdi öğrendi.
+        }
+    } Yeniden göndermeyin.
+message_not_delivered = Mesajınız { $fonso } adlı Fonsoya ulaşmadı
+message_not_delivered_file = { $to ->
+        [missing] { $fonso } başka bir bilgisayarda çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor.
+        [unnamed] { $fonso } başka bir bilgisayarda çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor.
+       *[other] { $fonso }, { $to } bilgisayarında çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor.
+    } Mesajı bunun yerine Alfonso uygulamasında, { $fonso } ile olan sohbetinizde gönderin.
+message_not_delivered_long = { $to ->
+        [missing] { $fonso } başka bir bilgisayarda çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun.
+        [unnamed] { $fonso } başka bir bilgisayarda çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun.
+       *[other] { $fonso }, { $to } bilgisayarında çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun.
+    } Mesajı bölün veya Alfonso uygulamasında, { $fonso } ile olan sohbetinizde gönderin.
+message_not_delivered_offline = { $to ->
+        [missing] { $fonso } başka bir bilgisayarda çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
+        [unnamed] { $fonso } başka bir bilgisayarda çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
+       *[other] { $fonso }, { $to } bilgisayarında çalışıyor ve o bilgisayara { $waited } boyunca ulaşılamadı.
+    } Bilgisayar açılınca mesajınızı yeniden gönderin.
+module = Modül
+module_as_before_until_answer = Siz cevap verene kadar { $module } yalnızca daha önce izin verdiklerinizi yapar.
+module_unused_until_answer = Siz cevap verene kadar { $module } hiçbir sohbette kullanılmaz.
+move_unconfirmed = { $to ->
+        [missing] { $fonso } için başka bir bilgisayara taşınma tamamlanmadı
+        [unnamed] { $fonso } için başka bir bilgisayara taşınma tamamlanmadı
+       *[other] { $fonso } için { $to } bilgisayarına taşınma tamamlanmadı
+    }
+move_unconfirmed_more = Fonso artık orada çalışıyor, ama o bilgisayar tüm verilerin ulaştığını henüz doğrulamadı. { $computer ->
+        [here] Buradaki kopya olduğu gibi kalıyor.
+        [unnamed] Eski bilgisayardaki kopya olduğu gibi kalıyor.
+       *[other] { $computer } bilgisayarındaki kopya olduğu gibi kalıyor.
+    }
+program = Program
+program_takes_no_messages = { $module } mesajları almıyor
+program_takes_no_messages_more = { $fonsos } için gelen mesajlar { $stuck } boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+records_set_back = { -cortexkit } kayıtları eski bir duruma döndü
+records_set_back_more = Şu iki zaman arasında olanlar eksik: { $from } ve { $to }. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
+retire_fonso = İşe alınmış Fonso { $fonso } emekli edilsin mi?
+retire_means = Emekliliğin geri dönüşü yok. Fonsonun sohbeti silinir, işleri durur ve soruları kapanır. Bu yüzden sohbetten hâlâ ihtiyaç duyduklarınızı önce kaydedin.
+room_copy_removed = { $computer ->
+        [here] “{ $room }” odası artık bu bilgisayarda yok: kopyası yeniden oluşturulamadı
+        [unnamed] “{ $room }” odası artık bir bilgisayarda yok: kopyası yeniden oluşturulamadı
+       *[other] “{ $room }” odası artık { $computer } bilgisayarında yok: kopyası yeniden oluşturulamadı
+    }
+room_flows_again = Mesajlar yeniden iletiliyor.
+room_gets_nothing = { $computer ->
+        [here] “{ $room }” odasına artık diğer bilgisayarlarınızdan mesaj gelmiyor
+        [unnamed] “{ $room }” odasına artık mesaj gelmiyor: bir bilgisayar diğerlerinden mesaj alamıyor
+       *[other] “{ $room }” odasına artık mesaj gelmiyor: { $computer } diğer bilgisayarlarınızdan mesaj alamıyor
+    }
+room_holds_posts = “{ $room }” odasındaki mesajlar bekletiliyor
+room_holds_posts_more = On dakikadır bazı üyelerin hangi bilgisayarda olduğu bilinmiyor. Bu belli olur olmaz mesajlar gönderilecek.
+room_only_here = { $computer ->
+        [here] “{ $room }” odası artık yalnızca bu bilgisayarda, tüm geçmişiyle birlikte
+        [unnamed] “{ $room }” odası artık yalnızca tek bir bilgisayarda, tüm geçmişiyle birlikte
+       *[other] “{ $room }” odası artık yalnızca { $computer } bilgisayarında, tüm geçmişiyle birlikte
+    }
+room_only_here_more = Odadaki yeni mesajlar artık diğer bilgisayarlarınıza ulaşmıyor.
+room_partly_rebuilt = { $computer ->
+        [here] “{ $room }” odası bu bilgisayarda yalnızca kısmen yeniden oluşturuldu
+        [unnamed] “{ $room }” odası bir bilgisayarda yalnızca kısmen yeniden oluşturuldu
+       *[other] “{ $room }” odası { $computer } bilgisayarında yalnızca kısmen yeniden oluşturuldu
+    }
+room_partly_rebuilt_more = { $before ->
+        [missing] Geri gelen mesaj sayısı: { $back }.
+       *[other] Geri gelen mesaj sayısı: { $before } mesajdan { $back }.
+    } { $computer ->
+        [here] Diğerleri bu bilgisayarda artık okunamıyor.
+        [unnamed] Diğerleri o bilgisayarda artık okunamıyor.
+       *[other] Diğerleri { $computer } bilgisayarında artık okunamıyor.
+    }
+room_paused_damaged = “{ $room }” odası duraklatıldı
+room_paused_damaged_more = Başka bir bilgisayardan gelen bir mesaj bozulmuş, ondan sonrakiler bekliyor.
+room_posts_carried = { $computer ->
+        [here] Yalnızca bu bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var.
+        [unnamed] Yalnızca o bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var.
+       *[other] Yalnızca { $computer } bilgisayarında olan mesajlar artık diğer bilgisayarlarınızda da var.
+    }
+room_rebuilt = { $computer ->
+        [here] “{ $room }” odası bu bilgisayarda yeniden oluşturuldu
+        [unnamed] “{ $room }” odası bir bilgisayarda yeniden oluşturuldu
+       *[other] “{ $room }” odası { $computer } bilgisayarında yeniden oluşturuldu
+    }
+room_rebuilt_more = Bilgisayarlarınızın paylaştığı tüm mesajlar içinde.
+room_still_damaged = { $computer ->
+        [here] “{ $room }” odası bu bilgisayarda hâlâ bozuk
+        [unnamed] “{ $room }” odası bir bilgisayarda hâlâ bozuk
+       *[other] “{ $room }” odası { $computer } bilgisayarında hâlâ bozuk
+    }
+room_still_damaged_more = { $computer ->
+        [here] Buradaki mesajlar değişmedi.
+        [unnamed] Oradaki mesajlar değişmedi.
+       *[other] { $computer } bilgisayarındaki mesajlar değişmedi.
+    }
+room_why = { $why ->
+        [incomplete] Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
+        [gap] Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor.
+        [unreadable] Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi.
+       *[not_received] Ortak geçmiş eksik veya okunamaz halde ulaştı.
+    }
+rooms_not_allowed = { $computer ->
+        [here] Bu bilgisayarın ortak odalara girme izni yok
+        [unnamed] Bir bilgisayarınızın ortak odalara girme izni yok
+       *[other] { $computer } bilgisayarının ortak odalara girme izni yok
+    }
+rooms_not_allowed_more = Oradaki ortak odalara diğer bilgisayarlardan mesaj gelmiyor.
+rooms_paused_identity = { $computer ->
+        [here] Ortak odalar bu bilgisayarda duraklatıldı
+        [unnamed] Ortak odalar bir bilgisayarda duraklatıldı
+       *[other] Ortak odalar { $computer } bilgisayarında duraklatıldı
+    }
+rooms_paused_identity_more = { $computer ->
+        [here] Odalar bu bilgisayarı başka bir kimlikle tanıyor.
+        [unnamed] Odalar o bilgisayarı başka bir kimlikle tanıyor.
+       *[other] Odalar { $computer } bilgisayarını başka bir kimlikle tanıyor.
+    }
+rooms_stuck = { $computer ->
+        [here] Ortak odalardaki mesajlar bu bilgisayardan çıkamıyor
+        [unnamed] Ortak odalardaki mesajlar bir bilgisayarınızdan çıkamıyor
+       *[other] Ortak odalardaki mesajlar { $computer } bilgisayarından çıkamıyor
+    }
+rooms_stuck_more = Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
+runs_scripts = Çalıştırdığı betikler: { $scripts }
+spend_limit_too_little_left = { $period ->
+        [day] Harcama sınırı sonraki adıma yetmeyebilir: günde { $limit }
+        [month] Harcama sınırı sonraki adıma yetmeyebilir: ayda { $limit }
+       *[other] Harcama sınırı sonraki adıma yetmeyebilir: her dönem { $limit }
+    }
+spend_limit_too_little_left_more = { $covers ->
+        [everything] Sınır, tüm ücretli işleri sayıyor.
+        [fonso] { $name ->
+            [missing] Sınır, Fonsolarınızdan birinin harcamalarını sayıyor.
+           *[other] Sınır, { $name } adlı Fonsonun harcamalarını sayıyor.
+        }
+        [project] { $name ->
+            [missing] Sınır, projelerinizden birinin harcamalarını sayıyor.
+           *[other] Sınır, { $name } projesinin harcamalarını sayıyor.
+        }
+        [sign_in] { $name ->
+            [missing] Sınır, bağlı hesaplarınızdan biriyle yapılan harcamaları sayıyor.
+           *[other] Sınır, { $name } bağlı hesabıyla yapılan harcamaları sayıyor.
+        }
+       *[other] Sınır, ücretli işlerinizin bir bölümünü sayıyor.
+    } Kalan: { $left }. Kullanılan veya süren işler için ayrılan: { $used }. Başka işler bitince, siz sınırı yükseltince veya sınır sıfırlanınca iş kendiliğinden devam edecek. Sıfırlanma: { $resets }.
+spend_limit_used_up = { $period ->
+        [day] Harcama sınırınız doldu: günde { $limit }
+        [month] Harcama sınırınız doldu: ayda { $limit }
+       *[other] Harcama sınırınız doldu: her dönem { $limit }
+    }
+spend_limit_used_up_more = { $covers ->
+        [everything] Sınır, tüm ücretli işleri sayıyor.
+        [fonso] { $name ->
+            [missing] Sınır, Fonsolarınızdan birinin harcamalarını sayıyor.
+           *[other] Sınır, { $name } adlı Fonsonun harcamalarını sayıyor.
+        }
+        [project] { $name ->
+            [missing] Sınır, projelerinizden birinin harcamalarını sayıyor.
+           *[other] Sınır, { $name } projesinin harcamalarını sayıyor.
+        }
+        [sign_in] { $name ->
+            [missing] Sınır, bağlı hesaplarınızdan biriyle yapılan harcamaları sayıyor.
+           *[other] Sınır, { $name } bağlı hesabıyla yapılan harcamaları sayıyor.
+        }
+       *[other] Sınır, ücretli işlerinizin bir bölümünü sayıyor.
+    } Kullanılan veya süren işler için ayrılan: { $used }. Sınır sıfırlanana veya siz sınırı yükseltene kadar ücretli işler reddedilecek. Sıfırlanma: { $resets }.
+turn_too_long = Son istek yaklaşık { $requested } token uzunluğundaydı. Model en fazla { $window } token alabiliyor.
+turn_too_long_unknown = Son istek, modelin alabileceğinden uzundu.
+work_stuck = { $kind ->
+        [worker] { $fonso } için çalışan bir yardımcı ajan takıldı
+        [research] { $fonso } için yapılan bir araştırma takıldı
+        [review] { $fonso } için yapılan bir Athena incelemesi takıldı
+       *[other] { $fonso } için yapılan bir iş takıldı
+    }
+work_stuck_more = { $stuck } boyunca hiç ilerleme olmadı ve { $fonso } iki uyarıya rağmen sorunu çözmedi. Bunu { $fonso } ile konuşun.
+work_waits_for_any_room = İşler boş bir model bekliyor
+work_waits_for_any_room_more = { $count ->
+        [1] Bir görev bekliyor.
+       *[other] { $count } görev bekliyor.
+    } Beklemenin başlangıcı: { $since }. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: { $next }. İş kendiliğinden devam edecek.
+work_waits_for_room = İşler { $model } modelinin boşalmasını bekliyor
+work_waits_for_room_more = { $count ->
+        [1] Bir görev bekliyor.
+       *[other] { $count } görev bekliyor.
+    } Beklemenin başlangıcı: { $since }. Sonraki deneme: { $next }. İş kendiliğinden devam edecek.

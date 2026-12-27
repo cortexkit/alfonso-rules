@@ -47,7 +47,13 @@ effort_unavailable
         help: Başka bir düşünme düzeyi veya başka bir model seçin.
 
 engine_unavailable
-    all: Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
+    all: Modellerinizden hiçbiri şu anda bir kaydı metne dönüştüremiyor.
+    kind stream_transcribe: Modellerinizden hiçbiri şu anda konuşmayı anında metne dönüştüremiyor.
+    kind synthesize: Modellerinizden hiçbiri şu anda metin seslendiremiyor.
+    kind image: Modellerinizden hiçbiri şu anda resim oluşturamıyor.
+    kind video: Modellerinizden hiçbiri şu anda video oluşturamıyor.
+    kind realtime: Modellerinizden hiçbiri şu anda sesli arama yapamıyor.
+    without kind: Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
 
 keys_withheld
     all: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.

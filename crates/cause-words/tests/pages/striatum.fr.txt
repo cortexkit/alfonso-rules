@@ -47,7 +47,13 @@ effort_unavailable
         help: Choisissez un autre niveau ou un autre modèle.
 
 engine_unavailable
-    all: Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
+    all: Aucun de vos modèles ne peut convertir un enregistrement en texte en ce moment.
+    kind stream_transcribe: Aucun de vos modèles ne peut convertir la voix en texte en direct en ce moment.
+    kind synthesize: Aucun de vos modèles ne peut lire un texte à voix haute en ce moment.
+    kind image: Aucun de vos modèles ne peut créer d’images en ce moment.
+    kind video: Aucun de vos modèles ne peut créer de vidéos en ce moment.
+    kind realtime: Aucun de vos modèles ne peut prendre un appel vocal en ce moment.
+    without kind: Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
 
 keys_withheld
     all: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.

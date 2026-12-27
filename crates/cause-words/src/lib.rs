@@ -4,7 +4,7 @@
 //! sentence needs. [`tell`] turns them into sentences. A code that these words don't know, because the program is newer than the app,
 //! gets the general sentence of its group.
 //!
-//! An approval never shows a cause or a general fallback. Its own texts are [`Phrase`]s, read by `card-words` all together or not at all.
+//! An approval or a notice never shows a cause or a general fallback. Its own texts are [`Phrase`]s, read by `card-words` all together or not at all.
 //!
 //! ```
 //! use cause_words::{Asked, Causes, Reader, Where, tell};

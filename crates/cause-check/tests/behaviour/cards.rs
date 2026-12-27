@@ -61,7 +61,7 @@ fn card_proof_shows_each_cards_first_difference_or_unreadable_member() {
     assert_eq!(
         String::from_utf8_lossy(&output.stdout),
         format!(
-            "{}: prompt differs at character 32\n  Filed: \"Go over the daily limit by $0.04?\"\n  Words: \"Go over the daily limit by $0.0375?\"\n{}: prompt: a card text has no words\n",
+            "{}: prompt differs at character 32\n  Filed: \"Go over the daily limit by $0.04?\"\n  Words: \"Go over the daily limit by $0.0375?\"\n{}: prompt: a text has no words\n",
             folder.join("0.json").display(),
             folder.join("1.json").display()
         )

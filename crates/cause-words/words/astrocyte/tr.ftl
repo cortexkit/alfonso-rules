@@ -197,7 +197,7 @@ media_limit = { $period ->
         }
     }
 media_reservation = Tahmini maliyet: { $estimate }. Bunun için { $reserve } ayrılacak.
-media_title = Medya harcamasını onaylayın
+media_title = Medya harcaması için onay
 model = Model
 monthly_limit = Aylık sınır
 need_approval = Onay neden gerekiyor

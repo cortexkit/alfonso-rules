@@ -47,7 +47,13 @@ effort_unavailable
         help: 请选择另一个思考强度或另一个模型。
 
 engine_unavailable
-    all: 你用于图像、视频和语音的模型目前都做不了这件事。
+    all: 你的模型目前都无法把录音转成文字。
+    kind stream_transcribe: 你的模型目前都无法把语音实时转成文字。
+    kind synthesize: 你的模型目前都无法朗读文字。
+    kind image: 你的模型目前都无法生成图像。
+    kind video: 你的模型目前都无法生成视频。
+    kind realtime: 你的模型目前都无法进行语音通话。
+    without kind: 你用于图像、视频和语音的模型目前都做不了这件事。
 
 keys_withheld
     all: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。

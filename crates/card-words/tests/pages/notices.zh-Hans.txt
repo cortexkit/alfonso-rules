@@ -1,0 +1,791 @@
+Only the titles, on a phone, from Studio
+
+“Key Guard”已在 Studio 上关闭
+“Key Guard”已从 Studio 上移除
+Mara 的聊天没有开始
+Mara 的聊天拒收消息
+Mara 自己的文件留在了 Studio 上
+Mara 正在等你批准它的文件夹
+Mara 收不到消息
+发给 Mara 的消息已暂缓
+Mara 需要你登录
+Mara 正在等待重新检查费用
+Mara 已恢复运行，等待中的消息正在送出
+Mara 无法回复：最近 3 次回复都因出错而结束
+Mara 在等你回答，已等待 1 minute
+Mara 正在等待“Key Guard”，而你没有允许它用于这些聊天
+Mara 无法运行，因为没有空闲的账户可用于它的模型
+Studio 上的多个 Fonso 同时被报告在另一台电脑上
+3 个聊天都没有导入
+3 个聊天中，已导入 1 个
+3 个项目中，已导入 1 个项目的记忆和笔记
+聊天已在 Studio 上，但有些内容没有导入
+Mara 迁移到另一台电脑的过程尚未完成
+消息无法送达“Key Guard”
+CortexKit 的记录退回到了较早的状态
+支出限额可能不够下一个步骤：每天 $5.00
+支出限额已用完：每月 $5.00
+Mara 的一个辅助智能体卡住了
+工作正在等待空闲的模型
+工作正在等待 Example Model 空出来
+CortexKit 的记录退回到了较早的状态
+Mara 继续使用 Claude Code
+Mara 更换到 OpenCode 时中途停止了
+OpenCode 还没有为 Mara 准备好
+“Key Guard”已在 Studio 上关闭
+“Key Guard”已从 Studio 上移除
+Mara 自己的文件仍在 Studio 上
+发给 Mara 的消息已暂缓
+Mara 无法回复：最近 3 次回复都因出错而结束
+Mara 无法回复：最近 4 次回复都因出错而结束
+你的项目的记忆和笔记未能导入
+聊天已在 Studio 上
+3 个聊天已全部在 Studio 上
+你的项目的记忆和笔记已在 Studio 上
+12 个聊天已全部在 Studio 上，但有些内容没有导入
+你发给 Mara 的消息其实已送达
+你的消息未能送达 Mara
+Mara 迁移到 Laptop 的过程尚未完成
+消息无法送达“第三方智能体程序”
+聊天室“Garden plans”已不在 Studio 上：副本无法重建
+Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消息
+聊天室“Garden plans”有消息暂缓发送
+聊天室“Garden plans”现在只在 Studio 上，历史记录完整保留
+聊天室“Garden plans”在 Studio 上只重建了一部分
+聊天室“Garden plans”已暂停
+聊天室“Garden plans”已在 Studio 上重建
+聊天室“Garden plans”在 Studio 上仍然损坏
+Studio 没有进入共享聊天室的权限
+共享聊天室在 Studio 上已暂停
+共享聊天室中的消息无法从 Studio 发出
+支出限额可能不够下一个步骤：每月 $5.00
+支出限额可能不够下一个步骤：每个周期 $5.00
+Mara 的一项研究卡住了
+Mara 的一次 Athena 审阅卡住了
+Mara 的一项工作卡住了
+
+=== chat-module-gone
+--- on that computer
+“Key Guard”已在这台电脑上关闭
+    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+
+--- on a phone, from Studio
+“Key Guard”已在 Studio 上关闭
+    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+
+--- on a phone, from a computer without a name
+“Key Guard”已在一台电脑上关闭
+    你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+
+=== chat-module-gone-needed
+--- on that computer
+“Key Guard”已从这台电脑上移除
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from Studio
+“Key Guard”已从 Studio 上移除
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from a computer without a name
+“Key Guard”已从一台电脑上移除
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个模块的情况下继续。
+
+=== fonso-chat-not-started
+--- on that computer
+Mara 的聊天没有开始
+    等待中的消息会保留。一小时内会再试一次；如果你更改模型或项目文件夹，会立即重试。
+    | The runner is shutting down.
+
+=== fonso-chat-refuses-messages
+--- on that computer
+Mara 的聊天拒收消息
+    等待中的 2 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 Mara 的设置后，会再试一次。
+    | The runner is shutting down.
+
+=== fonso-files-stayed
+--- on that computer
+Mara 自己的文件留在了这台电脑上
+    它们在 /workspace/example 中。请把需要的文件复制到新电脑上，并在那里问 Mara 它在哪个文件夹中工作。
+
+--- on a phone, from Studio
+Mara 自己的文件留在了 Studio 上
+    它们在 /workspace/example 中。请把需要的文件复制到新电脑上，并在那里问 Mara 它在哪个文件夹中工作。
+
+--- on a phone, from a computer without a name
+Mara 自己的文件留在了原来的电脑上
+    它们在 /workspace/example 中。请把需要的文件复制到新电脑上，并在那里问 Mara 它在哪个文件夹中工作。
+
+=== fonso-folder-not-approved
+--- on that computer
+Mara 正在等你批准它的文件夹
+    等待中的 2 条消息都会保留。你在项目中批准这个文件夹后，消息会立即全部送出。
+
+=== fonso-gets-no-messages
+--- on that computer
+Mara 收不到消息
+    运行这个聊天的程序一直拒收消息。等待中的 2 条消息都会保留，并会重试。
+    | The runner is shutting down.
+
+=== fonso-messages-on-hold
+--- on that computer
+发给 Mara 的消息已暂缓
+    运行这个聊天的程序拒收了这些消息，重试没有用。等待中的 2 条消息都会保留。聊天重新设置后，消息会全部送出，例如在 Mara 更换程序时。
+    | The runner is shutting down.
+
+=== fonso-needs-sign-in
+--- on that computer
+Mara 需要你登录
+    模型来自 OpenAI，而这台电脑上没有登录 OpenAI。请登录，或换用另一个模型。在此之前，消息会一直等待。
+
+--- on a phone, from Studio
+Mara 需要你登录
+    模型来自 OpenAI，而 Studio 上没有登录 OpenAI。请登录，或换用另一个模型。在此之前，消息会一直等待。
+
+--- on a phone, from a computer without a name
+Mara 需要你登录
+    模型来自 OpenAI，而那台电脑上没有登录 OpenAI。请登录，或换用另一个模型。在此之前，消息会一直等待。
+
+=== fonso-needs-spending-check
+--- on that computer
+Mara 正在等待重新检查费用
+    之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 Mara 发消息。届时会重新检查费用。
+
+=== fonso-runs-again
+--- on that computer
+Mara 已恢复运行，等待中的消息正在送出
+
+=== fonso-turns-fail
+--- on that computer
+Mara 无法回复：最近 3 次回复都因出错而结束
+    开始时间：27 Dec, 09:50。在回复恢复正常之前，消息会一直等待。
+    | The provider did not answer.
+
+=== fonso-waits-for-answer
+--- on that computer
+Mara 在等你回答，已等待 1 minute
+    | Can I ship {this}?
+
+=== fonso-waits-for-module
+--- on that computer
+Mara 正在等待“Key Guard”，而你没有允许它用于这些聊天
+    请在那里允许它，或让 Mara 换用另一个角色设定。
+
+=== fonso-without-account
+--- on that computer
+Mara 无法运行，因为没有空闲的账户可用于它的模型
+    消息会保留。一有账户空闲，或你换了另一个模型，消息就会送出。
+
+=== fonsos-reported-elsewhere
+--- on that computer
+这台电脑上的多个 Fonso 同时被报告在另一台电脑上
+    这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
+
+--- on a phone, from Studio
+Studio 上的多个 Fonso 同时被报告在另一台电脑上
+    这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
+
+--- on a phone, from a computer without a name
+一台电脑上的多个 Fonso 同时被报告在另一台电脑上
+    这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
+
+=== import-brought-nothing
+--- on that computer
+3 个聊天都没有导入
+    有一个项目的记忆和笔记未能导入。请在导入页面查看停止的原因，然后重试。
+
+=== import-finished-in-part
+--- on that computer
+3 个聊天中，已导入 1 个
+    请在导入页面查看其余聊天停止的原因。较长的聊天可能需要几分钟才能显示全部消息。
+
+=== import-projects-in-part
+--- on that computer
+3 个项目中，已导入 1 个项目的记忆和笔记
+    请在导入页面查看原因。
+
+=== import-projects-missing
+--- on that computer
+聊天已在这里，但有些内容没有导入
+    有一个项目的记忆和笔记未能导入。请在导入页面查看原因，并在那里重试。较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from Studio
+聊天已在 Studio 上，但有些内容没有导入
+    有一个项目的记忆和笔记未能导入。请在导入页面查看原因，并在那里重试。较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from a computer without a name
+聊天已导入，但有些内容没有导入
+    有一个项目的记忆和笔记未能导入。请在导入页面查看原因，并在那里重试。较长的聊天可能需要几分钟才能显示全部消息。
+
+=== move-unconfirmed
+--- on that computer
+Mara 迁移到另一台电脑的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。这里的副本会保持原样。
+
+--- on a phone, from Studio
+Mara 迁移到另一台电脑的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。Studio 上的副本会保持原样。
+
+--- on a phone, from a computer without a name
+Mara 迁移到另一台电脑的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。原来电脑上的副本会保持原样。
+
+=== program-takes-no-messages
+--- on that computer
+消息无法送达“Key Guard”
+    以下 Fonso 已有 10 minutes 没有收到消息：Mara和Sable。这些消息正在等待，恢复正常后就会送达。
+
+=== records-set-back
+--- on that computer
+CortexKit 的记录退回到了较早的状态
+    27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+    以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
+
+=== spend-limit-too-little-left
+--- on that computer
+支出限额可能不够下一个步骤：每天 $5.00
+    这项限额统计所有付费工作。剩余 $1.10。已使用或为进行中的工作预留 $3.90。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 10:10。
+
+=== spend-limit-used-up
+--- on that computer
+支出限额已用完：每月 $5.00
+    这项限额统计 Fonso Mara 的支出。已使用或为进行中的工作预留 $5.00。在限额重置或你提高限额之前，付费工作会被拒绝。重置时间：27 Dec, 10:10。
+
+=== work-stuck
+--- on that computer
+Mara 的一个辅助智能体卡住了
+    已有 1 minute 没有进展，Mara 在两次提醒后仍没有解决。请就此询问 Mara。
+
+=== work-waits-for-any-room
+--- on that computer
+工作正在等待空闲的模型
+    有一个任务正在等待。开始等待的时间：27 Dec, 09:50。这项工作可用的模型都在忙，或限额已用完。下次尝试：27 Dec, 10:10。工作会自动继续。
+
+=== work-waits-for-room
+--- on that computer
+工作正在等待 Example Model 空出来
+    有 2 个任务正在等待。开始等待的时间：27 Dec, 09:50。下次尝试：27 Dec, 10:10。工作会自动继续。
+
+=== alert-with-words
+--- on that computer
+CortexKit 的记录退回到了较早的状态
+    27 Dec, 09:50 至 27 Dec, 10:10 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+    以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
+
+=== change-not-possible-unknown-chat
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。“上下文与记忆管理”不认识这个 Fonso 的聊天，因此无法带上它的记忆。
+
+=== change-not-possible-memory-moving
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的记忆已经在迁移中。
+
+=== change-not-possible-memory-moved
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的记忆已经迁移到别处。
+
+=== change-not-possible-busy
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的聊天当时正忙于另一项工作。请过一段时间再试。
+
+=== change-not-possible-needs-an-answer
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 要先在聊天中回复一次，才能带上它的记忆。请给它发一条消息，然后重试。
+
+=== change-not-possible-memory-behind
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 最新的消息还没有进入它的记忆。请过几分钟再试。
+
+=== change-not-possible-summaries-off
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的聊天关闭了摘要，因此无法带上它的记忆。
+
+=== change-not-possible-other-change-open
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的聊天已有另一项更改尚未完成。
+
+=== change-not-possible-no-cut
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。目前无法安全地拆分这个 Fonso 的历史记录。请等它下一次回复后重试。
+
+=== change-not-possible-no-history
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的聊天还没有历史记录，因此没有内容可带。
+
+=== change-not-possible-memory-not-ready
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的记忆在 15 分钟内没有准备好。请过一段时间再试。
+
+=== change-not-possible-memory-refused
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。“上下文与记忆管理”在这个 Fonso 的记忆中发现了目前还不能带走的内容。
+
+=== change-not-possible-older-messages-differ
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这个 Fonso 的旧消息列表与上次更换时的不一致。在更新之前，重试没有用。
+
+=== change-not-possible-older-messages-not-saved
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。Claude Code 还不能为 OpenCode 保存这个 Fonso 的旧消息。
+
+=== change-not-possible-older-messages-not-read
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。OpenCode 还不能读取这个 Fonso 的旧消息。请更新 CortexKit，然后重试。
+
+=== change-not-possible-memory-left-behind
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。OpenCode 没有收到这个 Fonso 的记忆。请重试。如果又停在这里，Claude Code 需要更新。
+
+=== change-not-possible-other
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。没有迁移任何内容。这个 Fonso 的页面上有更多说明。
+
+=== change-part-refused
+--- on that computer
+Mara 继续使用 Claude Code
+    “上下文与记忆管理”拒绝了更换到 OpenCode 过程中的一个步骤，因此没有迁移任何内容。
+
+=== change-part-silent
+--- on that computer
+Mara 继续使用 Claude Code
+    “上下文与记忆管理”十分钟没有回应，因此放弃了更换到 OpenCode，没有迁移任何内容。
+
+=== change-part-not-understood
+--- on that computer
+Mara 继续使用 Claude Code
+    “上下文与记忆管理”的回应，这个版本的 CortexKit 读不了，因此放弃了更换到 OpenCode，没有迁移任何内容。
+
+=== change-stalled-summary
+--- on that computer
+Mara 继续使用 Claude Code
+    总结历史记录时，一小时没有进展，因此放弃了更换到 OpenCode。请过一段时间再试。
+
+=== change-stalled-check
+--- on that computer
+Mara 继续使用 Claude Code
+    对记忆的检查一小时内没有完成，因此放弃了更换到 OpenCode。请过一段时间再试。
+
+=== change-stalled-saving
+--- on that computer
+Mara 继续使用 Claude Code
+    保存旧消息时，一小时没有进展，因此放弃了更换到 OpenCode。请过一段时间再试。
+
+=== change-turn-paused-limit
+--- on that computer
+Mara 继续使用 Claude Code
+    有一条没写完的回复正在等待账户的限额重置，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
+
+=== change-turn-paused-spending
+--- on that computer
+Mara 继续使用 Claude Code
+    有一条没写完的回复正在等待你对支出限额作出决定，而更换程序只能在回复结束后开始。请作出决定，或停止那条回复，然后重试。
+
+=== change-turn-paused-sign-in
+--- on that computer
+Mara 继续使用 Claude Code
+    有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请登录，或停止那条回复，然后重试。
+
+=== change-turn-paused-other
+--- on that computer
+Mara 继续使用 Claude Code
+    有一条回复已暂停，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
+
+=== change-turn-too-long
+--- on that computer
+Mara 继续使用 Claude Code
+    15 分钟后仍在回复，因此放弃了更换到 OpenCode。请等回复结束后重试。
+
+=== change-stuck
+--- on that computer
+Mara 更换到 OpenCode 时中途停止了
+    在更换完成之前，消息会一直等待。请打开 Mara 的页面查看停止的原因，并在那里重试。
+
+=== change-waits
+--- on that computer
+OpenCode 还没有为 Mara 准备好
+    聊天已保存。OpenCode 一有回应，更换就会自动继续。你不需要做任何事。
+
+=== chat-module-gone-needed-by-one
+--- on that computer
+“Key Guard”已在这台电脑上关闭
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from Studio
+“Key Guard”已在 Studio 上关闭
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from a computer without a name
+“Key Guard”已在一台电脑上关闭
+    以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：Mara。你的其他聊天会在没有这个模块的情况下继续。
+
+=== chat-module-gone-needed-by-somebody
+--- on that computer
+“Key Guard”已从这台电脑上移除
+    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from Studio
+“Key Guard”已从 Studio 上移除
+    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+
+--- on a phone, from a computer without a name
+“Key Guard”已从一台电脑上移除
+    有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+
+=== fonso-files-kept
+--- on that computer
+Mara 自己的文件仍在这台电脑上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+--- on a phone, from Studio
+Mara 自己的文件仍在 Studio 上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+--- on a phone, from a computer without a name
+Mara 自己的文件仍在一台电脑上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+=== fonso-messages-on-hold-one
+--- on that computer
+发给 Mara 的消息已暂缓
+    运行这个聊天的程序拒收了这些消息，重试没有用。等待中的消息会保留。聊天重新设置后，消息会全部送出，例如在 Mara 更换程序时。
+
+=== fonso-turns-fail-chat-too-long
+--- on that computer
+Mara 无法回复：最近 3 次回复都因出错而结束
+    开始时间：27 Dec, 09:50。在回复恢复正常之前，消息会一直等待。
+    上一次请求约有 1,043,000 个 token，超过了模型能接收的 1,000,000 个。
+
+=== fonso-turns-fail-chat-too-long-unknown
+--- on that computer
+Mara 无法回复：最近 4 次回复都因出错而结束
+    开始时间：27 Dec, 09:50。在回复恢复正常之前，消息会一直等待。
+    上一次请求超过了模型能接收的长度。
+
+=== import-brought-nothing-of-projects
+--- on that computer
+你的项目的记忆和笔记未能导入
+    请在导入页面查看停止的原因。
+
+=== import-finished-one-chat
+--- on that computer
+聊天已在这里
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from Studio
+聊天已在 Studio 上
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from a computer without a name
+聊天已导入
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+=== import-finished-several-chats
+--- on that computer
+3 个聊天已全部在这里
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from Studio
+3 个聊天已全部在 Studio 上
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from a computer without a name
+3 个聊天已全部导入
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+=== import-finished-only-projects
+--- on that computer
+你的项目的记忆和笔记已在这里
+    这些项目中的每个 Fonso 都可以使用它们。
+
+--- on a phone, from Studio
+你的项目的记忆和笔记已在 Studio 上
+    这些项目中的每个 Fonso 都可以使用它们。
+
+--- on a phone, from a computer without a name
+你的项目的记忆和笔记已导入
+    这些项目中的每个 Fonso 都可以使用它们。
+
+=== import-projects-missing-of-several
+--- on that computer
+12 个聊天已全部在这里，但有些内容没有导入
+    有 2 个项目的记忆和笔记未能导入。请在导入页面查看原因。较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from Studio
+12 个聊天已全部在 Studio 上，但有些内容没有导入
+    有 2 个项目的记忆和笔记未能导入。请在导入页面查看原因。较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from a computer without a name
+12 个聊天已全部导入，但有些内容没有导入
+    有 2 个项目的记忆和笔记未能导入。请在导入页面查看原因。较长的聊天可能需要几分钟才能显示全部消息。
+
+=== message-delivered-late
+--- on that computer
+你发给 Mara 的消息其实已送达
+    Laptop 及时收到了消息，但这台电脑现在才得知。请不要再次发送。
+
+--- on a phone, from Studio
+你发给 Mara 的消息其实已送达
+    Laptop 及时收到了消息，但 Studio 现在才得知。请不要再次发送。
+
+--- on a phone, from a computer without a name
+你发给 Mara 的消息其实已送达
+    Laptop 及时收到了消息，但转发消息的电脑现在才得知。请不要再次发送。
+
+=== message-delivered-late-nameless
+--- on that computer
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但这台电脑现在才得知。请不要再次发送。
+
+--- on a phone, from Studio
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但 Studio 现在才得知。请不要再次发送。
+
+--- on a phone, from a computer without a name
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但转发消息的电脑现在才得知。请不要再次发送。
+
+=== message-not-delivered-offline
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在 Laptop 上运行，而那台电脑已有 3 days 无法连接。等它开机后，请重新发送你的消息。
+    | Can you look at the draft before
+
+=== message-not-delivered-file
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在 Laptop 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 Mara 的聊天里发送。
+
+=== message-not-delivered-long
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 Mara 的聊天里发送。
+
+=== move-unconfirmed-to-a-named-one
+--- on that computer
+Mara 迁移到 Laptop 的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。这里的副本会保持原样。
+
+--- on a phone, from Studio
+Mara 迁移到 Laptop 的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。Studio 上的副本会保持原样。
+
+--- on a phone, from a computer without a name
+Mara 迁移到 Laptop 的过程尚未完成
+    这个 Fonso 已在那里运行，但那台电脑还没有确认已收到全部数据。原来电脑上的副本会保持原样。
+
+=== our-own-program-takes-no-messages
+--- on that computer
+消息无法送达“第三方智能体程序”
+    以下 Fonso 已有 10 minutes 没有收到消息：Mara。这些消息正在等待，恢复正常后就会送达。
+
+=== room-copy-removed
+--- on that computer
+聊天室“Garden plans”已不在这台电脑上：副本无法重建
+    原本只在这台电脑上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
+
+--- on a phone, from Studio
+聊天室“Garden plans”已不在 Studio 上：副本无法重建
+    原本只在 Studio 上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”已不在一台电脑上：副本无法重建
+    原本只在那台电脑上的消息，现在你的其他电脑上也有了。其他电脑上已没有重建所需的全部消息。
+
+=== room-gets-nothing
+--- on that computer
+聊天室“Garden plans”不再收到你其他电脑发来的消息
+
+--- on a phone, from Studio
+Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消息
+
+--- on a phone, from a computer without a name
+一台电脑上的聊天室“Garden plans”不再收到其他电脑发来的消息
+
+=== room-gets-nothing-over
+--- on that computer
+聊天室“Garden plans”不再收到你其他电脑发来的消息
+    消息又能正常送达了。
+
+--- on a phone, from Studio
+Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消息
+    消息又能正常送达了。
+
+--- on a phone, from a computer without a name
+一台电脑上的聊天室“Garden plans”不再收到其他电脑发来的消息
+    消息又能正常送达了。
+
+=== room-holds-posts
+--- on that computer
+聊天室“Garden plans”有消息暂缓发送
+    十分钟以来，一直无法确定部分成员在哪台电脑上。一旦确定，消息就会送出。
+
+=== room-only-here
+--- on that computer
+聊天室“Garden plans”现在只在这台电脑上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+--- on a phone, from Studio
+聊天室“Garden plans”现在只在 Studio 上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”现在只在一台电脑上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+=== room-partly-rebuilt
+--- on that computer
+聊天室“Garden plans”在这台电脑上只重建了一部分
+    共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在这台电脑上已无法读取。
+
+--- on a phone, from Studio
+聊天室“Garden plans”在 Studio 上只重建了一部分
+    共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在 Studio 上已无法读取。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”在一台电脑上只重建了一部分
+    共享历史记录中的一条消息无法打开或保存。40 条消息中已恢复 12 条。其余消息在那台电脑上已无法读取。
+
+=== room-partly-rebuilt-unknown-before
+--- on that computer
+聊天室“Garden plans”在这台电脑上只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在这台电脑上已无法读取。
+
+--- on a phone, from Studio
+聊天室“Garden plans”在 Studio 上只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在 Studio 上已无法读取。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”在一台电脑上只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在那台电脑上已无法读取。
+
+=== room-paused-damaged
+--- on that computer
+聊天室“Garden plans”已暂停
+    来自另一台电脑的一条消息已损坏，它之后的消息正在等待。
+
+=== room-rebuilt
+--- on that computer
+聊天室“Garden plans”已在这台电脑上重建
+    你的电脑之间共享的消息都在其中。
+
+--- on a phone, from Studio
+聊天室“Garden plans”已在 Studio 上重建
+    你的电脑之间共享的消息都在其中。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”已在一台电脑上重建
+    你的电脑之间共享的消息都在其中。
+
+=== room-still-damaged
+--- on that computer
+聊天室“Garden plans”在这台电脑上仍然损坏
+    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。这里的消息没有变化。
+
+--- on a phone, from Studio
+聊天室“Garden plans”在 Studio 上仍然损坏
+    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。Studio 上的消息没有变化。
+
+--- on a phone, from a computer without a name
+聊天室“Garden plans”在一台电脑上仍然损坏
+    共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。那里的消息没有变化。
+
+=== rooms-not-allowed
+--- on that computer
+这台电脑没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+--- on a phone, from Studio
+Studio 没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+--- on a phone, from a computer without a name
+你的一台电脑没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+=== rooms-paused-identity
+--- on that computer
+共享聊天室在这台电脑上已暂停
+    聊天室记录的这台电脑的身份与它现在的不同。
+
+--- on a phone, from Studio
+共享聊天室在 Studio 上已暂停
+    聊天室记录的 Studio 的身份与它现在的不同。
+
+--- on a phone, from a computer without a name
+共享聊天室在一台电脑上已暂停
+    聊天室记录的那台电脑的身份与它现在的不同。
+
+=== rooms-stuck
+--- on that computer
+共享聊天室中的消息无法从这台电脑发出
+    下一条要发出的消息是由另一台电脑写的。
+
+--- on a phone, from Studio
+共享聊天室中的消息无法从 Studio 发出
+    下一条要发出的消息是由另一台电脑写的。
+
+--- on a phone, from a computer without a name
+共享聊天室中的消息无法从你的一台电脑发出
+    下一条要发出的消息是由另一台电脑写的。
+
+=== spend-limit-too-little-left-project
+--- on that computer
+支出限额可能不够下一个步骤：每月 $5.00
+    这项限额统计项目 Orchard 的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== spend-limit-too-little-left-sign-in
+--- on that computer
+支出限额可能不够下一个步骤：每月 $5.00
+    这项限额统计通过登录 mara@example.com 产生的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== spend-limit-too-little-left-project-nameless
+--- on that computer
+支出限额可能不够下一个步骤：每个周期 $5.00
+    这项限额统计你的一个项目的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== spend-limit-too-little-left-fonso-nameless
+--- on that computer
+支出限额可能不够下一个步骤：每个周期 $5.00
+    这项限额统计你的一个 Fonso 的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== spend-limit-too-little-left-sign-in-nameless
+--- on that computer
+支出限额可能不够下一个步骤：每个周期 $5.00
+    这项限额统计通过你的一个登录产生的支出。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== spend-limit-too-little-left-other-nameless
+--- on that computer
+支出限额可能不够下一个步骤：每个周期 $5.00
+    这项限额统计你的一部分付费工作。剩余 $1.00。已使用或为进行中的工作预留 $4.00。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：27 Dec, 09:50。
+
+=== work-stuck-research
+--- on that computer
+Mara 的一项研究卡住了
+    已有 2 hours 没有进展，Mara 在两次提醒后仍没有解决。请就此询问 Mara。
+
+=== work-stuck-review
+--- on that computer
+Mara 的一次 Athena 审阅卡住了
+    已有 2 hours 没有进展，Mara 在两次提醒后仍没有解决。请就此询问 Mara。
+
+=== work-stuck-other
+--- on that computer
+Mara 的一项工作卡住了
+    已有 2 hours 没有进展，Mara 在两次提醒后仍没有解决。请就此询问 Mara。
+

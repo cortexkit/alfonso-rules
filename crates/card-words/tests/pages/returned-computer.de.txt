@@ -1,0 +1,99 @@
+=== computers-0
+
+Die Berechtigungen für alle deine Computer wieder nutzen?
+
+Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+
+Studio
+
+    Dieser Computer | Studio, seit dem 26 Dec wieder in deinem Konto
+    Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
+
+[ Jetzt nutzen ]
+    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+[ Auf die anderen warten ]
+    Fonsos auf Studio fragen dich bis dahin jedes Mal
+
+Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+
+=== computers-1
+
+Die Berechtigungen für alle deine Computer wieder nutzen?
+
+Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+
+Studio
+
+    Dieser Computer | Studio, seit dem 26 Dec wieder in deinem Konto
+    Nicht erreichbar | Laptop
+    Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
+
+[ Jetzt nutzen ]
+    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+[ Auf die anderen warten ]
+    Fonsos auf Studio fragen dich bis dahin jedes Mal
+
+Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+
+=== computers-3
+
+Die Berechtigungen für alle deine Computer wieder nutzen?
+
+Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+
+Studio
+
+    Dieser Computer | Studio, seit dem 26 Dec wieder in deinem Konto
+    Nicht erreichbar | Laptop, Server und Studio Two
+    Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
+
+[ Jetzt nutzen ]
+    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+[ Auf die anderen warten ]
+    Fonsos auf Studio fragen dich bis dahin jedes Mal
+
+Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+
+=== computers-5
+
+Die Berechtigungen für alle deine Computer wieder nutzen?
+
+Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+
+Studio
+
+    Dieser Computer | Studio, seit dem 26 Dec wieder in deinem Konto
+    Nicht erreichbar | Laptop, Server, Studio Two und noch 2
+    Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
+
+[ Jetzt nutzen ]
+    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+[ Auf die anderen warten ]
+    Fonsos auf Studio fragen dich bis dahin jedes Mal
+
+Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+
+=== cleaned-names
+
+Die Berechtigungen für alle deine Computer wieder nutzen?
+
+Dürfen Fonsos auf Studio nutzen, was du für alle deine Computer erlaubt hast?
+
+Studio
+
+    Dieser Computer | Studio, seit dem 26 Dec wieder in deinem Konto
+    Nicht erreichbar | Laptop
+    Was passieren kann | Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf Studio wieder gelten, bis der andere Computer eingeschaltet ist
+
+[ Jetzt nutzen ]
+    Fonsos auf Studio fragen dich nicht mehr nach dem, was du für alle deine Computer erlaubt hast
+[ Auf die anderen warten ]
+    Fonsos auf Studio fragen dich bis dahin jedes Mal
+
+Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
+
+

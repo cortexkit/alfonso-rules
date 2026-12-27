@@ -1,0 +1,99 @@
+=== computers-0
+
+¿Volver a usar los permisos para todos tus equipos?
+
+¿Permitir que los Fonsos en Studio usen lo que permitiste para todos tus equipos?
+
+Studio
+
+    Este equipo | Studio, de vuelta en tu cuenta desde el 26 Dec
+    Qué puede pasar | Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en Studio hasta que ese otro equipo esté encendido
+
+[ Usarlos ahora ]
+    Los Fonsos en Studio dejan de preguntarte por lo que permitiste para todos tus equipos
+[ Esperar a los demás ]
+    Hasta entonces, los Fonsos en Studio te preguntan cada vez
+
+Los Fonsos en Studio seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+
+=== computers-1
+
+¿Volver a usar los permisos para todos tus equipos?
+
+¿Permitir que los Fonsos en Studio usen lo que permitiste para todos tus equipos?
+
+Studio
+
+    Este equipo | Studio, de vuelta en tu cuenta desde el 26 Dec
+    No se pudo contactar con | Laptop
+    Qué puede pasar | Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en Studio hasta que ese otro equipo esté encendido
+
+[ Usarlos ahora ]
+    Los Fonsos en Studio dejan de preguntarte por lo que permitiste para todos tus equipos
+[ Esperar a los demás ]
+    Hasta entonces, los Fonsos en Studio te preguntan cada vez
+
+Los Fonsos en Studio seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+
+=== computers-3
+
+¿Volver a usar los permisos para todos tus equipos?
+
+¿Permitir que los Fonsos en Studio usen lo que permitiste para todos tus equipos?
+
+Studio
+
+    Este equipo | Studio, de vuelta en tu cuenta desde el 26 Dec
+    No se pudo contactar con | Laptop, Server y Studio Two
+    Qué puede pasar | Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en Studio hasta que ese otro equipo esté encendido
+
+[ Usarlos ahora ]
+    Los Fonsos en Studio dejan de preguntarte por lo que permitiste para todos tus equipos
+[ Esperar a los demás ]
+    Hasta entonces, los Fonsos en Studio te preguntan cada vez
+
+Los Fonsos en Studio seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+
+=== computers-5
+
+¿Volver a usar los permisos para todos tus equipos?
+
+¿Permitir que los Fonsos en Studio usen lo que permitiste para todos tus equipos?
+
+Studio
+
+    Este equipo | Studio, de vuelta en tu cuenta desde el 26 Dec
+    No se pudo contactar con | Laptop, Server, Studio Two y 2 más
+    Qué puede pasar | Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en Studio hasta que ese otro equipo esté encendido
+
+[ Usarlos ahora ]
+    Los Fonsos en Studio dejan de preguntarte por lo que permitiste para todos tus equipos
+[ Esperar a los demás ]
+    Hasta entonces, los Fonsos en Studio te preguntan cada vez
+
+Los Fonsos en Studio seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+
+=== cleaned-names
+
+¿Volver a usar los permisos para todos tus equipos?
+
+¿Permitir que los Fonsos en Studio usen lo que permitiste para todos tus equipos?
+
+Studio
+
+    Este equipo | Studio, de vuelta en tu cuenta desde el 26 Dec
+    No se pudo contactar con | Laptop
+    Qué puede pasar | Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en Studio hasta que ese otro equipo esté encendido
+
+[ Usarlos ahora ]
+    Los Fonsos en Studio dejan de preguntarte por lo que permitiste para todos tus equipos
+[ Esperar a los demás ]
+    Hasta entonces, los Fonsos en Studio te preguntan cada vez
+
+Los Fonsos en Studio seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
+
+

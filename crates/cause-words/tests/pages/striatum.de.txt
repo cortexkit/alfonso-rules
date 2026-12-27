@@ -47,7 +47,13 @@ effort_unavailable
         help: Wähle einen anderen Denkaufwand oder ein anderes Modell.
 
 engine_unavailable
-    all: Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
+    all: Keines deiner Modelle kann im Moment eine Aufnahme in Text umwandeln.
+    kind stream_transcribe: Keines deiner Modelle kann im Moment Gesprochenes sofort in Text umwandeln.
+    kind synthesize: Keines deiner Modelle kann im Moment Text vorlesen.
+    kind image: Keines deiner Modelle kann im Moment Bilder erzeugen.
+    kind video: Keines deiner Modelle kann im Moment Videos erzeugen.
+    kind realtime: Keines deiner Modelle kann im Moment einen Sprachanruf führen.
+    without kind: Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
 
 keys_withheld
     all: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.

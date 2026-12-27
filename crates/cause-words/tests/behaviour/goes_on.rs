@@ -16,6 +16,14 @@ const GOES_ON: [&str; 8] = [
     "waits_for_sign_in",
 ];
 
+/// The phrases that promise within a sentence of their own that something goes on by itself. What they wait for is recorded, too.
+const PROMISED: [&str; 4] = [
+    "change_waits_more",
+    "spend_limit_too_little_left_more",
+    "work_waits_for_any_room_more",
+    "work_waits_for_room_more",
+];
+
 /// The one form that a language has for it.
 fn goes_on(language: Language) -> &'static str {
     match language {
@@ -46,6 +54,12 @@ fn only_what_is_recorded_as_waiting_says_that_it_goes_on_by_itself() {
                     continue;
                 }
                 let (code, forms) = cause.split_once('\n').unwrap();
+                if code
+                    .strip_suffix(" (sentence)")
+                    .is_some_and(|code| PROMISED.contains(&code))
+                {
+                    continue;
+                }
                 let waits = module == "llm-runner" && GOES_ON.contains(&code);
                 for line in forms.lines() {
                     // What to do and the like stand deeper. They never promise it.

@@ -1,0 +1,1 @@
+de.ftl:1: sample: choose by `$place`, as English does

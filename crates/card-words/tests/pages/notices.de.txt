@@ -1,0 +1,791 @@
+Only the titles, on a phone, from Studio
+
+„Key Guard“ wurde auf Studio ausgeschaltet
+„Key Guard“ wurde von Studio entfernt
+Der Chat von Mara ist nicht gestartet
+Der Chat von Mara lehnt Nachrichten ab
+Eigene Dateien von Mara sind auf Studio geblieben
+Mara wartet, bis du den Ordner genehmigst
+Mara bekommt keine Nachrichten
+Nachrichten an Mara werden zurückgehalten
+Mara braucht eine Anmeldung
+Mara wartet auf eine neue Prüfung der Kosten
+Mara läuft wieder, und die wartenden Nachrichten gehen hinaus
+Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
+Mara wartet schon 1 minute auf deine Antwort
+Mara braucht „Key Guard“, das in diesen Chats nicht erlaubt ist
+Mara kann nicht laufen: Kein Konto für das Modell ist frei
+Mehrere Fonsos von Studio wurden gleichzeitig auf einem anderen Computer gemeldet
+Keiner der 3 Chats wurde übernommen
+1 von 3 Chats übernommen
+Gedächtnis und Notizen übernommen: 1 von 3 Projekten
+Der Chat ist jetzt auf Studio, aber nicht alles kam mit
+Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+Bei „Key Guard“ kommen keine Nachrichten an
+Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Tag
+Ausgabenlimit aufgebraucht: $5.00 pro Monat
+Ein Hilfsagent von Mara kommt nicht weiter
+Arbeit wartet auf ein freies Modell
+Arbeit wartet, bis Example Model wieder frei ist
+Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
+Mara bleibt bei Claude Code
+Mara steckt beim Wechsel zu OpenCode fest
+OpenCode ist noch nicht bereit für Mara
+„Key Guard“ wurde auf Studio ausgeschaltet
+„Key Guard“ wurde von Studio entfernt
+Eigene Dateien von Mara sind noch auf Studio
+Nachrichten an Mara werden zurückgehalten
+Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
+Mara kann nicht antworten: Die letzten 4 Antworten endeten mit einem Fehler
+Nicht übernommen: Gedächtnis und Notizen deiner Projekte
+Der Chat ist jetzt auf Studio
+Alle 3 Chats sind jetzt auf Studio
+Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
+Alle 12 Chats sind jetzt auf Studio, aber nicht alles kam mit
+Deine Nachricht an Mara ist doch angekommen
+Deine Nachricht hat Mara nicht erreicht
+Mara ist noch nicht vollständig auf Laptop verschoben
+Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
+Raum „Garden plans“ ist nicht mehr auf Studio: Die Kopie ließ sich nicht wiederherstellen
+Raum „Garden plans“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
+Raum „Garden plans“ hält Nachrichten zurück
+Raum „Garden plans“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
+Raum „Garden plans“ ist auf Studio nur teilweise wiederhergestellt
+Raum „Garden plans“ ist pausiert
+Raum „Garden plans“ ist auf Studio wiederhergestellt
+Raum „Garden plans“ ist auf Studio immer noch beschädigt
+Studio darf nicht in die gemeinsamen Räume
+Gemeinsame Räume sind auf Studio pausiert
+Nachrichten in gemeinsamen Räumen verlassen Studio nicht
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+Eine Recherche von Mara kommt nicht weiter
+Eine Athena-Durchsicht für Mara kommt nicht weiter
+Eine Arbeit von Mara kommt nicht weiter
+
+=== chat-module-gone
+--- on that computer
+„Key Guard“ wurde auf diesem Computer ausgeschaltet
+    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+
+--- on a phone, from Studio
+„Key Guard“ wurde auf Studio ausgeschaltet
+    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+
+--- on a phone, from a computer without a name
+„Key Guard“ wurde auf einem Computer ausgeschaltet
+    Deine Chats laufen ohne dieses Modul weiter. Was es geprüft oder geändert hätte, geht jetzt unverändert an das Modell.
+
+=== chat-module-gone-needed
+--- on that computer
+„Key Guard“ wurde von diesem Computer entfernt
+    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from Studio
+„Key Guard“ wurde von Studio entfernt
+    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from a computer without a name
+„Key Guard“ wurde von einem Computer entfernt
+    Mara, Sable, Wren und noch 4 brauchen dieses Modul und können die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+=== fonso-chat-not-started
+--- on that computer
+Der Chat von Mara ist nicht gestartet
+    Die wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt innerhalb einer Stunde, oder sofort, wenn du das Modell oder den Projektordner änderst.
+    | The runner is shutting down.
+
+=== fonso-chat-refuses-messages
+--- on that computer
+Der Chat von Mara lehnt Nachrichten ab
+    Alle 2 wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von Mara änderst.
+    | The runner is shutting down.
+
+=== fonso-files-stayed
+--- on that computer
+Eigene Dateien von Mara sind auf diesem Computer geblieben
+    Sie liegen in /workspace/example. Kopiere die nötigen auf den neuen Computer und frag Mara dort, in welchem Ordner die Arbeit liegt.
+
+--- on a phone, from Studio
+Eigene Dateien von Mara sind auf Studio geblieben
+    Sie liegen in /workspace/example. Kopiere die nötigen auf den neuen Computer und frag Mara dort, in welchem Ordner die Arbeit liegt.
+
+--- on a phone, from a computer without a name
+Eigene Dateien von Mara sind auf dem alten Computer geblieben
+    Sie liegen in /workspace/example. Kopiere die nötigen auf den neuen Computer und frag Mara dort, in welchem Ordner die Arbeit liegt.
+
+=== fonso-folder-not-approved
+--- on that computer
+Mara wartet, bis du den Ordner genehmigst
+    Alle 2 wartenden Nachrichten bleiben gespeichert. Sobald du den Ordner im Projekt genehmigst, geht alles hinaus.
+
+=== fonso-gets-no-messages
+--- on that computer
+Mara bekommt keine Nachrichten
+    Das Programm, in dem der Chat läuft, lehnt sie immer wieder ab. Alle 2 wartenden Nachrichten bleiben gespeichert und werden noch einmal versucht.
+    | The runner is shutting down.
+
+=== fonso-messages-on-hold
+--- on that computer
+Nachrichten an Mara werden zurückgehalten
+    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Alle 2 wartenden Nachrichten bleiben gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
+    | The runner is shutting down.
+
+=== fonso-needs-sign-in
+--- on that computer
+Mara braucht eine Anmeldung
+    Das Modell ist von OpenAI, und auf diesem Computer ist niemand bei OpenAI angemeldet. Melde dich an oder wähle ein anderes Modell. Bis dahin warten die Nachrichten.
+
+--- on a phone, from Studio
+Mara braucht eine Anmeldung
+    Das Modell ist von OpenAI, und auf Studio ist niemand bei OpenAI angemeldet. Melde dich an oder wähle ein anderes Modell. Bis dahin warten die Nachrichten.
+
+--- on a phone, from a computer without a name
+Mara braucht eine Anmeldung
+    Das Modell ist von OpenAI, und auf dem Computer ist niemand bei OpenAI angemeldet. Melde dich an oder wähle ein anderes Modell. Bis dahin warten die Nachrichten.
+
+=== fonso-needs-spending-check
+--- on that computer
+Mara wartet auf eine neue Prüfung der Kosten
+    Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib Mara, um weiterzumachen. Die Kosten werden dann neu geprüft.
+
+=== fonso-runs-again
+--- on that computer
+Mara läuft wieder, und die wartenden Nachrichten gehen hinaus
+
+=== fonso-turns-fail
+--- on that computer
+Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
+    Beginn: 27 Dec, 09:50. Die Nachrichten warten, bis eine Antwort wieder gelingt.
+    | The provider did not answer.
+
+=== fonso-waits-for-answer
+--- on that computer
+Mara wartet schon 1 minute auf deine Antwort
+    | Can I ship {this}?
+
+=== fonso-waits-for-module
+--- on that computer
+Mara braucht „Key Guard“, das in diesen Chats nicht erlaubt ist
+    Erlaube es dort oder gib Mara eine andere Persona.
+
+=== fonso-without-account
+--- on that computer
+Mara kann nicht laufen: Kein Konto für das Modell ist frei
+    Die Nachrichten bleiben gespeichert und gehen hinaus, sobald ein Konto frei ist oder wenn du ein anderes Modell wählst.
+
+=== fonsos-reported-elsewhere
+--- on that computer
+Mehrere Fonsos dieses Computers wurden gleichzeitig auf einem anderen gemeldet
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+
+--- on a phone, from Studio
+Mehrere Fonsos von Studio wurden gleichzeitig auf einem anderen Computer gemeldet
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+
+--- on a phone, from a computer without a name
+Mehrere Fonsos eines Computers wurden gleichzeitig auf einem anderen gemeldet
+    Das ist kein normales Verschieben, deshalb wurde keiner ihrer Chats beendet. Sieh auf der Seite jedes Fonso nach, wo er läuft. Falls einer wirklich verschoben wurde, starte „Agentenkoordination“ neu, sobald das abgeschlossen ist.
+
+=== import-brought-nothing
+--- on that computer
+Keiner der 3 Chats wurde übernommen
+    Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden. Sieh im Import nach, woran es lag, und versuch es noch einmal.
+
+=== import-finished-in-part
+--- on that computer
+1 von 3 Chats übernommen
+    Sieh im Import nach, woran es bei den anderen lag. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== import-projects-in-part
+--- on that computer
+Gedächtnis und Notizen übernommen: 1 von 3 Projekten
+    Sieh im Import nach, woran es lag.
+
+=== import-projects-missing
+--- on that computer
+Der Chat ist jetzt hier, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden. Sieh im Import nach, woran es lag, und versuch es dort noch einmal. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from Studio
+Der Chat ist jetzt auf Studio, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden. Sieh im Import nach, woran es lag, und versuch es dort noch einmal. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from a computer without a name
+Der Chat wurde übernommen, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden. Sieh im Import nach, woran es lag, und versuch es dort noch einmal. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== move-unconfirmed
+--- on that computer
+Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie hier bleibt, wie sie ist.
+
+--- on a phone, from Studio
+Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf Studio bleibt, wie sie ist.
+
+--- on a phone, from a computer without a name
+Mara ist noch nicht vollständig auf einen anderen Computer verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf dem alten Computer bleibt, wie sie ist.
+
+=== program-takes-no-messages
+--- on that computer
+Bei „Key Guard“ kommen keine Nachrichten an
+    Mara und Sable haben 10 minutes lang keine bekommen. Die Nachrichten warten und kommen an, sobald es wieder geht.
+
+=== records-set-back
+--- on that computer
+Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
+    Was von 27 Dec, 09:50 bis 27 Dec, 10:10 passiert ist, fehlt: Nachrichten können verloren sein oder zweimal ankommen, fertige Arbeit kann offen aussehen, und Fragen, die du beantwortet hast, sind wieder offen.
+    Mara, Sable, Wren und noch 4 können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
+
+=== spend-limit-too-little-left
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Tag
+    Das Limit zählt alle bezahlte Arbeit. Übrig: $1.10. Verbraucht oder für laufende Arbeit reserviert: $3.90. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 10:10.
+
+=== spend-limit-used-up
+--- on that computer
+Ausgabenlimit aufgebraucht: $5.00 pro Monat
+    Das Limit zählt, was der Fonso Mara ausgibt. Verbraucht oder für laufende Arbeit reserviert: $5.00. Bezahlte Arbeit wird abgelehnt, bis das Limit zurückgesetzt wird oder bis du es erhöhst. Zurücksetzung: 27 Dec, 10:10.
+
+=== work-stuck
+--- on that computer
+Ein Hilfsagent von Mara kommt nicht weiter
+    1 minute lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+
+=== work-waits-for-any-room
+--- on that computer
+Arbeit wartet auf ein freies Modell
+    Eine Aufgabe wartet seit 27 Dec, 09:50. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder aufgebraucht. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
+
+=== work-waits-for-room
+--- on that computer
+Arbeit wartet, bis Example Model wieder frei ist
+    2 Aufgaben warten seit 27 Dec, 09:50. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
+
+=== alert-with-words
+--- on that computer
+Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
+    Was von 27 Dec, 09:50 bis 27 Dec, 10:10 passiert ist, fehlt: Nachrichten können verloren sein oder zweimal ankommen, fertige Arbeit kann offen aussehen, und Fragen, die du beantwortet hast, sind wieder offen.
+    Mara, Sable, Wren und noch 4 können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
+
+=== change-not-possible-unknown-chat
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ kennt den Chat des Fonso nicht, deshalb kann das Gedächtnis nicht mitkommen.
+
+=== change-not-possible-memory-moving
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso wird schon übertragen.
+
+=== change-not-possible-memory-moved
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso wurde schon an eine andere Stelle übertragen.
+
+=== change-not-possible-busy
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonso war mit einer anderen Arbeit beschäftigt. Versuch es später noch einmal.
+
+=== change-not-possible-needs-an-answer
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Fonso muss im Chat einmal antworten, bevor das Gedächtnis mitkommen kann. Sende eine Nachricht und versuch es dann noch einmal.
+
+=== change-not-possible-memory-behind
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die neuesten Nachrichten sind noch nicht im Gedächtnis des Fonso. Versuch es in ein paar Minuten noch einmal.
+
+=== change-not-possible-summaries-off
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Für den Chat des Fonso sind Zusammenfassungen ausgeschaltet, deshalb kann das Gedächtnis nicht mitkommen.
+
+=== change-not-possible-other-change-open
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Am Chat des Fonso ist schon eine andere Änderung offen.
+
+=== change-not-possible-no-cut
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Verlauf des Fonso lässt sich gerade nicht sicher teilen. Versuch es nach der nächsten Antwort noch einmal.
+
+=== change-not-possible-no-history
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Der Chat des Fonso hat noch keinen Verlauf, deshalb gibt es nichts mitzunehmen.
+
+=== change-not-possible-memory-not-ready
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Das Gedächtnis des Fonso war nach 15 Minuten noch nicht bereit. Versuch es später noch einmal.
+
+=== change-not-possible-memory-refused
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. „Kontext- und Gedächtnisverwaltung“ hat im Gedächtnis des Fonso etwas gefunden, das noch nicht mitkommen kann.
+
+=== change-not-possible-older-messages-differ
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Die Liste der älteren Nachrichten des Fonso passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
+
+=== change-not-possible-older-messages-not-saved
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Claude Code kann die älteren Nachrichten des Fonso noch nicht für OpenCode speichern.
+
+=== change-not-possible-older-messages-not-read
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode kann die älteren Nachrichten des Fonso noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
+
+=== change-not-possible-memory-left-behind
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode hat das Gedächtnis des Fonso nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht Claude Code ein Update.
+
+=== change-not-possible-other
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonso steht mehr dazu.
+
+=== change-part-refused
+--- on that computer
+Mara bleibt bei Claude Code
+    „Kontext- und Gedächtnisverwaltung“ hat einen Schritt des Wechsels zu OpenCode abgelehnt, deshalb wurde nichts übertragen.
+
+=== change-part-silent
+--- on that computer
+Mara bleibt bei Claude Code
+    „Kontext- und Gedächtnisverwaltung“ hat zehn Minuten lang nicht geantwortet. Deshalb wurde der Wechsel zu OpenCode abgebrochen und nichts übertragen.
+
+=== change-part-not-understood
+--- on that computer
+Mara bleibt bei Claude Code
+    „Kontext- und Gedächtnisverwaltung“ hat etwas geantwortet, das diese Version von CortexKit nicht lesen kann. Deshalb wurde der Wechsel zu OpenCode abgebrochen und nichts übertragen.
+
+=== change-stalled-summary
+--- on that computer
+Mara bleibt bei Claude Code
+    Bei der Zusammenfassung des Verlaufs ging es eine Stunde lang nicht voran, deshalb wurde der Wechsel zu OpenCode abgebrochen. Versuch es später noch einmal.
+
+=== change-stalled-check
+--- on that computer
+Mara bleibt bei Claude Code
+    Die Prüfung des Gedächtnisses war nach einer Stunde nicht fertig, deshalb wurde der Wechsel zu OpenCode abgebrochen. Versuch es später noch einmal.
+
+=== change-stalled-saving
+--- on that computer
+Mara bleibt bei Claude Code
+    Beim Speichern der älteren Nachrichten ging es eine Stunde lang nicht voran, deshalb wurde der Wechsel zu OpenCode abgebrochen. Versuch es später noch einmal.
+
+=== change-turn-paused-limit
+--- on that computer
+Mara bleibt bei Claude Code
+    Eine angefangene Antwort wartet darauf, dass das Limit des Kontos zurückgesetzt wird, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+
+=== change-turn-paused-spending
+--- on that computer
+Mara bleibt bei Claude Code
+    Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel kann erst nach einer Antwort beginnen. Entscheide dich oder stoppe diese Antwort. Versuch es dann noch einmal.
+
+=== change-turn-paused-sign-in
+--- on that computer
+Mara bleibt bei Claude Code
+    Eine angefangene Antwort wartet darauf, dass du dich neu anmeldest, und ein Wechsel kann erst nach einer Antwort beginnen. Melde dich an oder stoppe diese Antwort. Versuch es dann noch einmal.
+
+=== change-turn-paused-other
+--- on that computer
+Mara bleibt bei Claude Code
+    Eine angefangene Antwort ist pausiert, und ein Wechsel kann erst nach einer Antwort beginnen. Stoppe diese Antwort und versuch es dann noch einmal.
+
+=== change-turn-too-long
+--- on that computer
+Mara bleibt bei Claude Code
+    Nach 15 Minuten lief noch eine Antwort, deshalb wurde der Wechsel zu OpenCode abgebrochen. Versuch es noch einmal, wenn die Antwort fertig ist.
+
+=== change-stuck
+--- on that computer
+Mara steckt beim Wechsel zu OpenCode fest
+    Nachrichten warten, bis der Wechsel abgeschlossen ist. Öffne die Seite von Mara, um zu sehen, woran es liegt, und versuch es dort noch einmal.
+
+=== change-waits
+--- on that computer
+OpenCode ist noch nicht bereit für Mara
+    Der Chat ist gespeichert, und der Wechsel geht von selbst weiter, sobald OpenCode antwortet. Du musst nichts tun.
+
+=== chat-module-gone-needed-by-one
+--- on that computer
+„Key Guard“ wurde auf diesem Computer ausgeschaltet
+    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from Studio
+„Key Guard“ wurde auf Studio ausgeschaltet
+    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from a computer without a name
+„Key Guard“ wurde auf einem Computer ausgeschaltet
+    Mara braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+=== chat-module-gone-needed-by-somebody
+--- on that computer
+„Key Guard“ wurde von diesem Computer entfernt
+    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from Studio
+„Key Guard“ wurde von Studio entfernt
+    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+--- on a phone, from a computer without a name
+„Key Guard“ wurde von einem Computer entfernt
+    Ein Fonso braucht dieses Modul und kann die Werkzeuge, die es prüft, erst wieder nutzen, wenn es zurück ist. Deine anderen Chats laufen ohne das Modul weiter.
+
+=== fonso-files-kept
+--- on that computer
+Eigene Dateien von Mara sind noch auf diesem Computer
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+--- on a phone, from Studio
+Eigene Dateien von Mara sind noch auf Studio
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+--- on a phone, from a computer without a name
+Eigene Dateien von Mara sind noch auf einem Computer
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+=== fonso-messages-on-hold-one
+--- on that computer
+Nachrichten an Mara werden zurückgehalten
+    Das Programm, in dem der Chat läuft, hat sie abgelehnt, und ein neuer Versuch hilft nicht. Die wartende Nachricht bleibt gespeichert. Alles geht hinaus, sobald der Chat neu eingerichtet ist, zum Beispiel wenn Mara in ein anderes Programm wechselt.
+
+=== fonso-turns-fail-chat-too-long
+--- on that computer
+Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
+    Beginn: 27 Dec, 09:50. Die Nachrichten warten, bis eine Antwort wieder gelingt.
+    Die letzte Anfrage hatte etwa 1,043,000 Token, mehr als die 1,000,000, die das Modell annimmt.
+
+=== fonso-turns-fail-chat-too-long-unknown
+--- on that computer
+Mara kann nicht antworten: Die letzten 4 Antworten endeten mit einem Fehler
+    Beginn: 27 Dec, 09:50. Die Nachrichten warten, bis eine Antwort wieder gelingt.
+    Die letzte Anfrage war länger, als das Modell annimmt.
+
+=== import-brought-nothing-of-projects
+--- on that computer
+Nicht übernommen: Gedächtnis und Notizen deiner Projekte
+    Sieh im Import nach, woran es lag.
+
+=== import-finished-one-chat
+--- on that computer
+Der Chat ist jetzt hier
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from Studio
+Der Chat ist jetzt auf Studio
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from a computer without a name
+Der Chat wurde übernommen
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== import-finished-several-chats
+--- on that computer
+Alle 3 Chats sind jetzt hier
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from Studio
+Alle 3 Chats sind jetzt auf Studio
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from a computer without a name
+Alle 3 Chats wurden übernommen
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== import-finished-only-projects
+--- on that computer
+Jetzt hier: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können sie nutzen.
+
+--- on a phone, from Studio
+Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können sie nutzen.
+
+--- on a phone, from a computer without a name
+Übernommen: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können sie nutzen.
+
+=== import-projects-missing-of-several
+--- on that computer
+Alle 12 Chats sind jetzt hier, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen von 2 Projekten konnten nicht übernommen werden. Sieh im Import nach, woran es lag. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from Studio
+Alle 12 Chats sind jetzt auf Studio, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen von 2 Projekten konnten nicht übernommen werden. Sieh im Import nach, woran es lag. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from a computer without a name
+Alle 12 Chats wurden übernommen, aber nicht alles kam mit
+    Das Gedächtnis und die Notizen von 2 Projekten konnten nicht übernommen werden. Sieh im Import nach, woran es lag. Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== message-delivered-late
+--- on that computer
+Deine Nachricht an Mara ist doch angekommen
+    Laptop hat sie rechtzeitig angenommen, aber dieser Computer hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from Studio
+Deine Nachricht an Mara ist doch angekommen
+    Laptop hat sie rechtzeitig angenommen, aber Studio hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from a computer without a name
+Deine Nachricht an Mara ist doch angekommen
+    Laptop hat sie rechtzeitig angenommen, aber der Computer, der sie weitergegeben hat, hat es erst jetzt erfahren. Sende sie nicht noch einmal.
+
+=== message-delivered-late-nameless
+--- on that computer
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber dieser Computer hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from Studio
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber Studio hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from a computer without a name
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber der Computer, der sie weitergegeben hat, hat es erst jetzt erfahren. Sende sie nicht noch einmal.
+
+=== message-not-delivered-offline
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf Laptop, und der andere Computer war 3 days lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald er eingeschaltet ist.
+    | Can you look at the draft before
+
+=== message-not-delivered-file
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf Laptop, und eine Nachricht mit einer Datei lässt sich dorthin noch nicht weitergeben. Sende sie stattdessen in Alfonso im Chat von Mara.
+
+=== message-not-delivered-long
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf einem anderen Computer, und deine Nachricht ist zu lang, um dorthin weitergegeben zu werden. Teile sie auf oder sende sie in Alfonso im Chat von Mara.
+
+=== move-unconfirmed-to-a-named-one
+--- on that computer
+Mara ist noch nicht vollständig auf Laptop verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie hier bleibt, wie sie ist.
+
+--- on a phone, from Studio
+Mara ist noch nicht vollständig auf Laptop verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf Studio bleibt, wie sie ist.
+
+--- on a phone, from a computer without a name
+Mara ist noch nicht vollständig auf Laptop verschoben
+    Der Fonso läuft schon dort, aber der andere Computer hat noch nicht bestätigt, dass alle Daten da sind. Die Kopie auf dem alten Computer bleibt, wie sie ist.
+
+=== our-own-program-takes-no-messages
+--- on that computer
+Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
+    Mara hat 10 minutes lang keine bekommen. Die Nachrichten warten und kommen an, sobald es wieder geht.
+
+=== room-copy-removed
+--- on that computer
+Raum „Garden plans“ ist nicht mehr auf diesem Computer: Die Kopie ließ sich nicht wiederherstellen
+    Die Nachrichten, die nur dieser Computer hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+--- on a phone, from Studio
+Raum „Garden plans“ ist nicht mehr auf Studio: Die Kopie ließ sich nicht wiederherstellen
+    Die Nachrichten, die nur Studio hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ ist nicht mehr auf einem Computer: Die Kopie ließ sich nicht wiederherstellen
+    Die Nachrichten, die nur der eine Computer hatte, sind jetzt auch auf deinen anderen Computern. Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+=== room-gets-nothing
+--- on that computer
+Raum „Garden plans“ bekommt keine Nachrichten mehr von deinen anderen Computern
+
+--- on a phone, from Studio
+Raum „Garden plans“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ bekommt auf einem Computer keine Nachrichten mehr von den anderen
+
+=== room-gets-nothing-over
+--- on that computer
+Raum „Garden plans“ bekommt keine Nachrichten mehr von deinen anderen Computern
+    Die Nachrichten kommen wieder an.
+
+--- on a phone, from Studio
+Raum „Garden plans“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
+    Die Nachrichten kommen wieder an.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ bekommt auf einem Computer keine Nachrichten mehr von den anderen
+    Die Nachrichten kommen wieder an.
+
+=== room-holds-posts
+--- on that computer
+Raum „Garden plans“ hält Nachrichten zurück
+    Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, gehen die Nachrichten hinaus.
+
+=== room-only-here
+--- on that computer
+Raum „Garden plans“ gibt es jetzt nur noch auf diesem Computer, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+--- on a phone, from Studio
+Raum „Garden plans“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ gibt es jetzt nur noch auf einem einzigen Computer, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+=== room-partly-rebuilt
+--- on that computer
+Raum „Garden plans“ ist auf diesem Computer nur teilweise wiederhergestellt
+    Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 12 von 40 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
+
+--- on a phone, from Studio
+Raum „Garden plans“ ist auf Studio nur teilweise wiederhergestellt
+    Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 12 von 40 Nachrichten. Die übrigen sind auf Studio nicht mehr lesbar.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ ist auf einem Computer nur teilweise wiederhergestellt
+    Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 12 von 40 Nachrichten. Die übrigen sind auf dem Computer nicht mehr lesbar.
+
+=== room-partly-rebuilt-unknown-before
+--- on that computer
+Raum „Garden plans“ ist auf diesem Computer nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf diesem Computer nicht mehr lesbar.
+
+--- on a phone, from Studio
+Raum „Garden plans“ ist auf Studio nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf Studio nicht mehr lesbar.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ ist auf einem Computer nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf dem Computer nicht mehr lesbar.
+
+=== room-paused-damaged
+--- on that computer
+Raum „Garden plans“ ist pausiert
+    Eine Nachricht von einem anderen Computer ist beschädigt, und die danach warten.
+
+=== room-rebuilt
+--- on that computer
+Raum „Garden plans“ ist auf diesem Computer wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+--- on a phone, from Studio
+Raum „Garden plans“ ist auf Studio wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ ist auf einem Computer wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+=== room-still-damaged
+--- on that computer
+Raum „Garden plans“ ist auf diesem Computer immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten hier sind unverändert.
+
+--- on a phone, from Studio
+Raum „Garden plans“ ist auf Studio immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten auf Studio sind unverändert.
+
+--- on a phone, from a computer without a name
+Raum „Garden plans“ ist auf einem Computer immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum. Die Nachrichten dort sind unverändert.
+
+=== rooms-not-allowed
+--- on that computer
+Dieser Computer darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+--- on a phone, from Studio
+Studio darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+--- on a phone, from a computer without a name
+Einer deiner Computer darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+=== rooms-paused-identity
+--- on that computer
+Gemeinsame Räume sind auf diesem Computer pausiert
+    Die Räume kennen diesen Computer unter einer anderen Identität.
+
+--- on a phone, from Studio
+Gemeinsame Räume sind auf Studio pausiert
+    Die Räume kennen Studio unter einer anderen Identität.
+
+--- on a phone, from a computer without a name
+Gemeinsame Räume sind auf einem Computer pausiert
+    Die Räume kennen den Computer unter einer anderen Identität.
+
+=== rooms-stuck
+--- on that computer
+Nachrichten in gemeinsamen Räumen verlassen diesen Computer nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+--- on a phone, from Studio
+Nachrichten in gemeinsamen Räumen verlassen Studio nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+--- on a phone, from a computer without a name
+Nachrichten in gemeinsamen Räumen verlassen einen deiner Computer nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+=== spend-limit-too-little-left-project
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
+    Das Limit zählt, was das Projekt Orchard ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-sign-in
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Monat
+    Das Limit zählt, was über die Anmeldung mara@example.com ausgegeben wird. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-project-nameless
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+    Das Limit zählt, was eines deiner Projekte ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-fonso-nameless
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+    Das Limit zählt, was einer deiner Fonsos ausgibt. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-sign-in-nameless
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+    Das Limit zählt, was über eine deiner Anmeldungen ausgegeben wird. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== spend-limit-too-little-left-other-nameless
+--- on that computer
+Ausgabenlimit zu knapp für den nächsten Schritt: $5.00 pro Zeitraum
+    Das Limit zählt einen Teil deiner bezahlten Arbeit. Übrig: $1.00. Verbraucht oder für laufende Arbeit reserviert: $4.00. Die Arbeit geht von selbst weiter, wenn andere Arbeit fertig ist, wenn du das Limit erhöhst oder wenn es zurückgesetzt wird. Zurücksetzung: 27 Dec, 09:50.
+
+=== work-stuck-research
+--- on that computer
+Eine Recherche von Mara kommt nicht weiter
+    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+
+=== work-stuck-review
+--- on that computer
+Eine Athena-Durchsicht für Mara kommt nicht weiter
+    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+
+=== work-stuck-other
+--- on that computer
+Eine Arbeit von Mara kommt nicht weiter
+    2 hours lang ging nichts voran, und Mara hat es trotz zwei Warnungen nicht behoben. Frag Mara danach.
+

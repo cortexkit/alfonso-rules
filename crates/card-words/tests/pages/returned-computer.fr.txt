@@ -1,0 +1,99 @@
+=== computers-0
+
+Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+Autoriser les Fonsos sur Studio à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+Studio
+
+    Cet ordinateur | Studio, de retour dans votre compte depuis le 26 Dec
+    Ce qui peut arriver | Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur Studio, jusqu’à ce que cet autre ordinateur soit allumé
+
+[ Les utiliser maintenant ]
+    Les Fonsos sur Studio ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+[ Attendre les autres ]
+    D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
+
+Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+
+=== computers-1
+
+Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+Autoriser les Fonsos sur Studio à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+Studio
+
+    Cet ordinateur | Studio, de retour dans votre compte depuis le 26 Dec
+    Connexion impossible avec | Laptop
+    Ce qui peut arriver | Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur Studio, jusqu’à ce que cet autre ordinateur soit allumé
+
+[ Les utiliser maintenant ]
+    Les Fonsos sur Studio ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+[ Attendre les autres ]
+    D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
+
+Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+
+=== computers-3
+
+Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+Autoriser les Fonsos sur Studio à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+Studio
+
+    Cet ordinateur | Studio, de retour dans votre compte depuis le 26 Dec
+    Connexion impossible avec | Laptop, Server et Studio Two
+    Ce qui peut arriver | Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur Studio, jusqu’à ce que cet autre ordinateur soit allumé
+
+[ Les utiliser maintenant ]
+    Les Fonsos sur Studio ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+[ Attendre les autres ]
+    D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
+
+Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+
+=== computers-5
+
+Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+Autoriser les Fonsos sur Studio à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+Studio
+
+    Cet ordinateur | Studio, de retour dans votre compte depuis le 26 Dec
+    Connexion impossible avec | Laptop, Server, Studio Two et 2 autres
+    Ce qui peut arriver | Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur Studio, jusqu’à ce que cet autre ordinateur soit allumé
+
+[ Les utiliser maintenant ]
+    Les Fonsos sur Studio ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+[ Attendre les autres ]
+    D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
+
+Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+
+=== cleaned-names
+
+Utiliser à nouveau les autorisations pour tous vos ordinateurs ?
+
+Autoriser les Fonsos sur Studio à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+Studio
+
+    Cet ordinateur | Studio, de retour dans votre compte depuis le 26 Dec
+    Connexion impossible avec | Laptop
+    Ce qui peut arriver | Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur Studio, jusqu’à ce que cet autre ordinateur soit allumé
+
+[ Les utiliser maintenant ]
+    Les Fonsos sur Studio ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
+[ Attendre les autres ]
+    D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
+
+Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
+
+

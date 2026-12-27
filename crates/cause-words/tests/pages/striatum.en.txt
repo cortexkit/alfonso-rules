@@ -47,7 +47,13 @@ effort_unavailable
         help: Choose another effort or another model.
 
 engine_unavailable
-    all: None of your models for images, video and speech can do this right now.
+    all: None of your models can turn a recording into text right now.
+    kind stream_transcribe: None of your models can turn live speech into text right now.
+    kind synthesize: None of your models can read text aloud right now.
+    kind image: None of your models can make images right now.
+    kind video: None of your models can make videos right now.
+    kind realtime: None of your models can take a voice call right now.
+    without kind: None of your models for images, video and speech can do this right now.
 
 keys_withheld
     all: AI Model Routing isn’t allowed to see which keys are saved for services such as OpenRouter, which pass requests on to many AI providers.

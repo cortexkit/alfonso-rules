@@ -194,7 +194,9 @@ In German, Spanish, French and Chinese the name of a part stands between quotati
 
 ## Phrases
 
-The list can also have `phrases`: texts such as the question, facts and buttons of an approval. They go in the same files as causes. The `as` in the list says how the text is used. Write a title or a label without a final full stop; a title can ask a question. A value answers the label beside it. A button is an action, not the name of the action. A sentence stands on its own. A system reason fits after the system's “Alfonso is trying to” and has no final full stop.
+The list can also have `phrases`: texts such as the question, facts and buttons of an approval, or the title and body of a notice. They go in the same files as causes. The `as` in the list says how the text is used. Write a title or a label without a final full stop; a title can ask a question. A value answers the label beside it. A button is an action, not the name of the action. A sentence stands on its own. A system reason fits after the system's “Alfonso is trying to” and has no final full stop.
+
+The title of a notice also stands alone on a locked phone and is cut after about 40 characters, so what happened, and to whom, comes first. In English it's a sentence with a full stop; the other languages write it without one, as a headline. The body below it can lean on the title, but not with a word whose gender depends on a name.
 
 | `as` | English | Turkish | Spanish | German | French | Simplified Chinese |
 |---|---|---|---|---|---|---|
@@ -207,7 +209,9 @@ The list can also have `phrases`: texts such as the question, facts and buttons 
 
 Every form in every language must use each required value, including in `.short`. For a `choice`, choosing by the value counts: write one branch for each listed word and put the `*` on one of those branches, not on a catch-all. For a count, show the number unless the branch is for an exact number, such as `[1]`. `[one]` is not exact. Use a time in the same form as English: a moment, `DAY` or `LEFT`. A phrase has no `.help`, `.command`, `.link` or step.
 
-If the reader cannot show every text of a card, the whole card stays English. That includes optional values sent by the filer but not used by the translation.
+A notice can use `{ $computer }`, the computer that sent it, in the three forms above, because the person may read it on a phone. Where English chooses by the computer, each translation has to do it, too. A card can't use it: it names a computer by a value of its own. `{ $company }` works in both, and counts as using the provider.
+
+If the reader cannot show every text of a card or a notice, all of it stays English. That includes optional values sent by the filer but not used by the translation.
 
 ## What stops a build
 
@@ -217,6 +221,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a value, a term, a form of a term or a word of a choice that doesn't exist
 - a value that can be missing, outside of a choice with `[missing]`
 - `{ $computer }` outside of a choice with `[here]`
+- a translated phrase that doesn't choose by the computer where English does
 - a choice over a computer without `[unnamed]`
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`

@@ -4,7 +4,7 @@ use fluent_syntax::ast::Message;
 use sentences::Kind;
 
 use crate::{
-    Listed, Phrase, Problem,
+    Derived, Listed, Phrase, Problem,
     compile::{Branch, Compiled, Node},
     files::File,
 };
@@ -27,7 +27,7 @@ pub(crate) fn listed(phrase: &Phrase, problems: &mut Vec<Problem>) {
 pub(crate) fn check(
     file: &File,
     message: &Message<&'static str>,
-    listed: &Listed,
+    (listed, derived): (&Listed, &[Derived]),
     compiled: &Compiled,
     english: Option<&Compiled>,
     problems: &mut Vec<Problem>,
@@ -62,7 +62,25 @@ pub(crate) fn check(
         };
         for (index, want) in listed.values.iter().enumerate() {
             let kind = &want.kind;
-            let use_of = usage(actual, index, kind);
+            if derived.iter().any(|one| one.name == want.name) {
+                // Without this, a translation could say "this computer" about another one.
+                if *kind == Kind::Place
+                    && source.is_some_and(|source| selects(source, index))
+                    && !selects(actual, index)
+                {
+                    report(format!("choose by `${}`, as English does", want.name));
+                }
+                continue;
+            }
+            let mut use_of = usage(actual, index, kind);
+            for found in derived
+                .iter()
+                .filter(|one| one.by.as_ref() == Some(&want.name))
+            {
+                if let Some(at) = listed.values.iter().position(|one| one.name == found.name) {
+                    use_of.every |= usage(actual, at, kind).every;
+                }
+            }
             if !want.is_optional && use_of.every == 0 {
                 if *kind == Kind::Count && selects(actual, index) {
                     report(format!(

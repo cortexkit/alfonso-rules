@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+„Key Guard“ in deinen Chats auf Studio erlauben?
+
+Kann deine Nachrichten lesen.
+Kann die Antworten des Modells lesen.
+Kann die Ergebnisse von Werkzeugen lesen. Nur für bash und read.
+Kann einen Werkzeugaufruf stoppen, bevor er ausgeführt wird. Nur für bash.
+Wenn das Modul nicht läuft, können deine Nachrichten nicht gesendet werden.
+Wenn das Modul nicht läuft, werden diese Werkzeugaufrufe nicht ausgeführt.
+Wenn das Modul nicht läuft, bekommt das Modell die Ergebnisse dieser Werkzeuge nicht.
+Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
+
+    Modul | Key Guard
+    Programm | /workspace/example/key-guard
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+Bis du antwortest, wird „Key Guard“ in keinem Chat verwendet.
+
+
+=== module-may-change-everything
+
+„Key Guard“ in deinen Chats auf Studio erlauben?
+
+Kann deine Nachrichten lesen und ändern, bevor das Modell sie sieht.
+Kann die Antworten des Modells lesen und Text hinzufügen.
+Kann die Ergebnisse von Werkzeugen lesen und ändern, bevor das Modell oder ein Programm sie sieht. Nur für 7 Werkzeuge.
+Kann einen Werkzeugaufruf ändern, bevor er ausgeführt wird. Nur für 6 Werkzeuge.
+Kann dich fragen, bevor ein Werkzeugaufruf ausgeführt wird.
+Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
+
+    Modul | Key Guard
+    Programm | /workspace/example/key-guard
+    Werkzeugaufrufe, die das Modul stoppen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeugaufrufe, zu denen das Modul dich fragen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeugaufrufe, die das Modul ändern kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse das Modul lesen und ändern kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse das Modul lesen und mit Text ergänzen kann | bash, edit, glob, grep, read, write, webfetch
+    Werkzeuge, deren Ergebnisse das Modul lesen kann | bash, edit, glob, grep, read, write, webfetch
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+Bis du antwortest, wird „Key Guard“ in keinem Chat verwendet.
+
+
+=== module-wants-more
+
+„Key Guard“ in deinen Chats auf Studio mehr erlauben?
+
+Kann deine Nachrichten lesen.
+Neu: Kann deine Nachrichten lesen und Text hinzufügen.
+Neu: Kann die Ergebnisse von Werkzeugen lesen und Text hinzufügen.
+Diese Berechtigung gilt für alle deine Fonsos auf Studio und für die Arbeit, die sie vergeben, bis du sie auf der Seite „Berechtigungen“ widerrufst.
+
+    Modul | Key Guard
+    Programm | /workspace/example/key-guard
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+Bis du antwortest, tut „Key Guard“ nur, was du früher erlaubt hast.
+
+
+=== hire
+
+Neuen Fonso namens Wren einstellen?
+
+Zweck:
+Triage new issues for this project.
+Kürzel: issue-triage.
+Persona: @example/persona-triage.
+Programm: OpenCode.
+Modell: Example Model.
+Der neue Fonso läuft auf Studio, dem Computer des Fonso, der ihn vorschlägt.
+Startet im Ordner /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+Neue Leitung des Arbeitsbereichs namens Sable einstellen?
+
+Zweck:
+Triage new issues for this project.
+Kürzel: issue-triage.
+Persona: @example/persona-triage.
+Programm: OpenCode.
+Modell: Example Model.
+Der neue Fonso läuft auf Studio, dem Computer des Fonso, der ihn vorschlägt.
+Startet im Ordner /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+Wren mit der geänderten Installation der Persona einstellen?
+
+Was die Persona installiert, hat sich nach deiner ersten Genehmigung geändert. Deshalb wartet der neue Fonso auf eine weitere Genehmigung.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+Eingestellten Fonso Mara in den Ruhestand schicken?
+
+Der Ruhestand ist endgültig. Der Chat des Fonso wird gelöscht, seine Arbeit wird gestoppt und seine Fragen werden geschlossen. Sichere deshalb vorher, was du aus dem Chat noch brauchst.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+Wren mit der geänderten Installation der Persona einstellen?
+
+Persona Triage 1.2.0:
+Sorts new issues.
+Persona Basics 1.0.3, auf der eine andere aufbaut:
+What every persona of ours knows.
+Skill release-notes 0.4.0:
+Writes release notes.
+Führt Skripte aus: collect.sh und draft.py
+Rolle für Hilfsagenten checker 2.0.0:
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

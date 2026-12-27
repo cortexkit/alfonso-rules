@@ -1,0 +1,883 @@
+[
+ {
+  "case": "module-may-look-into-chats",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [
+    {
+     "label": "…",
+     "value": "Key Guard"
+    },
+    {
+     "label": "…",
+     "value": "/workspace/example/key-guard"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow",
+     "label": "…"
+    },
+    {
+     "id": "deny",
+     "label": "…"
+    }
+   ],
+   "noAnswer": "…",
+   "words": {
+    "title": {
+     "code": "allow_module",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      },
+      "on": {
+       "id": "c-studio",
+       "name": "Studio"
+      }
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "code": "hook_message_read"
+      },
+      {
+       "code": "hook_answer_read"
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_result_read"
+        },
+        {
+         "code": "hook_only_tools",
+         "values": {
+          "tools": {
+           "names": [
+            "bash",
+            "read"
+           ],
+           "total": 2
+          }
+         }
+        }
+       ]
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_call_stop"
+        },
+        {
+         "code": "hook_only_tools",
+         "values": {
+          "tools": {
+           "names": [
+            "bash"
+           ],
+           "total": 1
+          }
+         }
+        }
+       ]
+      },
+      {
+       "code": "hook_waits_messages"
+      },
+      {
+       "code": "hook_waits_calls"
+      },
+      {
+       "code": "hook_waits_results"
+      },
+      {
+       "code": "hook_until_removed",
+       "values": {
+        "on": {
+         "id": "c-studio",
+         "name": "Studio"
+        }
+       }
+      }
+     ]
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "module"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "program"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow"
+      }
+     }
+    },
+    "no_answer": {
+     "code": "module_unused_until_answer",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "module-may-change-everything",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [
+    {
+     "label": "…",
+     "value": "Key Guard"
+    },
+    {
+     "label": "…",
+     "value": "/workspace/example/key-guard"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    },
+    {
+     "label": "…",
+     "value": "bash, edit, glob, grep, read, write, webfetch"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow",
+     "label": "…"
+    },
+    {
+     "id": "deny",
+     "label": "…"
+    }
+   ],
+   "noAnswer": "…",
+   "words": {
+    "title": {
+     "code": "allow_module",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      },
+      "on": {
+       "id": "c-studio",
+       "name": "Studio"
+      }
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "code": "hook_message_change"
+      },
+      {
+       "code": "hook_answer_add"
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_result_change"
+        },
+        {
+         "code": "hook_only_count",
+         "values": {
+          "count": 7
+         }
+        }
+       ]
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_call_change"
+        },
+        {
+         "code": "hook_only_count",
+         "values": {
+          "count": 6
+         }
+        }
+       ]
+      },
+      {
+       "code": "hook_call_ask"
+      },
+      {
+       "code": "hook_until_removed",
+       "values": {
+        "on": {
+         "id": "c-studio",
+         "name": "Studio"
+        }
+       }
+      }
+     ]
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "module"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "program"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "call_stop"
+       }
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "call_ask"
+       }
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "call_change"
+       }
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "result_change"
+       }
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "result_add"
+       }
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "hook_tools",
+       "values": {
+        "what": "result_read"
+       }
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow"
+      }
+     }
+    },
+    "no_answer": {
+     "code": "module_unused_until_answer",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "module-wants-more",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [
+    {
+     "label": "…",
+     "value": "Key Guard"
+    },
+    {
+     "label": "…",
+     "value": "/workspace/example/key-guard"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow",
+     "label": "…"
+    },
+    {
+     "id": "deny",
+     "label": "…"
+    }
+   ],
+   "noAnswer": "…",
+   "words": {
+    "title": {
+     "code": "allow_module_more",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      },
+      "on": {
+       "id": "c-studio",
+       "name": "Studio"
+      }
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "code": "hook_message_read"
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_new"
+        },
+        {
+         "code": "hook_message_add"
+        }
+       ]
+      },
+      {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "hook_new"
+        },
+        {
+         "code": "hook_result_add"
+        }
+       ]
+      },
+      {
+       "code": "hook_until_removed",
+       "values": {
+        "on": {
+         "id": "c-studio",
+         "name": "Studio"
+        }
+       }
+      }
+     ]
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "module"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "program"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow"
+      }
+     }
+    },
+    "no_answer": {
+     "code": "module_as_before_until_answer",
+     "values": {
+      "module": {
+       "id": "key-guard",
+       "name": "Key Guard"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "hire",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [],
+   "options": [
+    {
+     "id": "approve",
+     "label": "Approve"
+    },
+    {
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "hire_fonso",
+     "values": {
+      "name": "Wren"
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_purpose"
+        },
+        {
+         "written": "Triage new issues for this project."
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_tag",
+         "values": {
+          "tag": "issue-triage"
+         }
+        },
+        {
+         "code": "hire_persona",
+         "values": {
+          "persona": "@example/persona-triage"
+         }
+        },
+        {
+         "code": "hire_program",
+         "values": {
+          "program": {
+           "id": "opencode",
+           "name": "OpenCode"
+          }
+         }
+        },
+        {
+         "code": "hire_model",
+         "values": {
+          "model": {
+           "id": "example/model",
+           "name": "Example Model"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_lives_on",
+         "values": {
+          "on": {
+           "id": "c-studio",
+           "name": "Studio"
+          }
+         }
+        },
+        {
+         "code": "hire_starts_in",
+         "values": {
+          "folder": "/workspace/example"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "facts": [],
+    "options": {
+     "approve": {
+      "label": "as_written"
+     },
+     "decline": {
+      "label": "as_written"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "hire-workspace-head",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [],
+   "options": [
+    {
+     "id": "approve",
+     "label": "Approve"
+    },
+    {
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "hire_workspace_head",
+     "values": {
+      "name": "Sable"
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_purpose"
+        },
+        {
+         "written": "Triage new issues for this project."
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_tag",
+         "values": {
+          "tag": "issue-triage"
+         }
+        },
+        {
+         "code": "hire_persona",
+         "values": {
+          "persona": "@example/persona-triage"
+         }
+        },
+        {
+         "code": "hire_program",
+         "values": {
+          "program": {
+           "id": "opencode",
+           "name": "OpenCode"
+          }
+         }
+        },
+        {
+         "code": "hire_model",
+         "values": {
+          "model": {
+           "id": "example/model",
+           "name": "Example Model"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "hire_lives_on",
+         "values": {
+          "on": {
+           "id": "c-studio",
+           "name": "Studio"
+          }
+         }
+        },
+        {
+         "code": "hire_starts_in",
+         "values": {
+          "folder": "/workspace/example"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "facts": [],
+    "options": {
+     "approve": {
+      "label": "as_written"
+     },
+     "decline": {
+      "label": "as_written"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "hire-again",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [],
+   "options": [
+    {
+     "id": "approve",
+     "label": "Approve"
+    },
+    {
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "hire_again_approve",
+     "values": {
+      "name": "Wren"
+     }
+    },
+    "prompt": {
+     "code": "hire_changed"
+    },
+    "facts": [],
+    "options": {
+     "approve": {
+      "label": "as_written"
+     },
+     "decline": {
+      "label": "as_written"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "retire",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [],
+   "options": [
+    {
+     "id": "approve",
+     "label": "Approve"
+    },
+    {
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "retire_fonso",
+     "values": {
+      "fonso": {
+       "id": "head-a",
+       "name": "Mara"
+      }
+     }
+    },
+    "prompt": {
+     "code": "retire_means"
+    },
+    "facts": [],
+    "options": {
+     "approve": {
+      "label": "as_written"
+     },
+     "decline": {
+      "label": "as_written"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "install",
+  "card": {
+   "kind": "consent",
+   "title": "…",
+   "prompt": "…",
+   "facts": [],
+   "options": [
+    {
+     "id": "approve",
+     "label": "Approve"
+    },
+    {
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "hire_again_approve",
+     "values": {
+      "name": "Wren"
+     }
+    },
+    "prompt": {
+     "join": "paragraphs",
+     "of": [
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "install_persona",
+         "values": {
+          "name": "Triage",
+          "version": "1.2.0"
+         }
+        },
+        {
+         "written": "Sorts new issues."
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "install_persona_needed",
+         "values": {
+          "name": "Basics",
+          "version": "1.0.3"
+         }
+        },
+        {
+         "written": "What every persona of ours knows."
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "install_skill",
+         "values": {
+          "name": "release-notes",
+          "version": "0.4.0"
+         }
+        },
+        {
+         "written": "Writes release notes."
+        },
+        {
+         "code": "runs_scripts",
+         "values": {
+          "scripts": {
+           "names": [
+            "collect.sh",
+            "draft.py"
+           ],
+           "total": 2
+          }
+         }
+        }
+       ]
+      },
+      {
+       "join": "lines",
+       "of": [
+        {
+         "code": "install_role",
+         "values": {
+          "name": "checker",
+          "version": "2.0.0"
+         }
+        },
+        {
+         "written": "Reads a change once more."
+        }
+       ]
+      }
+     ]
+    },
+    "facts": [],
+    "options": {
+     "approve": {
+      "label": "as_written"
+     },
+     "decline": {
+      "label": "as_written"
+     }
+    }
+   }
+  }
+ }
+]

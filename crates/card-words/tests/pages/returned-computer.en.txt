@@ -1,0 +1,99 @@
+=== computers-0
+
+Use the permissions for all your computers again?
+
+Let Fonsos on Studio use what you allowed for all your computers?
+
+Studio
+
+    This computer | Studio, back in your account since 26 Dec
+    What can happen | What you took away on another computer meanwhile would be allowed on Studio again until that computer is on
+
+[ Use them now ]
+    Fonsos on Studio no longer ask about what you allowed for all your computers
+[ Wait for the others ]
+    Fonsos on Studio ask you each time until then
+
+Fonsos on Studio go on asking you each time until another of your computers is on.
+
+
+=== computers-1
+
+Use the permissions for all your computers again?
+
+Let Fonsos on Studio use what you allowed for all your computers?
+
+Studio
+
+    This computer | Studio, back in your account since 26 Dec
+    Couldn’t reach | Laptop
+    What can happen | What you took away on another computer meanwhile would be allowed on Studio again until that computer is on
+
+[ Use them now ]
+    Fonsos on Studio no longer ask about what you allowed for all your computers
+[ Wait for the others ]
+    Fonsos on Studio ask you each time until then
+
+Fonsos on Studio go on asking you each time until another of your computers is on.
+
+
+=== computers-3
+
+Use the permissions for all your computers again?
+
+Let Fonsos on Studio use what you allowed for all your computers?
+
+Studio
+
+    This computer | Studio, back in your account since 26 Dec
+    Couldn’t reach | Laptop, Server and Studio Two
+    What can happen | What you took away on another computer meanwhile would be allowed on Studio again until that computer is on
+
+[ Use them now ]
+    Fonsos on Studio no longer ask about what you allowed for all your computers
+[ Wait for the others ]
+    Fonsos on Studio ask you each time until then
+
+Fonsos on Studio go on asking you each time until another of your computers is on.
+
+
+=== computers-5
+
+Use the permissions for all your computers again?
+
+Let Fonsos on Studio use what you allowed for all your computers?
+
+Studio
+
+    This computer | Studio, back in your account since 26 Dec
+    Couldn’t reach | Laptop, Server, Studio Two and 2 more
+    What can happen | What you took away on another computer meanwhile would be allowed on Studio again until that computer is on
+
+[ Use them now ]
+    Fonsos on Studio no longer ask about what you allowed for all your computers
+[ Wait for the others ]
+    Fonsos on Studio ask you each time until then
+
+Fonsos on Studio go on asking you each time until another of your computers is on.
+
+
+=== cleaned-names
+
+Use the permissions for all your computers again?
+
+Let Fonsos on Studio use what you allowed for all your computers?
+
+Studio
+
+    This computer | Studio, back in your account since 26 Dec
+    Couldn’t reach | Laptop
+    What can happen | What you took away on another computer meanwhile would be allowed on Studio again until that computer is on
+
+[ Use them now ]
+    Fonsos on Studio no longer ask about what you allowed for all your computers
+[ Wait for the others ]
+    Fonsos on Studio ask you each time until then
+
+Fonsos on Studio go on asking you each time until another of your computers is on.
+
+

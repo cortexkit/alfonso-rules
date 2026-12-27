@@ -1173,3 +1173,712 @@ worker_without_pause
     all: This kind of task can’t be paused.
         help: Let it finish, or stop it.
 
+Phrases
+
+allow (button)
+    all: Allow
+
+allow_module (title)
+    all: Allow “claustrum” in your chats on c1?
+    module without a name: Allow “newer-than-this” in your chats on c1?
+    on without a name: Allow “claustrum” in your chats on c2?
+
+allow_module_more (title)
+    all: Allow “claustrum” to do more in your chats on c1?
+    module without a name: Allow “newer-than-this” to do more in your chats on c1?
+    on without a name: Allow “claustrum” to do more in your chats on c2?
+
+change_given_up (title)
+    all: f1 stays on claude-code.
+    fonso without a name: f2 stays on claude-code.
+    from without a name: f1 stays on newer-than-this.
+
+change_not_possible (sentence)
+    all: The change from claude-code to claude-code was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+    why memory_moving: The change from claude-code to claude-code was given up. The Fonso’s memory is already being moved.
+    why memory_moved: The change from claude-code to claude-code was given up. The Fonso’s memory was already moved somewhere else.
+    why busy: The change from claude-code to claude-code was given up. The Fonso’s chat was busy with another job. Try again later.
+    why needs_an_answer: The change from claude-code to claude-code was given up. The Fonso has to answer once in its chat before its memory can come along. Send it a message, then try again.
+    why memory_behind: The change from claude-code to claude-code was given up. The Fonso’s newest messages aren’t in its memory yet. Try again in a few minutes.
+    why summaries_off: The change from claude-code to claude-code was given up. Summaries are off for the Fonso’s chat, so its memory can’t come along.
+    why other_change_open: The change from claude-code to claude-code was given up. Another change of the Fonso’s chat is already open.
+    why no_cut: The change from claude-code to claude-code was given up. The Fonso’s history can’t be split safely right now. Try again after its next answer.
+    why no_history: The change from claude-code to claude-code was given up. The Fonso’s chat has no history yet, so there’s nothing to take along.
+    why memory_not_ready: The change from claude-code to claude-code was given up. The Fonso’s memory wasn’t ready within 15 minutes. Try again later.
+    why memory_refused: The change from claude-code to claude-code was given up. Context and Memory Manager found something in the Fonso’s memory that can’t come along yet.
+    why older_messages_differ: The change from claude-code to claude-code was given up. The list of the Fonso’s older messages doesn’t match the one from its last change. Trying again won’t help before an update.
+    why older_messages_not_saved: The change from claude-code to claude-code was given up. claude-code can’t save the Fonso’s older messages for claude-code yet.
+    why older_messages_not_read: The change from claude-code to claude-code was given up. claude-code can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
+    why memory_left_behind: The change from claude-code to claude-code was given up. claude-code didn’t get the Fonso’s memory. Try again. If it stops there again, claude-code needs an update.
+    why other: The change from claude-code to claude-code was given up. Nothing moved. The Fonso’s page says more.
+    from without a name: The change from newer-than-this to claude-code was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+    to without a name: The change from claude-code to newer-than-this was given up. Context and Memory Manager doesn’t know the Fonso’s chat, so its memory can’t come along.
+
+change_part_failed (sentence)
+    all: claustrum refused a step of the change to claude-code, so nothing moved.
+    module without a name: newer-than-this refused a step of the change to claude-code, so nothing moved.
+    how silent: claustrum gave no answer for ten minutes, so the change to claude-code was given up and nothing moved.
+    how not_understood: claustrum gave an answer that this version of CortexKit can’t read, so the change to claude-code was given up and nothing moved.
+    to without a name: claustrum refused a step of the change to newer-than-this, so nothing moved.
+
+change_stalled (sentence)
+    all: The summary of its history made no progress for an hour, so the change to claude-code was given up. Try again later.
+    step check: The check of its memory didn’t finish within an hour, so the change to claude-code was given up. Try again later.
+    step saving: Saving its older messages made no progress for an hour, so the change to claude-code was given up. Try again later.
+    to without a name: The summary of its history made no progress for an hour, so the change to newer-than-this was given up. Try again later.
+
+change_stuck (title)
+    all: f1’s change to claude-code stopped halfway.
+    fonso without a name: f2’s change to claude-code stopped halfway.
+    to without a name: f1’s change to newer-than-this stopped halfway.
+
+change_stuck_more (sentence)
+    all: Its messages wait until the change is finished. Open f1’s page to see why it stopped, and try again there.
+    fonso without a name: Its messages wait until the change is finished. Open f2’s page to see why it stopped, and try again there.
+
+change_turn_paused (sentence)
+    all: Its answer waits until the limit of its model’s account resets, and a change can only begin after an answer. Stop that answer, then try again.
+    why spending: Its answer waits for your decision about a spending limit, and a change can only begin after an answer. Decide or stop the answer, then try again.
+    why sign_in: Its answer waits until you sign in to its model’s account again, and a change can only begin after an answer. Sign in or stop the answer, then try again.
+    why other: Its answer is paused, and a change can only begin after an answer. Stop that answer, then try again.
+
+change_turn_too_long (sentence)
+    all: It was still answering after 15 minutes, so the change to claude-code was given up. Try again when it has answered.
+    to without a name: It was still answering after 15 minutes, so the change to newer-than-this was given up. Try again when it has answered.
+
+change_waits (title)
+    all: claude-code isn’t ready for f1 yet.
+    fonso without a name: claude-code isn’t ready for f2 yet.
+    to without a name: newer-than-this isn’t ready for f1 yet.
+
+change_waits_more (sentence)
+    all: The chat is saved, and the change goes on by itself as soon as claude-code answers. You don’t have to do anything.
+    to without a name: The chat is saved, and the change goes on by itself as soon as newer-than-this answers. You don’t have to do anything.
+
+chat_module_gone (title)
+    all: claustrum was turned off on this computer.
+    on studio: claustrum was turned off on studio.
+    on one without a name: claustrum was turned off on a computer.
+    module without a name: newer-than-this was turned off on this computer.
+    how removed: claustrum was removed from this computer.
+
+chat_module_gone_more (sentence)
+    all: Your chats go on without it. What it would have checked or changed now goes to the model as it is.
+
+chat_module_gone_needed (title)
+    all: claustrum was turned off on this computer.
+    on studio: claustrum was turned off on studio.
+    on one without a name: claustrum was turned off on a computer.
+    module without a name: newer-than-this was turned off on this computer.
+    how removed: claustrum was removed from this computer.
+
+chat_module_gone_needed_more (sentence)
+    all: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and c.txt. Your other chats go on without it.
+    fonsos 1 of 1: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt. Your other chats go on without it.
+    fonsos 2 of 2: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt and b.txt. Your other chats go on without it.
+    fonsos 2 of 3: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and 1 more. Your other chats go on without it.
+    fonsos 2 of 7: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and 5 more. Your other chats go on without it.
+    fonsos 2 of 1000002: These Fonsos need it, and can’t use the tools that it checks until it’s back: a.txt, b.txt and 1000000 more. Your other chats go on without it.
+    without fonsos: A Fonso needs it, and can’t use the tools that it checks until it’s back. Your other chats go on without it.
+
+do_not_allow (button)
+    all: Don’t allow
+
+fonso_chat_not_started (title)
+    all: f1’s chat didn’t start.
+    fonso without a name: f2’s chat didn’t start.
+
+fonso_chat_not_started_more (sentence)
+    all: Its waiting messages are kept. The next try is within an hour, or at once when you change its model or its project folder.
+
+fonso_chat_refuses_messages (title)
+    all: f1’s chat refuses its messages.
+    fonso without a name: f2’s chat refuses its messages.
+
+fonso_chat_refuses_messages_more (sentence)
+    all: All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+    fonso without a name: All 2 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f2’s setup.
+    waiting 0: All 0 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 1: The waiting message is kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 5: All 5 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+    waiting 1000000: All 1000000 waiting messages are kept. The next try comes when the program that runs the chat restarts, or when you change f1’s setup.
+
+fonso_files_kept (title)
+    all: f1’s own files are still on this computer.
+    on studio: f1’s own files are still on studio.
+    on one without a name: f1’s own files are still on a computer.
+    fonso without a name: f2’s own files are still on this computer.
+
+fonso_files_kept_more (sentence)
+    all: f1 is retired, but its files aren’t deleted. They are in model.json. Copy what you want to keep. Then you can delete the folder.
+    fonso without a name: f2 is retired, but its files aren’t deleted. They are in model.json. Copy what you want to keep. Then you can delete the folder.
+
+fonso_files_stayed (title)
+    all: f1’s own files stayed on this computer.
+    on studio: f1’s own files stayed on studio.
+    on one without a name: f1’s own files stayed on the old computer.
+    fonso without a name: f2’s own files stayed on this computer.
+
+fonso_files_stayed_more (sentence)
+    all: They are in model.json. Copy the ones that it needs to its new computer, and ask f1 there which folder it works in.
+    fonso without a name: They are in model.json. Copy the ones that it needs to its new computer, and ask f2 there which folder it works in.
+
+fonso_folder_not_approved (title)
+    all: f1 waits until you approve its folder.
+    fonso without a name: f2 waits until you approve its folder.
+
+fonso_folder_not_approved_more (sentence)
+    all: All 2 waiting messages are kept. As soon as you approve the folder in its project, everything goes out.
+    waiting 0: All 0 waiting messages are kept. As soon as you approve the folder in its project, everything goes out.
+    waiting 1: The waiting message is kept. As soon as you approve the folder in its project, everything goes out.
+    waiting 5: All 5 waiting messages are kept. As soon as you approve the folder in its project, everything goes out.
+    waiting 1000000: All 1000000 waiting messages are kept. As soon as you approve the folder in its project, everything goes out.
+
+fonso_gets_no_messages (title)
+    all: f1 isn’t receiving messages.
+    fonso without a name: f2 isn’t receiving messages.
+
+fonso_gets_no_messages_more (sentence)
+    all: The program that runs its chat keeps refusing them. All 2 waiting messages are kept and tried again.
+    waiting 0: The program that runs its chat keeps refusing them. All 0 waiting messages are kept and tried again.
+    waiting 1: The program that runs its chat keeps refusing them. The waiting message is kept and tried again.
+    waiting 5: The program that runs its chat keeps refusing them. All 5 waiting messages are kept and tried again.
+    waiting 1000000: The program that runs its chat keeps refusing them. All 1000000 waiting messages are kept and tried again.
+
+fonso_messages_on_hold (title)
+    all: f1’s messages are on hold.
+    fonso without a name: f2’s messages are on hold.
+
+fonso_messages_on_hold_more (sentence)
+    all: The program that runs its chat refused them, and trying again doesn’t help. All 2 waiting messages are kept. Everything goes out once the chat is set up anew, for example when f1 changes to another program.
+    fonso without a name: The program that runs its chat refused them, and trying again doesn’t help. All 2 waiting messages are kept. Everything goes out once the chat is set up anew, for example when f2 changes to another program.
+    waiting 0: The program that runs its chat refused them, and trying again doesn’t help. All 0 waiting messages are kept. Everything goes out once the chat is set up anew, for example when f1 changes to another program.
+    waiting 1: The program that runs its chat refused them, and trying again doesn’t help. The waiting message is kept. Everything goes out once the chat is set up anew, for example when f1 changes to another program.
+    waiting 5: The program that runs its chat refused them, and trying again doesn’t help. All 5 waiting messages are kept. Everything goes out once the chat is set up anew, for example when f1 changes to another program.
+    waiting 1000000: The program that runs its chat refused them, and trying again doesn’t help. All 1000000 waiting messages are kept. Everything goes out once the chat is set up anew, for example when f1 changes to another program.
+
+fonso_needs_sign_in (title)
+    all: f1 needs a sign-in.
+    fonso without a name: f2 needs a sign-in.
+
+fonso_needs_sign_in_more (sentence)
+    all: It works with Z.AI, and nobody is signed in there on this computer. Sign in, or give it another model. Its messages wait until then.
+    on studio: It works with Z.AI, and nobody is signed in there on studio. Sign in, or give it another model. Its messages wait until then.
+    on one without a name: It works with Z.AI, and nobody is signed in there on its computer. Sign in, or give it another model. Its messages wait until then.
+    provider without a name: It works with newer-than-this, and nobody is signed in there on this computer. Sign in, or give it another model. Its messages wait until then.
+
+fonso_needs_spending_check (title)
+    all: f1 waits for a new check of the cost.
+    fonso without a name: f2 waits for a new check of the cost.
+
+fonso_needs_spending_check_more (sentence)
+    all: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f1 to go on. The cost is checked again then.
+    fonso without a name: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f2 to go on. The cost is checked again then.
+
+fonso_runs_again (title)
+    all: f1 runs again, and its waiting messages are going out.
+    fonso without a name: f2 runs again, and its waiting messages are going out.
+
+fonso_turns_fail (title)
+    all: f1 can’t answer: its last 2 turns ended with an error.
+    fonso without a name: f2 can’t answer: its last 2 turns ended with an error.
+    count 0: f1 can’t answer: its last 0 turns ended with an error.
+    count 1: f1 can’t answer: its last 1 turns ended with an error.
+    count 5: f1 can’t answer: its last 5 turns ended with an error.
+    count 1000000: f1 can’t answer: its last 1000000 turns ended with an error.
+
+fonso_turns_fail_more (sentence)
+    all: This began at 09:00. Its messages wait until a turn works again.
+
+fonso_waits_for_answer (title)
+    all: f1 has waited 1:30 for your answer.
+    fonso without a name: f2 has waited 1:30 for your answer.
+
+fonso_waits_for_module (title)
+    all: f1 waits for claustrum, which you haven’t allowed in its chats.
+    fonso without a name: f2 waits for claustrum, which you haven’t allowed in its chats.
+    module without a name: f1 waits for newer-than-this, which you haven’t allowed in its chats.
+
+fonso_waits_for_module_more (sentence)
+    all: Allow it there, or give f1 another persona.
+    fonso without a name: Allow it there, or give f2 another persona.
+
+fonso_without_account (title)
+    all: f1 can’t run, because no account for its model is free.
+    fonso without a name: f2 can’t run, because no account for its model is free.
+
+fonso_without_account_more (sentence)
+    all: Its messages are kept and go out as soon as an account is free, or when you give it another model.
+
+fonsos_reported_elsewhere (title)
+    all: Several Fonsos of this computer were reported on another one at once.
+    on studio: Several Fonsos of studio were reported on another computer at once.
+    on one without a name: Several Fonsos of one computer were reported on another one at once.
+
+fonsos_reported_elsewhere_more (sentence)
+    all: That’s no normal move, so none of their chats was ended. Look at each one’s page to see where it runs. If one really moved, restart Agent Coordination after its move has finished.
+
+fonsos_without_chat (sentence)
+    all: a.txt, b.txt and c.txt can’t answer, because they joined after that time. Retire them and hire them again.
+    fonsos 1 of 1: a.txt can’t answer, because they joined after that time. Retire them and hire them again.
+    fonsos 2 of 2: a.txt and b.txt can’t answer, because they joined after that time. Retire them and hire them again.
+    fonsos 2 of 3: a.txt, b.txt and 1 more can’t answer, because they joined after that time. Retire them and hire them again.
+    fonsos 2 of 7: a.txt, b.txt and 5 more can’t answer, because they joined after that time. Retire them and hire them again.
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more can’t answer, because they joined after that time. Retire them and hire them again.
+
+hire_again_approve (title)
+    all: Approve hiring model.json with the persona’s updated installation?
+
+hire_changed (sentence)
+    all: What the persona installs changed after your first yes, so the hire waits for a new one.
+
+hire_fonso (title)
+    all: Hire a new Fonso named model.json?
+
+hire_lives_on (sentence)
+    all: The new Fonso lives on c1, the computer of the Fonso that proposes it.
+    on without a name: The new Fonso lives on c2, the computer of the Fonso that proposes it.
+
+hire_model (sentence)
+    all: Model: Claude Opus 5.
+
+hire_persona (sentence)
+    all: Persona: model.json.
+
+hire_program (sentence)
+    all: Program: claude-code.
+    program without a name: Program: newer-than-this.
+
+hire_purpose (label)
+    all: Purpose:
+
+hire_starts_in (sentence)
+    all: It starts in the folder model.json.
+
+hire_tag (sentence)
+    all: Tag: model.json.
+
+hire_workspace_head (title)
+    all: Hire a new workspace head named model.json?
+
+hook_answer_add (sentence)
+    all: Can read the model’s answers and add text to them.
+
+hook_answer_read (sentence)
+    all: Can read the model’s answers.
+
+hook_call_ask (sentence)
+    all: Can ask you before a tool call runs.
+
+hook_call_change (sentence)
+    all: Can change a tool call before it runs.
+
+hook_call_stop (sentence)
+    all: Can stop a tool call before it runs.
+
+hook_message_add (sentence)
+    all: Can read your messages and add text to them.
+
+hook_message_change (sentence)
+    all: Can read your messages and change them before the model sees them.
+
+hook_message_read (sentence)
+    all: Can read your messages.
+
+hook_new (sentence)
+    all: New:
+
+hook_only_count (sentence)
+    all: Only for 2 tools.
+    count 0: Only for 0 tools.
+    count 1: Only for 1 tools.
+    count 5: Only for 5 tools.
+    count 1000000: Only for 1000000 tools.
+
+hook_only_tools (sentence)
+    all: Only for a.txt, b.txt and c.txt.
+    tools 1 of 1: Only for a.txt.
+    tools 2 of 2: Only for a.txt and b.txt.
+    tools 2 of 3: Only for a.txt, b.txt and 1 more.
+    tools 2 of 7: Only for a.txt, b.txt and 5 more.
+    tools 2 of 1000002: Only for a.txt, b.txt and 1000000 more.
+
+hook_result_add (sentence)
+    all: Can read what tools return and add text to it.
+
+hook_result_change (sentence)
+    all: Can read what tools return and change it before the model or a program sees it.
+
+hook_result_read (sentence)
+    all: Can read what tools return.
+
+hook_tools (label)
+    all: Tool calls that it can stop
+    what call_ask: Tool calls that it can ask you about
+    what call_change: Tool calls that it can change
+    what result_change: Tools whose results it can read and change
+    what result_add: Tools whose results it can read and add text to
+    what result_read: Tools whose results it can read
+
+hook_until_removed (sentence)
+    all: This permission is for all your Fonsos on c1 and for the work they hand out, until you revoke it on the Permissions page.
+    on without a name: This permission is for all your Fonsos on c2 and for the work they hand out, until you revoke it on the Permissions page.
+
+hook_waits_calls (sentence)
+    all: If it isn’t running, these tool calls don’t run.
+
+hook_waits_messages (sentence)
+    all: If it isn’t running, your messages can’t be sent.
+
+hook_waits_results (sentence)
+    all: If it isn’t running, the model doesn’t get what these tools return.
+
+import_brought_nothing (title)
+    all: None of the 2 chats came over.
+    chats 0: The memories and notes of your projects couldn’t be brought over.
+    chats 1: The chat couldn’t be brought over.
+    chats 5: None of the 5 chats came over.
+    chats 1000000: None of the 1000000 chats came over.
+
+import_brought_nothing_more (sentence)
+    all: See in the import what stopped it, and try again.
+    again no: See in the import what stopped it.
+
+import_finished (title)
+    all: All 2 chats are here.
+    on studio: All 2 chats are on studio now.
+    on one without a name: All 2 chats were brought over.
+    chats 0: The memories and notes of your projects are here.
+    chats 1: The chat is here.
+    chats 5: All 5 chats are here.
+    chats 1000000: All 1000000 chats are here.
+
+import_finished_in_part (title)
+    all: 2 of 2 chats came over.
+    ready 0: 0 of 2 chats came over.
+    ready 1: 1 of 2 chats came over.
+    ready 5: 5 of 2 chats came over.
+    ready 1000000: 1000000 of 2 chats came over.
+    chats 0: 2 of 0 chats came over.
+    chats 1: 2 of 1 chats came over.
+    chats 5: 2 of 5 chats came over.
+    chats 1000000: 2 of 1000000 chats came over.
+
+import_finished_in_part_more (sentence)
+    all: See in the import what stopped the others, and try them again.
+    again no: See in the import what stopped the others.
+
+import_finished_more (sentence)
+    all: Every Fonso of these projects can use them.
+
+import_long_chats (sentence)
+    all: A long chat can take a few minutes to show all its messages.
+
+import_projects_failed (sentence)
+    all: The memories and notes of 2 projects couldn’t be brought over.
+    projects 0: The memories and notes of 0 projects couldn’t be brought over.
+    projects 1: The memories and notes of one project couldn’t be brought over.
+    projects 5: The memories and notes of 5 projects couldn’t be brought over.
+    projects 1000000: The memories and notes of 1000000 projects couldn’t be brought over.
+
+import_projects_in_part (title)
+    all: The memories and notes of 2 of 2 projects came over.
+    ready 0: The memories and notes of 0 of 2 projects came over.
+    ready 1: The memories and notes of 1 of 2 projects came over.
+    ready 5: The memories and notes of 5 of 2 projects came over.
+    ready 1000000: The memories and notes of 1000000 of 2 projects came over.
+    projects 0: The memories and notes of 2 of 0 projects came over.
+    projects 1: The memories and notes of 2 of 1 projects came over.
+    projects 5: The memories and notes of 2 of 5 projects came over.
+    projects 1000000: The memories and notes of 2 of 1000000 projects came over.
+
+import_projects_missing (title)
+    all: All 2 chats are here, but not everything came along.
+    on studio: All 2 chats are on studio now, but not everything came along.
+    on one without a name: All 2 chats were brought over, but not everything came along.
+    chats 0: All 0 chats are here, but not everything came along.
+    chats 1: The chat is here, but not everything came along.
+    chats 5: All 5 chats are here, but not everything came along.
+    chats 1000000: All 1000000 chats are here, but not everything came along.
+
+import_see_why (sentence)
+    all: See in the import why, and try again there.
+    again no: See in the import why.
+
+install_persona (label)
+    all: Persona model.json model.json:
+
+install_persona_needed (label)
+    all: Persona model.json model.json, which another one builds on:
+
+install_role (label)
+    all: Role for workers model.json model.json:
+
+install_skill (label)
+    all: Skill model.json model.json:
+
+message_delivered_late (title)
+    all: Your message to f1 did arrive after all.
+    fonso without a name: Your message to f2 did arrive after all.
+
+message_delivered_late_more (sentence)
+    all: c1 accepted it in time, and this computer only heard of it now. Don’t send it again.
+    on studio: c1 accepted it in time, and studio only heard of it now. Don’t send it again.
+    on one without a name: c1 accepted it in time, and the computer that passed it on only heard of it now. Don’t send it again.
+    to without a name: c2 accepted it in time, and this computer only heard of it now. Don’t send it again.
+    without to: The other computer accepted it in time, and this computer only heard of it now. Don’t send it again.
+
+message_not_delivered (title)
+    all: Your message didn’t reach f1.
+    fonso without a name: Your message didn’t reach f2.
+
+message_not_delivered_file (sentence)
+    all: f1 lives on c1, and a message with a file can’t be passed on there yet. Send it in f1’s chat in Alfonso instead.
+    fonso without a name: f2 lives on c1, and a message with a file can’t be passed on there yet. Send it in f2’s chat in Alfonso instead.
+    to without a name: f1 lives on c2, and a message with a file can’t be passed on there yet. Send it in f1’s chat in Alfonso instead.
+    without to: f1 lives on another computer, and a message with a file can’t be passed on there yet. Send it in f1’s chat in Alfonso instead.
+
+message_not_delivered_long (sentence)
+    all: f1 lives on c1, and your message is too long to be passed on there. Split it, or send it in f1’s chat in Alfonso instead.
+    fonso without a name: f2 lives on c1, and your message is too long to be passed on there. Split it, or send it in f2’s chat in Alfonso instead.
+    to without a name: f1 lives on c2, and your message is too long to be passed on there. Split it, or send it in f1’s chat in Alfonso instead.
+    without to: f1 lives on another computer, and your message is too long to be passed on there. Split it, or send it in f1’s chat in Alfonso instead.
+
+message_not_delivered_offline (sentence)
+    all: f1 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
+    fonso without a name: f2 lives on c1, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
+    to without a name: f1 lives on c2, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
+    without to: f1 lives on another computer, and that computer hasn’t been reachable for 1:30. Send your message again once it’s on.
+
+module (label)
+    all: Module
+
+module_as_before_until_answer (sentence)
+    all: Until you answer, claustrum does only what you allowed before.
+    module without a name: Until you answer, newer-than-this does only what you allowed before.
+
+module_unused_until_answer (sentence)
+    all: Until you answer, claustrum isn’t used in any chat.
+    module without a name: Until you answer, newer-than-this isn’t used in any chat.
+
+move_unconfirmed (title)
+    all: f1’s move to c1 hasn’t finished.
+    fonso without a name: f2’s move to c1 hasn’t finished.
+    to without a name: f1’s move to c2 hasn’t finished.
+    without to: f1’s move to another computer hasn’t finished.
+
+move_unconfirmed_more (sentence)
+    all: It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy here stays as it is.
+    on studio: It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on studio stays as it is.
+    on one without a name: It runs there, but that computer hasn’t confirmed yet that it has all the data. The copy on the old computer stays as it is.
+
+program (label)
+    all: Program
+
+program_takes_no_messages (title)
+    all: Messages aren’t reaching claustrum.
+    module without a name: Messages aren’t reaching newer-than-this.
+
+program_takes_no_messages_more (sentence)
+    all: a.txt, b.txt and c.txt got none for 1:30. They wait and arrive once it works again.
+    fonsos 1 of 1: a.txt got none for 1:30. They wait and arrive once it works again.
+    fonsos 2 of 2: a.txt and b.txt got none for 1:30. They wait and arrive once it works again.
+    fonsos 2 of 3: a.txt, b.txt and 1 more got none for 1:30. They wait and arrive once it works again.
+    fonsos 2 of 7: a.txt, b.txt and 5 more got none for 1:30. They wait and arrive once it works again.
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more got none for 1:30. They wait and arrive once it works again.
+
+records_set_back (title)
+    all: CortexKit’s records were set back.
+
+records_set_back_more (sentence)
+    all: What happened between 09:00 and 09:00 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
+
+retire_fonso (title)
+    all: Retire the hired Fonso f1?
+    fonso without a name: Retire the hired Fonso f2?
+
+retire_means (sentence)
+    all: Retiring is permanent. The Fonso’s chat is deleted, its work stops and its questions close, so save what you still need from the chat first.
+
+room_copy_removed (title)
+    all: This computer’s copy of room “model.json” was removed, because it couldn’t be rebuilt.
+    on studio: studio’s copy of room “model.json” was removed, because it couldn’t be rebuilt.
+    on one without a name: A computer’s copy of room “model.json” was removed, because it couldn’t be rebuilt.
+
+room_flows_again (sentence)
+    all: Messages are flowing again.
+
+room_gets_nothing (title)
+    all: Room “model.json” gets no messages from your other computers any more.
+    on studio: Room “model.json” on studio gets no messages from your other computers any more.
+    on one without a name: Room “model.json” on one computer gets no messages from your other computers any more.
+
+room_holds_posts (title)
+    all: Room “model.json” holds messages back.
+
+room_holds_posts_more (sentence)
+    all: For ten minutes it couldn’t tell on which computer some of its members are. The messages go out as soon as it knows.
+
+room_only_here (title)
+    all: Room “model.json” lives only on this computer now, with all its history.
+    on studio: Room “model.json” lives only on studio now, with all its history.
+    on one without a name: Room “model.json” lives only on one computer now, with all its history.
+
+room_only_here_more (sentence)
+    all: Your other computers don’t get its new posts any more.
+
+room_partly_rebuilt (title)
+    all: This computer’s copy of room “model.json” was only partly rebuilt.
+    on studio: studio’s copy of room “model.json” was only partly rebuilt.
+    on one without a name: A computer’s copy of room “model.json” was only partly rebuilt.
+
+room_partly_rebuilt_more (sentence)
+    all: 2 of its 2 posts are back here. The others can’t be read on this computer any more.
+    on studio: 2 of its 2 posts are back there. The others can’t be read on studio any more.
+    on one without a name: 2 of its 2 posts are back there. The others can’t be read on that computer any more.
+    back 0: 0 of its 2 posts are back here. The others can’t be read on this computer any more.
+    back 1: 1 of its 2 posts are back here. The others can’t be read on this computer any more.
+    back 5: 5 of its 2 posts are back here. The others can’t be read on this computer any more.
+    back 1000000: 1000000 of its 2 posts are back here. The others can’t be read on this computer any more.
+    before 0: 2 of its 0 posts are back here. The others can’t be read on this computer any more.
+    before 1: 2 of its 1 posts are back here. The others can’t be read on this computer any more.
+    before 5: 2 of its 5 posts are back here. The others can’t be read on this computer any more.
+    before 1000000: 2 of its 1000000 posts are back here. The others can’t be read on this computer any more.
+    without before: 2 of its posts are back here. The others can’t be read on this computer any more.
+
+room_paused_damaged (title)
+    all: Room “model.json” is paused.
+
+room_paused_damaged_more (sentence)
+    all: A message from another computer is damaged, and the ones after it wait.
+
+room_posts_carried (sentence)
+    all: The posts that only this computer had are with your other computers now.
+    on studio: The posts that only studio had are with your other computers now.
+    on one without a name: The posts that only that computer had are with your other computers now.
+
+room_rebuilt (title)
+    all: This computer’s copy of room “model.json” was rebuilt.
+    on studio: studio’s copy of room “model.json” was rebuilt.
+    on one without a name: A computer’s copy of room “model.json” was rebuilt.
+
+room_rebuilt_more (sentence)
+    all: It has all the posts that your computers share.
+
+room_still_damaged (title)
+    all: This computer’s copy of room “model.json” is still damaged.
+    on studio: studio’s copy of room “model.json” is still damaged.
+    on one without a name: A computer’s copy of room “model.json” is still damaged.
+
+room_still_damaged_more (sentence)
+    all: Its messages here are unchanged.
+    on studio: Its messages on studio are unchanged.
+    on one without a name: Its messages there are unchanged.
+
+room_why (sentence)
+    all: The other computers no longer have all the messages that are needed for it.
+    why gap: The shared history has a gap, or another computer claims the same room.
+    why unreadable: A message in the shared history couldn’t be opened or saved.
+    why not_received: The shared history arrived incomplete or unreadable.
+
+rooms_not_allowed (title)
+    all: This computer isn’t allowed into the rooms that your computers share.
+    on studio: studio isn’t allowed into the rooms that your computers share.
+    on one without a name: One of your computers isn’t allowed into the rooms that they share.
+
+rooms_not_allowed_more (sentence)
+    all: Its shared rooms get no messages from the others.
+
+rooms_paused_identity (title)
+    all: Rooms that your computers share are paused on this computer.
+    on studio: Rooms that your computers share are paused on studio.
+    on one without a name: Rooms that your computers share are paused on one computer.
+
+rooms_paused_identity_more (sentence)
+    all: This computer’s identity isn’t the one that the rooms know.
+    on studio: studio’s identity isn’t the one that the rooms know.
+    on one without a name: That computer’s identity isn’t the one that the rooms know.
+
+rooms_stuck (title)
+    all: Messages in shared rooms don’t leave this computer.
+    on studio: Messages in shared rooms don’t leave studio.
+    on one without a name: Messages in shared rooms don’t leave one of your computers.
+
+rooms_stuck_more (sentence)
+    all: The next one to send was written by another computer.
+
+runs_scripts (sentence)
+    all: Runs scripts: a.txt, b.txt and c.txt
+    scripts 1 of 1: Runs scripts: a.txt
+    scripts 2 of 2: Runs scripts: a.txt and b.txt
+    scripts 2 of 3: Runs scripts: a.txt, b.txt and 1 more
+    scripts 2 of 7: Runs scripts: a.txt, b.txt and 5 more
+    scripts 2 of 1000002: Runs scripts: a.txt, b.txt and 1000000 more
+
+spend_limit_too_little_left (title)
+    all: The next step can cost more than your spend limit of 20 USD a day has left.
+    period month: The next step can cost more than your spend limit of 20 USD a month has left.
+    period other: The next step can cost more than your spend limit of 20 USD each period has left.
+
+spend_limit_too_little_left_more (sentence)
+    covers fonso: It counts what the Fonso model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
+    covers project: It counts what the project model.json spends. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
+    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
+    without name: It counts all paid work. 20 USD is left, and 20 USD is used or held for running work. It goes on by itself when other work has finished, when you raise the limit, or at 09:00.
+
+spend_limit_used_up (title)
+    all: Your spend limit of 20 USD a day is used up.
+    period month: Your spend limit of 20 USD a month is used up.
+    period other: Your spend limit of 20 USD each period is used up.
+
+spend_limit_used_up_more (sentence)
+    covers fonso: It counts what the Fonso model.json spends. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
+    covers project: It counts what the project model.json spends. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
+    covers sign_in: It counts what is spent through the sign-in model.json. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
+    without name: It counts all paid work. 20 USD is used or held for running work. Paid work is refused until 09:00, or until you raise the limit.
+
+turn_too_long (sentence)
+    all: The last request was about 2 tokens, more than the 2 that the model takes.
+    requested 0: The last request was about 0 tokens, more than the 2 that the model takes.
+    requested 1: The last request was about 1 tokens, more than the 2 that the model takes.
+    requested 5: The last request was about 5 tokens, more than the 2 that the model takes.
+    requested 1000000: The last request was about 1000000 tokens, more than the 2 that the model takes.
+    window 0: The last request was about 2 tokens, more than the 0 that the model takes.
+    window 1: The last request was about 2 tokens, more than the 1 that the model takes.
+    window 5: The last request was about 2 tokens, more than the 5 that the model takes.
+    window 1000000: The last request was about 2 tokens, more than the 1000000 that the model takes.
+
+turn_too_long_unknown (sentence)
+    all: The last request was longer than the model takes.
+
+work_stuck (title)
+    all: A worker of f1 is stuck.
+    fonso without a name: A worker of f2 is stuck.
+    kind research: A research task of f1 is stuck.
+    kind review: An Athena review of f1 is stuck.
+    kind other: Some work of f1 is stuck.
+
+work_stuck_more (sentence)
+    all: It made no progress for 1:30, and f1 didn’t fix it after two alerts. Ask f1 about it.
+    fonso without a name: It made no progress for 1:30, and f2 didn’t fix it after two alerts. Ask f2 about it.
+
+work_waits_for_any_room (title)
+    all: Work waits for room on a model.
+
+work_waits_for_any_room_more (sentence)
+    all: 2 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
+    count 0: 0 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
+    count 1: One task has waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
+    count 5: 5 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
+    count 1000000: 1000000 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
+
+work_waits_for_room (title)
+    all: Work waits for room on Claude Opus 5.
+
+work_waits_for_room_more (sentence)
+    all: 2 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+    count 0: 0 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+    count 1: One task has waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+    count 5: 5 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+    count 1000000: 1000000 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+

@@ -96,7 +96,7 @@ fn module(module: &str, language: Language) -> String {
     for definition in list.phrases.iter().filter(|phrase| !phrase.retired) {
         let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
         let mut before = BTreeSet::new();
-        for (label, mut values, _) in samples(&definition.values, language) {
+        for (label, mut values, on) in samples(&definition.values, language) {
             for value in values.values_mut() {
                 if let Some(object) = value.as_object_mut()
                     && let Some(id) = object.get("id").cloned()
@@ -108,10 +108,6 @@ fn module(module: &str, language: Language) -> String {
             if definition.code == "sign_in_with" && values["how"] != "oauth" {
                 values.remove("profile");
             }
-            // A present but deliberately unused optional value has no words by design.
-            if definition.code == "card_ignored_optional" && values.contains_key("folder") {
-                continue;
-            }
             let source = json!({"code": definition.code, "values": values});
             let Text::Phrase(source) = Text::from_json(&source).unwrap() else {
                 unreachable!()
@@ -120,9 +116,18 @@ fn module(module: &str, language: Language) -> String {
                 language,
                 names: &(),
             };
-            let line = match phrase(&source, module, &reader) {
+            let line = match phrase(&source, module, Some(&on), &reader) {
                 Ok(sentence) => shown(&sentence),
                 Err(cause_words::PhraseProblem::Untranslated) => "(not translated)".to_owned(),
+                // An optional value can belong to only some of the forms, and nobody sends it with the others.
+                Err(cause_words::PhraseProblem::Unused(name))
+                    if definition
+                        .values
+                        .iter()
+                        .any(|value| value.name == name && value.optional) =>
+                {
+                    continue;
+                }
                 Err(error) => panic!("{}: {error:?}", definition.code),
             };
             if before.insert(line.clone()) {

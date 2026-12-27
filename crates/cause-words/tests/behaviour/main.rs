@@ -3,6 +3,7 @@
 mod details;
 mod goes_on;
 mod hostile;
+mod joined;
 mod pages;
 mod refused;
 mod samples;

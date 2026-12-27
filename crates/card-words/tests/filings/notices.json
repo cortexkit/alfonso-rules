@@ -1,0 +1,1798 @@
+[
+ {
+  "case": "change-not-possible-unknown-chat",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "unknown_chat",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-moving",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_moving",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-moved",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_moved",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-busy",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "busy",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-needs-an-answer",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "needs_an_answer",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-behind",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_behind",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-summaries-off",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "summaries_off",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-other-change-open",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "other_change_open",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-no-cut",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "no_cut",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-no-history",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "no_history",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-not-ready",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_not_ready",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-refused",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_refused",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-older-messages-differ",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "older_messages_differ",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-older-messages-not-saved",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "older_messages_not_saved",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-older-messages-not-read",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "older_messages_not_read",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-memory-left-behind",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "memory_left_behind",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-not-possible-other",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "other",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-part-refused",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_part_failed",
+    "values": {
+     "module": {
+      "id": "magic-context",
+      "name": "Context and Memory Manager"
+     },
+     "how": "refused",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-part-silent",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_part_failed",
+    "values": {
+     "module": {
+      "id": "magic-context",
+      "name": "Context and Memory Manager"
+     },
+     "how": "silent",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-part-not-understood",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_part_failed",
+    "values": {
+     "module": {
+      "id": "magic-context",
+      "name": "Context and Memory Manager"
+     },
+     "how": "not_understood",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-stalled-summary",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_stalled",
+    "values": {
+     "step": "summary",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-stalled-check",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_stalled",
+    "values": {
+     "step": "check",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-stalled-saving",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_stalled",
+    "values": {
+     "step": "saving",
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-turn-paused-limit",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_turn_paused",
+    "values": {
+     "why": "limit"
+    }
+   }
+  }
+ },
+ {
+  "case": "change-turn-paused-spending",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_turn_paused",
+    "values": {
+     "why": "spending"
+    }
+   }
+  }
+ },
+ {
+  "case": "change-turn-paused-sign-in",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_turn_paused",
+    "values": {
+     "why": "sign_in"
+    }
+   }
+  }
+ },
+ {
+  "case": "change-turn-paused-other",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_turn_paused",
+    "values": {
+     "why": "other"
+    }
+   }
+  }
+ },
+ {
+  "case": "change-turn-too-long",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_turn_too_long",
+    "values": {
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-stuck",
+  "words": {
+   "title": {
+    "code": "change_stuck",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   },
+   "body": {
+    "code": "change_stuck_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "change-waits",
+  "words": {
+   "title": {
+    "code": "change_waits",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   },
+   "body": {
+    "code": "change_waits_more",
+    "values": {
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "chat-module-gone-needed-by-one",
+  "words": {
+   "title": {
+    "code": "chat_module_gone_needed",
+    "values": {
+     "module": {
+      "id": "key-guard",
+      "name": "Key Guard"
+     },
+     "how": "stopped"
+    }
+   },
+   "body": {
+    "code": "chat_module_gone_needed_more",
+    "values": {
+     "fonsos": {
+      "names": [
+       "Mara"
+      ],
+      "total": 1
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "chat-module-gone-needed-by-somebody",
+  "words": {
+   "title": {
+    "code": "chat_module_gone_needed",
+    "values": {
+     "module": {
+      "id": "key-guard",
+      "name": "Key Guard"
+     },
+     "how": "removed"
+    }
+   },
+   "body": {
+    "code": "chat_module_gone_needed_more"
+   }
+  }
+ },
+ {
+  "case": "fonso-files-kept",
+  "words": {
+   "title": {
+    "code": "fonso_files_kept",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_files_kept_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "folder": "/workspace/example"
+    }
+   }
+  }
+ },
+ {
+  "case": "fonso-messages-on-hold-one",
+  "words": {
+   "title": {
+    "code": "fonso_messages_on_hold",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_messages_on_hold_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "waiting": 1
+    }
+   }
+  }
+ },
+ {
+  "case": "fonso-turns-fail-chat-too-long",
+  "words": {
+   "title": {
+    "code": "fonso_turns_fail",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "count": 3
+    }
+   },
+   "body": {
+    "join": "paragraphs",
+    "of": [
+     {
+      "code": "fonso_turns_fail_more",
+      "values": {
+       "since": 1798365000000
+      }
+     },
+     {
+      "code": "turn_too_long",
+      "values": {
+       "requested": 1043000,
+       "window": 1000000
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "fonso-turns-fail-chat-too-long-unknown",
+  "words": {
+   "title": {
+    "code": "fonso_turns_fail",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "count": 4
+    }
+   },
+   "body": {
+    "join": "paragraphs",
+    "of": [
+     {
+      "code": "fonso_turns_fail_more",
+      "values": {
+       "since": 1798365000000
+      }
+     },
+     {
+      "code": "turn_too_long_unknown"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "import-brought-nothing-of-projects",
+  "words": {
+   "title": {
+    "code": "import_brought_nothing",
+    "values": {
+     "chats": 0
+    }
+   },
+   "body": {
+    "code": "import_brought_nothing_more",
+    "values": {
+     "again": "no"
+    }
+   }
+  }
+ },
+ {
+  "case": "import-finished-one-chat",
+  "words": {
+   "title": {
+    "code": "import_finished",
+    "values": {
+     "chats": 1
+    }
+   },
+   "body": {
+    "code": "import_long_chats"
+   }
+  }
+ },
+ {
+  "case": "import-finished-several-chats",
+  "words": {
+   "title": {
+    "code": "import_finished",
+    "values": {
+     "chats": 3
+    }
+   },
+   "body": {
+    "code": "import_long_chats"
+   }
+  }
+ },
+ {
+  "case": "import-finished-only-projects",
+  "words": {
+   "title": {
+    "code": "import_finished",
+    "values": {
+     "chats": 0
+    }
+   },
+   "body": {
+    "code": "import_finished_more"
+   }
+  }
+ },
+ {
+  "case": "import-projects-missing-of-several",
+  "words": {
+   "title": {
+    "code": "import_projects_missing",
+    "values": {
+     "chats": 12
+    }
+   },
+   "body": {
+    "join": "sentences",
+    "of": [
+     {
+      "code": "import_projects_failed",
+      "values": {
+       "projects": 2
+      }
+     },
+     {
+      "code": "import_see_why",
+      "values": {
+       "again": "no"
+      }
+     },
+     {
+      "code": "import_long_chats"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "message-delivered-late",
+  "words": {
+   "title": {
+    "code": "message_delivered_late",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "message_delivered_late_more",
+    "values": {
+     "to": {
+      "id": "c-laptop",
+      "name": "Laptop"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "message-delivered-late-nameless",
+  "words": {
+   "title": {
+    "code": "message_delivered_late",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "message_delivered_late_more"
+   }
+  }
+ },
+ {
+  "case": "message-not-delivered-offline",
+  "words": {
+   "title": {
+    "code": "message_not_delivered",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "join": "paragraphs",
+    "of": [
+     {
+      "code": "message_not_delivered_offline",
+      "values": {
+       "fonso": {
+        "id": "head-a",
+        "name": "Mara"
+       },
+       "to": {
+        "id": "c-laptop",
+        "name": "Laptop"
+       },
+       "waited": 259200000
+      }
+     },
+     {
+      "written": "Can you look at the draft before"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "message-not-delivered-file",
+  "words": {
+   "title": {
+    "code": "message_not_delivered",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "message_not_delivered_file",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "to": {
+      "id": "c-laptop",
+      "name": "Laptop"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "message-not-delivered-long",
+  "words": {
+   "title": {
+    "code": "message_not_delivered",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "message_not_delivered_long",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "move-unconfirmed-to-a-named-one",
+  "words": {
+   "title": {
+    "code": "move_unconfirmed",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "to": {
+      "id": "c-laptop",
+      "name": "Laptop"
+     }
+    }
+   },
+   "body": {
+    "code": "move_unconfirmed_more"
+   }
+  }
+ },
+ {
+  "case": "our-own-program-takes-no-messages",
+  "words": {
+   "title": {
+    "code": "program_takes_no_messages",
+    "values": {
+     "module": {
+      "id": "thalamus-harness",
+      "name": "Third-Party Harnesses"
+     }
+    }
+   },
+   "body": {
+    "code": "program_takes_no_messages_more",
+    "values": {
+     "fonsos": {
+      "names": [
+       "Mara"
+      ],
+      "total": 1
+     },
+     "stuck": 600000
+    }
+   }
+  }
+ },
+ {
+  "case": "room-copy-removed",
+  "words": {
+   "title": {
+    "code": "room_copy_removed",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "join": "sentences",
+    "of": [
+     {
+      "code": "room_posts_carried"
+     },
+     {
+      "code": "room_why",
+      "values": {
+       "why": "incomplete"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "room-gets-nothing",
+  "words": {
+   "title": {
+    "code": "room_gets_nothing",
+    "values": {
+     "room": "Garden plans"
+    }
+   }
+  }
+ },
+ {
+  "case": "room-gets-nothing-over",
+  "words": {
+   "title": {
+    "code": "room_gets_nothing",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "code": "room_flows_again"
+   }
+  }
+ },
+ {
+  "case": "room-holds-posts",
+  "words": {
+   "title": {
+    "code": "room_holds_posts",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "code": "room_holds_posts_more"
+   }
+  }
+ },
+ {
+  "case": "room-only-here",
+  "words": {
+   "title": {
+    "code": "room_only_here",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "code": "room_only_here_more"
+   }
+  }
+ },
+ {
+  "case": "room-partly-rebuilt",
+  "words": {
+   "title": {
+    "code": "room_partly_rebuilt",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "join": "sentences",
+    "of": [
+     {
+      "code": "room_why",
+      "values": {
+       "why": "unreadable"
+      }
+     },
+     {
+      "code": "room_partly_rebuilt_more",
+      "values": {
+       "back": 12,
+       "before": 40
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "room-partly-rebuilt-unknown-before",
+  "words": {
+   "title": {
+    "code": "room_partly_rebuilt",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "join": "sentences",
+    "of": [
+     {
+      "code": "room_why",
+      "values": {
+       "why": "not_received"
+      }
+     },
+     {
+      "code": "room_partly_rebuilt_more",
+      "values": {
+       "back": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "room-paused-damaged",
+  "words": {
+   "title": {
+    "code": "room_paused_damaged",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "code": "room_paused_damaged_more"
+   }
+  }
+ },
+ {
+  "case": "room-rebuilt",
+  "words": {
+   "title": {
+    "code": "room_rebuilt",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "code": "room_rebuilt_more"
+   }
+  }
+ },
+ {
+  "case": "room-still-damaged",
+  "words": {
+   "title": {
+    "code": "room_still_damaged",
+    "values": {
+     "room": "Garden plans"
+    }
+   },
+   "body": {
+    "join": "sentences",
+    "of": [
+     {
+      "code": "room_why",
+      "values": {
+       "why": "gap"
+      }
+     },
+     {
+      "code": "room_still_damaged_more"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "case": "rooms-not-allowed",
+  "words": {
+   "title": {
+    "code": "rooms_not_allowed"
+   },
+   "body": {
+    "code": "rooms_not_allowed_more"
+   }
+  }
+ },
+ {
+  "case": "rooms-paused-identity",
+  "words": {
+   "title": {
+    "code": "rooms_paused_identity"
+   },
+   "body": {
+    "code": "rooms_paused_identity_more"
+   }
+  }
+ },
+ {
+  "case": "rooms-stuck",
+  "words": {
+   "title": {
+    "code": "rooms_stuck"
+   },
+   "body": {
+    "code": "rooms_stuck_more"
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-project",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "month"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "project",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000,
+     "name": "Orchard"
+    }
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-sign-in",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "month"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "sign_in",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000,
+     "name": "mara@example.com"
+    }
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-project-nameless",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "other"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "project",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000
+    }
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-fonso-nameless",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "other"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "fonso",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000
+    }
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-sign-in-nameless",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "other"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "sign_in",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000
+    }
+   }
+  }
+ },
+ {
+  "case": "spend-limit-too-little-left-other-nameless",
+  "words": {
+   "title": {
+    "code": "spend_limit_too_little_left",
+    "values": {
+     "limit": {
+      "currency": "USD",
+      "nanos": 5000000000
+     },
+     "period": "other"
+    }
+   },
+   "body": {
+    "code": "spend_limit_too_little_left_more",
+    "values": {
+     "covers": "other",
+     "used": {
+      "currency": "USD",
+      "nanos": 4000000000
+     },
+     "left": {
+      "currency": "USD",
+      "nanos": 1000000000
+     },
+     "resets": 1798365000000
+    }
+   }
+  }
+ },
+ {
+  "case": "work-stuck-research",
+  "words": {
+   "title": {
+    "code": "work_stuck",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "kind": "research"
+    }
+   },
+   "body": {
+    "code": "work_stuck_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "stuck": 7200000
+    }
+   }
+  }
+ },
+ {
+  "case": "work-stuck-review",
+  "words": {
+   "title": {
+    "code": "work_stuck",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "kind": "review"
+    }
+   },
+   "body": {
+    "code": "work_stuck_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "stuck": 7200000
+    }
+   }
+  }
+ },
+ {
+  "case": "work-stuck-other",
+  "words": {
+   "title": {
+    "code": "work_stuck",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "kind": "other"
+    }
+   },
+   "body": {
+    "code": "work_stuck_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "stuck": 7200000
+    }
+   }
+  }
+ }
+]

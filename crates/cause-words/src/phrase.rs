@@ -1,9 +1,13 @@
 //! A phrase has no fallback and may not alter a value to make it fit.
 
 use cortexkit_causes::{Phrase, Value};
-use sentences::{Filling, Kind, Sentence, outside};
+use sentences::{Filling, Kind, Language, Of, Sentence, Where, outside};
 
-use crate::{Reader, fill, is_module, listed::Note, table};
+use crate::{
+    Reader, fill, is_module, known_name,
+    listed::{COMPANY, Note, PROVIDER},
+    table,
+};
 
 /// Why an exact phrase could not be read.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -21,23 +25,27 @@ pub enum PhraseProblem {
 }
 
 /// Reads a phrase with no English fallback and no cleaning that changes a value.
+///
+/// `on` is the computer that sent it, for a text that says "this computer". Without one such a phrase can't be read.
 pub fn phrase(
     phrase: &Phrase,
     filed_by: &str,
+    on: Option<&Where>,
     reader: &Reader<'_>,
 ) -> Result<Sentence, PhraseProblem> {
-    render(phrase, filed_by, reader, false)
+    render(phrase, filed_by, on, reader, false)
 }
 
 /// Reads a system authentication reason in the system's language, not the app's.
 /// Only phrases listed as `system_reason` are accepted.
 pub fn system_reason(phrase: &Phrase, filed_by: &str, system: &Reader<'_>) -> Option<Sentence> {
-    render(phrase, filed_by, system, true).ok()
+    render(phrase, filed_by, None, system, true).ok()
 }
 
 fn render(
     phrase: &Phrase,
     filed_by: &str,
+    on: Option<&Where>,
     reader: &Reader<'_>,
     system: bool,
 ) -> Result<Sentence, PhraseProblem> {
@@ -76,17 +84,35 @@ fn render(
     let mut fillings = Vec::with_capacity(wants.len());
     for want in &wants {
         let filling = match phrase.values.get(want.name) {
+            // Nobody sends a value of this kind.
+            Some(_) if want.kind == Kind::Place => {
+                return Err(PhraseProblem::Value(want.name.to_owned()));
+            }
+            None if want.kind == Kind::Place => on.cloned().map(Filling::place),
+            None if want.name == COMPANY => phrase
+                .values
+                .get(PROVIDER)
+                .and_then(|provider| fill::company(provider, reader.language, reader.names)),
             Some(value) => Some(exact_value(&want.kind, want.name, value, reader)?),
             None if want.is_optional => None,
             None => return Err(PhraseProblem::Value(want.name.to_owned())),
         };
         fillings.push(filling);
     }
-    let (sentence, shows) = message
-        .primary(&fillings)
-        .ok_or_else(|| PhraseProblem::Value(phrase.code.clone()))?;
-    for ((want, filling), shown) in wants.iter().zip(&fillings).zip(shows) {
-        if filling.is_some() && !shown {
+    let (sentence, shows) = message.primary(&fillings).ok_or_else(|| {
+        let place = wants.iter().find(|want| want.kind == Kind::Place);
+        let missing = place
+            .filter(|_| on.is_none())
+            .map_or(phrase.code.as_str(), |place| place.name);
+        PhraseProblem::Value(missing.to_owned())
+    })?;
+    let shows_company = wants
+        .iter()
+        .zip(&shows)
+        .any(|(want, shown)| want.name == COMPANY && *shown);
+    for (want, shown) in wants.iter().zip(shows) {
+        let is_sent = phrase.values.contains_key(want.name);
+        if is_sent && !shown && !(want.name == PROVIDER && shows_company) {
             return Err(PhraseProblem::Unused(want.name.to_owned()));
         }
     }
@@ -110,7 +136,13 @@ fn exact_value(
             let filed = name.as_deref().ok_or_else(wrong)?;
             exact(id)?;
             exact(filed)?;
-            let local = reader.names.name(*of, id);
+            // A part of CortexKit has a name in every language. Its id alone isn't enough: whoever filed another name means something else.
+            let ours = || {
+                let is_ours = *of == Of::Module
+                    && known_name(*of, id, Language::English).as_deref() == Some(filed);
+                is_ours.then(|| known_name(*of, id, reader.language))?
+            };
+            let local = reader.names.name(*of, id).or_else(ours);
             let name = local.as_deref().unwrap_or(filed);
             exact(name)?;
             Filling::name(name, *of, Some(id))

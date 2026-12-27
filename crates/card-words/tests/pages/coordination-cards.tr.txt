@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+Studio bilgisayarındaki sohbetlerinizde “Key Guard” modülüne izin verilsin mi?
+
+Mesajlarınızı okuyabilir.
+Modelin yanıtlarını okuyabilir.
+Araçların döndürdüğü sonuçları okuyabilir. Yalnızca şunlar için: bash ve read.
+Bir araç çağrısını, çalışmadan önce durdurabilir. Yalnızca şunlar için: bash.
+Modül çalışmıyorsa mesajlarınız gönderilemez.
+Modül çalışmıyorsa bu araç çağrıları çalışmaz.
+Modül çalışmıyorsa model, bu araçların sonuçlarını alamaz.
+Bu izin, Studio bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+
+    Modül | Key Guard
+    Program | /workspace/example/key-guard
+
+[ İzin ver ]
+[ İzin verme ]
+
+Siz cevap verene kadar Key Guard hiçbir sohbette kullanılmaz.
+
+
+=== module-may-change-everything
+
+Studio bilgisayarındaki sohbetlerinizde “Key Guard” modülüne izin verilsin mi?
+
+Mesajlarınızı okuyabilir ve model görmeden önce değiştirebilir.
+Modelin yanıtlarını okuyabilir ve onlara metin ekleyebilir.
+Araçların döndürdüğü sonuçları okuyabilir ve model veya bir program görmeden önce değiştirebilir. Yalnızca 7 araç için.
+Bir araç çağrısını, çalışmadan önce değiştirebilir. Yalnızca 6 araç için.
+Bir araç çağrısı çalışmadan önce size sorabilir.
+Bu izin, Studio bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+
+    Modül | Key Guard
+    Program | /workspace/example/key-guard
+    Durdurabileceği araç çağrıları | bash, edit, glob, grep, read, write, webfetch
+    Size sorabileceği araç çağrıları | bash, edit, glob, grep, read, write, webfetch
+    Değiştirebileceği araç çağrıları | bash, edit, glob, grep, read, write, webfetch
+    Sonuçlarını okuyup değiştirebileceği araçlar | bash, edit, glob, grep, read, write, webfetch
+    Sonuçlarını okuyup metin ekleyebileceği araçlar | bash, edit, glob, grep, read, write, webfetch
+    Sonuçlarını okuyabileceği araçlar | bash, edit, glob, grep, read, write, webfetch
+
+[ İzin ver ]
+[ İzin verme ]
+
+Siz cevap verene kadar Key Guard hiçbir sohbette kullanılmaz.
+
+
+=== module-wants-more
+
+Studio bilgisayarındaki sohbetlerinizde “Key Guard” modülüne daha fazlası için izin verilsin mi?
+
+Mesajlarınızı okuyabilir.
+Yeni: Mesajlarınızı okuyabilir ve onlara metin ekleyebilir.
+Yeni: Araçların döndürdüğü sonuçları okuyabilir ve onlara metin ekleyebilir.
+Bu izin, Studio bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+
+    Modül | Key Guard
+    Program | /workspace/example/key-guard
+
+[ İzin ver ]
+[ İzin verme ]
+
+Siz cevap verene kadar Key Guard yalnızca daha önce izin verdiklerinizi yapar.
+
+
+=== hire
+
+Wren adlı yeni bir Fonso işe alınsın mı?
+
+Amaç:
+Triage new issues for this project.
+Etiket: issue-triage.
+Persona: @example/persona-triage.
+Program: OpenCode.
+Model: Example Model.
+Yeni Fonso Studio bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
+Başlayacağı klasör: /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+Sable adlı yeni bir çalışma alanı sorumlusu işe alınsın mı?
+
+Amaç:
+Triage new issues for this project.
+Etiket: issue-triage.
+Persona: @example/persona-triage.
+Program: OpenCode.
+Model: Example Model.
+Yeni Fonso Studio bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
+Başlayacağı klasör: /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+Wren, personanın değişen yüklemesiyle işe alınsın mı?
+
+Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+İşe alınmış Fonso Mara emekli edilsin mi?
+
+Emekliliğin geri dönüşü yok. Fonsonun sohbeti silinir, işleri durur ve soruları kapanır. Bu yüzden sohbetten hâlâ ihtiyaç duyduklarınızı önce kaydedin.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+Wren, personanın değişen yüklemesiyle işe alınsın mı?
+
+Persona Triage 1.2.0:
+Sorts new issues.
+Persona Basics 1.0.3 (başka bir persona bunun üzerine kurulu):
+What every persona of ours knows.
+Beceri release-notes 0.4.0:
+Writes release notes.
+Çalıştırdığı betikler: collect.sh ve draft.py
+Yardımcı ajan rolü checker 2.0.0:
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

@@ -1,7 +1,7 @@
-//! The served texts of an approval, either all in the requested language or left as filed.
+//! The served texts of an approval card or of a notice, either all in the requested language or left as filed.
 //!
-//! This crate neither checks nor answers an approval. A button's effect is still decided by the
-//! card. Where [`read`] gives `None`, show the English card as it came, with its own screen reader language.
+//! [`read`] takes a card and [`read_notice`] a notice, by the same rules. Where one gives `None`, show the English as it came, with its
+//! own screen reader language. This crate neither checks nor answers an approval. A button's effect is still decided by the card.
 
 #![cfg_attr(
     not(test),
@@ -20,14 +20,15 @@ mod shape;
 mod text;
 
 use cause_words::PhraseProblem;
-pub use cause_words::{Reader, system_reason};
-use sentences::{EnglishZone, Language, Sentence, english};
+pub use cause_words::{Reader, Where, on_computer, system_reason};
+use sentences::{EnglishZone, Language, Piece, Sentence, english};
 use serde_json::Value;
 use std::fmt;
+use text::Source;
 
-/// Everything that a card says in its own words, in one language.
+/// Everything that a card or a notice says in its own words, in one language.
 #[derive(Clone, Debug, PartialEq, Eq)]
-pub struct CardWords {
+pub struct Words {
     /// What language a screen reader should use for our texts.
     pub language: Language,
     texts: Vec<At>,
@@ -40,10 +41,10 @@ struct At {
     filed: Option<String>,
 }
 
-/// What stands in one place on a card.
+/// What stands in one place on a card or a notice.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Text {
-    /// Show the card's text itself as it stands, set apart.
+    /// Somebody's own words: show the filed text itself as it stands, set apart.
     AsWritten,
     /// Draw these paragraphs, with no punctuation or space added between pieces.
     Ours(Vec<Paragraph>),
@@ -54,6 +55,17 @@ pub enum Text {
 pub struct Paragraph {
     /// Its lines, in order.
     pub lines: Vec<Sentence>,
+}
+
+impl Paragraph {
+    /// Whether these are somebody's own words, such as an error that a program gave, and none of ours. An app sets them apart, and a
+    /// screen reader can't know their language.
+    pub fn is_written(&self) -> bool {
+        self.lines
+            .iter()
+            .flat_map(|line| &line.pieces)
+            .all(|piece| matches!(piece, Piece::Quote { .. }))
+    }
 }
 
 /// Which text of an option to read.
@@ -89,10 +101,14 @@ pub enum OfComparison {
     After,
 }
 
-impl CardWords {
+impl Words {
     /// The title. An empty filed title can stay as written.
     pub fn title(&self) -> &Text {
         self.get("title").unwrap_or(&Text::AsWritten)
+    }
+    /// What stands below the title of a notice, if it has a body.
+    pub fn body(&self) -> Option<&Text> {
+        self.get("body")
     }
     /// The question, if nonempty on the card.
     pub fn prompt(&self) -> Option<&Text> {
@@ -219,7 +235,7 @@ impl CardWords {
     pub fn all(&self) -> impl Iterator<Item = (&str, &Text)> {
         self.texts.iter().map(|at| (at.path.as_str(), &at.text))
     }
-    /// The filed text in a result from [`explain`]. A preview note has no matching filed text.
+    /// The filed text in a result from [`explain`] or [`explain_notice`]. A preview note has no matching filed text.
     pub fn filed(&self, path: &str) -> Option<&str> {
         self.texts
             .iter()
@@ -228,7 +244,7 @@ impl CardWords {
             .as_deref()
     }
 
-    /// The first text that differs from its filed English in a result from [`explain`] in English.
+    /// The first text that differs from its filed English in a result from [`explain`] or [`explain_notice`] in English.
     /// Straight and curly English apostrophes and quotation marks count as the same character.
     /// Stand-alone preview notes and texts shown as written are not compared.
     pub fn first_difference(&self, zone: EnglishZone) -> Option<Difference<'_>> {
@@ -262,12 +278,12 @@ impl CardWords {
     }
 }
 
-/// A mismatch between filed English and the English produced from a card's facts.
+/// A mismatch between filed English and the English produced from its facts.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Difference<'a> {
     /// The path in `words`.
     pub path: &'a str,
-    /// The card's own English.
+    /// The English of the card or the notice.
     pub filed: &'a str,
     /// The English made from `words`.
     pub rendered: String,
@@ -293,31 +309,31 @@ fn different_at(filed: &str, rendered: &str) -> Option<usize> {
     }
 }
 
-/// Why the card cannot be read, with the first place that kept it in English.
+/// Why the card or the notice cannot be read, with the first place that kept it in English.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Unreadable {
-    /// The path in `words`, or an empty string for the whole card.
+    /// The path in `words`, or an empty string for all of it.
     pub path: String,
     /// What could not be read.
     pub reason: Why,
 }
 
-/// Reasons for keeping the whole card as it came.
+/// Reasons for keeping the whole card or notice as it came.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Why {
-    /// The card has no accompanying words.
+    /// No words came with it.
     MissingWords,
     /// This kind of approval cannot carry words.
     UnsupportedKind,
-    /// A nonempty card text has no words.
+    /// A nonempty text has no words.
     MissingText,
-    /// There are words without a matching, known place on the card.
+    /// There are words without a matching, known place.
     ExtraText,
-    /// A card member has an unexpected JSON shape.
+    /// A member has an unexpected JSON shape.
     Shape,
     /// Two card members share an id in the same list.
     DuplicateId,
-    /// The card, its words, or their nesting exceeds the reader's limits.
+    /// The card or notice, its words, or their nesting exceeds the reader's limits.
     TooLarge,
     /// A text is not a known, well-formed phrase, join or outside text.
     BadText,
@@ -331,13 +347,13 @@ impl fmt::Display for Unreadable {
             write!(f, "{}: ", self.path.escape_debug())?;
         }
         match &self.reason {
-            Why::MissingWords => f.write_str("the card has no words"),
+            Why::MissingWords => f.write_str("it has no words"),
             Why::UnsupportedKind => f.write_str("this kind of card does not take words"),
-            Why::MissingText => f.write_str("a card text has no words"),
-            Why::ExtraText => f.write_str("words have no matching known text on the card"),
+            Why::MissingText => f.write_str("a text has no words"),
+            Why::ExtraText => f.write_str("words have no matching known text"),
             Why::Shape => f.write_str("this member has the wrong form"),
             Why::DuplicateId => f.write_str("two entries have the same id"),
-            Why::TooLarge => f.write_str("the card or its words exceed the reader's limits"),
+            Why::TooLarge => f.write_str("it or its words exceed the reader's limits"),
             Why::BadText => f.write_str("these words are not a well-formed phrase or join"),
             Why::Phrase(PhraseProblem::Unknown) => f.write_str("there is no such phrase"),
             Why::Phrase(PhraseProblem::Untranslated) => {
@@ -365,25 +381,73 @@ impl fmt::Display for Unreadable {
 impl std::error::Error for Unreadable {}
 
 /// Reads the whole card in the person's language. For English, the filed text already says it all.
-pub fn read(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Option<CardWords> {
+pub fn read(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Option<Words> {
     if reader.language == Language::English {
         return None;
     }
-    shape::read(card, filed_by, reader, false).ok()
+    let from = Source {
+        filed_by,
+        on: None,
+        reader,
+    };
+    shape::card(card, from, false).ok()
+}
+
+/// Reads a whole notice in the person's language: a row of the list, or an opened alert. `filed_by` is the module that wrote it.
+///
+/// `on` is the computer that sent the notice, not the device that shows it. A phone names it with [`on_computer`], because
+/// "this computer" would be wrong there; [`Where::Here`] is only for an app on that very computer.
+///
+/// `None` means: show title and body as they came, as English. In English that's so for `Where::Here`, where the filed text already says it
+/// all. For another computer English is read, too, because the filed text says "this computer".
+pub fn read_notice(
+    notice: &Value,
+    filed_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Option<Words> {
+    if reader.language == Language::English && *on == Where::Here {
+        return None;
+    }
+    let from = Source {
+        filed_by,
+        on: Some(on),
+        reader,
+    };
+    shape::notice(notice, from, false).ok()
 }
 
 /// Reads for a test or a filer's proof, including in English. Uses only the filed names, and keeps
 /// the filed text with the result so it can be compared letter for letter.
-pub fn explain(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Result<CardWords, Unreadable> {
-    shape::read(
-        card,
+pub fn explain(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Result<Words, Unreadable> {
+    let from = Source {
         filed_by,
-        &Reader {
-            language: reader.language,
-            names: &(),
-        },
-        true,
-    )
+        on: None,
+        reader: &only_filed(reader),
+    };
+    shape::card(card, from, true)
+}
+
+/// The same for a notice. Filed English is the one for [`Where::Here`].
+pub fn explain_notice(
+    notice: &Value,
+    filed_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Result<Words, Unreadable> {
+    let from = Source {
+        filed_by,
+        on: Some(on),
+        reader: &only_filed(reader),
+    };
+    shape::notice(notice, from, true)
+}
+
+fn only_filed(reader: &Reader<'_>) -> Reader<'static> {
+    Reader {
+        language: reader.language,
+        names: &(),
+    }
 }
 
 fn segment(name: &str) -> String {

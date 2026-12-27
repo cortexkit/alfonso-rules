@@ -740,3 +740,446 @@ worker_waits_for_fonso = { $fonso ->
     .help = Demandez-le au Fonso dans sa discussion.
 worker_without_pause = Ce type de tâche ne peut pas être mis en pause.
     .help = Laissez-la se terminer ou arrêtez-la.
+allow = Autoriser
+allow_module = Autoriser « { $module } » dans vos discussions sur { $on } ?
+allow_module_more = Autoriser « { $module } » à faire plus dans vos discussions sur { $on } ?
+change_given_up = { $fonso } reste sur { $from }
+change_not_possible = { $from } reste en place, car le passage à { $to } a été abandonné. { $why ->
+        [unknown_chat] « { -context-and-memory-manager } » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+        [memory_moving] La mémoire du Fonso est déjà en cours de transfert.
+        [memory_moved] La mémoire du Fonso a déjà été transférée ailleurs.
+        [busy] La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
+        [needs_an_answer] Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
+        [memory_behind] Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
+        [summaries_off] Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+        [other_change_open] Un autre changement est déjà ouvert pour la discussion du Fonso.
+        [no_cut] Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
+        [no_history] La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
+        [memory_not_ready] La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
+        [memory_refused] « { -context-and-memory-manager } » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
+        [older_messages_differ] La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+        [older_messages_not_saved] { $from } ne peut pas encore enregistrer les anciens messages du Fonso pour { $to }.
+        [older_messages_not_read] { $to } ne peut pas encore lire les anciens messages du Fonso. Mettez { -cortexkit } à jour, puis réessayez.
+        [memory_left_behind] { $to } n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, { $from } a besoin d’une mise à jour.
+       *[other] Rien n’a été transféré. La page du Fonso en dit plus.
+    }
+change_part_failed = { $how ->
+        [refused] « { $module } » a refusé une étape du passage à { $to }, donc rien n’a été transféré.
+        [silent] « { $module } » n’a pas répondu pendant dix minutes, donc le passage à { $to } a été abandonné et rien n’a été transféré.
+       *[not_understood] « { $module } » a donné une réponse que cette version de { -cortexkit } ne peut pas lire, donc le passage à { $to } a été abandonné et rien n’a été transféré.
+    }
+change_stalled = { $step ->
+        [summary] Le résumé de l’historique n’a pas avancé pendant une heure, donc le passage à { $to } a été abandonné.
+        [check] La vérification de la mémoire n’était pas terminée au bout d’une heure, donc le passage à { $to } a été abandonné.
+       *[saving] L’enregistrement des anciens messages n’a pas avancé pendant une heure, donc le passage à { $to } a été abandonné.
+    } Réessayez plus tard.
+change_stuck = Le passage de { $fonso } à { $to } s’est arrêté à mi-chemin
+change_stuck_more = Les messages attendent la fin du changement. Ouvrez la page de { $fonso } pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
+change_turn_paused = { $why ->
+        [limit] Une réponse inachevée attend la réinitialisation de la limite du compte, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+        [spending] Une réponse inachevée attend votre décision sur une limite de dépenses, et un changement ne peut commencer qu’après une réponse. Décidez ou arrêtez cette réponse, puis réessayez.
+        [sign_in] Une réponse inachevée attend votre reconnexion, et un changement ne peut commencer qu’après une réponse. Connectez-vous ou arrêtez cette réponse, puis réessayez.
+       *[other] Une réponse est en pause, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+    }
+change_turn_too_long = Une réponse était encore en cours après 15 minutes, donc le passage à { $to } a été abandonné. Réessayez quand la réponse sera terminée.
+change_waits = { $to } n’est pas encore prêt pour { $fonso }
+change_waits_more = La discussion est enregistrée, et le changement continuera tout seul quand { $to } répondra. Vous n’avez rien à faire.
+chat_module_gone = { $how ->
+        [removed] { $computer ->
+            [here] « { $module } » a été retiré de cet ordinateur
+            [unnamed] « { $module } » a été retiré d’un ordinateur
+           *[other] « { $module } » a été retiré de { $computer }
+        }
+       *[stopped] { $computer ->
+            [here] « { $module } » a été désactivé sur cet ordinateur
+            [unnamed] « { $module } » a été désactivé sur un ordinateur
+           *[other] « { $module } » a été désactivé sur { $computer }
+        }
+    }
+chat_module_gone_more = Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
+chat_module_gone_needed = { $how ->
+        [removed] { $computer ->
+            [here] « { $module } » a été retiré de cet ordinateur
+            [unnamed] « { $module } » a été retiré d’un ordinateur
+           *[other] « { $module } » a été retiré de { $computer }
+        }
+       *[stopped] { $computer ->
+            [here] « { $module } » a été désactivé sur cet ordinateur
+            [unnamed] « { $module } » a été désactivé sur un ordinateur
+           *[other] « { $module } » a été désactivé sur { $computer }
+        }
+    }
+chat_module_gone_needed_more = { $fonsos ->
+        [missing] Un Fonso a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour.
+        [one] { $fonsos } a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour.
+       *[other] { $fonsos } ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour.
+    } Vos autres discussions continuent sans lui.
+do_not_allow = Ne pas autoriser
+fonso_chat_not_started = La discussion de { $fonso } n’a pas démarré
+fonso_chat_not_started_more = Les messages en attente sont conservés. Le prochain essai aura lieu d’ici une heure, ou tout de suite si vous changez le modèle ou le dossier du projet.
+fonso_chat_refuses_messages = La discussion de { $fonso } refuse les messages
+fonso_chat_refuses_messages_more = { $waiting ->
+        [1] Le message en attente est conservé.
+       *[other] Les { $waiting } messages en attente sont tous conservés.
+    } Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de { $fonso }.
+fonso_files_kept = { $computer ->
+        [here] Les fichiers propres à { $fonso } sont encore sur cet ordinateur
+        [unnamed] Les fichiers propres à { $fonso } sont encore sur un ordinateur
+       *[other] Les fichiers propres à { $fonso } sont encore sur { $computer }
+    }
+fonso_files_kept_more = { $fonso } a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans { $folder }. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
+fonso_files_stayed = { $computer ->
+        [here] Les fichiers propres à { $fonso } sont restés sur cet ordinateur
+        [unnamed] Les fichiers propres à { $fonso } sont restés sur l’ancien ordinateur
+       *[other] Les fichiers propres à { $fonso } sont restés sur { $computer }
+    }
+fonso_files_stayed_more = Ils sont dans { $folder }. Copiez ceux qui sont nécessaires sur le nouvel ordinateur, et demandez là-bas à { $fonso } dans quel dossier se fait son travail.
+fonso_folder_not_approved = { $fonso } attend que vous approuviez son dossier
+fonso_folder_not_approved_more = { $waiting ->
+        [1] Le message en attente est conservé.
+       *[other] Les { $waiting } messages en attente sont tous conservés.
+    } Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+fonso_gets_no_messages = { $fonso } ne reçoit pas les messages
+fonso_gets_no_messages_more = Le programme de la discussion les refuse sans cesse. { $waiting ->
+        [1] Le message en attente est conservé et sera réessayé.
+       *[other] Les { $waiting } messages en attente sont tous conservés et seront réessayés.
+    }
+fonso_messages_on_hold = Les messages pour { $fonso } sont retenus
+fonso_messages_on_hold_more = Le programme de la discussion les a refusés, et réessayer ne sert à rien. { $waiting ->
+        [1] Le message en attente est conservé.
+       *[other] Les { $waiting } messages en attente sont tous conservés.
+    } Tout partira quand la discussion sera configurée à nouveau, par exemple quand { $fonso } changera de programme.
+fonso_needs_sign_in = { $fonso } a besoin que vous vous connectiez
+fonso_needs_sign_in_more = { $computer ->
+        [here] Son modèle est fourni par { $company }, et personne n’est connecté à { $company } sur cet ordinateur.
+        [unnamed] Son modèle est fourni par { $company }, et personne n’est connecté à { $company } sur l’ordinateur.
+       *[other] Son modèle est fourni par { $company }, et personne n’est connecté à { $company } sur { $computer }.
+    } Connectez-vous ou choisissez un autre modèle. D’ici là, les messages attendent.
+fonso_needs_spending_check = { $fonso } attend une nouvelle vérification du coût
+fonso_needs_spending_check_more = L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à { $fonso } pour continuer. Le coût sera alors vérifié à nouveau.
+fonso_runs_again = { $fonso } fonctionne à nouveau, et les messages en attente partent
+fonso_turns_fail = { $count ->
+        [1] { $fonso } ne peut pas répondre : la dernière réponse s’est terminée par une erreur
+       *[other] { $fonso } ne peut pas répondre : les { $count } dernières réponses se sont terminées par une erreur
+    }
+fonso_turns_fail_more = Début : { $since }. Les messages attendent qu’une réponse aboutisse à nouveau.
+fonso_waits_for_answer = { $fonso } attend votre réponse depuis { $waited }
+fonso_waits_for_module = { $fonso } attend « { $module } », que vous n’avez pas autorisé dans ses discussions
+fonso_waits_for_module_more = Autorisez-le à cet endroit, ou donnez un autre persona à { $fonso }.
+fonso_without_account = { $fonso } ne peut pas fonctionner, car aucun compte n’est libre pour son modèle
+fonso_without_account_more = Les messages sont conservés et partiront dès qu’un compte sera libre, ou quand vous choisirez un autre modèle.
+fonsos_reported_elsewhere = { $computer ->
+        [here] Plusieurs Fonsos de cet ordinateur ont été signalés en même temps sur un autre
+        [unnamed] Plusieurs Fonsos d’un ordinateur ont été signalés en même temps sur un autre
+       *[other] Plusieurs Fonsos de { $computer } ont été signalés en même temps sur un autre ordinateur
+    }
+fonsos_reported_elsewhere_more = Ce n’est pas un déplacement normal, donc aucune de leurs discussions n’a été arrêtée. Regardez sur la page de chacun où il fonctionne. Si l’un d’eux a vraiment été déplacé, redémarrez « { -agent-coordination } » une fois le déplacement terminé.
+fonsos_without_chat = { $fonsos ->
+        [one] { $fonsos } ne peut pas répondre, car ce Fonso est arrivé après ce moment. Mettez ce Fonso à la retraite, puis recrutez-le à nouveau.
+       *[other] { $fonsos } ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+    }
+hire_again_approve = Approuver le recrutement de { $name } avec l’installation modifiée du persona ?
+hire_changed = Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
+hire_fonso = Recruter un nouveau Fonso nommé { $name } ?
+hire_lives_on = Le nouveau Fonso travaillera sur { $on }, l’ordinateur du Fonso qui le propose.
+hire_model = Modèle : { $model }.
+hire_persona = Persona : { $persona }.
+hire_program = Programme : { $program }.
+hire_purpose = Objectif :
+hire_starts_in = Il démarre dans le dossier { $folder }.
+hire_tag = Étiquette : { $tag }.
+hire_workspace_head = Recruter un nouveau responsable de l’espace de travail nommé { $name } ?
+hook_answer_add = Peut lire les réponses du modèle et y ajouter du texte.
+hook_answer_read = Peut lire les réponses du modèle.
+hook_call_ask = Peut vous poser une question avant l’exécution d’un appel d’outil.
+hook_call_change = Peut modifier un appel d’outil avant son exécution.
+hook_call_stop = Peut arrêter un appel d’outil avant son exécution.
+hook_message_add = Peut lire vos messages et y ajouter du texte.
+hook_message_change = Peut lire vos messages et les modifier avant que le modèle les voie.
+hook_message_read = Peut lire vos messages.
+hook_new = Nouveau :
+hook_only_count = { $count ->
+        [one] Seulement pour { $count } outil.
+       *[other] Seulement pour { $count } outils.
+    }
+hook_only_tools = Seulement pour { $tools }.
+hook_result_add = Peut lire les résultats des outils et y ajouter du texte.
+hook_result_change = Peut lire les résultats des outils et les modifier avant que le modèle ou un programme les voie.
+hook_result_read = Peut lire les résultats des outils.
+hook_tools = { $what ->
+        [call_stop] Appels d’outil que le module peut arrêter
+        [call_ask] Appels d’outil sur lesquels le module peut vous poser une question
+        [call_change] Appels d’outil que le module peut modifier
+        [result_change] Outils dont le module peut lire et modifier les résultats
+        [result_add] Outils dont le module peut lire les résultats et y ajouter du texte
+       *[result_read] Outils dont le module peut lire les résultats
+    }
+hook_until_removed = Cette autorisation vaut pour tous vos Fonsos sur { $on } et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+hook_waits_calls = Si le module n’est pas en marche, ces appels d’outil ne sont pas exécutés.
+hook_waits_messages = Si le module n’est pas en marche, vos messages ne peuvent pas être envoyés.
+hook_waits_results = Si le module n’est pas en marche, le modèle ne reçoit pas les résultats de ces outils.
+import_brought_nothing = { $chats ->
+        [0] Impossible de reprendre les souvenirs et les notes de vos projets
+        [1] La discussion n’a pas pu être reprise
+       *[other] Aucune des { $chats } discussions n’a été reprise
+    }
+import_brought_nothing_more = { $again ->
+        [yes] Regardez dans l’importation ce qui l’a arrêtée, puis réessayez.
+       *[no] Regardez dans l’importation ce qui l’a arrêtée.
+    }
+import_finished = { $computer ->
+        [here] { $chats ->
+            [0] Maintenant ici : souvenirs et notes de vos projets
+            [1] La discussion est maintenant ici
+           *[other] Les { $chats } discussions sont toutes ici
+        }
+        [unnamed] { $chats ->
+            [0] Repris : souvenirs et notes de vos projets
+            [1] La discussion a été reprise
+           *[other] Les { $chats } discussions ont toutes été reprises
+        }
+       *[other] { $chats ->
+            [0] Maintenant sur { $computer } : souvenirs et notes de vos projets
+            [1] La discussion est maintenant sur { $computer }
+           *[other] Les { $chats } discussions sont toutes sur { $computer }
+        }
+    }
+import_finished_in_part = Discussions reprises : { $ready } sur { $chats }
+import_finished_in_part_more = { $again ->
+        [yes] Regardez dans l’importation ce qui a arrêté les autres, puis réessayez-les.
+       *[no] Regardez dans l’importation ce qui a arrêté les autres.
+    }
+import_finished_more = Tous les Fonsos de ces projets peuvent les utiliser.
+import_long_chats = Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
+import_projects_failed = { $projects ->
+        [1] Les souvenirs et les notes d’un projet n’ont pas pu être repris.
+       *[other] Les souvenirs et les notes de { $projects } projets n’ont pas pu être repris.
+    }
+import_projects_in_part = Souvenirs et notes repris, par projet : { $ready } sur { $projects }
+import_projects_missing = { $computer ->
+        [here] { $chats ->
+            [1] La discussion est maintenant ici, mais tout n’a pas suivi
+           *[other] Les { $chats } discussions sont toutes ici, mais tout n’a pas suivi
+        }
+        [unnamed] { $chats ->
+            [1] La discussion a été reprise, mais tout n’a pas suivi
+           *[other] Les { $chats } discussions ont toutes été reprises, mais tout n’a pas suivi
+        }
+       *[other] { $chats ->
+            [1] La discussion est maintenant sur { $computer }, mais tout n’a pas suivi
+           *[other] Les { $chats } discussions sont toutes sur { $computer }, mais tout n’a pas suivi
+        }
+    }
+import_see_why = { $again ->
+        [yes] La raison est indiquée dans l’importation. Vous pouvez réessayer depuis cette page.
+       *[no] La raison est indiquée dans l’importation.
+    }
+install_persona = Persona { $name } { $version } :
+install_persona_needed = Persona { $name } { $version }, sur lequel un autre repose :
+install_role = Rôle pour agents auxiliaires { $name } { $version } :
+install_skill = Compétence { $name } { $version } :
+message_delivered_late = Votre message à { $fonso } est finalement arrivé
+message_delivered_late_more = { $computer ->
+        [here] { $to ->
+            [missing] L’autre ordinateur l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre.
+            [unnamed] L’autre ordinateur l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre.
+           *[other] { $to } l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre.
+        }
+        [unnamed] { $to ->
+            [missing] L’autre ordinateur l’a accepté à temps, mais l’ordinateur qui l’a transmis vient seulement de l’apprendre.
+            [unnamed] L’autre ordinateur l’a accepté à temps, mais l’ordinateur qui l’a transmis vient seulement de l’apprendre.
+           *[other] { $to } l’a accepté à temps, mais l’ordinateur qui l’a transmis vient seulement de l’apprendre.
+        }
+       *[other] { $to ->
+            [missing] L’autre ordinateur l’a accepté à temps, mais { $computer } vient seulement de l’apprendre.
+            [unnamed] L’autre ordinateur l’a accepté à temps, mais { $computer } vient seulement de l’apprendre.
+           *[other] { $to } l’a accepté à temps, mais { $computer } vient seulement de l’apprendre.
+        }
+    } Ne le renvoyez pas.
+message_not_delivered = Votre message n’est pas arrivé à { $fonso }
+message_not_delivered_file = { $to ->
+        [missing] { $fonso } travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
+        [unnamed] { $fonso } travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis.
+       *[other] { $fonso } travaille sur { $to }, et un message avec un fichier ne peut pas encore y être transmis.
+    } Envoyez-le plutôt dans la discussion de { $fonso } dans Alfonso.
+message_not_delivered_long = { $to ->
+        [missing] { $fonso } travaille sur un autre ordinateur, et votre message est trop long pour y être transmis.
+        [unnamed] { $fonso } travaille sur un autre ordinateur, et votre message est trop long pour y être transmis.
+       *[other] { $fonso } travaille sur { $to }, et votre message est trop long pour y être transmis.
+    } Divisez-le, ou envoyez-le dans la discussion de { $fonso } dans Alfonso.
+message_not_delivered_offline = { $to ->
+        [missing] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
+        [unnamed] { $fonso } travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis { $waited }.
+       *[other] { $fonso } travaille sur { $to }, et cet autre ordinateur est injoignable depuis { $waited }.
+    } Renvoyez votre message quand il sera allumé.
+module = Module
+module_as_before_until_answer = Tant que vous n’avez pas répondu, « { $module } » fait seulement ce que vous avez autorisé avant.
+module_unused_until_answer = Tant que vous n’avez pas répondu, « { $module } » n’est utilisé dans aucune discussion.
+move_unconfirmed = { $to ->
+        [missing] Le déplacement de { $fonso } vers un autre ordinateur n’est pas terminé
+        [unnamed] Le déplacement de { $fonso } vers un autre ordinateur n’est pas terminé
+       *[other] Le déplacement de { $fonso } vers { $to } n’est pas terminé
+    }
+move_unconfirmed_more = Le Fonso y travaille déjà, mais cet autre ordinateur n’a pas encore confirmé qu’il a toutes les données. { $computer ->
+        [here] La copie qui est ici reste telle quelle.
+        [unnamed] La copie de l’ancien ordinateur reste telle quelle.
+       *[other] La copie de { $computer } reste telle quelle.
+    }
+program = Programme
+program_takes_no_messages = Les messages n’arrivent pas à « { $module } »
+program_takes_no_messages_more = { $fonsos ->
+        [one] { $fonsos } n’en a pas reçu depuis { $stuck }.
+       *[other] { $fonsos } n’en ont pas reçu depuis { $stuck }.
+    } Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+records_set_back = Les données enregistrées de { -cortexkit } sont revenues à un état antérieur
+records_set_back_more = Il manque ce qui s’est passé entre ces deux moments : { $from } et { $to }. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
+retire_fonso = Mettre à la retraite le Fonso recruté { $fonso } ?
+retire_means = La mise à la retraite est définitive. La discussion du Fonso est supprimée, son travail s’arrête et ses questions sont fermées. Enregistrez donc d’abord ce dont vous avez encore besoin dans la discussion.
+room_copy_removed = { $computer ->
+        [here] Le salon « { $room } » n’est plus sur cet ordinateur : sa copie n’a pas pu être reconstruite
+        [unnamed] Le salon « { $room } » n’est plus sur un ordinateur : sa copie n’a pas pu être reconstruite
+       *[other] Le salon « { $room } » n’est plus sur { $computer } : sa copie n’a pas pu être reconstruite
+    }
+room_flows_again = Les messages circulent à nouveau.
+room_gets_nothing = { $computer ->
+        [here] Salon « { $room } » : plus aucun message n’arrive de vos autres ordinateurs
+        [unnamed] Salon « { $room } » : sur un ordinateur, plus aucun message n’arrive des autres
+       *[other] Salon « { $room } » : sur { $computer }, plus aucun message n’arrive de vos autres ordinateurs
+    }
+room_holds_posts = Le salon « { $room } » retient des messages
+room_holds_posts_more = Depuis dix minutes, on ne sait pas sur quel ordinateur sont certains membres. Les messages partiront dès que ce sera connu.
+room_only_here = { $computer ->
+        [here] Le salon « { $room } » n’existe plus que sur cet ordinateur, avec tout son historique
+        [unnamed] Le salon « { $room } » n’existe plus que sur un seul ordinateur, avec tout son historique
+       *[other] Le salon « { $room } » n’existe plus que sur { $computer }, avec tout son historique
+    }
+room_only_here_more = Les nouveaux messages du salon n’arrivent plus sur vos autres ordinateurs.
+room_partly_rebuilt = { $computer ->
+        [here] Le salon « { $room } » n’est reconstruit qu’en partie sur cet ordinateur
+        [unnamed] Le salon « { $room } » n’est reconstruit qu’en partie sur un ordinateur
+       *[other] Le salon « { $room } » n’est reconstruit qu’en partie sur { $computer }
+    }
+room_partly_rebuilt_more = { $before ->
+        [missing] Messages récupérés : { $back }.
+       *[other] Messages récupérés : { $back } sur { $before }.
+    } { $computer ->
+        [here] Les autres ne sont plus lisibles sur cet ordinateur.
+        [unnamed] Les autres ne sont plus lisibles sur l’ordinateur.
+       *[other] Les autres ne sont plus lisibles sur { $computer }.
+    }
+room_paused_damaged = Le salon « { $room } » est en pause
+room_paused_damaged_more = Un message venu d’un autre ordinateur est endommagé, et les suivants attendent.
+room_posts_carried = { $computer ->
+        [here] Les messages que seul cet ordinateur avait sont maintenant sur vos autres ordinateurs.
+        [unnamed] Les messages que seul l’ordinateur concerné avait sont maintenant sur vos autres ordinateurs.
+       *[other] Les messages que seul { $computer } avait sont maintenant sur vos autres ordinateurs.
+    }
+room_rebuilt = { $computer ->
+        [here] Le salon « { $room } » est reconstruit sur cet ordinateur
+        [unnamed] Le salon « { $room } » est reconstruit sur un ordinateur
+       *[other] Le salon « { $room } » est reconstruit sur { $computer }
+    }
+room_rebuilt_more = Tous les messages que vos ordinateurs partagent y sont.
+room_still_damaged = { $computer ->
+        [here] Le salon « { $room } » est toujours endommagé sur cet ordinateur
+        [unnamed] Le salon « { $room } » est toujours endommagé sur un ordinateur
+       *[other] Le salon « { $room } » est toujours endommagé sur { $computer }
+    }
+room_still_damaged_more = { $computer ->
+        [here] Ici, les messages n’ont pas changé.
+        [unnamed] Là-bas, les messages n’ont pas changé.
+       *[other] Les messages de { $computer } n’ont pas changé.
+    }
+room_why = { $why ->
+        [incomplete] Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
+        [gap] Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon.
+        [unreadable] Un message de l’historique partagé n’a pas pu être ouvert ou enregistré.
+       *[not_received] L’historique partagé est arrivé incomplet ou illisible.
+    }
+rooms_not_allowed = { $computer ->
+        [here] Cet ordinateur n’a pas accès aux salons partagés
+        [unnamed] L’un de vos ordinateurs n’a pas accès aux salons partagés
+       *[other] { $computer } n’a pas accès aux salons partagés
+    }
+rooms_not_allowed_more = Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
+rooms_paused_identity = { $computer ->
+        [here] Les salons partagés sont en pause sur cet ordinateur
+        [unnamed] Les salons partagés sont en pause sur un ordinateur
+       *[other] Les salons partagés sont en pause sur { $computer }
+    }
+rooms_paused_identity_more = { $computer ->
+        [here] Les salons connaissent cet ordinateur sous une autre identité.
+        [unnamed] Les salons connaissent l’ordinateur sous une autre identité.
+       *[other] Les salons connaissent { $computer } sous une autre identité.
+    }
+rooms_stuck = { $computer ->
+        [here] Les messages des salons partagés ne quittent pas cet ordinateur
+        [unnamed] Les messages des salons partagés ne quittent pas l’un de vos ordinateurs
+       *[other] Les messages des salons partagés ne quittent pas { $computer }
+    }
+rooms_stuck_more = Le prochain message à envoyer a été écrit par un autre ordinateur.
+runs_scripts = Exécute des scripts : { $scripts }
+spend_limit_too_little_left = { $period ->
+        [day] Limite de dépenses trop juste pour la prochaine étape : { $limit } par jour
+        [month] Limite de dépenses trop juste pour la prochaine étape : { $limit } par mois
+       *[other] Limite de dépenses trop juste pour la prochaine étape : { $limit } par période
+    }
+spend_limit_too_little_left_more = { $covers ->
+        [everything] La limite compte tout le travail payant.
+        [fonso] { $name ->
+            [missing] La limite compte ce que dépense l’un de vos Fonsos.
+           *[other] La limite compte ce que dépense le Fonso { $name }.
+        }
+        [project] { $name ->
+            [missing] La limite compte ce que dépense l’un de vos projets.
+           *[other] La limite compte ce que dépense le projet { $name }.
+        }
+        [sign_in] { $name ->
+            [missing] La limite compte ce qui est dépensé avec l’un de vos comptes connectés.
+           *[other] La limite compte ce qui est dépensé avec le compte connecté { $name }.
+        }
+       *[other] La limite compte une partie de votre travail payant.
+    } Restant : { $left }. Utilisé ou réservé pour le travail en cours : { $used }. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : { $resets }.
+spend_limit_used_up = { $period ->
+        [day] Limite de dépenses épuisée : { $limit } par jour
+        [month] Limite de dépenses épuisée : { $limit } par mois
+       *[other] Limite de dépenses épuisée : { $limit } par période
+    }
+spend_limit_used_up_more = { $covers ->
+        [everything] La limite compte tout le travail payant.
+        [fonso] { $name ->
+            [missing] La limite compte ce que dépense l’un de vos Fonsos.
+           *[other] La limite compte ce que dépense le Fonso { $name }.
+        }
+        [project] { $name ->
+            [missing] La limite compte ce que dépense l’un de vos projets.
+           *[other] La limite compte ce que dépense le projet { $name }.
+        }
+        [sign_in] { $name ->
+            [missing] La limite compte ce qui est dépensé avec l’un de vos comptes connectés.
+           *[other] La limite compte ce qui est dépensé avec le compte connecté { $name }.
+        }
+       *[other] La limite compte une partie de votre travail payant.
+    } Utilisé ou réservé pour le travail en cours : { $used }. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : { $resets }.
+turn_too_long = { $requested ->
+        [many] La dernière demande faisait environ { $requested } de tokens, plus que les { $window } que le modèle accepte.
+       *[other] La dernière demande faisait environ { $requested } tokens, plus que les { $window } que le modèle accepte.
+    }
+turn_too_long_unknown = La dernière demande était plus longue que ce que le modèle accepte.
+work_stuck = { $kind ->
+        [worker] Un agent auxiliaire de { $fonso } n’avance plus
+        [research] Une recherche de { $fonso } n’avance plus
+        [review] Une relecture d’Athena pour { $fonso } n’avance plus
+       *[other] Un travail de { $fonso } n’avance plus
+    }
+work_stuck_more = Rien n’a avancé pendant { $stuck }, et { $fonso } ne l’a pas réglé après deux alertes. Parlez-en à { $fonso }.
+work_waits_for_any_room = Du travail attend qu’un modèle se libère
+work_waits_for_any_room_more = { $count ->
+        [1] Une tâche attend.
+       *[other] { $count } tâches attendent.
+    } Début de l’attente : { $since }. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : { $next }. Le travail continuera tout seul.
+work_waits_for_room = Du travail attend, car { $model } n’est pas libre
+work_waits_for_room_more = { $count ->
+        [1] Une tâche attend.
+       *[other] { $count } tâches attendent.
+    } Début de l’attente : { $since }. Prochain essai : { $next }. Le travail continuera tout seul.

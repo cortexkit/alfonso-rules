@@ -1,16 +1,30 @@
 //! Whole cards as pages to read, each text in the order in which a person meets it.
 
+// Not every test program needs every part.
+#![allow(dead_code)]
+
 use std::{fmt::Write as _, fs, path::Path};
 
-use card_words::{CardWords, Reader, Text, explain, read};
+use card_words::{Reader, Text, Words, explain, read};
 use sentences::{EnglishZone, Language, english};
 use serde_json::Value;
 
-/// All cards of one filer on one page for each language. In English every text has to be the filed one, letter for letter.
-///
-/// `name` is the first part of the pages' names in `tests/pages`. Gives how many texts the cards have.
-pub fn check(name: &str, filed_by: &str, cards: &[(String, Value)], zone: EnglishZone) -> usize {
-    let mut texts = 0;
+/// Every filed English text has to be the one that its facts give, letter for letter. Gives how many texts the cards have.
+pub fn prove(filed_by: &str, cards: &[(String, Value)], zone: EnglishZone) -> usize {
+    let reader = Reader {
+        language: Language::English,
+        names: &(),
+    };
+    let texts = cards.iter().map(|(title, card)| {
+        let words = explain(card, filed_by, &reader).unwrap_or_else(|why| panic!("{title}: {why}"));
+        assert_eq!(words.first_difference(zone), None, "{title}");
+        words.all().count()
+    });
+    texts.sum()
+}
+
+/// All cards of one filer on one page for each language. `name` is the first part of the pages' names in `tests/pages`.
+pub fn pages(name: &str, filed_by: &str, cards: &[(String, Value)], zone: EnglishZone) {
     for language in Language::ALL {
         let reader = Reader {
             language,
@@ -20,32 +34,33 @@ pub fn check(name: &str, filed_by: &str, cards: &[(String, Value)], zone: Englis
         for (title, card) in cards {
             let words = explain(card, filed_by, &reader)
                 .unwrap_or_else(|why| panic!("{title}, {language:?}: {why}"));
-            if language == Language::English {
-                assert_eq!(words.first_difference(zone), None, "{title}");
-                texts += words.all().count();
-            } else {
+            if language != Language::English {
                 assert!(read(card, filed_by, &reader).is_some(), "{title}");
             }
             write(&mut page, title, card, &words, zone);
         }
-        let path = Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("tests/pages")
-            .join(format!("{name}.{}.txt", language.tag()));
-        if std::env::var_os("UPDATE").is_some() {
-            fs::write(&path, &page).unwrap();
-        }
-        assert_eq!(
-            fs::read_to_string(&path).unwrap(),
-            page,
-            "{}",
-            path.display()
-        );
+        compare(name, language, &page);
     }
-    texts
+}
+
+/// The page as it stands in `tests/pages`, or written there with `UPDATE=1`.
+pub fn compare(name: &str, language: Language, page: &str) {
+    let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("tests/pages")
+        .join(format!("{name}.{}.txt", language.tag()));
+    if std::env::var_os("UPDATE").is_some() {
+        fs::write(&path, page).unwrap();
+    }
+    assert_eq!(
+        fs::read_to_string(&path).unwrap(),
+        page,
+        "{}",
+        path.display()
+    );
 }
 
 /// The title, the question, the facts, the buttons in brackets, and what happens without an answer.
-fn write(page: &mut String, title: &str, card: &Value, words: &CardWords, zone: EnglishZone) {
+fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: EnglishZone) {
     let say = |at: &str| {
         Some(match words.get(at)? {
             Text::AsWritten => words.filed(at).unwrap().to_owned(),

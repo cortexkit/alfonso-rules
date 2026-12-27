@@ -1,0 +1,5 @@
+732cf3b8c99a745518a845aef31f600bf276ac98a317c7efc01de4829c9d1c6f  allowance-exhausted.card.json
+e4168b5206ae14b20d98cf5aec99a6d1d81ef6b7226f05a8f7f8c85de8207abc  default-ask.card.json
+7e17dac63d913b7b4868ca291f365989df52c51e55d303c8fdbe0ec00b4f68ff  ordinary-limit-only.card.json
+ff4b275cf9121302d1dafae1e93d2da8de51751db04795a635ea9e90fc831c95  rule-ask.card.json
+c2049d9597d09e40edd5000d1bb00885e1f0af508c96a6d8ef255f79bb798daa  scoped-limit.card.json

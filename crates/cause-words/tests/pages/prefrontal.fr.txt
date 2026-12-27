@@ -1173,3 +1173,712 @@ worker_without_pause
     all: Ce type de tâche ne peut pas être mis en pause.
         help: Laissez-la se terminer ou arrêtez-la.
 
+Phrases
+
+allow (button)
+    all: Autoriser
+
+allow_module (title)
+    all: Autoriser « claustrum » dans vos discussions sur c1 ?
+    module without a name: Autoriser « newer-than-this » dans vos discussions sur c1 ?
+    on without a name: Autoriser « claustrum » dans vos discussions sur c2 ?
+
+allow_module_more (title)
+    all: Autoriser « claustrum » à faire plus dans vos discussions sur c1 ?
+    module without a name: Autoriser « newer-than-this » à faire plus dans vos discussions sur c1 ?
+    on without a name: Autoriser « claustrum » à faire plus dans vos discussions sur c2 ?
+
+change_given_up (title)
+    all: f1 reste sur claude-code
+    fonso without a name: f2 reste sur claude-code
+    from without a name: f1 reste sur newer-than-this
+
+change_not_possible (sentence)
+    all: claude-code reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    why memory_moving: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
+    why memory_moved: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
+    why busy: claude-code reste en place, car le passage à claude-code a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
+    why needs_an_answer: claude-code reste en place, car le passage à claude-code a été abandonné. Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
+    why memory_behind: claude-code reste en place, car le passage à claude-code a été abandonné. Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
+    why summaries_off: claude-code reste en place, car le passage à claude-code a été abandonné. Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    why other_change_open: claude-code reste en place, car le passage à claude-code a été abandonné. Un autre changement est déjà ouvert pour la discussion du Fonso.
+    why no_cut: claude-code reste en place, car le passage à claude-code a été abandonné. Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
+    why no_history: claude-code reste en place, car le passage à claude-code a été abandonné. La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
+    why memory_not_ready: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
+    why memory_refused: claude-code reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
+    why older_messages_differ: claude-code reste en place, car le passage à claude-code a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+    why older_messages_not_saved: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code ne peut pas encore enregistrer les anciens messages du Fonso pour claude-code.
+    why older_messages_not_read: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
+    why memory_left_behind: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, claude-code a besoin d’une mise à jour.
+    why other: claude-code reste en place, car le passage à claude-code a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
+    from without a name: newer-than-this reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    to without a name: claude-code reste en place, car le passage à newer-than-this a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+
+change_part_failed (sentence)
+    all: « claustrum » a refusé une étape du passage à claude-code, donc rien n’a été transféré.
+    module without a name: « newer-than-this » a refusé une étape du passage à claude-code, donc rien n’a été transféré.
+    how silent: « claustrum » n’a pas répondu pendant dix minutes, donc le passage à claude-code a été abandonné et rien n’a été transféré.
+    how not_understood: « claustrum » a donné une réponse que cette version de CortexKit ne peut pas lire, donc le passage à claude-code a été abandonné et rien n’a été transféré.
+    to without a name: « claustrum » a refusé une étape du passage à newer-than-this, donc rien n’a été transféré.
+
+change_stalled (sentence)
+    all: Le résumé de l’historique n’a pas avancé pendant une heure, donc le passage à claude-code a été abandonné. Réessayez plus tard.
+    step check: La vérification de la mémoire n’était pas terminée au bout d’une heure, donc le passage à claude-code a été abandonné. Réessayez plus tard.
+    step saving: L’enregistrement des anciens messages n’a pas avancé pendant une heure, donc le passage à claude-code a été abandonné. Réessayez plus tard.
+    to without a name: Le résumé de l’historique n’a pas avancé pendant une heure, donc le passage à newer-than-this a été abandonné. Réessayez plus tard.
+
+change_stuck (title)
+    all: Le passage de f1 à claude-code s’est arrêté à mi-chemin
+    fonso without a name: Le passage de f2 à claude-code s’est arrêté à mi-chemin
+    to without a name: Le passage de f1 à newer-than-this s’est arrêté à mi-chemin
+
+change_stuck_more (sentence)
+    all: Les messages attendent la fin du changement. Ouvrez la page de f1 pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
+    fonso without a name: Les messages attendent la fin du changement. Ouvrez la page de f2 pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
+
+change_turn_paused (sentence)
+    all: Une réponse inachevée attend la réinitialisation de la limite du compte, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+    why spending: Une réponse inachevée attend votre décision sur une limite de dépenses, et un changement ne peut commencer qu’après une réponse. Décidez ou arrêtez cette réponse, puis réessayez.
+    why sign_in: Une réponse inachevée attend votre reconnexion, et un changement ne peut commencer qu’après une réponse. Connectez-vous ou arrêtez cette réponse, puis réessayez.
+    why other: Une réponse est en pause, et un changement ne peut commencer qu’après une réponse. Arrêtez cette réponse, puis réessayez.
+
+change_turn_too_long (sentence)
+    all: Une réponse était encore en cours après 15 minutes, donc le passage à claude-code a été abandonné. Réessayez quand la réponse sera terminée.
+    to without a name: Une réponse était encore en cours après 15 minutes, donc le passage à newer-than-this a été abandonné. Réessayez quand la réponse sera terminée.
+
+change_waits (title)
+    all: claude-code n’est pas encore prêt pour f1
+    fonso without a name: claude-code n’est pas encore prêt pour f2
+    to without a name: newer-than-this n’est pas encore prêt pour f1
+
+change_waits_more (sentence)
+    all: La discussion est enregistrée, et le changement continuera tout seul quand claude-code répondra. Vous n’avez rien à faire.
+    to without a name: La discussion est enregistrée, et le changement continuera tout seul quand newer-than-this répondra. Vous n’avez rien à faire.
+
+chat_module_gone (title)
+    all: « claustrum » a été désactivé sur cet ordinateur
+    on studio: « claustrum » a été désactivé sur studio
+    on one without a name: « claustrum » a été désactivé sur un ordinateur
+    module without a name: « newer-than-this » a été désactivé sur cet ordinateur
+    how removed: « claustrum » a été retiré de cet ordinateur
+
+chat_module_gone_more (sentence)
+    all: Vos discussions continuent sans ce module. Ce qu’il aurait vérifié ou modifié est maintenant transmis tel quel au modèle.
+
+chat_module_gone_needed (title)
+    all: « claustrum » a été désactivé sur cet ordinateur
+    on studio: « claustrum » a été désactivé sur studio
+    on one without a name: « claustrum » a été désactivé sur un ordinateur
+    module without a name: « newer-than-this » a été désactivé sur cet ordinateur
+    how removed: « claustrum » a été retiré de cet ordinateur
+
+chat_module_gone_needed_more (sentence)
+    all: a.txt, b.txt et c.txt ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    fonsos 1 of 1: a.txt a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    fonsos 2 of 2: a.txt et b.txt ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    fonsos 2 of 3: a.txt, b.txt et 1 autre ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    fonsos 2 of 7: a.txt, b.txt et 5 autres ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+    without fonsos: Un Fonso a besoin de ce module et ne peut pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour. Vos autres discussions continuent sans lui.
+
+do_not_allow (button)
+    all: Ne pas autoriser
+
+fonso_chat_not_started (title)
+    all: La discussion de f1 n’a pas démarré
+    fonso without a name: La discussion de f2 n’a pas démarré
+
+fonso_chat_not_started_more (sentence)
+    all: Les messages en attente sont conservés. Le prochain essai aura lieu d’ici une heure, ou tout de suite si vous changez le modèle ou le dossier du projet.
+
+fonso_chat_refuses_messages (title)
+    all: La discussion de f1 refuse les messages
+    fonso without a name: La discussion de f2 refuse les messages
+
+fonso_chat_refuses_messages_more (sentence)
+    all: Les 2 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    fonso without a name: Les 2 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f2.
+    waiting 0: Les 0 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 1: Le message en attente est conservé. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 5: Les 5 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+    waiting 1000000: Les 1000000 messages en attente sont tous conservés. Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
+
+fonso_files_kept (title)
+    all: Les fichiers propres à f1 sont encore sur cet ordinateur
+    on studio: Les fichiers propres à f1 sont encore sur studio
+    on one without a name: Les fichiers propres à f1 sont encore sur un ordinateur
+    fonso without a name: Les fichiers propres à f2 sont encore sur cet ordinateur
+
+fonso_files_kept_more (sentence)
+    all: f1 a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans model.json. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
+    fonso without a name: f2 a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans model.json. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
+
+fonso_files_stayed (title)
+    all: Les fichiers propres à f1 sont restés sur cet ordinateur
+    on studio: Les fichiers propres à f1 sont restés sur studio
+    on one without a name: Les fichiers propres à f1 sont restés sur l’ancien ordinateur
+    fonso without a name: Les fichiers propres à f2 sont restés sur cet ordinateur
+
+fonso_files_stayed_more (sentence)
+    all: Ils sont dans model.json. Copiez ceux qui sont nécessaires sur le nouvel ordinateur, et demandez là-bas à f1 dans quel dossier se fait son travail.
+    fonso without a name: Ils sont dans model.json. Copiez ceux qui sont nécessaires sur le nouvel ordinateur, et demandez là-bas à f2 dans quel dossier se fait son travail.
+
+fonso_folder_not_approved (title)
+    all: f1 attend que vous approuviez son dossier
+    fonso without a name: f2 attend que vous approuviez son dossier
+
+fonso_folder_not_approved_more (sentence)
+    all: Les 2 messages en attente sont tous conservés. Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+    waiting 0: Les 0 messages en attente sont tous conservés. Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+    waiting 1: Le message en attente est conservé. Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+    waiting 5: Les 5 messages en attente sont tous conservés. Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+    waiting 1000000: Les 1000000 messages en attente sont tous conservés. Dès que vous aurez approuvé le dossier dans son projet, tout partira.
+
+fonso_gets_no_messages (title)
+    all: f1 ne reçoit pas les messages
+    fonso without a name: f2 ne reçoit pas les messages
+
+fonso_gets_no_messages_more (sentence)
+    all: Le programme de la discussion les refuse sans cesse. Les 2 messages en attente sont tous conservés et seront réessayés.
+    waiting 0: Le programme de la discussion les refuse sans cesse. Les 0 messages en attente sont tous conservés et seront réessayés.
+    waiting 1: Le programme de la discussion les refuse sans cesse. Le message en attente est conservé et sera réessayé.
+    waiting 5: Le programme de la discussion les refuse sans cesse. Les 5 messages en attente sont tous conservés et seront réessayés.
+    waiting 1000000: Le programme de la discussion les refuse sans cesse. Les 1000000 messages en attente sont tous conservés et seront réessayés.
+
+fonso_messages_on_hold (title)
+    all: Les messages pour f1 sont retenus
+    fonso without a name: Les messages pour f2 sont retenus
+
+fonso_messages_on_hold_more (sentence)
+    all: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Les 2 messages en attente sont tous conservés. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f1 changera de programme.
+    fonso without a name: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Les 2 messages en attente sont tous conservés. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f2 changera de programme.
+    waiting 0: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Les 0 messages en attente sont tous conservés. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f1 changera de programme.
+    waiting 1: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Le message en attente est conservé. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f1 changera de programme.
+    waiting 5: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Les 5 messages en attente sont tous conservés. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f1 changera de programme.
+    waiting 1000000: Le programme de la discussion les a refusés, et réessayer ne sert à rien. Les 1000000 messages en attente sont tous conservés. Tout partira quand la discussion sera configurée à nouveau, par exemple quand f1 changera de programme.
+
+fonso_needs_sign_in (title)
+    all: f1 a besoin que vous vous connectiez
+    fonso without a name: f2 a besoin que vous vous connectiez
+
+fonso_needs_sign_in_more (sentence)
+    all: Son modèle est fourni par Z.AI, et personne n’est connecté à Z.AI sur cet ordinateur. Connectez-vous ou choisissez un autre modèle. D’ici là, les messages attendent.
+    on studio: Son modèle est fourni par Z.AI, et personne n’est connecté à Z.AI sur studio. Connectez-vous ou choisissez un autre modèle. D’ici là, les messages attendent.
+    on one without a name: Son modèle est fourni par Z.AI, et personne n’est connecté à Z.AI sur l’ordinateur. Connectez-vous ou choisissez un autre modèle. D’ici là, les messages attendent.
+    provider without a name: Son modèle est fourni par newer-than-this, et personne n’est connecté à newer-than-this sur cet ordinateur. Connectez-vous ou choisissez un autre modèle. D’ici là, les messages attendent.
+
+fonso_needs_spending_check (title)
+    all: f1 attend une nouvelle vérification du coût
+    fonso without a name: f2 attend une nouvelle vérification du coût
+
+fonso_needs_spending_check_more (sentence)
+    all: L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à f1 pour continuer. Le coût sera alors vérifié à nouveau.
+    fonso without a name: L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à f2 pour continuer. Le coût sera alors vérifié à nouveau.
+
+fonso_runs_again (title)
+    all: f1 fonctionne à nouveau, et les messages en attente partent
+    fonso without a name: f2 fonctionne à nouveau, et les messages en attente partent
+
+fonso_turns_fail (title)
+    all: f1 ne peut pas répondre : les 2 dernières réponses se sont terminées par une erreur
+    fonso without a name: f2 ne peut pas répondre : les 2 dernières réponses se sont terminées par une erreur
+    count 0: f1 ne peut pas répondre : les 0 dernières réponses se sont terminées par une erreur
+    count 1: f1 ne peut pas répondre : la dernière réponse s’est terminée par une erreur
+    count 5: f1 ne peut pas répondre : les 5 dernières réponses se sont terminées par une erreur
+    count 1000000: f1 ne peut pas répondre : les 1000000 dernières réponses se sont terminées par une erreur
+
+fonso_turns_fail_more (sentence)
+    all: Début : 09:00. Les messages attendent qu’une réponse aboutisse à nouveau.
+
+fonso_waits_for_answer (title)
+    all: f1 attend votre réponse depuis 1:30
+    fonso without a name: f2 attend votre réponse depuis 1:30
+
+fonso_waits_for_module (title)
+    all: f1 attend « claustrum », que vous n’avez pas autorisé dans ses discussions
+    fonso without a name: f2 attend « claustrum », que vous n’avez pas autorisé dans ses discussions
+    module without a name: f1 attend « newer-than-this », que vous n’avez pas autorisé dans ses discussions
+
+fonso_waits_for_module_more (sentence)
+    all: Autorisez-le à cet endroit, ou donnez un autre persona à f1.
+    fonso without a name: Autorisez-le à cet endroit, ou donnez un autre persona à f2.
+
+fonso_without_account (title)
+    all: f1 ne peut pas fonctionner, car aucun compte n’est libre pour son modèle
+    fonso without a name: f2 ne peut pas fonctionner, car aucun compte n’est libre pour son modèle
+
+fonso_without_account_more (sentence)
+    all: Les messages sont conservés et partiront dès qu’un compte sera libre, ou quand vous choisirez un autre modèle.
+
+fonsos_reported_elsewhere (title)
+    all: Plusieurs Fonsos de cet ordinateur ont été signalés en même temps sur un autre
+    on studio: Plusieurs Fonsos de studio ont été signalés en même temps sur un autre ordinateur
+    on one without a name: Plusieurs Fonsos d’un ordinateur ont été signalés en même temps sur un autre
+
+fonsos_reported_elsewhere_more (sentence)
+    all: Ce n’est pas un déplacement normal, donc aucune de leurs discussions n’a été arrêtée. Regardez sur la page de chacun où il fonctionne. Si l’un d’eux a vraiment été déplacé, redémarrez « Coordination des agents » une fois le déplacement terminé.
+
+fonsos_without_chat (sentence)
+    all: a.txt, b.txt et c.txt ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+    fonsos 1 of 1: a.txt ne peut pas répondre, car ce Fonso est arrivé après ce moment. Mettez ce Fonso à la retraite, puis recrutez-le à nouveau.
+    fonsos 2 of 2: a.txt et b.txt ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+    fonsos 2 of 3: a.txt, b.txt et 1 autre ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+    fonsos 2 of 7: a.txt, b.txt et 5 autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+    fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+
+hire_again_approve (title)
+    all: Approuver le recrutement de model.json avec l’installation modifiée du persona ?
+
+hire_changed (sentence)
+    all: Ce que le persona installe a changé après votre première approbation, donc le recrutement en attend une nouvelle.
+
+hire_fonso (title)
+    all: Recruter un nouveau Fonso nommé model.json ?
+
+hire_lives_on (sentence)
+    all: Le nouveau Fonso travaillera sur c1, l’ordinateur du Fonso qui le propose.
+    on without a name: Le nouveau Fonso travaillera sur c2, l’ordinateur du Fonso qui le propose.
+
+hire_model (sentence)
+    all: Modèle : Claude Opus 5.
+
+hire_persona (sentence)
+    all: Persona : model.json.
+
+hire_program (sentence)
+    all: Programme : claude-code.
+    program without a name: Programme : newer-than-this.
+
+hire_purpose (label)
+    all: Objectif :
+
+hire_starts_in (sentence)
+    all: Il démarre dans le dossier model.json.
+
+hire_tag (sentence)
+    all: Étiquette : model.json.
+
+hire_workspace_head (title)
+    all: Recruter un nouveau responsable de l’espace de travail nommé model.json ?
+
+hook_answer_add (sentence)
+    all: Peut lire les réponses du modèle et y ajouter du texte.
+
+hook_answer_read (sentence)
+    all: Peut lire les réponses du modèle.
+
+hook_call_ask (sentence)
+    all: Peut vous poser une question avant l’exécution d’un appel d’outil.
+
+hook_call_change (sentence)
+    all: Peut modifier un appel d’outil avant son exécution.
+
+hook_call_stop (sentence)
+    all: Peut arrêter un appel d’outil avant son exécution.
+
+hook_message_add (sentence)
+    all: Peut lire vos messages et y ajouter du texte.
+
+hook_message_change (sentence)
+    all: Peut lire vos messages et les modifier avant que le modèle les voie.
+
+hook_message_read (sentence)
+    all: Peut lire vos messages.
+
+hook_new (sentence)
+    all: Nouveau :
+
+hook_only_count (sentence)
+    all: Seulement pour 2 outils.
+    count 0: Seulement pour 0 outil.
+    count 1: Seulement pour 1 outil.
+    count 5: Seulement pour 5 outils.
+    count 1000000: Seulement pour 1000000 outils.
+
+hook_only_tools (sentence)
+    all: Seulement pour a.txt, b.txt et c.txt.
+    tools 1 of 1: Seulement pour a.txt.
+    tools 2 of 2: Seulement pour a.txt et b.txt.
+    tools 2 of 3: Seulement pour a.txt, b.txt et 1 autre.
+    tools 2 of 7: Seulement pour a.txt, b.txt et 5 autres.
+    tools 2 of 1000002: Seulement pour a.txt, b.txt et 1000000 d’autres.
+
+hook_result_add (sentence)
+    all: Peut lire les résultats des outils et y ajouter du texte.
+
+hook_result_change (sentence)
+    all: Peut lire les résultats des outils et les modifier avant que le modèle ou un programme les voie.
+
+hook_result_read (sentence)
+    all: Peut lire les résultats des outils.
+
+hook_tools (label)
+    all: Appels d’outil que le module peut arrêter
+    what call_ask: Appels d’outil sur lesquels le module peut vous poser une question
+    what call_change: Appels d’outil que le module peut modifier
+    what result_change: Outils dont le module peut lire et modifier les résultats
+    what result_add: Outils dont le module peut lire les résultats et y ajouter du texte
+    what result_read: Outils dont le module peut lire les résultats
+
+hook_until_removed (sentence)
+    all: Cette autorisation vaut pour tous vos Fonsos sur c1 et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+    on without a name: Cette autorisation vaut pour tous vos Fonsos sur c2 et pour le travail qu’ils confient, jusqu’à ce que vous la révoquiez sur la page « Autorisations ».
+
+hook_waits_calls (sentence)
+    all: Si le module n’est pas en marche, ces appels d’outil ne sont pas exécutés.
+
+hook_waits_messages (sentence)
+    all: Si le module n’est pas en marche, vos messages ne peuvent pas être envoyés.
+
+hook_waits_results (sentence)
+    all: Si le module n’est pas en marche, le modèle ne reçoit pas les résultats de ces outils.
+
+import_brought_nothing (title)
+    all: Aucune des 2 discussions n’a été reprise
+    chats 0: Impossible de reprendre les souvenirs et les notes de vos projets
+    chats 1: La discussion n’a pas pu être reprise
+    chats 5: Aucune des 5 discussions n’a été reprise
+    chats 1000000: Aucune des 1000000 discussions n’a été reprise
+
+import_brought_nothing_more (sentence)
+    all: Regardez dans l’importation ce qui l’a arrêtée, puis réessayez.
+    again no: Regardez dans l’importation ce qui l’a arrêtée.
+
+import_finished (title)
+    all: Les 2 discussions sont toutes ici
+    on studio: Les 2 discussions sont toutes sur studio
+    on one without a name: Les 2 discussions ont toutes été reprises
+    chats 0: Maintenant ici : souvenirs et notes de vos projets
+    chats 1: La discussion est maintenant ici
+    chats 5: Les 5 discussions sont toutes ici
+    chats 1000000: Les 1000000 discussions sont toutes ici
+
+import_finished_in_part (title)
+    all: Discussions reprises : 2 sur 2
+    ready 0: Discussions reprises : 0 sur 2
+    ready 1: Discussions reprises : 1 sur 2
+    ready 5: Discussions reprises : 5 sur 2
+    ready 1000000: Discussions reprises : 1000000 sur 2
+    chats 0: Discussions reprises : 2 sur 0
+    chats 1: Discussions reprises : 2 sur 1
+    chats 5: Discussions reprises : 2 sur 5
+    chats 1000000: Discussions reprises : 2 sur 1000000
+
+import_finished_in_part_more (sentence)
+    all: Regardez dans l’importation ce qui a arrêté les autres, puis réessayez-les.
+    again no: Regardez dans l’importation ce qui a arrêté les autres.
+
+import_finished_more (sentence)
+    all: Tous les Fonsos de ces projets peuvent les utiliser.
+
+import_long_chats (sentence)
+    all: Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
+
+import_projects_failed (sentence)
+    all: Les souvenirs et les notes de 2 projets n’ont pas pu être repris.
+    projects 0: Les souvenirs et les notes de 0 projets n’ont pas pu être repris.
+    projects 1: Les souvenirs et les notes d’un projet n’ont pas pu être repris.
+    projects 5: Les souvenirs et les notes de 5 projets n’ont pas pu être repris.
+    projects 1000000: Les souvenirs et les notes de 1000000 projets n’ont pas pu être repris.
+
+import_projects_in_part (title)
+    all: Souvenirs et notes repris, par projet : 2 sur 2
+    ready 0: Souvenirs et notes repris, par projet : 0 sur 2
+    ready 1: Souvenirs et notes repris, par projet : 1 sur 2
+    ready 5: Souvenirs et notes repris, par projet : 5 sur 2
+    ready 1000000: Souvenirs et notes repris, par projet : 1000000 sur 2
+    projects 0: Souvenirs et notes repris, par projet : 2 sur 0
+    projects 1: Souvenirs et notes repris, par projet : 2 sur 1
+    projects 5: Souvenirs et notes repris, par projet : 2 sur 5
+    projects 1000000: Souvenirs et notes repris, par projet : 2 sur 1000000
+
+import_projects_missing (title)
+    all: Les 2 discussions sont toutes ici, mais tout n’a pas suivi
+    on studio: Les 2 discussions sont toutes sur studio, mais tout n’a pas suivi
+    on one without a name: Les 2 discussions ont toutes été reprises, mais tout n’a pas suivi
+    chats 0: Les 0 discussions sont toutes ici, mais tout n’a pas suivi
+    chats 1: La discussion est maintenant ici, mais tout n’a pas suivi
+    chats 5: Les 5 discussions sont toutes ici, mais tout n’a pas suivi
+    chats 1000000: Les 1000000 discussions sont toutes ici, mais tout n’a pas suivi
+
+import_see_why (sentence)
+    all: La raison est indiquée dans l’importation. Vous pouvez réessayer depuis cette page.
+    again no: La raison est indiquée dans l’importation.
+
+install_persona (label)
+    all: Persona model.json model.json :
+
+install_persona_needed (label)
+    all: Persona model.json model.json, sur lequel un autre repose :
+
+install_role (label)
+    all: Rôle pour agents auxiliaires model.json model.json :
+
+install_skill (label)
+    all: Compétence model.json model.json :
+
+message_delivered_late (title)
+    all: Votre message à f1 est finalement arrivé
+    fonso without a name: Votre message à f2 est finalement arrivé
+
+message_delivered_late_more (sentence)
+    all: c1 l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre. Ne le renvoyez pas.
+    on studio: c1 l’a accepté à temps, mais studio vient seulement de l’apprendre. Ne le renvoyez pas.
+    on one without a name: c1 l’a accepté à temps, mais l’ordinateur qui l’a transmis vient seulement de l’apprendre. Ne le renvoyez pas.
+    to without a name: c2 l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre. Ne le renvoyez pas.
+    without to: L’autre ordinateur l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre. Ne le renvoyez pas.
+
+message_not_delivered (title)
+    all: Votre message n’est pas arrivé à f1
+    fonso without a name: Votre message n’est pas arrivé à f2
+
+message_not_delivered_file (sentence)
+    all: f1 travaille sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+    fonso without a name: f2 travaille sur c1, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f2 dans Alfonso.
+    to without a name: f1 travaille sur c2, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+    without to: f1 travaille sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de f1 dans Alfonso.
+
+message_not_delivered_long (sentence)
+    all: f1 travaille sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+    fonso without a name: f2 travaille sur c1, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f2 dans Alfonso.
+    to without a name: f1 travaille sur c2, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+    without to: f1 travaille sur un autre ordinateur, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de f1 dans Alfonso.
+
+message_not_delivered_offline (sentence)
+    all: f1 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
+    fonso without a name: f2 travaille sur c1, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
+    to without a name: f1 travaille sur c2, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
+    without to: f1 travaille sur un autre ordinateur, et cet autre ordinateur est injoignable depuis 1:30. Renvoyez votre message quand il sera allumé.
+
+module (label)
+    all: Module
+
+module_as_before_until_answer (sentence)
+    all: Tant que vous n’avez pas répondu, « claustrum » fait seulement ce que vous avez autorisé avant.
+    module without a name: Tant que vous n’avez pas répondu, « newer-than-this » fait seulement ce que vous avez autorisé avant.
+
+module_unused_until_answer (sentence)
+    all: Tant que vous n’avez pas répondu, « claustrum » n’est utilisé dans aucune discussion.
+    module without a name: Tant que vous n’avez pas répondu, « newer-than-this » n’est utilisé dans aucune discussion.
+
+move_unconfirmed (title)
+    all: Le déplacement de f1 vers c1 n’est pas terminé
+    fonso without a name: Le déplacement de f2 vers c1 n’est pas terminé
+    to without a name: Le déplacement de f1 vers c2 n’est pas terminé
+    without to: Le déplacement de f1 vers un autre ordinateur n’est pas terminé
+
+move_unconfirmed_more (sentence)
+    all: Le Fonso y travaille déjà, mais cet autre ordinateur n’a pas encore confirmé qu’il a toutes les données. La copie qui est ici reste telle quelle.
+    on studio: Le Fonso y travaille déjà, mais cet autre ordinateur n’a pas encore confirmé qu’il a toutes les données. La copie de studio reste telle quelle.
+    on one without a name: Le Fonso y travaille déjà, mais cet autre ordinateur n’a pas encore confirmé qu’il a toutes les données. La copie de l’ancien ordinateur reste telle quelle.
+
+program (label)
+    all: Programme
+
+program_takes_no_messages (title)
+    all: Les messages n’arrivent pas à « claustrum »
+    module without a name: Les messages n’arrivent pas à « newer-than-this »
+
+program_takes_no_messages_more (sentence)
+    all: a.txt, b.txt et c.txt n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+    fonsos 1 of 1: a.txt n’en a pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+    fonsos 2 of 2: a.txt et b.txt n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+    fonsos 2 of 3: a.txt, b.txt et 1 autre n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+    fonsos 2 of 7: a.txt, b.txt et 5 autres n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+    fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres n’en ont pas reçu depuis 1:30. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+
+records_set_back (title)
+    all: Les données enregistrées de CortexKit sont revenues à un état antérieur
+
+records_set_back_more (sentence)
+    all: Il manque ce qui s’est passé entre ces deux moments : 09:00 et 09:00. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
+
+retire_fonso (title)
+    all: Mettre à la retraite le Fonso recruté f1 ?
+    fonso without a name: Mettre à la retraite le Fonso recruté f2 ?
+
+retire_means (sentence)
+    all: La mise à la retraite est définitive. La discussion du Fonso est supprimée, son travail s’arrête et ses questions sont fermées. Enregistrez donc d’abord ce dont vous avez encore besoin dans la discussion.
+
+room_copy_removed (title)
+    all: Le salon « model.json » n’est plus sur cet ordinateur : sa copie n’a pas pu être reconstruite
+    on studio: Le salon « model.json » n’est plus sur studio : sa copie n’a pas pu être reconstruite
+    on one without a name: Le salon « model.json » n’est plus sur un ordinateur : sa copie n’a pas pu être reconstruite
+
+room_flows_again (sentence)
+    all: Les messages circulent à nouveau.
+
+room_gets_nothing (title)
+    all: Salon « model.json » : plus aucun message n’arrive de vos autres ordinateurs
+    on studio: Salon « model.json » : sur studio, plus aucun message n’arrive de vos autres ordinateurs
+    on one without a name: Salon « model.json » : sur un ordinateur, plus aucun message n’arrive des autres
+
+room_holds_posts (title)
+    all: Le salon « model.json » retient des messages
+
+room_holds_posts_more (sentence)
+    all: Depuis dix minutes, on ne sait pas sur quel ordinateur sont certains membres. Les messages partiront dès que ce sera connu.
+
+room_only_here (title)
+    all: Le salon « model.json » n’existe plus que sur cet ordinateur, avec tout son historique
+    on studio: Le salon « model.json » n’existe plus que sur studio, avec tout son historique
+    on one without a name: Le salon « model.json » n’existe plus que sur un seul ordinateur, avec tout son historique
+
+room_only_here_more (sentence)
+    all: Les nouveaux messages du salon n’arrivent plus sur vos autres ordinateurs.
+
+room_partly_rebuilt (title)
+    all: Le salon « model.json » n’est reconstruit qu’en partie sur cet ordinateur
+    on studio: Le salon « model.json » n’est reconstruit qu’en partie sur studio
+    on one without a name: Le salon « model.json » n’est reconstruit qu’en partie sur un ordinateur
+
+room_partly_rebuilt_more (sentence)
+    all: Messages récupérés : 2 sur 2. Les autres ne sont plus lisibles sur cet ordinateur.
+    on studio: Messages récupérés : 2 sur 2. Les autres ne sont plus lisibles sur studio.
+    on one without a name: Messages récupérés : 2 sur 2. Les autres ne sont plus lisibles sur l’ordinateur.
+    back 0: Messages récupérés : 0 sur 2. Les autres ne sont plus lisibles sur cet ordinateur.
+    back 1: Messages récupérés : 1 sur 2. Les autres ne sont plus lisibles sur cet ordinateur.
+    back 5: Messages récupérés : 5 sur 2. Les autres ne sont plus lisibles sur cet ordinateur.
+    back 1000000: Messages récupérés : 1000000 sur 2. Les autres ne sont plus lisibles sur cet ordinateur.
+    before 0: Messages récupérés : 2 sur 0. Les autres ne sont plus lisibles sur cet ordinateur.
+    before 1: Messages récupérés : 2 sur 1. Les autres ne sont plus lisibles sur cet ordinateur.
+    before 5: Messages récupérés : 2 sur 5. Les autres ne sont plus lisibles sur cet ordinateur.
+    before 1000000: Messages récupérés : 2 sur 1000000. Les autres ne sont plus lisibles sur cet ordinateur.
+    without before: Messages récupérés : 2. Les autres ne sont plus lisibles sur cet ordinateur.
+
+room_paused_damaged (title)
+    all: Le salon « model.json » est en pause
+
+room_paused_damaged_more (sentence)
+    all: Un message venu d’un autre ordinateur est endommagé, et les suivants attendent.
+
+room_posts_carried (sentence)
+    all: Les messages que seul cet ordinateur avait sont maintenant sur vos autres ordinateurs.
+    on studio: Les messages que seul studio avait sont maintenant sur vos autres ordinateurs.
+    on one without a name: Les messages que seul l’ordinateur concerné avait sont maintenant sur vos autres ordinateurs.
+
+room_rebuilt (title)
+    all: Le salon « model.json » est reconstruit sur cet ordinateur
+    on studio: Le salon « model.json » est reconstruit sur studio
+    on one without a name: Le salon « model.json » est reconstruit sur un ordinateur
+
+room_rebuilt_more (sentence)
+    all: Tous les messages que vos ordinateurs partagent y sont.
+
+room_still_damaged (title)
+    all: Le salon « model.json » est toujours endommagé sur cet ordinateur
+    on studio: Le salon « model.json » est toujours endommagé sur studio
+    on one without a name: Le salon « model.json » est toujours endommagé sur un ordinateur
+
+room_still_damaged_more (sentence)
+    all: Ici, les messages n’ont pas changé.
+    on studio: Les messages de studio n’ont pas changé.
+    on one without a name: Là-bas, les messages n’ont pas changé.
+
+room_why (sentence)
+    all: Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
+    why gap: Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon.
+    why unreadable: Un message de l’historique partagé n’a pas pu être ouvert ou enregistré.
+    why not_received: L’historique partagé est arrivé incomplet ou illisible.
+
+rooms_not_allowed (title)
+    all: Cet ordinateur n’a pas accès aux salons partagés
+    on studio: studio n’a pas accès aux salons partagés
+    on one without a name: L’un de vos ordinateurs n’a pas accès aux salons partagés
+
+rooms_not_allowed_more (sentence)
+    all: Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
+
+rooms_paused_identity (title)
+    all: Les salons partagés sont en pause sur cet ordinateur
+    on studio: Les salons partagés sont en pause sur studio
+    on one without a name: Les salons partagés sont en pause sur un ordinateur
+
+rooms_paused_identity_more (sentence)
+    all: Les salons connaissent cet ordinateur sous une autre identité.
+    on studio: Les salons connaissent studio sous une autre identité.
+    on one without a name: Les salons connaissent l’ordinateur sous une autre identité.
+
+rooms_stuck (title)
+    all: Les messages des salons partagés ne quittent pas cet ordinateur
+    on studio: Les messages des salons partagés ne quittent pas studio
+    on one without a name: Les messages des salons partagés ne quittent pas l’un de vos ordinateurs
+
+rooms_stuck_more (sentence)
+    all: Le prochain message à envoyer a été écrit par un autre ordinateur.
+
+runs_scripts (sentence)
+    all: Exécute des scripts : a.txt, b.txt et c.txt
+    scripts 1 of 1: Exécute des scripts : a.txt
+    scripts 2 of 2: Exécute des scripts : a.txt et b.txt
+    scripts 2 of 3: Exécute des scripts : a.txt, b.txt et 1 autre
+    scripts 2 of 7: Exécute des scripts : a.txt, b.txt et 5 autres
+    scripts 2 of 1000002: Exécute des scripts : a.txt, b.txt et 1000000 d’autres
+
+spend_limit_too_little_left (title)
+    all: Limite de dépenses trop juste pour la prochaine étape : 20 USD par jour
+    period month: Limite de dépenses trop juste pour la prochaine étape : 20 USD par mois
+    period other: Limite de dépenses trop juste pour la prochaine étape : 20 USD par période
+
+spend_limit_too_little_left_more (sentence)
+    covers fonso: La limite compte ce que dépense le Fonso model.json. Restant : 20 USD. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 09:00.
+    covers project: La limite compte ce que dépense le projet model.json. Restant : 20 USD. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 09:00.
+    covers sign_in: La limite compte ce qui est dépensé avec le compte connecté model.json. Restant : 20 USD. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 09:00.
+    without name: La limite compte tout le travail payant. Restant : 20 USD. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail continuera tout seul quand un autre travail sera terminé, quand vous augmenterez la limite ou quand elle sera réinitialisée. Réinitialisation : 09:00.
+
+spend_limit_used_up (title)
+    all: Limite de dépenses épuisée : 20 USD par jour
+    period month: Limite de dépenses épuisée : 20 USD par mois
+    period other: Limite de dépenses épuisée : 20 USD par période
+
+spend_limit_used_up_more (sentence)
+    covers fonso: La limite compte ce que dépense le Fonso model.json. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : 09:00.
+    covers project: La limite compte ce que dépense le projet model.json. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : 09:00.
+    covers sign_in: La limite compte ce qui est dépensé avec le compte connecté model.json. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : 09:00.
+    without name: La limite compte tout le travail payant. Utilisé ou réservé pour le travail en cours : 20 USD. Le travail payant est refusé jusqu’à la réinitialisation de la limite, ou jusqu’à ce que vous l’augmentiez. Réinitialisation : 09:00.
+
+turn_too_long (sentence)
+    all: La dernière demande faisait environ 2 tokens, plus que les 2 que le modèle accepte.
+    requested 0: La dernière demande faisait environ 0 tokens, plus que les 2 que le modèle accepte.
+    requested 1: La dernière demande faisait environ 1 tokens, plus que les 2 que le modèle accepte.
+    requested 5: La dernière demande faisait environ 5 tokens, plus que les 2 que le modèle accepte.
+    requested 1000000: La dernière demande faisait environ 1000000 de tokens, plus que les 2 que le modèle accepte.
+    window 0: La dernière demande faisait environ 2 tokens, plus que les 0 que le modèle accepte.
+    window 1: La dernière demande faisait environ 2 tokens, plus que les 1 que le modèle accepte.
+    window 5: La dernière demande faisait environ 2 tokens, plus que les 5 que le modèle accepte.
+    window 1000000: La dernière demande faisait environ 2 tokens, plus que les 1000000 que le modèle accepte.
+
+turn_too_long_unknown (sentence)
+    all: La dernière demande était plus longue que ce que le modèle accepte.
+
+work_stuck (title)
+    all: Un agent auxiliaire de f1 n’avance plus
+    fonso without a name: Un agent auxiliaire de f2 n’avance plus
+    kind research: Une recherche de f1 n’avance plus
+    kind review: Une relecture d’Athena pour f1 n’avance plus
+    kind other: Un travail de f1 n’avance plus
+
+work_stuck_more (sentence)
+    all: Rien n’a avancé pendant 1:30, et f1 ne l’a pas réglé après deux alertes. Parlez-en à f1.
+    fonso without a name: Rien n’a avancé pendant 1:30, et f2 ne l’a pas réglé après deux alertes. Parlez-en à f2.
+
+work_waits_for_any_room (title)
+    all: Du travail attend qu’un modèle se libère
+
+work_waits_for_any_room_more (sentence)
+    all: 2 tâches attendent. Début de l’attente : 09:00. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 0: 0 tâches attendent. Début de l’attente : 09:00. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 1: Une tâche attend. Début de l’attente : 09:00. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 5: 5 tâches attendent. Début de l’attente : 09:00. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 1000000: 1000000 tâches attendent. Début de l’attente : 09:00. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 09:00. Le travail continuera tout seul.
+
+work_waits_for_room (title)
+    all: Du travail attend, car Claude Opus 5 n’est pas libre
+
+work_waits_for_room_more (sentence)
+    all: 2 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 0: 0 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 1: Une tâche attend. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 5: 5 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+    count 1000000: 1000000 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+

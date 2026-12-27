@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+要允许“Key Guard”用于你在 Studio 上的聊天吗？
+
+可以读取你的消息。
+可以读取模型的回复。
+可以读取工具返回的结果。仅限：bash和read。
+可以在工具调用运行之前停止它。仅限：bash。
+如果这个模块没有运行，你的消息就无法发送。
+如果这个模块没有运行，这些工具调用就不会运行。
+如果这个模块没有运行，模型就收不到这些工具返回的结果。
+这项权限适用于你在 Studio 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
+
+    模块 | Key Guard
+    程序 | /workspace/example/key-guard
+
+[ 允许 ]
+[ 不允许 ]
+
+在你回答之前，“Key Guard”不会用于任何聊天。
+
+
+=== module-may-change-everything
+
+要允许“Key Guard”用于你在 Studio 上的聊天吗？
+
+可以读取你的消息，并在模型看到之前更改它们。
+可以读取模型的回复，并添加文字。
+可以读取工具返回的结果，并在模型或程序看到之前更改它们。仅限 7 个工具。
+可以在工具调用运行之前更改它。仅限 6 个工具。
+可以在工具调用运行之前询问你。
+这项权限适用于你在 Studio 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
+
+    模块 | Key Guard
+    程序 | /workspace/example/key-guard
+    它可以停止的工具调用 | bash, edit, glob, grep, read, write, webfetch
+    它可以询问你的工具调用 | bash, edit, glob, grep, read, write, webfetch
+    它可以更改的工具调用 | bash, edit, glob, grep, read, write, webfetch
+    它可以读取并更改结果的工具 | bash, edit, glob, grep, read, write, webfetch
+    它可以读取结果并添加文字的工具 | bash, edit, glob, grep, read, write, webfetch
+    它可以读取结果的工具 | bash, edit, glob, grep, read, write, webfetch
+
+[ 允许 ]
+[ 不允许 ]
+
+在你回答之前，“Key Guard”不会用于任何聊天。
+
+
+=== module-wants-more
+
+要允许“Key Guard”在你在 Studio 上的聊天中做更多事吗？
+
+可以读取你的消息。
+新增：可以读取你的消息，并添加文字。
+新增：可以读取工具返回的结果，并添加文字。
+这项权限适用于你在 Studio 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
+
+    模块 | Key Guard
+    程序 | /workspace/example/key-guard
+
+[ 允许 ]
+[ 不允许 ]
+
+在你回答之前，“Key Guard”只会做你之前允许的事。
+
+
+=== hire
+
+要聘用名为 Wren 的新 Fonso 吗？
+
+用途：
+Triage new issues for this project.
+标签：issue-triage。
+角色设定：@example/persona-triage。
+程序：OpenCode。
+模型：Example Model。
+新的 Fonso 会在 Studio 上运行，也就是提议聘用它的 Fonso 所在的电脑。
+它从文件夹 /workspace/example 开始工作。
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+要聘用名为 Sable 的新工作区负责人吗？
+
+用途：
+Triage new issues for this project.
+标签：issue-triage。
+角色设定：@example/persona-triage。
+程序：OpenCode。
+模型：Example Model。
+新的 Fonso 会在 Studio 上运行，也就是提议聘用它的 Fonso 所在的电脑。
+它从文件夹 /workspace/example 开始工作。
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+要批准聘用 Wren，并采用角色设定更改后的安装内容吗？
+
+角色设定要安装的内容在你第一次批准后有变化，因此这次聘用正在等待新的批准。
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+要让聘用的 Fonso Mara 退休吗？
+
+退休是永久的。这个 Fonso 的聊天会被删除，它的工作会停止，它的问题会关闭，因此请先保存聊天中你还需要的内容。
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+要批准聘用 Wren，并采用角色设定更改后的安装内容吗？
+
+角色设定 Triage 1.2.0：
+Sorts new issues.
+角色设定 Basics 1.0.3，另一个角色设定以它为基础：
+What every persona of ours knows.
+技能 release-notes 0.4.0：
+Writes release notes.
+会运行脚本：collect.sh和draft.py
+辅助智能体角色 checker 2.0.0：
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

@@ -157,6 +157,7 @@ dependencies = [
  "sentences",
  "sentences-build",
  "serde_json",
+ "sha2",
 ]
 
 [[package]]

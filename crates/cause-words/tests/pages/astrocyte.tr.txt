@@ -244,7 +244,7 @@ media_reservation (sentence)
     all: Tahmini maliyet: 20 USD. Bunun için 20 USD ayrılacak.
 
 media_title (title)
-    all: Medya harcamasını onaylayın
+    all: Medya harcaması için onay
 
 model (label)
     all: Model

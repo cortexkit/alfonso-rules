@@ -1,0 +1,99 @@
+=== computers-0
+
+Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+Studio
+
+    Bu bilgisayar | Studio, 26 Dec tarihinden beri yeniden hesabınızda
+    Ne olabilir | Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar Studio bilgisayarında yeniden geçerli olacak
+
+[ Şimdi kullan ]
+    Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+[ Diğerlerini bekle ]
+    Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+
+=== computers-1
+
+Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+Studio
+
+    Bu bilgisayar | Studio, 26 Dec tarihinden beri yeniden hesabınızda
+    Ulaşılamadı | Laptop
+    Ne olabilir | Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar Studio bilgisayarında yeniden geçerli olacak
+
+[ Şimdi kullan ]
+    Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+[ Diğerlerini bekle ]
+    Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+
+=== computers-3
+
+Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+Studio
+
+    Bu bilgisayar | Studio, 26 Dec tarihinden beri yeniden hesabınızda
+    Ulaşılamadı | Laptop, Server ve Studio Two
+    Ne olabilir | Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar Studio bilgisayarında yeniden geçerli olacak
+
+[ Şimdi kullan ]
+    Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+[ Diğerlerini bekle ]
+    Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+
+=== computers-5
+
+Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+Studio
+
+    Bu bilgisayar | Studio, 26 Dec tarihinden beri yeniden hesabınızda
+    Ulaşılamadı | Laptop, Server, Studio Two ve 2 tane daha
+    Ne olabilir | Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar Studio bilgisayarında yeniden geçerli olacak
+
+[ Şimdi kullan ]
+    Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+[ Diğerlerini bekle ]
+    Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+
+=== cleaned-names
+
+Tüm bilgisayarlarınız için verdiğiniz izinler yeniden kullanılsın mı?
+
+Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+Studio
+
+    Bu bilgisayar | Studio, 26 Dec tarihinden beri yeniden hesabınızda
+    Ulaşılamadı | Laptop
+    Ne olabilir | Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar Studio bilgisayarında yeniden geçerli olacak
+
+[ Şimdi kullan ]
+    Studio bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
+[ Diğerlerini bekle ]
+    Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
+
+Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
+
+

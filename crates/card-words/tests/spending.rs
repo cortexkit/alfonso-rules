@@ -27,6 +27,7 @@ fn the_spending_trackers_filings_say_exactly_what_their_facts_say() {
         offset: chrono::FixedOffset::east_opt(0).unwrap(),
         now: 0,
     };
-    let texts = whole_cards::check("spending", "astrocyte", &cards, zone);
+    let texts = whole_cards::prove("astrocyte", &cards, zone);
     assert_eq!((cards.len(), texts), (15, 253));
+    whole_cards::pages("spending", "astrocyte", &cards, zone);
 }

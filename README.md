@@ -24,7 +24,7 @@
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
-| [`card-words`](crates/card-words) | All the texts an approval card carries in the person's language, or none | any Alfonso app that draws approval cards |
+| [`card-words`](crates/card-words) | All the texts an approval card or a notice carries in the person's language, or none | any Alfonso app that draws approval cards or notices |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
 | [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
 | [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from a card's facts with the English on the card | the release of an app |
@@ -69,6 +69,12 @@ A sentence about bringing data back speaks only of its own part of CortexKit, be
 The list of AI Model Routing has 19 causes more: why no model could be chosen for a message, a worker or an automation. Five of them come without
 “Try again”, because the same request would end in the same way: `effort_unavailable`, `model_choice_invalid`, `model_retired`, `prompt_too_large`
 and `task_not_allowed`.
+
+**A notice can speak the person’s language.** `card_words::read_notice` takes a row of the list or an opened alert, the module that wrote it (`"prefrontal"` for Agent Coordination), the computer that **sent** it, and the app’s `Reader`. On a phone that’s `on_computer(name, id, language)`; `Where::Here` is only for an app on that very computer. On `None`, show title and body as they came, as English. It gives words in English, too, if another computer sent the notice, because the filed text says “this computer”. Set apart what isn’t ours: `Text::AsWritten`, and each paragraph with `is_written()`.
+
+`card_words::CardWords` is `Words` now, because notices have it, too. `cause_words::phrase` takes the computer as its third argument, and `None` for a card. `sentences_build::Phrase` has the new field `derived`.
+
+**The cards and notices of Agent Coordination have their words in all six languages:** modules in chats, hiring and retiring, and everything it puts in the bell. On a card and in a notice, a part of CortexKit is called by its name in the person’s language if the sender filed our English name for that very id.
 
 ### Moving to 0.24.0
 

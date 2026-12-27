@@ -4,27 +4,25 @@ use cortexkit_causes::Text as Filed;
 use sentences::{JoinMark, Language, Piece, Sentence, is_visible, outside};
 use serde_json::Value;
 
-use crate::{Paragraph, Reader, Text, Unreadable, Why, below, failure};
+use crate::{Paragraph, Reader, Text, Unreadable, Where, Why, below, failure};
 
-pub(crate) fn read(
-    word: &Value,
-    filed_by: &str,
-    reader: &Reader<'_>,
-    path: &str,
-) -> Result<Text, Unreadable> {
+/// Who filed a text, on which computer if that is known, and who reads it.
+#[derive(Clone, Copy)]
+pub(crate) struct Source<'a> {
+    pub(crate) filed_by: &'a str,
+    pub(crate) on: Option<&'a Where>,
+    pub(crate) reader: &'a Reader<'a>,
+}
+
+pub(crate) fn read(word: &Value, from: Source<'_>, path: &str) -> Result<Text, Unreadable> {
     if word.as_str() == Some("as_written") {
         return Ok(Text::AsWritten);
     }
-    paragraphs(word, filed_by, reader, path, 0).map(|p| Text::Ours(p.0))
+    paragraphs(word, from, path, 0).map(|p| Text::Ours(p.0))
 }
 
-pub(crate) fn note(
-    word: &Value,
-    filed_by: &str,
-    reader: &Reader<'_>,
-    path: &str,
-) -> Result<Text, Unreadable> {
-    phrase(word, filed_by, reader, path).map(|one| Text::Ours(one.0))
+pub(crate) fn note(word: &Value, from: Source<'_>, path: &str) -> Result<Text, Unreadable> {
+    phrase(word, from, path).map(|one| Text::Ours(one.0))
 }
 
 struct Paragraphs(Vec<Paragraph>);
@@ -69,15 +67,14 @@ impl Paragraphs {
 
 fn paragraphs(
     word: &Value,
-    filed_by: &str,
-    reader: &Reader<'_>,
+    from: Source<'_>,
     path: &str,
     depth: usize,
 ) -> Result<Paragraphs, Unreadable> {
     let bad = || failure(path, Why::BadText);
     let fields = word.as_object().ok_or_else(bad)?;
     if fields.contains_key("code") {
-        return phrase(word, filed_by, reader, path);
+        return phrase(word, from, path);
     }
     if let Some(join) = fields.get("join") {
         let join = join.as_str().ok_or_else(bad)?;
@@ -97,16 +94,15 @@ fn paragraphs(
             .ok_or_else(bad)?;
         let (first, rest) = parts.split_first().ok_or_else(bad)?;
         let path = below(path, "of");
-        let mut out = paragraphs(first, filed_by, reader, &below(&path, "0"), depth + 1)?;
+        let mut out = paragraphs(first, from, &below(&path, "0"), depth + 1)?;
         for (index, part) in rest.iter().enumerate() {
             let next = paragraphs(
                 part,
-                filed_by,
-                reader,
+                from,
                 &below(&path, &(index + 1).to_string()),
                 depth + 1,
             )?;
-            out.append(next, join, reader.language);
+            out.append(next, join, from.reader.language);
         }
         return Ok(out);
     }
@@ -128,17 +124,12 @@ fn paragraphs(
         piece.to_owned()
     };
     Ok(Paragraphs::line(Sentence {
-        language: reader.language,
+        language: from.reader.language,
         pieces: vec![Piece::Quote { text, from: None }],
     }))
 }
 
-fn phrase(
-    word: &Value,
-    filed_by: &str,
-    reader: &Reader<'_>,
-    path: &str,
-) -> Result<Paragraphs, Unreadable> {
+fn phrase(word: &Value, from: Source<'_>, path: &str) -> Result<Paragraphs, Unreadable> {
     let bad = || failure(path, Why::BadText);
     let fields = word.as_object().ok_or_else(bad)?;
     if !fields
@@ -150,7 +141,7 @@ fn phrase(
     let Filed::Phrase(phrase) = Filed::from_json(word).map_err(|_| bad())? else {
         return Err(bad());
     };
-    cause_words::phrase(&phrase, filed_by, reader)
+    cause_words::phrase(&phrase, from.filed_by, from.on, from.reader)
         .map(Paragraphs::line)
         .map_err(|why| failure(path, Why::Phrase(why)))
 }

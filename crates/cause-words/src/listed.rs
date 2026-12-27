@@ -75,9 +75,17 @@ pub const PROVIDER: &str = "provider";
 /// Where `names.json` has the page of a provider on which a person sees their account and pays.
 pub const PAGE: &str = "page";
 
-/// The values of a code as a table of words has them.
+/// The values of a code as a table of words has them: those of its list, and behind them the company and the computer, which no list
+/// names. A cause always has a computer; a phrase has one on a notice and none on a card.
 pub fn wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
-    let mut wants = phrase_wants(values);
+    let mut wants: Vec<_> = values
+        .iter()
+        .map(|value| Wanted {
+            name: value.name.clone(),
+            kind: kind(value),
+            is_optional: value.optional,
+        })
+        .collect();
     // A list may use these two names for something of its own, and then its sentences mean that.
     let provider = wants
         .iter()
@@ -99,18 +107,6 @@ pub fn wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
         });
     }
     wants
-}
-
-/// A phrase takes exactly the values declared in its module's `causes.json`, never an inferred computer or company.
-pub fn phrase_wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
-    values
-        .iter()
-        .map(|value| Wanted {
-            name: value.name.clone(),
-            kind: kind(value),
-            is_optional: value.optional,
-        })
-        .collect()
 }
 
 fn kind(value: &ValueSpec) -> Kind<String> {

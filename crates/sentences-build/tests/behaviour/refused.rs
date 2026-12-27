@@ -3,7 +3,7 @@
 use std::fs;
 
 use sentences::{Kind, Of, Wanted};
-use sentences_build::{Folder, Listed, Name, Phrase, Place, Schema, Sources, build};
+use sentences_build::{Derived, Folder, Listed, Name, Phrase, Place, Schema, Sources, build};
 
 use crate::{folder, same_as_file};
 
@@ -54,6 +54,7 @@ fn each_broken_file_is_refused_with_its_line() {
                 "incomplete-choice" => "reason",
                 "hides-count" => "total",
                 "another-time-form" => "at",
+                "forgets-the-computer" => "place",
                 _ => "",
             };
             entry.values.retain(|one| one.name == field);
@@ -62,6 +63,10 @@ fn each_broken_file_is_refused_with_its_line() {
                 phrases: vec![Phrase {
                     listed: entry,
                     usage: "sentence".to_owned(),
+                    derived: vec![Derived {
+                        name: "place".to_owned(),
+                        by: None,
+                    }],
                     step: (case == "offers-a-step").then(|| Place {
                         file: path.join("steps.json"),
                         line: 1,

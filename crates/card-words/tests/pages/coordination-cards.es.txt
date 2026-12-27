@@ -1,0 +1,143 @@
+=== module-may-look-into-chats
+
+¿Permitir «Key Guard» en tus chats de Studio?
+
+Puede leer tus mensajes.
+Puede leer las respuestas del modelo.
+Puede leer los resultados de las herramientas. Solo para bash y read.
+Puede detener una llamada a una herramienta antes de que se ejecute. Solo para bash.
+Si el módulo no está en marcha, tus mensajes no se pueden enviar.
+Si el módulo no está en marcha, estas llamadas a herramientas no se ejecutan.
+Si el módulo no está en marcha, el modelo no recibe los resultados de estas herramientas.
+Este permiso vale para todos tus Fonsos en Studio y para el trabajo que encargan, hasta que lo revoques en la página «Permisos».
+
+    Módulo | Key Guard
+    Programa | /workspace/example/key-guard
+
+[ Permitir ]
+[ No permitir ]
+
+Hasta que respondas, «Key Guard» no se usa en ningún chat.
+
+
+=== module-may-change-everything
+
+¿Permitir «Key Guard» en tus chats de Studio?
+
+Puede leer tus mensajes y modificarlos antes de que el modelo los vea.
+Puede leer las respuestas del modelo y añadirles texto.
+Puede leer los resultados de las herramientas y modificarlos antes de que los vea el modelo o un programa. Solo para 7 herramientas.
+Puede modificar una llamada a una herramienta antes de que se ejecute. Solo para 6 herramientas.
+Puede preguntarte antes de que se ejecute una llamada a una herramienta.
+Este permiso vale para todos tus Fonsos en Studio y para el trabajo que encargan, hasta que lo revoques en la página «Permisos».
+
+    Módulo | Key Guard
+    Programa | /workspace/example/key-guard
+    Llamadas a herramientas que puede detener | bash, edit, glob, grep, read, write, webfetch
+    Llamadas a herramientas sobre las que puede preguntarte | bash, edit, glob, grep, read, write, webfetch
+    Llamadas a herramientas que puede modificar | bash, edit, glob, grep, read, write, webfetch
+    Herramientas cuyos resultados puede leer y modificar | bash, edit, glob, grep, read, write, webfetch
+    Herramientas cuyos resultados puede leer y a los que puede añadir texto | bash, edit, glob, grep, read, write, webfetch
+    Herramientas cuyos resultados puede leer | bash, edit, glob, grep, read, write, webfetch
+
+[ Permitir ]
+[ No permitir ]
+
+Hasta que respondas, «Key Guard» no se usa en ningún chat.
+
+
+=== module-wants-more
+
+¿Permitir que «Key Guard» haga más cosas en tus chats de Studio?
+
+Puede leer tus mensajes.
+Nuevo: Puede leer tus mensajes y añadirles texto.
+Nuevo: Puede leer los resultados de las herramientas y añadirles texto.
+Este permiso vale para todos tus Fonsos en Studio y para el trabajo que encargan, hasta que lo revoques en la página «Permisos».
+
+    Módulo | Key Guard
+    Programa | /workspace/example/key-guard
+
+[ Permitir ]
+[ No permitir ]
+
+Hasta que respondas, «Key Guard» solo hace lo que permitiste antes.
+
+
+=== hire
+
+¿Contratar un nuevo Fonso llamado Wren?
+
+Finalidad:
+Triage new issues for this project.
+Etiqueta: issue-triage.
+«Persona»: @example/persona-triage.
+Programa: OpenCode.
+Modelo: Example Model.
+El nuevo Fonso trabajará en Studio, el equipo del Fonso que lo propone.
+Empieza en la carpeta /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-workspace-head
+
+¿Contratar un nuevo responsable del espacio de trabajo llamado Sable?
+
+Finalidad:
+Triage new issues for this project.
+Etiqueta: issue-triage.
+«Persona»: @example/persona-triage.
+Programa: OpenCode.
+Modelo: Example Model.
+El nuevo Fonso trabajará en Studio, el equipo del Fonso que lo propone.
+Empieza en la carpeta /workspace/example.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== hire-again
+
+¿Aprobar la contratación de Wren con la instalación modificada de la «persona»?
+
+Lo que instala la «persona» cambió después de tu primera aprobación, así que la contratación espera una nueva.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== retire
+
+¿Jubilar el Fonso contratado Mara?
+
+La jubilación es definitiva. El chat del Fonso se elimina, su trabajo se detiene y sus preguntas se cierran, así que guarda antes lo que aún necesites del chat.
+
+
+[ Approve ]
+[ Decline ]
+
+
+=== install
+
+¿Aprobar la contratación de Wren con la instalación modificada de la «persona»?
+
+«Persona» Triage 1.2.0:
+Sorts new issues.
+«Persona» Basics 1.0.3, en la que se basa otra:
+What every persona of ours knows.
+Habilidad release-notes 0.4.0:
+Writes release notes.
+Ejecuta scripts: collect.sh y draft.py
+Rol para agentes auxiliares checker 2.0.0:
+Reads a change once more.
+
+
+[ Approve ]
+[ Decline ]
+
+

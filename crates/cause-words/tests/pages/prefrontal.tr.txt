@@ -1173,3 +1173,712 @@ worker_without_pause
     all: Bu tür görevler duraklatılamaz.
         help: Bitmesini bekleyin veya görevi durdurun.
 
+Phrases
+
+allow (button)
+    all: İzin ver
+
+allow_module (title)
+    all: c1 bilgisayarındaki sohbetlerinizde “claustrum” modülüne izin verilsin mi?
+    module without a name: c1 bilgisayarındaki sohbetlerinizde “newer-than-this” modülüne izin verilsin mi?
+    on without a name: c2 bilgisayarındaki sohbetlerinizde “claustrum” modülüne izin verilsin mi?
+
+allow_module_more (title)
+    all: c1 bilgisayarındaki sohbetlerinizde “claustrum” modülüne daha fazlası için izin verilsin mi?
+    module without a name: c1 bilgisayarındaki sohbetlerinizde “newer-than-this” modülüne daha fazlası için izin verilsin mi?
+    on without a name: c2 bilgisayarındaki sohbetlerinizde “claustrum” modülüne daha fazlası için izin verilsin mi?
+
+change_given_up (title)
+    all: f1, claude-code programında kalıyor
+    fonso without a name: f2, claude-code programında kalıyor
+    from without a name: f1, newer-than-this programında kalıyor
+
+change_not_possible (sentence)
+    all: claude-code programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+    why memory_moving: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği zaten aktarılıyor.
+    why memory_moved: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği daha önce başka bir yere aktarılmış.
+    why busy: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun sohbeti başka bir işle meşguldü. Daha sonra yeniden deneyin.
+    why needs_an_answer: claude-code programından claude-code programına geçişten vazgeçildi. Belleğin de geçebilmesi için Fonsonun sohbette bir kez yanıt vermesi gerekiyor. Bir mesaj gönderip yeniden deneyin.
+    why memory_behind: claude-code programından claude-code programına geçişten vazgeçildi. En yeni mesajlar henüz Fonsonun belleğinde değil. Birkaç dakika sonra yeniden deneyin.
+    why summaries_off: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun sohbetinde özetler kapalı, bu yüzden belleği birlikte geçemiyor.
+    why other_change_open: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun sohbetinde başka bir değişiklik hâlâ açık.
+    why no_cut: claude-code programından claude-code programına geçişten vazgeçildi. Sohbet geçmişi şu anda güvenle bölünemiyor. Fonsonun bir sonraki yanıtından sonra yeniden deneyin.
+    why no_history: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun sohbetinde henüz geçmiş yok, bu yüzden aktarılacak bir şey de yok.
+    why memory_not_ready: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği 15 dakika içinde hazır olmadı. Daha sonra yeniden deneyin.
+    why memory_refused: claude-code programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun belleğinde henüz aktarılamayan bir şey buldu.
+    why older_messages_differ: claude-code programından claude-code programına geçişten vazgeçildi. Eski mesajların listesi, son geçişteki listeyle uyuşmuyor. Bir güncelleme gelmeden yeniden denemek işe yaramaz.
+    why older_messages_not_saved: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz claude-code için kaydedemiyor.
+    why older_messages_not_read: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz okuyamıyor. CortexKit yazılımını güncelleyip yeniden deneyin.
+    why memory_left_behind: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği claude-code programına ulaşmadı. Yeniden deneyin. Yine orada durursa claude-code için bir güncelleme gerekiyor.
+    why other: claude-code programından claude-code programına geçişten vazgeçildi. Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.
+    from without a name: newer-than-this programından claude-code programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+    to without a name: claude-code programından newer-than-this programına geçişten vazgeçildi. Bağlam ve Bellek Yöneticisi, Fonsonun sohbetini tanımıyor, bu yüzden belleği birlikte geçemiyor.
+
+change_part_failed (sentence)
+    all: claustrum, claude-code programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
+    module without a name: newer-than-this, claude-code programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
+    how silent: claustrum on dakika boyunca yanıt vermedi. Bu yüzden claude-code programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+    how not_understood: claustrum, bu CortexKit sürümünün okuyamadığı bir yanıt verdi. Bu yüzden claude-code programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+    to without a name: claustrum, newer-than-this programına geçişin bir adımını reddetti, bu yüzden hiçbir şey aktarılmadı.
+
+change_stalled (sentence)
+    all: Geçmişin özeti bir saat boyunca ilerlemedi, bu yüzden claude-code programına geçişten vazgeçildi. Daha sonra yeniden deneyin.
+    step check: Belleğin kontrolü bir saat içinde bitmedi, bu yüzden claude-code programına geçişten vazgeçildi. Daha sonra yeniden deneyin.
+    step saving: Eski mesajların kaydedilmesi bir saat boyunca ilerlemedi, bu yüzden claude-code programına geçişten vazgeçildi. Daha sonra yeniden deneyin.
+    to without a name: Geçmişin özeti bir saat boyunca ilerlemedi, bu yüzden newer-than-this programına geçişten vazgeçildi. Daha sonra yeniden deneyin.
+
+change_stuck (title)
+    all: f1, claude-code programına geçerken yarı yolda kaldı
+    fonso without a name: f2, claude-code programına geçerken yarı yolda kaldı
+    to without a name: f1, newer-than-this programına geçerken yarı yolda kaldı
+
+change_stuck_more (sentence)
+    all: Mesajlar, geçiş tamamlanana kadar bekliyor. Neden durduğunu görmek için f1 sayfasını açın ve orada yeniden deneyin.
+    fonso without a name: Mesajlar, geçiş tamamlanana kadar bekliyor. Neden durduğunu görmek için f2 sayfasını açın ve orada yeniden deneyin.
+
+change_turn_paused (sentence)
+    all: Yarım kalan bir yanıt, hesabın sınırının sıfırlanmasını bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. O yanıtı durdurup yeniden deneyin.
+    why spending: Yarım kalan bir yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. Kararınızı verin veya o yanıtı durdurun, sonra yeniden deneyin.
+    why sign_in: Yarım kalan bir yanıt, yeniden oturum açmanızı bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. Oturum açın veya o yanıtı durdurun, sonra yeniden deneyin.
+    why other: Bir yanıt duraklatılmış. Geçiş ancak bir yanıt bitince başlayabilir. O yanıtı durdurup yeniden deneyin.
+
+change_turn_too_long (sentence)
+    all: 15 dakika sonra hâlâ yanıt yazılıyordu, bu yüzden claude-code programına geçişten vazgeçildi. Yanıt bitince yeniden deneyin.
+    to without a name: 15 dakika sonra hâlâ yanıt yazılıyordu, bu yüzden newer-than-this programına geçişten vazgeçildi. Yanıt bitince yeniden deneyin.
+
+change_waits (title)
+    all: claude-code, f1 için henüz hazır değil
+    fonso without a name: claude-code, f2 için henüz hazır değil
+    to without a name: newer-than-this, f1 için henüz hazır değil
+
+change_waits_more (sentence)
+    all: Sohbet kaydedildi. claude-code yanıt verir vermez geçiş kendiliğinden devam edecek. Bir şey yapmanız gerekmiyor.
+    to without a name: Sohbet kaydedildi. newer-than-this yanıt verir vermez geçiş kendiliğinden devam edecek. Bir şey yapmanız gerekmiyor.
+
+chat_module_gone (title)
+    all: claustrum bu bilgisayarda kapatıldı
+    on studio: claustrum, studio bilgisayarında kapatıldı
+    on one without a name: claustrum bir bilgisayarda kapatıldı
+    module without a name: newer-than-this bu bilgisayarda kapatıldı
+    how removed: claustrum bu bilgisayardan kaldırıldı
+
+chat_module_gone_more (sentence)
+    all: Sohbetleriniz bu modül olmadan devam ediyor. Modülün kontrol edeceği veya değiştireceği her şey artık modele olduğu gibi gidiyor.
+
+chat_module_gone_needed (title)
+    all: claustrum bu bilgisayarda kapatıldı
+    on studio: claustrum, studio bilgisayarında kapatıldı
+    on one without a name: claustrum bir bilgisayarda kapatıldı
+    module without a name: newer-than-this bu bilgisayarda kapatıldı
+    how removed: claustrum bu bilgisayardan kaldırıldı
+
+chat_module_gone_needed_more (sentence)
+    all: a.txt, b.txt ve c.txt bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    fonsos 1 of 1: a.txt bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    fonsos 2 of 2: a.txt ve b.txt bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+    without fonsos: Bir Fonsonun bu modüle ihtiyacı var ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
+
+do_not_allow (button)
+    all: İzin verme
+
+fonso_chat_not_started (title)
+    all: f1 için sohbet başlamadı
+    fonso without a name: f2 için sohbet başlamadı
+
+fonso_chat_not_started_more (sentence)
+    all: Bekleyen mesajlar saklanıyor. Bir saat içinde yeniden denenecek. Modeli veya proje klasörünü değiştirirseniz hemen denenir.
+
+fonso_chat_refuses_messages (title)
+    all: f1 için sohbet mesajları reddediyor
+    fonso without a name: f2 için sohbet mesajları reddediyor
+
+fonso_chat_refuses_messages_more (sentence)
+    all: Bekleyen 2 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
+    fonso without a name: Bekleyen 2 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f2 için ayarları değiştirdiğinizde yeniden denenecek.
+    waiting 0: Bekleyen 0 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
+    waiting 1: Bekleyen mesaj saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
+    waiting 5: Bekleyen 5 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
+    waiting 1000000: Bekleyen 1000000 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
+
+fonso_files_kept (title)
+    all: f1 adlı Fonsonun kendi dosyaları hâlâ bu bilgisayarda
+    on studio: f1 adlı Fonsonun kendi dosyaları hâlâ studio bilgisayarında
+    on one without a name: f1 adlı Fonsonun kendi dosyaları hâlâ bir bilgisayarda
+    fonso without a name: f2 adlı Fonsonun kendi dosyaları hâlâ bu bilgisayarda
+
+fonso_files_kept_more (sentence)
+    all: f1 emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: model.json. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+    fonso without a name: f2 emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: model.json. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+
+fonso_files_stayed (title)
+    all: f1 taşındı, kendi dosyaları bu bilgisayarda kaldı
+    on studio: f1 taşındı, kendi dosyaları studio bilgisayarında kaldı
+    on one without a name: f1 taşındı, kendi dosyaları eski bilgisayarda kaldı
+    fonso without a name: f2 taşındı, kendi dosyaları bu bilgisayarda kaldı
+
+fonso_files_stayed_more (sentence)
+    all: Dosyaların bulunduğu klasör: model.json. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada f1 ile sohbet ederek öğrenin.
+    fonso without a name: Dosyaların bulunduğu klasör: model.json. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada f2 ile sohbet ederek öğrenin.
+
+fonso_folder_not_approved (title)
+    all: f1, klasörünü onaylamanızı bekliyor
+    fonso without a name: f2, klasörünü onaylamanızı bekliyor
+
+fonso_folder_not_approved_more (sentence)
+    all: Bekleyen 2 mesajın hepsi saklanıyor. Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+    waiting 0: Bekleyen 0 mesajın hepsi saklanıyor. Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+    waiting 1: Bekleyen mesaj saklanıyor. Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+    waiting 5: Bekleyen 5 mesajın hepsi saklanıyor. Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+    waiting 1000000: Bekleyen 1000000 mesajın hepsi saklanıyor. Klasörü projesinde onaylar onaylamaz hepsi gönderilecek.
+
+fonso_gets_no_messages (title)
+    all: f1 mesajları alamıyor
+    fonso without a name: f2 mesajları alamıyor
+
+fonso_gets_no_messages_more (sentence)
+    all: Sohbeti yürüten program mesajları sürekli reddediyor. Bekleyen 2 mesajın hepsi saklanıyor ve yeniden deneniyor.
+    waiting 0: Sohbeti yürüten program mesajları sürekli reddediyor. Bekleyen 0 mesajın hepsi saklanıyor ve yeniden deneniyor.
+    waiting 1: Sohbeti yürüten program mesajları sürekli reddediyor. Bekleyen mesaj saklanıyor ve yeniden deneniyor.
+    waiting 5: Sohbeti yürüten program mesajları sürekli reddediyor. Bekleyen 5 mesajın hepsi saklanıyor ve yeniden deneniyor.
+    waiting 1000000: Sohbeti yürüten program mesajları sürekli reddediyor. Bekleyen 1000000 mesajın hepsi saklanıyor ve yeniden deneniyor.
+
+fonso_messages_on_hold (title)
+    all: f1 için gelen mesajlar bekletiliyor
+    fonso without a name: f2 için gelen mesajlar bekletiliyor
+
+fonso_messages_on_hold_more (sentence)
+    all: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen 2 mesajın hepsi saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f1 başka bir programa geçince.
+    fonso without a name: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen 2 mesajın hepsi saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f2 başka bir programa geçince.
+    waiting 0: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen 0 mesajın hepsi saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f1 başka bir programa geçince.
+    waiting 1: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen mesaj saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f1 başka bir programa geçince.
+    waiting 5: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen 5 mesajın hepsi saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f1 başka bir programa geçince.
+    waiting 1000000: Sohbeti yürüten program mesajları reddetti ve yeniden denemek işe yaramıyor. Bekleyen 1000000 mesajın hepsi saklanıyor. Sohbet yeniden kurulunca hepsi gönderilecek, örneğin f1 başka bir programa geçince.
+
+fonso_needs_sign_in (title)
+    all: f1 için oturum açmanız gerekiyor
+    fonso without a name: f2 için oturum açmanız gerekiyor
+
+fonso_needs_sign_in_more (sentence)
+    all: Bir Z.AI modeli kullanıyor, ama bu bilgisayarda Z.AI için açık oturum yok. Oturum açın veya başka bir model seçin. Mesajlar o zamana kadar bekliyor.
+    on studio: Bir Z.AI modeli kullanıyor, ama studio bilgisayarında Z.AI için açık oturum yok. Oturum açın veya başka bir model seçin. Mesajlar o zamana kadar bekliyor.
+    on one without a name: Bir Z.AI modeli kullanıyor, ama o bilgisayarda Z.AI için açık oturum yok. Oturum açın veya başka bir model seçin. Mesajlar o zamana kadar bekliyor.
+    provider without a name: Bir newer-than-this modeli kullanıyor, ama bu bilgisayarda newer-than-this için açık oturum yok. Oturum açın veya başka bir model seçin. Mesajlar o zamana kadar bekliyor.
+
+fonso_needs_spending_check (title)
+    all: f1, maliyetin yeniden kontrol edilmesini bekliyor
+    fonso without a name: f2, maliyetin yeniden kontrol edilmesini bekliyor
+
+fonso_needs_spending_check_more (sentence)
+    all: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f1 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
+    fonso without a name: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f2 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
+
+fonso_runs_again (title)
+    all: f1 yeniden çalışıyor, bekleyen mesajlar gönderiliyor
+    fonso without a name: f2 yeniden çalışıyor, bekleyen mesajlar gönderiliyor
+
+fonso_turns_fail (title)
+    all: f1 yanıt veremiyor: son 2 yanıt hatayla bitti
+    fonso without a name: f2 yanıt veremiyor: son 2 yanıt hatayla bitti
+    count 0: f1 yanıt veremiyor: son 0 yanıt hatayla bitti
+    count 1: f1 yanıt veremiyor: son yanıt bir hatayla bitti
+    count 5: f1 yanıt veremiyor: son 5 yanıt hatayla bitti
+    count 1000000: f1 yanıt veremiyor: son 1000000 yanıt hatayla bitti
+
+fonso_turns_fail_more (sentence)
+    all: Başlangıç: 09:00. Bir yanıt yeniden başarılı olana kadar mesajlar bekliyor.
+
+fonso_waits_for_answer (title)
+    all: f1 cevabınızı bekliyor (geçen süre: 1:30)
+    fonso without a name: f2 cevabınızı bekliyor (geçen süre: 1:30)
+
+fonso_waits_for_module (title)
+    all: f1, sohbetlerinde izin vermediğiniz claustrum modülünü bekliyor
+    fonso without a name: f2, sohbetlerinde izin vermediğiniz claustrum modülünü bekliyor
+    module without a name: f1, sohbetlerinde izin vermediğiniz newer-than-this modülünü bekliyor
+
+fonso_waits_for_module_more (sentence)
+    all: Orada izin verin veya f1 için başka bir persona seçin.
+    fonso without a name: Orada izin verin veya f2 için başka bir persona seçin.
+
+fonso_without_account (title)
+    all: f1 çalışamıyor, çünkü modeli için boş hesap yok
+    fonso without a name: f2 çalışamıyor, çünkü modeli için boş hesap yok
+
+fonso_without_account_more (sentence)
+    all: Mesajlar saklanıyor. Bir hesap boşalınca veya başka bir model seçtiğinizde hemen gönderilecek.
+
+fonsos_reported_elsewhere (title)
+    all: Bu bilgisayardaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+    on studio: studio bilgisayarındaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+    on one without a name: Bir bilgisayardaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
+
+fonsos_reported_elsewhere_more (sentence)
+    all: Bu olağan bir taşınma değil, bu yüzden hiçbirinin sohbeti sonlandırılmadı. Her birinin nerede çalıştığını kendi sayfasında görebilirsiniz. Biri gerçekten taşındıysa, taşınma bitince Ajan Koordinasyonu bölümünü yeniden başlatın.
+
+fonsos_without_chat (sentence)
+    all: a.txt, b.txt ve c.txt yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+    fonsos 1 of 1: a.txt yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+    fonsos 2 of 2: a.txt ve b.txt yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+
+hire_again_approve (title)
+    all: model.json, personanın değişen yüklemesiyle işe alınsın mı?
+
+hire_changed (sentence)
+    all: Personanın yükledikleri ilk onayınızdan sonra değişti, bu yüzden işe alma yeni bir onay bekliyor.
+
+hire_fonso (title)
+    all: model.json adlı yeni bir Fonso işe alınsın mı?
+
+hire_lives_on (sentence)
+    all: Yeni Fonso c1 bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
+    on without a name: Yeni Fonso c2 bilgisayarında çalışacak. Bunu öneren Fonso da o bilgisayarda.
+
+hire_model (sentence)
+    all: Model: Claude Opus 5.
+
+hire_persona (sentence)
+    all: Persona: model.json.
+
+hire_program (sentence)
+    all: Program: claude-code.
+    program without a name: Program: newer-than-this.
+
+hire_purpose (label)
+    all: Amaç:
+
+hire_starts_in (sentence)
+    all: Başlayacağı klasör: model.json.
+
+hire_tag (sentence)
+    all: Etiket: model.json.
+
+hire_workspace_head (title)
+    all: model.json adlı yeni bir çalışma alanı sorumlusu işe alınsın mı?
+
+hook_answer_add (sentence)
+    all: Modelin yanıtlarını okuyabilir ve onlara metin ekleyebilir.
+
+hook_answer_read (sentence)
+    all: Modelin yanıtlarını okuyabilir.
+
+hook_call_ask (sentence)
+    all: Bir araç çağrısı çalışmadan önce size sorabilir.
+
+hook_call_change (sentence)
+    all: Bir araç çağrısını, çalışmadan önce değiştirebilir.
+
+hook_call_stop (sentence)
+    all: Bir araç çağrısını, çalışmadan önce durdurabilir.
+
+hook_message_add (sentence)
+    all: Mesajlarınızı okuyabilir ve onlara metin ekleyebilir.
+
+hook_message_change (sentence)
+    all: Mesajlarınızı okuyabilir ve model görmeden önce değiştirebilir.
+
+hook_message_read (sentence)
+    all: Mesajlarınızı okuyabilir.
+
+hook_new (sentence)
+    all: Yeni:
+
+hook_only_count (sentence)
+    all: Yalnızca 2 araç için.
+    count 0: Yalnızca 0 araç için.
+    count 1: Yalnızca 1 araç için.
+    count 5: Yalnızca 5 araç için.
+    count 1000000: Yalnızca 1000000 araç için.
+
+hook_only_tools (sentence)
+    all: Yalnızca şunlar için: a.txt, b.txt ve c.txt.
+    tools 1 of 1: Yalnızca şunlar için: a.txt.
+    tools 2 of 2: Yalnızca şunlar için: a.txt ve b.txt.
+    tools 2 of 3: Yalnızca şunlar için: a.txt, b.txt ve 1 tane daha.
+    tools 2 of 7: Yalnızca şunlar için: a.txt, b.txt ve 5 tane daha.
+    tools 2 of 1000002: Yalnızca şunlar için: a.txt, b.txt ve 1000000 tane daha.
+
+hook_result_add (sentence)
+    all: Araçların döndürdüğü sonuçları okuyabilir ve onlara metin ekleyebilir.
+
+hook_result_change (sentence)
+    all: Araçların döndürdüğü sonuçları okuyabilir ve model veya bir program görmeden önce değiştirebilir.
+
+hook_result_read (sentence)
+    all: Araçların döndürdüğü sonuçları okuyabilir.
+
+hook_tools (label)
+    all: Durdurabileceği araç çağrıları
+    what call_ask: Size sorabileceği araç çağrıları
+    what call_change: Değiştirebileceği araç çağrıları
+    what result_change: Sonuçlarını okuyup değiştirebileceği araçlar
+    what result_add: Sonuçlarını okuyup metin ekleyebileceği araçlar
+    what result_read: Sonuçlarını okuyabileceği araçlar
+
+hook_until_removed (sentence)
+    all: Bu izin, c1 bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+    on without a name: Bu izin, c2 bilgisayarındaki tüm Fonsolarınız ve onların verdiği işler için geçerli. Siz İzinler sayfasında geri alana kadar sürer.
+
+hook_waits_calls (sentence)
+    all: Modül çalışmıyorsa bu araç çağrıları çalışmaz.
+
+hook_waits_messages (sentence)
+    all: Modül çalışmıyorsa mesajlarınız gönderilemez.
+
+hook_waits_results (sentence)
+    all: Modül çalışmıyorsa model, bu araçların sonuçlarını alamaz.
+
+import_brought_nothing (title)
+    all: 2 sohbetin hiçbiri aktarılamadı
+    chats 0: Aktarılamadı: projelerinizin bellek kayıtları ve notları
+    chats 1: Sohbet aktarılamadı
+    chats 5: 5 sohbetin hiçbiri aktarılamadı
+    chats 1000000: 1000000 sohbetin hiçbiri aktarılamadı
+
+import_brought_nothing_more (sentence)
+    all: Nedenini içe aktarma sayfasında görüp yeniden deneyin.
+    again no: Nedenini içe aktarma sayfasında görebilirsiniz.
+
+import_finished (title)
+    all: 2 sohbetin hepsi artık burada
+    on studio: 2 sohbetin hepsi artık studio bilgisayarında
+    on one without a name: 2 sohbetin hepsi aktarıldı
+    chats 0: Artık burada: projelerinizin bellek kayıtları ve notları
+    chats 1: Sohbet artık burada
+    chats 5: 5 sohbetin hepsi artık burada
+    chats 1000000: 1000000 sohbetin hepsi artık burada
+
+import_finished_in_part (title)
+    all: 2 sohbetten 2 tanesi aktarıldı
+    ready 0: 2 sohbetten 0 tanesi aktarıldı
+    ready 1: 2 sohbetten 1 tanesi aktarıldı
+    ready 5: 2 sohbetten 5 tanesi aktarıldı
+    ready 1000000: 2 sohbetten 1000000 tanesi aktarıldı
+    chats 0: 0 sohbetten 2 tanesi aktarıldı
+    chats 1: 1 sohbetten 2 tanesi aktarıldı
+    chats 5: 5 sohbetten 2 tanesi aktarıldı
+    chats 1000000: 1000000 sohbetten 2 tanesi aktarıldı
+
+import_finished_in_part_more (sentence)
+    all: Diğerlerinin neden kaldığını içe aktarma sayfasında görüp onları yeniden deneyin.
+    again no: Diğerlerinin neden kaldığını içe aktarma sayfasında görebilirsiniz.
+
+import_finished_more (sentence)
+    all: Bu projelerdeki her Fonso bunları kullanabilir.
+
+import_long_chats (sentence)
+    all: Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
+
+import_projects_failed (sentence)
+    all: 2 projenin bellek kayıtları ve notları aktarılamadı.
+    projects 0: 0 projenin bellek kayıtları ve notları aktarılamadı.
+    projects 1: Bir projenin bellek kayıtları ve notları aktarılamadı.
+    projects 5: 5 projenin bellek kayıtları ve notları aktarılamadı.
+    projects 1000000: 1000000 projenin bellek kayıtları ve notları aktarılamadı.
+
+import_projects_in_part (title)
+    all: Bellek kayıtları ve notları aktarılan projeler: 2 / 2
+    ready 0: Bellek kayıtları ve notları aktarılan projeler: 0 / 2
+    ready 1: Bellek kayıtları ve notları aktarılan projeler: 1 / 2
+    ready 5: Bellek kayıtları ve notları aktarılan projeler: 5 / 2
+    ready 1000000: Bellek kayıtları ve notları aktarılan projeler: 1000000 / 2
+    projects 0: Bellek kayıtları ve notları aktarılan projeler: 2 / 0
+    projects 1: Bellek kayıtları ve notları aktarılan projeler: 2 / 1
+    projects 5: Bellek kayıtları ve notları aktarılan projeler: 2 / 5
+    projects 1000000: Bellek kayıtları ve notları aktarılan projeler: 2 / 1000000
+
+import_projects_missing (title)
+    all: 2 sohbetin hepsi artık burada, ama eksik kalanlar var
+    on studio: 2 sohbetin hepsi artık studio bilgisayarında, ama eksik kalanlar var
+    on one without a name: 2 sohbetin hepsi aktarıldı, ama eksik kalanlar var
+    chats 0: 0 sohbetin hepsi artık burada, ama eksik kalanlar var
+    chats 1: Sohbet artık burada, ama eksik kalanlar var
+    chats 5: 5 sohbetin hepsi artık burada, ama eksik kalanlar var
+    chats 1000000: 1000000 sohbetin hepsi artık burada, ama eksik kalanlar var
+
+import_see_why (sentence)
+    all: Nedenini içe aktarma sayfasında görüp orada yeniden deneyin.
+    again no: Nedenini içe aktarma sayfasında görebilirsiniz.
+
+install_persona (label)
+    all: Persona model.json model.json:
+
+install_persona_needed (label)
+    all: Persona model.json model.json (başka bir persona bunun üzerine kurulu):
+
+install_role (label)
+    all: Yardımcı ajan rolü model.json model.json:
+
+install_skill (label)
+    all: Beceri model.json model.json:
+
+message_delivered_late (title)
+    all: f1 için yazdığınız mesaj aslında ulaşmış
+    fonso without a name: f2 için yazdığınız mesaj aslında ulaşmış
+
+message_delivered_late_more (sentence)
+    all: c1 mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+    on studio: c1 mesajı zamanında almış, studio ise bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+    on one without a name: c1 mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+    to without a name: c2 mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+    without to: Diğer bilgisayar mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+
+message_not_delivered (title)
+    all: Mesajınız f1 adlı Fonsoya ulaşmadı
+    fonso without a name: Mesajınız f2 adlı Fonsoya ulaşmadı
+
+message_not_delivered_file (sentence)
+    all: f1, c1 bilgisayarında çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor. Mesajı bunun yerine Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+    fonso without a name: f2, c1 bilgisayarında çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor. Mesajı bunun yerine Alfonso uygulamasında, f2 ile olan sohbetinizde gönderin.
+    to without a name: f1, c2 bilgisayarında çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor. Mesajı bunun yerine Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+    without to: f1 başka bir bilgisayarda çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor. Mesajı bunun yerine Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+
+message_not_delivered_long (sentence)
+    all: f1, c1 bilgisayarında çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+    fonso without a name: f2, c1 bilgisayarında çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, f2 ile olan sohbetinizde gönderin.
+    to without a name: f1, c2 bilgisayarında çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+    without to: f1 başka bir bilgisayarda çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, f1 ile olan sohbetinizde gönderin.
+
+message_not_delivered_offline (sentence)
+    all: f1, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+    fonso without a name: f2, c1 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+    to without a name: f1, c2 bilgisayarında çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+    without to: f1 başka bir bilgisayarda çalışıyor ve o bilgisayara 1:30 boyunca ulaşılamadı. Bilgisayar açılınca mesajınızı yeniden gönderin.
+
+module (label)
+    all: Modül
+
+module_as_before_until_answer (sentence)
+    all: Siz cevap verene kadar claustrum yalnızca daha önce izin verdiklerinizi yapar.
+    module without a name: Siz cevap verene kadar newer-than-this yalnızca daha önce izin verdiklerinizi yapar.
+
+module_unused_until_answer (sentence)
+    all: Siz cevap verene kadar claustrum hiçbir sohbette kullanılmaz.
+    module without a name: Siz cevap verene kadar newer-than-this hiçbir sohbette kullanılmaz.
+
+move_unconfirmed (title)
+    all: f1 için c1 bilgisayarına taşınma tamamlanmadı
+    fonso without a name: f2 için c1 bilgisayarına taşınma tamamlanmadı
+    to without a name: f1 için c2 bilgisayarına taşınma tamamlanmadı
+    without to: f1 için başka bir bilgisayara taşınma tamamlanmadı
+
+move_unconfirmed_more (sentence)
+    all: Fonso artık orada çalışıyor, ama o bilgisayar tüm verilerin ulaştığını henüz doğrulamadı. Buradaki kopya olduğu gibi kalıyor.
+    on studio: Fonso artık orada çalışıyor, ama o bilgisayar tüm verilerin ulaştığını henüz doğrulamadı. studio bilgisayarındaki kopya olduğu gibi kalıyor.
+    on one without a name: Fonso artık orada çalışıyor, ama o bilgisayar tüm verilerin ulaştığını henüz doğrulamadı. Eski bilgisayardaki kopya olduğu gibi kalıyor.
+
+program (label)
+    all: Program
+
+program_takes_no_messages (title)
+    all: claustrum mesajları almıyor
+    module without a name: newer-than-this mesajları almıyor
+
+program_takes_no_messages_more (sentence)
+    all: a.txt, b.txt ve c.txt için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+    fonsos 1 of 1: a.txt için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+    fonsos 2 of 2: a.txt ve b.txt için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+
+records_set_back (title)
+    all: CortexKit kayıtları eski bir duruma döndü
+
+records_set_back_more (sentence)
+    all: Şu iki zaman arasında olanlar eksik: 09:00 ve 09:00. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
+
+retire_fonso (title)
+    all: İşe alınmış Fonso f1 emekli edilsin mi?
+    fonso without a name: İşe alınmış Fonso f2 emekli edilsin mi?
+
+retire_means (sentence)
+    all: Emekliliğin geri dönüşü yok. Fonsonun sohbeti silinir, işleri durur ve soruları kapanır. Bu yüzden sohbetten hâlâ ihtiyaç duyduklarınızı önce kaydedin.
+
+room_copy_removed (title)
+    all: “model.json” odası artık bu bilgisayarda yok: kopyası yeniden oluşturulamadı
+    on studio: “model.json” odası artık studio bilgisayarında yok: kopyası yeniden oluşturulamadı
+    on one without a name: “model.json” odası artık bir bilgisayarda yok: kopyası yeniden oluşturulamadı
+
+room_flows_again (sentence)
+    all: Mesajlar yeniden iletiliyor.
+
+room_gets_nothing (title)
+    all: “model.json” odasına artık diğer bilgisayarlarınızdan mesaj gelmiyor
+    on studio: “model.json” odasına artık mesaj gelmiyor: studio diğer bilgisayarlarınızdan mesaj alamıyor
+    on one without a name: “model.json” odasına artık mesaj gelmiyor: bir bilgisayar diğerlerinden mesaj alamıyor
+
+room_holds_posts (title)
+    all: “model.json” odasındaki mesajlar bekletiliyor
+
+room_holds_posts_more (sentence)
+    all: On dakikadır bazı üyelerin hangi bilgisayarda olduğu bilinmiyor. Bu belli olur olmaz mesajlar gönderilecek.
+
+room_only_here (title)
+    all: “model.json” odası artık yalnızca bu bilgisayarda, tüm geçmişiyle birlikte
+    on studio: “model.json” odası artık yalnızca studio bilgisayarında, tüm geçmişiyle birlikte
+    on one without a name: “model.json” odası artık yalnızca tek bir bilgisayarda, tüm geçmişiyle birlikte
+
+room_only_here_more (sentence)
+    all: Odadaki yeni mesajlar artık diğer bilgisayarlarınıza ulaşmıyor.
+
+room_partly_rebuilt (title)
+    all: “model.json” odası bu bilgisayarda yalnızca kısmen yeniden oluşturuldu
+    on studio: “model.json” odası studio bilgisayarında yalnızca kısmen yeniden oluşturuldu
+    on one without a name: “model.json” odası bir bilgisayarda yalnızca kısmen yeniden oluşturuldu
+
+room_partly_rebuilt_more (sentence)
+    all: Geri gelen mesaj sayısı: 2 mesajdan 2. Diğerleri bu bilgisayarda artık okunamıyor.
+    on studio: Geri gelen mesaj sayısı: 2 mesajdan 2. Diğerleri studio bilgisayarında artık okunamıyor.
+    on one without a name: Geri gelen mesaj sayısı: 2 mesajdan 2. Diğerleri o bilgisayarda artık okunamıyor.
+    back 0: Geri gelen mesaj sayısı: 2 mesajdan 0. Diğerleri bu bilgisayarda artık okunamıyor.
+    back 1: Geri gelen mesaj sayısı: 2 mesajdan 1. Diğerleri bu bilgisayarda artık okunamıyor.
+    back 5: Geri gelen mesaj sayısı: 2 mesajdan 5. Diğerleri bu bilgisayarda artık okunamıyor.
+    back 1000000: Geri gelen mesaj sayısı: 2 mesajdan 1000000. Diğerleri bu bilgisayarda artık okunamıyor.
+    before 0: Geri gelen mesaj sayısı: 0 mesajdan 2. Diğerleri bu bilgisayarda artık okunamıyor.
+    before 1: Geri gelen mesaj sayısı: 1 mesajdan 2. Diğerleri bu bilgisayarda artık okunamıyor.
+    before 5: Geri gelen mesaj sayısı: 5 mesajdan 2. Diğerleri bu bilgisayarda artık okunamıyor.
+    before 1000000: Geri gelen mesaj sayısı: 1000000 mesajdan 2. Diğerleri bu bilgisayarda artık okunamıyor.
+    without before: Geri gelen mesaj sayısı: 2. Diğerleri bu bilgisayarda artık okunamıyor.
+
+room_paused_damaged (title)
+    all: “model.json” odası duraklatıldı
+
+room_paused_damaged_more (sentence)
+    all: Başka bir bilgisayardan gelen bir mesaj bozulmuş, ondan sonrakiler bekliyor.
+
+room_posts_carried (sentence)
+    all: Yalnızca bu bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var.
+    on studio: Yalnızca studio bilgisayarında olan mesajlar artık diğer bilgisayarlarınızda da var.
+    on one without a name: Yalnızca o bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var.
+
+room_rebuilt (title)
+    all: “model.json” odası bu bilgisayarda yeniden oluşturuldu
+    on studio: “model.json” odası studio bilgisayarında yeniden oluşturuldu
+    on one without a name: “model.json” odası bir bilgisayarda yeniden oluşturuldu
+
+room_rebuilt_more (sentence)
+    all: Bilgisayarlarınızın paylaştığı tüm mesajlar içinde.
+
+room_still_damaged (title)
+    all: “model.json” odası bu bilgisayarda hâlâ bozuk
+    on studio: “model.json” odası studio bilgisayarında hâlâ bozuk
+    on one without a name: “model.json” odası bir bilgisayarda hâlâ bozuk
+
+room_still_damaged_more (sentence)
+    all: Buradaki mesajlar değişmedi.
+    on studio: studio bilgisayarındaki mesajlar değişmedi.
+    on one without a name: Oradaki mesajlar değişmedi.
+
+room_why (sentence)
+    all: Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
+    why gap: Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor.
+    why unreadable: Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi.
+    why not_received: Ortak geçmiş eksik veya okunamaz halde ulaştı.
+
+rooms_not_allowed (title)
+    all: Bu bilgisayarın ortak odalara girme izni yok
+    on studio: studio bilgisayarının ortak odalara girme izni yok
+    on one without a name: Bir bilgisayarınızın ortak odalara girme izni yok
+
+rooms_not_allowed_more (sentence)
+    all: Oradaki ortak odalara diğer bilgisayarlardan mesaj gelmiyor.
+
+rooms_paused_identity (title)
+    all: Ortak odalar bu bilgisayarda duraklatıldı
+    on studio: Ortak odalar studio bilgisayarında duraklatıldı
+    on one without a name: Ortak odalar bir bilgisayarda duraklatıldı
+
+rooms_paused_identity_more (sentence)
+    all: Odalar bu bilgisayarı başka bir kimlikle tanıyor.
+    on studio: Odalar studio bilgisayarını başka bir kimlikle tanıyor.
+    on one without a name: Odalar o bilgisayarı başka bir kimlikle tanıyor.
+
+rooms_stuck (title)
+    all: Ortak odalardaki mesajlar bu bilgisayardan çıkamıyor
+    on studio: Ortak odalardaki mesajlar studio bilgisayarından çıkamıyor
+    on one without a name: Ortak odalardaki mesajlar bir bilgisayarınızdan çıkamıyor
+
+rooms_stuck_more (sentence)
+    all: Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
+
+runs_scripts (sentence)
+    all: Çalıştırdığı betikler: a.txt, b.txt ve c.txt
+    scripts 1 of 1: Çalıştırdığı betikler: a.txt
+    scripts 2 of 2: Çalıştırdığı betikler: a.txt ve b.txt
+    scripts 2 of 3: Çalıştırdığı betikler: a.txt, b.txt ve 1 tane daha
+    scripts 2 of 7: Çalıştırdığı betikler: a.txt, b.txt ve 5 tane daha
+    scripts 2 of 1000002: Çalıştırdığı betikler: a.txt, b.txt ve 1000000 tane daha
+
+spend_limit_too_little_left (title)
+    all: Harcama sınırı sonraki adıma yetmeyebilir: günde 20 USD
+    period month: Harcama sınırı sonraki adıma yetmeyebilir: ayda 20 USD
+    period other: Harcama sınırı sonraki adıma yetmeyebilir: her dönem 20 USD
+
+spend_limit_too_little_left_more (sentence)
+    covers fonso: Sınır, model.json adlı Fonsonun harcamalarını sayıyor. Kalan: 20 USD. Kullanılan veya süren işler için ayrılan: 20 USD. Başka işler bitince, siz sınırı yükseltince veya sınır sıfırlanınca iş kendiliğinden devam edecek. Sıfırlanma: 09:00.
+    covers project: Sınır, model.json projesinin harcamalarını sayıyor. Kalan: 20 USD. Kullanılan veya süren işler için ayrılan: 20 USD. Başka işler bitince, siz sınırı yükseltince veya sınır sıfırlanınca iş kendiliğinden devam edecek. Sıfırlanma: 09:00.
+    covers sign_in: Sınır, model.json bağlı hesabıyla yapılan harcamaları sayıyor. Kalan: 20 USD. Kullanılan veya süren işler için ayrılan: 20 USD. Başka işler bitince, siz sınırı yükseltince veya sınır sıfırlanınca iş kendiliğinden devam edecek. Sıfırlanma: 09:00.
+    without name: Sınır, tüm ücretli işleri sayıyor. Kalan: 20 USD. Kullanılan veya süren işler için ayrılan: 20 USD. Başka işler bitince, siz sınırı yükseltince veya sınır sıfırlanınca iş kendiliğinden devam edecek. Sıfırlanma: 09:00.
+
+spend_limit_used_up (title)
+    all: Harcama sınırınız doldu: günde 20 USD
+    period month: Harcama sınırınız doldu: ayda 20 USD
+    period other: Harcama sınırınız doldu: her dönem 20 USD
+
+spend_limit_used_up_more (sentence)
+    covers fonso: Sınır, model.json adlı Fonsonun harcamalarını sayıyor. Kullanılan veya süren işler için ayrılan: 20 USD. Sınır sıfırlanana veya siz sınırı yükseltene kadar ücretli işler reddedilecek. Sıfırlanma: 09:00.
+    covers project: Sınır, model.json projesinin harcamalarını sayıyor. Kullanılan veya süren işler için ayrılan: 20 USD. Sınır sıfırlanana veya siz sınırı yükseltene kadar ücretli işler reddedilecek. Sıfırlanma: 09:00.
+    covers sign_in: Sınır, model.json bağlı hesabıyla yapılan harcamaları sayıyor. Kullanılan veya süren işler için ayrılan: 20 USD. Sınır sıfırlanana veya siz sınırı yükseltene kadar ücretli işler reddedilecek. Sıfırlanma: 09:00.
+    without name: Sınır, tüm ücretli işleri sayıyor. Kullanılan veya süren işler için ayrılan: 20 USD. Sınır sıfırlanana veya siz sınırı yükseltene kadar ücretli işler reddedilecek. Sıfırlanma: 09:00.
+
+turn_too_long (sentence)
+    all: Son istek yaklaşık 2 token uzunluğundaydı. Model en fazla 2 token alabiliyor.
+    requested 0: Son istek yaklaşık 0 token uzunluğundaydı. Model en fazla 2 token alabiliyor.
+    requested 1: Son istek yaklaşık 1 token uzunluğundaydı. Model en fazla 2 token alabiliyor.
+    requested 5: Son istek yaklaşık 5 token uzunluğundaydı. Model en fazla 2 token alabiliyor.
+    requested 1000000: Son istek yaklaşık 1000000 token uzunluğundaydı. Model en fazla 2 token alabiliyor.
+    window 0: Son istek yaklaşık 2 token uzunluğundaydı. Model en fazla 0 token alabiliyor.
+    window 1: Son istek yaklaşık 2 token uzunluğundaydı. Model en fazla 1 token alabiliyor.
+    window 5: Son istek yaklaşık 2 token uzunluğundaydı. Model en fazla 5 token alabiliyor.
+    window 1000000: Son istek yaklaşık 2 token uzunluğundaydı. Model en fazla 1000000 token alabiliyor.
+
+turn_too_long_unknown (sentence)
+    all: Son istek, modelin alabileceğinden uzundu.
+
+work_stuck (title)
+    all: f1 için çalışan bir yardımcı ajan takıldı
+    fonso without a name: f2 için çalışan bir yardımcı ajan takıldı
+    kind research: f1 için yapılan bir araştırma takıldı
+    kind review: f1 için yapılan bir Athena incelemesi takıldı
+    kind other: f1 için yapılan bir iş takıldı
+
+work_stuck_more (sentence)
+    all: 1:30 boyunca hiç ilerleme olmadı ve f1 iki uyarıya rağmen sorunu çözmedi. Bunu f1 ile konuşun.
+    fonso without a name: 1:30 boyunca hiç ilerleme olmadı ve f2 iki uyarıya rağmen sorunu çözmedi. Bunu f2 ile konuşun.
+
+work_waits_for_any_room (title)
+    all: İşler boş bir model bekliyor
+
+work_waits_for_any_room_more (sentence)
+    all: 2 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 0: 0 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 1: Bir görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 5: 5 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 1000000: 1000000 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+
+work_waits_for_room (title)
+    all: İşler Claude Opus 5 modelinin boşalmasını bekliyor
+
+work_waits_for_room_more (sentence)
+    all: 2 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 0: 0 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 1: Bir görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 5: 5 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+    count 1000000: 1000000 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+

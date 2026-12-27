@@ -49,11 +49,29 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    all: Quelque chose sur cet ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+    without to_computer: Quelque chose sur cet ordinateur doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
         help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
-    on studio: Quelque chose sur studio doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+    here, for attic: Quelque chose sur cet ordinateur doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
         help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
-    on one without a name: Quelque chose sur l’ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+    here, for one without a name: Quelque chose sur cet ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    here, for nobody it names: Quelque chose sur cet ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on studio, for a part: Quelque chose sur studio doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on studio, for attic: Quelque chose sur studio doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on studio, for one without a name: Quelque chose sur studio doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on studio, for nobody it names: Quelque chose sur studio doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on one without a name, for a part: Quelque chose sur l’ordinateur doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on one without a name, for attic: Quelque chose sur l’ordinateur doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on one without a name, for one without a name: Quelque chose sur l’ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    on one without a name, for nobody it names: Quelque chose sur l’ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
         help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
 
 update_required

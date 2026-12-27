@@ -29,9 +29,30 @@ plan_changed = { $computer ->
 run_unknown = { -cortexkit } bu adımın hangi geri yüklemeye ait olduğunu bulamıyor, bu yüzden bu bölümün verileri değiştirilmedi. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 undelivered = { $computer ->
-        [here] Bu bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
-        [unnamed] O bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
-       *[other] { $computer } bilgisayarında, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] Bu bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+                [unnamed] Bu bilgisayarda, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+               *[other] Bu bilgisayarda, { $to_computer } bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+            }
+           *[other] Bu bilgisayarda, { $module } bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] O bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+                [unnamed] O bilgisayarda, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+               *[other] O bilgisayarda, { $to_computer } bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+            }
+           *[other] O bilgisayarda, { $module } bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] { $computer } bilgisayarında, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+                [unnamed] { $computer } bilgisayarında, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+               *[other] { $computer } bilgisayarında, { $to_computer } bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+            }
+           *[other] { $computer } bilgisayarında, { $module } bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        }
     }
     .help = Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
 update_required = { $computer ->

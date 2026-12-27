@@ -29,9 +29,30 @@ plan_changed = { $computer ->
 run_unknown = { -cortexkit } findet die Wiederherstellung nicht, zu der dieser Schritt gehört, deshalb wurde von diesem Teil nichts ersetzt. Der Fehler liegt bei uns, nicht bei dir.
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 undelivered = { $computer ->
-        [here] Auf diesem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
-        [unnamed] Auf dem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
-       *[other] Auf { $computer } wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] Auf diesem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+                [unnamed] Auf diesem Computer wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+               *[other] Auf diesem Computer wartet noch etwas, das auf { $to_computer } soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+            }
+           *[other] Auf diesem Computer wartet noch etwas, das zu „{ $module }“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] Auf dem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+                [unnamed] Auf dem Computer wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+               *[other] Auf dem Computer wartet noch etwas, das auf { $to_computer } soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+            }
+           *[other] Auf dem Computer wartet noch etwas, das zu „{ $module }“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] Auf { $computer } wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+                [unnamed] Auf { $computer } wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+               *[other] Auf { $computer } wartet noch etwas, das auf { $to_computer } soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+            }
+           *[other] Auf { $computer } wartet noch etwas, das zu „{ $module }“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        }
     }
     .help = Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
 update_required = { $computer ->

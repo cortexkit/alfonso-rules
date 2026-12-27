@@ -41,10 +41,32 @@ run_unknown = { -cortexkit } can’t find the restore that this step belongs to,
     .command = ck doctor --issue
 # Something that is meant for another part or another computer hasn't left yet. If the data were replaced now, it would be lost. Only here “nothing”
 # is all of it: the whole restore stops before the first change, and another try asks every part anew.
+# “computer” is where it waits, as in every sentence. “module” or “to_computer” is who hasn’t received it yet, and never both.
 undelivered = { $computer ->
-        [here] Something on this computer is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
-        [unnamed] Something on that computer is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
-       *[other] Something on { $computer } is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] Something on this computer is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
+                [unnamed] Something on this computer is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+               *[other] Something on this computer is still waiting to go to { $to_computer }. So that it doesn’t get lost, nothing was replaced.
+            }
+           *[other] Something on this computer is still waiting to go to { $module }. So that it doesn’t get lost, nothing was replaced.
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] Something on that computer is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
+                [unnamed] Something on that computer is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+               *[other] Something on that computer is still waiting to go to { $to_computer }. So that it doesn’t get lost, nothing was replaced.
+            }
+           *[other] Something on that computer is still waiting to go to { $module }. So that it doesn’t get lost, nothing was replaced.
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] Something on { $computer } is still waiting to go to another part of { -cortexkit } or to another computer. So that it doesn’t get lost, nothing was replaced.
+                [unnamed] Something on { $computer } is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+               *[other] Something on { $computer } is still waiting to go to { $to_computer }. So that it doesn’t get lost, nothing was replaced.
+            }
+           *[other] Something on { $computer } is still waiting to go to { $module }. So that it doesn’t get lost, nothing was replaced.
+        }
     }
     .help = Nothing is lost by waiting. Try again once it has arrived.
 update_required = { $computer ->

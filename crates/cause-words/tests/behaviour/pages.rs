@@ -282,6 +282,30 @@ fn samples(values: &[ValueSpec], language: Language) -> Vec<(String, Map<String,
             samples.push((format!("without {}", value.name), without, Where::Here));
         }
     }
+    // What waits is for a part or for a computer, and never for both. Each is read beside the computer where it waits.
+    if full.contains_key("to_computer") && full.contains_key("module") {
+        samples.retain(|(_, values, _)| !values.contains_key("to_computer"));
+        let attic = json!({"id": "c3", "name": "attic"});
+        let nameless = json!({"id": "c2"});
+        for (place, on) in [
+            ("here", Where::Here),
+            ("on studio", studio()),
+            (
+                "on one without a name",
+                cause_words::on_computer("", None, language),
+            ),
+        ] {
+            for (label, name, whose) in [
+                ("for a part", "module", full["module"].clone()),
+                ("for attic", "to_computer", attic.clone()),
+                ("for one without a name", "to_computer", nameless.clone()),
+            ] {
+                let one = Map::from_iter([(name.to_owned(), whose)]);
+                samples.push((format!("{place}, {label}"), one, on.clone()));
+            }
+            samples.push((format!("{place}, for nobody it names"), Map::new(), on));
+        }
+    }
     samples
 }
 

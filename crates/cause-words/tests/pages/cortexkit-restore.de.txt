@@ -49,11 +49,29 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    all: Auf diesem Computer wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+    without to_computer: Auf diesem Computer wartet noch etwas, das zu „Zugangsdaten-Tresor“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
         help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
-    on studio: Auf studio wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+    here, for attic: Auf diesem Computer wartet noch etwas, das auf attic soll. Damit es nicht verloren geht, wurde nichts ersetzt.
         help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
-    on one without a name: Auf dem Computer wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+    here, for one without a name: Auf diesem Computer wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    here, for nobody it names: Auf diesem Computer wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on studio, for a part: Auf studio wartet noch etwas, das zu „Zugangsdaten-Tresor“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on studio, for attic: Auf studio wartet noch etwas, das auf attic soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on studio, for one without a name: Auf studio wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on studio, for nobody it names: Auf studio wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on one without a name, for a part: Auf dem Computer wartet noch etwas, das zu „Zugangsdaten-Tresor“ soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on one without a name, for attic: Auf dem Computer wartet noch etwas, das auf attic soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on one without a name, for one without a name: Auf dem Computer wartet noch etwas, das auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
+        help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
+    on one without a name, for nobody it names: Auf dem Computer wartet noch etwas, das zu einem anderen Teil von CortexKit oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
         help: Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
 
 update_required

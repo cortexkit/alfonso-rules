@@ -29,9 +29,30 @@ plan_changed = { $computer ->
 run_unknown = { -cortexkit } 找不到这一步属于哪次恢复，因此没有替换这个部分的数据。这是我们的问题，不是你的问题。
     .help = 请发送一份诊断报告，以便找出原因。
 undelivered = { $computer ->
-        [here] 这台电脑上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
-        [unnamed] 那台电脑上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
-       *[other] { $computer } 上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] 这台电脑上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+                [unnamed] 这台电脑上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+               *[other] 这台电脑上还有内容没有送达 { $to_computer }。为了不丢失它，没有替换任何内容。
+            }
+           *[other] 这台电脑上还有内容没有送达“{ $module }”。为了不丢失它，没有替换任何内容。
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] 那台电脑上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+                [unnamed] 那台电脑上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+               *[other] 那台电脑上还有内容没有送达 { $to_computer }。为了不丢失它，没有替换任何内容。
+            }
+           *[other] 那台电脑上还有内容没有送达“{ $module }”。为了不丢失它，没有替换任何内容。
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] { $computer } 上还有内容没有送达 { -cortexkit } 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+                [unnamed] { $computer } 上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+               *[other] { $computer } 上还有内容没有送达 { $to_computer }。为了不丢失它，没有替换任何内容。
+            }
+           *[other] { $computer } 上还有内容没有送达“{ $module }”。为了不丢失它，没有替换任何内容。
+        }
     }
     .help = 等待不会让你丢失任何内容。请等它送达后重试。
 update_required = { $computer ->

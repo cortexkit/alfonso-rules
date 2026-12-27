@@ -49,11 +49,29 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    all: 这台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+    without to_computer: 这台电脑上还有内容没有送达“凭据保险库”。为了不丢失它，没有替换任何内容。
         help: 等待不会让你丢失任何内容。请等它送达后重试。
-    on studio: studio 上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+    here, for attic: 这台电脑上还有内容没有送达 attic。为了不丢失它，没有替换任何内容。
         help: 等待不会让你丢失任何内容。请等它送达后重试。
-    on one without a name: 那台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+    here, for one without a name: 这台电脑上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    here, for nobody it names: 这台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on studio, for a part: studio 上还有内容没有送达“凭据保险库”。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on studio, for attic: studio 上还有内容没有送达 attic。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on studio, for one without a name: studio 上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on studio, for nobody it names: studio 上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on one without a name, for a part: 那台电脑上还有内容没有送达“凭据保险库”。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on one without a name, for attic: 那台电脑上还有内容没有送达 attic。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on one without a name, for one without a name: 那台电脑上还有内容没有送达另一台电脑。为了不丢失它，没有替换任何内容。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
+    on one without a name, for nobody it names: 那台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
         help: 等待不会让你丢失任何内容。请等它送达后重试。
 
 update_required

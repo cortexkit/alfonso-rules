@@ -29,9 +29,30 @@ plan_changed = { $computer ->
 run_unknown = { -cortexkit } no encuentra la restauración a la que pertenece este paso, así que no se ha reemplazado nada de esta parte. El error es nuestro, no tuyo.
     .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
 undelivered = { $computer ->
-        [here] En este equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        [unnamed] En ese equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-       *[other] En { $computer } hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] En este equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En este equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En este equipo hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+            }
+           *[other] En este equipo hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] En ese equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En ese equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En ese equipo hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+            }
+           *[other] En ese equipo hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] En { $computer } hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En { $computer } hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En { $computer } hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+            }
+           *[other] En { $computer } hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+        }
     }
     .help = No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
 update_required = { $computer ->

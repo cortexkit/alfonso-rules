@@ -29,9 +29,30 @@ plan_changed = { $computer ->
 run_unknown = { -cortexkit } ne trouve pas la restauration dont cette étape fait partie, donc rien n’a été remplacé dans cette partie. L’erreur vient de nous, pas de vous.
     .help = Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 undelivered = { $computer ->
-        [here] Quelque chose sur cet ordinateur doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        [unnamed] Quelque chose sur l’ordinateur doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-       *[other] Quelque chose sur { $computer } doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+        [here] { $module ->
+            [missing] { $to_computer ->
+                [missing] Quelque chose sur cet ordinateur doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+                [unnamed] Quelque chose sur cet ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+               *[other] Quelque chose sur cet ordinateur doit encore partir vers { $to_computer }. Pour que cela ne se perde pas, rien n’a été remplacé.
+            }
+           *[other] Quelque chose sur cet ordinateur doit encore partir vers « { $module } ». Pour que cela ne se perde pas, rien n’a été remplacé.
+        }
+        [unnamed] { $module ->
+            [missing] { $to_computer ->
+                [missing] Quelque chose sur l’ordinateur doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+                [unnamed] Quelque chose sur l’ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+               *[other] Quelque chose sur l’ordinateur doit encore partir vers { $to_computer }. Pour que cela ne se perde pas, rien n’a été remplacé.
+            }
+           *[other] Quelque chose sur l’ordinateur doit encore partir vers « { $module } ». Pour que cela ne se perde pas, rien n’a été remplacé.
+        }
+       *[other] { $module ->
+            [missing] { $to_computer ->
+                [missing] Quelque chose sur { $computer } doit encore partir vers une autre partie de { -cortexkit } ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+                [unnamed] Quelque chose sur { $computer } doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
+               *[other] Quelque chose sur { $computer } doit encore partir vers { $to_computer }. Pour que cela ne se perde pas, rien n’a été remplacé.
+            }
+           *[other] Quelque chose sur { $computer } doit encore partir vers « { $module } ». Pour que cela ne se perde pas, rien n’a été remplacé.
+        }
     }
     .help = Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
 update_required = { $computer ->

@@ -49,11 +49,29 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    all: Something on this computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
+    without to_computer: Something on this computer is still waiting to go to Credential Vault. So that it doesn’t get lost, nothing was replaced.
         help: Nothing is lost by waiting. Try again once it has arrived.
-    on studio: Something on studio is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
+    here, for attic: Something on this computer is still waiting to go to attic. So that it doesn’t get lost, nothing was replaced.
         help: Nothing is lost by waiting. Try again once it has arrived.
-    on one without a name: Something on that computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
+    here, for one without a name: Something on this computer is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    here, for nobody it names: Something on this computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on studio, for a part: Something on studio is still waiting to go to Credential Vault. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on studio, for attic: Something on studio is still waiting to go to attic. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on studio, for one without a name: Something on studio is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on studio, for nobody it names: Something on studio is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on one without a name, for a part: Something on that computer is still waiting to go to Credential Vault. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on one without a name, for attic: Something on that computer is still waiting to go to attic. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on one without a name, for one without a name: Something on that computer is still waiting to go to another computer. So that it doesn’t get lost, nothing was replaced.
+        help: Nothing is lost by waiting. Try again once it has arrived.
+    on one without a name, for nobody it names: Something on that computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
         help: Nothing is lost by waiting. Try again once it has arrived.
 
 update_required

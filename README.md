@@ -74,6 +74,8 @@ The first form of a system reason follows what macOS really writes in front of i
 
 The list of AI Model Routing has three causes more: `runner_update_needed` and `spending_tracker_update_needed` lead to the updates, and `spending_placement_changed` comes without “Try again”. `catalog_withdrawn` leads to the updates now, too.
 
+`undelivered` of `cortexkit-restore` can say who hasn’t received something yet: `module` or `to_computer`. The place where it waits is still the computer that the app gives in `Asked::on`.
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

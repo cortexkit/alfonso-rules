@@ -49,11 +49,29 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    all: Bu bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+    without to_computer: Bu bilgisayarda, Kimlik Bilgileri Kasası bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
         help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
-    on studio: studio bilgisayarında, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+    here, for attic: Bu bilgisayarda, attic bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
         help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
-    on one without a name: O bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+    here, for one without a name: Bu bilgisayarda, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    here, for nobody it names: Bu bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on studio, for a part: studio bilgisayarında, Kimlik Bilgileri Kasası bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on studio, for attic: studio bilgisayarında, attic bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on studio, for one without a name: studio bilgisayarında, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on studio, for nobody it names: studio bilgisayarında, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on one without a name, for a part: O bilgisayarda, Kimlik Bilgileri Kasası bölümüne gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on one without a name, for attic: O bilgisayarda, attic bilgisayarına gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on one without a name, for one without a name: O bilgisayarda, başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
+    on one without a name, for nobody it names: O bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
         help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
 
 update_required

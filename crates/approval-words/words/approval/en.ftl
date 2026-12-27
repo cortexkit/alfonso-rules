@@ -107,6 +107,9 @@ approval_on = { $home ->
    *[other] On { $home }
 }
 
+# Headline of a request that no device can allow, e.g. because it contradicts itself. The reason stands above the button that declines it.
+approval_only_no = This request can only be declined.
+
 # Button on a replaced card that opens the replacement, not a button that answers it.
 approval_open_newer = Open the newer one
 

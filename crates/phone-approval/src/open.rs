@@ -243,6 +243,8 @@ pub(crate) struct OpenCard {
     /// The card in the last list, byte for byte. The list is told anew whenever *any* card has changed, and an old row in it
     /// is no news.
     listed: Option<String>,
+    /// The last list was without the card.
+    is_missing: bool,
     siblings: Vec<Sibling>,
     newer: NewerCards,
     /// The newer card because of which an answered one was read once more.
@@ -314,6 +316,7 @@ impl OpenCard {
             change_line: None,
             disproved: None,
             listed: None,
+            is_missing: false,
             siblings: Vec::new(),
             newer: NewerCards::default(),
             read_because_of: None,
@@ -1362,6 +1365,7 @@ impl OpenCard {
             }
         }
         if let Some(raw) = row {
+            self.is_missing = false;
             if self.listed.as_deref() != Some(raw.get()) {
                 self.listed = Some(raw.get().to_owned());
                 let came = Came {
@@ -1375,6 +1379,16 @@ impl OpenCard {
         }
         self.listed = None;
         let is_news = (self.held.as_ref()).is_none_or(|held| listed.age.asked >= held.asked);
+        // A reading that is on its way began before this list. That the card still waits, it can't say any more. Only the first list
+        // without the card counts here: with a slow connection, no reading would ever be new enough otherwise.
+        if is_news
+            && !self.is_missing
+            && self.reading.is_some()
+            && matches!(self.stage, Stage::Looking(_))
+        {
+            self.want(turn);
+        }
+        self.is_missing |= is_news;
         if is_news && matches!(self.stage, Stage::Sending { .. } | Stage::AtTheVault(_)) {
             self.is_spoiled = true;
         }

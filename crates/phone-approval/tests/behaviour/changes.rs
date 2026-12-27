@@ -272,6 +272,44 @@ fn a_card_that_leaves_the_list() {
     assert_eq!(phone.page(), before);
 }
 
+/// The answer was lost, and the card is being read. Then a list comes without it. A reading from before that list can only say
+/// how it ended, and not that it still waits.
+#[test]
+fn a_reading_from_before_the_card_left_the_list() {
+    let lost = || {
+        let mut phone = Phone::new();
+        phone.lists(&[card()]);
+        phone.opens(Some(&card()), "el_1");
+        phone.reads(&card());
+        phone.waits(SECOND);
+        let actions = phone.taps("deny");
+        let (number, _) = crate::support::answer_of(&actions).unwrap();
+        phone.does(Event::Answered(
+            number,
+            phone_approval::Answered::NotKnown(None),
+        ));
+        assert_eq!(phone.state(), State::Unsure);
+        phone.lists(&[]);
+        phone
+    };
+    let mut phone = lost();
+    phone.reads(&card());
+    assert_eq!(phone.state(), State::Unsure);
+    assert_eq!(phone.taps("deny"), []);
+    // The one after it began later.
+    phone.reads(&ended(&card(), "withdrawn"));
+    assert_eq!(ending(&phone), (Ending::Withdrawn, By::Nobody));
+
+    let mut phone = lost();
+    phone.reads(&card());
+    phone.reads(&card());
+    assert_eq!(phone.state(), OPEN);
+
+    let mut phone = lost();
+    phone.reads(&ended(&card(), "withdrawn"));
+    assert_eq!(ending(&phone), (Ending::Withdrawn, By::Nobody));
+}
+
 #[test]
 fn a_card_that_comes_back_to_the_person() {
     let mut phone = Phone::with(&card());

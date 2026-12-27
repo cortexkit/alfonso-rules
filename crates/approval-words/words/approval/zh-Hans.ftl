@@ -40,6 +40,7 @@ approval_on = { $home ->
     [unnamed] 在电脑上
    *[other] 在 { $home } 上
 }
+approval_only_no = 这个请求只能拒绝。
 approval_open_newer = 打开较新的请求
 approval_open_permissions = 打开“权限”
 approval_opening = 正在打开批准请求

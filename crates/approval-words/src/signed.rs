@@ -200,7 +200,14 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
             .collect()
     };
     let mut result = SignedWords {
-        question: Heading::new(w::approval::approval_elsewhere(lang), None),
+        question: Heading::new(
+            if signed.only_no.iter().any(no_device_can_allow) {
+                w::approval::approval_only_no(lang)
+            } else {
+                w::approval::approval_elsewhere(lang)
+            },
+            None,
+        ),
         asker_note: None,
         requests: Vec::new(),
         lengths: signed
@@ -1255,6 +1262,11 @@ pub(crate) fn not_here(
         NotHere::VaultIsElsewhere => w::signed::here_elsewhere(lang, device.into()),
         NotHere::VaultIsAway => w::signed::here_away(lang, home_name(name, id)),
     }
+}
+
+/// Whether it's the request itself that is wrong. Then another device or a newer app can't allow it either.
+fn no_device_can_allow(why: &OnlyNo) -> bool {
+    matches!(why, OnlyNo::Contradiction(_) | OnlyNo::NoFonso)
 }
 
 pub(crate) fn only_no(lang: Language, why: OnlyNo, device: Device) -> Sentence {

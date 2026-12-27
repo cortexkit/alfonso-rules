@@ -40,6 +40,7 @@ approval_on = { $home ->
     [unnamed] Auf dem Computer
    *[other] Auf { $home }
 }
+approval_only_no = Du kannst diese Anfrage nur ablehnen.
 approval_open_newer = Neuere Anfrage öffnen
 approval_open_permissions = Berechtigungen öffnen
 approval_opening = Anfrage wird geöffnet

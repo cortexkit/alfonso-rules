@@ -40,6 +40,7 @@ approval_on = { $home ->
     [unnamed] Bilgisayarda
    *[other] { $home } bilgisayarında
 }
+approval_only_no = Bu istek yalnızca reddedilebilir.
 approval_open_newer = Daha yeni olanı aç
 approval_open_permissions = İzinler sayfasını aç
 approval_opening = Onay isteği açılıyor

@@ -1,0 +1,246 @@
+=== git-fetch
+
+Git ile indirmeye izin verilsin mi?
+
+Git programının git.example.com/cedar/orchard deposundan kayıtlı oturumunuzla veri indirmesine izin verilsin mi?
+
+git.example.com/cedar/orchard
+
+    Nasıl çalışır | Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca git.example.com adresine giden isteklere ekler.
+    Komut | git fetch origin
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Get the newest harvest list.
+
+[ Bir kez izin ver ]
+[ Bir saatliğine izin ver ]
+[ Bu sohbet için izin ver ]
+[ Reddet ]
+
+
+=== git-push
+
+Git ile değişiklik göndermeye izin verilsin mi?
+
+Git programının git.example.com/cedar/orchard deposuna kayıtlı oturumunuzla değişiklik göndermesine izin verilsin mi?
+
+git.example.com/cedar/orchard
+
+    Nasıl çalışır | Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca git.example.com adresine giden isteklere ekler.
+    Komut | git push origin main
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ 8 saatliğine izin ver ]
+[ Bu sohbet için izin ver ]
+[ Reddet ]
+
+
+=== ssh-login
+
+SSH ile oturum açmaya izin verilsin mi?
+
+willow@build.example.com sunucusunda SSH anahtarınızla oturum açılsın mı?
+
+willow@build.example.com
+
+    Neye izin verir | Oturum açıldıktan sonra Fonso, build.example.com sunucusunda willow kullanıcısı olarak her komutu çalıştırabilir.
+    Komut | ssh willow@build.example.com
+    Klasör | /example/orchard
+
+[ Bir kez izin ver ]
+[ Bir saatliğine izin ver ]
+[ Bu sohbet için izin ver ]
+[ Reddet ]
+
+
+=== ssh-passphrase
+
+willow@build.example.com sunucusunda oturum açmak için /example/keys/id_orchard SSH anahtarının parolası girilsin mi?
+
+Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, build.example.com sunucusunda willow kullanıcısı olarak her komutu çalıştırabilir.
+
+willow@build.example.com
+
+    Komut | ssh willow@build.example.com
+    Klasör | /example/orchard
+    /example/keys/id_orchard SSH anahtarının parolası | ________
+
+[ Gönder ]
+[ Reddet ]
+
+
+=== sudo-undoable-yes
+
+studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+
+studio
+
+    Komut | sudo systemctl stop press
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Stop the old press before the update.
+    Fonsonun beklediği sonuç | The press stops and can be started again.
+    Fonsoya göre geri alınabilir mi? | Evet
+    studio bilgisayarındaki willow kullanıcısının parolası | ________
+
+[ Gönder ]
+[ Reddet ]
+
+
+=== sudo-undoable-no
+
+studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+
+studio
+
+    Komut | sudo rm -r /example/old-press
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Free the space of the old press.
+    Fonsonun beklediği sonuç | The folder of the old press is gone.
+    Fonsoya göre geri alınabilir mi? | Hayır
+    studio bilgisayarındaki willow kullanıcısının parolası | ________
+
+[ Gönder ]
+[ Reddet ]
+
+
+=== sudo-undoable-unknown
+
+studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+
+studio
+
+    Komut | sudo ./install.sh
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Install the new press.
+    Fonsonun beklediği sonuç | The new press starts with the computer.
+    Fonsoya göre geri alınabilir mi? | Fonso bilmiyor
+    studio bilgisayarındaki willow kullanıcısının parolası | ________
+
+[ Gönder ]
+[ Reddet ]
+
+
+=== read-one-file
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard/plan.md
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/plan.md
+    Neden | Yalnızca bu dosyayı okumak için geçerlidir.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: plan.md ]
+[ İzin verme ]
+
+
+=== read-a-folder
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard
+    Neden | Bu klasörün içindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== read-from-another-computer
+
+Fonso için izin
+
+Juniper şunu okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard
+    Neden | attic bilgisayarındaki Juniper, /example/orchard klasöründeki dosyaları okumak istiyor.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== write-one-file
+
+Fonso için izin
+
+Cedar şunu değiştirmek istiyor: /example/orchard/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+    Neden | Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: plan.md ]
+[ İzin verme ]
+
+
+=== write-a-folder
+
+Fonso için izin
+
+Cedar şunu değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard
+    Neden | Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== write-from-another-computer
+
+Fonso için izin
+
+Juniper şunu değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard
+    Neden | attic bilgisayarındaki Juniper, /example/orchard klasöründeki dosyaları okumak ve değiştirmek istiyor.
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== run-a-command
+
+Fonso için izin
+
+Cedar şunu çalıştırmak istiyor: ls
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | ls
+    Neden | Bu komutun çalıştırılması için izniniz gerekiyor.
+
+[ Bir kez izin ver ]
+[ Her zaman çalıştırmaya izin ver: bu komut ]
+[ İzin verme ]
+
+
+=== macos-folder
+
+macOS izni
+
+Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: /example/orchard
+
+    Klasör | /example/orchard
+    Neden | Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde Cedar Sync programının bu klasöre erişmesine izin verin ve yeniden deneyin.
+
+
+

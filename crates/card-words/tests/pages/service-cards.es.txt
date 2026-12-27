@@ -170,7 +170,7 @@ Has iniciado sesión en Slack, pero allí aún falta permitir esto: «Enviar men
 
     Lo que falta | «Enviar mensajes en tu nombre»
     Vale para | Todos los Fonsos que pueden usar Slack
-    En esa página | Elige «Permitir»
+    En esa página | Confírmalo allí
 
 [ Añadir permiso… ]
 [ Ahora no ]
@@ -207,7 +207,7 @@ Enviar un correo con Cedar
         Los caracteres que no se ven se muestran como códigos, por ejemplo \u202e.
 
 [ Enviar ]
-[ Permitir siempre enviar correos a birch@example.com en este equipo ]
+[ Permitir siempre que este Fonso envíe correos a birch@example.com en este equipo ]
 [ No enviar ]
 
 
@@ -230,13 +230,13 @@ Enviar un correo con Cedar
 
 Read events en Cedar
 
-¿Permitir que Read events se ejecute una vez en Cedar? Aquí no se muestra todo lo que se enviará, porque es demasiado largo. También se enviará algo que parece una contraseña o una clave de API, aunque aquí esté oculto. La herramienta puede eliminar o sobrescribir datos en Cedar, y es posible que eso no se pueda deshacer. Cedar te pide confirmación antes de responder.
+¿Permitir que Read events se ejecute una vez en Cedar? Aquí no se muestra todo lo que se enviará, porque es demasiado largo. También se enviará algo que parece una contraseña o una clave de API, aunque aquí esté oculto. La herramienta puede eliminar o sobrescribir datos en Cedar. Eso no siempre se puede deshacer. Cedar te pide confirmación antes de responder.
 
     Acción | Usar «Cedar» para Read events
     Efecto | Puede eliminar datos
 
     Read events en Cedar
-        Solo se muestra el principio: 82 KB de 82 KB.
+        Aquí no se muestra todo, solo el principio: 82 KB de 83 KB. Se envía todo.
         Los caracteres que no se ven se muestran como códigos, por ejemplo \u202e.
 
 [ Permitir una vez ]
@@ -254,7 +254,7 @@ Read events en Cedar
     Efecto | Solo lee
 
     Qué se envía
-        (sin datos adicionales)
+        (no se envía nada)
 
 [ Permitir una vez ]
 [ No permitir ]
@@ -282,18 +282,18 @@ Read events en Cedar
 Birch
 
 Birch
-Se conecta con: mcp_remote · birch.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con birch.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
 
 Cedar
-Se conecta con: mcp_remote · cedar.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con cedar.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Las que modifican datos te preguntan antes. Si el servicio indica que no eliminan ni sobrescriben nada, estas no preguntan: Create draft.
 
 Fir
-Se conecta con: mcp_remote · fir.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con fir.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
 
 
@@ -311,18 +311,18 @@ Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, sal
 Birch
 
 Birch
-Se conecta con: mcp_remote · birch.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con birch.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
 
 Cedar
-Se conecta con: mcp_remote · cedar.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con cedar.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Las que modifican datos te preguntan antes. Si el servicio indica que no eliminan ni sobrescriben nada, estas no preguntan: Create draft.
 
 Fir
-Se conecta con: mcp_remote · fir.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con fir.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
 
 
@@ -334,8 +334,8 @@ Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, sal
 Birch
 
 Birch
-Se conecta con: mcp_remote · birch.example.com
-Inicio de sesión: OAuth (mcp)
+Se conecta con birch.example.com
+Inicias sesión en la página del propio servicio
 Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
 
 
@@ -385,7 +385,7 @@ Has iniciado sesión en Slack, pero allí aún falta permitir esto: «Crear, edi
 
     Lo que falta | «Leer los canvas a los que tienes acceso», «Crear, editar y eliminar canvas en tu nombre», «Leer los mensajes de tus canales públicos», «Ver los detalles de los canales públicos», «Crear y gestionar tus canales públicos», «Enviar mensajes en tu nombre», «Ver los emojis personalizados de tu espacio de trabajo», «Leer los archivos compartidos en tus conversaciones de Slack», «Subir, editar y eliminar archivos en tu nombre», «Leer los mensajes de tus canales privados», «Ver los detalles de tus canales privados», «Crear y gestionar tus canales privados», «Leer tus mensajes directos», «Ver los detalles de tus conversaciones directas», «Iniciar conversaciones directas en tu nombre», «Ver las listas a las que tienes acceso» y «Crear, editar y eliminar listas en tu nombre»
     Vale para | Todos los Fonsos que pueden usar Slack
-    En esa página | Elige «Permitir»
+    En esa página | Confírmalo allí
 
 [ Añadir permiso… ]
 [ Ahora no ]
@@ -401,7 +401,7 @@ Has iniciado sesión en Slack, pero allí aún falta permitir esto: «Ver los de
 
     Lo que falta | «Leer tus mensajes directos en grupo», «Ver los detalles de tus conversaciones directas en grupo», «Iniciar conversaciones directas en grupo en tu nombre», «Ver los elementos fijados en tus conversaciones», «Fijar mensajes y archivos, y dejar de fijarlos, en tu nombre», «Ver las reacciones con emojis en tus conversaciones», «Añadir y modificar tus reacciones con emojis», «Buscar archivos en tu espacio de trabajo», «Buscar en tus mensajes directos», «Buscar en tus mensajes directos en grupo», «Buscar en tus canales privados», «Buscar en los canales públicos a los que tienes acceso», «Buscar personas en tu espacio de trabajo», «Ver tus tareas pendientes», «Crear y actualizar tus tareas pendientes», «Ver las personas de tu espacio de trabajo» y «Ver las direcciones de correo de las personas de tu espacio de trabajo»
     Vale para | Todos los Fonsos que pueden usar Slack
-    En esa página | Elige «Permitir»
+    En esa página | Confírmalo allí
 
 [ Añadir permiso… ]
 [ Ahora no ]
@@ -455,7 +455,22 @@ Enviar un correo con Gmail
     Correo
 
 [ Enviar ]
-[ Permitir siempre enviar correos a fir@example.com ]
+[ Permitir siempre que Birch envíe correos a fir@example.com ]
+[ No enviar ]
+
+
+=== email-everywhere-without-a-name
+
+Enviar un correo con Gmail
+
+¿Enviar este correo con Gmail?
+
+    Firma | No se ha añadido ninguna
+
+    Correo
+
+[ Enviar ]
+[ Permitir siempre que este Fonso envíe correos a fir@example.com ]
 [ No enviar ]
 
 
@@ -469,23 +484,23 @@ Los Fonsos que ya tienen acceso lo conservan.
 
 Fir
 No añade ninguna conexión con un servicio.
-La habilidad «Letters» incluye archivos de script. No se ejecutan por sí solos.
+La habilidad «Letters» incluye archivos de script. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
 
 Maple
-Se conecta con: mcp_remote · maple.example.com
-Inicio de sesión: OAuth
+Se conecta con maple.example.com
+Inicias sesión en la página del propio servicio
 Permisos de la sesión: «Leer tus correos» y «Ver tus tareas»
 Sus herramientas se muestran cuando te conectas. Las que modifican datos te preguntan antes. Si el servicio indica que no eliminan ni sobrescriben nada, estas no preguntan: Create draft y Add label.
 
 Ada
-Se conecta con: mcp_remote · ada.example.com
-Inicio de sesión: clave de API
+Se conecta con ada.example.com
+Necesita una clave de API tuya
 Permisos de la sesión: events:read y events:write
 
 Willow
-Se conecta con: mcp_remote · willow.example.com
-Inicio de sesión: no hace falta
-Estas habilidades incluyen archivos de script: Letters e Invoices. No se ejecutan por sí solos.
+Se conecta con willow.example.com
+No necesita que inicies sesión
+Estas habilidades incluyen archivos de script: Letters e Invoices. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
 
 
     ¿Dar acceso a Cedar a más Fonsos?

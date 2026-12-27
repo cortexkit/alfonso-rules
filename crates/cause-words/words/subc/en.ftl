@@ -210,7 +210,7 @@ ask_change_level = { $from ->
     }
 # The yes lasts for at most half an hour, and it’s for the program that asks. The time has to be there in every language, and not in a
 # place where it sounds as if a part was stopped for 30 minutes.
-ask_control_parts = allow this for up to 30 minutes: stop, start, restart and replace parts of { -cortexkit }. { $who ->
+ask_control_parts = allow up to 30 min: stop, start and replace parts of { -cortexkit } and apply changed settings. { $who ->
         [alfonso] Requested by Alfonso
         [unknown] Warning: unknown program
        *[program] { $program ->
@@ -218,7 +218,7 @@ ask_control_parts = allow this for up to 30 minutes: stop, start, restart and re
            *[other] Requested by the program “{ $program }”
         }
     }
-    .alone = Allow this for up to 30 minutes: stop, start, restart and replace parts of { -cortexkit }? { $who ->
+    .alone = Allow up to 30 min: stop, start and replace parts of { -cortexkit } and apply changed settings? { $who ->
         [alfonso] Requested by Alfonso.
         [unknown] Warning: unknown program.
        *[program] { $program ->
@@ -366,7 +366,7 @@ ask_repair_parts = repair the entries for { WORDS($parts, -cortexkit-part) } in 
         }
     }
 # The service has settings of its own, in one file. Whatever is in the file at the moment of the yes counts afterwards.
-ask_rescan = apply the { -cortexkit } service’s settings file as it is now. { $who ->
+ask_rescan = apply what the { -cortexkit } service’s settings file says at the moment you confirm. { $who ->
         [alfonso] Requested by Alfonso
         [unknown] Warning: an unknown program wants this
        *[program] { $program ->
@@ -374,7 +374,7 @@ ask_rescan = apply the { -cortexkit } service’s settings file as it is now. { 
            *[other] Requested by the program “{ $program }”
         }
     }
-    .alone = Apply the { -cortexkit } service’s settings file as it is now? { $who ->
+    .alone = Apply what the { -cortexkit } service’s settings file says at the moment you confirm? { $who ->
         [alfonso] Requested by Alfonso.
         [unknown] Warning: an unknown program wants this.
        *[program] { $program ->

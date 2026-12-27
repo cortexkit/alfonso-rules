@@ -1,0 +1,40 @@
+local_secret_allow_hours = { $hours ->
+        [1] 允许一小时
+       *[other] 允许 { $hours } 小时
+    }
+local_secret_allow_once = 允许一次
+local_secret_allow_session = 允许用于此聊天
+local_secret_command = 命令
+local_secret_decline = 拒绝
+local_secret_expects = Fonso 预期的结果
+local_secret_folder = 文件夹
+local_secret_git_fetch_prompt = 要允许 Git 使用你已保存的登录信息从 { $repository } 下载数据吗？
+local_secret_git_fetch_title = 允许使用 Git 下载吗？
+local_secret_git_how = 工作方式
+local_secret_git_push_prompt = 要允许 Git 使用你已保存的登录信息向 { $repository } 上传更改吗？
+local_secret_git_push_title = 允许使用 Git 上传更改吗？
+local_secret_git_token = Git 始终看不到你的登录 token。“{ -agent-foundational-toolkit }”只会将你已保存的登录信息加入发往 { $host } 的请求中。
+local_secret_purpose = Fonso 的说明
+local_secret_send = 发送
+local_secret_ssh_allows = 允许后可以做什么
+local_secret_ssh_passphrase = SSH 密钥 { $file } 的密码
+local_secret_ssh_passphrase_prompt = “{ -agent-foundational-toolkit }”会收到密码，并用它解锁 SSH 密钥。SSH 程序始终看不到密码。登录后，Fonso 可以在 { $host } 上以 { $user } 的身份运行任何命令。
+local_secret_ssh_passphrase_title = 要输入 SSH 密钥 { $file } 的密码并登录 { $user }@{ $host } 吗？
+local_secret_ssh_prompt = 要使用你的 SSH 密钥登录 { $user }@{ $host } 吗？
+local_secret_ssh_shell = 登录后，Fonso 可以在 { $host } 上以 { $user } 的身份运行任何命令。
+local_secret_ssh_title = 允许通过 SSH 登录吗？
+local_secret_sudo_password = { $user } 在 { $computer } 上的密码
+local_secret_sudo_prompt = 以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+local_secret_sudo_title = 要输入密码，以管理员身份在 { $computer } 上运行一条命令吗？
+local_secret_undoable = Fonso 认为可以撤销吗？
+local_secret_undoable_no = 不可以
+local_secret_undoable_unknown = Fonso 不知道
+local_secret_undoable_yes = 可以
+permission_bash = 运行这条命令需要你的允许。
+permission_macos_steps = 请在“系统设置” → “隐私与安全” → “文件和文件夹”中允许 { $program } 访问这个文件夹，然后重试。
+permission_read_file = 仅适用于读取这个文件。
+permission_read_tree = 适用于读取这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+permission_remote_read = { $computer } 上的 { $agent } 想读取 { $folder } 中的文件。
+permission_remote_write = { $computer } 上的 { $agent } 想读取和更改 { $folder } 中的文件。
+permission_write_file = 仅适用于读取和更改这个文件。
+permission_write_tree = 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。

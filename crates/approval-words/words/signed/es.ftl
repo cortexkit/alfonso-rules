@@ -39,7 +39,7 @@ access_list_one = Ver que «{ $name }» existe, sin leer su contenido
 access_nothing = No pide ningún acceso. Puedes dárselo más adelante.
 access_read_all = Leer todos los secretos de «{ $name }»
 access_read_one = Leer «{ $name }»
-act_allow_revoked = Hasta que lo revoques, permitir
+act_allow_revoked = Permitir hasta que lo revoques
 another_computer = otro equipo
 asked_from = { $home ->
     [unnamed] Se pidió desde otro equipo
@@ -49,10 +49,10 @@ asker_not_yours = No es uno de tus Fonsos.
 check_everywhere = en todos los equipos
 code_changed = Algo cambió en el equipo desde que se creó esta tarjeta. Empieza de nuevo donde lo iniciaste.
 code_decided = Ya se respondió a esta solicitud.
-code_expired = Esta solicitud caducó. El Fonso tiene que volver a pedirlo.
+code_expired = Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
 code_grant_conflict = Otro permiso impide conceder este. Mira en «Permisos».
 code_home_elsewhere = Los secretos se guardan en otro equipo.
-code_invalid = El equipo no aceptó la aprobación. Puede que haya caducado o que ya se haya respondido.
+code_invalid = El equipo no aceptó la aprobación. Puede que la solicitud haya caducado o que ya tenga respuesta.
 code_key_unproven = El equipo todavía no ha confirmado la clave de aprobación de { WORDS($device, -this-device) }. Inténtalo de nuevo en un momento.
 code_name_used = Otro complemento ya tiene este nombre. Empieza de nuevo con otro nombre.
 code_no_keys = El equipo todavía no tiene las claves de { WORDS($device, -this-device) }. Inténtalo de nuevo.
@@ -65,7 +65,7 @@ code_not_found = El equipo no tiene ese secreto o no permite que { WORDS($device
 code_not_genuine = Solo una versión publicada de Alfonso puede aprobar esto.
 code_not_understood = El equipo no aceptó la solicitud. Puede que esta versión de Alfonso no sea compatible con la del equipo.
 code_other = El equipo rechazó la solicitud.
-code_other_keys = El equipo tiene otras claves para { WORDS($device, -this-device) }. { WORDS($device, -this-device-first) } no puede guardar ni aprobar secretos hasta que se vuelva a vincular.
+code_other_keys = El equipo tiene otras claves para { WORDS($device, -this-device) }. { WORDS($device, -this-device-first) } no puede guardar secretos ni aprobar su uso hasta que se vuelva a vincular.
 code_remote_setup = El equipo no puede determinar qué equipo guarda los secretos.
 code_replaced = La clave de API guardada cambió o se quitó.
 code_revoking = El equipo todavía está revocando otros permisos. Inténtalo de nuevo en un momento.
@@ -75,7 +75,7 @@ code_sync_not_ready = { $home ->
     [unnamed] El equipo todavía no comparte claves con tus otros equipos.
    *[other] { $home } todavía no comparte claves con tus otros equipos.
 }
-code_too_large = Esto es más grande de lo que acepta el equipo.
+code_too_large = Esto supera el tamaño que admite el equipo.
 covers_fonso = Se aplica solo a este Fonso, no a sus agentes auxiliares.
 covers_what_asked = Se aplica solo a quien lo pidió.
 covers_worker = Se aplica solo a este agente auxiliar.
@@ -133,7 +133,7 @@ here_away = { $home ->
    *[other] No se puede conectar con { $home }.
 }
 here_confirm = { $home ->
-    [unnamed] Primero confirma { WORDS($device, -this-device) } en el equipo. Hasta entonces, los secretos de ese equipo no se pueden usar desde { WORDS($device, -this-device) }. En el equipo, abre «Equipos» y permite que { WORDS($device, -this-device) } use la bóveda, o ejecuta el comando de abajo.
+    [unnamed] Primero confirma { WORDS($device, -this-device) } en el equipo de la bóveda. Hasta entonces, los secretos de ese equipo no se pueden usar desde { WORDS($device, -this-device) }. En el equipo de la bóveda, abre «Equipos» y permite que { WORDS($device, -this-device) } use la bóveda, o ejecuta el comando de abajo.
    *[other] Primero confirma { WORDS($device, -this-device) } en { $home }. Hasta entonces, los secretos de ese equipo no se pueden usar desde { WORDS($device, -this-device) }. En { $home }, abre «Equipos» y permite que { WORDS($device, -this-device) } use la bóveda, o ejecuta el comando de abajo.
 }
 here_elsewhere = Esto está en un equipo que no está vinculado con { WORDS($device, -this-device) }. Responde desde un equipo.
@@ -152,15 +152,15 @@ here_preparing = { $home ->
     [unnamed] Configurando las aprobaciones del equipo desde { WORDS($device, -this-device) }…
    *[other] Configurando las aprobaciones de { $home } desde { WORDS($device, -this-device) }…
 }
-here_refused = { WORDS($device, -this-device-first) } no puede aprobar nada de esta bóveda. Usa un equipo.
+here_refused = { WORDS($device, -this-device-first) } no puede aprobar solicitudes para esta bóveda. Usa un equipo.
 holder_automation = La automatización «{ $flow }», versión { $version }
 holder_computer = Cada equipo
 holder_package = El paquete «{ $package }»
-holder_project = Todos los que trabajan en «{ $project }»
+holder_project = Todos en el proyecto «{ $project }»
 holder_fonso = { $workers ->
     [with_workers] { $fonso ->
-        [unnamed] Un Fonso que { WORDS($device, -this-device) } no conoce, con sus agentes auxiliares
-       *[other] { $fonso } y sus agentes auxiliares
+        [unnamed] Un Fonso que { WORDS($device, -this-device) } no conoce, con todos sus agentes auxiliares
+       *[other] { $fonso } y todos sus agentes auxiliares
     }
     [only] { $fonso ->
         [unnamed] Solo un Fonso que { WORDS($device, -this-device) } no conoce, sin sus agentes auxiliares
@@ -178,7 +178,7 @@ install_runs_on = { $home ->
    *[other] Se ejecuta en { $home }
 }
 install_says_itself = Lo que dice de sí misma
-install_text = Si lo permites, se instala esta versión de la automatización y podrá usar todo lo que figura en la lista, hasta que se desinstale o cambie de versión.
+install_text = Si lo permites, se instalará esta versión de la automatización. La automatización podrá usar todo lo que figura en la lista hasta que se desinstale o cambie de versión.
 install_title = ¿Instalar la automatización «{ $flow }»?
 install_version = Versión { $version }
 key_basic = Inicio de sesión como «{ $name }» con este token
@@ -200,13 +200,13 @@ login_presses = El equipo también pulsa el botón para iniciar sesión
 neither_never_seen = El Fonso nunca ve estos secretos.
 no_contradicts = Esta solicitud se contradice, así que no se puede permitir. Recházala.
 no_fonso = Esta solicitud no dice qué Fonso la hace, así que no se puede permitir.
-no_hidden_value = Esta solicitud tiene un valor oculto, y { WORDS($device, -this-device) } no puede saber si cambia. Por eso no se puede permitir desde aquí.
+no_hidden_value = Esta solicitud tiene un valor oculto y { WORDS($device, -this-device) } no puede saber si es distinto del anterior. Por eso no se puede permitir desde aquí.
 no_more_than_shown = Esta solicitud contiene más de lo que esta versión de Alfonso puede mostrar, así que no se puede permitir desde aquí.
 no_needs_more = Esta solicitud necesita algo más que tu aprobación, y esta versión de Alfonso no puede pedirlo.
 no_newer = Esta solicitud necesita una versión más reciente de Alfonso. Actualiza la aplicación o responde desde otro dispositivo.
-no_other_computer = Esta automatización se ejecuta en otro equipo, así que no se puede permitir desde aquí.
+no_other_computer = Esta automatización está configurada para ejecutarse en otro equipo, así que no se puede permitir desde aquí.
 no_other_vault = Esta solicitud se refiere a la bóveda de otro equipo, así que solo puedes rechazarla.
-no_request_over = Esta solicitud caducó. El Fonso tiene que volver a pedirlo.
+no_request_over = Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
 no_too_many = Firmas necesarias: { $count }. Responde desde un equipo.
 no_unreadable = Esta solicitud no se puede leer aquí, así que no se puede permitir.
 no_words_unreadable = No se puede leer lo que esta automatización dice de sí misma, así que no se puede permitir desde aquí.
@@ -219,7 +219,7 @@ open_settings = Abrir ajustes
 perm_sheet_on = En { $computers }
 permission_install = ¿Instalar esto?
 permission_install_use = ¿Instalar y permitir este acceso?
-permission_keep = ¿Conservar estos permisos?
+permission_keep = ¿Conservar este permiso?
 permission_many = ¿Permitir estos { $count } permisos?
 permission_many_install = ¿Instalar esto y permitir { $count } permisos?
 permission_many_keep = ¿Conservar estos { $count } permisos?

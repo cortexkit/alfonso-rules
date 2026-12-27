@@ -35,7 +35,7 @@ files for 19 changes of settings, with their words and directions. **It has no s
 `transient-preview-v1` and `transient-preview-once-v1` are cards with a text to read first: folders of the same names, commit
 `b3e9f7e8235029f65e35257417ad33c3a9e3658d`. Only the files that a phone has to do with are here.
 
-`plugin-cards` is from Service Connections (Plexus), for its release of 24 December 2026: what it files for calls of a plugin's
+`plugin-cards` is from Service Connections (Plexus), as version 0.1.6 has them: what it files for calls of a plugin's
 tool. They are filings, so a test makes the card that a phone reads out of them. It has a README and checksums of its own.
 
 `basal-flow-install-cards-v1.10` is from Automations (Basal), the tag of the same name, commit `b6bad26b098c72537fa9af06d2e9c49e598b66ab`:

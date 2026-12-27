@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: 2 saatliğine izin ver
+    hours 0: 0 saatliğine izin ver
+    hours 1: Bir saatliğine izin ver
+    hours 5: 5 saatliğine izin ver
+    hours 1000000: 1000000 saatliğine izin ver
+
+local_secret_allow_once (button)
+    all: Bir kez izin ver
+
+local_secret_allow_session (button)
+    all: Bu sohbet için izin ver
+
+local_secret_command (label)
+    all: Komut
+
+local_secret_decline (button)
+    all: Reddet
+
+local_secret_expects (label)
+    all: Fonsonun beklediği sonuç
+
+local_secret_folder (label)
+    all: Klasör
+
+local_secret_git_fetch_prompt (sentence)
+    all: Git programının model.json deposundan kayıtlı oturumunuzla veri indirmesine izin verilsin mi?
+
+local_secret_git_fetch_title (title)
+    all: Git ile indirmeye izin verilsin mi?
+
+local_secret_git_how (label)
+    all: Nasıl çalışır
+
+local_secret_git_push_prompt (sentence)
+    all: Git programının model.json deposuna kayıtlı oturumunuzla değişiklik göndermesine izin verilsin mi?
+
+local_secret_git_push_title (title)
+    all: Git ile değişiklik göndermeye izin verilsin mi?
+
+local_secret_git_token (value)
+    all: Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca model.json adresine giden isteklere ekler.
+
+local_secret_purpose (label)
+    all: Fonso şöyle açıklıyor
+
+local_secret_send (button)
+    all: Gönder
+
+local_secret_ssh_allows (label)
+    all: Neye izin verir
+
+local_secret_ssh_passphrase (label)
+    all: model.json SSH anahtarının parolası
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, model.json sunucusunda model.json kullanıcısı olarak her komutu çalıştırabilir.
+
+local_secret_ssh_passphrase_title (title)
+    all: model.json@model.json sunucusunda oturum açmak için model.json SSH anahtarının parolası girilsin mi?
+
+local_secret_ssh_prompt (sentence)
+    all: model.json@model.json sunucusunda SSH anahtarınızla oturum açılsın mı?
+
+local_secret_ssh_shell (value)
+    all: Oturum açıldıktan sonra Fonso, model.json sunucusunda model.json kullanıcısı olarak her komutu çalıştırabilir.
+
+local_secret_ssh_title (title)
+    all: SSH ile oturum açmaya izin verilsin mi?
+
+local_secret_sudo_password (label)
+    all: model.json bilgisayarındaki model.json kullanıcısının parolası
+
+local_secret_sudo_prompt (sentence)
+    all: Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+
+local_secret_sudo_title (title)
+    all: model.json bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+
+local_secret_undoable (label)
+    all: Fonsoya göre geri alınabilir mi?
+
+local_secret_undoable_no (value)
+    all: Hayır
+
+local_secret_undoable_unknown (value)
+    all: Fonso bilmiyor
+
+local_secret_undoable_yes (value)
+    all: Evet
+
+permission_bash (sentence)
+    all: Bu komutun çalıştırılması için izniniz gerekiyor.
+
+permission_macos_steps (sentence)
+    all: Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde model.json programının bu klasöre erişmesine izin verin ve yeniden deneyin.
+
+permission_read_file (sentence)
+    all: Yalnızca bu dosyayı okumak için geçerlidir.
+
+permission_read_tree (sentence)
+    all: Bu klasörün içindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+
+permission_remote_read (sentence)
+    all: model.json bilgisayarındaki model.json, model.json klasöründeki dosyaları okumak istiyor.
+
+permission_remote_write (sentence)
+    all: model.json bilgisayarındaki model.json, model.json klasöründeki dosyaları okumak ve değiştirmek istiyor.
+
+permission_write_file (sentence)
+    all: Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
+
+permission_write_tree (sentence)
+    all: Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+

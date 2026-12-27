@@ -584,3 +584,479 @@ Shell command
 [ Don’t run ]
 
 
+=== change-everything-in-a-folder
+
+Fonso permission
+
+Cedar wants to change 3 files or folders in /example/orchard
+
+    Action | Changes files
+    Files and folders | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow changes to everything in orchard ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-changes-a-file
+
+Worker permission
+
+One of Cedar’s workers wants to change /example/orchard/plan.md
+
+    Action | Changes files
+    Files and folders | /example/orchard/plan.md
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Until this worker ends, allow changes to plan.md ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-changes-a-folder
+
+Worker permission
+
+One of Cedar’s workers wants to change 3 files or folders in /example/orchard
+
+    Action | Changes files
+    Files and folders | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Until this worker ends, allow changes to everything in orchard ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-changes-in-separate-folders
+
+Worker permission
+
+One of Cedar’s workers wants to change 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md
+
+    Action | Changes files
+    Files and folders | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | */plan.md
+
+[ Allow once ]
+[ Until this worker ends, allow changes to everything under “Covers” ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-reads-a-folder
+
+Worker permission
+
+One of Cedar’s workers wants to read 3 files or folders in /example/orchard
+
+    Action | Reads files
+    Files and folders | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Reason | Bring the harvest list up to date.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Until this worker ends, allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-reads-in-separate-folders
+
+Worker permission
+
+One of Cedar’s workers wants to read 2 files or folders: /example/orchard/plan.md and /sample/garden/plan.md
+
+    Action | Reads files
+    Files and folders | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Reason | Bring the harvest list up to date.
+    Covers | */plan.md
+
+[ Allow once ]
+[ Until this worker ends, allow reading everything under “Covers” ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-runs-a-command
+
+Worker permission
+
+One of Cedar’s workers wants to run: sort plan.md
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | sort plan.md
+    Reason | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-changes-an-unnamed-file
+
+Worker permission
+
+One of Cedar’s workers wants to change a file, but didn’t say which one. Only allow it if you expected this.
+
+    Action | Changes files
+    Reason | Bring the harvest list up to date.
+    Covers | Everything
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== a-worker-of-cedar-reads-an-unnamed-file
+
+Worker permission
+
+One of Cedar’s workers wants to read a file, but didn’t say which one. Only allow it if you expected this.
+
+    Action | Reads files
+    Reason | Bring the harvest list up to date.
+    Covers | Everything
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== cedar-changes-an-unnamed-file
+
+Fonso permission
+
+Cedar wants to change a file, but didn’t say which one. Only allow it if you expected this.
+
+    Action | Changes files
+    Reason | Bring the harvest list up to date.
+    Covers | Everything
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== a-quick-session-changes-an-unnamed-file
+
+Session permission
+
+A quick session wants to change a file, but didn’t say which one. Only allow it if you expected this.
+
+    Action | Changes files
+    Reason | Bring the harvest list up to date.
+    Covers | Everything
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== programs-outside-the-strict-sandbox
+
+Run one command outside the sandbox?
+
+Runs outside the “Strict” sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+[ Always let these programs run outside the sandbox in this project ]
+
+
+=== card-words-v1.1 cards command-app reply result
+
+Fonso permission
+
+A Fonso wants to run: ls
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | ls
+    Reason | List the orchard folder.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards common-folder-app reply result
+
+Fonso permission
+
+A Fonso wants to read 2 files or folders in /example/orchard
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards file-app reply result
+
+Fonso permission
+
+A Fonso wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading inventory.txt ]
+[ Don’t allow ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards file-app-after-name reply result
+
+Fonso permission
+
+Cedar wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading inventory.txt ]
+[ Don’t allow ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards folder-app reply result
+
+Fonso permission
+
+A Fonso wants to read /example/orchard
+
+    Action | Reads files
+    Files and folders | /example/orchard
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+
+[ Allow once ]
+[ Always allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards hidden-path-app reply result
+
+Fonso permission
+
+A Fonso wants to read /example/orchard/a�.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/a�.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Always allow reading a�.txt ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards macos-app reply result
+
+macOS permission
+
+Cedar Sync needs macOS permission to access /example/orchard
+
+    Folder | /example/orchard
+    Reason | Open System Settings.
+
+
+
+=== card-words-v1.1 cards quick-session-app reply result
+
+Session permission
+
+A quick session wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards sandbox-always-app reply result
+
+Run one command outside the sandbox?
+
+Runs outside the “Credentials only” sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+[ Always allow these programs for this project ]
+
+
+=== card-words-v1.1 cards sandbox-always-label-app reply result
+
+Run one command outside the sandbox?
+
+Runs outside the “Credentials only” sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+[ Always let these programs run outside the sandbox in this project ]
+
+
+=== card-words-v1.1 cards sandbox-app reply result
+
+Run one command outside the sandbox?
+
+Runs outside the “Standard” sandbox, with full access to your logins and files.
+
+Shell command
+
+AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== card-words-v1.1 cards sandbox-without-note-app reply result
+
+Run one command outside the sandbox?
+
+Runs outside the “Standard” sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+
+
+=== card-words-v1.1 cards separate-folders-app reply result
+
+Fonso permission
+
+A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+
+    Action | Reads files
+    Files and folders | C:\orchard\plan.md
+        D:\inventory.txt
+    Reason | Read the inventory.
+    Covers | Everything
+
+[ Allow once ]
+[ Always allow reading everything under “Covers” ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards unnamed-file-app reply result
+
+Fonso permission
+
+A Fonso wants to read a file, but didn’t say which one. Only allow it if you expected this.
+
+    Action | Reads files
+    Reason | Read the inventory.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards worker-app reply result
+
+Worker permission
+
+A Fonso wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | I want to compare this with my notes.
+    Fonso’s note | Please review this read.
+
+[ Allow once ]
+[ Until this worker ends, allow reading inventory.txt ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards worker-app-after-name reply result
+
+Worker permission
+
+One of Cedar’s workers wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | I want to compare this with my notes.
+    Fonso’s note | Please review this read.
+
+[ Allow once ]
+[ Until this worker ends, allow reading inventory.txt ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards worker-folder-app reply result
+
+Worker permission
+
+A Fonso wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+    Fonso’s note | Please review this read.
+
+[ Allow once ]
+[ Until this worker ends, allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== card-words-v1.1 cards worker-folder-app-after-name reply result
+
+Worker permission
+
+One of Cedar’s workers wants to read /example/orchard/inventory.txt
+
+    Action | Reads files
+    Files and folders | /example/orchard/inventory.txt
+    Reason | Read the inventory.
+    Covers | /example/orchard and everything in it
+    Fonso’s note | Please review this read.
+
+[ Allow once ]
+[ Until this worker ends, allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== phone-ordinary-cards-v1.7 sandbox-escape steps 8 reply result
+
+Run one command outside the sandbox?
+
+Runs outside the “Standard” sandbox, with full access to your logins and files.
+
+Shell command
+
+
+[ Run once ]
+[ Don’t run ]
+[ Always allow these programs for this project ]
+
+

@@ -196,7 +196,7 @@ fn each_phrase_and_each_permission_stands_on_a_card() {
         .unwrap();
     let options = missing["values"][0]["options"].as_array().unwrap();
     let permissions: BTreeSet<_> = options.iter().map(text).collect();
-    assert_eq!((listed.len(), permissions.len()), (76, 63));
+    assert_eq!((listed.len(), permissions.len()), (77, 63));
 
     let (mut codes, mut choices) = (BTreeSet::new(), BTreeSet::new());
     for (_, card) in all() {

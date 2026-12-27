@@ -31,7 +31,13 @@ automation_change_open
         help: Biraz sonra yeniden bakın.
 
 automation_conflict
-    all: İki sürümü birbiriyle çeliştiği için bir otomasyon duraklatıldı.
+    all: a.txt, b.txt ve c.txt duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    automations 1 of 1: a.txt duraklatıldı, çünkü iki sürümü birbiriyle çelişiyor.
+    automations 2 of 2: a.txt ve b.txt duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    automations 2 of 3: a.txt, b.txt ve 1 tane daha duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    automations 2 of 7: a.txt, b.txt ve 5 tane daha duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    automations 2 of 1000002: a.txt, b.txt ve 1000000 tane daha duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    without automations: İki sürümü birbiriyle çeliştiği için bir otomasyon duraklatıldı.
 
 automation_needs_own_change
     all: Bu otomasyon başka değişikliklerle birlikte açılamaz.
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: Bu persona ile yüklenenler değiştiği için kimse işe alınmadı.
+        help: Yenilikleri görmek için Lark ile konuşup işe almayı yeniden önermesini isteyin.
+    by without a name: Bu persona ile yüklenenler değiştiği için kimse işe alınmadı.
         help: Yenilikleri görmek için işe almanın yeniden önerilmesini isteyin.
 
 hire_install_expired
     all: Bu işe alma çok uzun süre beklediği için kimse işe alınmadı.
+        help: Lark ile konuşup işe almayı yeniden önermesini isteyin.
+    by without a name: Bu işe alma çok uzun süre beklediği için kimse işe alınmadı.
         help: Yeniden önerilmesini isteyin.
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: Bu persona, işe alma önerildikten sonra değiştiği için kimse işe alınmadı.
+        help: Yeni sürümü görmek için Lark ile konuşup işe almayı yeniden önermesini isteyin.
+    by without a name: Bu persona, işe alma önerildikten sonra değiştiği için kimse işe alınmadı.
         help: Yeni sürümü görmek için işe almanın yeniden önerilmesini isteyin.
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: Başka bir proje veya çalışma alanı seçin.
 
 hire_program_busy
-    all: Bu Fonso için sohbeti yürüten program meşgul.
+    all: Bu Fonso için sohbeti yürüten program (Claude Code) meşgul.
         help: Otomatik olarak yeniden denenecek.
-    again no: Bu Fonso için sohbeti yürüten program meşgul.
+    again no: Bu Fonso için sohbeti yürüten program (Claude Code) meşgul.
         help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+    program without a name: Bu Fonso için sohbeti yürüten program (newer-than-this) meşgul.
+        help: Otomatik olarak yeniden denenecek.
+    without program: Bu Fonso için sohbeti yürüten program meşgul.
+        help: Otomatik olarak yeniden denenecek.
 
 hire_program_too_old
-    all: Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+    all: Bu Fonso için sohbeti yürüten program (Claude Code) yeni sohbet başlatamıyor.
         help: Güncellemeleri yükleyin. Ardından otomatik olarak yeniden denenecek.
-    again no: Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+    again no: Bu Fonso için sohbeti yürüten program (Claude Code) yeni sohbet başlatamıyor.
         help: Güncellemeleri yükleyin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+    program without a name: Bu Fonso için sohbeti yürüten program (newer-than-this) yeni sohbet başlatamıyor.
+        help: Güncellemeleri yükleyin. Ardından otomatik olarak yeniden denenecek.
+    without program: Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+        help: Güncellemeleri yükleyin. Ardından otomatik olarak yeniden denenecek.
 
 hire_program_unreachable
-    all: Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+    all: Bu Fonso için sohbeti yürüten program (Claude Code) yanıt vermiyor.
         help: Programın çalıştığını kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
-    again no: Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+    again no: Bu Fonso için sohbeti yürüten program (Claude Code) yanıt vermiyor.
         help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+    program without a name: Bu Fonso için sohbeti yürüten program (newer-than-this) yanıt vermiyor.
+        help: Programın çalıştığını kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
+    without program: Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+        help: Programın çalıştığını kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
 
 hire_proposal_closed
     all: Bu öneri artık açık değil.
@@ -389,11 +413,15 @@ import_persona_refused
         help: Yeniden deneyin. İçe aktarma yine durursa CortexKit yazılımını güncelleyin.
 
 import_program_missing
-    all: Bu sohbetin geldiği program bu bilgisayarda yüklü değil.
+    all: Bu sohbetin geldiği program (Claude Code) bu bilgisayarda yüklü değil.
         help: Programı yükleyip yeniden deneyin.
-    on studio: Bu sohbetin geldiği program studio bilgisayarında yüklü değil.
+    on studio: Bu sohbetin geldiği program (Claude Code) studio bilgisayarında yüklü değil.
         help: Programı yükleyip yeniden deneyin.
-    on one without a name: Bu sohbetin geldiği program o bilgisayarda yüklü değil.
+    on one without a name: Bu sohbetin geldiği program (Claude Code) o bilgisayarda yüklü değil.
+        help: Programı yükleyip yeniden deneyin.
+    program without a name: Bu sohbetin geldiği program (newer-than-this) bu bilgisayarda yüklü değil.
+        help: Programı yükleyip yeniden deneyin.
+    without program: Bu sohbetin geldiği program bu bilgisayarda yüklü değil.
         help: Programı yükleyip yeniden deneyin.
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: Bu beceri şu anda okunamıyor.
         help: Yeniden deneyin.
 
+spending_not_checked
+    all: CortexKit harcama sınırlarınızı şu anda kontrol edemediği için hiçbir şey başlatılmadı.
+        help: Birkaç dakika sonra yeniden deneyin.
+
 starts_failed
     all: Ajan Koordinasyonu birkaç kez başlatılamadı, bu yüzden yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
         help: Daha yeni bir sürüm yükleyin veya CortexKit kendini denetlesin.
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: Sonraki talimatları ulaşmadığı için bu görev ilerlemedi.
         help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin. Görev, kaydedilmiş çalışmadan devam eder.
+
+task_program_too_old
+    all: Bu görevi yürüten program, görev için gerekeni yapamıyor.
+        help: CortexKit yazılımını güncelleyin, sonra görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
 
 task_program_unreachable
     all: Bu görevi yürüten programa ulaşılamadı.

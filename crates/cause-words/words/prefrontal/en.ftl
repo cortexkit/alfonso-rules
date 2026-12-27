@@ -31,7 +31,11 @@ automation_change_open = Your change is saved, but the automation isn’t set up
     .help = Look again in a moment.
 
 # Two versions of an automation contradict each other, so it is paused.
-automation_conflict = An automation is paused, because two versions of it contradict each other.
+automation_conflict = { $automations ->
+        [missing] An automation is paused, because two versions of it contradict each other.
+        [one] { $automations } is paused, because two versions of it contradict each other.
+       *[other] { $automations } are paused, because two versions of each contradict each other.
+    }
 
 # An automation that isn't in the Fonso's list has to be turned on in a change of its own.
 automation_needs_own_change = This automation can’t be turned on together with other changes.
@@ -267,11 +271,19 @@ hire_folder_not_approved = The folder where this Fonso starts isn’t approved f
 
 # What the persona installs changed after the hire was approved.
 hire_install_changed = What this persona installs has changed, so nobody was hired.
-    .help = Have the hire proposed again, so that you see what is new.
+    .help = { $by ->
+        [missing] Have the hire proposed again, so that you see what is new.
+        [unnamed] Have the hire proposed again, so that you see what is new.
+       *[other] Ask { $by } to propose the hire again, so that you see what is new.
+    }
 
 # The list of what the persona installs couldn't be made in time, or got too old.
 hire_install_expired = This hire waited too long, so nobody was hired.
-    .help = Have it proposed again.
+    .help = { $by ->
+        [missing] Have it proposed again.
+        [unnamed] Have it proposed again.
+       *[other] Ask { $by } to propose it again.
+    }
 
 # A part of CortexKit didn't accept something that the persona installs. Its cause follows.
 hire_install_refused = This persona couldn’t be installed, so nobody was hired.
@@ -296,7 +308,11 @@ hire_own_folder_unavailable = This Fonso’s own folder can’t be opened.
 
 # The persona was updated after the hire was proposed, so the card isn't true any more.
 hire_persona_changed = This persona changed after the hire was proposed, so nobody was hired.
-    .help = Have it proposed again, so that you see the new version.
+    .help = { $by ->
+        [missing] Have it proposed again, so that you see the new version.
+        [unnamed] Have it proposed again, so that you see the new version.
+       *[other] Ask { $by } to propose it again, so that you see the new version.
+    }
 
 # A hire can bring only a persona from CortexKit.
 hire_persona_not_allowed = A Fonso can’t be hired with this persona.
@@ -314,21 +330,30 @@ hire_place_not_possible = A Fonso like this can’t be hired here.
     .help = Choose another project or workspace.
 
 # The program in which the Fonso's chat runs is busy.
-hire_program_busy = The program that runs this Fonso’s chat is busy.
+hire_program_busy = { $program ->
+        [missing] The program that runs this Fonso’s chat is busy.
+       *[other] { $program }, the program that runs this Fonso’s chat, is busy.
+    }
     .help = { $again ->
         [by_itself] It’s tried again by itself.
        *[other] Retire this Fonso and hire it again.
     }
 
 # The program in which the Fonso's chat should run can't start new chats.
-hire_program_too_old = The program that runs this Fonso’s chat can’t start new chats.
+hire_program_too_old = { $program ->
+        [missing] The program that runs this Fonso’s chat can’t start new chats.
+       *[other] { $program }, the program that runs this Fonso’s chat, can’t start new chats.
+    }
     .help = { $again ->
         [by_itself] Install the updates. Then it’s tried again by itself.
        *[other] Install the updates. Then retire this Fonso and hire it again.
     }
 
 # The program in which the Fonso's chat runs doesn't answer.
-hire_program_unreachable = The program that runs this Fonso’s chat isn’t answering.
+hire_program_unreachable = { $program ->
+        [missing] The program that runs this Fonso’s chat isn’t answering.
+       *[other] { $program }, the program that runs this Fonso’s chat, isn’t answering.
+    }
     .help = { $again ->
         [by_itself] Check that the program is running. The start is tried again by itself.
        *[other] Retire this Fonso and hire it again.
@@ -431,10 +456,17 @@ import_persona_refused = A part of { -cortexkit } refused this Fonso’s persona
     .help = Try again. If the import stops again, update { -cortexkit }.
 
 # The program that the chat comes from isn't installed here, and it's needed to read the chat. Nothing was created.
-import_program_missing = { $computer ->
-        [here] The program that this chat comes from isn’t installed on this computer.
-        [unnamed] The program that this chat comes from isn’t installed on that computer.
-       *[other] The program that this chat comes from isn’t installed on { $computer }.
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] The program that this chat comes from isn’t installed on this computer.
+            [unnamed] The program that this chat comes from isn’t installed on that computer.
+           *[other] The program that this chat comes from isn’t installed on { $computer }.
+        }
+       *[other] { $computer ->
+            [here] This chat comes from { $program }, which isn’t installed on this computer.
+            [unnamed] This chat comes from { $program }, which isn’t installed on that computer.
+           *[other] This chat comes from { $program }, which isn’t installed on { $computer }.
+        }
     }
     .help = Install it, then try again.
 
@@ -1036,6 +1068,9 @@ shared_rooms_unreachable = Shared rooms can’t reach your other computers. Post
 skill_unreadable = This skill can’t be read right now.
     .help = Try again.
 
+# CortexKit can't check the person's spending limits right now, so nothing was started.
+spending_not_checked = { -cortexkit } can’t check your spending limits right now, so nothing was started.
+    .help = Try again in a few minutes.
 # Several starts in a row failed, so it only reads. A newer version is needed; a restart alone doesn't help.
 starts_failed = { -agent-coordination } failed to start several times, so it only reads and changes nothing.
     .help = Install a newer version, or let { -cortexkit } check itself.
@@ -1128,7 +1163,10 @@ task_never_started = This task never started, because its instructions didn’t 
 task_next_message_lost = This task didn’t go on, because its next instructions didn’t arrive.
     .help = Ask its Fonso to start it again. It goes on with the work that is saved.
 
-# The program that runs the task couldn't be reached or can't do what the task needs.
+# The program that runs the task can't do what the task needs.
+task_program_too_old = The program that runs this task can’t do what the task needs.
+    .help = Update { -cortexkit }, then ask this task’s Fonso to start the task again.
+# The program that runs the task couldn't be reached.
 task_program_unreachable = The program that runs this task couldn’t be reached.
     .help = Check that it’s running, then ask this task’s Fonso to start the task again.
 

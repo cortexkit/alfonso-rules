@@ -127,7 +127,7 @@ far_text_many = { $asker ->
        *[other] Damit kann etwas auf { $home } diese Geheimnisse verwenden, bis du die Berechtigung widerrufst. Das ist mehr, als diese Anfrage gerade braucht. Widerrufen kannst du sie unter „Berechtigungen“.
     }
 }
-far_title = Gilt, bis du sie widerrufst
+far_title = Gilt, bis du die Berechtigung widerrufst
 here_away = { $home ->
     [unnamed] Der Computer ist nicht erreichbar.
    *[other] { $home } ist nicht erreichbar.
@@ -178,7 +178,7 @@ install_runs_on = { $home ->
    *[other] Läuft auf { $home }
 }
 install_says_itself = Was die Automatisierung über sich sagt
-install_text = Wenn du das erlaubst, wird diese Version der Automatisierung installiert und darf alles verwenden, was hier steht, bis sie deinstalliert wird oder sich ihre Version ändert.
+install_text = Wenn du das erlaubst, wird diese Version der Automatisierung installiert und erhält den gesamten hier aufgeführten Zugriff. Der Zugriff endet, wenn die Automatisierung deinstalliert wird oder ihre Version wechselt.
 install_title = Automatisierung „{ $flow }“ installieren?
 install_version = Version { $version }
 key_basic = Anmeldung als „{ $name }“ mit diesem Token
@@ -196,7 +196,7 @@ lasts_revoked = Bis du sie widerrufst
 lasts_until = Bis { $time }
 login_never_seen = Der Fonso sieht das Passwort nie. Der Computer gibt es in das Anmeldeformular ein.
 login_pressed = Der Fonso sieht das Passwort nie. Der Computer gibt es in das Anmeldeformular ein und schickt das Formular ab.
-login_presses = Schickt auch das Anmeldeformular ab
+login_presses = Der Computer schickt auch das Anmeldeformular ab
 neither_never_seen = Der Fonso sieht diese Geheimnisse nie.
 no_contradicts = Diese Anfrage widerspricht sich selbst, deshalb kannst du sie nicht erlauben. Lehne sie ab.
 no_fonso = In dieser Anfrage steht nicht, welcher Fonso fragt. Deshalb kannst du sie nicht erlauben.
@@ -204,7 +204,7 @@ no_hidden_value = In dieser Anfrage ist ein Wert verborgen, und { WORDS($device,
 no_more_than_shown = In dieser Anfrage steht mehr, als diese Version von Alfonso anzeigen kann. Deshalb kannst du sie hier nicht erlauben.
 no_needs_more = Für diese Anfrage ist mehr nötig als deine Genehmigung, und diese Version von Alfonso kann das nicht abfragen.
 no_newer = Für diese Anfrage ist eine neuere Version von Alfonso nötig. Aktualisiere die App oder antworte auf einem anderen Gerät.
-no_other_computer = Diese Automatisierung läuft auf einem anderen Computer. Deshalb kannst du sie hier nicht erlauben.
+no_other_computer = Diese Automatisierung ist für einen anderen Computer bestimmt. Deshalb kannst du sie hier nicht erlauben.
 no_other_vault = Diese Anfrage bezieht sich auf den Tresor eines anderen Computers. Deshalb kannst du sie nur ablehnen.
 no_request_over = Diese Anfrage ist abgelaufen. Der Fonso muss noch einmal fragen.
 no_too_many = Dafür sind { $count } Signaturen nötig. Antworte auf einem Computer.
@@ -219,7 +219,7 @@ open_settings = Einstellungen öffnen
 perm_sheet_on = Auf { $computers }
 permission_install = Diese Automatisierung installieren?
 permission_install_use = Installieren und diesen Zugriff erlauben?
-permission_keep = Diese Berechtigungen behalten?
+permission_keep = Diese Berechtigung behalten?
 permission_many = Diese { $count } Berechtigungen erlauben?
 permission_many_install = Automatisierung installieren und { $count } Berechtigungen erlauben?
 permission_many_keep = Diese { $count } Berechtigungen behalten?

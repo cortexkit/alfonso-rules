@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Achtung: unbekanntes Programm.
 
 ask_control_parts (system_reason)
-    all: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Angefordert von Alfonso
-        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Angefordert von Alfonso.
-    who program: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Achtung: unbekanntes Programm
-        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Achtung: unbekanntes Programm.
+    all: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden. Angefordert von Alfonso
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden? Angefordert von Alfonso.
+    who program: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden. Programm: „~/bin/alfonso-helper“
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden? Programm: „~/bin/alfonso-helper“.
+    who unknown: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden. Unbekanntes Programm!
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen, Einstellungen anwenden? Unbekanntes Programm!
 
 ask_delete_account (system_reason)
     all: dein CortexKit-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen
@@ -282,12 +282,12 @@ ask_repair_parts (system_reason)
         alone: Die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren? Achtung: Das will ein unbekanntes Programm.
 
 ask_rescan (system_reason)
-    all: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Angefordert von Alfonso
-        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Angefordert von Alfonso.
-    who program: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Achtung: Das will ein unbekanntes Programm
-        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Achtung: Das will ein unbekanntes Programm.
+    all: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist. Angefordert von Alfonso
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist? Angefordert von Alfonso.
+    who program: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist. Achtung: unbekanntes Programm
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist? Achtung: unbekanntes Programm.
 
 ask_restart (system_reason)
     all: „Zugangsdaten-Tresor“ neu starten. Angefordert von Alfonso

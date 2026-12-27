@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Attention : programme inconnu.
 
 ask_control_parts (system_reason)
-    all: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Demandé par Alfonso
-        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Demandé par Alfonso.
-    who program: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Programme : « ~/bin/alfonso-helper »
-        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Programme : « ~/bin/alfonso-helper ».
-    who unknown: autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit. Programme inconnu !
-        alone: Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de CortexKit ? Programme inconnu !
+    all: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Demande d’Alfonso
+        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Demande d’Alfonso.
+    who program: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Programme : « ~/bin/alfonso-helper »
+        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Programme : « ~/bin/alfonso-helper ».
+    who unknown: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Programme inconnu !
+        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Programme inconnu !
 
 ask_delete_account (system_reason)
     all: supprimer votre compte CortexKit. Une fois commencée, la suppression ne peut plus être annulée
@@ -282,12 +282,12 @@ ask_repair_parts (system_reason)
         alone: Réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit ? Attention : un programme inconnu le demande.
 
 ask_rescan (system_reason)
-    all: appliquer le fichier de réglages du service CortexKit tel qu’il est. Demandé par Alfonso
-        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Demandé par Alfonso.
-    who program: appliquer le fichier de réglages du service CortexKit tel qu’il est. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: appliquer le fichier de réglages du service CortexKit tel qu’il est. Attention : un programme inconnu le demande
-        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Attention : un programme inconnu le demande.
+    all: appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation. Demandé par Alfonso
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation ? Demandé par Alfonso.
+    who program: appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation. Programme inconnu !
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation ? Programme inconnu !
 
 ask_restart (system_reason)
     all: redémarrer « Coffre d’identifiants ». Demandé par Alfonso

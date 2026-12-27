@@ -201,7 +201,7 @@ const SETTINGS_YES: &str = "approve";
 
 /// Every member that is read here, or that is known and isn't shown. `scope`, `duration` and `argsDigest` are the asker's own
 /// data: whatever a yes allows is in the title, the prompt, the facts and the texts of the options.
-const KNOWN: [&str; 93] = [
+const KNOWN: [&str; 94] = [
     "answerSeq",
     "answerNote",
     "answeredAtMs",
@@ -296,6 +296,8 @@ const KNOWN: [&str; 93] = [
     "vaultAccess",
     "warnings",
     "withdrawnReason",
+    // The facts of the texts, for `card-words`. An app asks that crate beside this one.
+    "words",
 ];
 
 /// The id of a card, also of one that can't be read otherwise.

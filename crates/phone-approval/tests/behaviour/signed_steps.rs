@@ -31,6 +31,7 @@ fn what_this_version_declares() {
         "option-group",
         "sandbox-escape-approval",
         "sandbox-escape-always",
+        "sandbox-escape-always-label",
         "served-time",
         "transient-preview",
         "transient-preview-once",

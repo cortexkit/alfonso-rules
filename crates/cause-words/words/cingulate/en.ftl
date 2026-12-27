@@ -33,7 +33,7 @@ permissions_expired = { $count ->
 # The person took a permission back, but the part that keeps it hasn't confirmed that. Mostly it's switched off, but it can also run. $module is the name of that part.
 removals_waiting = { $count ->
         [one] You revoked a permission more than six days ago, but { $module } hasn’t confirmed it. Until it does, it may still use that permission.
-       *[other] You revoked { $count } permissions more than six days ago, but { $module } hasn’t confirmed it. Until it does, it may still use them.
+       *[other] You revoked { $count } permissions more than six days ago, but { $module } hasn’t confirmed them. Until it does, it may still use them.
     }
     .help = Start { $module }, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
 # The setting says whether everyday approvals need a tap or "Verify it's you". Without it, the careful way applies.
@@ -43,43 +43,40 @@ settings_unreadable = { -approvals } can’t read its settings. Until it can, ev
 too_many_permissions = These are too many permissions to confirm at once.
     .help = Choose fewer.
 
-# --- The approval cards that Approvals writes itself (since 0.89.0).
+# --- The approval cards that Approvals writes itself, since 0.90.0.
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_change = One of { $lead }’s workers wants to change { $path }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_change_in = One of { $lead }’s workers wants to change { $count } files or folders in { $folder }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_change_these = One of { $lead }’s workers wants to change { $count } files or folders: { $paths }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_change_unnamed_file = One of { $lead }’s workers wants to change a file, but didn’t say which one. Only allow it if you expected this.
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_read = One of { $lead }’s workers wants to read { $path }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_read_in = One of { $lead }’s workers wants to read { $count } files or folders in { $folder }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_read_these = One of { $lead }’s workers wants to read { $count } files or folders: { $paths }
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_read_unnamed_file = One of { $lead }’s workers wants to read a file, but didn’t say which one. Only allow it if you expected this.
+
+# Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
+a_worker_wants_to_run = One of { $lead }’s workers wants to run: { $command }
 
 # Label. Label of a fact: what is to be done, such as "Reads files".
 action = Action
 
-# Button. Allows it until this worker has finished its task, not longer.
-allow_changes_covered_for_worker = Allow changes to everything under “Covers” until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_changes_for_worker = Allow changes to { $file } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_changes_in_for_worker = Allow changes in { $folder } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_commands_in_for_worker = Allow commands in { $folder } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_commands_like_for_worker = Allow commands like { $pattern } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_every_command_for_worker = Allow every command until this worker ends
-
 # Button. Allows this one request.
 allow_once = Allow once
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_reading_covered_for_worker = Allow reading everything under “Covers” until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_reading_for_worker = Allow reading { $file } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_reading_in_for_worker = Allow reading in { $folder } until this worker ends
-
-# Button. Allows it until this worker has finished its task, not longer.
-allow_this_command_for_worker = Allow this command until this worker ends
 
 # Button. Allows it until the person takes it back.
 always_allow_changes = Always allow changes to { $file }
@@ -87,20 +84,8 @@ always_allow_changes = Always allow changes to { $file }
 # Button. Allows it until the person takes it back.
 always_allow_changes_covered = Always allow changes to everything under “Covers”
 
-# Button. Allows it until the person takes it back.
-always_allow_changes_in = Always allow changes in { $folder }
-
-# Button. Allows it until the person takes it back.
-always_allow_commands_in = Always allow commands in { $folder }
-
-# Button. Allows it until the person takes it back.
-always_allow_commands_like = Always allow commands like { $pattern }
-
-# Button. Allows it until the person takes it back.
-always_allow_every_command = Always allow every command
-
-# Button. Lets the programs shown on the card run outside the sandbox in this project, until the person takes it back.
-always_allow_programs = Always allow these programs for this project
+# Button. Allows changes to everything in this folder until the person takes the permission back.
+always_allow_changes_to_everything_in = Always allow changes to everything in { $folder }
 
 # Button. Allows it until the person takes it back.
 always_allow_reading = Always allow reading { $file }
@@ -108,11 +93,11 @@ always_allow_reading = Always allow reading { $file }
 # Button. Allows it until the person takes it back.
 always_allow_reading_covered = Always allow reading everything under “Covers”
 
-# Button. Allows it until the person takes it back.
-always_allow_reading_in = Always allow reading in { $folder }
+# Button. Allows reading everything in this folder until the person takes the permission back.
+always_allow_reading_everything_in = Always allow reading everything in { $folder }
 
-# Button. Allows it until the person takes it back.
-always_allow_this_command = Always allow this command
+# Button. Lets the programs shown on the card run outside the sandbox in this project, until the person takes it back.
+always_let_programs_run_outside = Always let these programs run outside the sandbox in this project
 
 # Value. Beside the label Action.
 changes_files = Changes files
@@ -132,6 +117,12 @@ do_not_allow = Don’t allow
 # Button. The command does not run.
 do_not_run = Don’t run
 
+# Value. Beside the label Covers when the pattern covers everything.
+everything = Everything
+
+# Label. Label of a fact: one or more files or folders.
+files_and_folders = Files and folders
+
 # Label. Label of a fact: a folder.
 folder = Folder
 
@@ -146,9 +137,6 @@ fonso_permission = Fonso permission
 
 # Title. Title of the card about a folder that macOS keeps closed for a program.
 macos_permission = macOS permission
-
-# Label. Label of a fact: one or more files or folders.
-paths = Paths
 
 # Sentence. The question on the card about a folder that macOS keeps closed.
 program_needs_folder = { $program } needs macOS permission to access { $folder }
@@ -168,11 +156,11 @@ run_one_command_outside_sandbox = Run one command outside the sandbox?
 # Value. Beside the label Action.
 runs_command = Runs a command
 
-# Sentence. What it means when a command runs without the limits. level is the name of the limits that would count otherwise.
-runs_outside_sandbox = { $level ->
-    [credentials] Runs outside the credentials sandbox, with full access to your logins and files.
-    [strict] Runs outside the strict sandbox, with full access to your logins and files.
-   *[standard] Runs outside the standard sandbox, with full access to your logins and files.
+# Sentence. What it means when a command runs outside the sandbox. Use the same words for the three levels as in the settings.
+runs_outside_sandbox_level = { $level ->
+    [credentials] Runs outside the “Credentials only” sandbox, with full access to your logins and files.
+    [strict] Runs outside the “Strict” sandbox, with full access to your logins and files.
+   *[standard] Runs outside the “Standard” sandbox, with full access to your logins and files.
 }
 
 # Title. Title of the same card when a quick session asks, a chat without a Fonso.
@@ -180,6 +168,24 @@ session_permission = Session permission
 
 # Label. What the card outside the sandbox is about.
 shell_command = Shell command
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_changes = Until this worker ends, allow changes to { $file }
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_changes_covered = Until this worker ends, allow changes to everything under “Covers”
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_changes_to_everything_in = Until this worker ends, allow changes to everything in { $folder }
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_reading = Until this worker ends, allow reading { $file }
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_reading_covered = Until this worker ends, allow reading everything under “Covers”
+
+# Button. Start with the time limit: this permission ends when the worker finishes, and the end of the label can be cut off on a phone.
+until_worker_ends_reading_everything_in = Until this worker ends, allow reading everything in { $folder }
 
 # Sentence. The question on the card: somebody wants to change this file or folder. With who = named, asker is its name.
 wants_to_change = { $who ->
@@ -211,14 +217,14 @@ wants_to_change_these = { $who ->
    *[unnamed] A Fonso wants to change { $count } files or folders: { $paths }
 }
 
-# Sentence. The question when the request names no file. With who = named, asker is its name.
-wants_to_change_unknown = { $who ->
+# Sentence. The question when the request names no file. The second sentence is a warning. With who = named, asker is its name.
+wants_to_change_unnamed_file = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to change a file, but didn’t say which one
-       *[other] { $asker } wants to change a file, but didn’t say which one
+        [missing] A Fonso wants to change a file, but didn’t say which one. Only allow it if you expected this.
+       *[other] { $asker } wants to change a file, but didn’t say which one. Only allow it if you expected this.
     }
-    [session] A quick session wants to change a file, but didn’t say which one
-   *[unnamed] A Fonso wants to change a file, but didn’t say which one
+    [session] A quick session wants to change a file, but didn’t say which one. Only allow it if you expected this.
+   *[unnamed] A Fonso wants to change a file, but didn’t say which one. Only allow it if you expected this.
 }
 
 # Sentence. The question on the card: somebody wants to read this file or folder. With who = named, asker is its name.
@@ -251,17 +257,17 @@ wants_to_read_these = { $who ->
    *[unnamed] A Fonso wants to read { $count } files or folders: { $paths }
 }
 
-# Sentence. The question when the request names no file. With who = named, asker is its name.
-wants_to_read_unknown = { $who ->
+# Sentence. The question when the request names no file. The second sentence is a warning. With who = named, asker is its name.
+wants_to_read_unnamed_file = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to read a file, but didn’t say which one
-       *[other] { $asker } wants to read a file, but didn’t say which one
+        [missing] A Fonso wants to read a file, but didn’t say which one. Only allow it if you expected this.
+       *[other] { $asker } wants to read a file, but didn’t say which one. Only allow it if you expected this.
     }
-    [session] A quick session wants to read a file, but didn’t say which one
-   *[unnamed] A Fonso wants to read a file, but didn’t say which one
+    [session] A quick session wants to read a file, but didn’t say which one. Only allow it if you expected this.
+   *[unnamed] A Fonso wants to read a file, but didn’t say which one. Only allow it if you expected this.
 }
 
-# Sentence. The question about a command. command stands exactly as it would run. With who = named, asker is its name.
+# Sentence. The question about a command. command stands exactly as written. With who = named, asker is its name.
 wants_to_run = { $who ->
     [named] { $asker ->
         [missing] A Fonso wants to run: { $command }
@@ -273,3 +279,86 @@ wants_to_run = { $who ->
 
 # Title. Title of the same card when a worker of a Fonso asks.
 worker_permission = Worker permission
+
+# --- Only on cards of Approvals 0.89.0. Keep them as they are.
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_changes_covered_for_worker = Allow changes to everything under “Covers” until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_changes_for_worker = Allow changes to { $file } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_changes_in_for_worker = Allow changes in { $folder } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_commands_in_for_worker = Allow commands in { $folder } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_commands_like_for_worker = Allow commands like { $pattern } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_every_command_for_worker = Allow every command until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_reading_covered_for_worker = Allow reading everything under “Covers” until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_reading_for_worker = Allow reading { $file } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_reading_in_for_worker = Allow reading in { $folder } until this worker ends
+
+# Button. Allows it until this worker has finished its task, not longer.
+allow_this_command_for_worker = Allow this command until this worker ends
+
+# Button. Allows it until the person takes it back.
+always_allow_changes_in = Always allow changes in { $folder }
+
+# Button. Allows it until the person takes it back.
+always_allow_commands_in = Always allow commands in { $folder }
+
+# Button. Allows it until the person takes it back.
+always_allow_commands_like = Always allow commands like { $pattern }
+
+# Button. Allows it until the person takes it back.
+always_allow_every_command = Always allow every command
+
+# Button. Lets the programs shown on the card run outside the sandbox in this project, until the person takes it back.
+always_allow_programs = Always allow these programs for this project
+
+# Button. Allows it until the person takes it back.
+always_allow_reading_in = Always allow reading in { $folder }
+
+# Button. Allows it until the person takes it back.
+always_allow_this_command = Always allow this command
+
+# Label. Label of a fact: one or more files or folders.
+paths = Paths
+
+# Sentence. What it means when a command runs without the limits. level is the name of the limits that would count otherwise.
+runs_outside_sandbox = { $level ->
+    [credentials] Runs outside the credentials sandbox, with full access to your logins and files.
+    [strict] Runs outside the strict sandbox, with full access to your logins and files.
+   *[standard] Runs outside the standard sandbox, with full access to your logins and files.
+}
+
+# Sentence. The question when the request names no file. With who = named, asker is its name.
+wants_to_change_unknown = { $who ->
+    [named] { $asker ->
+        [missing] A Fonso wants to change a file, but didn’t say which one
+       *[other] { $asker } wants to change a file, but didn’t say which one
+    }
+    [session] A quick session wants to change a file, but didn’t say which one
+   *[unnamed] A Fonso wants to change a file, but didn’t say which one
+}
+
+# Sentence. The question when the request names no file. With who = named, asker is its name.
+wants_to_read_unknown = { $who ->
+    [named] { $asker ->
+        [missing] A Fonso wants to read a file, but didn’t say which one
+       *[other] { $asker } wants to read a file, but didn’t say which one
+    }
+    [session] A quick session wants to read a file, but didn’t say which one
+   *[unnamed] A Fonso wants to read a file, but didn’t say which one
+}

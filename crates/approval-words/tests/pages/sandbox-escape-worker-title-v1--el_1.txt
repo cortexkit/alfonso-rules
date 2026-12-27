@@ -9,7 +9,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>

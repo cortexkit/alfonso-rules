@@ -434,7 +434,7 @@ no_needs_more = This request needs something besides your approval, and this ver
 no_newer = This request needs a newer version of Alfonso. Update the app, or answer it on another device.
 
 # Decline-only reason for a flow set to run on another computer. It cannot be approved from here; it was not installed there by this request.
-no_other_computer = This flow runs on another computer, so it can’t be allowed here.
+no_other_computer = This flow is set to run on another computer, so it can’t be allowed here.
 
 # Decline-only reason when the request names another computer’s vault. Do not confuse this with the flow’s running location.
 no_other_vault = This request names the vault of another computer, so you can only decline it.
@@ -485,9 +485,9 @@ permission_install = Install this?
 # Same short question when a yes installs the flow and gives the access on the card, not installation alone.
 permission_install_use = Install and allow this access?
 
-# Question on the card and in the system check to retain permissions already present.
-# “These” are the permissions listed, not new access and not access beyond that list.
-permission_keep = Keep these permissions?
+# Question on the card and in the system check to retain one permission that is already there.
+# “This” is the permission shown, not new access and not access beyond it.
+permission_keep = Keep this permission?
 
 # Question on the card and in the system check to grant the listed permissions.
 # $count: number of permissions, e.g. 2. Unlike “Keep…”, they are being allowed, not merely retained.

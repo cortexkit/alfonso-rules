@@ -1006,8 +1006,18 @@ fn limit(lang: Language, section: &Section) -> Sentence {
 fn section(lang: Language, choosing: &Choosing) -> SectionWords {
     let section = &choosing.section;
     let limit = limit(lang, section);
+    // The card has the word for one thing in English only. Those that are known have a sentence of their own in every language.
+    let known = match (section.item_noun.as_deref(), section.max == 1) {
+        (Some("mailbox"), true) => Some(w::What::OneMailbox),
+        (Some("mailbox"), false) => Some(w::What::SomeMailboxes),
+        (Some("calendar"), true) => Some(w::What::OneCalendar),
+        (Some("calendar"), false) => Some(w::What::SomeCalendars),
+        _ => None,
+    };
     let missing = (!choosing.fits).then(|| {
-        if let Some(noun) = name(section.item_noun.as_deref(), Of::Other, None) {
+        if let Some(known) = known {
+            w::approval::pick_first_known(lang, known)
+        } else if let Some(noun) = name(section.item_noun.as_deref(), Of::Other, None) {
             render1(
                 lang,
                 if section.max == 1 {

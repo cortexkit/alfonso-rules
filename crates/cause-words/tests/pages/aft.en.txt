@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: Allow for 2 hour
+    hours 0: Allow for 0 hour
+    hours 1: Allow for 1 hour
+    hours 5: Allow for 5 hour
+    hours 1000000: Allow for 1000000 hour
+
+local_secret_allow_once (button)
+    all: Allow once
+
+local_secret_allow_session (button)
+    all: Allow for this session
+
+local_secret_command (label)
+    all: Command
+
+local_secret_decline (button)
+    all: Decline
+
+local_secret_expects (label)
+    all: The Fonso expects
+
+local_secret_folder (label)
+    all: Folder
+
+local_secret_git_fetch_prompt (sentence)
+    all: Let git fetch from model.json with your saved credentials?
+
+local_secret_git_fetch_title (title)
+    all: Allow git fetch
+
+local_secret_git_how (label)
+    all: How it works
+
+local_secret_git_push_prompt (sentence)
+    all: Let git push to model.json with your saved credentials?
+
+local_secret_git_push_title (title)
+    all: Allow git push
+
+local_secret_git_token (value)
+    all: Git never sees the token. AFT adds your saved sign-in only to requests to model.json.
+
+local_secret_purpose (label)
+    all: The Fonso says
+
+local_secret_send (button)
+    all: Send
+
+local_secret_ssh_allows (label)
+    all: What it allows
+
+local_secret_ssh_passphrase (label)
+    all: Passphrase for key model.json
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: AFT unlocks the key itself; ssh never sees the passphrase. A login gives the Fonso a shell on model.json as model.json.
+
+local_secret_ssh_passphrase_title (title)
+    all: Type the passphrase for model.json to log in to model.json@model.json?
+
+local_secret_ssh_prompt (sentence)
+    all: Use your ssh key to log in to model.json@model.json?
+
+local_secret_ssh_shell (value)
+    all: A login gives the Fonso a shell on model.json as model.json.
+
+local_secret_ssh_title (title)
+    all: Allow ssh login
+
+local_secret_sudo_password (label)
+    all: Password for model.json on model.json
+
+local_secret_sudo_prompt (sentence)
+    all: Runs as root, outside AFT’s sandbox.
+
+local_secret_sudo_title (title)
+    all: Type the password for sudo on model.json?
+
+local_secret_undoable (label)
+    all: The Fonso says it can be undone
+
+local_secret_undoable_no (value)
+    all: no
+
+local_secret_undoable_unknown (value)
+    all: unknown
+
+local_secret_undoable_yes (value)
+    all: yes
+
+permission_bash (sentence)
+    all: bash command requires permission
+
+permission_macos_steps (sentence)
+    all: System Settings → Privacy & Security → Files and Folders: allow model.json access to this folder, then retry.
+
+permission_read_file (sentence)
+    all: Covers reading this file only.
+
+permission_read_tree (sentence)
+    all: Covers reading everything in this folder, except places that are always closed, such as saved logins.
+
+permission_remote_read (sentence)
+    all: model.json on model.json wants to read files in model.json.
+
+permission_remote_write (sentence)
+    all: model.json on model.json wants to read and edit files in model.json.
+
+permission_write_file (sentence)
+    all: Covers reading and changing this file only.
+
+permission_write_tree (sentence)
+    all: Covers reading and changing everything in this folder, except places that are always closed, such as saved logins.
+

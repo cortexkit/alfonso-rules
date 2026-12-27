@@ -85,9 +85,9 @@ details = Details
 entry_added = Neu
 entry_changed = Geändert
 entry_removed = Entfernt
-escape_keeps_running = Läuft auch nach deiner Antwort weiter.
+escape_keeps_running = Läuft im Hintergrund weiter, wenn du es erlaubst.
 escape_lookalikes = Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ tippst.
-escape_lookalikes_always = Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ oder „Immer erlauben“ tippst.
+escape_lookalikes_always = Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ oder „Immer erlauben …“ tippst.
 escape_lookalikes_only = Unterstrichene Zeichen können wie andere Zeichen aussehen.
 escape_title = Einen Befehl außerhalb der Sandbox ausführen?
 escape_warning = Läuft außerhalb der Sandbox, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
@@ -105,11 +105,11 @@ field_type_first = Gib es zuerst ein.
 field_type_here = Hier eingeben
 install_you_allow = Was du erlaubst
 line_changed = Die Anfrage hat sich geändert. Prüfe sie noch einmal.
-line_choice_gone = Diese Anfrage hat sich geändert, während du ausgewählt hast. „{ $choice }“ gibt es nicht mehr; der Rest bleibt ausgewählt.
-line_choices_gone = Diese Anfrage hat sich geändert, während du ausgewählt hast. { $choices } gibt es nicht mehr; der Rest bleibt ausgewählt.
+line_choice_gone = Diese Anfrage hat sich geändert, während du ausgewählt hast. „{ $choice }“ steht nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
+line_choices_gone = Diese Anfrage hat sich geändert, während du ausgewählt hast. { $choices } stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
 line_choices_gone_unnamed = { $count ->
-    [one] Diese Anfrage hat sich geändert, während du ausgewählt hast. Einen der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
-   *[other] Diese Anfrage hat sich geändert, während du ausgewählt hast. { $count } der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
+    [one] Diese Anfrage hat sich geändert, während du ausgewählt hast. Ein ausgewählter Eintrag steht nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
+   *[other] Diese Anfrage hat sich geändert, während du ausgewählt hast. { $count } ausgewählte Einträge stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
 }
 line_confirmation_now_needed = Es wurde nichts genehmigt. Für diese Anfrage musst du jetzt bestätigen, dass du es bist.
 line_key_gone = { $device ->
@@ -126,7 +126,7 @@ line_not_sent = { $home ->
     [unnamed] Es wurde nichts gesendet. Der Computer war nicht erreichbar.
    *[other] Es wurde nichts gesendet. { $home } war nicht erreichbar.
 }
-line_nothing_approved = Es wurde nichts genehmigt, weil nicht bestätigt wurde, dass du es bist.
+line_nothing_approved = Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
 line_phone_not_accepted = { $home ->
     [unnamed] { WORDS($device, -this-device-first) } kann keine Anfragen auf dem Computer beantworten.
    *[other] { WORDS($device, -this-device-first) } kann keine Anfragen auf { $home } beantworten.
@@ -185,9 +185,15 @@ pick_at_least = Wähle mindestens { $minimum }
 pick_between = Wähle { $minimum } bis { $maximum }
 pick_exactly = Wähle { $count }
 pick_first_in = Wähle zuerst in „{ $section }“ etwas aus.
+pick_first_known = { $what ->
+    [one_mailbox] Wähle zuerst ein Postfach aus.
+    [some_mailboxes] Wähle zuerst mindestens ein Postfach aus.
+    [one_calendar] Wähle zuerst einen Kalender aus.
+   *[some_calendars] Wähle zuerst mindestens einen Kalender aus.
+}
 pick_first_one = Wähle zuerst eins aus: { $noun }.
 pick_first_some = Wähle zuerst mindestens eins aus: { $noun }.
-pick_more = Und noch { $count }, aber nur mit allem zusammen.
+pick_more = Und noch { $count }, aber nur, wenn du alles erlaubst.
 pick_more_mailboxes = { $count ->
     [one] 1 weiteres Postfach, nur mit dem ganzen Konto.
    *[other] { $count } weitere Postfächer, nur mit dem ganzen Konto.
@@ -207,8 +213,8 @@ pick_one_or_two = Wähle 1 oder 2
 pick_stays_out = Nur dabei, wenn du es auswählst
 pick_too_many = Einzeln kannst du höchstens { $maximum } auswählen.
 pick_up_to = Wähle höchstens { $maximum }
-programs_ask = Immer erlauben: diese Programme für dieses Projekt?
-programs_ask_worktrees = Immer erlauben: diese Programme für dieses Projekt und seine anderen Arbeitskopien?
+programs_ask = Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt?
+programs_ask_worktrees = Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt und seinen anderen Arbeitskopien?
 programs_from_now_on = Von jetzt an
 programs_hidden = Diese Programme oder Ordner enthalten Zeichen, die { WORDS($device, -this-device) } nicht anzeigen kann. Deshalb kannst du sie von hier aus nicht erlauben.
 programs_not_plain = Diese Programme oder Ordner sind nicht als einfache Pfade angegeben. Deshalb kannst du sie von hier aus nicht erlauben.
@@ -221,18 +227,18 @@ quoted = „{ $text }“
 request_calls_itself = Die Anfrage nennt sich selbst „{ $name }“.
 send_answer_again = Antwort erneut senden
 settings_expired = Diese Anfrage ist ohne Antwort zu Ende gegangen
-settings_keep = Bisher genehmigte behalten
-settings_still_wait = Die Änderungen warten weiter, und dafür kommt eine neue Anfrage.
+settings_keep = Bisher genehmigte Einstellungen behalten
+settings_still_wait = Die Änderungen sind noch nicht in Kraft. Dafür kommt eine neue Anfrage.
 settings_undo = { $count ->
     [one] Änderung zurücknehmen
    *[other] Änderungen zurücknehmen
 }
-sign_in_button_there = Die Taste dafür ist dort in Alfonso, auf dieser Karte.
+sign_in_button_there = Die Schaltfläche zum Anmelden findest du dort auf dieser Karte in Alfonso.
 source_in = Quellcode ({ $programming_language })
 text_changed = Der Text hat sich geändert. Lies ihn noch einmal.
 text_not_opened = Der Text konnte nicht geöffnet werden.
 text_opening = Wird geöffnet…
-text_scroll = Zum Erlauben nach unten scrollen
+text_scroll = Zum Erlauben bis ans Ende scrollen
 text_shown_here = { $label } · Nur hier zu sehen
 ticks_not_read = Es konnte nicht gelesen werden, was das erlaubt. Versuch es noch einmal.
 ticks_reading = Es wird gelesen, was das erlaubt…

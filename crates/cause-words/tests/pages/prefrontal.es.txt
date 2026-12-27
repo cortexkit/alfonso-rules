@@ -31,7 +31,13 @@ automation_change_open
         help: Vuelve a mirar en un momento.
 
 automation_conflict
-    all: Una automatización está en pausa porque dos de sus versiones se contradicen.
+    all: a.txt, b.txt y c.txt están en pausa porque dos versiones de cada una se contradicen.
+    automations 1 of 1: a.txt está en pausa porque dos de sus versiones se contradicen.
+    automations 2 of 2: a.txt y b.txt están en pausa porque dos versiones de cada una se contradicen.
+    automations 2 of 3: a.txt, b.txt y 1 más están en pausa porque dos versiones de cada una se contradicen.
+    automations 2 of 7: a.txt, b.txt y 5 más están en pausa porque dos versiones de cada una se contradicen.
+    automations 2 of 1000002: a.txt, b.txt y 1000000 más están en pausa porque dos versiones de cada una se contradicen.
+    without automations: Una automatización está en pausa porque dos de sus versiones se contradicen.
 
 automation_needs_own_change
     all: Esta automatización no se puede activar junto con otros cambios.
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: Lo que instala esta «persona» ha cambiado, así que no se contrató a nadie.
+        help: Pídele a Lark que te vuelva a proponer la contratación para ver qué hay de nuevo.
+    by without a name: Lo que instala esta «persona» ha cambiado, así que no se contrató a nadie.
         help: Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
 
 hire_install_expired
     all: Esta contratación esperó demasiado, así que no se contrató a nadie.
+        help: Pídele a Lark que te la vuelva a proponer.
+    by without a name: Esta contratación esperó demasiado, así que no se contrató a nadie.
         help: Pide que te la vuelvan a proponer.
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: Esta «persona» cambió después de proponerse la contratación, así que no se contrató a nadie.
+        help: Pídele a Lark que te la vuelva a proponer para ver la versión nueva.
+    by without a name: Esta «persona» cambió después de proponerse la contratación, así que no se contrató a nadie.
         help: Pide que te la vuelvan a proponer para ver la versión nueva.
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: Elige otro proyecto u otro espacio de trabajo.
 
 hire_program_busy
-    all: El programa con el que funciona el chat de este Fonso está ocupado.
+    all: Claude Code, el programa con el que funciona el chat de este Fonso, está ocupado.
         help: Se volverá a intentar automáticamente.
-    again no: El programa con el que funciona el chat de este Fonso está ocupado.
+    again no: Claude Code, el programa con el que funciona el chat de este Fonso, está ocupado.
         help: Jubila a este Fonso y contrata uno nuevo.
+    program without a name: newer-than-this, el programa con el que funciona el chat de este Fonso, está ocupado.
+        help: Se volverá a intentar automáticamente.
+    without program: El programa con el que funciona el chat de este Fonso está ocupado.
+        help: Se volverá a intentar automáticamente.
 
 hire_program_too_old
-    all: El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+    all: Claude Code, el programa con el que funciona el chat de este Fonso, no puede empezar chats nuevos.
         help: Instala las actualizaciones. Después se volverá a intentar automáticamente.
-    again no: El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+    again no: Claude Code, el programa con el que funciona el chat de este Fonso, no puede empezar chats nuevos.
         help: Instala las actualizaciones. Después, jubila a este Fonso y contrata uno nuevo.
+    program without a name: newer-than-this, el programa con el que funciona el chat de este Fonso, no puede empezar chats nuevos.
+        help: Instala las actualizaciones. Después se volverá a intentar automáticamente.
+    without program: El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+        help: Instala las actualizaciones. Después se volverá a intentar automáticamente.
 
 hire_program_unreachable
-    all: El programa con el que funciona el chat de este Fonso no responde.
+    all: Claude Code, el programa con el que funciona el chat de este Fonso, no responde.
         help: Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
-    again no: El programa con el que funciona el chat de este Fonso no responde.
+    again no: Claude Code, el programa con el que funciona el chat de este Fonso, no responde.
         help: Jubila a este Fonso y contrata uno nuevo.
+    program without a name: newer-than-this, el programa con el que funciona el chat de este Fonso, no responde.
+        help: Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
+    without program: El programa con el que funciona el chat de este Fonso no responde.
+        help: Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
 
 hire_proposal_closed
     all: Esta propuesta ya no está abierta.
@@ -389,11 +413,15 @@ import_persona_refused
         help: Vuelve a intentarlo. Si la importación se detiene otra vez, actualiza CortexKit.
 
 import_program_missing
-    all: El programa del que viene este chat no está instalado en este equipo.
+    all: Este chat viene de Claude Code, que no está instalado en este equipo.
         help: Instálalo y vuelve a intentarlo.
-    on studio: El programa del que viene este chat no está instalado en studio.
+    on studio: Este chat viene de Claude Code, que no está instalado en studio.
         help: Instálalo y vuelve a intentarlo.
-    on one without a name: El programa del que viene este chat no está instalado en ese equipo.
+    on one without a name: Este chat viene de Claude Code, que no está instalado en ese equipo.
+        help: Instálalo y vuelve a intentarlo.
+    program without a name: Este chat viene de newer-than-this, que no está instalado en este equipo.
+        help: Instálalo y vuelve a intentarlo.
+    without program: El programa del que viene este chat no está instalado en este equipo.
         help: Instálalo y vuelve a intentarlo.
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: Ahora mismo no se puede leer esta habilidad.
         help: Vuelve a intentarlo.
 
+spending_not_checked
+    all: CortexKit no puede comprobar tus límites de gasto en este momento, así que no se inició nada.
+        help: Vuelve a intentarlo en unos minutos.
+
 starts_failed
     all: «Coordinación de agentes» no pudo iniciarse bien varias veces, así que solo lee y no cambia nada.
         help: Instala una versión más reciente o deja que CortexKit se revise a sí mismo.
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: Esta tarea no siguió porque no llegaron sus siguientes instrucciones.
         help: Pídele a su Fonso que la vuelva a iniciar. Seguirá con el trabajo que está guardado.
+
+task_program_too_old
+    all: El programa que ejecuta esta tarea no puede hacer lo que la tarea necesita.
+        help: Actualiza CortexKit y pídele después al Fonso de la tarea que la vuelva a iniciar.
 
 task_program_unreachable
     all: No se pudo conectar con el programa que ejecuta esta tarea.

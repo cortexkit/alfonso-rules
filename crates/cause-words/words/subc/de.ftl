@@ -171,20 +171,20 @@ ask_change_level = { $from ->
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_control_parts = bis zu 30 Minuten erlauben: Teile von { -cortexkit } stoppen, starten, neu starten, ersetzen. { $who ->
+ask_control_parts = bis zu 30 min erlauben: Teile von { -cortexkit } stoppen, starten, ersetzen, Einstellungen anwenden. { $who ->
         [alfonso] Angefordert von Alfonso
-        [unknown] Achtung: unbekanntes Programm
+        [unknown] Unbekanntes Programm!
        *[program] { $program ->
-            [missing] Achtung: unbekanntes Programm
-           *[other] Angefordert vom Programm „{ $program }“
+            [missing] Unbekanntes Programm!
+           *[other] Programm: „{ $program }“
         }
     }
-    .alone = Bis zu 30 Minuten erlauben: Teile von { -cortexkit } stoppen, starten, neu starten, ersetzen? { $who ->
+    .alone = Bis zu 30 min erlauben: Teile von { -cortexkit } stoppen, starten, ersetzen, Einstellungen anwenden? { $who ->
         [alfonso] Angefordert von Alfonso.
-        [unknown] Achtung: unbekanntes Programm.
+        [unknown] Unbekanntes Programm!
        *[program] { $program ->
-            [missing] Achtung: unbekanntes Programm.
-           *[other] Angefordert vom Programm „{ $program }“.
+            [missing] Unbekanntes Programm!
+           *[other] Programm: „{ $program }“.
         }
     }
 ask_delete_account = dein { -cortexkit }-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen
@@ -317,19 +317,19 @@ ask_repair_parts = die Einträge für { WORDS($parts, -cortexkit-part) } in den 
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_rescan = die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie jetzt ist. { $who ->
+ask_rescan = die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie beim Bestätigen ist. { $who ->
         [alfonso] Angefordert von Alfonso
-        [unknown] Achtung: Das will ein unbekanntes Programm
+        [unknown] Achtung: unbekanntes Programm
        *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm
+            [missing] Achtung: unbekanntes Programm
            *[other] Angefordert vom Programm „{ $program }“
         }
     }
-    .alone = Die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie jetzt ist? { $who ->
+    .alone = Die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie beim Bestätigen ist? { $who ->
         [alfonso] Angefordert von Alfonso.
-        [unknown] Achtung: Das will ein unbekanntes Programm.
+        [unknown] Achtung: unbekanntes Programm.
        *[program] { $program ->
-            [missing] Achtung: Das will ein unbekanntes Programm.
+            [missing] Achtung: unbekanntes Programm.
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }

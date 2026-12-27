@@ -234,15 +234,15 @@ entry_changed = Changed
 # Badge for an entry present only in the earlier version.
 entry_removed = Removed
 
-# Note on the command card when the command may continue after the person answers. “It” is the command.
-escape_keeps_running = Keeps running after you answer.
+# Note on the command card when the command is to run in the background. “It” is the command. A no doesn’t start it.
+escape_keeps_running = If allowed, it keeps running in the background.
 
 # Warning above underlined, confusable characters in a command or other request text. Do not call them definitely deceptive.
 # This form is used when the only supported run button is Run once.
 escape_lookalikes = Underlined characters can look like other characters. Check them before you tap Run once.
 
 # Mention both buttons when the card also offers a lasting exception.
-escape_lookalikes_always = Underlined characters can look like other characters. Check them before you tap Run once or Always allow.
+escape_lookalikes_always = Underlined characters can look like other characters. Check them before you tap Run once or Always let.
 
 # Only the warning about the characters, when the app cannot point to a Run once button.
 escape_lookalikes_only = Underlined characters can look like other characters.
@@ -299,7 +299,7 @@ line_choices_gone_unnamed = { $count ->
 }
 
 # Status after a yes that could not be applied because the current card requires an identity check. Nothing was approved.
-line_confirmation_now_needed = Nothing was approved. This request now needs your confirmation.
+line_confirmation_now_needed = Nothing was approved. This request now needs you to verify it’s you.
 
 # After a failed identity check when this device’s approval key is unusable. $device: e.g. Android phone or iPhone.
 # Only Android is known to have removed the key; do not say an iPhone deleted it.
@@ -482,15 +482,23 @@ pick_exactly = Choose { $count }
 # Hint on a section that depends on a selection in another section. $section: quoted name of that section, e.g. “Accounts”.
 pick_first_in = Choose in “{ $section }” first.
 
-# Same hint when a named item type must be chosen first. $noun: card’s singular item label, e.g. mailbox.
+# The same hint for a type of item that every language has a word for. $what: which one, and whether one or at least one of it is needed.
+pick_first_known = { $what ->
+    [one_mailbox] Choose one mailbox first.
+    [some_mailboxes] Choose at least one mailbox first.
+    [one_calendar] Choose one calendar first.
+   *[some_calendars] Choose at least one calendar first.
+}
+
+# Same hint for any other type of item. $noun: card’s singular item label, in English, e.g. folder.
 pick_first_one = Choose one { $noun } first.
 
-# Use when one or more of that item type are required first. $noun: e.g. mailbox.
+# Use when one or more of that item type are required first. $noun: e.g. folder.
 pick_first_some = Choose at least one { $noun } first.
 
 # Row saying some items are not listed individually. $count: number omitted, e.g. 3.
 # Those extra items are included only when allowing the entire group, not when ticking listed items.
-pick_more = { $count } more, only with all of it.
+pick_more = { $count } more, only if you allow all of it.
 
 # Same for a mail account. $count: number of unlisted mailboxes, e.g. 3; only whole-account access covers them.
 pick_more_mailboxes = { $count ->
@@ -533,10 +541,10 @@ pick_too_many = At most { $maximum } can be ticked one by one.
 pick_up_to = Choose up to { $maximum }
 
 # Short question in the system check for a lasting exception for the listed programs in one project. Not Run once.
-programs_ask = Always allow these programs for this project?
+programs_ask = Always let these programs run outside the sandbox in this project?
 
 # Same question when the exception also reaches the project’s other working copies.
-programs_ask_worktrees = Always allow these programs for this project and its other worktrees?
+programs_ask_worktrees = Always let these programs run outside the sandbox in this project and its other worktrees?
 
 # Heading over what a lasting exception for commands would allow, not a statement that it has been granted.
 programs_from_now_on = From now on

@@ -1,0 +1,246 @@
+=== git-fetch
+
+Allow git fetch
+
+Let git fetch from git.example.com/cedar/orchard with your saved credentials?
+
+git.example.com/cedar/orchard
+
+    How it works | Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com.
+    Command | git fetch origin
+    Folder | /example/orchard
+    The Fonso says | Get the newest harvest list.
+
+[ Allow once ]
+[ Allow for 1 hour ]
+[ Allow for this session ]
+[ Decline ]
+
+
+=== git-push
+
+Allow git push
+
+Let git push to git.example.com/cedar/orchard with your saved credentials?
+
+git.example.com/cedar/orchard
+
+    How it works | Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com.
+    Command | git push origin main
+    Folder | /example/orchard
+    The Fonso says | Bring the harvest list up to date.
+
+[ Allow once ]
+[ Allow for 8 hour ]
+[ Allow for this session ]
+[ Decline ]
+
+
+=== ssh-login
+
+Allow ssh login
+
+Use your ssh key to log in to willow@build.example.com?
+
+willow@build.example.com
+
+    What it allows | A login gives the Fonso a shell on build.example.com as willow.
+    Command | ssh willow@build.example.com
+    Folder | /example/orchard
+
+[ Allow once ]
+[ Allow for 1 hour ]
+[ Allow for this session ]
+[ Decline ]
+
+
+=== ssh-passphrase
+
+Type the passphrase for /example/keys/id_orchard to log in to willow@build.example.com?
+
+AFT unlocks the key itself; ssh never sees the passphrase. A login gives the Fonso a shell on build.example.com as willow.
+
+willow@build.example.com
+
+    Command | ssh willow@build.example.com
+    Folder | /example/orchard
+    Passphrase for key /example/keys/id_orchard | ________
+
+[ Send ]
+[ Decline ]
+
+
+=== sudo-undoable-yes
+
+Type the password for sudo on studio?
+
+Runs as root, outside AFT’s sandbox.
+
+studio
+
+    Command | sudo systemctl stop press
+    Folder | /example/orchard
+    The Fonso says | Stop the old press before the update.
+    The Fonso expects | The press stops and can be started again.
+    The Fonso says it can be undone | yes
+    Password for willow on studio | ________
+
+[ Send ]
+[ Decline ]
+
+
+=== sudo-undoable-no
+
+Type the password for sudo on studio?
+
+Runs as root, outside AFT’s sandbox.
+
+studio
+
+    Command | sudo rm -r /example/old-press
+    Folder | /example/orchard
+    The Fonso says | Free the space of the old press.
+    The Fonso expects | The folder of the old press is gone.
+    The Fonso says it can be undone | no
+    Password for willow on studio | ________
+
+[ Send ]
+[ Decline ]
+
+
+=== sudo-undoable-unknown
+
+Type the password for sudo on studio?
+
+Runs as root, outside AFT’s sandbox.
+
+studio
+
+    Command | sudo ./install.sh
+    Folder | /example/orchard
+    The Fonso says | Install the new press.
+    The Fonso expects | The new press starts with the computer.
+    The Fonso says it can be undone | unknown
+    Password for willow on studio | ________
+
+[ Send ]
+[ Decline ]
+
+
+=== read-one-file
+
+Fonso permission
+
+Cedar wants to read /example/orchard/plan.md
+
+    Action | Reads files
+    Paths | /example/orchard/plan.md
+    Reason | Covers reading this file only.
+
+[ Allow once ]
+[ Always allow reading plan.md ]
+[ Don’t allow ]
+
+
+=== read-a-folder
+
+Fonso permission
+
+Cedar wants to read /example/orchard
+
+    Action | Reads files
+    Paths | /example/orchard
+    Reason | Covers reading everything in this folder, except places that are always closed, such as saved logins.
+
+[ Allow once ]
+[ Always allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== read-from-another-computer
+
+Fonso permission
+
+Juniper wants to read /example/orchard
+
+    Action | Reads files
+    Paths | /example/orchard
+    Reason | Juniper on attic wants to read files in /example/orchard.
+
+[ Allow once ]
+[ Always allow reading everything in orchard ]
+[ Don’t allow ]
+
+
+=== write-one-file
+
+Fonso permission
+
+Cedar wants to change /example/orchard/plan.md
+
+    Action | Changes files
+    Paths | /example/orchard/plan.md
+    Reason | Covers reading and changing this file only.
+
+[ Allow once ]
+[ Always allow changes to plan.md ]
+[ Don’t allow ]
+
+
+=== write-a-folder
+
+Fonso permission
+
+Cedar wants to change /example/orchard
+
+    Action | Changes files
+    Paths | /example/orchard
+    Reason | Covers reading and changing everything in this folder, except places that are always closed, such as saved logins.
+
+[ Allow once ]
+[ Always allow changes to everything in orchard ]
+[ Don’t allow ]
+
+
+=== write-from-another-computer
+
+Fonso permission
+
+Juniper wants to change /example/orchard
+
+    Action | Changes files
+    Paths | /example/orchard
+    Reason | Juniper on attic wants to read and edit files in /example/orchard.
+
+[ Allow once ]
+[ Always allow changes to everything in orchard ]
+[ Don’t allow ]
+
+
+=== run-a-command
+
+Fonso permission
+
+Cedar wants to run: ls
+
+    Action | Runs a command
+    Folder | /example/orchard
+    Command | ls
+    Reason | bash command requires permission
+
+[ Allow once ]
+[ Always allow this command ]
+[ Don’t allow ]
+
+
+=== macos-folder
+
+macOS permission
+
+Cedar Sync needs macOS permission to access /example/orchard
+
+    Folder | /example/orchard
+    Reason | System Settings → Privacy & Security → Files and Folders: allow Cedar Sync access to this folder, then retry.
+
+
+

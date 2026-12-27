@@ -238,9 +238,9 @@ fn is_han(ch: char) -> bool {
     matches!(ch, '\u{3400}'..='\u{4dbf}' | '\u{4e00}'..='\u{9fff}' | '\u{f900}'..='\u{faff}' | '\u{20000}'..='\u{3ffff}')
 }
 
-/// A letter or number of a script that is written with spaces.
+/// A letter or number of a script that is written with spaces, or a sign that a path or an address begins with.
 fn is_latin_like(ch: char) -> bool {
-    ch.is_alphanumeric()
+    (ch.is_alphanumeric() || matches!(ch, '/' | '~' | '.' | '@' | '\\'))
         && !is_han(ch)
         && !matches!(ch, '\u{3040}'..='\u{30ff}' | '\u{ac00}'..='\u{d7af}')
 }

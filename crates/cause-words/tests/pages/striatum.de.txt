@@ -5,8 +5,8 @@ account_check_pending
         help: Versuch es gleich noch einmal.
 
 account_choice_changed
-    all: Dafür konnte gerade kein Konto gewählt werden. Der Fehler liegt bei uns, nicht bei dir.
-        help: Versuch es noch einmal.
+    all: Die Kontoauswahl für diesen Chat gilt nicht mehr.
+        help: Das Programm, das angefragt hat, muss noch einmal ein Konto wählen.
 
 account_lists_differ
     all: Es gibt kein Konto, das sowohl in den Einstellungen von „KI-Modell-Routing“ als auch für das zuständige Programm erlaubt ist.
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: Es gibt kein Modell mit dem Namen, der dafür gewählt wurde.
         help: Wähle ein anderes Modell.
-    field pin_slot: Die gespeicherte Modellauswahl dafür ist nicht zu finden.
+    field pin_slot: Die Modellauswahl dafür ist nicht verfügbar.
         help: Wähle in den Einstellungen von „KI-Modell-Routing“ noch einmal ein Modell.
     without field: Das Modell, das dafür gewählt wurde, kann nicht verwendet werden.
         help: Wähle ein anderes Modell.
@@ -248,28 +248,28 @@ prices_pending
         help: Versuch es gleich noch einmal.
 
 program_disabled
-    all: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+    all: Das Programm dafür ist auf diesem Computer ausgeschaltet.
         help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
-    on studio: Das gewählte Programm ist auf studio ausgeschaltet.
+    on studio: Das Programm dafür ist auf studio ausgeschaltet.
         help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
-    on one without a name: Das gewählte Programm ist auf dem Computer ausgeschaltet.
+    on one without a name: Das Programm dafür ist auf dem Computer ausgeschaltet.
         help: Schalte es in den Einstellungen von „Zugangsdaten-Tresor“ ein oder wähle ein anderes Programm.
-    module without a name: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+    module without a name: Das Programm dafür ist auf diesem Computer ausgeschaltet.
         help: Schalte es in den Einstellungen von „newer-than-this“ ein oder wähle ein anderes Programm.
-    without module: Das gewählte Programm ist auf diesem Computer ausgeschaltet.
+    without module: Das Programm dafür ist auf diesem Computer ausgeschaltet.
         help: Schalte es ein oder wähle ein anderes Programm.
 
 program_missing
-    all: Das gewählte Programm ist auf diesem Computer nicht installiert.
+    all: Das Programm dafür ist auf diesem Computer nicht installiert.
         help: Installiere es oder wähle ein anderes Programm.
-    on studio: Das gewählte Programm ist auf studio nicht installiert.
+    on studio: Das Programm dafür ist auf studio nicht installiert.
         help: Installiere es oder wähle ein anderes Programm.
-    on one without a name: Das gewählte Programm ist auf dem Computer nicht installiert.
+    on one without a name: Das Programm dafür ist auf dem Computer nicht installiert.
         help: Installiere es oder wähle ein anderes Programm.
 
 prompt_too_large
-    all: Das ist zu lang für alle Modelle, die gerade verwendet werden können.
-        help: Kürze es oder wähle ein Modell, das mehr lesen kann.
+    all: Die Modelle, die gerade verwendet werden können, haben nicht genug Platz für diese Anfrage.
+        help: Wähle ein Modell, das mehr lesen kann. Wenn deine Nachricht lang ist, kann es auch helfen, sie zu kürzen.
 
 provider_verification_required
     all: Z.AI verlangt, dass du zuerst dein Konto bestätigst.
@@ -284,13 +284,13 @@ quality_unavailable
         help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 
 quota_exhausted
-    all: Das Limit für dieses Modell in deinem Abo für Z.AI ist vorerst aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
-    provider without a name: Das Limit für dieses Modell in deinem Abo für Newer Than This ist vorerst aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
-    without provider: Das Limit für dieses Modell ist aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
-    without when: Das Limit für dieses Modell in deinem Abo für Z.AI ist vorerst aufgebraucht.
+    all: Ein Konto bei Z.AI hat sein Nutzungslimit erreicht.
+        help: Das nächste bekannte Zurücksetzen: 09:00. Bis dahin kannst du ein anderes Modell wählen.
+    provider without a name: Ein Konto bei Newer Than This hat sein Nutzungslimit erreicht.
+        help: Das nächste bekannte Zurücksetzen: 09:00. Bis dahin kannst du ein anderes Modell wählen.
+    without provider: Ein Konto hat sein Nutzungslimit erreicht.
+        help: Das nächste bekannte Zurücksetzen: 09:00. Bis dahin kannst du ein anderes Modell wählen.
+    without when: Ein Konto bei Z.AI hat sein Nutzungslimit erreicht.
         help: Warte, bis das Limit zurückgesetzt wird, oder wähle ein anderes Modell.
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: „KI-Modell-Routing“ konnte die eigene Einstellungsdatei nicht lesen.
-        help: Prüfe, ob sich die Datei öffnen lässt. Falls „KI-Modell-Routing“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
+        help: Prüfe, ob die Datei an ihrem Platz ist und sich öffnen lässt. Falls „KI-Modell-Routing“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
 
 spending_approval_pending
-    all: Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
-        help: Sieh dir die ausstehende Genehmigung an.
+    all: Für diese Anfrage war die Berechtigung nötig, mehr auszugeben.
+        help: Sieh nach, ob die Genehmigung noch auf deine Antwort wartet.
 
 spending_check_refused
     all: Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.

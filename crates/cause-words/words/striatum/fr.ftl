@@ -3,8 +3,8 @@ account_check_pending = « { -ai-model-routing } » n’a pas encore fini de
         [missing] Réessayez dans un instant.
        *[other] Réessayez dans { $delay }.
     }
-account_choice_changed = Aucun compte n’a pu être choisi pour cela à l’instant. L’erreur vient de nous, pas de vous.
-    .help = Réessayez.
+account_choice_changed = Le choix du compte pour cette discussion n’est plus valable.
+    .help = Le programme à l’origine de la demande doit choisir un compte à nouveau.
 account_lists_differ = Aucun compte n’est autorisé à la fois dans les réglages de « { -ai-model-routing } » et pour le programme qui s’en charge.
     .help = Autorisez le même compte aux deux endroits.
 account_paused = Le compte prévu pour cela est en pause pour un court moment.
@@ -114,7 +114,7 @@ model_choice_disabled = Vos réglages n’autorisent aucun des modèles que vous
 model_choice_invalid = { $field ->
         [missing] Le modèle choisi pour cela ne peut pas être utilisé.
         [pin] Aucun modèle ne porte le nom choisi pour cela.
-        [pin_slot] Le choix de modèle enregistré pour cela est introuvable.
+        [pin_slot] Le choix de modèle pour cela n’est pas disponible.
        *[other] Le modèle choisi pour cela ne peut pas être utilisé.
     }
     .help = { $field ->
@@ -166,22 +166,22 @@ paid_use_not_allowed = { $provider ->
 prices_pending = Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.
     .help = Réessayez dans un instant.
 program_disabled = { $computer ->
-        [here] Le programme choisi est désactivé sur cet ordinateur.
-        [unnamed] Le programme choisi est désactivé sur l’ordinateur.
-       *[other] Le programme choisi est désactivé sur { $computer }.
+        [here] Le programme prévu pour cela est désactivé sur cet ordinateur.
+        [unnamed] Le programme prévu pour cela est désactivé sur l’ordinateur.
+       *[other] Le programme prévu pour cela est désactivé sur { $computer }.
     }
     .help = { $module ->
         [missing] Activez-le ou choisissez un autre programme.
        *[other] Activez-le dans les réglages de « { $module } » ou choisissez un autre programme.
     }
 program_missing = { $computer ->
-        [here] Le programme choisi n’est pas installé sur cet ordinateur.
-        [unnamed] Le programme choisi n’est pas installé sur l’ordinateur.
-       *[other] Le programme choisi n’est pas installé sur { $computer }.
+        [here] Le programme prévu pour cela n’est pas installé sur cet ordinateur.
+        [unnamed] Le programme prévu pour cela n’est pas installé sur l’ordinateur.
+       *[other] Le programme prévu pour cela n’est pas installé sur { $computer }.
     }
     .help = Installez-le ou choisissez un autre programme.
-prompt_too_large = C’est trop long pour tous les modèles utilisables en ce moment.
-    .help = Raccourcissez le texte ou choisissez un modèle qui peut en lire plus.
+prompt_too_large = Les modèles utilisables en ce moment n’ont pas assez de place pour cette demande.
+    .help = Choisissez un modèle qui peut en lire plus. Si votre message est long, le raccourcir peut aussi aider.
 provider_verification_required = { $company ->
         [missing] Le fournisseur de ce modèle demande que vous validiez d’abord votre compte.
        *[other] { $company } demande que vous validiez d’abord votre compte.
@@ -193,12 +193,12 @@ provider_verification_required = { $company ->
 quality_unavailable = Aucun des modèles utilisables en ce moment n’est assez bon pour cela.
     .help = Autorisez davantage de modèles dans les réglages de « { -ai-model-routing } » ou connectez-vous à un autre compte.
 quota_exhausted = { $provider ->
-        [missing] La limite pour ce modèle est atteinte.
-       *[other] La limite pour ce modèle avec votre abonnement { $provider } est atteinte pour l’instant.
+        [missing] Un compte a atteint sa limite d’utilisation.
+       *[other] Un compte { $provider } a atteint sa limite d’utilisation.
     }
     .help = { $when ->
         [missing] Attendez la réinitialisation ou choisissez un autre modèle.
-       *[other] Il sera à nouveau utilisable à ce moment : { $when }. D’ici là, vous pouvez choisir un autre modèle.
+       *[other] Prochaine réinitialisation connue : { $when }. D’ici là, vous pouvez choisir un autre modèle.
     }
 quota_reserved = { $provider ->
         [missing] Ce qui reste de votre abonnement est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
@@ -240,9 +240,9 @@ settings_not_delivered = { $previous ->
        *[other] Réessayez dans un instant. Si cela continue, regardez pourquoi les réglages ne sont pas arrivés.
     }
 settings_unreadable = « { -ai-model-routing } » n’a pas pu lire son fichier de réglages.
-    .help = Vérifiez que le fichier peut être ouvert. Si « { -ai-model-routing } » fonctionne déjà, ses derniers réglages valables restent en vigueur.
-spending_approval_pending = Cette demande attend l’autorisation de dépenser plus.
-    .help = Regardez l’approbation en attente.
+    .help = Vérifiez que le fichier est à sa place et peut être ouvert. Si « { -ai-model-routing } » fonctionne déjà, ses derniers réglages valables restent en vigueur.
+spending_approval_pending = Cette demande nécessitait l’autorisation de dépenser plus.
+    .help = Vérifiez si l’approbation attend toujours votre réponse.
 spending_check_refused = Le contrôle des dépenses n’a pas autorisé cette demande.
     .help = Vérifiez les réglages de dépenses.
 spending_limit = { $until ->

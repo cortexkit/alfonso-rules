@@ -154,6 +154,7 @@ impl Own {
             return Vec::new();
         };
         let is_closed = !self.card.only_no().is_empty();
+        let can_choose = !is_closed && !self.is_over && asked.requests.len() > 1;
         (asked.requests.iter())
             .map(|one| {
                 let id = one.id.as_ref();
@@ -161,6 +162,9 @@ impl Own {
                 Switch {
                     id: one.id.clone(),
                     is_on: !is_closed && id.is_some_and(|id| self.card.on().contains(id)),
+                    can_change: can_choose
+                        && !is_over
+                        && id.is_some_and(|id| self.usable().any(|one| one == id)),
                     stays_off: (one.only_no.map(StaysOff::CannotBeAllowed))
                         .or(is_over.then_some(StaysOff::Over)),
                     left_out: None,

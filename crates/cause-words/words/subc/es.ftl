@@ -173,19 +173,19 @@ ask_change_level = { $from ->
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_control_parts = permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de { -cortexkit }. { $who ->
+ask_control_parts = permitir hasta 30 min: detener, iniciar y sustituir partes de { -cortexkit } y aplicar ajustes. { $who ->
         [alfonso] Lo pide Alfonso
-        [unknown] Atención: programa desconocido
+        [unknown] ¡Programa desconocido!
        *[program] { $program ->
-            [missing] Atención: programa desconocido
+            [missing] ¡Programa desconocido!
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de { -cortexkit }? { $who ->
+    .alone = ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de { -cortexkit } y aplicar ajustes? { $who ->
         [alfonso] Lo pide Alfonso.
-        [unknown] Atención: programa desconocido.
+        [unknown] ¡Programa desconocido!
        *[program] { $program ->
-            [missing] Atención: programa desconocido.
+            [missing] ¡Programa desconocido!
            *[other] Lo pide el programa «{ $program }».
         }
     }
@@ -319,19 +319,19 @@ ask_repair_parts = reparar las entradas de { WORDS($parts, -cortexkit-part) } en
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_rescan = aplicar el archivo de ajustes del servicio de { -cortexkit } tal como está ahora. { $who ->
+ask_rescan = aplicar el archivo de ajustes del servicio de { -cortexkit } tal como esté al confirmar. { $who ->
         [alfonso] Lo pide Alfonso
-        [unknown] Atención: lo pide un programa desconocido
+        [unknown] Atención: programa desconocido
        *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido
+            [missing] Atención: programa desconocido
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Aplicar el archivo de ajustes del servicio de { -cortexkit } tal como está ahora? { $who ->
+    .alone = ¿Aplicar el archivo de ajustes del servicio de { -cortexkit } tal como esté al confirmar? { $who ->
         [alfonso] Lo pide Alfonso.
-        [unknown] Atención: lo pide un programa desconocido.
+        [unknown] Atención: programa desconocido.
        *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido.
+            [missing] Atención: programa desconocido.
            *[other] Lo pide el programa «{ $program }».
         }
     }

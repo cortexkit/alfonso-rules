@@ -165,6 +165,7 @@ fn a_thing_that_cannot_be_read_stays_off_and_the_others_can_be_allowed() {
     assert_eq!(on(&things), [false, true]);
     let why = OnlyNo::Unreadable("statement_b64url");
     assert_eq!(things[0].stays_off, Some(StaysOff::CannotBeAllowed(why)));
+    assert_eq!(boxes(&things), [false, true]);
     phone.switches(1, true);
     assert_eq!(on(&phone.signed().things), [false, true]);
     assert_eq!(signs(&phone.allows_for_sure().bytes).0, [request_id(2)]);
@@ -186,6 +187,7 @@ fn requests_that_contradict_each_other_leave_only_the_no() {
         assert_eq!((signed.no_yes, signed.yes), (Some(NoYes::OnlyNo), None));
         assert!(!signed.only_no.is_empty());
         assert!(!on(&signed.things).contains(&true));
+        assert!(!boxes(&signed.things).contains(&true), "no yes can follow");
         assert_eq!(
             phone.approval.signs_for(),
             None,
@@ -193,6 +195,26 @@ fn requests_that_contradict_each_other_leave_only_the_no() {
         );
         assert!(answer_of(&phone.taps("decline")).is_some());
     }
+}
+
+/// Which of them have a box beside them.
+fn boxes(things: &[phone_approval::Switch]) -> Vec<bool> {
+    things.iter().map(|thing| thing.can_change).collect()
+}
+
+/// With one request there's nothing to choose among, and nothing any more once the yes is on its way.
+#[test]
+fn a_box_stands_only_where_something_can_be_chosen() {
+    assert_eq!(
+        boxes(&Phone::signs(&uses(&[request(1)])).signed().things),
+        [false]
+    );
+    let mut phone = Phone::signs(&uses(&[request(1), request(2)]));
+    assert_eq!(boxes(&phone.signed().things), [true, true]);
+    let sign = phone.allows_for_sure();
+    assert_eq!(boxes(&phone.signed().things), [true, true]);
+    phone.gives(&sign);
+    assert_eq!(boxes(&phone.signed().things), [false, false]);
 }
 
 /// The tap says for what it was made. When a switch has moved under the finger, it signs nothing.
@@ -338,6 +360,7 @@ fn each_thing_has_an_end_of_its_own() {
     let things = phone.signed().things;
     assert_eq!(on(&things), [false, true]);
     assert_eq!(things[0].stays_off, Some(StaysOff::Over));
+    assert_eq!(boxes(&things), [false, true]);
     phone.switches(1, true);
     assert_eq!(on(&phone.signed().things), [false, true]);
     assert_eq!(phone.state(), OPEN);

@@ -14,7 +14,11 @@ automation_being_set_up = Esta automatización todavía se está configurando.
     .help = Vuelve a mirar en un momento.
 automation_change_open = Tu cambio está guardado, pero la automatización aún no está configurada.
     .help = Vuelve a mirar en un momento.
-automation_conflict = Una automatización está en pausa porque dos de sus versiones se contradicen.
+automation_conflict = { $automations ->
+        [missing] Una automatización está en pausa porque dos de sus versiones se contradicen.
+        [one] { $automations } está en pausa porque dos de sus versiones se contradicen.
+       *[other] { $automations } están en pausa porque dos versiones de cada una se contradicen.
+    }
 automation_needs_own_change = Esta automatización no se puede activar junto con otros cambios.
     .help = Actívala primero y cambia después lo demás.
 automation_not_installed = { $computer ->
@@ -162,9 +166,17 @@ hire_folder_not_approved = La carpeta en la que empieza este Fonso no está apro
        *[other] Apruébala en el proyecto. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_install_changed = Lo que instala esta «persona» ha cambiado, así que no se contrató a nadie.
-    .help = Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
+    .help = { $by ->
+        [missing] Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
+        [unnamed] Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
+       *[other] Pídele a { $by } que te vuelva a proponer la contratación para ver qué hay de nuevo.
+    }
 hire_install_expired = Esta contratación esperó demasiado, así que no se contrató a nadie.
-    .help = Pide que te la vuelvan a proponer.
+    .help = { $by ->
+        [missing] Pide que te la vuelvan a proponer.
+        [unnamed] Pide que te la vuelvan a proponer.
+       *[other] Pídele a { $by } que te la vuelva a proponer.
+    }
 hire_install_refused = No se pudo instalar esta «persona», así que no se contrató a nadie.
 hire_model_not_offered = { $computer ->
         [here] El modelo de este Fonso ya no está disponible en este equipo.
@@ -181,7 +193,11 @@ hire_own_folder_unavailable = No se puede abrir la carpeta propia de este Fonso.
        *[other] Comprueba que el disco funcione y que quede espacio libre. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_persona_changed = Esta «persona» cambió después de proponerse la contratación, así que no se contrató a nadie.
-    .help = Pide que te la vuelvan a proponer para ver la versión nueva.
+    .help = { $by ->
+        [missing] Pide que te la vuelvan a proponer para ver la versión nueva.
+        [unnamed] Pide que te la vuelvan a proponer para ver la versión nueva.
+       *[other] Pídele a { $by } que te la vuelva a proponer para ver la versión nueva.
+    }
 hire_persona_not_allowed = No se puede contratar un Fonso con esta «persona».
     .help = Elige una de { -cortexkit }.
 hire_persona_not_ready = La «persona» de este Fonso aún no está lista.
@@ -191,17 +207,26 @@ hire_persona_not_ready = La «persona» de este Fonso aún no está lista.
     }
 hire_place_not_possible = Aquí no se puede contratar un Fonso como este.
     .help = Elige otro proyecto u otro espacio de trabajo.
-hire_program_busy = El programa con el que funciona el chat de este Fonso está ocupado.
+hire_program_busy = { $program ->
+        [missing] El programa con el que funciona el chat de este Fonso está ocupado.
+       *[other] { $program }, el programa con el que funciona el chat de este Fonso, está ocupado.
+    }
     .help = { $again ->
         [by_itself] Se volverá a intentar automáticamente.
        *[other] Jubila a este Fonso y contrata uno nuevo.
     }
-hire_program_too_old = El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+hire_program_too_old = { $program ->
+        [missing] El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+       *[other] { $program }, el programa con el que funciona el chat de este Fonso, no puede empezar chats nuevos.
+    }
     .help = { $again ->
         [by_itself] Instala las actualizaciones. Después se volverá a intentar automáticamente.
        *[other] Instala las actualizaciones. Después, jubila a este Fonso y contrata uno nuevo.
     }
-hire_program_unreachable = El programa con el que funciona el chat de este Fonso no responde.
+hire_program_unreachable = { $program ->
+        [missing] El programa con el que funciona el chat de este Fonso no responde.
+       *[other] { $program }, el programa con el que funciona el chat de este Fonso, no responde.
+    }
     .help = { $again ->
         [by_itself] Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
        *[other] Jubila a este Fonso y contrata uno nuevo.
@@ -266,10 +291,17 @@ import_persona_not_installed = No se pudo instalar la «persona» de este Fonso,
     .help = Comprueba la conexión a internet y vuelve a intentarlo.
 import_persona_refused = Una parte de { -cortexkit } rechazó la «persona» de este Fonso, así que aún no se ha creado nada para este chat.
     .help = Vuelve a intentarlo. Si la importación se detiene otra vez, actualiza { -cortexkit }.
-import_program_missing = { $computer ->
-        [here] El programa del que viene este chat no está instalado en este equipo.
-        [unnamed] El programa del que viene este chat no está instalado en ese equipo.
-       *[other] El programa del que viene este chat no está instalado en { $computer }.
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] El programa del que viene este chat no está instalado en este equipo.
+            [unnamed] El programa del que viene este chat no está instalado en ese equipo.
+           *[other] El programa del que viene este chat no está instalado en { $computer }.
+        }
+       *[other] { $computer ->
+            [here] Este chat viene de { $program }, que no está instalado en este equipo.
+            [unnamed] Este chat viene de { $program }, que no está instalado en ese equipo.
+           *[other] Este chat viene de { $program }, que no está instalado en { $computer }.
+        }
     }
     .help = Instálalo y vuelve a intentarlo.
 import_project_memories_stopped = No se pudieron traer los recuerdos y las notas de este proyecto.
@@ -626,6 +658,8 @@ settings_changed_meanwhile = Estos ajustes han cambiado desde que los abriste.
 shared_rooms_unreachable = No hay conexión con tus otros equipos para las salas compartidas. Los mensajes esperan hasta que vuelva la conexión.
 skill_unreadable = Ahora mismo no se puede leer esta habilidad.
     .help = Vuelve a intentarlo.
+spending_not_checked = { -cortexkit } no puede comprobar tus límites de gasto en este momento, así que no se inició nada.
+    .help = Vuelve a intentarlo en unos minutos.
 starts_failed = «{ -agent-coordination }» no pudo iniciarse bien varias veces, así que solo lee y no cambia nada.
     .help = Instala una versión más reciente o deja que { -cortexkit } se revise a sí mismo.
 switch_check_stalled = La comprobación de la memoria de este Fonso no terminó en una hora, así que no ha cambiado nada.
@@ -669,6 +703,8 @@ task_never_started = Esta tarea nunca empezó porque no llegaron sus instruccion
     .help = Pídele a su Fonso que la vuelva a iniciar.
 task_next_message_lost = Esta tarea no siguió porque no llegaron sus siguientes instrucciones.
     .help = Pídele a su Fonso que la vuelva a iniciar. Seguirá con el trabajo que está guardado.
+task_program_too_old = El programa que ejecuta esta tarea no puede hacer lo que la tarea necesita.
+    .help = Actualiza { -cortexkit } y pídele después al Fonso de la tarea que la vuelva a iniciar.
 task_program_unreachable = No se pudo conectar con el programa que ejecuta esta tarea.
     .help = Comprueba que esté en marcha y pídele al Fonso de la tarea que la vuelva a iniciar.
 task_refused_by_program = El programa que ejecuta esta tarea la rechazó.

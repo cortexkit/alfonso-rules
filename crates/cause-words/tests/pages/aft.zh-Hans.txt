@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: 允许 2 小时
+    hours 0: 允许 0 小时
+    hours 1: 允许一小时
+    hours 5: 允许 5 小时
+    hours 1000000: 允许 1000000 小时
+
+local_secret_allow_once (button)
+    all: 允许一次
+
+local_secret_allow_session (button)
+    all: 允许用于此聊天
+
+local_secret_command (label)
+    all: 命令
+
+local_secret_decline (button)
+    all: 拒绝
+
+local_secret_expects (label)
+    all: Fonso 预期的结果
+
+local_secret_folder (label)
+    all: 文件夹
+
+local_secret_git_fetch_prompt (sentence)
+    all: 要允许 Git 使用你已保存的登录信息从 model.json 下载数据吗？
+
+local_secret_git_fetch_title (title)
+    all: 允许使用 Git 下载吗？
+
+local_secret_git_how (label)
+    all: 工作方式
+
+local_secret_git_push_prompt (sentence)
+    all: 要允许 Git 使用你已保存的登录信息向 model.json 上传更改吗？
+
+local_secret_git_push_title (title)
+    all: 允许使用 Git 上传更改吗？
+
+local_secret_git_token (value)
+    all: Git 始终看不到你的登录 token。“智能体基础工具”只会将你已保存的登录信息加入发往 model.json 的请求中。
+
+local_secret_purpose (label)
+    all: Fonso 的说明
+
+local_secret_send (button)
+    all: 发送
+
+local_secret_ssh_allows (label)
+    all: 允许后可以做什么
+
+local_secret_ssh_passphrase (label)
+    all: SSH 密钥 model.json 的密码
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。SSH 程序始终看不到密码。登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
+
+local_secret_ssh_passphrase_title (title)
+    all: 要输入 SSH 密钥 model.json 的密码并登录 model.json@model.json 吗？
+
+local_secret_ssh_prompt (sentence)
+    all: 要使用你的 SSH 密钥登录 model.json@model.json 吗？
+
+local_secret_ssh_shell (value)
+    all: 登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
+
+local_secret_ssh_title (title)
+    all: 允许通过 SSH 登录吗？
+
+local_secret_sudo_password (label)
+    all: model.json 在 model.json 上的密码
+
+local_secret_sudo_prompt (sentence)
+    all: 以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+
+local_secret_sudo_title (title)
+    all: 要输入密码，以管理员身份在 model.json 上运行一条命令吗？
+
+local_secret_undoable (label)
+    all: Fonso 认为可以撤销吗？
+
+local_secret_undoable_no (value)
+    all: 不可以
+
+local_secret_undoable_unknown (value)
+    all: Fonso 不知道
+
+local_secret_undoable_yes (value)
+    all: 可以
+
+permission_bash (sentence)
+    all: 运行这条命令需要你的允许。
+
+permission_macos_steps (sentence)
+    all: 请在“系统设置” → “隐私与安全” → “文件和文件夹”中允许 model.json 访问这个文件夹，然后重试。
+
+permission_read_file (sentence)
+    all: 仅适用于读取这个文件。
+
+permission_read_tree (sentence)
+    all: 适用于读取这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+
+permission_remote_read (sentence)
+    all: model.json 上的 model.json 想读取 model.json 中的文件。
+
+permission_remote_write (sentence)
+    all: model.json 上的 model.json 想读取和更改 model.json 中的文件。
+
+permission_write_file (sentence)
+    all: 仅适用于读取和更改这个文件。
+
+permission_write_tree (sentence)
+    all: 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+

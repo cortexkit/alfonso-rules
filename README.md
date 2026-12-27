@@ -58,6 +58,26 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.29.0
+
+**The clearer cards of Approvals 0.90.0 can be read in all six languages.** An app that calls `card-words::read` gets them without any change of its own, and cards of the older version read as before. A button for a worker begins with its end ("Until this worker ends, allow …"), one for a folder says "everything in …", and the one for programs says that they run outside the sandbox.
+
+**The cards of Agent Foundational Toolkit have words in all six languages, too:** a saved Git sign-in, an SSH key, a password for the administrator, and the reasons on cards about files, folders and commands. `card-words::read` gives them as soon as the cards name their phrases; an app changes nothing.
+
+**The cards of Service Connections as its version 0.1.6 has them,** also in six languages: what is sent is shown or said not to be shown whole, and "this tool" instead of "this".
+
+**A box beside a signed request stands only where a yes can follow.** Before, a page could offer a choice for something that had ended or that this device can't sign.
+
+**The page of changed settings says from the beginning why it asks again,** also to somebody who approved it on another device, and it says when a setting really counts that a part of CortexKit holds back until it starts anew.
+
+`SignsFor::names_the_pairing` in `phone-signed` is new, for an app that has a second key which vaults know by the pairing. An app with one key ignores it.
+
+Two questions of the CortexKit service at “Verify it’s you” say all that a yes gives: a permission for 30 minutes covers changed settings, too, and the settings file counts as it is at the moment of the yes.
+
+New causes: Agent Coordination says when a program is too old for a task, and when nothing starts because spending limits can’t be checked. AI Model Routing says no more than it can know about an account.
+
+**The approval page was read a second time in all five translations,** by somebody who hadn’t written them, and six English sentences are clearer. The advice from 0.28.0 stays: an app passes English for this page until a person who speaks the language has read the sentences that protect somebody.
+
 ### Moving to 0.28.0
 
 **The page of an approval is there in all six languages.** Pass the app's language as before; nothing else changes. **Don't switch a language on for

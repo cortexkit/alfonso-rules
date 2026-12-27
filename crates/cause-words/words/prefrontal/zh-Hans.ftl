@@ -14,7 +14,10 @@ automation_being_set_up = 这个自动化仍在设置中。
     .help = 请稍后再看。
 automation_change_open = 你的更改已保存，但自动化还没有设置好。
     .help = 请稍后再看。
-automation_conflict = 有一个自动化已暂停，因为它的两个版本互相矛盾。
+automation_conflict = { $automations ->
+        [missing] 有一个自动化已暂停，因为它的两个版本互相矛盾。
+       *[other] { $automations } 已暂停，因为有两个版本互相矛盾。
+    }
 automation_needs_own_change = 这个自动化不能和其他更改一起开启。
     .help = 请先开启它，再更改其他内容。
 automation_not_installed = { $computer ->
@@ -162,9 +165,17 @@ hire_folder_not_approved = 这个 Fonso 开始工作的文件夹还没有获准�
        *[other] 请在项目中批准文件夹。然后让这个 Fonso 退休，再重新聘用一个。
     }
 hire_install_changed = 这个角色设定要安装的内容有变化，因此没有聘用任何 Fonso。
-    .help = 请让提议者重新提议，以便查看新的内容。
+    .help = { $by ->
+        [missing] 请让提议者重新提议，以便查看新的内容。
+        [unnamed] 请让提议者重新提议，以便查看新的内容。
+       *[other] 请让 { $by } 重新提议，以便查看新的内容。
+    }
 hire_install_expired = 这项聘用等待太久，因此没有聘用任何 Fonso。
-    .help = 请让提议者重新提议。
+    .help = { $by ->
+        [missing] 请让提议者重新提议。
+        [unnamed] 请让提议者重新提议。
+       *[other] 请让 { $by } 重新提议。
+    }
 hire_install_refused = 这个角色设定未能安装，因此没有聘用任何 Fonso。
 hire_model_not_offered = { $computer ->
         [here] 这个 Fonso 的模型在这台电脑上已不可用。
@@ -181,7 +192,11 @@ hire_own_folder_unavailable = 无法打开这个 Fonso 自己的文件夹。
        *[other] 请检查磁盘是否正常，以及是否还有空间。然后让这个 Fonso 退休，再重新聘用一个。
     }
 hire_persona_changed = 提议聘用之后，这个角色设定有变化，因此没有聘用任何 Fonso。
-    .help = 请让提议者重新提议，以便查看新版本。
+    .help = { $by ->
+        [missing] 请让提议者重新提议，以便查看新版本。
+        [unnamed] 请让提议者重新提议，以便查看新版本。
+       *[other] 请让 { $by } 重新提议，以便查看新版本。
+    }
 hire_persona_not_allowed = 不能用这个角色设定聘用 Fonso。
     .help = 请选择 { -cortexkit } 提供的角色设定。
 hire_persona_not_ready = 这个 Fonso 的角色设定还没有准备好。
@@ -191,17 +206,26 @@ hire_persona_not_ready = 这个 Fonso 的角色设定还没有准备好。
     }
 hire_place_not_possible = 不能在这里聘用这样的 Fonso。
     .help = 请选择另一个项目或工作区。
-hire_program_busy = 这个 Fonso 用来聊天的程序正忙。
+hire_program_busy = { $program ->
+        [missing] 这个 Fonso 用来聊天的程序正忙。
+       *[other] 这个 Fonso 用来聊天的程序 { $program } 正忙。
+    }
     .help = { $again ->
         [by_itself] 它会自动重试。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
     }
-hire_program_too_old = 这个 Fonso 用来聊天的程序无法开始新聊天。
+hire_program_too_old = { $program ->
+        [missing] 这个 Fonso 用来聊天的程序无法开始新聊天。
+       *[other] 这个 Fonso 用来聊天的程序 { $program } 无法开始新聊天。
+    }
     .help = { $again ->
         [by_itself] 请安装更新，之后它会自动重试。
        *[other] 请安装更新。然后让这个 Fonso 退休，再重新聘用一个。
     }
-hire_program_unreachable = 这个 Fonso 用来聊天的程序没有回应。
+hire_program_unreachable = { $program ->
+        [missing] 这个 Fonso 用来聊天的程序没有回应。
+       *[other] 这个 Fonso 用来聊天的程序 { $program } 没有回应。
+    }
     .help = { $again ->
         [by_itself] 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
@@ -266,10 +290,17 @@ import_persona_not_installed = 这个 Fonso 的角色设定未能安装，因此
     .help = 请检查网络连接，然后重试。
 import_persona_refused = { -cortexkit } 的某个部分拒绝了这个 Fonso 的角色设定，因此还没有为这个聊天创建任何内容。
     .help = 请重试。如果导入再次停止，请更新 { -cortexkit }。
-import_program_missing = { $computer ->
-        [here] 这台电脑上没有安装这个聊天原来使用的程序。
-        [unnamed] 那台电脑上没有安装这个聊天原来使用的程序。
-       *[other] { $computer } 上没有安装这个聊天原来使用的程序。
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] 这台电脑上没有安装这个聊天原来使用的程序。
+            [unnamed] 那台电脑上没有安装这个聊天原来使用的程序。
+           *[other] { $computer } 上没有安装这个聊天原来使用的程序。
+        }
+       *[other] { $computer ->
+            [here] 这台电脑上没有安装 { $program }，而这个聊天原来使用的就是这个程序。
+            [unnamed] 那台电脑上没有安装 { $program }，而这个聊天原来使用的就是这个程序。
+           *[other] { $computer } 上没有安装 { $program }，而这个聊天原来使用的就是这个程序。
+        }
     }
     .help = 请安装它，然后重试。
 import_project_memories_stopped = 这个项目的记忆和笔记未能导入。
@@ -617,6 +648,8 @@ settings_changed_meanwhile = 你打开这些设置之后，它们有了变化。
 shared_rooms_unreachable = 共享聊天室目前连接不上你的其他电脑。消息会等到连接恢复。
 skill_unreadable = 目前无法读取这项技能。
     .help = 请重试。
+spending_not_checked = { -cortexkit } 目前无法检查你的支出限额，因此没有启动任何内容。
+    .help = 请过几分钟再试。
 starts_failed = “{ -agent-coordination }”多次未能正常启动，因此它只读取，不做任何更改。
     .help = 请安装更新的版本，或让 { -cortexkit } 自行检查。
 switch_check_stalled = 对这个 Fonso 的记忆的检查一小时内没有完成，因此没有任何变化。
@@ -660,6 +693,8 @@ task_never_started = 这个任务的指令没有送达，因此它一直没有�
     .help = 请让给出这个任务的 Fonso 重新开始它。
 task_next_message_lost = 这个任务的后续指令没有送达，因此它没有继续。
     .help = 请让给出这个任务的 Fonso 重新开始它。它会接着做已保存的工作。
+task_program_too_old = 运行这个任务的程序做不到任务需要的事情。
+    .help = 请更新 { -cortexkit }，然后让给出这个任务的 Fonso 重新开始任务。
 task_program_unreachable = 连接不上运行这个任务的程序。
     .help = 请检查程序是否正在运行，然后让给出这个任务的 Fonso 重新开始任务。
 task_refused_by_program = 运行这个任务的程序拒绝了它。

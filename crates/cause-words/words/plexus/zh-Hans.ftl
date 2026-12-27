@@ -328,7 +328,7 @@ allow_tool_once_cut = 要允许 { $tool } 在 { $plugin } 中运行一次吗？�
 secret_is_hidden = 有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。
 reads_only = 这个工具只读取 { $plugin } 中的数据，不会更改任何内容。
 changes_data = 这个工具会更改 { $plugin } 中的数据。
-can_delete_data = 这个工具可能会删除或覆盖 { $plugin } 中的数据，而且这些更改可能无法撤销。
+can_delete_data = 这个工具可能会删除或覆盖 { $plugin } 中的数据。这些更改不一定能撤销。
 service_asks_too = { $plugin } 要求你先确认，然后才会回应。
 action = 操作
 use_plugin_for = 用“{ $plugin }”执行 { $tool }
@@ -346,10 +346,14 @@ always_allow_this_fonso = { $where ->
         [missing] 始终允许这个 Fonso 使用这个工具
        *[this_computer] 始终允许这个 Fonso 在这台电脑上使用这个工具
     }
+always_allow_this_fonsos_emails = { $where ->
+        [missing] 始终允许这个 Fonso 向 { $address } 发送邮件
+       *[this_computer] 始终允许这个 Fonso 在这台电脑上向 { $address } 发送邮件
+    }
 will_send = 将要发送
 what_it_sends = 发送的内容
 tool_in_plugin = { $plugin } 中的 { $tool }
-preview_is_cut = 这里没有显示全部内容，只显示了前 { $shown }，总共 { $total }
+preview_is_cut = 这里没有显示全部内容，只显示了前 { $shown }，总共 { $total }。全部内容都会发送。
 unseen_characters = 看不见的字符会显示为代码，例如 \u202e。
 sends_nothing = （不发送任何内容）
 
@@ -358,8 +362,8 @@ send_this_email_with = 要用 { $plugin } 发送这封邮件吗？
 send = 发送
 do_not_send = 不发送
 always_allow_emails = { $where ->
-        [missing] 始终允许向 { $address } 发送邮件
-       *[this_computer] 始终允许在这台电脑上向 { $address } 发送邮件
+        [missing] 始终允许 { $fonso } 向 { $address } 发送邮件
+       *[this_computer] 始终允许 { $fonso } 在这台电脑上向 { $address } 发送邮件
     }
 signature = 签名
 none_added = 未添加
@@ -386,7 +390,7 @@ counts_for = 适用于
 every_fonso_with = 所有可以使用 { $plugin } 的 Fonso
 on_that_page = 在那个页面上
 tick_each_box = 请勾选每项权限；{ $service } 可能不会替你勾选
-choose_allow = 请选择“允许”
+choose_allow = 请在那里确认
 tick_the_missing = { $count ->
         [1] 请勾选缺少的权限；{ $service } 可能不会替你勾选
        *[other] 请勾选缺少的 { $count } 项权限；{ $service } 可能不会替你勾选
@@ -402,14 +406,11 @@ not_now = 暂不
 do_not_ask_again = 不再询问
 after_do_not_ask = “不再询问”对所有 Fonso 都有效。此后，需要这项权限的工具会从它们的工具列表中消失，直到你在插件的页面上重新开启询问。
 
-calls_service = 连接到：mcp_remote · { $host }
+calls_service = 连接到 { $host }
 sign_in_with = { $how ->
-       *[oauth] { $profile ->
-                [missing] 登录：OAuth
-               *[other] 登录：OAuth（{ $profile }）
-            }
-        [api_key] 登录：API 密钥
-        [none] 登录：不需要
+       *[oauth] 你需要在服务自己的页面上登录
+        [api_key] 需要你的 API 密钥
+        [none] 不需要登录
     }
 server_tools_ask_first = 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 server_tools_with_exceptions = 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：{ $tools }。
@@ -417,8 +418,8 @@ sign_in_access = 登录的权限：{ WORDS($permissions, -plexus-permission) }
 sign_in_access_names = 登录的权限：{ $names }
 already_installed = { $plugin }：已安装，不会改变。
 no_service_connection = 不会添加与任何服务的连接。
-skill_has_scripts = 技能“{ $skill }”包含脚本文件。不会自动运行这些脚本。
-skills_have_scripts = 以下技能包含脚本文件：{ $skills }。不会自动运行这些脚本。
+skill_has_scripts = 技能“{ $skill }”包含脚本文件。这些脚本不会自动运行，但 Fonso 可以运行它们。
+skills_have_scripts = 以下技能包含脚本文件：{ $skills }。这些脚本不会自动运行，但 Fonso 可以运行它们。
 which_fonsos_may_use = 哪些 Fonso 可以使用 { $plugins }？
 which_fonsos_after_update = 这次更新后，哪些 Fonso 可以使用 { $plugins }？没有选中的 Fonso 会失去访问权限。
 more_fonsos_may_use = 要让更多 Fonso 访问 { $plugin } 吗？

@@ -17,7 +17,7 @@
     {
       "code": "account_choice_changed",
       "group": "wait",
-      "about": "The conversation's account changed while the caller was asking. The caller needs a fresh choice."
+      "about": "The account choice for this chat is no longer valid. The caller needs a fresh choice."
     },
     {
       "code": "account_lists_differ",
@@ -228,7 +228,7 @@
     {
       "code": "model_choice_invalid",
       "group": "settings",
-      "about": "The saved model choice cannot be used. Review the selection rule.",
+      "about": "The requested model choice is invalid or unavailable. Check the model or the named choice.",
       "values": [
         {
           "name": "field",
@@ -350,7 +350,7 @@
     {
       "code": "program_disabled",
       "group": "settings",
-      "about": "The chat program is turned off. Enable it or choose another program.",
+      "about": "A chat program is turned off. Enable it or choose another program.",
       "values": [
         {
           "name": "module",
@@ -363,7 +363,7 @@
     {
       "code": "program_missing",
       "group": "not_found",
-      "about": "The selected chat program is not installed. Install it or choose another one.",
+      "about": "A chat program is not installed. Install it or choose another one.",
       "values": [
         {
           "name": "module",
@@ -376,7 +376,7 @@
     {
       "code": "prompt_too_large",
       "group": "limit",
-      "about": "The input does not fit an available model. Reduce it or choose a model with more room."
+      "about": "The available models do not have enough room for this request."
     },
     {
       "code": "provider_verification_required",
@@ -399,7 +399,7 @@
     {
       "code": "quota_exhausted",
       "group": "limit",
-      "about": "No eligible account has allowance left. Wait for a reset or choose another service.",
+      "about": "An account has reached its usage limit. Wait for a reset or choose another service.",
       "values": [
         {
           "name": "provider",
@@ -503,12 +503,12 @@
     {
       "code": "settings_unreadable",
       "group": "disk",
-      "about": "The settings file could not be read. Check access to the file."
+      "about": "The settings file could not be read. Check its location and whether it can be opened."
     },
     {
       "code": "spending_approval_pending",
       "group": "wait",
-      "about": "A spending limit stopped this request and a decision is pending. Review the existing approval request."
+      "about": "This request needed permission to spend more. Check its status in Approvals."
     },
     {
       "code": "spending_check_refused",
@@ -518,7 +518,7 @@
     {
       "code": "spending_limit",
       "group": "limit",
-      "about": "A spending limit prevents this request. The next period begins at the stated time, but money on hold may become available sooner.",
+      "about": "A spending limit stopped this request. Money on hold may become available before the next period.",
       "values": [
         {
           "name": "until",

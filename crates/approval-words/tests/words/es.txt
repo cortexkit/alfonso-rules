@@ -55,7 +55,7 @@ approval/approval_expires_in
   $until=30 s → Caduca en ⟨30 s⟩
 
 approval/approval_filed_by
-  $part=Browser and Computer Use → A través de «Browser and Computer Use»
+  $part=Browser and Computer Use → Presentada por «Browser and Computer Use»
 
 approval/approval_fonso_allowed
   Un Fonso lo permitió
@@ -64,7 +64,7 @@ approval/approval_fonso_decides
   Esto lo decide un Fonso. No tienes que hacer nada.
 
 approval/approval_fonso_declined
-  Un Fonso lo rechazó
+  Un Fonso rechazó la solicitud
 
 approval/approval_gone
   Esta solicitud no está disponible
@@ -146,7 +146,7 @@ approval/approval_you_chose
   $choice=Allow once → Elegiste: «Allow once»
 
 approval/approval_you_declined
-  Lo rechazaste
+  Rechazaste la solicitud
 
 approval/cant_reach
   $home=[unnamed] → No se puede conectar con el equipo
@@ -202,13 +202,13 @@ approval/entry_removed
   Quitado
 
 approval/escape_keeps_running
-  Se sigue ejecutando después de que respondas.
+  Si lo permites, seguirá ejecutándose en segundo plano.
 
 approval/escape_lookalikes
   Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez».
 
 approval/escape_lookalikes_always
-  Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez» o «Permitir siempre».
+  Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez» o «Permitir siempre…».
 
 approval/escape_lookalikes_only
   Los caracteres subrayados se pueden confundir con otros.
@@ -270,7 +270,7 @@ approval/line_choices_gone_unnamed
   $count=5 → Esta solicitud cambió mientras elegías. 5 de las opciones que marcaste ya no están; las demás se conservan.
 
 approval/line_confirmation_now_needed
-  No se aprobó nada. Ahora esta solicitud necesita tu confirmación.
+  No se aprobó nada. Ahora esta solicitud requiere que verifiques que eres tú.
 
 approval/line_key_gone
   $device=android_phone → Android eliminó la clave de aprobación de este teléfono, por ejemplo porque se cambió el bloqueo de pantalla. Vuelve a configurar las aprobaciones.
@@ -479,6 +479,12 @@ approval/pick_exactly
 approval/pick_first_in
   $section=Accounts → Elige primero en «Accounts».
 
+approval/pick_first_known
+  $what=one_calendar → Elige primero un calendario.
+  $what=one_mailbox → Elige primero un buzón.
+  $what=some_calendars → Elige primero al menos un calendario.
+  $what=some_mailboxes → Elige primero al menos un buzón.
+
 approval/pick_first_one
   $noun=mailbox → Elige primero un elemento (mailbox).
 
@@ -486,10 +492,10 @@ approval/pick_first_some
   $noun=mailbox → Elige primero al menos un elemento (mailbox).
 
 approval/pick_more
-  $count=0 → 0 más, solo si eliges todo.
-  $count=1 → 1 más, solo si eliges todo.
-  $count=2 → 2 más, solo si eliges todo.
-  $count=5 → 5 más, solo si eliges todo.
+  $count=0 → 0 más, solo si lo permites todo.
+  $count=1 → 1 más, solo si lo permites todo.
+  $count=2 → 2 más, solo si lo permites todo.
+  $count=5 → 5 más, solo si lo permites todo.
 
 approval/pick_more_mailboxes
   $count=0 → 0 buzones más, solo con la cuenta entera.
@@ -509,14 +515,14 @@ approval/pick_no_new_mailboxes_nor_more
   $account=Work Mail, $count=1 → Los buzones nuevos de Work Mail ya no se incluirán, ni tampoco el que no aparece en la lista.
   $account=Work Mail, $count=2 → Los buzones nuevos de Work Mail ya no se incluirán, ni tampoco los 2 que no aparecen en la lista.
   $account=Work Mail, $count=5 → Los buzones nuevos de Work Mail ya no se incluirán, ni tampoco los 5 que no aparecen en la lista.
-  $account=Work Mail, $count=1000000 → Los buzones nuevos de Work Mail ya no se incluirán, ni tampoco los 1000000 de buzones que no aparecen en la lista.
+  $account=Work Mail, $count=1000000 → Los buzones nuevos de Work Mail ya no se incluirán, ni tampoco los que no aparecen en la lista (1000000).
 
 approval/pick_no_new_nor_more
   $count=0, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco los 0 elementos que no aparecen en la lista.
   $count=1, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco el elemento que no aparece en la lista.
   $count=2, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco los 2 elementos que no aparecen en la lista.
   $count=5, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco los 5 elementos que no aparecen en la lista.
-  $count=1000000, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco los 1000000 de elementos que no aparecen en la lista.
+  $count=1000000, $thing=Photo Library → Lo que se añada a Photo Library ya no se incluirá, ni tampoco los elementos que no aparecen en la lista (1000000).
 
 approval/pick_none
   No elijas nada
@@ -540,10 +546,10 @@ approval/pick_up_to
   $maximum=5 → Elige hasta 5
 
 approval/programs_ask
-  ¿Permitir siempre estos programas para este proyecto?
+  ¿Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto?
 
 approval/programs_ask_worktrees
-  ¿Permitir siempre estos programas para este proyecto y sus demás copias de trabajo?
+  ¿Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto y en sus demás copias de trabajo?
 
 approval/programs_from_now_on
   A partir de ahora
@@ -564,7 +570,7 @@ approval/programs_project
   Proyecto
 
 approval/programs_warning
-  Con estos programas, el Fonso puede ejecutar cualquier código con tu acceso completo, mediante las opciones de los programas o los archivos de compilación del proyecto.
+  El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
 
 approval/programs_worktrees
   También en las demás copias de trabajo de este proyecto
@@ -585,10 +591,10 @@ approval/settings_expired
   Esta solicitud terminó sin respuesta
 
 approval/settings_keep
-  Conservar los aprobados
+  Conservar los ajustes aprobados
 
 approval/settings_still_wait
-  Los cambios siguen pendientes, y llegará una solicitud nueva para ellos.
+  Los cambios siguen pendientes. Llegará una nueva solicitud para aprobarlos.
 
 approval/settings_undo
   $count=0 → Deshacer los cambios
@@ -597,7 +603,7 @@ approval/settings_undo
   $count=5 → Deshacer los cambios
 
 approval/sign_in_button_there
-  Esta tarjeta tiene el botón allí, en Alfonso.
+  En ese equipo, abre esta misma tarjeta en Alfonso para ver el botón.
 
 approval/source_in
   $programming_language=TypeScript → Código fuente (TypeScript)
@@ -618,13 +624,13 @@ approval/text_shown_here
   $label=Details → Details · Solo se muestra aquí
 
 approval/ticks_not_read
-  No se pudo leer lo que permite esto. Inténtalo de nuevo.
+  No se pudo leer qué se permitiría. Inténtalo de nuevo.
 
 approval/ticks_reading
-  Leyendo lo que permite esto…
+  Leyendo qué se permitiría…
 
 approval/ticks_to_the_end
-  Desplázate hasta el final para ver lo que permites.
+  Desplázate hasta el final para ver qué se permitiría.
 
 approval/try_again
   Reintentar
@@ -796,7 +802,7 @@ media/media_ask_every_time
   Preguntar cada vez
 
 media/media_asked_by
-  Por qué se te pregunta
+  Por qué se te pide permiso
 
 media/media_cost
   Coste
@@ -821,18 +827,27 @@ media/media_exceeds
   $allowances=0, $limits=1 → Esta solicitud supera un límite de gasto.
   $allowances=0, $limits=2 → Esta solicitud supera 2 límites de gasto.
   $allowances=0, $limits=5 → Esta solicitud supera 5 límites de gasto.
+  $allowances=0, $limits=1000000 → Esta solicitud supera 1000000 de límites de gasto.
   $allowances=1, $limits=0 → Esta solicitud supera un presupuesto.
   $allowances=1, $limits=1 → Esta solicitud supera un presupuesto y un límite de gasto.
   $allowances=1, $limits=2 → Esta solicitud supera un presupuesto y 2 límites de gasto.
   $allowances=1, $limits=5 → Esta solicitud supera un presupuesto y 5 límites de gasto.
+  $allowances=1, $limits=1000000 → Esta solicitud supera un presupuesto y 1000000 de límites de gasto.
   $allowances=2, $limits=0 → Esta solicitud supera 2 presupuestos.
   $allowances=2, $limits=1 → Esta solicitud supera 2 presupuestos y un límite de gasto.
   $allowances=2, $limits=2 → Esta solicitud supera 2 presupuestos y 2 límites de gasto.
   $allowances=2, $limits=5 → Esta solicitud supera 2 presupuestos y 5 límites de gasto.
+  $allowances=2, $limits=1000000 → Esta solicitud supera 2 presupuestos y 1000000 de límites de gasto.
   $allowances=5, $limits=0 → Esta solicitud supera 5 presupuestos.
   $allowances=5, $limits=1 → Esta solicitud supera 5 presupuestos y un límite de gasto.
   $allowances=5, $limits=2 → Esta solicitud supera 5 presupuestos y 2 límites de gasto.
   $allowances=5, $limits=5 → Esta solicitud supera 5 presupuestos y 5 límites de gasto.
+  $allowances=5, $limits=1000000 → Esta solicitud supera 5 presupuestos y 1000000 de límites de gasto.
+  $allowances=1000000, $limits=0 → Esta solicitud supera 1000000 de presupuestos.
+  $allowances=1000000, $limits=1 → Esta solicitud supera 1000000 de presupuestos y un límite de gasto.
+  $allowances=1000000, $limits=2 → Esta solicitud supera 1000000 de presupuestos y 2 límites de gasto.
+  $allowances=1000000, $limits=5 → Esta solicitud supera 1000000 de presupuestos y 5 límites de gasto.
+  $allowances=1000000, $limits=1000000 → Esta solicitud supera 1000000 de presupuestos y 1000000 de límites de gasto.
 
 media/media_images
   Imágenes
@@ -854,7 +869,7 @@ media/media_music
   Música
 
 media/media_one_off
-  $amount=USD 0.04 → Importe único: USD 0.04
+  $amount=USD 0.04 → Sin renovación: USD 0.04
 
 media/media_only_this_one
   «Aprobar una vez» se aplica solo a esta solicitud.
@@ -1204,7 +1219,7 @@ settings/file_adopts
   Se acepta este archivo tal como se modificó a mano
 
 settings/file_gone
-  Se acepta que este archivo ya no esté
+  Se acepta que este archivo ya no está
 
 settings/file_writes
   Se modifica este archivo
@@ -1439,10 +1454,10 @@ settings/settings_hidden_same
   el mismo valor oculto
 
 settings/settings_hidden_unknown
-  oculto, no se sabe si cambia
+  oculto, no se sabe si es distinto del anterior
 
 settings/settings_keep_note
-  Si conservas los aprobados, el archivo se queda como está y sus valores nuevos no tienen efecto.
+  Si conservas los ajustes aprobados, el archivo se queda como está y sus valores nuevos no tienen efecto.
 
 settings/settings_loosens
   Debilita una protección
@@ -1585,7 +1600,7 @@ signed/access_read_one
   $name=Harbour token → Leer «Harbour token»
 
 signed/act_allow_revoked
-  Hasta que lo revoques, permitir
+  Permitir hasta que lo revoques
 
 signed/another_computer
   otro equipo
@@ -1607,7 +1622,7 @@ signed/code_decided
   Ya se respondió a esta solicitud.
 
 signed/code_expired
-  Esta solicitud caducó. El Fonso tiene que volver a pedirlo.
+  Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
 
 signed/code_grant_conflict
   Otro permiso impide conceder este. Mira en «Permisos».
@@ -1616,7 +1631,7 @@ signed/code_home_elsewhere
   Los secretos se guardan en otro equipo.
 
 signed/code_invalid
-  El equipo no aceptó la aprobación. Puede que haya caducado o que ya se haya respondido.
+  El equipo no aceptó la aprobación. Puede que la solicitud haya caducado o que ya tenga respuesta.
 
 signed/code_key_unproven
   $device=android_phone → El equipo todavía no ha confirmado la clave de aprobación de este teléfono. Inténtalo de nuevo en un momento.
@@ -1659,10 +1674,10 @@ signed/code_other
   El equipo rechazó la solicitud.
 
 signed/code_other_keys
-  $device=android_phone → El equipo tiene otras claves para este teléfono. Este teléfono no puede guardar ni aprobar secretos hasta que se vuelva a vincular.
-  $device=computer → El equipo tiene otras claves para este equipo. Este equipo no puede guardar ni aprobar secretos hasta que se vuelva a vincular.
-  $device=ipad → El equipo tiene otras claves para este iPad. Este iPad no puede guardar ni aprobar secretos hasta que se vuelva a vincular.
-  $device=iphone → El equipo tiene otras claves para este iPhone. Este iPhone no puede guardar ni aprobar secretos hasta que se vuelva a vincular.
+  $device=android_phone → El equipo tiene otras claves para este teléfono. Este teléfono no puede guardar secretos ni aprobar su uso hasta que se vuelva a vincular.
+  $device=computer → El equipo tiene otras claves para este equipo. Este equipo no puede guardar secretos ni aprobar su uso hasta que se vuelva a vincular.
+  $device=ipad → El equipo tiene otras claves para este iPad. Este iPad no puede guardar secretos ni aprobar su uso hasta que se vuelva a vincular.
+  $device=iphone → El equipo tiene otras claves para este iPhone. Este iPhone no puede guardar secretos ni aprobar su uso hasta que se vuelva a vincular.
 
 signed/code_remote_setup
   El equipo no puede determinar qué equipo guarda los secretos.
@@ -1684,7 +1699,7 @@ signed/code_sync_not_ready
   $home=studio → studio todavía no comparte claves con tus otros equipos.
 
 signed/code_too_large
-  Esto es más grande de lo que acepta el equipo.
+  Esto supera el tamaño que admite el equipo.
 
 signed/covers_fonso
   Se aplica solo a este Fonso, no a sus agentes auxiliares.
@@ -1761,13 +1776,13 @@ signed/here_away
   $home=studio → No se puede conectar con studio.
 
 signed/here_confirm
-  $device=android_phone, $home=[unnamed] → Primero confirma este teléfono en el equipo. Hasta entonces, los secretos de ese equipo no se pueden usar desde este teléfono. En el equipo, abre «Equipos» y permite que este teléfono use la bóveda, o ejecuta el comando de abajo.
+  $device=android_phone, $home=[unnamed] → Primero confirma este teléfono en el equipo de la bóveda. Hasta entonces, los secretos de ese equipo no se pueden usar desde este teléfono. En el equipo de la bóveda, abre «Equipos» y permite que este teléfono use la bóveda, o ejecuta el comando de abajo.
   $device=android_phone, $home=studio → Primero confirma este teléfono en studio. Hasta entonces, los secretos de ese equipo no se pueden usar desde este teléfono. En studio, abre «Equipos» y permite que este teléfono use la bóveda, o ejecuta el comando de abajo.
-  $device=computer, $home=[unnamed] → Primero confirma este equipo en el equipo. Hasta entonces, los secretos de ese equipo no se pueden usar desde este equipo. En el equipo, abre «Equipos» y permite que este equipo use la bóveda, o ejecuta el comando de abajo.
+  $device=computer, $home=[unnamed] → Primero confirma este equipo en el equipo de la bóveda. Hasta entonces, los secretos de ese equipo no se pueden usar desde este equipo. En el equipo de la bóveda, abre «Equipos» y permite que este equipo use la bóveda, o ejecuta el comando de abajo.
   $device=computer, $home=studio → Primero confirma este equipo en studio. Hasta entonces, los secretos de ese equipo no se pueden usar desde este equipo. En studio, abre «Equipos» y permite que este equipo use la bóveda, o ejecuta el comando de abajo.
-  $device=ipad, $home=[unnamed] → Primero confirma este iPad en el equipo. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPad. En el equipo, abre «Equipos» y permite que este iPad use la bóveda, o ejecuta el comando de abajo.
+  $device=ipad, $home=[unnamed] → Primero confirma este iPad en el equipo de la bóveda. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPad. En el equipo de la bóveda, abre «Equipos» y permite que este iPad use la bóveda, o ejecuta el comando de abajo.
   $device=ipad, $home=studio → Primero confirma este iPad en studio. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPad. En studio, abre «Equipos» y permite que este iPad use la bóveda, o ejecuta el comando de abajo.
-  $device=iphone, $home=[unnamed] → Primero confirma este iPhone en el equipo. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPhone. En el equipo, abre «Equipos» y permite que este iPhone use la bóveda, o ejecuta el comando de abajo.
+  $device=iphone, $home=[unnamed] → Primero confirma este iPhone en el equipo de la bóveda. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPhone. En el equipo de la bóveda, abre «Equipos» y permite que este iPhone use la bóveda, o ejecuta el comando de abajo.
   $device=iphone, $home=studio → Primero confirma este iPhone en studio. Hasta entonces, los secretos de ese equipo no se pueden usar desde este iPhone. En studio, abre «Equipos» y permite que este iPhone use la bóveda, o ejecuta el comando de abajo.
 
 signed/here_elsewhere
@@ -1819,10 +1834,10 @@ signed/here_preparing
   $device=iphone, $home=studio → Configurando las aprobaciones de studio desde este iPhone…
 
 signed/here_refused
-  $device=android_phone → Este teléfono no puede aprobar nada de esta bóveda. Usa un equipo.
-  $device=computer → Este equipo no puede aprobar nada de esta bóveda. Usa un equipo.
-  $device=ipad → Este iPad no puede aprobar nada de esta bóveda. Usa un equipo.
-  $device=iphone → Este iPhone no puede aprobar nada de esta bóveda. Usa un equipo.
+  $device=android_phone → Este teléfono no puede aprobar solicitudes para esta bóveda. Usa un equipo.
+  $device=computer → Este equipo no puede aprobar solicitudes para esta bóveda. Usa un equipo.
+  $device=ipad → Este iPad no puede aprobar solicitudes para esta bóveda. Usa un equipo.
+  $device=iphone → Este iPhone no puede aprobar solicitudes para esta bóveda. Usa un equipo.
 
 signed/holder_automation
   $flow=Daily Briefing, $version=4 → La automatización «Daily Briefing», versión 4
@@ -1834,22 +1849,22 @@ signed/holder_package
   $package=Harbour Reporter → El paquete «Harbour Reporter»
 
 signed/holder_project
-  $project=Orchard Photos → Todos los que trabajan en «Orchard Photos»
+  $project=Orchard Photos → Todos en el proyecto «Orchard Photos»
 
 signed/holder_fonso
-  $device=android_phone, $fonso=[unnamed], $workers=with_workers → Un Fonso que este teléfono no conoce, con sus agentes auxiliares
+  $device=android_phone, $fonso=[unnamed], $workers=with_workers → Un Fonso que este teléfono no conoce, con todos sus agentes auxiliares
   $device=android_phone, $fonso=[unnamed], $workers=only → Solo un Fonso que este teléfono no conoce, sin sus agentes auxiliares
   $device=android_phone, $fonso=[unnamed], $workers=other → Un Fonso que este teléfono no conoce
-  $fonso=Juniper, $workers=with_workers → Juniper y sus agentes auxiliares
+  $fonso=Juniper, $workers=with_workers → Juniper y todos sus agentes auxiliares
   $fonso=Juniper, $workers=only → Solo Juniper
   $fonso=Juniper, $workers=other → Juniper
-  $device=computer, $fonso=[unnamed], $workers=with_workers → Un Fonso que este equipo no conoce, con sus agentes auxiliares
+  $device=computer, $fonso=[unnamed], $workers=with_workers → Un Fonso que este equipo no conoce, con todos sus agentes auxiliares
   $device=computer, $fonso=[unnamed], $workers=only → Solo un Fonso que este equipo no conoce, sin sus agentes auxiliares
   $device=computer, $fonso=[unnamed], $workers=other → Un Fonso que este equipo no conoce
-  $device=ipad, $fonso=[unnamed], $workers=with_workers → Un Fonso que este iPad no conoce, con sus agentes auxiliares
+  $device=ipad, $fonso=[unnamed], $workers=with_workers → Un Fonso que este iPad no conoce, con todos sus agentes auxiliares
   $device=ipad, $fonso=[unnamed], $workers=only → Solo un Fonso que este iPad no conoce, sin sus agentes auxiliares
   $device=ipad, $fonso=[unnamed], $workers=other → Un Fonso que este iPad no conoce
-  $device=iphone, $fonso=[unnamed], $workers=with_workers → Un Fonso que este iPhone no conoce, con sus agentes auxiliares
+  $device=iphone, $fonso=[unnamed], $workers=with_workers → Un Fonso que este iPhone no conoce, con todos sus agentes auxiliares
   $device=iphone, $fonso=[unnamed], $workers=only → Solo un Fonso que este iPhone no conoce, sin sus agentes auxiliares
   $device=iphone, $fonso=[unnamed], $workers=other → Un Fonso que este iPhone no conoce
 
@@ -1867,7 +1882,7 @@ signed/install_says_itself
   Lo que dice de sí misma
 
 signed/install_text
-  Si lo permites, se instala esta versión de la automatización y podrá usar todo lo que figura en la lista, hasta que se desinstale o cambie de versión.
+  Si lo permites, se instalará esta versión de la automatización. La automatización podrá usar todo lo que figura en la lista hasta que se desinstale o cambie de versión.
 
 signed/install_title
   $flow=Daily Briefing → ¿Instalar la automatización «Daily Briefing»?
@@ -1933,10 +1948,10 @@ signed/no_fonso
   Esta solicitud no dice qué Fonso la hace, así que no se puede permitir.
 
 signed/no_hidden_value
-  $device=android_phone → Esta solicitud tiene un valor oculto, y este teléfono no puede saber si cambia. Por eso no se puede permitir desde aquí.
-  $device=computer → Esta solicitud tiene un valor oculto, y este equipo no puede saber si cambia. Por eso no se puede permitir desde aquí.
-  $device=ipad → Esta solicitud tiene un valor oculto, y este iPad no puede saber si cambia. Por eso no se puede permitir desde aquí.
-  $device=iphone → Esta solicitud tiene un valor oculto, y este iPhone no puede saber si cambia. Por eso no se puede permitir desde aquí.
+  $device=android_phone → Esta solicitud tiene un valor oculto y este teléfono no puede saber si es distinto del anterior. Por eso no se puede permitir desde aquí.
+  $device=computer → Esta solicitud tiene un valor oculto y este equipo no puede saber si es distinto del anterior. Por eso no se puede permitir desde aquí.
+  $device=ipad → Esta solicitud tiene un valor oculto y este iPad no puede saber si es distinto del anterior. Por eso no se puede permitir desde aquí.
+  $device=iphone → Esta solicitud tiene un valor oculto y este iPhone no puede saber si es distinto del anterior. Por eso no se puede permitir desde aquí.
 
 signed/no_more_than_shown
   Esta solicitud contiene más de lo que esta versión de Alfonso puede mostrar, así que no se puede permitir desde aquí.
@@ -1948,13 +1963,13 @@ signed/no_newer
   Esta solicitud necesita una versión más reciente de Alfonso. Actualiza la aplicación o responde desde otro dispositivo.
 
 signed/no_other_computer
-  Esta automatización se ejecuta en otro equipo, así que no se puede permitir desde aquí.
+  Esta automatización está configurada para ejecutarse en otro equipo, así que no se puede permitir desde aquí.
 
 signed/no_other_vault
   Esta solicitud se refiere a la bóveda de otro equipo, así que solo puedes rechazarla.
 
 signed/no_request_over
-  Esta solicitud caducó. El Fonso tiene que volver a pedirlo.
+  Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
 
 signed/no_too_many
   $count=0 → Firmas necesarias: 0. Responde desde un equipo.
@@ -1996,7 +2011,7 @@ signed/permission_install_use
   ¿Instalar y permitir este acceso?
 
 signed/permission_keep
-  ¿Conservar estos permisos?
+  ¿Conservar este permiso?
 
 signed/permission_many
   $count=0 → ¿Permitir estos 0 permisos?

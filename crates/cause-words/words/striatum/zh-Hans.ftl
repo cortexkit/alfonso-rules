@@ -3,8 +3,8 @@ account_check_pending = “{ -ai-model-routing }”还没有检查完你的账�
         [missing] 请稍后重试。
        *[other] 请在 { $delay } 后重试。
     }
-account_choice_changed = 刚才未能为此选出账户。这是我们的问题，不是你的问题。
-    .help = 请重试。
+account_choice_changed = 为这个聊天所做的账户选择已不再有效。
+    .help = 发出请求的程序需要重新选择账户。
 account_lists_differ = 没有一个账户在“{ -ai-model-routing }”的设置中和执行这项工作的程序中都被允许使用。
     .help = 请在这两处允许同一个账户。
 account_paused = 要用的账户暂停使用一小段时间。
@@ -114,7 +114,7 @@ model_choice_disabled = 你的设置不允许使用任何可选的模型。
 model_choice_invalid = { $field ->
         [missing] 为此选择的模型无法使用。
         [pin] 所选的模型名称不对应任何模型。
-        [pin_slot] 找不到为此保存的模型选择。
+        [pin_slot] 为此所做的模型选择不可用。
        *[other] 为此选择的模型无法使用。
     }
     .help = { $field ->
@@ -166,22 +166,22 @@ paid_use_not_allowed = { $provider ->
 prices_pending = 模型的价格还没有加载，因此无法开始新的请求。
     .help = 请稍后重试。
 program_disabled = { $computer ->
-        [here] 所选的程序在这台电脑上已关闭。
-        [unnamed] 所选的程序在那台电脑上已关闭。
-       *[other] 所选的程序在 { $computer } 上已关闭。
+        [here] 所需的程序在这台电脑上已关闭。
+        [unnamed] 所需的程序在那台电脑上已关闭。
+       *[other] 所需的程序在 { $computer } 上已关闭。
     }
     .help = { $module ->
         [missing] 请打开它，或选择另一个程序。
        *[other] 请在“{ $module }”的设置中打开它，或选择另一个程序。
     }
 program_missing = { $computer ->
-        [here] 这台电脑上没有安装所选的程序。
-        [unnamed] 那台电脑上没有安装所选的程序。
-       *[other] { $computer } 上没有安装所选的程序。
+        [here] 这台电脑上没有安装所需的程序。
+        [unnamed] 那台电脑上没有安装所需的程序。
+       *[other] { $computer } 上没有安装所需的程序。
     }
     .help = 请安装它，或选择另一个程序。
-prompt_too_large = 内容太长，目前可用的模型都读不完。
-    .help = 请缩短内容，或选择能阅读更多内容的模型。
+prompt_too_large = 目前可用的模型没有足够的空间处理这个请求。
+    .help = 请选择能阅读更多内容的模型。如果你的消息很长，缩短它也可能有用。
 provider_verification_required = { $company ->
         [missing] 这个模型的提供商要求你先验证账户。
        *[other] { $company } 要求你先验证账户。
@@ -193,12 +193,12 @@ provider_verification_required = { $company ->
 quality_unavailable = 目前可用的模型都不够好，做不了这件事。
     .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
 quota_exhausted = { $provider ->
-        [missing] 这个模型的限额已用完。
-       *[other] 你的 { $provider } 订阅中，这个模型的限额暂时用完了。
+        [missing] 有一个账户已达到用量限额。
+       *[other] 有一个 { $provider } 账户已达到用量限额。
     }
     .help = { $when ->
         [missing] 请等待限额重置，或选择其他模型。
-       *[other] 限额将在 { $when } 恢复。在此之前，你可以选择其他模型。
+       *[other] 已知的下次重置时间：{ $when }。在此之前，你可以选择其他模型。
     }
 quota_reserved = { $provider ->
         [missing] 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
@@ -240,9 +240,9 @@ settings_not_delivered = { $previous ->
        *[other] 请稍后重试。如果一直这样，请查看设置为什么没有送达。
     }
 settings_unreadable = “{ -ai-model-routing }”无法读取自己的设置文件。
-    .help = 请检查这个文件能否打开。如果“{ -ai-model-routing }”已在运行，它会继续使用上次有效的设置。
-spending_approval_pending = 这个请求正在等待你批准超出限额的支出。
-    .help = 请查看待批准的请求。
+    .help = 请检查这个文件是否在原来的位置，以及能否打开。如果“{ -ai-model-routing }”已在运行，它会继续使用上次有效的设置。
+spending_approval_pending = 这个请求需要获得更多支出的批准。
+    .help = 请查看批准请求是否仍在等待你的回答。
 spending_check_refused = 支出检查没有允许这个请求。
     .help = 请检查支出设置。
 spending_limit = { $until ->

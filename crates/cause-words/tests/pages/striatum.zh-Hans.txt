@@ -5,8 +5,8 @@ account_check_pending
         help: 请稍后重试。
 
 account_choice_changed
-    all: 刚才未能为此选出账户。这是我们的问题，不是你的问题。
-        help: 请重试。
+    all: 为这个聊天所做的账户选择已不再有效。
+        help: 发出请求的程序需要重新选择账户。
 
 account_lists_differ
     all: 没有一个账户在“AI 模型路由”的设置中和执行这项工作的程序中都被允许使用。
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: 所选的模型名称不对应任何模型。
         help: 请选择另一个模型。
-    field pin_slot: 找不到为此保存的模型选择。
+    field pin_slot: 为此所做的模型选择不可用。
         help: 请在“AI 模型路由”的设置中重新选择一个模型。
     without field: 为此选择的模型无法使用。
         help: 请选择另一个模型。
@@ -248,28 +248,28 @@ prices_pending
         help: 请稍后重试。
 
 program_disabled
-    all: 所选的程序在这台电脑上已关闭。
+    all: 所需的程序在这台电脑上已关闭。
         help: 请在“凭据保险库”的设置中打开它，或选择另一个程序。
-    on studio: 所选的程序在 studio 上已关闭。
+    on studio: 所需的程序在 studio 上已关闭。
         help: 请在“凭据保险库”的设置中打开它，或选择另一个程序。
-    on one without a name: 所选的程序在那台电脑上已关闭。
+    on one without a name: 所需的程序在那台电脑上已关闭。
         help: 请在“凭据保险库”的设置中打开它，或选择另一个程序。
-    module without a name: 所选的程序在这台电脑上已关闭。
+    module without a name: 所需的程序在这台电脑上已关闭。
         help: 请在“newer-than-this”的设置中打开它，或选择另一个程序。
-    without module: 所选的程序在这台电脑上已关闭。
+    without module: 所需的程序在这台电脑上已关闭。
         help: 请打开它，或选择另一个程序。
 
 program_missing
-    all: 这台电脑上没有安装所选的程序。
+    all: 这台电脑上没有安装所需的程序。
         help: 请安装它，或选择另一个程序。
-    on studio: studio 上没有安装所选的程序。
+    on studio: studio 上没有安装所需的程序。
         help: 请安装它，或选择另一个程序。
-    on one without a name: 那台电脑上没有安装所选的程序。
+    on one without a name: 那台电脑上没有安装所需的程序。
         help: 请安装它，或选择另一个程序。
 
 prompt_too_large
-    all: 内容太长，目前可用的模型都读不完。
-        help: 请缩短内容，或选择能阅读更多内容的模型。
+    all: 目前可用的模型没有足够的空间处理这个请求。
+        help: 请选择能阅读更多内容的模型。如果你的消息很长，缩短它也可能有用。
 
 provider_verification_required
     all: Z.AI 要求你先验证账户。
@@ -284,13 +284,13 @@ quality_unavailable
         help: 请在“AI 模型路由”的设置中允许更多模型，或登录另一个账户。
 
 quota_exhausted
-    all: 你的 Z.AI 订阅中，这个模型的限额暂时用完了。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
-    provider without a name: 你的 Newer Than This 订阅中，这个模型的限额暂时用完了。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
-    without provider: 这个模型的限额已用完。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
-    without when: 你的 Z.AI 订阅中，这个模型的限额暂时用完了。
+    all: 有一个 Z.AI 账户已达到用量限额。
+        help: 已知的下次重置时间：09:00。在此之前，你可以选择其他模型。
+    provider without a name: 有一个 Newer Than This 账户已达到用量限额。
+        help: 已知的下次重置时间：09:00。在此之前，你可以选择其他模型。
+    without provider: 有一个账户已达到用量限额。
+        help: 已知的下次重置时间：09:00。在此之前，你可以选择其他模型。
+    without when: 有一个 Z.AI 账户已达到用量限额。
         help: 请等待限额重置，或选择其他模型。
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: “AI 模型路由”无法读取自己的设置文件。
-        help: 请检查这个文件能否打开。如果“AI 模型路由”已在运行，它会继续使用上次有效的设置。
+        help: 请检查这个文件是否在原来的位置，以及能否打开。如果“AI 模型路由”已在运行，它会继续使用上次有效的设置。
 
 spending_approval_pending
-    all: 这个请求正在等待你批准超出限额的支出。
-        help: 请查看待批准的请求。
+    all: 这个请求需要获得更多支出的批准。
+        help: 请查看批准请求是否仍在等待你的回答。
 
 spending_check_refused
     all: 支出检查没有允许这个请求。

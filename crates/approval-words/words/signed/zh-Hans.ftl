@@ -65,7 +65,7 @@ code_not_found = 那台电脑上没有这个机密信息，或者不允许在{ W
 code_not_genuine = 只有 Alfonso 的正式发布版本才能批准这个请求。
 code_not_understood = 电脑没有接受这个请求。这个版本的 Alfonso 可能与电脑上的版本不匹配。
 code_other = 电脑拒绝了这个请求。
-code_other_keys = 那台电脑上保存的不是{ WORDS($device, -this-device-of) }当前密钥。重新配对之前，{ WORDS($device, -this-device-cannot) }保存或批准机密信息。
+code_other_keys = 那台电脑上保存的不是{ WORDS($device, -this-device-of) }当前密钥。重新配对之前，{ WORDS($device, -this-device-cannot) }保存机密信息，也无法批准使用机密信息的请求。
 code_remote_setup = 电脑无法判断机密信息保存在哪台电脑上。
 code_replaced = 已保存的密钥已更改或移除。
 code_revoking = 电脑仍在撤销其他权限。请稍后再试一次。
@@ -89,42 +89,42 @@ expects_in_words = { $fonso ->
 }
 far_text = { $asker ->
     [worker] { $fonso ->
-        [unnamed] 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $fonso } 的一个辅助智能体可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，一个 Fonso 的辅助智能体就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $fonso } 的一个辅助智能体就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
    *[other] { $fonso ->
-        [unnamed] 在你撤销之前，一个 Fonso 可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $fonso } 可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，一个 Fonso 就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $fonso } 就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
-    [unknown_worker] 在你撤销之前，一个辅助智能体可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-    [unknown_fonso] 在你撤销之前，{ WORDS($device, -this-device-cannot) }识别的一个 Fonso 可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+    [unknown_worker] 如果允许，一个辅助智能体就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+    [unknown_fonso] 如果允许，{ WORDS($device, -this-device-cannot) }识别的一个 Fonso 就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     [program_on_home] { $home ->
-        [unnamed] 在你撤销之前，电脑上的一个程序可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $home } 上的一个程序可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，电脑上的一个程序就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $home } 上的一个程序就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
     [something_on_home] { $home ->
-        [unnamed] 在你撤销之前，电脑上的未知来源可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $home } 上的未知来源可以一直使用“{ $secret }”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，电脑上的未知来源就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $home } 上的未知来源就能一直使用“{ $secret }”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
 }
 far_text_many = { $asker ->
     [worker] { $fonso ->
-        [unnamed] 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $fonso } 的一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，一个 Fonso 的辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $fonso } 的一个辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
    *[other] { $fonso ->
-        [unnamed] 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $fonso } 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $fonso } 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
-    [unknown_worker] 在你撤销之前，一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-    [unknown_fonso] 在你撤销之前，{ WORDS($device, -this-device-cannot) }识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+    [unknown_worker] 如果允许，一个辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+    [unknown_fonso] 如果允许，{ WORDS($device, -this-device-cannot) }识别的一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     [program_on_home] { $home ->
-        [unnamed] 在你撤销之前，电脑上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $home } 上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，电脑上的一个程序就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $home } 上的一个程序就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
     [something_on_home] { $home ->
-        [unnamed] 在你撤销之前，电脑上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-       *[other] 在你撤销之前，{ $home } 上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+        [unnamed] 如果允许，电脑上的未知来源就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+       *[other] 如果允许，{ $home } 上的未知来源就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
     }
 }
 far_title = 一直有效，直到你撤销
@@ -178,7 +178,7 @@ install_runs_on = { $home ->
    *[other] 在 { $home } 上运行
 }
 install_says_itself = 它的自我说明
-install_text = 如果允许，就会安装这个版本的自动化，并让它使用列出的所有内容，直到它被卸载或更换版本。
+install_text = 如果允许，就会安装这个版本的自动化，并授予列出的所有权限。卸载这项自动化或更改其版本后，这些权限就会失效。
 install_title = 安装自动化“{ $flow }”吗？
 install_version = 版本 { $version }
 key_basic = 使用这个 token 以“{ $name }”的身份登录
@@ -189,7 +189,7 @@ key_place_unknown = 密钥放在这个应用无法识别的位置。
 key_query = 密钥放在查询参数“{ $name }”中
 lasts_day = 一天内
 lasts_hour = 一小时内
-lasts_hour_from_now = 你允许后一小时内
+lasts_hour_from_now = 你允许后的一小时内有效
 lasts_installed = 直到这个版本被卸载或更换
 lasts_once = 一次
 lasts_revoked = 直到你撤销
@@ -204,7 +204,7 @@ no_hidden_value = 这个请求中有一个隐藏的值，{ WORDS($device, -this-
 no_more_than_shown = 这个请求中有这个版本的 Alfonso 无法显示的内容，因此不能在这里允许。
 no_needs_more = 除了你的批准，这个请求还需要其他内容，而这个版本的 Alfonso 无法向你询问。
 no_newer = 这个请求需要较新版本的 Alfonso。请更新应用，或在另一台设备上回答。
-no_other_computer = 这项自动化在另一台电脑上运行，因此不能在这里允许。
+no_other_computer = 这项自动化设定为在另一台电脑上运行，因此不能在这里允许。
 no_other_vault = 这个请求指定的是另一台电脑的保险库，因此你只能拒绝。
 no_request_over = 这个请求已过期。Fonso 必须重新请求。
 no_too_many = 这需要 { $count } 个签名。请在电脑上回答。
@@ -219,14 +219,14 @@ open_settings = 打开设置
 perm_sheet_on = 适用的电脑：{ $computers }
 permission_install = 安装这项自动化吗？
 permission_install_use = 安装并允许这项访问权限吗？
-permission_keep = 继续保留这些权限吗？
+permission_keep = 继续保留这项权限吗？
 permission_many = 允许这 { $count } 项权限吗？
 permission_many_install = 安装这项自动化并允许 { $count } 项权限吗？
 permission_many_keep = 继续保留这 { $count } 项权限吗？
 permission_replaces = 取代以前的 { $count } 项权限
 permission_use = 允许这项访问权限吗？
 reach_only = { $home ->
-    [unnamed] 仅在请求所在的电脑上
+    [unnamed] 仅在那台电脑上
    *[other] 仅在 { $home } 上
 }
 resource_account = 账户
@@ -263,7 +263,7 @@ signed_tap_not_set_up = { $home ->
    *[other] 无法在 { $home } 上完成这项设置。请再试一次。
 }
 signed_vault_away = 未能及时连接保险库。没有允许任何内容。
-signed_vault_not_all = 保险库没有允许这项自动化所需的全部内容，因此没有安装它。
+signed_vault_not_all = 保险库没有授予这项自动化所需的全部权限，因此这项自动化未安装。
 signed_vault_refused = 保险库没有允许这个请求。没有任何更改。
 signed_wrong = 签名没有成功。没有发送任何内容。
 subject_ability = 能力

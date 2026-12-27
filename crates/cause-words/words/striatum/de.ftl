@@ -3,8 +3,8 @@ account_check_pending = „{ -ai-model-routing }“ hat deine Konten noch nicht 
         [missing] Versuch es gleich noch einmal.
        *[other] Versuch es in { $delay } noch einmal.
     }
-account_choice_changed = Dafür konnte gerade kein Konto gewählt werden. Der Fehler liegt bei uns, nicht bei dir.
-    .help = Versuch es noch einmal.
+account_choice_changed = Die Kontoauswahl für diesen Chat gilt nicht mehr.
+    .help = Das Programm, das angefragt hat, muss noch einmal ein Konto wählen.
 account_lists_differ = Es gibt kein Konto, das sowohl in den Einstellungen von „{ -ai-model-routing }“ als auch für das zuständige Programm erlaubt ist.
     .help = Erlaube an beiden Stellen dasselbe Konto.
 account_paused = Das Konto, das dafür vorgesehen ist, ist kurzzeitig pausiert.
@@ -114,7 +114,7 @@ model_choice_disabled = Deine Einstellungen lassen kein Modell zur Auswahl übri
 model_choice_invalid = { $field ->
         [missing] Das Modell, das dafür gewählt wurde, kann nicht verwendet werden.
         [pin] Es gibt kein Modell mit dem Namen, der dafür gewählt wurde.
-        [pin_slot] Die gespeicherte Modellauswahl dafür ist nicht zu finden.
+        [pin_slot] Die Modellauswahl dafür ist nicht verfügbar.
        *[other] Das Modell, das dafür gewählt wurde, kann nicht verwendet werden.
     }
     .help = { $field ->
@@ -166,22 +166,22 @@ paid_use_not_allowed = { $provider ->
 prices_pending = Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
     .help = Versuch es gleich noch einmal.
 program_disabled = { $computer ->
-        [here] Das gewählte Programm ist auf diesem Computer ausgeschaltet.
-        [unnamed] Das gewählte Programm ist auf dem Computer ausgeschaltet.
-       *[other] Das gewählte Programm ist auf { $computer } ausgeschaltet.
+        [here] Das Programm dafür ist auf diesem Computer ausgeschaltet.
+        [unnamed] Das Programm dafür ist auf dem Computer ausgeschaltet.
+       *[other] Das Programm dafür ist auf { $computer } ausgeschaltet.
     }
     .help = { $module ->
         [missing] Schalte es ein oder wähle ein anderes Programm.
        *[other] Schalte es in den Einstellungen von „{ $module }“ ein oder wähle ein anderes Programm.
     }
 program_missing = { $computer ->
-        [here] Das gewählte Programm ist auf diesem Computer nicht installiert.
-        [unnamed] Das gewählte Programm ist auf dem Computer nicht installiert.
-       *[other] Das gewählte Programm ist auf { $computer } nicht installiert.
+        [here] Das Programm dafür ist auf diesem Computer nicht installiert.
+        [unnamed] Das Programm dafür ist auf dem Computer nicht installiert.
+       *[other] Das Programm dafür ist auf { $computer } nicht installiert.
     }
     .help = Installiere es oder wähle ein anderes Programm.
-prompt_too_large = Das ist zu lang für alle Modelle, die gerade verwendet werden können.
-    .help = Kürze es oder wähle ein Modell, das mehr lesen kann.
+prompt_too_large = Die Modelle, die gerade verwendet werden können, haben nicht genug Platz für diese Anfrage.
+    .help = Wähle ein Modell, das mehr lesen kann. Wenn deine Nachricht lang ist, kann es auch helfen, sie zu kürzen.
 provider_verification_required = { $company ->
         [missing] Der Anbieter dieses Modells verlangt, dass du zuerst dein Konto bestätigst.
        *[other] { $company } verlangt, dass du zuerst dein Konto bestätigst.
@@ -193,12 +193,12 @@ provider_verification_required = { $company ->
 quality_unavailable = Keines der Modelle, die gerade verwendet werden können, ist gut genug dafür.
     .help = Erlaube in den Einstellungen von „{ -ai-model-routing }“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 quota_exhausted = { $provider ->
-        [missing] Das Limit für dieses Modell ist aufgebraucht.
-       *[other] Das Limit für dieses Modell in deinem Abo für { $provider } ist vorerst aufgebraucht.
+        [missing] Ein Konto hat sein Nutzungslimit erreicht.
+       *[other] Ein Konto bei { $provider } hat sein Nutzungslimit erreicht.
     }
     .help = { $when ->
         [missing] Warte, bis das Limit zurückgesetzt wird, oder wähle ein anderes Modell.
-       *[other] Ab { $when } kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
+       *[other] Das nächste bekannte Zurücksetzen: { $when }. Bis dahin kannst du ein anderes Modell wählen.
     }
 quota_reserved = { $provider ->
         [missing] Was von deinem Abo übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
@@ -240,9 +240,9 @@ settings_not_delivered = { $previous ->
        *[other] Versuch es gleich noch einmal. Falls das so bleibt, sieh nach, warum die Einstellungen nicht angekommen sind.
     }
 settings_unreadable = „{ -ai-model-routing }“ konnte die eigene Einstellungsdatei nicht lesen.
-    .help = Prüfe, ob sich die Datei öffnen lässt. Falls „{ -ai-model-routing }“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
-spending_approval_pending = Diese Anfrage wartet auf die Berechtigung, mehr auszugeben.
-    .help = Sieh dir die ausstehende Genehmigung an.
+    .help = Prüfe, ob die Datei an ihrem Platz ist und sich öffnen lässt. Falls „{ -ai-model-routing }“ schon läuft, gelten dort die letzten gültigen Einstellungen weiter.
+spending_approval_pending = Für diese Anfrage war die Berechtigung nötig, mehr auszugeben.
+    .help = Sieh nach, ob die Genehmigung noch auf deine Antwort wartet.
 spending_check_refused = Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.
     .help = Prüfe die Einstellungen für Ausgaben.
 spending_limit = { $until ->

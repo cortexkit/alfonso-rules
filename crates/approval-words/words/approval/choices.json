@@ -3,6 +3,7 @@
   "asker": ["fonso", "worker", "quick", "program", "unknown_fonso", "unknown_worker", "program_on_home", "something_on_home", "nobody"],
   "check_by": ["fingerprint", "face", "screen_lock", "face_id", "touch_id", "windows_hello", "password", "then_verify"],
   "action": ["use_new", "approve", "allow_some", "allow_both", "allow_all", "allow_once", "allow"],
+  "what": ["one_mailbox", "some_mailboxes", "one_calendar", "some_calendars"],
   "before": ["open", "balanced", "careful", "locked", "custom"],
   "after": ["open", "balanced", "careful", "locked", "custom"],
   "module": ["aft", "astrocyte", "basal", "broca", "callosum", "cerebellum", "cingulate", "ckbus", "claustrum", "colliculus", "core", "engram", "entorhinal", "fusiform", "inspect", "insula", "magic_context", "motor", "nats_hub", "nats_server", "occipital", "other_service", "plexus", "prefrontal", "striatum", "mcp", "synapse", "thalamus", "wernicke"]

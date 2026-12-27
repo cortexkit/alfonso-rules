@@ -436,10 +436,10 @@ pub struct Check {
 pub enum CheckAbout {
     /// The card's [`question`](Check::question).
     TheCard,
-    /// Programs that may always run from now on. "Always allow these programs for this project?" The card's question is about
+    /// Programs that may always run from now on. "Always let these programs run outside the sandbox in this project?" The card's question is about
     /// one command, and would say too little here.
     Programs {
-        /// "Always allow these programs for this project and its other worktrees?"
+        /// "Always let these programs run outside the sandbox in this project and its other worktrees?"
         with_worktrees: bool,
     },
 }

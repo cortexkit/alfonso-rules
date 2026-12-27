@@ -17,3 +17,16 @@ The contract is in the Approvals [requester](https://github.com/cortexkit/cingul
 `approvals-cards-v1/` has 12 whole cards that Approvals writes itself, as an app gets them: a file, a folder or a command that somebody asks for, a folder that macOS keeps closed, and a command outside the sandbox. They come from the same generator as `card-words-v1/cards.json`, in its later version for Approvals 0.89.0. The reason and the text for no answer belong to the module that asks and are `"as_written"` here. The words are in `cause-words/words/cingulate`, and `tests/pages/approvals-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/approvals-cards.json`.
 
 `sandbox-escape-v1.5/` has two files of the folder `test-vectors/sandbox-escape-v1` of the Approvals repository, as they were before the tag `sandbox-escape-v1.5`: `always.json` with the answer that lasts for some programs, and `partly-read.json` with a command that couldn't be read in full.
+
+These six folders are recordings of Approvals 0.90.0, copied before the Approvals repository had release tags for them. Only the files that have cards with `words` are here, unchanged. Each folder has the name of its recording, and the `SHA256SUMS` of that recording begins with:
+
+| Folder | `SHA256SUMS` | What it has |
+|---|---|---|
+| `card-words-v1.1` | `a44457ae` | One file, a folder, several places, a command and an unnamed file, asked for by a Fonso, a worker or a quick session, and the cards of `card-words-v1` again |
+| `phone-ordinary-cards-v1.7` | `8a08a24a` | Commands outside the sandbox: allowed, declined and expired |
+| `sandbox-escape-v1.6` | `2def2c08` | The same with the answer that lasts for some programs, and with a command that couldn't be read in full |
+| `sandbox-escape-desktop-v1.4` | `15483ff1` | The same, answered on the computer itself |
+| `sandbox-escape-worker-title-v1.1` | `91c45b88` | The same from a worker with a task of its own |
+| `session-cards-v1.5` | `8b27c161` | The same from a quick session |
+
+In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.

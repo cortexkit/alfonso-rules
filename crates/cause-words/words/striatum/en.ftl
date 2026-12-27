@@ -7,9 +7,9 @@ account_check_pending = { -ai-model-routing } hasn’t finished checking your ac
         [missing] Try again in a moment.
        *[other] Try again in { $delay }.
     }
-# Two requests met, and the chat has another account than the program thought. The person did nothing wrong, and one more try is enough.
-account_choice_changed = No account could be chosen for this just now. That’s our mistake, not yours.
-    .help = Try again.
+# The chat has another account than the program thought. Nobody knows why, so nothing says it.
+account_choice_changed = The choice of an account for this chat is no longer valid.
+    .help = The program that asked has to choose an account again.
 # Two settings, each with accounts of its own: what the program that does the work may use, and what this part may choose.
 account_lists_differ = No account is allowed both in the settings of { -ai-model-routing } and for the program that runs this.
     .help = Allow the same account in both places.
@@ -139,11 +139,11 @@ logins_unreadable = { -ai-model-routing } couldn’t read one or more entries in
 model_choice_disabled = Your settings leave no model to choose from.
     .help = Look in the settings of { -ai-model-routing } which models are allowed.
 # The model’s name can come from the person, from an automation or from a Fonso, so no form says who chose it. [pin] is a name that can’t be
-# read as a model. [pin_slot] is a choice that should be in the settings and isn’t.
+# read as a model. [pin_slot] is a choice by its place in the settings that isn’t available, for whatever reason.
 model_choice_invalid = { $field ->
         [missing] The model that was chosen for this can’t be used.
         [pin] There’s no model with the name that was chosen for this.
-        [pin_slot] The saved choice of a model for this can’t be found.
+        [pin_slot] The choice of a model for this isn’t available.
        *[other] The model that was chosen for this can’t be used.
     }
     .help = { $field ->
@@ -201,25 +201,25 @@ prices_pending = The prices of the models aren’t loaded yet, so nothing new ca
     .help = Try again in a moment.
 # $module is the part in whose settings the program is switched off.
 program_disabled = { $computer ->
-        [here] The chosen program is switched off on this computer.
-        [unnamed] The chosen program is switched off on that computer.
-       *[other] The chosen program is switched off on { $computer }.
+        [here] The program for this is switched off on this computer.
+        [unnamed] The program for this is switched off on that computer.
+       *[other] The program for this is switched off on { $computer }.
     }
     .help = { $module ->
         [missing] Switch it on, or choose another program.
        *[other] Switch it on in the settings of { $module }, or choose another program.
     }
-# The program that a chat would run in, for example Claude Code. The person has just chosen it, or a Fonso has it. The part that can’t find it is
+# The program that a chat would run in, for example Claude Code. A person can have chosen it, but it can also come from a list, so nothing says that it was chosen. The part that can’t find it is
 # in $module, and nobody needs to know that.
 program_missing = { $computer ->
-        [here] The chosen program isn’t installed on this computer.
-        [unnamed] The chosen program isn’t installed on that computer.
-       *[other] The chosen program isn’t installed on { $computer }.
+        [here] The program for this isn’t installed on this computer.
+        [unnamed] The program for this isn’t installed on that computer.
+       *[other] The program for this isn’t installed on { $computer }.
     }
     .help = Install it, or choose another program.
-# Everything that the model would have to read counts, so in a chat also its earlier messages.
-prompt_too_large = This is too long for every model that can be used right now.
-    .help = Shorten it, or choose a model that reads more.
+# Everything that the model would have to read counts, so in a chat also its earlier messages and what the Fonso always gets. A short message can be too much, too.
+prompt_too_large = The models that can be used right now don’t have enough room for this request.
+    .help = Choose a model that reads more. If your message is long, a shorter one can help, too.
 # The company does this on its own website. It isn’t “Verify it’s you” on a computer.
 provider_verification_required = { $company ->
         [missing] The company behind this model asks you to confirm your account first.
@@ -232,14 +232,14 @@ provider_verification_required = { $company ->
 quality_unavailable = No model that can be used right now is good enough for this.
     .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
 # Some plans have a limit of their own for one family of models. It can be used up while the plan has a lot left, so no form says that the plan
-# is used up.
+# is used up. Another account may have something left, too: this is about one. $when is the first reset among the accounts that are used up.
 quota_exhausted = { $provider ->
-        [missing] The limit for this model is used up.
-       *[other] The limit for this model in your plan for { $provider } is used up for now.
+        [missing] An account has reached its usage limit.
+       *[other] An account for { $provider } has reached its usage limit.
     }
     .help = { $when ->
         [missing] Wait for the reset, or choose another model.
-       *[other] It’s there again at { $when }. Until then, you can choose another model.
+       *[other] The next known reset is at { $when }. Until then, you can choose another model.
     }
 # The person has set a share of the plan that background work doesn’t touch. A model that somebody chooses by name may still use it.
 quota_reserved = { $provider ->
@@ -290,10 +290,10 @@ settings_not_delivered = { $previous ->
     }
     .command = ck config status
 settings_unreadable = { -ai-model-routing } couldn’t read its settings file.
-    .help = Check that the file can be opened. If { -ai-model-routing } is running already, it goes on with the last settings that worked.
-# The request is one to an AI model. What waits is the question whether it may cost more than the limit.
-spending_approval_pending = This request is waiting for permission to spend more.
-    .help = Review the pending approval.
+    .help = Check that the file is where it should be, and that it can be opened. If { -ai-model-routing } is running already, it goes on with the last settings that worked.
+# The request is one to an AI model, and it needed a yes to cost more than the limit. That yes may have been given or refused since, so nothing says that it waits.
+spending_approval_pending = This request needed permission to spend more.
+    .help = See whether the approval still waits for your answer.
 spending_check_refused = The spending check didn’t allow this request.
     .help = Check the spending settings.
 spending_limit = { $until ->

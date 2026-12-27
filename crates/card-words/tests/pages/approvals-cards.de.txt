@@ -584,3 +584,479 @@ Shell-Befehl
 [ Nicht ausführen ]
 
 
+=== change-everything-in-a-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte 3 Dateien oder Ordner in /example/orchard ändern
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-changes-a-file
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte ändern: /example/orchard/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von plan.md ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-changes-a-folder
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte 3 Dateien oder Ordner in /example/orchard ändern
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-changes-in-separate-folders
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte 2 Dateien oder Ordner ändern: /example/orchard/plan.md und /sample/garden/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | */plan.md
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Ändern von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-reads-a-folder
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte 3 Dateien oder Ordner in /example/orchard lesen
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-reads-in-separate-folders
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte 2 Dateien oder Ordner lesen: /example/orchard/plan.md und /sample/garden/plan.md
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Grund | Bring the harvest list up to date.
+    Gilt für | */plan.md
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-runs-a-command
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte ausführen: sort plan.md
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | sort plan.md
+    Grund | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-changes-an-unnamed-file
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte eine Datei ändern, hat aber nicht gesagt, welche. Erlaube das nur, wenn du damit gerechnet hast.
+
+    Aktion | Dateien ändern
+    Grund | Bring the harvest list up to date.
+    Gilt für | Alles
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== a-worker-of-cedar-reads-an-unnamed-file
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte eine Datei lesen, hat aber nicht gesagt, welche. Erlaube das nur, wenn du damit gerechnet hast.
+
+    Aktion | Dateien lesen
+    Grund | Bring the harvest list up to date.
+    Gilt für | Alles
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== cedar-changes-an-unnamed-file
+
+Berechtigung für einen Fonso
+
+Cedar möchte eine Datei ändern, hat aber nicht gesagt, welche. Erlaube das nur, wenn du damit gerechnet hast.
+
+    Aktion | Dateien ändern
+    Grund | Bring the harvest list up to date.
+    Gilt für | Alles
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== a-quick-session-changes-an-unnamed-file
+
+Berechtigung für einen Schnellchat
+
+Ein Schnellchat möchte eine Datei ändern, hat aber nicht gesagt, welche. Erlaube das nur, wenn du damit gerechnet hast.
+
+    Aktion | Dateien ändern
+    Grund | Bring the harvest list up to date.
+    Gilt für | Alles
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== programs-outside-the-strict-sandbox
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Streng“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+[ Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt ]
+
+
+=== card-words-v1.1 cards command-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte ausführen: ls
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | ls
+    Grund | List the orchard folder.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards common-folder-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte 2 Dateien oder Ordner in /example/orchard lesen
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards file-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards file-app-after-name reply result
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards folder-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte lesen: /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards hidden-path-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte lesen: /example/orchard/a�.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/a�.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von a�.txt ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards macos-app reply result
+
+macOS-Berechtigung
+
+Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orchard
+
+    Ordner | /example/orchard
+    Grund | Open System Settings.
+
+
+
+=== card-words-v1.1 cards quick-session-app reply result
+
+Berechtigung für einen Schnellchat
+
+Ein Schnellchat möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards sandbox-always-app reply result
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Nur Zugangsdaten“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+[ Immer erlauben: diese Programme für dieses Projekt ]
+
+
+=== card-words-v1.1 cards sandbox-always-label-app reply result
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Nur Zugangsdaten“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+[ Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt ]
+
+
+=== card-words-v1.1 cards sandbox-app reply result
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+„Grundwerkzeuge für Agenten“ konnte nicht jeden Teil dieses Befehls lesen. Der Befehl verwendet deshalb vielleicht Dateien, die hier nicht gezeigt werden.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== card-words-v1.1 cards sandbox-without-note-app reply result
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== card-words-v1.1 cards separate-folders-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte 2 Dateien oder Ordner lesen: C:\orchard\plan.md und D:\inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | C:\orchard\plan.md
+        D:\inventory.txt
+    Grund | Read the inventory.
+    Gilt für | Alles
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem unter „Gilt für“ ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards unnamed-file-app reply result
+
+Berechtigung für einen Fonso
+
+Ein Fonso möchte eine Datei lesen, hat aber nicht gesagt, welche. Erlaube das nur, wenn du damit gerechnet hast.
+
+    Aktion | Dateien lesen
+    Grund | Read the inventory.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards worker-app reply result
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | I want to compare this with my notes.
+    Notiz des Fonsos | Please review this read.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards worker-app-after-name reply result
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | I want to compare this with my notes.
+    Notiz des Fonsos | Please review this read.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von inventory.txt ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards worker-folder-app reply result
+
+Berechtigung für einen Hilfsagenten
+
+Ein Fonso möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+    Notiz des Fonsos | Please review this read.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== card-words-v1.1 cards worker-folder-app-after-name reply result
+
+Berechtigung für einen Hilfsagenten
+
+Ein Hilfsagent von Cedar möchte lesen: /example/orchard/inventory.txt
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/inventory.txt
+    Grund | Read the inventory.
+    Gilt für | /example/orchard und alles darin
+    Notiz des Fonsos | Please review this read.
+
+[ Einmal erlauben ]
+[ Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== phone-ordinary-cards-v1.7 sandbox-escape steps 8 reply result
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+[ Immer erlauben: diese Programme für dieses Projekt ]
+
+

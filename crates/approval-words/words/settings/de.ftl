@@ -494,7 +494,7 @@ settings_files = Einstellungsdateien
 settings_hidden = ein verborgener Wert
 settings_hidden_other = ein anderer verborgener Wert
 settings_hidden_same = derselbe verborgene Wert
-settings_hidden_unknown = verborgen, vielleicht geändert
+settings_hidden_unknown = verborgen, Änderung nicht feststellbar
 settings_keep_note = Wenn du die bisher genehmigten Einstellungen behältst, bleibt die Datei, wie sie ist, aber ihre neuen Werte gelten nicht.
 settings_loosens = Schwächt einen Schutz
 settings_no = aus
@@ -511,7 +511,7 @@ source_unknown = Festgelegt durch etwas, das diese App nicht kennt
 source_workspace = Aus dem Arbeitsbereich
 source_yours = Deine Einstellung
 starts_changed_active = Läuft noch mit einem älteren Programm. Startet neu mit dem Programm, das hier vorgesehen ist.
-starts_changed_target = Das Programm hat sich seit dieser Version geändert. Neu gestartet wird das Programm, das jetzt auf dem Computer liegt.
+starts_changed_target = Das Programm hat sich seit dieser Version geändert. Beim Neustart wird das Programm verwendet, das jetzt auf dem Computer liegt.
 module_title = { $module ->
     [aft] { -agent-foundational-toolkit }
     [astrocyte] { -spending-tracker }

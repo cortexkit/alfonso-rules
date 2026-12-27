@@ -202,13 +202,13 @@ approval/entry_removed
   移除
 
 approval/escape_keeps_running
-  你回答后，这条命令会继续运行。
+  如果允许，它会在后台继续运行。
 
 approval/escape_lookalikes
   带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”。
 
 approval/escape_lookalikes_always
-  带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”或“始终允许”。
+  带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”或“始终允许…”。
 
 approval/escape_lookalikes_only
   带下划线的字符可能与其他字符很像。
@@ -270,7 +270,7 @@ approval/line_choices_gone_unnamed
   $count=5 → 在你选择时，这个请求有了变化。你选择的 5 项已不在其中，其他项仍保留。
 
 approval/line_confirmation_now_needed
-  没有批准任何内容。这个请求现在需要你确认。
+  没有批准任何内容。这个请求现在需要你验证身份。
 
 approval/line_key_gone
   $device=android_phone → Android 已删除这部手机的批准密钥，原因可能是锁屏密码有了更改。请重新设置批准功能。
@@ -326,7 +326,7 @@ approval/line_phone_not_accepted
   $device=iphone, $home=studio → 这部 iPhone 无法回答 studio 上的批准请求。
 
 approval/line_replaced
-  在你打开期间，这个请求有了变化。请重新查看。
+  卡片打开期间，这个请求发生了变化。请重新查看。
 
 approval/line_wrong_choices
   无法发送这个选择。请查看卡片，然后重新选择。
@@ -352,7 +352,7 @@ approval/offer_armed
   再次轻点即可允许
 
 approval/offer_armed_danger
-  再次轻点，将允许范围大得多的访问
+  再次轻点，就会授予范围大得多的访问权限
 
 approval/offer_armed_decline
   再次轻点即可选择此项
@@ -426,7 +426,7 @@ approval/outcome_refused
   已批准，但没有运行：在即将运行时被拒绝。
 
 approval/outcome_settings_allowed
-  电脑会先检查这次批准，然后才会更改设置。
+  更改设置前，电脑会先检查这次批准。
 
 approval/outcome_target_gone
   已批准，但没有运行：操作的对象已不存在。
@@ -479,6 +479,12 @@ approval/pick_exactly
 approval/pick_first_in
   $section=Accounts → 请先在“Accounts”中选择。
 
+approval/pick_first_known
+  $what=one_calendar → 请先选择 1 个日历。
+  $what=one_mailbox → 请先选择 1 个邮箱。
+  $what=some_calendars → 请先至少选择 1 个日历。
+  $what=some_mailboxes → 请先至少选择 1 个邮箱。
+
 approval/pick_first_one
   $noun=mailbox → 请先选择 1 项：mailbox。
 
@@ -486,16 +492,16 @@ approval/pick_first_some
   $noun=mailbox → 请先至少选择 1 项：mailbox。
 
 approval/pick_more
-  $count=0 → 另有 0 项，只有选择全部时才包含。
-  $count=1 → 另有 1 项，只有选择全部时才包含。
-  $count=2 → 另有 2 项，只有选择全部时才包含。
-  $count=5 → 另有 5 项，只有选择全部时才包含。
+  $count=0 → 另有 0 项，只有允许整组时才包含。
+  $count=1 → 另有 1 项，只有允许整组时才包含。
+  $count=2 → 另有 2 项，只有允许整组时才包含。
+  $count=5 → 另有 5 项，只有允许整组时才包含。
 
 approval/pick_more_mailboxes
-  $count=0 → 另有 0 个邮箱，只有选择整个账户时才包含。
-  $count=1 → 另有 1 个邮箱，只有选择整个账户时才包含。
-  $count=2 → 另有 2 个邮箱，只有选择整个账户时才包含。
-  $count=5 → 另有 5 个邮箱，只有选择整个账户时才包含。
+  $count=0 → 另有 0 个邮箱，只有允许访问整个账户时才包含。
+  $count=1 → 另有 1 个邮箱，只有允许访问整个账户时才包含。
+  $count=2 → 另有 2 个邮箱，只有允许访问整个账户时才包含。
+  $count=5 → 另有 5 个邮箱，只有允许访问整个账户时才包含。
 
 approval/pick_no_new
   $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内。
@@ -537,10 +543,10 @@ approval/pick_up_to
   $maximum=5 → 最多选择 5 项
 
 approval/programs_ask
-  始终允许这些程序用于此项目吗？
+  始终允许在此项目中于沙盒之外运行这些程序吗？
 
 approval/programs_ask_worktrees
-  始终允许这些程序用于此项目及它的其他工作树吗？
+  始终允许在此项目及它的其他工作树中于沙盒之外运行这些程序吗？
 
 approval/programs_from_now_on
   从现在起
@@ -561,7 +567,7 @@ approval/programs_project
   项目
 
 approval/programs_warning
-  Fonso 可以利用这些程序的选项或项目的构建文件，让程序运行任何代码，并拥有与你相同的全部访问权限。
+  Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
 
 approval/programs_worktrees
   也适用于此项目的其他工作树
@@ -612,10 +618,10 @@ approval/text_shown_here
   $label=Details → Details · 仅在这里显示
 
 approval/ticks_not_read
-  无法读取这会允许什么。请再试一次。
+  无法读取所选项目会授予哪些权限。请再试一次。
 
 approval/ticks_reading
-  正在读取这会允许什么…
+  正在读取所选项目会授予哪些权限…
 
 approval/ticks_to_the_end
   请滚动到底部，查看你将允许的内容。
@@ -778,7 +784,7 @@ media/media_a_provider
   $device=iphone → 这部 iPhone 无法识别的提供商
 
 media/media_a_sign_in
-  一个登录
+  某个已保存的登录
 
 media/media_a_workspace
   一个工作区
@@ -1306,7 +1312,7 @@ settings/policy_program
   $module=wernicke → 为“聊天机器人”批准的程序
 
 settings/policy_same
-  设置没有更改。
+  这部分没有设置更改。
 
 settings/program_none
   没有程序
@@ -1427,7 +1433,7 @@ settings/settings_hidden
   隐藏的值
 
 settings/settings_hidden_other
-  另一个隐藏的值
+  已隐藏，与原值不同
 
 settings/settings_hidden_same
   同一个隐藏的值
@@ -1653,10 +1659,10 @@ signed/code_other
   电脑拒绝了这个请求。
 
 signed/code_other_keys
-  $device=android_phone → 那台电脑上保存的不是这部手机的当前密钥。重新配对之前，这部手机无法保存或批准机密信息。
-  $device=computer → 那台电脑上保存的不是这台电脑的当前密钥。重新配对之前，这台电脑无法保存或批准机密信息。
-  $device=ipad → 那台电脑上保存的不是这台 iPad 的当前密钥。重新配对之前，这台 iPad 无法保存或批准机密信息。
-  $device=iphone → 那台电脑上保存的不是这部 iPhone 的当前密钥。重新配对之前，这部 iPhone 无法保存或批准机密信息。
+  $device=android_phone → 那台电脑上保存的不是这部手机的当前密钥。重新配对之前，这部手机无法保存机密信息，也无法批准使用机密信息的请求。
+  $device=computer → 那台电脑上保存的不是这台电脑的当前密钥。重新配对之前，这台电脑无法保存机密信息，也无法批准使用机密信息的请求。
+  $device=ipad → 那台电脑上保存的不是这台 iPad 的当前密钥。重新配对之前，这台 iPad 无法保存机密信息，也无法批准使用机密信息的请求。
+  $device=iphone → 那台电脑上保存的不是这部 iPhone 的当前密钥。重新配对之前，这部 iPhone 无法保存机密信息，也无法批准使用机密信息的请求。
 
 signed/code_remote_setup
   电脑无法判断机密信息保存在哪台电脑上。
@@ -1706,46 +1712,46 @@ signed/expects_in_words
   $fonso=Juniper → Juniper 预期的结果
 
 signed/far_text
-  $asker=fonso, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=fonso, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=nobody, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=nobody, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program_on_home, $home=[unnamed], $secret=Harbour token → 在你撤销之前，电脑上的一个程序可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program_on_home, $home=studio, $secret=Harbour token → 在你撤销之前，studio 上的一个程序可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=quick, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=quick, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=something_on_home, $home=[unnamed], $secret=Harbour token → 在你撤销之前，电脑上的未知来源可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=something_on_home, $home=studio, $secret=Harbour token → 在你撤销之前，studio 上的未知来源可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=android_phone, $secret=Harbour token → 在你撤销之前，这部手机无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=computer, $secret=Harbour token → 在你撤销之前，这台电脑无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=ipad, $secret=Harbour token → 在你撤销之前，这台 iPad 无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=iphone, $secret=Harbour token → 在你撤销之前，这部 iPhone 无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_worker, $secret=Harbour token → 在你撤销之前，一个辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=worker, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=worker, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 的一个辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=fonso, $fonso=[unnamed], $secret=Harbour token → 如果允许，一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=fonso, $fonso=Juniper, $secret=Harbour token → 如果允许，Juniper 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=nobody, $fonso=[unnamed], $secret=Harbour token → 如果允许，一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=nobody, $fonso=Juniper, $secret=Harbour token → 如果允许，Juniper 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program, $fonso=[unnamed], $secret=Harbour token → 如果允许，一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program, $fonso=Juniper, $secret=Harbour token → 如果允许，Juniper 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program_on_home, $home=[unnamed], $secret=Harbour token → 如果允许，电脑上的一个程序就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program_on_home, $home=studio, $secret=Harbour token → 如果允许，studio 上的一个程序就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=quick, $fonso=[unnamed], $secret=Harbour token → 如果允许，一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=quick, $fonso=Juniper, $secret=Harbour token → 如果允许，Juniper 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=something_on_home, $home=[unnamed], $secret=Harbour token → 如果允许，电脑上的未知来源就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=something_on_home, $home=studio, $secret=Harbour token → 如果允许，studio 上的未知来源就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=android_phone, $secret=Harbour token → 如果允许，这部手机无法识别的一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=computer, $secret=Harbour token → 如果允许，这台电脑无法识别的一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=ipad, $secret=Harbour token → 如果允许，这台 iPad 无法识别的一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=iphone, $secret=Harbour token → 如果允许，这部 iPhone 无法识别的一个 Fonso 就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_worker, $secret=Harbour token → 如果允许，一个辅助智能体就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=worker, $fonso=[unnamed], $secret=Harbour token → 如果允许，一个 Fonso 的辅助智能体就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=worker, $fonso=Juniper, $secret=Harbour token → 如果允许，Juniper 的一个辅助智能体就能一直使用“Harbour token”，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
 
 signed/far_text_many
-  $asker=fonso, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=fonso, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=nobody, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=nobody, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program_on_home, $home=[unnamed] → 在你撤销之前，电脑上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=program_on_home, $home=studio → 在你撤销之前，studio 上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=quick, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=quick, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=something_on_home, $home=[unnamed] → 在你撤销之前，电脑上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=something_on_home, $home=studio → 在你撤销之前，studio 上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=android_phone → 在你撤销之前，这部手机无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=computer → 在你撤销之前，这台电脑无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=ipad → 在你撤销之前，这台 iPad 无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_fonso, $device=iphone → 在你撤销之前，这部 iPhone 无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=unknown_worker → 在你撤销之前，一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=worker, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
-  $asker=worker, $fonso=Juniper → 在你撤销之前，Juniper 的一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=fonso, $fonso=[unnamed] → 如果允许，一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=fonso, $fonso=Juniper → 如果允许，Juniper 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=nobody, $fonso=[unnamed] → 如果允许，一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=nobody, $fonso=Juniper → 如果允许，Juniper 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program, $fonso=[unnamed] → 如果允许，一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program, $fonso=Juniper → 如果允许，Juniper 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program_on_home, $home=[unnamed] → 如果允许，电脑上的一个程序就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=program_on_home, $home=studio → 如果允许，studio 上的一个程序就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=quick, $fonso=[unnamed] → 如果允许，一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=quick, $fonso=Juniper → 如果允许，Juniper 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=something_on_home, $home=[unnamed] → 如果允许，电脑上的未知来源就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=something_on_home, $home=studio → 如果允许，studio 上的未知来源就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=android_phone → 如果允许，这部手机无法识别的一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=computer → 如果允许，这台电脑无法识别的一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=ipad → 如果允许，这台 iPad 无法识别的一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_fonso, $device=iphone → 如果允许，这部 iPhone 无法识别的一个 Fonso 就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=unknown_worker → 如果允许，一个辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=worker, $fonso=[unnamed] → 如果允许，一个 Fonso 的辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
+  $asker=worker, $fonso=Juniper → 如果允许，Juniper 的一个辅助智能体就能一直使用这些机密信息，直到你撤销权限。这超出了这个请求目前的需要。你可以在“权限”中撤销这项权限。
 
 signed/far_title
   一直有效，直到你撤销
@@ -1861,7 +1867,7 @@ signed/install_says_itself
   它的自我说明
 
 signed/install_text
-  如果允许，就会安装这个版本的自动化，并让它使用列出的所有内容，直到它被卸载或更换版本。
+  如果允许，就会安装这个版本的自动化，并授予列出的所有权限。卸载这项自动化或更改其版本后，这些权限就会失效。
 
 signed/install_title
   $flow=Daily Briefing → 安装自动化“Daily Briefing”吗？
@@ -1894,7 +1900,7 @@ signed/lasts_hour
   一小时内
 
 signed/lasts_hour_from_now
-  你允许后一小时内
+  你允许后的一小时内有效
 
 signed/lasts_installed
   直到这个版本被卸载或更换
@@ -1942,7 +1948,7 @@ signed/no_newer
   这个请求需要较新版本的 Alfonso。请更新应用，或在另一台设备上回答。
 
 signed/no_other_computer
-  这项自动化在另一台电脑上运行，因此不能在这里允许。
+  这项自动化设定为在另一台电脑上运行，因此不能在这里允许。
 
 signed/no_other_vault
   这个请求指定的是另一台电脑的保险库，因此你只能拒绝。
@@ -1990,7 +1996,7 @@ signed/permission_install_use
   安装并允许这项访问权限吗？
 
 signed/permission_keep
-  继续保留这些权限吗？
+  继续保留这项权限吗？
 
 signed/permission_many
   $count=0 → 允许这 0 项权限吗？
@@ -2020,7 +2026,7 @@ signed/permission_use
   允许这项访问权限吗？
 
 signed/reach_only
-  $home=[unnamed] → 仅在请求所在的电脑上
+  $home=[unnamed] → 仅在那台电脑上
   $home=studio → 仅在 studio 上
 
 signed/resource_account
@@ -2111,7 +2117,7 @@ signed/signed_vault_away
   未能及时连接保险库。没有允许任何内容。
 
 signed/signed_vault_not_all
-  保险库没有允许这项自动化所需的全部内容，因此没有安装它。
+  保险库没有授予这项自动化所需的全部权限，因此这项自动化未安装。
 
 signed/signed_vault_refused
   保险库没有允许这个请求。没有任何更改。

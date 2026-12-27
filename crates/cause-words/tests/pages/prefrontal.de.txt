@@ -31,7 +31,13 @@ automation_change_open
         help: Sieh gleich noch einmal nach.
 
 automation_conflict
-    all: Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
+    all: a.txt, b.txt und c.txt wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    automations 1 of 1: a.txt wurde pausiert, weil sich zwei Versionen davon widersprechen.
+    automations 2 of 2: a.txt und b.txt wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    automations 2 of 3: a.txt, b.txt und noch 1 wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    automations 2 of 7: a.txt, b.txt und noch 5 wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    automations 2 of 1000002: a.txt, b.txt und noch 1000000 wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    without automations: Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
 
 automation_needs_own_change
     all: Diese Automatisierung lässt sich nicht zusammen mit anderen Änderungen einschalten.
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: Was diese Persona installiert, hat sich geändert, deshalb wurde niemand eingestellt.
+        help: Bitte Lark, dir den Fonso noch einmal vorzuschlagen, damit du siehst, was neu ist.
+    by without a name: Was diese Persona installiert, hat sich geändert, deshalb wurde niemand eingestellt.
         help: Lass dir den Fonso noch einmal vorschlagen, damit du siehst, was neu ist.
 
 hire_install_expired
     all: Dieser Vorschlag hat zu lange gewartet, deshalb wurde niemand eingestellt.
+        help: Bitte Lark, dir den Fonso noch einmal vorzuschlagen.
+    by without a name: Dieser Vorschlag hat zu lange gewartet, deshalb wurde niemand eingestellt.
         help: Lass dir den Fonso noch einmal vorschlagen.
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: Diese Persona wurde nach dem Vorschlag geändert, deshalb wurde niemand eingestellt.
+        help: Bitte Lark, dir den Fonso noch einmal vorzuschlagen, damit du die neue Version siehst.
+    by without a name: Diese Persona wurde nach dem Vorschlag geändert, deshalb wurde niemand eingestellt.
         help: Lass dir den Fonso noch einmal vorschlagen, damit du die neue Version siehst.
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: Wähle ein anderes Projekt oder einen anderen Arbeitsbereich.
 
 hire_program_busy
-    all: Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+    all: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
         help: Es wird automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+    again no: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
+    program without a name: newer-than-this, das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+        help: Es wird automatisch noch einmal versucht.
+    without program: Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+        help: Es wird automatisch noch einmal versucht.
 
 hire_program_too_old
-    all: Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+    all: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
         help: Installiere die Updates. Dann wird es automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+    again no: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
         help: Installiere die Updates. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
+    program without a name: newer-than-this, das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+        help: Installiere die Updates. Dann wird es automatisch noch einmal versucht.
+    without program: Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+        help: Installiere die Updates. Dann wird es automatisch noch einmal versucht.
 
 hire_program_unreachable
-    all: Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+    all: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
         help: Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
-    again no: Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+    again no: Claude Code, das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
         help: Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
+    program without a name: newer-than-this, das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+        help: Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
+    without program: Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+        help: Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
 
 hire_proposal_closed
     all: Dieser Vorschlag ist nicht mehr offen.
@@ -389,11 +413,15 @@ import_persona_refused
         help: Versuch es noch einmal. Falls der Import wieder stehen bleibt, aktualisiere CortexKit.
 
 import_program_missing
-    all: Das Programm, aus dem dieser Chat kommt, ist auf diesem Computer nicht installiert.
+    all: Dieser Chat kommt aus Claude Code. Das Programm ist auf diesem Computer nicht installiert.
         help: Installiere es und versuch es dann noch einmal.
-    on studio: Das Programm, aus dem dieser Chat kommt, ist auf studio nicht installiert.
+    on studio: Dieser Chat kommt aus Claude Code. Das Programm ist auf studio nicht installiert.
         help: Installiere es und versuch es dann noch einmal.
-    on one without a name: Das Programm, aus dem dieser Chat kommt, ist auf dem Computer nicht installiert.
+    on one without a name: Dieser Chat kommt aus Claude Code. Das Programm ist auf dem Computer nicht installiert.
+        help: Installiere es und versuch es dann noch einmal.
+    program without a name: Dieser Chat kommt aus newer-than-this. Das Programm ist auf diesem Computer nicht installiert.
+        help: Installiere es und versuch es dann noch einmal.
+    without program: Das Programm, aus dem dieser Chat kommt, ist auf diesem Computer nicht installiert.
         help: Installiere es und versuch es dann noch einmal.
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: Dieser Skill kann gerade nicht gelesen werden.
         help: Versuch es noch einmal.
 
+spending_not_checked
+    all: CortexKit kann deine Ausgabenlimits gerade nicht prüfen, deshalb wurde nichts gestartet.
+        help: Versuch es in ein paar Minuten noch einmal.
+
 starts_failed
     all: „Agentenkoordination“ konnte mehrmals nicht richtig starten, deshalb wird nur noch gelesen und nichts geändert.
         help: Installiere eine neuere Version oder lass CortexKit sich selbst prüfen.
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: Diese Aufgabe ging nicht weiter, weil ihre nächsten Anweisungen nicht angekommen sind.
         help: Bitte ihren Fonso, die Aufgabe noch einmal zu starten. Sie macht mit der Arbeit weiter, die gespeichert ist.
+
+task_program_too_old
+    all: Das Programm, in dem diese Aufgabe läuft, kann etwas nicht, was für die Aufgabe nötig ist.
+        help: Aktualisiere CortexKit und bitte dann den Fonso dieser Aufgabe, sie noch einmal zu starten.
 
 task_program_unreachable
     all: Das Programm, in dem diese Aufgabe läuft, war nicht erreichbar.

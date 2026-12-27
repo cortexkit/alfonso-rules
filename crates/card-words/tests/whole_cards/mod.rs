@@ -59,7 +59,7 @@ pub fn compare(name: &str, language: Language, page: &str) {
     );
 }
 
-/// The title, the question, the facts, the buttons in brackets, and what happens without an answer.
+/// The title, the question, the facts, the fields to type in, the buttons in brackets, and what happens without an answer.
 fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: EnglishZone) {
     let say = |at: &str| {
         Some(match words.get(at)? {
@@ -84,6 +84,11 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
         // A value of several lines stands below its label.
         let value = value.replace('\n', "\n        ");
         writeln!(page, "    {label} | {value}").unwrap();
+    }
+    for input in card["inputs"].as_array().into_iter().flatten() {
+        let id = input["id"].as_str().unwrap();
+        let label = say(&format!("inputs/{id}/label")).unwrap();
+        writeln!(page, "    {label} | ________").unwrap();
     }
     page.push('\n');
     for option in card["options"].as_array().unwrap() {

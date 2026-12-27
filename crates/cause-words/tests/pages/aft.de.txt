@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: Für 2 Stunden erlauben
+    hours 0: Für 0 Stunden erlauben
+    hours 1: Für eine Stunde erlauben
+    hours 5: Für 5 Stunden erlauben
+    hours 1000000: Für 1000000 Stunden erlauben
+
+local_secret_allow_once (button)
+    all: Einmal erlauben
+
+local_secret_allow_session (button)
+    all: Für diesen Chat erlauben
+
+local_secret_command (label)
+    all: Befehl
+
+local_secret_decline (button)
+    all: Ablehnen
+
+local_secret_expects (label)
+    all: Der Fonso erwartet
+
+local_secret_folder (label)
+    all: Ordner
+
+local_secret_git_fetch_prompt (sentence)
+    all: Erlauben, dass Git mit deiner gespeicherten Anmeldung Daten aus model.json herunterlädt?
+
+local_secret_git_fetch_title (title)
+    all: Herunterladen mit Git erlauben?
+
+local_secret_git_how (label)
+    all: So funktioniert es
+
+local_secret_git_push_prompt (sentence)
+    all: Erlauben, dass Git mit deiner gespeicherten Anmeldung Änderungen in model.json hochlädt?
+
+local_secret_git_push_title (title)
+    all: Hochladen von Änderungen mit Git erlauben?
+
+local_secret_git_token (value)
+    all: Git selbst sieht das Token deiner Anmeldung nie. „Grundwerkzeuge für Agenten“ fügt deine gespeicherte Anmeldung nur in Anfragen an model.json ein.
+
+local_secret_purpose (label)
+    all: Der Fonso sagt
+
+local_secret_send (button)
+    all: Senden
+
+local_secret_ssh_allows (label)
+    all: Was das erlaubt
+
+local_secret_ssh_passphrase (label)
+    all: Passwort des SSH-Schlüssels model.json
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: „Grundwerkzeuge für Agenten“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Das Programm SSH sieht das Passwort nie. Nach der Anmeldung kann der Fonso auf model.json als model.json jeden Befehl ausführen.
+
+local_secret_ssh_passphrase_title (title)
+    all: Passwort des SSH-Schlüssels model.json eingeben und bei model.json@model.json anmelden?
+
+local_secret_ssh_prompt (sentence)
+    all: Mit deinem SSH-Schlüssel bei model.json@model.json anmelden?
+
+local_secret_ssh_shell (value)
+    all: Nach der Anmeldung kann der Fonso auf model.json als model.json jeden Befehl ausführen.
+
+local_secret_ssh_title (title)
+    all: Anmeldung über SSH erlauben?
+
+local_secret_sudo_password (label)
+    all: Passwort von model.json auf model.json
+
+local_secret_sudo_prompt (sentence)
+    all: Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+
+local_secret_sudo_title (title)
+    all: Passwort eingeben und einen Befehl auf model.json als Administrator ausführen?
+
+local_secret_undoable (label)
+    all: Kann es laut dem Fonso rückgängig gemacht werden?
+
+local_secret_undoable_no (value)
+    all: Nein
+
+local_secret_undoable_unknown (value)
+    all: Das weiß der Fonso nicht
+
+local_secret_undoable_yes (value)
+    all: Ja
+
+permission_bash (sentence)
+    all: Für diesen Befehl ist deine Erlaubnis nötig.
+
+permission_macos_steps (sentence)
+    all: Erlaube model.json unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Dateien & Ordner“ den Zugriff auf diesen Ordner und versuch es dann noch einmal.
+
+permission_read_file (sentence)
+    all: Gilt nur für das Lesen dieser Datei.
+
+permission_read_tree (sentence)
+    all: Gilt für das Lesen von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+
+permission_remote_read (sentence)
+    all: model.json auf model.json möchte Dateien in model.json lesen.
+
+permission_remote_write (sentence)
+    all: model.json auf model.json möchte Dateien in model.json lesen und ändern.
+
+permission_write_file (sentence)
+    all: Gilt nur für das Lesen und Ändern dieser Datei.
+
+permission_write_tree (sentence)
+    all: Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+

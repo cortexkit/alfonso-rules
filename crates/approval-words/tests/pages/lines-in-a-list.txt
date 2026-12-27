@@ -30,7 +30,7 @@ Place: On studio
 
 === bot-grants-served-v1/cases.json/cases/1/approve/reply/result/elicitation ===
 Above: Credential Vault asks
-Line: Keep these permissions?
+Line: Keep this permission?
 Place: On studio
 
 === bot-grants-served-v1/named-cards.json/cases/2/get/reply/result ===

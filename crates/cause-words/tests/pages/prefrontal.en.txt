@@ -31,7 +31,13 @@ automation_change_open
         help: Look again in a moment.
 
 automation_conflict
-    all: An automation is paused, because two versions of it contradict each other.
+    all: a.txt, b.txt and c.txt are paused, because two versions of each contradict each other.
+    automations 1 of 1: a.txt is paused, because two versions of it contradict each other.
+    automations 2 of 2: a.txt and b.txt are paused, because two versions of each contradict each other.
+    automations 2 of 3: a.txt, b.txt and 1 more are paused, because two versions of each contradict each other.
+    automations 2 of 7: a.txt, b.txt and 5 more are paused, because two versions of each contradict each other.
+    automations 2 of 1000002: a.txt, b.txt and 1000000 more are paused, because two versions of each contradict each other.
+    without automations: An automation is paused, because two versions of it contradict each other.
 
 automation_needs_own_change
     all: This automation can’t be turned on together with other changes.
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: What this persona installs has changed, so nobody was hired.
+        help: Ask Lark to propose the hire again, so that you see what is new.
+    by without a name: What this persona installs has changed, so nobody was hired.
         help: Have the hire proposed again, so that you see what is new.
 
 hire_install_expired
     all: This hire waited too long, so nobody was hired.
+        help: Ask Lark to propose it again.
+    by without a name: This hire waited too long, so nobody was hired.
         help: Have it proposed again.
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: This persona changed after the hire was proposed, so nobody was hired.
+        help: Ask Lark to propose it again, so that you see the new version.
+    by without a name: This persona changed after the hire was proposed, so nobody was hired.
         help: Have it proposed again, so that you see the new version.
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: Choose another project or workspace.
 
 hire_program_busy
-    all: The program that runs this Fonso’s chat is busy.
+    all: Claude Code, the program that runs this Fonso’s chat, is busy.
         help: It’s tried again by itself.
-    again no: The program that runs this Fonso’s chat is busy.
+    again no: Claude Code, the program that runs this Fonso’s chat, is busy.
         help: Retire this Fonso and hire it again.
+    program without a name: newer-than-this, the program that runs this Fonso’s chat, is busy.
+        help: It’s tried again by itself.
+    without program: The program that runs this Fonso’s chat is busy.
+        help: It’s tried again by itself.
 
 hire_program_too_old
-    all: The program that runs this Fonso’s chat can’t start new chats.
+    all: Claude Code, the program that runs this Fonso’s chat, can’t start new chats.
         help: Install the updates. Then it’s tried again by itself.
-    again no: The program that runs this Fonso’s chat can’t start new chats.
+    again no: Claude Code, the program that runs this Fonso’s chat, can’t start new chats.
         help: Install the updates. Then retire this Fonso and hire it again.
+    program without a name: newer-than-this, the program that runs this Fonso’s chat, can’t start new chats.
+        help: Install the updates. Then it’s tried again by itself.
+    without program: The program that runs this Fonso’s chat can’t start new chats.
+        help: Install the updates. Then it’s tried again by itself.
 
 hire_program_unreachable
-    all: The program that runs this Fonso’s chat isn’t answering.
+    all: Claude Code, the program that runs this Fonso’s chat, isn’t answering.
         help: Check that the program is running. The start is tried again by itself.
-    again no: The program that runs this Fonso’s chat isn’t answering.
+    again no: Claude Code, the program that runs this Fonso’s chat, isn’t answering.
         help: Retire this Fonso and hire it again.
+    program without a name: newer-than-this, the program that runs this Fonso’s chat, isn’t answering.
+        help: Check that the program is running. The start is tried again by itself.
+    without program: The program that runs this Fonso’s chat isn’t answering.
+        help: Check that the program is running. The start is tried again by itself.
 
 hire_proposal_closed
     all: This proposal isn’t open any more.
@@ -389,11 +413,15 @@ import_persona_refused
         help: Try again. If the import stops again, update CortexKit.
 
 import_program_missing
-    all: The program that this chat comes from isn’t installed on this computer.
+    all: This chat comes from Claude Code, which isn’t installed on this computer.
         help: Install it, then try again.
-    on studio: The program that this chat comes from isn’t installed on studio.
+    on studio: This chat comes from Claude Code, which isn’t installed on studio.
         help: Install it, then try again.
-    on one without a name: The program that this chat comes from isn’t installed on that computer.
+    on one without a name: This chat comes from Claude Code, which isn’t installed on that computer.
+        help: Install it, then try again.
+    program without a name: This chat comes from newer-than-this, which isn’t installed on this computer.
+        help: Install it, then try again.
+    without program: The program that this chat comes from isn’t installed on this computer.
         help: Install it, then try again.
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: This skill can’t be read right now.
         help: Try again.
 
+spending_not_checked
+    all: CortexKit can’t check your spending limits right now, so nothing was started.
+        help: Try again in a few minutes.
+
 starts_failed
     all: Agent Coordination failed to start several times, so it only reads and changes nothing.
         help: Install a newer version, or let CortexKit check itself.
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: This task didn’t go on, because its next instructions didn’t arrive.
         help: Ask its Fonso to start it again. It goes on with the work that is saved.
+
+task_program_too_old
+    all: The program that runs this task can’t do what the task needs.
+        help: Update CortexKit, then ask this task’s Fonso to start the task again.
 
 task_program_unreachable
     all: The program that runs this task couldn’t be reached.

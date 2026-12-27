@@ -41,17 +41,17 @@ permissions_expired
         help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
 
 removals_waiting
-    all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+    all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» aún no ha confirmado la revocación de esos permisos. Hasta entonces, es posible que siga usándolos.
         help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
-    count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+    count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» aún no ha confirmado la revocación de esos permisos. Hasta entonces, es posible que siga usándolos.
         help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     count 1: Hace más de seis días que revocaste un permiso, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando ese permiso.
         help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
-    count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+    count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» aún no ha confirmado la revocación de esos permisos. Hasta entonces, es posible que siga usándolos.
         help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
-    count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+    count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» aún no ha confirmado la revocación de esos permisos. Hasta entonces, es posible que siga usándolos.
         help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
-    module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+    module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» aún no ha confirmado la revocación de esos permisos. Hasta entonces, es posible que siga usándolos.
         help: Inicia «newer-than-this» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
 
 settings_unreadable
@@ -64,41 +64,64 @@ too_many_permissions
 
 Phrases
 
+a_worker_wants_to_change (sentence)
+    all: Un agente auxiliar de model.json quiere modificar model.json
+
+a_worker_wants_to_change_in (sentence)
+    all: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas en model.json
+    count 0: Un agente auxiliar de model.json quiere modificar 0 archivos o carpetas en model.json
+    count 1: Un agente auxiliar de model.json quiere modificar 1 archivo o carpeta en model.json
+    count 5: Un agente auxiliar de model.json quiere modificar 5 archivos o carpetas en model.json
+    count 1000000: Un agente auxiliar de model.json quiere modificar 1000000 de archivos o carpetas en model.json
+
+a_worker_wants_to_change_these (sentence)
+    all: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y c.txt
+    count 0: Un agente auxiliar de model.json quiere modificar 0 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1: Un agente auxiliar de model.json quiere modificar 1 archivo o carpeta: a.txt, b.txt y c.txt
+    count 5: Un agente auxiliar de model.json quiere modificar 5 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1000000: Un agente auxiliar de model.json quiere modificar 1000000 de archivos o carpetas: a.txt, b.txt y c.txt
+    paths 1 of 1: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt
+    paths 2 of 2: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt y b.txt
+    paths 2 of 3: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 1 más
+    paths 2 of 7: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 5 más
+    paths 2 of 1000002: Un agente auxiliar de model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 1000000 más
+
+a_worker_wants_to_change_unnamed_file (sentence)
+    all: Un agente auxiliar de model.json quiere modificar un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+
+a_worker_wants_to_read (sentence)
+    all: Un agente auxiliar de model.json quiere leer model.json
+
+a_worker_wants_to_read_in (sentence)
+    all: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas en model.json
+    count 0: Un agente auxiliar de model.json quiere leer 0 archivos o carpetas en model.json
+    count 1: Un agente auxiliar de model.json quiere leer 1 archivo o carpeta en model.json
+    count 5: Un agente auxiliar de model.json quiere leer 5 archivos o carpetas en model.json
+    count 1000000: Un agente auxiliar de model.json quiere leer 1000000 de archivos o carpetas en model.json
+
+a_worker_wants_to_read_these (sentence)
+    all: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y c.txt
+    count 0: Un agente auxiliar de model.json quiere leer 0 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1: Un agente auxiliar de model.json quiere leer 1 archivo o carpeta: a.txt, b.txt y c.txt
+    count 5: Un agente auxiliar de model.json quiere leer 5 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1000000: Un agente auxiliar de model.json quiere leer 1000000 de archivos o carpetas: a.txt, b.txt y c.txt
+    paths 1 of 1: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt
+    paths 2 of 2: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt y b.txt
+    paths 2 of 3: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 1 más
+    paths 2 of 7: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 5 más
+    paths 2 of 1000002: Un agente auxiliar de model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 1000000 más
+
+a_worker_wants_to_read_unnamed_file (sentence)
+    all: Un agente auxiliar de model.json quiere leer un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+
+a_worker_wants_to_run (sentence)
+    all: Un agente auxiliar de model.json quiere ejecutar: model.json
+
 action (label)
     all: Acción
 
-allow_changes_covered_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a»
-
-allow_changes_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar model.json
-
-allow_changes_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en model.json
-
-allow_commands_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos en model.json
-
-allow_commands_like_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos como model.json
-
-allow_every_command_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando
-
 allow_once (button)
     all: Permitir una vez
-
-allow_reading_covered_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a»
-
-allow_reading_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer model.json
-
-allow_reading_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
-
-allow_this_command_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar este comando
 
 always_allow_changes (button)
     all: Permitir siempre modificar model.json
@@ -106,17 +129,8 @@ always_allow_changes (button)
 always_allow_changes_covered (button)
     all: Permitir siempre modificar todo lo que figura en «Se aplica a»
 
-always_allow_changes_in (button)
+always_allow_changes_to_everything_in (button)
     all: Permitir siempre modificar todo lo que hay en model.json
-
-always_allow_commands_in (button)
-    all: Permitir siempre ejecutar comandos en model.json
-
-always_allow_commands_like (button)
-    all: Permitir siempre ejecutar comandos como model.json
-
-always_allow_every_command (button)
-    all: Permitir siempre ejecutar cualquier comando
 
 always_allow_programs (button)
     all: Permitir siempre estos programas para este proyecto
@@ -127,11 +141,11 @@ always_allow_reading (button)
 always_allow_reading_covered (button)
     all: Permitir siempre leer todo lo que figura en «Se aplica a»
 
-always_allow_reading_in (button)
+always_allow_reading_everything_in (button)
     all: Permitir siempre leer todo lo que hay en model.json
 
-always_allow_this_command (button)
-    all: Permitir siempre ejecutar este comando
+always_let_programs_run_outside (button)
+    all: Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto
 
 changes_files (value)
     all: Modificar archivos
@@ -151,6 +165,12 @@ do_not_allow (button)
 do_not_run (button)
     all: No ejecutar
 
+everything (value)
+    all: Todo
+
+files_and_folders (label)
+    all: Archivos y carpetas
+
 folder (label)
     all: Carpeta
 
@@ -165,9 +185,6 @@ fonso_permission (title)
 
 macos_permission (title)
     all: Permiso de macOS
-
-paths (label)
-    all: Archivos y carpetas
 
 program_needs_folder (sentence)
     all: model.json necesita el permiso de macOS para acceder a model.json
@@ -187,7 +204,7 @@ run_one_command_outside_sandbox (title)
 runs_command (value)
     all: Ejecutar un comando
 
-runs_outside_sandbox (sentence)
+runs_outside_sandbox_level (sentence)
     all: Se ejecuta fuera del entorno aislado «Solo credenciales», con acceso completo a tus credenciales y archivos.
     level standard: Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
     level strict: Se ejecuta fuera del entorno aislado «Estricto», con acceso completo a tus credenciales y archivos.
@@ -198,9 +215,28 @@ session_permission (title)
 shell_command (label)
     all: Comando de shell
 
+until_worker_ends_changes (button)
+    all: Hasta que termine este agente auxiliar, permitir modificar model.json
+
+until_worker_ends_changes_covered (button)
+    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a»
+
+until_worker_ends_changes_to_everything_in (button)
+    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en model.json
+
+until_worker_ends_reading (button)
+    all: Hasta que termine este agente auxiliar, permitir leer model.json
+
+until_worker_ends_reading_covered (button)
+    all: Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a»
+
+until_worker_ends_reading_everything_in (button)
+    all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
+
 wants_to_change (sentence)
     all: model.json quiere modificar model.json
     without asker: Un Fonso quiere modificar model.json
+    who session: Un chat rápido quiere modificar model.json
 
 wants_to_change_in (sentence)
     all: model.json quiere modificar 2 archivos o carpetas en model.json
@@ -209,6 +245,7 @@ wants_to_change_in (sentence)
     count 1: model.json quiere modificar 1 archivo o carpeta en model.json
     count 5: model.json quiere modificar 5 archivos o carpetas en model.json
     count 1000000: model.json quiere modificar 1000000 de archivos o carpetas en model.json
+    who session: Un chat rápido quiere modificar 2 archivos o carpetas en model.json
 
 wants_to_change_these (sentence)
     all: model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y c.txt
@@ -222,14 +259,17 @@ wants_to_change_these (sentence)
     paths 2 of 3: model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 1 más
     paths 2 of 7: model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 5 más
     paths 2 of 1000002: model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y 1000000 más
+    who session: Un chat rápido quiere modificar 2 archivos o carpetas: a.txt, b.txt y c.txt
 
-wants_to_change_unknown (sentence)
-    all: model.json quiere modificar un archivo, pero no dijo cuál
-    without asker: Un Fonso quiere modificar un archivo, pero no dijo cuál
+wants_to_change_unnamed_file (sentence)
+    all: model.json quiere modificar un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+    without asker: Un Fonso quiere modificar un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+    who session: Un chat rápido quiere modificar un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
 
 wants_to_read (sentence)
     all: model.json quiere leer model.json
     without asker: Un Fonso quiere leer model.json
+    who session: Un chat rápido quiere leer model.json
 
 wants_to_read_in (sentence)
     all: model.json quiere leer 2 archivos o carpetas en model.json
@@ -238,6 +278,7 @@ wants_to_read_in (sentence)
     count 1: model.json quiere leer 1 archivo o carpeta en model.json
     count 5: model.json quiere leer 5 archivos o carpetas en model.json
     count 1000000: model.json quiere leer 1000000 de archivos o carpetas en model.json
+    who session: Un chat rápido quiere leer 2 archivos o carpetas en model.json
 
 wants_to_read_these (sentence)
     all: model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y c.txt
@@ -251,14 +292,17 @@ wants_to_read_these (sentence)
     paths 2 of 3: model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 1 más
     paths 2 of 7: model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 5 más
     paths 2 of 1000002: model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y 1000000 más
+    who session: Un chat rápido quiere leer 2 archivos o carpetas: a.txt, b.txt y c.txt
 
-wants_to_read_unknown (sentence)
-    all: model.json quiere leer un archivo, pero no dijo cuál
-    without asker: Un Fonso quiere leer un archivo, pero no dijo cuál
+wants_to_read_unnamed_file (sentence)
+    all: model.json quiere leer un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+    without asker: Un Fonso quiere leer un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+    who session: Un chat rápido quiere leer un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
 
 wants_to_run (sentence)
     all: model.json quiere ejecutar: model.json
     without asker: Un Fonso quiere ejecutar: model.json
+    who session: Un chat rápido quiere ejecutar: model.json
 
 worker_permission (title)
     all: Permiso para un agente auxiliar

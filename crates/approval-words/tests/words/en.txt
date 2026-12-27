@@ -202,13 +202,13 @@ approval/entry_removed
   Removed
 
 approval/escape_keeps_running
-  Keeps running after you answer.
+  If allowed, it keeps running in the background.
 
 approval/escape_lookalikes
   Underlined characters can look like other characters. Check them before you tap Run once.
 
 approval/escape_lookalikes_always
-  Underlined characters can look like other characters. Check them before you tap Run once or Always allow.
+  Underlined characters can look like other characters. Check them before you tap Run once or Always let.
 
 approval/escape_lookalikes_only
   Underlined characters can look like other characters.
@@ -270,7 +270,7 @@ approval/line_choices_gone_unnamed
   $count=5 → This request changed while you were choosing. 5 of your choices are gone; the others are kept.
 
 approval/line_confirmation_now_needed
-  Nothing was approved. This request now needs your confirmation.
+  Nothing was approved. This request now needs you to verify it’s you.
 
 approval/line_key_gone
   $device=android_phone → Android has deleted this phone’s approval key, for example because the screen lock was changed. Set up approvals again.
@@ -479,6 +479,12 @@ approval/pick_exactly
 approval/pick_first_in
   $section=Accounts → Choose in “Accounts” first.
 
+approval/pick_first_known
+  $what=one_calendar → Choose one calendar first.
+  $what=one_mailbox → Choose one mailbox first.
+  $what=some_calendars → Choose at least one calendar first.
+  $what=some_mailboxes → Choose at least one mailbox first.
+
 approval/pick_first_one
   $noun=mailbox → Choose one mailbox first.
 
@@ -486,10 +492,10 @@ approval/pick_first_some
   $noun=mailbox → Choose at least one mailbox first.
 
 approval/pick_more
-  $count=0 → 0 more, only with all of it.
-  $count=1 → 1 more, only with all of it.
-  $count=2 → 2 more, only with all of it.
-  $count=5 → 5 more, only with all of it.
+  $count=0 → 0 more, only if you allow all of it.
+  $count=1 → 1 more, only if you allow all of it.
+  $count=2 → 2 more, only if you allow all of it.
+  $count=5 → 5 more, only if you allow all of it.
 
 approval/pick_more_mailboxes
   $count=0 → 0 more mailboxes, only with the whole account.
@@ -537,10 +543,10 @@ approval/pick_up_to
   $maximum=5 → Choose up to 5
 
 approval/programs_ask
-  Always allow these programs for this project?
+  Always let these programs run outside the sandbox in this project?
 
 approval/programs_ask_worktrees
-  Always allow these programs for this project and its other worktrees?
+  Always let these programs run outside the sandbox in this project and its other worktrees?
 
 approval/programs_from_now_on
   From now on
@@ -1201,7 +1207,7 @@ settings/file_adopts
   Accepts this file as it was changed by hand
 
 settings/file_gone
-  Accepts that this file is gone
+  Accepts that this file was already removed
 
 settings/file_writes
   Changes this file
@@ -1945,7 +1951,7 @@ signed/no_newer
   This request needs a newer version of Alfonso. Update the app, or answer it on another device.
 
 signed/no_other_computer
-  This flow runs on another computer, so it can’t be allowed here.
+  This flow is set to run on another computer, so it can’t be allowed here.
 
 signed/no_other_vault
   This request names the vault of another computer, so you can only decline it.
@@ -1993,7 +1999,7 @@ signed/permission_install_use
   Install and allow this access?
 
 signed/permission_keep
-  Keep these permissions?
+  Keep this permission?
 
 signed/permission_many
   $count=0 → Allow these 0 permissions?

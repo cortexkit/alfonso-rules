@@ -58,9 +58,12 @@ fn the_facts_of_the_texts_change_nothing_on_the_page() {
         without.as_object_mut().unwrap().remove("words");
         let kind = card["kind"].as_str().unwrap();
         *kinds.entry(kind.to_owned()).or_default() += 1;
+        let (with, without) = (Phone::with(card), Phone::with(&without));
+        assert_eq!(with.page(), without.page(), "{path}");
+        // They aren't in the app's record of what it doesn't know, either.
         assert_eq!(
-            Phone::with(card).page(),
-            Phone::with(&without).page(),
+            with.approval.unknown(),
+            without.approval.unknown(),
             "{path}"
         );
     }

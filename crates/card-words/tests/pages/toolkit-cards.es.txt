@@ -1,0 +1,246 @@
+=== git-fetch
+
+¿Permitir descargar con Git?
+
+¿Permitir que Git descargue datos de git.example.com/cedar/orchard con tu sesión guardada?
+
+git.example.com/cedar/orchard
+
+    Cómo funciona | Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a git.example.com.
+    Comando | git fetch origin
+    Carpeta | /example/orchard
+    El Fonso dice | Get the newest harvest list.
+
+[ Permitir una vez ]
+[ Permitir durante una hora ]
+[ Permitir para este chat ]
+[ Rechazar ]
+
+
+=== git-push
+
+¿Permitir subir cambios con Git?
+
+¿Permitir que Git suba cambios a git.example.com/cedar/orchard con tu sesión guardada?
+
+git.example.com/cedar/orchard
+
+    Cómo funciona | Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a git.example.com.
+    Comando | git push origin main
+    Carpeta | /example/orchard
+    El Fonso dice | Bring the harvest list up to date.
+
+[ Permitir una vez ]
+[ Permitir durante 8 horas ]
+[ Permitir para este chat ]
+[ Rechazar ]
+
+
+=== ssh-login
+
+¿Permitir el inicio de sesión por SSH?
+
+¿Iniciar sesión en willow@build.example.com con tu clave SSH?
+
+willow@build.example.com
+
+    Qué permite | Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en build.example.com como willow.
+    Comando | ssh willow@build.example.com
+    Carpeta | /example/orchard
+
+[ Permitir una vez ]
+[ Permitir durante una hora ]
+[ Permitir para este chat ]
+[ Rechazar ]
+
+
+=== ssh-passphrase
+
+¿Escribir la contraseña de la clave SSH /example/keys/id_orchard para iniciar sesión en willow@build.example.com?
+
+«Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. El programa SSH nunca ve la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en build.example.com como willow.
+
+willow@build.example.com
+
+    Comando | ssh willow@build.example.com
+    Carpeta | /example/orchard
+    Contraseña de la clave SSH /example/keys/id_orchard | ________
+
+[ Enviar ]
+[ Rechazar ]
+
+
+=== sudo-undoable-yes
+
+¿Escribir la contraseña para ejecutar un comando como administrador en studio?
+
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+
+studio
+
+    Comando | sudo systemctl stop press
+    Carpeta | /example/orchard
+    El Fonso dice | Stop the old press before the update.
+    Resultado que espera el Fonso | The press stops and can be started again.
+    ¿Se puede deshacer, según el Fonso? | Sí
+    Contraseña de willow en studio | ________
+
+[ Enviar ]
+[ Rechazar ]
+
+
+=== sudo-undoable-no
+
+¿Escribir la contraseña para ejecutar un comando como administrador en studio?
+
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+
+studio
+
+    Comando | sudo rm -r /example/old-press
+    Carpeta | /example/orchard
+    El Fonso dice | Free the space of the old press.
+    Resultado que espera el Fonso | The folder of the old press is gone.
+    ¿Se puede deshacer, según el Fonso? | No
+    Contraseña de willow en studio | ________
+
+[ Enviar ]
+[ Rechazar ]
+
+
+=== sudo-undoable-unknown
+
+¿Escribir la contraseña para ejecutar un comando como administrador en studio?
+
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+
+studio
+
+    Comando | sudo ./install.sh
+    Carpeta | /example/orchard
+    El Fonso dice | Install the new press.
+    Resultado que espera el Fonso | The new press starts with the computer.
+    ¿Se puede deshacer, según el Fonso? | El Fonso no lo sabe
+    Contraseña de willow en studio | ________
+
+[ Enviar ]
+[ Rechazar ]
+
+
+=== read-one-file
+
+Permiso para un Fonso
+
+Cedar quiere leer /example/orchard/plan.md
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard/plan.md
+    Motivo | Solo se aplica a la lectura de este archivo.
+
+[ Permitir una vez ]
+[ Permitir siempre leer plan.md ]
+[ No permitir ]
+
+
+=== read-a-folder
+
+Permiso para un Fonso
+
+Cedar quiere leer /example/orchard
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Se aplica a la lectura de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== read-from-another-computer
+
+Permiso para un Fonso
+
+Juniper quiere leer /example/orchard
+
+    Acción | Leer archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Juniper, en attic, quiere leer archivos de /example/orchard.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== write-one-file
+
+Permiso para un Fonso
+
+Cedar quiere modificar /example/orchard/plan.md
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard/plan.md
+    Motivo | Solo se aplica a la lectura y modificación de este archivo.
+
+[ Permitir una vez ]
+[ Permitir siempre modificar plan.md ]
+[ No permitir ]
+
+
+=== write-a-folder
+
+Permiso para un Fonso
+
+Cedar quiere modificar /example/orchard
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+
+[ Permitir una vez ]
+[ Permitir siempre modificar todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== write-from-another-computer
+
+Permiso para un Fonso
+
+Juniper quiere modificar /example/orchard
+
+    Acción | Modificar archivos
+    Archivos y carpetas | /example/orchard
+    Motivo | Juniper, en attic, quiere leer y modificar archivos de /example/orchard.
+
+[ Permitir una vez ]
+[ Permitir siempre modificar todo lo que hay en orchard ]
+[ No permitir ]
+
+
+=== run-a-command
+
+Permiso para un Fonso
+
+Cedar quiere ejecutar: ls
+
+    Acción | Ejecutar un comando
+    Carpeta | /example/orchard
+    Comando | ls
+    Motivo | Este comando necesita tu permiso.
+
+[ Permitir una vez ]
+[ Permitir siempre ejecutar este comando ]
+[ No permitir ]
+
+
+=== macos-folder
+
+Permiso de macOS
+
+Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
+
+    Carpeta | /example/orchard
+    Motivo | En «Ajustes del Sistema» → «Privacidad y seguridad» → «Archivos y carpetas», permite que Cedar Sync acceda a esta carpeta y vuelve a intentarlo.
+
+
+

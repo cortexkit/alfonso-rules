@@ -2,7 +2,7 @@
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat? Its arguments are too long to show in full. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat? Not everything that will be sent is shown here, because it's too long. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -11,13 +11,13 @@ Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Reading: Opening…
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 --- open text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat? Its arguments are too long to show in full. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat? Not everything that will be sent is shown here, because it's too long. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -27,14 +27,14 @@ Read first: Post a message in Mock Chat · Shown only here
 Reading: Scroll down to allow
 Option: Allow once
 Waits: Scroll down to allow
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Waits: Scroll down to allow
 Option: Don't allow
 --- read text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat? Its arguments are too long to show in full. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat? Not everything that will be sent is shown here, because it's too long. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -42,14 +42,14 @@ End: Expires in <left until 5060000>
 Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 
 === long-line.json ===
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -58,13 +58,13 @@ Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Reading: Opening…
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 --- open text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -74,14 +74,14 @@ Read first: Post a message in Mock Chat · Shown only here
 Reading: Scroll down to allow
 Option: Allow once
 Waits: Scroll down to allow
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Waits: Scroll down to allow
 Option: Don't allow
 --- read text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -89,30 +89,61 @@ End: Expires in <left until 5060000>
 Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 
 === reviewed-connection.json ===
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
-Will send: text: hello
-second line
 End: Expires in <left until 5060000>
 Without an answer: If you don’t answer: “Don't allow”
+Read first: Will send · Shown only here
+Reading: Opening…
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
+Option: Don't allow
+--- open text ---
+Who: Service Connections asks
+Place: On studio
+Card title: Post a message on Mock Chat
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
+Target: Mock Chat
+Action: use “Mock Chat” for Post a message
+Effect: Changes data
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Will send · Shown only here
+Reading: Scroll down to allow
+Option: Allow once
+Waits: Scroll down to allow
+Option: Always allow this Fonso to use this tool
+Waits: Scroll down to allow
+Option: Don't allow
+--- read text ---
+Who: Service Connections asks
+Place: On studio
+Card title: Post a message on Mock Chat
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? This tool changes data in Mock Chat.
+Target: Mock Chat
+Action: use “Mock Chat” for Post a message
+Effect: Changes data
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Will send · Shown only here
+Option: Allow once
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 
 === withheld-word.json ===
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? Something that looks like a password or key will be sent. It's only hidden here. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -121,13 +152,13 @@ Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Reading: Opening…
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow
 --- open text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? Something that looks like a password or key will be sent. It's only hidden here. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -137,14 +168,14 @@ Read first: Post a message in Mock Chat · Shown only here
 Reading: Scroll down to allow
 Option: Allow once
 Waits: Scroll down to allow
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Waits: Scroll down to allow
 Option: Don't allow
 --- read text ---
 Who: Service Connections asks
 Place: On studio
 Card title: Post a message on Mock Chat
-Card question: Allow Post a message to run once on Mock Chat with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Mock Chat.
+Card question: Allow Post a message to run once on Mock Chat with what is shown here? Something that looks like a password or key will be sent. It's only hidden here. This tool changes data in Mock Chat.
 Target: Mock Chat
 Action: use “Mock Chat” for Post a message
 Effect: Changes data
@@ -152,5 +183,5 @@ End: Expires in <left until 5060000>
 Without an answer: If you don’t answer: “Don't allow”
 Read first: Post a message in Mock Chat · Shown only here
 Option: Allow once
-Option: Always allow this Fonso to do this
+Option: Always allow this Fonso to use this tool
 Option: Don't allow

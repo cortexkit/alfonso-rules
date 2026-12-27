@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: Permitir durante 2 horas
+    hours 0: Permitir durante 0 horas
+    hours 1: Permitir durante una hora
+    hours 5: Permitir durante 5 horas
+    hours 1000000: Permitir durante 1000000 de horas
+
+local_secret_allow_once (button)
+    all: Permitir una vez
+
+local_secret_allow_session (button)
+    all: Permitir para este chat
+
+local_secret_command (label)
+    all: Comando
+
+local_secret_decline (button)
+    all: Rechazar
+
+local_secret_expects (label)
+    all: Resultado que espera el Fonso
+
+local_secret_folder (label)
+    all: Carpeta
+
+local_secret_git_fetch_prompt (sentence)
+    all: ¿Permitir que Git descargue datos de model.json con tu sesión guardada?
+
+local_secret_git_fetch_title (title)
+    all: ¿Permitir descargar con Git?
+
+local_secret_git_how (label)
+    all: Cómo funciona
+
+local_secret_git_push_prompt (sentence)
+    all: ¿Permitir que Git suba cambios a model.json con tu sesión guardada?
+
+local_secret_git_push_title (title)
+    all: ¿Permitir subir cambios con Git?
+
+local_secret_git_token (value)
+    all: Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a model.json.
+
+local_secret_purpose (label)
+    all: El Fonso dice
+
+local_secret_send (button)
+    all: Enviar
+
+local_secret_ssh_allows (label)
+    all: Qué permite
+
+local_secret_ssh_passphrase (label)
+    all: Contraseña de la clave SSH model.json
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: «Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. El programa SSH nunca ve la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en model.json como model.json.
+
+local_secret_ssh_passphrase_title (title)
+    all: ¿Escribir la contraseña de la clave SSH model.json para iniciar sesión en model.json@model.json?
+
+local_secret_ssh_prompt (sentence)
+    all: ¿Iniciar sesión en model.json@model.json con tu clave SSH?
+
+local_secret_ssh_shell (value)
+    all: Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en model.json como model.json.
+
+local_secret_ssh_title (title)
+    all: ¿Permitir el inicio de sesión por SSH?
+
+local_secret_sudo_password (label)
+    all: Contraseña de model.json en model.json
+
+local_secret_sudo_prompt (sentence)
+    all: Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+
+local_secret_sudo_title (title)
+    all: ¿Escribir la contraseña para ejecutar un comando como administrador en model.json?
+
+local_secret_undoable (label)
+    all: ¿Se puede deshacer, según el Fonso?
+
+local_secret_undoable_no (value)
+    all: No
+
+local_secret_undoable_unknown (value)
+    all: El Fonso no lo sabe
+
+local_secret_undoable_yes (value)
+    all: Sí
+
+permission_bash (sentence)
+    all: Este comando necesita tu permiso.
+
+permission_macos_steps (sentence)
+    all: En «Ajustes del Sistema» → «Privacidad y seguridad» → «Archivos y carpetas», permite que model.json acceda a esta carpeta y vuelve a intentarlo.
+
+permission_read_file (sentence)
+    all: Solo se aplica a la lectura de este archivo.
+
+permission_read_tree (sentence)
+    all: Se aplica a la lectura de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+
+permission_remote_read (sentence)
+    all: model.json, en model.json, quiere leer archivos de model.json.
+
+permission_remote_write (sentence)
+    all: model.json, en model.json, quiere leer y modificar archivos de model.json.
+
+permission_write_file (sentence)
+    all: Solo se aplica a la lectura y modificación de este archivo.
+
+permission_write_tree (sentence)
+    all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+

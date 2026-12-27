@@ -78,6 +78,9 @@ pub struct Switch {
     pub id: Option<String>,
     /// It's on.
     pub is_on: bool,
+    /// A box or a switch belongs beside it. There's none with only one request, on a card that can only be declined, and once the
+    /// answer is on its way: an empty box would say that a yes to it could still follow.
+    pub can_change: bool,
     /// Why it stays off for good.
     pub stays_off: Option<StaysOff>,
     /// The vault has allowed the others and not this one. "Left out. The computer won't allow this one."

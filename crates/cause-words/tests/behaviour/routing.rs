@@ -45,7 +45,7 @@ fn every_recorded_answer_says_why_no_account_could_be_used() {
         Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/route-account-causes-v1/pairs.json");
     let recorded: Value = serde_json::from_str(&fs::read_to_string(path).unwrap()).unwrap();
     let pairs = recorded["pairs"].as_array().unwrap();
-    let limit = "The limit for this model in your plan for Synthetic is used up for now.";
+    let limit = "An account for Synthetic has reached its usage limit.";
     let hidden = "AI Model Routing isn’t allowed to see which keys";
     let says: [&[&str]; 7] = [
         &["What’s left of your plan is kept free for other work, so it wasn’t used for this."],
@@ -54,7 +54,7 @@ fn every_recorded_answer_says_why_no_account_could_be_used() {
         &[limit],
         &[hidden, hidden],
         &["The account for this is paused for a short time."],
-        &["The limit for this model is used up."],
+        &["An account has reached its usage limit."],
         &[],
     ];
     assert_eq!(pairs.len(), says.len());

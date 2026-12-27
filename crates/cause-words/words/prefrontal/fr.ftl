@@ -14,7 +14,11 @@ automation_being_set_up = Cette automatisation est encore en cours de configurat
     .help = Regardez à nouveau dans un instant.
 automation_change_open = Votre modification est enregistrée, mais l’automatisation n’est pas encore configurée.
     .help = Regardez à nouveau dans un instant.
-automation_conflict = Une automatisation est en pause, car deux de ses versions se contredisent.
+automation_conflict = { $automations ->
+        [missing] Une automatisation est en pause, car deux de ses versions se contredisent.
+        [one] { $automations } est en pause, car deux de ses versions se contredisent.
+       *[other] { $automations } sont en pause, car deux versions de chacune se contredisent.
+    }
 automation_needs_own_change = Cette automatisation ne peut pas être activée en même temps que d’autres modifications.
     .help = Activez-la d’abord, puis modifiez le reste.
 automation_not_installed = { $computer ->
@@ -162,9 +166,17 @@ hire_folder_not_approved = Le dossier où ce Fonso démarre n’est pas approuv�
        *[other] Approuvez-le dans le projet. Ensuite, mettez ce Fonso à la retraite et recrutez-en un nouveau.
     }
 hire_install_changed = Ce que ce persona installe a changé, donc personne n’a été recruté.
-    .help = Demandez que le recrutement vous soit proposé à nouveau, pour voir ce qui est nouveau.
+    .help = { $by ->
+        [missing] Demandez que le recrutement vous soit proposé à nouveau, pour voir ce qui est nouveau.
+        [unnamed] Demandez que le recrutement vous soit proposé à nouveau, pour voir ce qui est nouveau.
+       *[other] Demandez à { $by } de vous proposer à nouveau le recrutement, pour voir ce qui est nouveau.
+    }
 hire_install_expired = Ce recrutement a attendu trop longtemps, donc personne n’a été recruté.
-    .help = Demandez qu’il vous soit proposé à nouveau.
+    .help = { $by ->
+        [missing] Demandez qu’il vous soit proposé à nouveau.
+        [unnamed] Demandez qu’il vous soit proposé à nouveau.
+       *[other] Demandez à { $by } de vous le proposer à nouveau.
+    }
 hire_install_refused = Ce persona n’a pas pu être installé, donc personne n’a été recruté.
 hire_model_not_offered = { $computer ->
         [here] Le modèle de ce Fonso n’est plus disponible sur cet ordinateur.
@@ -181,7 +193,11 @@ hire_own_folder_unavailable = Le dossier réservé à ce Fonso ne peut pas être
        *[other] Vérifiez que le disque fonctionne et qu’il reste de la place. Ensuite, mettez ce Fonso à la retraite et recrutez-en un nouveau.
     }
 hire_persona_changed = Ce persona a changé après la proposition, donc personne n’a été recruté.
-    .help = Demandez que le recrutement vous soit proposé à nouveau, pour voir la nouvelle version.
+    .help = { $by ->
+        [missing] Demandez que le recrutement vous soit proposé à nouveau, pour voir la nouvelle version.
+        [unnamed] Demandez que le recrutement vous soit proposé à nouveau, pour voir la nouvelle version.
+       *[other] Demandez à { $by } de vous proposer à nouveau le recrutement, pour voir la nouvelle version.
+    }
 hire_persona_not_allowed = Un Fonso ne peut pas être recruté avec ce persona.
     .help = Choisissez un persona de { -cortexkit }.
 hire_persona_not_ready = Le persona de ce Fonso n’est pas encore prêt.
@@ -191,17 +207,26 @@ hire_persona_not_ready = Le persona de ce Fonso n’est pas encore prêt.
     }
 hire_place_not_possible = Un Fonso de ce type ne peut pas être recruté ici.
     .help = Choisissez un autre projet ou un autre espace de travail.
-hire_program_busy = Le programme dans lequel a lieu la discussion de ce Fonso est occupé.
+hire_program_busy = { $program ->
+        [missing] Le programme dans lequel a lieu la discussion de ce Fonso est occupé.
+       *[other] { $program }, le programme dans lequel a lieu la discussion de ce Fonso, est occupé.
+    }
     .help = { $again ->
         [by_itself] Un nouvel essai se fera automatiquement.
        *[other] Mettez ce Fonso à la retraite, puis recrutez-en un nouveau.
     }
-hire_program_too_old = Le programme dans lequel a lieu la discussion de ce Fonso ne peut pas démarrer de nouvelles discussions.
+hire_program_too_old = { $program ->
+        [missing] Le programme dans lequel a lieu la discussion de ce Fonso ne peut pas démarrer de nouvelles discussions.
+       *[other] { $program }, le programme dans lequel a lieu la discussion de ce Fonso, ne peut pas démarrer de nouvelles discussions.
+    }
     .help = { $again ->
         [by_itself] Installez les mises à jour. Un nouvel essai se fera ensuite automatiquement.
        *[other] Installez les mises à jour. Ensuite, mettez ce Fonso à la retraite et recrutez-en un nouveau.
     }
-hire_program_unreachable = Le programme dans lequel a lieu la discussion de ce Fonso ne répond pas.
+hire_program_unreachable = { $program ->
+        [missing] Le programme dans lequel a lieu la discussion de ce Fonso ne répond pas.
+       *[other] { $program }, le programme dans lequel a lieu la discussion de ce Fonso, ne répond pas.
+    }
     .help = { $again ->
         [by_itself] Vérifiez que le programme est en marche. Un nouvel essai se fera automatiquement.
        *[other] Mettez ce Fonso à la retraite, puis recrutez-en un nouveau.
@@ -266,10 +291,17 @@ import_persona_not_installed = Le persona de ce Fonso n’a pas pu être install
     .help = Vérifiez la connexion à internet, puis réessayez.
 import_persona_refused = Une partie de { -cortexkit } a refusé le persona de ce Fonso, donc rien n’a encore été créé pour cette discussion.
     .help = Réessayez. Si l’importation s’arrête encore, mettez { -cortexkit } à jour.
-import_program_missing = { $computer ->
-        [here] Le programme d’où vient cette discussion n’est pas installé sur cet ordinateur.
-        [unnamed] Le programme d’où vient cette discussion n’est pas installé sur l’ordinateur.
-       *[other] Le programme d’où vient cette discussion n’est pas installé sur { $computer }.
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] Le programme d’où vient cette discussion n’est pas installé sur cet ordinateur.
+            [unnamed] Le programme d’où vient cette discussion n’est pas installé sur l’ordinateur.
+           *[other] Le programme d’où vient cette discussion n’est pas installé sur { $computer }.
+        }
+       *[other] { $computer ->
+            [here] Cette discussion vient de { $program }, qui n’est pas installé sur cet ordinateur.
+            [unnamed] Cette discussion vient de { $program }, qui n’est pas installé sur l’ordinateur.
+           *[other] Cette discussion vient de { $program }, qui n’est pas installé sur { $computer }.
+        }
     }
     .help = Installez-le, puis réessayez.
 import_project_memories_stopped = Les souvenirs et les notes de ce projet n’ont pas pu être repris.
@@ -626,6 +658,8 @@ settings_changed_meanwhile = Ces réglages ont changé depuis que vous les avez 
 shared_rooms_unreachable = Les salons partagés n’atteignent pas vos autres ordinateurs. Les messages attendent que la connexion revienne.
 skill_unreadable = Cette compétence ne peut pas être lue en ce moment.
     .help = Réessayez.
+spending_not_checked = { -cortexkit } ne peut pas vérifier vos limites de dépenses pour le moment, donc rien n’a été lancé.
+    .help = Réessayez dans quelques minutes.
 starts_failed = « { -agent-coordination } » n’a pas réussi à démarrer correctement à plusieurs reprises, donc il lit seulement et ne modifie rien.
     .help = Installez une version plus récente ou laissez { -cortexkit } se vérifier lui-même.
 switch_check_stalled = La vérification de la mémoire de ce Fonso n’était pas terminée après une heure, donc rien n’a changé.
@@ -669,6 +703,8 @@ task_never_started = Cette tâche n’a jamais démarré, car ses instructions n
     .help = Demandez à son Fonso de la relancer.
 task_next_message_lost = Cette tâche n’a pas continué, car ses instructions suivantes ne sont pas arrivées.
     .help = Demandez à son Fonso de la relancer. Elle reprendra avec le travail déjà enregistré.
+task_program_too_old = Le programme qui exécute cette tâche ne peut pas faire ce qu’il faut pour elle.
+    .help = Mettez { -cortexkit } à jour, puis demandez au Fonso de cette tâche de la relancer.
 task_program_unreachable = Le programme qui exécute cette tâche n’était pas joignable.
     .help = Vérifiez qu’il est en marche, puis demandez au Fonso de cette tâche de la relancer.
 task_refused_by_program = Le programme qui exécute cette tâche l’a refusée.

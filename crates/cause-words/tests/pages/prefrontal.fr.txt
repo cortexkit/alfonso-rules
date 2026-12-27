@@ -31,7 +31,13 @@ automation_change_open
         help: Regardez à nouveau dans un instant.
 
 automation_conflict
-    all: Une automatisation est en pause, car deux de ses versions se contredisent.
+    all: a.txt, b.txt et c.txt sont en pause, car deux versions de chacune se contredisent.
+    automations 1 of 1: a.txt est en pause, car deux de ses versions se contredisent.
+    automations 2 of 2: a.txt et b.txt sont en pause, car deux versions de chacune se contredisent.
+    automations 2 of 3: a.txt, b.txt et 1 autre sont en pause, car deux versions de chacune se contredisent.
+    automations 2 of 7: a.txt, b.txt et 5 autres sont en pause, car deux versions de chacune se contredisent.
+    automations 2 of 1000002: a.txt, b.txt et 1000000 d’autres sont en pause, car deux versions de chacune se contredisent.
+    without automations: Une automatisation est en pause, car deux de ses versions se contredisent.
 
 automation_needs_own_change
     all: Cette automatisation ne peut pas être activée en même temps que d’autres modifications.
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: Ce que ce persona installe a changé, donc personne n’a été recruté.
+        help: Demandez à Lark de vous proposer à nouveau le recrutement, pour voir ce qui est nouveau.
+    by without a name: Ce que ce persona installe a changé, donc personne n’a été recruté.
         help: Demandez que le recrutement vous soit proposé à nouveau, pour voir ce qui est nouveau.
 
 hire_install_expired
     all: Ce recrutement a attendu trop longtemps, donc personne n’a été recruté.
+        help: Demandez à Lark de vous le proposer à nouveau.
+    by without a name: Ce recrutement a attendu trop longtemps, donc personne n’a été recruté.
         help: Demandez qu’il vous soit proposé à nouveau.
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: Ce persona a changé après la proposition, donc personne n’a été recruté.
+        help: Demandez à Lark de vous proposer à nouveau le recrutement, pour voir la nouvelle version.
+    by without a name: Ce persona a changé après la proposition, donc personne n’a été recruté.
         help: Demandez que le recrutement vous soit proposé à nouveau, pour voir la nouvelle version.
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: Choisissez un autre projet ou un autre espace de travail.
 
 hire_program_busy
-    all: Le programme dans lequel a lieu la discussion de ce Fonso est occupé.
+    all: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, est occupé.
         help: Un nouvel essai se fera automatiquement.
-    again no: Le programme dans lequel a lieu la discussion de ce Fonso est occupé.
+    again no: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, est occupé.
         help: Mettez ce Fonso à la retraite, puis recrutez-en un nouveau.
+    program without a name: newer-than-this, le programme dans lequel a lieu la discussion de ce Fonso, est occupé.
+        help: Un nouvel essai se fera automatiquement.
+    without program: Le programme dans lequel a lieu la discussion de ce Fonso est occupé.
+        help: Un nouvel essai se fera automatiquement.
 
 hire_program_too_old
-    all: Le programme dans lequel a lieu la discussion de ce Fonso ne peut pas démarrer de nouvelles discussions.
+    all: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, ne peut pas démarrer de nouvelles discussions.
         help: Installez les mises à jour. Un nouvel essai se fera ensuite automatiquement.
-    again no: Le programme dans lequel a lieu la discussion de ce Fonso ne peut pas démarrer de nouvelles discussions.
+    again no: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, ne peut pas démarrer de nouvelles discussions.
         help: Installez les mises à jour. Ensuite, mettez ce Fonso à la retraite et recrutez-en un nouveau.
+    program without a name: newer-than-this, le programme dans lequel a lieu la discussion de ce Fonso, ne peut pas démarrer de nouvelles discussions.
+        help: Installez les mises à jour. Un nouvel essai se fera ensuite automatiquement.
+    without program: Le programme dans lequel a lieu la discussion de ce Fonso ne peut pas démarrer de nouvelles discussions.
+        help: Installez les mises à jour. Un nouvel essai se fera ensuite automatiquement.
 
 hire_program_unreachable
-    all: Le programme dans lequel a lieu la discussion de ce Fonso ne répond pas.
+    all: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, ne répond pas.
         help: Vérifiez que le programme est en marche. Un nouvel essai se fera automatiquement.
-    again no: Le programme dans lequel a lieu la discussion de ce Fonso ne répond pas.
+    again no: Claude Code, le programme dans lequel a lieu la discussion de ce Fonso, ne répond pas.
         help: Mettez ce Fonso à la retraite, puis recrutez-en un nouveau.
+    program without a name: newer-than-this, le programme dans lequel a lieu la discussion de ce Fonso, ne répond pas.
+        help: Vérifiez que le programme est en marche. Un nouvel essai se fera automatiquement.
+    without program: Le programme dans lequel a lieu la discussion de ce Fonso ne répond pas.
+        help: Vérifiez que le programme est en marche. Un nouvel essai se fera automatiquement.
 
 hire_proposal_closed
     all: Cette proposition n’est plus ouverte.
@@ -389,11 +413,15 @@ import_persona_refused
         help: Réessayez. Si l’importation s’arrête encore, mettez CortexKit à jour.
 
 import_program_missing
-    all: Le programme d’où vient cette discussion n’est pas installé sur cet ordinateur.
+    all: Cette discussion vient de Claude Code, qui n’est pas installé sur cet ordinateur.
         help: Installez-le, puis réessayez.
-    on studio: Le programme d’où vient cette discussion n’est pas installé sur studio.
+    on studio: Cette discussion vient de Claude Code, qui n’est pas installé sur studio.
         help: Installez-le, puis réessayez.
-    on one without a name: Le programme d’où vient cette discussion n’est pas installé sur l’ordinateur.
+    on one without a name: Cette discussion vient de Claude Code, qui n’est pas installé sur l’ordinateur.
+        help: Installez-le, puis réessayez.
+    program without a name: Cette discussion vient de newer-than-this, qui n’est pas installé sur cet ordinateur.
+        help: Installez-le, puis réessayez.
+    without program: Le programme d’où vient cette discussion n’est pas installé sur cet ordinateur.
         help: Installez-le, puis réessayez.
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: Cette compétence ne peut pas être lue en ce moment.
         help: Réessayez.
 
+spending_not_checked
+    all: CortexKit ne peut pas vérifier vos limites de dépenses pour le moment, donc rien n’a été lancé.
+        help: Réessayez dans quelques minutes.
+
 starts_failed
     all: « Coordination des agents » n’a pas réussi à démarrer correctement à plusieurs reprises, donc il lit seulement et ne modifie rien.
         help: Installez une version plus récente ou laissez CortexKit se vérifier lui-même.
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: Cette tâche n’a pas continué, car ses instructions suivantes ne sont pas arrivées.
         help: Demandez à son Fonso de la relancer. Elle reprendra avec le travail déjà enregistré.
+
+task_program_too_old
+    all: Le programme qui exécute cette tâche ne peut pas faire ce qu’il faut pour elle.
+        help: Mettez CortexKit à jour, puis demandez au Fonso de cette tâche de la relancer.
 
 task_program_unreachable
     all: Le programme qui exécute cette tâche n’était pas joignable.

@@ -5,8 +5,8 @@ account_check_pending
         help: Biraz sonra yeniden deneyin.
 
 account_choice_changed
-    all: Bunun için şu anda bir hesap seçilemedi. Bu bizim hatamız, sizin değil.
-        help: Yeniden deneyin.
+    all: Bu sohbet için yapılan hesap seçimi artık geçerli değil.
+        help: İsteği gönderen programın yeniden bir hesap seçmesi gerekiyor.
 
 account_lists_differ
     all: Hem Yapay Zekâ Modeli Yönlendirme ayarlarında hem de bunu çalıştıran program için izin verilmiş bir hesap yok.
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: Bunun için seçilen adda bir model yok.
         help: Başka bir model seçin.
-    field pin_slot: Bunun için kaydedilen model seçimi bulunamıyor.
+    field pin_slot: Bunun için yapılan model seçimi kullanılamıyor.
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında yeniden bir model seçin.
     without field: Bunun için seçilen model kullanılamıyor.
         help: Başka bir model seçin.
@@ -248,28 +248,28 @@ prices_pending
         help: Biraz sonra yeniden deneyin.
 
 program_disabled
-    all: Seçilen program bu bilgisayarda kapalı.
+    all: Bunun için gereken program bu bilgisayarda kapalı.
         help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
-    on studio: Seçilen program studio bilgisayarında kapalı.
+    on studio: Bunun için gereken program studio bilgisayarında kapalı.
         help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
-    on one without a name: Seçilen program o bilgisayarda kapalı.
+    on one without a name: Bunun için gereken program o bilgisayarda kapalı.
         help: Programı Kimlik Bilgileri Kasası ayarlarından açın veya başka bir program seçin.
-    module without a name: Seçilen program bu bilgisayarda kapalı.
+    module without a name: Bunun için gereken program bu bilgisayarda kapalı.
         help: Programı newer-than-this ayarlarından açın veya başka bir program seçin.
-    without module: Seçilen program bu bilgisayarda kapalı.
+    without module: Bunun için gereken program bu bilgisayarda kapalı.
         help: Programı açın veya başka bir program seçin.
 
 program_missing
-    all: Seçilen program bu bilgisayarda yüklü değil.
+    all: Bunun için gereken program bu bilgisayarda yüklü değil.
         help: Programı yükleyin veya başka bir program seçin.
-    on studio: Seçilen program studio bilgisayarında yüklü değil.
+    on studio: Bunun için gereken program studio bilgisayarında yüklü değil.
         help: Programı yükleyin veya başka bir program seçin.
-    on one without a name: Seçilen program o bilgisayarda yüklü değil.
+    on one without a name: Bunun için gereken program o bilgisayarda yüklü değil.
         help: Programı yükleyin veya başka bir program seçin.
 
 prompt_too_large
-    all: Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.
-        help: Kısaltın veya daha uzun metinleri okuyabilen bir model seçin.
+    all: Bu istek, şu anda kullanılabilen modellerin okuyabileceğinden daha uzun.
+        help: Daha uzun metinleri okuyabilen bir model seçin. Mesajınız uzunsa kısaltmak da işe yarayabilir.
 
 provider_verification_required
     all: Z.AI önce hesabınızı doğrulamanızı istiyor.
@@ -284,13 +284,13 @@ quality_unavailable
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 
 quota_exhausted
-    all: Z.AI aboneliğinizde bu modelin sınırı şimdilik doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
-    provider without a name: Newer Than This aboneliğinizde bu modelin sınırı şimdilik doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
-    without provider: Bu modelin sınırı doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
-    without when: Z.AI aboneliğinizde bu modelin sınırı şimdilik doldu.
+    all: Bir Z.AI hesabı kullanım sınırına ulaştı.
+        help: Bilinen bir sonraki sıfırlama: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    provider without a name: Bir Newer Than This hesabı kullanım sınırına ulaştı.
+        help: Bilinen bir sonraki sıfırlama: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    without provider: Bir hesap kullanım sınırına ulaştı.
+        help: Bilinen bir sonraki sıfırlama: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    without when: Bir Z.AI hesabı kullanım sınırına ulaştı.
         help: Sınırın sıfırlanmasını bekleyin veya başka bir model seçin.
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: Yapay Zekâ Modeli Yönlendirme kendi ayar dosyasını okuyamadı.
-        help: Dosyanın açılabildiğini kontrol edin. Yapay Zekâ Modeli Yönlendirme zaten çalışıyorsa son geçerli ayarlarla devam eder.
+        help: Dosyanın yerinde olduğunu ve açılabildiğini kontrol edin. Yapay Zekâ Modeli Yönlendirme zaten çalışıyorsa son geçerli ayarlarla devam eder.
 
 spending_approval_pending
-    all: Bu istek, daha fazla harcama yapma izni bekliyor.
-        help: Bekleyen onay isteğine bakın.
+    all: Bu istek için daha fazla harcama yapma izni gerekiyordu.
+        help: Onay isteğinin hâlâ cevabınızı bekleyip beklemediğine bakın.
 
 spending_check_refused
     all: Harcama denetimi bu isteğe izin vermedi.

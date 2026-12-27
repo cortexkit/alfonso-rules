@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Atención: programa desconocido.
 
 ask_control_parts (system_reason)
-    all: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Lo pide Alfonso
-        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Lo pide Alfonso.
-    who program: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Atención: programa desconocido
-        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Atención: programa desconocido.
+    all: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. Lo pide Alfonso
+        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? Lo pide Alfonso.
+    who program: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. ¡Programa desconocido!
+        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? ¡Programa desconocido!
 
 ask_delete_account (system_reason)
     all: eliminar tu cuenta de CortexKit. Una vez que empiece la eliminación, no se podrá deshacer
@@ -282,12 +282,12 @@ ask_repair_parts (system_reason)
         alone: ¿Reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit? Atención: lo pide un programa desconocido.
 
 ask_rescan (system_reason)
-    all: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Lo pide Alfonso
-        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Lo pide Alfonso.
-    who program: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Atención: lo pide un programa desconocido
-        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Atención: lo pide un programa desconocido.
+    all: aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar. Lo pide Alfonso
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar? Lo pide Alfonso.
+    who program: aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar. Atención: programa desconocido
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar? Atención: programa desconocido.
 
 ask_restart (system_reason)
     all: reiniciar «Bóveda de credenciales». Lo pide Alfonso

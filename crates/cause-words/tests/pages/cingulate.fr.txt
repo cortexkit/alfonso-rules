@@ -41,17 +41,17 @@ permissions_expired
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
 
 removals_waiting
-    all: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
+    all: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « Coffre d’identifiants » n’a pas encore confirmé la révocation de ces autorisations. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
-    count 0: Vous avez révoqué des autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
+    count 0: Vous avez révoqué des autorisations il y a plus de six jours, mais « Coffre d’identifiants » n’a pas encore confirmé la révocation de ces autorisations. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     count 1: Vous avez révoqué une autorisation il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elle y est peut-être encore utilisée.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
-    count 5: Vous avez révoqué 5 autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
+    count 5: Vous avez révoqué 5 autorisations il y a plus de six jours, mais « Coffre d’identifiants » n’a pas encore confirmé la révocation de ces autorisations. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
-    count 1000000: Vous avez révoqué 1000000 d’autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
+    count 1000000: Vous avez révoqué 1000000 d’autorisations il y a plus de six jours, mais « Coffre d’identifiants » n’a pas encore confirmé la révocation de ces autorisations. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
-    module without a name: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « newer-than-this » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
+    module without a name: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « newer-than-this » n’a pas encore confirmé la révocation de ces autorisations. D’ici là, elles y sont peut-être encore utilisées.
         help: Démarrez la fonction « newer-than-this » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
 
 settings_unreadable
@@ -64,41 +64,64 @@ too_many_permissions
 
 Phrases
 
+a_worker_wants_to_change (sentence)
+    all: Un agent auxiliaire lancé par model.json veut modifier model.json
+
+a_worker_wants_to_change_in (sentence)
+    all: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers dans model.json
+    count 0: Un agent auxiliaire lancé par model.json veut modifier 0 fichier ou dossier dans model.json
+    count 1: Un agent auxiliaire lancé par model.json veut modifier 1 fichier ou dossier dans model.json
+    count 5: Un agent auxiliaire lancé par model.json veut modifier 5 fichiers ou dossiers dans model.json
+    count 1000000: Un agent auxiliaire lancé par model.json veut modifier 1000000 de fichiers ou dossiers dans model.json
+
+a_worker_wants_to_change_these (sentence)
+    all: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: Un agent auxiliaire lancé par model.json veut modifier 0 fichier ou dossier : a.txt, b.txt et c.txt
+    count 1: Un agent auxiliaire lancé par model.json veut modifier 1 fichier ou dossier : a.txt, b.txt et c.txt
+    count 5: Un agent auxiliaire lancé par model.json veut modifier 5 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1000000: Un agent auxiliaire lancé par model.json veut modifier 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
+    paths 1 of 1: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt
+    paths 2 of 2: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt et b.txt
+    paths 2 of 3: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
+    paths 2 of 7: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
+    paths 2 of 1000002: Un agent auxiliaire lancé par model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+
+a_worker_wants_to_change_unnamed_file (sentence)
+    all: Un agent auxiliaire lancé par model.json veut modifier un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+
+a_worker_wants_to_read (sentence)
+    all: Un agent auxiliaire lancé par model.json veut lire model.json
+
+a_worker_wants_to_read_in (sentence)
+    all: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers dans model.json
+    count 0: Un agent auxiliaire lancé par model.json veut lire 0 fichier ou dossier dans model.json
+    count 1: Un agent auxiliaire lancé par model.json veut lire 1 fichier ou dossier dans model.json
+    count 5: Un agent auxiliaire lancé par model.json veut lire 5 fichiers ou dossiers dans model.json
+    count 1000000: Un agent auxiliaire lancé par model.json veut lire 1000000 de fichiers ou dossiers dans model.json
+
+a_worker_wants_to_read_these (sentence)
+    all: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: Un agent auxiliaire lancé par model.json veut lire 0 fichier ou dossier : a.txt, b.txt et c.txt
+    count 1: Un agent auxiliaire lancé par model.json veut lire 1 fichier ou dossier : a.txt, b.txt et c.txt
+    count 5: Un agent auxiliaire lancé par model.json veut lire 5 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 1000000: Un agent auxiliaire lancé par model.json veut lire 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
+    paths 1 of 1: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt
+    paths 2 of 2: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt et b.txt
+    paths 2 of 3: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
+    paths 2 of 7: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
+    paths 2 of 1000002: Un agent auxiliaire lancé par model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+
+a_worker_wants_to_read_unnamed_file (sentence)
+    all: Un agent auxiliaire lancé par model.json veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+
+a_worker_wants_to_run (sentence)
+    all: Un agent auxiliaire lancé par model.json veut exécuter cette commande : model.json
+
 action (label)
     all: Action
 
-allow_changes_covered_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui figure sous « S’applique à »
-
-allow_changes_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier model.json
-
-allow_changes_in_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui est dans model.json
-
-allow_commands_in_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes dans model.json
-
-allow_commands_like_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter des commandes comme model.json
-
-allow_every_command_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter n’importe quelle commande
-
 allow_once (button)
     all: Autoriser une fois
-
-allow_reading_covered_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui figure sous « S’applique à »
-
-allow_reading_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire model.json
-
-allow_reading_in_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans model.json
-
-allow_this_command_for_worker (button)
-    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : exécuter cette commande
 
 always_allow_changes (button)
     all: Toujours autoriser : modifier model.json
@@ -106,17 +129,8 @@ always_allow_changes (button)
 always_allow_changes_covered (button)
     all: Toujours autoriser : modifier tout ce qui figure sous « S’applique à »
 
-always_allow_changes_in (button)
+always_allow_changes_to_everything_in (button)
     all: Toujours autoriser : modifier tout ce qui est dans model.json
-
-always_allow_commands_in (button)
-    all: Toujours autoriser : exécuter des commandes dans model.json
-
-always_allow_commands_like (button)
-    all: Toujours autoriser : exécuter des commandes comme model.json
-
-always_allow_every_command (button)
-    all: Toujours autoriser : exécuter n’importe quelle commande
 
 always_allow_programs (button)
     all: Toujours autoriser ces programmes hors du bac à sable pour ce projet
@@ -127,11 +141,11 @@ always_allow_reading (button)
 always_allow_reading_covered (button)
     all: Toujours autoriser : lire tout ce qui figure sous « S’applique à »
 
-always_allow_reading_in (button)
+always_allow_reading_everything_in (button)
     all: Toujours autoriser : lire tout ce qui est dans model.json
 
-always_allow_this_command (button)
-    all: Toujours autoriser : exécuter cette commande
+always_let_programs_run_outside (button)
+    all: Toujours autoriser : exécuter ces programmes hors du bac à sable dans ce projet
 
 changes_files (value)
     all: Modifier des fichiers
@@ -151,6 +165,12 @@ do_not_allow (button)
 do_not_run (button)
     all: Ne pas exécuter
 
+everything (value)
+    all: Tout
+
+files_and_folders (label)
+    all: Fichiers et dossiers
+
 folder (label)
     all: Dossier
 
@@ -165,9 +185,6 @@ fonso_permission (title)
 
 macos_permission (title)
     all: Autorisation macOS
-
-paths (label)
-    all: Fichiers et dossiers
 
 program_needs_folder (sentence)
     all: model.json a besoin de l’autorisation de macOS pour accéder à model.json
@@ -187,7 +204,7 @@ run_one_command_outside_sandbox (title)
 runs_command (value)
     all: Exécuter une commande
 
-runs_outside_sandbox (sentence)
+runs_outside_sandbox_level (sentence)
     all: S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
     level standard: S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
     level strict: S’exécute hors du bac à sable « Strict », avec un accès complet à vos identifiants et à vos fichiers.
@@ -198,9 +215,28 @@ session_permission (title)
 shell_command (label)
     all: Commande shell
 
+until_worker_ends_changes (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier model.json
+
+until_worker_ends_changes_covered (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui figure sous « S’applique à »
+
+until_worker_ends_changes_to_everything_in (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : modifier tout ce qui est dans model.json
+
+until_worker_ends_reading (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire model.json
+
+until_worker_ends_reading_covered (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui figure sous « S’applique à »
+
+until_worker_ends_reading_everything_in (button)
+    all: Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans model.json
+
 wants_to_change (sentence)
     all: model.json veut modifier model.json
     without asker: Un Fonso veut modifier model.json
+    who session: Une discussion rapide veut modifier model.json
 
 wants_to_change_in (sentence)
     all: model.json veut modifier 2 fichiers ou dossiers dans model.json
@@ -209,6 +245,7 @@ wants_to_change_in (sentence)
     count 1: model.json veut modifier 1 fichier ou dossier dans model.json
     count 5: model.json veut modifier 5 fichiers ou dossiers dans model.json
     count 1000000: model.json veut modifier 1000000 de fichiers ou dossiers dans model.json
+    who session: Une discussion rapide veut modifier 2 fichiers ou dossiers dans model.json
 
 wants_to_change_these (sentence)
     all: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
@@ -222,14 +259,17 @@ wants_to_change_these (sentence)
     paths 2 of 3: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
     paths 2 of 7: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
     paths 2 of 1000002: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+    who session: Une discussion rapide veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
 
-wants_to_change_unknown (sentence)
-    all: model.json veut modifier un fichier, mais n’a pas dit lequel
-    without asker: Un Fonso veut modifier un fichier, mais n’a pas dit lequel
+wants_to_change_unnamed_file (sentence)
+    all: model.json veut modifier un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+    without asker: Un Fonso veut modifier un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+    who session: Une discussion rapide veut modifier un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
 
 wants_to_read (sentence)
     all: model.json veut lire model.json
     without asker: Un Fonso veut lire model.json
+    who session: Une discussion rapide veut lire model.json
 
 wants_to_read_in (sentence)
     all: model.json veut lire 2 fichiers ou dossiers dans model.json
@@ -238,6 +278,7 @@ wants_to_read_in (sentence)
     count 1: model.json veut lire 1 fichier ou dossier dans model.json
     count 5: model.json veut lire 5 fichiers ou dossiers dans model.json
     count 1000000: model.json veut lire 1000000 de fichiers ou dossiers dans model.json
+    who session: Une discussion rapide veut lire 2 fichiers ou dossiers dans model.json
 
 wants_to_read_these (sentence)
     all: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
@@ -251,14 +292,17 @@ wants_to_read_these (sentence)
     paths 2 of 3: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1 autre
     paths 2 of 7: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 5 autres
     paths 2 of 1000002: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et 1000000 d’autres
+    who session: Une discussion rapide veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
 
-wants_to_read_unknown (sentence)
-    all: model.json veut lire un fichier, mais n’a pas dit lequel
-    without asker: Un Fonso veut lire un fichier, mais n’a pas dit lequel
+wants_to_read_unnamed_file (sentence)
+    all: model.json veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+    without asker: Un Fonso veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+    who session: Une discussion rapide veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
 
 wants_to_run (sentence)
     all: model.json veut exécuter cette commande : model.json
     without asker: Un Fonso veut exécuter cette commande : model.json
+    who session: Une discussion rapide veut exécuter cette commande : model.json
 
 worker_permission (title)
     all: Autorisation pour un agent auxiliaire

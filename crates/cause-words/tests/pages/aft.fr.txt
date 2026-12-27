@@ -1,0 +1,117 @@
+Phrases
+
+local_secret_allow_hours (button)
+    all: Autoriser pendant 2 heures
+    hours 0: Autoriser pendant 0 heure
+    hours 1: Autoriser pendant une heure
+    hours 5: Autoriser pendant 5 heures
+    hours 1000000: Autoriser pendant 1000000 d’heures
+
+local_secret_allow_once (button)
+    all: Autoriser une fois
+
+local_secret_allow_session (button)
+    all: Autoriser pour cette discussion
+
+local_secret_command (label)
+    all: Commande
+
+local_secret_decline (button)
+    all: Refuser
+
+local_secret_expects (label)
+    all: Résultat attendu par le Fonso
+
+local_secret_folder (label)
+    all: Dossier
+
+local_secret_git_fetch_prompt (sentence)
+    all: Autoriser Git à télécharger des données depuis model.json avec votre session enregistrée ?
+
+local_secret_git_fetch_title (title)
+    all: Autoriser le téléchargement avec Git ?
+
+local_secret_git_how (label)
+    all: Fonctionnement
+
+local_secret_git_push_prompt (sentence)
+    all: Autoriser Git à envoyer des modifications vers model.json avec votre session enregistrée ?
+
+local_secret_git_push_title (title)
+    all: Autoriser l’envoi de modifications avec Git ?
+
+local_secret_git_token (value)
+    all: Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à model.json.
+
+local_secret_purpose (label)
+    all: Selon le Fonso
+
+local_secret_send (button)
+    all: Envoyer
+
+local_secret_ssh_allows (label)
+    all: Ce que cela permet
+
+local_secret_ssh_passphrase (label)
+    all: Mot de passe de la clé SSH model.json
+
+local_secret_ssh_passphrase_prompt (sentence)
+    all: « Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Le programme SSH ne voit jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur model.json sous le compte model.json.
+
+local_secret_ssh_passphrase_title (title)
+    all: Saisir le mot de passe de la clé SSH model.json pour se connecter à model.json@model.json ?
+
+local_secret_ssh_prompt (sentence)
+    all: Se connecter à model.json@model.json avec votre clé SSH ?
+
+local_secret_ssh_shell (value)
+    all: Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur model.json sous le compte model.json.
+
+local_secret_ssh_title (title)
+    all: Autoriser la connexion par SSH ?
+
+local_secret_sudo_password (label)
+    all: Mot de passe du compte model.json sur model.json
+
+local_secret_sudo_prompt (sentence)
+    all: S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+
+local_secret_sudo_title (title)
+    all: Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur model.json ?
+
+local_secret_undoable (label)
+    all: Selon le Fonso, cette action peut-elle être annulée ?
+
+local_secret_undoable_no (value)
+    all: Non
+
+local_secret_undoable_unknown (value)
+    all: Le Fonso ne le sait pas
+
+local_secret_undoable_yes (value)
+    all: Oui
+
+permission_bash (sentence)
+    all: Cette commande nécessite votre autorisation.
+
+permission_macos_steps (sentence)
+    all: Dans « Réglages Système » → « Confidentialité et sécurité » → « Fichiers et dossiers », autorisez model.json à accéder à ce dossier, puis réessayez.
+
+permission_read_file (sentence)
+    all: S’applique uniquement à la lecture de ce fichier.
+
+permission_read_tree (sentence)
+    all: S’applique à la lecture de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+
+permission_remote_read (sentence)
+    all: model.json sur model.json veut lire des fichiers dans model.json.
+
+permission_remote_write (sentence)
+    all: model.json sur model.json veut lire et modifier des fichiers dans model.json.
+
+permission_write_file (sentence)
+    all: S’applique uniquement à la lecture et à la modification de ce fichier.
+
+permission_write_tree (sentence)
+    all: S’applique à la lecture et à la modification de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+

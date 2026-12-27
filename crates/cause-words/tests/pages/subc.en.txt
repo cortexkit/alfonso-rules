@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: Change the safety level from “Careful” to “Open”? 2 settings change. Warning: an unknown program wants this.
 
 ask_control_parts (system_reason)
-    all: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Requested by Alfonso
-        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Requested by Alfonso.
-    who program: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Requested by the program “~/bin/alfonso-helper”
-        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Requested by the program “~/bin/alfonso-helper”.
-    who unknown: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Warning: unknown program
-        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Warning: unknown program.
+    all: allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings. Requested by Alfonso
+        alone: Allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings? Requested by Alfonso.
+    who program: allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings. Requested by the program “~/bin/alfonso-helper”
+        alone: Allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings. Warning: unknown program
+        alone: Allow up to 30 min: stop, start and replace parts of CortexKit and apply changed settings? Warning: unknown program.
 
 ask_delete_account (system_reason)
     all: delete your CortexKit account. Once the deletion starts, it can’t be undone
@@ -282,12 +282,12 @@ ask_repair_parts (system_reason)
         alone: Repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings? Warning: an unknown program wants this.
 
 ask_rescan (system_reason)
-    all: apply the CortexKit service’s settings file as it is now. Requested by Alfonso
-        alone: Apply the CortexKit service’s settings file as it is now? Requested by Alfonso.
-    who program: apply the CortexKit service’s settings file as it is now. Requested by the program “~/bin/alfonso-helper”
-        alone: Apply the CortexKit service’s settings file as it is now? Requested by the program “~/bin/alfonso-helper”.
-    who unknown: apply the CortexKit service’s settings file as it is now. Warning: an unknown program wants this
-        alone: Apply the CortexKit service’s settings file as it is now? Warning: an unknown program wants this.
+    all: apply what the CortexKit service’s settings file says at the moment you confirm. Requested by Alfonso
+        alone: Apply what the CortexKit service’s settings file says at the moment you confirm? Requested by Alfonso.
+    who program: apply what the CortexKit service’s settings file says at the moment you confirm. Requested by the program “~/bin/alfonso-helper”
+        alone: Apply what the CortexKit service’s settings file says at the moment you confirm? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: apply what the CortexKit service’s settings file says at the moment you confirm. Warning: an unknown program wants this
+        alone: Apply what the CortexKit service’s settings file says at the moment you confirm? Warning: an unknown program wants this.
 
 ask_restart (system_reason)
     all: restart Credential Vault. Requested by Alfonso

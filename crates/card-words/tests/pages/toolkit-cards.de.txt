@@ -1,0 +1,246 @@
+=== git-fetch
+
+Herunterladen mit Git erlauben?
+
+Erlauben, dass Git mit deiner gespeicherten Anmeldung Daten aus git.example.com/cedar/orchard herunterlädt?
+
+git.example.com/cedar/orchard
+
+    So funktioniert es | Git selbst sieht das Token deiner Anmeldung nie. „Grundwerkzeuge für Agenten“ fügt deine gespeicherte Anmeldung nur in Anfragen an git.example.com ein.
+    Befehl | git fetch origin
+    Ordner | /example/orchard
+    Der Fonso sagt | Get the newest harvest list.
+
+[ Einmal erlauben ]
+[ Für eine Stunde erlauben ]
+[ Für diesen Chat erlauben ]
+[ Ablehnen ]
+
+
+=== git-push
+
+Hochladen von Änderungen mit Git erlauben?
+
+Erlauben, dass Git mit deiner gespeicherten Anmeldung Änderungen in git.example.com/cedar/orchard hochlädt?
+
+git.example.com/cedar/orchard
+
+    So funktioniert es | Git selbst sieht das Token deiner Anmeldung nie. „Grundwerkzeuge für Agenten“ fügt deine gespeicherte Anmeldung nur in Anfragen an git.example.com ein.
+    Befehl | git push origin main
+    Ordner | /example/orchard
+    Der Fonso sagt | Bring the harvest list up to date.
+
+[ Einmal erlauben ]
+[ Für 8 Stunden erlauben ]
+[ Für diesen Chat erlauben ]
+[ Ablehnen ]
+
+
+=== ssh-login
+
+Anmeldung über SSH erlauben?
+
+Mit deinem SSH-Schlüssel bei willow@build.example.com anmelden?
+
+willow@build.example.com
+
+    Was das erlaubt | Nach der Anmeldung kann der Fonso auf build.example.com als willow jeden Befehl ausführen.
+    Befehl | ssh willow@build.example.com
+    Ordner | /example/orchard
+
+[ Einmal erlauben ]
+[ Für eine Stunde erlauben ]
+[ Für diesen Chat erlauben ]
+[ Ablehnen ]
+
+
+=== ssh-passphrase
+
+Passwort des SSH-Schlüssels /example/keys/id_orchard eingeben und bei willow@build.example.com anmelden?
+
+„Grundwerkzeuge für Agenten“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Das Programm SSH sieht das Passwort nie. Nach der Anmeldung kann der Fonso auf build.example.com als willow jeden Befehl ausführen.
+
+willow@build.example.com
+
+    Befehl | ssh willow@build.example.com
+    Ordner | /example/orchard
+    Passwort des SSH-Schlüssels /example/keys/id_orchard | ________
+
+[ Senden ]
+[ Ablehnen ]
+
+
+=== sudo-undoable-yes
+
+Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
+
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+
+studio
+
+    Befehl | sudo systemctl stop press
+    Ordner | /example/orchard
+    Der Fonso sagt | Stop the old press before the update.
+    Der Fonso erwartet | The press stops and can be started again.
+    Kann es laut dem Fonso rückgängig gemacht werden? | Ja
+    Passwort von willow auf studio | ________
+
+[ Senden ]
+[ Ablehnen ]
+
+
+=== sudo-undoable-no
+
+Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
+
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+
+studio
+
+    Befehl | sudo rm -r /example/old-press
+    Ordner | /example/orchard
+    Der Fonso sagt | Free the space of the old press.
+    Der Fonso erwartet | The folder of the old press is gone.
+    Kann es laut dem Fonso rückgängig gemacht werden? | Nein
+    Passwort von willow auf studio | ________
+
+[ Senden ]
+[ Ablehnen ]
+
+
+=== sudo-undoable-unknown
+
+Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
+
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+
+studio
+
+    Befehl | sudo ./install.sh
+    Ordner | /example/orchard
+    Der Fonso sagt | Install the new press.
+    Der Fonso erwartet | The new press starts with the computer.
+    Kann es laut dem Fonso rückgängig gemacht werden? | Das weiß der Fonso nicht
+    Passwort von willow auf studio | ________
+
+[ Senden ]
+[ Ablehnen ]
+
+
+=== read-one-file
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard/plan.md
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard/plan.md
+    Grund | Gilt nur für das Lesen dieser Datei.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von plan.md ]
+[ Nicht erlauben ]
+
+
+=== read-a-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte lesen: /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard
+    Grund | Gilt für das Lesen von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== read-from-another-computer
+
+Berechtigung für einen Fonso
+
+Juniper möchte lesen: /example/orchard
+
+    Aktion | Dateien lesen
+    Dateien und Ordner | /example/orchard
+    Grund | Juniper auf attic möchte Dateien in /example/orchard lesen.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Lesen von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== write-one-file
+
+Berechtigung für einen Fonso
+
+Cedar möchte ändern: /example/orchard/plan.md
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard/plan.md
+    Grund | Gilt nur für das Lesen und Ändern dieser Datei.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von plan.md ]
+[ Nicht erlauben ]
+
+
+=== write-a-folder
+
+Berechtigung für einen Fonso
+
+Cedar möchte ändern: /example/orchard
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard
+    Grund | Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== write-from-another-computer
+
+Berechtigung für einen Fonso
+
+Juniper möchte ändern: /example/orchard
+
+    Aktion | Dateien ändern
+    Dateien und Ordner | /example/orchard
+    Grund | Juniper auf attic möchte Dateien in /example/orchard lesen und ändern.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ändern von allem in orchard ]
+[ Nicht erlauben ]
+
+
+=== run-a-command
+
+Berechtigung für einen Fonso
+
+Cedar möchte ausführen: ls
+
+    Aktion | Einen Befehl ausführen
+    Ordner | /example/orchard
+    Befehl | ls
+    Grund | Für diesen Befehl ist deine Erlaubnis nötig.
+
+[ Einmal erlauben ]
+[ Immer erlauben: Ausführen dieses Befehls ]
+[ Nicht erlauben ]
+
+
+=== macos-folder
+
+macOS-Berechtigung
+
+Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orchard
+
+    Ordner | /example/orchard
+    Grund | Erlaube Cedar Sync unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Dateien & Ordner“ den Zugriff auf diesen Ordner und versuch es dann noch einmal.
+
+
+

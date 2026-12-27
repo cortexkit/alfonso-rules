@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 2 ayar değişecek. Dikkat: Bilinmeyen bir program istiyor.
 
 ask_control_parts (system_reason)
-    all: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. İsteyen: Alfonso
-        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? İsteyen: Alfonso.
-    who program: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. İsteyen program: “~/bin/alfonso-helper”
-        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? İsteyen program: “~/bin/alfonso-helper”.
-    who unknown: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. Dikkat: bilinmeyen program
-        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? Dikkat: bilinmeyen program.
+    all: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. İsteyen: Alfonso
+        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? İsteyen: Alfonso.
+    who program: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. İsteyen program: “~/bin/alfonso-helper”
+        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. Bilinmeyen program!
+        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? Bilinmeyen program!
 
 ask_delete_account (system_reason)
     all: CortexKit hesabınızı silmek. Silme işlemi başladıktan sonra geri alınamaz
@@ -282,12 +282,12 @@ ask_repair_parts (system_reason)
         alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Dikkat: Bilinmeyen bir program istiyor.
 
 ask_rescan (system_reason)
-    all: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. İsteyen: Alfonso
-        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? İsteyen: Alfonso.
-    who program: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. İsteyen program: “~/bin/alfonso-helper”
-        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? İsteyen program: “~/bin/alfonso-helper”.
-    who unknown: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. Dikkat: Bilinmeyen bir program istiyor
-        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? Dikkat: Bilinmeyen bir program istiyor.
+    all: CortexKit hizmetinin ayar dosyasını onayladığınız andaki hâliyle geçerli kılmak. İsteyen: Alfonso
+        alone: CortexKit hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? İsteyen: Alfonso.
+    who program: CortexKit hizmetinin ayar dosyasını onayladığınız andaki hâliyle geçerli kılmak. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit hizmetinin ayar dosyasını onayladığınız andaki hâliyle geçerli kılmak. Dikkat: bilinmeyen program
+        alone: CortexKit hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? Dikkat: bilinmeyen program.
 
 ask_restart (system_reason)
     all: Kimlik Bilgileri Kasası bölümünü yeniden başlatmak. İsteyen: Alfonso

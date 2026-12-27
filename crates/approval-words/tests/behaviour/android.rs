@@ -423,7 +423,7 @@ fn saved_login_titles_keep_the_exact_site_or_name_none_of_several() {
         (permission(normal(), Decision::Use, 2), "Allow this access?"),
         (
             permission(normal(), Decision::KeepExisting, 1),
-            "Keep these permissions?",
+            "Keep this permission?",
         ),
     ] {
         assert_eq!(text(&signed_words(facts).question.title), expected);

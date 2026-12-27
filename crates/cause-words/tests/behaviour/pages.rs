@@ -21,6 +21,7 @@ fn all_sentences_read_as_they_did() {
         for (module, page) in [
             ("general", general(language)),
             ("account", module("account", language)),
+            ("aft", module("aft", language)),
             ("astrocyte", module("astrocyte", language)),
             ("basal", module("basal", language)),
             ("broca", module("broca", language)),
@@ -135,6 +136,10 @@ fn module(module: &str, language: Language) -> String {
             // The path is only there with a program.
             if module == "subc" && values.get("who").is_some_and(|who| who != "program") {
                 values.remove("program");
+            }
+            // A card of Approvals has the name of whoever asks only when it says that there is one.
+            if module == "cingulate" && values.get("who").is_some_and(|who| who != "named") {
+                values.remove("asker");
             }
             // Only a sign-in in the browser has a profile, and nobody sends one with another kind.
             if definition.code == "sign_in_with" && values["how"] != "oauth" {

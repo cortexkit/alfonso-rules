@@ -584,3 +584,479 @@ Kabuk komutu
 [ Çalıştırma ]
 
 
+=== change-everything-in-a-folder
+
+Fonso için izin
+
+Cedar şu klasörde 3 dosya veya klasör değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-changes-a-file
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şunu değiştirmek istiyor: /example/orchard/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: plan.md ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-changes-a-folder
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şu klasörde 3 dosya veya klasör değiştirmek istiyor: /example/orchard
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-changes-in-separate-folders
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan 2 dosya veya klasör değiştirmek istiyor: /example/orchard/plan.md ve /sample/garden/plan.md
+
+    İşlem | Dosyaları değiştirmek
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | */plan.md
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-reads-a-folder
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şu klasörde 3 dosya veya klasör okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-reads-in-separate-folders
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan 2 dosya veya klasör okumak istiyor: /example/orchard/plan.md ve /sample/garden/plan.md
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/plan.md
+        /sample/garden/plan.md
+    Neden | Bring the harvest list up to date.
+    Kapsam | */plan.md
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-runs-a-command
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şunu çalıştırmak istiyor: sort plan.md
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | sort plan.md
+    Neden | Bring the harvest list up to date.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-changes-an-unnamed-file
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi. Bu isteği beklemiyorsanız izin vermeyin.
+
+    İşlem | Dosyaları değiştirmek
+    Neden | Bring the harvest list up to date.
+    Kapsam | Her şey
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== a-worker-of-cedar-reads-an-unnamed-file
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan bir dosya okumak istiyor ama hangisi olduğunu söylemedi. Bu isteği beklemiyorsanız izin vermeyin.
+
+    İşlem | Dosyaları okumak
+    Neden | Bring the harvest list up to date.
+    Kapsam | Her şey
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== cedar-changes-an-unnamed-file
+
+Fonso için izin
+
+Cedar bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi. Bu isteği beklemiyorsanız izin vermeyin.
+
+    İşlem | Dosyaları değiştirmek
+    Neden | Bring the harvest list up to date.
+    Kapsam | Her şey
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== a-quick-session-changes-an-unnamed-file
+
+Hızlı sohbet için izin
+
+Bir hızlı sohbet bir dosya değiştirmek istiyor ama hangisi olduğunu söylemedi. Bu isteği beklemiyorsanız izin vermeyin.
+
+    İşlem | Dosyaları değiştirmek
+    Neden | Bring the harvest list up to date.
+    Kapsam | Her şey
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== programs-outside-the-strict-sandbox
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Katı” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+[ Her zaman bu programların bu projede korumalı alanın dışında çalışmasına izin ver ]
+
+
+=== card-words-v1.1 cards command-app reply result
+
+Fonso için izin
+
+Bir Fonso şunu çalıştırmak istiyor: ls
+
+    İşlem | Bir komut çalıştırmak
+    Klasör | /example/orchard
+    Komut | ls
+    Neden | List the orchard folder.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards common-folder-app reply result
+
+Fonso için izin
+
+Bir Fonso şu klasörde 2 dosya veya klasör okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards file-app reply result
+
+Fonso için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards file-app-after-name reply result
+
+Fonso için izin
+
+Cedar şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards folder-app reply result
+
+Fonso için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards hidden-path-app reply result
+
+Fonso için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/a�.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/a�.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: a�.txt ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards macos-app reply result
+
+macOS izni
+
+Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: /example/orchard
+
+    Klasör | /example/orchard
+    Neden | Open System Settings.
+
+
+
+=== card-words-v1.1 cards quick-session-app reply result
+
+Hızlı sohbet için izin
+
+Bir hızlı sohbet şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards sandbox-always-app reply result
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Yalnızca kimlik bilgileri” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+[ Her zaman bu programlara bu proje için izin ver ]
+
+
+=== card-words-v1.1 cards sandbox-always-label-app reply result
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Yalnızca kimlik bilgileri” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+[ Her zaman bu programların bu projede korumalı alanın dışında çalışmasına izin ver ]
+
+
+=== card-words-v1.1 cards sandbox-app reply result
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== card-words-v1.1 cards sandbox-without-note-app reply result
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== card-words-v1.1 cards separate-folders-app reply result
+
+Fonso için izin
+
+Bir Fonso 2 dosya veya klasör okumak istiyor: C:\orchard\plan.md ve D:\inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | C:\orchard\plan.md
+        D:\inventory.txt
+    Neden | Read the inventory.
+    Kapsam | Her şey
+
+[ Bir kez izin ver ]
+[ Her zaman okumaya izin ver: “Kapsam” altındaki her şey ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards unnamed-file-app reply result
+
+Fonso için izin
+
+Bir Fonso bir dosya okumak istiyor ama hangisi olduğunu söylemedi. Bu isteği beklemiyorsanız izin vermeyin.
+
+    İşlem | Dosyaları okumak
+    Neden | Read the inventory.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards worker-app reply result
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | I want to compare this with my notes.
+    Fonsonun notu | Please review this read.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards worker-app-after-name reply result
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | I want to compare this with my notes.
+    Fonsonun notu | Please review this read.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards worker-folder-app reply result
+
+Yardımcı ajan için izin
+
+Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+    Fonsonun notu | Please review this read.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== card-words-v1.1 cards worker-folder-app-after-name reply result
+
+Yardımcı ajan için izin
+
+Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: /example/orchard/inventory.txt
+
+    İşlem | Dosyaları okumak
+    Dosyalar ve klasörler | /example/orchard/inventory.txt
+    Neden | Read the inventory.
+    Kapsam | /example/orchard ve içindeki her şey
+    Fonsonun notu | Please review this read.
+
+[ Bir kez izin ver ]
+[ Bu yardımcı ajanın işi bitene kadar okumaya izin ver: orchard içindeki her şey ]
+[ İzin verme ]
+
+
+=== phone-ordinary-cards-v1.7 sandbox-escape steps 8 reply result
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+[ Her zaman bu programlara bu proje için izin ver ]
+
+

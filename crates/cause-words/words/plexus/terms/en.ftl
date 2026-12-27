@@ -5,7 +5,7 @@
     [gmail_readonly] “Read your email”
     [gmail_settings_basic] “See and change your email settings and filters”
     [drive_file] “Create, see, edit, and delete files you use with this app”
-    [drive_readonly] “See and download all your stored files”
+    [drive_readonly] “See and download all your Google Drive files”
     [documents] “Create, see, edit, and delete your documents”
     [documents_readonly] “Read your documents”
     [spreadsheets] “Create, see, edit, and delete your spreadsheets”

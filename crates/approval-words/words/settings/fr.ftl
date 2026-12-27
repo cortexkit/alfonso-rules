@@ -1,101 +1,101 @@
 applies_core = { $home ->
-    [unnamed] S’applique au redémarrage de CortexKit sur l’ordinateur
-   *[other] S’applique au redémarrage de CortexKit sur { $home }
+    [unnamed] Prend effet au redémarrage de CortexKit sur l’ordinateur
+   *[other] Prend effet au redémarrage de CortexKit sur { $home }
 }
 applies_new_chats = S’applique aux nouvelles discussions
 applies_next = { $module ->
-    [aft] S’applique au prochain démarrage de « { -agent-foundational-toolkit } »
-    [astrocyte] S’applique au prochain démarrage de « { -spending-tracker } »
-    [basal] S’applique au prochain démarrage de « { -automations } »
-    [broca] S’applique au prochain démarrage de « { -model-runner } »
-    [callosum] S’applique au prochain démarrage de « { -connected-devices } »
-    [cerebellum] S’applique au prochain démarrage de « { -browser-and-computer-use } »
-    [cingulate] S’applique au prochain démarrage de « { -approvals } »
-    [ckbus] S’applique au prochain démarrage de « { -message-bus } »
-    [claustrum] S’applique au prochain démarrage de « { -credential-vault } »
-    [colliculus] S’applique au prochain démarrage de « { -voice-and-media } »
-    [core] S’applique au prochain démarrage de { -cortexkit }
-    [engram] S’applique au prochain démarrage de « { -backup-and-restore } »
-    [entorhinal] S’applique au prochain démarrage de « { -fonsos-and-projects } »
-    [fusiform] S’applique au prochain démarrage de « { -model-catalog } »
-    [inspect] S’applique au prochain démarrage de « { -process-inspector } »
-    [insula] S’applique au prochain démarrage de « { -usage-limits } »
-    [magic_context] S’applique au prochain démarrage de « { -context-and-memory-manager } »
-    [motor] S’applique au prochain démarrage de « { -remote-builds } »
-    [nats_hub] S’applique au prochain démarrage de « { -message-bus-hub } »
-    [nats_server] S’applique au prochain démarrage de « { -message-bus-server } »
-    [occipital] S’applique au prochain démarrage de « { -chat-views } »
-   *[other_service] S’applique au prochain démarrage d’{ -unnamed-service(form: "inside") }
-    [plexus] S’applique au prochain démarrage de « { -service-connections } »
-    [prefrontal] S’applique au prochain démarrage de « { -agent-coordination } »
-    [striatum] S’applique au prochain démarrage de « { -ai-model-routing } »
-    [mcp] S’applique au prochain démarrage de « { -mcp-gateway } »
-    [synapse] S’applique au prochain démarrage de « { -local-ai-engine } »
-    [thalamus] S’applique au prochain démarrage de « { -third-party-harnesses } »
-    [wernicke] S’applique au prochain démarrage de « { -chat-bots } »
+    [aft] Prend effet au prochain démarrage de « { -agent-foundational-toolkit } »
+    [astrocyte] Prend effet au prochain démarrage de « { -spending-tracker } »
+    [basal] Prend effet au prochain démarrage de « { -automations } »
+    [broca] Prend effet au prochain démarrage de « { -model-runner } »
+    [callosum] Prend effet au prochain démarrage de « { -connected-devices } »
+    [cerebellum] Prend effet au prochain démarrage de « { -browser-and-computer-use } »
+    [cingulate] Prend effet au prochain démarrage de « { -approvals } »
+    [ckbus] Prend effet au prochain démarrage de « { -message-bus } »
+    [claustrum] Prend effet au prochain démarrage de « { -credential-vault } »
+    [colliculus] Prend effet au prochain démarrage de « { -voice-and-media } »
+    [core] Prend effet au prochain démarrage de { -cortexkit }
+    [engram] Prend effet au prochain démarrage de « { -backup-and-restore } »
+    [entorhinal] Prend effet au prochain démarrage de « { -fonsos-and-projects } »
+    [fusiform] Prend effet au prochain démarrage de « { -model-catalog } »
+    [inspect] Prend effet au prochain démarrage de « { -process-inspector } »
+    [insula] Prend effet au prochain démarrage de « { -usage-limits } »
+    [magic_context] Prend effet au prochain démarrage de « { -context-and-memory-manager } »
+    [motor] Prend effet au prochain démarrage de « { -remote-builds } »
+    [nats_hub] Prend effet au prochain démarrage de « { -message-bus-hub } »
+    [nats_server] Prend effet au prochain démarrage de « { -message-bus-server } »
+    [occipital] Prend effet au prochain démarrage de « { -chat-views } »
+   *[other_service] Prend effet au prochain démarrage d’{ -unnamed-service(form: "inside") }
+    [plexus] Prend effet au prochain démarrage de « { -service-connections } »
+    [prefrontal] Prend effet au prochain démarrage de « { -agent-coordination } »
+    [striatum] Prend effet au prochain démarrage de « { -ai-model-routing } »
+    [mcp] Prend effet au prochain démarrage de « { -mcp-gateway } »
+    [synapse] Prend effet au prochain démarrage de « { -local-ai-engine } »
+    [thalamus] Prend effet au prochain démarrage de « { -third-party-harnesses } »
+    [wernicke] Prend effet au prochain démarrage de « { -chat-bots } »
 }
-applies_now = S’applique immédiatement
+applies_now = Prend effet immédiatement
 applies_reconnect = { $module ->
-    [aft] S’applique à la reconnexion de « { -agent-foundational-toolkit } »
-    [astrocyte] S’applique à la reconnexion de « { -spending-tracker } »
-    [basal] S’applique à la reconnexion de « { -automations } »
-    [broca] S’applique à la reconnexion de « { -model-runner } »
-    [callosum] S’applique à la reconnexion de « { -connected-devices } »
-    [cerebellum] S’applique à la reconnexion de « { -browser-and-computer-use } »
-    [cingulate] S’applique à la reconnexion de « { -approvals } »
-    [ckbus] S’applique à la reconnexion de « { -message-bus } »
-    [claustrum] S’applique à la reconnexion de « { -credential-vault } »
-    [colliculus] S’applique à la reconnexion de « { -voice-and-media } »
-    [core] S’applique à la reconnexion de { -cortexkit }
-    [engram] S’applique à la reconnexion de « { -backup-and-restore } »
-    [entorhinal] S’applique à la reconnexion de « { -fonsos-and-projects } »
-    [fusiform] S’applique à la reconnexion de « { -model-catalog } »
-    [inspect] S’applique à la reconnexion de « { -process-inspector } »
-    [insula] S’applique à la reconnexion de « { -usage-limits } »
-    [magic_context] S’applique à la reconnexion de « { -context-and-memory-manager } »
-    [motor] S’applique à la reconnexion de « { -remote-builds } »
-    [nats_hub] S’applique à la reconnexion de « { -message-bus-hub } »
-    [nats_server] S’applique à la reconnexion de « { -message-bus-server } »
-    [occipital] S’applique à la reconnexion de « { -chat-views } »
-   *[other_service] S’applique à la reconnexion d’{ -unnamed-service(form: "inside") }
-    [plexus] S’applique à la reconnexion de « { -service-connections } »
-    [prefrontal] S’applique à la reconnexion de « { -agent-coordination } »
-    [striatum] S’applique à la reconnexion de « { -ai-model-routing } »
-    [mcp] S’applique à la reconnexion de « { -mcp-gateway } »
-    [synapse] S’applique à la reconnexion de « { -local-ai-engine } »
-    [thalamus] S’applique à la reconnexion de « { -third-party-harnesses } »
-    [wernicke] S’applique à la reconnexion de « { -chat-bots } »
+    [aft] Prend effet à la reconnexion de « { -agent-foundational-toolkit } »
+    [astrocyte] Prend effet à la reconnexion de « { -spending-tracker } »
+    [basal] Prend effet à la reconnexion de « { -automations } »
+    [broca] Prend effet à la reconnexion de « { -model-runner } »
+    [callosum] Prend effet à la reconnexion de « { -connected-devices } »
+    [cerebellum] Prend effet à la reconnexion de « { -browser-and-computer-use } »
+    [cingulate] Prend effet à la reconnexion de « { -approvals } »
+    [ckbus] Prend effet à la reconnexion de « { -message-bus } »
+    [claustrum] Prend effet à la reconnexion de « { -credential-vault } »
+    [colliculus] Prend effet à la reconnexion de « { -voice-and-media } »
+    [core] Prend effet à la reconnexion de { -cortexkit }
+    [engram] Prend effet à la reconnexion de « { -backup-and-restore } »
+    [entorhinal] Prend effet à la reconnexion de « { -fonsos-and-projects } »
+    [fusiform] Prend effet à la reconnexion de « { -model-catalog } »
+    [inspect] Prend effet à la reconnexion de « { -process-inspector } »
+    [insula] Prend effet à la reconnexion de « { -usage-limits } »
+    [magic_context] Prend effet à la reconnexion de « { -context-and-memory-manager } »
+    [motor] Prend effet à la reconnexion de « { -remote-builds } »
+    [nats_hub] Prend effet à la reconnexion de « { -message-bus-hub } »
+    [nats_server] Prend effet à la reconnexion de « { -message-bus-server } »
+    [occipital] Prend effet à la reconnexion de « { -chat-views } »
+   *[other_service] Prend effet à la reconnexion d’{ -unnamed-service(form: "inside") }
+    [plexus] Prend effet à la reconnexion de « { -service-connections } »
+    [prefrontal] Prend effet à la reconnexion de « { -agent-coordination } »
+    [striatum] Prend effet à la reconnexion de « { -ai-model-routing } »
+    [mcp] Prend effet à la reconnexion de « { -mcp-gateway } »
+    [synapse] Prend effet à la reconnexion de « { -local-ai-engine } »
+    [thalamus] Prend effet à la reconnexion de « { -third-party-harnesses } »
+    [wernicke] Prend effet à la reconnexion de « { -chat-bots } »
 }
 applies_restart = { $module ->
-    [aft] S’applique au redémarrage de « { -agent-foundational-toolkit } »
-    [astrocyte] S’applique au redémarrage de « { -spending-tracker } »
-    [basal] S’applique au redémarrage de « { -automations } »
-    [broca] S’applique au redémarrage de « { -model-runner } »
-    [callosum] S’applique au redémarrage de « { -connected-devices } »
-    [cerebellum] S’applique au redémarrage de « { -browser-and-computer-use } »
-    [cingulate] S’applique au redémarrage de « { -approvals } »
-    [ckbus] S’applique au redémarrage de « { -message-bus } »
-    [claustrum] S’applique au redémarrage de « { -credential-vault } »
-    [colliculus] S’applique au redémarrage de « { -voice-and-media } »
-    [core] S’applique au redémarrage de { -cortexkit }
-    [engram] S’applique au redémarrage de « { -backup-and-restore } »
-    [entorhinal] S’applique au redémarrage de « { -fonsos-and-projects } »
-    [fusiform] S’applique au redémarrage de « { -model-catalog } »
-    [inspect] S’applique au redémarrage de « { -process-inspector } »
-    [insula] S’applique au redémarrage de « { -usage-limits } »
-    [magic_context] S’applique au redémarrage de « { -context-and-memory-manager } »
-    [motor] S’applique au redémarrage de « { -remote-builds } »
-    [nats_hub] S’applique au redémarrage de « { -message-bus-hub } »
-    [nats_server] S’applique au redémarrage de « { -message-bus-server } »
-    [occipital] S’applique au redémarrage de « { -chat-views } »
-   *[other_service] S’applique au redémarrage d’{ -unnamed-service(form: "inside") }
-    [plexus] S’applique au redémarrage de « { -service-connections } »
-    [prefrontal] S’applique au redémarrage de « { -agent-coordination } »
-    [striatum] S’applique au redémarrage de « { -ai-model-routing } »
-    [mcp] S’applique au redémarrage de « { -mcp-gateway } »
-    [synapse] S’applique au redémarrage de « { -local-ai-engine } »
-    [thalamus] S’applique au redémarrage de « { -third-party-harnesses } »
-    [wernicke] S’applique au redémarrage de « { -chat-bots } »
+    [aft] Prend effet au redémarrage de « { -agent-foundational-toolkit } »
+    [astrocyte] Prend effet au redémarrage de « { -spending-tracker } »
+    [basal] Prend effet au redémarrage de « { -automations } »
+    [broca] Prend effet au redémarrage de « { -model-runner } »
+    [callosum] Prend effet au redémarrage de « { -connected-devices } »
+    [cerebellum] Prend effet au redémarrage de « { -browser-and-computer-use } »
+    [cingulate] Prend effet au redémarrage de « { -approvals } »
+    [ckbus] Prend effet au redémarrage de « { -message-bus } »
+    [claustrum] Prend effet au redémarrage de « { -credential-vault } »
+    [colliculus] Prend effet au redémarrage de « { -voice-and-media } »
+    [core] Prend effet au redémarrage de { -cortexkit }
+    [engram] Prend effet au redémarrage de « { -backup-and-restore } »
+    [entorhinal] Prend effet au redémarrage de « { -fonsos-and-projects } »
+    [fusiform] Prend effet au redémarrage de « { -model-catalog } »
+    [inspect] Prend effet au redémarrage de « { -process-inspector } »
+    [insula] Prend effet au redémarrage de « { -usage-limits } »
+    [magic_context] Prend effet au redémarrage de « { -context-and-memory-manager } »
+    [motor] Prend effet au redémarrage de « { -remote-builds } »
+    [nats_hub] Prend effet au redémarrage de « { -message-bus-hub } »
+    [nats_server] Prend effet au redémarrage de « { -message-bus-server } »
+    [occipital] Prend effet au redémarrage de « { -chat-views } »
+   *[other_service] Prend effet au redémarrage d’{ -unnamed-service(form: "inside") }
+    [plexus] Prend effet au redémarrage de « { -service-connections } »
+    [prefrontal] Prend effet au redémarrage de « { -agent-coordination } »
+    [striatum] Prend effet au redémarrage de « { -ai-model-routing } »
+    [mcp] Prend effet au redémarrage de « { -mcp-gateway } »
+    [synapse] Prend effet au redémarrage de « { -local-ai-engine } »
+    [thalamus] Prend effet au redémarrage de « { -third-party-harnesses } »
+    [wernicke] Prend effet au redémarrage de « { -chat-bots } »
 }
 applies_unknown = On ne sait pas quand cela s’applique
 changed_by = { $asker ->
@@ -264,9 +264,9 @@ effect_waits_start = { $module ->
     [thalamus] « { -third-party-harnesses } » est à l’arrêt, la modification attend donc son démarrage.
     [wernicke] « { -chat-bots } » est à l’arrêt, la modification attend donc son démarrage.
 }
-file_adopts = Accepte ce fichier tel qu’il a été modifié à la main
-file_gone = Accepte que ce fichier n’existe plus
-file_writes = Modifie ce fichier
+file_adopts = Conservation du fichier tel qu’il a été modifié à la main
+file_gone = Prise en compte de l’absence de ce fichier
+file_writes = Modification de ce fichier
 folders_projects = Projets
 policy_file = { $module ->
     [aft] Fichier de réglages de « { -agent-foundational-toolkit } »
@@ -492,15 +492,15 @@ settings_empty = vide
 settings_exact = Valeurs exactes
 settings_files = Fichiers de réglages
 settings_hidden = une valeur masquée
-settings_hidden_other = une autre valeur masquée
+settings_hidden_other = une valeur masquée différente
 settings_hidden_same = la même valeur masquée
-settings_hidden_unknown = masquée, on ne sait pas si elle change
+settings_hidden_unknown = valeur masquée : impossible de savoir si elle a changé
 settings_keep_note = Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
 settings_loosens = Affaiblit une protection
 settings_no = désactivé
 settings_not_set = non défini
 settings_not_shown = Parties que cette application ne peut pas afficher
-settings_programs = Programmes qui seront exécutés
+settings_programs = Programmes qui s’exécuteront si vous approuvez
 settings_safety = Niveau de sécurité
 settings_when = Prise d’effet
 settings_yes = activé
@@ -510,8 +510,8 @@ source_project = Réglage du projet
 source_unknown = Défini par un élément que cette application ne connaît pas
 source_workspace = Réglage de l’espace de travail
 source_yours = Votre réglage
-starts_changed_active = Cette partie utilise encore un ancien programme. Elle redémarrera avec le programme prévu ici.
-starts_changed_target = Le programme de cette partie a changé depuis cette version. Elle redémarrera avec le programme qui est maintenant sur le disque.
+starts_changed_active = Cette partie utilise encore un ancien programme. Si vous approuvez, elle redémarrera avec le programme prévu ici.
+starts_changed_target = Le programme de cette partie a changé depuis cette version. En cas de redémarrage, elle utilisera le programme qui est maintenant sur le disque.
 module_title = { $module ->
     [aft] { -agent-foundational-toolkit }
     [astrocyte] { -spending-tracker }

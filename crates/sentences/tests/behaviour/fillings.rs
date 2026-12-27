@@ -43,12 +43,17 @@ fn a_list_has_the_words_of_its_language() {
 }
 
 #[test]
-fn chinese_has_a_space_only_beside_latin_letters_and_numbers() {
+fn chinese_has_a_space_only_beside_latin_letters_numbers_and_paths() {
     let list = |names: &[&str]| listed(Language::SimplifiedChinese, names);
     assert_eq!(list(&["小明", "小红"]), "小明和小红");
     assert_eq!(list(&["小明", "Ada"]), "小明和 Ada");
     assert_eq!(list(&["studio 2", "小红"]), "studio 2 和小红");
     assert_eq!(list(&["“周报”", "Ada"]), "“周报”和 Ada");
+    assert_eq!(
+        list(&["plan.md", "/sample/plan.md"]),
+        "plan.md 和 /sample/plan.md"
+    );
+    assert_eq!(list(&["计划", "~/plan.md"]), "计划和 ~/plan.md");
     let more = |name: &str| {
         let names = vec![Filling::names(Language::SimplifiedChinese, [name], Of::Other).unwrap()];
         let pieces = Filling::named_list(Language::SimplifiedChinese, names, 3)

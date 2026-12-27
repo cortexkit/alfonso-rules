@@ -391,12 +391,12 @@ damaged_backup = A file of this backup is damaged, so { -service-connections } b
 
 # { $tool } is a tool’s name as the service has it, such as “Create issue”. { $plugin } is the plugin, such as Linear.
 tool_on_plugin = { $tool } on { $plugin }
-allow_tool_once = Allow { $tool } to run once on { $plugin } with the arguments shown?
-allow_tool_once_cut = Allow { $tool } to run once on { $plugin }? Its arguments are too long to show in full.
-secret_is_hidden = Something that looks like a password or key is hidden here, but will be sent.
-reads_only = It reads data from { $plugin } and changes nothing.
-changes_data = It changes data in { $plugin }.
-can_delete_data = It can delete or overwrite data in { $plugin } and may not be undoable.
+allow_tool_once = Allow { $tool } to run once on { $plugin } with what is shown here?
+allow_tool_once_cut = Allow { $tool } to run once on { $plugin }? Not everything that will be sent is shown here, because it’s too long.
+secret_is_hidden = Something that looks like a password or key will be sent. It’s only hidden here.
+reads_only = This tool reads data from { $plugin } and changes nothing.
+changes_data = This tool changes data in { $plugin }.
+can_delete_data = This tool can delete or overwrite data in { $plugin }. That can’t always be undone.
 # The service stopped the call and wants to know from the person whether it should go on.
 service_asks_too = { $plugin } asks for your confirmation before it answers this.
 action = Action
@@ -411,21 +411,26 @@ do_not_allow = Don’t allow
 # believes that they allow only what they see. That’s on purpose: the English stays as it is, because the recorded cards have to prove it.
 # With { $where } it counts on this computer only. Without it the card says nothing about where.
 always_allow_this = { $where ->
-        [missing] Always allow { $fonso } to do this
-       *[this_computer] Always allow { $fonso } to do this on this computer
+        [missing] Always allow { $fonso } to use this tool
+       *[this_computer] Always allow { $fonso } to use this tool on this computer
     }
 always_allow_this_fonso = { $where ->
-        [missing] Always allow this Fonso to do this
-       *[this_computer] Always allow this Fonso to do this on this computer
+        [missing] Always allow this Fonso to use this tool
+       *[this_computer] Always allow this Fonso to use this tool on this computer
+    }
+# The same when the Fonso has no name, or when name and address together are too long. The question beside the button says which Fonso.
+always_allow_this_fonsos_emails = { $where ->
+        [missing] Always allow this Fonso to email { $address }
+       *[this_computer] Always allow this Fonso to email { $address } on this computer
     }
 # Above the values that go to the service.
 will_send = Will send
 what_it_sends = What it sends
 tool_in_plugin = { $tool } in { $plugin }
 # These three stand above what will be sent.
-preview_is_cut = Showing the first { $shown } of { $total }
+preview_is_cut = Not everything is shown here, only the first { $shown } of { $total }. All of it is sent.
 unseen_characters = Characters that can’t be seen are shown as codes, such as \u202e.
-sends_nothing = (no arguments)
+sends_nothing = (nothing is sent)
 
 # --- Approval card for an email
 
@@ -434,8 +439,8 @@ send_this_email_with = Send this email with { $plugin }?
 send = Send
 do_not_send = Don’t send
 always_allow_emails = { $where ->
-        [missing] Always allow emails to { $address }
-       *[this_computer] Always allow emails to { $address } on this computer
+        [missing] Always allow { $fonso } to email { $address }
+       *[this_computer] Always allow { $fonso } to email { $address } on this computer
     }
 # The signature below an email.
 signature = Signature
@@ -465,11 +470,11 @@ and_more = and { $count } more
 counts_for = Counts for
 every_fonso_with = Every Fonso that may use { $plugin }
 on_that_page = On that page
-tick_each_box = Tick the box for each permission; { $service } may not do it by itself
-choose_allow = Choose “Allow”
+tick_each_box = Tick the box for each permission; { $service } might not do it for you
+choose_allow = Confirm it there
 tick_the_missing = { $count ->
-        [1] Tick the missing permission; { $service } may not do it by itself
-       *[other] Tick the { $count } missing permissions; { $service } may not do it by itself
+        [1] Tick the missing permission; { $service } might not do it for you
+       *[other] Tick the { $count } missing permissions; { $service } might not do it for you
     }
 tick_again = Tick “{ $missing }”, and again what you allowed before. The page may not remember it.
 tick_all_again = Tick what is missing, and again what you allowed before. The page may not remember it.
@@ -483,29 +488,26 @@ add_permission = Add permission…
 add_access = Add access…
 not_now = Not now
 do_not_ask_again = Don’t ask again
-after_do_not_ask = “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+after_do_not_ask = “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 # --- Card for installing a plugin
 
 # { $host } is a computer’s name on the internet, such as mcp.linear.app.
-calls_service = Calls: mcp_remote · { $host }
+calls_service = Connects to { $host }
 # { $profile } is a technical name, such as mcp.
 sign_in_with = { $how ->
-       *[oauth] { $profile ->
-                [missing] Sign-in: oauth
-               *[other] Sign-in: oauth ({ $profile })
-            }
-        [api_key] Sign-in: api_key
-        [none] Sign-in: none
+       *[oauth] You sign in on the service’s own page
+        [api_key] Needs an API key of yours
+        [none] Needs no sign-in
     }
-server_tools_ask_first = Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
-server_tools_with_exceptions = Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: { $tools }.
+server_tools_ask_first = Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
+server_tools_with_exceptions = Its tools are listed after you connect. Tools that change data ask you first. If the service says that they don’t delete or overwrite anything, these don’t ask: { $tools }.
 sign_in_access = Sign-in access: { WORDS($permissions, -plexus-permission) }
 sign_in_access_names = Sign-in access: { $names }
 already_installed = { $plugin }: already installed, unchanged.
 no_service_connection = Adds no service connection.
-skill_has_scripts = The skill “{ $skill }” includes script files. Nothing runs them by itself.
-skills_have_scripts = These skills include script files: { $skills }. Nothing runs them by itself.
+skill_has_scripts = The skill “{ $skill }” includes script files. They don’t run by themselves, but a Fonso can run them.
+skills_have_scripts = These skills include script files: { $skills }. They don’t run by themselves, but a Fonso can run them.
 which_fonsos_may_use = Which Fonsos may use { $plugins }?
 which_fonsos_after_update = Which Fonsos may use { $plugins } after this update? Access ends for anyone not picked.
 more_fonsos_may_use = Give more Fonsos access to { $plugin }?

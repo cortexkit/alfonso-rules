@@ -661,8 +661,9 @@ also_waiting (label)
     all: También en espera
 
 always_allow_emails (button)
-    all: Permitir siempre enviar correos a model.json en este equipo
-    without where: Permitir siempre enviar correos a model.json
+    all: Permitir siempre que f1 envíe correos a model.json en este equipo
+    fonso without a name: Permitir siempre que f2 envíe correos a model.json en este equipo
+    without where: Permitir siempre que f1 envíe correos a model.json
 
 always_allow_this (button)
     all: Permitir siempre que f1 use esta herramienta en este equipo
@@ -673,6 +674,10 @@ always_allow_this_fonso (button)
     all: Permitir siempre que este Fonso use esta herramienta en este equipo
     without where: Permitir siempre que este Fonso use esta herramienta
 
+always_allow_this_fonsos_emails (button)
+    all: Permitir siempre que este Fonso envíe correos a model.json en este equipo
+    without where: Permitir siempre que este Fonso envíe correos a model.json
+
 and_more (value)
     all: y 2 más
     count 0: y 0 más
@@ -681,16 +686,16 @@ and_more (value)
     count 1000000: y 1000000 más
 
 calls_service (label)
-    all: Se conecta con: mcp_remote · model.json
+    all: Se conecta con model.json
 
 can_delete_data (sentence)
-    all: La herramienta puede eliminar o sobrescribir datos en Bike Rides, y es posible que eso no se pueda deshacer.
+    all: La herramienta puede eliminar o sobrescribir datos en Bike Rides. Eso no siempre se puede deshacer.
 
 changes_data (sentence)
     all: La herramienta modifica datos en Bike Rides.
 
 choose_allow (value)
-    all: Elige «Permitir»
+    all: Confírmalo allí
 
 counts_for (label)
     all: Vale para
@@ -760,7 +765,7 @@ on_that_page (label)
     all: En esa página
 
 preview_is_cut (sentence)
-    all: Solo se muestra el principio: 5 MB de 5 MB.
+    all: Aquí no se muestra todo, solo el principio: 5 MB de 5 MB. Se envía todo.
 
 reads_only (sentence)
     all: La herramienta solo lee datos de Bike Rides y no modifica nada.
@@ -778,7 +783,7 @@ send_this_email_with (sentence)
     all: ¿Enviar este correo con Bike Rides?
 
 sends_nothing (sentence)
-    all: (sin datos adicionales)
+    all: (no se envía nada)
 
 server_tools_ask_first (sentence)
     all: Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
@@ -812,11 +817,10 @@ sign_in_access_names (label)
 sign_in_lacks_it (sentence)
     all: La sesión aún no lo permite.
 
-sign_in_with (label)
-    all: Inicio de sesión: OAuth (model.json)
-    how api_key: Inicio de sesión: clave de API
-    how none: Inicio de sesión: no hace falta
-    without profile: Inicio de sesión: OAuth
+sign_in_with (sentence)
+    all: Inicias sesión en la página del propio servicio
+    how api_key: Necesita una clave de API tuya
+    how none: No necesita que inicies sesión
 
 signature (label)
     all: Firma
@@ -838,15 +842,15 @@ signed_in_without_permissions (sentence)
     permissions cut: Has iniciado sesión en model.json, pero allí aún falta marcar esto: «Gestionar tus borradores y enviar correos» y 1 más.
 
 skill_has_scripts (sentence)
-    all: La habilidad «model.json» incluye archivos de script. No se ejecutan por sí solos.
+    all: La habilidad «model.json» incluye archivos de script. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
 
 skills_have_scripts (sentence)
-    all: Estas habilidades incluyen archivos de script: a.txt, b.txt y c.txt. No se ejecutan por sí solos.
-    skills 1 of 1: Esta habilidad incluye archivos de script: a.txt. No se ejecutan por sí solos.
-    skills 2 of 2: Estas habilidades incluyen archivos de script: a.txt y b.txt. No se ejecutan por sí solos.
-    skills 2 of 3: Estas habilidades incluyen archivos de script: a.txt, b.txt y 1 más. No se ejecutan por sí solos.
-    skills 2 of 7: Estas habilidades incluyen archivos de script: a.txt, b.txt y 5 más. No se ejecutan por sí solos.
-    skills 2 of 1000002: Estas habilidades incluyen archivos de script: a.txt, b.txt y 1000000 más. No se ejecutan por sí solos.
+    all: Estas habilidades incluyen archivos de script: a.txt, b.txt y c.txt. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
+    skills 1 of 1: Esta habilidad incluye archivos de script: a.txt. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
+    skills 2 of 2: Estas habilidades incluyen archivos de script: a.txt y b.txt. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
+    skills 2 of 3: Estas habilidades incluyen archivos de script: a.txt, b.txt y 1 más. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
+    skills 2 of 7: Estas habilidades incluyen archivos de script: a.txt, b.txt y 5 más. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
+    skills 2 of 1000002: Estas habilidades incluyen archivos de script: a.txt, b.txt y 1000000 más. No se ejecutan por sí solos, pero un Fonso puede ejecutarlos.
 
 tick_again (value)
     all: Marca «model.json» y vuelve a marcar lo que ya habías permitido. Es posible que la página no lo recuerde.

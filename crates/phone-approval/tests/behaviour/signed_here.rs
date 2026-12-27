@@ -82,6 +82,25 @@ fn an_automation_with_both_needs_both_computers() {
     assert_eq!(both(&[permission], &[]), (false, false));
 }
 
+/// An app can keep a key of its own for vaults. It has to know which of the two signs before the person presses.
+#[test]
+fn an_older_statement_names_the_pairing_and_a_newer_one_the_key() {
+    let names_the_pairing = |card: &Value| {
+        let about = Phone::with(card).approval.signs_for();
+        about.expect("it could be signed").names_the_pairing
+    };
+    let permissions = [permission(1, START)];
+    assert!(names_the_pairing(&uses(&[request(1)])));
+    assert!(names_the_pairing(&install(&[], &[connection(1, false)])));
+    assert!(!names_the_pairing(&install(&[], &[connection(1, true)])));
+    assert!(!names_the_pairing(&install(
+        &permissions,
+        &[connection(1, true)]
+    )));
+    assert!(!names_the_pairing(&install(&permissions, &[])));
+    assert!(!names_the_pairing(&settings(0)));
+}
+
 #[test]
 fn the_vault_takes_no_phones() {
     offers_only_the_no(&uses(&[request(1)]), NotHere::VaultTakesNoPhones);
@@ -162,6 +181,7 @@ fn what_is_said_for_another_computer_is_not_used() {
         computer: computer.to_owned(),
         vault,
         card_checks_too: false,
+        names_the_pairing: true,
     };
     let right = about("computer-studio", vault(HOME));
     assert_eq!(phone.approval.signs_for(), Some(right));

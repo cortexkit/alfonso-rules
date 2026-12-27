@@ -394,20 +394,24 @@ always_allow_this_fonso = { $where ->
         [missing] Bu Fonso için bu araca her zaman izin ver
        *[this_computer] Bu Fonso için bu araca bu bilgisayarda her zaman izin ver
     }
+always_allow_this_fonsos_emails = { $where ->
+        [missing] Bu Fonso için { $address } adresine e-posta göndermeye her zaman izin ver
+       *[this_computer] Bu Fonso için { $address } adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    }
 will_send = Gönderilecek bilgiler
 what_it_sends = Gönderdiği bilgiler
 tool_in_plugin = { $plugin } içinde { $tool }
-preview_is_cut = Burada tamamı gösterilmiyor, yalnızca ilk { $shown } var. Toplam: { $total }
+preview_is_cut = Burada tamamı gösterilmiyor, yalnızca ilk { $shown } var (toplam { $total }). Tamamı gönderilir.
 unseen_characters = Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
-sends_nothing = (gönderilecek bilgi yok)
+sends_nothing = (hiçbir şey gönderilmez)
 
 send_email_with = { $plugin } ile e-posta gönderme
 send_this_email_with = Bu e-posta { $plugin } ile gönderilsin mi?
 send = Gönder
 do_not_send = Gönderme
 always_allow_emails = { $where ->
-        [missing] { $address } adresine e-posta göndermeye her zaman izin ver
-       *[this_computer] { $address } adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+        [missing] { $fonso } için { $address } adresine e-posta göndermeye her zaman izin ver
+       *[this_computer] { $fonso } için { $address } adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
     }
 signature = İmza
 none_added = Eklenmedi
@@ -443,7 +447,7 @@ counts_for = Kimler için geçerli
 every_fonso_with = { $plugin } eklentisini kullanabilen tüm Fonsolar
 on_that_page = O sayfada yapılacaklar
 tick_each_box = Her iznin kutusunu işaretleyin; { $service } kutuları sizin yerinize işaretlemeyebilir
-choose_allow = “İzin ver” seçeneğini seçin
+choose_allow = Orada onaylayın
 tick_the_missing = { $count ->
         [1] Eksik izni işaretleyin; { $service } bunu sizin yerinize yapmayabilir
        *[other] Eksik { $count } izni işaretleyin; { $service } bunu sizin yerinize yapmayabilir
@@ -459,14 +463,11 @@ not_now = Şimdi değil
 do_not_ask_again = Bir daha sorma
 after_do_not_ask = “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
 
-calls_service = Bağlandığı yer: mcp_remote · { $host }
+calls_service = Bağlandığı yer: { $host }
 sign_in_with = { $how ->
-       *[oauth] { $profile ->
-                [missing] Oturum: OAuth
-               *[other] Oturum: OAuth ({ $profile })
-            }
-        [api_key] Oturum: API anahtarı
-        [none] Oturum: gerekmiyor
+       *[oauth] Hizmetin kendi sayfasında oturum açarsınız
+        [api_key] Sizin bir API anahtarınız gerekiyor
+        [none] Oturum açmak gerekmiyor
     }
 server_tools_ask_first = Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 server_tools_with_exceptions = Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: { $tools }.
@@ -474,8 +475,8 @@ sign_in_access = Oturumun izinleri: { WORDS($permissions, -plexus-permission) }
 sign_in_access_names = Oturumun izinleri: { $names }
 already_installed = { $plugin }: zaten yüklü, değişmiyor.
 no_service_connection = Hiçbir hizmete bağlantı eklemez.
-skill_has_scripts = “{ $skill }” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
-skills_have_scripts = Şu becerilerde betik dosyaları var: { $skills }. Bunlar kendiliğinden çalışmaz.
+skill_has_scripts = “{ $skill }” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+skills_have_scripts = Şu becerilerde betik dosyaları var: { $skills }. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
 which_fonsos_may_use = { $plugins ->
         [one] Hangi Fonsolar { $plugins } eklentisini kullanabilsin?
        *[other] Hangi Fonsolar şu eklentileri kullanabilsin: { $plugins }?

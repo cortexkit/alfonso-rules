@@ -77,7 +77,7 @@ fn a_warning_about_letters_that_look_alike_names_only_buttons_that_are_there() {
     );
     assert_eq!(
         shown(&[once, always, no], open()),
-        "Underlined characters can look like other characters. Check them before you tap Run once or Always allow."
+        "Underlined characters can look like other characters. Check them before you tap Run once or Always let."
     );
     assert_eq!(
         shown(&[no], open()),
@@ -365,7 +365,7 @@ fn a_confirmation_that_became_necessary_is_said() {
     );
     assert_eq!(
         said(shown.line).unwrap(),
-        "Nothing was approved. This request now needs your confirmation."
+        "Nothing was approved. This request now needs you to verify it’s you."
     );
 }
 

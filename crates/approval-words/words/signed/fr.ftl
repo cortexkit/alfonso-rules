@@ -127,7 +127,7 @@ far_text_many = { $asker ->
        *[other] Quelque chose sur { $home } pourra utiliser ces secrets jusqu’à ce que vous révoquiez cette autorisation. C’est plus que ce que cette demande nécessite pour le moment. Vous pourrez la révoquer dans « Autorisations ».
     }
 }
-far_title = Valable jusqu’à ce que vous la révoquiez
+far_title = Autorisation valable jusqu’à ce que vous la révoquiez
 here_away = { $home ->
     [unnamed] L’ordinateur est injoignable.
    *[other] { $home } est injoignable.
@@ -137,13 +137,13 @@ here_confirm = { $home ->
    *[other] Confirmez d’abord { WORDS($device, -this-device) } sur { $home }. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis { WORDS($device, -this-device) }. Sur { $home }, ouvrez « Ordinateurs » et autorisez { WORDS($device, -this-device) } à utiliser le coffre, ou exécutez la commande ci-dessous.
 }
 here_elsewhere = Cela concerne un ordinateur auquel { WORDS($device, -this-device) } n’est pas associé. Répondez sur un ordinateur.
-here_no_finger = Pour approuver cela, ajoutez une empreinte ou votre visage dans { WORDS($device, -device-settings) }. Sur { WORDS($device, -this-device) }, { WORDS($device, -screen-lock-the) } seul ne suffit pas.
+here_no_finger = Pour approuver cela, enregistrez votre empreinte ou votre visage dans { WORDS($device, -device-settings) }. Sur { WORDS($device, -this-device) }, { WORDS($device, -screen-lock-the) } seul ne suffit pas.
 here_no_lock = Pour approuver cela, définissez { WORDS($device, -screen-lock) } sur { WORDS($device, -this-device) }.
 here_no_phones = { $home ->
     [unnamed] L’accès depuis un téléphone est désactivé pour le coffre sur l’ordinateur.
    *[other] L’accès depuis un téléphone est désactivé pour le coffre sur { $home }.
 }
-here_no_sensor = { WORDS($device, -this-device-first) } ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour l’une ni pour l’autre. Approuvez sur un autre appareil.
+here_no_sensor = { WORDS($device, -this-device-first) } ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
 here_not_accepted = { $home ->
     [unnamed] { WORDS($device, -this-device-first) } n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
    *[other] { WORDS($device, -this-device-first) } n’est pas encore configuré pour approuver sur { $home }. Vous pouvez quand même refuser.
@@ -159,8 +159,8 @@ holder_package = Le paquet « { $package } »
 holder_project = Tout le monde dans « { $project } »
 holder_fonso = { $workers ->
     [with_workers] { $fonso ->
-        [unnamed] Un Fonso que { WORDS($device, -this-device) } ne connaît pas, avec ses agents auxiliaires
-       *[other] { $fonso } et ses agents auxiliaires
+        [unnamed] Un Fonso que { WORDS($device, -this-device) } ne connaît pas, avec tous ses agents auxiliaires
+       *[other] { $fonso } et tous ses agents auxiliaires
     }
     [only] { $fonso ->
         [unnamed] Seulement un Fonso que { WORDS($device, -this-device) } ne connaît pas, sans ses agents auxiliaires
@@ -178,13 +178,13 @@ install_runs_on = { $home ->
    *[other] S’exécute sur { $home }
 }
 install_says_itself = Ce que l’automatisation dit d’elle-même
-install_text = Si vous autorisez, cette version de l’automatisation est installée et peut utiliser tout ce qui figure dans la liste, jusqu’à ce qu’elle soit désinstallée ou change de version.
+install_text = Votre accord installe cette version de l’automatisation et lui donne accès à tout ce qui figure dans la liste. Cet accès prend fin si l’automatisation est désinstallée ou si sa version change.
 install_title = Installer l’automatisation « { $flow } » ?
 install_version = Version { $version }
 key_basic = Connexion avec ce jeton sous le compte « { $name } »
 key_bearer = La clé se place dans l’en-tête Authorization, comme jeton Bearer
 key_header = La clé se place dans l’en-tête « { $name } »
-key_json = La clé se place dans le corps JSON, à « { $name } »
+key_json = La clé se place dans le corps JSON, au chemin « { $name } »
 key_place_unknown = La clé se place à un endroit que cette application ne connaît pas.
 key_query = La clé se place dans le paramètre d’URL « { $name } »
 lasts_day = Pendant un jour
@@ -198,33 +198,34 @@ login_never_seen = Le Fonso ne voit jamais le mot de passe. L’ordinateur le sa
 login_pressed = Le Fonso ne voit jamais le mot de passe. L’ordinateur le saisit dans le formulaire de connexion et appuie sur le bouton de connexion.
 login_presses = L’ordinateur appuie aussi sur le bouton de connexion
 neither_never_seen = Le Fonso ne voit jamais ces secrets.
-no_contradicts = Cette demande se contredit, elle ne peut donc pas être autorisée. Refusez-la.
-no_fonso = Cette demande n’indique pas quel Fonso l’a faite, elle ne peut donc pas être autorisée.
+no_contradicts = Cette demande contient des informations contradictoires. Elle ne peut donc pas être autorisée. Refusez-la.
+no_fonso = Cette demande n’indique pas quel Fonso l’a faite. Elle ne peut donc pas être autorisée.
 no_hidden_value = Une valeur de cette demande est masquée, et { WORDS($device, -this-device) } ne peut pas savoir si elle change. La demande ne peut donc pas être autorisée ici.
-no_more_than_shown = Cette demande contient plus que ce que cette version d’Alfonso peut afficher, elle ne peut donc pas être autorisée ici.
+no_more_than_shown = Cette version d’Alfonso ne peut pas afficher la demande en entier. Elle ne peut donc pas être autorisée ici.
 no_needs_more = Votre approbation ne suffit pas pour cette demande : il faut autre chose, que cette version d’Alfonso ne peut pas vous demander.
 no_newer = Cette demande nécessite une version plus récente d’Alfonso. Mettez l’application à jour, ou répondez sur un autre appareil.
-no_other_computer = Cette automatisation s’exécute sur un autre ordinateur, elle ne peut donc pas être autorisée ici.
-no_other_vault = Cette demande concerne le coffre d’un autre ordinateur, vous pouvez donc seulement la refuser.
+no_other_computer = Cette automatisation est prévue pour un autre ordinateur. Elle ne peut donc pas être autorisée ici.
+no_other_vault = Cette demande concerne le coffre d’un autre ordinateur. Vous pouvez donc seulement la refuser.
 no_request_over = Cette demande a expiré. Le Fonso doit demander à nouveau.
 no_too_many = Cette demande nécessite { $count } signatures. Répondez sur un ordinateur.
-no_unreadable = Cette demande est illisible ici, elle ne peut donc pas être autorisée.
-no_words_unreadable = Ce que cette automatisation dit d’elle-même est illisible, elle ne peut donc pas être autorisée ici.
+no_unreadable = Cette demande est illisible ici. Elle ne peut donc pas être autorisée.
+no_words_unreadable = Impossible de lire ce que cette automatisation dit d’elle-même. Elle ne peut donc pas être autorisée ici.
 nothing_allowed = Rien n’a été autorisé. { $reason }
-on_no_length = Les demandes activées n’ont pas de durée en commun. Désactivez-en une pour autoriser les autres.
-on_none = Activez au moins une demande pour l’autoriser.
+on_no_length = Les demandes sélectionnées n’ont pas de durée en commun. Désélectionnez-en une pour pouvoir autoriser les autres.
+on_none = Sélectionnez au moins une demande avant de pouvoir l’autoriser.
 on_not_usable = Cette demande a changé. Ouvrez-la à nouveau.
 only_methods = Seulement les requêtes { $methods }
 open_settings = Ouvrir les réglages
 perm_sheet_on = Sur { $computers }
 permission_install = Installer cette automatisation ?
 permission_install_use = Installer l’automatisation et autoriser cet accès ?
-permission_keep = Garder ces autorisations déjà accordées ?
+permission_keep = Garder cette autorisation déjà accordée ?
 permission_many = Accorder ces { $count } autorisations ?
 permission_many_install = Installer l’automatisation et accorder { $count } autorisations ?
 permission_many_keep = Garder ces { $count } autorisations déjà accordées ?
 permission_replaces = { $count ->
     [1] Remplace une autorisation précédente
+    [one] Remplace { $count } autorisation précédente
     [many] Remplace { $count } d’autorisations précédentes
    *[other] Remplace { $count } autorisations précédentes
 }
@@ -250,12 +251,14 @@ secret_sudo_on = { $home ->
 }
 secrets_never_seen = Le Fonso ne voit jamais les secrets. L’ordinateur les ajoute aux requêtes du Fonso.
 settings_changed_in_files = { $count ->
+    [0] Modification de réglages dans les fichiers de CortexKit
     [1] Un réglage a été modifié dans les fichiers de CortexKit
     [many] { $count } de réglages ont été modifiés dans les fichiers de CortexKit
    *[other] { $count } réglages ont été modifiés dans les fichiers de CortexKit
 }
 settings_not_yet = { $count ->
-    [one] Il ne s’applique pas tant que vous ne l’avez pas approuvé.
+    [0] La modification ne s’applique pas tant que vous ne l’avez pas approuvée.
+    [1] Il ne s’applique pas tant que vous ne l’avez pas approuvé.
    *[other] Ils ne s’appliquent pas tant que vous ne les avez pas approuvés.
 }
 settings_on = { $home ->
@@ -274,7 +277,7 @@ signed_tap_not_set_up = { $home ->
    *[other] Impossible de configurer cela sur { $home }. Réessayez.
 }
 signed_vault_away = Le coffre n’a pas pu être joint à temps. Rien n’a été autorisé.
-signed_vault_not_all = Le coffre n’a pas autorisé tout ce que cette automatisation nécessite, elle n’a donc pas été installée.
+signed_vault_not_all = Le coffre n’a pas accordé toutes les autorisations nécessaires. L’automatisation n’a donc pas été installée.
 signed_vault_refused = Le coffre n’a pas autorisé cela. Rien n’a changé.
 signed_wrong = La signature n’a pas fonctionné. Rien n’a été envoyé.
 subject_ability = Capacité
@@ -404,7 +407,7 @@ wants_sudo_as = { $asker ->
 confirm_action = { $action ->
     [use_new] { $check_by ->
         [then_verify] Utiliser les nouveaux réglages, puis confirmer que c’est vous
-       *[other] Utiliser les nouveaux réglages avec { WORDS($check_by, -check-method) }
+       *[other] Utiliser les nouveaux réglages (avec { WORDS($check_by, -check-method) })
     }
     [approve] { $check_by ->
         [then_verify] Approuver, puis confirmer que c’est vous

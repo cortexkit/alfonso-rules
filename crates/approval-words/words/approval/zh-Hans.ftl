@@ -85,9 +85,9 @@ details = 详细信息
 entry_added = 新增
 entry_changed = 更改
 entry_removed = 移除
-escape_keeps_running = 你回答后，这条命令会继续运行。
+escape_keeps_running = 如果允许，它会在后台继续运行。
 escape_lookalikes = 带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”。
-escape_lookalikes_always = 带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”或“始终允许”。
+escape_lookalikes_always = 带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”或“始终允许…”。
 escape_lookalikes_only = 带下划线的字符可能与其他字符很像。
 escape_title = 要在沙盒之外运行一条命令吗？
 escape_warning = 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -108,7 +108,7 @@ line_changed = 请求已更改。请重新查看。
 line_choice_gone = 在你选择时，这个请求有了变化。“{ $choice }”已不在其中，你选择的其他项仍保留。
 line_choices_gone = 在你选择时，这个请求有了变化。{ $choices }已不在其中，你选择的其他项仍保留。
 line_choices_gone_unnamed = 在你选择时，这个请求有了变化。你选择的 { $count } 项已不在其中，其他项仍保留。
-line_confirmation_now_needed = 没有批准任何内容。这个请求现在需要你确认。
+line_confirmation_now_needed = 没有批准任何内容。这个请求现在需要你验证身份。
 line_key_gone = { $device ->
     [android_phone] Android 已删除这部手机的批准密钥，原因可能是锁屏密码有了更改。请重新设置批准功能。
    *[other] { WORDS($device, -this-device-cannot) }再使用自己的批准密钥。请重新设置批准功能。
@@ -128,7 +128,7 @@ line_phone_not_accepted = { $home ->
     [unnamed] { WORDS($device, -this-device-cannot) }回答那台电脑上的批准请求。
    *[other] { WORDS($device, -this-device-cannot) }回答 { $home } 上的批准请求。
 }
-line_replaced = 在你打开期间，这个请求有了变化。请重新查看。
+line_replaced = 卡片打开期间，这个请求发生了变化。请重新查看。
 line_wrong_choices = 无法发送这个选择。请查看卡片，然后重新选择。
 media_allow_once = 批准一次
 media_deny = 拒绝
@@ -142,7 +142,7 @@ no_too_old = { $home ->
    *[other] 要在这里批准，请先更新 { $home } 上的 CortexKit。
 }
 offer_armed = 再次轻点即可允许
-offer_armed_danger = 再次轻点，将允许范围大得多的访问
+offer_armed_danger = 再次轻点，就会授予范围大得多的访问权限
 offer_armed_decline = 再次轻点即可选择此项
 offer_checks = 需要验证身份才能批准
 offer_danger = 危险区域
@@ -171,7 +171,7 @@ outcome_newer = 已批准。请更新应用，查看之后的结果。
 outcome_not_done = 已批准，但没有运行。
 outcome_not_recorded = 已批准，但没有运行：电脑未能记录这项权限。
 outcome_refused = 已批准，但没有运行：在即将运行时被拒绝。
-outcome_settings_allowed = 电脑会先检查这次批准，然后才会更改设置。
+outcome_settings_allowed = 更改设置前，电脑会先检查这次批准。
 outcome_target_gone = 已批准，但没有运行：操作的对象已不存在。
 outcome_unknown = 已批准，结果未知
 outcome_vault_access_allowed = 它现在可以使用这项访问权限。
@@ -182,10 +182,16 @@ pick_at_least = 至少选择 { $minimum } 项
 pick_between = 选择 { $minimum } 至 { $maximum } 项
 pick_exactly = 选择 { $count } 项
 pick_first_in = 请先在“{ $section }”中选择。
+pick_first_known = { $what ->
+    [one_mailbox] 请先选择 1 个邮箱。
+    [some_mailboxes] 请先至少选择 1 个邮箱。
+    [one_calendar] 请先选择 1 个日历。
+   *[some_calendars] 请先至少选择 1 个日历。
+}
 pick_first_one = 请先选择 1 项：{ $noun }。
 pick_first_some = 请先至少选择 1 项：{ $noun }。
-pick_more = 另有 { $count } 项，只有选择全部时才包含。
-pick_more_mailboxes = 另有 { $count } 个邮箱，只有选择整个账户时才包含。
+pick_more = 另有 { $count } 项，只有允许整组时才包含。
+pick_more_mailboxes = 另有 { $count } 个邮箱，只有允许访问整个账户时才包含。
 pick_no_new = { $thing } 中以后新增的内容不再包含在内。
 pick_no_new_mailboxes = { $account } 中以后新增的邮箱不再包含在内。
 pick_no_new_mailboxes_nor_more = { $account } 中以后新增的邮箱不再包含在内，未列出的 { $count } 个邮箱也不包含。
@@ -195,14 +201,14 @@ pick_one_or_two = 选择 1 或 2 项
 pick_stays_out = 不包含，除非你勾选
 pick_too_many = 逐项勾选时，最多可选 { $maximum } 项。
 pick_up_to = 最多选择 { $maximum } 项
-programs_ask = 始终允许这些程序用于此项目吗？
-programs_ask_worktrees = 始终允许这些程序用于此项目及它的其他工作树吗？
+programs_ask = 始终允许在此项目中于沙盒之外运行这些程序吗？
+programs_ask_worktrees = 始终允许在此项目及它的其他工作树中于沙盒之外运行这些程序吗？
 programs_from_now_on = 从现在起
 programs_hidden = 这些程序或文件夹含有{ WORDS($device, -this-device-cannot) }显示的字符，因此不能在这里允许。
 programs_not_plain = 这些程序或文件夹没有写成普通的路径，因此不能在这里允许。
 programs_programs = 程序
 programs_project = 项目
-programs_warning = Fonso 可以利用这些程序的选项或项目的构建文件，让程序运行任何代码，并拥有与你相同的全部访问权限。
+programs_warning = Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
 programs_worktrees = 也适用于此项目的其他工作树
 quick_project = 在项目“{ $project }”中
 quoted = “{ $text }”
@@ -219,8 +225,8 @@ text_not_opened = 无法打开文本。
 text_opening = 正在打开…
 text_scroll = 向下滚动到底部才能允许
 text_shown_here = { $label } · 仅在这里显示
-ticks_not_read = 无法读取这会允许什么。请再试一次。
-ticks_reading = 正在读取这会允许什么…
+ticks_not_read = 无法读取所选项目会授予哪些权限。请再试一次。
+ticks_reading = 正在读取所选项目会授予哪些权限…
 ticks_to_the_end = 请滚动到底部，查看你将允许的内容。
 try_again = 再试一次
 vault_asking = { $home ->

@@ -45,7 +45,14 @@
     {
       "code": "automation_conflict",
       "group": "defect",
-      "about": "Two versions of an automation contradict each other, so it is paused."
+      "about": "Two versions of an automation contradict each other, so it is paused.",
+      "values": [
+        {
+          "name": "automations",
+          "type": "names",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "automation_needs_own_change",
@@ -390,12 +397,28 @@
     {
       "code": "hire_install_changed",
       "group": "input",
-      "about": "What the persona installs changed after the hire was approved."
+      "about": "What the persona installs changed after the hire was approved.",
+      "values": [
+        {
+          "name": "by",
+          "type": "thing",
+          "of": "fonso",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "hire_install_expired",
       "group": "input",
-      "about": "The list of what the persona installs couldn't be made in time, or got too old."
+      "about": "The list of what the persona installs couldn't be made in time, or got too old.",
+      "values": [
+        {
+          "name": "by",
+          "type": "thing",
+          "of": "fonso",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "hire_install_refused",
@@ -435,7 +458,15 @@
     {
       "code": "hire_persona_changed",
       "group": "input",
-      "about": "The persona was updated after the hire was proposed, so the card isn't true any more."
+      "about": "The persona was updated after the hire was proposed, so the card isn't true any more.",
+      "values": [
+        {
+          "name": "by",
+          "type": "thing",
+          "of": "fonso",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "hire_persona_not_allowed",
@@ -474,6 +505,12 @@
             "by_itself",
             "no"
           ]
+        },
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
         }
       ]
     },
@@ -489,6 +526,12 @@
             "by_itself",
             "no"
           ]
+        },
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
         }
       ]
     },
@@ -504,6 +547,12 @@
             "by_itself",
             "no"
           ]
+        },
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
         }
       ]
     },
@@ -630,7 +679,15 @@
     {
       "code": "import_program_missing",
       "group": "not_found",
-      "about": "The program that the chat comes from isn't installed here, and it's needed to read the chat. Nothing was created."
+      "about": "The program that the chat comes from isn't installed here, and it's needed to read the chat. Nothing was created.",
+      "values": [
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "import_project_memories_stopped",
@@ -1458,6 +1515,11 @@
       "about": "The place that the skill comes from can't be read right now."
     },
     {
+      "code": "spending_not_checked",
+      "group": "connection",
+      "about": "CortexKit can't check the person's spending limits right now, so nothing was started."
+    },
+    {
       "code": "starts_failed",
       "group": "defect",
       "about": "Several starts in a row failed, so it only reads. A newer version is needed; a restart alone doesn't help."
@@ -1599,9 +1661,14 @@
       "about": "The task had begun, but its next instructions didn't arrive."
     },
     {
+      "code": "task_program_too_old",
+      "group": "update",
+      "about": "The program that runs the task can't do what the task needs."
+    },
+    {
       "code": "task_program_unreachable",
       "group": "connection",
-      "about": "The program that runs the task couldn't be reached or can't do what the task needs."
+      "about": "The program that runs the task couldn't be reached."
     },
     {
       "code": "task_refused_by_program",

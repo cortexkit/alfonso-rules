@@ -41,17 +41,17 @@ permissions_expired
         help: Make sure that those computers are online, and allow it again when you’re asked.
 
 removals_waiting
-    all: You revoked 2 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+    all: You revoked 2 permissions more than six days ago, but Credential Vault hasn’t confirmed them. Until it does, it may still use them.
         help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
-    count 0: You revoked 0 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+    count 0: You revoked 0 permissions more than six days ago, but Credential Vault hasn’t confirmed them. Until it does, it may still use them.
         help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
     count 1: You revoked a permission more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use that permission.
         help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
-    count 5: You revoked 5 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+    count 5: You revoked 5 permissions more than six days ago, but Credential Vault hasn’t confirmed them. Until it does, it may still use them.
         help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
-    count 1000000: You revoked 1000000 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+    count 1000000: You revoked 1000000 permissions more than six days ago, but Credential Vault hasn’t confirmed them. Until it does, it may still use them.
         help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
-    module without a name: You revoked 2 permissions more than six days ago, but newer-than-this hasn’t confirmed it. Until it does, it may still use them.
+    module without a name: You revoked 2 permissions more than six days ago, but newer-than-this hasn’t confirmed them. Until it does, it may still use them.
         help: Start newer-than-this, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
 
 settings_unreadable
@@ -64,41 +64,64 @@ too_many_permissions
 
 Phrases
 
+a_worker_wants_to_change (sentence)
+    all: One of model.json’s workers wants to change model.json
+
+a_worker_wants_to_change_in (sentence)
+    all: One of model.json’s workers wants to change 2 files or folders in model.json
+    count 0: One of model.json’s workers wants to change 0 files or folders in model.json
+    count 1: One of model.json’s workers wants to change 1 files or folders in model.json
+    count 5: One of model.json’s workers wants to change 5 files or folders in model.json
+    count 1000000: One of model.json’s workers wants to change 1000000 files or folders in model.json
+
+a_worker_wants_to_change_these (sentence)
+    all: One of model.json’s workers wants to change 2 files or folders: a.txt, b.txt and c.txt
+    count 0: One of model.json’s workers wants to change 0 files or folders: a.txt, b.txt and c.txt
+    count 1: One of model.json’s workers wants to change 1 files or folders: a.txt, b.txt and c.txt
+    count 5: One of model.json’s workers wants to change 5 files or folders: a.txt, b.txt and c.txt
+    count 1000000: One of model.json’s workers wants to change 1000000 files or folders: a.txt, b.txt and c.txt
+    paths 1 of 1: One of model.json’s workers wants to change 2 files or folders: a.txt
+    paths 2 of 2: One of model.json’s workers wants to change 2 files or folders: a.txt and b.txt
+    paths 2 of 3: One of model.json’s workers wants to change 2 files or folders: a.txt, b.txt and 1 more
+    paths 2 of 7: One of model.json’s workers wants to change 2 files or folders: a.txt, b.txt and 5 more
+    paths 2 of 1000002: One of model.json’s workers wants to change 2 files or folders: a.txt, b.txt and 1000000 more
+
+a_worker_wants_to_change_unnamed_file (sentence)
+    all: One of model.json’s workers wants to change a file, but didn’t say which one. Only allow it if you expected this.
+
+a_worker_wants_to_read (sentence)
+    all: One of model.json’s workers wants to read model.json
+
+a_worker_wants_to_read_in (sentence)
+    all: One of model.json’s workers wants to read 2 files or folders in model.json
+    count 0: One of model.json’s workers wants to read 0 files or folders in model.json
+    count 1: One of model.json’s workers wants to read 1 files or folders in model.json
+    count 5: One of model.json’s workers wants to read 5 files or folders in model.json
+    count 1000000: One of model.json’s workers wants to read 1000000 files or folders in model.json
+
+a_worker_wants_to_read_these (sentence)
+    all: One of model.json’s workers wants to read 2 files or folders: a.txt, b.txt and c.txt
+    count 0: One of model.json’s workers wants to read 0 files or folders: a.txt, b.txt and c.txt
+    count 1: One of model.json’s workers wants to read 1 files or folders: a.txt, b.txt and c.txt
+    count 5: One of model.json’s workers wants to read 5 files or folders: a.txt, b.txt and c.txt
+    count 1000000: One of model.json’s workers wants to read 1000000 files or folders: a.txt, b.txt and c.txt
+    paths 1 of 1: One of model.json’s workers wants to read 2 files or folders: a.txt
+    paths 2 of 2: One of model.json’s workers wants to read 2 files or folders: a.txt and b.txt
+    paths 2 of 3: One of model.json’s workers wants to read 2 files or folders: a.txt, b.txt and 1 more
+    paths 2 of 7: One of model.json’s workers wants to read 2 files or folders: a.txt, b.txt and 5 more
+    paths 2 of 1000002: One of model.json’s workers wants to read 2 files or folders: a.txt, b.txt and 1000000 more
+
+a_worker_wants_to_read_unnamed_file (sentence)
+    all: One of model.json’s workers wants to read a file, but didn’t say which one. Only allow it if you expected this.
+
+a_worker_wants_to_run (sentence)
+    all: One of model.json’s workers wants to run: model.json
+
 action (label)
     all: Action
 
-allow_changes_covered_for_worker (button)
-    all: Allow changes to everything under “Covers” until this worker ends
-
-allow_changes_for_worker (button)
-    all: Allow changes to model.json until this worker ends
-
-allow_changes_in_for_worker (button)
-    all: Allow changes in model.json until this worker ends
-
-allow_commands_in_for_worker (button)
-    all: Allow commands in model.json until this worker ends
-
-allow_commands_like_for_worker (button)
-    all: Allow commands like model.json until this worker ends
-
-allow_every_command_for_worker (button)
-    all: Allow every command until this worker ends
-
 allow_once (button)
     all: Allow once
-
-allow_reading_covered_for_worker (button)
-    all: Allow reading everything under “Covers” until this worker ends
-
-allow_reading_for_worker (button)
-    all: Allow reading model.json until this worker ends
-
-allow_reading_in_for_worker (button)
-    all: Allow reading in model.json until this worker ends
-
-allow_this_command_for_worker (button)
-    all: Allow this command until this worker ends
 
 always_allow_changes (button)
     all: Always allow changes to model.json
@@ -106,17 +129,8 @@ always_allow_changes (button)
 always_allow_changes_covered (button)
     all: Always allow changes to everything under “Covers”
 
-always_allow_changes_in (button)
-    all: Always allow changes in model.json
-
-always_allow_commands_in (button)
-    all: Always allow commands in model.json
-
-always_allow_commands_like (button)
-    all: Always allow commands like model.json
-
-always_allow_every_command (button)
-    all: Always allow every command
+always_allow_changes_to_everything_in (button)
+    all: Always allow changes to everything in model.json
 
 always_allow_programs (button)
     all: Always allow these programs for this project
@@ -127,11 +141,11 @@ always_allow_reading (button)
 always_allow_reading_covered (button)
     all: Always allow reading everything under “Covers”
 
-always_allow_reading_in (button)
-    all: Always allow reading in model.json
+always_allow_reading_everything_in (button)
+    all: Always allow reading everything in model.json
 
-always_allow_this_command (button)
-    all: Always allow this command
+always_let_programs_run_outside (button)
+    all: Always let these programs run outside the sandbox in this project
 
 changes_files (value)
     all: Changes files
@@ -151,6 +165,12 @@ do_not_allow (button)
 do_not_run (button)
     all: Don’t run
 
+everything (value)
+    all: Everything
+
+files_and_folders (label)
+    all: Files and folders
+
 folder (label)
     all: Folder
 
@@ -165,9 +185,6 @@ fonso_permission (title)
 
 macos_permission (title)
     all: macOS permission
-
-paths (label)
-    all: Paths
 
 program_needs_folder (sentence)
     all: model.json needs macOS permission to access model.json
@@ -187,10 +204,10 @@ run_one_command_outside_sandbox (title)
 runs_command (value)
     all: Runs a command
 
-runs_outside_sandbox (sentence)
-    all: Runs outside the credentials sandbox, with full access to your logins and files.
-    level standard: Runs outside the standard sandbox, with full access to your logins and files.
-    level strict: Runs outside the strict sandbox, with full access to your logins and files.
+runs_outside_sandbox_level (sentence)
+    all: Runs outside the “Credentials only” sandbox, with full access to your logins and files.
+    level standard: Runs outside the “Standard” sandbox, with full access to your logins and files.
+    level strict: Runs outside the “Strict” sandbox, with full access to your logins and files.
 
 session_permission (title)
     all: Session permission
@@ -198,9 +215,28 @@ session_permission (title)
 shell_command (label)
     all: Shell command
 
+until_worker_ends_changes (button)
+    all: Until this worker ends, allow changes to model.json
+
+until_worker_ends_changes_covered (button)
+    all: Until this worker ends, allow changes to everything under “Covers”
+
+until_worker_ends_changes_to_everything_in (button)
+    all: Until this worker ends, allow changes to everything in model.json
+
+until_worker_ends_reading (button)
+    all: Until this worker ends, allow reading model.json
+
+until_worker_ends_reading_covered (button)
+    all: Until this worker ends, allow reading everything under “Covers”
+
+until_worker_ends_reading_everything_in (button)
+    all: Until this worker ends, allow reading everything in model.json
+
 wants_to_change (sentence)
     all: model.json wants to change model.json
     without asker: A Fonso wants to change model.json
+    who session: A quick session wants to change model.json
 
 wants_to_change_in (sentence)
     all: model.json wants to change 2 files or folders in model.json
@@ -209,6 +245,7 @@ wants_to_change_in (sentence)
     count 1: model.json wants to change 1 files or folders in model.json
     count 5: model.json wants to change 5 files or folders in model.json
     count 1000000: model.json wants to change 1000000 files or folders in model.json
+    who session: A quick session wants to change 2 files or folders in model.json
 
 wants_to_change_these (sentence)
     all: model.json wants to change 2 files or folders: a.txt, b.txt and c.txt
@@ -222,14 +259,17 @@ wants_to_change_these (sentence)
     paths 2 of 3: model.json wants to change 2 files or folders: a.txt, b.txt and 1 more
     paths 2 of 7: model.json wants to change 2 files or folders: a.txt, b.txt and 5 more
     paths 2 of 1000002: model.json wants to change 2 files or folders: a.txt, b.txt and 1000000 more
+    who session: A quick session wants to change 2 files or folders: a.txt, b.txt and c.txt
 
-wants_to_change_unknown (sentence)
-    all: model.json wants to change a file, but didn’t say which one
-    without asker: A Fonso wants to change a file, but didn’t say which one
+wants_to_change_unnamed_file (sentence)
+    all: model.json wants to change a file, but didn’t say which one. Only allow it if you expected this.
+    without asker: A Fonso wants to change a file, but didn’t say which one. Only allow it if you expected this.
+    who session: A quick session wants to change a file, but didn’t say which one. Only allow it if you expected this.
 
 wants_to_read (sentence)
     all: model.json wants to read model.json
     without asker: A Fonso wants to read model.json
+    who session: A quick session wants to read model.json
 
 wants_to_read_in (sentence)
     all: model.json wants to read 2 files or folders in model.json
@@ -238,6 +278,7 @@ wants_to_read_in (sentence)
     count 1: model.json wants to read 1 files or folders in model.json
     count 5: model.json wants to read 5 files or folders in model.json
     count 1000000: model.json wants to read 1000000 files or folders in model.json
+    who session: A quick session wants to read 2 files or folders in model.json
 
 wants_to_read_these (sentence)
     all: model.json wants to read 2 files or folders: a.txt, b.txt and c.txt
@@ -251,14 +292,17 @@ wants_to_read_these (sentence)
     paths 2 of 3: model.json wants to read 2 files or folders: a.txt, b.txt and 1 more
     paths 2 of 7: model.json wants to read 2 files or folders: a.txt, b.txt and 5 more
     paths 2 of 1000002: model.json wants to read 2 files or folders: a.txt, b.txt and 1000000 more
+    who session: A quick session wants to read 2 files or folders: a.txt, b.txt and c.txt
 
-wants_to_read_unknown (sentence)
-    all: model.json wants to read a file, but didn’t say which one
-    without asker: A Fonso wants to read a file, but didn’t say which one
+wants_to_read_unnamed_file (sentence)
+    all: model.json wants to read a file, but didn’t say which one. Only allow it if you expected this.
+    without asker: A Fonso wants to read a file, but didn’t say which one. Only allow it if you expected this.
+    who session: A quick session wants to read a file, but didn’t say which one. Only allow it if you expected this.
 
 wants_to_run (sentence)
     all: model.json wants to run: model.json
     without asker: A Fonso wants to run: model.json
+    who session: A quick session wants to run: model.json
 
 worker_permission (title)
     all: Worker permission

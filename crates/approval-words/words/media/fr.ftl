@@ -16,16 +16,25 @@ media_everyone = Tous les Fonsos
 media_exceeds = { $allowances ->
     [0] { $limits ->
         [1] Cette demande dépasserait une limite de dépenses.
+        [many] Cette demande dépasserait { $limits } de limites de dépenses.
        *[other] Cette demande dépasserait { $limits } limites de dépenses.
     }
     [1] { $limits ->
         [0] Cette demande dépasserait un budget médias.
         [1] Cette demande dépasserait un budget médias et une limite de dépenses.
+        [many] Cette demande dépasserait un budget médias et { $limits } de limites de dépenses.
        *[other] Cette demande dépasserait un budget médias et { $limits } limites de dépenses.
+    }
+    [many] { $limits ->
+        [0] Cette demande dépasserait { $allowances } de budgets médias.
+        [1] Cette demande dépasserait { $allowances } de budgets médias et une limite de dépenses.
+        [many] Cette demande dépasserait { $allowances } de budgets médias et { $limits } de limites de dépenses.
+       *[other] Cette demande dépasserait { $allowances } de budgets médias et { $limits } limites de dépenses.
     }
    *[other] { $limits ->
         [0] Cette demande dépasserait { $allowances } budgets médias.
         [1] Cette demande dépasserait { $allowances } budgets médias et une limite de dépenses.
+        [many] Cette demande dépasserait { $allowances } budgets médias et { $limits } de limites de dépenses.
        *[other] Cette demande dépasserait { $allowances } budgets médias et { $limits } limites de dépenses.
     }
 }
@@ -38,7 +47,7 @@ media_fonso_label = { $fonso ->
    *[other] { $fonso }
 }
 media_music = Musique
-media_one_off = Montant unique : { $amount }
+media_one_off = Budget médias sans renouvellement : { $amount }
 media_only_this_one = « Approuver une fois » ne vaut que pour cette demande.
 media_other = Autres médias
 media_speech = Synthèse vocale

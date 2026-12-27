@@ -31,7 +31,13 @@ automation_change_open
         help: 请稍后再看。
 
 automation_conflict
-    all: 有一个自动化已暂停，因为它的两个版本互相矛盾。
+    all: a.txt、b.txt 和 c.txt 已暂停，因为有两个版本互相矛盾。
+    automations 1 of 1: a.txt 已暂停，因为有两个版本互相矛盾。
+    automations 2 of 2: a.txt 和 b.txt 已暂停，因为有两个版本互相矛盾。
+    automations 2 of 3: a.txt、b.txt以及另外 1 个 已暂停，因为有两个版本互相矛盾。
+    automations 2 of 7: a.txt、b.txt以及另外 5 个 已暂停，因为有两个版本互相矛盾。
+    automations 2 of 1000002: a.txt、b.txt以及另外 1000000 个 已暂停，因为有两个版本互相矛盾。
+    without automations: 有一个自动化已暂停，因为它的两个版本互相矛盾。
 
 automation_needs_own_change
     all: 这个自动化不能和其他更改一起开启。
@@ -244,10 +250,14 @@ hire_folder_not_approved
 
 hire_install_changed
     all: 这个角色设定要安装的内容有变化，因此没有聘用任何 Fonso。
+        help: 请让 Lark 重新提议，以便查看新的内容。
+    by without a name: 这个角色设定要安装的内容有变化，因此没有聘用任何 Fonso。
         help: 请让提议者重新提议，以便查看新的内容。
 
 hire_install_expired
     all: 这项聘用等待太久，因此没有聘用任何 Fonso。
+        help: 请让 Lark 重新提议。
+    by without a name: 这项聘用等待太久，因此没有聘用任何 Fonso。
         help: 请让提议者重新提议。
 
 hire_install_refused
@@ -271,6 +281,8 @@ hire_own_folder_unavailable
 
 hire_persona_changed
     all: 提议聘用之后，这个角色设定有变化，因此没有聘用任何 Fonso。
+        help: 请让 Lark 重新提议，以便查看新版本。
+    by without a name: 提议聘用之后，这个角色设定有变化，因此没有聘用任何 Fonso。
         help: 请让提议者重新提议，以便查看新版本。
 
 hire_persona_not_allowed
@@ -288,22 +300,34 @@ hire_place_not_possible
         help: 请选择另一个项目或工作区。
 
 hire_program_busy
-    all: 这个 Fonso 用来聊天的程序正忙。
+    all: 这个 Fonso 用来聊天的程序 Claude Code 正忙。
         help: 它会自动重试。
-    again no: 这个 Fonso 用来聊天的程序正忙。
+    again no: 这个 Fonso 用来聊天的程序 Claude Code 正忙。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
+    program without a name: 这个 Fonso 用来聊天的程序 newer-than-this 正忙。
+        help: 它会自动重试。
+    without program: 这个 Fonso 用来聊天的程序正忙。
+        help: 它会自动重试。
 
 hire_program_too_old
-    all: 这个 Fonso 用来聊天的程序无法开始新聊天。
+    all: 这个 Fonso 用来聊天的程序 Claude Code 无法开始新聊天。
         help: 请安装更新，之后它会自动重试。
-    again no: 这个 Fonso 用来聊天的程序无法开始新聊天。
+    again no: 这个 Fonso 用来聊天的程序 Claude Code 无法开始新聊天。
         help: 请安装更新。然后让这个 Fonso 退休，再重新聘用一个。
+    program without a name: 这个 Fonso 用来聊天的程序 newer-than-this 无法开始新聊天。
+        help: 请安装更新，之后它会自动重试。
+    without program: 这个 Fonso 用来聊天的程序无法开始新聊天。
+        help: 请安装更新，之后它会自动重试。
 
 hire_program_unreachable
-    all: 这个 Fonso 用来聊天的程序没有回应。
+    all: 这个 Fonso 用来聊天的程序 Claude Code 没有回应。
         help: 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
-    again no: 这个 Fonso 用来聊天的程序没有回应。
+    again no: 这个 Fonso 用来聊天的程序 Claude Code 没有回应。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
+    program without a name: 这个 Fonso 用来聊天的程序 newer-than-this 没有回应。
+        help: 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
+    without program: 这个 Fonso 用来聊天的程序没有回应。
+        help: 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
 
 hire_proposal_closed
     all: 这项提议已不再开放。
@@ -389,11 +413,15 @@ import_persona_refused
         help: 请重试。如果导入再次停止，请更新 CortexKit。
 
 import_program_missing
-    all: 这台电脑上没有安装这个聊天原来使用的程序。
+    all: 这台电脑上没有安装 Claude Code，而这个聊天原来使用的就是这个程序。
         help: 请安装它，然后重试。
-    on studio: studio 上没有安装这个聊天原来使用的程序。
+    on studio: studio 上没有安装 Claude Code，而这个聊天原来使用的就是这个程序。
         help: 请安装它，然后重试。
-    on one without a name: 那台电脑上没有安装这个聊天原来使用的程序。
+    on one without a name: 那台电脑上没有安装 Claude Code，而这个聊天原来使用的就是这个程序。
+        help: 请安装它，然后重试。
+    program without a name: 这台电脑上没有安装 newer-than-this，而这个聊天原来使用的就是这个程序。
+        help: 请安装它，然后重试。
+    without program: 这台电脑上没有安装这个聊天原来使用的程序。
         help: 请安装它，然后重试。
 
 import_project_memories_stopped
@@ -959,6 +987,10 @@ skill_unreadable
     all: 目前无法读取这项技能。
         help: 请重试。
 
+spending_not_checked
+    all: CortexKit 目前无法检查你的支出限额，因此没有启动任何内容。
+        help: 请过几分钟再试。
+
 starts_failed
     all: “智能体协调”多次未能正常启动，因此它只读取，不做任何更改。
         help: 请安装更新的版本，或让 CortexKit 自行检查。
@@ -1055,6 +1087,10 @@ task_never_started
 task_next_message_lost
     all: 这个任务的后续指令没有送达，因此它没有继续。
         help: 请让给出这个任务的 Fonso 重新开始它。它会接着做已保存的工作。
+
+task_program_too_old
+    all: 运行这个任务的程序做不到任务需要的事情。
+        help: 请更新 CortexKit，然后让给出这个任务的 Fonso 重新开始任务。
 
 task_program_unreachable
     all: 连接不上运行这个任务的程序。

@@ -277,7 +277,7 @@ Cedar 想更改 /example/orchard 中的 3 个文件或文件夹
 
 Fonso 的权限
 
-Cedar 想更改 2 个文件或文件夹：/example/orchard/plan.md 和/sample/garden/plan.md
+Cedar 想更改 2 个文件或文件夹：/example/orchard/plan.md 和 /sample/garden/plan.md
 
     操作 | 更改文件
     文件和文件夹 | /example/orchard/plan.md
@@ -428,7 +428,7 @@ Fonso 的权限
 
 辅助智能体的权限
 
-一个 Fonso 想读取 2 个文件或文件夹：/example/orchard/plan.md 和/sample/garden/plan.md
+一个 Fonso 想读取 2 个文件或文件夹：/example/orchard/plan.md 和 /sample/garden/plan.md
 
     操作 | 读取文件
     文件和文件夹 | /example/orchard/plan.md
@@ -477,7 +477,7 @@ Fonso 的权限
 
 辅助智能体的权限
 
-一个 Fonso 想更改 2 个文件或文件夹：/example/orchard/plan.md 和/sample/garden/plan.md
+一个 Fonso 想更改 2 个文件或文件夹：/example/orchard/plan.md 和 /sample/garden/plan.md
 
     操作 | 更改文件
     文件和文件夹 | /example/orchard/plan.md
@@ -582,5 +582,481 @@ Shell 命令
 
 [ 运行一次 ]
 [ 不运行 ]
+
+
+=== change-everything-in-a-folder
+
+Fonso 的权限
+
+Cedar 想更改 /example/orchard 中的 3 个文件或文件夹
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许更改 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-changes-a-file
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想更改 /example/orchard/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改 plan.md ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-changes-a-folder
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想更改 /example/orchard 中的 3 个文件或文件夹
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-changes-in-separate-folders
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想更改 2 个文件或文件夹：/example/orchard/plan.md 和 /sample/garden/plan.md
+
+    操作 | 更改文件
+    文件和文件夹 | /example/orchard/plan.md
+        /sample/garden/plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | */plan.md
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许更改“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-reads-a-folder
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想读取 /example/orchard 中的 3 个文件或文件夹
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/plan.md
+        /example/orchard/seeds
+        /example/orchard/tools.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-reads-in-separate-folders
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想读取 2 个文件或文件夹：/example/orchard/plan.md 和 /sample/garden/plan.md
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/plan.md
+        /sample/garden/plan.md
+    原因 | Bring the harvest list up to date.
+    适用范围 | */plan.md
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-runs-a-command
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想运行：sort plan.md
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | sort plan.md
+    原因 | Bring the harvest list up to date.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-changes-an-unnamed-file
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想更改一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
+
+    操作 | 更改文件
+    原因 | Bring the harvest list up to date.
+    适用范围 | 所有内容
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== a-worker-of-cedar-reads-an-unnamed-file
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想读取一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
+
+    操作 | 读取文件
+    原因 | Bring the harvest list up to date.
+    适用范围 | 所有内容
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== cedar-changes-an-unnamed-file
+
+Fonso 的权限
+
+Cedar 想更改一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
+
+    操作 | 更改文件
+    原因 | Bring the harvest list up to date.
+    适用范围 | 所有内容
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== a-quick-session-changes-an-unnamed-file
+
+快速聊天的权限
+
+一个快速聊天想更改一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
+
+    操作 | 更改文件
+    原因 | Bring the harvest list up to date.
+    适用范围 | 所有内容
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== programs-outside-the-strict-sandbox
+
+要在沙盒之外运行一条命令吗？
+
+在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+[ 始终允许在此项目中于沙盒之外运行这些程序 ]
+
+
+=== card-words-v1.1 cards command-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想运行：ls
+
+    操作 | 运行命令
+    文件夹 | /example/orchard
+    命令 | ls
+    原因 | List the orchard folder.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards common-folder-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取 /example/orchard 中的 2 个文件或文件夹
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards file-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 inventory.txt ]
+[ 不允许 ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards file-app-after-name reply result
+
+Fonso 的权限
+
+Cedar 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 inventory.txt ]
+[ 不允许 ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1.1 cards folder-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取 /example/orchard
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+
+[ 允许一次 ]
+[ 始终允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards hidden-path-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取 /example/orchard/a�.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/a�.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 始终允许读取 a�.txt ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards macos-app reply result
+
+macOS 权限
+
+Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
+
+    文件夹 | /example/orchard
+    原因 | Open System Settings.
+
+
+
+=== card-words-v1.1 cards quick-session-app reply result
+
+快速聊天的权限
+
+一个快速聊天想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards sandbox-always-app reply result
+
+要在沙盒之外运行一条命令吗？
+
+在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+[ 始终允许这些程序用于此项目 ]
+
+
+=== card-words-v1.1 cards sandbox-always-label-app reply result
+
+要在沙盒之外运行一条命令吗？
+
+在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+[ 始终允许在此项目中于沙盒之外运行这些程序 ]
+
+
+=== card-words-v1.1 cards sandbox-app reply result
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+“智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== card-words-v1.1 cards sandbox-without-note-app reply result
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== card-words-v1.1 cards separate-folders-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取 2 个文件或文件夹：C:\orchard\plan.md 和 D:\inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | C:\orchard\plan.md
+        D:\inventory.txt
+    原因 | Read the inventory.
+    适用范围 | 所有内容
+
+[ 允许一次 ]
+[ 始终允许读取“适用范围”中的所有内容 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards unnamed-file-app reply result
+
+Fonso 的权限
+
+一个 Fonso 想读取一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
+
+    操作 | 读取文件
+    原因 | Read the inventory.
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards worker-app reply result
+
+辅助智能体的权限
+
+一个 Fonso 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | I want to compare this with my notes.
+    Fonso 的备注 | Please review this read.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 inventory.txt ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards worker-app-after-name reply result
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | I want to compare this with my notes.
+    Fonso 的备注 | Please review this read.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 inventory.txt ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards worker-folder-app reply result
+
+辅助智能体的权限
+
+一个 Fonso 想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+    Fonso 的备注 | Please review this read.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== card-words-v1.1 cards worker-folder-app-after-name reply result
+
+辅助智能体的权限
+
+Cedar 的一个辅助智能体想读取 /example/orchard/inventory.txt
+
+    操作 | 读取文件
+    文件和文件夹 | /example/orchard/inventory.txt
+    原因 | Read the inventory.
+    适用范围 | /example/orchard 及其中的所有内容
+    Fonso 的备注 | Please review this read.
+
+[ 允许一次 ]
+[ 在这个辅助智能体结束工作之前允许读取 orchard 中的所有内容 ]
+[ 不允许 ]
+
+
+=== phone-ordinary-cards-v1.7 sandbox-escape steps 8 reply result
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+
+[ 运行一次 ]
+[ 不运行 ]
+[ 始终允许这些程序用于此项目 ]
 
 

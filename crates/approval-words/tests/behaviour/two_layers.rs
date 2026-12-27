@@ -82,14 +82,14 @@ fn other_things_do_without_a_word_for_several() {
         assert_eq!(
             other(Some(1)),
             [
-                "1 more, only with all of it.",
+                "1 more, only if you allow all of it.",
                 "What’s new in iCloud no longer comes along, and neither does the one that isn’t listed.",
             ]
         );
         assert_eq!(
             other(Some(2)),
             [
-                "2 more, only with all of it.",
+                "2 more, only if you allow all of it.",
                 "What’s new in iCloud no longer comes along, and neither do the 2 that aren’t listed.",
             ]
         );

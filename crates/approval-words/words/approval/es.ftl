@@ -20,10 +20,10 @@ approval_everywhere = En todos los equipos
 approval_expired = La solicitud caducó
 approval_expired_unanswered = La solicitud caducó sin respuesta
 approval_expires_in = Caduca en { COUNTDOWN($until) }
-approval_filed_by = A través de «{ $part }»
+approval_filed_by = Presentada por «{ $part }»
 approval_fonso_allowed = Un Fonso lo permitió
 approval_fonso_decides = Esto lo decide un Fonso. No tienes que hacer nada.
-approval_fonso_declined = Un Fonso lo rechazó
+approval_fonso_declined = Un Fonso rechazó la solicitud
 approval_gone = Esta solicitud no está disponible
 approval_gone_from = { $home ->
     [unnamed] El equipo ya no la tiene. Puede que ya se haya respondido, se haya retirado o haya caducado.
@@ -61,7 +61,7 @@ approval_withdrawn = Se retiró antes de que respondieras
 approval_worker_title = La tarea del agente auxiliar: «{ $text }»
 approval_you_allowed = Lo permitiste
 approval_you_chose = Elegiste: «{ $choice }»
-approval_you_declined = Lo rechazaste
+approval_you_declined = Rechazaste la solicitud
 cant_reach = { $home ->
     [unnamed] No se puede conectar con el equipo
    *[other] No se puede conectar con { $home }
@@ -85,9 +85,9 @@ details = Detalles
 entry_added = Añadido
 entry_changed = Modificado
 entry_removed = Quitado
-escape_keeps_running = Se sigue ejecutando después de que respondas.
+escape_keeps_running = Si lo permites, seguirá ejecutándose en segundo plano.
 escape_lookalikes = Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez».
-escape_lookalikes_always = Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez» o «Permitir siempre».
+escape_lookalikes_always = Los caracteres subrayados se pueden confundir con otros. Compruébalos antes de tocar «Ejecutar una vez» o «Permitir siempre…».
 escape_lookalikes_only = Los caracteres subrayados se pueden confundir con otros.
 escape_title = ¿Ejecutar un comando fuera del entorno aislado?
 escape_warning = Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
@@ -111,7 +111,7 @@ line_choices_gone_unnamed = { $count ->
     [one] Esta solicitud cambió mientras elegías. Una de las opciones que marcaste ya no está; las demás se conservan.
    *[other] Esta solicitud cambió mientras elegías. { $count } de las opciones que marcaste ya no están; las demás se conservan.
 }
-line_confirmation_now_needed = No se aprobó nada. Ahora esta solicitud necesita tu confirmación.
+line_confirmation_now_needed = No se aprobó nada. Ahora esta solicitud requiere que verifiques que eres tú.
 line_key_gone = { $device ->
     [android_phone] Android eliminó la clave de aprobación de este teléfono, por ejemplo porque se cambió el bloqueo de pantalla. Vuelve a configurar las aprobaciones.
    *[other] { WORDS($device, -this-device-first) } ya no puede usar su clave de aprobación. Vuelve a configurar las aprobaciones.
@@ -185,9 +185,15 @@ pick_at_least = Elige al menos { $minimum }
 pick_between = Elige entre { $minimum } y { $maximum }
 pick_exactly = Elige { $count }
 pick_first_in = Elige primero en «{ $section }».
+pick_first_known = { $what ->
+    [one_mailbox] Elige primero un buzón.
+    [some_mailboxes] Elige primero al menos un buzón.
+    [one_calendar] Elige primero un calendario.
+   *[some_calendars] Elige primero al menos un calendario.
+}
 pick_first_one = Elige primero un elemento ({ $noun }).
 pick_first_some = Elige primero al menos un elemento ({ $noun }).
-pick_more = { $count } más, solo si eliges todo.
+pick_more = { $count } más, solo si lo permites todo.
 pick_more_mailboxes = { $count ->
     [one] { $count } buzón más, solo con la cuenta entera.
     [many] { $count } de buzones más, solo con la cuenta entera.
@@ -197,12 +203,12 @@ pick_no_new = Lo que se añada a { $thing } ya no se incluirá.
 pick_no_new_mailboxes = Los buzones nuevos de { $account } ya no se incluirán.
 pick_no_new_mailboxes_nor_more = { $count ->
     [one] Los buzones nuevos de { $account } ya no se incluirán, ni tampoco el que no aparece en la lista.
-    [many] Los buzones nuevos de { $account } ya no se incluirán, ni tampoco los { $count } de buzones que no aparecen en la lista.
+    [many] Los buzones nuevos de { $account } ya no se incluirán, ni tampoco los que no aparecen en la lista ({ $count }).
    *[other] Los buzones nuevos de { $account } ya no se incluirán, ni tampoco los { $count } que no aparecen en la lista.
 }
 pick_no_new_nor_more = { $count ->
     [one] Lo que se añada a { $thing } ya no se incluirá, ni tampoco el elemento que no aparece en la lista.
-    [many] Lo que se añada a { $thing } ya no se incluirá, ni tampoco los { $count } de elementos que no aparecen en la lista.
+    [many] Lo que se añada a { $thing } ya no se incluirá, ni tampoco los elementos que no aparecen en la lista ({ $count }).
    *[other] Lo que se añada a { $thing } ya no se incluirá, ni tampoco los { $count } elementos que no aparecen en la lista.
 }
 pick_none = No elijas nada
@@ -210,36 +216,36 @@ pick_one_or_two = Elige 1 o 2
 pick_stays_out = Queda fuera si no lo marcas
 pick_too_many = Máximo que se puede marcar por separado: { $maximum }.
 pick_up_to = Elige hasta { $maximum }
-programs_ask = ¿Permitir siempre estos programas para este proyecto?
-programs_ask_worktrees = ¿Permitir siempre estos programas para este proyecto y sus demás copias de trabajo?
+programs_ask = ¿Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto?
+programs_ask_worktrees = ¿Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto y en sus demás copias de trabajo?
 programs_from_now_on = A partir de ahora
 programs_hidden = Estos programas o carpetas tienen caracteres que { WORDS($device, -this-device) } no puede mostrar, así que no se pueden permitir desde aquí.
 programs_not_plain = Estos programas o carpetas no están escritos como rutas simples, así que no se pueden permitir desde aquí.
 programs_programs = Programas
 programs_project = Proyecto
-programs_warning = Con estos programas, el Fonso puede ejecutar cualquier código con tu acceso completo, mediante las opciones de los programas o los archivos de compilación del proyecto.
+programs_warning = El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
 programs_worktrees = También en las demás copias de trabajo de este proyecto
 quick_project = En el proyecto «{ $project }»
 quoted = «{ $text }»
 request_calls_itself = La solicitud dice ser de «{ $name }».
 send_answer_again = Enviar la respuesta de nuevo
 settings_expired = Esta solicitud terminó sin respuesta
-settings_keep = Conservar los aprobados
-settings_still_wait = Los cambios siguen pendientes, y llegará una solicitud nueva para ellos.
+settings_keep = Conservar los ajustes aprobados
+settings_still_wait = Los cambios siguen pendientes. Llegará una nueva solicitud para aprobarlos.
 settings_undo = { $count ->
     [one] Deshacer el cambio
    *[other] Deshacer los cambios
 }
-sign_in_button_there = Esta tarjeta tiene el botón allí, en Alfonso.
+sign_in_button_there = En ese equipo, abre esta misma tarjeta en Alfonso para ver el botón.
 source_in = Código fuente ({ $programming_language })
 text_changed = El texto cambió. Vuelve a leerlo.
 text_not_opened = No se pudo abrir el texto.
 text_opening = Abriendo…
 text_scroll = Desplázate hasta el final para permitir
 text_shown_here = { $label } · Solo se muestra aquí
-ticks_not_read = No se pudo leer lo que permite esto. Inténtalo de nuevo.
-ticks_reading = Leyendo lo que permite esto…
-ticks_to_the_end = Desplázate hasta el final para ver lo que permites.
+ticks_not_read = No se pudo leer qué se permitiría. Inténtalo de nuevo.
+ticks_reading = Leyendo qué se permitiría…
+ticks_to_the_end = Desplázate hasta el final para ver qué se permitiría.
 try_again = Reintentar
 vault_asking = { $home ->
     [unnamed] Consultando la bóveda en el equipo…

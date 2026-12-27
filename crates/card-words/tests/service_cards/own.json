@@ -6,7 +6,7 @@
     "facts": [
       {
         "label": "Missing",
-        "value": "“Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations” and “See your presentations”"
+        "value": "“Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations” and “See your presentations”"
       },
       {
         "label": "Counts for",
@@ -14,7 +14,7 @@
       },
       {
         "label": "On that page",
-        "value": "Tick the box for each permission; Google may not do it by itself"
+        "value": "Tick the box for each permission; Google might not do it for you"
       }
     ],
     "options": [
@@ -25,7 +25,7 @@
       {
         "id": "dont_ask",
         "label": "Don't ask again",
-        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+        "detail": "\"Don't ask again\" counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin's page."
       }
     ],
     "words": {
@@ -171,7 +171,7 @@
       },
       {
         "label": "On that page",
-        "value": "Tick the box for each permission; Google may not do it by itself"
+        "value": "Tick the box for each permission; Google might not do it for you"
       }
     ],
     "options": [
@@ -182,7 +182,7 @@
       {
         "id": "dont_ask",
         "label": "Don't ask again",
-        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+        "detail": "\"Don't ask again\" counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin's page."
       }
     ],
     "words": {
@@ -334,7 +334,7 @@
       },
       {
         "label": "On that page",
-        "value": "Choose “Allow”"
+        "value": "Confirm it there"
       }
     ],
     "options": [
@@ -345,7 +345,7 @@
       {
         "id": "dont_ask",
         "label": "Don't ask again",
-        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+        "detail": "\"Don't ask again\" counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin's page."
       }
     ],
     "words": {
@@ -492,7 +492,7 @@
       },
       {
         "label": "On that page",
-        "value": "Choose “Allow”"
+        "value": "Confirm it there"
       }
     ],
     "options": [
@@ -503,7 +503,7 @@
       {
         "id": "dont_ask",
         "label": "Don't ask again",
-        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+        "detail": "\"Don't ask again\" counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin's page."
       }
     ],
     "words": {
@@ -651,7 +651,7 @@
       },
       {
         "label": "On that page",
-        "value": "Tick the missing permission; Cedar may not do it by itself"
+        "value": "Tick the missing permission; Cedar might not do it for you"
       },
       {
         "label": "Also waiting",
@@ -670,7 +670,7 @@
       {
         "id": "dont_ask",
         "label": "Don't ask again",
-        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+        "detail": "\"Don't ask again\" counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin's page."
       }
     ],
     "words": {
@@ -814,7 +814,7 @@
   "tool-changes-on-this-computer": {
     "kind": "consent",
     "title": "Create issue on Linear",
-    "prompt": "Allow Create issue to run once on Linear with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Linear.",
+    "prompt": "Allow Create issue to run once on Linear with what is shown here? Something that looks like a password or key will be sent. It's only hidden here. This tool changes data in Linear.",
     "facts": [
       {
         "label": "Action",
@@ -832,7 +832,7 @@
       },
       {
         "id": "always_action",
-        "label": "Always allow Birch to do this on this computer"
+        "label": "Always allow Birch to use this tool on this computer"
       },
       {
         "id": "deny",
@@ -954,7 +954,7 @@
       },
       {
         "id": "always_exact",
-        "label": "Always allow emails to fir@example.com"
+        "label": "Always allow Birch to email fir@example.com"
       },
       {
         "id": "deny",
@@ -1000,6 +1000,94 @@
           "label": {
             "code": "always_allow_emails",
             "values": {
+              "address": "fir@example.com",
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              }
+            }
+          }
+        },
+        "deny": {
+          "label": {
+            "code": "do_not_send"
+          }
+        }
+      },
+      "transient_preview": {
+        "label": {
+          "code": "email"
+        }
+      }
+    },
+    "transient_preview": {
+      "label": "Email",
+      "text": "To: fir@example.com\nSubject: Flowers"
+    }
+  },
+  "email-everywhere-without-a-name": {
+    "kind": "consent",
+    "title": "Send email with Gmail",
+    "prompt": "Send this email with Gmail?",
+    "facts": [
+      {
+        "label": "Signature",
+        "value": "None added"
+      }
+    ],
+    "options": [
+      {
+        "id": "approve",
+        "label": "Send"
+      },
+      {
+        "id": "always_exact",
+        "label": "Always allow this Fonso to email fir@example.com"
+      },
+      {
+        "id": "deny",
+        "label": "Don't send"
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "send_email_with",
+        "values": {
+          "plugin": {
+            "id": "@example/gmail",
+            "name": "Gmail"
+          }
+        }
+      },
+      "prompt": {
+        "code": "send_this_email_with",
+        "values": {
+          "plugin": {
+            "id": "@example/gmail",
+            "name": "Gmail"
+          }
+        }
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "signature"
+          },
+          "value": {
+            "code": "none_added"
+          }
+        }
+      ],
+      "options": {
+        "approve": {
+          "label": {
+            "code": "send"
+          }
+        },
+        "always_exact": {
+          "label": {
+            "code": "always_allow_this_fonsos_emails",
+            "values": {
               "address": "fir@example.com"
             }
           }
@@ -1024,7 +1112,7 @@
   "install-several-kinds": {
     "kind": "consent",
     "title": "Install five plugins",
-    "prompt": "Cedar\nCedar: already installed, unchanged.\nFonsos that already use it keep their access.\n\nFir\nAdds no service connection.\nThe skill \"Letters\" includes script files. Nothing runs them by itself.\n\nMaple\nCalls: mcp_remote · maple.example.com\nSign-in: oauth\nSign-in access: “Read your email” and “See your tasks”\nIts tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: Create draft and Add label.\n\nAda\nCalls: mcp_remote · ada.example.com\nSign-in: api_key\nSign-in access: events:read and events:write\n\nWillow\nCalls: mcp_remote · willow.example.com\nSign-in: none\nThese skills include script files: Letters and Invoices. Nothing runs them by itself.",
+    "prompt": "Cedar\nCedar: already installed, unchanged.\nFonsos that already use it keep their access.\n\nFir\nAdds no service connection.\nThe skill \"Letters\" includes script files. They don't run by themselves, but a Fonso can run them.\n\nMaple\nConnects to maple.example.com\nYou sign in on the service's own page\nSign-in access: “Read your email” and “See your tasks”\nIts tools are listed after you connect. Tools that change data ask you first. If the service says that they don't delete or overwrite anything, these don't ask: Create draft and Add label.\n\nAda\nConnects to ada.example.com\nNeeds an API key of yours\nSign-in access: events:read and events:write\n\nWillow\nConnects to willow.example.com\nNeeds no sign-in\nThese skills include script files: Letters and Invoices. They don't run by themselves, but a Fonso can run them.",
     "facts": [],
     "options": [
       {

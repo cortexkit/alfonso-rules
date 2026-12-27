@@ -2,16 +2,16 @@
 
 Cedar needs permission at Google
 
-You signed in at Google, but this isn’t ticked there yet: “See and download all your stored files” and “Read your email”. Birch wants to use “Read events” in Cedar. You decide on Google’s own page, and only there a permission is added.
+You signed in at Google, but this isn’t ticked there yet: “See and download all your Google Drive files” and “Read your email”. Birch wants to use “Read events” in Cedar. You decide on Google’s own page, and only there a permission is added.
 
-    Missing | “See and download all your stored files” and “Read your email”
+    Missing | “See and download all your Google Drive files” and “Read your email”
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the box for each permission; Google may not do it by itself
+    On that page | Tick the box for each permission; Google might not do it for you
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-hosted-before-sign-in
@@ -20,14 +20,14 @@ Cedar needs permission at Google
 
 Birch wants to use “Read events” in Cedar. Your Google sign-in doesn’t allow that yet. You decide on Google’s own page, and only there a permission is added.
 
-    Missing | “See and download all your stored files” and “Read your email”
+    Missing | “See and download all your Google Drive files” and “Read your email”
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the box for each permission; Google may not do it by itself
+    On that page | Tick the box for each permission; Google might not do it for you
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-mcp
@@ -39,12 +39,12 @@ Birch wants to use “Read events” in Cedar. The sign-in doesn’t allow that 
     Missing | events:read
         events:write
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the 2 missing permissions; Cedar may not do it by itself
+    On that page | Tick the 2 missing permissions; Cedar might not do it for you
 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-mcp-missing
@@ -56,12 +56,12 @@ You signed in at Cedar, but this isn’t ticked there yet: events:read and event
     Missing | events:read
         events:write
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the 2 missing permissions; Cedar may not do it by itself
+    On that page | Tick the 2 missing permissions; Cedar might not do it for you
 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-mcp-overflow
@@ -103,12 +103,12 @@ Birch wants to use “Read events” in Cedar. The sign-in doesn’t allow that 
         s30
         and 4 more
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the 35 missing permissions; Cedar may not do it by itself
+    On that page | Tick the 35 missing permissions; Cedar might not do it for you
 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-mcp-tools
@@ -126,7 +126,7 @@ You signed in at Cedar, but this isn’t ticked there yet: events:read, events:w
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-no-asker
@@ -142,7 +142,7 @@ You signed in at Cedar, but this isn’t ticked there yet: Read calendar. A Fons
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-one-tool
@@ -159,7 +159,7 @@ You signed in at Cedar, but this isn’t ticked there yet: Read calendar. Birch 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-slack
@@ -170,12 +170,12 @@ You signed in at Slack, but this isn’t allowed there yet: “Send messages as 
 
     Missing | “Send messages as you”
     Counts for | Every Fonso that may use Slack
-    On that page | Choose “Allow”
+    On that page | Confirm it there
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-waiting
@@ -192,7 +192,7 @@ You signed in at Cedar, but this isn’t ticked there yet: Read calendar. Birch 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === email-lasting
@@ -207,7 +207,7 @@ Send this email with Cedar?
         Characters that can’t be seen are shown as codes, such as \u202e.
 
 [ Send ]
-[ Always allow emails to birch@example.com on this computer ]
+[ Always allow this Fonso to email birch@example.com on this computer ]
 [ Don’t send ]
 
 
@@ -230,17 +230,17 @@ Send this email with Cedar?
 
 Read events on Cedar
 
-Allow Read events to run once on Cedar? Its arguments are too long to show in full. Something that looks like a password or key is hidden here, but will be sent. It can delete or overwrite data in Cedar and may not be undoable. Cedar asks for your confirmation before it answers this.
+Allow Read events to run once on Cedar? Not everything that will be sent is shown here, because it’s too long. Something that looks like a password or key will be sent. It’s only hidden here. This tool can delete or overwrite data in Cedar. That can’t always be undone. Cedar asks for your confirmation before it answers this.
 
     Action | use “Cedar” for Read events
     Effect | Can delete data
 
     Read events in Cedar
-        Showing the first 82 KB of 82 KB
+        Not everything is shown here, only the first 82 KB of 83 KB. All of it is sent.
         Characters that can’t be seen are shown as codes, such as \u202e.
 
 [ Allow once ]
-[ Always allow Birch to do this ]
+[ Always allow Birch to use this tool ]
 [ Don’t allow ]
 
 
@@ -248,13 +248,13 @@ Allow Read events to run once on Cedar? Its arguments are too long to show in fu
 
 Read events on Cedar
 
-Allow Read events to run once on Cedar with the arguments shown? It reads data from Cedar and changes nothing.
+Allow Read events to run once on Cedar with what is shown here? This tool reads data from Cedar and changes nothing.
 
     Action | use “Cedar” for Read events
     Effect | Reads only
 
     What it sends
-        (no arguments)
+        (nothing is sent)
 
 [ Allow once ]
 [ Don’t allow ]
@@ -264,7 +264,7 @@ Allow Read events to run once on Cedar with the arguments shown? It reads data f
 
 Read events on Cedar
 
-Allow Read events to run once on Cedar with the arguments shown? It changes data in Cedar.
+Allow Read events to run once on Cedar with what is shown here? This tool changes data in Cedar.
 
     Action | use “Cedar” for Read events
     Effect | Changes data
@@ -272,8 +272,8 @@ Allow Read events to run once on Cedar with the arguments shown? It changes data
     Will send
 
 [ Allow once ]
-[ Always allow this Fonso to do this ]
-    Always allow this Fonso to do this on this computer
+[ Always allow this Fonso to use this tool ]
+    Always allow this Fonso to use this tool on this computer
 [ Don’t allow ]
 
 
@@ -282,19 +282,19 @@ Allow Read events to run once on Cedar with the arguments shown? It changes data
 Birch
 
 Birch
-Calls: mcp_remote · birch.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+Connects to birch.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
 
 Cedar
-Calls: mcp_remote · cedar.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: Create draft.
+Connects to cedar.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Tools that change data ask you first. If the service says that they don’t delete or overwrite anything, these don’t ask: Create draft.
 
 Fir
-Calls: mcp_remote · fir.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+Connects to fir.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
 
 
     Which Fonsos may use Cedar and Fir?
@@ -311,19 +311,19 @@ Its tools are listed after you connect. Each one asks you first unless the servi
 Birch
 
 Birch
-Calls: mcp_remote · birch.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+Connects to birch.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
 
 Cedar
-Calls: mcp_remote · cedar.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: Create draft.
+Connects to cedar.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Tools that change data ask you first. If the service says that they don’t delete or overwrite anything, these don’t ask: Create draft.
 
 Fir
-Calls: mcp_remote · fir.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+Connects to fir.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
 
 
 [ Not now ]
@@ -334,9 +334,9 @@ Its tools are listed after you connect. Each one asks you first unless the servi
 Birch
 
 Birch
-Calls: mcp_remote · birch.example.com
-Sign-in: oauth (mcp)
-Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+Connects to birch.example.com
+You sign in on the service’s own page
+Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
 
 
     Which Fonsos may use Birch after this update? Access ends for anyone not picked.
@@ -351,14 +351,14 @@ Cedar needs permission at Google
 
 You signed in at Google, but this isn’t ticked there yet: “Create, see, edit, and delete files you use with this app”. Birch wants to use “Look it up” in Cedar. You decide on Google’s own page, and only there a permission is added.
 
-    Missing | “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations” and “See your presentations”
+    Missing | “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations” and “See your presentations”
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the box for each permission; Google may not do it by itself
+    On that page | Tick the box for each permission; Google might not do it for you
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === permissions-calendar-and-chat
@@ -369,12 +369,12 @@ You signed in at Google, but this isn’t ticked there yet: “See when you’re
 
     Missing | “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages”, “Read your chat messages and see reactions”, “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory” and “See your personal and public profile information”
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the box for each permission; Google may not do it by itself
+    On that page | Tick the box for each permission; Google might not do it for you
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === permissions-slack-messages
@@ -385,12 +385,12 @@ You signed in at Slack, but this isn’t allowed there yet: “Create, edit, and
 
     Missing | “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels”, “See details of your private channels”, “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access” and “Create, edit, and delete lists as you”
     Counts for | Every Fonso that may use Slack
-    On that page | Choose “Allow”
+    On that page | Confirm it there
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === permissions-slack-people
@@ -401,12 +401,12 @@ You signed in at Slack, but this isn’t allowed there yet: “See details of yo
 
     Missing | “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace”, “See your to-dos”, “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”
     Counts for | Every Fonso that may use Slack
-    On that page | Choose “Allow”
+    On that page | Confirm it there
 
 [ Add permission… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === access-one-missing
@@ -418,21 +418,21 @@ Birch wants to use “Read events” in Cedar. The sign-in doesn’t allow that 
     Missing | events:read
         and 1 more
     Counts for | Every Fonso that may use Cedar
-    On that page | Tick the missing permission; Cedar may not do it by itself
+    On that page | Tick the missing permission; Cedar might not do it for you
     Also waiting | 3 Fonsos
     Also waiting | Ada, Fir and 3 more
 
 [ Add access… ]
 [ Not now ]
 [ Don’t ask again ]
-    “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+    “Don’t ask again” counts for every Fonso. No Fonso sees the tools that need this then, until you turn asking on again on the plugin’s page.
 
 
 === tool-changes-on-this-computer
 
 Create issue on Linear
 
-Allow Create issue to run once on Linear with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Linear.
+Allow Create issue to run once on Linear with what is shown here? Something that looks like a password or key will be sent. It’s only hidden here. This tool changes data in Linear.
 
     Action | use “Linear” for Create issue
     Effect | Changes data
@@ -440,7 +440,7 @@ Allow Create issue to run once on Linear with the arguments shown? Something tha
     Will send
 
 [ Allow once ]
-[ Always allow Birch to do this on this computer ]
+[ Always allow Birch to use this tool on this computer ]
 [ Don’t allow ]
 
 
@@ -455,7 +455,22 @@ Send this email with Gmail?
     Email
 
 [ Send ]
-[ Always allow emails to fir@example.com ]
+[ Always allow Birch to email fir@example.com ]
+[ Don’t send ]
+
+
+=== email-everywhere-without-a-name
+
+Send email with Gmail
+
+Send this email with Gmail?
+
+    Signature | None added
+
+    Email
+
+[ Send ]
+[ Always allow this Fonso to email fir@example.com ]
 [ Don’t send ]
 
 
@@ -469,23 +484,23 @@ Fonsos that already use it keep their access.
 
 Fir
 Adds no service connection.
-The skill “Letters” includes script files. Nothing runs them by itself.
+The skill “Letters” includes script files. They don’t run by themselves, but a Fonso can run them.
 
 Maple
-Calls: mcp_remote · maple.example.com
-Sign-in: oauth
+Connects to maple.example.com
+You sign in on the service’s own page
 Sign-in access: “Read your email” and “See your tasks”
-Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: Create draft and Add label.
+Its tools are listed after you connect. Tools that change data ask you first. If the service says that they don’t delete or overwrite anything, these don’t ask: Create draft and Add label.
 
 Ada
-Calls: mcp_remote · ada.example.com
-Sign-in: api_key
+Connects to ada.example.com
+Needs an API key of yours
 Sign-in access: events:read and events:write
 
 Willow
-Calls: mcp_remote · willow.example.com
-Sign-in: none
-These skills include script files: Letters and Invoices. Nothing runs them by itself.
+Connects to willow.example.com
+Needs no sign-in
+These skills include script files: Letters and Invoices. They don’t run by themselves, but a Fonso can run them.
 
 
     Give more Fonsos access to Cedar?

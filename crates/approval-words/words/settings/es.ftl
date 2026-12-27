@@ -265,7 +265,7 @@ effect_waits_start = { $module ->
     [wernicke] «{ -chat-bots }» no está en marcha, así que esto no se aplica hasta que se inicie.
 }
 file_adopts = Se acepta este archivo tal como se modificó a mano
-file_gone = Se acepta que este archivo ya no esté
+file_gone = Se acepta que este archivo ya no está
 file_writes = Se modifica este archivo
 folders_projects = Proyectos
 policy_file = { $module ->
@@ -494,8 +494,8 @@ settings_files = Archivos de ajustes
 settings_hidden = un valor oculto
 settings_hidden_other = un valor oculto distinto
 settings_hidden_same = el mismo valor oculto
-settings_hidden_unknown = oculto, no se sabe si cambia
-settings_keep_note = Si conservas los aprobados, el archivo se queda como está y sus valores nuevos no tienen efecto.
+settings_hidden_unknown = oculto, no se sabe si es distinto del anterior
+settings_keep_note = Si conservas los ajustes aprobados, el archivo se queda como está y sus valores nuevos no tienen efecto.
 settings_loosens = Debilita una protección
 settings_no = desactivado
 settings_not_set = sin definir

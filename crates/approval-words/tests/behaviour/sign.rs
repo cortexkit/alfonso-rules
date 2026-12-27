@@ -145,7 +145,7 @@ fn sign_permission_facts() {
             Reach::ThisComputer,
         ),
     );
-    assert_eq!(app_title(&kept), "Keep these permissions?");
+    assert_eq!(app_title(&kept), "Keep this permission?");
     assert_eq!(text(&kept.line), "Tally · Until <at 42000> · on studio");
     assert!(kept.line.pieces.contains(&Piece::Time {
         at: 42_000,

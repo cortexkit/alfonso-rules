@@ -11,7 +11,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 Programs section: From now on
@@ -32,7 +32,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -61,7 +61,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -79,7 +79,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -98,7 +98,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -119,7 +119,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
@@ -133,7 +133,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -155,7 +155,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
@@ -170,7 +170,7 @@ Command:   printf '%s\n' 'Garden inventory'
 Folder: /example/orchard
 Shell: /example/bin/sh
 Service's note: AFT couldn't read every part of this command, so it may use files that aren't shown here.
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -190,7 +190,7 @@ Command:   printf '%s\n' 'Garden inventory'
 Folder: /example/orchard
 Shell: /example/bin/sh
 Service's note: AFT couldn't read every part of this command, so it may use files that aren't shown here.
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
@@ -212,7 +212,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
@@ -228,7 +228,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
@@ -244,7 +244,7 @@ Command:   printf '%s\n' 'Garden inventory'
 	printf '%s\n' 'End of example'␣␣
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: Keeps running after you answer.
+Continues: If allowed, it keeps running in the background.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>

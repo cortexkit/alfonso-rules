@@ -661,8 +661,9 @@ also_waiting (label)
     all: 也在等待
 
 always_allow_emails (button)
-    all: 始终允许在这台电脑上向 model.json 发送邮件
-    without where: 始终允许向 model.json 发送邮件
+    all: 始终允许 f1 在这台电脑上向 model.json 发送邮件
+    fonso without a name: 始终允许 f2 在这台电脑上向 model.json 发送邮件
+    without where: 始终允许 f1 向 model.json 发送邮件
 
 always_allow_this (button)
     all: 始终允许 f1 在这台电脑上使用这个工具
@@ -673,6 +674,10 @@ always_allow_this_fonso (button)
     all: 始终允许这个 Fonso 在这台电脑上使用这个工具
     without where: 始终允许这个 Fonso 使用这个工具
 
+always_allow_this_fonsos_emails (button)
+    all: 始终允许这个 Fonso 在这台电脑上向 model.json 发送邮件
+    without where: 始终允许这个 Fonso 向 model.json 发送邮件
+
 and_more (value)
     all: 以及另外 2 项
     count 0: 以及另外 0 项
@@ -681,16 +686,16 @@ and_more (value)
     count 1000000: 以及另外 1000000 项
 
 calls_service (label)
-    all: 连接到：mcp_remote · model.json
+    all: 连接到 model.json
 
 can_delete_data (sentence)
-    all: 这个工具可能会删除或覆盖 Bike Rides 中的数据，而且这些更改可能无法撤销。
+    all: 这个工具可能会删除或覆盖 Bike Rides 中的数据。这些更改不一定能撤销。
 
 changes_data (sentence)
     all: 这个工具会更改 Bike Rides 中的数据。
 
 choose_allow (value)
-    all: 请选择“允许”
+    all: 请在那里确认
 
 counts_for (label)
     all: 适用于
@@ -760,7 +765,7 @@ on_that_page (label)
     all: 在那个页面上
 
 preview_is_cut (sentence)
-    all: 这里没有显示全部内容，只显示了前 5 MB，总共 5 MB
+    all: 这里没有显示全部内容，只显示了前 5 MB，总共 5 MB。全部内容都会发送。
 
 reads_only (sentence)
     all: 这个工具只读取 Bike Rides 中的数据，不会更改任何内容。
@@ -812,11 +817,10 @@ sign_in_access_names (label)
 sign_in_lacks_it (sentence)
     all: 目前的登录还不允许这样做。
 
-sign_in_with (label)
-    all: 登录：OAuth（model.json）
-    how api_key: 登录：API 密钥
-    how none: 登录：不需要
-    without profile: 登录：OAuth
+sign_in_with (sentence)
+    all: 你需要在服务自己的页面上登录
+    how api_key: 需要你的 API 密钥
+    how none: 不需要登录
 
 signature (label)
     all: 签名
@@ -838,15 +842,15 @@ signed_in_without_permissions (sentence)
     permissions cut: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”以及另外 1 个。
 
 skill_has_scripts (sentence)
-    all: 技能“model.json”包含脚本文件。不会自动运行这些脚本。
+    all: 技能“model.json”包含脚本文件。这些脚本不会自动运行，但 Fonso 可以运行它们。
 
 skills_have_scripts (sentence)
-    all: 以下技能包含脚本文件：a.txt、b.txt 和 c.txt。不会自动运行这些脚本。
-    skills 1 of 1: 以下技能包含脚本文件：a.txt。不会自动运行这些脚本。
-    skills 2 of 2: 以下技能包含脚本文件：a.txt 和 b.txt。不会自动运行这些脚本。
-    skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。不会自动运行这些脚本。
-    skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。不会自动运行这些脚本。
-    skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。不会自动运行这些脚本。
+    all: 以下技能包含脚本文件：a.txt、b.txt 和 c.txt。这些脚本不会自动运行，但 Fonso 可以运行它们。
+    skills 1 of 1: 以下技能包含脚本文件：a.txt。这些脚本不会自动运行，但 Fonso 可以运行它们。
+    skills 2 of 2: 以下技能包含脚本文件：a.txt 和 b.txt。这些脚本不会自动运行，但 Fonso 可以运行它们。
+    skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。这些脚本不会自动运行，但 Fonso 可以运行它们。
+    skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。这些脚本不会自动运行，但 Fonso 可以运行它们。
+    skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。这些脚本不会自动运行，但 Fonso 可以运行它们。
 
 tick_again (value)
     all: 请勾选“model.json”，并重新勾选你以前允许过的内容。页面可能没有记住它们。

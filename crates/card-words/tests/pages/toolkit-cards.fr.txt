@@ -1,0 +1,246 @@
+=== git-fetch
+
+Autoriser le téléchargement avec Git ?
+
+Autoriser Git à télécharger des données depuis git.example.com/cedar/orchard avec votre session enregistrée ?
+
+git.example.com/cedar/orchard
+
+    Fonctionnement | Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à git.example.com.
+    Commande | git fetch origin
+    Dossier | /example/orchard
+    Selon le Fonso | Get the newest harvest list.
+
+[ Autoriser une fois ]
+[ Autoriser pendant une heure ]
+[ Autoriser pour cette discussion ]
+[ Refuser ]
+
+
+=== git-push
+
+Autoriser l’envoi de modifications avec Git ?
+
+Autoriser Git à envoyer des modifications vers git.example.com/cedar/orchard avec votre session enregistrée ?
+
+git.example.com/cedar/orchard
+
+    Fonctionnement | Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à git.example.com.
+    Commande | git push origin main
+    Dossier | /example/orchard
+    Selon le Fonso | Bring the harvest list up to date.
+
+[ Autoriser une fois ]
+[ Autoriser pendant 8 heures ]
+[ Autoriser pour cette discussion ]
+[ Refuser ]
+
+
+=== ssh-login
+
+Autoriser la connexion par SSH ?
+
+Se connecter à willow@build.example.com avec votre clé SSH ?
+
+willow@build.example.com
+
+    Ce que cela permet | Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur build.example.com sous le compte willow.
+    Commande | ssh willow@build.example.com
+    Dossier | /example/orchard
+
+[ Autoriser une fois ]
+[ Autoriser pendant une heure ]
+[ Autoriser pour cette discussion ]
+[ Refuser ]
+
+
+=== ssh-passphrase
+
+Saisir le mot de passe de la clé SSH /example/keys/id_orchard pour se connecter à willow@build.example.com ?
+
+« Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Le programme SSH ne voit jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur build.example.com sous le compte willow.
+
+willow@build.example.com
+
+    Commande | ssh willow@build.example.com
+    Dossier | /example/orchard
+    Mot de passe de la clé SSH /example/keys/id_orchard | ________
+
+[ Envoyer ]
+[ Refuser ]
+
+
+=== sudo-undoable-yes
+
+Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
+
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+
+studio
+
+    Commande | sudo systemctl stop press
+    Dossier | /example/orchard
+    Selon le Fonso | Stop the old press before the update.
+    Résultat attendu par le Fonso | The press stops and can be started again.
+    Selon le Fonso, cette action peut-elle être annulée ? | Oui
+    Mot de passe du compte willow sur studio | ________
+
+[ Envoyer ]
+[ Refuser ]
+
+
+=== sudo-undoable-no
+
+Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
+
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+
+studio
+
+    Commande | sudo rm -r /example/old-press
+    Dossier | /example/orchard
+    Selon le Fonso | Free the space of the old press.
+    Résultat attendu par le Fonso | The folder of the old press is gone.
+    Selon le Fonso, cette action peut-elle être annulée ? | Non
+    Mot de passe du compte willow sur studio | ________
+
+[ Envoyer ]
+[ Refuser ]
+
+
+=== sudo-undoable-unknown
+
+Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
+
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+
+studio
+
+    Commande | sudo ./install.sh
+    Dossier | /example/orchard
+    Selon le Fonso | Install the new press.
+    Résultat attendu par le Fonso | The new press starts with the computer.
+    Selon le Fonso, cette action peut-elle être annulée ? | Le Fonso ne le sait pas
+    Mot de passe du compte willow sur studio | ________
+
+[ Envoyer ]
+[ Refuser ]
+
+
+=== read-one-file
+
+Autorisation pour un Fonso
+
+Cedar veut lire /example/orchard/plan.md
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+    Raison | S’applique uniquement à la lecture de ce fichier.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire plan.md ]
+[ Ne pas autoriser ]
+
+
+=== read-a-folder
+
+Autorisation pour un Fonso
+
+Cedar veut lire /example/orchard
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | S’applique à la lecture de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== read-from-another-computer
+
+Autorisation pour un Fonso
+
+Juniper veut lire /example/orchard
+
+    Action | Lire des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | Juniper sur attic veut lire des fichiers dans /example/orchard.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== write-one-file
+
+Autorisation pour un Fonso
+
+Cedar veut modifier /example/orchard/plan.md
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard/plan.md
+    Raison | S’applique uniquement à la lecture et à la modification de ce fichier.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier plan.md ]
+[ Ne pas autoriser ]
+
+
+=== write-a-folder
+
+Autorisation pour un Fonso
+
+Cedar veut modifier /example/orchard
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | S’applique à la lecture et à la modification de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== write-from-another-computer
+
+Autorisation pour un Fonso
+
+Juniper veut modifier /example/orchard
+
+    Action | Modifier des fichiers
+    Fichiers et dossiers | /example/orchard
+    Raison | Juniper sur attic veut lire et modifier des fichiers dans /example/orchard.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : modifier tout ce qui est dans orchard ]
+[ Ne pas autoriser ]
+
+
+=== run-a-command
+
+Autorisation pour un Fonso
+
+Cedar veut exécuter cette commande : ls
+
+    Action | Exécuter une commande
+    Dossier | /example/orchard
+    Commande | ls
+    Raison | Cette commande nécessite votre autorisation.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : exécuter cette commande ]
+[ Ne pas autoriser ]
+
+
+=== macos-folder
+
+Autorisation macOS
+
+Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orchard
+
+    Dossier | /example/orchard
+    Raison | Dans « Réglages Système » → « Confidentialité et sécurité » → « Fichiers et dossiers », autorisez Cedar Sync à accéder à ce dossier, puis réessayez.
+
+
+

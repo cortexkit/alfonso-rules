@@ -661,8 +661,9 @@ also_waiting (label)
     all: Ebenfalls wartend
 
 always_allow_emails (button)
-    all: E-Mails an model.json auf diesem Computer immer erlauben
-    without where: E-Mails an model.json immer erlauben
+    all: f1 immer erlauben, auf diesem Computer E-Mails an model.json zu senden
+    fonso without a name: f2 immer erlauben, auf diesem Computer E-Mails an model.json zu senden
+    without where: f1 immer erlauben, E-Mails an model.json zu senden
 
 always_allow_this (button)
     all: f1 immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
@@ -673,6 +674,10 @@ always_allow_this_fonso (button)
     all: Diesem Fonso immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
     without where: Diesem Fonso immer erlauben, dieses Werkzeug zu verwenden
 
+always_allow_this_fonsos_emails (button)
+    all: Diesem Fonso immer erlauben, auf diesem Computer E-Mails an model.json zu senden
+    without where: Diesem Fonso immer erlauben, E-Mails an model.json zu senden
+
 and_more (value)
     all: und noch 2
     count 0: und noch 0
@@ -681,16 +686,16 @@ and_more (value)
     count 1000000: und noch 1000000
 
 calls_service (label)
-    all: Verbindet sich mit: mcp_remote · model.json
+    all: Verbindet sich mit model.json
 
 can_delete_data (sentence)
-    all: Das Werkzeug kann Daten in Bike Rides löschen oder überschreiben. Das lässt sich vielleicht nicht rückgängig machen.
+    all: Das Werkzeug kann Daten in Bike Rides löschen oder überschreiben. Das lässt sich nicht immer rückgängig machen.
 
 changes_data (sentence)
     all: Das Werkzeug ändert Daten in Bike Rides.
 
 choose_allow (value)
-    all: Wähle „Erlauben“
+    all: Bestätige es dort
 
 counts_for (label)
     all: Gilt für
@@ -760,7 +765,7 @@ on_that_page (label)
     all: Auf der Seite dort
 
 preview_is_cut (sentence)
-    all: Hier ist nicht alles zu sehen, nur die ersten 5 MB von 5 MB
+    all: Hier ist nicht alles zu sehen, nur die ersten 5 MB von 5 MB. Gesendet wird alles.
 
 reads_only (sentence)
     all: Das Werkzeug liest nur Daten aus Bike Rides und ändert nichts.
@@ -778,7 +783,7 @@ send_this_email_with (sentence)
     all: Diese E-Mail mit Bike Rides senden?
 
 sends_nothing (sentence)
-    all: (es werden keine Angaben gesendet)
+    all: (es wird nichts gesendet)
 
 server_tools_ask_first (sentence)
     all: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
@@ -812,11 +817,10 @@ sign_in_access_names (label)
 sign_in_lacks_it (sentence)
     all: Die Anmeldung erlaubt das noch nicht.
 
-sign_in_with (label)
-    all: Anmeldung: OAuth (model.json)
-    how api_key: Anmeldung: API-Schlüssel
-    how none: Anmeldung: nicht nötig
-    without profile: Anmeldung: OAuth
+sign_in_with (sentence)
+    all: Du meldest dich auf der eigenen Seite des Dienstes an
+    how api_key: Braucht einen API-Schlüssel von dir
+    how none: Braucht keine Anmeldung
 
 signature (label)
     all: Signatur
@@ -838,15 +842,15 @@ signed_in_without_permissions (sentence)
     permissions cut: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1.
 
 skill_has_scripts (sentence)
-    all: Der Skill „model.json“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
+    all: Der Skill „model.json“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
 
 skills_have_scripts (sentence)
-    all: Diese Skills enthalten Skriptdateien: a.txt, b.txt und c.txt. Sie werden nicht von selbst ausgeführt.
-    skills 1 of 1: Diese Skills enthalten Skriptdateien: a.txt. Sie werden nicht von selbst ausgeführt.
-    skills 2 of 2: Diese Skills enthalten Skriptdateien: a.txt und b.txt. Sie werden nicht von selbst ausgeführt.
-    skills 2 of 3: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1. Sie werden nicht von selbst ausgeführt.
-    skills 2 of 7: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 5. Sie werden nicht von selbst ausgeführt.
-    skills 2 of 1000002: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1000000. Sie werden nicht von selbst ausgeführt.
+    all: Diese Skills enthalten Skriptdateien: a.txt, b.txt und c.txt. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+    skills 1 of 1: Diese Skills enthalten Skriptdateien: a.txt. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+    skills 2 of 2: Diese Skills enthalten Skriptdateien: a.txt und b.txt. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+    skills 2 of 3: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+    skills 2 of 7: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 5. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+    skills 2 of 1000002: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1000000. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
 
 tick_again (value)
     all: Setz das Häkchen bei „model.json“ und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.

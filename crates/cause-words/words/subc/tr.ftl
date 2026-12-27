@@ -175,19 +175,19 @@ ask_change_level = { $from ->
            *[other] İsteyen program: “{ $program }”.
         }
     }
-ask_control_parts = en çok 30 dakika { -cortexkit } bölümlerini durdurma, başlatma ve değiştirme izni vermek. { $who ->
+ask_control_parts = en çok 30 dk { -cortexkit } bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. { $who ->
         [alfonso] İsteyen: Alfonso
-        [unknown] Dikkat: bilinmeyen program
+        [unknown] Bilinmeyen program!
        *[program] { $program ->
-            [missing] Dikkat: bilinmeyen program
+            [missing] Bilinmeyen program!
            *[other] İsteyen program: “{ $program }”
         }
     }
-    .alone = En çok 30 dakika { -cortexkit } bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? { $who ->
+    .alone = En çok 30 dk { -cortexkit } bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? { $who ->
         [alfonso] İsteyen: Alfonso.
-        [unknown] Dikkat: bilinmeyen program.
+        [unknown] Bilinmeyen program!
        *[program] { $program ->
-            [missing] Dikkat: bilinmeyen program.
+            [missing] Bilinmeyen program!
            *[other] İsteyen program: “{ $program }”.
         }
     }
@@ -333,19 +333,19 @@ ask_repair_parts = { $parts ->
            *[other] İsteyen program: “{ $program }”.
         }
     }
-ask_rescan = { -cortexkit } hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. { $who ->
+ask_rescan = { -cortexkit } hizmetinin ayar dosyasını onayladığınız andaki hâliyle geçerli kılmak. { $who ->
         [alfonso] İsteyen: Alfonso
-        [unknown] Dikkat: Bilinmeyen bir program istiyor
+        [unknown] Dikkat: bilinmeyen program
        *[program] { $program ->
-            [missing] Dikkat: Bilinmeyen bir program istiyor
+            [missing] Dikkat: bilinmeyen program
            *[other] İsteyen program: “{ $program }”
         }
     }
-    .alone = { -cortexkit } hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? { $who ->
+    .alone = { -cortexkit } hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? { $who ->
         [alfonso] İsteyen: Alfonso.
-        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+        [unknown] Dikkat: bilinmeyen program.
        *[program] { $program ->
-            [missing] Dikkat: Bilinmeyen bir program istiyor.
+            [missing] Dikkat: bilinmeyen program.
            *[other] İsteyen program: “{ $program }”.
         }
     }

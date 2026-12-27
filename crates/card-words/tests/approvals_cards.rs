@@ -26,7 +26,8 @@ fn sandbox(file: &str, case: &str) -> Value {
     json_at(&format!("fixtures/sandbox-escape-v1.5/{file}.json"))[case]["reply"]["result"].take()
 }
 
-/// The recorded cards, and beside them those of the recording of commands outside the sandbox.
+/// The recorded cards of version 0.89.0, and beside them those of the recording of commands outside the sandbox. They stay on people's
+/// devices for a long time.
 fn recorded() -> Vec<(String, Value)> {
     let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/approvals-cards-v1");
     let mut names: Vec<String> = fs::read_dir(folder)
@@ -56,6 +57,97 @@ fn recorded() -> Vec<(String, Value)> {
     ] {
         cards.push((format!("sandbox-{file}-{case}"), sandbox(file, case)));
     }
+    cards
+}
+
+/// The recordings of version 0.90.0 that have words.
+const NEWER: [&str; 6] = [
+    "card-words-v1.1",
+    "phone-ordinary-cards-v1.7",
+    "sandbox-escape-desktop-v1.4",
+    "sandbox-escape-v1.6",
+    "sandbox-escape-worker-title-v1.1",
+    "session-cards-v1.5",
+];
+
+/// All cards with words that Approvals wrote itself in those recordings, each called by its place. The same recording has cards of other
+/// modules, too.
+fn recorded_newer() -> Vec<(String, Value)> {
+    fn cards(value: &Value, place: &str, found: &mut Vec<(String, Value)>) {
+        let is_ours = ["tool_permission", "macos_permission", "sandbox_escape"]
+            .iter()
+            .any(|kind| value["kind"] == *kind);
+        match value {
+            Value::Object(card)
+                if is_ours && card.contains_key("elicitationId") && card.contains_key("words") =>
+            {
+                let mut card = value.clone();
+                as_written_by_the_asker(&mut card["words"]);
+                found.push((place.to_owned(), card));
+            }
+            Value::Object(fields) => {
+                for (name, one) in fields {
+                    cards(one, &format!("{place} {name}"), found);
+                }
+            }
+            Value::Array(all) => {
+                for (at, one) in all.iter().enumerate() {
+                    cards(one, &format!("{place} {at}"), found);
+                }
+            }
+            _ => {}
+        }
+    }
+    let fixtures = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures");
+    let mut found = Vec::new();
+    for folder in NEWER {
+        let mut files: Vec<String> = fs::read_dir(fixtures.join(folder))
+            .unwrap()
+            .map(|file| file.unwrap().file_name().into_string().unwrap())
+            .collect();
+        files.sort();
+        for file in files {
+            let recording = json_at(&format!("fixtures/{folder}/{file}"));
+            let name = file.strip_suffix(".json").unwrap();
+            cards(&recording, &format!("{folder} {name}"), &mut found);
+        }
+    }
+    found
+}
+
+/// The module that asked has filed its reason and the text for no answer with phrases that were invented for the recording. No list has
+/// them, so here they count as its own words, as they do on the older cards.
+fn as_written_by_the_asker(words: &mut Value) {
+    match words {
+        Value::Object(phrase) if phrase.get("code").is_some_and(Value::is_string) => {
+            if phrase.get("module").is_none_or(|one| one != "cingulate") {
+                *words = json!("as_written");
+            }
+        }
+        Value::Object(fields) => fields.values_mut().for_each(as_written_by_the_asker),
+        Value::Array(all) => all.iter_mut().for_each(as_written_by_the_asker),
+        _ => {}
+    }
+}
+
+/// The first of all newer cards that read alike: the same card is recorded for several readers, and again after its answer.
+fn different_newer() -> Vec<(String, Value)> {
+    let mut before = BTreeSet::new();
+    let mut cards = recorded_newer();
+    cards.retain(|(_, card)| {
+        let texts = [
+            "title",
+            "prompt",
+            "target",
+            "facts",
+            "options",
+            "commandNote",
+            "noAnswer",
+            "words",
+        ]
+        .map(|name| card[name].to_string());
+        before.insert(texts)
+    });
     cards
 }
 
@@ -99,6 +191,9 @@ fn the_cards_of_approvals_say_exactly_what_their_words_say() {
     let texts = whole_cards::prove(FILED_BY, &cards, zone());
     assert_eq!((cards.len(), texts), (14, 133));
     whole_cards::prove(FILED_BY, &own(), zone());
+    let newer = recorded_newer();
+    let texts = whole_cards::prove(FILED_BY, &newer, zone());
+    assert_eq!((newer.len(), texts), (54, 378));
 
     let words = explain(&served(DIFFERENT), FILED_BY, &reader(Language::English)).unwrap();
     let different: Vec<_> = words.differences(zone()).collect();
@@ -113,6 +208,7 @@ fn the_cards_of_approvals_say_exactly_what_their_words_say() {
 fn the_cards_of_approvals_read_whole_in_every_language() {
     let mut cards = recorded();
     cards.extend(own());
+    cards.extend(different_newer());
     whole_cards::pages("approvals-cards", FILED_BY, &cards, zone());
 }
 
@@ -124,9 +220,9 @@ fn each_phrase_of_approvals_stands_on_a_card() {
                 for (name, found) in [("code", &mut *codes), ("level", &mut *levels)] {
                     found.extend(fields.get(name).and_then(Value::as_str).map(str::to_owned));
                 }
-                fields.values().for_each(|one| walk(one, codes, levels));
+                (fields.values()).for_each(|one| walk(one, codes, levels));
             }
-            Value::Array(all) => all.iter().for_each(|one| walk(one, codes, levels)),
+            Value::Array(all) => (all.iter()).for_each(|one| walk(one, codes, levels)),
             _ => {}
         }
     }
@@ -138,10 +234,11 @@ fn each_phrase_of_approvals_stands_on_a_card() {
         .map(|one| one["code"].as_str().unwrap().to_owned())
         .collect();
     let (mut codes, mut levels) = (BTreeSet::new(), BTreeSet::new());
-    for (_, card) in recorded().into_iter().chain(own()) {
+    let cards = recorded().into_iter().chain(own()).chain(recorded_newer());
+    for (_, card) in cards {
         walk(&card["words"], &mut codes, &mut levels);
     }
-    assert_eq!(listed.len(), 54);
+    assert_eq!(listed.len(), 77);
     assert_eq!(codes, listed);
     assert_eq!(levels.len(), 3);
 }
@@ -151,7 +248,9 @@ fn say(code: &str, language: Language) -> String {
     let values = match code {
         _ if code.contains("_in") => Some(("folder", "orchard")),
         _ if code.contains("_like") => Some(("pattern", "wc *")),
-        _ if code.contains("covered") || code.contains("command") => None,
+        _ if code.contains("covered") || code.contains("command") || code.contains("programs") => {
+            None
+        }
         _ => Some(("file", "plan.md")),
     };
     if let Some((name, value)) = values {
@@ -159,6 +258,16 @@ fn say(code: &str, language: Language) -> String {
     }
     text(&phrase(&asked, "cingulate", None, &reader(language)).unwrap())
 }
+
+/// What a lasting yes covers on the cards of version 0.90.0.
+const NEWER_YES: [&str; 6] = [
+    "reading",
+    "reading_covered",
+    "reading_everything_in",
+    "changes",
+    "changes_covered",
+    "changes_to_everything_in",
+];
 
 /// One yes lasts until the person takes it back, the other until a helper has done its one job. In each language the button begins with
 /// that, and what follows is the same in both, so that nobody has to compare two sentences.
@@ -217,6 +326,15 @@ fn the_two_lasting_answers_differ_where_the_button_begins() {
             // The button names the label of a fact on the same card.
             assert_eq!(rest.contains(covers), what.ends_with("covered"), "{rest}");
         }
+        for what in NEWER_YES {
+            let lasting = say(&format!("always_allow_{what}"), language);
+            let worker = say(&format!("until_worker_ends_{what}"), language);
+            let rest = lasting
+                .strip_prefix(always)
+                .unwrap_or_else(|| panic!("{lasting}"));
+            assert_eq!(worker.strip_prefix(for_worker), Some(rest), "{worker}");
+            assert_eq!(rest.contains(covers), what.ends_with("covered"), "{rest}");
+        }
         let marks = language.quotes();
         let label =
             text(&phrase(&Phrase::new("covers"), "cingulate", None, &reader(language)).unwrap());
@@ -224,6 +342,60 @@ fn the_two_lasting_answers_differ_where_the_button_begins() {
             covers.trim_matches([marks.open, marks.close, '\u{202f}']),
             label
         );
+    }
+}
+
+/// The English of these buttons has the same order: how long, and then what.
+#[test]
+fn the_english_buttons_of_the_newer_cards_begin_with_how_long() {
+    for what in NEWER_YES {
+        let lasting = say(&format!("always_allow_{what}"), Language::English);
+        let worker = say(&format!("until_worker_ends_{what}"), Language::English);
+        let rest = lasting.strip_prefix("Always allow ").unwrap();
+        assert_eq!(
+            worker.strip_prefix("Until this worker ends, allow "),
+            Some(rest)
+        );
+    }
+}
+
+/// Such a yes reaches further than it may seem: to all that is below a folder, and out of the sandbox. The button itself says so.
+#[test]
+fn a_button_says_how_far_its_yes_reaches() {
+    for (language, everything, outside) in [
+        (Language::English, "everything in ", "outside the sandbox"),
+        (
+            Language::Turkish,
+            " içindeki her şey",
+            "korumalı alanın dışında",
+        ),
+        (
+            Language::Spanish,
+            "todo lo que hay en ",
+            "fuera del entorno aislado",
+        ),
+        (Language::German, "allem in ", "außerhalb der Sandbox"),
+        (
+            Language::French,
+            "tout ce qui est dans ",
+            "hors du bac à sable",
+        ),
+        (Language::SimplifiedChinese, " 中的所有内容", "沙盒之外运行"),
+    ] {
+        for what in ["reading_everything_in", "changes_to_everything_in"] {
+            for when in ["always_allow", "until_worker_ends"] {
+                let button = say(&format!("{when}_{what}"), language);
+                assert!(button.contains(everything), "{button}");
+            }
+        }
+        // The card's title says it in the same words.
+        for code in [
+            "always_let_programs_run_outside",
+            "run_one_command_outside_sandbox",
+        ] {
+            let said = say(code, language);
+            assert!(said.contains(outside), "{said}");
+        }
     }
 }
 

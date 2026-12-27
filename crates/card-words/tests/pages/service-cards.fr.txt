@@ -170,7 +170,7 @@ Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé
 
     Ce qui manque | « Envoyer des messages en votre nom »
     Valable pour | Tous les Fonsos qui peuvent utiliser Slack
-    Sur cette page-là | Choisissez « Autoriser »
+    Sur cette page-là | Confirmez-le là-bas
 
 [ Ajouter une autorisation… ]
 [ Pas maintenant ]
@@ -207,7 +207,7 @@ Envoyer cet e-mail avec Cedar ?
         Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
 
 [ Envoyer ]
-[ Toujours autoriser les e-mails à birch@example.com sur cet ordinateur ]
+[ Toujours autoriser ce Fonso à envoyer des e-mails à birch@example.com sur cet ordinateur ]
 [ Ne pas envoyer ]
 
 
@@ -230,13 +230,13 @@ Envoyer cet e-mail avec Cedar ?
 
 Read events dans Cedar
 
-Autoriser Read events à s’exécuter une fois dans Cedar ? Ce qui sera envoyé n’est pas entièrement affiché ici, car c’est trop long. Quelque chose qui ressemble à un mot de passe ou à une clé sera aussi envoyé, même si c’est masqué ici. L’outil peut supprimer ou écraser des données dans Cedar, et cela ne pourra peut-être pas être annulé. Cedar vous demande une confirmation avant de répondre.
+Autoriser Read events à s’exécuter une fois dans Cedar ? Ce qui sera envoyé n’est pas entièrement affiché ici, car c’est trop long. Quelque chose qui ressemble à un mot de passe ou à une clé sera aussi envoyé, même si c’est masqué ici. L’outil peut supprimer ou écraser des données dans Cedar. Cela ne peut pas toujours être annulé. Cedar vous demande une confirmation avant de répondre.
 
     Action | Utiliser « Cedar » pour Read events
     Effet | Peut supprimer des données
 
     Read events dans Cedar
-        Tout n’est pas affiché ici, seulement les premiers 82 KB sur 82 KB
+        Tout n’est pas affiché ici, seulement les premiers 82 KB sur 83 KB. Tout est envoyé.
         Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
 
 [ Autoriser une fois ]
@@ -254,7 +254,7 @@ Autoriser Read events à s’exécuter une fois dans Cedar avec les informations
     Effet | Ne fait que lire
 
     Ce qui est envoyé
-        (aucune information envoyée)
+        (rien n’est envoyé)
 
 [ Autoriser une fois ]
 [ Ne pas autoriser ]
@@ -282,18 +282,18 @@ Autoriser Read events à s’exécuter une fois dans Cedar avec les informations
 Birch
 
 Birch
-Se connecte à : mcp_remote · birch.example.com
-Connexion : OAuth (mcp)
+Se connecte à birch.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
 
 Cedar
-Se connecte à : mcp_remote · cedar.example.com
-Connexion : OAuth (mcp)
+Se connecte à cedar.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft.
 
 Fir
-Se connecte à : mcp_remote · fir.example.com
-Connexion : OAuth (mcp)
+Se connecte à fir.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
 
 
@@ -311,18 +311,18 @@ Ses outils sont affichés une fois la connexion établie. Chacun vous demande d�
 Birch
 
 Birch
-Se connecte à : mcp_remote · birch.example.com
-Connexion : OAuth (mcp)
+Se connecte à birch.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
 
 Cedar
-Se connecte à : mcp_remote · cedar.example.com
-Connexion : OAuth (mcp)
+Se connecte à cedar.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft.
 
 Fir
-Se connecte à : mcp_remote · fir.example.com
-Connexion : OAuth (mcp)
+Se connecte à fir.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
 
 
@@ -334,8 +334,8 @@ Ses outils sont affichés une fois la connexion établie. Chacun vous demande d�
 Birch
 
 Birch
-Se connecte à : mcp_remote · birch.example.com
-Connexion : OAuth (mcp)
+Se connecte à birch.example.com
+Vous vous connectez sur la page du service
 Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
 
 
@@ -385,7 +385,7 @@ Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé
 
     Ce qui manque | « Lire les canvas auxquels vous avez accès », « Créer, modifier et supprimer des canvas en votre nom », « Lire les messages de vos canaux publics », « Voir les détails des canaux publics », « Créer et gérer vos canaux publics », « Envoyer des messages en votre nom », « Voir les emojis personnalisés de votre espace de travail », « Lire les fichiers partagés dans vos conversations Slack », « Importer, modifier et supprimer des fichiers en votre nom », « Lire les messages de vos canaux privés », « Voir les détails de vos canaux privés », « Créer et gérer vos canaux privés », « Lire vos messages directs », « Voir les détails de vos conversations directes », « Commencer des conversations directes en votre nom », « Voir les listes auxquelles vous avez accès » et « Créer, modifier et supprimer des listes en votre nom »
     Valable pour | Tous les Fonsos qui peuvent utiliser Slack
-    Sur cette page-là | Choisissez « Autoriser »
+    Sur cette page-là | Confirmez-le là-bas
 
 [ Ajouter une autorisation… ]
 [ Pas maintenant ]
@@ -401,7 +401,7 @@ Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé
 
     Ce qui manque | « Lire vos messages directs de groupe », « Voir les détails de vos conversations directes de groupe », « Commencer des conversations directes de groupe en votre nom », « Voir les éléments épinglés dans vos conversations », « Épingler et détacher des messages et des fichiers en votre nom », « Voir les réactions par emoji dans vos conversations », « Ajouter et modifier vos réactions par emoji », « Rechercher des fichiers dans votre espace de travail », « Rechercher dans vos messages directs », « Rechercher dans vos messages directs de groupe », « Rechercher dans vos canaux privés », « Rechercher dans les canaux publics auxquels vous avez accès », « Rechercher des personnes dans votre espace de travail », « Voir ce que vous avez à faire », « Créer et mettre à jour ce que vous avez à faire », « Voir les personnes de votre espace de travail » et « Voir les adresses e-mail des personnes de votre espace de travail »
     Valable pour | Tous les Fonsos qui peuvent utiliser Slack
-    Sur cette page-là | Choisissez « Autoriser »
+    Sur cette page-là | Confirmez-le là-bas
 
 [ Ajouter une autorisation… ]
 [ Pas maintenant ]
@@ -455,7 +455,22 @@ Envoyer cet e-mail avec Gmail ?
     E-mail
 
 [ Envoyer ]
-[ Toujours autoriser les e-mails à fir@example.com ]
+[ Toujours autoriser Birch à envoyer des e-mails à fir@example.com ]
+[ Ne pas envoyer ]
+
+
+=== email-everywhere-without-a-name
+
+Envoyer un e-mail avec Gmail
+
+Envoyer cet e-mail avec Gmail ?
+
+    Signature | Aucune ajoutée
+
+    E-mail
+
+[ Envoyer ]
+[ Toujours autoriser ce Fonso à envoyer des e-mails à fir@example.com ]
 [ Ne pas envoyer ]
 
 
@@ -469,23 +484,23 @@ Les Fonsos qui y ont déjà accès le gardent.
 
 Fir
 N’ajoute aucune connexion à un service.
-La compétence « Letters » contient des fichiers de script. Ils ne s’exécutent pas tout seuls.
+La compétence « Letters » contient des fichiers de script. Ils ne s’exécutent pas tout seuls, mais un Fonso peut les exécuter.
 
 Maple
-Se connecte à : mcp_remote · maple.example.com
-Connexion : OAuth
+Se connecte à maple.example.com
+Vous vous connectez sur la page du service
 Autorisations de la session : « Lire vos e-mails » et « Voir vos tâches »
 Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft et Add label.
 
 Ada
-Se connecte à : mcp_remote · ada.example.com
-Connexion : clé d’API
+Se connecte à ada.example.com
+Nécessite une clé d’API à vous
 Autorisations de la session : events:read et events:write
 
 Willow
-Se connecte à : mcp_remote · willow.example.com
-Connexion : pas nécessaire
-Ces compétences contiennent des fichiers de script : Letters et Invoices. Ils ne s’exécutent pas tout seuls.
+Se connecte à willow.example.com
+Aucune connexion nécessaire
+Ces compétences contiennent des fichiers de script : Letters et Invoices. Ils ne s’exécutent pas tout seuls, mais un Fonso peut les exécuter.
 
 
     Donner accès à Cedar à d’autres Fonsos ?

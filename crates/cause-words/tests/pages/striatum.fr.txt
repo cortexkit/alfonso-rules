@@ -5,8 +5,8 @@ account_check_pending
         help: Réessayez dans un instant.
 
 account_choice_changed
-    all: Aucun compte n’a pu être choisi pour cela à l’instant. L’erreur vient de nous, pas de vous.
-        help: Réessayez.
+    all: Le choix du compte pour cette discussion n’est plus valable.
+        help: Le programme à l’origine de la demande doit choisir un compte à nouveau.
 
 account_lists_differ
     all: Aucun compte n’est autorisé à la fois dans les réglages de « Routage des modèles d’IA » et pour le programme qui s’en charge.
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: Aucun modèle ne porte le nom choisi pour cela.
         help: Choisissez un autre modèle.
-    field pin_slot: Le choix de modèle enregistré pour cela est introuvable.
+    field pin_slot: Le choix de modèle pour cela n’est pas disponible.
         help: Choisissez à nouveau un modèle dans les réglages de « Routage des modèles d’IA ».
     without field: Le modèle choisi pour cela ne peut pas être utilisé.
         help: Choisissez un autre modèle.
@@ -248,28 +248,28 @@ prices_pending
         help: Réessayez dans un instant.
 
 program_disabled
-    all: Le programme choisi est désactivé sur cet ordinateur.
+    all: Le programme prévu pour cela est désactivé sur cet ordinateur.
         help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
-    on studio: Le programme choisi est désactivé sur studio.
+    on studio: Le programme prévu pour cela est désactivé sur studio.
         help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
-    on one without a name: Le programme choisi est désactivé sur l’ordinateur.
+    on one without a name: Le programme prévu pour cela est désactivé sur l’ordinateur.
         help: Activez-le dans les réglages de « Coffre d’identifiants » ou choisissez un autre programme.
-    module without a name: Le programme choisi est désactivé sur cet ordinateur.
+    module without a name: Le programme prévu pour cela est désactivé sur cet ordinateur.
         help: Activez-le dans les réglages de « newer-than-this » ou choisissez un autre programme.
-    without module: Le programme choisi est désactivé sur cet ordinateur.
+    without module: Le programme prévu pour cela est désactivé sur cet ordinateur.
         help: Activez-le ou choisissez un autre programme.
 
 program_missing
-    all: Le programme choisi n’est pas installé sur cet ordinateur.
+    all: Le programme prévu pour cela n’est pas installé sur cet ordinateur.
         help: Installez-le ou choisissez un autre programme.
-    on studio: Le programme choisi n’est pas installé sur studio.
+    on studio: Le programme prévu pour cela n’est pas installé sur studio.
         help: Installez-le ou choisissez un autre programme.
-    on one without a name: Le programme choisi n’est pas installé sur l’ordinateur.
+    on one without a name: Le programme prévu pour cela n’est pas installé sur l’ordinateur.
         help: Installez-le ou choisissez un autre programme.
 
 prompt_too_large
-    all: C’est trop long pour tous les modèles utilisables en ce moment.
-        help: Raccourcissez le texte ou choisissez un modèle qui peut en lire plus.
+    all: Les modèles utilisables en ce moment n’ont pas assez de place pour cette demande.
+        help: Choisissez un modèle qui peut en lire plus. Si votre message est long, le raccourcir peut aussi aider.
 
 provider_verification_required
     all: Z.AI demande que vous validiez d’abord votre compte.
@@ -284,13 +284,13 @@ quality_unavailable
         help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
 
 quota_exhausted
-    all: La limite pour ce modèle avec votre abonnement Z.AI est atteinte pour l’instant.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
-    provider without a name: La limite pour ce modèle avec votre abonnement Newer Than This est atteinte pour l’instant.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
-    without provider: La limite pour ce modèle est atteinte.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
-    without when: La limite pour ce modèle avec votre abonnement Z.AI est atteinte pour l’instant.
+    all: Un compte Z.AI a atteint sa limite d’utilisation.
+        help: Prochaine réinitialisation connue : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    provider without a name: Un compte Newer Than This a atteint sa limite d’utilisation.
+        help: Prochaine réinitialisation connue : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    without provider: Un compte a atteint sa limite d’utilisation.
+        help: Prochaine réinitialisation connue : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    without when: Un compte Z.AI a atteint sa limite d’utilisation.
         help: Attendez la réinitialisation ou choisissez un autre modèle.
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: « Routage des modèles d’IA » n’a pas pu lire son fichier de réglages.
-        help: Vérifiez que le fichier peut être ouvert. Si « Routage des modèles d’IA » fonctionne déjà, ses derniers réglages valables restent en vigueur.
+        help: Vérifiez que le fichier est à sa place et peut être ouvert. Si « Routage des modèles d’IA » fonctionne déjà, ses derniers réglages valables restent en vigueur.
 
 spending_approval_pending
-    all: Cette demande attend l’autorisation de dépenser plus.
-        help: Regardez l’approbation en attente.
+    all: Cette demande nécessitait l’autorisation de dépenser plus.
+        help: Vérifiez si l’approbation attend toujours votre réponse.
 
 spending_check_refused
     all: Le contrôle des dépenses n’a pas autorisé cette demande.

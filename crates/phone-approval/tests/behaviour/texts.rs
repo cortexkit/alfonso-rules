@@ -736,6 +736,7 @@ fn the_cards_of_service_connections() {
         ("cut", None),
         ("withheld-word", None),
         ("unseen-characters", None),
+        ("reviewed-connection", None),
     ] {
         let (card, text) = plugin_card(file);
         let (label, text) = text.unwrap();
@@ -766,9 +767,11 @@ fn the_cards_of_service_connections() {
         phone.is_answered(answer, yes(&end));
         assert!(matches!(phone.state(), State::Settled(_)));
     }
-    // This one has an ordinary preview.
-    let (card, text) = plugin_card("reviewed-connection");
-    assert_eq!(text, None);
+    // Older versions have filed a short text as an ordinary preview, and nobody has to open that.
+    let (mut card, text) = plugin_card("reviewed-connection");
+    let (label, text) = text.unwrap();
+    card.as_object_mut().unwrap().remove("transientPreview");
+    card["preview"] = json!({"label": label, "text": text});
     let mut phone = Phone::with(&card);
     let page = phone.page();
     assert_eq!(page.text, None);

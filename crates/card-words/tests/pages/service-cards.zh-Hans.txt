@@ -170,7 +170,7 @@ Slack 还需要一项权限
 
     缺少的内容 | “以你的身份发送消息”
     适用于 | 所有可以使用 Slack 的 Fonso
-    在那个页面上 | 请选择“允许”
+    在那个页面上 | 请在那里确认
 
 [ 添加权限… ]
 [ 暂不 ]
@@ -207,7 +207,7 @@ Cedar 需要更多访问权限
         看不见的字符会显示为代码，例如 \u202e。
 
 [ 发送 ]
-[ 始终允许在这台电脑上向 birch@example.com 发送邮件 ]
+[ 始终允许这个 Fonso 在这台电脑上向 birch@example.com 发送邮件 ]
 [ 不发送 ]
 
 
@@ -230,13 +230,13 @@ Cedar 需要更多访问权限
 
 Cedar 中的 Read events
 
-要允许 Read events 在 Cedar 中运行一次吗？要发送的内容太长，这里没有全部显示。有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。这个工具可能会删除或覆盖 Cedar 中的数据，而且这些更改可能无法撤销。Cedar 要求你先确认，然后才会回应。
+要允许 Read events 在 Cedar 中运行一次吗？要发送的内容太长，这里没有全部显示。有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。这个工具可能会删除或覆盖 Cedar 中的数据。这些更改不一定能撤销。Cedar 要求你先确认，然后才会回应。
 
     操作 | 用“Cedar”执行 Read events
     影响 | 可能会删除数据
 
     Cedar 中的 Read events
-        这里没有显示全部内容，只显示了前 82 KB，总共 82 KB
+        这里没有显示全部内容，只显示了前 82 KB，总共 83 KB。全部内容都会发送。
         看不见的字符会显示为代码，例如 \u202e。
 
 [ 允许一次 ]
@@ -282,18 +282,18 @@ Cedar 中的 Read events
 Birch
 
 Birch
-连接到：mcp_remote · birch.example.com
-登录：OAuth（mcp）
+连接到 birch.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 Cedar
-连接到：mcp_remote · cedar.example.com
-登录：OAuth（mcp）
+连接到 cedar.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft。
 
 Fir
-连接到：mcp_remote · fir.example.com
-登录：OAuth（mcp）
+连接到 fir.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 
@@ -311,18 +311,18 @@ Fir
 Birch
 
 Birch
-连接到：mcp_remote · birch.example.com
-登录：OAuth（mcp）
+连接到 birch.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 Cedar
-连接到：mcp_remote · cedar.example.com
-登录：OAuth（mcp）
+连接到 cedar.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft。
 
 Fir
-连接到：mcp_remote · fir.example.com
-登录：OAuth（mcp）
+连接到 fir.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 
@@ -334,8 +334,8 @@ Fir
 Birch
 
 Birch
-连接到：mcp_remote · birch.example.com
-登录：OAuth（mcp）
+连接到 birch.example.com
+你需要在服务自己的页面上登录
 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
 
 
@@ -385,7 +385,7 @@ Slack 还需要一项权限
 
     缺少的内容 | “读取你有权访问的 Canvas”、“以你的身份创建、编辑和删除 Canvas”、“读取你的公开频道中的消息”、“查看公开频道的详细信息”、“创建和管理你的公开频道”、“以你的身份发送消息”、“查看你工作区中的自定义表情符号”、“读取你的 Slack 对话中共享的文件”、“以你的身份上传、编辑和删除文件”、“读取你的私密频道中的消息”、“查看你的私密频道的详细信息”、“创建和管理你的私密频道”、“读取你的私信”、“查看你的私信对话的详细信息”、“以你的身份发起私信对话”、“查看你有权访问的列表”和“以你的身份创建、编辑和删除列表”
     适用于 | 所有可以使用 Slack 的 Fonso
-    在那个页面上 | 请选择“允许”
+    在那个页面上 | 请在那里确认
 
 [ 添加权限… ]
 [ 暂不 ]
@@ -401,7 +401,7 @@ Slack 还需要一项权限
 
     缺少的内容 | “读取你的群组私信”、“查看你的群组私信对话的详细信息”、“以你的身份发起群组私信对话”、“查看你的对话中已置顶的内容”、“以你的身份置顶消息和文件，或取消置顶”、“查看你的对话中的表情回应”、“添加和更改你的表情回应”、“搜索你工作区中的文件”、“搜索你的私信”、“搜索你的群组私信”、“搜索你的私密频道”、“搜索你有权访问的公开频道”、“搜索你工作区中的成员”、“查看你的待办事项”、“创建和更新你的待办事项”、“查看你工作区中的成员”和“查看你工作区中成员的邮箱地址”
     适用于 | 所有可以使用 Slack 的 Fonso
-    在那个页面上 | 请选择“允许”
+    在那个页面上 | 请在那里确认
 
 [ 添加权限… ]
 [ 暂不 ]
@@ -455,7 +455,22 @@ Linear 中的 Create issue
     邮件
 
 [ 发送 ]
-[ 始终允许向 fir@example.com 发送邮件 ]
+[ 始终允许 Birch 向 fir@example.com 发送邮件 ]
+[ 不发送 ]
+
+
+=== email-everywhere-without-a-name
+
+用 Gmail 发送邮件
+
+要用 Gmail 发送这封邮件吗？
+
+    签名 | 未添加
+
+    邮件
+
+[ 发送 ]
+[ 始终允许这个 Fonso 向 fir@example.com 发送邮件 ]
 [ 不发送 ]
 
 
@@ -469,23 +484,23 @@ Cedar：已安装，不会改变。
 
 Fir
 不会添加与任何服务的连接。
-技能“Letters”包含脚本文件。不会自动运行这些脚本。
+技能“Letters”包含脚本文件。这些脚本不会自动运行，但 Fonso 可以运行它们。
 
 Maple
-连接到：mcp_remote · maple.example.com
-登录：OAuth
+连接到 maple.example.com
+你需要在服务自己的页面上登录
 登录的权限：“读取你的邮件”和“查看你的任务”
 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft 和 Add label。
 
 Ada
-连接到：mcp_remote · ada.example.com
-登录：API 密钥
+连接到 ada.example.com
+需要你的 API 密钥
 登录的权限：events:read 和 events:write
 
 Willow
-连接到：mcp_remote · willow.example.com
-登录：不需要
-以下技能包含脚本文件：Letters 和 Invoices。不会自动运行这些脚本。
+连接到 willow.example.com
+不需要登录
+以下技能包含脚本文件：Letters 和 Invoices。这些脚本不会自动运行，但 Fonso 可以运行它们。
 
 
     要让更多 Fonso 访问 Cedar 吗？

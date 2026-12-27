@@ -3,8 +3,8 @@ account_check_pending = { -ai-model-routing } hesaplarınızın kontrolünü hen
         [missing] Biraz sonra yeniden deneyin.
        *[other] { $delay } sonra yeniden deneyin.
     }
-account_choice_changed = Bunun için şu anda bir hesap seçilemedi. Bu bizim hatamız, sizin değil.
-    .help = Yeniden deneyin.
+account_choice_changed = Bu sohbet için yapılan hesap seçimi artık geçerli değil.
+    .help = İsteği gönderen programın yeniden bir hesap seçmesi gerekiyor.
 account_lists_differ = Hem { -ai-model-routing } ayarlarında hem de bunu çalıştıran program için izin verilmiş bir hesap yok.
     .help = İki yerde de aynı hesaba izin verin.
 account_paused = Bunun için kullanılacak hesap kısa bir süreliğine duraklatıldı.
@@ -114,7 +114,7 @@ model_choice_disabled = Ayarlarınızda, seçilebilecek hiçbir modele izin veri
 model_choice_invalid = { $field ->
         [missing] Bunun için seçilen model kullanılamıyor.
         [pin] Bunun için seçilen adda bir model yok.
-        [pin_slot] Bunun için kaydedilen model seçimi bulunamıyor.
+        [pin_slot] Bunun için yapılan model seçimi kullanılamıyor.
        *[other] Bunun için seçilen model kullanılamıyor.
     }
     .help = { $field ->
@@ -166,22 +166,22 @@ paid_use_not_allowed = { $provider ->
 prices_pending = Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
     .help = Biraz sonra yeniden deneyin.
 program_disabled = { $computer ->
-        [here] Seçilen program bu bilgisayarda kapalı.
-        [unnamed] Seçilen program o bilgisayarda kapalı.
-       *[other] Seçilen program { $computer } bilgisayarında kapalı.
+        [here] Bunun için gereken program bu bilgisayarda kapalı.
+        [unnamed] Bunun için gereken program o bilgisayarda kapalı.
+       *[other] Bunun için gereken program { $computer } bilgisayarında kapalı.
     }
     .help = { $module ->
         [missing] Programı açın veya başka bir program seçin.
        *[other] Programı { $module } ayarlarından açın veya başka bir program seçin.
     }
 program_missing = { $computer ->
-        [here] Seçilen program bu bilgisayarda yüklü değil.
-        [unnamed] Seçilen program o bilgisayarda yüklü değil.
-       *[other] Seçilen program { $computer } bilgisayarında yüklü değil.
+        [here] Bunun için gereken program bu bilgisayarda yüklü değil.
+        [unnamed] Bunun için gereken program o bilgisayarda yüklü değil.
+       *[other] Bunun için gereken program { $computer } bilgisayarında yüklü değil.
     }
     .help = Programı yükleyin veya başka bir program seçin.
-prompt_too_large = Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.
-    .help = Kısaltın veya daha uzun metinleri okuyabilen bir model seçin.
+prompt_too_large = Bu istek, şu anda kullanılabilen modellerin okuyabileceğinden daha uzun.
+    .help = Daha uzun metinleri okuyabilen bir model seçin. Mesajınız uzunsa kısaltmak da işe yarayabilir.
 provider_verification_required = { $company ->
         [missing] Bu modelin sağlayıcısı önce hesabınızı doğrulamanızı istiyor.
        *[other] { $company } önce hesabınızı doğrulamanızı istiyor.
@@ -193,12 +193,12 @@ provider_verification_required = { $company ->
 quality_unavailable = Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.
     .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 quota_exhausted = { $provider ->
-        [missing] Bu modelin sınırı doldu.
-       *[other] { $provider } aboneliğinizde bu modelin sınırı şimdilik doldu.
+        [missing] Bir hesap kullanım sınırına ulaştı.
+       *[other] Bir { $provider } hesabı kullanım sınırına ulaştı.
     }
     .help = { $when ->
         [missing] Sınırın sıfırlanmasını bekleyin veya başka bir model seçin.
-       *[other] Yeniden kullanabileceğiniz zaman: { $when }. O zamana kadar başka bir model seçebilirsiniz.
+       *[other] Bilinen bir sonraki sıfırlama: { $when }. O zamana kadar başka bir model seçebilirsiniz.
     }
 quota_reserved = { $provider ->
         [missing] Aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
@@ -240,9 +240,9 @@ settings_not_delivered = { $previous ->
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse ayarların neden ulaşmadığına bakın.
     }
 settings_unreadable = { -ai-model-routing } kendi ayar dosyasını okuyamadı.
-    .help = Dosyanın açılabildiğini kontrol edin. { -ai-model-routing } zaten çalışıyorsa son geçerli ayarlarla devam eder.
-spending_approval_pending = Bu istek, daha fazla harcama yapma izni bekliyor.
-    .help = Bekleyen onay isteğine bakın.
+    .help = Dosyanın yerinde olduğunu ve açılabildiğini kontrol edin. { -ai-model-routing } zaten çalışıyorsa son geçerli ayarlarla devam eder.
+spending_approval_pending = Bu istek için daha fazla harcama yapma izni gerekiyordu.
+    .help = Onay isteğinin hâlâ cevabınızı bekleyip beklemediğine bakın.
 spending_check_refused = Harcama denetimi bu isteğe izin vermedi.
     .help = Harcama ayarlarını kontrol edin.
 spending_limit = { $until ->

@@ -170,7 +170,7 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Nach
 
     Was fehlt | „Nachrichten in deinem Namen senden“
     Gilt für | Alle Fonsos, die Slack verwenden dürfen
-    Auf der Seite dort | Wähle „Erlauben“
+    Auf der Seite dort | Bestätige es dort
 
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
@@ -207,7 +207,7 @@ Diese E-Mail mit Cedar senden?
         Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
 
 [ Senden ]
-[ E-Mails an birch@example.com auf diesem Computer immer erlauben ]
+[ Diesem Fonso immer erlauben, auf diesem Computer E-Mails an birch@example.com zu senden ]
 [ Nicht senden ]
 
 
@@ -230,13 +230,13 @@ Diese E-Mail mit Cedar senden?
 
 Read events in Cedar
 
-Erlauben, dass Read events einmal in Cedar ausgeführt wird? Hier ist nicht alles zu sehen, was gesendet wird, weil es zu lang ist. Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist. Das Werkzeug kann Daten in Cedar löschen oder überschreiben. Das lässt sich vielleicht nicht rückgängig machen. Cedar verlangt deine Bestätigung, bevor eine Antwort kommt.
+Erlauben, dass Read events einmal in Cedar ausgeführt wird? Hier ist nicht alles zu sehen, was gesendet wird, weil es zu lang ist. Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist. Das Werkzeug kann Daten in Cedar löschen oder überschreiben. Das lässt sich nicht immer rückgängig machen. Cedar verlangt deine Bestätigung, bevor eine Antwort kommt.
 
     Aktion | „Cedar“ für Read events verwenden
     Auswirkung | Kann Daten löschen
 
     Read events in Cedar
-        Hier ist nicht alles zu sehen, nur die ersten 82 KB von 82 KB
+        Hier ist nicht alles zu sehen, nur die ersten 82 KB von 83 KB. Gesendet wird alles.
         Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
 
 [ Einmal erlauben ]
@@ -254,7 +254,7 @@ Erlauben, dass Read events mit den gezeigten Angaben einmal in Cedar ausgeführt
     Auswirkung | Liest nur
 
     Was gesendet wird
-        (es werden keine Angaben gesendet)
+        (es wird nichts gesendet)
 
 [ Einmal erlauben ]
 [ Nicht erlauben ]
@@ -282,18 +282,18 @@ Erlauben, dass Read events mit den gezeigten Angaben einmal in Cedar ausgeführt
 Birch
 
 Birch
-Verbindet sich mit: mcp_remote · birch.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit birch.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 Cedar
-Verbindet sich mit: mcp_remote · cedar.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit cedar.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft.
 
 Fir
-Verbindet sich mit: mcp_remote · fir.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit fir.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 
@@ -311,18 +311,18 @@ Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zue
 Birch
 
 Birch
-Verbindet sich mit: mcp_remote · birch.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit birch.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 Cedar
-Verbindet sich mit: mcp_remote · cedar.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit cedar.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft.
 
 Fir
-Verbindet sich mit: mcp_remote · fir.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit fir.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 
@@ -334,8 +334,8 @@ Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zue
 Birch
 
 Birch
-Verbindet sich mit: mcp_remote · birch.example.com
-Anmeldung: OAuth (mcp)
+Verbindet sich mit birch.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 
 
@@ -385,7 +385,7 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Canv
 
     Was fehlt | „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“, „Details zu deinen privaten Channels ansehen“, „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“ und „Listen in deinem Namen erstellen, bearbeiten und löschen“
     Gilt für | Alle Fonsos, die Slack verwenden dürfen
-    Auf der Seite dort | Wähle „Erlauben“
+    Auf der Seite dort | Bestätige es dort
 
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
@@ -401,7 +401,7 @@ Du hast dich bei Slack angemeldet, aber das ist dort noch nicht erlaubt: „Deta
 
     Was fehlt | „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“, „Deine To-dos ansehen“, „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“
     Gilt für | Alle Fonsos, die Slack verwenden dürfen
-    Auf der Seite dort | Wähle „Erlauben“
+    Auf der Seite dort | Bestätige es dort
 
 [ Berechtigung hinzufügen… ]
 [ Nicht jetzt ]
@@ -455,7 +455,22 @@ Diese E-Mail mit Gmail senden?
     E-Mail
 
 [ Senden ]
-[ E-Mails an fir@example.com immer erlauben ]
+[ Birch immer erlauben, E-Mails an fir@example.com zu senden ]
+[ Nicht senden ]
+
+
+=== email-everywhere-without-a-name
+
+E-Mail mit Gmail senden
+
+Diese E-Mail mit Gmail senden?
+
+    Signatur | Keine hinzugefügt
+
+    E-Mail
+
+[ Senden ]
+[ Diesem Fonso immer erlauben, E-Mails an fir@example.com zu senden ]
 [ Nicht senden ]
 
 
@@ -469,23 +484,23 @@ Fonsos, die schon Zugriff darauf haben, behalten ihn.
 
 Fir
 Fügt keine Verbindung zu einem Dienst hinzu.
-Der Skill „Letters“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
+Der Skill „Letters“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
 
 Maple
-Verbindet sich mit: mcp_remote · maple.example.com
-Anmeldung: OAuth
+Verbindet sich mit maple.example.com
+Du meldest dich auf der eigenen Seite des Dienstes an
 Berechtigungen der Anmeldung: „Deine E-Mails lesen“ und „Deine Aufgaben ansehen“
 Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft und Add label.
 
 Ada
-Verbindet sich mit: mcp_remote · ada.example.com
-Anmeldung: API-Schlüssel
+Verbindet sich mit ada.example.com
+Braucht einen API-Schlüssel von dir
 Berechtigungen der Anmeldung: events:read und events:write
 
 Willow
-Verbindet sich mit: mcp_remote · willow.example.com
-Anmeldung: nicht nötig
-Diese Skills enthalten Skriptdateien: Letters und Invoices. Sie werden nicht von selbst ausgeführt.
+Verbindet sich mit willow.example.com
+Braucht keine Anmeldung
+Diese Skills enthalten Skriptdateien: Letters und Invoices. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
 
 
     Weiteren Fonsos Zugriff auf Cedar geben?

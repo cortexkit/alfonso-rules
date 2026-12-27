@@ -14,7 +14,11 @@ automation_being_set_up = Diese Automatisierung wird noch eingerichtet.
     .help = Sieh gleich noch einmal nach.
 automation_change_open = Deine Änderung ist gespeichert, aber die Automatisierung ist noch nicht eingerichtet.
     .help = Sieh gleich noch einmal nach.
-automation_conflict = Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
+automation_conflict = { $automations ->
+        [missing] Eine Automatisierung wurde pausiert, weil sich zwei Versionen von ihr widersprechen.
+        [one] { $automations } wurde pausiert, weil sich zwei Versionen davon widersprechen.
+       *[other] { $automations } wurden pausiert, weil sich jeweils zwei Versionen davon widersprechen.
+    }
 automation_needs_own_change = Diese Automatisierung lässt sich nicht zusammen mit anderen Änderungen einschalten.
     .help = Schalte sie zuerst ein und ändere dann den Rest.
 automation_not_installed = { $computer ->
@@ -162,9 +166,17 @@ hire_folder_not_approved = Der Ordner, in dem dieser Fonso startet, ist für das
        *[other] Genehmige ihn im Projekt. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
     }
 hire_install_changed = Was diese Persona installiert, hat sich geändert, deshalb wurde niemand eingestellt.
-    .help = Lass dir den Fonso noch einmal vorschlagen, damit du siehst, was neu ist.
+    .help = { $by ->
+        [missing] Lass dir den Fonso noch einmal vorschlagen, damit du siehst, was neu ist.
+        [unnamed] Lass dir den Fonso noch einmal vorschlagen, damit du siehst, was neu ist.
+       *[other] Bitte { $by }, dir den Fonso noch einmal vorzuschlagen, damit du siehst, was neu ist.
+    }
 hire_install_expired = Dieser Vorschlag hat zu lange gewartet, deshalb wurde niemand eingestellt.
-    .help = Lass dir den Fonso noch einmal vorschlagen.
+    .help = { $by ->
+        [missing] Lass dir den Fonso noch einmal vorschlagen.
+        [unnamed] Lass dir den Fonso noch einmal vorschlagen.
+       *[other] Bitte { $by }, dir den Fonso noch einmal vorzuschlagen.
+    }
 hire_install_refused = Diese Persona konnte nicht installiert werden, deshalb wurde niemand eingestellt.
 hire_model_not_offered = { $computer ->
         [here] Das Modell für diesen Fonso ist auf diesem Computer nicht mehr verfügbar.
@@ -181,7 +193,11 @@ hire_own_folder_unavailable = Der eigene Ordner dieses Fonsos lässt sich nicht 
        *[other] Prüfe, ob der Datenträger funktioniert und noch Platz hat. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
     }
 hire_persona_changed = Diese Persona wurde nach dem Vorschlag geändert, deshalb wurde niemand eingestellt.
-    .help = Lass dir den Fonso noch einmal vorschlagen, damit du die neue Version siehst.
+    .help = { $by ->
+        [missing] Lass dir den Fonso noch einmal vorschlagen, damit du die neue Version siehst.
+        [unnamed] Lass dir den Fonso noch einmal vorschlagen, damit du die neue Version siehst.
+       *[other] Bitte { $by }, dir den Fonso noch einmal vorzuschlagen, damit du die neue Version siehst.
+    }
 hire_persona_not_allowed = Mit dieser Persona kann kein Fonso eingestellt werden.
     .help = Wähle eine von { -cortexkit }.
 hire_persona_not_ready = Die Persona dieses Fonsos ist noch nicht bereit.
@@ -191,17 +207,26 @@ hire_persona_not_ready = Die Persona dieses Fonsos ist noch nicht bereit.
     }
 hire_place_not_possible = Ein solcher Fonso kann hier nicht eingestellt werden.
     .help = Wähle ein anderes Projekt oder einen anderen Arbeitsbereich.
-hire_program_busy = Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+hire_program_busy = { $program ->
+        [missing] Das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+       *[other] { $program }, das Programm, in dem der Chat dieses Fonsos läuft, ist beschäftigt.
+    }
     .help = { $again ->
         [by_itself] Es wird automatisch noch einmal versucht.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
     }
-hire_program_too_old = Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+hire_program_too_old = { $program ->
+        [missing] Das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+       *[other] { $program }, das Programm, in dem der Chat dieses Fonsos läuft, kann keine neuen Chats starten.
+    }
     .help = { $again ->
         [by_itself] Installiere die Updates. Dann wird es automatisch noch einmal versucht.
        *[other] Installiere die Updates. Schick dann diesen Fonso in den Ruhestand und stell einen neuen ein.
     }
-hire_program_unreachable = Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+hire_program_unreachable = { $program ->
+        [missing] Das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+       *[other] { $program }, das Programm, in dem der Chat dieses Fonsos läuft, antwortet nicht.
+    }
     .help = { $again ->
         [by_itself] Prüfe, ob das Programm läuft. Der Start wird automatisch noch einmal versucht.
        *[other] Schick diesen Fonso in den Ruhestand und stell dann einen neuen ein.
@@ -266,10 +291,17 @@ import_persona_not_installed = Die Persona dieses Fonsos konnte nicht installier
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
 import_persona_refused = Ein Teil von { -cortexkit } hat die Persona dieses Fonsos abgelehnt, deshalb wurde für diesen Chat noch nichts angelegt.
     .help = Versuch es noch einmal. Falls der Import wieder stehen bleibt, aktualisiere { -cortexkit }.
-import_program_missing = { $computer ->
-        [here] Das Programm, aus dem dieser Chat kommt, ist auf diesem Computer nicht installiert.
-        [unnamed] Das Programm, aus dem dieser Chat kommt, ist auf dem Computer nicht installiert.
-       *[other] Das Programm, aus dem dieser Chat kommt, ist auf { $computer } nicht installiert.
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] Das Programm, aus dem dieser Chat kommt, ist auf diesem Computer nicht installiert.
+            [unnamed] Das Programm, aus dem dieser Chat kommt, ist auf dem Computer nicht installiert.
+           *[other] Das Programm, aus dem dieser Chat kommt, ist auf { $computer } nicht installiert.
+        }
+       *[other] { $computer ->
+            [here] Dieser Chat kommt aus { $program }. Das Programm ist auf diesem Computer nicht installiert.
+            [unnamed] Dieser Chat kommt aus { $program }. Das Programm ist auf dem Computer nicht installiert.
+           *[other] Dieser Chat kommt aus { $program }. Das Programm ist auf { $computer } nicht installiert.
+        }
     }
     .help = Installiere es und versuch es dann noch einmal.
 import_project_memories_stopped = Das Gedächtnis und die Notizen dieses Projekts konnten nicht übernommen werden.
@@ -624,6 +656,8 @@ settings_changed_meanwhile = Diese Einstellungen haben sich geändert, seit du s
 shared_rooms_unreachable = Gemeinsame Räume erreichen deine anderen Computer nicht. Nachrichten warten, bis das wieder geht.
 skill_unreadable = Dieser Skill kann gerade nicht gelesen werden.
     .help = Versuch es noch einmal.
+spending_not_checked = { -cortexkit } kann deine Ausgabenlimits gerade nicht prüfen, deshalb wurde nichts gestartet.
+    .help = Versuch es in ein paar Minuten noch einmal.
 starts_failed = „{ -agent-coordination }“ konnte mehrmals nicht richtig starten, deshalb wird nur noch gelesen und nichts geändert.
     .help = Installiere eine neuere Version oder lass { -cortexkit } sich selbst prüfen.
 switch_check_stalled = Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
@@ -667,6 +701,8 @@ task_never_started = Diese Aufgabe hat nie begonnen, weil ihre Anweisungen nicht
     .help = Bitte ihren Fonso, die Aufgabe noch einmal zu starten.
 task_next_message_lost = Diese Aufgabe ging nicht weiter, weil ihre nächsten Anweisungen nicht angekommen sind.
     .help = Bitte ihren Fonso, die Aufgabe noch einmal zu starten. Sie macht mit der Arbeit weiter, die gespeichert ist.
+task_program_too_old = Das Programm, in dem diese Aufgabe läuft, kann etwas nicht, was für die Aufgabe nötig ist.
+    .help = Aktualisiere { -cortexkit } und bitte dann den Fonso dieser Aufgabe, sie noch einmal zu starten.
 task_program_unreachable = Das Programm, in dem diese Aufgabe läuft, war nicht erreichbar.
     .help = Prüfe, ob es läuft, und bitte dann den Fonso dieser Aufgabe, sie noch einmal zu starten.
 task_refused_by_program = Das Programm, in dem diese Aufgabe laufen sollte, hat sie abgelehnt.

@@ -173,16 +173,16 @@ ask_change_level = { $from ->
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_control_parts = autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de { -cortexkit }. { $who ->
-        [alfonso] Demandé par Alfonso
+ask_control_parts = autoriser 30 min max : arrêter, lancer, remplacer des parties de { -cortexkit }, appliquer des réglages. { $who ->
+        [alfonso] Demande d’Alfonso
         [unknown] Programme inconnu !
        *[program] { $program ->
             [missing] Programme inconnu !
            *[other] Programme : « { $program } »
         }
     }
-    .alone = Autoriser 30 min max : arrêter, démarrer, redémarrer, remplacer des parties de { -cortexkit } ? { $who ->
-        [alfonso] Demandé par Alfonso.
+    .alone = Autoriser 30 min max : arrêter, lancer, remplacer des parties de { -cortexkit }, appliquer des réglages ? { $who ->
+        [alfonso] Demande d’Alfonso.
         [unknown] Programme inconnu !
        *[program] { $program ->
             [missing] Programme inconnu !
@@ -319,19 +319,19 @@ ask_repair_parts = réparer les entrées de { WORDS($parts, -cortexkit-part) } d
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_rescan = appliquer le fichier de réglages du service { -cortexkit } tel qu’il est. { $who ->
+ask_rescan = appliquer le fichier de réglages du service { -cortexkit } tel qu’il sera à la confirmation. { $who ->
         [alfonso] Demandé par Alfonso
-        [unknown] Attention : un programme inconnu le demande
+        [unknown] Programme inconnu !
        *[program] { $program ->
-            [missing] Attention : un programme inconnu le demande
+            [missing] Programme inconnu !
            *[other] Demandé par le programme « { $program } »
         }
     }
-    .alone = Appliquer le fichier de réglages du service { -cortexkit } tel qu’il est ? { $who ->
+    .alone = Appliquer le fichier de réglages du service { -cortexkit } tel qu’il sera à la confirmation ? { $who ->
         [alfonso] Demandé par Alfonso.
-        [unknown] Attention : un programme inconnu le demande.
+        [unknown] Programme inconnu !
        *[program] { $program ->
-            [missing] Attention : un programme inconnu le demande.
+            [missing] Programme inconnu !
            *[other] Demandé par le programme « { $program } ».
         }
     }

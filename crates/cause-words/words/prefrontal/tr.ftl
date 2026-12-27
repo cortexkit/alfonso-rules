@@ -14,7 +14,11 @@ automation_being_set_up = Bu otomasyon hâlâ kuruluyor.
     .help = Biraz sonra yeniden bakın.
 automation_change_open = Değişikliğiniz kaydedildi, ama otomasyon henüz kurulmadı.
     .help = Biraz sonra yeniden bakın.
-automation_conflict = İki sürümü birbiriyle çeliştiği için bir otomasyon duraklatıldı.
+automation_conflict = { $automations ->
+        [missing] İki sürümü birbiriyle çeliştiği için bir otomasyon duraklatıldı.
+        [one] { $automations } duraklatıldı, çünkü iki sürümü birbiriyle çelişiyor.
+       *[other] { $automations } duraklatıldı, çünkü her birinin iki sürümü birbiriyle çelişiyor.
+    }
 automation_needs_own_change = Bu otomasyon başka değişikliklerle birlikte açılamaz.
     .help = Önce otomasyonu açın, sonra geri kalanını değiştirin.
 automation_not_installed = { $computer ->
@@ -162,9 +166,17 @@ hire_folder_not_approved = Bu Fonso için seçilen başlangıç klasörü projes
        *[other] Klasörü projede onaylayın. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
     }
 hire_install_changed = Bu persona ile yüklenenler değiştiği için kimse işe alınmadı.
-    .help = Yenilikleri görmek için işe almanın yeniden önerilmesini isteyin.
+    .help = { $by ->
+        [missing] Yenilikleri görmek için işe almanın yeniden önerilmesini isteyin.
+        [unnamed] Yenilikleri görmek için işe almanın yeniden önerilmesini isteyin.
+       *[other] Yenilikleri görmek için { $by } ile konuşup işe almayı yeniden önermesini isteyin.
+    }
 hire_install_expired = Bu işe alma çok uzun süre beklediği için kimse işe alınmadı.
-    .help = Yeniden önerilmesini isteyin.
+    .help = { $by ->
+        [missing] Yeniden önerilmesini isteyin.
+        [unnamed] Yeniden önerilmesini isteyin.
+       *[other] { $by } ile konuşup işe almayı yeniden önermesini isteyin.
+    }
 hire_install_refused = Bu persona yüklenemediği için kimse işe alınmadı.
 hire_model_not_offered = { $computer ->
         [here] Bu Fonso için seçilen model artık bu bilgisayarda kullanılamıyor.
@@ -181,7 +193,11 @@ hire_own_folder_unavailable = Bu Fonso için ayrılan klasör açılamıyor.
        *[other] Diskin çalıştığını ve boş yer olduğunu kontrol edin. Sonra bu Fonso emekli edilmeli, yerine yenisini işe alın.
     }
 hire_persona_changed = Bu persona, işe alma önerildikten sonra değiştiği için kimse işe alınmadı.
-    .help = Yeni sürümü görmek için işe almanın yeniden önerilmesini isteyin.
+    .help = { $by ->
+        [missing] Yeni sürümü görmek için işe almanın yeniden önerilmesini isteyin.
+        [unnamed] Yeni sürümü görmek için işe almanın yeniden önerilmesini isteyin.
+       *[other] Yeni sürümü görmek için { $by } ile konuşup işe almayı yeniden önermesini isteyin.
+    }
 hire_persona_not_allowed = Bu persona ile bir Fonso işe alınamaz.
     .help = { -cortexkit } personalarından birini seçin.
 hire_persona_not_ready = Bu Fonso için seçilen persona henüz hazır değil.
@@ -191,17 +207,26 @@ hire_persona_not_ready = Bu Fonso için seçilen persona henüz hazır değil.
     }
 hire_place_not_possible = Böyle bir Fonso burada işe alınamaz.
     .help = Başka bir proje veya çalışma alanı seçin.
-hire_program_busy = Bu Fonso için sohbeti yürüten program meşgul.
+hire_program_busy = { $program ->
+        [missing] Bu Fonso için sohbeti yürüten program meşgul.
+       *[other] Bu Fonso için sohbeti yürüten program ({ $program }) meşgul.
+    }
     .help = { $again ->
         [by_itself] Otomatik olarak yeniden denenecek.
        *[other] Bu Fonso emekli edilmeli, yerine yenisini işe alın.
     }
-hire_program_too_old = Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+hire_program_too_old = { $program ->
+        [missing] Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+       *[other] Bu Fonso için sohbeti yürüten program ({ $program }) yeni sohbet başlatamıyor.
+    }
     .help = { $again ->
         [by_itself] Güncellemeleri yükleyin. Ardından otomatik olarak yeniden denenecek.
        *[other] Güncellemeleri yükleyin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
     }
-hire_program_unreachable = Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+hire_program_unreachable = { $program ->
+        [missing] Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+       *[other] Bu Fonso için sohbeti yürüten program ({ $program }) yanıt vermiyor.
+    }
     .help = { $again ->
         [by_itself] Programın çalıştığını kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
        *[other] Bu Fonso emekli edilmeli, yerine yenisini işe alın.
@@ -266,10 +291,17 @@ import_persona_not_installed = Bu Fonso için seçilen persona yüklenemedi, bu 
     .help = İnternet bağlantısını kontrol edip yeniden deneyin.
 import_persona_refused = { -cortexkit } bölümlerinden biri bu Fonso için seçilen personayı reddetti, bu yüzden bu sohbetle ilgili henüz hiçbir şey oluşturulmadı.
     .help = Yeniden deneyin. İçe aktarma yine durursa { -cortexkit } yazılımını güncelleyin.
-import_program_missing = { $computer ->
-        [here] Bu sohbetin geldiği program bu bilgisayarda yüklü değil.
-        [unnamed] Bu sohbetin geldiği program o bilgisayarda yüklü değil.
-       *[other] Bu sohbetin geldiği program { $computer } bilgisayarında yüklü değil.
+import_program_missing = { $program ->
+        [missing] { $computer ->
+            [here] Bu sohbetin geldiği program bu bilgisayarda yüklü değil.
+            [unnamed] Bu sohbetin geldiği program o bilgisayarda yüklü değil.
+           *[other] Bu sohbetin geldiği program { $computer } bilgisayarında yüklü değil.
+        }
+       *[other] { $computer ->
+            [here] Bu sohbetin geldiği program ({ $program }) bu bilgisayarda yüklü değil.
+            [unnamed] Bu sohbetin geldiği program ({ $program }) o bilgisayarda yüklü değil.
+           *[other] Bu sohbetin geldiği program ({ $program }) { $computer } bilgisayarında yüklü değil.
+        }
     }
     .help = Programı yükleyip yeniden deneyin.
 import_project_memories_stopped = Bu projenin bellek kayıtları ve notları aktarılamadı.
@@ -624,6 +656,8 @@ settings_changed_meanwhile = Bu ayarlar siz açtıktan sonra değişti.
 shared_rooms_unreachable = Ortak odalardaki mesajlar diğer bilgisayarlarınıza ulaşamıyor. Bağlantı kurulana kadar bekleyecekler.
 skill_unreadable = Bu beceri şu anda okunamıyor.
     .help = Yeniden deneyin.
+spending_not_checked = { -cortexkit } harcama sınırlarınızı şu anda kontrol edemediği için hiçbir şey başlatılmadı.
+    .help = Birkaç dakika sonra yeniden deneyin.
 starts_failed = { -agent-coordination } birkaç kez başlatılamadı, bu yüzden yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
     .help = Daha yeni bir sürüm yükleyin veya { -cortexkit } kendini denetlesin.
 switch_check_stalled = Bu Fonso için bellek denetimi bir saat içinde bitmedi, bu yüzden hiçbir şey değişmedi.
@@ -667,6 +701,8 @@ task_never_started = Talimatları ulaşmadığı için bu görev hiç başlamad�
     .help = Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
 task_next_message_lost = Sonraki talimatları ulaşmadığı için bu görev ilerlemedi.
     .help = Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin. Görev, kaydedilmiş çalışmadan devam eder.
+task_program_too_old = Bu görevi yürüten program, görev için gerekeni yapamıyor.
+    .help = { -cortexkit } yazılımını güncelleyin, sonra görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
 task_program_unreachable = Bu görevi yürüten programa ulaşılamadı.
     .help = Programın çalıştığını kontrol edin, sonra görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
 task_refused_by_program = Bu görevi yürüten program görevi reddetti.

@@ -34,7 +34,7 @@ access_give_part = { $module ->
     [wernicke] { -chat-bots } bölümüne daha fazla erişim verilsin mi?
 }
 access_give_unknown = “{ $name }” bölümüne daha fazla erişim verilsin mi?
-access_list_all = Şu gruptaki gizli bilgileri, içeriklerini okumadan görmek: “{ $name }”
+access_list_all = Şu grupta hangi gizli bilgilerin bulunduğunu görmek (içeriklerini okumadan): “{ $name }”
 access_list_one = Şu gizli bilginin var olduğunu, içeriğini okumadan görmek: “{ $name }”
 access_nothing = Hiçbir erişim istemiyor. Daha sonra erişim verebilirsiniz.
 access_read_all = Şu gruptaki tüm gizli bilgileri okumak: “{ $name }”
@@ -61,11 +61,11 @@ code_no_programs = { $home ->
     [unnamed] Bilgisayar henüz sudo parolalarını kabul etmiyor.
    *[other] { $home } henüz sudo parolalarını kabul etmiyor.
 }
-code_not_found = { WORDS($device, -the-computer-on-first) } böyle bir gizli bilgi yok veya { WORDS($device, -the-computer) }, { WORDS($device, -this-device-of) } gizli bilgileri kullanmasına izin vermiyor.
+code_not_found = { WORDS($device, -the-computer-on-first) } ya böyle bir gizli bilgi yok ya da { WORDS($device, -this-device) } oradaki gizli bilgileri kullanmaya yetkili değil.
 code_not_genuine = Bunu yalnızca Alfonso uygulamasının yayımlanmış bir sürümü onaylayabilir.
 code_not_understood = Bilgisayar isteği kabul etmedi. Alfonso uygulamasının bu sürümü bilgisayardakiyle uyuşmuyor olabilir.
 code_other = Bilgisayar isteği reddetti.
-code_other_keys = { WORDS($device, -the-computer-on-first) } { WORDS($device, -this-device) } için başka anahtarlar kayıtlı. { WORDS($device, -this-device-first) } yeniden eşleştirilene kadar gizli bilgi kaydedemez ve onaylayamaz.
+code_other_keys = { WORDS($device, -the-computer-on-first) } { WORDS($device, -this-device) } için başka anahtarlar kayıtlı. { WORDS($device, -this-device-first) } yeniden eşleştirilene kadar gizli bilgi kaydedemez ve gizli bilgilerin kullanılmasına onay veremez.
 code_remote_setup = Bilgisayar, gizli bilgilerin hangi bilgisayarda saklandığını belirleyemiyor.
 code_replaced = Kayıtlı anahtar değişti veya kaldırıldı.
 code_revoking = Bilgisayar hâlâ başka izinleri geri alıyor. Biraz sonra yeniden deneyin.
@@ -178,14 +178,14 @@ install_runs_on = { $home ->
    *[other] { $home } bilgisayarında çalışır
 }
 install_says_itself = Kendisi hakkında söyledikleri
-install_text = İzin verirseniz otomasyonun bu sürümü yüklenir ve listedeki her şeyi kullanabilir. Bu izin, otomasyon kaldırılana veya sürümü değişene kadar sürer.
+install_text = İzin verirseniz otomasyonun bu sürümü yüklenir. Otomasyon, kaldırılana veya sürümü değişene kadar listedeki her şeyi kullanabilir.
 install_title = “{ $flow }” otomasyonu yüklensin mi?
 install_version = Sürüm { $version }
 key_basic = Bu token ile “{ $name }” adıyla oturum açılır
 key_bearer = Anahtar, Authorization başlığında bearer token olarak gönderilir
 key_header = Anahtar “{ $name }” başlığında gönderilir
 key_json = Anahtar, JSON gövdesinde şu yerde gönderilir: “{ $name }”
-key_place_unknown = Anahtar, bu uygulamanın bilmediği bir yerde gönderilir.
+key_place_unknown = Anahtar ağ isteğinin içinde gönderilir. Uygulama isteğin neresine ekleneceğini bilmiyor.
 key_query = Anahtar “{ $name }” sorgu parametresinde gönderilir
 lasts_day = Bir günlüğüne
 lasts_hour = Bir saatliğine
@@ -196,7 +196,7 @@ lasts_revoked = Siz geri alana kadar
 lasts_until = Şu zamana kadar: { $time }
 login_never_seen = Fonso parolayı hiçbir zaman görmez. Parolayı oturum açma formuna bilgisayar yazar.
 login_pressed = Fonso parolayı hiçbir zaman görmez. Bilgisayar parolayı oturum açma formuna yazar ve oturum açma düğmesine basar.
-login_presses = Oturum açma düğmesine de basar
+login_presses = Bilgisayar oturum açma düğmesine de basar
 neither_never_seen = Fonso bu gizli bilgileri hiçbir zaman görmez.
 no_contradicts = Bu istek kendi içinde çelişiyor, bu yüzden isteğe izin verilemiyor. İsteği reddedin.
 no_fonso = Bu istekte hangi Fonsonun onay istediği belirtilmemiş, bu yüzden isteğe izin verilemiyor.
@@ -204,22 +204,22 @@ no_hidden_value = Bu istekteki bir değer gizli ve { WORDS($device, -this-device
 no_more_than_shown = Bu istekte, Alfonso uygulamasının bu sürümünün gösterebildiğinden fazlası var, bu yüzden isteğe burada izin verilemiyor.
 no_needs_more = Bu istek için onayınızın yanında başka bir şey daha gerekiyor ve Alfonso uygulamasının bu sürümü bunu sizden isteyemiyor.
 no_newer = Bu istek için Alfonso uygulamasının daha yeni bir sürümü gerekiyor. Uygulamayı güncelleyin veya isteği başka bir cihazda cevaplayın.
-no_other_computer = Bu otomasyon başka bir bilgisayarda çalışıyor, bu yüzden otomasyona burada izin verilemiyor.
+no_other_computer = Bu otomasyon başka bir bilgisayarda çalışmak üzere ayarlanmış, bu yüzden otomasyona burada izin verilemiyor.
 no_other_vault = Bu istekte başka bir bilgisayarın kasası belirtilmiş, bu yüzden isteği yalnızca reddedebilirsiniz.
 no_request_over = Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
 no_too_many = Bunun için { $count } imza gerekiyor. Bir bilgisayarda cevaplayın.
 no_unreadable = Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
 no_words_unreadable = Bu otomasyonun kendisi hakkında söyledikleri okunamıyor, bu yüzden otomasyona burada izin verilemiyor.
 nothing_allowed = Hiçbir şeye izin verilmedi. { $reason }
-on_no_length = Dahil edilen isteklerin ortak bir geçerlilik süresi yok. Geri kalanlara izin vermek için birini çıkarın.
-on_none = İzin vermek için en az bir isteği dahil edin.
+on_no_length = Seçili isteklerin ortak bir geçerlilik süresi yok. Diğerlerine izin verebilmek için birinin seçimini kaldırın.
+on_none = İzin verebilmek için en az bir istek seçin.
 on_not_usable = Bu istek değişti. Yeniden açın.
 only_methods = Yalnızca { $methods } istekleri
 open_settings = Ayarları aç
 perm_sheet_on = Şurada geçerli: { $computers }
 permission_install = Bu otomasyon yüklensin mi?
 permission_install_use = Otomasyon yüklensin ve bu erişime izin verilsin mi?
-permission_keep = Zaten verilmiş bu izinler korunsun mu?
+permission_keep = Zaten verilmiş bu izin korunsun mu?
 permission_many = Bu { $count } izin verilsin mi?
 permission_many_install = Otomasyon yüklensin ve { $count } izin verilsin mi?
 permission_many_keep = Zaten verilmiş bu { $count } izin korunsun mu?
@@ -242,7 +242,7 @@ resource_target = Hedef
 resource_website = Web sitesi
 secret_never_seen = Fonso gizli bilgiyi hiçbir zaman görmez. Gizli bilgiyi Fonsonun gönderdiği isteklere bilgisayar ekler.
 secret_sent_only = Yalnızca şuraya gönderilir
-secret_signs_in = Şurada oturum açar
+secret_signs_in = Bilgisayar şurada oturum açar
 secret_sudo_on = { $home ->
     [unnamed] Bilgisayardaki sudo programı kullanır
    *[other] { $home } bilgisayarındaki sudo programı kullanır
@@ -296,8 +296,8 @@ undo_yes = { $fonso ->
    *[other] { $fonso } bunun geri alınabileceğini söylüyor
 }
 unnamed_thing = { WORDS($device, -this-device-of-first) } kontrol edebileceği bir adı yok.
-wants_login = { $site } sitesinde oturum açılsın mı? Kayıtlı giriş bilgisi: “{ $login }”
-wants_login_quoted_site = “{ $site }” sitesinde oturum açılsın mı? Kayıtlı giriş bilgisi: “{ $login }”
+wants_login = { $site } sitesinde “{ $login }” adlı kayıtlı giriş bilgisiyle oturum açılsın mı?
+wants_login_quoted_site = “{ $site }” sitesinde “{ $login }” adlı kayıtlı giriş bilgisiyle oturum açılsın mı?
 wants_login_several = “{ $login }” adlı kayıtlı giriş bilgisiyle oturum açılsın mı?
 wants_secret = { $asker ->
     [worker] { $fonso ->
@@ -417,8 +417,8 @@ confirm_action = { $action ->
        *[other] İkisine de { WORDS($check_by, -check-method) } izin ver
     }
     [allow_all] { $check_by ->
-        [then_verify] Tümüne ({ $total }) kimlik doğrulamasıyla izin ver
-       *[other] Tümüne ({ $total }) { WORDS($check_by, -check-method) } izin ver
+        [then_verify] { $total } isteğin tümüne kimlik doğrulamasıyla izin ver
+       *[other] { $total } isteğin tümüne { WORDS($check_by, -check-method) } izin ver
     }
     [allow_once] { $check_by ->
         [then_verify] Kimlik doğrulamasıyla bir kez izin ver

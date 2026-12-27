@@ -202,13 +202,13 @@ approval/entry_removed
   Entfernt
 
 approval/escape_keeps_running
-  Läuft auch nach deiner Antwort weiter.
+  Läuft im Hintergrund weiter, wenn du es erlaubst.
 
 approval/escape_lookalikes
   Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ tippst.
 
 approval/escape_lookalikes_always
-  Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ oder „Immer erlauben“ tippst.
+  Unterstrichene Zeichen können wie andere Zeichen aussehen. Prüfe sie, bevor du auf „Einmal ausführen“ oder „Immer erlauben …“ tippst.
 
 approval/escape_lookalikes_only
   Unterstrichene Zeichen können wie andere Zeichen aussehen.
@@ -258,16 +258,16 @@ approval/line_changed
   Die Anfrage hat sich geändert. Prüfe sie noch einmal.
 
 approval/line_choice_gone
-  $choice=Allow once → Diese Anfrage hat sich geändert, während du ausgewählt hast. „Allow once“ gibt es nicht mehr; der Rest bleibt ausgewählt.
+  $choice=Allow once → Diese Anfrage hat sich geändert, während du ausgewählt hast. „Allow once“ steht nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
 
 approval/line_choices_gone
-  $choices=Inbox + Work + 3 more → Diese Anfrage hat sich geändert, während du ausgewählt hast. „Inbox“, „Work“ und noch 3 gibt es nicht mehr; der Rest bleibt ausgewählt.
+  $choices=Inbox + Work + 3 more → Diese Anfrage hat sich geändert, während du ausgewählt hast. „Inbox“, „Work“ und noch 3 stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
 
 approval/line_choices_gone_unnamed
-  $count=0 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 0 der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
-  $count=1 → Diese Anfrage hat sich geändert, während du ausgewählt hast. Einen der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
-  $count=2 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 2 der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
-  $count=5 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 5 der ausgewählten Einträge gibt es nicht mehr; der Rest bleibt ausgewählt.
+  $count=0 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 0 ausgewählte Einträge stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
+  $count=1 → Diese Anfrage hat sich geändert, während du ausgewählt hast. Ein ausgewählter Eintrag steht nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
+  $count=2 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 2 ausgewählte Einträge stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
+  $count=5 → Diese Anfrage hat sich geändert, während du ausgewählt hast. 5 ausgewählte Einträge stehen nicht mehr zur Auswahl; der Rest bleibt ausgewählt.
 
 approval/line_confirmation_now_needed
   Es wurde nichts genehmigt. Für diese Anfrage musst du jetzt bestätigen, dass du es bist.
@@ -313,7 +313,7 @@ approval/line_not_sent
   $home=studio → Es wurde nichts gesendet. studio war nicht erreichbar.
 
 approval/line_nothing_approved
-  Es wurde nichts genehmigt, weil nicht bestätigt wurde, dass du es bist.
+  Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
 
 approval/line_phone_not_accepted
   $device=android_phone, $home=[unnamed] → Dieses Telefon kann keine Anfragen auf dem Computer beantworten.
@@ -479,6 +479,12 @@ approval/pick_exactly
 approval/pick_first_in
   $section=Accounts → Wähle zuerst in „Accounts“ etwas aus.
 
+approval/pick_first_known
+  $what=one_calendar → Wähle zuerst einen Kalender aus.
+  $what=one_mailbox → Wähle zuerst ein Postfach aus.
+  $what=some_calendars → Wähle zuerst mindestens einen Kalender aus.
+  $what=some_mailboxes → Wähle zuerst mindestens ein Postfach aus.
+
 approval/pick_first_one
   $noun=mailbox → Wähle zuerst eins aus: mailbox.
 
@@ -486,10 +492,10 @@ approval/pick_first_some
   $noun=mailbox → Wähle zuerst mindestens eins aus: mailbox.
 
 approval/pick_more
-  $count=0 → Und noch 0, aber nur mit allem zusammen.
-  $count=1 → Und noch 1, aber nur mit allem zusammen.
-  $count=2 → Und noch 2, aber nur mit allem zusammen.
-  $count=5 → Und noch 5, aber nur mit allem zusammen.
+  $count=0 → Und noch 0, aber nur, wenn du alles erlaubst.
+  $count=1 → Und noch 1, aber nur, wenn du alles erlaubst.
+  $count=2 → Und noch 2, aber nur, wenn du alles erlaubst.
+  $count=5 → Und noch 5, aber nur, wenn du alles erlaubst.
 
 approval/pick_more_mailboxes
   $count=0 → 0 weitere Postfächer, nur mit dem ganzen Konto.
@@ -537,10 +543,10 @@ approval/pick_up_to
   $maximum=5 → Wähle höchstens 5
 
 approval/programs_ask
-  Immer erlauben: diese Programme für dieses Projekt?
+  Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt?
 
 approval/programs_ask_worktrees
-  Immer erlauben: diese Programme für dieses Projekt und seine anderen Arbeitskopien?
+  Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt und seinen anderen Arbeitskopien?
 
 approval/programs_from_now_on
   Von jetzt an
@@ -582,10 +588,10 @@ approval/settings_expired
   Diese Anfrage ist ohne Antwort zu Ende gegangen
 
 approval/settings_keep
-  Bisher genehmigte behalten
+  Bisher genehmigte Einstellungen behalten
 
 approval/settings_still_wait
-  Die Änderungen warten weiter, und dafür kommt eine neue Anfrage.
+  Die Änderungen sind noch nicht in Kraft. Dafür kommt eine neue Anfrage.
 
 approval/settings_undo
   $count=0 → Änderungen zurücknehmen
@@ -594,7 +600,7 @@ approval/settings_undo
   $count=5 → Änderungen zurücknehmen
 
 approval/sign_in_button_there
-  Die Taste dafür ist dort in Alfonso, auf dieser Karte.
+  Die Schaltfläche zum Anmelden findest du dort auf dieser Karte in Alfonso.
 
 approval/source_in
   $programming_language=TypeScript → Quellcode (TypeScript)
@@ -609,7 +615,7 @@ approval/text_opening
   Wird geöffnet…
 
 approval/text_scroll
-  Zum Erlauben nach unten scrollen
+  Zum Erlauben bis ans Ende scrollen
 
 approval/text_shown_here
   $label=Details → Details · Nur hier zu sehen
@@ -1436,7 +1442,7 @@ settings/settings_hidden_same
   derselbe verborgene Wert
 
 settings/settings_hidden_unknown
-  verborgen, vielleicht geändert
+  verborgen, Änderung nicht feststellbar
 
 settings/settings_keep_note
   Wenn du die bisher genehmigten Einstellungen behältst, bleibt die Datei, wie sie ist, aber ihre neuen Werte gelten nicht.
@@ -1487,7 +1493,7 @@ settings/starts_changed_active
   Läuft noch mit einem älteren Programm. Startet neu mit dem Programm, das hier vorgesehen ist.
 
 settings/starts_changed_target
-  Das Programm hat sich seit dieser Version geändert. Neu gestartet wird das Programm, das jetzt auf dem Computer liegt.
+  Das Programm hat sich seit dieser Version geändert. Beim Neustart wird das Programm verwendet, das jetzt auf dem Computer liegt.
 
 settings/module_title
   $module=aft → Grundwerkzeuge für Agenten
@@ -1751,7 +1757,7 @@ signed/far_text_many
   $asker=worker, $fonso=Juniper → Damit kann ein Hilfsagent von Juniper diese Geheimnisse verwenden, bis du die Berechtigung widerrufst. Das ist mehr, als diese Anfrage gerade braucht. Widerrufen kannst du sie unter „Berechtigungen“.
 
 signed/far_title
-  Gilt, bis du sie widerrufst
+  Gilt, bis du die Berechtigung widerrufst
 
 signed/here_away
   $home=[unnamed] → Der Computer ist nicht erreichbar.
@@ -1864,7 +1870,7 @@ signed/install_says_itself
   Was die Automatisierung über sich sagt
 
 signed/install_text
-  Wenn du das erlaubst, wird diese Version der Automatisierung installiert und darf alles verwenden, was hier steht, bis sie deinstalliert wird oder sich ihre Version ändert.
+  Wenn du das erlaubst, wird diese Version der Automatisierung installiert und erhält den gesamten hier aufgeführten Zugriff. Der Zugriff endet, wenn die Automatisierung deinstalliert wird oder ihre Version wechselt.
 
 signed/install_title
   $flow=Daily Briefing → Automatisierung „Daily Briefing“ installieren?
@@ -1918,7 +1924,7 @@ signed/login_pressed
   Der Fonso sieht das Passwort nie. Der Computer gibt es in das Anmeldeformular ein und schickt das Formular ab.
 
 signed/login_presses
-  Schickt auch das Anmeldeformular ab
+  Der Computer schickt auch das Anmeldeformular ab
 
 signed/neither_never_seen
   Der Fonso sieht diese Geheimnisse nie.
@@ -1945,7 +1951,7 @@ signed/no_newer
   Für diese Anfrage ist eine neuere Version von Alfonso nötig. Aktualisiere die App oder antworte auf einem anderen Gerät.
 
 signed/no_other_computer
-  Diese Automatisierung läuft auf einem anderen Computer. Deshalb kannst du sie hier nicht erlauben.
+  Diese Automatisierung ist für einen anderen Computer bestimmt. Deshalb kannst du sie hier nicht erlauben.
 
 signed/no_other_vault
   Diese Anfrage bezieht sich auf den Tresor eines anderen Computers. Deshalb kannst du sie nur ablehnen.
@@ -1993,7 +1999,7 @@ signed/permission_install_use
   Installieren und diesen Zugriff erlauben?
 
 signed/permission_keep
-  Diese Berechtigungen behalten?
+  Diese Berechtigung behalten?
 
 signed/permission_many
   $count=0 → Diese 0 Berechtigungen erlauben?

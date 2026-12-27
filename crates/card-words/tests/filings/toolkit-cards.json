@@ -1,0 +1,1644 @@
+[
+ {
+  "case": "git-fetch",
+  "card": {
+   "kind": "consent",
+   "title": "Allow git fetch",
+   "prompt": "Let git fetch from git.example.com/cedar/orchard with your saved credentials?",
+   "target": {
+    "kind": "git",
+    "label": "git.example.com/cedar/orchard"
+   },
+   "facts": [
+    {
+     "label": "How it works",
+     "value": "Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com."
+    },
+    {
+     "label": "Command",
+     "value": "git fetch origin"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Get the newest harvest list."
+    }
+   ],
+   "options": [
+    {
+     "id": "once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "hour",
+     "label": "Allow for 1 hour",
+     "effect": "grant"
+    },
+    {
+     "id": "session",
+     "label": "Allow for this session",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_git_fetch_title"
+    },
+    "prompt": {
+     "code": "local_secret_git_fetch_prompt",
+     "values": {
+      "repository": "git.example.com/cedar/orchard"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_git_how"
+      },
+      "value": {
+       "code": "local_secret_git_token",
+       "values": {
+        "host": "git.example.com"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "local_secret_allow_once"
+      }
+     },
+     "hour": {
+      "label": {
+       "code": "local_secret_allow_hours",
+       "values": {
+        "hours": 1
+       }
+      }
+     },
+     "session": {
+      "label": {
+       "code": "local_secret_allow_session"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "git-push",
+  "card": {
+   "kind": "consent",
+   "title": "Allow git push",
+   "prompt": "Let git push to git.example.com/cedar/orchard with your saved credentials?",
+   "target": {
+    "kind": "git",
+    "label": "git.example.com/cedar/orchard"
+   },
+   "facts": [
+    {
+     "label": "How it works",
+     "value": "Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com."
+    },
+    {
+     "label": "Command",
+     "value": "git push origin main"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Bring the harvest list up to date."
+    }
+   ],
+   "options": [
+    {
+     "id": "once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "hour",
+     "label": "Allow for 8 hour",
+     "effect": "grant"
+    },
+    {
+     "id": "session",
+     "label": "Allow for this session",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_git_push_title"
+    },
+    "prompt": {
+     "code": "local_secret_git_push_prompt",
+     "values": {
+      "repository": "git.example.com/cedar/orchard"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_git_how"
+      },
+      "value": {
+       "code": "local_secret_git_token",
+       "values": {
+        "host": "git.example.com"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "local_secret_allow_once"
+      }
+     },
+     "hour": {
+      "label": {
+       "code": "local_secret_allow_hours",
+       "values": {
+        "hours": 8
+       }
+      }
+     },
+     "session": {
+      "label": {
+       "code": "local_secret_allow_session"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "ssh-login",
+  "card": {
+   "kind": "consent",
+   "title": "Allow ssh login",
+   "prompt": "Use your ssh key to log in to willow@build.example.com?",
+   "target": {
+    "kind": "ssh",
+    "label": "willow@build.example.com"
+   },
+   "facts": [
+    {
+     "label": "What it allows",
+     "value": "A login gives the Fonso a shell on build.example.com as willow."
+    },
+    {
+     "label": "Command",
+     "value": "ssh willow@build.example.com"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    }
+   ],
+   "options": [
+    {
+     "id": "once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "hour",
+     "label": "Allow for 1 hour",
+     "effect": "grant"
+    },
+    {
+     "id": "session",
+     "label": "Allow for this session",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_ssh_title"
+    },
+    "prompt": {
+     "code": "local_secret_ssh_prompt",
+     "values": {
+      "host": "build.example.com",
+      "user": "willow"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_ssh_allows"
+      },
+      "value": {
+       "code": "local_secret_ssh_shell",
+       "values": {
+        "host": "build.example.com",
+        "user": "willow"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "local_secret_allow_once"
+      }
+     },
+     "hour": {
+      "label": {
+       "code": "local_secret_allow_hours",
+       "values": {
+        "hours": 1
+       }
+      }
+     },
+     "session": {
+      "label": {
+       "code": "local_secret_allow_session"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "ssh-passphrase",
+  "card": {
+   "kind": "consent",
+   "title": "Type the passphrase for /example/keys/id_orchard to log in to willow@build.example.com?",
+   "prompt": "AFT unlocks the key itself; ssh never sees the passphrase. A login gives the Fonso a shell on build.example.com as willow.",
+   "target": {
+    "kind": "ssh",
+    "label": "willow@build.example.com"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "ssh willow@build.example.com"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    }
+   ],
+   "inputs": [
+    {
+     "id": "passphrase",
+     "kind": "sealed_text",
+     "label": "Passphrase for key /example/keys/id_orchard"
+    }
+   ],
+   "options": [
+    {
+     "id": "send",
+     "label": "Send",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_ssh_passphrase_title",
+     "values": {
+      "file": "/example/keys/id_orchard",
+      "host": "build.example.com",
+      "user": "willow"
+     }
+    },
+    "prompt": {
+     "code": "local_secret_ssh_passphrase_prompt",
+     "values": {
+      "host": "build.example.com",
+      "user": "willow"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     }
+    ],
+    "inputs": {
+     "passphrase": {
+      "label": {
+       "code": "local_secret_ssh_passphrase",
+       "values": {
+        "file": "/example/keys/id_orchard"
+       }
+      }
+     }
+    },
+    "options": {
+     "send": {
+      "label": {
+       "code": "local_secret_send"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "sudo-undoable-yes",
+  "card": {
+   "kind": "consent",
+   "title": "Type the password for sudo on studio?",
+   "prompt": "Runs as root, outside AFT's sandbox.",
+   "target": {
+    "kind": "computer",
+    "label": "studio"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "sudo systemctl stop press"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Stop the old press before the update."
+    },
+    {
+     "label": "The Fonso expects",
+     "value": "The press stops and can be started again."
+    },
+    {
+     "label": "The Fonso says it can be undone",
+     "value": "yes"
+    }
+   ],
+   "inputs": [
+    {
+     "id": "password",
+     "kind": "sealed_text",
+     "label": "Password for willow on studio"
+    }
+   ],
+   "options": [
+    {
+     "id": "send",
+     "label": "Send",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_sudo_title",
+     "values": {
+      "computer": "studio"
+     }
+    },
+    "prompt": {
+     "code": "local_secret_sudo_prompt"
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_expects"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_undoable"
+      },
+      "value": {
+       "code": "local_secret_undoable_yes"
+      }
+     }
+    ],
+    "inputs": {
+     "password": {
+      "label": {
+       "code": "local_secret_sudo_password",
+       "values": {
+        "user": "willow",
+        "computer": "studio"
+       }
+      }
+     }
+    },
+    "options": {
+     "send": {
+      "label": {
+       "code": "local_secret_send"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "sudo-undoable-no",
+  "card": {
+   "kind": "consent",
+   "title": "Type the password for sudo on studio?",
+   "prompt": "Runs as root, outside AFT's sandbox.",
+   "target": {
+    "kind": "computer",
+    "label": "studio"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "sudo rm -r /example/old-press"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Free the space of the old press."
+    },
+    {
+     "label": "The Fonso expects",
+     "value": "The folder of the old press is gone."
+    },
+    {
+     "label": "The Fonso says it can be undone",
+     "value": "no"
+    }
+   ],
+   "inputs": [
+    {
+     "id": "password",
+     "kind": "sealed_text",
+     "label": "Password for willow on studio"
+    }
+   ],
+   "options": [
+    {
+     "id": "send",
+     "label": "Send",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_sudo_title",
+     "values": {
+      "computer": "studio"
+     }
+    },
+    "prompt": {
+     "code": "local_secret_sudo_prompt"
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_expects"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_undoable"
+      },
+      "value": {
+       "code": "local_secret_undoable_no"
+      }
+     }
+    ],
+    "inputs": {
+     "password": {
+      "label": {
+       "code": "local_secret_sudo_password",
+       "values": {
+        "user": "willow",
+        "computer": "studio"
+       }
+      }
+     }
+    },
+    "options": {
+     "send": {
+      "label": {
+       "code": "local_secret_send"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "sudo-undoable-unknown",
+  "card": {
+   "kind": "consent",
+   "title": "Type the password for sudo on studio?",
+   "prompt": "Runs as root, outside AFT's sandbox.",
+   "target": {
+    "kind": "computer",
+    "label": "studio"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "sudo ./install.sh"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Install the new press."
+    },
+    {
+     "label": "The Fonso expects",
+     "value": "The new press starts with the computer."
+    },
+    {
+     "label": "The Fonso says it can be undone",
+     "value": "unknown"
+    }
+   ],
+   "inputs": [
+    {
+     "id": "password",
+     "kind": "sealed_text",
+     "label": "Password for willow on studio"
+    }
+   ],
+   "options": [
+    {
+     "id": "send",
+     "label": "Send",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "local_secret_sudo_title",
+     "values": {
+      "computer": "studio"
+     }
+    },
+    "prompt": {
+     "code": "local_secret_sudo_prompt"
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_expects"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_undoable"
+      },
+      "value": {
+       "code": "local_secret_undoable_unknown"
+      }
+     }
+    ],
+    "inputs": {
+     "password": {
+      "label": {
+       "code": "local_secret_sudo_password",
+       "values": {
+        "user": "willow",
+        "computer": "studio"
+       }
+      }
+     }
+    },
+    "options": {
+     "send": {
+      "label": {
+       "code": "local_secret_send"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "local_secret_decline"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "read-one-file",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to read /example/orchard/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Covers reading this file only."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading plan.md",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard/plan.md",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_read_file"
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_reading",
+       "module": "cingulate",
+       "values": {
+        "file": "plan.md"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "read-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to read /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "Covers reading everything in this folder, except places that are always closed, such as saved logins."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading everything in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_read_tree"
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_reading_everything_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "read-from-another-computer",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "read",
+   "title": "Fonso permission",
+   "prompt": "Juniper wants to read /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Reads files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "Juniper on attic wants to read files in /example/orchard."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading everything in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_read",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard",
+      "who": "named",
+      "asker": "Juniper"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "reads_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_remote_read",
+       "values": {
+        "agent": "Juniper",
+        "computer": "attic",
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_reading_everything_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "write-one-file",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change /example/orchard/plan.md",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard/plan.md"
+    },
+    {
+     "label": "Reason",
+     "value": "Covers reading and changing this file only."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to plan.md",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard/plan.md",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_write_file"
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes",
+       "module": "cingulate",
+       "values": {
+        "file": "plan.md"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "write-a-folder",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to change /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "Covers reading and changing everything in this folder, except places that are always closed, such as saved logins."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_write_tree"
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes_to_everything_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "write-from-another-computer",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "write",
+   "title": "Fonso permission",
+   "prompt": "Juniper wants to change /example/orchard",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Changes files"
+    },
+    {
+     "label": "Paths",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "Juniper on attic wants to read and edit files in /example/orchard."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in orchard",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_change",
+     "module": "cingulate",
+     "values": {
+      "path": "/example/orchard",
+      "who": "named",
+      "asker": "Juniper"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "changes_files",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "paths",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_remote_write",
+       "values": {
+        "agent": "Juniper",
+        "computer": "attic",
+        "folder": "/example/orchard"
+       }
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_changes_to_everything_in",
+       "module": "cingulate",
+       "values": {
+        "folder": "orchard"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "run-a-command",
+  "card": {
+   "kind": "tool_permission",
+   "operation": "exec",
+   "title": "Fonso permission",
+   "prompt": "Cedar wants to run: ls",
+   "facts": [
+    {
+     "label": "Action",
+     "value": "Runs a command"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Command",
+     "value": "ls"
+    },
+    {
+     "label": "Reason",
+     "value": "bash command requires permission"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow this command",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "fonso_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "wants_to_run",
+     "module": "cingulate",
+     "values": {
+      "command": "ls",
+      "who": "named",
+      "asker": "Cedar"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "action",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "runs_command",
+       "module": "cingulate"
+      }
+     },
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "command",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_bash"
+      }
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "allow_once",
+       "module": "cingulate"
+      }
+     },
+     "allow_scope": {
+      "label": {
+       "code": "always_allow_this_command",
+       "module": "cingulate"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "do_not_allow",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "macos-folder",
+  "card": {
+   "kind": "macos_permission",
+   "title": "macOS permission",
+   "prompt": "Cedar Sync needs macOS permission to access /example/orchard",
+   "facts": [
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "Reason",
+     "value": "System Settings → Privacy & Security → Files and Folders: allow Cedar Sync access to this folder, then retry."
+    }
+   ],
+   "options": [],
+   "words": {
+    "title": {
+     "code": "macos_permission",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "program_needs_folder",
+     "module": "cingulate",
+     "values": {
+      "folder": "/example/orchard",
+      "program": "Cedar Sync"
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "folder",
+       "module": "cingulate"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "reason",
+       "module": "cingulate"
+      },
+      "value": {
+       "code": "permission_macos_steps",
+       "values": {
+        "program": "Cedar Sync"
+       }
+      }
+     }
+    ],
+    "options": {}
+   }
+  }
+ }
+]

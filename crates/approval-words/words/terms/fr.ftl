@@ -38,7 +38,7 @@
 
 # After “dans”
 -device-settings = { $word ->
-    [android_phone] les réglages d’Android
+    [android_phone] les paramètres d’Android
     [iphone] les Réglages
     [ipad] les Réglages
    *[computer] les réglages de votre ordinateur

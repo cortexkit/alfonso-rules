@@ -67,6 +67,7 @@ impl OpenCard {
         can.then(|| SignsFor {
             computer: self.computer.clone(),
             card_checks_too: vault.is_some() && has_permissions,
+            names_the_pairing: own.card.needs() == Needs::Pairing,
             vault,
         })
     }
@@ -589,6 +590,9 @@ impl OpenCard {
             if let Some(its) = switches.find(|one| one.id.as_ref() == Some(&left.request)) {
                 its.left_out = Some(left.code.clone());
             }
+        }
+        for one in &mut things {
+            one.can_change &= is_open && one.left_out.is_none();
         }
         let yes = self.offered().filter(|_| is_open).map(|choice| Yes {
             choice: choice.clone(),

@@ -5,8 +5,8 @@ account_check_pending
         help: Try again in a moment.
 
 account_choice_changed
-    all: No account could be chosen for this just now. That’s our mistake, not yours.
-        help: Try again.
+    all: The choice of an account for this chat is no longer valid.
+        help: The program that asked has to choose an account again.
 
 account_lists_differ
     all: No account is allowed both in the settings of AI Model Routing and for the program that runs this.
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: There’s no model with the name that was chosen for this.
         help: Choose another model.
-    field pin_slot: The saved choice of a model for this can’t be found.
+    field pin_slot: The choice of a model for this isn’t available.
         help: Choose a model again in the settings of AI Model Routing.
     without field: The model that was chosen for this can’t be used.
         help: Choose another model.
@@ -248,28 +248,28 @@ prices_pending
         help: Try again in a moment.
 
 program_disabled
-    all: The chosen program is switched off on this computer.
+    all: The program for this is switched off on this computer.
         help: Switch it on in the settings of Credential Vault, or choose another program.
-    on studio: The chosen program is switched off on studio.
+    on studio: The program for this is switched off on studio.
         help: Switch it on in the settings of Credential Vault, or choose another program.
-    on one without a name: The chosen program is switched off on that computer.
+    on one without a name: The program for this is switched off on that computer.
         help: Switch it on in the settings of Credential Vault, or choose another program.
-    module without a name: The chosen program is switched off on this computer.
+    module without a name: The program for this is switched off on this computer.
         help: Switch it on in the settings of newer-than-this, or choose another program.
-    without module: The chosen program is switched off on this computer.
+    without module: The program for this is switched off on this computer.
         help: Switch it on, or choose another program.
 
 program_missing
-    all: The chosen program isn’t installed on this computer.
+    all: The program for this isn’t installed on this computer.
         help: Install it, or choose another program.
-    on studio: The chosen program isn’t installed on studio.
+    on studio: The program for this isn’t installed on studio.
         help: Install it, or choose another program.
-    on one without a name: The chosen program isn’t installed on that computer.
+    on one without a name: The program for this isn’t installed on that computer.
         help: Install it, or choose another program.
 
 prompt_too_large
-    all: This is too long for every model that can be used right now.
-        help: Shorten it, or choose a model that reads more.
+    all: The models that can be used right now don’t have enough room for this request.
+        help: Choose a model that reads more. If your message is long, a shorter one can help, too.
 
 provider_verification_required
     all: Z.AI asks you to confirm your account first.
@@ -284,13 +284,13 @@ quality_unavailable
         help: Allow more models in the settings of AI Model Routing, or sign in to another account.
 
 quota_exhausted
-    all: The limit for this model in your plan for Z.AI is used up for now.
-        help: It’s there again at 09:00. Until then, you can choose another model.
-    provider without a name: The limit for this model in your plan for Newer Than This is used up for now.
-        help: It’s there again at 09:00. Until then, you can choose another model.
-    without provider: The limit for this model is used up.
-        help: It’s there again at 09:00. Until then, you can choose another model.
-    without when: The limit for this model in your plan for Z.AI is used up for now.
+    all: An account for Z.AI has reached its usage limit.
+        help: The next known reset is at 09:00. Until then, you can choose another model.
+    provider without a name: An account for Newer Than This has reached its usage limit.
+        help: The next known reset is at 09:00. Until then, you can choose another model.
+    without provider: An account has reached its usage limit.
+        help: The next known reset is at 09:00. Until then, you can choose another model.
+    without when: An account for Z.AI has reached its usage limit.
         help: Wait for the reset, or choose another model.
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: AI Model Routing couldn’t read its settings file.
-        help: Check that the file can be opened. If AI Model Routing is running already, it goes on with the last settings that worked.
+        help: Check that the file is where it should be, and that it can be opened. If AI Model Routing is running already, it goes on with the last settings that worked.
 
 spending_approval_pending
-    all: This request is waiting for permission to spend more.
-        help: Review the pending approval.
+    all: This request needed permission to spend more.
+        help: See whether the approval still waits for your answer.
 
 spending_check_refused
     all: The spending check didn’t allow this request.

@@ -172,7 +172,7 @@ effect_core = { $home ->
 # Under the effects heading when a yes would restore an earlier set of settings. Not necessarily earlier program files.
 effect_goes_back = The settings go back to an earlier version.
 
-# After a rollback, the computer aligns running parts with the restored settings. Parts may change state; do not promise every part restarts.
+# The computer aligns running parts with the settings of this plan, new or restored ones. Parts may change state; do not promise every part restarts.
 effect_matches = Afterwards, the computer applies the new settings. Parts of CortexKit may start, stop or restart to match them.
 
 # Effect of a yes on live connections of a single part; they close and reconnect.
@@ -322,7 +322,7 @@ effect_waits_start = { $module ->
 file_adopts = Accepts this file as it was changed by hand
 
 # The plan accepts a file that has already been removed; it does not newly delete it.
-file_gone = Accepts that this file is gone
+file_gone = Accepts that this file was already removed
 
 # The plan writes changes to the named file if approved; this is not a report of a completed write.
 file_writes = Changes this file

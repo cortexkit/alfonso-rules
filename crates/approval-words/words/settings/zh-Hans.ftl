@@ -363,7 +363,7 @@ policy_program = { $module ->
     [thalamus] 为“{ -third-party-harnesses }”批准的程序
     [wernicke] 为“{ -chat-bots }”批准的程序
 }
-policy_same = 设置没有更改。
+policy_same = 这部分没有设置更改。
 program_none = 没有程序
 program_unreadable = 这个应用无法显示的内容
 replaces_unreadable = { $module ->
@@ -492,7 +492,7 @@ settings_empty = 空
 settings_exact = 具体的值
 settings_files = 设置文件
 settings_hidden = 隐藏的值
-settings_hidden_other = 另一个隐藏的值
+settings_hidden_other = 已隐藏，与原值不同
 settings_hidden_same = 同一个隐藏的值
 settings_hidden_unknown = 已隐藏，无法判断是否有变化
 settings_keep_note = 如果保留已批准的设置，文件会保持原样，其中的新值不会生效。

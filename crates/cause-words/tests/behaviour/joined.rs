@@ -57,7 +57,7 @@ fn the_list_is_the_owner_s_files_put_together() {
     assert!(phrases.is_sorted_by_key(|one| one["code"].as_str().unwrap()));
     assert_eq!(
         hash(&list),
-        "0b0820941cff4d2416e85fe0ecde13c104d1e109e8e6c8913e3bbebb1e020e85"
+        "3fc452b2fabdbe1a0b578b0bdb91e63684c76093653bfe4c3faf96e050e52e83"
     );
     for (which, count, theirs) in [
         (

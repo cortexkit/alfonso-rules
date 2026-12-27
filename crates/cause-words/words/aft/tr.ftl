@@ -1,0 +1,40 @@
+local_secret_allow_hours = { $hours ->
+        [1] Bir saatliğine izin ver
+       *[other] { $hours } saatliğine izin ver
+    }
+local_secret_allow_once = Bir kez izin ver
+local_secret_allow_session = Bu sohbet için izin ver
+local_secret_command = Komut
+local_secret_decline = Reddet
+local_secret_expects = Fonsonun beklediği sonuç
+local_secret_folder = Klasör
+local_secret_git_fetch_prompt = Git programının { $repository } deposundan kayıtlı oturumunuzla veri indirmesine izin verilsin mi?
+local_secret_git_fetch_title = Git ile indirmeye izin verilsin mi?
+local_secret_git_how = Nasıl çalışır
+local_secret_git_push_prompt = Git programının { $repository } deposuna kayıtlı oturumunuzla değişiklik göndermesine izin verilsin mi?
+local_secret_git_push_title = Git ile değişiklik göndermeye izin verilsin mi?
+local_secret_git_token = Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. { -agent-foundational-toolkit }, kayıtlı oturumunuzu yalnızca { $host } adresine giden isteklere ekler.
+local_secret_purpose = Fonso şöyle açıklıyor
+local_secret_send = Gönder
+local_secret_ssh_allows = Neye izin verir
+local_secret_ssh_passphrase = { $file } SSH anahtarının parolası
+local_secret_ssh_passphrase_prompt = Yazdığınız parolayı { -agent-foundational-toolkit } alır ve SSH anahtarının kilidini onunla açar. SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, { $host } sunucusunda { $user } kullanıcısı olarak her komutu çalıştırabilir.
+local_secret_ssh_passphrase_title = { $user }@{ $host } sunucusunda oturum açmak için { $file } SSH anahtarının parolası girilsin mi?
+local_secret_ssh_prompt = { $user }@{ $host } sunucusunda SSH anahtarınızla oturum açılsın mı?
+local_secret_ssh_shell = Oturum açıldıktan sonra Fonso, { $host } sunucusunda { $user } kullanıcısı olarak her komutu çalıştırabilir.
+local_secret_ssh_title = SSH ile oturum açmaya izin verilsin mi?
+local_secret_sudo_password = { $computer } bilgisayarındaki { $user } kullanıcısının parolası
+local_secret_sudo_prompt = Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+local_secret_sudo_title = { $computer } bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+local_secret_undoable = Fonsoya göre geri alınabilir mi?
+local_secret_undoable_no = Hayır
+local_secret_undoable_unknown = Fonso bilmiyor
+local_secret_undoable_yes = Evet
+permission_bash = Bu komutun çalıştırılması için izniniz gerekiyor.
+permission_macos_steps = Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde { $program } programının bu klasöre erişmesine izin verin ve yeniden deneyin.
+permission_read_file = Yalnızca bu dosyayı okumak için geçerlidir.
+permission_read_tree = Bu klasörün içindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+permission_remote_read = { $computer } bilgisayarındaki { $agent }, { $folder } klasöründeki dosyaları okumak istiyor.
+permission_remote_write = { $computer } bilgisayarındaki { $agent }, { $folder } klasöründeki dosyaları okumak ve değiştirmek istiyor.
+permission_write_file = Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
+permission_write_tree = Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.

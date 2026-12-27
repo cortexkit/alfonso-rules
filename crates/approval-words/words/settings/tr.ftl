@@ -4,35 +4,35 @@ applies_core = { $home ->
 }
 applies_new_chats = Yeni sohbetlerde geçerli olur
 applies_next = { $module ->
-    [aft] { -agent-foundational-toolkit } bölümü bir sonraki kez başlayınca geçerli olur
-    [astrocyte] { -spending-tracker } bölümü bir sonraki kez başlayınca geçerli olur
-    [basal] { -automations } bölümü bir sonraki kez başlayınca geçerli olur
-    [broca] { -model-runner } bölümü bir sonraki kez başlayınca geçerli olur
-    [callosum] { -connected-devices } bölümü bir sonraki kez başlayınca geçerli olur
-    [cerebellum] { -browser-and-computer-use } bölümü bir sonraki kez başlayınca geçerli olur
-    [cingulate] { -approvals } bölümü bir sonraki kez başlayınca geçerli olur
-    [ckbus] { -message-bus } bölümü bir sonraki kez başlayınca geçerli olur
-    [claustrum] { -credential-vault } bölümü bir sonraki kez başlayınca geçerli olur
-    [colliculus] { -voice-and-media } bölümü bir sonraki kez başlayınca geçerli olur
-    [core] { -cortexkit } bir sonraki kez başlayınca geçerli olur
-    [engram] { -backup-and-restore } bölümü bir sonraki kez başlayınca geçerli olur
-    [entorhinal] { -fonsos-and-projects } bölümü bir sonraki kez başlayınca geçerli olur
-    [fusiform] { -model-catalog } bölümü bir sonraki kez başlayınca geçerli olur
-    [inspect] { -process-inspector } bölümü bir sonraki kez başlayınca geçerli olur
-    [insula] { -usage-limits } bölümü bir sonraki kez başlayınca geçerli olur
-    [magic_context] { -context-and-memory-manager } bölümü bir sonraki kez başlayınca geçerli olur
-    [motor] { -remote-builds } bölümü bir sonraki kez başlayınca geçerli olur
-    [nats_hub] { -message-bus-hub } bölümü bir sonraki kez başlayınca geçerli olur
-    [nats_server] { -message-bus-server } bölümü bir sonraki kez başlayınca geçerli olur
-    [occipital] { -chat-views } bölümü bir sonraki kez başlayınca geçerli olur
-   *[other_service] { -unnamed-service } bir sonraki kez başlayınca geçerli olur
-    [plexus] { -service-connections } bölümü bir sonraki kez başlayınca geçerli olur
-    [prefrontal] { -agent-coordination } bölümü bir sonraki kez başlayınca geçerli olur
-    [striatum] { -ai-model-routing } bölümü bir sonraki kez başlayınca geçerli olur
-    [mcp] { -mcp-gateway } bölümü bir sonraki kez başlayınca geçerli olur
-    [synapse] { -local-ai-engine } bölümü bir sonraki kez başlayınca geçerli olur
-    [thalamus] { -third-party-harnesses } bölümü bir sonraki kez başlayınca geçerli olur
-    [wernicke] { -chat-bots } bölümü bir sonraki kez başlayınca geçerli olur
+    [aft] { -agent-foundational-toolkit } bölümünün bir sonraki açılışında geçerli olur
+    [astrocyte] { -spending-tracker } bölümünün bir sonraki açılışında geçerli olur
+    [basal] { -automations } bölümünün bir sonraki açılışında geçerli olur
+    [broca] { -model-runner } bölümünün bir sonraki açılışında geçerli olur
+    [callosum] { -connected-devices } bölümünün bir sonraki açılışında geçerli olur
+    [cerebellum] { -browser-and-computer-use } bölümünün bir sonraki açılışında geçerli olur
+    [cingulate] { -approvals } bölümünün bir sonraki açılışında geçerli olur
+    [ckbus] { -message-bus } bölümünün bir sonraki açılışında geçerli olur
+    [claustrum] { -credential-vault } bölümünün bir sonraki açılışında geçerli olur
+    [colliculus] { -voice-and-media } bölümünün bir sonraki açılışında geçerli olur
+    [core] { -cortexkit } yazılımının bir sonraki açılışında geçerli olur
+    [engram] { -backup-and-restore } bölümünün bir sonraki açılışında geçerli olur
+    [entorhinal] { -fonsos-and-projects } bölümünün bir sonraki açılışında geçerli olur
+    [fusiform] { -model-catalog } bölümünün bir sonraki açılışında geçerli olur
+    [inspect] { -process-inspector } bölümünün bir sonraki açılışında geçerli olur
+    [insula] { -usage-limits } bölümünün bir sonraki açılışında geçerli olur
+    [magic_context] { -context-and-memory-manager } bölümünün bir sonraki açılışında geçerli olur
+    [motor] { -remote-builds } bölümünün bir sonraki açılışında geçerli olur
+    [nats_hub] { -message-bus-hub } bölümünün bir sonraki açılışında geçerli olur
+    [nats_server] { -message-bus-server } bölümünün bir sonraki açılışında geçerli olur
+    [occipital] { -chat-views } bölümünün bir sonraki açılışında geçerli olur
+   *[other_service] { -unnamed-service(case: "genitive") } bir sonraki açılışında geçerli olur
+    [plexus] { -service-connections } bölümünün bir sonraki açılışında geçerli olur
+    [prefrontal] { -agent-coordination } bölümünün bir sonraki açılışında geçerli olur
+    [striatum] { -ai-model-routing } bölümünün bir sonraki açılışında geçerli olur
+    [mcp] { -mcp-gateway } bölümünün bir sonraki açılışında geçerli olur
+    [synapse] { -local-ai-engine } bölümünün bir sonraki açılışında geçerli olur
+    [thalamus] { -third-party-harnesses } bölümünün bir sonraki açılışında geçerli olur
+    [wernicke] { -chat-bots } bölümünün bir sonraki açılışında geçerli olur
 }
 applies_now = Hemen geçerli olur
 applies_reconnect = { $module ->
@@ -113,13 +113,13 @@ changed_others = Bunu bir kişi veya başka bir program da değiştirdi.
 changed_unknown = Bunu kimin değiştirdiği bilinmiyor.
 changed_while = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Bir Fonsonun yardımcı ajanının komutu çalışırken değişti.
-       *[other] { $fonso } için çalışan bir yardımcı ajanın komutu çalışırken değişti.
+        [unnamed] Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişti.
+       *[other] Ayar, { $fonso } için çalışan bir yardımcı ajanın komutu çalışırken değişti.
     }
-    [quick] Bir hızlı sohbetin komutu çalışırken değişti.
+    [quick] Ayar, bir hızlı sohbetteki komut çalışırken değişti.
    *[other] { $fonso ->
-        [unnamed] Bir Fonsonun komutu çalışırken değişti.
-       *[other] { $fonso } adlı Fonsonun komutu çalışırken değişti.
+        [unnamed] Ayar, bir Fonsonun komutu çalışırken değişti.
+       *[other] Ayar, { $fonso } adlı Fonsonun komutu çalışırken değişti.
     }
 }
 changed_wrote = { $asker ->
@@ -135,7 +135,7 @@ effect_core = { $home ->
    *[other] { $home } bilgisayarında CortexKit yeniden başlatılır
 }
 effect_goes_back = Ayarlar daha eski bir sürüme döner.
-effect_matches = Ardından bilgisayar yeni ayarları uygular. Ayarlara uymak için bazı CortexKit bölümleri başlayabilir, durabilir veya yeniden başlayabilir.
+effect_matches = Ardından bilgisayar yeni ayarları uygular. Bu ayarlara göre bazı CortexKit bölümleri başlatılabilir, durdurulabilir veya yeniden başlatılabilir.
 effect_reconnect = { $module ->
     [aft] { -agent-foundational-toolkit } bölümünün açık bağlantıları kapanıp yeniden açılır.
     [astrocyte] { -spending-tracker } bölümünün açık bağlantıları kapanıp yeniden açılır.
@@ -264,8 +264,8 @@ effect_waits_start = { $module ->
     [thalamus] { -third-party-harnesses } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [wernicke] { -chat-bots } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
 }
-file_adopts = Bu dosyanın elle değiştirilmiş halini kabul eder
-file_gone = Bu dosyanın silinmiş olmasını kabul eder
+file_adopts = Bu dosyanın elle değiştirilmiş hâlini kabul eder
+file_gone = Bu dosyanın zaten kaldırıldığını kabul eder
 file_writes = Bu dosyayı değiştirir
 folders_projects = Projeler
 policy_file = { $module ->
@@ -363,7 +363,7 @@ policy_program = { $module ->
     [thalamus] { -third-party-harnesses } bölümünün onaylı programı
     [wernicke] { -chat-bots } bölümünün onaylı programı
 }
-policy_same = Hiçbir ayar değişmiyor.
+policy_same = Bu bölümde ayar değişikliği yok.
 program_none = Program yok
 program_unreadable = Bu uygulamanın gösteremediği bir şey
 replaces_unreadable = { $module ->
@@ -489,7 +489,7 @@ safety_value = { WORDS($after, -safety-level) }
 scope_project = Proje
 scope_workspace = Çalışma alanı
 settings_empty = boş
-settings_exact = Değerlerin tam hali
+settings_exact = Değerlerin tam hâli
 settings_files = Ayar dosyaları
 settings_hidden = gizli bir değer
 settings_hidden_other = başka bir gizli değer

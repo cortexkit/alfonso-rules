@@ -360,7 +360,7 @@ allow_tool_once_cut = Erlauben, dass { $tool } einmal in { $plugin } ausgeführt
 secret_is_hidden = Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist.
 reads_only = Das Werkzeug liest nur Daten aus { $plugin } und ändert nichts.
 changes_data = Das Werkzeug ändert Daten in { $plugin }.
-can_delete_data = Das Werkzeug kann Daten in { $plugin } löschen oder überschreiben. Das lässt sich vielleicht nicht rückgängig machen.
+can_delete_data = Das Werkzeug kann Daten in { $plugin } löschen oder überschreiben. Das lässt sich nicht immer rückgängig machen.
 service_asks_too = { $plugin } verlangt deine Bestätigung, bevor eine Antwort kommt.
 action = Aktion
 use_plugin_for = „{ $plugin }“ für { $tool } verwenden
@@ -378,20 +378,24 @@ always_allow_this_fonso = { $where ->
         [missing] Diesem Fonso immer erlauben, dieses Werkzeug zu verwenden
        *[this_computer] Diesem Fonso immer erlauben, dieses Werkzeug auf diesem Computer zu verwenden
     }
+always_allow_this_fonsos_emails = { $where ->
+        [missing] Diesem Fonso immer erlauben, E-Mails an { $address } zu senden
+       *[this_computer] Diesem Fonso immer erlauben, auf diesem Computer E-Mails an { $address } zu senden
+    }
 will_send = Wird gesendet
 what_it_sends = Was gesendet wird
 tool_in_plugin = { $tool } in { $plugin }
-preview_is_cut = Hier ist nicht alles zu sehen, nur die ersten { $shown } von { $total }
+preview_is_cut = Hier ist nicht alles zu sehen, nur die ersten { $shown } von { $total }. Gesendet wird alles.
 unseen_characters = Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
-sends_nothing = (es werden keine Angaben gesendet)
+sends_nothing = (es wird nichts gesendet)
 
 send_email_with = E-Mail mit { $plugin } senden
 send_this_email_with = Diese E-Mail mit { $plugin } senden?
 send = Senden
 do_not_send = Nicht senden
 always_allow_emails = { $where ->
-        [missing] E-Mails an { $address } immer erlauben
-       *[this_computer] E-Mails an { $address } auf diesem Computer immer erlauben
+        [missing] { $fonso } immer erlauben, E-Mails an { $address } zu senden
+       *[this_computer] { $fonso } immer erlauben, auf diesem Computer E-Mails an { $address } zu senden
     }
 signature = Signatur
 none_added = Keine hinzugefügt
@@ -418,7 +422,7 @@ counts_for = Gilt für
 every_fonso_with = Alle Fonsos, die { $plugin } verwenden dürfen
 on_that_page = Auf der Seite dort
 tick_each_box = Setz bei jeder Berechtigung das Häkchen; { $service } macht das vielleicht nicht für dich
-choose_allow = Wähle „Erlauben“
+choose_allow = Bestätige es dort
 tick_the_missing = { $count ->
         [1] Setz bei der fehlenden Berechtigung das Häkchen; { $service } macht das vielleicht nicht für dich
        *[other] Setz bei den { $count } fehlenden Berechtigungen jeweils ein Häkchen; { $service } macht das vielleicht nicht für dich
@@ -437,14 +441,11 @@ not_now = Nicht jetzt
 do_not_ask_again = Nicht mehr fragen
 after_do_not_ask = „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die diese Berechtigung brauchen, verschwinden aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
 
-calls_service = Verbindet sich mit: mcp_remote · { $host }
+calls_service = Verbindet sich mit { $host }
 sign_in_with = { $how ->
-       *[oauth] { $profile ->
-                [missing] Anmeldung: OAuth
-               *[other] Anmeldung: OAuth ({ $profile })
-            }
-        [api_key] Anmeldung: API-Schlüssel
-        [none] Anmeldung: nicht nötig
+       *[oauth] Du meldest dich auf der eigenen Seite des Dienstes an
+        [api_key] Braucht einen API-Schlüssel von dir
+        [none] Braucht keine Anmeldung
     }
 server_tools_ask_first = Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
 server_tools_with_exceptions = Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: { $tools }.
@@ -452,8 +453,8 @@ sign_in_access = Berechtigungen der Anmeldung: { WORDS($permissions, -plexus-per
 sign_in_access_names = Berechtigungen der Anmeldung: { $names }
 already_installed = { $plugin }: schon installiert, bleibt unverändert.
 no_service_connection = Fügt keine Verbindung zu einem Dienst hinzu.
-skill_has_scripts = Der Skill „{ $skill }“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
-skills_have_scripts = Diese Skills enthalten Skriptdateien: { $skills }. Sie werden nicht von selbst ausgeführt.
+skill_has_scripts = Der Skill „{ $skill }“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
+skills_have_scripts = Diese Skills enthalten Skriptdateien: { $skills }. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.
 which_fonsos_may_use = Welche Fonsos dürfen { $plugins } verwenden?
 which_fonsos_after_update = Welche Fonsos dürfen { $plugins } nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
 more_fonsos_may_use = Weiteren Fonsos Zugriff auf { $plugin } geben?

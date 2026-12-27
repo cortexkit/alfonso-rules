@@ -661,8 +661,9 @@ also_waiting (label)
     all: Bekleyen diğer Fonsolar
 
 always_allow_emails (button)
-    all: model.json adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
-    without where: model.json adresine e-posta göndermeye her zaman izin ver
+    all: f1 için model.json adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    fonso without a name: f2 için model.json adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    without where: f1 için model.json adresine e-posta göndermeye her zaman izin ver
 
 always_allow_this (button)
     all: f1 için bu araca bu bilgisayarda her zaman izin ver
@@ -673,6 +674,10 @@ always_allow_this_fonso (button)
     all: Bu Fonso için bu araca bu bilgisayarda her zaman izin ver
     without where: Bu Fonso için bu araca her zaman izin ver
 
+always_allow_this_fonsos_emails (button)
+    all: Bu Fonso için model.json adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    without where: Bu Fonso için model.json adresine e-posta göndermeye her zaman izin ver
+
 and_more (value)
     all: ve 2 tane daha
     count 0: ve 0 tane daha
@@ -681,7 +686,7 @@ and_more (value)
     count 1000000: ve 1000000 tane daha
 
 calls_service (label)
-    all: Bağlandığı yer: mcp_remote · model.json
+    all: Bağlandığı yer: model.json
 
 can_delete_data (sentence)
     all: Bu araç, Bike Rides verilerini silebilir veya üzerlerine yazabilir. Bu, geri alınamayabilir.
@@ -690,7 +695,7 @@ changes_data (sentence)
     all: Bu araç, Bike Rides verilerini değiştirir.
 
 choose_allow (value)
-    all: “İzin ver” seçeneğini seçin
+    all: Orada onaylayın
 
 counts_for (label)
     all: Kimler için geçerli
@@ -760,7 +765,7 @@ on_that_page (label)
     all: O sayfada yapılacaklar
 
 preview_is_cut (sentence)
-    all: Burada tamamı gösterilmiyor, yalnızca ilk 5 MB var. Toplam: 5 MB
+    all: Burada tamamı gösterilmiyor, yalnızca ilk 5 MB var (toplam 5 MB). Tamamı gönderilir.
 
 reads_only (sentence)
     all: Bu araç, Bike Rides verilerini yalnızca okur ve hiçbir şeyi değiştirmez.
@@ -778,7 +783,7 @@ send_this_email_with (sentence)
     all: Bu e-posta Bike Rides ile gönderilsin mi?
 
 sends_nothing (sentence)
-    all: (gönderilecek bilgi yok)
+    all: (hiçbir şey gönderilmez)
 
 server_tools_ask_first (sentence)
     all: Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
@@ -812,11 +817,10 @@ sign_in_access_names (label)
 sign_in_lacks_it (sentence)
     all: Açılmış olan oturum buna henüz izin vermiyor.
 
-sign_in_with (label)
-    all: Oturum: OAuth (model.json)
-    how api_key: Oturum: API anahtarı
-    how none: Oturum: gerekmiyor
-    without profile: Oturum: OAuth
+sign_in_with (sentence)
+    all: Hizmetin kendi sayfasında oturum açarsınız
+    how api_key: Sizin bir API anahtarınız gerekiyor
+    how none: Oturum açmak gerekmiyor
 
 signature (label)
     all: İmza
@@ -838,15 +842,15 @@ signed_in_without_permissions (sentence)
     permissions cut: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Taslaklarınızı yönetme ve e-posta gönderme” ve 1 tane daha.
 
 skill_has_scripts (sentence)
-    all: “model.json” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
+    all: “model.json” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
 
 skills_have_scripts (sentence)
-    all: Şu becerilerde betik dosyaları var: a.txt, b.txt ve c.txt. Bunlar kendiliğinden çalışmaz.
-    skills 1 of 1: Şu becerilerde betik dosyaları var: a.txt. Bunlar kendiliğinden çalışmaz.
-    skills 2 of 2: Şu becerilerde betik dosyaları var: a.txt ve b.txt. Bunlar kendiliğinden çalışmaz.
-    skills 2 of 3: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1 tane daha. Bunlar kendiliğinden çalışmaz.
-    skills 2 of 7: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 5 tane daha. Bunlar kendiliğinden çalışmaz.
-    skills 2 of 1000002: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1000000 tane daha. Bunlar kendiliğinden çalışmaz.
+    all: Şu becerilerde betik dosyaları var: a.txt, b.txt ve c.txt. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+    skills 1 of 1: Şu becerilerde betik dosyaları var: a.txt. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+    skills 2 of 2: Şu becerilerde betik dosyaları var: a.txt ve b.txt. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+    skills 2 of 3: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1 tane daha. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+    skills 2 of 7: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 5 tane daha. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
+    skills 2 of 1000002: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1000000 tane daha. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
 
 tick_again (value)
     all: “model.json” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.

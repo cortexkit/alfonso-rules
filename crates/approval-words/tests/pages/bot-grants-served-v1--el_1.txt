@@ -42,7 +42,7 @@ Place: On studio
 State: Allowed on another device
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
-Signed question: Keep these permissions?
+Signed question: Keep this permission?
 Holder: A Fonso this phone doesn’t know
 Subject: Bot
 Unnamed: It has no name that this phone can check.
@@ -384,7 +384,7 @@ Who: A Fonso asks
 Place: On studio
 End: Expires in <left until 5600000>
 Option: Decline
-Signed question: Keep these permissions?
+Signed question: Keep this permission?
 Holder: A Fonso this phone doesn’t know
 Subject: Bot
 Unnamed: It has no name that this phone can check.
@@ -727,7 +727,7 @@ Who: Cedar asks
 Place: On studio
 End: Expires in <left until 91400000>
 Option: Decline
-Signed question: Keep these permissions?
+Signed question: Keep this permission?
 Holder: Cedar
 Subject: Bot
 Name: example-one-alfonso

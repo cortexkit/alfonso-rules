@@ -5,8 +5,8 @@ account_check_pending
         help: Vuelve a intentarlo en un momento.
 
 account_choice_changed
-    all: En este momento no se pudo elegir una cuenta para esto. El error es nuestro, no tuyo.
-        help: Vuelve a intentarlo.
+    all: La elección de cuenta para este chat ya no es válida.
+        help: El programa que hizo la solicitud tiene que volver a elegir una cuenta.
 
 account_lists_differ
     all: Ninguna cuenta está permitida a la vez en los ajustes de «Enrutamiento de modelos de IA» y para el programa que se encarga de esto.
@@ -176,7 +176,7 @@ model_choice_disabled
 model_choice_invalid
     all: No hay ningún modelo con el nombre que se eligió para esto.
         help: Elige otro modelo.
-    field pin_slot: No se encuentra la elección de modelo que se guardó para esto.
+    field pin_slot: La elección de modelo para esto no está disponible.
         help: Vuelve a elegir un modelo en los ajustes de «Enrutamiento de modelos de IA».
     without field: El modelo que se eligió para esto no se puede usar.
         help: Elige otro modelo.
@@ -248,28 +248,28 @@ prices_pending
         help: Vuelve a intentarlo en un momento.
 
 program_disabled
-    all: El programa elegido está desactivado en este equipo.
+    all: El programa para esto está desactivado en este equipo.
         help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
-    on studio: El programa elegido está desactivado en studio.
+    on studio: El programa para esto está desactivado en studio.
         help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
-    on one without a name: El programa elegido está desactivado en ese equipo.
+    on one without a name: El programa para esto está desactivado en ese equipo.
         help: Actívalo en los ajustes de «Bóveda de credenciales» o elige otro programa.
-    module without a name: El programa elegido está desactivado en este equipo.
+    module without a name: El programa para esto está desactivado en este equipo.
         help: Actívalo en los ajustes de «newer-than-this» o elige otro programa.
-    without module: El programa elegido está desactivado en este equipo.
+    without module: El programa para esto está desactivado en este equipo.
         help: Actívalo o elige otro programa.
 
 program_missing
-    all: El programa elegido no está instalado en este equipo.
+    all: El programa para esto no está instalado en este equipo.
         help: Instálalo o elige otro programa.
-    on studio: El programa elegido no está instalado en studio.
+    on studio: El programa para esto no está instalado en studio.
         help: Instálalo o elige otro programa.
-    on one without a name: El programa elegido no está instalado en ese equipo.
+    on one without a name: El programa para esto no está instalado en ese equipo.
         help: Instálalo o elige otro programa.
 
 prompt_too_large
-    all: Esto es demasiado largo para todos los modelos que se pueden usar en este momento.
-        help: Acórtalo o elige un modelo que pueda leer más.
+    all: Los modelos que se pueden usar en este momento no tienen espacio suficiente para esta solicitud.
+        help: Elige un modelo que pueda leer más. Si tu mensaje es largo, también puede servir acortarlo.
 
 provider_verification_required
     all: Z.AI pide que verifiques primero tu cuenta.
@@ -284,13 +284,13 @@ quality_unavailable
         help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
 
 quota_exhausted
-    all: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
-        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
-    provider without a name: El límite de este modelo en tu suscripción de Newer Than This se ha agotado por ahora.
-        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
-    without provider: Se ha agotado el límite de este modelo.
-        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
-    without when: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
+    all: Una cuenta de Z.AI ha alcanzado su límite de uso.
+        help: Próxima renovación conocida: 09:00. Hasta entonces puedes elegir otro modelo.
+    provider without a name: Una cuenta de Newer Than This ha alcanzado su límite de uso.
+        help: Próxima renovación conocida: 09:00. Hasta entonces puedes elegir otro modelo.
+    without provider: Una cuenta ha alcanzado su límite de uso.
+        help: Próxima renovación conocida: 09:00. Hasta entonces puedes elegir otro modelo.
+    without when: Una cuenta de Z.AI ha alcanzado su límite de uso.
         help: Espera a que el límite se renueve o elige otro modelo.
 
 quota_reserved
@@ -356,11 +356,11 @@ settings_not_delivered
 
 settings_unreadable
     all: «Enrutamiento de modelos de IA» no pudo leer su archivo de ajustes.
-        help: Comprueba que el archivo se pueda abrir. Si «Enrutamiento de modelos de IA» ya está en marcha, sigue con los últimos ajustes válidos.
+        help: Comprueba que el archivo esté en su sitio y se pueda abrir. Si «Enrutamiento de modelos de IA» ya está en marcha, sigue con los últimos ajustes válidos.
 
 spending_approval_pending
-    all: Esta solicitud espera permiso para gastar más.
-        help: Revisa la aprobación pendiente.
+    all: Esta solicitud necesitaba permiso para gastar más.
+        help: Comprueba si la aprobación sigue esperando tu respuesta.
 
 spending_check_refused
     all: La comprobación de gastos no permitió esta solicitud.

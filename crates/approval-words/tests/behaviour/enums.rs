@@ -298,7 +298,7 @@ fn each_ordinary_and_signed_line_has_words() {
         ),
         (
             Line::ConfirmationNowNeeded,
-            "Nothing was approved. This request now needs your confirmation.",
+            "Nothing was approved. This request now needs you to verify it’s you.",
         ),
         (
             Line::NoCheck(NoCheck::NoScreenLock),
@@ -514,7 +514,7 @@ fn each_reason_for_having_only_a_no_has_words() {
         ),
         (
             OnlyNo::OtherComputer,
-            "This flow runs on another computer, so it can’t be allowed here.",
+            "This flow is set to run on another computer, so it can’t be allowed here.",
         ),
         (
             OnlyNo::OtherVault,
@@ -723,6 +723,7 @@ fn each_reason_a_yes_is_unavailable_has_words() {
             things: vec![Switch {
                 id: None,
                 is_on: false,
+                can_change: false,
                 stays_off: Some(stays_off),
                 left_out: None,
             }],

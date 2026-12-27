@@ -170,7 +170,7 @@ Slack üzerinde oturum açtınız, ama orada şu izin henüz verilmedi: “Sizin
 
     Eksik olan | “Sizin adınıza mesaj gönderme”
     Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
-    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+    O sayfada yapılacaklar | Orada onaylayın
 
 [ İzin ekle… ]
 [ Şimdi değil ]
@@ -207,7 +207,7 @@ Bu e-posta Cedar ile gönderilsin mi?
         Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
 
 [ Gönder ]
-[ birch@example.com adresine e-posta göndermeye bu bilgisayarda her zaman izin ver ]
+[ Bu Fonso için birch@example.com adresine e-posta göndermeye bu bilgisayarda her zaman izin ver ]
 [ Gönderme ]
 
 
@@ -236,7 +236,7 @@ Read events aracının Cedar üzerinde bir kez çalışmasına izin verilsin mi?
     Etkisi | Verileri silebilir
 
     Cedar içinde Read events
-        Burada tamamı gösterilmiyor, yalnızca ilk 82 KB var. Toplam: 82 KB
+        Burada tamamı gösterilmiyor, yalnızca ilk 82 KB var (toplam 83 KB). Tamamı gönderilir.
         Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
 
 [ Bir kez izin ver ]
@@ -254,7 +254,7 @@ Read events aracının Cedar üzerinde, gösterilen bilgilerle bir kez çalışm
     Etkisi | Yalnızca okur
 
     Gönderdiği bilgiler
-        (gönderilecek bilgi yok)
+        (hiçbir şey gönderilmez)
 
 [ Bir kez izin ver ]
 [ İzin verme ]
@@ -282,18 +282,18 @@ Read events aracının Cedar üzerinde, gösterilen bilgilerle bir kez çalışm
 Birch
 
 Birch
-Bağlandığı yer: mcp_remote · birch.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: birch.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 
 Cedar
-Bağlandığı yer: mcp_remote · cedar.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: cedar.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft.
 
 Fir
-Bağlandığı yer: mcp_remote · fir.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: fir.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 
 
@@ -311,18 +311,18 @@ Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca oku
 Birch
 
 Birch
-Bağlandığı yer: mcp_remote · birch.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: birch.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 
 Cedar
-Bağlandığı yer: mcp_remote · cedar.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: cedar.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft.
 
 Fir
-Bağlandığı yer: mcp_remote · fir.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: fir.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 
 
@@ -334,8 +334,8 @@ Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca oku
 Birch
 
 Birch
-Bağlandığı yer: mcp_remote · birch.example.com
-Oturum: OAuth (mcp)
+Bağlandığı yer: birch.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
 
 
@@ -385,7 +385,7 @@ Slack üzerinde oturum açtınız, ama orada şu izin henüz verilmedi: “Sizin
 
     Eksik olan | “Erişebildiğiniz canvas sayfalarını okuma”, “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”, “Herkese açık kanallarınızdaki mesajları okuma”, “Herkese açık kanalların ayrıntılarını görme”, “Herkese açık kanallarınızı oluşturma ve yönetme”, “Sizin adınıza mesaj gönderme”, “Çalışma alanınızdaki özel emojileri görme”, “Slack konuşmalarınızda paylaşılan dosyaları okuma”, “Sizin adınıza dosya yükleme, düzenleme ve silme”, “Özel kanallarınızdaki mesajları okuma”, “Özel kanallarınızın ayrıntılarını görme”, “Özel kanallarınızı oluşturma ve yönetme”, “Doğrudan mesajlarınızı okuma”, “Doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza doğrudan görüşme başlatma”, “Erişebildiğiniz listeleri görme” ve “Sizin adınıza liste oluşturma, düzenleme ve silme”
     Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
-    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+    O sayfada yapılacaklar | Orada onaylayın
 
 [ İzin ekle… ]
 [ Şimdi değil ]
@@ -401,7 +401,7 @@ Slack üzerinde oturum açtınız, ama orada şu izinler henüz verilmedi: “Gr
 
     Eksik olan | “Grup içi doğrudan mesajlarınızı okuma”, “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza grup içi doğrudan görüşme başlatma”, “Konuşmalarınızda sabitlenen öğeleri görme”, “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”, “Konuşmalarınızdaki emoji ifadelerini görme”, “Emoji ifadelerinizi ekleme ve değiştirme”, “Çalışma alanınızdaki dosyalarda arama yapma”, “Doğrudan mesajlarınızda arama yapma”, “Grup içi doğrudan mesajlarınızda arama yapma”, “Özel kanallarınızda arama yapma”, “Erişebildiğiniz herkese açık kanallarda arama yapma”, “Çalışma alanınızdaki kişileri arama”, “Yapılacaklarınızı görme”, “Yapılacaklarınızı oluşturma ve güncelleme”, “Çalışma alanınızdaki kişileri görme” ve “Çalışma alanınızdaki kişilerin e-posta adreslerini görme”
     Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
-    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+    O sayfada yapılacaklar | Orada onaylayın
 
 [ İzin ekle… ]
 [ Şimdi değil ]
@@ -455,7 +455,22 @@ Bu e-posta Gmail ile gönderilsin mi?
     E-posta
 
 [ Gönder ]
-[ fir@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Birch için fir@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönderme ]
+
+
+=== email-everywhere-without-a-name
+
+Gmail ile e-posta gönderme
+
+Bu e-posta Gmail ile gönderilsin mi?
+
+    İmza | Eklenmedi
+
+    E-posta
+
+[ Gönder ]
+[ Bu Fonso için fir@example.com adresine e-posta göndermeye her zaman izin ver ]
 [ Gönderme ]
 
 
@@ -469,23 +484,23 @@ Buna zaten erişimi olan Fonsolar erişimini korur.
 
 Fir
 Hiçbir hizmete bağlantı eklemez.
-“Letters” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
+“Letters” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
 
 Maple
-Bağlandığı yer: mcp_remote · maple.example.com
-Oturum: OAuth
+Bağlandığı yer: maple.example.com
+Hizmetin kendi sayfasında oturum açarsınız
 Oturumun izinleri: “E-postalarınızı okuma” ve “Görevlerinizi görme”
 Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft ve Add label.
 
 Ada
-Bağlandığı yer: mcp_remote · ada.example.com
-Oturum: API anahtarı
+Bağlandığı yer: ada.example.com
+Sizin bir API anahtarınız gerekiyor
 Oturumun izinleri: events:read ve events:write
 
 Willow
-Bağlandığı yer: mcp_remote · willow.example.com
-Oturum: gerekmiyor
-Şu becerilerde betik dosyaları var: Letters ve Invoices. Bunlar kendiliğinden çalışmaz.
+Bağlandığı yer: willow.example.com
+Oturum açmak gerekmiyor
+Şu becerilerde betik dosyaları var: Letters ve Invoices. Bunlar kendiliğinden çalışmaz, ama bir Fonso bunları çalıştırabilir.
 
 
     Başka Fonsolara da Cedar erişimi verilsin mi?

@@ -19,5 +19,6 @@
   "starts_failed": "open_updates",
   "switch_part_not_understood": "open_updates",
   "switch_turn_waits_for_sign_in": "open_sign_ins",
+  "task_program_too_old": "open_updates",
   "wake_fonsos": "open_fonsos"
 }

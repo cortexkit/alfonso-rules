@@ -1,6 +1,7 @@
 === desktop-key-removed-get-reply.json/result ===
 Who: Approval needed
 Place: On studio
+News: The approval couldn’t be verified. Nothing was changed.
 End: Expires in <left until 5300000>
 Option: Undo the change
 Signed question: A setting was changed in CortexKit’s files

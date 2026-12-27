@@ -1502,6 +1502,7 @@ impl OpenCard {
         let mut has_changed = false;
         let mut is_told = true;
         let mut change = Line::Changed;
+        let is_first = self.held.is_none();
         if let Some(held) = &self.held {
             has_changed = !held.card.is_same(&card);
             if has_changed
@@ -1583,6 +1584,10 @@ impl OpenCard {
             }
             self.stage = Stage::Open;
             return;
+        }
+        // Somebody who said yes on another device, or before the app was started, has to learn why the same is asked again.
+        if is_first && self.is_unverified() {
+            self.line = Some(Line::Signed(SignedLine::NotVerified));
         }
         // The same card can lose its yes, too, when its computer doesn't take one signature for several things any more.
         let has_lost_its_yes =

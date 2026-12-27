@@ -104,6 +104,25 @@ fn a_higher_round_leads_out_of_every_state() {
     assert_eq!(phone.page().line, Some(Line::Changed));
 }
 
+/// The page may be opened only after the computer has filed the change again, and then nothing on it has changed.
+#[test]
+fn a_card_that_was_filed_again_says_why_from_the_beginning() {
+    let not_verified = Some(Line::Signed(SignedLine::NotVerified));
+    let mut phone = Phone::signs(&unverified(1));
+    assert_eq!(
+        (phone.state(), phone.page().line),
+        (OPEN, not_verified.clone())
+    );
+    phone.hears(&unverified(1));
+    assert_eq!(
+        phone.page().line,
+        not_verified,
+        "the next reading says the same"
+    );
+    assert_eq!(round_of(&mut phone), json!(1));
+    assert_eq!(Phone::signs(&settings(1)).page().line, None);
+}
+
 /// A lower round than the one on the page is an old reading, whenever it was asked for.
 #[test]
 fn a_lower_round_is_dropped() {

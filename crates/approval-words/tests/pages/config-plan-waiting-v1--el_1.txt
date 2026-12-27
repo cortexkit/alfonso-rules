@@ -38,3 +38,18 @@ New exact: on
 Old source: Default
 New source: Project setting
 Applies: Applies right away
+
+=== waiting-card.json/operator_reads_asked_again/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+News: The approval couldn’t be verified. Nothing was changed.
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Yes: Approve with your fingerprint

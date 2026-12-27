@@ -67,6 +67,7 @@ impl OpenCard {
         can.then(|| SignsFor {
             computer: self.computer.clone(),
             card_checks_too: vault.is_some() && has_permissions,
+            names_the_pairing: own.card.needs() == Needs::Pairing,
             vault,
         })
     }

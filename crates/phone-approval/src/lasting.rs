@@ -359,6 +359,7 @@ impl OpenCard {
             computer: self.computer.clone(),
             vault: None,
             card_checks_too: false,
+            names_the_pairing: false,
         })
     }
 

@@ -38,6 +38,10 @@ pub struct SignsFor {
     /// permissions. Then this device may sign only when both know its key. Otherwise the vault would allow its part and the
     /// card's computer refuse the rest, and the automation would be left half allowed.
     pub card_checks_too: bool,
+    /// What is signed names the pairing with the vault's computer and not the approval key: an older statement, which the vault
+    /// checks against the key that this pairing has registered with it. An app with one key for everything has registered that
+    /// one. An app that keeps a key of its own for vaults signs with that key here, and with its approval key everywhere else.
+    pub names_the_pairing: bool,
 }
 
 /// Whether this device may sign for the open card.

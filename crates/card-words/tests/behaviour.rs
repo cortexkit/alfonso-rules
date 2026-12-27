@@ -403,7 +403,7 @@ fn system_reason_reads_in_the_systems_language() {
     let reason = cause_words::Phrase::new("card_system");
     assert_eq!(
         text(&system_reason(&reason, "example", &reader(Language::German)).unwrap()),
-        "eine Nachricht zu senden"
+        "eine Nachricht senden"
     );
     assert_eq!(
         text(&system_question(&reason, "example", &reader(Language::German)).unwrap()),

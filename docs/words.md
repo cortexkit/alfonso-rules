@@ -198,8 +198,19 @@ The list can also have `phrases`: texts such as the question, facts and buttons 
 
 **A system reason** says what a yes allows, in the window in which a computer itself asks "Verify it's you". Such a window shows it in one of two ways, so it has two forms:
 
-- The first form fits into a sentence of the system, as on macOS: "CortexKit is trying to **allow the change of 3 settings**." It begins small and has no full stop.
-- `.alone`, on the line below, stands there by itself, as in Windows Hello and on Linux: "Allow the change of 3 settings?" It's a short question, like the title of a card, and doesn't name CortexKit.
+- The first form fits into a sentence of the system, as on macOS: "CortexKit is trying to **allow the change of 3 settings**." It begins small and has no full stop. Its form follows what macOS writes in front of it, which the table below has.
+- `.alone`, on the line below, stands there by itself, as in Windows Hello and on Linux: "Allow the change of 3 settings?" It's a short question, like the title of a card, and doesn't say that CortexKit asks.
+
+| Language | What macOS writes | So the first form is |
+|---|---|---|
+| English | CortexKit is trying to … | send a message |
+| Turkish | CortexKit şu işlemi yapmaya çalışıyor: … | bir mesaj göndermek. Not "gönderme", which can also be read as "don't send" |
+| Spanish | La app CortexKit está intentando … | enviar un mensaje |
+| German | „CortexKit“ möchte … | eine Nachricht senden, without "zu" |
+| French | « CortexKit » souhaite … | envoyer un message |
+| Simplified Chinese | CortexKit正在尝试… | 发送一条消息 |
+
+**If somebody else can be the one who wants it, what will happen comes first, and who wants it comes last, in a sentence of its own.** In `.alone` the question mark stands behind what will happen: "Restart Usage Limits? Requested by the program “~/bin/helper”." Anybody can choose the path of a program, so it stands between quotation marks, and its value is a `quote`: one that has such a mark itself isn't read, and the question stays in English. If nobody knows who wants it, the sentence is a warning.
 
 Only a phrase with `as: "system_reason"` has `.alone`, and it needs it in English and in each translation. Both forms use the same values, and a time in the same form. Such a window is small, so each form has at most 120 characters without its values. Where a choice has several branches, the longest one counts.
 
@@ -212,7 +223,7 @@ The title of a notice also stands alone on a locked phone and is cut after about
 | `value` | Until you revoke it | Siz geri alana kadar | Hasta que lo revoques | Bis du ihn widerrufst | Jusqu’à ce que vous le révoquiez | 直到你撤销为止 |
 | `button` | Allow | İzin ver | Permitir | Erlauben | Autoriser | 允许 |
 | `sentence` | The request is ready. | İstek hazır. | La solicitud está lista. | Die Anfrage ist bereit. | La demande est prête. | 请求已就绪。 |
-| `system_reason` | send a message | bir mesaj göndermeye | enviar un mensaje | eine Nachricht zu senden | envoyer un message | 发送一条消息 |
+| `system_reason` | send a message | bir mesaj göndermek | enviar un mensaje | eine Nachricht senden | envoyer un message | 发送一条消息 |
 | `system_reason`, `.alone` | Send a message? | Bir mesaj gönderilsin mi? | ¿Enviar un mensaje? | Eine Nachricht senden? | Envoyer un message ? | 发送一条消息吗？ |
 
 Every form in every language must use each required value, including in `.short` and `.alone`. For a `choice`, choosing by the value counts: write one branch for each listed word and put the `*` on one of those branches, not on a catch-all. For a count, show the number unless the branch is for an exact number, such as `[1]`. `[one]` is not exact. Use a time in the same form as English: a moment, `DAY` or `LEFT`. A phrase has no `.help`, `.command`, `.link` or step.

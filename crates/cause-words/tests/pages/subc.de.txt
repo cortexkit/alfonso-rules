@@ -136,3 +136,204 @@ verify_wrong_password
     all: Das Passwort wurde nicht bestätigt.
         help: Versuch es noch einmal mit dem Passwort, mit dem du dich am Computer anmeldest.
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen? Angefordert von Alfonso.
+    parts one: „Nutzungslimits“ zu CortexKit hinzufügen. Angefordert von Alfonso
+        alone: „Nutzungslimits“ zu CortexKit hinzufügen? Angefordert von Alfonso.
+    parts two: „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen. Angefordert von Alfonso
+        alone: „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen? Angefordert von Alfonso.
+    parts three of five: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 zu CortexKit hinzufügen. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 zu CortexKit hinzufügen? Angefordert von Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ zu CortexKit hinzufügen? Achtung: Das will ein unbekanntes Programm.
+
+ask_approve_review (system_reason)
+    all: die Anfrage von studio genehmigen. Prüfe zuerst, ob auf studio derselbe Code steht: 4F7K-92QD
+        alone: Die Anfrage von studio genehmigen? Prüfe zuerst, ob auf studio derselbe Code steht: 4F7K-92QD
+    computer without a name: die Anfrage von c2 genehmigen. Prüfe zuerst, ob auf c2 derselbe Code steht: 4F7K-92QD
+        alone: Die Anfrage von c2 genehmigen? Prüfe zuerst, ob auf c2 derselbe Code steht: 4F7K-92QD
+
+ask_change_level (system_reason)
+    all: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    to balanced: die Sicherheitsstufe von „Offen“ auf „Ausgewogen“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Offen“ auf „Ausgewogen“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    to careful: die Sicherheitsstufe von „Offen“ auf „Vorsichtig“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Offen“ auf „Vorsichtig“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    to locked: die Sicherheitsstufe von „Offen“ auf „Gesperrt“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Offen“ auf „Gesperrt“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    from balanced: die Sicherheitsstufe von „Ausgewogen“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Ausgewogen“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    from locked: die Sicherheitsstufe von „Gesperrt“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Gesperrt“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    without from: die Sicherheitsstufe auf „Offen“ setzen. 2 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Die Sicherheitsstufe auf „Offen“ setzen? 2 Einstellungen ändern sich. Angefordert von Alfonso.
+    count 0: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. Sonst ändert sich nichts. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? Sonst ändert sich nichts. Angefordert von Alfonso.
+    count 1: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 1 Einstellung ändert sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 1 Einstellung ändert sich. Angefordert von Alfonso.
+    count 5: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 5 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 5 Einstellungen ändern sich. Angefordert von Alfonso.
+    count 1000000: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 1000000 Einstellungen ändern sich. Angefordert von Alfonso
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 1000000 Einstellungen ändern sich. Angefordert von Alfonso.
+    who program: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Achtung: unbekanntes Programm
+        alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Achtung: unbekanntes Programm.
+
+ask_control_parts (system_reason)
+    all: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Angefordert von Alfonso
+        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Angefordert von Alfonso.
+    who program: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen. Achtung: unbekanntes Programm
+        alone: Bis zu 30 Minuten erlauben: Teile von CortexKit stoppen, starten, neu starten, ersetzen? Achtung: unbekanntes Programm.
+
+ask_delete_account (system_reason)
+    all: dein CortexKit-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen
+        alone: Dein CortexKit-Konto löschen? Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen.
+
+ask_keep_level (system_reason)
+    all: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Angefordert von Alfonso
+        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Angefordert von Alfonso.
+    who program: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. Achtung: Das will ein unbekanntes Programm
+        alone: Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. Achtung: Das will ein unbekanntes Programm.
+
+ask_prepare_update (system_reason)
+    all: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Angefordert von Alfonso
+        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Angefordert von Alfonso.
+    who program: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen. Achtung: Das will ein unbekanntes Programm
+        alone: Ein Update des CortexKit-Dienstes vorbereiten und vor dem Start prüfen? Achtung: Das will ein unbekanntes Programm.
+
+ask_protection_off (system_reason)
+    all: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Angefordert von Alfonso
+        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Angefordert von Alfonso.
+    who program: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: den Schutz der CortexKit-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. Achtung: unbekanntes Programm
+        alone: Den Schutz der CortexKit-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. Achtung: unbekanntes Programm.
+
+ask_protection_on (system_reason)
+    all: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Angefordert von Alfonso
+        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Angefordert von Alfonso.
+    who program: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. Achtung: Das will ein unbekanntes Programm
+        alone: Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. Achtung: Das will ein unbekanntes Programm.
+
+ask_release_name (system_reason)
+    all: den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben. Angefordert von Alfonso
+        alone: Den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben? Angefordert von Alfonso.
+    module without a name: den für „newer-than-this“ reservierten Namen für ein anderes Programm freigeben. Angefordert von Alfonso
+        alone: Den für „newer-than-this“ reservierten Namen für ein anderes Programm freigeben? Angefordert von Alfonso.
+    who program: den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben. Achtung: Das will ein unbekanntes Programm
+        alone: Den für „Zugangsdaten-Tresor“ reservierten Namen für ein anderes Programm freigeben? Achtung: Das will ein unbekanntes Programm.
+
+ask_reload (system_reason)
+    all: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest? Angefordert von Alfonso.
+    module without a name: „newer-than-this“ neu starten, damit dieser Teil seine Einstellungen neu liest. Angefordert von Alfonso
+        alone: „newer-than-this“ neu starten, damit dieser Teil seine Einstellungen neu liest? Angefordert von Alfonso.
+    who program: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest? Achtung: Das will ein unbekanntes Programm.
+
+ask_remove_parts (system_reason)
+    all: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert von Alfonso.
+    parts one: „Nutzungslimits“ aus CortexKit entfernen. Angefordert von Alfonso
+        alone: „Nutzungslimits“ aus CortexKit entfernen? Angefordert von Alfonso.
+    parts two: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert von Alfonso
+        alone: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert von Alfonso.
+    parts three of five: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen? Angefordert von Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Achtung: Das will ein unbekanntes Programm.
+
+ask_repair_parts (system_reason)
+    all: die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren. Angefordert von Alfonso
+        alone: Die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren? Angefordert von Alfonso.
+    parts one: die Einträge für „Nutzungslimits“ in den Einstellungen von CortexKit reparieren. Angefordert von Alfonso
+        alone: Die Einträge für „Nutzungslimits“ in den Einstellungen von CortexKit reparieren? Angefordert von Alfonso.
+    parts two: die Einträge für „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren. Angefordert von Alfonso
+        alone: Die Einträge für „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren? Angefordert von Alfonso.
+    parts three of five: die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 in den Einstellungen von CortexKit reparieren. Angefordert von Alfonso
+        alone: Die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 in den Einstellungen von CortexKit reparieren? Angefordert von Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren. Achtung: Das will ein unbekanntes Programm
+        alone: Die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren? Achtung: Das will ein unbekanntes Programm.
+
+ask_rescan (system_reason)
+    all: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Angefordert von Alfonso
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Angefordert von Alfonso.
+    who program: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist. Achtung: Das will ein unbekanntes Programm
+        alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie jetzt ist? Achtung: Das will ein unbekanntes Programm.
+
+ask_restart (system_reason)
+    all: „Zugangsdaten-Tresor“ neu starten. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“ neu starten? Angefordert von Alfonso.
+    module without a name: „newer-than-this“ neu starten. Angefordert von Alfonso
+        alone: „newer-than-this“ neu starten? Angefordert von Alfonso.
+    who program: „Zugangsdaten-Tresor“ neu starten. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“ neu starten? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“ neu starten. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“ neu starten? Achtung: Das will ein unbekanntes Programm.
+
+ask_start (system_reason)
+    all: „Zugangsdaten-Tresor“ starten. Dieser Teil war gestoppt. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“ starten? Dieser Teil war gestoppt. Angefordert von Alfonso.
+    module without a name: „newer-than-this“ starten. Dieser Teil war gestoppt. Angefordert von Alfonso
+        alone: „newer-than-this“ starten? Dieser Teil war gestoppt. Angefordert von Alfonso.
+    who program: „Zugangsdaten-Tresor“ starten. Dieser Teil war gestoppt. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“ starten? Dieser Teil war gestoppt. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“ starten. Dieser Teil war gestoppt. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“ starten? Dieser Teil war gestoppt. Achtung: Das will ein unbekanntes Programm.
+
+ask_stop (system_reason)
+    all: „Zugangsdaten-Tresor“ stoppen. Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“ stoppen? Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert von Alfonso.
+    module without a name: „newer-than-this“ stoppen. Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert von Alfonso
+        alone: „newer-than-this“ stoppen? Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert von Alfonso.
+    who program: „Zugangsdaten-Tresor“ stoppen. Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“ stoppen? Dieser Teil läuft erst wieder, wenn ihn jemand startet. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“ stoppen. Dieser Teil läuft erst wieder, wenn ihn jemand startet. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“ stoppen? Dieser Teil läuft erst wieder, wenn ihn jemand startet. Achtung: Das will ein unbekanntes Programm.
+
+ask_swap (system_reason)
+    all: die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen. Angefordert von Alfonso
+        alone: Die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen? Angefordert von Alfonso.
+    module without a name: die laufende Kopie von „newer-than-this“ ohne Pause durch eine neue ersetzen. Angefordert von Alfonso
+        alone: Die laufende Kopie von „newer-than-this“ ohne Pause durch eine neue ersetzen? Angefordert von Alfonso.
+    who program: die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen. Achtung: Das will ein unbekanntes Programm
+        alone: Die laufende Kopie von „Zugangsdaten-Tresor“ ohne Pause durch eine neue ersetzen? Achtung: Das will ein unbekanntes Programm.
+
+ask_update_service (system_reason)
+    all: den CortexKit-Dienst ohne Neustart aktualisieren. Angefordert von Alfonso
+        alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Angefordert von Alfonso.
+    who program: den CortexKit-Dienst ohne Neustart aktualisieren. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: den CortexKit-Dienst ohne Neustart aktualisieren. Achtung: Das will ein unbekanntes Programm
+        alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Achtung: Das will ein unbekanntes Programm.
+

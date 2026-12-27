@@ -136,3 +136,204 @@ verify_wrong_password
     all: 密码没有得到确认。
         help: 请用你登录电脑时使用的密码重试。
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit。请求来自 Alfonso
+        alone: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit 吗？请求来自 Alfonso。
+    parts one: 将“用量限额”添加到 CortexKit。请求来自 Alfonso
+        alone: 将“用量限额”添加到 CortexKit 吗？请求来自 Alfonso。
+    parts two: 将“用量限额”和“备份与恢复”添加到 CortexKit。请求来自 Alfonso
+        alone: 将“用量限额”和“备份与恢复”添加到 CortexKit 吗？请求来自 Alfonso。
+    parts three of five: 将“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个添加到 CortexKit。请求来自 Alfonso
+        alone: 将“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个添加到 CortexKit 吗？请求来自 Alfonso。
+    parts with a part of somebody else: (stays English)
+    who program: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit。请求来自程序“~/bin/alfonso-helper”
+        alone: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit 吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit。警告：请求来自未知程序
+        alone: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit 吗？警告：请求来自未知程序。
+
+ask_approve_review (system_reason)
+    all: 批准来自 studio 的请求。请先确认 studio 上显示的代码与此相同：4F7K-92QD
+        alone: 批准来自 studio 的请求吗？请先确认 studio 上显示的代码与此相同：4F7K-92QD
+    computer without a name: 批准来自 c2 的请求。请先确认 c2 上显示的代码与此相同：4F7K-92QD
+        alone: 批准来自 c2 的请求吗？请先确认 c2 上显示的代码与此相同：4F7K-92QD
+
+ask_change_level (system_reason)
+    all: 将安全级别从“谨慎”改为“开放”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 2 项设置。请求来自 Alfonso。
+    to balanced: 将安全级别从“开放”改为“均衡”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“开放”改为“均衡”吗？将更改 2 项设置。请求来自 Alfonso。
+    to careful: 将安全级别从“开放”改为“谨慎”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“开放”改为“谨慎”吗？将更改 2 项设置。请求来自 Alfonso。
+    to locked: 将安全级别从“开放”改为“锁定”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“开放”改为“锁定”吗？将更改 2 项设置。请求来自 Alfonso。
+    from balanced: 将安全级别从“均衡”改为“开放”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“均衡”改为“开放”吗？将更改 2 项设置。请求来自 Alfonso。
+    from locked: 将安全级别从“锁定”改为“开放”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别从“锁定”改为“开放”吗？将更改 2 项设置。请求来自 Alfonso。
+    without from: 将安全级别设为“开放”。将更改 2 项设置。请求来自 Alfonso
+        alone: 将安全级别设为“开放”吗？将更改 2 项设置。请求来自 Alfonso。
+    count 0: 将安全级别从“谨慎”改为“开放”。其他设置不变。请求来自 Alfonso
+        alone: 将安全级别从“谨慎”改为“开放”吗？其他设置不变。请求来自 Alfonso。
+    count 1: 将安全级别从“谨慎”改为“开放”。将更改 1 项设置。请求来自 Alfonso
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 1 项设置。请求来自 Alfonso。
+    count 5: 将安全级别从“谨慎”改为“开放”。将更改 5 项设置。请求来自 Alfonso
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 5 项设置。请求来自 Alfonso。
+    count 1000000: 将安全级别从“谨慎”改为“开放”。将更改 1000000 项设置。请求来自 Alfonso
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 1000000 项设置。请求来自 Alfonso。
+    who program: 将安全级别从“谨慎”改为“开放”。将更改 2 项设置。请求来自程序“~/bin/alfonso-helper”
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 2 项设置。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 将安全级别从“谨慎”改为“开放”。将更改 2 项设置。警告：请求来自未知程序
+        alone: 将安全级别从“谨慎”改为“开放”吗？将更改 2 项设置。警告：请求来自未知程序。
+
+ask_control_parts (system_reason)
+    all: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自 Alfonso
+        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自 Alfonso。
+    who program: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自程序“~/bin/alfonso-helper”
+        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。警告：请求来自未知程序
+        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？警告：请求来自未知程序。
+
+ask_delete_account (system_reason)
+    all: 删除你的 CortexKit 账户。删除一旦开始，就无法撤销
+        alone: 删除你的 CortexKit 账户吗？删除一旦开始，就无法撤销。
+
+ask_keep_level (system_reason)
+    all: 保持当前的安全级别，更新后也不变。现在不会更改任何设置。请求来自 Alfonso
+        alone: 保持当前的安全级别，更新后也不变吗？现在不会更改任何设置。请求来自 Alfonso。
+    who program: 保持当前的安全级别，更新后也不变。现在不会更改任何设置。请求来自程序“~/bin/alfonso-helper”
+        alone: 保持当前的安全级别，更新后也不变吗？现在不会更改任何设置。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 保持当前的安全级别，更新后也不变。现在不会更改任何设置。警告：请求来自未知程序
+        alone: 保持当前的安全级别，更新后也不变吗？现在不会更改任何设置。警告：请求来自未知程序。
+
+ask_prepare_update (system_reason)
+    all: 准备 CortexKit 服务的更新。新版本启动前会先经过检查。请求来自 Alfonso
+        alone: 准备 CortexKit 服务的更新吗？新版本启动前会先经过检查。请求来自 Alfonso。
+    who program: 准备 CortexKit 服务的更新。新版本启动前会先经过检查。请求来自程序“~/bin/alfonso-helper”
+        alone: 准备 CortexKit 服务的更新吗？新版本启动前会先经过检查。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 准备 CortexKit 服务的更新。新版本启动前会先经过检查。警告：请求来自未知程序
+        alone: 准备 CortexKit 服务的更新吗？新版本启动前会先经过检查。警告：请求来自未知程序。
+
+ask_protection_off (system_reason)
+    all: 关闭设置保护。之后，你运行的任何程序都能更改 CortexKit 的设置。请求来自 Alfonso
+        alone: 关闭设置保护吗？之后，你运行的任何程序都能更改 CortexKit 的设置。请求来自 Alfonso。
+    who program: 关闭设置保护。之后，你运行的任何程序都能更改 CortexKit 的设置。请求来自程序“~/bin/alfonso-helper”
+        alone: 关闭设置保护吗？之后，你运行的任何程序都能更改 CortexKit 的设置。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 关闭设置保护。之后，你运行的任何程序都能更改 CortexKit 的设置。警告：请求来自未知程序
+        alone: 关闭设置保护吗？之后，你运行的任何程序都能更改 CortexKit 的设置。警告：请求来自未知程序。
+
+ask_protection_on (system_reason)
+    all: 开启设置保护。之后，设置的更改要经你批准才会生效。请求来自 Alfonso
+        alone: 开启设置保护吗？之后，设置的更改要经你批准才会生效。请求来自 Alfonso。
+    who program: 开启设置保护。之后，设置的更改要经你批准才会生效。请求来自程序“~/bin/alfonso-helper”
+        alone: 开启设置保护吗？之后，设置的更改要经你批准才会生效。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 开启设置保护。之后，设置的更改要经你批准才会生效。警告：请求来自未知程序
+        alone: 开启设置保护吗？之后，设置的更改要经你批准才会生效。警告：请求来自未知程序。
+
+ask_release_name (system_reason)
+    all: 放弃为“凭据保险库”保留的名称。之后，其他程序可以使用这个名称。请求来自 Alfonso
+        alone: 放弃为“凭据保险库”保留的名称吗？之后，其他程序可以使用这个名称。请求来自 Alfonso。
+    module without a name: 放弃为“newer-than-this”保留的名称。之后，其他程序可以使用这个名称。请求来自 Alfonso
+        alone: 放弃为“newer-than-this”保留的名称吗？之后，其他程序可以使用这个名称。请求来自 Alfonso。
+    who program: 放弃为“凭据保险库”保留的名称。之后，其他程序可以使用这个名称。请求来自程序“~/bin/alfonso-helper”
+        alone: 放弃为“凭据保险库”保留的名称吗？之后，其他程序可以使用这个名称。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 放弃为“凭据保险库”保留的名称。之后，其他程序可以使用这个名称。警告：请求来自未知程序
+        alone: 放弃为“凭据保险库”保留的名称吗？之后，其他程序可以使用这个名称。警告：请求来自未知程序。
+
+ask_reload (system_reason)
+    all: 重新启动“凭据保险库”，让它重新读取自己的设置。请求来自 Alfonso
+        alone: 重新启动“凭据保险库”，让它重新读取自己的设置吗？请求来自 Alfonso。
+    module without a name: 重新启动“newer-than-this”，让它重新读取自己的设置。请求来自 Alfonso
+        alone: 重新启动“newer-than-this”，让它重新读取自己的设置吗？请求来自 Alfonso。
+    who program: 重新启动“凭据保险库”，让它重新读取自己的设置。请求来自程序“~/bin/alfonso-helper”
+        alone: 重新启动“凭据保险库”，让它重新读取自己的设置吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 重新启动“凭据保险库”，让它重新读取自己的设置。警告：请求来自未知程序
+        alone: 重新启动“凭据保险库”，让它重新读取自己的设置吗？警告：请求来自未知程序。
+
+ask_remove_parts (system_reason)
+    all: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？请求来自 Alfonso。
+    parts one: 从 CortexKit 中移除“用量限额”。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“用量限额”吗？请求来自 Alfonso。
+    parts two: 从 CortexKit 中移除“用量限额”和“备份与恢复”。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“用量限额”和“备份与恢复”吗？请求来自 Alfonso。
+    parts three of five: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个吗？请求来自 Alfonso。
+    parts with a part of somebody else: (stays English)
+    who program: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。请求来自程序“~/bin/alfonso-helper”
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。警告：请求来自未知程序
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？警告：请求来自未知程序。
+
+ask_repair_parts (system_reason)
+    all: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目。请求来自 Alfonso
+        alone: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目吗？请求来自 Alfonso。
+    parts one: 修复 CortexKit 设置中“用量限额”的条目。请求来自 Alfonso
+        alone: 修复 CortexKit 设置中“用量限额”的条目吗？请求来自 Alfonso。
+    parts two: 修复 CortexKit 设置中“用量限额”和“备份与恢复”的条目。请求来自 Alfonso
+        alone: 修复 CortexKit 设置中“用量限额”和“备份与恢复”的条目吗？请求来自 Alfonso。
+    parts three of five: 修复 CortexKit 设置中“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个的条目。请求来自 Alfonso
+        alone: 修复 CortexKit 设置中“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个的条目吗？请求来自 Alfonso。
+    parts with a part of somebody else: (stays English)
+    who program: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目。请求来自程序“~/bin/alfonso-helper”
+        alone: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目。警告：请求来自未知程序
+        alone: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目吗？警告：请求来自未知程序。
+
+ask_rescan (system_reason)
+    all: 按现在的内容应用 CortexKit 服务的设置文件。请求来自 Alfonso
+        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？请求来自 Alfonso。
+    who program: 按现在的内容应用 CortexKit 服务的设置文件。请求来自程序“~/bin/alfonso-helper”
+        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 按现在的内容应用 CortexKit 服务的设置文件。警告：请求来自未知程序
+        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？警告：请求来自未知程序。
+
+ask_restart (system_reason)
+    all: 重新启动“凭据保险库”。请求来自 Alfonso
+        alone: 重新启动“凭据保险库”吗？请求来自 Alfonso。
+    module without a name: 重新启动“newer-than-this”。请求来自 Alfonso
+        alone: 重新启动“newer-than-this”吗？请求来自 Alfonso。
+    who program: 重新启动“凭据保险库”。请求来自程序“~/bin/alfonso-helper”
+        alone: 重新启动“凭据保险库”吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 重新启动“凭据保险库”。警告：请求来自未知程序
+        alone: 重新启动“凭据保险库”吗？警告：请求来自未知程序。
+
+ask_start (system_reason)
+    all: 启动“凭据保险库”。它之前已被停止。请求来自 Alfonso
+        alone: 启动“凭据保险库”吗？它之前已被停止。请求来自 Alfonso。
+    module without a name: 启动“newer-than-this”。它之前已被停止。请求来自 Alfonso
+        alone: 启动“newer-than-this”吗？它之前已被停止。请求来自 Alfonso。
+    who program: 启动“凭据保险库”。它之前已被停止。请求来自程序“~/bin/alfonso-helper”
+        alone: 启动“凭据保险库”吗？它之前已被停止。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 启动“凭据保险库”。它之前已被停止。警告：请求来自未知程序
+        alone: 启动“凭据保险库”吗？它之前已被停止。警告：请求来自未知程序。
+
+ask_stop (system_reason)
+    all: 停止“凭据保险库”。在有人启动它之前，它不会运行。请求来自 Alfonso
+        alone: 停止“凭据保险库”吗？在有人启动它之前，它不会运行。请求来自 Alfonso。
+    module without a name: 停止“newer-than-this”。在有人启动它之前，它不会运行。请求来自 Alfonso
+        alone: 停止“newer-than-this”吗？在有人启动它之前，它不会运行。请求来自 Alfonso。
+    who program: 停止“凭据保险库”。在有人启动它之前，它不会运行。请求来自程序“~/bin/alfonso-helper”
+        alone: 停止“凭据保险库”吗？在有人启动它之前，它不会运行。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 停止“凭据保险库”。在有人启动它之前，它不会运行。警告：请求来自未知程序
+        alone: 停止“凭据保险库”吗？在有人启动它之前，它不会运行。警告：请求来自未知程序。
+
+ask_swap (system_reason)
+    all: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。请求来自 Alfonso
+        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。请求来自 Alfonso。
+    module without a name: 把正在运行的“newer-than-this”换成新的副本。运行不会中断。请求来自 Alfonso
+        alone: 把正在运行的“newer-than-this”换成新的副本吗？运行不会中断。请求来自 Alfonso。
+    who program: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。请求来自程序“~/bin/alfonso-helper”
+        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。警告：请求来自未知程序
+        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。警告：请求来自未知程序。
+
+ask_update_service (system_reason)
+    all: 更新 CortexKit 服务，更新时不重新启动。请求来自 Alfonso
+        alone: 更新 CortexKit 服务吗？更新时不重新启动。请求来自 Alfonso。
+    who program: 更新 CortexKit 服务，更新时不重新启动。请求来自程序“~/bin/alfonso-helper”
+        alone: 更新 CortexKit 服务吗？更新时不重新启动。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 更新 CortexKit 服务，更新时不重新启动。警告：请求来自未知程序
+        alone: 更新 CortexKit 服务吗？更新时不重新启动。警告：请求来自未知程序。
+

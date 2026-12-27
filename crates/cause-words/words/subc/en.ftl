@@ -91,3 +91,380 @@ verify_withdrawn = “Verify it’s you” was closed before an answer counted.
 # Also when the password window was closed.
 verify_wrong_password = The password wasn’t confirmed.
     .help = Try again with the password that you sign in to the computer with.
+
+# The questions of the system's own window, "Verify it's you". Somebody reads them for two seconds, in the middle of something else, and allows it with
+# a finger. So what will happen comes first, and who wants it comes last, in a sentence of its own.
+# That is Alfonso, a program with its path, or a program that CortexKit can't identify, and this one is a warning. Anybody can give a program a path
+# that sounds like Alfonso. So the path stands behind the word "program" and between quotation marks, and nothing of ours follows it.
+# The first form follows "CortexKit is trying to" on macOS, which puts a full stop behind it. The other form has its question mark behind what will
+# happen, and not behind who asked.
+
+# Parts are installed. If there are more than three, the rest is only a number.
+ask_add_parts = add { WORDS($parts, -cortexkit-part) } to { -cortexkit }. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Add { WORDS($parts, -cortexkit-part) } to { -cortexkit }? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The person has read the request in Alfonso and approves it here. The code has to be the one that the other computer shows, so the sentence
+# says to compare the two. Without that, somebody else’s request could be approved.
+ask_approve_review = approve the request from { $computer }. First check that { $computer } shows the same code: { $code }
+    .alone = Approve the request from { $computer }? First check that { $computer } shows the same code: { $code }
+# “from” is missing if today’s settings fit none of the four levels. The names of both levels stand there, and no word says whether the new one
+# is better or worse. The warning is the short one if a language has no room for the long one.
+ask_change_level = { $from ->
+        [missing] set the safety level to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”
+        [open] change the safety level from “Open” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”
+        [balanced] change the safety level from “Balanced” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”
+        [careful] change the safety level from “Careful” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”
+       *[locked] change the safety level from “Locked” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”
+    }. { $count ->
+        [0] Nothing else changes
+        [one] { $count } setting changes
+       *[other] { $count } settings change
+    }. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = { $from ->
+        [missing] Set the safety level to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”?
+        [open] Change the safety level from “Open” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”?
+        [balanced] Change the safety level from “Balanced” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”?
+        [careful] Change the safety level from “Careful” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”?
+       *[locked] Change the safety level from “Locked” to “{ $to ->
+                [open] Open
+                [balanced] Balanced
+                [careful] Careful
+               *[locked] Locked
+            }”?
+    } { $count ->
+        [0] Nothing else changes
+        [one] { $count } setting changes
+       *[other] { $count } settings change
+    }. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The yes lasts for at most half an hour, and it’s for the program that asks. The time has to be there in every language, and not in a
+# place where it sounds as if a part was stopped for 30 minutes.
+ask_control_parts = allow this for up to 30 minutes: stop, start, restart and replace parts of { -cortexkit }. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: unknown program
+       *[program] { $program ->
+            [missing] Warning: unknown program
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Allow this for up to 30 minutes: stop, start, restart and replace parts of { -cortexkit }? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: unknown program.
+       *[program] { $program ->
+            [missing] Warning: unknown program.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The deletion starts some time after the yes and can be cancelled until then. That’s why it says “once the deletion starts”.
+ask_delete_account = delete your { -cortexkit } account. Once the deletion starts, it can’t be undone
+    .alone = Delete your { -cortexkit } account? Once the deletion starts, it can’t be undone.
+# The settings of the level are written down as they are today, so that an update can’t change them.
+ask_keep_level = keep the safety level as it is, also after updates. No setting changes now. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Keep the safety level as it is, also after updates? No setting changes now. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# This only prepares the update. The new program is checked before it starts.
+ask_prepare_update = prepare an update of the { -cortexkit } service. It’s checked before it starts. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Prepare an update of the { -cortexkit } service? It’s checked before it starts. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The consequence has to stand here: without the protection, any program that the person runs can change the settings, and nobody is asked.
+ask_protection_off = turn off Settings protection. Any program you run can then change { -cortexkit }’s settings. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: unknown program
+       *[program] { $program ->
+            [missing] Warning: unknown program
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Turn off Settings protection? Any program you run can then change { -cortexkit }’s settings. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: unknown program.
+       *[program] { $program ->
+            [missing] Warning: unknown program.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# Afterwards a changed setting counts only when the person has approved it.
+ask_protection_on = turn on Settings protection. A changed setting then waits for your approval. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Turn on Settings protection? A changed setting then waits for your approval. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# A few names are kept for parts of CortexKit, so that no other program can call itself that. Only developers see this question.
+ask_release_name = give up the name reserved for { $module }, so that another program can use it. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Give up the name reserved for { $module }, so that another program can use it? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The same as a restart, only that the part also reads its settings again.
+ask_reload = restart { $module } so that it reads its settings again. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Restart { $module } so that it reads its settings again? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The parts are uninstalled. The sentence doesn’t say what happens to their data, because the service doesn’t say it either.
+ask_remove_parts = remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# Each part has a few lines in CortexKit’s settings, and these are put right. The part itself stays as it is.
+ask_repair_parts = repair the entries for { WORDS($parts, -cortexkit-part) } in { -cortexkit }’s settings. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Repair the entries for { WORDS($parts, -cortexkit-part) } in { -cortexkit }’s settings? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The service has settings of its own, in one file. Whatever is in the file at the moment of the yes counts afterwards.
+ask_rescan = apply the { -cortexkit } service’s settings file as it is now. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Apply the { -cortexkit } service’s settings file as it is now? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# Restart, start, stop, replace, add, remove and repair are seven different things here. Each needs a word of its own in every language.
+ask_restart = restart { $module }. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Restart { $module }? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# Somebody had stopped this part.
+ask_start = start { $module }, which was stopped. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Start { $module }, which was stopped? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# Nothing starts the part again by itself. So this isn’t a restart.
+ask_stop = stop { $module }. It won’t run until somebody starts it. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Stop { $module }? It won’t run until somebody starts it. { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The new copy takes over while the old one still works, so nobody notices a pause. The list doesn’t say that it’s another version. In no language may it sound like
+# a backup copy.
+ask_swap = replace the running copy of { $module } with a new one, without a pause. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Replace the running copy of { $module } with a new one, without a pause? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }
+# The service takes over its new version while it runs.
+ask_update_service = update the { -cortexkit } service without restarting it. { $who ->
+        [alfonso] Requested by Alfonso
+        [unknown] Warning: an unknown program wants this
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this
+           *[other] Requested by the program “{ $program }”
+        }
+    }
+    .alone = Update the { -cortexkit } service without restarting it? { $who ->
+        [alfonso] Requested by Alfonso.
+        [unknown] Warning: an unknown program wants this.
+       *[program] { $program ->
+            [missing] Warning: an unknown program wants this.
+           *[other] Requested by the program “{ $program }”.
+        }
+    }

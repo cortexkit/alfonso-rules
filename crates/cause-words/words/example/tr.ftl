@@ -38,8 +38,8 @@ about_report = Rapor hakkında
 allow_once = Bir kez izin ver
 allow_over_limit = Sınırın { $amount } üzerine çıkmaya izin ver
 allow_settings_change = { $count ->
-    [1] { $plugin } için bir ayarın değiştirilmesine izin vermeye
-   *[other] { $plugin } için { $count } ayarın değiştirilmesine izin vermeye
+    [1] { $plugin } için bir ayarın değiştirilmesine izin vermek
+   *[other] { $plugin } için { $count } ayarın değiştirilmesine izin vermek
 }
     .alone = { $count ->
         [1] { $plugin } için bir ayarın değiştirilmesine izin verilsin mi?
@@ -61,7 +61,7 @@ card_optional = { $folder ->
 }
 card_quote = Şunu diyor: “{ $quote }”.
 card_set = { WORDS($permissions, -example-permission) }
-card_system = bir mesaj göndermeye
+card_system = bir mesaj göndermek
     .alone = Bir mesaj gönderilsin mi?
 card_time = { $at }
 choose_calendars = Takvim seçin

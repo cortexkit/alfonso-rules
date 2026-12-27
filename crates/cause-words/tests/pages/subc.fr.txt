@@ -136,3 +136,204 @@ verify_wrong_password
     all: Le mot de passe n’a pas été confirmé.
         help: Réessayez avec le mot de passe qui vous sert à ouvrir votre session sur l’ordinateur.
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit. Demandé par Alfonso
+        alone: Ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit ? Demandé par Alfonso.
+    parts one: ajouter « Limites d’utilisation » à CortexKit. Demandé par Alfonso
+        alone: Ajouter « Limites d’utilisation » à CortexKit ? Demandé par Alfonso.
+    parts two: ajouter « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit. Demandé par Alfonso
+        alone: Ajouter « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit ? Demandé par Alfonso.
+    parts three of five: ajouter « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres à CortexKit. Demandé par Alfonso
+        alone: Ajouter « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres à CortexKit ? Demandé par Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit. Attention : un programme inconnu le demande
+        alone: Ajouter « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » à CortexKit ? Attention : un programme inconnu le demande.
+
+ask_approve_review (system_reason)
+    all: approuver la demande de studio. Vérifiez d’abord que studio affiche le même code : 4F7K-92QD
+        alone: Approuver la demande de studio ? Vérifiez d’abord que studio affiche le même code : 4F7K-92QD
+    computer without a name: approuver la demande de c2. Vérifiez d’abord que c2 affiche le même code : 4F7K-92QD
+        alone: Approuver la demande de c2 ? Vérifiez d’abord que c2 affiche le même code : 4F7K-92QD
+
+ask_change_level (system_reason)
+    all: passer le niveau de sécurité de « Prudent » à « Ouvert ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Demandé par Alfonso.
+    to balanced: passer le niveau de sécurité de « Ouvert » à « Équilibré ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Ouvert » à « Équilibré » ? 2 réglages changent. Demandé par Alfonso.
+    to careful: passer le niveau de sécurité de « Ouvert » à « Prudent ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Ouvert » à « Prudent » ? 2 réglages changent. Demandé par Alfonso.
+    to locked: passer le niveau de sécurité de « Ouvert » à « Verrouillé ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Ouvert » à « Verrouillé » ? 2 réglages changent. Demandé par Alfonso.
+    from balanced: passer le niveau de sécurité de « Équilibré » à « Ouvert ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Équilibré » à « Ouvert » ? 2 réglages changent. Demandé par Alfonso.
+    from locked: passer le niveau de sécurité de « Verrouillé » à « Ouvert ». 2 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Verrouillé » à « Ouvert » ? 2 réglages changent. Demandé par Alfonso.
+    without from: régler le niveau de sécurité sur « Ouvert ». 2 réglages changent. Demandé par Alfonso
+        alone: Régler le niveau de sécurité sur « Ouvert » ? 2 réglages changent. Demandé par Alfonso.
+    count 0: passer le niveau de sécurité de « Prudent » à « Ouvert ». Rien d’autre ne change. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? Rien d’autre ne change. Demandé par Alfonso.
+    count 1: passer le niveau de sécurité de « Prudent » à « Ouvert ». 1 réglage change. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 1 réglage change. Demandé par Alfonso.
+    count 5: passer le niveau de sécurité de « Prudent » à « Ouvert ». 5 réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 5 réglages changent. Demandé par Alfonso.
+    count 1000000: passer le niveau de sécurité de « Prudent » à « Ouvert ». 1000000 de réglages changent. Demandé par Alfonso
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 1000000 de réglages changent. Demandé par Alfonso.
+    who program: passer le niveau de sécurité de « Prudent » à « Ouvert ». 2 réglages changent. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: passer le niveau de sécurité de « Prudent » à « Ouvert ». 2 réglages changent. Attention : programme inconnu
+        alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Attention : programme inconnu.
+
+ask_control_parts (system_reason)
+    all: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Demandé par Alfonso
+        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Demandé par Alfonso.
+    who program: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit. Attention : programme inconnu
+        alone: Autoriser 30 min au plus : arrêter, (re)démarrer, remplacer des parties de CortexKit ? Attention : programme inconnu.
+
+ask_delete_account (system_reason)
+    all: supprimer votre compte CortexKit. Une fois commencée, la suppression ne peut plus être annulée
+        alone: Supprimer votre compte CortexKit ? Une fois commencée, la suppression ne peut plus être annulée.
+
+ask_keep_level (system_reason)
+    all: garder ce niveau de sécurité après les mises à jour. Rien ne change. Demandé par Alfonso
+        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Demandé par Alfonso.
+    who program: garder ce niveau de sécurité après les mises à jour. Rien ne change. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: garder ce niveau de sécurité après les mises à jour. Rien ne change. Attention : un programme inconnu le demande
+        alone: Garder ce niveau de sécurité après les mises à jour ? Rien ne change. Attention : un programme inconnu le demande.
+
+ask_prepare_update (system_reason)
+    all: préparer une mise à jour du service CortexKit, vérifiée avant de démarrer. Demandé par Alfonso
+        alone: Préparer une mise à jour du service CortexKit, vérifiée avant de démarrer ? Demandé par Alfonso.
+    who program: préparer une mise à jour du service CortexKit, vérifiée avant de démarrer. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Préparer une mise à jour du service CortexKit, vérifiée avant de démarrer ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: préparer une mise à jour du service CortexKit, vérifiée avant de démarrer. Attention : un programme inconnu le demande
+        alone: Préparer une mise à jour du service CortexKit, vérifiée avant de démarrer ? Attention : un programme inconnu le demande.
+
+ask_protection_off (system_reason)
+    all: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Demandé par Alfonso
+        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Demandé par Alfonso.
+    who program: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: désactiver la protection des réglages de CortexKit. Tout programme pourra les modifier. Attention : programme inconnu
+        alone: Désactiver la protection des réglages de CortexKit ? Tout programme pourra les modifier. Attention : programme inconnu.
+
+ask_protection_on (system_reason)
+    all: activer la protection des réglages. Tout changement attendra votre accord. Demandé par Alfonso
+        alone: Activer la protection des réglages ? Tout changement attendra votre accord. Demandé par Alfonso.
+    who program: activer la protection des réglages. Tout changement attendra votre accord. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Activer la protection des réglages ? Tout changement attendra votre accord. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: activer la protection des réglages. Tout changement attendra votre accord. Attention : un programme inconnu le demande
+        alone: Activer la protection des réglages ? Tout changement attendra votre accord. Attention : un programme inconnu le demande.
+
+ask_release_name (system_reason)
+    all: libérer le nom réservé à « Coffre d’identifiants ». Un autre programme pourra l’utiliser. Demandé par Alfonso
+        alone: Libérer le nom réservé à « Coffre d’identifiants » ? Un autre programme pourra l’utiliser. Demandé par Alfonso.
+    module without a name: libérer le nom réservé à « newer-than-this ». Un autre programme pourra l’utiliser. Demandé par Alfonso
+        alone: Libérer le nom réservé à « newer-than-this » ? Un autre programme pourra l’utiliser. Demandé par Alfonso.
+    who program: libérer le nom réservé à « Coffre d’identifiants ». Un autre programme pourra l’utiliser. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Libérer le nom réservé à « Coffre d’identifiants » ? Un autre programme pourra l’utiliser. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: libérer le nom réservé à « Coffre d’identifiants ». Un autre programme pourra l’utiliser. Attention : un programme inconnu le demande
+        alone: Libérer le nom réservé à « Coffre d’identifiants » ? Un autre programme pourra l’utiliser. Attention : un programme inconnu le demande.
+
+ask_reload (system_reason)
+    all: redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages. Demandé par Alfonso
+        alone: Redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages ? Demandé par Alfonso.
+    module without a name: redémarrer « newer-than-this » pour que cette partie relise ses réglages. Demandé par Alfonso
+        alone: Redémarrer « newer-than-this » pour que cette partie relise ses réglages ? Demandé par Alfonso.
+    who program: redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages. Attention : un programme inconnu le demande
+        alone: Redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages ? Attention : un programme inconnu le demande.
+
+ask_remove_parts (system_reason)
+    all: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par Alfonso
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par Alfonso.
+    parts one: retirer « Limites d’utilisation » de CortexKit. Demandé par Alfonso
+        alone: Retirer « Limites d’utilisation » de CortexKit ? Demandé par Alfonso.
+    parts two: retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par Alfonso
+        alone: Retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par Alfonso.
+    parts three of five: retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit. Demandé par Alfonso
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit ? Demandé par Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Attention : un programme inconnu le demande
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Attention : un programme inconnu le demande.
+
+ask_repair_parts (system_reason)
+    all: réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit. Demandé par Alfonso
+        alone: Réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit ? Demandé par Alfonso.
+    parts one: réparer les entrées de « Limites d’utilisation » dans les réglages de CortexKit. Demandé par Alfonso
+        alone: Réparer les entrées de « Limites d’utilisation » dans les réglages de CortexKit ? Demandé par Alfonso.
+    parts two: réparer les entrées de « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit. Demandé par Alfonso
+        alone: Réparer les entrées de « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit ? Demandé par Alfonso.
+    parts three of five: réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres dans les réglages de CortexKit. Demandé par Alfonso
+        alone: Réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres dans les réglages de CortexKit ? Demandé par Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit. Attention : un programme inconnu le demande
+        alone: Réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit ? Attention : un programme inconnu le demande.
+
+ask_rescan (system_reason)
+    all: appliquer le fichier de réglages du service CortexKit tel qu’il est. Demandé par Alfonso
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Demandé par Alfonso.
+    who program: appliquer le fichier de réglages du service CortexKit tel qu’il est. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: appliquer le fichier de réglages du service CortexKit tel qu’il est. Attention : un programme inconnu le demande
+        alone: Appliquer le fichier de réglages du service CortexKit tel qu’il est ? Attention : un programme inconnu le demande.
+
+ask_restart (system_reason)
+    all: redémarrer « Coffre d’identifiants ». Demandé par Alfonso
+        alone: Redémarrer « Coffre d’identifiants » ? Demandé par Alfonso.
+    module without a name: redémarrer « newer-than-this ». Demandé par Alfonso
+        alone: Redémarrer « newer-than-this » ? Demandé par Alfonso.
+    who program: redémarrer « Coffre d’identifiants ». Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Redémarrer « Coffre d’identifiants » ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: redémarrer « Coffre d’identifiants ». Attention : un programme inconnu le demande
+        alone: Redémarrer « Coffre d’identifiants » ? Attention : un programme inconnu le demande.
+
+ask_start (system_reason)
+    all: démarrer « Coffre d’identifiants ». Cette partie était arrêtée. Demandé par Alfonso
+        alone: Démarrer « Coffre d’identifiants » ? Cette partie était arrêtée. Demandé par Alfonso.
+    module without a name: démarrer « newer-than-this ». Cette partie était arrêtée. Demandé par Alfonso
+        alone: Démarrer « newer-than-this » ? Cette partie était arrêtée. Demandé par Alfonso.
+    who program: démarrer « Coffre d’identifiants ». Cette partie était arrêtée. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Démarrer « Coffre d’identifiants » ? Cette partie était arrêtée. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: démarrer « Coffre d’identifiants ». Cette partie était arrêtée. Attention : un programme inconnu le demande
+        alone: Démarrer « Coffre d’identifiants » ? Cette partie était arrêtée. Attention : un programme inconnu le demande.
+
+ask_stop (system_reason)
+    all: arrêter « Coffre d’identifiants ». Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par Alfonso
+        alone: Arrêter « Coffre d’identifiants » ? Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par Alfonso.
+    module without a name: arrêter « newer-than-this ». Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par Alfonso
+        alone: Arrêter « newer-than-this » ? Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par Alfonso.
+    who program: arrêter « Coffre d’identifiants ». Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Arrêter « Coffre d’identifiants » ? Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: arrêter « Coffre d’identifiants ». Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Attention : un programme inconnu le demande
+        alone: Arrêter « Coffre d’identifiants » ? Cette partie restera arrêtée jusqu’à ce qu’on la démarre. Attention : un programme inconnu le demande.
+
+ask_swap (system_reason)
+    all: remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause. Demandé par Alfonso
+        alone: Remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause ? Demandé par Alfonso.
+    module without a name: remplacer la copie en marche de « newer-than-this » par une nouvelle, sans pause. Demandé par Alfonso
+        alone: Remplacer la copie en marche de « newer-than-this » par une nouvelle, sans pause ? Demandé par Alfonso.
+    who program: remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause. Attention : un programme inconnu le demande
+        alone: Remplacer la copie en marche de « Coffre d’identifiants » par une nouvelle, sans pause ? Attention : un programme inconnu le demande.
+
+ask_update_service (system_reason)
+    all: mettre à jour le service CortexKit sans le redémarrer. Demandé par Alfonso
+        alone: Mettre à jour le service CortexKit sans le redémarrer ? Demandé par Alfonso.
+    who program: mettre à jour le service CortexKit sans le redémarrer. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Mettre à jour le service CortexKit sans le redémarrer ? Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: mettre à jour le service CortexKit sans le redémarrer. Attention : un programme inconnu le demande
+        alone: Mettre à jour le service CortexKit sans le redémarrer ? Attention : un programme inconnu le demande.
+

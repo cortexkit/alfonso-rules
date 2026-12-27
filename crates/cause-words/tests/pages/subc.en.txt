@@ -136,3 +136,204 @@ verify_wrong_password
     all: The password wasn’t confirmed.
         help: Try again with the password that you sign in to the computer with.
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit. Requested by Alfonso
+        alone: Add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit? Requested by Alfonso.
+    parts one: add “Usage Limits” to CortexKit. Requested by Alfonso
+        alone: Add “Usage Limits” to CortexKit? Requested by Alfonso.
+    parts two: add “Usage Limits” and “Backup and Restore” to CortexKit. Requested by Alfonso
+        alone: Add “Usage Limits” and “Backup and Restore” to CortexKit? Requested by Alfonso.
+    parts three of five: add “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more to CortexKit. Requested by Alfonso
+        alone: Add “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more to CortexKit? Requested by Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit. Requested by the program “~/bin/alfonso-helper”
+        alone: Add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit. Warning: an unknown program wants this
+        alone: Add “Credential Vault”, “Usage Limits” and “Backup and Restore” to CortexKit? Warning: an unknown program wants this.
+
+ask_approve_review (system_reason)
+    all: approve the request from studio. First check that studio shows the same code: 4F7K-92QD
+        alone: Approve the request from studio? First check that studio shows the same code: 4F7K-92QD
+    computer without a name: approve the request from c2. First check that c2 shows the same code: 4F7K-92QD
+        alone: Approve the request from c2? First check that c2 shows the same code: 4F7K-92QD
+
+ask_change_level (system_reason)
+    all: change the safety level from “Careful” to “Open”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Careful” to “Open”? 2 settings change. Requested by Alfonso.
+    to balanced: change the safety level from “Open” to “Balanced”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Open” to “Balanced”? 2 settings change. Requested by Alfonso.
+    to careful: change the safety level from “Open” to “Careful”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Open” to “Careful”? 2 settings change. Requested by Alfonso.
+    to locked: change the safety level from “Open” to “Locked”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Open” to “Locked”? 2 settings change. Requested by Alfonso.
+    from balanced: change the safety level from “Balanced” to “Open”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Balanced” to “Open”? 2 settings change. Requested by Alfonso.
+    from locked: change the safety level from “Locked” to “Open”. 2 settings change. Requested by Alfonso
+        alone: Change the safety level from “Locked” to “Open”? 2 settings change. Requested by Alfonso.
+    without from: set the safety level to “Open”. 2 settings change. Requested by Alfonso
+        alone: Set the safety level to “Open”? 2 settings change. Requested by Alfonso.
+    count 0: change the safety level from “Careful” to “Open”. Nothing else changes. Requested by Alfonso
+        alone: Change the safety level from “Careful” to “Open”? Nothing else changes. Requested by Alfonso.
+    count 1: change the safety level from “Careful” to “Open”. 1 setting changes. Requested by Alfonso
+        alone: Change the safety level from “Careful” to “Open”? 1 setting changes. Requested by Alfonso.
+    count 5: change the safety level from “Careful” to “Open”. 5 settings change. Requested by Alfonso
+        alone: Change the safety level from “Careful” to “Open”? 5 settings change. Requested by Alfonso.
+    count 1000000: change the safety level from “Careful” to “Open”. 1000000 settings change. Requested by Alfonso
+        alone: Change the safety level from “Careful” to “Open”? 1000000 settings change. Requested by Alfonso.
+    who program: change the safety level from “Careful” to “Open”. 2 settings change. Requested by the program “~/bin/alfonso-helper”
+        alone: Change the safety level from “Careful” to “Open”? 2 settings change. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: change the safety level from “Careful” to “Open”. 2 settings change. Warning: an unknown program wants this
+        alone: Change the safety level from “Careful” to “Open”? 2 settings change. Warning: an unknown program wants this.
+
+ask_control_parts (system_reason)
+    all: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Requested by Alfonso
+        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Requested by Alfonso.
+    who program: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Requested by the program “~/bin/alfonso-helper”
+        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit. Warning: unknown program
+        alone: Allow this for up to 30 minutes: stop, start, restart and replace parts of CortexKit? Warning: unknown program.
+
+ask_delete_account (system_reason)
+    all: delete your CortexKit account. Once the deletion starts, it can’t be undone
+        alone: Delete your CortexKit account? Once the deletion starts, it can’t be undone.
+
+ask_keep_level (system_reason)
+    all: keep the safety level as it is, also after updates. No setting changes now. Requested by Alfonso
+        alone: Keep the safety level as it is, also after updates? No setting changes now. Requested by Alfonso.
+    who program: keep the safety level as it is, also after updates. No setting changes now. Requested by the program “~/bin/alfonso-helper”
+        alone: Keep the safety level as it is, also after updates? No setting changes now. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: keep the safety level as it is, also after updates. No setting changes now. Warning: an unknown program wants this
+        alone: Keep the safety level as it is, also after updates? No setting changes now. Warning: an unknown program wants this.
+
+ask_prepare_update (system_reason)
+    all: prepare an update of the CortexKit service. It’s checked before it starts. Requested by Alfonso
+        alone: Prepare an update of the CortexKit service? It’s checked before it starts. Requested by Alfonso.
+    who program: prepare an update of the CortexKit service. It’s checked before it starts. Requested by the program “~/bin/alfonso-helper”
+        alone: Prepare an update of the CortexKit service? It’s checked before it starts. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: prepare an update of the CortexKit service. It’s checked before it starts. Warning: an unknown program wants this
+        alone: Prepare an update of the CortexKit service? It’s checked before it starts. Warning: an unknown program wants this.
+
+ask_protection_off (system_reason)
+    all: turn off Settings protection. Any program you run can then change CortexKit’s settings. Requested by Alfonso
+        alone: Turn off Settings protection? Any program you run can then change CortexKit’s settings. Requested by Alfonso.
+    who program: turn off Settings protection. Any program you run can then change CortexKit’s settings. Requested by the program “~/bin/alfonso-helper”
+        alone: Turn off Settings protection? Any program you run can then change CortexKit’s settings. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: turn off Settings protection. Any program you run can then change CortexKit’s settings. Warning: unknown program
+        alone: Turn off Settings protection? Any program you run can then change CortexKit’s settings. Warning: unknown program.
+
+ask_protection_on (system_reason)
+    all: turn on Settings protection. A changed setting then waits for your approval. Requested by Alfonso
+        alone: Turn on Settings protection? A changed setting then waits for your approval. Requested by Alfonso.
+    who program: turn on Settings protection. A changed setting then waits for your approval. Requested by the program “~/bin/alfonso-helper”
+        alone: Turn on Settings protection? A changed setting then waits for your approval. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: turn on Settings protection. A changed setting then waits for your approval. Warning: an unknown program wants this
+        alone: Turn on Settings protection? A changed setting then waits for your approval. Warning: an unknown program wants this.
+
+ask_release_name (system_reason)
+    all: give up the name reserved for Credential Vault, so that another program can use it. Requested by Alfonso
+        alone: Give up the name reserved for Credential Vault, so that another program can use it? Requested by Alfonso.
+    module without a name: give up the name reserved for newer-than-this, so that another program can use it. Requested by Alfonso
+        alone: Give up the name reserved for newer-than-this, so that another program can use it? Requested by Alfonso.
+    who program: give up the name reserved for Credential Vault, so that another program can use it. Requested by the program “~/bin/alfonso-helper”
+        alone: Give up the name reserved for Credential Vault, so that another program can use it? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: give up the name reserved for Credential Vault, so that another program can use it. Warning: an unknown program wants this
+        alone: Give up the name reserved for Credential Vault, so that another program can use it? Warning: an unknown program wants this.
+
+ask_reload (system_reason)
+    all: restart Credential Vault so that it reads its settings again. Requested by Alfonso
+        alone: Restart Credential Vault so that it reads its settings again? Requested by Alfonso.
+    module without a name: restart newer-than-this so that it reads its settings again. Requested by Alfonso
+        alone: Restart newer-than-this so that it reads its settings again? Requested by Alfonso.
+    who program: restart Credential Vault so that it reads its settings again. Requested by the program “~/bin/alfonso-helper”
+        alone: Restart Credential Vault so that it reads its settings again? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: restart Credential Vault so that it reads its settings again. Warning: an unknown program wants this
+        alone: Restart Credential Vault so that it reads its settings again? Warning: an unknown program wants this.
+
+ask_remove_parts (system_reason)
+    all: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Requested by Alfonso
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Requested by Alfonso.
+    parts one: remove “Usage Limits” from CortexKit. Requested by Alfonso
+        alone: Remove “Usage Limits” from CortexKit? Requested by Alfonso.
+    parts two: remove “Usage Limits” and “Backup and Restore” from CortexKit. Requested by Alfonso
+        alone: Remove “Usage Limits” and “Backup and Restore” from CortexKit? Requested by Alfonso.
+    parts three of five: remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit. Requested by Alfonso
+        alone: Remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit? Requested by Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Requested by the program “~/bin/alfonso-helper”
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Warning: an unknown program wants this
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Warning: an unknown program wants this.
+
+ask_repair_parts (system_reason)
+    all: repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings. Requested by Alfonso
+        alone: Repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings? Requested by Alfonso.
+    parts one: repair the entries for “Usage Limits” in CortexKit’s settings. Requested by Alfonso
+        alone: Repair the entries for “Usage Limits” in CortexKit’s settings? Requested by Alfonso.
+    parts two: repair the entries for “Usage Limits” and “Backup and Restore” in CortexKit’s settings. Requested by Alfonso
+        alone: Repair the entries for “Usage Limits” and “Backup and Restore” in CortexKit’s settings? Requested by Alfonso.
+    parts three of five: repair the entries for “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more in CortexKit’s settings. Requested by Alfonso
+        alone: Repair the entries for “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more in CortexKit’s settings? Requested by Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings. Requested by the program “~/bin/alfonso-helper”
+        alone: Repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings. Warning: an unknown program wants this
+        alone: Repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings? Warning: an unknown program wants this.
+
+ask_rescan (system_reason)
+    all: apply the CortexKit service’s settings file as it is now. Requested by Alfonso
+        alone: Apply the CortexKit service’s settings file as it is now? Requested by Alfonso.
+    who program: apply the CortexKit service’s settings file as it is now. Requested by the program “~/bin/alfonso-helper”
+        alone: Apply the CortexKit service’s settings file as it is now? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: apply the CortexKit service’s settings file as it is now. Warning: an unknown program wants this
+        alone: Apply the CortexKit service’s settings file as it is now? Warning: an unknown program wants this.
+
+ask_restart (system_reason)
+    all: restart Credential Vault. Requested by Alfonso
+        alone: Restart Credential Vault? Requested by Alfonso.
+    module without a name: restart newer-than-this. Requested by Alfonso
+        alone: Restart newer-than-this? Requested by Alfonso.
+    who program: restart Credential Vault. Requested by the program “~/bin/alfonso-helper”
+        alone: Restart Credential Vault? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: restart Credential Vault. Warning: an unknown program wants this
+        alone: Restart Credential Vault? Warning: an unknown program wants this.
+
+ask_start (system_reason)
+    all: start Credential Vault, which was stopped. Requested by Alfonso
+        alone: Start Credential Vault, which was stopped? Requested by Alfonso.
+    module without a name: start newer-than-this, which was stopped. Requested by Alfonso
+        alone: Start newer-than-this, which was stopped? Requested by Alfonso.
+    who program: start Credential Vault, which was stopped. Requested by the program “~/bin/alfonso-helper”
+        alone: Start Credential Vault, which was stopped? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: start Credential Vault, which was stopped. Warning: an unknown program wants this
+        alone: Start Credential Vault, which was stopped? Warning: an unknown program wants this.
+
+ask_stop (system_reason)
+    all: stop Credential Vault. It won’t run until somebody starts it. Requested by Alfonso
+        alone: Stop Credential Vault? It won’t run until somebody starts it. Requested by Alfonso.
+    module without a name: stop newer-than-this. It won’t run until somebody starts it. Requested by Alfonso
+        alone: Stop newer-than-this? It won’t run until somebody starts it. Requested by Alfonso.
+    who program: stop Credential Vault. It won’t run until somebody starts it. Requested by the program “~/bin/alfonso-helper”
+        alone: Stop Credential Vault? It won’t run until somebody starts it. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: stop Credential Vault. It won’t run until somebody starts it. Warning: an unknown program wants this
+        alone: Stop Credential Vault? It won’t run until somebody starts it. Warning: an unknown program wants this.
+
+ask_swap (system_reason)
+    all: replace the running copy of Credential Vault with a new one, without a pause. Requested by Alfonso
+        alone: Replace the running copy of Credential Vault with a new one, without a pause? Requested by Alfonso.
+    module without a name: replace the running copy of newer-than-this with a new one, without a pause. Requested by Alfonso
+        alone: Replace the running copy of newer-than-this with a new one, without a pause? Requested by Alfonso.
+    who program: replace the running copy of Credential Vault with a new one, without a pause. Requested by the program “~/bin/alfonso-helper”
+        alone: Replace the running copy of Credential Vault with a new one, without a pause? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: replace the running copy of Credential Vault with a new one, without a pause. Warning: an unknown program wants this
+        alone: Replace the running copy of Credential Vault with a new one, without a pause? Warning: an unknown program wants this.
+
+ask_update_service (system_reason)
+    all: update the CortexKit service without restarting it. Requested by Alfonso
+        alone: Update the CortexKit service without restarting it? Requested by Alfonso.
+    who program: update the CortexKit service without restarting it. Requested by the program “~/bin/alfonso-helper”
+        alone: Update the CortexKit service without restarting it? Requested by the program “~/bin/alfonso-helper”.
+    who unknown: update the CortexKit service without restarting it. Warning: an unknown program wants this
+        alone: Update the CortexKit service without restarting it? Warning: an unknown program wants this.
+

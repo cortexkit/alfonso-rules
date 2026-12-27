@@ -136,3 +136,204 @@ verify_wrong_password
     all: Parola doğrulanmadı.
         help: Bilgisayarda oturum açarken kullandığınız parolayla yeniden deneyin.
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: CortexKit kurulumuna şu bölümleri eklemek: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit kurulumuna şu bölümler eklensin mi: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts one: CortexKit kurulumuna “Kullanım Sınırları” bölümünü eklemek. İsteyen: Alfonso
+        alone: CortexKit kurulumuna “Kullanım Sınırları” bölümü eklensin mi? İsteyen: Alfonso.
+    parts two: CortexKit kurulumuna şu bölümleri eklemek: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit kurulumuna şu bölümler eklensin mi: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts three of five: CortexKit kurulumuna şu bölümleri eklemek: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha. İsteyen: Alfonso
+        alone: CortexKit kurulumuna şu bölümler eklensin mi: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha? İsteyen: Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: CortexKit kurulumuna şu bölümleri eklemek: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit kurulumuna şu bölümler eklensin mi: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit kurulumuna şu bölümleri eklemek: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit kurulumuna şu bölümler eklensin mi: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_approve_review (system_reason)
+    all: studio bilgisayarından gelen isteği onaylamak. Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
+        alone: studio bilgisayarından gelen istek onaylansın mı? Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
+    computer without a name: c2 bilgisayarından gelen isteği onaylamak. Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
+        alone: c2 bilgisayarından gelen istek onaylansın mı? Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
+
+ask_change_level (system_reason)
+    all: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    to balanced: güvenlik düzeyini “Açık” yerine “Dengeli” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Açık” yerine “Dengeli” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    to careful: güvenlik düzeyini “Açık” yerine “Dikkatli” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Açık” yerine “Dikkatli” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    to locked: güvenlik düzeyini “Açık” yerine “Kilitli” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Açık” yerine “Kilitli” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    from balanced: güvenlik düzeyini “Dengeli” yerine “Açık” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dengeli” yerine “Açık” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    from locked: güvenlik düzeyini “Kilitli” yerine “Açık” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Kilitli” yerine “Açık” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    without from: güvenlik düzeyini “Açık” yapmak. 2 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Açık” yapılsın mı? 2 ayar değişecek. İsteyen: Alfonso.
+    count 0: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. Başka değişiklik yok. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? Başka değişiklik yok. İsteyen: Alfonso.
+    count 1: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 1 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 1 ayar değişecek. İsteyen: Alfonso.
+    count 5: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 5 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 5 ayar değişecek. İsteyen: Alfonso.
+    count 1000000: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 1000000 ayar değişecek. İsteyen: Alfonso
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 1000000 ayar değişecek. İsteyen: Alfonso.
+    who program: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 2 ayar değişecek. İsteyen program: “~/bin/alfonso-helper”
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 2 ayar değişecek. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 2 ayar değişecek. Dikkat: Bilinmeyen bir program istiyor
+        alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 2 ayar değişecek. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_control_parts (system_reason)
+    all: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. İsteyen: Alfonso
+        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? İsteyen: Alfonso.
+    who program: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. İsteyen program: “~/bin/alfonso-helper”
+        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: en çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni vermek. Dikkat: bilinmeyen program
+        alone: En çok 30 dakika CortexKit bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? Dikkat: bilinmeyen program.
+
+ask_delete_account (system_reason)
+    all: CortexKit hesabınızı silmek. Silme işlemi başladıktan sonra geri alınamaz
+        alone: CortexKit hesabınız silinsin mi? Silme işlemi başladıktan sonra geri alınamaz.
+
+ask_keep_level (system_reason)
+    all: güvenlik düzeyini güncellemelerde de aynı tutmak. Şimdi hiçbir ayar değişmez. İsteyen: Alfonso
+        alone: Güvenlik düzeyi güncellemelerde de aynı kalsın mı? Şimdi hiçbir ayar değişmez. İsteyen: Alfonso.
+    who program: güvenlik düzeyini güncellemelerde de aynı tutmak. Şimdi hiçbir ayar değişmez. İsteyen program: “~/bin/alfonso-helper”
+        alone: Güvenlik düzeyi güncellemelerde de aynı kalsın mı? Şimdi hiçbir ayar değişmez. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: güvenlik düzeyini güncellemelerde de aynı tutmak. Şimdi hiçbir ayar değişmez. Dikkat: Bilinmeyen bir program istiyor
+        alone: Güvenlik düzeyi güncellemelerde de aynı kalsın mı? Şimdi hiçbir ayar değişmez. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_prepare_update (system_reason)
+    all: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. İsteyen: Alfonso
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. İsteyen: Alfonso.
+    who program: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_protection_off (system_reason)
+    all: ayar korumasını kapatmak. Açtığınız her program CortexKit ayarlarını değiştirebilecek. İsteyen: Alfonso
+        alone: Ayar koruması kapatılsın mı? Açtığınız her program CortexKit ayarlarını değiştirebilecek. İsteyen: Alfonso.
+    who program: ayar korumasını kapatmak. Açtığınız her program CortexKit ayarlarını değiştirebilecek. İsteyen program: “~/bin/alfonso-helper”
+        alone: Ayar koruması kapatılsın mı? Açtığınız her program CortexKit ayarlarını değiştirebilecek. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: ayar korumasını kapatmak. Açtığınız her program CortexKit ayarlarını değiştirebilecek. Dikkat: bilinmeyen program
+        alone: Ayar koruması kapatılsın mı? Açtığınız her program CortexKit ayarlarını değiştirebilecek. Dikkat: bilinmeyen program.
+
+ask_protection_on (system_reason)
+    all: ayar korumasını açmak. Ayar değişiklikleri siz onaylayınca geçerli olacak. İsteyen: Alfonso
+        alone: Ayar koruması açılsın mı? Ayar değişiklikleri siz onaylayınca geçerli olacak. İsteyen: Alfonso.
+    who program: ayar korumasını açmak. Ayar değişiklikleri siz onaylayınca geçerli olacak. İsteyen program: “~/bin/alfonso-helper”
+        alone: Ayar koruması açılsın mı? Ayar değişiklikleri siz onaylayınca geçerli olacak. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: ayar korumasını açmak. Ayar değişiklikleri siz onaylayınca geçerli olacak. Dikkat: Bilinmeyen bir program istiyor
+        alone: Ayar koruması açılsın mı? Ayar değişiklikleri siz onaylayınca geçerli olacak. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_release_name (system_reason)
+    all: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçmek. Başka bir program bu adı kullanabilecek. İsteyen: Alfonso
+        alone: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçilsin mi? Başka bir program bu adı kullanabilecek. İsteyen: Alfonso.
+    module without a name: newer-than-this için ayrılmış addan vazgeçmek. Başka bir program bu adı kullanabilecek. İsteyen: Alfonso
+        alone: newer-than-this için ayrılmış addan vazgeçilsin mi? Başka bir program bu adı kullanabilecek. İsteyen: Alfonso.
+    who program: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçmek. Başka bir program bu adı kullanabilecek. İsteyen program: “~/bin/alfonso-helper”
+        alone: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçilsin mi? Başka bir program bu adı kullanabilecek. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçmek. Başka bir program bu adı kullanabilecek. Dikkat: Bilinmeyen bir program istiyor
+        alone: Kimlik Bilgileri Kasası için ayrılmış addan vazgeçilsin mi? Başka bir program bu adı kullanabilecek. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_reload (system_reason)
+    all: Kimlik Bilgileri Kasası bölümünü, ayarlarını yeniden okuması için yeniden başlatmak. İsteyen: Alfonso
+        alone: Kimlik Bilgileri Kasası bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? İsteyen: Alfonso.
+    module without a name: newer-than-this bölümünü, ayarlarını yeniden okuması için yeniden başlatmak. İsteyen: Alfonso
+        alone: newer-than-this bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? İsteyen: Alfonso.
+    who program: Kimlik Bilgileri Kasası bölümünü, ayarlarını yeniden okuması için yeniden başlatmak. İsteyen program: “~/bin/alfonso-helper”
+        alone: Kimlik Bilgileri Kasası bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: Kimlik Bilgileri Kasası bölümünü, ayarlarını yeniden okuması için yeniden başlatmak. Dikkat: Bilinmeyen bir program istiyor
+        alone: Kimlik Bilgileri Kasası bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_remove_parts (system_reason)
+    all: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts one: CortexKit kurulumundan “Kullanım Sınırları” bölümünü kaldırmak. İsteyen: Alfonso
+        alone: CortexKit kurulumundan “Kullanım Sınırları” bölümü kaldırılsın mı? İsteyen: Alfonso.
+    parts two: CortexKit kurulumundan şu bölümleri kaldırmak: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts three of five: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha? İsteyen: Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_repair_parts (system_reason)
+    all: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts one: CortexKit ayarlarında “Kullanım Sınırları” bölümünün kayıtlarını onarmak. İsteyen: Alfonso
+        alone: CortexKit ayarlarında “Kullanım Sınırları” bölümünün kayıtları onarılsın mı? İsteyen: Alfonso.
+    parts two: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
+        alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
+    parts three of five: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha. İsteyen: Alfonso
+        alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha? İsteyen: Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit ayarlarında şu bölümlerin kayıtları onarılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_rescan (system_reason)
+    all: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. İsteyen: Alfonso
+        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? İsteyen: Alfonso.
+    who program: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_restart (system_reason)
+    all: Kimlik Bilgileri Kasası bölümünü yeniden başlatmak. İsteyen: Alfonso
+        alone: Kimlik Bilgileri Kasası bölümü yeniden başlatılsın mı? İsteyen: Alfonso.
+    module without a name: newer-than-this bölümünü yeniden başlatmak. İsteyen: Alfonso
+        alone: newer-than-this bölümü yeniden başlatılsın mı? İsteyen: Alfonso.
+    who program: Kimlik Bilgileri Kasası bölümünü yeniden başlatmak. İsteyen program: “~/bin/alfonso-helper”
+        alone: Kimlik Bilgileri Kasası bölümü yeniden başlatılsın mı? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: Kimlik Bilgileri Kasası bölümünü yeniden başlatmak. Dikkat: Bilinmeyen bir program istiyor
+        alone: Kimlik Bilgileri Kasası bölümü yeniden başlatılsın mı? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_start (system_reason)
+    all: durdurulmuş olan Kimlik Bilgileri Kasası bölümünü başlatmak. İsteyen: Alfonso
+        alone: Durdurulmuş olan Kimlik Bilgileri Kasası bölümü başlatılsın mı? İsteyen: Alfonso.
+    module without a name: durdurulmuş olan newer-than-this bölümünü başlatmak. İsteyen: Alfonso
+        alone: Durdurulmuş olan newer-than-this bölümü başlatılsın mı? İsteyen: Alfonso.
+    who program: durdurulmuş olan Kimlik Bilgileri Kasası bölümünü başlatmak. İsteyen program: “~/bin/alfonso-helper”
+        alone: Durdurulmuş olan Kimlik Bilgileri Kasası bölümü başlatılsın mı? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: durdurulmuş olan Kimlik Bilgileri Kasası bölümünü başlatmak. Dikkat: Bilinmeyen bir program istiyor
+        alone: Durdurulmuş olan Kimlik Bilgileri Kasası bölümü başlatılsın mı? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_stop (system_reason)
+    all: Kimlik Bilgileri Kasası bölümünü durdurmak. Biri başlatana kadar çalışmayacak. İsteyen: Alfonso
+        alone: Kimlik Bilgileri Kasası bölümü durdurulsun mu? Biri başlatana kadar çalışmayacak. İsteyen: Alfonso.
+    module without a name: newer-than-this bölümünü durdurmak. Biri başlatana kadar çalışmayacak. İsteyen: Alfonso
+        alone: newer-than-this bölümü durdurulsun mu? Biri başlatana kadar çalışmayacak. İsteyen: Alfonso.
+    who program: Kimlik Bilgileri Kasası bölümünü durdurmak. Biri başlatana kadar çalışmayacak. İsteyen program: “~/bin/alfonso-helper”
+        alone: Kimlik Bilgileri Kasası bölümü durdurulsun mu? Biri başlatana kadar çalışmayacak. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: Kimlik Bilgileri Kasası bölümünü durdurmak. Biri başlatana kadar çalışmayacak. Dikkat: Bilinmeyen bir program istiyor
+        alone: Kimlik Bilgileri Kasası bölümü durdurulsun mu? Biri başlatana kadar çalışmayacak. Dikkat: Bilinmeyen bir program istiyor.
+
+ask_swap (system_reason)
+    all: Kimlik Bilgileri Kasası bölümünün çalışan kopyasını ara vermeden yenisiyle değiştirmek. İsteyen: Alfonso
+        alone: Kimlik Bilgileri Kasası bölümünün çalışan kopyası ara vermeden yenisiyle değiştirilsin mi? İsteyen: Alfonso.
+    module without a name: newer-than-this bölümünün çalışan kopyasını ara vermeden yenisiyle değiştirmek. İsteyen: Alfonso
+        alone: newer-than-this bölümünün çalışan kopyası ara vermeden yenisiyle değiştirilsin mi? İsteyen: Alfonso.
+    who program: Kimlik Bilgileri Kasası bölümünün çalışan kopyasını ara vermeden yenisiyle değiştirmek. İsteyen program: “~/bin/alfonso-helper”
+        alone: Kimlik Bilgileri Kasası bölümünün çalışan kopyası ara vermeden yenisiyle değiştirilsin mi? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: Kimlik Bilgileri Kasası bölümünün çalışan kopyasını ara vermeden yenisiyle değiştirmek. Dikkat: Bilinmeyen bir program istiyor
+        alone: Kimlik Bilgileri Kasası bölümünün çalışan kopyası ara vermeden yenisiyle değiştirilsin mi? Dikkat: Bilinmeyen bir program istiyor.
+
+ask_update_service (system_reason)
+    all: CortexKit hizmetini yeniden başlatmadan güncellemek. İsteyen: Alfonso
+        alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? İsteyen: Alfonso.
+    who program: CortexKit hizmetini yeniden başlatmadan güncellemek. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit hizmetini yeniden başlatmadan güncellemek. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? Dikkat: Bilinmeyen bir program istiyor.
+

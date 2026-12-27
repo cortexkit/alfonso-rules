@@ -5,10 +5,11 @@
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
 use cause_words::{
-    Asked, Group, Reader, Told, Where, command_title, link_title, phrase, system_question,
+    Asked, Group, PhraseProblem, Reader, Told, Where, command_title, known_name, link_title,
+    phrase, system_question,
 };
 use cortexkit_causes::{CauseList, Text, ThingOf, ValueSpec, ValueType};
-use sentences::{Language, Piece, Sentence, TimeForm};
+use sentences::{Language, Of, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
 
 use crate::told_when;
@@ -98,13 +99,42 @@ fn module(module: &str, language: Language) -> String {
     for definition in list.phrases.iter().filter(|phrase| !phrase.retired) {
         let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
         let mut before = BTreeSet::new();
-        for (label, mut values, on) in samples(&definition.values, language) {
+        let mut samples = samples(&definition.values, language);
+        // The question of the CortexKit service: whoever asks can be a program whose path nobody knows.
+        if module == "subc"
+            && let Some((_, full, on)) = samples.first().cloned()
+            && full.contains_key("who")
+        {
+            let mut pathless = full;
+            pathless.insert("who".to_owned(), json!("program"));
+            pathless.remove("program");
+            samples.push(("who program without its path".to_owned(), pathless, on));
+        }
+        for (label, mut values, on) in samples {
             for value in values.values_mut() {
                 if let Some(object) = value.as_object_mut()
                     && let Some(id) = object.get("id").cloned()
                 {
-                    object.entry("name").or_insert(id);
+                    // The service sends our own English names of parts, so its questions are read with the names in each language.
+                    let known = (module == "subc")
+                        .then(|| match id.as_str() {
+                            Some("c1") => Some("studio".to_owned()),
+                            Some(id) => known_name(Of::Module, id, Language::English),
+                            None => None,
+                        })
+                        .flatten();
+                    object
+                        .entry("name")
+                        .or_insert(known.map_or(id, Value::from));
                 }
+            }
+            // Nobody asks to change a level to the same one.
+            if module == "subc" && values.get("from").is_some_and(|from| *from == values["to"]) {
+                values.insert("from".to_owned(), json!("careful"));
+            }
+            // The path is only there with a program.
+            if module == "subc" && values.get("who").is_some_and(|who| who != "program") {
+                values.remove("program");
             }
             // Only a sign-in in the browser has a profile, and nobody sends one with another kind.
             if definition.code == "sign_in_with" && values["how"] != "oauth" {
@@ -125,15 +155,19 @@ fn module(module: &str, language: Language) -> String {
                     format!("{}\n        alone: {}", shown(&sentence), shown(&alone))
                 }
                 Ok(sentence) => shown(&sentence),
-                Err(cause_words::PhraseProblem::Untranslated) => "(not translated)".to_owned(),
+                Err(PhraseProblem::Untranslated) => "(not translated)".to_owned(),
                 // An optional value can belong to only some of the forms, and nobody sends it with the others.
-                Err(cause_words::PhraseProblem::Unused(name))
+                Err(PhraseProblem::Unused(name))
                     if definition
                         .values
                         .iter()
                         .any(|value| value.name == name && value.optional) =>
                 {
                     continue;
+                }
+                Err(PhraseProblem::Value(name)) if label.ends_with(SOMEBODY_ELSES) => {
+                    assert_eq!(name, "parts");
+                    "(stays English)".to_owned()
                 }
                 Err(error) => panic!("{}: {error:?}", definition.code),
             };
@@ -222,6 +256,9 @@ fn write(
     }
 }
 
+/// The label of a set of parts of CortexKit with one that somebody else made.
+const SOMEBODY_ELSES: &str = "with a part of somebody else";
+
 /// A first sample with everything in it, and then one for each other form that a value can have.
 fn samples(values: &[ValueSpec], language: Language) -> Vec<(String, Map<String, Value>, Where)> {
     let full: Map<String, Value> = values
@@ -267,6 +304,7 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
                 ("without a name".to_owned(), json!({"id": unknown})),
             ]
         }
+        ValueType::Name if value.name == "code" => one(json!("4F7K-92QD")),
         ValueType::Name => one(json!("model.json")),
         ValueType::Names => [
             (vec!["a.txt", "b.txt", "c.txt"], 3),
@@ -284,6 +322,7 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
             )
         })
         .collect(),
+        ValueType::Quote if value.name == "program" => one(json!({"text": "~/bin/alfonso-helper"})),
         ValueType::Quote => one(json!({"text": "Not today.", "from": "the server"})),
         ValueType::Choice => value
             .options
@@ -291,6 +330,15 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
             .flatten()
             .map(|option| (option.clone(), json!(option)))
             .collect(),
+        ValueType::Choices if value.name == "parts" => [
+            ("three", vec!["claustrum", "insula", "engram"], 3),
+            ("one", vec!["insula"], 1),
+            ("two", vec!["insula", "engram"], 2),
+            ("three of five", vec!["claustrum", "insula", "engram"], 5),
+            (SOMEBODY_ELSES, vec!["insula", "bike-rides"], 2),
+        ]
+        .map(|(label, parts, total)| (label.to_owned(), json!({"choices": parts, "total": total})))
+        .to_vec(),
         ValueType::Choices => {
             let words = value.options.as_deref().unwrap();
             // One value has at most 20 words.

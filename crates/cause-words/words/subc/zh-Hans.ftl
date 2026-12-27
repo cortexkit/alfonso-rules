@@ -66,3 +66,348 @@ verify_withdrawn = 还没有得到有效的回答，“请验证身份”就关�
     .help = 如果你仍想继续，请重试。
 verify_wrong_password = 密码没有得到确认。
     .help = 请用你登录电脑时使用的密码重试。
+
+ask_add_parts = 将{ WORDS($parts, -cortexkit-part) }添加到 { -cortexkit }。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 将{ WORDS($parts, -cortexkit-part) }添加到 { -cortexkit } 吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_approve_review = 批准来自 { $computer } 的请求。请先确认 { $computer } 上显示的代码与此相同：{ $code }
+    .alone = 批准来自 { $computer } 的请求吗？请先确认 { $computer } 上显示的代码与此相同：{ $code }
+ask_change_level = { $from ->
+        [missing] 将安全级别设为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”
+        [open] 将安全级别从“开放”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”
+        [balanced] 将安全级别从“均衡”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”
+        [careful] 将安全级别从“谨慎”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”
+       *[locked] 将安全级别从“锁定”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”
+    }。{ $count ->
+        [0] 其他设置不变
+       *[other] 将更改 { $count } 项设置
+    }。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = { $from ->
+        [missing] 将安全级别设为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”吗？
+        [open] 将安全级别从“开放”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”吗？
+        [balanced] 将安全级别从“均衡”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”吗？
+        [careful] 将安全级别从“谨慎”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”吗？
+       *[locked] 将安全级别从“锁定”改为“{ $to ->
+                [open] 开放
+                [balanced] 均衡
+                [careful] 谨慎
+               *[locked] 锁定
+            }”吗？
+    }{ $count ->
+        [0] 其他设置不变
+       *[other] 将更改 { $count } 项设置
+    }。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_control_parts = 允许在最长 30 分钟内停止、启动、重新启动和替换 { -cortexkit } 的各个部分。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 允许在最长 30 分钟内停止、启动、重新启动和替换 { -cortexkit } 的各个部分吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_delete_account = 删除你的 { -cortexkit } 账户。删除一旦开始，就无法撤销
+    .alone = 删除你的 { -cortexkit } 账户吗？删除一旦开始，就无法撤销。
+ask_keep_level = 保持当前的安全级别，更新后也不变。现在不会更改任何设置。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 保持当前的安全级别，更新后也不变吗？现在不会更改任何设置。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_prepare_update = 准备 { -cortexkit } 服务的更新。新版本启动前会先经过检查。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 准备 { -cortexkit } 服务的更新吗？新版本启动前会先经过检查。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_protection_off = 关闭设置保护。之后，你运行的任何程序都能更改 { -cortexkit } 的设置。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 关闭设置保护吗？之后，你运行的任何程序都能更改 { -cortexkit } 的设置。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_protection_on = 开启设置保护。之后，设置的更改要经你批准才会生效。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 开启设置保护吗？之后，设置的更改要经你批准才会生效。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_release_name = 放弃为“{ $module }”保留的名称。之后，其他程序可以使用这个名称。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 放弃为“{ $module }”保留的名称吗？之后，其他程序可以使用这个名称。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_reload = 重新启动“{ $module }”，让它重新读取自己的设置。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 重新启动“{ $module }”，让它重新读取自己的设置吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_remove_parts = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_repair_parts = 修复 { -cortexkit } 设置中{ WORDS($parts, -cortexkit-part) }的条目。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 修复 { -cortexkit } 设置中{ WORDS($parts, -cortexkit-part) }的条目吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_rescan = 按现在的内容应用 { -cortexkit } 服务的设置文件。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 按现在的内容应用 { -cortexkit } 服务的设置文件吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_restart = 重新启动“{ $module }”。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 重新启动“{ $module }”吗？{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_start = 启动“{ $module }”。它之前已被停止。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 启动“{ $module }”吗？它之前已被停止。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_stop = 停止“{ $module }”。在有人启动它之前，它不会运行。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 停止“{ $module }”吗？在有人启动它之前，它不会运行。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_swap = 把正在运行的“{ $module }”换成新的副本。运行不会中断。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 把正在运行的“{ $module }”换成新的副本吗？运行不会中断。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }
+ask_update_service = 更新 { -cortexkit } 服务，更新时不重新启动。{ $who ->
+        [alfonso] 请求来自 Alfonso
+        [unknown] 警告：请求来自未知程序
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序
+           *[other] 请求来自程序“{ $program }”
+        }
+    }
+    .alone = 更新 { -cortexkit } 服务吗？更新时不重新启动。{ $who ->
+        [alfonso] 请求来自 Alfonso。
+        [unknown] 警告：请求来自未知程序。
+       *[program] { $program ->
+            [missing] 警告：请求来自未知程序。
+           *[other] 请求来自程序“{ $program }”。
+        }
+    }

@@ -66,3 +66,350 @@ verify_withdrawn = „Bestätige, dass du es bist“ wurde geschlossen, bevor ei
     .help = Versuch es noch einmal, falls du es noch willst.
 verify_wrong_password = Das Passwort wurde nicht bestätigt.
     .help = Versuch es noch einmal mit dem Passwort, mit dem du dich am Computer anmeldest.
+
+ask_add_parts = { WORDS($parts, -cortexkit-part) } zu { -cortexkit } hinzufügen. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = { WORDS($parts, -cortexkit-part) } zu { -cortexkit } hinzufügen? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_approve_review = die Anfrage von { $computer } genehmigen. Prüfe zuerst, ob auf { $computer } derselbe Code steht: { $code }
+    .alone = Die Anfrage von { $computer } genehmigen? Prüfe zuerst, ob auf { $computer } derselbe Code steht: { $code }
+ask_change_level = { $from ->
+        [missing] die Sicherheitsstufe auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ setzen
+        [open] die Sicherheitsstufe von „Offen“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern
+        [balanced] die Sicherheitsstufe von „Ausgewogen“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern
+        [careful] die Sicherheitsstufe von „Vorsichtig“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern
+       *[locked] die Sicherheitsstufe von „Gesperrt“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern
+    }. { $count ->
+        [0] Sonst ändert sich nichts
+        [one] { $count } Einstellung ändert sich
+       *[other] { $count } Einstellungen ändern sich
+    }. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = { $from ->
+        [missing] Die Sicherheitsstufe auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ setzen?
+        [open] Sicherheitsstufe von „Offen“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern?
+        [balanced] Sicherheitsstufe von „Ausgewogen“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern?
+        [careful] Sicherheitsstufe von „Vorsichtig“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern?
+       *[locked] Sicherheitsstufe von „Gesperrt“ auf „{ $to ->
+                [open] Offen
+                [balanced] Ausgewogen
+                [careful] Vorsichtig
+               *[locked] Gesperrt
+            }“ ändern?
+    } { $count ->
+        [0] Sonst ändert sich nichts
+        [one] { $count } Einstellung ändert sich
+       *[other] { $count } Einstellungen ändern sich
+    }. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_control_parts = bis zu 30 Minuten erlauben: Teile von { -cortexkit } stoppen, starten, neu starten, ersetzen. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Bis zu 30 Minuten erlauben: Teile von { -cortexkit } stoppen, starten, neu starten, ersetzen? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_delete_account = dein { -cortexkit }-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen
+    .alone = Dein { -cortexkit }-Konto löschen? Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen.
+ask_keep_level = die Sicherheitsstufe auch nach Updates so lassen. Jetzt ändert sich nichts. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Die Sicherheitsstufe auch nach Updates so lassen? Jetzt ändert sich nichts. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_prepare_update = ein Update des { -cortexkit }-Dienstes vorbereiten und vor dem Start prüfen. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Ein Update des { -cortexkit }-Dienstes vorbereiten und vor dem Start prüfen? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_protection_off = den Schutz der { -cortexkit }-Einstellungen ausschalten. Jedes Programm kann sie dann ändern. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Den Schutz der { -cortexkit }-Einstellungen ausschalten? Jedes Programm kann sie dann ändern. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_protection_on = den Schutz der Einstellungen einschalten. Änderungen brauchen dann dein Ja. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Den Schutz der Einstellungen einschalten? Änderungen brauchen dann dein Ja. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_release_name = den für „{ $module }“ reservierten Namen für ein anderes Programm freigeben. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Den für „{ $module }“ reservierten Namen für ein anderes Programm freigeben? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_reload = „{ $module }“ neu starten, damit dieser Teil seine Einstellungen neu liest. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = „{ $module }“ neu starten, damit dieser Teil seine Einstellungen neu liest? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_remove_parts = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_repair_parts = die Einträge für { WORDS($parts, -cortexkit-part) } in den Einstellungen von { -cortexkit } reparieren. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Die Einträge für { WORDS($parts, -cortexkit-part) } in den Einstellungen von { -cortexkit } reparieren? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_rescan = die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie jetzt ist. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Die Einstellungsdatei des { -cortexkit }-Dienstes so anwenden, wie sie jetzt ist? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_restart = „{ $module }“ neu starten. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = „{ $module }“ neu starten? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_start = „{ $module }“ starten. Dieser Teil war gestoppt. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = „{ $module }“ starten? Dieser Teil war gestoppt. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_stop = „{ $module }“ stoppen. Dieser Teil läuft erst wieder, wenn ihn jemand startet. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = „{ $module }“ stoppen? Dieser Teil läuft erst wieder, wenn ihn jemand startet. { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_swap = die laufende Kopie von „{ $module }“ ohne Pause durch eine neue ersetzen. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Die laufende Kopie von „{ $module }“ ohne Pause durch eine neue ersetzen? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }
+ask_update_service = den { -cortexkit }-Dienst ohne Neustart aktualisieren. { $who ->
+        [alfonso] Angefordert von Alfonso
+        [unknown] Achtung: Das will ein unbekanntes Programm
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm
+           *[other] Angefordert vom Programm „{ $program }“
+        }
+    }
+    .alone = Den { -cortexkit }-Dienst ohne Neustart aktualisieren? { $who ->
+        [alfonso] Angefordert von Alfonso.
+        [unknown] Achtung: Das will ein unbekanntes Programm.
+       *[program] { $program ->
+            [missing] Achtung: Das will ein unbekanntes Programm.
+           *[other] Angefordert vom Programm „{ $program }“.
+        }
+    }

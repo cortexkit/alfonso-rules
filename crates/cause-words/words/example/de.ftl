@@ -42,8 +42,8 @@ about_report = Über den Bericht
 allow_once = Einmal erlauben
 allow_over_limit = { $amount } über dem Limit erlauben
 allow_settings_change = { $count ->
-    [1] die Änderung einer Einstellung für { $plugin } zu erlauben
-   *[other] die Änderung von { $count } Einstellungen für { $plugin } zu erlauben
+    [1] die Änderung einer Einstellung für { $plugin } erlauben
+   *[other] die Änderung von { $count } Einstellungen für { $plugin } erlauben
 }
     .alone = { $count ->
         [1] Änderung einer Einstellung für { $plugin } erlauben?
@@ -65,7 +65,7 @@ card_optional = { $folder ->
 }
 card_quote = Dort steht „{ $quote }“.
 card_set = { WORDS($permissions, -example-permission) }
-card_system = eine Nachricht zu senden
+card_system = eine Nachricht senden
     .alone = Eine Nachricht senden?
 card_time = { $at }
 choose_calendars = Kalender auswählen

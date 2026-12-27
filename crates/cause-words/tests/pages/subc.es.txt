@@ -136,3 +136,204 @@ verify_wrong_password
     all: La contraseña no se confirmó.
         help: Vuelve a intentarlo con la contraseña con la que inicias sesión en el equipo.
 
+Phrases
+
+ask_add_parts (system_reason)
+    all: añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit. Lo pide Alfonso
+        alone: ¿Añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit? Lo pide Alfonso.
+    parts one: añadir «Límites de uso» a CortexKit. Lo pide Alfonso
+        alone: ¿Añadir «Límites de uso» a CortexKit? Lo pide Alfonso.
+    parts two: añadir «Límites de uso» y «Copia de seguridad y restauración» a CortexKit. Lo pide Alfonso
+        alone: ¿Añadir «Límites de uso» y «Copia de seguridad y restauración» a CortexKit? Lo pide Alfonso.
+    parts three of five: añadir «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más a CortexKit. Lo pide Alfonso
+        alone: ¿Añadir «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más a CortexKit? Lo pide Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit. Atención: lo pide un programa desconocido
+        alone: ¿Añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit? Atención: lo pide un programa desconocido.
+
+ask_approve_review (system_reason)
+    all: aprobar la solicitud de studio. Comprueba antes que studio muestra el mismo código: 4F7K-92QD
+        alone: ¿Aprobar la solicitud de studio? Comprueba antes que studio muestra el mismo código: 4F7K-92QD
+    computer without a name: aprobar la solicitud de c2. Comprueba antes que c2 muestra el mismo código: 4F7K-92QD
+        alone: ¿Aprobar la solicitud de c2? Comprueba antes que c2 muestra el mismo código: 4F7K-92QD
+
+ask_change_level (system_reason)
+    all: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Lo pide Alfonso.
+    to balanced: cambiar el nivel de seguridad de «Abierto» a «Equilibrado». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Abierto» a «Equilibrado»? Cambian 2 ajustes. Lo pide Alfonso.
+    to careful: cambiar el nivel de seguridad de «Abierto» a «Prudente». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Abierto» a «Prudente»? Cambian 2 ajustes. Lo pide Alfonso.
+    to locked: cambiar el nivel de seguridad de «Abierto» a «Bloqueado». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Abierto» a «Bloqueado»? Cambian 2 ajustes. Lo pide Alfonso.
+    from balanced: cambiar el nivel de seguridad de «Equilibrado» a «Abierto». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Equilibrado» a «Abierto»? Cambian 2 ajustes. Lo pide Alfonso.
+    from locked: cambiar el nivel de seguridad de «Bloqueado» a «Abierto». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Bloqueado» a «Abierto»? Cambian 2 ajustes. Lo pide Alfonso.
+    without from: fijar el nivel de seguridad en «Abierto». Cambian 2 ajustes. Lo pide Alfonso
+        alone: ¿Fijar el nivel de seguridad en «Abierto»? Cambian 2 ajustes. Lo pide Alfonso.
+    count 0: cambiar el nivel de seguridad de «Prudente» a «Abierto». No cambia nada más. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? No cambia nada más. Lo pide Alfonso.
+    count 1: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambia 1 ajuste. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambia 1 ajuste. Lo pide Alfonso.
+    count 5: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 5 ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 5 ajustes. Lo pide Alfonso.
+    count 1000000: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 1000000 de ajustes. Lo pide Alfonso
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 1000000 de ajustes. Lo pide Alfonso.
+    who program: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 2 ajustes. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 2 ajustes. Atención: programa desconocido
+        alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Atención: programa desconocido.
+
+ask_control_parts (system_reason)
+    all: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Lo pide Alfonso
+        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Lo pide Alfonso.
+    who program: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Atención: programa desconocido
+        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Atención: programa desconocido.
+
+ask_delete_account (system_reason)
+    all: eliminar tu cuenta de CortexKit. Una vez que empiece la eliminación, no se podrá deshacer
+        alone: ¿Eliminar tu cuenta de CortexKit? Una vez que empiece la eliminación, no se podrá deshacer.
+
+ask_keep_level (system_reason)
+    all: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Lo pide Alfonso
+        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Lo pide Alfonso.
+    who program: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Atención: lo pide un programa desconocido
+        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Atención: lo pide un programa desconocido.
+
+ask_prepare_update (system_reason)
+    all: preparar y comprobar una actualización del servicio de CortexKit. Lo pide Alfonso
+        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Lo pide Alfonso.
+    who program: preparar y comprobar una actualización del servicio de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: preparar y comprobar una actualización del servicio de CortexKit. Atención: lo pide un programa desconocido
+        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Atención: lo pide un programa desconocido.
+
+ask_protection_off (system_reason)
+    all: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Lo pide Alfonso
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Lo pide Alfonso.
+    who program: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Atención: programa desconocido
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Atención: programa desconocido.
+
+ask_protection_on (system_reason)
+    all: activar la protección de los ajustes. Un cambio solo valdrá si lo apruebas. Lo pide Alfonso
+        alone: ¿Activar la protección de los ajustes? Un cambio solo valdrá si lo apruebas. Lo pide Alfonso.
+    who program: activar la protección de los ajustes. Un cambio solo valdrá si lo apruebas. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Activar la protección de los ajustes? Un cambio solo valdrá si lo apruebas. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: activar la protección de los ajustes. Un cambio solo valdrá si lo apruebas. Atención: lo pide un programa desconocido
+        alone: ¿Activar la protección de los ajustes? Un cambio solo valdrá si lo apruebas. Atención: lo pide un programa desconocido.
+
+ask_release_name (system_reason)
+    all: liberar el nombre reservado para «Bóveda de credenciales». Otro programa podrá usarlo. Lo pide Alfonso
+        alone: ¿Liberar el nombre reservado para «Bóveda de credenciales»? Otro programa podrá usarlo. Lo pide Alfonso.
+    module without a name: liberar el nombre reservado para «newer-than-this». Otro programa podrá usarlo. Lo pide Alfonso
+        alone: ¿Liberar el nombre reservado para «newer-than-this»? Otro programa podrá usarlo. Lo pide Alfonso.
+    who program: liberar el nombre reservado para «Bóveda de credenciales». Otro programa podrá usarlo. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Liberar el nombre reservado para «Bóveda de credenciales»? Otro programa podrá usarlo. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: liberar el nombre reservado para «Bóveda de credenciales». Otro programa podrá usarlo. Atención: lo pide un programa desconocido
+        alone: ¿Liberar el nombre reservado para «Bóveda de credenciales»? Otro programa podrá usarlo. Atención: lo pide un programa desconocido.
+
+ask_reload (system_reason)
+    all: reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes. Lo pide Alfonso
+        alone: ¿Reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes? Lo pide Alfonso.
+    module without a name: reiniciar «newer-than-this» para que vuelva a leer sus ajustes. Lo pide Alfonso
+        alone: ¿Reiniciar «newer-than-this» para que vuelva a leer sus ajustes? Lo pide Alfonso.
+    who program: reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes. Atención: lo pide un programa desconocido
+        alone: ¿Reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes? Atención: lo pide un programa desconocido.
+
+ask_remove_parts (system_reason)
+    all: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide Alfonso
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide Alfonso.
+    parts one: quitar «Límites de uso» de CortexKit. Lo pide Alfonso
+        alone: ¿Quitar «Límites de uso» de CortexKit? Lo pide Alfonso.
+    parts two: quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide Alfonso
+        alone: ¿Quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide Alfonso.
+    parts three of five: quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit. Lo pide Alfonso
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit? Lo pide Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Atención: lo pide un programa desconocido
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Atención: lo pide un programa desconocido.
+
+ask_repair_parts (system_reason)
+    all: reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit. Lo pide Alfonso
+        alone: ¿Reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit? Lo pide Alfonso.
+    parts one: reparar las entradas de «Límites de uso» en los ajustes de CortexKit. Lo pide Alfonso
+        alone: ¿Reparar las entradas de «Límites de uso» en los ajustes de CortexKit? Lo pide Alfonso.
+    parts two: reparar las entradas de «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit. Lo pide Alfonso
+        alone: ¿Reparar las entradas de «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit? Lo pide Alfonso.
+    parts three of five: reparar las entradas de «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más en los ajustes de CortexKit. Lo pide Alfonso
+        alone: ¿Reparar las entradas de «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más en los ajustes de CortexKit? Lo pide Alfonso.
+    parts with a part of somebody else: (stays English)
+    who program: reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit. Atención: lo pide un programa desconocido
+        alone: ¿Reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit? Atención: lo pide un programa desconocido.
+
+ask_rescan (system_reason)
+    all: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Lo pide Alfonso
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Lo pide Alfonso.
+    who program: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora. Atención: lo pide un programa desconocido
+        alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como está ahora? Atención: lo pide un programa desconocido.
+
+ask_restart (system_reason)
+    all: reiniciar «Bóveda de credenciales». Lo pide Alfonso
+        alone: ¿Reiniciar «Bóveda de credenciales»? Lo pide Alfonso.
+    module without a name: reiniciar «newer-than-this». Lo pide Alfonso
+        alone: ¿Reiniciar «newer-than-this»? Lo pide Alfonso.
+    who program: reiniciar «Bóveda de credenciales». Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Reiniciar «Bóveda de credenciales»? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: reiniciar «Bóveda de credenciales». Atención: lo pide un programa desconocido
+        alone: ¿Reiniciar «Bóveda de credenciales»? Atención: lo pide un programa desconocido.
+
+ask_start (system_reason)
+    all: iniciar «Bóveda de credenciales». Esa parte estaba detenida. Lo pide Alfonso
+        alone: ¿Iniciar «Bóveda de credenciales»? Esa parte estaba detenida. Lo pide Alfonso.
+    module without a name: iniciar «newer-than-this». Esa parte estaba detenida. Lo pide Alfonso
+        alone: ¿Iniciar «newer-than-this»? Esa parte estaba detenida. Lo pide Alfonso.
+    who program: iniciar «Bóveda de credenciales». Esa parte estaba detenida. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Iniciar «Bóveda de credenciales»? Esa parte estaba detenida. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: iniciar «Bóveda de credenciales». Esa parte estaba detenida. Atención: lo pide un programa desconocido
+        alone: ¿Iniciar «Bóveda de credenciales»? Esa parte estaba detenida. Atención: lo pide un programa desconocido.
+
+ask_stop (system_reason)
+    all: detener «Bóveda de credenciales». No funcionará hasta que alguien inicie esa parte. Lo pide Alfonso
+        alone: ¿Detener «Bóveda de credenciales»? No funcionará hasta que alguien inicie esa parte. Lo pide Alfonso.
+    module without a name: detener «newer-than-this». No funcionará hasta que alguien inicie esa parte. Lo pide Alfonso
+        alone: ¿Detener «newer-than-this»? No funcionará hasta que alguien inicie esa parte. Lo pide Alfonso.
+    who program: detener «Bóveda de credenciales». No funcionará hasta que alguien inicie esa parte. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Detener «Bóveda de credenciales»? No funcionará hasta que alguien inicie esa parte. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: detener «Bóveda de credenciales». No funcionará hasta que alguien inicie esa parte. Atención: lo pide un programa desconocido
+        alone: ¿Detener «Bóveda de credenciales»? No funcionará hasta que alguien inicie esa parte. Atención: lo pide un programa desconocido.
+
+ask_swap (system_reason)
+    all: reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa. Lo pide Alfonso
+        alone: ¿Reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa? Lo pide Alfonso.
+    module without a name: reemplazar la copia en ejecución de «newer-than-this» por una nueva, sin pausa. Lo pide Alfonso
+        alone: ¿Reemplazar la copia en ejecución de «newer-than-this» por una nueva, sin pausa? Lo pide Alfonso.
+    who program: reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa. Atención: lo pide un programa desconocido
+        alone: ¿Reemplazar la copia en ejecución de «Bóveda de credenciales» por una nueva, sin pausa? Atención: lo pide un programa desconocido.
+
+ask_update_service (system_reason)
+    all: actualizar el servicio de CortexKit sin reiniciarlo. Lo pide Alfonso
+        alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Lo pide Alfonso.
+    who program: actualizar el servicio de CortexKit sin reiniciarlo. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: actualizar el servicio de CortexKit sin reiniciarlo. Atención: lo pide un programa desconocido
+        alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Atención: lo pide un programa desconocido.
+

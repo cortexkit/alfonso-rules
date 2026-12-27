@@ -66,3 +66,366 @@ verify_withdrawn = “Siz olduğunuzu doğrulayın” sorusu, bir cevap geçerli
     .help = Hâlâ istiyorsanız yeniden deneyin.
 verify_wrong_password = Parola doğrulanmadı.
     .help = Bilgisayarda oturum açarken kullandığınız parolayla yeniden deneyin.
+
+ask_add_parts = { $parts ->
+        [one] { -cortexkit } kurulumuna { WORDS($parts, -cortexkit-part) } bölümünü eklemek
+       *[other] { -cortexkit } kurulumuna şu bölümleri eklemek: { WORDS($parts, -cortexkit-part) }
+    }. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $parts ->
+        [one] { -cortexkit } kurulumuna { WORDS($parts, -cortexkit-part) } bölümü eklensin mi?
+       *[other] { -cortexkit } kurulumuna şu bölümler eklensin mi: { WORDS($parts, -cortexkit-part) }?
+    } { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_approve_review = { $computer } bilgisayarından gelen isteği onaylamak. Önce orada da aynı kodun göründüğünü kontrol edin: { $code }
+    .alone = { $computer } bilgisayarından gelen istek onaylansın mı? Önce orada da aynı kodun göründüğünü kontrol edin: { $code }
+ask_change_level = { $from ->
+        [missing] güvenlik düzeyini “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapmak
+        [open] güvenlik düzeyini “Açık” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapmak
+        [balanced] güvenlik düzeyini “Dengeli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapmak
+        [careful] güvenlik düzeyini “Dikkatli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapmak
+       *[locked] güvenlik düzeyini “Kilitli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapmak
+    }. { $count ->
+        [0] Başka değişiklik yok
+       *[other] { $count } ayar değişecek
+    }. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $from ->
+        [missing] Güvenlik düzeyi “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapılsın mı?
+        [open] Güvenlik düzeyi “Açık” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapılsın mı?
+        [balanced] Güvenlik düzeyi “Dengeli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapılsın mı?
+        [careful] Güvenlik düzeyi “Dikkatli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapılsın mı?
+       *[locked] Güvenlik düzeyi “Kilitli” yerine “{ $to ->
+                [open] Açık
+                [balanced] Dengeli
+                [careful] Dikkatli
+               *[locked] Kilitli
+            }” yapılsın mı?
+    } { $count ->
+        [0] Başka değişiklik yok
+       *[other] { $count } ayar değişecek
+    }. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_control_parts = en çok 30 dakika { -cortexkit } bölümlerini durdurma, başlatma ve değiştirme izni vermek. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: bilinmeyen program
+       *[program] { $program ->
+            [missing] Dikkat: bilinmeyen program
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = En çok 30 dakika { -cortexkit } bölümlerini durdurma, başlatma ve değiştirme izni verilsin mi? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: bilinmeyen program.
+       *[program] { $program ->
+            [missing] Dikkat: bilinmeyen program.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_delete_account = { -cortexkit } hesabınızı silmek. Silme işlemi başladıktan sonra geri alınamaz
+    .alone = { -cortexkit } hesabınız silinsin mi? Silme işlemi başladıktan sonra geri alınamaz.
+ask_keep_level = güvenlik düzeyini güncellemelerde de aynı tutmak. Şimdi hiçbir ayar değişmez. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = Güvenlik düzeyi güncellemelerde de aynı kalsın mı? Şimdi hiçbir ayar değişmez. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_prepare_update = { -cortexkit } hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { -cortexkit } hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_protection_off = ayar korumasını kapatmak. Açtığınız her program { -cortexkit } ayarlarını değiştirebilecek. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: bilinmeyen program
+       *[program] { $program ->
+            [missing] Dikkat: bilinmeyen program
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = Ayar koruması kapatılsın mı? Açtığınız her program { -cortexkit } ayarlarını değiştirebilecek. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: bilinmeyen program.
+       *[program] { $program ->
+            [missing] Dikkat: bilinmeyen program.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_protection_on = ayar korumasını açmak. Ayar değişiklikleri siz onaylayınca geçerli olacak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = Ayar koruması açılsın mı? Ayar değişiklikleri siz onaylayınca geçerli olacak. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_release_name = { $module } için ayrılmış addan vazgeçmek. Başka bir program bu adı kullanabilecek. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $module } için ayrılmış addan vazgeçilsin mi? Başka bir program bu adı kullanabilecek. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_reload = { $module } bölümünü, ayarlarını yeniden okuması için yeniden başlatmak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $module } bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_remove_parts = { $parts ->
+        [one] { -cortexkit } kurulumundan { WORDS($parts, -cortexkit-part) } bölümünü kaldırmak
+       *[other] { -cortexkit } kurulumundan şu bölümleri kaldırmak: { WORDS($parts, -cortexkit-part) }
+    }. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $parts ->
+        [one] { -cortexkit } kurulumundan { WORDS($parts, -cortexkit-part) } bölümü kaldırılsın mı?
+       *[other] { -cortexkit } kurulumundan şu bölümler kaldırılsın mı: { WORDS($parts, -cortexkit-part) }?
+    } { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_repair_parts = { $parts ->
+        [one] { -cortexkit } ayarlarında { WORDS($parts, -cortexkit-part) } bölümünün kayıtlarını onarmak
+       *[other] { -cortexkit } ayarlarında şu bölümlerin kayıtlarını onarmak: { WORDS($parts, -cortexkit-part) }
+    }. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $parts ->
+        [one] { -cortexkit } ayarlarında { WORDS($parts, -cortexkit-part) } bölümünün kayıtları onarılsın mı?
+       *[other] { -cortexkit } ayarlarında şu bölümlerin kayıtları onarılsın mı: { WORDS($parts, -cortexkit-part) }?
+    } { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_rescan = { -cortexkit } hizmetinin ayar dosyasını şu anki hâliyle geçerli kılmak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { -cortexkit } hizmetinin ayar dosyası şu anki hâliyle geçerli olsun mu? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_restart = { $module } bölümünü yeniden başlatmak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $module } bölümü yeniden başlatılsın mı? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_start = durdurulmuş olan { $module } bölümünü başlatmak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = Durdurulmuş olan { $module } bölümü başlatılsın mı? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_stop = { $module } bölümünü durdurmak. Biri başlatana kadar çalışmayacak. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $module } bölümü durdurulsun mu? Biri başlatana kadar çalışmayacak. { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_swap = { $module } bölümünün çalışan kopyasını ara vermeden yenisiyle değiştirmek. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { $module } bölümünün çalışan kopyası ara vermeden yenisiyle değiştirilsin mi? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }
+ask_update_service = { -cortexkit } hizmetini yeniden başlatmadan güncellemek. { $who ->
+        [alfonso] İsteyen: Alfonso
+        [unknown] Dikkat: Bilinmeyen bir program istiyor
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor
+           *[other] İsteyen program: “{ $program }”
+        }
+    }
+    .alone = { -cortexkit } hizmeti yeniden başlatılmadan güncellensin mi? { $who ->
+        [alfonso] İsteyen: Alfonso.
+        [unknown] Dikkat: Bilinmeyen bir program istiyor.
+       *[program] { $program ->
+            [missing] Dikkat: Bilinmeyen bir program istiyor.
+           *[other] İsteyen program: “{ $program }”.
+        }
+    }

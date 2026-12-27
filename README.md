@@ -68,6 +68,10 @@ The list of AI Model Routing has 13 causes more: why no account could be used. T
 
 `provider_company` gives the name for the button that opens `provider_page`: “Open Anthropic”.
 
+**The CortexKit service asks “Verify it’s you” in the person’s language:** 19 questions, from restarting a part to turning off Settings protection. `cause_words::system_reason` and `system_question` read them, with `subc` as the module that filed them. What will happen comes first, and who wants it comes last. If a value doesn’t fit, for example a part that somebody else made or a path with a quotation mark, the result is `None`: show the filed English, whole.
+
+The first form of a system reason follows what macOS really writes in front of it. That changes how it is written in Turkish and German ([how](docs/words.md#phrases)), so an app with phrases of its own looks at those two.
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

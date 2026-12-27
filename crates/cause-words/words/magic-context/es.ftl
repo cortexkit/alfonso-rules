@@ -1,8 +1,13 @@
 memories_unreadable = Los recuerdos no se pueden leer en este momento.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 chats_unreadable = Los datos de este chat no se pueden leer en este momento.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 search_unreadable = En este momento no se puede buscar en los mensajes de este chat.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 chat_ready_with_next_message = Esto aparecerá después del próximo mensaje del chat.
+    .help = Envía un mensaje en el chat para ver esto.
 chat_not_started = Esto aparecerá después de la próxima respuesta del chat.
+    .help = Envía un mensaje en el chat para ver esto.
 project_without_chats = { $project ->
         [missing] Ningún chat de este proyecto ha usado aún «{ -context-and-memory-manager }».
         [unnamed] Ningún chat de este proyecto ha usado aún «{ -context-and-memory-manager }».
@@ -11,7 +16,9 @@ project_without_chats = { $project ->
 memory_gone = Este recuerdo ya no existe.
 summary_gone = Este resumen ya no existe.
 chat_unknown = «{ -context-and-memory-manager }» no conoce este chat.
+    .help = Esto no afecta al chat en sí.
 chat_not_unique = Dos chats tienen el mismo ID, así que no se puede mostrar ninguno de los dos. El error es nuestro, y no hay nada que puedas hacer.
+    .help = Tus chats funcionan como antes.
 head_changed_meanwhile = El contexto de este chat ha cambiado mientras tanto.
     .help = Vuelve a abrirlo para verlo como está ahora.
 answer_too_large = Esto es demasiado grande para mostrarlo.

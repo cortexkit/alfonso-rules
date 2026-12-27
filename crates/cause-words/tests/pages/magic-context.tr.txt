@@ -6,18 +6,24 @@ chat_being_deleted
 
 chat_not_started
     all: Bunu sohbetteki bir sonraki yanıttan sonra görebilirsiniz.
+        help: Bunu görmek için sohbette bir mesaj gönderin.
 
 chat_not_unique
     all: İki sohbetin kimliği aynı olduğu için ikisi de gösterilemiyor. Bu bizim hatamız, sizin yapabileceğiniz bir şey yok.
+        help: Sohbetleriniz eskisi gibi çalışır.
 
 chat_ready_with_next_message
     all: Bunu sohbetteki bir sonraki mesajdan sonra görebilirsiniz.
+        help: Bunu görmek için sohbette bir mesaj gönderin.
 
 chat_unknown
     all: Bağlam ve Bellek Yöneticisi bu sohbeti tanımıyor.
+        help: Sohbetin kendisi bundan etkilenmez.
 
 chats_unreadable
     all: Bu sohbetin bilgileri şu anda okunamıyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 function_unknown
     all: Bu Bağlam ve Bellek Yöneticisi sürümü bunu henüz yapamıyor.
@@ -29,6 +35,8 @@ head_changed_meanwhile
 
 memories_unreadable
     all: Bellek kayıtları şu anda okunamıyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 memory_gone
     all: Bu bellek kaydı artık yok.
@@ -39,6 +47,8 @@ project_without_chats
 
 search_unreadable
     all: Bu sohbetin mesajlarında şu anda arama yapılamıyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 summary_gone
     all: Bu özet artık yok.

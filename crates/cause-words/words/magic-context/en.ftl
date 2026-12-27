@@ -2,14 +2,22 @@
 
 # The app tried to read from the memory store, which couldn't answer. A memory is one thing that was remembered.
 memories_unreadable = The memories can’t be read at the moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 # What is saved about this chat couldn't be read.
 chats_unreadable = This chat’s details can’t be read at the moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 # What is needed to search the chat's messages couldn't be read.
 search_unreadable = The chat’s messages can’t be searched at the moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 # "This" is whatever the person wanted to look at. A chat that was brought here needs a new message before it can be shown.
 chat_ready_with_next_message = This shows after the next message in the chat.
+    .help = Send a message in the chat to see this.
 # "This" as above. The chat hasn't answered since this part of CortexKit was started.
 chat_not_started = This shows after the next answer in the chat.
+    .help = Send a message in the chat to see this.
 # No chat is known for this project.
 project_without_chats = { $project ->
         [missing] No chat in this project has used { -context-and-memory-manager } yet.
@@ -19,9 +27,13 @@ project_without_chats = { $project ->
 memory_gone = This memory isn’t there any more.
 # A summary of the older part of a chat.
 summary_gone = This summary isn’t there any more.
+# A chat that began before this part was installed, for example. The chat isn't lost.
 chat_unknown = { -context-and-memory-manager } doesn’t know this chat.
-# The app can't tell which of the two is meant. Nobody but us can repair that.
+    .help = The chat itself isn’t affected.
+# The app can't tell which of the two is meant. Nobody but us can repair that. One of the two can be a closed one, so the help doesn't
+# say that both can go on.
 chat_not_unique = Two chats have the same ID, so neither can be shown. That’s our mistake, and there’s nothing you can do about it.
+    .help = Your chats work as before.
 # The app was in the middle of reading a chat's context when a newer one took its place.
 head_changed_meanwhile = This chat’s context changed in the meantime.
     .help = Open it again to see it as it is now.

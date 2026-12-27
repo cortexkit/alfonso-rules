@@ -6,18 +6,24 @@ chat_being_deleted
 
 chat_not_started
     all: Esto aparecerá después de la próxima respuesta del chat.
+        help: Envía un mensaje en el chat para ver esto.
 
 chat_not_unique
     all: Dos chats tienen el mismo ID, así que no se puede mostrar ninguno de los dos. El error es nuestro, y no hay nada que puedas hacer.
+        help: Tus chats funcionan como antes.
 
 chat_ready_with_next_message
     all: Esto aparecerá después del próximo mensaje del chat.
+        help: Envía un mensaje en el chat para ver esto.
 
 chat_unknown
     all: «Gestor de contexto y memoria» no conoce este chat.
+        help: Esto no afecta al chat en sí.
 
 chats_unreadable
     all: Los datos de este chat no se pueden leer en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 function_unknown
     all: Esta versión de «Gestor de contexto y memoria» todavía no puede hacer eso.
@@ -29,6 +35,8 @@ head_changed_meanwhile
 
 memories_unreadable
     all: Los recuerdos no se pueden leer en este momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 memory_gone
     all: Este recuerdo ya no existe.
@@ -39,6 +47,8 @@ project_without_chats
 
 search_unreadable
     all: En este momento no se puede buscar en los mensajes de este chat.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 summary_gone
     all: Este resumen ya no existe.

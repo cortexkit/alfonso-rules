@@ -48,6 +48,33 @@ fn recorded_by_the_computer() {
     assert_eq!(settled(&phone), (allowed(), By::AnotherDevice));
 }
 
+/// A computer mustn't put other words under a yes or a no that was given here. If it ever does, nobody here has answered that.
+#[test]
+fn an_answer_to_other_words_is_not_ours() {
+    let who = |change: &dyn Fn(&mut Value)| {
+        let (mut phone, number) = sending(&card());
+        let reply = with(answered(&card(), "allow", Some(OWN)), |card| change(card));
+        phone.is_answered(number, yes(&reply));
+        settled(&phone)
+    };
+    assert_eq!(who(&|_| ()), (allowed(), By::ThisPhone));
+    // What was only about tapping it can be gone.
+    let over = who(&|card| {
+        for option in card["options"].as_array_mut().unwrap() {
+            option.as_object_mut().unwrap().remove("once");
+        }
+    });
+    assert_eq!(over, (allowed(), By::ThisPhone));
+    let changes: [&dyn Fn(&mut Value); 3] = [
+        &|card| card["prompt"] = json!("Delete the whole calendar?"),
+        &|card| card["target"] = json!({"kind": "file", "label": "Another file"}),
+        &|card| card["options"][0]["detail"] = json!("For every calendar"),
+    ];
+    for change in changes {
+        assert_eq!(who(change).1, By::Somebody);
+    }
+}
+
 /// A permission card names no device. Then only the reply to this very call says who it was.
 #[test]
 fn you_is_said_only_when_it_is_sure() {

@@ -126,6 +126,15 @@ pub(crate) struct Choice {
     pub for_good: Option<Arc<ForGood>>,
 }
 
+impl Choice {
+    /// Whether the person would read the same on it. A card that has ended can leave out what was only about tapping it, such as `once`. The
+    /// permission behind it isn't compared, because its signature is for that one alone.
+    pub fn says_the_same(&self, other: &Self) -> bool {
+        (&self.id, &self.label, &self.detail, &self.effect)
+            == (&other.id, &other.label, &other.detail, &other.effect)
+    }
+}
+
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) enum Effect {
     Grant,

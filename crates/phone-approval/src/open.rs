@@ -47,6 +47,8 @@ pub(crate) struct Sent {
     pub selections: Option<BTreeMap<String, Vec<String>>>,
     /// Whether programs were allowed in the project's other worktrees, too.
     pub with_worktrees: bool,
+    /// What it would spend, on a request for generated media.
+    pub media: Option<std::sync::Arc<crate::Media>>,
     /// The person has confirmed with the screen lock that it's them.
     pub is_verified: bool,
     /// It carries the signature of a choice on an ordinary card.
@@ -1042,6 +1044,7 @@ impl OpenCard {
             allows: false,
             selections,
             with_worktrees: false,
+            media: (self.held.as_ref()).and_then(|held| held.card.terms.what.media.clone()),
             is_verified: verified.is_some(),
             is_signed: false,
             is_tapped: false,
@@ -1950,11 +1953,12 @@ impl OpenCard {
         }
         let is_ours =
             self.is_ours && self.sent.as_ref().map(|sent| &sent.option) == answer.choice.as_ref();
-        // Our own answer, but with other choices, isn't what the person did here.
+        // Our own answer, but with other choices or for another price, isn't what the person did here.
         let has_other_choices = self.sent.as_ref().is_some_and(|sent| {
             Some(&sent.option) == answer.choice.as_ref()
                 && (answer.selections.is_some() && sent.selections != answer.selections
-                    || sent.with_worktrees != answer.with_worktrees)
+                    || sent.with_worktrees != answer.with_worktrees
+                    || sent.media != card.terms.what.media)
         });
         match (&answer.device, &self.own_device) {
             (Some(device), Some(own)) if device == own && !has_other_choices => By::ThisPhone,

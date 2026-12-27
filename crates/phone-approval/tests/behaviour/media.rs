@@ -1,7 +1,7 @@
 //! Spending Tracker media cards: one strict reading for the page and the list, and only the card's own decline when it fails.
 
 use phone_approval::{
-    Action, CardText, Checked, End, Ending, Glance, GlanceAsker, GlanceLine, MediaKind,
+    Action, By, CardText, Checked, End, Ending, Glance, GlanceAsker, GlanceLine, MediaKind,
     MediaReason, OnlyDecline, Page, Silence, State, Without, glance,
 };
 use phone_approval_fakes::sample;
@@ -508,6 +508,32 @@ fn taps_on_readable_media_cards_go_through_the_served_checks_and_only_once() {
             "a second tap after sending does nothing"
         );
     }
+}
+
+/// Another price mostly comes as another card. If a computer ever ends the same one with another price, that isn't what somebody has
+/// allowed on this phone.
+#[test]
+fn a_yes_for_another_price_is_not_ours() {
+    let answered = |is_other: bool| {
+        let mut phone = opened(&recorded("rule-ask"));
+        let mut actions = phone.taps("allow_once");
+        if let Some(check) = check_of(&actions) {
+            actions = phone.is_checked(check, Checked::Verified);
+        }
+        let (number, _) = answer_of(&actions).expect("answer goes out");
+        let mut reply = sample(&format!("{SET}/rule-ask-phone-answer-reply.json"));
+        if is_other {
+            let media = media_mut(&mut reply["result"]["elicitation"]);
+            media.insert("max_cost_nanos".to_owned(), json!(1_680_000_001u64));
+        }
+        phone.is_answered(number, bytes(&reply));
+        match phone.state() {
+            State::Settled(settled) => settled.by,
+            state => panic!("it settles: {state:?}"),
+        }
+    };
+    assert_eq!(answered(false), By::ThisPhone);
+    assert_eq!(answered(true), By::Somebody);
 }
 
 // ---- The marker: strict only for what is marked as media ----

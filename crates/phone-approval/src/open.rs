@@ -61,6 +61,17 @@ pub(crate) struct Sent {
     pub sealed_reading: Option<u64>,
 }
 
+impl Sent {
+    /// Whether this card says to the person what the one said that was answered here.
+    fn is_to(&self, card: &Card) -> bool {
+        self.to.as_ref().is_none_or(|to| {
+            let (what, choice) = to.as_ref();
+            what.says_the_same(&card.terms.what)
+                && (card.option(&self.option)).is_some_and(|it| it.says_the_same(choice))
+        })
+    }
+}
+
 /// The card as it was read last.
 #[derive(Debug)]
 pub(crate) struct Held {
@@ -1058,13 +1069,21 @@ impl OpenCard {
         Some(sent)
     }
 
-    pub fn sealed_may_leave(&self, number: AnswerId) -> bool {
-        self.sent.as_ref().is_some_and(|sent| {
-            sent.number == number
-                && self.is_sending(sent)
-                && sent.sealed_reading == Some(self.reading_number)
-                && self.field().is_some()
-                && !self.is_spoiled
+    /// Whether the card still asks what `sent` answers, as far as this page knows.
+    pub fn may_leave(&self, sent: &Sent) -> bool {
+        if self.is_spoiled {
+            return false;
+        }
+        if sent.sealed_reading.is_some() {
+            // A page that was opened anew has none here, so what was typed on the last one stays where it is.
+            let own = self.sent.as_ref().and_then(|own| own.sealed_reading);
+            return self.is_sending(sent)
+                && own == Some(self.reading_number)
+                && self.field().is_some();
+        }
+        // A page that was opened anew may not have read its card yet.
+        self.held.as_ref().is_none_or(|held| {
+            held.card.is_pending() && held.card.round == sent.round && sent.is_to(&held.card)
         })
     }
 
@@ -1073,7 +1092,7 @@ impl OpenCard {
             .repeat_field
             .take_if(|repeat| repeat.number == sent.number)?;
         if !matches!(end, Answered::NotKnown(None))
-            || !self.sealed_may_leave(sent.number)
+            || !self.may_leave(sent)
             || self.reading_number != repeat.reading
         {
             return None;
@@ -1961,12 +1980,7 @@ impl OpenCard {
             Some(&sent.option) == answer.choice.as_ref()
                 && (answer.selections.is_some() && sent.selections != answer.selections
                     || sent.with_worktrees != answer.with_worktrees
-                    || (sent.to.as_ref()).is_some_and(|to| {
-                        let (what, choice) = to.as_ref();
-                        !what.says_the_same(&card.terms.what)
-                            || !(card.option(&sent.option))
-                                .is_some_and(|it| it.says_the_same(choice))
-                    }))
+                    || !sent.is_to(card))
         });
         match (&answer.device, &self.own_device) {
             (Some(device), Some(own)) if device == own && !has_other_choices => By::ThisPhone,

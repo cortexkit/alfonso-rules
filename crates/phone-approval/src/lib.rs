@@ -253,7 +253,7 @@
 //! - **Give each [`Action::ToTheVault`] to the chain, and its reply back** with [`Event::Handed`]. Then pass on every state of the
 //!   chain with [`Event::Vault`], also for a card that isn't open. The states that it has from before the app's start come
 //!   before the first card is opened. Until then the page offers a no, because it knows of no doubt.
-//! - **Look at [`Action::Answer`]'s `until` once more right before the bytes go,** and end an answer behind a check with
+//! - **Ask [`Approval::may_leave`] and look at [`Action::Answer`]'s `until` right before the bytes go,** and end an answer behind a check with
 //!   [`Answered::NotSent`] when the device was locked meanwhile.
 //! - **Store nothing of it and write nothing of it into a log.** Cards, pages and calls hold private words, and their `Debug`
 //!   shows them. Only signatures and the bytes to sign aren't in any `Debug`, because together they are a permission.

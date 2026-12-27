@@ -28,7 +28,7 @@ call_model_needs_update
 
 call_model_not_ready
     all: The chosen call model isn’t ready yet.
-        help: Try again in a moment.
+        help: This usually takes less than a minute.
 
 call_over
     all: This call has already ended.
@@ -128,6 +128,7 @@ model_list_withdrawn
 
 no_model_available
     all: No model can take this at the moment.
+        help: Try again later, or choose another model.
 
 no_words_found
     all: No words were found in the recording.
@@ -141,11 +142,11 @@ out_of_time
 
 provider_answer_unusable
     all: Z.AI didn’t send a usable result.
-        help: Try again, or choose another model.
+        help: It may have cost something. You can choose another model.
     provider without a name: Newer Than This didn’t send a usable result.
-        help: Try again, or choose another model.
+        help: It may have cost something. You can choose another model.
     without provider: The provider didn’t send a usable result.
-        help: Try again, or choose another model.
+        help: It may have cost something. You can choose another model.
 
 provider_credit_used_up
     all: The account at Z.AI has no credit left, or a payment failed.
@@ -173,8 +174,11 @@ provider_refused
 
 provider_too_slow
     all: Z.AI took too long, so this was stopped.
+        help: It may have cost something.
     provider without a name: Newer Than This took too long, so this was stopped.
+        help: It may have cost something.
     without provider: The provider took too long, so this was stopped.
+        help: It may have cost something.
 
 provider_unavailable
     all: Z.AI can’t be reached, or has a fault at the moment.
@@ -220,9 +224,9 @@ routing_unavailable
         help: Try again in a moment.
 
 speech_model_missing
-    all: The speech model Claude Opus 5 isn’t installed any more.
+    all: Claude Opus 5, the model that turns voice messages into text, isn’t installed any more.
         help: Download it again, or choose another one.
-    without model: The chosen speech model isn’t installed any more.
+    without model: The model that turns voice messages into text isn’t installed any more.
         help: Download it again, or choose another one.
 
 spending_approval_open
@@ -241,6 +245,7 @@ spending_not_checked
 
 spending_refused
     all: Spending Tracker didn’t allow this.
+        help: Check your spending limits.
 
 spending_total_unknown
     all: It isn’t known at the moment what your other computers have spent, so your limit can’t be checked.

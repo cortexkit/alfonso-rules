@@ -136,7 +136,7 @@ pair_request_held
 
 rate_limited
     all: Hesap hizmetine çok fazla istek geliyor.
-        help: Biraz bekleyin, sonra isteğe bakın. Yine de yerine ulaşmış olabilir.
+        help: Devam etmeden önce biraz bekleyin.
 
 signin_context_required
     all: Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.

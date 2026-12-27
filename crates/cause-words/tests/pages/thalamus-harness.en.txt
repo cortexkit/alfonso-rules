@@ -278,7 +278,7 @@ settings_not_approved
         help: Look at them and approve them.
 
 start_failed
-    all: Third-Party Harnesses couldn’t start. It tries again by itself.
+    all: Third-Party Harnesses couldn’t start. It’s tried again by itself.
         help: If it stays like this, let CortexKit check itself.
         command: ck doctor
 

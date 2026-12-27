@@ -9,7 +9,7 @@ database_open_to_others = { $folder ->
         [missing] Andere Personen mit einem Benutzerkonto auf dem Computer können die Daten von „{ -approvals }“ lesen.
        *[other] Andere Personen mit einem Benutzerkonto auf dem Computer können die Daten von „{ -approvals }“ in { $folder } lesen.
     }
-    .help = Ändere die Zugriffsrechte dieses Ordners so, dass nur du ihn öffnen kannst.
+    .help = Ändere die Zugriffsrechte des Ordners mit diesen Daten so, dass nur du ihn öffnen kannst.
 modules_unknown = „{ -approvals }“ konnte nicht herausfinden, welche Teile von CortexKit es gibt.
     .help = Versuch es gleich noch einmal.
 never_started = „{ -approvals }“ ist noch nie gestartet, deshalb gibt es nichts zu prüfen.
@@ -23,10 +23,10 @@ permissions_expired = { $count ->
     }
     .help = Sorg dafür, dass diese Computer online sind, und erlaube es noch einmal, wenn du gefragt wirst.
 removals_waiting = { $count ->
-        [one] Du hast vor mehr als sechs Tagen eine Berechtigung widerrufen, aber „{ $module }“ lief seitdem nicht. Sie endet, sobald es wieder läuft.
-       *[other] Du hast vor mehr als sechs Tagen { $count } Berechtigungen widerrufen, aber „{ $module }“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
+        [one] Du hast vor mehr als sechs Tagen eine Berechtigung widerrufen, aber „{ $module }“ hat das noch nicht bestätigt. Bis dahin wird die Berechtigung dort vielleicht noch verwendet.
+       *[other] Du hast vor mehr als sechs Tagen { $count } Berechtigungen widerrufen, aber „{ $module }“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
     }
-    .help = Starte „{ $module }“. Falls du es deinstalliert hast, musst du nichts tun.
+    .help = Starte „{ $module }“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
 settings_unreadable = „{ -approvals }“ kann die eigenen Einstellungen nicht lesen. Solange das so ist, musst du auch bei alltäglichen Genehmigungen bestätigen, dass du es bist.
     .help = Prüfe die Einstellungen von „{ -approvals }“.
 too_many_permissions = Das sind zu viele Berechtigungen, um sie auf einmal zu bestätigen.

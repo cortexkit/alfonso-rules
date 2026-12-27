@@ -1,0 +1,331 @@
+certificate_expired = { $services ->
+        [missing] Bu hizmetin sertifikasının süresi dolmuş veya henüz başlamamış.
+        [one] { $services } hizmetine ulaşılamıyor. Bir sertifikanın süresi dolmuş veya henüz başlamamış.
+       *[other] Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: { $services }.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+        [unnamed] O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+       *[other] { $computer } bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin.
+    }
+certificate_untrusted = { $services ->
+        [missing] Bu hizmetin sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        [one] Bir sertifikaya güvenilmediği için { $services } hizmetine ulaşılamıyor.
+       *[other] Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: { $services }.
+    }
+    .help = { $computer ->
+        [here] Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+        [unnamed] Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa o bilgisayarın onun sertifikasına da güvenmesi gerekir.
+       *[other] Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa { $computer } bilgisayarının onun sertifikasına da güvenmesi gerekir.
+    }
+certificate_wrong_host = { $services ->
+        [missing] Bu hizmetin yerine başka bir sunucu yanıt verdi.
+        [one] Başka bir sunucu yanıt verdiği için { $services } hizmetine ulaşılamıyor.
+       *[other] Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: { $services }.
+    }
+    .help = Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+proxy_refused = { $services ->
+        [missing] Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
+        [one] Ağınızın proxy sunucusu { $services } bağlantılarına izin vermiyor.
+       *[other] Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: { $services }.
+    }
+    .help = Ağınızı yöneten kişiden buna izin vermesini isteyin.
+proxy_sign_in = { $services ->
+        [missing] Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        [one] Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden { $services } hizmetine ulaşılamıyor.
+       *[other] Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: { $services }.
+    }
+    .help = Ağınızı yöneten kişiden, { -cortexkit } bağlantılarını oturum açılmadan geçirmesini isteyin.
+proxy_unreachable = { $services ->
+        [missing] Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        [one] Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden { $services } hizmetine ulaşılamıyor.
+       *[other] Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: { $services }.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+        [unnamed] O bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+       *[other] { $computer } bilgisayarının ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    }
+sign_in_elsewhere = { $services ->
+        [missing] Bu oturum, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor.
+        [one] { $services } oturumu, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor.
+       *[other] Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: { $services }.
+    }
+    .help = O bilgisayar açıldığında yeniden çalışır.
+
+asks_each_time = { $tool ->
+        [missing] Bu araç bir şeyleri silebilir veya bozabilir, bu yüzden her seferinde size soruyor.
+       *[other] { $tool } aracı bir şeyleri silebilir veya bozabilir, bu yüzden her seferinde size soruyor.
+    }
+busy = { -service-connections } şu anda çok meşgul.
+    .help = Biraz sonra yeniden deneyin.
+catching_up = { $computer ->
+        [here] Bu bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+        [unnamed] O bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+       *[other] { $computer }, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+    }
+    .help = Birkaç dakika sonra yeniden deneyin.
+changed_meanwhile = Bu arada bir şeyler değişti, bu yüzden hiçbir şey yapılmadı.
+    .help = Yeniden bakıp baştan karar verin.
+check_not_completed = Siz olduğunuz doğrulanmadığı için hiçbir şey değiştirilmedi.
+connection_gone = Bu bağlantı artık yok.
+destination_unusable = { $kind ->
+        [email] Bu, burada kullanılabilecek bir e-posta adresi veya alan adı değil.
+        [web_host] Bu, burada kullanılabilecek bir web sitesi adresi değil.
+       *[other] Bu burada kullanılamaz.
+    }
+device_unknown = { $computer ->
+        [here] Bu bilgisayar cihazınızı henüz tanımıyor.
+        [unnamed] O bilgisayar cihazınızı henüz tanımıyor.
+       *[other] { $computer } cihazınızı henüz tanımıyor.
+    }
+    .help = Birkaç dakika sonra yeniden deneyin. İkisinin de çevrim içi olması gerekiyor.
+email_allowed_on_card = E-posta göndermeye buradan izin verilemez.
+    .help = Bir e-postanın onay kartında izin verin veya burada yasaklayın.
+fonso_gone = { $fonso ->
+        [missing] Bu Fonso artık yok.
+        [unnamed] Bu Fonso artık yok.
+       *[other] { $fonso } artık yok.
+    }
+fonsos_unavailable = { -fonsos-and-projects } yanıt vermiyor, bu yüzden Fonso listeniz gösterilemiyor.
+    .help = Biraz sonra yeniden deneyin.
+forbidden_everywhere = { $target ->
+        [missing] Bunu tüm bilgisayarlarınızda yasakladınız.
+       *[other] Bunu tüm bilgisayarlarınızda yasakladınız: { $target }.
+    }
+    .help = Önce bu yasağı kaldırın.
+forbidden_here = { $target ->
+        [missing] Bunu yasakladınız.
+       *[other] Bunu yasakladınız: { $target }.
+    }
+    .help = Önce bu yasağı kaldırın.
+keys_not_allowed = { -service-connections } bölümünün kasadaki anahtarlarınızı görme izni yok.
+    .help = { -service-connections } bölümünün izinlerine bakın.
+key_gone = Seçtiğiniz anahtar artık yok.
+    .help = Başka bir anahtar seçin veya bunu yeniden kaydedin.
+keys_unavailable = { -credential-vault } yanıt vermiyor, bu yüzden anahtarlarınız okunamıyor.
+    .help = Biraz sonra yeniden deneyin.
+local_program_changed = Siz baktıktan sonra bu programın ayarları değişti.
+    .help = İzin vermeden önce yeniden bakın.
+local_program_gone = Bu program artık ayarlarda yok.
+local_programs_failed = { $computer ->
+        [here] { -cortexkit } içindeki bir hata yüzünden bu bilgisayarda araç sunan programlar gösterilemiyor.
+        [unnamed] { -cortexkit } içindeki bir hata yüzünden o bilgisayarda araç sunan programlar gösterilemiyor.
+       *[other] { -cortexkit } içindeki bir hata yüzünden { $computer } bilgisayarında araç sunan programlar gösterilemiyor.
+    }
+    .help = Daha yeni bir sürüm olup olmadığına bakın.
+local_programs_unavailable = { $computer ->
+        [here] { -cortexkit }, bu bilgisayarda araç sunan programları başlatan parçaya ulaşamıyor.
+        [unnamed] { -cortexkit }, o bilgisayarda araç sunan programları başlatan parçaya ulaşamıyor.
+       *[other] { -cortexkit }, { $computer } bilgisayarında araç sunan programları başlatan parçaya ulaşamıyor.
+    }
+    .help = Biraz sonra yeniden deneyin.
+only_on_this_computer = { $computer ->
+        [here] Bu yalnızca bu bilgisayardaki Alfonso uygulamasında yapılabilir.
+        [unnamed] Bu yalnızca o bilgisayardaki Alfonso uygulamasında yapılabilir.
+       *[other] Bu yalnızca { $computer } bilgisayarındaki Alfonso uygulamasında yapılabilir.
+    }
+permission_outdated = Onayladığınız şey artık güncel değil, bu yüzden hiçbir şeye izin verilmedi.
+    .help = Yeniden açıp bir kez daha onaylayın.
+plugin_gone = { $plugin ->
+        [missing] Bu eklenti artık yüklü değil.
+       *[other] { $plugin } eklentisi artık yüklü değil.
+    }
+public_mail_domain = { $domain } üzerinde herkes bir adres alabilir, bu yüzden tamamına izin verilemez.
+    .help = Bunun yerine tek tek adreslere izin verin.
+server_already_added = Bu sunucu zaten ekli.
+server_name_taken = Eklediğiniz başka bir sunucu bu adı taşıyor.
+    .help = Başka bir ad seçin.
+shared_permissions_full = Tüm bilgisayarlarınızda geçerli olan bir izin için daha yer yok.
+    .help = Artık ihtiyaç duymadığınız izinleri geri alın.
+too_many_rules = Bu hizmet için gösterilebilecek olandan fazla kural var.
+    .help = Artık ihtiyaç duymadığınız kuralları kaldırın.
+tool_changed = Hizmet bu arada { $tool } aracını değiştirdi.
+    .help = İzin vermeden önce yeniden bakın.
+tool_gone = Hizmet artık { $tool } aracını sunmuyor.
+tool_off = { $tool ->
+        [missing] Bu araç kapalı, bu yüzden izin verilecek bir şey yok.
+       *[other] { $tool } aracı kapalı, bu yüzden izin verilecek bir şey yok.
+    }
+    .help = Önce aracı açın.
+tool_returns_secrets = { $tool } aracı parola veya anahtar verdiği için ona izin verilemez.
+
+plugin_conflicts = { $name ->
+        [missing] Başka bir eklenti, bir araç için aynı adı zaten kullanıyor.
+       *[other] { $name } adını başka bir eklenti zaten kullanıyor.
+    }
+    .help = Önce diğer eklentiyi kaldırın.
+plugin_damaged = Bu eklentinin dosyaları, yayıncısının imzaladığı dosyalar değil, bu yüzden eklenti yüklenmiyor.
+    .help = Daha sonra yeniden deneyin.
+plugin_invalid = Bu eklentide yalnızca yayıncısının düzeltebileceği bir hata var.
+plugin_review_slow = Bu eklentiyi kontrol etmek çok uzun sürdü.
+    .help = Yeniden deneyin.
+plugin_unreadable = Bu eklentinin dosyaları okunamadı.
+    .help = Biraz sonra yeniden deneyin.
+sign_in_only_cortexkit = Bu tür bir oturumu şimdilik yalnızca { -cortexkit } eklentileri kullanabilir.
+too_many_fonsos = Fonso sayınız, tek bir soruda listelenebilecek olandan fazla.
+too_many_plugins = Bir kerede yüklenemeyecek kadar çok eklenti seçildi.
+    .help = Daha az eklenti seçin.
+
+answer_not_passed_on = { $computer ->
+        [here] { -connected-devices } bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız bu bilgisayarda hangi izinlerin geçerli olduğunu göremiyor.
+        [unnamed] { -connected-devices } bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız o bilgisayarda hangi izinlerin geçerli olduğunu göremiyor.
+       *[other] { -connected-devices } bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız { $computer } bilgisayarında hangi izinlerin geçerli olduğunu göremiyor.
+    }
+    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
+bot_app_inactive = GitHub botu { $bot } henüz kullanılamıyor, çünkü oturumu etkin değil.
+bot_has_several_apps = { $fonso ->
+        [unnamed] GitHub botu { $bot } henüz kullanılamıyor. Aynı Fonso için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
+       *[other] GitHub botu { $bot } henüz kullanılamıyor. { $fonso } için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
+    }
+    .help = İstemediğiniz botları silin.
+bot_has_several_owners = { $fonso ->
+        [unnamed] Bir Fonso için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var ({ $owners }), bu yüzden botta hiçbir şey değişmiyor.
+       *[other] { $fonso } için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var ({ $owners }), bu yüzden botta hiçbir şey değişmiyor.
+    }
+    .help = Artık doğru olmayan izinleri geri alın.
+bot_identity_taken = { $computer ->
+        [here] GitHub botu { $bot } kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
+        [unnamed] GitHub botu { $bot } kullanılamıyor, çünkü o bilgisayarda aynı kimliğe sahip bir bot zaten var.
+       *[other] GitHub botu { $bot } kullanılamıyor, çünkü { $computer } bilgisayarında aynı kimliğe sahip bir bot zaten var.
+    }
+bot_is_second = { $fonso ->
+        [unnamed] GitHub botu { $bot } kullanılamıyor. Aynı Fonso için zaten { $other } var ve her Fonso yalnızca bir bot kullanabilir.
+       *[other] GitHub botu { $bot } kullanılamıyor. { $fonso } için zaten { $other } var ve her Fonso yalnızca bir bot kullanabilir.
+    }
+    .help = İstemediğiniz botu silin.
+bot_permissions_waiting = { $computer ->
+        [here] GitHub botlarına verilen yeni izinler bu bilgisayarda henüz geçerli değil.
+        [unnamed] GitHub botlarına verilen yeni izinler o bilgisayarda henüz geçerli değil.
+       *[other] GitHub botlarına verilen yeni izinler { $computer } bilgisayarında henüz geçerli değil.
+    }
+bus_unreachable = { -service-connections }, { -message-bus } bölümüne ulaşamıyor. Geçen süre: { $for }. Fonso bildirimleri gecikecek.
+denial_not_passed_on = Koyduğunuz bir yasak diğer bilgisayarlarınızda henüz geçerli olmayabilir, çünkü { -connected-devices } bunu iletmedi.
+    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
+fault_recovered = { -service-connections } bir hatayla karşılaştı ve bunu kendisi düzeltti.
+github_app_sign_in = { -cortexkit } için kullanılan GitHub uygulaması artık bağlı değil, bu yüzden GitHub bildirimleri gelmiyor.
+    .help = GitHub bağlantısını yeniden kurun.
+github_key_sign_in = { $repositories ->
+        [missing] GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden hiçbir Fonso başarısız bir derlemenin günlüğünü okuyamıyor.
+        [one] GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden { $repositories } deposundan haber alınamıyor.
+       *[other] GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: { $repositories }.
+    }
+    .help = Yeni bir anahtar kaydedin.
+hub_unreachable = { $computer ->
+        [here] GitHub bildirimleri bu bilgisayara ulaşamıyor. Geçen süre: { $for }. Bildirimler daha sonra gelecek.
+        [unnamed] GitHub bildirimleri o bilgisayara ulaşamıyor. Geçen süre: { $for }. Bildirimler daha sonra gelecek.
+       *[other] GitHub bildirimleri { $computer } bilgisayarına ulaşamıyor. Geçen süre: { $for }. Bildirimler daha sonra gelecek.
+    }
+newer_version_for_denial = { $computer ->
+        [here] Başka bir bilgisayarda koyduğunuz bir yasak bu bilgisayarda okunamıyor, bu yüzden burada geçerli değil.
+        [unnamed] Koyduğunuz bir yasak bir bilgisayarda okunamıyor, bu yüzden orada geçerli değil.
+       *[other] Başka bir bilgisayarda koyduğunuz bir yasak { $computer } bilgisayarında okunamıyor, bu yüzden orada geçerli değil.
+    }
+    .help = { -service-connections } bölümünü güncelleyin.
+newer_version_for_device = { $computer ->
+        [here] Cihazlarınızdan veya bilgisayarlarınızdan biri bu bilgisayarda doğrulanamıyor.
+        [unnamed] Cihazlarınızdan veya bilgisayarlarınızdan biri o bilgisayarda doğrulanamıyor.
+       *[other] Cihazlarınızdan veya bilgisayarlarınızdan biri { $computer } bilgisayarında doğrulanamıyor.
+    }
+    .help = { -service-connections } bölümünü güncelleyin.
+not_watching = Hiçbir bilgisayarınız GitHub üzerindeki değişiklikleri izlemiyor, bu yüzden oradan bildirim gelmiyor.
+notices_failing = Fonso bildirimleri şu anda iletilemiyor. Otomatik olarak yeniden denenecek.
+notices_skipped = { $count ->
+        [one] Bir bildirim iletilemediği için atlandı.
+       *[other] { $count } bildirim iletilemediği için atlandı.
+    }
+notices_stopped = Fonso bildirimleri artık iletilmiyor.
+    .help = { -service-connections } bölümünü yeniden başlatın.
+reading_fails = { $subject ->
+        [builds] { $repositories ->
+                [one] { $repositories } deposunun derlemeleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+               *[other] Şu depoların derlemeleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: { $repositories }.
+            }
+        [issues] { $repositories ->
+                [one] { $repositories } deposunun “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+               *[other] Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: { $repositories }.
+            }
+        [pull_requests] { $repositories ->
+                [one] { $repositories } deposunun “pull request” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+               *[other] Şu depoların “pull request” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: { $repositories }.
+            }
+        [releases] { $repositories ->
+                [one] { $repositories } deposunun yayımlanan sürümleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+               *[other] Şu depoların yayımlanan sürümleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: { $repositories }.
+            }
+       *[other] { $repositories ->
+                [one] { $repositories } deposunun bazı bilgileri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+               *[other] Şu depoların bazı bilgileri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: { $repositories }.
+            }
+    }
+    .help = Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+relay_not_for_account = Hesabınız GitHub bildirimlerini { -cortexkit } üzerinden almıyor.
+relay_replaced = GitHub bildirimlerini artık başka bir bilgisayarınız alıyor.
+relay_sign_in = { -cortexkit }, GitHub bildirimleri için açılan oturumu artık kabul etmiyor.
+    .help = GitHub bağlantısını yeniden kurun.
+relay_silent = GitHub bildirimleri şu anda hemen gelmiyor. Bunun yerine birkaç dakikada bir kontrol ediliyor.
+relay_unreachable = GitHub bildirimleri şu anda alınamıyor.
+removal_not_passed_on = Geri aldığınız bir izin diğer bilgisayarlarınızda hâlâ geçerli olabilir, çünkü { -connected-devices } bunu bir saatten uzun süredir iletmedi.
+    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
+repositories_unknown = { $repositories ->
+        [one] “GitHub Actions” bağlantısı kaldırıldığı için { $repositories } deposu izlenemiyor.
+       *[other] “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: { $repositories }.
+    }
+    .help = Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+repositories_unreadable = { $repositories ->
+        [one] Kayıtlı GitHub anahtarı { $repositories } deposunu okuyamıyor, bu yüzden oradan bildirim gelmiyor.
+       *[other] Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: { $repositories }.
+    }
+    .help = Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+service_changed_tools = { $service }, { -service-connections } için gerekli bir şeyi değiştirdi, bu yüzden bazı işlevler çalışmıyor.
+    .help = { -service-connections } bölümünü güncelleyin.
+service_lost_tools = { $service }, { -service-connections } için gerekli bir şeyi şu anda sunmuyor, bu yüzden bazı işlevler çalışmıyor.
+sign_in_broken = { $services ->
+        [one] { $services } oturumu veya anahtarı artık çalışmıyor.
+       *[other] Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: { $services }.
+    }
+    .help = Yeniden oturum açın veya anahtarı yeniden kaydedin.
+starting = { -service-connections } başlatılıyor.
+vault_too_old = { -credential-vault }, bu { -service-connections } sürümü için çok eski, bu yüzden GitHub botları çalışmıyor.
+    .help = { -credential-vault } bölümünü güncelleyin.
+watched_elsewhere = { $watcher ->
+        [missing] GitHub üzerindeki değişiklikleri başka bir bilgisayarınız izliyor.
+        [unnamed] GitHub üzerindeki değişiklikleri başka bir bilgisayarınız izliyor.
+       *[other] GitHub üzerindeki değişiklikleri tüm bilgisayarlarınız için { $watcher } izliyor.
+    }
+watching_not_allowed = GitHub henüz izlenmiyor, çünkü { -fonsos-and-projects } buna izin vermedi.
+watching_stalled = GitHub ve diğer hizmetler bir süredir kontrol edilmiyor. Geçen süre: { $for }.
+watching_stopped = GitHub ve diğer hizmetler artık izlenmiyor.
+    .help = { -service-connections } bölümünü yeniden başlatın.
+watching_through_app = { $watched ->
+        [missing] GitHub, { -cortexkit } uygulaması üzerinden izleniyor.
+       *[other] { $repositories ->
+                [missing] GitHub, { -cortexkit } uygulaması üzerinden izleniyor.
+               *[other] { $repositories } depodan { $watched } tanesi, { -cortexkit } için kullanılan GitHub uygulaması üzerinden izleniyor.
+            }
+    }
+
+add_local_servers = { $servers ->
+        [one] { $computer ->
+                [here] { $servers } eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor.
+                [unnamed] { $servers } eski bilgisayarınızda çalışıyordu, ama o bilgisayarda henüz başlayamıyor.
+               *[other] { $servers } eski bilgisayarınızda çalışıyordu, ama { $computer } bilgisayarında henüz başlayamıyor.
+            }
+       *[other] { $computer ->
+                [here] Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: { $servers }.
+                [unnamed] Şu programlar eski bilgisayarınızda çalışıyordu, ama o bilgisayarda henüz başlayamıyor: { $servers }.
+               *[other] Şu programlar eski bilgisayarınızda çalışıyordu, ama { $computer } bilgisayarında henüz başlayamıyor: { $servers }.
+            }
+    }
+    .help = { $servers ->
+        [one] Programı aynı adla, MCP sunucusu olarak yeniden ekleyin.
+       *[other] Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    }
+
+catalog_unreadable = Hizmetlerin kayıtlı olduğu dosyalar okunamadığı için { -service-connections } başlayamıyor.
+    .help = { -cortexkit } bu dosyaları yeniden yerine koysun.
+list_damaged = Geri alınan izinlerin listesi ({ $files }) bozulduğu için { -service-connections } başlayamıyor.
+    .help = { $files ->
+        [one] Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyayı { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Yüklediyseniz dosyayı yerinde bırakın.
+       *[other] Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+    }

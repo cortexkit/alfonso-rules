@@ -42,13 +42,13 @@ earlier_recovery_key
         help: Comprueba qué clave de recuperación abre esta bóveda. Es posible que una más reciente ya no funcione.
 
 empty_vault_key_missing
-    all: Falta la clave de esta bóveda vacía.
-        help: Empieza de nuevo con otra bóveda.
+    all: Falta la clave de esta bóveda.
+        help: No has guardado nada en esta bóveda. Empieza de nuevo con otra.
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
     all: La Bóveda de credenciales está comprobando los permisos que se revocaron mientras estaba apagada.
-        help: Los permisos nuevos tienen que esperar. Si sigue así, deja que CortexKit se revise a sí mismo.
+        help: Algunos permisos ya concedidos tienen que esperar. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 key_file_missing

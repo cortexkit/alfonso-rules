@@ -28,7 +28,7 @@ call_model_needs_update
 
 call_model_not_ready
     all: Le modèle d’appel choisi n’est pas encore prêt.
-        help: Réessayez dans un instant.
+        help: Cela prend en général moins d’une minute.
 
 call_over
     all: Cet appel est déjà terminé.
@@ -128,6 +128,7 @@ model_list_withdrawn
 
 no_model_available
     all: Aucun modèle ne peut s’en charger en ce moment.
+        help: Réessayez plus tard ou choisissez un autre modèle.
 
 no_words_found
     all: Aucune parole n’a été trouvée dans l’enregistrement.
@@ -141,11 +142,11 @@ out_of_time
 
 provider_answer_unusable
     all: Z.AI n’a pas envoyé de résultat utilisable.
-        help: Réessayez ou choisissez un autre modèle.
+        help: Cela a peut-être coûté quelque chose. Vous pouvez choisir un autre modèle.
     provider without a name: Newer Than This n’a pas envoyé de résultat utilisable.
-        help: Réessayez ou choisissez un autre modèle.
+        help: Cela a peut-être coûté quelque chose. Vous pouvez choisir un autre modèle.
     without provider: Le fournisseur n’a pas envoyé de résultat utilisable.
-        help: Réessayez ou choisissez un autre modèle.
+        help: Cela a peut-être coûté quelque chose. Vous pouvez choisir un autre modèle.
 
 provider_credit_used_up
     all: Le compte chez Z.AI n’a plus de crédit, ou un paiement a échoué.
@@ -173,8 +174,11 @@ provider_refused
 
 provider_too_slow
     all: Z.AI a mis trop de temps, donc cela a été arrêté.
+        help: Cela a peut-être coûté quelque chose.
     provider without a name: Newer Than This a mis trop de temps, donc cela a été arrêté.
+        help: Cela a peut-être coûté quelque chose.
     without provider: Le fournisseur a mis trop de temps, donc cela a été arrêté.
+        help: Cela a peut-être coûté quelque chose.
 
 provider_unavailable
     all: Z.AI n’est pas joignable ou a un problème en ce moment.
@@ -220,9 +224,9 @@ routing_unavailable
         help: Réessayez dans un instant.
 
 speech_model_missing
-    all: Le modèle vocal Claude Opus 5 n’est plus installé.
+    all: Claude Opus 5, le modèle qui transforme les messages vocaux en texte, n’est plus installé.
         help: Téléchargez-le à nouveau ou choisissez-en un autre.
-    without model: Le modèle vocal choisi n’est plus installé.
+    without model: Le modèle qui transforme les messages vocaux en texte n’est plus installé.
         help: Téléchargez-le à nouveau ou choisissez-en un autre.
 
 spending_approval_open
@@ -241,6 +245,7 @@ spending_not_checked
 
 spending_refused
     all: « Suivi des dépenses » n’a pas autorisé cela.
+        help: Vérifiez vos limites de dépenses.
 
 spending_total_unknown
     all: On ne sait pas en ce moment combien vos autres ordinateurs ont dépensé, donc votre limite ne peut pas être vérifiée.

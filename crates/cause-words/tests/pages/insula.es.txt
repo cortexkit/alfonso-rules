@@ -18,7 +18,7 @@ answer_not_understood
         help: Actualiza «Límites de uso».
 
 internal_fault
-    all: «Límites de uso» no pudo leer esta cuenta. Lo volverá a intentar automáticamente.
+    all: «Límites de uso» no pudo leer esta cuenta. Se volverá a intentar automáticamente.
 
 key_lacks_right
     all: Esta clave de API de Z.AI no tiene permiso para leer los límites.

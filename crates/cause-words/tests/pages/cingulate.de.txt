@@ -9,9 +9,9 @@ approvals_unavailable
 
 database_open_to_others
     all: Andere Personen mit einem Benutzerkonto auf dem Computer können die Daten von „Genehmigungen“ in model.json lesen.
-        help: Ändere die Zugriffsrechte dieses Ordners so, dass nur du ihn öffnen kannst.
+        help: Ändere die Zugriffsrechte des Ordners mit diesen Daten so, dass nur du ihn öffnen kannst.
     without folder: Andere Personen mit einem Benutzerkonto auf dem Computer können die Daten von „Genehmigungen“ lesen.
-        help: Ändere die Zugriffsrechte dieses Ordners so, dass nur du ihn öffnen kannst.
+        help: Ändere die Zugriffsrechte des Ordners mit diesen Daten so, dass nur du ihn öffnen kannst.
 
 modules_unknown
     all: „Genehmigungen“ konnte nicht herausfinden, welche Teile von CortexKit es gibt.
@@ -41,18 +41,18 @@ permissions_expired
         help: Sorg dafür, dass diese Computer online sind, und erlaube es noch einmal, wenn du gefragt wirst.
 
 removals_waiting
-    all: Du hast vor mehr als sechs Tagen 2 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
-        help: Starte „Zugangsdaten-Tresor“. Falls du es deinstalliert hast, musst du nichts tun.
-    count 0: Du hast vor mehr als sechs Tagen 0 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
-        help: Starte „Zugangsdaten-Tresor“. Falls du es deinstalliert hast, musst du nichts tun.
-    count 1: Du hast vor mehr als sechs Tagen eine Berechtigung widerrufen, aber „Zugangsdaten-Tresor“ lief seitdem nicht. Sie endet, sobald es wieder läuft.
-        help: Starte „Zugangsdaten-Tresor“. Falls du es deinstalliert hast, musst du nichts tun.
-    count 5: Du hast vor mehr als sechs Tagen 5 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
-        help: Starte „Zugangsdaten-Tresor“. Falls du es deinstalliert hast, musst du nichts tun.
-    count 1000000: Du hast vor mehr als sechs Tagen 1000000 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
-        help: Starte „Zugangsdaten-Tresor“. Falls du es deinstalliert hast, musst du nichts tun.
-    module without a name: Du hast vor mehr als sechs Tagen 2 Berechtigungen widerrufen, aber „newer-than-this“ lief seitdem nicht. Sie enden, sobald es wieder läuft.
-        help: Starte „newer-than-this“. Falls du es deinstalliert hast, musst du nichts tun.
+    all: Du hast vor mehr als sechs Tagen 2 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
+        help: Starte „Zugangsdaten-Tresor“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
+    count 0: Du hast vor mehr als sechs Tagen 0 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
+        help: Starte „Zugangsdaten-Tresor“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
+    count 1: Du hast vor mehr als sechs Tagen eine Berechtigung widerrufen, aber „Zugangsdaten-Tresor“ hat das noch nicht bestätigt. Bis dahin wird die Berechtigung dort vielleicht noch verwendet.
+        help: Starte „Zugangsdaten-Tresor“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
+    count 5: Du hast vor mehr als sechs Tagen 5 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
+        help: Starte „Zugangsdaten-Tresor“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
+    count 1000000: Du hast vor mehr als sechs Tagen 1000000 Berechtigungen widerrufen, aber „Zugangsdaten-Tresor“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
+        help: Starte „Zugangsdaten-Tresor“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
+    module without a name: Du hast vor mehr als sechs Tagen 2 Berechtigungen widerrufen, aber „newer-than-this“ hat das noch nicht bestätigt. Bis dahin werden sie dort vielleicht noch verwendet.
+        help: Starte „newer-than-this“. Falls es schon läuft, starte es neu. Falls du es deinstalliert hast, musst du nichts tun.
 
 settings_unreadable
     all: „Genehmigungen“ kann die eigenen Einstellungen nicht lesen. Solange das so ist, musst du auch bei alltäglichen Genehmigungen bestätigen, dass du es bist.

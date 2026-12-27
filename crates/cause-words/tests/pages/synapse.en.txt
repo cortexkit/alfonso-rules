@@ -1,0 +1,203 @@
+busy
+    all: Local AI Engine has too much to do right now.
+        help: Try again in a moment.
+
+could_not_start
+    all: Local AI Engine can’t start.
+        help: It’s tried again by itself. If that doesn’t help, let CortexKit check itself.
+        command: ck doctor
+
+data_from_newer_version
+    all: A newer version of Local AI Engine has already changed its data, so this one can’t start.
+        help: Update CortexKit.
+
+data_in_use
+    all: Local AI Engine can’t start because another program is using its data.
+        help: It’s tried again by itself. If it stays like this, restart the computer.
+
+data_replaced
+    all: The database of Local AI Engine was damaged and has been replaced.
+        help: You don’t need to do anything: your downloaded models were found again. If this happens a second time, have the disk checked.
+
+data_unusable
+    all: Local AI Engine can’t start because its database can’t be used.
+        help: Check that your account may change the files of CortexKit and that the disk works. It’s tried again by itself.
+
+disk_full
+    all: Local AI Engine can’t start because the disk is full.
+        help: Free some space. It then starts by itself.
+
+download_certificate_refused
+    all: This computer doesn’t trust the certificate that came back when it tried to download Claude Opus 5.
+        help: Company networks can cause this. Ask whoever runs your network, or download the model on another network.
+    on studio: studio doesn’t trust the certificate that came back when it tried to download Claude Opus 5.
+        help: Company networks can cause this. Ask whoever runs your network, or download the model on another network.
+    on one without a name: That computer doesn’t trust the certificate that came back when it tried to download Claude Opus 5.
+        help: Company networks can cause this. Ask whoever runs your network, or download the model on another network.
+
+download_damaged
+    all: A file of Claude Opus 5 arrived damaged and was deleted.
+        help: Start the download again. What arrived whole is kept.
+
+download_interrupted
+    all: The download of Claude Opus 5 was cut off because Local AI Engine was restarted.
+        help: Start it again. It continues where it stopped.
+
+download_lost_connection
+    all: The download of Claude Opus 5 stopped because the internet connection kept failing.
+        help: Start it again when the connection is better. It continues where it stopped.
+
+download_refused
+    all: The site that offers Claude Opus 5 refused the download (model.json).
+        help: Try again later. It continues where it stopped.
+    without status: The site that offers Claude Opus 5 refused the download.
+        help: Try again later. It continues where it stopped.
+
+engine_part_missing
+    all: A part of Local AI Engine is missing on this computer, so some or all models can’t run.
+        help: Let CortexKit add the missing part.
+        command: ck setup synapse
+    on studio: A part of Local AI Engine is missing on studio, so some or all models can’t run.
+        help: Let CortexKit add the missing part.
+        command: ck setup synapse
+    on one without a name: A part of Local AI Engine is missing on that computer, so some or all models can’t run.
+        help: Let CortexKit add the missing part.
+        command: ck setup synapse
+
+gpu_check_failed
+    all: The graphics driver didn’t answer, so Local AI Engine can’t use the graphics card.
+        help: Restart the computer. If it happens again, update the graphics driver.
+
+gpu_driver_old
+    all: The NVIDIA driver is too old for Local AI Engine.
+        help: Update it to version model.json or newer.
+
+gpu_restart_needed
+    all: The NVIDIA driver was updated, but the computer hasn’t been restarted since.
+        help: Restart the computer.
+
+memory_full
+    all: This computer has no memory left for Claude Opus 5 right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+    on studio: studio has no memory left for Claude Opus 5 right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+    on one without a name: That computer has no memory left for Claude Opus 5 right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+    memory graphics: The graphics card has no room for Claude Opus 5 right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+    without memory: There’s no memory left for Claude Opus 5 right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+    without model: This computer has no memory left for the model right now.
+        help: Close a program that uses a lot of memory, such as a game, and try again.
+
+model_check_failed
+    all: Claude Opus 5 gave wrong results in a test on this computer, so it isn’t used here.
+        help: Remove it and download it again. If that doesn’t help, choose another model.
+    on studio: Claude Opus 5 gave wrong results in a test on studio, so it isn’t used there.
+        help: Remove it and download it again. If that doesn’t help, choose another model.
+    on one without a name: Claude Opus 5 gave wrong results in a test on that computer, so it isn’t used there.
+        help: Remove it and download it again. If that doesn’t help, choose another model.
+
+model_downloading
+    all: Claude Opus 5 is still being downloaded.
+
+model_getting_ready
+    all: Claude Opus 5 is still getting ready.
+        help: It needs about 1:30 more. Then try again.
+    without left: Claude Opus 5 is still getting ready.
+        help: Try again in a moment.
+    without model: The model is still getting ready.
+        help: It needs about 1:30 more. Then try again.
+
+model_in_use
+    all: Claude Opus 5 is being used right now.
+        help: Try again when the work with it is done.
+
+model_not_downloaded
+    all: Claude Opus 5 isn’t on this computer yet.
+        help: Download it first.
+    on studio: Claude Opus 5 isn’t on studio yet.
+        help: Download it first.
+    on one without a name: Claude Opus 5 isn’t on that computer yet.
+        help: Download it first.
+
+model_paused
+    all: The models on the Neural Engine are paused until 09:00.
+        help: The pause ends by itself.
+    without until: The models on the Neural Engine are paused.
+        help: The pause ends by itself.
+
+model_resting
+    all: Claude Opus 5 crashed twice in a row and rests now.
+        help: It can be used again at 09:00.
+    without model: The model crashed twice in a row and rests now.
+        help: It can be used again at 09:00.
+    without until: Claude Opus 5 crashed twice in a row and rests now.
+        help: It can be used again after ten minutes.
+
+model_too_big
+    all: Claude Opus 5 needs more memory than this computer has.
+        help: Choose a smaller model.
+    on studio: Claude Opus 5 needs more memory than studio has.
+        help: Choose a smaller model.
+    on one without a name: Claude Opus 5 needs more memory than that computer has.
+        help: Choose a smaller model.
+    memory graphics: Claude Opus 5 needs more memory than the graphics card has.
+        help: Choose a smaller model.
+    without memory: Claude Opus 5 needs more memory than there is.
+        help: Choose a smaller model.
+
+model_unknown
+    all: Local AI Engine doesn’t know a model called model.json.
+        help: Choose another one.
+
+models_folder_unusable
+    all: Local AI Engine can’t start because the folder with its models can’t be used.
+        help: Check that the drive is connected and that your account may change the folder. It’s tried again by itself.
+
+no_model_for_task
+    all: There’s no model on this computer yet that puts search results in order.
+        help: Download one first.
+    on studio: There’s no model on studio yet that puts search results in order.
+        help: Download one first.
+    on one without a name: There’s no model on that computer yet that puts search results in order.
+        help: Download one first.
+    task search: There’s no model on this computer yet for searching by meaning.
+        help: Download one first.
+
+no_room_for_model
+    all: There isn’t enough room on the disk for Claude Opus 5.
+        help: It needs 5 MB, and 5 MB is free. Free some space and try again.
+    without free: There isn’t enough room on the disk for Claude Opus 5.
+        help: It needs 5 MB. Free some space and try again.
+    without needed: There isn’t enough room on the disk for Claude Opus 5.
+        help: Free some space and try again.
+
+no_usable_gpu
+    all: This computer has no graphics card that Local AI Engine can use.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+    on studio: studio has no graphics card that Local AI Engine can use.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+    on one without a name: That computer has no graphics card that Local AI Engine can use.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+
+recordings_folder_unusable
+    all: Local AI Engine can’t start because its folder for recordings can’t be used.
+        help: Check that your account may change the files of CortexKit and that the disk works. It’s tried again by itself.
+
+text_too_long
+    all: This text is too long for the model.
+        help: Use a shorter one.
+
+took_too_long
+    all: Local AI Engine didn’t answer in time.
+        help: Try again. It’s faster when the computer has less to do.
+
+work_crashed
+    all: The model crashed while it was working on this.
+        help: Try again. If it fails each time, this text or recording is the reason.
+
+work_interrupted
+    all: Local AI Engine was restarted before this was finished.
+        help: Start it again.
+

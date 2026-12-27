@@ -86,7 +86,7 @@ pair_request_held = { $computer ->
     }
     .help = Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
 rate_limited = Le service des comptes reçoit trop de demandes.
-    .help = Attendez un peu, puis regardez la demande. Elle est peut-être arrivée malgré tout.
+    .help = Attendez un peu avant de continuer.
 signin_context_required = Cette session est trop ancienne ou ne permet pas d’ajouter un ordinateur.
     .help = Reconnectez-vous.
 too_many_waiting = Trop d’appareils attendent de rejoindre votre compte.

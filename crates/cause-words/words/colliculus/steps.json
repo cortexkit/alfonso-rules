@@ -9,7 +9,7 @@
   "language_unknown_to_model": "choose_model",
   "model_list_withdrawn": "open_updates",
   "provider_credit_used_up": "open_provider",
-  "speech_model_missing": "open_settings",
+  "speech_model_missing": "download_model",
   "spending_approval_open": "open_approvals",
   "spending_limit_reached": "raise_limit",
   "stays_on_devices": "open_settings",

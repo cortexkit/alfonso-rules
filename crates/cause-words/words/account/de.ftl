@@ -86,7 +86,7 @@ pair_request_held = { $computer ->
     }
     .help = Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht ist sie trotzdem angekommen.
 rate_limited = Der Kontodienst bekommt gerade zu viele Anfragen.
-    .help = Warte etwas und sieh dir dann die Anfrage an. Vielleicht ist sie trotzdem angekommen.
+    .help = Warte etwas, bevor du weitermachst.
 signin_context_required = Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.
     .help = Melde dich neu an.
 too_many_waiting = Zu viele Geräte warten darauf, deinem Konto beizutreten.

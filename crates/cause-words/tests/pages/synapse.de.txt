@@ -1,0 +1,203 @@
+busy
+    all: „Lokale KI-Engine“ hat gerade zu viel zu tun.
+        help: Versuch es gleich noch einmal.
+
+could_not_start
+    all: „Lokale KI-Engine“ kann nicht starten.
+        help: Es wird automatisch noch einmal versucht. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+data_from_newer_version
+    all: Eine neuere Version von „Lokale KI-Engine“ hat die Daten schon verändert, deshalb kann diese nicht starten.
+        help: Aktualisiere CortexKit.
+
+data_in_use
+    all: „Lokale KI-Engine“ kann nicht starten, weil ein anderes Programm die Daten verwendet.
+        help: Es wird automatisch noch einmal versucht. Falls das so bleibt, starte den Computer neu.
+
+data_replaced
+    all: Die Datenbank von „Lokale KI-Engine“ war beschädigt und wurde ersetzt.
+        help: Du musst nichts tun: Deine heruntergeladenen Modelle wurden wiedergefunden. Falls das noch einmal passiert, lass das Laufwerk prüfen.
+
+data_unusable
+    all: „Lokale KI-Engine“ kann nicht starten, weil die Datenbank nicht verwendet werden kann.
+        help: Prüfe, ob dein Benutzerkonto die Dateien von CortexKit ändern darf und ob das Laufwerk funktioniert. Es wird automatisch noch einmal versucht.
+
+disk_full
+    all: „Lokale KI-Engine“ kann nicht starten, weil der Speicher voll ist.
+        help: Schaff etwas Platz. Danach startet „Lokale KI-Engine“ automatisch.
+
+download_certificate_refused
+    all: Dieser Computer vertraut dem Zertifikat nicht, das beim Herunterladen von Claude Opus 5 zurückkam.
+        help: In Firmennetzwerken kommt das vor. Frag die Person, die dein Netzwerk verwaltet, oder lade das Modell in einem anderen Netzwerk herunter.
+    on studio: studio vertraut dem Zertifikat nicht, das beim Herunterladen von Claude Opus 5 zurückkam.
+        help: In Firmennetzwerken kommt das vor. Frag die Person, die dein Netzwerk verwaltet, oder lade das Modell in einem anderen Netzwerk herunter.
+    on one without a name: Der Computer vertraut dem Zertifikat nicht, das beim Herunterladen von Claude Opus 5 zurückkam.
+        help: In Firmennetzwerken kommt das vor. Frag die Person, die dein Netzwerk verwaltet, oder lade das Modell in einem anderen Netzwerk herunter.
+
+download_damaged
+    all: Eine Datei von Claude Opus 5 ist beschädigt angekommen und wurde gelöscht.
+        help: Starte den Download noch einmal. Was vollständig angekommen ist, bleibt erhalten.
+
+download_interrupted
+    all: Der Download von Claude Opus 5 wurde abgebrochen, weil „Lokale KI-Engine“ neu gestartet wurde.
+        help: Starte ihn noch einmal. Er macht dort weiter, wo er aufgehört hat.
+
+download_lost_connection
+    all: Der Download von Claude Opus 5 wurde gestoppt, weil die Internetverbindung immer wieder abbrach.
+        help: Starte ihn noch einmal, wenn die Verbindung besser ist. Er macht dort weiter, wo er aufgehört hat.
+
+download_refused
+    all: Die Website, die Claude Opus 5 anbietet, hat den Download abgelehnt (model.json).
+        help: Versuch es später noch einmal. Der Download macht dort weiter, wo er aufgehört hat.
+    without status: Die Website, die Claude Opus 5 anbietet, hat den Download abgelehnt.
+        help: Versuch es später noch einmal. Der Download macht dort weiter, wo er aufgehört hat.
+
+engine_part_missing
+    all: Auf diesem Computer fehlt ein Teil von „Lokale KI-Engine“, deshalb laufen einige oder alle Modelle nicht.
+        help: Lass CortexKit den fehlenden Teil installieren.
+        command: ck setup synapse
+    on studio: Auf studio fehlt ein Teil von „Lokale KI-Engine“, deshalb laufen einige oder alle Modelle nicht.
+        help: Lass CortexKit den fehlenden Teil installieren.
+        command: ck setup synapse
+    on one without a name: Auf dem Computer fehlt ein Teil von „Lokale KI-Engine“, deshalb laufen einige oder alle Modelle nicht.
+        help: Lass CortexKit den fehlenden Teil installieren.
+        command: ck setup synapse
+
+gpu_check_failed
+    all: Der Grafiktreiber hat nicht geantwortet, deshalb kann „Lokale KI-Engine“ die Grafikkarte nicht verwenden.
+        help: Starte den Computer neu. Falls es noch einmal passiert, aktualisiere den Grafiktreiber.
+
+gpu_driver_old
+    all: Der NVIDIA-Treiber ist zu alt für „Lokale KI-Engine“.
+        help: Aktualisiere ihn auf Version model.json oder neuer.
+
+gpu_restart_needed
+    all: Der NVIDIA-Treiber wurde aktualisiert, aber der Computer seitdem nicht neu gestartet.
+        help: Starte den Computer neu.
+
+memory_full
+    all: Auf diesem Computer ist gerade kein Arbeitsspeicher für Claude Opus 5 frei.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+    on studio: Auf studio ist gerade kein Arbeitsspeicher für Claude Opus 5 frei.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+    on one without a name: Auf dem Computer ist gerade kein Arbeitsspeicher für Claude Opus 5 frei.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+    memory graphics: Auf der Grafikkarte ist gerade kein Platz für Claude Opus 5.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+    without memory: Für Claude Opus 5 ist gerade kein Arbeitsspeicher frei.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+    without model: Auf diesem Computer ist gerade kein Arbeitsspeicher für das Modell frei.
+        help: Schließ ein Programm, das viel Arbeitsspeicher braucht, zum Beispiel ein Spiel, und versuch es noch einmal.
+
+model_check_failed
+    all: Claude Opus 5 hat bei einem Test auf diesem Computer falsche Ergebnisse geliefert und wird deshalb hier nicht verwendet.
+        help: Entferne das Modell und lade es neu herunter. Falls das nicht hilft, wähle ein anderes.
+    on studio: Claude Opus 5 hat bei einem Test auf studio falsche Ergebnisse geliefert und wird deshalb dort nicht verwendet.
+        help: Entferne das Modell und lade es neu herunter. Falls das nicht hilft, wähle ein anderes.
+    on one without a name: Claude Opus 5 hat bei einem Test auf dem Computer falsche Ergebnisse geliefert und wird deshalb dort nicht verwendet.
+        help: Entferne das Modell und lade es neu herunter. Falls das nicht hilft, wähle ein anderes.
+
+model_downloading
+    all: Claude Opus 5 wird noch heruntergeladen.
+
+model_getting_ready
+    all: Claude Opus 5 wird noch vorbereitet.
+        help: Das dauert noch etwa 1:30. Versuch es dann noch einmal.
+    without left: Claude Opus 5 wird noch vorbereitet.
+        help: Versuch es gleich noch einmal.
+    without model: Das Modell wird noch vorbereitet.
+        help: Das dauert noch etwa 1:30. Versuch es dann noch einmal.
+
+model_in_use
+    all: Claude Opus 5 wird gerade verwendet.
+        help: Versuch es noch einmal, wenn die Arbeit damit fertig ist.
+
+model_not_downloaded
+    all: Claude Opus 5 ist noch nicht auf diesem Computer.
+        help: Lade das Modell zuerst herunter.
+    on studio: Claude Opus 5 ist noch nicht auf studio.
+        help: Lade das Modell zuerst herunter.
+    on one without a name: Claude Opus 5 ist noch nicht auf dem Computer.
+        help: Lade das Modell zuerst herunter.
+
+model_paused
+    all: Die Modelle auf der Neural Engine pausieren bis 09:00.
+        help: Die Pause endet automatisch.
+    without until: Die Modelle auf der Neural Engine pausieren.
+        help: Die Pause endet automatisch.
+
+model_resting
+    all: Claude Opus 5 ist zweimal hintereinander abgestürzt und macht jetzt eine Pause.
+        help: Ab 09:00 kannst du es wieder verwenden.
+    without model: Das Modell ist zweimal hintereinander abgestürzt und macht jetzt eine Pause.
+        help: Ab 09:00 kannst du es wieder verwenden.
+    without until: Claude Opus 5 ist zweimal hintereinander abgestürzt und macht jetzt eine Pause.
+        help: Nach zehn Minuten kannst du es wieder verwenden.
+
+model_too_big
+    all: Claude Opus 5 braucht mehr Arbeitsspeicher, als dieser Computer hat.
+        help: Wähle ein kleineres Modell.
+    on studio: Claude Opus 5 braucht mehr Arbeitsspeicher, als studio hat.
+        help: Wähle ein kleineres Modell.
+    on one without a name: Claude Opus 5 braucht mehr Arbeitsspeicher, als der Computer hat.
+        help: Wähle ein kleineres Modell.
+    memory graphics: Claude Opus 5 braucht mehr Speicher, als die Grafikkarte hat.
+        help: Wähle ein kleineres Modell.
+    without memory: Claude Opus 5 braucht mehr Arbeitsspeicher, als vorhanden ist.
+        help: Wähle ein kleineres Modell.
+
+model_unknown
+    all: „Lokale KI-Engine“ kennt kein Modell namens model.json.
+        help: Wähle ein anderes.
+
+models_folder_unusable
+    all: „Lokale KI-Engine“ kann nicht starten, weil der Ordner mit den Modellen nicht verwendet werden kann.
+        help: Prüfe, ob das Laufwerk angeschlossen ist und ob dein Benutzerkonto den Ordner ändern darf. Es wird automatisch noch einmal versucht.
+
+no_model_for_task
+    all: Auf diesem Computer gibt es noch kein Modell, das Suchergebnisse sortiert.
+        help: Lade zuerst eines herunter.
+    on studio: Auf studio gibt es noch kein Modell, das Suchergebnisse sortiert.
+        help: Lade zuerst eines herunter.
+    on one without a name: Auf dem Computer gibt es noch kein Modell, das Suchergebnisse sortiert.
+        help: Lade zuerst eines herunter.
+    task search: Auf diesem Computer gibt es noch kein Modell für die Suche nach Bedeutung.
+        help: Lade zuerst eines herunter.
+
+no_room_for_model
+    all: Für Claude Opus 5 ist nicht genug Speicherplatz frei.
+        help: Nötig sind 5 MB, frei sind 5 MB. Schaff etwas Platz und versuch es noch einmal.
+    without free: Für Claude Opus 5 ist nicht genug Speicherplatz frei.
+        help: Nötig sind 5 MB. Schaff etwas Platz und versuch es noch einmal.
+    without needed: Für Claude Opus 5 ist nicht genug Speicherplatz frei.
+        help: Schaff etwas Platz und versuch es noch einmal.
+
+no_usable_gpu
+    all: Dieser Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+    on studio: studio hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+    on one without a name: Der Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+
+recordings_folder_unusable
+    all: „Lokale KI-Engine“ kann nicht starten, weil der Ordner für Aufnahmen nicht verwendet werden kann.
+        help: Prüfe, ob dein Benutzerkonto die Dateien von CortexKit ändern darf und ob das Laufwerk funktioniert. Es wird automatisch noch einmal versucht.
+
+text_too_long
+    all: Dieser Text ist zu lang für das Modell.
+        help: Nimm einen kürzeren.
+
+took_too_long
+    all: „Lokale KI-Engine“ hat nicht rechtzeitig geantwortet.
+        help: Versuch es noch einmal. Es geht schneller, wenn der Computer weniger zu tun hat.
+
+work_crashed
+    all: Das Modell ist dabei abgestürzt.
+        help: Versuch es noch einmal. Falls es jedes Mal passiert, liegt es an diesem Text oder dieser Aufnahme.
+
+work_interrupted
+    all: „Lokale KI-Engine“ wurde neu gestartet, bevor das fertig war.
+        help: Starte es noch einmal.
+

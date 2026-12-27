@@ -359,7 +359,7 @@
     {
       "code": "speech_model_missing",
       "group": "not_found",
-      "about": "The chosen speech model isn't installed on the computer any more.",
+      "about": "The chosen model that turns voice messages into text (speech to text) isn't installed on the computer any more.",
       "values": [
         {
           "name": "model",

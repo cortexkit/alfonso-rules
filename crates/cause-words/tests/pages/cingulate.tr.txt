@@ -9,9 +9,9 @@ approvals_unavailable
 
 database_open_to_others
     all: Bilgisayarda hesabı olan başka kişiler model.json klasöründeki Onaylar bölümünün verilerini okuyabiliyor.
-        help: Klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
+        help: Bu verilerin bulunduğu klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
     without folder: Bilgisayarda hesabı olan başka kişiler Onaylar bölümünün verilerini okuyabiliyor.
-        help: Klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
+        help: Bu verilerin bulunduğu klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
 
 modules_unknown
     all: Onaylar, CortexKit yazılımının hangi bölümlerinin bulunduğunu öğrenemedi.
@@ -41,18 +41,18 @@ permissions_expired
         help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
 
 removals_waiting
-    all: Altı günden uzun süre önce 2 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
-        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
-    count 0: Altı günden uzun süre önce 0 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
-        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
-    count 1: Altı günden uzun süre önce bir izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzin, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
-        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
-    count 5: Altı günden uzun süre önce 5 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
-        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
-    count 1000000: Altı günden uzun süre önce 1000000 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
-        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
-    module without a name: Altı günden uzun süre önce 2 izni geri aldınız, ama newer-than-this o zamandan beri çalışmadı. İzinler, newer-than-this yeniden çalıştığında sona erer.
-        help: newer-than-this bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    all: Altı günden uzun süre önce 2 izni geri aldınız, ama Kimlik Bilgileri Kasası izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 0: Altı günden uzun süre önce 0 izni geri aldınız, ama Kimlik Bilgileri Kasası izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 1: Altı günden uzun süre önce bir izni geri aldınız, ama Kimlik Bilgileri Kasası iznin kalktığını henüz doğrulamadı. O zamana kadar bu izni kullanmaya devam edebilir.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 5: Altı günden uzun süre önce 5 izni geri aldınız, ama Kimlik Bilgileri Kasası izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 1000000: Altı günden uzun süre önce 1000000 izni geri aldınız, ama Kimlik Bilgileri Kasası izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    module without a name: Altı günden uzun süre önce 2 izni geri aldınız, ama newer-than-this izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
+        help: newer-than-this bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
 
 settings_unreadable
     all: Onaylar kendi ayarlarını okuyamıyor. Bu düzelene kadar gündelik onaylarda da siz olduğunuzu doğrulamanız istenecek.

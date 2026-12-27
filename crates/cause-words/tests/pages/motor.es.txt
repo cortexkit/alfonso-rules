@@ -7,12 +7,11 @@ account_unavailable
         help: Comprueba la conexión de red. «Compilaciones remotas» lo seguirá intentando.
 
 build_service_unavailable
-    all: El servicio de compilación no está disponible. No se pueden iniciar compilaciones nuevas.
-        help: Comprueba la conexión de red. «Compilaciones remotas» seguirá intentando comprobar tu cuenta. Esta comprobación no detiene las compilaciones que ya están en marcha.
+    all: El servicio de compilación no está disponible, así que no se pudo comprobar tu cuenta. La comprobación fallida no detiene las compilaciones que ya están en marcha.
+        help: Comprueba la conexión de red. «Compilaciones remotas» lo seguirá intentando.
 
 checking_sign_in
-    all: «Compilaciones remotas» está comprobando tu sesión.
-        help: Esta comprobación no detiene las compilaciones que ya están en marcha.
+    all: «Compilaciones remotas» está comprobando tu sesión. Esta comprobación no detiene las compilaciones que ya están en marcha.
 
 clock_behind
     all: No se pueden iniciar compilaciones nuevas porque el reloj de este equipo va atrasado.
@@ -24,7 +23,9 @@ clock_behind
 
 job_records_kept
     all: «Compilaciones remotas» empezó un nuevo historial de compilaciones porque faltaba el archivo principal.
-        help: Los demás archivos están en la carpeta que indica el informe. Consérvalos si necesitas los registros anteriores.
+        help: Los demás archivos están en la carpeta model.json, dentro de la carpeta de datos de «Compilaciones remotas». Consérvalos si necesitas los registros anteriores.
+    without folder: «Compilaciones remotas» empezó un nuevo historial de compilaciones porque faltaba el archivo principal.
+        help: Los demás archivos están en una carpeta aparte, dentro de la carpeta de datos de «Compilaciones remotas». Consérvalos si necesitas los registros anteriores.
 
 job_store_missing
     all: Falta el archivo principal del historial de compilaciones.
@@ -41,7 +42,8 @@ job_store_not_created
 
 job_store_unreadable
     all: «Compilaciones remotas» no puede iniciarse porque no puede leer el historial de compilaciones.
-        help: Conserva los archivos y envía un informe de diagnóstico al equipo de soporte.
+        help: Conserva los archivos. Prepara un informe de diagnóstico sin datos delicados y revísalo antes de compartirlo.
+        command: ck doctor --issue
 
 low_disk_space
     all: En este equipo solo quedan 5 MB para archivos de compilación. Es posible que fallen las subidas grandes.
@@ -68,6 +70,13 @@ update_required
         help: Actualiza «Compilaciones remotas».
 
 vault_locked
-    all: No se pueden iniciar compilaciones nuevas mientras la bóveda esté bloqueada.
-        help: Desbloquea la bóveda.
+    all: No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
+        help: Mira el estado de la bóveda en este equipo.
+        command: ck auth status
+    on studio: No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
+        help: Mira el estado de la bóveda en studio.
+        command: ck auth status
+    on one without a name: No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
+        help: Mira el estado de la bóveda en ese equipo.
+        command: ck auth status
 

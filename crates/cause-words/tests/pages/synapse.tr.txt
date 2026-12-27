@@ -1,0 +1,203 @@
+busy
+    all: Yerel Yapay Zekâ Motoru şu anda çok meşgul.
+        help: Biraz sonra yeniden deneyin.
+
+could_not_start
+    all: Yerel Yapay Zekâ Motoru başlatılamıyor.
+        help: Otomatik olarak yeniden denenecek. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck doctor
+
+data_from_newer_version
+    all: Daha yeni bir sürüm Yerel Yapay Zekâ Motoru verilerini değiştirmiş, bu yüzden bu sürüm başlayamıyor.
+        help: CortexKit yazılımını güncelleyin.
+
+data_in_use
+    all: Verilerini başka bir program kullandığı için Yerel Yapay Zekâ Motoru başlayamıyor.
+        help: Otomatik olarak yeniden denenecek. Sorun sürerse bilgisayarı yeniden başlatın.
+
+data_replaced
+    all: Yerel Yapay Zekâ Motoru veritabanı bozulmuştu, yerine yenisi konuldu.
+        help: Bir şey yapmanız gerekmiyor, indirdiğiniz modeller yeniden bulundu. Bu bir kez daha olursa diski kontrol ettirin.
+
+data_unusable
+    all: Veritabanı kullanılamadığı için Yerel Yapay Zekâ Motoru başlayamıyor.
+        help: Kullanıcı hesabınızın CortexKit dosyalarını değiştirebildiğini ve diskin çalıştığını kontrol edin. Otomatik olarak yeniden denenecek.
+
+disk_full
+    all: Disk dolu olduğu için Yerel Yapay Zekâ Motoru başlayamıyor.
+        help: Biraz yer açın. Ardından otomatik olarak başlar.
+
+download_certificate_refused
+    all: Bu bilgisayarda Claude Opus 5 indirilirken gelen sertifikaya güvenilmiyor.
+        help: Bunun nedeni bir şirket ağı olabilir. Ağınızı yöneten kişiye sorun veya modeli başka bir ağda indirin.
+    on studio: studio bilgisayarında Claude Opus 5 indirilirken gelen sertifikaya güvenilmiyor.
+        help: Bunun nedeni bir şirket ağı olabilir. Ağınızı yöneten kişiye sorun veya modeli başka bir ağda indirin.
+    on one without a name: O bilgisayarda Claude Opus 5 indirilirken gelen sertifikaya güvenilmiyor.
+        help: Bunun nedeni bir şirket ağı olabilir. Ağınızı yöneten kişiye sorun veya modeli başka bir ağda indirin.
+
+download_damaged
+    all: Claude Opus 5 dosyalarından biri bozuk ulaştı ve silindi.
+        help: İndirmeyi yeniden başlatın. Eksiksiz ulaşan dosyalar korunur.
+
+download_interrupted
+    all: Yerel Yapay Zekâ Motoru yeniden başlatıldığı için Claude Opus 5 indirmesi yarıda kesildi.
+        help: İndirmeyi yeniden başlatın. Kaldığı yerden sürer.
+
+download_lost_connection
+    all: İnternet bağlantısı sürekli koptuğu için Claude Opus 5 indirmesi durdu.
+        help: Bağlantı düzelince indirmeyi yeniden başlatın. Kaldığı yerden sürer.
+
+download_refused
+    all: Claude Opus 5 modelini sunan site indirmeyi reddetti (model.json).
+        help: Daha sonra yeniden deneyin. İndirme kaldığı yerden sürer.
+    without status: Claude Opus 5 modelini sunan site indirmeyi reddetti.
+        help: Daha sonra yeniden deneyin. İndirme kaldığı yerden sürer.
+
+engine_part_missing
+    all: Bu bilgisayarda Yerel Yapay Zekâ Motoru bölümünün bir parçası eksik, bu yüzden modellerin bir kısmı veya hiçbiri çalışamıyor.
+        help: Eksik parçayı CortexKit yüklesin.
+        command: ck setup synapse
+    on studio: studio bilgisayarında Yerel Yapay Zekâ Motoru bölümünün bir parçası eksik, bu yüzden modellerin bir kısmı veya hiçbiri çalışamıyor.
+        help: Eksik parçayı CortexKit yüklesin.
+        command: ck setup synapse
+    on one without a name: O bilgisayarda Yerel Yapay Zekâ Motoru bölümünün bir parçası eksik, bu yüzden modellerin bir kısmı veya hiçbiri çalışamıyor.
+        help: Eksik parçayı CortexKit yüklesin.
+        command: ck setup synapse
+
+gpu_check_failed
+    all: Ekran kartı sürücüsü yanıt vermiyor, bu yüzden Yerel Yapay Zekâ Motoru ekran kartını kullanamıyor.
+        help: Bilgisayarı yeniden başlatın. Aynı şey yeniden olursa ekran kartı sürücüsünü güncelleyin.
+
+gpu_driver_old
+    all: NVIDIA sürücüsü Yerel Yapay Zekâ Motoru için çok eski.
+        help: Sürücüyü güncelleyin. Gereken sürüm: model.json veya daha yenisi.
+
+gpu_restart_needed
+    all: NVIDIA sürücüsü güncellendi, ama bilgisayar o zamandan beri yeniden başlatılmadı.
+        help: Bilgisayarı yeniden başlatın.
+
+memory_full
+    all: Bu bilgisayarın belleğinde şu anda Claude Opus 5 için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+    on studio: studio bilgisayarının belleğinde şu anda Claude Opus 5 için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+    on one without a name: O bilgisayarın belleğinde şu anda Claude Opus 5 için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+    memory graphics: Ekran kartında şu anda Claude Opus 5 için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+    without memory: Bellekte şu anda Claude Opus 5 için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+    without model: Bu bilgisayarın belleğinde şu anda model için yer yok.
+        help: Oyun gibi çok bellek kullanan bir programı kapatıp yeniden deneyin.
+
+model_check_failed
+    all: Claude Opus 5 bu bilgisayardaki bir testte yanlış sonuçlar verdi, bu yüzden burada kullanılmıyor.
+        help: Modeli kaldırıp yeniden indirin. Bu işe yaramazsa başka bir model seçin.
+    on studio: Claude Opus 5, studio bilgisayarındaki bir testte yanlış sonuçlar verdi, bu yüzden orada kullanılmıyor.
+        help: Modeli kaldırıp yeniden indirin. Bu işe yaramazsa başka bir model seçin.
+    on one without a name: Claude Opus 5 o bilgisayardaki bir testte yanlış sonuçlar verdi, bu yüzden orada kullanılmıyor.
+        help: Modeli kaldırıp yeniden indirin. Bu işe yaramazsa başka bir model seçin.
+
+model_downloading
+    all: Claude Opus 5 hâlâ indiriliyor.
+
+model_getting_ready
+    all: Claude Opus 5 hâlâ hazırlanıyor.
+        help: Kalan süre yaklaşık 1:30. Ardından yeniden deneyin.
+    without left: Claude Opus 5 hâlâ hazırlanıyor.
+        help: Biraz sonra yeniden deneyin.
+    without model: Model hâlâ hazırlanıyor.
+        help: Kalan süre yaklaşık 1:30. Ardından yeniden deneyin.
+
+model_in_use
+    all: Claude Opus 5 şu anda kullanılıyor.
+        help: Modelle yapılan iş bitince yeniden deneyin.
+
+model_not_downloaded
+    all: Claude Opus 5 henüz bu bilgisayarda yok.
+        help: Önce modeli indirin.
+    on studio: Claude Opus 5, studio bilgisayarında henüz yok.
+        help: Önce modeli indirin.
+    on one without a name: Claude Opus 5 henüz o bilgisayarda yok.
+        help: Önce modeli indirin.
+
+model_paused
+    all: Neural Engine üzerindeki modeller şu zamana kadar duraklatıldı: 09:00.
+        help: Bu duraklama otomatik olarak sona erer.
+    without until: Neural Engine üzerindeki modeller duraklatıldı.
+        help: Bu duraklama otomatik olarak sona erer.
+
+model_resting
+    all: Claude Opus 5 art arda iki kez çöktü, bu yüzden kısa bir süre kullanılamıyor.
+        help: Modeli yeniden kullanabileceğiniz zaman: 09:00.
+    without model: Model art arda iki kez çöktü, bu yüzden kısa bir süre kullanılamıyor.
+        help: Modeli yeniden kullanabileceğiniz zaman: 09:00.
+    without until: Claude Opus 5 art arda iki kez çöktü, bu yüzden kısa bir süre kullanılamıyor.
+        help: Model on dakika sonra yeniden kullanılabilir.
+
+model_too_big
+    all: Claude Opus 5 için bu bilgisayarın belleği yetmiyor.
+        help: Daha küçük bir model seçin.
+    on studio: Claude Opus 5 için studio bilgisayarının belleği yetmiyor.
+        help: Daha küçük bir model seçin.
+    on one without a name: Claude Opus 5 için o bilgisayarın belleği yetmiyor.
+        help: Daha küçük bir model seçin.
+    memory graphics: Claude Opus 5 için ekran kartının belleği yetmiyor.
+        help: Daha küçük bir model seçin.
+    without memory: Claude Opus 5 için bellek yetmiyor.
+        help: Daha küçük bir model seçin.
+
+model_unknown
+    all: Yerel Yapay Zekâ Motoru, model.json adlı bir model tanımıyor.
+        help: Başka bir model seçin.
+
+models_folder_unusable
+    all: Modellerin klasörü kullanılamadığı için Yerel Yapay Zekâ Motoru başlayamıyor.
+        help: Sürücünün bağlı olduğunu ve kullanıcı hesabınızın klasörü değiştirebildiğini kontrol edin. Otomatik olarak yeniden denenecek.
+
+no_model_for_task
+    all: Bu bilgisayarda henüz arama sonuçlarını sıralayan bir model yok.
+        help: Önce bir model indirin.
+    on studio: studio bilgisayarında henüz arama sonuçlarını sıralayan bir model yok.
+        help: Önce bir model indirin.
+    on one without a name: O bilgisayarda henüz arama sonuçlarını sıralayan bir model yok.
+        help: Önce bir model indirin.
+    task search: Bu bilgisayarda henüz anlama göre arama yapan bir model yok.
+        help: Önce bir model indirin.
+
+no_room_for_model
+    all: Diskte Claude Opus 5 için yeterli yer yok.
+        help: Gereken yer: 5 MB, boş yer: 5 MB. Biraz yer açıp yeniden deneyin.
+    without free: Diskte Claude Opus 5 için yeterli yer yok.
+        help: Gereken yer: 5 MB. Biraz yer açıp yeniden deneyin.
+    without needed: Diskte Claude Opus 5 için yeterli yer yok.
+        help: Biraz yer açıp yeniden deneyin.
+
+no_usable_gpu
+    all: Bu bilgisayarda Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+    on studio: studio bilgisayarında Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+    on one without a name: O bilgisayarda Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+
+recordings_folder_unusable
+    all: Kayıtların klasörü kullanılamadığı için Yerel Yapay Zekâ Motoru başlayamıyor.
+        help: Kullanıcı hesabınızın CortexKit dosyalarını değiştirebildiğini ve diskin çalıştığını kontrol edin. Otomatik olarak yeniden denenecek.
+
+text_too_long
+    all: Bu metin, model için çok uzun.
+        help: Daha kısa bir metin kullanın.
+
+took_too_long
+    all: Yerel Yapay Zekâ Motoru zamanında yanıt vermedi.
+        help: Yeniden deneyin. Bilgisayarın işi daha azken daha hızlı yanıt verir.
+
+work_crashed
+    all: Model bunun üzerinde çalışırken çöktü.
+        help: Yeniden deneyin. Her seferinde olursa nedeni bu metin veya kayıttır.
+
+work_interrupted
+    all: Yerel Yapay Zekâ Motoru bu iş bitmeden yeniden başlatıldı.
+        help: İşi yeniden başlatın.
+

@@ -30,13 +30,17 @@ fn goes_on(language: Language) -> &'static str {
 
 #[test]
 fn only_what_is_recorded_as_waiting_says_that_it_goes_on_by_itself() {
+    let pages = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/pages");
     for language in Language::ALL {
-        for module in ["llm-runner", "thalamus-harness"] {
-            let page = Path::new(env!("CARGO_MANIFEST_DIR"))
-                .join("tests/pages")
-                .join(format!("{module}.{}.txt", language.tag()));
-            let page = fs::read_to_string(page).unwrap();
-            let mut waiting = Vec::new();
+        let end = format!(".{}.txt", language.tag());
+        let mut waiting = Vec::new();
+        for page in fs::read_dir(&pages).unwrap() {
+            let path = page.unwrap().path();
+            let name = path.file_name().unwrap().to_str().unwrap();
+            let Some(module) = name.strip_suffix(&end) else {
+                continue;
+            };
+            let page = fs::read_to_string(&path).unwrap();
             for cause in page.trim_end().split("\n\n") {
                 let (code, forms) = cause.split_once('\n').unwrap();
                 let waits = module == "llm-runner" && GOES_ON.contains(&code);
@@ -44,18 +48,17 @@ fn only_what_is_recorded_as_waiting_says_that_it_goes_on_by_itself() {
                     // What to do and the like stand deeper. They never promise it.
                     let is_sentence = !line.starts_with("        ");
                     let says = line.contains(goes_on(language));
-                    assert_eq!(says, waits && is_sentence, "{language:?} {code}: {line}");
+                    assert_eq!(
+                        says,
+                        waits && is_sentence,
+                        "{language:?} {module}/{code}: {line}"
+                    );
                 }
                 if waits {
-                    waiting.push(code);
+                    waiting.push(code.to_owned());
                 }
             }
-            let expected: &[&str] = if module == "llm-runner" {
-                &GOES_ON
-            } else {
-                &[]
-            };
-            assert_eq!(waiting, expected, "{language:?}");
         }
+        assert_eq!(waiting, GOES_ON, "{language:?}");
     }
 }

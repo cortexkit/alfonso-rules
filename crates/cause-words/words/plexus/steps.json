@@ -1,0 +1,19 @@
+{
+  "add_local_servers": "open_settings",
+  "bot_has_several_apps": "open_sign_ins",
+  "bot_has_several_owners": "open_permissions",
+  "bot_is_second": "open_sign_ins",
+  "forbidden_everywhere": "open_permissions",
+  "github_key_sign_in": "replace_key",
+  "keys_not_allowed": "open_permissions",
+  "local_programs_failed": "open_updates",
+  "newer_version_for_denial": "open_updates",
+  "newer_version_for_device": "open_updates",
+  "notices_stopped": "restart_module",
+  "repositories_unknown": "open_sign_ins",
+  "repositories_unreadable": "replace_key",
+  "service_changed_tools": "open_updates",
+  "sign_in_broken": "open_sign_ins",
+  "vault_too_old": "open_updates",
+  "watching_stopped": "restart_module"
+}

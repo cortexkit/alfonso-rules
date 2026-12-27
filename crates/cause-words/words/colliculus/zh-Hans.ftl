@@ -14,7 +14,7 @@ call_model_needs_app_update = 这个版本的应用无法使用所选的通话�
 call_model_needs_update = 通话已关闭，因为这个版本的 { -cortexkit } 无法使用所选的通话模型。
     .help = 请更新 { -cortexkit }，或选择默认的通话模型。
 call_model_not_ready = 所选的通话模型还没有准备好。
-    .help = 请稍后重试。
+    .help = 通常用不了一分钟。
 call_over = 这次通话已经结束。
 calls_full = 同时进行的通话和听写太多。
     .help = 请结束其中一个，然后重试。
@@ -81,6 +81,7 @@ model_list_unchecked = 目前无法检查模型列表是否仍然有效，因此
 model_list_withdrawn = 为了保护你，模型列表已被撤回，不再使用。
     .help = 请更新“{ -model-catalog }”。
 no_model_available = 目前没有可以处理它的模型。
+    .help = 请稍后重试，或选择另一个模型。
 no_words_found = 录音中没有找到说话内容。
     .help = 请离麦克风近一些说话，然后重试。
 not_allowed_here = 这个应用没有权限这样做。
@@ -89,7 +90,7 @@ provider_answer_unusable = { $company ->
         [missing] 提供商没有发来可用的结果。
        *[other] { $company } 没有发来可用的结果。
     }
-    .help = 请重试，或选择另一个模型。
+    .help = 这可能已经产生费用。你可以选择另一个模型。
 provider_credit_used_up = { $company ->
         [missing] 提供商那里的账户余额已用完，或有一笔付款失败。
        *[other] { $company } 那里的账户余额已用完，或有一笔付款失败。
@@ -109,6 +110,7 @@ provider_too_slow = { $company ->
         [missing] 提供商用时太长，因此已停止。
        *[other] { $company } 用时太长，因此已停止。
     }
+    .help = 这可能已经产生费用。
 provider_unavailable = { $company ->
         [missing] 提供商连接不上，或目前出了问题。
        *[other] { $company } 连接不上，或目前出了问题。
@@ -135,8 +137,8 @@ result_gone = 这个结果已不再保留。
 routing_unavailable = “{ -ai-model-routing }”没有回应，因此未能选择模型。
     .help = 请稍后重试。
 speech_model_missing = { $model ->
-        [missing] 电脑上已没有所选的语音模型。
-       *[other] 电脑上已没有语音模型 { $model }。
+        [missing] 电脑上已没有把语音消息转成文字的模型。
+       *[other] 电脑上已没有 { $model }，它是把语音消息转成文字的模型。
     }
     .help = 请重新下载，或选择另一个。
 spending_approval_open = 这会超出你的一项支出限额，正在等待你的批准。
@@ -149,6 +151,7 @@ spending_limit_reached = 你的一项支出限额已用完。
 spending_not_checked = 未能检查你的支出限额。
     .help = 请稍后重试。
 spending_refused = “{ -spending-tracker }”没有允许这个请求。
+    .help = 请检查你的支出限额。
 spending_total_unknown = 目前不知道你的其他电脑支出了多少，因此无法检查你的限额。
     .help = 请在你的其他电脑连接后重试。
 starting = “{ -voice-and-media }”正在启动。

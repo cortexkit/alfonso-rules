@@ -22,11 +22,11 @@ claude_ending = A Claude sign-in ends soon.
 # A recovery key opens the vault when its own key is lost.
 earlier_recovery_key = An earlier recovery key is in use again.
     .help = Check which recovery key opens this vault. A newer one may no longer work.
-empty_vault_key_missing = The key for this empty vault is missing.
-    .help = Start again with a new vault.
+empty_vault_key_missing = This vault’s key is missing.
+    .help = You haven’t saved anything in this vault. Start again with a new vault.
     .command = ck auth bootstrap --replace-empty
 grant_revocations_pending = The { -credential-vault } is checking permissions that were revoked while it was off.
-    .help = New permissions have to wait. If this continues, let CortexKit check itself.
+    .help = Some permissions already given have to wait. If this continues, let CortexKit check itself.
     .command = ck doctor
 key_file_missing = The vault’s key file is missing or doesn’t open this vault.
     .help = Put the original key file back.

@@ -28,7 +28,7 @@ call_model_needs_update
 
 call_model_not_ready
     all: El modelo de llamadas elegido aún no está listo.
-        help: Vuelve a intentarlo en un momento.
+        help: Suele tardar menos de un minuto.
 
 call_over
     all: Esta llamada ya ha terminado.
@@ -128,6 +128,7 @@ model_list_withdrawn
 
 no_model_available
     all: Ningún modelo puede encargarse de esto en este momento.
+        help: Vuelve a intentarlo más tarde o elige otro modelo.
 
 no_words_found
     all: No se oye ninguna palabra en la grabación.
@@ -141,11 +142,11 @@ out_of_time
 
 provider_answer_unusable
     all: Z.AI no envió ningún resultado útil.
-        help: Vuelve a intentarlo o elige otro modelo.
+        help: Es posible que haya tenido un coste. Puedes elegir otro modelo.
     provider without a name: Newer Than This no envió ningún resultado útil.
-        help: Vuelve a intentarlo o elige otro modelo.
+        help: Es posible que haya tenido un coste. Puedes elegir otro modelo.
     without provider: El proveedor no envió ningún resultado útil.
-        help: Vuelve a intentarlo o elige otro modelo.
+        help: Es posible que haya tenido un coste. Puedes elegir otro modelo.
 
 provider_credit_used_up
     all: A la cuenta de Z.AI no le queda saldo o falló un pago.
@@ -173,8 +174,11 @@ provider_refused
 
 provider_too_slow
     all: Z.AI tardó demasiado, así que esto se detuvo.
+        help: Es posible que haya tenido un coste.
     provider without a name: Newer Than This tardó demasiado, así que esto se detuvo.
+        help: Es posible que haya tenido un coste.
     without provider: El proveedor tardó demasiado, así que esto se detuvo.
+        help: Es posible que haya tenido un coste.
 
 provider_unavailable
     all: No se puede conectar con Z.AI o tiene un problema en este momento.
@@ -220,9 +224,9 @@ routing_unavailable
         help: Vuelve a intentarlo en un momento.
 
 speech_model_missing
-    all: El modelo de voz Claude Opus 5 ya no está instalado.
+    all: Claude Opus 5, el modelo que convierte los mensajes de voz en texto, ya no está instalado.
         help: Vuelve a descargarlo o elige otro.
-    without model: El modelo de voz elegido ya no está instalado.
+    without model: El modelo que convierte los mensajes de voz en texto ya no está instalado.
         help: Vuelve a descargarlo o elige otro.
 
 spending_approval_open
@@ -241,6 +245,7 @@ spending_not_checked
 
 spending_refused
     all: «Control de gastos» no lo permitió.
+        help: Revisa tus límites de gasto.
 
 spending_total_unknown
     all: En este momento no se sabe cuánto han gastado tus otros equipos, así que no se puede comprobar tu límite.

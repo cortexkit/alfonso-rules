@@ -16,7 +16,7 @@ call_model_needs_app_update = This version of the app can’t use the chosen cal
 call_model_needs_update = Calls are off, because this version of { -cortexkit } can’t use the chosen call model.
     .help = Update { -cortexkit }, or choose the default call model.
 call_model_not_ready = The chosen call model isn’t ready yet.
-    .help = Try again in a moment.
+    .help = This usually takes less than a minute.
 call_over = This call has already ended.
 calls_full = Too many calls and dictations are running at the same time.
     .help = End one of them, then try again.
@@ -85,6 +85,7 @@ model_list_unchecked = It can’t be checked at the moment whether the list of m
 model_list_withdrawn = The list of models was withdrawn to protect you, so it isn’t used any more.
     .help = Update { -model-catalog }.
 no_model_available = No model can take this at the moment.
+    .help = Try again later, or choose another model.
 no_words_found = No words were found in the recording.
     .help = Speak closer to the microphone, then try again.
 not_allowed_here = This app isn’t allowed to do this.
@@ -93,7 +94,7 @@ provider_answer_unusable = { $company ->
         [missing] The provider didn’t send a usable result.
        *[other] { $company } didn’t send a usable result.
     }
-    .help = Try again, or choose another model.
+    .help = It may have cost something. You can choose another model.
 provider_credit_used_up = { $company ->
         [missing] The account at the provider has no credit left, or a payment failed.
        *[other] The account at { $company } has no credit left, or a payment failed.
@@ -113,6 +114,7 @@ provider_too_slow = { $company ->
         [missing] The provider took too long, so this was stopped.
        *[other] { $company } took too long, so this was stopped.
     }
+    .help = It may have cost something.
 provider_unavailable = { $company ->
         [missing] The provider can’t be reached, or has a fault at the moment.
        *[other] { $company } can’t be reached, or has a fault at the moment.
@@ -140,8 +142,8 @@ result_gone = This result isn’t kept any more.
 routing_unavailable = { -ai-model-routing } doesn’t answer, so no model could be chosen.
     .help = Try again in a moment.
 speech_model_missing = { $model ->
-        [missing] The chosen speech model isn’t installed any more.
-       *[other] The speech model { $model } isn’t installed any more.
+        [missing] The model that turns voice messages into text isn’t installed any more.
+       *[other] { $model }, the model that turns voice messages into text, isn’t installed any more.
     }
     .help = Download it again, or choose another one.
 spending_approval_open = This goes over one of your spending limits and waits for your approval.
@@ -154,6 +156,7 @@ spending_limit_reached = One of your spending limits is reached.
 spending_not_checked = Your spending limits couldn’t be checked.
     .help = Try again in a moment.
 spending_refused = { -spending-tracker } didn’t allow this.
+    .help = Check your spending limits.
 spending_total_unknown = It isn’t known at the moment what your other computers have spent, so your limit can’t be checked.
     .help = Try again when your other computers are connected.
 starting = { -voice-and-media } is starting.

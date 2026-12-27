@@ -8,7 +8,7 @@ address_not_allowed = The address for { $provider } in the settings can’t be u
 answer_not_understood = { $company } answered in a way that this version of { -usage-limits } can’t read.
     .help = Update { -usage-limits }.
 # A fault of ours. Nothing to do.
-internal_fault = { -usage-limits } couldn’t read this account. It tries again by itself.
+internal_fault = { -usage-limits } couldn’t read this account. It’s tried again by itself.
 key_lacks_right = This key for { $provider } isn’t allowed to read limits.
     .help = Give it that right at { $provider }, or save another key.
 key_refused = { $company } doesn’t accept this key.

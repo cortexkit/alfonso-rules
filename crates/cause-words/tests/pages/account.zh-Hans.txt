@@ -136,7 +136,7 @@ pair_request_held
 
 rate_limited
     all: 账户服务收到的请求过多。
-        help: 请稍等一会儿，再查看这个请求。它可能已经成功。
+        help: 请稍等一会儿再继续。
 
 signin_context_required
     all: 这次登录已经太旧，或不能用来添加电脑。

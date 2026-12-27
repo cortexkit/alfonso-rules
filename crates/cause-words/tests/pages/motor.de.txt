@@ -7,12 +7,11 @@ account_unavailable
         help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.
 
 build_service_unavailable
-    all: Der Build-Dienst ist nicht verfügbar. Neue Builds können nicht starten.
-        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht weiter, dein Konto zu prüfen. Diese Prüfung stoppt keine Builds, die schon laufen.
+    all: Der Build-Dienst ist nicht verfügbar, deshalb konnte dein Konto nicht geprüft werden. Die fehlgeschlagene Prüfung stoppt keine Builds, die schon laufen.
+        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.
 
 checking_sign_in
-    all: „Remote-Builds“ prüft gerade deine Anmeldung.
-        help: Diese Prüfung stoppt keine Builds, die schon laufen.
+    all: „Remote-Builds“ prüft gerade deine Anmeldung. Diese Prüfung stoppt keine Builds, die schon laufen.
 
 clock_behind
     all: Neue Builds können nicht starten, weil die Uhr dieses Computers nachgeht.
@@ -24,7 +23,9 @@ clock_behind
 
 job_records_kept
     all: „Remote-Builds“ hat einen neuen Build-Verlauf begonnen, weil die Hauptdatei fehlte.
-        help: Die übrigen Dateien liegen in dem Ordner, der im Bericht steht. Behalte sie, wenn du die früheren Einträge brauchst.
+        help: Die übrigen Dateien liegen im Ordner model.json im Datenordner von „Remote-Builds“. Behalte sie, wenn du die früheren Einträge brauchst.
+    without folder: „Remote-Builds“ hat einen neuen Build-Verlauf begonnen, weil die Hauptdatei fehlte.
+        help: Die übrigen Dateien liegen in einem eigenen Ordner im Datenordner von „Remote-Builds“. Behalte sie, wenn du die früheren Einträge brauchst.
 
 job_store_missing
     all: Die Hauptdatei des Build-Verlaufs fehlt.
@@ -41,7 +42,8 @@ job_store_not_created
 
 job_store_unreadable
     all: „Remote-Builds“ kann nicht starten, weil sich der Build-Verlauf nicht lesen lässt.
-        help: Behalte die Dateien und schick dem Support einen Diagnosebericht.
+        help: Behalte die Dateien. Erstell einen bereinigten Diagnosebericht und sieh ihn durch, bevor du ihn weitergibst.
+        command: ck doctor --issue
 
 low_disk_space
     all: Auf diesem Computer sind für Build-Dateien nur noch 5 MB frei. Große Uploads schlagen vielleicht fehl.
@@ -68,6 +70,13 @@ update_required
         help: Aktualisiere „Remote-Builds“.
 
 vault_locked
-    all: Solange der Tresor gesperrt ist, können keine neuen Builds starten.
-        help: Entsperre den Tresor.
+    all: Neue Builds können nicht starten, weil der Tresor den Kontoschlüssel nicht öffnen kann.
+        help: Sieh dir auf diesem Computer den Zustand des Tresors an.
+        command: ck auth status
+    on studio: Neue Builds können nicht starten, weil der Tresor den Kontoschlüssel nicht öffnen kann.
+        help: Sieh dir auf studio den Zustand des Tresors an.
+        command: ck auth status
+    on one without a name: Neue Builds können nicht starten, weil der Tresor den Kontoschlüssel nicht öffnen kann.
+        help: Sieh dir auf dem Computer den Zustand des Tresors an.
+        command: ck auth status
 

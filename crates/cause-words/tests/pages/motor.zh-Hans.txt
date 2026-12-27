@@ -7,12 +7,11 @@ account_unavailable
         help: 请检查网络连接。“远程构建”会继续尝试。
 
 build_service_unavailable
-    all: 构建服务不可用，无法开始新的构建。
-        help: 请检查网络连接。“远程构建”会继续尝试检查你的账户。这项检查不会停止已在运行的构建。
+    all: 构建服务不可用，因此未能检查你的账户。检查失败不会停止已在运行的构建。
+        help: 请检查网络连接。“远程构建”会继续尝试。
 
 checking_sign_in
-    all: “远程构建”正在检查你的登录。
-        help: 这项检查不会停止已在运行的构建。
+    all: “远程构建”正在检查你的登录。这项检查不会停止已在运行的构建。
 
 clock_behind
     all: 这台电脑的时钟慢了，因此无法开始新的构建。
@@ -24,7 +23,9 @@ clock_behind
 
 job_records_kept
     all: 由于主文件缺失，“远程构建”已开始一份新的构建历史记录。
-        help: 其余文件在报告所示的文件夹中。如果你需要以前的记录，请保留它们。
+        help: 其余文件在“远程构建”数据文件夹内的 model.json 文件夹中。如果你需要以前的记录，请保留它们。
+    without folder: 由于主文件缺失，“远程构建”已开始一份新的构建历史记录。
+        help: 其余文件在“远程构建”数据文件夹内的一个单独文件夹中。如果你需要以前的记录，请保留它们。
 
 job_store_missing
     all: 构建历史记录的主文件缺失。
@@ -41,7 +42,8 @@ job_store_not_created
 
 job_store_unreadable
     all: “远程构建”读不出构建历史记录，因此无法启动。
-        help: 请保留这些文件，并向支持团队发送一份诊断报告。
+        help: 请保留这些文件。请生成一份去除敏感信息的诊断报告，分享之前先看一遍。
+        command: ck doctor --issue
 
 low_disk_space
     all: 这台电脑上只剩 5 MB 可用于构建文件。较大的上传可能会失败。
@@ -68,6 +70,13 @@ update_required
         help: 请更新“远程构建”。
 
 vault_locked
-    all: 保险库锁定时，无法开始新的构建。
-        help: 请解锁保险库。
+    all: 保险库打不开账户密钥，因此无法开始新的构建。
+        help: 请在这台电脑上查看保险库的状态。
+        command: ck auth status
+    on studio: 保险库打不开账户密钥，因此无法开始新的构建。
+        help: 请在 studio 上查看保险库的状态。
+        command: ck auth status
+    on one without a name: 保险库打不开账户密钥，因此无法开始新的构建。
+        help: 请在那台电脑上查看保险库的状态。
+        command: ck auth status
 

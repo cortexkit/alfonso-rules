@@ -28,7 +28,7 @@ call_model_needs_update
 
 call_model_not_ready
     all: Seçilen arama modeli henüz hazır değil.
-        help: Biraz sonra yeniden deneyin.
+        help: Bu genellikle bir dakikadan kısa sürer.
 
 call_over
     all: Bu arama sona ermiş.
@@ -128,6 +128,7 @@ model_list_withdrawn
 
 no_model_available
     all: Şu anda bunu yapabilecek bir model yok.
+        help: Daha sonra yeniden deneyin veya başka bir model seçin.
 
 no_words_found
     all: Kayıtta konuşma bulunamadı.
@@ -141,11 +142,11 @@ out_of_time
 
 provider_answer_unusable
     all: Z.AI işe yarar bir sonuç göndermedi.
-        help: Yeniden deneyin veya başka bir model seçin.
+        help: Bunun için ücret alınmış olabilir. Başka bir model seçebilirsiniz.
     provider without a name: Newer Than This işe yarar bir sonuç göndermedi.
-        help: Yeniden deneyin veya başka bir model seçin.
+        help: Bunun için ücret alınmış olabilir. Başka bir model seçebilirsiniz.
     without provider: Sağlayıcı işe yarar bir sonuç göndermedi.
-        help: Yeniden deneyin veya başka bir model seçin.
+        help: Bunun için ücret alınmış olabilir. Başka bir model seçebilirsiniz.
 
 provider_credit_used_up
     all: Z.AI hesabında kredi kalmadı veya bir ödeme başarısız oldu.
@@ -173,8 +174,11 @@ provider_refused
 
 provider_too_slow
     all: Z.AI çok geç kaldığı için bu iş durduruldu.
+        help: Bunun için ücret alınmış olabilir.
     provider without a name: Newer Than This çok geç kaldığı için bu iş durduruldu.
+        help: Bunun için ücret alınmış olabilir.
     without provider: Sağlayıcı çok geç kaldığı için bu iş durduruldu.
+        help: Bunun için ücret alınmış olabilir.
 
 provider_unavailable
     all: Z.AI hizmetine ulaşılamıyor veya hizmet şu anda sorun yaşıyor.
@@ -220,9 +224,9 @@ routing_unavailable
         help: Biraz sonra yeniden deneyin.
 
 speech_model_missing
-    all: Claude Opus 5 konuşma modeli artık yüklü değil.
+    all: Sesli mesajları metne dönüştüren Claude Opus 5 modeli artık yüklü değil.
         help: Modeli yeniden indirin veya başka birini seçin.
-    without model: Seçilen konuşma modeli artık yüklü değil.
+    without model: Sesli mesajları metne dönüştüren model artık yüklü değil.
         help: Modeli yeniden indirin veya başka birini seçin.
 
 spending_approval_open
@@ -241,6 +245,7 @@ spending_not_checked
 
 spending_refused
     all: Harcama Takibi buna izin vermedi.
+        help: Harcama sınırlarınızı kontrol edin.
 
 spending_total_unknown
     all: Diğer bilgisayarlarınızın ne kadar harcadığı şu anda bilinmiyor, bu yüzden sınırınız kontrol edilemiyor.

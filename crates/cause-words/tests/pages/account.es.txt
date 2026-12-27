@@ -136,7 +136,7 @@ pair_request_held
 
 rate_limited
     all: El servicio de cuentas está recibiendo demasiadas solicitudes.
-        help: Espera un poco y revisa la solicitud. Es posible que haya llegado de todos modos.
+        help: Espera un poco antes de continuar.
 
 signin_context_required
     all: Esta sesión es demasiado antigua o no sirve para añadir un equipo.

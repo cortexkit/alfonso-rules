@@ -136,7 +136,7 @@ pair_request_held
 
 rate_limited
     all: Der Kontodienst bekommt gerade zu viele Anfragen.
-        help: Warte etwas und sieh dir dann die Anfrage an. Vielleicht ist sie trotzdem angekommen.
+        help: Warte etwas, bevor du weitermachst.
 
 signin_context_required
     all: Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.

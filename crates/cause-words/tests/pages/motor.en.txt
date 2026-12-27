@@ -7,12 +7,11 @@ account_unavailable
         help: Check the network connection. Remote Builds will keep trying.
 
 build_service_unavailable
-    all: The build service is unavailable. New builds can’t start.
-        help: Check the network connection. Remote Builds will keep trying to check your account. This check doesn’t stop builds that are already running.
+    all: The build service is unavailable, so your account couldn’t be checked. The failed check doesn’t stop builds that are already running.
+        help: Check the network connection. Remote Builds will keep trying.
 
 checking_sign_in
-    all: Remote Builds is checking your sign-in.
-        help: This check doesn’t stop builds that are already running.
+    all: Remote Builds is checking your sign-in. This check doesn’t stop builds that are already running.
 
 clock_behind
     all: New builds can’t start because this computer’s clock is behind.
@@ -24,7 +23,9 @@ clock_behind
 
 job_records_kept
     all: Remote Builds started a new build history because the main file was missing.
-        help: The remaining files are in the folder shown in the report. Keep them if you need the earlier records.
+        help: The remaining files are in the folder model.json in the data folder of Remote Builds. Keep them if you need the earlier records.
+    without folder: Remote Builds started a new build history because the main file was missing.
+        help: The remaining files are in a separate folder in the data folder of Remote Builds. Keep them if you need the earlier records.
 
 job_store_missing
     all: The main file of the build history is missing.
@@ -41,7 +42,8 @@ job_store_not_created
 
 job_store_unreadable
     all: Remote Builds can’t start because it can’t read the build history.
-        help: Keep the files and send a diagnostic report to support.
+        help: Keep the files. Prepare a cleaned-up report and review it before sharing it.
+        command: ck doctor --issue
 
 low_disk_space
     all: Only 5 MB is available for build files on this computer. Large uploads may fail.
@@ -68,6 +70,13 @@ update_required
         help: Update Remote Builds.
 
 vault_locked
-    all: New builds can’t start while the vault is locked.
-        help: Unlock the vault.
+    all: New builds can’t start because the vault can’t open the account key.
+        help: Check the vault’s status on this computer.
+        command: ck auth status
+    on studio: New builds can’t start because the vault can’t open the account key.
+        help: Check the vault’s status on studio.
+        command: ck auth status
+    on one without a name: New builds can’t start because the vault can’t open the account key.
+        help: Check the vault’s status on that computer.
+        command: ck auth status
 

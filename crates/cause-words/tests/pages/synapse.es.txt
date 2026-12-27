@@ -1,0 +1,203 @@
+busy
+    all: «Motor de IA local» tiene demasiado que hacer en este momento.
+        help: Vuelve a intentarlo en un momento.
+
+could_not_start
+    all: «Motor de IA local» no puede iniciarse.
+        help: Se volverá a intentar automáticamente. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+data_from_newer_version
+    all: Una versión más reciente de «Motor de IA local» ya ha modificado sus datos, así que esta no puede iniciarse.
+        help: Actualiza CortexKit.
+
+data_in_use
+    all: «Motor de IA local» no puede iniciarse porque otro programa está usando sus datos.
+        help: Se volverá a intentar automáticamente. Si sigue así, reinicia el equipo.
+
+data_replaced
+    all: La base de datos de «Motor de IA local» estaba dañada y se ha reemplazado.
+        help: No tienes que hacer nada: tus modelos descargados se han vuelto a encontrar. Si vuelve a pasar, haz que revisen el disco.
+
+data_unusable
+    all: «Motor de IA local» no puede iniciarse porque no se puede usar su base de datos.
+        help: Comprueba que tu cuenta de usuario pueda modificar los archivos de CortexKit y que el disco funcione. Se volverá a intentar automáticamente.
+
+disk_full
+    all: «Motor de IA local» no puede iniciarse porque el disco está lleno.
+        help: Libera espacio. Después se iniciará automáticamente.
+
+download_certificate_refused
+    all: Este equipo no confía en el certificado que recibió al intentar descargar Claude Opus 5.
+        help: Puede deberse a la red de una empresa. Pregúntale a quien administra tu red o descarga el modelo en otra.
+    on studio: studio no confía en el certificado que recibió al intentar descargar Claude Opus 5.
+        help: Puede deberse a la red de una empresa. Pregúntale a quien administra tu red o descarga el modelo en otra.
+    on one without a name: Ese equipo no confía en el certificado que recibió al intentar descargar Claude Opus 5.
+        help: Puede deberse a la red de una empresa. Pregúntale a quien administra tu red o descarga el modelo en otra.
+
+download_damaged
+    all: Un archivo de Claude Opus 5 llegó dañado y se eliminó.
+        help: Vuelve a iniciar la descarga. Lo que llegó completo se conserva.
+
+download_interrupted
+    all: La descarga de Claude Opus 5 se interrumpió porque «Motor de IA local» se reinició.
+        help: Vuelve a iniciarla. Continuará donde se quedó.
+
+download_lost_connection
+    all: La descarga de Claude Opus 5 se detuvo porque la conexión a internet fallaba una y otra vez.
+        help: Vuelve a iniciarla cuando la conexión sea mejor. Continuará donde se quedó.
+
+download_refused
+    all: El sitio que ofrece Claude Opus 5 rechazó la descarga (model.json).
+        help: Vuelve a intentarlo más tarde. Continuará donde se quedó.
+    without status: El sitio que ofrece Claude Opus 5 rechazó la descarga.
+        help: Vuelve a intentarlo más tarde. Continuará donde se quedó.
+
+engine_part_missing
+    all: En este equipo falta una parte de «Motor de IA local», así que algunos modelos, o todos, no pueden funcionar.
+        help: Deja que CortexKit instale la parte que falta.
+        command: ck setup synapse
+    on studio: En studio falta una parte de «Motor de IA local», así que algunos modelos, o todos, no pueden funcionar.
+        help: Deja que CortexKit instale la parte que falta.
+        command: ck setup synapse
+    on one without a name: En ese equipo falta una parte de «Motor de IA local», así que algunos modelos, o todos, no pueden funcionar.
+        help: Deja que CortexKit instale la parte que falta.
+        command: ck setup synapse
+
+gpu_check_failed
+    all: El controlador gráfico no respondió, así que «Motor de IA local» no puede usar la tarjeta gráfica.
+        help: Reinicia el equipo. Si vuelve a pasar, actualiza el controlador gráfico.
+
+gpu_driver_old
+    all: El controlador de NVIDIA es demasiado antiguo para «Motor de IA local».
+        help: Actualízalo a la versión model.json o a una más reciente.
+
+gpu_restart_needed
+    all: El controlador de NVIDIA se actualizó, pero el equipo no se ha reiniciado desde entonces.
+        help: Reinicia el equipo.
+
+memory_full
+    all: En este equipo no queda memoria para Claude Opus 5 en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+    on studio: En studio no queda memoria para Claude Opus 5 en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+    on one without a name: En ese equipo no queda memoria para Claude Opus 5 en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+    memory graphics: En la tarjeta gráfica no hay sitio para Claude Opus 5 en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+    without memory: No queda memoria para Claude Opus 5 en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+    without model: En este equipo no queda memoria para el modelo en este momento.
+        help: Cierra un programa que use mucha memoria, como un juego, y vuelve a intentarlo.
+
+model_check_failed
+    all: Claude Opus 5 dio resultados incorrectos en una prueba en este equipo, así que aquí no se usa.
+        help: Quita el modelo y vuelve a descargarlo. Si eso no ayuda, elige otro.
+    on studio: Claude Opus 5 dio resultados incorrectos en una prueba en studio, así que allí no se usa.
+        help: Quita el modelo y vuelve a descargarlo. Si eso no ayuda, elige otro.
+    on one without a name: Claude Opus 5 dio resultados incorrectos en una prueba en ese equipo, así que allí no se usa.
+        help: Quita el modelo y vuelve a descargarlo. Si eso no ayuda, elige otro.
+
+model_downloading
+    all: Claude Opus 5 aún se está descargando.
+
+model_getting_ready
+    all: Claude Opus 5 aún se está preparando.
+        help: Tardará aproximadamente 1:30 más. Después, vuelve a intentarlo.
+    without left: Claude Opus 5 aún se está preparando.
+        help: Vuelve a intentarlo en un momento.
+    without model: El modelo aún se está preparando.
+        help: Tardará aproximadamente 1:30 más. Después, vuelve a intentarlo.
+
+model_in_use
+    all: Claude Opus 5 se está usando en este momento.
+        help: Vuelve a intentarlo cuando termine el trabajo con el modelo.
+
+model_not_downloaded
+    all: Claude Opus 5 aún no está en este equipo.
+        help: Descarga primero el modelo.
+    on studio: Claude Opus 5 aún no está en studio.
+        help: Descarga primero el modelo.
+    on one without a name: Claude Opus 5 aún no está en ese equipo.
+        help: Descarga primero el modelo.
+
+model_paused
+    all: Los modelos del Neural Engine están en pausa hasta este momento: 09:00.
+        help: La pausa terminará automáticamente.
+    without until: Los modelos del Neural Engine están en pausa.
+        help: La pausa terminará automáticamente.
+
+model_resting
+    all: Claude Opus 5 falló dos veces seguidas y ahora está en pausa.
+        help: Podrás volver a usarlo a partir de este momento: 09:00.
+    without model: El modelo falló dos veces seguidas y ahora está en pausa.
+        help: Podrás volver a usarlo a partir de este momento: 09:00.
+    without until: Claude Opus 5 falló dos veces seguidas y ahora está en pausa.
+        help: Podrás volver a usarlo después de diez minutos.
+
+model_too_big
+    all: Claude Opus 5 necesita más memoria de la que tiene este equipo.
+        help: Elige un modelo más pequeño.
+    on studio: Claude Opus 5 necesita más memoria de la que tiene studio.
+        help: Elige un modelo más pequeño.
+    on one without a name: Claude Opus 5 necesita más memoria de la que tiene ese equipo.
+        help: Elige un modelo más pequeño.
+    memory graphics: Claude Opus 5 necesita más memoria de la que tiene la tarjeta gráfica.
+        help: Elige un modelo más pequeño.
+    without memory: Claude Opus 5 necesita más memoria de la que hay.
+        help: Elige un modelo más pequeño.
+
+model_unknown
+    all: «Motor de IA local» no conoce ningún modelo llamado model.json.
+        help: Elige otro.
+
+models_folder_unusable
+    all: «Motor de IA local» no puede iniciarse porque no se puede usar la carpeta de sus modelos.
+        help: Comprueba que la unidad esté conectada y que tu cuenta de usuario pueda modificar la carpeta. Se volverá a intentar automáticamente.
+
+no_model_for_task
+    all: En este equipo aún no hay ningún modelo que ordene los resultados de búsqueda.
+        help: Descarga uno primero.
+    on studio: En studio aún no hay ningún modelo que ordene los resultados de búsqueda.
+        help: Descarga uno primero.
+    on one without a name: En ese equipo aún no hay ningún modelo que ordene los resultados de búsqueda.
+        help: Descarga uno primero.
+    task search: En este equipo aún no hay ningún modelo para buscar por significado.
+        help: Descarga uno primero.
+
+no_room_for_model
+    all: No hay suficiente espacio en el disco para Claude Opus 5.
+        help: Hacen falta 5 MB y quedan 5 MB. Libera espacio y vuelve a intentarlo.
+    without free: No hay suficiente espacio en el disco para Claude Opus 5.
+        help: Hacen falta 5 MB. Libera espacio y vuelve a intentarlo.
+    without needed: No hay suficiente espacio en el disco para Claude Opus 5.
+        help: Libera espacio y vuelve a intentarlo.
+
+no_usable_gpu
+    all: Este equipo no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+    on studio: studio no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+    on one without a name: Ese equipo no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+
+recordings_folder_unusable
+    all: «Motor de IA local» no puede iniciarse porque no se puede usar su carpeta de grabaciones.
+        help: Comprueba que tu cuenta de usuario pueda modificar los archivos de CortexKit y que el disco funcione. Se volverá a intentar automáticamente.
+
+text_too_long
+    all: Este texto es demasiado largo para el modelo.
+        help: Usa uno más corto.
+
+took_too_long
+    all: «Motor de IA local» no respondió a tiempo.
+        help: Vuelve a intentarlo. Va más rápido cuando el equipo tiene menos que hacer.
+
+work_crashed
+    all: El modelo falló mientras trabajaba en esto.
+        help: Vuelve a intentarlo. Si falla siempre, la causa es este texto o esta grabación.
+
+work_interrupted
+    all: «Motor de IA local» se reinició antes de que esto terminara.
+        help: Vuelve a iniciarlo.
+

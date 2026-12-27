@@ -7,12 +7,11 @@ account_unavailable
         help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.
 
 build_service_unavailable
-    all: Le service de compilation n’est pas disponible. Aucune nouvelle compilation ne peut démarrer.
-        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer de vérifier votre compte. Cette vérification n’arrête pas les compilations déjà en cours.
+    all: Le service de compilation n’est pas disponible, donc votre compte n’a pas pu être vérifié. L’échec de cette vérification n’arrête pas les compilations déjà en cours.
+        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.
 
 checking_sign_in
-    all: « Compilations à distance » vérifie votre session.
-        help: Cette vérification n’arrête pas les compilations déjà en cours.
+    all: « Compilations à distance » vérifie votre session. Cette vérification n’arrête pas les compilations déjà en cours.
 
 clock_behind
     all: Aucune nouvelle compilation ne peut démarrer, car l’horloge de cet ordinateur retarde.
@@ -24,7 +23,9 @@ clock_behind
 
 job_records_kept
     all: « Compilations à distance » a commencé un nouvel historique des compilations, car le fichier principal manquait.
-        help: Les autres fichiers sont dans le dossier indiqué dans le rapport. Gardez-les si vous avez besoin des anciennes données.
+        help: Les autres fichiers sont dans le dossier model.json, à l’intérieur du dossier de données de « Compilations à distance ». Gardez-les si vous avez besoin des anciennes données.
+    without folder: « Compilations à distance » a commencé un nouvel historique des compilations, car le fichier principal manquait.
+        help: Les autres fichiers sont dans un dossier à part, à l’intérieur du dossier de données de « Compilations à distance ». Gardez-les si vous avez besoin des anciennes données.
 
 job_store_missing
     all: Le fichier principal de l’historique des compilations est introuvable.
@@ -41,7 +42,8 @@ job_store_not_created
 
 job_store_unreadable
     all: « Compilations à distance » ne peut pas démarrer, car son historique des compilations est illisible.
-        help: Gardez les fichiers et envoyez un rapport de diagnostic à l’assistance.
+        help: Gardez les fichiers. Préparez un rapport de diagnostic sans données sensibles et relisez-le avant de le partager.
+        command: ck doctor --issue
 
 low_disk_space
     all: Il ne reste que 5 MB pour les fichiers de compilation sur cet ordinateur. Les envois volumineux risquent d’échouer.
@@ -68,6 +70,13 @@ update_required
         help: Mettez « Compilations à distance » à jour.
 
 vault_locked
-    all: Aucune nouvelle compilation ne peut démarrer tant que le coffre est verrouillé.
-        help: Déverrouillez le coffre.
+    all: Aucune nouvelle compilation ne peut démarrer, car le coffre n’arrive pas à ouvrir la clé du compte.
+        help: Regardez l’état du coffre sur cet ordinateur.
+        command: ck auth status
+    on studio: Aucune nouvelle compilation ne peut démarrer, car le coffre n’arrive pas à ouvrir la clé du compte.
+        help: Regardez l’état du coffre sur studio.
+        command: ck auth status
+    on one without a name: Aucune nouvelle compilation ne peut démarrer, car le coffre n’arrive pas à ouvrir la clé du compte.
+        help: Regardez l’état du coffre sur l’ordinateur.
+        command: ck auth status
 

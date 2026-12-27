@@ -7,7 +7,7 @@ catalog_installing
         help: If this lasts for more than 15 minutes, restart Model Catalog.
 
 catalog_problem
-    all: Model Catalog found a problem with its catalog. It goes on checking by itself.
+    all: Model Catalog found a problem with its catalog. It keeps checking by itself.
         help: If this lasts, restart Model Catalog.
 
 catalog_rechecking
@@ -84,7 +84,7 @@ data_wont_open
 
 disk_full
     all: The disk is too full for new models and prices.
-        help: Make some room. Model Catalog then goes on by itself.
+        help: Make some room. It’s then tried again by itself.
 
 disk_full_closed
     all: The disk is full, so Model Catalog can’t start and offers no models.
@@ -107,6 +107,17 @@ own_entries_not_backed_up
 proxy_unreachable
     all: Model Catalog can’t get through this network’s proxy.
         help: Check the proxy address in the settings. On a company network, your IT department can help.
+
+restore_needs_update
+    all: The data from the backup comes from a newer Model Catalog, so this one can’t use it. Your previous data is put back.
+        help: Install the newest version, then try the restore again.
+
+restore_not_confirmed
+    all: Model Catalog has taken over the data from the backup but can’t finish the restore. It keeps trying by itself.
+        help: Check that your account may change the files of Model Catalog.
+
+restore_unreadable
+    all: Model Catalog can’t use the data from the backup. Your previous data is put back.
 
 server_answer_unusable
     all: Model Catalog gets no usable answer from its server. It keeps trying by itself.

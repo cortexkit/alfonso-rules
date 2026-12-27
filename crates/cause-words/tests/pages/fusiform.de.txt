@@ -84,7 +84,7 @@ data_wont_open
 
 disk_full
     all: Für neue Modelle und Preise ist zu wenig Speicherplatz frei.
-        help: Schaff etwas Platz. „Modellkatalog“ macht dann automatisch weiter.
+        help: Schaff etwas Platz. Dann wird es automatisch noch einmal versucht.
 
 disk_full_closed
     all: Der Speicher ist voll. Deshalb kann „Modellkatalog“ nicht starten, und es gibt keine Modelle.
@@ -107,6 +107,17 @@ own_entries_not_backed_up
 proxy_unreachable
     all: „Modellkatalog“ kommt nicht durch den Proxy dieses Netzwerks.
         help: Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk hilft dir die IT-Abteilung.
+
+restore_needs_update
+    all: Die Daten aus der Sicherung stammen von einer neueren Version von „Modellkatalog“, deshalb kann diese sie nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
+        help: Installiere die neueste Version und starte die Wiederherstellung dann noch einmal.
+
+restore_not_confirmed
+    all: „Modellkatalog“ hat die Daten aus der Sicherung übernommen, kann die Wiederherstellung aber nicht abschließen. Es wird automatisch weiter versucht.
+        help: Prüfe, ob dein Benutzerkonto die Dateien von „Modellkatalog“ ändern darf.
+
+restore_unreadable
+    all: „Modellkatalog“ kann die Daten aus der Sicherung nicht verwenden. Deine bisherigen Daten werden zurückgeholt.
 
 server_answer_unusable
     all: „Modellkatalog“ bekommt vom Server keine brauchbare Antwort und versucht es automatisch weiter.

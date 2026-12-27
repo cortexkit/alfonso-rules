@@ -9,9 +9,9 @@ approvals_unavailable
 
 database_open_to_others
     all: Otras personas con una cuenta en el equipo pueden leer los datos de «Aprobaciones» en model.json.
-        help: Cambia los permisos de esa carpeta para que solo tú puedas abrirla.
+        help: Cambia los permisos de la carpeta con estos datos para que solo tú puedas abrirla.
     without folder: Otras personas con una cuenta en el equipo pueden leer los datos de «Aprobaciones».
-        help: Cambia los permisos de esa carpeta para que solo tú puedas abrirla.
+        help: Cambia los permisos de la carpeta con estos datos para que solo tú puedas abrirla.
 
 modules_unknown
     all: «Aprobaciones» no pudo averiguar qué partes de CortexKit hay.
@@ -41,18 +41,18 @@ permissions_expired
         help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
 
 removals_waiting
-    all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
-    count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
-    count 1: Hace más de seis días que revocaste un permiso, pero «Bóveda de credenciales» no se ha iniciado desde entonces. El permiso terminará cuando vuelva a iniciarse.
-        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
-    count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
-    count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
-    module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-        help: Inicia «newer-than-this». Si lo desinstalaste, no tienes que hacer nada.
+    all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    count 1: Hace más de seis días que revocaste un permiso, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando ese permiso.
+        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+        help: Inicia «newer-than-this» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
 
 settings_unreadable
     all: «Aprobaciones» no puede leer sus ajustes. Mientras siga así, también tendrás que verificar que eres tú en las aprobaciones cotidianas.

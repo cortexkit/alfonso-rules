@@ -136,7 +136,7 @@ pair_request_held
 
 rate_limited
     all: Le service des comptes reçoit trop de demandes.
-        help: Attendez un peu, puis regardez la demande. Elle est peut-être arrivée malgré tout.
+        help: Attendez un peu avant de continuer.
 
 signin_context_required
     all: Cette session est trop ancienne ou ne permet pas d’ajouter un ordinateur.

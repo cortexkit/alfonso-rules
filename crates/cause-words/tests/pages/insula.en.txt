@@ -18,7 +18,7 @@ answer_not_understood
         help: Update Usage Limits.
 
 internal_fault
-    all: Usage Limits couldn’t read this account. It tries again by itself.
+    all: Usage Limits couldn’t read this account. It’s tried again by itself.
 
 key_lacks_right
     all: This key for Z.AI isn’t allowed to read limits.

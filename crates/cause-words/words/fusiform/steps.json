@@ -11,5 +11,6 @@
   "could_not_start": "restart_module",
   "data_from_newer_version": "open_updates",
   "own_entries_not_backed_up": "restart_module",
-  "proxy_unreachable": "open_settings"
+  "proxy_unreachable": "open_settings",
+  "restore_needs_update": "open_updates"
 }

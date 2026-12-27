@@ -9,7 +9,7 @@ database_open_to_others = { $folder ->
         [missing] Bilgisayarda hesabı olan başka kişiler { -approvals } bölümünün verilerini okuyabiliyor.
        *[other] Bilgisayarda hesabı olan başka kişiler { $folder } klasöründeki { -approvals } bölümünün verilerini okuyabiliyor.
     }
-    .help = Klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
+    .help = Bu verilerin bulunduğu klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
 modules_unknown = { -approvals }, CortexKit yazılımının hangi bölümlerinin bulunduğunu öğrenemedi.
     .help = Biraz sonra yeniden deneyin.
 never_started = { -approvals } henüz hiç başlatılmadı, bu yüzden kontrol edilecek bir şey yok.
@@ -23,10 +23,10 @@ permissions_expired = { $count ->
     }
     .help = O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
 removals_waiting = { $count ->
-        [one] Altı günden uzun süre önce bir izni geri aldınız, ama { $module } o zamandan beri çalışmadı. İzin, { $module } yeniden çalıştığında sona erer.
-       *[other] Altı günden uzun süre önce { $count } izni geri aldınız, ama { $module } o zamandan beri çalışmadı. İzinler, { $module } yeniden çalıştığında sona erer.
+        [one] Altı günden uzun süre önce bir izni geri aldınız, ama { $module } iznin kalktığını henüz doğrulamadı. O zamana kadar bu izni kullanmaya devam edebilir.
+       *[other] Altı günden uzun süre önce { $count } izni geri aldınız, ama { $module } izinlerin kalktığını henüz doğrulamadı. O zamana kadar bu izinleri kullanmaya devam edebilir.
     }
-    .help = { $module } bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    .help = { $module } bölümünü başlatın, çalışıyorsa yeniden başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
 settings_unreadable = { -approvals } kendi ayarlarını okuyamıyor. Bu düzelene kadar gündelik onaylarda da siz olduğunuzu doğrulamanız istenecek.
     .help = { -approvals } bölümünün ayarlarını kontrol edin.
 too_many_permissions = Bir kerede onaylanamayacak kadar çok izin seçildi.

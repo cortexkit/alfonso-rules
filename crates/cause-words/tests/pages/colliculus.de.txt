@@ -28,7 +28,7 @@ call_model_needs_update
 
 call_model_not_ready
     all: Das gewählte Modell für Anrufe ist noch nicht bereit.
-        help: Versuch es gleich noch einmal.
+        help: Das dauert meist weniger als eine Minute.
 
 call_over
     all: Dieser Anruf ist schon beendet.
@@ -128,6 +128,7 @@ model_list_withdrawn
 
 no_model_available
     all: Im Moment kann kein Modell das übernehmen.
+        help: Versuch es später noch einmal oder wähle ein anderes Modell.
 
 no_words_found
     all: In der Aufnahme ist nichts Gesprochenes zu finden.
@@ -141,11 +142,11 @@ out_of_time
 
 provider_answer_unusable
     all: Z.AI hat kein brauchbares Ergebnis geschickt.
-        help: Versuch es noch einmal oder wähle ein anderes Modell.
+        help: Vielleicht hat das etwas gekostet. Du kannst ein anderes Modell wählen.
     provider without a name: Newer Than This hat kein brauchbares Ergebnis geschickt.
-        help: Versuch es noch einmal oder wähle ein anderes Modell.
+        help: Vielleicht hat das etwas gekostet. Du kannst ein anderes Modell wählen.
     without provider: Der Anbieter hat kein brauchbares Ergebnis geschickt.
-        help: Versuch es noch einmal oder wähle ein anderes Modell.
+        help: Vielleicht hat das etwas gekostet. Du kannst ein anderes Modell wählen.
 
 provider_credit_used_up
     all: Das Konto bei Z.AI hat kein Guthaben mehr, oder eine Zahlung ist fehlgeschlagen.
@@ -173,8 +174,11 @@ provider_refused
 
 provider_too_slow
     all: Z.AI hat zu lange gebraucht, deshalb wurde das gestoppt.
+        help: Vielleicht hat das etwas gekostet.
     provider without a name: Newer Than This hat zu lange gebraucht, deshalb wurde das gestoppt.
+        help: Vielleicht hat das etwas gekostet.
     without provider: Der Anbieter hat zu lange gebraucht, deshalb wurde das gestoppt.
+        help: Vielleicht hat das etwas gekostet.
 
 provider_unavailable
     all: Z.AI ist nicht erreichbar oder hat im Moment ein Problem.
@@ -220,9 +224,9 @@ routing_unavailable
         help: Versuch es gleich noch einmal.
 
 speech_model_missing
-    all: Claude Opus 5, das Modell für gesprochene Sprache, ist nicht mehr installiert.
+    all: Claude Opus 5, das Modell, das Sprachnachrichten in Text umwandelt, ist nicht mehr installiert.
         help: Lade es noch einmal herunter oder wähle ein anderes.
-    without model: Das gewählte Modell für gesprochene Sprache ist nicht mehr installiert.
+    without model: Das Modell, das Sprachnachrichten in Text umwandelt, ist nicht mehr installiert.
         help: Lade es noch einmal herunter oder wähle ein anderes.
 
 spending_approval_open
@@ -241,6 +245,7 @@ spending_not_checked
 
 spending_refused
     all: „Ausgabenübersicht“ hat das nicht erlaubt.
+        help: Prüfe deine Ausgabenlimits.
 
 spending_total_unknown
     all: Im Moment ist nicht bekannt, wie viel deine anderen Computer ausgegeben haben, deshalb kann dein Limit nicht geprüft werden.

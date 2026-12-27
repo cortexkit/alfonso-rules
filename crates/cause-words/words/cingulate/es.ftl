@@ -9,7 +9,7 @@ database_open_to_others = { $folder ->
         [missing] Otras personas con una cuenta en el equipo pueden leer los datos de «{ -approvals }».
        *[other] Otras personas con una cuenta en el equipo pueden leer los datos de «{ -approvals }» en { $folder }.
     }
-    .help = Cambia los permisos de esa carpeta para que solo tú puedas abrirla.
+    .help = Cambia los permisos de la carpeta con estos datos para que solo tú puedas abrirla.
 modules_unknown = «{ -approvals }» no pudo averiguar qué partes de CortexKit hay.
     .help = Vuelve a intentarlo en un momento.
 never_started = «{ -approvals }» aún no se ha iniciado nunca, así que no hay nada que comprobar.
@@ -24,11 +24,11 @@ permissions_expired = { $count ->
     }
     .help = Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
 removals_waiting = { $count ->
-        [one] Hace más de seis días que revocaste un permiso, pero «{ $module }» no se ha iniciado desde entonces. El permiso terminará cuando vuelva a iniciarse.
-        [many] Hace más de seis días que revocaste { $count } de permisos, pero «{ $module }» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
-       *[other] Hace más de seis días que revocaste { $count } permisos, pero «{ $module }» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        [one] Hace más de seis días que revocaste un permiso, pero «{ $module }» aún no lo ha confirmado. Hasta entonces, es posible que siga usando ese permiso.
+        [many] Hace más de seis días que revocaste { $count } de permisos, pero «{ $module }» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
+       *[other] Hace más de seis días que revocaste { $count } permisos, pero «{ $module }» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
     }
-    .help = Inicia «{ $module }». Si lo desinstalaste, no tienes que hacer nada.
+    .help = Inicia «{ $module }» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
 settings_unreadable = «{ -approvals }» no puede leer sus ajustes. Mientras siga así, también tendrás que verificar que eres tú en las aprobaciones cotidianas.
     .help = Revisa los ajustes de «{ -approvals }».
 too_many_permissions = Son demasiados permisos para confirmarlos a la vez.

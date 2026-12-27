@@ -7,7 +7,7 @@ address_not_allowed = Ayarlardaki { $provider } adresi kullanılamıyor.
     }
 answer_not_understood = { $company } yanıt verdi, ama { -usage-limits } bölümünün bu sürümü yanıtı okuyamıyor.
     .help = { -usage-limits } bölümünü güncelleyin.
-internal_fault = { -usage-limits } bu hesabı okuyamadı. Kendiliğinden yeniden deneyecek.
+internal_fault = { -usage-limits } bu hesabı okuyamadı. Otomatik olarak yeniden denenecek.
 key_lacks_right = Bu { $provider } anahtarının sınırları okuma izni yok.
     .help = { $provider } üzerinde bu izni verin veya başka bir anahtar kaydedin.
 key_refused = { $company } bu anahtarı kabul etmiyor.
@@ -67,7 +67,7 @@ reset_used_recently = Bu hesap için kısa süre önce bir sıfırlama hakkı ku
         [missing] Bir sonraki için biraz bekleyin.
        *[other] Bir sonraki şu zamanda kullanılabilir: { $until }.
     }
-resets_held_back = Bir ayar okunamadığı için hiçbir sıfırlama hakkı kendiliğinden kullanılmıyor.
+resets_held_back = Bir ayar okunamadığı için hiçbir sıfırlama hakkı otomatik olarak kullanılmıyor.
     .help = { -usage-limits } ayarlarını düzeltin.
 settings_incomplete = { $setting ->
         [missing] { $provider } için bir ayar eksik.

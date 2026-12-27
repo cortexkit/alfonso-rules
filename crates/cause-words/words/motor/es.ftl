@@ -2,10 +2,9 @@ account_not_enabled = «{ -remote-builds }» no está disponible para esta cuent
     .help = Inicia sesión con una cuenta que tenga acceso.
 account_unavailable = El servicio de cuentas no pudo confirmar tu sesión para «{ -remote-builds }».
     .help = Comprueba la conexión de red. «{ -remote-builds }» lo seguirá intentando.
-build_service_unavailable = El servicio de compilación no está disponible. No se pueden iniciar compilaciones nuevas.
-    .help = Comprueba la conexión de red. «{ -remote-builds }» seguirá intentando comprobar tu cuenta. Esta comprobación no detiene las compilaciones que ya están en marcha.
-checking_sign_in = «{ -remote-builds }» está comprobando tu sesión.
-    .help = Esta comprobación no detiene las compilaciones que ya están en marcha.
+build_service_unavailable = El servicio de compilación no está disponible, así que no se pudo comprobar tu cuenta. La comprobación fallida no detiene las compilaciones que ya están en marcha.
+    .help = Comprueba la conexión de red. «{ -remote-builds }» lo seguirá intentando.
+checking_sign_in = «{ -remote-builds }» está comprobando tu sesión. Esta comprobación no detiene las compilaciones que ya están en marcha.
 clock_behind = { $computer ->
         [here] No se pueden iniciar compilaciones nuevas porque el reloj de este equipo va atrasado.
         [unnamed] No se pueden iniciar compilaciones nuevas porque el reloj de un equipo va atrasado.
@@ -13,7 +12,10 @@ clock_behind = { $computer ->
     }
     .help = Pon bien la fecha y la hora.
 job_records_kept = «{ -remote-builds }» empezó un nuevo historial de compilaciones porque faltaba el archivo principal.
-    .help = Los demás archivos están en la carpeta que indica el informe. Consérvalos si necesitas los registros anteriores.
+    .help = { $folder ->
+        [missing] Los demás archivos están en una carpeta aparte, dentro de la carpeta de datos de «{ -remote-builds }». Consérvalos si necesitas los registros anteriores.
+       *[other] Los demás archivos están en la carpeta { $folder }, dentro de la carpeta de datos de «{ -remote-builds }». Consérvalos si necesitas los registros anteriores.
+    }
 job_store_missing = Falta el archivo principal del historial de compilaciones.
     .help = La próxima vez que se inicie, «{ -remote-builds }» guardará los demás archivos en una carpeta aparte y empezará un historial nuevo. Las compilaciones anteriores no estarán en el historial nuevo.
 job_store_newer = El historial de compilaciones se guardó con una versión más reciente de «{ -remote-builds }». Esta versión no puede abrirlo.
@@ -24,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] En { $computer } aún no hay ningún historial de compilaciones que comprobar.
     }
 job_store_unreadable = «{ -remote-builds }» no puede iniciarse porque no puede leer el historial de compilaciones.
-    .help = Conserva los archivos y envía un informe de diagnóstico al equipo de soporte.
+    .help = Conserva los archivos. Prepara un informe de diagnóstico sin datos delicados y revísalo antes de compartirlo.
 low_disk_space = { $computer ->
         [here] En este equipo solo quedan { $free } para archivos de compilación. Es posible que fallen las subidas grandes.
         [unnamed] En un equipo solo quedan { $free } para archivos de compilación. Es posible que fallen las subidas grandes.
@@ -39,5 +41,9 @@ sign_in_unconfirmed = «{ -remote-builds }» no pudo confirmar tu sesión.
     .help = Comprueba la conexión de red y que tengas la sesión abierta en { -cortexkit }.
 update_required = Los servidores de compilación ya no aceptan esta versión de «{ -remote-builds }».
     .help = Actualiza «{ -remote-builds }».
-vault_locked = No se pueden iniciar compilaciones nuevas mientras la bóveda esté bloqueada.
-    .help = Desbloquea la bóveda.
+vault_locked = No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
+    .help = { $computer ->
+        [here] Mira el estado de la bóveda en este equipo.
+        [unnamed] Mira el estado de la bóveda en ese equipo.
+       *[other] Mira el estado de la bóveda en { $computer }.
+    }

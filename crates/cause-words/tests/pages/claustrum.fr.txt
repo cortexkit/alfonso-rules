@@ -42,13 +42,13 @@ earlier_recovery_key
         help: Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
 
 empty_vault_key_missing
-    all: La clé de ce coffre vide est introuvable.
-        help: Recommencez avec un nouveau coffre.
+    all: La clé de ce coffre est introuvable.
+        help: Vous n’avez rien enregistré dans ce coffre. Recommencez avec un nouveau coffre.
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
     all: Le Coffre d’identifiants vérifie les autorisations révoquées pendant qu’il était arrêté.
-        help: Les nouvelles autorisations doivent attendre. Si cela continue, laissez CortexKit se vérifier lui-même.
+        help: Certaines autorisations déjà accordées doivent attendre. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
 key_file_missing

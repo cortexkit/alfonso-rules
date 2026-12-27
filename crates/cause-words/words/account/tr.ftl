@@ -86,7 +86,7 @@ pair_request_held = { $computer ->
     }
     .help = Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
 rate_limited = Hesap hizmetine çok fazla istek geliyor.
-    .help = Biraz bekleyin, sonra isteğe bakın. Yine de yerine ulaşmış olabilir.
+    .help = Devam etmeden önce biraz bekleyin.
 signin_context_required = Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.
     .help = Yeniden oturum açın.
 too_many_waiting = Hesabınıza katılmayı bekleyen çok fazla cihaz var.

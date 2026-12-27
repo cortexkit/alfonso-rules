@@ -14,7 +14,7 @@ call_model_needs_app_update = Uygulamanın bu sürümü seçilen arama modelini 
 call_model_needs_update = { -cortexkit } yazılımının bu sürümü seçilen arama modelini kullanamadığı için aramalar kapalı.
     .help = { -cortexkit } yazılımını güncelleyin veya varsayılan arama modelini seçin.
 call_model_not_ready = Seçilen arama modeli henüz hazır değil.
-    .help = Biraz sonra yeniden deneyin.
+    .help = Bu genellikle bir dakikadan kısa sürer.
 call_over = Bu arama sona ermiş.
 calls_full = Aynı anda çok fazla arama ve dikte sürüyor.
     .help = Birini bitirip yeniden deneyin.
@@ -81,6 +81,7 @@ model_list_unchecked = Model listesinin hâlâ geçerli olup olmadığı şu and
 model_list_withdrawn = Model listesi güvenliğiniz için geri çekildi, artık kullanılmıyor.
     .help = { -model-catalog } bölümünü güncelleyin.
 no_model_available = Şu anda bunu yapabilecek bir model yok.
+    .help = Daha sonra yeniden deneyin veya başka bir model seçin.
 no_words_found = Kayıtta konuşma bulunamadı.
     .help = Mikrofona daha yakından konuşup yeniden deneyin.
 not_allowed_here = Bu uygulamanın bunu yapma izni yok.
@@ -89,7 +90,7 @@ provider_answer_unusable = { $company ->
         [missing] Sağlayıcı işe yarar bir sonuç göndermedi.
        *[other] { $company } işe yarar bir sonuç göndermedi.
     }
-    .help = Yeniden deneyin veya başka bir model seçin.
+    .help = Bunun için ücret alınmış olabilir. Başka bir model seçebilirsiniz.
 provider_credit_used_up = { $company ->
         [missing] Sağlayıcıdaki hesapta kredi kalmadı veya bir ödeme başarısız oldu.
        *[other] { $company } hesabında kredi kalmadı veya bir ödeme başarısız oldu.
@@ -109,6 +110,7 @@ provider_too_slow = { $company ->
         [missing] Sağlayıcı çok geç kaldığı için bu iş durduruldu.
        *[other] { $company } çok geç kaldığı için bu iş durduruldu.
     }
+    .help = Bunun için ücret alınmış olabilir.
 provider_unavailable = { $company ->
         [missing] Sağlayıcıya ulaşılamıyor veya sağlayıcı şu anda sorun yaşıyor.
        *[other] { $company } hizmetine ulaşılamıyor veya hizmet şu anda sorun yaşıyor.
@@ -135,8 +137,8 @@ result_gone = Bu sonuç artık saklanmıyor.
 routing_unavailable = { -ai-model-routing } yanıt vermiyor, bu yüzden model seçilemedi.
     .help = Biraz sonra yeniden deneyin.
 speech_model_missing = { $model ->
-        [missing] Seçilen konuşma modeli artık yüklü değil.
-       *[other] { $model } konuşma modeli artık yüklü değil.
+        [missing] Sesli mesajları metne dönüştüren model artık yüklü değil.
+       *[other] Sesli mesajları metne dönüştüren { $model } modeli artık yüklü değil.
     }
     .help = Modeli yeniden indirin veya başka birini seçin.
 spending_approval_open = Bu, harcama sınırlarınızdan birini aşıyor ve onayınızı bekliyor.
@@ -149,6 +151,7 @@ spending_limit_reached = Harcama sınırlarınızdan biri doldu.
 spending_not_checked = Harcama sınırlarınız kontrol edilemedi.
     .help = Biraz sonra yeniden deneyin.
 spending_refused = { -spending-tracker } buna izin vermedi.
+    .help = Harcama sınırlarınızı kontrol edin.
 spending_total_unknown = Diğer bilgisayarlarınızın ne kadar harcadığı şu anda bilinmiyor, bu yüzden sınırınız kontrol edilemiyor.
     .help = Diğer bilgisayarlarınız bağlandığında yeniden deneyin.
 starting = { -voice-and-media } başlatılıyor.

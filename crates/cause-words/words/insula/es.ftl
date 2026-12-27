@@ -7,7 +7,7 @@ address_not_allowed = La dirección de { $provider } en los ajustes no se puede 
     }
 answer_not_understood = { $company } respondió de una forma que esta versión de «{ -usage-limits }» no puede leer.
     .help = Actualiza «{ -usage-limits }».
-internal_fault = «{ -usage-limits }» no pudo leer esta cuenta. Lo volverá a intentar automáticamente.
+internal_fault = «{ -usage-limits }» no pudo leer esta cuenta. Se volverá a intentar automáticamente.
 key_lacks_right = Esta clave de API de { $provider } no tiene permiso para leer los límites.
     .help = Dale ese permiso en { $provider } o guarda otra clave.
 key_refused = { $company } no acepta esta clave de API.

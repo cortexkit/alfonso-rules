@@ -90,7 +90,7 @@ pair_request_held = { $computer ->
     }
     .help = Check the request before you continue it. It may have gone through all the same.
 rate_limited = The account service is getting too many requests.
-    .help = Wait a little, then check the request. It may have gone through all the same.
+    .help = Wait a little before continuing.
 signin_context_required = This sign-in is too old or can’t add a computer.
     .help = Sign in again.
 too_many_waiting = Too many devices are waiting to join your account.

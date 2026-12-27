@@ -1,0 +1,337 @@
+# --- Reaching a service. { $services } are names such as Linear or Notion. It’s missing on the page of a single service.
+
+certificate_expired = { $services ->
+        [missing] The certificate of this service has expired or isn’t valid yet.
+       *[other] { $services } can’t be reached, because a certificate has expired or isn’t valid yet.
+    }
+    .help = { $computer ->
+        [here] Check that the date and the time of this computer are right.
+        [unnamed] Check that the date and the time of that computer are right.
+       *[other] Check that the date and the time of { $computer } are right.
+    }
+# Company networks and some antivirus programs look into connections and use a certificate of their own for it.
+certificate_untrusted = { $services ->
+        [missing] The certificate of this service isn’t trusted, so there’s no connection.
+       *[other] { $services } can’t be reached, because a certificate isn’t trusted.
+    }
+    .help = { $computer ->
+        [here] If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+        [unnamed] If your network or an antivirus program looks into connections, that computer has to trust its certificate, too.
+       *[other] If your network or an antivirus program looks into connections, { $computer } has to trust its certificate, too.
+    }
+certificate_wrong_host = { $services ->
+        [missing] Another server answered in the place of this service.
+       *[other] { $services } can’t be reached, because another server answered.
+    }
+    .help = Check the address, or ask whoever runs your network.
+# The network of a company often lets programs reach the internet only through a proxy.
+proxy_refused = { $services ->
+        [missing] Your network’s proxy doesn’t let this connection through.
+       *[other] Your network’s proxy doesn’t let connections to { $services } through.
+    }
+    .help = Ask whoever runs your network to allow it.
+proxy_sign_in = { $services ->
+        [missing] Your network’s proxy wants a sign-in, so there’s no connection.
+       *[other] Your network’s proxy wants a sign-in, so { $services } can’t be reached.
+    }
+    .help = Ask whoever runs your network to let { -cortexkit } through without one.
+proxy_unreachable = { $services ->
+        [missing] Your network’s proxy doesn’t answer, so there’s no connection.
+       *[other] Your network’s proxy doesn’t answer, so { $services } can’t be reached.
+    }
+    .help = { $computer ->
+        [here] Check its address in the network settings of this computer, or ask whoever runs your network.
+        [unnamed] Check its address in the network settings of that computer, or ask whoever runs your network.
+       *[other] Check its address in the network settings of { $computer }, or ask whoever runs your network.
+    }
+# A sign-in can be kept on one computer only, and the others ask that one.
+sign_in_elsewhere = { $services ->
+        [missing] This sign-in is kept on another of your computers, which can’t be reached now.
+        [one] The sign-in for { $services } is kept on another of your computers, which can’t be reached now.
+       *[other] The sign-ins for { $services } are kept on another of your computers, which can’t be reached now.
+    }
+    .help = It works again when that computer is on.
+
+# --- Something that the person wanted to change or allow. In all of these nothing was changed.
+
+# A tool that can destroy something, for example delete a project.
+asks_each_time = { $tool ->
+        [missing] This tool can destroy something, so it asks you each time.
+       *[other] { $tool } can destroy something, so it asks you each time.
+    }
+busy = { -service-connections } has too much to do at the moment.
+    .help = Try again in a moment.
+# Permissions that count on all of the person’s computers. This computer was off or is new.
+catching_up = { $computer ->
+        [here] This computer is still getting the permissions of your other computers.
+        [unnamed] That computer is still getting the permissions of your other computers.
+       *[other] { $computer } is still getting the permissions of your other computers.
+    }
+    .help = Try again in a few minutes.
+changed_meanwhile = This has changed in the meantime, so nothing was done.
+    .help = Look at it again and decide anew.
+# “Verify it’s you”: a fingerprint, a face or a password. The person may also have stopped it.
+check_not_completed = Nothing was changed, because verifying it’s you didn’t complete.
+connection_gone = This connection isn’t there any more.
+# { $kind } is what somebody typed for a rule such as “Always allow emails to …”.
+destination_unusable = { $kind ->
+        [email] This isn’t an email address or a domain that can be used here.
+        [web_host] This isn’t the address of a website that can be used here.
+       *[other] This can’t be used here.
+    }
+# The device with which the person has just signed a permission.
+device_unknown = { $computer ->
+        [here] This computer doesn’t know your device yet.
+        [unnamed] That computer doesn’t know your device yet.
+       *[other] { $computer } doesn’t know your device yet.
+    }
+    .help = Try again in a few minutes. Both have to be online.
+# Emails are allowed on the card of an email, where the person sees who gets it.
+email_allowed_on_card = Sending email can’t be allowed here.
+    .help = Allow it on the approval card of an email, or forbid it here.
+fonso_gone = { $fonso ->
+        [missing] This Fonso isn’t there any more.
+        [unnamed] This Fonso isn’t there any more.
+       *[other] { $fonso } isn’t there any more.
+    }
+fonsos_unavailable = { -fonsos-and-projects } doesn’t answer, so your Fonsos can’t be shown.
+    .help = Try again in a moment.
+# “Forbidden” is what the button “Don’t allow” does.
+forbidden_everywhere = { $target ->
+        [missing] You have forbidden this on all of your computers.
+       *[other] You have forbidden { $target } on all of your computers.
+    }
+    .help = Take that back first.
+forbidden_here = { $target ->
+        [missing] You have forbidden this.
+       *[other] You have forbidden { $target }.
+    }
+    .help = Take that back first.
+keys_not_allowed = { -service-connections } isn’t allowed to see your keys in the vault.
+    .help = Look at the permissions of { -service-connections }.
+key_gone = The key that you chose isn’t there any more.
+    .help = Choose another one, or save it again.
+keys_unavailable = The { -credential-vault } doesn’t answer, so your keys can’t be read.
+    .help = Try again in a moment.
+# A program on the computer that offers tools to Fonsos (an MCP server).
+local_program_changed = The settings of this program have changed since you looked at it.
+    .help = Look at it again before you allow it.
+local_program_gone = This program isn’t in the settings any more.
+local_programs_failed = { $computer ->
+        [here] The programs that offer tools on this computer can’t be shown, because of a fault in { -cortexkit }.
+        [unnamed] The programs that offer tools on that computer can’t be shown, because of a fault in { -cortexkit }.
+       *[other] The programs that offer tools on { $computer } can’t be shown, because of a fault in { -cortexkit }.
+    }
+    .help = Look for a newer version.
+local_programs_unavailable = { $computer ->
+        [here] { -cortexkit } can’t reach the part that starts the programs with tools on this computer.
+        [unnamed] { -cortexkit } can’t reach the part that starts the programs with tools on that computer.
+       *[other] { -cortexkit } can’t reach the part that starts the programs with tools on { $computer }.
+    }
+    .help = Try again in a moment.
+only_on_this_computer = { $computer ->
+        [here] This works only in the Alfonso app on this computer itself.
+        [unnamed] This works only in the Alfonso app on that computer itself.
+       *[other] This works only in the Alfonso app on { $computer } itself.
+    }
+# The person signed a permission, and what it was for looks different now.
+permission_outdated = What you confirmed isn’t up to date any more, so nothing was allowed.
+    .help = Open it again and confirm it once more.
+plugin_gone = { $plugin ->
+        [missing] This plugin isn’t installed any more.
+       *[other] { $plugin } isn’t installed any more.
+    }
+# Everybody can get an address at gmail.com, so all of them together can’t be allowed.
+public_mail_domain = Anybody can have an address at { $domain }, so it can’t be allowed as a whole.
+    .help = Allow single addresses instead.
+server_already_added = You have added this server already.
+server_name_taken = Another server that you added has this name.
+    .help = Choose another name.
+shared_permissions_full = There’s no room for another permission that counts on all of your computers.
+    .help = Revoke some that you don’t need any more.
+too_many_rules = This service has more rules than can be shown.
+    .help = Remove some that you don’t need any more.
+tool_changed = The service has changed { $tool } in the meantime.
+    .help = Look at it again before you allow it.
+tool_gone = The service doesn’t offer { $tool } any more.
+tool_off = { $tool ->
+        [missing] This tool is switched off, so there’s nothing to allow.
+       *[other] { $tool } is switched off, so there’s nothing to allow.
+    }
+    .help = Switch it on first.
+# Its answer would be a password or a key.
+tool_returns_secrets = { $tool } gives out passwords or keys, so it can’t be allowed.
+
+# --- Installing or updating a plugin
+
+plugin_conflicts = { $name ->
+        [missing] Another plugin already uses the same name for a tool.
+       *[other] Another plugin already uses the name { $name }.
+    }
+    .help = Remove the other plugin first.
+# The signature proves what the publisher wrote.
+plugin_damaged = The files of this plugin aren’t the ones that its publisher signed, so it isn’t installed.
+    .help = Try again later.
+plugin_invalid = This plugin has a fault that only its publisher can repair.
+plugin_review_slow = It took too long to check this plugin.
+    .help = Try again.
+plugin_unreadable = The files of this plugin couldn’t be read.
+    .help = Try again in a moment.
+# A plugin of another publisher that wants to use a sign-in stored in CortexKit.
+sign_in_only_cortexkit = For now, only plugins from { -cortexkit } can use this kind of sign-in.
+too_many_fonsos = You have more Fonsos than one question can list.
+too_many_plugins = These are too many plugins at once.
+    .help = Choose fewer.
+
+# --- How Service Connections is doing. These stand on the page of the part.
+
+answer_not_passed_on = { $computer ->
+        [here] Your other computers can’t see which permissions count on this computer, because { -connected-devices } hasn’t passed that on for over an hour.
+        [unnamed] Your other computers can’t see which permissions count on that computer, because { -connected-devices } hasn’t passed that on for over an hour.
+       *[other] Your other computers can’t see which permissions count on { $computer }, because { -connected-devices } hasn’t passed that on for over an hour.
+    }
+    .help = Check that { -connected-devices } is running.
+# GitHub calls an account of a program an App. A Fonso’s bot is one.
+bot_app_inactive = The GitHub bot { $bot } can’t be used yet, because its sign-in isn’t active.
+bot_has_several_apps = { $fonso ->
+        [unnamed] The GitHub bot { $bot } can’t be used yet: its Fonso has several new bots, and a Fonso can have only one.
+       *[other] The GitHub bot { $bot } can’t be used yet: { $fonso } has several new bots, and a Fonso can have only one.
+    }
+    .help = Delete the ones that you don’t want.
+bot_has_several_owners = The GitHub bot of { $fonso } has permissions for repositories of several owners ({ $owners }), so nothing changes for it.
+    .help = Revoke the ones that aren’t right any more.
+bot_identity_taken = { $computer ->
+        [here] The GitHub bot { $bot } can’t be used, because this computer already has a bot with the same identity.
+        [unnamed] The GitHub bot { $bot } can’t be used, because that computer already has a bot with the same identity.
+       *[other] The GitHub bot { $bot } can’t be used, because { $computer } already has a bot with the same identity.
+    }
+bot_is_second = { $fonso ->
+        [unnamed] The GitHub bot { $bot } can’t be used: its Fonso already has { $other }, and a Fonso can have only one.
+       *[other] The GitHub bot { $bot } can’t be used: { $fonso } already has { $other }, and a Fonso can have only one.
+    }
+    .help = Delete the one that you don’t want.
+bot_permissions_waiting = { $computer ->
+        [here] New permissions for GitHub bots don’t count on this computer yet.
+        [unnamed] New permissions for GitHub bots don’t count on that computer yet.
+       *[other] New permissions for GitHub bots don’t count on { $computer } yet.
+    }
+# A notice tells a Fonso that something has happened at GitHub, for example that a build has failed.
+bus_unreachable = { -service-connections } hasn’t reached the { -message-bus } for { $for }. Your Fonsos get their notices later.
+denial_not_passed_on = Something that you have forbidden may not be forbidden on your other computers yet, because { -connected-devices } hasn’t passed it on.
+    .help = Check that { -connected-devices } is running.
+fault_recovered = { -service-connections } had a fault and has repaired it by itself.
+github_app_sign_in = Notices from GitHub don’t come, because the GitHub app of { -cortexkit } isn’t connected any more.
+    .help = Connect GitHub again.
+# Fonsos then can’t read the log of a failed build. Other notices still come through the app.
+github_key_sign_in = { $repositories ->
+        [missing] GitHub doesn’t accept the saved key any more, so Fonsos can’t read the log of a failed build.
+       *[other] GitHub doesn’t accept the saved key any more, so nothing is heard from { $repositories }.
+    }
+    .help = Save a new key.
+# One computer watches GitHub and passes the notices on to the others.
+hub_unreachable = { $computer ->
+        [here] Notices from GitHub haven’t been able to reach this computer for { $for }. They come later.
+        [unnamed] Notices from GitHub haven’t been able to reach that computer for { $for }. They come later.
+       *[other] Notices from GitHub haven’t been able to reach { $computer } for { $for }. They come later.
+    }
+newer_version_for_denial = { $computer ->
+        [here] Something that you have forbidden on another computer can’t be read on this one, so it isn’t forbidden here.
+        [unnamed] Something that you have forbidden can’t be read on a computer, so it isn’t forbidden there.
+       *[other] Something that you have forbidden on another computer can’t be read on { $computer }, so it isn’t forbidden there.
+    }
+    .help = Update { -service-connections }.
+newer_version_for_device = { $computer ->
+        [here] One of your devices or computers can’t be checked on this computer.
+        [unnamed] One of your devices or computers can’t be checked on that computer.
+       *[other] One of your devices or computers can’t be checked on { $computer }.
+    }
+    .help = Update { -service-connections }.
+not_watching = None of your computers watches GitHub, so no notices come from there.
+notices_failing = Notices can’t be passed on to your Fonsos at the moment. It’s tried again by itself.
+notices_skipped = { $count ->
+        [one] One notice can’t be passed on and was left out.
+       *[other] { $count } notices can’t be passed on and were left out.
+    }
+notices_stopped = Notices aren’t passed on to your Fonsos any more.
+    .help = Restart { -service-connections }.
+reading_fails = { $subject ->
+        [builds] The builds of { $repositories } can’t be read at GitHub, so there are no notices about them.
+        [issues] The issues of { $repositories } can’t be read at GitHub, so there are no notices about them.
+        [pull_requests] The pull requests of { $repositories } can’t be read at GitHub, so there are no notices about them.
+        [releases] The releases of { $repositories } can’t be read at GitHub, so there are no notices about them.
+       *[other] Something of { $repositories } can’t be read at GitHub, so there are no notices about it.
+    }
+    .help = It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+relay_not_for_account = Your account doesn’t get notices from GitHub through { -cortexkit }.
+relay_replaced = Another of your computers has taken over the notices from GitHub.
+relay_sign_in = { -cortexkit } doesn’t accept the sign-in for notices from GitHub any more.
+    .help = Connect GitHub again.
+relay_silent = Notices from GitHub don’t arrive at once at the moment. They’re looked up every few minutes instead.
+relay_unreachable = Notices from GitHub can’t come in at the moment.
+removal_not_passed_on = A permission that you revoked may still count on your other computers, because { -connected-devices } hasn’t passed that on for over an hour.
+    .help = Check that { -connected-devices } is running.
+# The number that GitHub gives each repository. Only one of our connections can read it, and somebody removed that one.
+repositories_unknown = { $repositories } can’t be watched, because the connection “GitHub Actions” was removed.
+    .help = Remove the saved GitHub key and save it again.
+repositories_unreadable = The saved GitHub key can’t read { $repositories }, so no notices come from there.
+    .help = Give the key access at GitHub, or save another one.
+# { $tools } are names that GitHub or a search service gives its functions.
+service_changed_tools = { $service } has changed something that { -service-connections } needs, so some things don’t work.
+    .help = Update { -service-connections }.
+service_lost_tools = { $service } doesn’t offer something at the moment that { -service-connections } needs, so some things don’t work.
+# A sign-in in the browser or a saved key.
+sign_in_broken = { $services ->
+        [one] The sign-in or the key for { $services } doesn’t work any more.
+       *[other] The sign-ins or keys for { $services } don’t work any more.
+    }
+    .help = Sign in again, or save the key again.
+starting = { -service-connections } is starting.
+vault_too_old = GitHub bots don’t work, because the { -credential-vault } is too old for this version of { -service-connections }.
+    .help = Update the { -credential-vault }.
+# Information, no trouble: only one of the person’s computers watches GitHub for all of them.
+watched_elsewhere = { $watcher ->
+        [missing] Another of your computers watches GitHub.
+        [unnamed] Another of your computers watches GitHub.
+       *[other] { $watcher } watches GitHub for all of your computers.
+    }
+watching_not_allowed = GitHub isn’t watched yet, because { -fonsos-and-projects } hasn’t allowed it.
+watching_stalled = GitHub and other services haven’t been looked at for { $for }.
+watching_stopped = GitHub and other services aren’t watched any more.
+    .help = Restart { -service-connections }.
+# Information, no trouble. { $watched } is a part of { $repositories }, or all of them.
+watching_through_app = { $watched ->
+        [missing] GitHub is watched through the app of { -cortexkit }.
+        [one] { $repositories ->
+                [missing] GitHub is watched through the app of { -cortexkit }.
+               *[other] { $watched } of { $repositories } repositories is watched through the GitHub app of { -cortexkit }.
+            }
+       *[other] { $repositories ->
+                [missing] GitHub is watched through the app of { -cortexkit }.
+               *[other] { $watched } of { $repositories } repositories are watched through the GitHub app of { -cortexkit }.
+            }
+    }
+
+# --- What is left to do after everything was brought back onto another computer
+
+# { $servers } are the names of programs that the person had added as MCP servers. Their connection came back, but the command that starts them didn’t.
+add_local_servers = { $computer ->
+        [here] { $servers } ran on your old computer and can’t start on this computer yet.
+        [unnamed] { $servers } ran on your old computer and can’t start on that computer yet.
+       *[other] { $servers } ran on your old computer and can’t start on { $computer } yet.
+    }
+    .help = { $servers ->
+        [one] Add it again under the same name, as an MCP server.
+       *[other] Add them again under the same names, as MCP servers.
+    }
+
+# --- What “ck doctor” finds
+
+catalog_unreadable = { -service-connections } can’t start, because the files with its services can’t be read.
+    .help = Let { -cortexkit } put these files back.
+    .command = ck setup plexus
+# The list keeps an older backup from bringing back what the person has taken away. So the damaged file may go only if no older database was brought back.
+list_damaged = { -service-connections } can’t start, because its list of revoked permissions is damaged ({ $files }).
+    .help = { $files ->
+        [one] If you haven’t restored an older database, move the damaged file out of { $folder }, then start { -service-connections } again. Otherwise, leave it there.
+       *[other] If you haven’t restored an older database, move the damaged files out of { $folder }, then start { -service-connections } again. Otherwise, leave them there.
+    }

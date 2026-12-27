@@ -86,7 +86,7 @@ pair_request_held = { $computer ->
     }
     .help = 继续之前，请先查看这个请求。它可能已经成功。
 rate_limited = 账户服务收到的请求过多。
-    .help = 请稍等一会儿，再查看这个请求。它可能已经成功。
+    .help = 请稍等一会儿再继续。
 signin_context_required = 这次登录已经太旧，或不能用来添加电脑。
     .help = 请重新登录。
 too_many_waiting = 等待加入你账户的设备太多。

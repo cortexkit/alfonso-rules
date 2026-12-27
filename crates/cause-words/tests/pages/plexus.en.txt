@@ -1,0 +1,578 @@
+add_local_servers
+    all: a.txt, b.txt and c.txt ran on your old computer and can’t start on this computer yet.
+        help: Add them again under the same names, as MCP servers.
+    on studio: a.txt, b.txt and c.txt ran on your old computer and can’t start on studio yet.
+        help: Add them again under the same names, as MCP servers.
+    on one without a name: a.txt, b.txt and c.txt ran on your old computer and can’t start on that computer yet.
+        help: Add them again under the same names, as MCP servers.
+    servers 1 of 1: a.txt ran on your old computer and can’t start on this computer yet.
+        help: Add it again under the same name, as an MCP server.
+    servers 2 of 2: a.txt and b.txt ran on your old computer and can’t start on this computer yet.
+        help: Add them again under the same names, as MCP servers.
+    servers 2 of 3: a.txt, b.txt and 1 more ran on your old computer and can’t start on this computer yet.
+        help: Add them again under the same names, as MCP servers.
+    servers 2 of 7: a.txt, b.txt and 5 more ran on your old computer and can’t start on this computer yet.
+        help: Add them again under the same names, as MCP servers.
+    servers 2 of 1000002: a.txt, b.txt and 1000000 more ran on your old computer and can’t start on this computer yet.
+        help: Add them again under the same names, as MCP servers.
+
+answer_not_passed_on
+    all: Your other computers can’t see which permissions count on this computer, because Connected Devices hasn’t passed that on for over an hour.
+        help: Check that Connected Devices is running.
+    on studio: Your other computers can’t see which permissions count on studio, because Connected Devices hasn’t passed that on for over an hour.
+        help: Check that Connected Devices is running.
+    on one without a name: Your other computers can’t see which permissions count on that computer, because Connected Devices hasn’t passed that on for over an hour.
+        help: Check that Connected Devices is running.
+
+asks_each_time
+    all: model.json can destroy something, so it asks you each time.
+    without tool: This tool can destroy something, so it asks you each time.
+
+bot_app_inactive
+    all: The GitHub bot model.json can’t be used yet, because its sign-in isn’t active.
+
+bot_has_several_apps
+    all: The GitHub bot model.json can’t be used yet: Lark has several new bots, and a Fonso can have only one.
+        help: Delete the ones that you don’t want.
+    fonso without a name: The GitHub bot model.json can’t be used yet: its Fonso has several new bots, and a Fonso can have only one.
+        help: Delete the ones that you don’t want.
+
+bot_has_several_owners
+    all: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and c.txt), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    fonso without a name: The GitHub bot of a Fonso has permissions for repositories of several owners (a.txt, b.txt and c.txt), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    owners 1 of 1: The GitHub bot of Lark has permissions for repositories of several owners (a.txt), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    owners 2 of 2: The GitHub bot of Lark has permissions for repositories of several owners (a.txt and b.txt), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    owners 2 of 3: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 1 more), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    owners 2 of 7: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 5 more), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+    owners 2 of 1000002: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 1000000 more), so nothing changes for it.
+        help: Revoke the ones that aren’t right any more.
+
+bot_identity_taken
+    all: The GitHub bot model.json can’t be used, because this computer already has a bot with the same identity.
+    on studio: The GitHub bot model.json can’t be used, because studio already has a bot with the same identity.
+    on one without a name: The GitHub bot model.json can’t be used, because that computer already has a bot with the same identity.
+
+bot_is_second
+    all: The GitHub bot model.json can’t be used: Lark already has model.json, and a Fonso can have only one.
+        help: Delete the one that you don’t want.
+    fonso without a name: The GitHub bot model.json can’t be used: its Fonso already has model.json, and a Fonso can have only one.
+        help: Delete the one that you don’t want.
+
+bot_permissions_waiting
+    all: New permissions for GitHub bots don’t count on this computer yet.
+    on studio: New permissions for GitHub bots don’t count on studio yet.
+    on one without a name: New permissions for GitHub bots don’t count on that computer yet.
+
+bus_unreachable
+    all: Service Connections hasn’t reached the Message Bus for 1:30. Your Fonsos get their notices later.
+
+busy
+    all: Service Connections has too much to do at the moment.
+        help: Try again in a moment.
+
+catalog_unreadable
+    all: Service Connections can’t start, because the files with its services can’t be read.
+        help: Let CortexKit put these files back.
+        command: ck setup plexus
+
+catching_up
+    all: This computer is still getting the permissions of your other computers.
+        help: Try again in a few minutes.
+    on studio: studio is still getting the permissions of your other computers.
+        help: Try again in a few minutes.
+    on one without a name: That computer is still getting the permissions of your other computers.
+        help: Try again in a few minutes.
+
+certificate_expired
+    all: a.txt, b.txt and c.txt can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    on studio: a.txt, b.txt and c.txt can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of studio are right.
+    on one without a name: a.txt, b.txt and c.txt can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of that computer are right.
+    services 1 of 1: a.txt can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    services 2 of 2: a.txt and b.txt can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    services 2 of 3: a.txt, b.txt and 1 more can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    services 2 of 7: a.txt, b.txt and 5 more can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    services 2 of 1000002: a.txt, b.txt and 1000000 more can’t be reached, because a certificate has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+    without services: The certificate of this service has expired or isn’t valid yet.
+        help: Check that the date and the time of this computer are right.
+
+certificate_untrusted
+    all: a.txt, b.txt and c.txt can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    on studio: a.txt, b.txt and c.txt can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, studio has to trust its certificate, too.
+    on one without a name: a.txt, b.txt and c.txt can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, that computer has to trust its certificate, too.
+    services 1 of 1: a.txt can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    services 2 of 2: a.txt and b.txt can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    services 2 of 3: a.txt, b.txt and 1 more can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    services 2 of 7: a.txt, b.txt and 5 more can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    services 2 of 1000002: a.txt, b.txt and 1000000 more can’t be reached, because a certificate isn’t trusted.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+    without services: The certificate of this service isn’t trusted, so there’s no connection.
+        help: If your network or an antivirus program looks into connections, this computer has to trust its certificate, too.
+
+certificate_wrong_host
+    all: a.txt, b.txt and c.txt can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    services 1 of 1: a.txt can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    services 2 of 2: a.txt and b.txt can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    services 2 of 3: a.txt, b.txt and 1 more can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    services 2 of 7: a.txt, b.txt and 5 more can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    services 2 of 1000002: a.txt, b.txt and 1000000 more can’t be reached, because another server answered.
+        help: Check the address, or ask whoever runs your network.
+    without services: Another server answered in the place of this service.
+        help: Check the address, or ask whoever runs your network.
+
+changed_meanwhile
+    all: This has changed in the meantime, so nothing was done.
+        help: Look at it again and decide anew.
+
+check_not_completed
+    all: Nothing was changed, because verifying it’s you didn’t complete.
+
+connection_gone
+    all: This connection isn’t there any more.
+
+denial_not_passed_on
+    all: Something that you have forbidden may not be forbidden on your other computers yet, because Connected Devices hasn’t passed it on.
+        help: Check that Connected Devices is running.
+
+destination_unusable
+    all: This isn’t an email address or a domain that can be used here.
+    kind web_host: This isn’t the address of a website that can be used here.
+
+device_unknown
+    all: This computer doesn’t know your device yet.
+        help: Try again in a few minutes. Both have to be online.
+    on studio: studio doesn’t know your device yet.
+        help: Try again in a few minutes. Both have to be online.
+    on one without a name: That computer doesn’t know your device yet.
+        help: Try again in a few minutes. Both have to be online.
+
+email_allowed_on_card
+    all: Sending email can’t be allowed here.
+        help: Allow it on the approval card of an email, or forbid it here.
+
+fault_recovered
+    all: Service Connections had a fault and has repaired it by itself.
+
+fonso_gone
+    all: Lark isn’t there any more.
+    fonso without a name: This Fonso isn’t there any more.
+
+fonsos_unavailable
+    all: Fonsos and Projects doesn’t answer, so your Fonsos can’t be shown.
+        help: Try again in a moment.
+
+forbidden_everywhere
+    all: You have forbidden model.json on all of your computers.
+        help: Take that back first.
+    without target: You have forbidden this on all of your computers.
+        help: Take that back first.
+
+forbidden_here
+    all: You have forbidden model.json.
+        help: Take that back first.
+    without target: You have forbidden this.
+        help: Take that back first.
+
+github_app_sign_in
+    all: Notices from GitHub don’t come, because the GitHub app of CortexKit isn’t connected any more.
+        help: Connect GitHub again.
+
+github_key_sign_in
+    all: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and c.txt.
+        help: Save a new key.
+    repositories 1 of 1: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt.
+        help: Save a new key.
+    repositories 2 of 2: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt and b.txt.
+        help: Save a new key.
+    repositories 2 of 3: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 1 more.
+        help: Save a new key.
+    repositories 2 of 7: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 5 more.
+        help: Save a new key.
+    repositories 2 of 1000002: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and 1000000 more.
+        help: Save a new key.
+    without repositories: GitHub doesn’t accept the saved key any more, so Fonsos can’t read the log of a failed build.
+        help: Save a new key.
+
+hub_unreachable
+    all: Notices from GitHub haven’t been able to reach this computer for 1:30. They come later.
+    on studio: Notices from GitHub haven’t been able to reach studio for 1:30. They come later.
+    on one without a name: Notices from GitHub haven’t been able to reach that computer for 1:30. They come later.
+
+key_gone
+    all: The key that you chose isn’t there any more.
+        help: Choose another one, or save it again.
+
+keys_not_allowed
+    all: Service Connections isn’t allowed to see your keys in the vault.
+        help: Look at the permissions of Service Connections.
+
+keys_unavailable
+    all: The Credential Vault doesn’t answer, so your keys can’t be read.
+        help: Try again in a moment.
+
+list_damaged
+    all: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and c.txt).
+        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+    files 1 of 1: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt).
+        help: If you haven’t restored an older database, move the damaged file out of model.json, then start Service Connections again. Otherwise, leave it there.
+    files 2 of 2: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt and b.txt).
+        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+    files 2 of 3: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 1 more).
+        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+    files 2 of 7: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 5 more).
+        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+    files 2 of 1000002: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 1000000 more).
+        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+
+local_program_changed
+    all: The settings of this program have changed since you looked at it.
+        help: Look at it again before you allow it.
+
+local_program_gone
+    all: This program isn’t in the settings any more.
+
+local_programs_failed
+    all: The programs that offer tools on this computer can’t be shown, because of a fault in CortexKit.
+        help: Look for a newer version.
+    on studio: The programs that offer tools on studio can’t be shown, because of a fault in CortexKit.
+        help: Look for a newer version.
+    on one without a name: The programs that offer tools on that computer can’t be shown, because of a fault in CortexKit.
+        help: Look for a newer version.
+
+local_programs_unavailable
+    all: CortexKit can’t reach the part that starts the programs with tools on this computer.
+        help: Try again in a moment.
+    on studio: CortexKit can’t reach the part that starts the programs with tools on studio.
+        help: Try again in a moment.
+    on one without a name: CortexKit can’t reach the part that starts the programs with tools on that computer.
+        help: Try again in a moment.
+
+newer_version_for_denial
+    all: Something that you have forbidden on another computer can’t be read on this one, so it isn’t forbidden here.
+        help: Update Service Connections.
+    on studio: Something that you have forbidden on another computer can’t be read on studio, so it isn’t forbidden there.
+        help: Update Service Connections.
+    on one without a name: Something that you have forbidden can’t be read on a computer, so it isn’t forbidden there.
+        help: Update Service Connections.
+
+newer_version_for_device
+    all: One of your devices or computers can’t be checked on this computer.
+        help: Update Service Connections.
+    on studio: One of your devices or computers can’t be checked on studio.
+        help: Update Service Connections.
+    on one without a name: One of your devices or computers can’t be checked on that computer.
+        help: Update Service Connections.
+
+not_watching
+    all: None of your computers watches GitHub, so no notices come from there.
+
+notices_failing
+    all: Notices can’t be passed on to your Fonsos at the moment. It’s tried again by itself.
+
+notices_skipped
+    all: 2 notices can’t be passed on and were left out.
+    count 0: 0 notices can’t be passed on and were left out.
+    count 1: One notice can’t be passed on and was left out.
+    count 5: 5 notices can’t be passed on and were left out.
+    count 1000000: 1000000 notices can’t be passed on and were left out.
+
+notices_stopped
+    all: Notices aren’t passed on to your Fonsos any more.
+        help: Restart Service Connections.
+
+only_on_this_computer
+    all: This works only in the Alfonso app on this computer itself.
+    on studio: This works only in the Alfonso app on studio itself.
+    on one without a name: This works only in the Alfonso app on that computer itself.
+
+permission_outdated
+    all: What you confirmed isn’t up to date any more, so nothing was allowed.
+        help: Open it again and confirm it once more.
+
+plugin_conflicts
+    all: Another plugin already uses the name model.json.
+        help: Remove the other plugin first.
+    without name: Another plugin already uses the same name for a tool.
+        help: Remove the other plugin first.
+
+plugin_damaged
+    all: The files of this plugin aren’t the ones that its publisher signed, so it isn’t installed.
+        help: Try again later.
+
+plugin_gone
+    all: Bike Rides isn’t installed any more.
+    without plugin: This plugin isn’t installed any more.
+
+plugin_invalid
+    all: This plugin has a fault that only its publisher can repair.
+
+plugin_review_slow
+    all: It took too long to check this plugin.
+        help: Try again.
+
+plugin_unreadable
+    all: The files of this plugin couldn’t be read.
+        help: Try again in a moment.
+
+proxy_refused
+    all: Your network’s proxy doesn’t let connections to a.txt, b.txt and c.txt through.
+        help: Ask whoever runs your network to allow it.
+    services 1 of 1: Your network’s proxy doesn’t let connections to a.txt through.
+        help: Ask whoever runs your network to allow it.
+    services 2 of 2: Your network’s proxy doesn’t let connections to a.txt and b.txt through.
+        help: Ask whoever runs your network to allow it.
+    services 2 of 3: Your network’s proxy doesn’t let connections to a.txt, b.txt and 1 more through.
+        help: Ask whoever runs your network to allow it.
+    services 2 of 7: Your network’s proxy doesn’t let connections to a.txt, b.txt and 5 more through.
+        help: Ask whoever runs your network to allow it.
+    services 2 of 1000002: Your network’s proxy doesn’t let connections to a.txt, b.txt and 1000000 more through.
+        help: Ask whoever runs your network to allow it.
+    without services: Your network’s proxy doesn’t let this connection through.
+        help: Ask whoever runs your network to allow it.
+
+proxy_sign_in
+    all: Your network’s proxy wants a sign-in, so a.txt, b.txt and c.txt can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    services 1 of 1: Your network’s proxy wants a sign-in, so a.txt can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    services 2 of 2: Your network’s proxy wants a sign-in, so a.txt and b.txt can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    services 2 of 3: Your network’s proxy wants a sign-in, so a.txt, b.txt and 1 more can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    services 2 of 7: Your network’s proxy wants a sign-in, so a.txt, b.txt and 5 more can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    services 2 of 1000002: Your network’s proxy wants a sign-in, so a.txt, b.txt and 1000000 more can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    without services: Your network’s proxy wants a sign-in, so there’s no connection.
+        help: Ask whoever runs your network to let CortexKit through without one.
+
+proxy_unreachable
+    all: Your network’s proxy doesn’t answer, so a.txt, b.txt and c.txt can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    on studio: Your network’s proxy doesn’t answer, so a.txt, b.txt and c.txt can’t be reached.
+        help: Check its address in the network settings of studio, or ask whoever runs your network.
+    on one without a name: Your network’s proxy doesn’t answer, so a.txt, b.txt and c.txt can’t be reached.
+        help: Check its address in the network settings of that computer, or ask whoever runs your network.
+    services 1 of 1: Your network’s proxy doesn’t answer, so a.txt can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    services 2 of 2: Your network’s proxy doesn’t answer, so a.txt and b.txt can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    services 2 of 3: Your network’s proxy doesn’t answer, so a.txt, b.txt and 1 more can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    services 2 of 7: Your network’s proxy doesn’t answer, so a.txt, b.txt and 5 more can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    services 2 of 1000002: Your network’s proxy doesn’t answer, so a.txt, b.txt and 1000000 more can’t be reached.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+    without services: Your network’s proxy doesn’t answer, so there’s no connection.
+        help: Check its address in the network settings of this computer, or ask whoever runs your network.
+
+public_mail_domain
+    all: Anybody can have an address at model.json, so it can’t be allowed as a whole.
+        help: Allow single addresses instead.
+
+reading_fails
+    all: The issues of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    repositories 1 of 1: The issues of a.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    repositories 2 of 2: The issues of a.txt and b.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    repositories 2 of 3: The issues of a.txt, b.txt and 1 more can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    repositories 2 of 7: The issues of a.txt, b.txt and 5 more can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    repositories 2 of 1000002: The issues of a.txt, b.txt and 1000000 more can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject pull_requests: The pull requests of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject builds: The builds of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject releases: The releases of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject something: Something of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about it.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+
+relay_not_for_account
+    all: Your account doesn’t get notices from GitHub through CortexKit.
+
+relay_replaced
+    all: Another of your computers has taken over the notices from GitHub.
+
+relay_sign_in
+    all: CortexKit doesn’t accept the sign-in for notices from GitHub any more.
+        help: Connect GitHub again.
+
+relay_silent
+    all: Notices from GitHub don’t arrive at once at the moment. They’re looked up every few minutes instead.
+
+relay_unreachable
+    all: Notices from GitHub can’t come in at the moment.
+
+removal_not_passed_on
+    all: A permission that you revoked may still count on your other computers, because Connected Devices hasn’t passed that on for over an hour.
+        help: Check that Connected Devices is running.
+
+repositories_unknown
+    all: a.txt, b.txt and c.txt can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+    repositories 1 of 1: a.txt can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+    repositories 2 of 2: a.txt and b.txt can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+    repositories 2 of 3: a.txt, b.txt and 1 more can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+    repositories 2 of 7: a.txt, b.txt and 5 more can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+    repositories 2 of 1000002: a.txt, b.txt and 1000000 more can’t be watched, because the connection “GitHub Actions” was removed.
+        help: Remove the saved GitHub key and save it again.
+
+repositories_unreadable
+    all: The saved GitHub key can’t read a.txt, b.txt and c.txt, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+    repositories 1 of 1: The saved GitHub key can’t read a.txt, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+    repositories 2 of 2: The saved GitHub key can’t read a.txt and b.txt, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+    repositories 2 of 3: The saved GitHub key can’t read a.txt, b.txt and 1 more, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+    repositories 2 of 7: The saved GitHub key can’t read a.txt, b.txt and 5 more, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+    repositories 2 of 1000002: The saved GitHub key can’t read a.txt, b.txt and 1000000 more, so no notices come from there.
+        help: Give the key access at GitHub, or save another one.
+
+server_already_added
+    all: You have added this server already.
+
+server_name_taken
+    all: Another server that you added has this name.
+        help: Choose another name.
+
+service_changed_tools
+    all: model.json has changed something that Service Connections needs, so some things don’t work.
+        help: Update Service Connections.
+
+service_lost_tools
+    all: model.json doesn’t offer something at the moment that Service Connections needs, so some things don’t work.
+
+shared_permissions_full
+    all: There’s no room for another permission that counts on all of your computers.
+        help: Revoke some that you don’t need any more.
+
+sign_in_broken
+    all: The sign-ins or keys for a.txt, b.txt and c.txt don’t work any more.
+        help: Sign in again, or save the key again.
+    services 1 of 1: The sign-in or the key for a.txt doesn’t work any more.
+        help: Sign in again, or save the key again.
+    services 2 of 2: The sign-ins or keys for a.txt and b.txt don’t work any more.
+        help: Sign in again, or save the key again.
+    services 2 of 3: The sign-ins or keys for a.txt, b.txt and 1 more don’t work any more.
+        help: Sign in again, or save the key again.
+    services 2 of 7: The sign-ins or keys for a.txt, b.txt and 5 more don’t work any more.
+        help: Sign in again, or save the key again.
+    services 2 of 1000002: The sign-ins or keys for a.txt, b.txt and 1000000 more don’t work any more.
+        help: Sign in again, or save the key again.
+
+sign_in_elsewhere
+    all: The sign-ins for a.txt, b.txt and c.txt are kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    services 1 of 1: The sign-in for a.txt is kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    services 2 of 2: The sign-ins for a.txt and b.txt are kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    services 2 of 3: The sign-ins for a.txt, b.txt and 1 more are kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    services 2 of 7: The sign-ins for a.txt, b.txt and 5 more are kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    services 2 of 1000002: The sign-ins for a.txt, b.txt and 1000000 more are kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+    without services: This sign-in is kept on another of your computers, which can’t be reached now.
+        help: It works again when that computer is on.
+
+sign_in_only_cortexkit
+    all: For now, only plugins from CortexKit can use this kind of sign-in.
+
+starting
+    all: Service Connections is starting.
+
+too_many_fonsos
+    all: You have more Fonsos than one question can list.
+
+too_many_plugins
+    all: These are too many plugins at once.
+        help: Choose fewer.
+
+too_many_rules
+    all: This service has more rules than can be shown.
+        help: Remove some that you don’t need any more.
+
+tool_changed
+    all: The service has changed model.json in the meantime.
+        help: Look at it again before you allow it.
+
+tool_gone
+    all: The service doesn’t offer model.json any more.
+
+tool_off
+    all: model.json is switched off, so there’s nothing to allow.
+        help: Switch it on first.
+    without tool: This tool is switched off, so there’s nothing to allow.
+        help: Switch it on first.
+
+tool_returns_secrets
+    all: model.json gives out passwords or keys, so it can’t be allowed.
+
+vault_too_old
+    all: GitHub bots don’t work, because the Credential Vault is too old for this version of Service Connections.
+        help: Update the Credential Vault.
+
+watched_elsewhere
+    all: studio watches GitHub for all of your computers.
+    watcher without a name: Another of your computers watches GitHub.
+
+watching_not_allowed
+    all: GitHub isn’t watched yet, because Fonsos and Projects hasn’t allowed it.
+
+watching_stalled
+    all: GitHub and other services haven’t been looked at for 1:30.
+
+watching_stopped
+    all: GitHub and other services aren’t watched any more.
+        help: Restart Service Connections.
+
+watching_through_app
+    all: 2 of 2 repositories are watched through the GitHub app of CortexKit.
+    repositories 0: 2 of 0 repositories are watched through the GitHub app of CortexKit.
+    repositories 1: 2 of 1 repositories are watched through the GitHub app of CortexKit.
+    repositories 5: 2 of 5 repositories are watched through the GitHub app of CortexKit.
+    repositories 1000000: 2 of 1000000 repositories are watched through the GitHub app of CortexKit.
+    without repositories: GitHub is watched through the app of CortexKit.
+    watched 0: 0 of 2 repositories are watched through the GitHub app of CortexKit.
+    watched 1: 1 of 2 repositories is watched through the GitHub app of CortexKit.
+    watched 5: 5 of 2 repositories are watched through the GitHub app of CortexKit.
+    watched 1000000: 1000000 of 2 repositories are watched through the GitHub app of CortexKit.
+

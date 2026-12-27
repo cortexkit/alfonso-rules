@@ -1,0 +1,578 @@
+add_local_servers
+    all: a.txt, b.txt y c.txt se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en este equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    on studio: a.txt, b.txt y c.txt se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en studio.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    on one without a name: a.txt, b.txt y c.txt se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en ese equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    servers 1 of 1: a.txt se ejecutaba en tu equipo anterior, pero aún no puede iniciarse en este equipo.
+        help: Vuelve a añadirlo con el mismo nombre como servidor MCP.
+    servers 2 of 2: a.txt y b.txt se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en este equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    servers 2 of 3: a.txt, b.txt y 1 más se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en este equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    servers 2 of 7: a.txt, b.txt y 5 más se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en este equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+    servers 2 of 1000002: a.txt, b.txt y 1000000 más se ejecutaban en tu equipo anterior, pero aún no pueden iniciarse en este equipo.
+        help: Vuelve a añadirlos con los mismos nombres como servidores MCP.
+
+answer_not_passed_on
+    all: Tus otros equipos no pueden ver qué permisos valen en este equipo, porque «Dispositivos conectados» lleva más de una hora sin transmitirlo.
+        help: Comprueba que «Dispositivos conectados» esté en marcha.
+    on studio: Tus otros equipos no pueden ver qué permisos valen en studio, porque «Dispositivos conectados» lleva más de una hora sin transmitirlo.
+        help: Comprueba que «Dispositivos conectados» esté en marcha.
+    on one without a name: Tus otros equipos no pueden ver qué permisos valen en ese equipo, porque «Dispositivos conectados» lleva más de una hora sin transmitirlo.
+        help: Comprueba que «Dispositivos conectados» esté en marcha.
+
+asks_each_time
+    all: model.json puede destruir algo, así que te pregunta cada vez.
+    without tool: Esta herramienta puede destruir algo, así que te pregunta cada vez.
+
+bot_app_inactive
+    all: El bot de GitHub model.json aún no se puede usar, porque su sesión no está activa.
+
+bot_has_several_apps
+    all: El bot de GitHub model.json aún no se puede usar: Lark tiene varios bots nuevos, pero un Fonso solo puede tener uno.
+        help: Elimina los que no quieras.
+    fonso without a name: El bot de GitHub model.json aún no se puede usar: su Fonso tiene varios bots nuevos, pero un Fonso solo puede tener uno.
+        help: Elimina los que no quieras.
+
+bot_has_several_owners
+    all: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt, b.txt y c.txt), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    fonso without a name: El bot de GitHub de un Fonso tiene permisos para repositorios de varios propietarios (a.txt, b.txt y c.txt), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    owners 1 of 1: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    owners 2 of 2: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt y b.txt), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    owners 2 of 3: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt, b.txt y 1 más), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    owners 2 of 7: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt, b.txt y 5 más), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+    owners 2 of 1000002: El bot de GitHub de Lark tiene permisos para repositorios de varios propietarios (a.txt, b.txt y 1000000 más), así que no cambia nada en él.
+        help: Revoca los que ya no sean correctos.
+
+bot_identity_taken
+    all: El bot de GitHub model.json no se puede usar, porque en este equipo ya hay un bot con la misma identidad.
+    on studio: El bot de GitHub model.json no se puede usar, porque en studio ya hay un bot con la misma identidad.
+    on one without a name: El bot de GitHub model.json no se puede usar, porque en ese equipo ya hay un bot con la misma identidad.
+
+bot_is_second
+    all: El bot de GitHub model.json no se puede usar: Lark ya tiene model.json, y un Fonso solo puede tener uno.
+        help: Elimina el que no quieras.
+    fonso without a name: El bot de GitHub model.json no se puede usar: su Fonso ya tiene model.json, y un Fonso solo puede tener uno.
+        help: Elimina el que no quieras.
+
+bot_permissions_waiting
+    all: Los permisos nuevos para los bots de GitHub aún no valen en este equipo.
+    on studio: Los permisos nuevos para los bots de GitHub aún no valen en studio.
+    on one without a name: Los permisos nuevos para los bots de GitHub aún no valen en ese equipo.
+
+bus_unreachable
+    all: «Conexiones con servicios» lleva 1:30 sin poder conectar con el Bus de mensajes. Los avisos llegarán más tarde a tus Fonsos.
+
+busy
+    all: «Conexiones con servicios» tiene demasiado que hacer en este momento.
+        help: Vuelve a intentarlo en un momento.
+
+catalog_unreadable
+    all: «Conexiones con servicios» no puede iniciarse porque no se pueden leer los archivos con sus servicios.
+        help: Deja que CortexKit vuelva a poner esos archivos en su sitio.
+        command: ck setup plexus
+
+catching_up
+    all: Este equipo aún está recibiendo los permisos de tus otros equipos.
+        help: Vuelve a intentarlo en unos minutos.
+    on studio: studio aún está recibiendo los permisos de tus otros equipos.
+        help: Vuelve a intentarlo en unos minutos.
+    on one without a name: Ese equipo aún está recibiendo los permisos de tus otros equipos.
+        help: Vuelve a intentarlo en unos minutos.
+
+certificate_expired
+    all: No se puede conectar con a.txt, b.txt y c.txt porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    on studio: No se puede conectar con a.txt, b.txt y c.txt porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de studio sean correctas.
+    on one without a name: No se puede conectar con a.txt, b.txt y c.txt porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de ese equipo sean correctas.
+    services 1 of 1: No se puede conectar con a.txt porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    services 2 of 2: No se puede conectar con a.txt y b.txt porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    services 2 of 3: No se puede conectar con a.txt, b.txt y 1 más porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    services 2 of 7: No se puede conectar con a.txt, b.txt y 5 más porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    services 2 of 1000002: No se puede conectar con a.txt, b.txt y 1000000 más porque un certificado ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+    without services: El certificado de este servicio ha caducado o aún no es válido.
+        help: Comprueba que la fecha y la hora de este equipo sean correctas.
+
+certificate_untrusted
+    all: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    on studio: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, studio también tiene que confiar en su certificado.
+    on one without a name: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, ese equipo también tiene que confiar en su certificado.
+    services 1 of 1: No se puede conectar con a.txt porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    services 2 of 2: No se puede conectar con a.txt y b.txt porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    services 2 of 3: No se puede conectar con a.txt, b.txt y 1 más porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    services 2 of 7: No se puede conectar con a.txt, b.txt y 5 más porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    services 2 of 1000002: No se puede conectar con a.txt, b.txt y 1000000 más porque un certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+    without services: No hay conexión con este servicio, porque su certificado no es de confianza.
+        help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
+
+certificate_wrong_host
+    all: No se puede conectar con a.txt, b.txt y c.txt porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    services 1 of 1: No se puede conectar con a.txt porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    services 2 of 2: No se puede conectar con a.txt y b.txt porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    services 2 of 3: No se puede conectar con a.txt, b.txt y 1 más porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    services 2 of 7: No se puede conectar con a.txt, b.txt y 5 más porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    services 2 of 1000002: No se puede conectar con a.txt, b.txt y 1000000 más porque respondió otro servidor.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+    without services: Respondió otro servidor en lugar de este servicio.
+        help: Comprueba la dirección o pregúntale a quien administra tu red.
+
+changed_meanwhile
+    all: Esto ha cambiado mientras tanto, así que no se ha hecho nada.
+        help: Vuelve a mirarlo y decide de nuevo.
+
+check_not_completed
+    all: No se ha cambiado nada, porque no se terminó de verificar que eres tú.
+
+connection_gone
+    all: Esta conexión ya no existe.
+
+denial_not_passed_on
+    all: Es posible que algo que has prohibido aún no esté prohibido en tus otros equipos, porque «Dispositivos conectados» no lo ha transmitido.
+        help: Comprueba que «Dispositivos conectados» esté en marcha.
+
+destination_unusable
+    all: Esto no es una dirección de correo ni un dominio que se pueda usar aquí.
+    kind web_host: Esto no es la dirección de un sitio web que se pueda usar aquí.
+
+device_unknown
+    all: Este equipo aún no conoce tu dispositivo.
+        help: Vuelve a intentarlo en unos minutos. Los dos tienen que estar en línea.
+    on studio: studio aún no conoce tu dispositivo.
+        help: Vuelve a intentarlo en unos minutos. Los dos tienen que estar en línea.
+    on one without a name: Ese equipo aún no conoce tu dispositivo.
+        help: Vuelve a intentarlo en unos minutos. Los dos tienen que estar en línea.
+
+email_allowed_on_card
+    all: Aquí no se puede permitir el envío de correos.
+        help: Permítelo en la tarjeta de aprobación de un correo o prohíbelo aquí.
+
+fault_recovered
+    all: «Conexiones con servicios» tuvo un error y ya lo ha corregido.
+
+fonso_gone
+    all: Lark ya no existe.
+    fonso without a name: Este Fonso ya no existe.
+
+fonsos_unavailable
+    all: «Fonsos y proyectos» no responde, así que no se pueden mostrar tus Fonsos.
+        help: Vuelve a intentarlo en un momento.
+
+forbidden_everywhere
+    all: Has prohibido model.json en todos tus equipos.
+        help: Quita antes esa prohibición.
+    without target: Has prohibido esto en todos tus equipos.
+        help: Quita antes esa prohibición.
+
+forbidden_here
+    all: Has prohibido model.json.
+        help: Quita antes esa prohibición.
+    without target: Has prohibido esto.
+        help: Quita antes esa prohibición.
+
+github_app_sign_in
+    all: No llegan avisos de GitHub, porque la aplicación de GitHub de CortexKit ya no está conectada.
+        help: Vuelve a conectar GitHub.
+
+github_key_sign_in
+    all: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y c.txt.
+        help: Guarda una clave nueva.
+    repositories 1 of 1: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt.
+        help: Guarda una clave nueva.
+    repositories 2 of 2: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt y b.txt.
+        help: Guarda una clave nueva.
+    repositories 2 of 3: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 1 más.
+        help: Guarda una clave nueva.
+    repositories 2 of 7: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 5 más.
+        help: Guarda una clave nueva.
+    repositories 2 of 1000002: GitHub ya no acepta la clave de API guardada, así que no llega nada de a.txt, b.txt y 1000000 más.
+        help: Guarda una clave nueva.
+    without repositories: GitHub ya no acepta la clave de API guardada, así que los Fonsos no pueden leer el registro de una compilación fallida.
+        help: Guarda una clave nueva.
+
+hub_unreachable
+    all: Los avisos de GitHub llevan 1:30 sin poder llegar a este equipo. Llegarán más tarde.
+    on studio: Los avisos de GitHub llevan 1:30 sin poder llegar a studio. Llegarán más tarde.
+    on one without a name: Los avisos de GitHub llevan 1:30 sin poder llegar a ese equipo. Llegarán más tarde.
+
+key_gone
+    all: La clave de API que elegiste ya no existe.
+        help: Elige otra o vuelve a guardarla.
+
+keys_not_allowed
+    all: «Conexiones con servicios» no tiene permiso para ver tus claves de API en la bóveda.
+        help: Mira los permisos de «Conexiones con servicios».
+
+keys_unavailable
+    all: La Bóveda de credenciales no responde, así que no se pueden leer tus claves de API.
+        help: Vuelve a intentarlo en un momento.
+
+list_damaged
+    all: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt, b.txt y c.txt).
+        help: Si no has restaurado una base de datos más antigua, saca los archivos dañados de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalos donde están.
+    files 1 of 1: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt).
+        help: Si no has restaurado una base de datos más antigua, saca el archivo dañado de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalo donde está.
+    files 2 of 2: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt y b.txt).
+        help: Si no has restaurado una base de datos más antigua, saca los archivos dañados de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalos donde están.
+    files 2 of 3: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt, b.txt y 1 más).
+        help: Si no has restaurado una base de datos más antigua, saca los archivos dañados de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalos donde están.
+    files 2 of 7: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt, b.txt y 5 más).
+        help: Si no has restaurado una base de datos más antigua, saca los archivos dañados de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalos donde están.
+    files 2 of 1000002: «Conexiones con servicios» no puede iniciarse porque su lista de permisos revocados está dañada (a.txt, b.txt y 1000000 más).
+        help: Si no has restaurado una base de datos más antigua, saca los archivos dañados de model.json y vuelve a iniciar «Conexiones con servicios». Si la has restaurado, déjalos donde están.
+
+local_program_changed
+    all: Los ajustes de este programa han cambiado desde que los miraste.
+        help: Vuelve a mirarlos antes de permitir el programa.
+
+local_program_gone
+    all: Este programa ya no está en los ajustes.
+
+local_programs_failed
+    all: Por un error de CortexKit, no se pueden mostrar los programas que ofrecen herramientas en este equipo.
+        help: Mira si hay una versión más reciente.
+    on studio: Por un error de CortexKit, no se pueden mostrar los programas que ofrecen herramientas en studio.
+        help: Mira si hay una versión más reciente.
+    on one without a name: Por un error de CortexKit, no se pueden mostrar los programas que ofrecen herramientas en ese equipo.
+        help: Mira si hay una versión más reciente.
+
+local_programs_unavailable
+    all: CortexKit no puede conectar con la parte que inicia los programas con herramientas en este equipo.
+        help: Vuelve a intentarlo en un momento.
+    on studio: CortexKit no puede conectar con la parte que inicia los programas con herramientas en studio.
+        help: Vuelve a intentarlo en un momento.
+    on one without a name: CortexKit no puede conectar con la parte que inicia los programas con herramientas en ese equipo.
+        help: Vuelve a intentarlo en un momento.
+
+newer_version_for_denial
+    all: Algo que has prohibido en otro equipo no se puede leer en este, así que aquí no está prohibido.
+        help: Actualiza «Conexiones con servicios».
+    on studio: Algo que has prohibido en otro equipo no se puede leer en studio, así que allí no está prohibido.
+        help: Actualiza «Conexiones con servicios».
+    on one without a name: Algo que has prohibido no se puede leer en un equipo, así que allí no está prohibido.
+        help: Actualiza «Conexiones con servicios».
+
+newer_version_for_device
+    all: Uno de tus dispositivos o equipos no se puede comprobar en este equipo.
+        help: Actualiza «Conexiones con servicios».
+    on studio: Uno de tus dispositivos o equipos no se puede comprobar en studio.
+        help: Actualiza «Conexiones con servicios».
+    on one without a name: Uno de tus dispositivos o equipos no se puede comprobar en ese equipo.
+        help: Actualiza «Conexiones con servicios».
+
+not_watching
+    all: Ninguno de tus equipos vigila GitHub, así que no llegan avisos de allí.
+
+notices_failing
+    all: En este momento no se pueden pasar los avisos a tus Fonsos. Se volverá a intentar automáticamente.
+
+notices_skipped
+    all: No se pudieron pasar 2 avisos y se omitieron.
+    count 0: No se pudieron pasar 0 avisos y se omitieron.
+    count 1: No se pudo pasar un aviso y se omitió.
+    count 5: No se pudieron pasar 5 avisos y se omitieron.
+    count 1000000: No se pudieron pasar 1000000 de avisos y se omitieron.
+
+notices_stopped
+    all: Los avisos ya no se pasan a tus Fonsos.
+        help: Reinicia «Conexiones con servicios».
+
+only_on_this_computer
+    all: Esto solo funciona en la aplicación Alfonso de este mismo equipo.
+    on studio: Esto solo funciona en la aplicación Alfonso de studio.
+    on one without a name: Esto solo funciona en la aplicación Alfonso de ese mismo equipo.
+
+permission_outdated
+    all: Lo que confirmaste ya no está al día, así que no se ha permitido nada.
+        help: Vuelve a abrirlo y confírmalo otra vez.
+
+plugin_conflicts
+    all: Otro complemento ya usa el nombre model.json.
+        help: Quita primero el otro complemento.
+    without name: Otro complemento ya usa el mismo nombre para una herramienta.
+        help: Quita primero el otro complemento.
+
+plugin_damaged
+    all: Los archivos de este complemento no son los que firmó su editor, así que no se instala.
+        help: Vuelve a intentarlo más tarde.
+
+plugin_gone
+    all: El complemento Bike Rides ya no está instalado.
+    without plugin: Este complemento ya no está instalado.
+
+plugin_invalid
+    all: Este complemento tiene un error que solo su editor puede corregir.
+
+plugin_review_slow
+    all: La revisión de este complemento tardó demasiado.
+        help: Vuelve a intentarlo.
+
+plugin_unreadable
+    all: No se pudieron leer los archivos de este complemento.
+        help: Vuelve a intentarlo en un momento.
+
+proxy_refused
+    all: El proxy de tu red no deja pasar conexiones con a.txt, b.txt y c.txt.
+        help: Pídele a quien administra tu red que lo permita.
+    services 1 of 1: El proxy de tu red no deja pasar conexiones con a.txt.
+        help: Pídele a quien administra tu red que lo permita.
+    services 2 of 2: El proxy de tu red no deja pasar conexiones con a.txt y b.txt.
+        help: Pídele a quien administra tu red que lo permita.
+    services 2 of 3: El proxy de tu red no deja pasar conexiones con a.txt, b.txt y 1 más.
+        help: Pídele a quien administra tu red que lo permita.
+    services 2 of 7: El proxy de tu red no deja pasar conexiones con a.txt, b.txt y 5 más.
+        help: Pídele a quien administra tu red que lo permita.
+    services 2 of 1000002: El proxy de tu red no deja pasar conexiones con a.txt, b.txt y 1000000 más.
+        help: Pídele a quien administra tu red que lo permita.
+    without services: El proxy de tu red no deja pasar esta conexión.
+        help: Pídele a quien administra tu red que lo permita.
+
+proxy_sign_in
+    all: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt, b.txt y c.txt.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    services 1 of 1: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    services 2 of 2: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt y b.txt.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    services 2 of 3: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt, b.txt y 1 más.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    services 2 of 7: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt, b.txt y 5 más.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    services 2 of 1000002: El proxy de tu red pide iniciar sesión, así que no se puede conectar con a.txt, b.txt y 1000000 más.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+    without services: El proxy de tu red pide iniciar sesión, así que no hay conexión.
+        help: Pídele a quien administra tu red que deje pasar a CortexKit sin iniciar sesión.
+
+proxy_unreachable
+    all: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y c.txt.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    on studio: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y c.txt.
+        help: Comprueba su dirección en los ajustes de red de studio o pregúntale a quien administra tu red.
+    on one without a name: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y c.txt.
+        help: Comprueba su dirección en los ajustes de red de ese equipo o pregúntale a quien administra tu red.
+    services 1 of 1: El proxy de tu red no responde, así que no se puede conectar con a.txt.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    services 2 of 2: El proxy de tu red no responde, así que no se puede conectar con a.txt y b.txt.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    services 2 of 3: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y 1 más.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    services 2 of 7: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y 5 más.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    services 2 of 1000002: El proxy de tu red no responde, así que no se puede conectar con a.txt, b.txt y 1000000 más.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+    without services: El proxy de tu red no responde, así que no hay conexión.
+        help: Comprueba su dirección en los ajustes de red de este equipo o pregúntale a quien administra tu red.
+
+public_mail_domain
+    all: Cualquiera puede tener una dirección en model.json, así que no se puede permitir todo el dominio.
+        help: Permite en su lugar direcciones concretas.
+
+reading_fails
+    all: No se pueden leer en GitHub los issues de a.txt, b.txt y c.txt, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    repositories 1 of 1: No se pueden leer en GitHub los issues de a.txt, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    repositories 2 of 2: No se pueden leer en GitHub los issues de a.txt y b.txt, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    repositories 2 of 3: No se pueden leer en GitHub los issues de a.txt, b.txt y 1 más, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    repositories 2 of 7: No se pueden leer en GitHub los issues de a.txt, b.txt y 5 más, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    repositories 2 of 1000002: No se pueden leer en GitHub los issues de a.txt, b.txt y 1000000 más, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    subject pull_requests: No se pueden leer en GitHub los pull requests de a.txt, b.txt y c.txt, así que no hay avisos sobre ellos.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    subject builds: No se pueden leer en GitHub las compilaciones de a.txt, b.txt y c.txt, así que no hay avisos sobre ellas.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    subject releases: No se pueden leer en GitHub las versiones publicadas de a.txt, b.txt y c.txt, así que no hay avisos sobre ellas.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+    subject something: No se puede leer en GitHub algo de a.txt, b.txt y c.txt, así que no hay avisos sobre ello.
+        help: Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
+
+relay_not_for_account
+    all: Tu cuenta no recibe avisos de GitHub a través de CortexKit.
+
+relay_replaced
+    all: Otro de tus equipos se encarga ahora de los avisos de GitHub.
+
+relay_sign_in
+    all: CortexKit ya no acepta la sesión para los avisos de GitHub.
+        help: Vuelve a conectar GitHub.
+
+relay_silent
+    all: En este momento, los avisos de GitHub no llegan enseguida. En lugar de eso, se consultan cada pocos minutos.
+
+relay_unreachable
+    all: En este momento no pueden llegar avisos de GitHub.
+
+removal_not_passed_on
+    all: Es posible que un permiso que revocaste aún valga en tus otros equipos, porque «Dispositivos conectados» lleva más de una hora sin transmitirlo.
+        help: Comprueba que «Dispositivos conectados» esté en marcha.
+
+repositories_unknown
+    all: No se pueden vigilar a.txt, b.txt y c.txt, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+    repositories 1 of 1: No se puede vigilar a.txt, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+    repositories 2 of 2: No se pueden vigilar a.txt y b.txt, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+    repositories 2 of 3: No se pueden vigilar a.txt, b.txt y 1 más, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+    repositories 2 of 7: No se pueden vigilar a.txt, b.txt y 5 más, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+    repositories 2 of 1000002: No se pueden vigilar a.txt, b.txt y 1000000 más, porque se quitó la conexión «GitHub Actions».
+        help: Quita la clave de API de GitHub guardada y vuelve a guardarla.
+
+repositories_unreadable
+    all: La clave de API de GitHub guardada no puede leer a.txt, b.txt y c.txt, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+    repositories 1 of 1: La clave de API de GitHub guardada no puede leer a.txt, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+    repositories 2 of 2: La clave de API de GitHub guardada no puede leer a.txt y b.txt, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+    repositories 2 of 3: La clave de API de GitHub guardada no puede leer a.txt, b.txt y 1 más, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+    repositories 2 of 7: La clave de API de GitHub guardada no puede leer a.txt, b.txt y 5 más, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+    repositories 2 of 1000002: La clave de API de GitHub guardada no puede leer a.txt, b.txt y 1000000 más, así que no llegan avisos de allí.
+        help: Dale acceso a la clave en GitHub o guarda otra.
+
+server_already_added
+    all: Ya habías añadido este servidor.
+
+server_name_taken
+    all: Otro servidor que añadiste ya tiene este nombre.
+        help: Elige otro nombre.
+
+service_changed_tools
+    all: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que algunas cosas no funcionan.
+        help: Actualiza «Conexiones con servicios».
+
+service_lost_tools
+    all: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que algunas cosas no funcionan.
+
+shared_permissions_full
+    all: No queda sitio para otro permiso que valga en todos tus equipos.
+        help: Revoca los que ya no necesites.
+
+sign_in_broken
+    all: Las sesiones o las claves de API de a.txt, b.txt y c.txt ya no funcionan.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+    services 1 of 1: La sesión o la clave de API de a.txt ya no funciona.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+    services 2 of 2: Las sesiones o las claves de API de a.txt y b.txt ya no funcionan.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+    services 2 of 3: Las sesiones o las claves de API de a.txt, b.txt y 1 más ya no funcionan.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+    services 2 of 7: Las sesiones o las claves de API de a.txt, b.txt y 5 más ya no funcionan.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+    services 2 of 1000002: Las sesiones o las claves de API de a.txt, b.txt y 1000000 más ya no funcionan.
+        help: Vuelve a iniciar sesión o a guardar la clave.
+
+sign_in_elsewhere
+    all: Las sesiones de a.txt, b.txt y c.txt se guardan en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    services 1 of 1: La sesión de a.txt se guarda en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    services 2 of 2: Las sesiones de a.txt y b.txt se guardan en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    services 2 of 3: Las sesiones de a.txt, b.txt y 1 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    services 2 of 7: Las sesiones de a.txt, b.txt y 5 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    services 2 of 1000002: Las sesiones de a.txt, b.txt y 1000000 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+    without services: Esta sesión se guarda en otro de tus equipos, con el que ahora no se puede conectar.
+        help: Volverá a funcionar cuando ese equipo esté encendido.
+
+sign_in_only_cortexkit
+    all: Por ahora, solo los complementos de CortexKit pueden usar este tipo de sesión.
+
+starting
+    all: «Conexiones con servicios» se está iniciando.
+
+too_many_fonsos
+    all: Tienes más Fonsos de los que caben en una sola pregunta.
+
+too_many_plugins
+    all: Son demasiados complementos a la vez.
+        help: Elige menos.
+
+too_many_rules
+    all: Este servicio tiene más reglas de las que se pueden mostrar.
+        help: Quita las que ya no necesites.
+
+tool_changed
+    all: Mientras tanto, el servicio ha cambiado model.json.
+        help: Vuelve a mirar la herramienta antes de permitirla.
+
+tool_gone
+    all: El servicio ya no ofrece model.json.
+
+tool_off
+    all: La herramienta model.json está desactivada, así que no hay nada que permitir.
+        help: Actívala primero.
+    without tool: Esta herramienta está desactivada, así que no hay nada que permitir.
+        help: Actívala primero.
+
+tool_returns_secrets
+    all: model.json devuelve contraseñas o claves de API, así que no se puede permitir.
+
+vault_too_old
+    all: Los bots de GitHub no funcionan, porque la Bóveda de credenciales es demasiado antigua para esta versión de «Conexiones con servicios».
+        help: Actualiza la Bóveda de credenciales.
+
+watched_elsewhere
+    all: studio vigila GitHub para todos tus equipos.
+    watcher without a name: Otro de tus equipos vigila GitHub.
+
+watching_not_allowed
+    all: Aún no se vigila GitHub, porque «Fonsos y proyectos» no lo ha permitido.
+
+watching_stalled
+    all: Hace 1:30 que no se consultan GitHub ni otros servicios.
+
+watching_stopped
+    all: Ya no se vigilan GitHub ni otros servicios.
+        help: Reinicia «Conexiones con servicios».
+
+watching_through_app
+    all: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 2 de 2.
+    repositories 0: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 2 de 0.
+    repositories 1: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 2 de 1.
+    repositories 5: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 2 de 5.
+    repositories 1000000: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 2 de 1000000.
+    without repositories: GitHub se vigila a través de la aplicación de CortexKit.
+    watched 0: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 0 de 2.
+    watched 1: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 1 de 2.
+    watched 5: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 5 de 2.
+    watched 1000000: Repositorios que se vigilan a través de la aplicación de GitHub de CortexKit: 1000000 de 2.
+

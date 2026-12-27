@@ -14,7 +14,7 @@ call_model_needs_app_update = Esta versión de la aplicación no puede usar el m
 call_model_needs_update = Las llamadas están desactivadas porque esta versión de { -cortexkit } no puede usar el modelo de llamadas elegido.
     .help = Actualiza { -cortexkit } o elige el modelo de llamadas predeterminado.
 call_model_not_ready = El modelo de llamadas elegido aún no está listo.
-    .help = Vuelve a intentarlo en un momento.
+    .help = Suele tardar menos de un minuto.
 call_over = Esta llamada ya ha terminado.
 calls_full = Hay demasiadas llamadas y dictados al mismo tiempo.
     .help = Termina uno de ellos y vuelve a intentarlo.
@@ -81,6 +81,7 @@ model_list_unchecked = En este momento no se puede comprobar si la lista de mode
 model_list_withdrawn = La lista de modelos se retiró para protegerte y ya no se usa.
     .help = Actualiza «{ -model-catalog }».
 no_model_available = Ningún modelo puede encargarse de esto en este momento.
+    .help = Vuelve a intentarlo más tarde o elige otro modelo.
 no_words_found = No se oye ninguna palabra en la grabación.
     .help = Habla más cerca del micrófono y vuelve a intentarlo.
 not_allowed_here = Esta aplicación no tiene permiso para hacer esto.
@@ -89,7 +90,7 @@ provider_answer_unusable = { $company ->
         [missing] El proveedor no envió ningún resultado útil.
        *[other] { $company } no envió ningún resultado útil.
     }
-    .help = Vuelve a intentarlo o elige otro modelo.
+    .help = Es posible que haya tenido un coste. Puedes elegir otro modelo.
 provider_credit_used_up = { $company ->
         [missing] A la cuenta del proveedor no le queda saldo o falló un pago.
        *[other] A la cuenta de { $company } no le queda saldo o falló un pago.
@@ -109,6 +110,7 @@ provider_too_slow = { $company ->
         [missing] El proveedor tardó demasiado, así que esto se detuvo.
        *[other] { $company } tardó demasiado, así que esto se detuvo.
     }
+    .help = Es posible que haya tenido un coste.
 provider_unavailable = { $company ->
         [missing] No se puede conectar con el proveedor o tiene un problema en este momento.
        *[other] No se puede conectar con { $company } o tiene un problema en este momento.
@@ -135,8 +137,8 @@ result_gone = Este resultado ya no se conserva.
 routing_unavailable = «{ -ai-model-routing }» no responde, así que no se pudo elegir ningún modelo.
     .help = Vuelve a intentarlo en un momento.
 speech_model_missing = { $model ->
-        [missing] El modelo de voz elegido ya no está instalado.
-       *[other] El modelo de voz { $model } ya no está instalado.
+        [missing] El modelo que convierte los mensajes de voz en texto ya no está instalado.
+       *[other] { $model }, el modelo que convierte los mensajes de voz en texto, ya no está instalado.
     }
     .help = Vuelve a descargarlo o elige otro.
 spending_approval_open = Esto supera uno de tus límites de gasto y espera tu aprobación.
@@ -149,6 +151,7 @@ spending_limit_reached = Se ha alcanzado uno de tus límites de gasto.
 spending_not_checked = No se pudieron comprobar tus límites de gasto.
     .help = Vuelve a intentarlo en un momento.
 spending_refused = «{ -spending-tracker }» no lo permitió.
+    .help = Revisa tus límites de gasto.
 spending_total_unknown = En este momento no se sabe cuánto han gastado tus otros equipos, así que no se puede comprobar tu límite.
     .help = Vuelve a intentarlo cuando tus otros equipos estén conectados.
 starting = «{ -voice-and-media }» se está iniciando.

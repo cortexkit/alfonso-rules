@@ -1,0 +1,578 @@
+add_local_servers
+    all: Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: a.txt, b.txt ve c.txt.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    on studio: Şu programlar eski bilgisayarınızda çalışıyordu, ama studio bilgisayarında henüz başlayamıyor: a.txt, b.txt ve c.txt.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    on one without a name: Şu programlar eski bilgisayarınızda çalışıyordu, ama o bilgisayarda henüz başlayamıyor: a.txt, b.txt ve c.txt.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    servers 1 of 1: a.txt eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor.
+        help: Programı aynı adla, MCP sunucusu olarak yeniden ekleyin.
+    servers 2 of 2: Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: a.txt ve b.txt.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    servers 2 of 3: Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    servers 2 of 7: Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+    servers 2 of 1000002: Şu programlar eski bilgisayarınızda çalışıyordu, ama bu bilgisayarda henüz başlayamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Programları aynı adlarla, MCP sunucusu olarak yeniden ekleyin.
+
+answer_not_passed_on
+    all: Bağlı Cihazlar bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız bu bilgisayarda hangi izinlerin geçerli olduğunu göremiyor.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+    on studio: Bağlı Cihazlar bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız studio bilgisayarında hangi izinlerin geçerli olduğunu göremiyor.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+    on one without a name: Bağlı Cihazlar bir saatten uzun süredir bilgi iletmediği için diğer bilgisayarlarınız o bilgisayarda hangi izinlerin geçerli olduğunu göremiyor.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+
+asks_each_time
+    all: model.json aracı bir şeyleri silebilir veya bozabilir, bu yüzden her seferinde size soruyor.
+    without tool: Bu araç bir şeyleri silebilir veya bozabilir, bu yüzden her seferinde size soruyor.
+
+bot_app_inactive
+    all: GitHub botu model.json henüz kullanılamıyor, çünkü oturumu etkin değil.
+
+bot_has_several_apps
+    all: GitHub botu model.json henüz kullanılamıyor. Lark için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
+        help: İstemediğiniz botları silin.
+    fonso without a name: GitHub botu model.json henüz kullanılamıyor. Aynı Fonso için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
+        help: İstemediğiniz botları silin.
+
+bot_has_several_owners
+    all: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve c.txt), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    fonso without a name: Bir Fonso için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve c.txt), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    owners 1 of 1: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    owners 2 of 2: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt ve b.txt), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    owners 2 of 3: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 1 tane daha), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    owners 2 of 7: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 5 tane daha), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+    owners 2 of 1000002: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 1000000 tane daha), bu yüzden botta hiçbir şey değişmiyor.
+        help: Artık doğru olmayan izinleri geri alın.
+
+bot_identity_taken
+    all: GitHub botu model.json kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
+    on studio: GitHub botu model.json kullanılamıyor, çünkü studio bilgisayarında aynı kimliğe sahip bir bot zaten var.
+    on one without a name: GitHub botu model.json kullanılamıyor, çünkü o bilgisayarda aynı kimliğe sahip bir bot zaten var.
+
+bot_is_second
+    all: GitHub botu model.json kullanılamıyor. Lark için zaten model.json var ve her Fonso yalnızca bir bot kullanabilir.
+        help: İstemediğiniz botu silin.
+    fonso without a name: GitHub botu model.json kullanılamıyor. Aynı Fonso için zaten model.json var ve her Fonso yalnızca bir bot kullanabilir.
+        help: İstemediğiniz botu silin.
+
+bot_permissions_waiting
+    all: GitHub botlarına verilen yeni izinler bu bilgisayarda henüz geçerli değil.
+    on studio: GitHub botlarına verilen yeni izinler studio bilgisayarında henüz geçerli değil.
+    on one without a name: GitHub botlarına verilen yeni izinler o bilgisayarda henüz geçerli değil.
+
+bus_unreachable
+    all: Hizmet Bağlantıları, Mesaj Yolu bölümüne ulaşamıyor. Geçen süre: 1:30. Fonso bildirimleri gecikecek.
+
+busy
+    all: Hizmet Bağlantıları şu anda çok meşgul.
+        help: Biraz sonra yeniden deneyin.
+
+catalog_unreadable
+    all: Hizmetlerin kayıtlı olduğu dosyalar okunamadığı için Hizmet Bağlantıları başlayamıyor.
+        help: CortexKit bu dosyaları yeniden yerine koysun.
+        command: ck setup plexus
+
+catching_up
+    all: Bu bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+    on studio: studio, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+    on one without a name: O bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+
+certificate_expired
+    all: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    on studio: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: studio bilgisayarının tarihinin ve saatinin doğru olduğunu kontrol edin.
+    on one without a name: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: O bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    services 1 of 1: a.txt hizmetine ulaşılamıyor. Bir sertifikanın süresi dolmuş veya henüz başlamamış.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    services 2 of 2: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt ve b.txt.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    services 2 of 3: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    services 2 of 7: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    services 2 of 1000002: Bir sertifikanın süresi dolduğu veya henüz başlamadığı için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+    without services: Bu hizmetin sertifikasının süresi dolmuş veya henüz başlamamış.
+        help: Bu bilgisayarın tarihinin ve saatinin doğru olduğunu kontrol edin.
+
+certificate_untrusted
+    all: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    on studio: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa studio bilgisayarının onun sertifikasına da güvenmesi gerekir.
+    on one without a name: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa o bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    services 1 of 1: Bir sertifikaya güvenilmediği için a.txt hizmetine ulaşılamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    services 2 of 2: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt ve b.txt.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    services 2 of 3: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    services 2 of 7: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    services 2 of 1000002: Bir sertifikaya güvenilmediği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+    without services: Bu hizmetin sertifikasına güvenilmediği için bağlantı kurulamıyor.
+        help: Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa bu bilgisayarın onun sertifikasına da güvenmesi gerekir.
+
+certificate_wrong_host
+    all: Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 1 of 1: Başka bir sunucu yanıt verdiği için a.txt hizmetine ulaşılamıyor.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 2: Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: a.txt ve b.txt.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 3: Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 7: Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 1000002: Başka bir sunucu yanıt verdiği için şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+    without services: Bu hizmetin yerine başka bir sunucu yanıt verdi.
+        help: Adresi kontrol edin veya ağınızı yöneten kişiye sorun.
+
+changed_meanwhile
+    all: Bu arada bir şeyler değişti, bu yüzden hiçbir şey yapılmadı.
+        help: Yeniden bakıp baştan karar verin.
+
+check_not_completed
+    all: Siz olduğunuz doğrulanmadığı için hiçbir şey değiştirilmedi.
+
+connection_gone
+    all: Bu bağlantı artık yok.
+
+denial_not_passed_on
+    all: Koyduğunuz bir yasak diğer bilgisayarlarınızda henüz geçerli olmayabilir, çünkü Bağlı Cihazlar bunu iletmedi.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+
+destination_unusable
+    all: Bu, burada kullanılabilecek bir e-posta adresi veya alan adı değil.
+    kind web_host: Bu, burada kullanılabilecek bir web sitesi adresi değil.
+
+device_unknown
+    all: Bu bilgisayar cihazınızı henüz tanımıyor.
+        help: Birkaç dakika sonra yeniden deneyin. İkisinin de çevrim içi olması gerekiyor.
+    on studio: studio cihazınızı henüz tanımıyor.
+        help: Birkaç dakika sonra yeniden deneyin. İkisinin de çevrim içi olması gerekiyor.
+    on one without a name: O bilgisayar cihazınızı henüz tanımıyor.
+        help: Birkaç dakika sonra yeniden deneyin. İkisinin de çevrim içi olması gerekiyor.
+
+email_allowed_on_card
+    all: E-posta göndermeye buradan izin verilemez.
+        help: Bir e-postanın onay kartında izin verin veya burada yasaklayın.
+
+fault_recovered
+    all: Hizmet Bağlantıları bir hatayla karşılaştı ve bunu kendisi düzeltti.
+
+fonso_gone
+    all: Lark artık yok.
+    fonso without a name: Bu Fonso artık yok.
+
+fonsos_unavailable
+    all: Fonsolar ve Projeler yanıt vermiyor, bu yüzden Fonso listeniz gösterilemiyor.
+        help: Biraz sonra yeniden deneyin.
+
+forbidden_everywhere
+    all: Bunu tüm bilgisayarlarınızda yasakladınız: model.json.
+        help: Önce bu yasağı kaldırın.
+    without target: Bunu tüm bilgisayarlarınızda yasakladınız.
+        help: Önce bu yasağı kaldırın.
+
+forbidden_here
+    all: Bunu yasakladınız: model.json.
+        help: Önce bu yasağı kaldırın.
+    without target: Bunu yasakladınız.
+        help: Önce bu yasağı kaldırın.
+
+github_app_sign_in
+    all: CortexKit için kullanılan GitHub uygulaması artık bağlı değil, bu yüzden GitHub bildirimleri gelmiyor.
+        help: GitHub bağlantısını yeniden kurun.
+
+github_key_sign_in
+    all: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt, b.txt ve c.txt.
+        help: Yeni bir anahtar kaydedin.
+    repositories 1 of 1: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden a.txt deposundan haber alınamıyor.
+        help: Yeni bir anahtar kaydedin.
+    repositories 2 of 2: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt ve b.txt.
+        help: Yeni bir anahtar kaydedin.
+    repositories 2 of 3: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Yeni bir anahtar kaydedin.
+    repositories 2 of 7: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Yeni bir anahtar kaydedin.
+    repositories 2 of 1000002: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Yeni bir anahtar kaydedin.
+    without repositories: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden hiçbir Fonso başarısız bir derlemenin günlüğünü okuyamıyor.
+        help: Yeni bir anahtar kaydedin.
+
+hub_unreachable
+    all: GitHub bildirimleri bu bilgisayara ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+    on studio: GitHub bildirimleri studio bilgisayarına ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+    on one without a name: GitHub bildirimleri o bilgisayara ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+
+key_gone
+    all: Seçtiğiniz anahtar artık yok.
+        help: Başka bir anahtar seçin veya bunu yeniden kaydedin.
+
+keys_not_allowed
+    all: Hizmet Bağlantıları bölümünün kasadaki anahtarlarınızı görme izni yok.
+        help: Hizmet Bağlantıları bölümünün izinlerine bakın.
+
+keys_unavailable
+    all: Kimlik Bilgileri Kasası yanıt vermiyor, bu yüzden anahtarlarınız okunamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+list_damaged
+    all: Geri alınan izinlerin listesi (a.txt, b.txt ve c.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+    files 1 of 1: Geri alınan izinlerin listesi (a.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyayı model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyayı yerinde bırakın.
+    files 2 of 2: Geri alınan izinlerin listesi (a.txt ve b.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+    files 2 of 3: Geri alınan izinlerin listesi (a.txt, b.txt ve 1 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+    files 2 of 7: Geri alınan izinlerin listesi (a.txt, b.txt ve 5 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+    files 2 of 1000002: Geri alınan izinlerin listesi (a.txt, b.txt ve 1000000 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
+        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+
+local_program_changed
+    all: Siz baktıktan sonra bu programın ayarları değişti.
+        help: İzin vermeden önce yeniden bakın.
+
+local_program_gone
+    all: Bu program artık ayarlarda yok.
+
+local_programs_failed
+    all: CortexKit içindeki bir hata yüzünden bu bilgisayarda araç sunan programlar gösterilemiyor.
+        help: Daha yeni bir sürüm olup olmadığına bakın.
+    on studio: CortexKit içindeki bir hata yüzünden studio bilgisayarında araç sunan programlar gösterilemiyor.
+        help: Daha yeni bir sürüm olup olmadığına bakın.
+    on one without a name: CortexKit içindeki bir hata yüzünden o bilgisayarda araç sunan programlar gösterilemiyor.
+        help: Daha yeni bir sürüm olup olmadığına bakın.
+
+local_programs_unavailable
+    all: CortexKit, bu bilgisayarda araç sunan programları başlatan parçaya ulaşamıyor.
+        help: Biraz sonra yeniden deneyin.
+    on studio: CortexKit, studio bilgisayarında araç sunan programları başlatan parçaya ulaşamıyor.
+        help: Biraz sonra yeniden deneyin.
+    on one without a name: CortexKit, o bilgisayarda araç sunan programları başlatan parçaya ulaşamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+newer_version_for_denial
+    all: Başka bir bilgisayarda koyduğunuz bir yasak bu bilgisayarda okunamıyor, bu yüzden burada geçerli değil.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    on studio: Başka bir bilgisayarda koyduğunuz bir yasak studio bilgisayarında okunamıyor, bu yüzden orada geçerli değil.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    on one without a name: Koyduğunuz bir yasak bir bilgisayarda okunamıyor, bu yüzden orada geçerli değil.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+
+newer_version_for_device
+    all: Cihazlarınızdan veya bilgisayarlarınızdan biri bu bilgisayarda doğrulanamıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    on studio: Cihazlarınızdan veya bilgisayarlarınızdan biri studio bilgisayarında doğrulanamıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+    on one without a name: Cihazlarınızdan veya bilgisayarlarınızdan biri o bilgisayarda doğrulanamıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+
+not_watching
+    all: Hiçbir bilgisayarınız GitHub üzerindeki değişiklikleri izlemiyor, bu yüzden oradan bildirim gelmiyor.
+
+notices_failing
+    all: Fonso bildirimleri şu anda iletilemiyor. Otomatik olarak yeniden denenecek.
+
+notices_skipped
+    all: 2 bildirim iletilemediği için atlandı.
+    count 0: 0 bildirim iletilemediği için atlandı.
+    count 1: Bir bildirim iletilemediği için atlandı.
+    count 5: 5 bildirim iletilemediği için atlandı.
+    count 1000000: 1000000 bildirim iletilemediği için atlandı.
+
+notices_stopped
+    all: Fonso bildirimleri artık iletilmiyor.
+        help: Hizmet Bağlantıları bölümünü yeniden başlatın.
+
+only_on_this_computer
+    all: Bu yalnızca bu bilgisayardaki Alfonso uygulamasında yapılabilir.
+    on studio: Bu yalnızca studio bilgisayarındaki Alfonso uygulamasında yapılabilir.
+    on one without a name: Bu yalnızca o bilgisayardaki Alfonso uygulamasında yapılabilir.
+
+permission_outdated
+    all: Onayladığınız şey artık güncel değil, bu yüzden hiçbir şeye izin verilmedi.
+        help: Yeniden açıp bir kez daha onaylayın.
+
+plugin_conflicts
+    all: model.json adını başka bir eklenti zaten kullanıyor.
+        help: Önce diğer eklentiyi kaldırın.
+    without name: Başka bir eklenti, bir araç için aynı adı zaten kullanıyor.
+        help: Önce diğer eklentiyi kaldırın.
+
+plugin_damaged
+    all: Bu eklentinin dosyaları, yayıncısının imzaladığı dosyalar değil, bu yüzden eklenti yüklenmiyor.
+        help: Daha sonra yeniden deneyin.
+
+plugin_gone
+    all: Bike Rides eklentisi artık yüklü değil.
+    without plugin: Bu eklenti artık yüklü değil.
+
+plugin_invalid
+    all: Bu eklentide yalnızca yayıncısının düzeltebileceği bir hata var.
+
+plugin_review_slow
+    all: Bu eklentiyi kontrol etmek çok uzun sürdü.
+        help: Yeniden deneyin.
+
+plugin_unreadable
+    all: Bu eklentinin dosyaları okunamadı.
+        help: Biraz sonra yeniden deneyin.
+
+proxy_refused
+    all: Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: a.txt, b.txt ve c.txt.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    services 1 of 1: Ağınızın proxy sunucusu a.txt bağlantılarına izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    services 2 of 2: Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: a.txt ve b.txt.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    services 2 of 3: Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: a.txt, b.txt ve 1 tane daha.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    services 2 of 7: Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: a.txt, b.txt ve 5 tane daha.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    services 2 of 1000002: Ağınızın proxy sunucusu şu hizmetlere bağlanmaya izin vermiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    without services: Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+
+proxy_sign_in
+    all: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    services 1 of 1: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden a.txt hizmetine ulaşılamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    services 2 of 2: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt ve b.txt.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    services 2 of 3: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    services 2 of 7: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    services 2 of 1000002: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    without services: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+
+proxy_unreachable
+    all: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    on studio: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: studio bilgisayarının ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    on one without a name: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve c.txt.
+        help: O bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 1 of 1: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden a.txt hizmetine ulaşılamıyor.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 2: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt ve b.txt.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 3: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1 tane daha.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 7: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 5 tane daha.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    services 2 of 1000002: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden şu hizmetlere ulaşılamıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    without services: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        help: Bu bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+
+public_mail_domain
+    all: model.json üzerinde herkes bir adres alabilir, bu yüzden tamamına izin verilemez.
+        help: Bunun yerine tek tek adreslere izin verin.
+
+reading_fails
+    all: Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    repositories 1 of 1: a.txt deposunun “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    repositories 2 of 2: Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt ve b.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    repositories 2 of 3: Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve 1 tane daha.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    repositories 2 of 7: Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve 5 tane daha.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    repositories 2 of 1000002: Şu depoların “issue” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    subject pull_requests: Şu depoların “pull request” kayıtları GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    subject builds: Şu depoların derlemeleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    subject releases: Şu depoların yayımlanan sürümleri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+    subject something: Şu depoların bazı bilgileri GitHub üzerinde okunamıyor, bu yüzden bunlarla ilgili bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
+
+relay_not_for_account
+    all: Hesabınız GitHub bildirimlerini CortexKit üzerinden almıyor.
+
+relay_replaced
+    all: GitHub bildirimlerini artık başka bir bilgisayarınız alıyor.
+
+relay_sign_in
+    all: CortexKit, GitHub bildirimleri için açılan oturumu artık kabul etmiyor.
+        help: GitHub bağlantısını yeniden kurun.
+
+relay_silent
+    all: GitHub bildirimleri şu anda hemen gelmiyor. Bunun yerine birkaç dakikada bir kontrol ediliyor.
+
+relay_unreachable
+    all: GitHub bildirimleri şu anda alınamıyor.
+
+removal_not_passed_on
+    all: Geri aldığınız bir izin diğer bilgisayarlarınızda hâlâ geçerli olabilir, çünkü Bağlı Cihazlar bunu bir saatten uzun süredir iletmedi.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+
+repositories_unknown
+    all: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt, b.txt ve c.txt.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+    repositories 1 of 1: “GitHub Actions” bağlantısı kaldırıldığı için a.txt deposu izlenemiyor.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+    repositories 2 of 2: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt ve b.txt.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+    repositories 2 of 3: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt, b.txt ve 1 tane daha.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+    repositories 2 of 7: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt, b.txt ve 5 tane daha.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+    repositories 2 of 1000002: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Kayıtlı GitHub anahtarını kaldırıp yeniden kaydedin.
+
+repositories_unreadable
+    all: Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: a.txt, b.txt ve c.txt.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+    repositories 1 of 1: Kayıtlı GitHub anahtarı a.txt deposunu okuyamıyor, bu yüzden oradan bildirim gelmiyor.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+    repositories 2 of 2: Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: a.txt ve b.txt.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+    repositories 2 of 3: Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: a.txt, b.txt ve 1 tane daha.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+    repositories 2 of 7: Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: a.txt, b.txt ve 5 tane daha.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+    repositories 2 of 1000002: Kayıtlı GitHub anahtarı şu depoları okuyamıyor, bu yüzden oralardan bildirim gelmiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Bu anahtara GitHub üzerinde erişim verin veya başka bir anahtar kaydedin.
+
+server_already_added
+    all: Bu sunucu zaten ekli.
+
+server_name_taken
+    all: Eklediğiniz başka bir sunucu bu adı taşıyor.
+        help: Başka bir ad seçin.
+
+service_changed_tools
+    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi değiştirdi, bu yüzden bazı işlevler çalışmıyor.
+        help: Hizmet Bağlantıları bölümünü güncelleyin.
+
+service_lost_tools
+    all: model.json, Hizmet Bağlantıları için gerekli bir şeyi şu anda sunmuyor, bu yüzden bazı işlevler çalışmıyor.
+
+shared_permissions_full
+    all: Tüm bilgisayarlarınızda geçerli olan bir izin için daha yer yok.
+        help: Artık ihtiyaç duymadığınız izinleri geri alın.
+
+sign_in_broken
+    all: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt, b.txt ve c.txt.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    services 1 of 1: a.txt oturumu veya anahtarı artık çalışmıyor.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    services 2 of 2: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt ve b.txt.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    services 2 of 3: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt, b.txt ve 1 tane daha.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    services 2 of 7: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt, b.txt ve 5 tane daha.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+    services 2 of 1000002: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Yeniden oturum açın veya anahtarı yeniden kaydedin.
+
+sign_in_elsewhere
+    all: Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: a.txt, b.txt ve c.txt.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    services 1 of 1: a.txt oturumu, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    services 2 of 2: Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: a.txt ve b.txt.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    services 2 of 3: Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: a.txt, b.txt ve 1 tane daha.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    services 2 of 7: Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: a.txt, b.txt ve 5 tane daha.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    services 2 of 1000002: Şu hizmetlerin oturumları, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor: a.txt, b.txt ve 1000000 tane daha.
+        help: O bilgisayar açıldığında yeniden çalışır.
+    without services: Bu oturum, şu anda ulaşılamayan başka bir bilgisayarınızda saklanıyor.
+        help: O bilgisayar açıldığında yeniden çalışır.
+
+sign_in_only_cortexkit
+    all: Bu tür bir oturumu şimdilik yalnızca CortexKit eklentileri kullanabilir.
+
+starting
+    all: Hizmet Bağlantıları başlatılıyor.
+
+too_many_fonsos
+    all: Fonso sayınız, tek bir soruda listelenebilecek olandan fazla.
+
+too_many_plugins
+    all: Bir kerede yüklenemeyecek kadar çok eklenti seçildi.
+        help: Daha az eklenti seçin.
+
+too_many_rules
+    all: Bu hizmet için gösterilebilecek olandan fazla kural var.
+        help: Artık ihtiyaç duymadığınız kuralları kaldırın.
+
+tool_changed
+    all: Hizmet bu arada model.json aracını değiştirdi.
+        help: İzin vermeden önce yeniden bakın.
+
+tool_gone
+    all: Hizmet artık model.json aracını sunmuyor.
+
+tool_off
+    all: model.json aracı kapalı, bu yüzden izin verilecek bir şey yok.
+        help: Önce aracı açın.
+    without tool: Bu araç kapalı, bu yüzden izin verilecek bir şey yok.
+        help: Önce aracı açın.
+
+tool_returns_secrets
+    all: model.json aracı parola veya anahtar verdiği için ona izin verilemez.
+
+vault_too_old
+    all: Kimlik Bilgileri Kasası, bu Hizmet Bağlantıları sürümü için çok eski, bu yüzden GitHub botları çalışmıyor.
+        help: Kimlik Bilgileri Kasası bölümünü güncelleyin.
+
+watched_elsewhere
+    all: GitHub üzerindeki değişiklikleri tüm bilgisayarlarınız için studio izliyor.
+    watcher without a name: GitHub üzerindeki değişiklikleri başka bir bilgisayarınız izliyor.
+
+watching_not_allowed
+    all: GitHub henüz izlenmiyor, çünkü Fonsolar ve Projeler buna izin vermedi.
+
+watching_stalled
+    all: GitHub ve diğer hizmetler bir süredir kontrol edilmiyor. Geçen süre: 1:30.
+
+watching_stopped
+    all: GitHub ve diğer hizmetler artık izlenmiyor.
+        help: Hizmet Bağlantıları bölümünü yeniden başlatın.
+
+watching_through_app
+    all: 2 depodan 2 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    repositories 0: 0 depodan 2 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    repositories 1: 1 depodan 2 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    repositories 5: 5 depodan 2 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    repositories 1000000: 1000000 depodan 2 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    without repositories: GitHub, CortexKit uygulaması üzerinden izleniyor.
+    watched 0: 2 depodan 0 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    watched 1: 2 depodan 1 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    watched 5: 2 depodan 5 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+    watched 1000000: 2 depodan 1000000 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
+

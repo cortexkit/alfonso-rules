@@ -1,0 +1,203 @@
+busy
+    all: “本地 AI 引擎”目前太忙。
+        help: 请稍后重试。
+
+could_not_start
+    all: “本地 AI 引擎”无法启动。
+        help: 它会自动重试。如果不起作用，请让 CortexKit 自行检查。
+        command: ck doctor
+
+data_from_newer_version
+    all: 更新版本的“本地 AI 引擎”已经更改了数据，因此当前版本无法启动。
+        help: 请更新 CortexKit。
+
+data_in_use
+    all: 另一个程序正在使用“本地 AI 引擎”的数据，因此它无法启动。
+        help: 它会自动重试。如果一直这样，请重新启动电脑。
+
+data_replaced
+    all: “本地 AI 引擎”的数据库曾经损坏，已换成新的。
+        help: 你什么都不用做，已下载的模型都找回来了。如果再次出现，请找人检查磁盘。
+
+data_unusable
+    all: “本地 AI 引擎”的数据库无法使用，因此它无法启动。
+        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。它会自动重试。
+
+disk_full
+    all: 磁盘已满，因此“本地 AI 引擎”无法启动。
+        help: 请腾出一些空间，它随后会自动启动。
+
+download_certificate_refused
+    all: 下载 Claude Opus 5 时收到的证书不受这台电脑信任。
+        help: 公司网络可能会造成这种情况。请询问管理你网络的人，或在另一个网络中下载模型。
+    on studio: 下载 Claude Opus 5 时收到的证书不受 studio 信任。
+        help: 公司网络可能会造成这种情况。请询问管理你网络的人，或在另一个网络中下载模型。
+    on one without a name: 下载 Claude Opus 5 时收到的证书不受那台电脑信任。
+        help: 公司网络可能会造成这种情况。请询问管理你网络的人，或在另一个网络中下载模型。
+
+download_damaged
+    all: Claude Opus 5 的一个文件在下载中损坏，已被删除。
+        help: 请重新开始下载。已完整下载的文件会保留。
+
+download_interrupted
+    all: “本地 AI 引擎”重新启动了，因此 Claude Opus 5 的下载中断。
+        help: 请重新开始下载。它会从停止的地方接着下载。
+
+download_lost_connection
+    all: 网络连接一再中断，因此 Claude Opus 5 的下载已停止。
+        help: 请在网络好转后重新开始。它会从停止的地方接着下载。
+
+download_refused
+    all: 提供 Claude Opus 5 的网站拒绝了下载（model.json）。
+        help: 请稍后重试。它会从停止的地方接着下载。
+    without status: 提供 Claude Opus 5 的网站拒绝了下载。
+        help: 请稍后重试。它会从停止的地方接着下载。
+
+engine_part_missing
+    all: 这台电脑上缺少“本地 AI 引擎”的一个部分，因此部分或全部模型无法运行。
+        help: 请让 CortexKit 安装缺少的部分。
+        command: ck setup synapse
+    on studio: studio 上缺少“本地 AI 引擎”的一个部分，因此部分或全部模型无法运行。
+        help: 请让 CortexKit 安装缺少的部分。
+        command: ck setup synapse
+    on one without a name: 那台电脑上缺少“本地 AI 引擎”的一个部分，因此部分或全部模型无法运行。
+        help: 请让 CortexKit 安装缺少的部分。
+        command: ck setup synapse
+
+gpu_check_failed
+    all: 显卡驱动程序没有回应，因此“本地 AI 引擎”无法使用显卡。
+        help: 请重新启动电脑。如果再次出现，请更新显卡驱动程序。
+
+gpu_driver_old
+    all: NVIDIA 驱动程序太旧，不适用于“本地 AI 引擎”。
+        help: 请更新到 model.json 或更新的版本。
+
+gpu_restart_needed
+    all: NVIDIA 驱动程序已更新，但此后还没有重新启动电脑。
+        help: 请重新启动电脑。
+
+memory_full
+    all: 这台电脑目前没有足够的内存来运行 Claude Opus 5。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+    on studio: studio 目前没有足够的内存来运行 Claude Opus 5。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+    on one without a name: 那台电脑目前没有足够的内存来运行 Claude Opus 5。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+    memory graphics: 显卡目前没有足够的显存来运行 Claude Opus 5。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+    without memory: 目前没有足够的内存来运行 Claude Opus 5。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+    without model: 这台电脑目前没有足够的内存来运行这个模型。
+        help: 请关闭占用大量内存的程序，例如游戏，然后重试。
+
+model_check_failed
+    all: Claude Opus 5 在这台电脑上的测试结果不正确，因此这里没有使用它。
+        help: 请移除这个模型，然后重新下载。如果不起作用，请选择另一个模型。
+    on studio: Claude Opus 5 在 studio 上的测试结果不正确，因此那里没有使用它。
+        help: 请移除这个模型，然后重新下载。如果不起作用，请选择另一个模型。
+    on one without a name: Claude Opus 5 在那台电脑上的测试结果不正确，因此那里没有使用它。
+        help: 请移除这个模型，然后重新下载。如果不起作用，请选择另一个模型。
+
+model_downloading
+    all: Claude Opus 5 仍在下载。
+
+model_getting_ready
+    all: Claude Opus 5 仍在准备中。
+        help: 大约还需要 1:30，请到时重试。
+    without left: Claude Opus 5 仍在准备中。
+        help: 请稍后重试。
+    without model: 模型仍在准备中。
+        help: 大约还需要 1:30，请到时重试。
+
+model_in_use
+    all: Claude Opus 5 正在使用中。
+        help: 请等相关工作完成后重试。
+
+model_not_downloaded
+    all: 这台电脑上还没有 Claude Opus 5。
+        help: 请先下载它。
+    on studio: studio 上还没有 Claude Opus 5。
+        help: 请先下载它。
+    on one without a name: 那台电脑上还没有 Claude Opus 5。
+        help: 请先下载它。
+
+model_paused
+    all: Neural Engine 上的模型已暂停，直到 09:00。
+        help: 暂停会自动结束。
+    without until: Neural Engine 上的模型已暂停。
+        help: 暂停会自动结束。
+
+model_resting
+    all: Claude Opus 5 连续崩溃了两次，现在暂停使用。
+        help: 09:00 之后可以再次使用。
+    without model: 模型连续崩溃了两次，现在暂停使用。
+        help: 09:00 之后可以再次使用。
+    without until: Claude Opus 5 连续崩溃了两次，现在暂停使用。
+        help: 十分钟后可以再次使用。
+
+model_too_big
+    all: Claude Opus 5 需要的内存超出了这台电脑的容量。
+        help: 请选择一个较小的模型。
+    on studio: Claude Opus 5 需要的内存超出了 studio 的容量。
+        help: 请选择一个较小的模型。
+    on one without a name: Claude Opus 5 需要的内存超出了那台电脑的容量。
+        help: 请选择一个较小的模型。
+    memory graphics: Claude Opus 5 需要的显存超出了显卡的容量。
+        help: 请选择一个较小的模型。
+    without memory: Claude Opus 5 需要的内存超出了现有的内存。
+        help: 请选择一个较小的模型。
+
+model_unknown
+    all: “本地 AI 引擎”没有名为 model.json 的模型。
+        help: 请选择另一个。
+
+models_folder_unusable
+    all: 存放模型的文件夹无法使用，因此“本地 AI 引擎”无法启动。
+        help: 请检查驱动器是否已连接，以及你的用户账户能否修改这个文件夹。它会自动重试。
+
+no_model_for_task
+    all: 这台电脑上还没有用来给搜索结果排序的模型。
+        help: 请先下载一个。
+    on studio: studio 上还没有用来给搜索结果排序的模型。
+        help: 请先下载一个。
+    on one without a name: 那台电脑上还没有用来给搜索结果排序的模型。
+        help: 请先下载一个。
+    task search: 这台电脑上还没有用来按含义搜索的模型。
+        help: 请先下载一个。
+
+no_room_for_model
+    all: 磁盘空间不足，放不下 Claude Opus 5。
+        help: 它需要 5 MB，目前可用 5 MB。请腾出一些空间，然后重试。
+    without free: 磁盘空间不足，放不下 Claude Opus 5。
+        help: 它需要 5 MB。请腾出一些空间，然后重试。
+    without needed: 磁盘空间不足，放不下 Claude Opus 5。
+        help: 请腾出一些空间，然后重试。
+
+no_usable_gpu
+    all: 这台电脑没有“本地 AI 引擎”可以使用的显卡。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+    on studio: studio 没有“本地 AI 引擎”可以使用的显卡。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+    on one without a name: 那台电脑没有“本地 AI 引擎”可以使用的显卡。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+
+recordings_folder_unusable
+    all: 存放录音的文件夹无法使用，因此“本地 AI 引擎”无法启动。
+        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。它会自动重试。
+
+text_too_long
+    all: 这段文字对模型来说太长。
+        help: 请使用较短的文字。
+
+took_too_long
+    all: “本地 AI 引擎”没有及时回应。
+        help: 请重试。电脑不忙时会更快。
+
+work_crashed
+    all: 模型在处理时崩溃了。
+        help: 请重试。如果每次都失败，原因就是这段文字或录音。
+
+work_interrupted
+    all: “本地 AI 引擎”在完成之前重新启动了。
+        help: 请重新开始。
+

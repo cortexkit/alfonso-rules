@@ -18,7 +18,7 @@ answer_not_understood
         help: Kullanım Sınırları bölümünü güncelleyin.
 
 internal_fault
-    all: Kullanım Sınırları bu hesabı okuyamadı. Kendiliğinden yeniden deneyecek.
+    all: Kullanım Sınırları bu hesabı okuyamadı. Otomatik olarak yeniden denenecek.
 
 key_lacks_right
     all: Bu Z.AI anahtarının sınırları okuma izni yok.
@@ -158,7 +158,7 @@ reset_used_recently
     without until: Bu hesap için kısa süre önce bir sıfırlama hakkı kullanıldı. Bir sonraki için biraz bekleyin.
 
 resets_held_back
-    all: Bir ayar okunamadığı için hiçbir sıfırlama hakkı kendiliğinden kullanılmıyor.
+    all: Bir ayar okunamadığı için hiçbir sıfırlama hakkı otomatik olarak kullanılmıyor.
         help: Kullanım Sınırları ayarlarını düzeltin.
 
 settings_incomplete

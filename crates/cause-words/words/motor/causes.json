@@ -30,7 +30,14 @@
     {
       "code": "job_records_kept",
       "group": "disk",
-      "about": "After losing the main file, Remote Builds saved the remaining records in a separate folder and started a new build history."
+      "about": "Remote Builds started a new history and saved remaining records separately. The folder name is relative to the module's data folder.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name",
+          "optional": true
+        }
+      ]
     },
     {
       "code": "job_store_missing",
@@ -50,7 +57,7 @@
     {
       "code": "job_store_unreadable",
       "group": "disk",
-      "about": "Remote Builds cannot read its build records. Keep the files and send a diagnostic report to support."
+      "about": "Remote Builds cannot read its build records. Keep the files and review a sanitized diagnostic report before sharing it."
     },
     {
       "code": "low_disk_space",
@@ -90,7 +97,7 @@
     {
       "code": "vault_locked",
       "group": "vault_locked",
-      "about": "The computer cannot use the saved sign-in until the credential vault is unlocked."
+      "about": "The vault cannot open the account key. Check its status; a password may not be the remedy."
     }
   ]
 }

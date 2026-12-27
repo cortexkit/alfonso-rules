@@ -7,7 +7,7 @@ catalog_installing
         help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_problem
-    all: Model Kataloğu kataloğunda bir sorun buldu. Kendiliğinden kontrol etmeye devam ediyor.
+    all: Model Kataloğu kataloğunda bir sorun buldu. Otomatik olarak kontrol etmeye devam ediyor.
         help: Sorun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_rechecking
@@ -20,7 +20,7 @@ catalog_reloaded
         command: ck models grades
 
 catalog_trust_problem
-    all: Model Kataloğu kataloğa hâlâ güvenilip güvenilemeyeceğini kontrol edemedi. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu kataloğa hâlâ güvenilip güvenilemeyeceğini kontrol edemedi. Otomatik olarak denemeye devam ediyor.
         help: Sorun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_update_slow
@@ -28,11 +28,11 @@ catalog_update_slow
         help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_update_unusable
-    all: Model Kataloğu en son katalog güncellemesini kullanamadı. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu en son katalog güncellemesini kullanamadı. Otomatik olarak denemeye devam ediyor.
         help: Bir günden uzun sürerse daha yeni bir sürüm olup olmadığına bakın.
 
 catalog_withdrawn
-    all: Bu katalog güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş katalog çıkınca kendiliğinden yüklenir.
+    all: Bu katalog güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş katalog çıkınca otomatik olarak yüklenir.
         help: Daha yeni bir sürüm olup olmadığına bakın.
 
 checking
@@ -52,11 +52,11 @@ clock_behind
 
 clock_or_certificate_date
     all: Model Kataloğu bağlanamıyor. Bu bilgisayarın tarihi veya saati yanlış olabilir.
-        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı otomatik olarak kurulur.
     on studio: Model Kataloğu bağlanamıyor. studio bilgisayarının tarihi veya saati yanlış olabilir.
-        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı otomatik olarak kurulur.
     on one without a name: Model Kataloğu bağlanamıyor. O bilgisayarın tarihi veya saati yanlış olabilir.
-        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı otomatik olarak kurulur.
 
 connection_not_secure
     all: Model Kataloğu güvenli bir bağlantı kuramıyor.
@@ -68,30 +68,30 @@ could_not_start
 
 data_damaged
     all: Model Kataloğu verileri bozulmuş olabilir.
-        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog kendiliğinden yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
+        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog otomatik olarak yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
 
 data_damaged_closed
     all: Model Kataloğu verileri bozulmuş, bu yüzden model sunulamıyor.
-        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog kendiliğinden yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
+        help: Bir yedeği geri yükleyin veya boş verilerle başlayın. Katalog otomatik olarak yeniden yüklenir. Yedekten yalnızca kendi puanlarınız, işaretleriniz ve düzeltmeleriniz gelir.
 
 data_from_newer_version
     all: Model Kataloğu sürümü verilerinden daha eski, bu yüzden model sunamıyor.
         help: En yeni sürümü yükleyin.
 
 data_wont_open
-    all: Model Kataloğu şu anda verilerini açamıyor, bu yüzden model sunamıyor. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu şu anda verilerini açamıyor, bu yüzden model sunamıyor. Otomatik olarak denemeye devam ediyor.
         help: Sorun sürerse diskte boş yer olup olmadığına bakın veya bilgisayarı yeniden başlatın.
 
 disk_full
     all: Diskte yeni modeller ve fiyatlar için yeterli yer yok.
-        help: Biraz yer açın. Model Kataloğu kendiliğinden devam eder.
+        help: Biraz yer açın. Ardından otomatik olarak yeniden denenecek.
 
 disk_full_closed
     all: Disk dolu, bu yüzden Model Kataloğu başlayamıyor ve model sunamıyor.
-        help: Biraz yer açın. Bir dakika içinde kendiliğinden başlar.
+        help: Biraz yer açın. Bir dakika içinde otomatik olarak başlar.
 
 file_not_saved
-    all: Model Kataloğu dosyalarından birini kaydedemiyor. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu dosyalarından birini kaydedemiyor. Otomatik olarak denemeye devam ediyor.
         help: Kullanıcı hesabınızın veri klasöründeki dosyaları değiştirebildiğini kontrol edin.
 
 first_catalog_loading
@@ -108,12 +108,23 @@ proxy_unreachable
     all: Model Kataloğu bu ağın proxy sunucusundan geçemiyor.
         help: Ayarlardaki proxy adresini kontrol edin. Şirket ağındaysanız bilgi işlem ekibiniz yardımcı olabilir.
 
+restore_needs_update
+    all: Yedekteki veriler daha yeni bir Model Kataloğu sürümünden geliyor, bu sürüm onları kullanamıyor. Önceki verileriniz geri getiriliyor.
+        help: En yeni sürümü yükleyin, ardından geri yüklemeyi yeniden deneyin.
+
+restore_not_confirmed
+    all: Model Kataloğu yedekteki verileri kullanmaya başladı, ama geri yüklemeyi tamamlayamıyor. Otomatik olarak denemeye devam ediyor.
+        help: Kullanıcı hesabınızın Model Kataloğu dosyalarını değiştirebildiğini kontrol edin.
+
+restore_unreadable
+    all: Model Kataloğu yedekteki verileri kullanamıyor. Önceki verileriniz geri getiriliyor.
+
 server_answer_unusable
-    all: Model Kataloğu sunucudan işe yarar bir yanıt alamıyor. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu sunucudan işe yarar bir yanıt alamıyor. Otomatik olarak denemeye devam ediyor.
         help: Bu ağın bir oturum açma sayfası varsa onu tarayıcınızda açın. Yoksa beklemeniz yeterli.
 
 server_unreachable
-    all: Model Kataloğu sunucuya ulaşamıyor. Kendiliğinden denemeye devam ediyor.
+    all: Model Kataloğu sunucuya ulaşamıyor. Otomatik olarak denemeye devam ediyor.
         help: İnternet bağlantınızı kontrol edin. Başka web siteleri açılıyorsa beklemeniz yeterli.
 
 starting

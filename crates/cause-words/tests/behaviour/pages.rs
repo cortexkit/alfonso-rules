@@ -29,7 +29,9 @@ fn all_sentences_read_as_they_did() {
             ("llm-runner", module("llm-runner", language)),
             ("motor", module("motor", language)),
             ("occipital", module("occipital", language)),
+            ("plexus", module("plexus", language)),
             ("striatum", module("striatum", language)),
+            ("synapse", module("synapse", language)),
             ("thalamus-harness", module("thalamus-harness", language)),
             ("example", module("example", language)),
         ] {
@@ -181,6 +183,7 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
                 "provider" => ("zai", "newer-than-this"),
                 "program" => ("claude-code", "newer-than-this"),
                 "module" => ("claustrum", "newer-than-this"),
+                "plugin" => return one(json!({"id": "bike-rides", "name": "Bike Rides"})),
                 _ => return one(json!({"id": "opus-5", "name": "Claude Opus 5"})),
             };
             vec![

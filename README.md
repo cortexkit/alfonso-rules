@@ -54,6 +54,16 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.16.0
+
+No type changed. Two lists are new: `plexus` (Service Connections) and `synapse` (Local AI Engine). In `plexus`, `watched_elsewhere` and
+`watching_through_app` are information and no trouble, so draw them without a warning.
+
+Some causes give the button `Step::DownloadModel` now, which none did before: those in `synapse` about a model that isn't on the computer, and
+`speech_model_missing` in Voice and Media. An app that has no page for downloading a model shows the words of the cause without a button.
+`vault_locked` of Remote Builds has no button any more (it was `Step::UnlockVault`) and has a command instead, because a password doesn't always
+help there.
+
 ### Moving to 0.15.0
 
 `NoCheck` and `NotHere` have two reasons more, `NoFinger` and `NoSensor`: the device has a screen lock, but its system takes only a fingerprint or

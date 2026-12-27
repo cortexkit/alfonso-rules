@@ -9,9 +9,9 @@ approvals_unavailable
 
 database_open_to_others
     all: Other people with an account on the computer can read the data of Approvals in model.json.
-        help: Change the rights of that folder so that only you can open it.
+        help: Change the rights of the folder with this data so that only you can open it.
     without folder: Other people with an account on the computer can read the data of Approvals.
-        help: Change the rights of that folder so that only you can open it.
+        help: Change the rights of the folder with this data so that only you can open it.
 
 modules_unknown
     all: Approvals couldn’t find out which parts of CortexKit are there.
@@ -41,18 +41,18 @@ permissions_expired
         help: Make sure that those computers are online, and allow it again when you’re asked.
 
 removals_waiting
-    all: You revoked 2 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
-        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
-    count 0: You revoked 0 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
-        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
-    count 1: You revoked a permission more than six days ago, but Credential Vault hasn’t run since. The permission ends when it runs again.
-        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
-    count 5: You revoked 5 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
-        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
-    count 1000000: You revoked 1000000 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
-        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
-    module without a name: You revoked 2 permissions more than six days ago, but newer-than-this hasn’t run since. They end when it runs again.
-        help: Start newer-than-this. If you uninstalled it, there’s nothing to do.
+    all: You revoked 2 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+        help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
+    count 0: You revoked 0 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+        help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
+    count 1: You revoked a permission more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use that permission.
+        help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
+    count 5: You revoked 5 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+        help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
+    count 1000000: You revoked 1000000 permissions more than six days ago, but Credential Vault hasn’t confirmed it. Until it does, it may still use them.
+        help: Start Credential Vault, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
+    module without a name: You revoked 2 permissions more than six days ago, but newer-than-this hasn’t confirmed it. Until it does, it may still use them.
+        help: Start newer-than-this, or restart it if it’s running. If you uninstalled it, there’s nothing to do.
 
 settings_unreadable
     all: Approvals can’t read its settings. Until it can, everyday approvals ask you to verify it’s you, too.

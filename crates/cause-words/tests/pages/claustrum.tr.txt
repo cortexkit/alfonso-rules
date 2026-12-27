@@ -42,13 +42,13 @@ earlier_recovery_key
         help: Bu kasayı hangi kurtarma anahtarının açtığına bakın. Daha yeni olan artık çalışmıyor olabilir.
 
 empty_vault_key_missing
-    all: Bu boş kasanın anahtarı bulunamıyor.
-        help: Yeni bir kasayla baştan başlayın.
+    all: Bu kasanın anahtarı bulunamıyor.
+        help: Bu kasaya hiçbir şey kaydetmediniz. Yeni bir kasayla baştan başlayın.
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
     all: Kimlik Bilgileri Kasası, kapalıyken geri alınan izinleri kontrol ediyor.
-        help: Yeni izinler bu sırada bekliyor. Sorun sürerse CortexKit kendini denetlesin.
+        help: Daha önce verilmiş bazı izinlerin bu sırada beklemesi gerekiyor. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
 key_file_missing

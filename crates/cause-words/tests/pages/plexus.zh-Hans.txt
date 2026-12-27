@@ -1,0 +1,578 @@
+add_local_servers
+    all: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    on studio: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在 studio 上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    on one without a name: a.txt、b.txt和c.txt 曾在你以前的电脑上运行，还不能在那台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    servers 1 of 1: a.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    servers 2 of 2: a.txt和b.txt 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    servers 2 of 3: a.txt、b.txt以及另外 1 个 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    servers 2 of 7: a.txt、b.txt以及另外 5 个 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+    servers 2 of 1000002: a.txt、b.txt以及另外 1000000 个 曾在你以前的电脑上运行，还不能在这台电脑上启动。
+        help: 请用原来的名称重新添加为 MCP 服务器。
+
+answer_not_passed_on
+    all: 你的其他电脑看不到哪些权限在这台电脑上有效，因为“已连接的设备”已有一个多小时没有传递这项信息。
+        help: 请检查“已连接的设备”是否在运行。
+    on studio: 你的其他电脑看不到哪些权限在 studio 上有效，因为“已连接的设备”已有一个多小时没有传递这项信息。
+        help: 请检查“已连接的设备”是否在运行。
+    on one without a name: 你的其他电脑看不到哪些权限在那台电脑上有效，因为“已连接的设备”已有一个多小时没有传递这项信息。
+        help: 请检查“已连接的设备”是否在运行。
+
+asks_each_time
+    all: model.json 可能会删除或破坏内容，因此每次都会询问你。
+    without tool: 这个工具可能会删除或破坏内容，因此每次都会询问你。
+
+bot_app_inactive
+    all: GitHub 机器人 model.json 还不能使用，因为它的登录没有生效。
+
+bot_has_several_apps
+    all: GitHub 机器人 model.json 还不能使用：Lark 有多个新机器人，而一个 Fonso 只能有一个。
+        help: 请删除你不需要的机器人。
+    fonso without a name: GitHub 机器人 model.json 还不能使用：它的 Fonso 有多个新机器人，而一个 Fonso 只能有一个。
+        help: 请删除你不需要的机器人。
+
+bot_has_several_owners
+    all: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    fonso without a name: 某个 Fonso 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    owners 1 of 1: Lark 的 GitHub 机器人拥有多个所有者（a.txt）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    owners 2 of 2: Lark 的 GitHub 机器人拥有多个所有者（a.txt和b.txt）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    owners 2 of 3: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1 个）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    owners 2 of 7: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 5 个）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+    owners 2 of 1000002: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1000000 个）的代码仓库权限，因此它不会有任何变化。
+        help: 请撤销已经不正确的权限。
+
+bot_identity_taken
+    all: GitHub 机器人 model.json 不能使用，因为这台电脑上已有一个身份相同的机器人。
+    on studio: GitHub 机器人 model.json 不能使用，因为 studio 上已有一个身份相同的机器人。
+    on one without a name: GitHub 机器人 model.json 不能使用，因为那台电脑上已有一个身份相同的机器人。
+
+bot_is_second
+    all: GitHub 机器人 model.json 不能使用：Lark 已经有 model.json，而一个 Fonso 只能有一个。
+        help: 请删除你不需要的那个。
+    fonso without a name: GitHub 机器人 model.json 不能使用：它的 Fonso 已经有 model.json，而一个 Fonso 只能有一个。
+        help: 请删除你不需要的那个。
+
+bot_permissions_waiting
+    all: GitHub 机器人的新权限在这台电脑上还没有生效。
+    on studio: GitHub 机器人的新权限在 studio 上还没有生效。
+    on one without a name: GitHub 机器人的新权限在那台电脑上还没有生效。
+
+bus_unreachable
+    all: “服务连接”已有 1:30 连接不上“消息总线”。你的 Fonso 会晚一些收到通知。
+
+busy
+    all: “服务连接”目前太忙。
+        help: 请稍后重试。
+
+catalog_unreadable
+    all: “服务连接”无法启动，因为读不出存放各项服务的文件。
+        help: 请让 CortexKit 重新放好这些文件。
+        command: ck setup plexus
+
+catching_up
+    all: 这台电脑仍在接收你其他电脑上的权限。
+        help: 请几分钟后重试。
+    on studio: studio 仍在接收你其他电脑上的权限。
+        help: 请几分钟后重试。
+    on one without a name: 那台电脑仍在接收你其他电脑上的权限。
+        help: 请几分钟后重试。
+
+certificate_expired
+    all: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    on studio: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+        help: 请检查 studio 的日期和时间是否正确。
+    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为有一个证书已过期或尚未生效。
+        help: 请检查那台电脑的日期和时间是否正确。
+    services 1 of 1: 连接不上 a.txt，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    services 2 of 2: 连接不上 a.txt和b.txt，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    services 2 of 7: 连接不上 a.txt、b.txt以及另外 5 个，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    services 2 of 1000002: 连接不上 a.txt、b.txt以及另外 1000000 个，因为有一个证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+    without services: 这项服务的证书已过期或尚未生效。
+        help: 请检查这台电脑的日期和时间是否正确。
+
+certificate_untrusted
+    all: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    on studio: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，studio 也必须信任它的证书。
+    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，那台电脑也必须信任它的证书。
+    services 1 of 1: 连接不上 a.txt，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    services 2 of 2: 连接不上 a.txt和b.txt，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    services 2 of 7: 连接不上 a.txt、b.txt以及另外 5 个，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    services 2 of 1000002: 连接不上 a.txt、b.txt以及另外 1000000 个，因为有一个证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+    without services: 无法与这项服务建立连接，因为它的证书不受信任。
+        help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
+
+certificate_wrong_host
+    all: 连接不上 a.txt、b.txt和c.txt，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    services 1 of 1: 连接不上 a.txt，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    services 2 of 2: 连接不上 a.txt和b.txt，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    services 2 of 7: 连接不上 a.txt、b.txt以及另外 5 个，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    services 2 of 1000002: 连接不上 a.txt、b.txt以及另外 1000000 个，因为回应的是另一台服务器。
+        help: 请检查地址，或询问管理你网络的人。
+    without services: 回应的是另一台服务器，不是这项服务。
+        help: 请检查地址，或询问管理你网络的人。
+
+changed_meanwhile
+    all: 内容在此期间有了变化，因此没有执行任何操作。
+        help: 请重新查看，再做决定。
+
+check_not_completed
+    all: 身份验证没有完成，因此没有更改任何内容。
+
+connection_gone
+    all: 这个连接已经不存在。
+
+denial_not_passed_on
+    all: 你的一项禁止在其他电脑上可能还没有生效，因为“已连接的设备”还没有把它传过去。
+        help: 请检查“已连接的设备”是否在运行。
+
+destination_unusable
+    all: 这不是可以在这里使用的邮箱地址或域名。
+    kind web_host: 这不是可以在这里使用的网站地址。
+
+device_unknown
+    all: 这台电脑还不认识你的设备。
+        help: 请几分钟后重试。两者都需要在线。
+    on studio: studio 还不认识你的设备。
+        help: 请几分钟后重试。两者都需要在线。
+    on one without a name: 那台电脑还不认识你的设备。
+        help: 请几分钟后重试。两者都需要在线。
+
+email_allowed_on_card
+    all: 这里不能允许发送邮件。
+        help: 请在邮件的批准卡片上允许，或在这里禁止。
+
+fault_recovered
+    all: “服务连接”出过错，已自行修复。
+
+fonso_gone
+    all: Lark 已经不存在。
+    fonso without a name: 这个 Fonso 已经不存在。
+
+fonsos_unavailable
+    all: “Fonso 与项目”没有回应，因此无法显示你的 Fonso。
+        help: 请稍后重试。
+
+forbidden_everywhere
+    all: 你已在所有电脑上禁止 model.json。
+        help: 请先解除这项禁止。
+    without target: 你已在所有电脑上禁止这样做。
+        help: 请先解除这项禁止。
+
+forbidden_here
+    all: 你已禁止 model.json。
+        help: 请先解除这项禁止。
+    without target: 你已禁止这样做。
+        help: 请先解除这项禁止。
+
+github_app_sign_in
+    all: 收不到 GitHub 的通知，因为 CortexKit 的 GitHub 应用已断开连接。
+        help: 请重新连接 GitHub。
+
+github_key_sign_in
+    all: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt和c.txt 的消息。
+        help: 请保存一个新密钥。
+    repositories 1 of 1: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt 的消息。
+        help: 请保存一个新密钥。
+    repositories 2 of 2: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt和b.txt 的消息。
+        help: 请保存一个新密钥。
+    repositories 2 of 3: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 1 个 的消息。
+        help: 请保存一个新密钥。
+    repositories 2 of 7: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 5 个 的消息。
+        help: 请保存一个新密钥。
+    repositories 2 of 1000002: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt以及另外 1000000 个 的消息。
+        help: 请保存一个新密钥。
+    without repositories: GitHub 不再接受已保存的密钥，因此 Fonso 无法读取失败构建的日志。
+        help: 请保存一个新密钥。
+
+hub_unreachable
+    all: GitHub 的通知已有 1:30 无法送达这台电脑。它们会晚一些到。
+    on studio: GitHub 的通知已有 1:30 无法送达 studio。它们会晚一些到。
+    on one without a name: GitHub 的通知已有 1:30 无法送达那台电脑。它们会晚一些到。
+
+key_gone
+    all: 你选择的密钥已经不存在。
+        help: 请选择另一个，或重新保存它。
+
+keys_not_allowed
+    all: “服务连接”没有权限查看你在保险库中的密钥。
+        help: 请查看“服务连接”的权限。
+
+keys_unavailable
+    all: “凭据保险库”没有回应，因此无法读取你的密钥。
+        help: 请稍后重试。
+
+list_damaged
+    all: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt和c.txt）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+    files 1 of 1: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+    files 2 of 2: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt和b.txt）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+    files 2 of 3: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 1 个）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+    files 2 of 7: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 5 个）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+    files 2 of 1000002: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 1000000 个）。
+        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+
+local_program_changed
+    all: 你查看之后，这个程序的设置有了变化。
+        help: 请先重新查看，再决定是否允许。
+
+local_program_gone
+    all: 设置中已经没有这个程序。
+
+local_programs_failed
+    all: 由于 CortexKit 出错，无法显示这台电脑上提供工具的程序。
+        help: 请查看有没有新版本。
+    on studio: 由于 CortexKit 出错，无法显示 studio 上提供工具的程序。
+        help: 请查看有没有新版本。
+    on one without a name: 由于 CortexKit 出错，无法显示那台电脑上提供工具的程序。
+        help: 请查看有没有新版本。
+
+local_programs_unavailable
+    all: CortexKit 的一个部分负责启动这台电脑上提供工具的程序，但目前连接不上它。
+        help: 请稍后重试。
+    on studio: CortexKit 的一个部分负责启动 studio 上提供工具的程序，但目前连接不上它。
+        help: 请稍后重试。
+    on one without a name: CortexKit 的一个部分负责启动那台电脑上提供工具的程序，但目前连接不上它。
+        help: 请稍后重试。
+
+newer_version_for_denial
+    all: 你在另一台电脑上的一项禁止无法在这台电脑上读取，因此在这里没有生效。
+        help: 请更新“服务连接”。
+    on studio: 你在另一台电脑上的一项禁止无法在 studio 上读取，因此在那里没有生效。
+        help: 请更新“服务连接”。
+    on one without a name: 你的一项禁止无法在那台电脑上读取，因此在那里没有生效。
+        help: 请更新“服务连接”。
+
+newer_version_for_device
+    all: 你的一台设备或电脑无法在这台电脑上得到验证。
+        help: 请更新“服务连接”。
+    on studio: 你的一台设备或电脑无法在 studio 上得到验证。
+        help: 请更新“服务连接”。
+    on one without a name: 你的一台设备或电脑无法在那台电脑上得到验证。
+        help: 请更新“服务连接”。
+
+not_watching
+    all: 你的电脑都没有关注 GitHub 的动态，因此收不到那里的通知。
+
+notices_failing
+    all: 目前无法把通知传给你的 Fonso。它会自动重试。
+
+notices_skipped
+    all: 有 2 条通知无法传递，已跳过。
+    count 0: 有 0 条通知无法传递，已跳过。
+    count 1: 有 1 条通知无法传递，已跳过。
+    count 5: 有 5 条通知无法传递，已跳过。
+    count 1000000: 有 1000000 条通知无法传递，已跳过。
+
+notices_stopped
+    all: 通知不再传给你的 Fonso。
+        help: 请重新启动“服务连接”。
+
+only_on_this_computer
+    all: 这只能在这台电脑上的 Alfonso 应用中进行。
+    on studio: 这只能在 studio 上的 Alfonso 应用中进行。
+    on one without a name: 这只能在那台电脑上的 Alfonso 应用中进行。
+
+permission_outdated
+    all: 你确认的内容已不是最新的，因此没有允许任何操作。
+        help: 请重新打开，再确认一次。
+
+plugin_conflicts
+    all: 另一个插件已经使用名称 model.json。
+        help: 请先移除另一个插件。
+    without name: 另一个插件的工具已经使用了相同的名称。
+        help: 请先移除另一个插件。
+
+plugin_damaged
+    all: 这个插件的文件与发布者签名的文件不符，因此没有安装。
+        help: 请稍后重试。
+
+plugin_gone
+    all: 电脑上已经没有插件 Bike Rides。
+    without plugin: 电脑上已经没有这个插件。
+
+plugin_invalid
+    all: 这个插件有一个只有发布者才能修复的错误。
+
+plugin_review_slow
+    all: 检查这个插件用时太长。
+        help: 请重试。
+
+plugin_unreadable
+    all: 未能读取这个插件的文件。
+        help: 请稍后重试。
+
+proxy_refused
+    all: 你网络的代理服务器不让与 a.txt、b.txt和c.txt 的连接通过。
+        help: 请让管理你网络的人允许它。
+    services 1 of 1: 你网络的代理服务器不让与 a.txt 的连接通过。
+        help: 请让管理你网络的人允许它。
+    services 2 of 2: 你网络的代理服务器不让与 a.txt和b.txt 的连接通过。
+        help: 请让管理你网络的人允许它。
+    services 2 of 3: 你网络的代理服务器不让与 a.txt、b.txt以及另外 1 个 的连接通过。
+        help: 请让管理你网络的人允许它。
+    services 2 of 7: 你网络的代理服务器不让与 a.txt、b.txt以及另外 5 个 的连接通过。
+        help: 请让管理你网络的人允许它。
+    services 2 of 1000002: 你网络的代理服务器不让与 a.txt、b.txt以及另外 1000000 个 的连接通过。
+        help: 请让管理你网络的人允许它。
+    without services: 你网络的代理服务器不让这个连接通过。
+        help: 请让管理你网络的人允许它。
+
+proxy_sign_in
+    all: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt和c.txt。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    services 1 of 1: 你网络的代理服务器要求登录，因此连接不上 a.txt。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    services 2 of 2: 你网络的代理服务器要求登录，因此连接不上 a.txt和b.txt。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    services 2 of 3: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt以及另外 1 个。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    services 2 of 7: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt以及另外 5 个。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    services 2 of 1000002: 你网络的代理服务器要求登录，因此连接不上 a.txt、b.txt以及另外 1000000 个。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+    without services: 你网络的代理服务器要求登录，因此无法连接。
+        help: 请让管理你网络的人允许 CortexKit 不登录就通过。
+
+proxy_unreachable
+    all: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    on studio: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+        help: 请在 studio 的网络设置中检查它的地址，或询问管理你网络的人。
+    on one without a name: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt和c.txt。
+        help: 请在那台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    services 1 of 1: 你网络的代理服务器没有回应，因此连接不上 a.txt。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    services 2 of 2: 你网络的代理服务器没有回应，因此连接不上 a.txt和b.txt。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    services 2 of 3: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt以及另外 1 个。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    services 2 of 7: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt以及另外 5 个。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    services 2 of 1000002: 你网络的代理服务器没有回应，因此连接不上 a.txt、b.txt以及另外 1000000 个。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+    without services: 你网络的代理服务器没有回应，因此无法连接。
+        help: 请在这台电脑的网络设置中检查它的地址，或询问管理你网络的人。
+
+public_mail_domain
+    all: 任何人都可以拥有 model.json 的邮箱地址，因此不能允许整个域名。
+        help: 请改为允许单个地址。
+
+reading_fails
+    all: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    repositories 1 of 1: 无法在 GitHub 上读取 a.txt 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    repositories 2 of 2: 无法在 GitHub 上读取 a.txt和b.txt 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    repositories 2 of 3: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1 个 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    repositories 2 of 7: 无法在 GitHub 上读取 a.txt、b.txt以及另外 5 个 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    repositories 2 of 1000002: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1000000 个 的议题，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的拉取请求，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject builds: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的构建，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject releases: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的发布版本，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject something: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的某些内容，因此没有相关通知。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+
+relay_not_for_account
+    all: 你的账户不能通过 CortexKit 接收 GitHub 的通知。
+
+relay_replaced
+    all: GitHub 的通知现在由你的另一台电脑接收。
+
+relay_sign_in
+    all: CortexKit 不再接受用于 GitHub 通知的登录。
+        help: 请重新连接 GitHub。
+
+relay_silent
+    all: 目前 GitHub 的通知不会立即送达，而是每隔几分钟查看一次。
+
+relay_unreachable
+    all: 目前收不到 GitHub 的通知。
+
+removal_not_passed_on
+    all: 你撤销的一项权限在其他电脑上可能仍然有效，因为“已连接的设备”已有一个多小时没有把这次撤销传过去。
+        help: 请检查“已连接的设备”是否在运行。
+
+repositories_unknown
+    all: 无法关注 a.txt、b.txt和c.txt 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+    repositories 1 of 1: 无法关注 a.txt 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+    repositories 2 of 2: 无法关注 a.txt和b.txt 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+    repositories 2 of 3: 无法关注 a.txt、b.txt以及另外 1 个 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+    repositories 2 of 7: 无法关注 a.txt、b.txt以及另外 5 个 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+    repositories 2 of 1000002: 无法关注 a.txt、b.txt以及另外 1000000 个 的动态，因为“GitHub Actions”连接已被移除。
+        help: 请移除已保存的 GitHub 密钥，然后重新保存。
+
+repositories_unreadable
+    all: 已保存的 GitHub 密钥无法读取 a.txt、b.txt和c.txt，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+    repositories 1 of 1: 已保存的 GitHub 密钥无法读取 a.txt，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+    repositories 2 of 2: 已保存的 GitHub 密钥无法读取 a.txt和b.txt，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+    repositories 2 of 3: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1 个，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+    repositories 2 of 7: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 5 个，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+    repositories 2 of 1000002: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1000000 个，因此收不到那里的通知。
+        help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
+
+server_already_added
+    all: 你已经添加过这个服务器。
+
+server_name_taken
+    all: 你添加的另一个服务器已经使用这个名称。
+        help: 请选择另一个名称。
+
+service_changed_tools
+    all: model.json 更改了“服务连接”需要的内容，因此有些功能无法使用。
+        help: 请更新“服务连接”。
+
+service_lost_tools
+    all: model.json 目前没有提供“服务连接”需要的内容，因此有些功能无法使用。
+
+shared_permissions_full
+    all: 适用于你所有电脑的权限已满，无法再添加。
+        help: 请撤销一些不再需要的权限。
+
+sign_in_broken
+    all: a.txt、b.txt和c.txt 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+    services 1 of 1: a.txt 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+    services 2 of 2: a.txt和b.txt 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+    services 2 of 3: a.txt、b.txt以及另外 1 个 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+    services 2 of 7: a.txt、b.txt以及另外 5 个 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+    services 2 of 1000002: a.txt、b.txt以及另外 1000000 个 的登录或密钥已失效。
+        help: 请重新登录，或重新保存密钥。
+
+sign_in_elsewhere
+    all: a.txt、b.txt和c.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    services 1 of 1: a.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    services 2 of 2: a.txt和b.txt 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    services 2 of 3: a.txt、b.txt以及另外 1 个 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    services 2 of 7: a.txt、b.txt以及另外 5 个 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    services 2 of 1000002: a.txt、b.txt以及另外 1000000 个 的登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+    without services: 这个登录保存在你的另一台电脑上，目前连接不上那台电脑。
+        help: 那台电脑开机后就能恢复使用。
+
+sign_in_only_cortexkit
+    all: 目前只有来自 CortexKit 的插件才能使用这类登录。
+
+starting
+    all: “服务连接”正在启动。
+
+too_many_fonsos
+    all: 你的 Fonso 太多，一个问题里列不下。
+
+too_many_plugins
+    all: 一次选择的插件太多。
+        help: 请少选一些。
+
+too_many_rules
+    all: 这项服务的规则太多，无法全部显示。
+        help: 请移除一些不再需要的规则。
+
+tool_changed
+    all: 服务在此期间更改了 model.json。
+        help: 请先重新查看，再决定是否允许。
+
+tool_gone
+    all: 服务已不再提供 model.json。
+
+tool_off
+    all: model.json 已关闭，因此没有可以允许的内容。
+        help: 请先开启它。
+    without tool: 这个工具已关闭，因此没有可以允许的内容。
+        help: 请先开启它。
+
+tool_returns_secrets
+    all: model.json 会给出密码或密钥，因此不能允许它。
+
+vault_too_old
+    all: GitHub 机器人无法使用，因为“凭据保险库”的版本太旧，不适用于这个版本的“服务连接”。
+        help: 请更新“凭据保险库”。
+
+watched_elsewhere
+    all: studio 正在为你的所有电脑关注 GitHub 的动态。
+    watcher without a name: 你的另一台电脑正在关注 GitHub 的动态。
+
+watching_not_allowed
+    all: 还没有开始关注 GitHub 的动态，因为“Fonso 与项目”没有允许。
+
+watching_stalled
+    all: 已有 1:30 没有查看 GitHub 和其他服务的动态。
+
+watching_stopped
+    all: 不再关注 GitHub 和其他服务的动态。
+        help: 请重新启动“服务连接”。
+
+watching_through_app
+    all: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 2 个。
+    repositories 0: 正在通过 CortexKit 的 GitHub 应用关注 0 个代码仓库中的 2 个。
+    repositories 1: 正在通过 CortexKit 的 GitHub 应用关注 1 个代码仓库中的 2 个。
+    repositories 5: 正在通过 CortexKit 的 GitHub 应用关注 5 个代码仓库中的 2 个。
+    repositories 1000000: 正在通过 CortexKit 的 GitHub 应用关注 1000000 个代码仓库中的 2 个。
+    without repositories: 正在通过 CortexKit 的应用关注 GitHub 的动态。
+    watched 0: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 0 个。
+    watched 1: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1 个。
+    watched 5: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 5 个。
+    watched 1000000: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1000000 个。
+

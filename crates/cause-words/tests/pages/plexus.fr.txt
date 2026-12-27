@@ -1,0 +1,578 @@
+add_local_servers
+    all: a.txt, b.txt et c.txt fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    on studio: a.txt, b.txt et c.txt fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur studio.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    on one without a name: a.txt, b.txt et c.txt fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur l’ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    servers 1 of 1: a.txt fonctionnait sur votre ancien ordinateur, mais ne peut pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-le à nouveau sous le même nom, comme serveur MCP.
+    servers 2 of 2: a.txt et b.txt fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    servers 2 of 3: a.txt, b.txt et 1 autre fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    servers 2 of 7: a.txt, b.txt et 5 autres fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+    servers 2 of 1000002: a.txt, b.txt et 1000000 d’autres fonctionnaient sur votre ancien ordinateur, mais ne peuvent pas encore démarrer sur cet ordinateur.
+        help: Ajoutez-les à nouveau sous les mêmes noms, comme serveurs MCP.
+
+answer_not_passed_on
+    all: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur cet ordinateur, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+        help: Vérifiez que « Appareils connectés » est bien lancé.
+    on studio: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur studio, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+        help: Vérifiez que « Appareils connectés » est bien lancé.
+    on one without a name: Vos autres ordinateurs ne voient pas quelles autorisations s’appliquent sur l’ordinateur, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+        help: Vérifiez que « Appareils connectés » est bien lancé.
+
+asks_each_time
+    all: model.json peut détruire quelque chose, donc cet outil vous pose la question à chaque fois.
+    without tool: Cet outil peut détruire quelque chose, donc il vous pose la question à chaque fois.
+
+bot_app_inactive
+    all: Le bot GitHub model.json ne peut pas encore être utilisé, car sa session n’est pas active.
+
+bot_has_several_apps
+    all: Le bot GitHub model.json ne peut pas encore être utilisé : Lark a plusieurs nouveaux bots, mais un Fonso ne peut en avoir qu’un.
+        help: Supprimez ceux dont vous ne voulez pas.
+    fonso without a name: Le bot GitHub model.json ne peut pas encore être utilisé : son Fonso a plusieurs nouveaux bots, mais un Fonso ne peut en avoir qu’un.
+        help: Supprimez ceux dont vous ne voulez pas.
+
+bot_has_several_owners
+    all: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et c.txt), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    fonso without a name: Le bot GitHub d’un Fonso a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et c.txt), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    owners 1 of 1: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    owners 2 of 2: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt et b.txt), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    owners 2 of 3: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 1 autre), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    owners 2 of 7: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 5 autres), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+    owners 2 of 1000002: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 1000000 d’autres), donc rien ne change pour lui.
+        help: Révoquez celles qui ne sont plus justes.
+
+bot_identity_taken
+    all: Le bot GitHub model.json ne peut pas être utilisé, car cet ordinateur a déjà un bot avec la même identité.
+    on studio: Le bot GitHub model.json ne peut pas être utilisé, car studio a déjà un bot avec la même identité.
+    on one without a name: Le bot GitHub model.json ne peut pas être utilisé, car l’ordinateur a déjà un bot avec la même identité.
+
+bot_is_second
+    all: Le bot GitHub model.json ne peut pas être utilisé : Lark a déjà model.json, et un Fonso ne peut en avoir qu’un.
+        help: Supprimez celui dont vous ne voulez pas.
+    fonso without a name: Le bot GitHub model.json ne peut pas être utilisé : son Fonso a déjà model.json, et un Fonso ne peut en avoir qu’un.
+        help: Supprimez celui dont vous ne voulez pas.
+
+bot_permissions_waiting
+    all: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur cet ordinateur.
+    on studio: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur studio.
+    on one without a name: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur l’ordinateur.
+
+bus_unreachable
+    all: « Connexions aux services » n’arrive plus à joindre le Bus de messages depuis 1:30. Vos Fonsos recevront leurs notifications plus tard.
+
+busy
+    all: « Connexions aux services » a trop à faire en ce moment.
+        help: Réessayez dans un instant.
+
+catalog_unreadable
+    all: « Connexions aux services » ne peut pas démarrer, car les fichiers contenant ses services ne peuvent pas être lus.
+        help: Laissez CortexKit remettre ces fichiers en place.
+        command: ck setup plexus
+
+catching_up
+    all: Cet ordinateur est encore en train de recevoir les autorisations de vos autres ordinateurs.
+        help: Réessayez dans quelques minutes.
+    on studio: studio est encore en train de recevoir les autorisations de vos autres ordinateurs.
+        help: Réessayez dans quelques minutes.
+    on one without a name: L’ordinateur est encore en train de recevoir les autorisations de vos autres ordinateurs.
+        help: Réessayez dans quelques minutes.
+
+certificate_expired
+    all: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    on studio: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de studio sont justes.
+    on one without a name: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de l’ordinateur sont justes.
+    services 1 of 1: a.txt n’est pas joignable, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    services 2 of 2: a.txt et b.txt ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    services 2 of 3: a.txt, b.txt et 1 autre ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    services 2 of 7: a.txt, b.txt et 5 autres ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    services 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne sont pas joignables, car un certificat a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+    without services: Le certificat de ce service a expiré ou n’est pas encore valable.
+        help: Vérifiez que la date et l’heure de cet ordinateur sont justes.
+
+certificate_untrusted
+    all: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    on studio: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, studio doit aussi faire confiance à son certificat.
+    on one without a name: a.txt, b.txt et c.txt ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, l’ordinateur doit aussi faire confiance à son certificat.
+    services 1 of 1: a.txt n’est pas joignable, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    services 2 of 2: a.txt et b.txt ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    services 2 of 3: a.txt, b.txt et 1 autre ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    services 2 of 7: a.txt, b.txt et 5 autres ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    services 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne sont pas joignables, car un certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+    without services: Aucune connexion à ce service n’est possible, car son certificat n’est pas fiable.
+        help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat.
+
+certificate_wrong_host
+    all: a.txt, b.txt et c.txt ne sont pas joignables, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    services 1 of 1: a.txt n’est pas joignable, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    services 2 of 2: a.txt et b.txt ne sont pas joignables, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    services 2 of 3: a.txt, b.txt et 1 autre ne sont pas joignables, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    services 2 of 7: a.txt, b.txt et 5 autres ne sont pas joignables, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    services 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne sont pas joignables, car un autre serveur a répondu.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+    without services: Un autre serveur a répondu à la place de ce service.
+        help: Vérifiez l’adresse ou demandez à la personne qui gère votre réseau.
+
+changed_meanwhile
+    all: Cela a changé entre-temps, donc rien n’a été fait.
+        help: Regardez à nouveau, puis décidez.
+
+check_not_completed
+    all: Rien n’a été modifié, car il n’a pas été confirmé que c’est vous.
+
+connection_gone
+    all: Cette connexion n’existe plus.
+
+denial_not_passed_on
+    all: Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis.
+        help: Vérifiez que « Appareils connectés » est bien lancé.
+
+destination_unusable
+    all: Ce n’est pas une adresse e-mail ou un domaine utilisable ici.
+    kind web_host: Ce n’est pas l’adresse d’un site web utilisable ici.
+
+device_unknown
+    all: Cet ordinateur ne connaît pas encore votre appareil.
+        help: Réessayez dans quelques minutes. Les deux doivent être en ligne.
+    on studio: studio ne connaît pas encore votre appareil.
+        help: Réessayez dans quelques minutes. Les deux doivent être en ligne.
+    on one without a name: L’ordinateur ne connaît pas encore votre appareil.
+        help: Réessayez dans quelques minutes. Les deux doivent être en ligne.
+
+email_allowed_on_card
+    all: L’envoi d’e-mails ne peut pas être autorisé ici.
+        help: Autorisez-le sur la carte d’approbation d’un e-mail ou interdisez-le ici.
+
+fault_recovered
+    all: « Connexions aux services » a eu une erreur et l’a corrigée sans aide.
+
+fonso_gone
+    all: Lark n’existe plus.
+    fonso without a name: Ce Fonso n’existe plus.
+
+fonsos_unavailable
+    all: « Fonsos et projets » ne répond pas, donc vos Fonsos ne peuvent pas être affichés.
+        help: Réessayez dans un instant.
+
+forbidden_everywhere
+    all: Vous avez interdit model.json sur tous vos ordinateurs.
+        help: Levez d’abord cette interdiction.
+    without target: Vous avez interdit cela sur tous vos ordinateurs.
+        help: Levez d’abord cette interdiction.
+
+forbidden_here
+    all: Vous avez interdit model.json.
+        help: Levez d’abord cette interdiction.
+    without target: Vous avez interdit cela.
+        help: Levez d’abord cette interdiction.
+
+github_app_sign_in
+    all: Les notifications de GitHub n’arrivent pas, car l’application GitHub de CortexKit n’est plus connectée.
+        help: Connectez GitHub à nouveau.
+
+github_key_sign_in
+    all: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et c.txt.
+        help: Enregistrez une nouvelle clé.
+    repositories 1 of 1: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt.
+        help: Enregistrez une nouvelle clé.
+    repositories 2 of 2: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt et b.txt.
+        help: Enregistrez une nouvelle clé.
+    repositories 2 of 3: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 1 autre.
+        help: Enregistrez une nouvelle clé.
+    repositories 2 of 7: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 5 autres.
+        help: Enregistrez une nouvelle clé.
+    repositories 2 of 1000002: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et 1000000 d’autres.
+        help: Enregistrez une nouvelle clé.
+    without repositories: GitHub n’accepte plus la clé enregistrée, donc les Fonsos ne peuvent pas lire le journal d’une compilation échouée.
+        help: Enregistrez une nouvelle clé.
+
+hub_unreachable
+    all: Les notifications de GitHub n’arrivent plus jusqu’à cet ordinateur depuis 1:30. Elles arriveront plus tard.
+    on studio: Les notifications de GitHub n’arrivent plus jusqu’à studio depuis 1:30. Elles arriveront plus tard.
+    on one without a name: Les notifications de GitHub n’arrivent plus jusqu’à l’ordinateur depuis 1:30. Elles arriveront plus tard.
+
+key_gone
+    all: La clé que vous avez choisie n’existe plus.
+        help: Choisissez-en une autre ou enregistrez-la à nouveau.
+
+keys_not_allowed
+    all: « Connexions aux services » n’a pas l’autorisation de voir vos clés dans le coffre.
+        help: Regardez les autorisations de « Connexions aux services ».
+
+keys_unavailable
+    all: Le Coffre d’identifiants ne répond pas, donc vos clés ne peuvent pas être lues.
+        help: Réessayez dans un instant.
+
+list_damaged
+    all: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et c.txt).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+    files 1 of 1: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez le fichier endommagé de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-le où il est.
+    files 2 of 2: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt et b.txt).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+    files 2 of 3: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 1 autre).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+    files 2 of 7: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 5 autres).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+    files 2 of 1000002: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 1000000 d’autres).
+        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+
+local_program_changed
+    all: Les réglages de ce programme ont changé depuis que vous les avez regardés.
+        help: Regardez-les à nouveau avant d’autoriser le programme.
+
+local_program_gone
+    all: Ce programme ne figure plus dans les réglages.
+
+local_programs_failed
+    all: À cause d’une erreur de CortexKit, les programmes qui proposent des outils sur cet ordinateur ne peuvent pas être affichés.
+        help: Regardez s’il existe une version plus récente.
+    on studio: À cause d’une erreur de CortexKit, les programmes qui proposent des outils sur studio ne peuvent pas être affichés.
+        help: Regardez s’il existe une version plus récente.
+    on one without a name: À cause d’une erreur de CortexKit, les programmes qui proposent des outils sur l’ordinateur ne peuvent pas être affichés.
+        help: Regardez s’il existe une version plus récente.
+
+local_programs_unavailable
+    all: CortexKit n’arrive pas à joindre la partie qui lance les programmes qui proposent des outils sur cet ordinateur.
+        help: Réessayez dans un instant.
+    on studio: CortexKit n’arrive pas à joindre la partie qui lance les programmes qui proposent des outils sur studio.
+        help: Réessayez dans un instant.
+    on one without a name: CortexKit n’arrive pas à joindre la partie qui lance les programmes qui proposent des outils sur l’ordinateur.
+        help: Réessayez dans un instant.
+
+newer_version_for_denial
+    all: Quelque chose que vous avez interdit sur un autre ordinateur ne peut pas être lu sur celui-ci, donc l’interdiction ne s’applique pas ici.
+        help: Mettez « Connexions aux services » à jour.
+    on studio: Quelque chose que vous avez interdit sur un autre ordinateur ne peut pas être lu sur studio, donc l’interdiction ne s’y applique pas.
+        help: Mettez « Connexions aux services » à jour.
+    on one without a name: Quelque chose que vous avez interdit ne peut pas être lu sur un ordinateur, donc l’interdiction ne s’y applique pas.
+        help: Mettez « Connexions aux services » à jour.
+
+newer_version_for_device
+    all: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur cet ordinateur.
+        help: Mettez « Connexions aux services » à jour.
+    on studio: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur studio.
+        help: Mettez « Connexions aux services » à jour.
+    on one without a name: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur l’ordinateur.
+        help: Mettez « Connexions aux services » à jour.
+
+not_watching
+    all: Aucun de vos ordinateurs ne surveille GitHub, donc aucune notification n’en arrive.
+
+notices_failing
+    all: Les notifications ne peuvent pas être transmises à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
+
+notices_skipped
+    all: 2 notifications n’ont pas pu être transmises et ont été ignorées.
+    count 0: Des notifications n’ont pas pu être transmises et ont été ignorées.
+    count 1: Une notification n’a pas pu être transmise et a été ignorée.
+    count 5: 5 notifications n’ont pas pu être transmises et ont été ignorées.
+    count 1000000: 1000000 de notifications n’ont pas pu être transmises et ont été ignorées.
+
+notices_stopped
+    all: Les notifications ne sont plus transmises à vos Fonsos.
+        help: Redémarrez « Connexions aux services ».
+
+only_on_this_computer
+    all: Cela ne fonctionne que dans l’application Alfonso de cet ordinateur.
+    on studio: Cela ne fonctionne que dans l’application Alfonso de studio.
+    on one without a name: Cela ne fonctionne que dans l’application Alfonso de l’ordinateur.
+
+permission_outdated
+    all: Ce que vous avez confirmé n’est plus à jour, donc rien n’a été autorisé.
+        help: Ouvrez-le à nouveau et confirmez-le encore une fois.
+
+plugin_conflicts
+    all: Une autre extension utilise déjà le nom model.json.
+        help: Retirez d’abord l’autre extension.
+    without name: Une autre extension utilise déjà le même nom pour un outil.
+        help: Retirez d’abord l’autre extension.
+
+plugin_damaged
+    all: Les fichiers de cette extension ne sont pas ceux que son éditeur a signés, donc elle n’est pas installée.
+        help: Réessayez plus tard.
+
+plugin_gone
+    all: L’extension Bike Rides n’est plus installée.
+    without plugin: Cette extension n’est plus installée.
+
+plugin_invalid
+    all: Cette extension a un défaut que seul son éditeur peut corriger.
+
+plugin_review_slow
+    all: La vérification de cette extension a pris trop de temps.
+        help: Réessayez.
+
+plugin_unreadable
+    all: Les fichiers de cette extension n’ont pas pu être lus.
+        help: Réessayez dans un instant.
+
+proxy_refused
+    all: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt, b.txt et c.txt.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    services 1 of 1: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    services 2 of 2: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt et b.txt.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    services 2 of 3: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt, b.txt et 1 autre.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    services 2 of 7: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt, b.txt et 5 autres.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    services 2 of 1000002: Le proxy de votre réseau ne laisse pas passer les connexions à a.txt, b.txt et 1000000 d’autres.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    without services: Le proxy de votre réseau ne laisse pas passer cette connexion.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+
+proxy_sign_in
+    all: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et c.txt ne sont pas joignables.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    services 1 of 1: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt n’est pas joignable.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    services 2 of 2: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt et b.txt ne sont pas joignables.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    services 2 of 3: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 1 autre ne sont pas joignables.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    services 2 of 7: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 5 autres ne sont pas joignables.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    services 2 of 1000002: Le proxy de votre réseau demande de se connecter avec un compte, donc a.txt, b.txt et 1000000 d’autres ne sont pas joignables.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    without services: Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+
+proxy_unreachable
+    all: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et c.txt ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    on studio: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et c.txt ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de studio ou demandez à la personne qui gère votre réseau.
+    on one without a name: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et c.txt ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
+    services 1 of 1: Le proxy de votre réseau ne répond pas, donc a.txt n’est pas joignable.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    services 2 of 2: Le proxy de votre réseau ne répond pas, donc a.txt et b.txt ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    services 2 of 3: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et 1 autre ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    services 2 of 7: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et 5 autres ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    services 2 of 1000002: Le proxy de votre réseau ne répond pas, donc a.txt, b.txt et 1000000 d’autres ne sont pas joignables.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+    without services: Le proxy de votre réseau ne répond pas, donc aucune connexion n’est possible.
+        help: Vérifiez son adresse dans les réglages réseau de cet ordinateur ou demandez à la personne qui gère votre réseau.
+
+public_mail_domain
+    all: Tout le monde peut avoir une adresse chez model.json, donc ce domaine ne peut pas être autorisé en entier.
+        help: Autorisez plutôt des adresses précises.
+
+reading_fails
+    all: Les issues de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    repositories 1 of 1: Les issues de a.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    repositories 2 of 2: Les issues de a.txt et b.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    repositories 2 of 3: Les issues de a.txt, b.txt et 1 autre ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    repositories 2 of 7: Les issues de a.txt, b.txt et 5 autres ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    repositories 2 of 1000002: Les issues de a.txt, b.txt et 1000000 d’autres ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    subject pull_requests: Les pull requests de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    subject builds: Les compilations de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    subject releases: Les versions publiées de a.txt, b.txt et c.txt ne peuvent pas être lues sur GitHub, donc aucune notification n’arrive à leur sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+    subject something: Quelque chose de a.txt, b.txt et c.txt ne peut pas être lu sur GitHub, donc aucune notification n’arrive à ce sujet.
+        help: Un nouvel essai se fait toutes les heures. Si cela continue, la clé enregistrée n’a peut-être pas toutes les autorisations nécessaires sur GitHub.
+
+relay_not_for_account
+    all: Votre compte ne reçoit pas de notifications de GitHub via CortexKit.
+
+relay_replaced
+    all: Un autre de vos ordinateurs s’occupe maintenant des notifications de GitHub.
+
+relay_sign_in
+    all: CortexKit n’accepte plus la session pour les notifications de GitHub.
+        help: Connectez GitHub à nouveau.
+
+relay_silent
+    all: En ce moment, les notifications de GitHub n’arrivent pas tout de suite. À la place, elles sont consultées à quelques minutes d’intervalle.
+
+relay_unreachable
+    all: Aucune notification de GitHub ne peut arriver en ce moment.
+
+removal_not_passed_on
+    all: Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
+        help: Vérifiez que « Appareils connectés » est bien lancé.
+
+repositories_unknown
+    all: a.txt, b.txt et c.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+    repositories 1 of 1: a.txt ne peut pas être surveillé, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+    repositories 2 of 2: a.txt et b.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+    repositories 2 of 3: a.txt, b.txt et 1 autre ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+    repositories 2 of 7: a.txt, b.txt et 5 autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+    repositories 2 of 1000002: a.txt, b.txt et 1000000 d’autres ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
+        help: Retirez la clé GitHub enregistrée, puis enregistrez-la à nouveau.
+
+repositories_unreadable
+    all: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et c.txt, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+    repositories 1 of 1: La clé GitHub enregistrée ne peut pas lire a.txt, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+    repositories 2 of 2: La clé GitHub enregistrée ne peut pas lire a.txt et b.txt, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+    repositories 2 of 3: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1 autre, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+    repositories 2 of 7: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 5 autres, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+    repositories 2 of 1000002: La clé GitHub enregistrée ne peut pas lire a.txt, b.txt et 1000000 d’autres, donc aucune notification n’en arrive.
+        help: Donnez accès à la clé sur GitHub ou enregistrez-en une autre.
+
+server_already_added
+    all: Vous avez déjà ajouté ce serveur.
+
+server_name_taken
+    all: Un autre serveur que vous avez ajouté porte déjà ce nom.
+        help: Choisissez un autre nom.
+
+service_changed_tools
+    all: model.json a modifié quelque chose dont « Connexions aux services » a besoin, donc certaines choses ne fonctionnent pas.
+        help: Mettez « Connexions aux services » à jour.
+
+service_lost_tools
+    all: En ce moment, model.json ne propose pas quelque chose dont « Connexions aux services » a besoin, donc certaines choses ne fonctionnent pas.
+
+shared_permissions_full
+    all: Il n’y a plus de place pour une autre autorisation valable sur tous vos ordinateurs.
+        help: Révoquez celles dont vous n’avez plus besoin.
+
+sign_in_broken
+    all: Les sessions ou les clés pour a.txt, b.txt et c.txt ne fonctionnent plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+    services 1 of 1: La session ou la clé pour a.txt ne fonctionne plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+    services 2 of 2: Les sessions ou les clés pour a.txt et b.txt ne fonctionnent plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+    services 2 of 3: Les sessions ou les clés pour a.txt, b.txt et 1 autre ne fonctionnent plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+    services 2 of 7: Les sessions ou les clés pour a.txt, b.txt et 5 autres ne fonctionnent plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+    services 2 of 1000002: Les sessions ou les clés pour a.txt, b.txt et 1000000 d’autres ne fonctionnent plus.
+        help: Reconnectez-vous ou enregistrez à nouveau la clé.
+
+sign_in_elsewhere
+    all: Les sessions pour a.txt, b.txt et c.txt sont gardées sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    services 1 of 1: La session pour a.txt est gardée sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    services 2 of 2: Les sessions pour a.txt et b.txt sont gardées sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    services 2 of 3: Les sessions pour a.txt, b.txt et 1 autre sont gardées sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    services 2 of 7: Les sessions pour a.txt, b.txt et 5 autres sont gardées sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    services 2 of 1000002: Les sessions pour a.txt, b.txt et 1000000 d’autres sont gardées sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+    without services: Cette session est gardée sur un autre de vos ordinateurs, qui n’est pas joignable en ce moment.
+        help: Cela fonctionnera à nouveau quand l’autre ordinateur sera allumé.
+
+sign_in_only_cortexkit
+    all: Pour l’instant, seules les extensions de CortexKit peuvent utiliser ce type de session.
+
+starting
+    all: « Connexions aux services » démarre.
+
+too_many_fonsos
+    all: Vous avez trop de Fonsos pour qu’une seule question les affiche tous.
+
+too_many_plugins
+    all: Il y a trop d’extensions à la fois.
+        help: Choisissez-en moins.
+
+too_many_rules
+    all: Ce service a trop de règles pour qu’elles soient toutes affichées.
+        help: Retirez celles dont vous n’avez plus besoin.
+
+tool_changed
+    all: Le service a modifié model.json entre-temps.
+        help: Regardez à nouveau cet outil avant de l’autoriser.
+
+tool_gone
+    all: Le service ne propose plus model.json.
+
+tool_off
+    all: L’outil model.json est désactivé, donc il n’y a rien à autoriser.
+        help: Activez-le d’abord.
+    without tool: Cet outil est désactivé, donc il n’y a rien à autoriser.
+        help: Activez-le d’abord.
+
+tool_returns_secrets
+    all: L’outil model.json donne des mots de passe ou des clés, donc il ne peut pas être autorisé.
+
+vault_too_old
+    all: Les bots GitHub ne fonctionnent pas, car le Coffre d’identifiants est trop ancien pour cette version de « Connexions aux services ».
+        help: Mettez le Coffre d’identifiants à jour.
+
+watched_elsewhere
+    all: studio surveille GitHub pour tous vos ordinateurs.
+    watcher without a name: Un autre de vos ordinateurs surveille GitHub.
+
+watching_not_allowed
+    all: GitHub n’est pas encore surveillé, car « Fonsos et projets » ne l’a pas autorisé.
+
+watching_stalled
+    all: GitHub et d’autres services n’ont pas été consultés depuis 1:30.
+
+watching_stopped
+    all: GitHub et d’autres services ne sont plus surveillés.
+        help: Redémarrez « Connexions aux services ».
+
+watching_through_app
+    all: Dépôts surveillés par l’application GitHub de CortexKit : 2 sur 2.
+    repositories 0: Dépôts surveillés par l’application GitHub de CortexKit : 2 sur 0.
+    repositories 1: Dépôts surveillés par l’application GitHub de CortexKit : 2 sur 1.
+    repositories 5: Dépôts surveillés par l’application GitHub de CortexKit : 2 sur 5.
+    repositories 1000000: Dépôts surveillés par l’application GitHub de CortexKit : 2 sur 1000000.
+    without repositories: GitHub est surveillé par l’application de CortexKit.
+    watched 0: Dépôts surveillés par l’application GitHub de CortexKit : 0 sur 2.
+    watched 1: Dépôts surveillés par l’application GitHub de CortexKit : 1 sur 2.
+    watched 5: Dépôts surveillés par l’application GitHub de CortexKit : 5 sur 2.
+    watched 1000000: Dépôts surveillés par l’application GitHub de CortexKit : 1000000 sur 2.
+

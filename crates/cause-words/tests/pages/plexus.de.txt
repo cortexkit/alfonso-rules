@@ -1,0 +1,578 @@
+add_local_servers
+    all: a.txt, b.txt und c.txt liefen auf deinem alten Computer und können hier noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    on studio: a.txt, b.txt und c.txt liefen auf deinem alten Computer und können auf studio noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    on one without a name: a.txt, b.txt und c.txt liefen auf deinem alten Computer und können dort noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    servers 1 of 1: a.txt lief auf deinem alten Computer und kann hier noch nicht starten.
+        help: Füge das Programm unter demselben Namen als MCP-Server neu hinzu.
+    servers 2 of 2: a.txt und b.txt liefen auf deinem alten Computer und können hier noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    servers 2 of 3: a.txt, b.txt und noch 1 liefen auf deinem alten Computer und können hier noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    servers 2 of 7: a.txt, b.txt und noch 5 liefen auf deinem alten Computer und können hier noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+    servers 2 of 1000002: a.txt, b.txt und noch 1000000 liefen auf deinem alten Computer und können hier noch nicht starten.
+        help: Füge die Programme unter denselben Namen als MCP-Server neu hinzu.
+
+answer_not_passed_on
+    all: Deine anderen Computer sehen nicht, welche Berechtigungen auf diesem Computer gelten, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
+        help: Prüfe, ob „Verbundene Geräte“ läuft.
+    on studio: Deine anderen Computer sehen nicht, welche Berechtigungen auf studio gelten, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
+        help: Prüfe, ob „Verbundene Geräte“ läuft.
+    on one without a name: Deine anderen Computer sehen nicht, welche Berechtigungen auf dem Computer gelten, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
+        help: Prüfe, ob „Verbundene Geräte“ läuft.
+
+asks_each_time
+    all: model.json kann etwas zerstören, deshalb wirst du jedes Mal gefragt.
+    without tool: Dieses Werkzeug kann etwas zerstören, deshalb wirst du jedes Mal gefragt.
+
+bot_app_inactive
+    all: Der GitHub-Bot model.json kann noch nicht verwendet werden, weil seine Anmeldung nicht aktiv ist.
+
+bot_has_several_apps
+    all: Der GitHub-Bot model.json kann noch nicht verwendet werden: Lark hat mehrere neue Bots, aber ein Fonso kann nur einen haben.
+        help: Lösche die, die du nicht willst.
+    fonso without a name: Der GitHub-Bot model.json kann noch nicht verwendet werden: Sein Fonso hat mehrere neue Bots, aber ein Fonso kann nur einen haben.
+        help: Lösche die, die du nicht willst.
+
+bot_has_several_owners
+    all: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    fonso without a name: Der GitHub-Bot eines Fonso hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    owners 1 of 1: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    owners 2 of 2: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt und b.txt), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    owners 2 of 3: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 1), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    owners 2 of 7: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 5), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+    owners 2 of 1000002: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 1000000), deshalb ändert sich bei ihm nichts.
+        help: Widerrufe die, die nicht mehr stimmen.
+
+bot_identity_taken
+    all: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf diesem Computer schon einen Bot mit derselben Identität gibt.
+    on studio: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf studio schon einen Bot mit derselben Identität gibt.
+    on one without a name: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf dem Computer schon einen Bot mit derselben Identität gibt.
+
+bot_is_second
+    all: Der GitHub-Bot model.json kann nicht verwendet werden: Lark hat schon model.json, und ein Fonso kann nur einen haben.
+        help: Lösche den, den du nicht willst.
+    fonso without a name: Der GitHub-Bot model.json kann nicht verwendet werden: Sein Fonso hat schon model.json, und ein Fonso kann nur einen haben.
+        help: Lösche den, den du nicht willst.
+
+bot_permissions_waiting
+    all: Neue Berechtigungen für GitHub-Bots gelten auf diesem Computer noch nicht.
+    on studio: Neue Berechtigungen für GitHub-Bots gelten auf studio noch nicht.
+    on one without a name: Neue Berechtigungen für GitHub-Bots gelten auf dem Computer noch nicht.
+
+bus_unreachable
+    all: „Dienstverbindungen“ erreicht den Nachrichtenbus nicht. Das dauert schon 1:30. Bei deinen Fonsos kommen Meldungen später an.
+
+busy
+    all: „Dienstverbindungen“ hat im Moment zu viel zu tun.
+        help: Versuch es gleich noch einmal.
+
+catalog_unreadable
+    all: „Dienstverbindungen“ kann nicht starten, weil die Dateien mit den Diensten nicht gelesen werden können.
+        help: Lass CortexKit diese Dateien neu anlegen.
+        command: ck setup plexus
+
+catching_up
+    all: Dieser Computer bekommt gerade noch die Berechtigungen deiner anderen Computer.
+        help: Versuch es in ein paar Minuten noch einmal.
+    on studio: studio bekommt gerade noch die Berechtigungen deiner anderen Computer.
+        help: Versuch es in ein paar Minuten noch einmal.
+    on one without a name: Der Computer bekommt gerade noch die Berechtigungen deiner anderen Computer.
+        help: Versuch es in ein paar Minuten noch einmal.
+
+certificate_expired
+    all: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    on studio: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit von studio stimmen.
+    on one without a name: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit des Computers stimmen.
+    services 1 of 1: a.txt ist nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    services 2 of 2: a.txt und b.txt sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    services 2 of 3: a.txt, b.txt und noch 1 sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    services 2 of 7: a.txt, b.txt und noch 5 sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    services 2 of 1000002: a.txt, b.txt und noch 1000000 sind nicht erreichbar, weil ein Zertifikat abgelaufen oder noch nicht gültig ist.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+    without services: Das Zertifikat dieses Dienstes ist abgelaufen oder noch nicht gültig.
+        help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen.
+
+certificate_untrusted
+    all: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    on studio: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss studio auch dessen Zertifikat vertrauen.
+    on one without a name: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+    services 1 of 1: a.txt ist nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    services 2 of 2: a.txt und b.txt sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    services 2 of 3: a.txt, b.txt und noch 1 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    services 2 of 7: a.txt, b.txt und noch 5 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    services 2 of 1000002: a.txt, b.txt und noch 1000000 sind nicht erreichbar, weil ein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+    without services: Zu diesem Dienst gibt es keine Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen.
+
+certificate_wrong_host
+    all: a.txt, b.txt und c.txt sind nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    services 1 of 1: a.txt ist nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 2: a.txt und b.txt sind nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 3: a.txt, b.txt und noch 1 sind nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 7: a.txt, b.txt und noch 5 sind nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 1000002: a.txt, b.txt und noch 1000000 sind nicht erreichbar, weil ein anderer Server geantwortet hat.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+    without services: Statt dieses Dienstes hat ein anderer Server geantwortet.
+        help: Prüfe die Adresse oder frag die Person, die dein Netzwerk verwaltet.
+
+changed_meanwhile
+    all: Das hat sich inzwischen geändert, deshalb wurde nichts ausgeführt.
+        help: Sieh es dir noch einmal an und entscheide neu.
+
+check_not_completed
+    all: Es wurde nichts geändert, weil nicht bestätigt wurde, dass du es bist.
+
+connection_gone
+    all: Diese Verbindung gibt es nicht mehr.
+
+denial_not_passed_on
+    all: Etwas, das du verboten hast, ist auf deinen anderen Computern vielleicht noch nicht verboten, weil „Verbundene Geräte“ es nicht weitergegeben hat.
+        help: Prüfe, ob „Verbundene Geräte“ läuft.
+
+destination_unusable
+    all: Das ist keine E-Mail-Adresse oder Domain, die hier verwendet werden kann.
+    kind web_host: Das ist keine Website-Adresse, die hier verwendet werden kann.
+
+device_unknown
+    all: Dieser Computer kennt dein Gerät noch nicht.
+        help: Versuch es in ein paar Minuten noch einmal. Beide müssen online sein.
+    on studio: studio kennt dein Gerät noch nicht.
+        help: Versuch es in ein paar Minuten noch einmal. Beide müssen online sein.
+    on one without a name: Der Computer kennt dein Gerät noch nicht.
+        help: Versuch es in ein paar Minuten noch einmal. Beide müssen online sein.
+
+email_allowed_on_card
+    all: Das Senden von E-Mails lässt sich hier nicht erlauben.
+        help: Erlaube es auf der Genehmigungskarte einer E-Mail oder verbiete es hier.
+
+fault_recovered
+    all: „Dienstverbindungen“ hatte einen Fehler und hat ihn selbst behoben.
+
+fonso_gone
+    all: Lark gibt es nicht mehr.
+    fonso without a name: Diesen Fonso gibt es nicht mehr.
+
+fonsos_unavailable
+    all: „Fonsos und Projekte“ antwortet nicht, deshalb können deine Fonsos nicht angezeigt werden.
+        help: Versuch es gleich noch einmal.
+
+forbidden_everywhere
+    all: Du hast model.json auf allen deinen Computern verboten.
+        help: Heb das Verbot zuerst auf.
+    without target: Du hast das auf allen deinen Computern verboten.
+        help: Heb das Verbot zuerst auf.
+
+forbidden_here
+    all: Du hast model.json verboten.
+        help: Heb das Verbot zuerst auf.
+    without target: Du hast das verboten.
+        help: Heb das Verbot zuerst auf.
+
+github_app_sign_in
+    all: Von GitHub kommen keine Meldungen, weil die GitHub-App von CortexKit nicht mehr verbunden ist.
+        help: Verbinde GitHub noch einmal.
+
+github_key_sign_in
+    all: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und c.txt.
+        help: Speichere einen neuen Schlüssel.
+    repositories 1 of 1: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt.
+        help: Speichere einen neuen Schlüssel.
+    repositories 2 of 2: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt und b.txt.
+        help: Speichere einen neuen Schlüssel.
+    repositories 2 of 3: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 1.
+        help: Speichere einen neuen Schlüssel.
+    repositories 2 of 7: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 5.
+        help: Speichere einen neuen Schlüssel.
+    repositories 2 of 1000002: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und noch 1000000.
+        help: Speichere einen neuen Schlüssel.
+    without repositories: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb können Fonsos das Protokoll eines fehlgeschlagenen Builds nicht lesen.
+        help: Speichere einen neuen Schlüssel.
+
+hub_unreachable
+    all: Meldungen von GitHub erreichen diesen Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+    on studio: Meldungen von GitHub erreichen studio nicht. Das dauert schon 1:30. Sie kommen später an.
+    on one without a name: Meldungen von GitHub erreichen den Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+
+key_gone
+    all: Den Schlüssel, den du gewählt hast, gibt es nicht mehr.
+        help: Wähle einen anderen oder speichere ihn noch einmal.
+
+keys_not_allowed
+    all: „Dienstverbindungen“ darf deine Schlüssel im Tresor nicht sehen.
+        help: Sieh dir die Berechtigungen von „Dienstverbindungen“ an.
+
+keys_unavailable
+    all: Der Zugangsdaten-Tresor antwortet nicht, deshalb können deine Schlüssel nicht gelesen werden.
+        help: Versuch es gleich noch einmal.
+
+list_damaged
+    all: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und c.txt).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+    files 1 of 1: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigte Datei aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+    files 2 of 2: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt und b.txt).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+    files 2 of 3: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+    files 2 of 7: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 5).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+    files 2 of 1000002: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1000000).
+        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+
+local_program_changed
+    all: Die Einstellungen dieses Programms haben sich geändert, seit du sie dir angesehen hast.
+        help: Sieh sie dir noch einmal an, bevor du das Programm erlaubst.
+
+local_program_gone
+    all: Dieses Programm steht nicht mehr in den Einstellungen.
+
+local_programs_failed
+    all: Wegen eines Fehlers in CortexKit lassen sich die Programme nicht anzeigen, die auf diesem Computer Werkzeuge anbieten.
+        help: Sieh nach, ob es eine neuere Version gibt.
+    on studio: Wegen eines Fehlers in CortexKit lassen sich die Programme nicht anzeigen, die auf studio Werkzeuge anbieten.
+        help: Sieh nach, ob es eine neuere Version gibt.
+    on one without a name: Wegen eines Fehlers in CortexKit lassen sich die Programme nicht anzeigen, die auf dem Computer Werkzeuge anbieten.
+        help: Sieh nach, ob es eine neuere Version gibt.
+
+local_programs_unavailable
+    all: CortexKit erreicht den Teil nicht, der auf diesem Computer die Programme mit Werkzeugen startet.
+        help: Versuch es gleich noch einmal.
+    on studio: CortexKit erreicht den Teil nicht, der auf studio die Programme mit Werkzeugen startet.
+        help: Versuch es gleich noch einmal.
+    on one without a name: CortexKit erreicht den Teil nicht, der auf dem Computer die Programme mit Werkzeugen startet.
+        help: Versuch es gleich noch einmal.
+
+newer_version_for_denial
+    all: Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf diesem nicht lesen und ist deshalb hier nicht verboten.
+        help: Aktualisiere „Dienstverbindungen“.
+    on studio: Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf studio nicht lesen und ist deshalb dort nicht verboten.
+        help: Aktualisiere „Dienstverbindungen“.
+    on one without a name: Etwas, das du verboten hast, lässt sich auf einem Computer nicht lesen und ist deshalb dort nicht verboten.
+        help: Aktualisiere „Dienstverbindungen“.
+
+newer_version_for_device
+    all: Eines deiner Geräte oder einer deiner Computer lässt sich auf diesem Computer nicht überprüfen.
+        help: Aktualisiere „Dienstverbindungen“.
+    on studio: Eines deiner Geräte oder einer deiner Computer lässt sich auf studio nicht überprüfen.
+        help: Aktualisiere „Dienstverbindungen“.
+    on one without a name: Eines deiner Geräte oder einer deiner Computer lässt sich auf dem Computer nicht überprüfen.
+        help: Aktualisiere „Dienstverbindungen“.
+
+not_watching
+    all: Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Meldungen.
+
+notices_failing
+    all: Im Moment können keine Meldungen an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
+
+notices_skipped
+    all: 2 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 0: 0 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 1: Eine Meldung konnte nicht weitergegeben werden und wurde ausgelassen.
+    count 5: 5 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+    count 1000000: 1000000 Meldungen konnten nicht weitergegeben werden und wurden ausgelassen.
+
+notices_stopped
+    all: Es werden keine Meldungen mehr an deine Fonsos weitergegeben.
+        help: Starte „Dienstverbindungen“ neu.
+
+only_on_this_computer
+    all: Das geht nur direkt auf diesem Computer in der Alfonso-App.
+    on studio: Das geht nur direkt auf studio in der Alfonso-App.
+    on one without a name: Das geht nur direkt auf dem Computer in der Alfonso-App.
+
+permission_outdated
+    all: Was du bestätigt hast, ist nicht mehr aktuell, deshalb wurde nichts erlaubt.
+        help: Öffne es neu und bestätige es noch einmal.
+
+plugin_conflicts
+    all: Ein anderes Plugin verwendet schon den Namen model.json.
+        help: Entferne zuerst das andere Plugin.
+    without name: Ein anderes Plugin verwendet schon denselben Namen für ein Werkzeug.
+        help: Entferne zuerst das andere Plugin.
+
+plugin_damaged
+    all: Die Dateien dieses Plugins sind nicht die, die der Herausgeber signiert hat. Deshalb wird es nicht installiert.
+        help: Versuch es später noch einmal.
+
+plugin_gone
+    all: Bike Rides ist nicht mehr installiert.
+    without plugin: Dieses Plugin ist nicht mehr installiert.
+
+plugin_invalid
+    all: Dieses Plugin hat einen Fehler, den nur der Herausgeber beheben kann.
+
+plugin_review_slow
+    all: Das Prüfen dieses Plugins hat zu lange gedauert.
+        help: Versuch es noch einmal.
+
+plugin_unreadable
+    all: Die Dateien dieses Plugins konnten nicht gelesen werden.
+        help: Versuch es gleich noch einmal.
+
+proxy_refused
+    all: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt, b.txt und c.txt durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    services 1 of 1: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    services 2 of 2: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt und b.txt durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    services 2 of 3: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt, b.txt und noch 1 durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    services 2 of 7: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt, b.txt und noch 5 durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    services 2 of 1000002: Der Proxy deines Netzwerks lässt keine Verbindungen zu a.txt, b.txt und noch 1000000 durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    without services: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+
+proxy_sign_in
+    all: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb sind a.txt, b.txt und c.txt nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    services 1 of 1: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb ist a.txt nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    services 2 of 2: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb sind a.txt und b.txt nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    services 2 of 3: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb sind a.txt, b.txt und noch 1 nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    services 2 of 7: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb sind a.txt, b.txt und noch 5 nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    services 2 of 1000002: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb sind a.txt, b.txt und noch 1000000 nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    without services: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+
+proxy_unreachable
+    all: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und c.txt nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    on studio: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und c.txt nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen von studio oder frag die Person, die dein Netzwerk verwaltet.
+    on one without a name: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und c.txt nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen des Computers oder frag die Person, die dein Netzwerk verwaltet.
+    services 1 of 1: Der Proxy deines Netzwerks antwortet nicht, deshalb ist a.txt nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 2: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt und b.txt nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 3: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und noch 1 nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 7: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und noch 5 nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    services 2 of 1000002: Der Proxy deines Netzwerks antwortet nicht, deshalb sind a.txt, b.txt und noch 1000000 nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+    without services: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen dieses Computers oder frag die Person, die dein Netzwerk verwaltet.
+
+public_mail_domain
+    all: Bei model.json kann jeder eine Adresse haben, deshalb lässt sich die Domain nicht als Ganzes erlauben.
+        help: Erlaube stattdessen einzelne Adressen.
+
+reading_fails
+    all: Die Issues von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    repositories 1 of 1: Die Issues von a.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    repositories 2 of 2: Die Issues von a.txt und b.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    repositories 2 of 3: Die Issues von a.txt, b.txt und noch 1 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    repositories 2 of 7: Die Issues von a.txt, b.txt und noch 5 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    repositories 2 of 1000002: Die Issues von a.txt, b.txt und noch 1000000 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject pull_requests: Die Pull Requests von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject builds: Die Builds von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject releases: Die Releases von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject something: Etwas von a.txt, b.txt und c.txt lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Meldungen.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+
+relay_not_for_account
+    all: Dein Konto bekommt über CortexKit keine Meldungen von GitHub.
+
+relay_replaced
+    all: Ein anderer deiner Computer hat die Meldungen von GitHub übernommen.
+
+relay_sign_in
+    all: CortexKit akzeptiert die Anmeldung für Meldungen von GitHub nicht mehr.
+        help: Verbinde GitHub noch einmal.
+
+relay_silent
+    all: Meldungen von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
+
+relay_unreachable
+    all: Im Moment kommen keine Meldungen von GitHub an.
+
+removal_not_passed_on
+    all: Eine Berechtigung, die du widerrufen hast, gilt auf deinen anderen Computern vielleicht noch, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
+        help: Prüfe, ob „Verbundene Geräte“ läuft.
+
+repositories_unknown
+    all: a.txt, b.txt und c.txt können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+    repositories 1 of 1: a.txt kann nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+    repositories 2 of 2: a.txt und b.txt können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+    repositories 2 of 3: a.txt, b.txt und noch 1 können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+    repositories 2 of 7: a.txt, b.txt und noch 5 können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+    repositories 2 of 1000002: a.txt, b.txt und noch 1000000 können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
+        help: Entferne den gespeicherten GitHub-Schlüssel und speichere ihn noch einmal.
+
+repositories_unreadable
+    all: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und c.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+    repositories 1 of 1: Der gespeicherte GitHub-Schlüssel kann a.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+    repositories 2 of 2: Der gespeicherte GitHub-Schlüssel kann a.txt und b.txt nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+    repositories 2 of 3: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1 nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+    repositories 2 of 7: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 5 nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+    repositories 2 of 1000002: Der gespeicherte GitHub-Schlüssel kann a.txt, b.txt und noch 1000000 nicht lesen, deshalb kommen von dort keine Meldungen.
+        help: Gib dem Schlüssel bei GitHub Zugriff oder speichere einen anderen.
+
+server_already_added
+    all: Diesen Server hast du schon hinzugefügt.
+
+server_name_taken
+    all: Ein anderer Server, den du hinzugefügt hast, heißt schon so.
+        help: Wähle einen anderen Namen.
+
+service_changed_tools
+    all: model.json hat etwas geändert, das „Dienstverbindungen“ braucht. Deshalb funktioniert manches nicht.
+        help: Aktualisiere „Dienstverbindungen“.
+
+service_lost_tools
+    all: model.json bietet im Moment etwas nicht an, das „Dienstverbindungen“ braucht. Deshalb funktioniert manches nicht.
+
+shared_permissions_full
+    all: Für eine weitere Berechtigung, die auf allen deinen Computern gilt, ist kein Platz mehr.
+        help: Widerrufe einige, die du nicht mehr brauchst.
+
+sign_in_broken
+    all: Die Anmeldungen oder Schlüssel für a.txt, b.txt und c.txt funktionieren nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    services 1 of 1: Die Anmeldung oder der Schlüssel für a.txt funktioniert nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    services 2 of 2: Die Anmeldungen oder Schlüssel für a.txt und b.txt funktionieren nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    services 2 of 3: Die Anmeldungen oder Schlüssel für a.txt, b.txt und noch 1 funktionieren nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    services 2 of 7: Die Anmeldungen oder Schlüssel für a.txt, b.txt und noch 5 funktionieren nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+    services 2 of 1000002: Die Anmeldungen oder Schlüssel für a.txt, b.txt und noch 1000000 funktionieren nicht mehr.
+        help: Melde dich neu an oder speichere den Schlüssel noch einmal.
+
+sign_in_elsewhere
+    all: Die Anmeldungen für a.txt, b.txt und c.txt liegen auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    services 1 of 1: Die Anmeldung für a.txt liegt auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    services 2 of 2: Die Anmeldungen für a.txt und b.txt liegen auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    services 2 of 3: Die Anmeldungen für a.txt, b.txt und noch 1 liegen auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    services 2 of 7: Die Anmeldungen für a.txt, b.txt und noch 5 liegen auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    services 2 of 1000002: Die Anmeldungen für a.txt, b.txt und noch 1000000 liegen auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+    without services: Diese Anmeldung liegt auf einem anderen deiner Computer, der gerade nicht erreichbar ist.
+        help: Sobald der andere Computer an ist, funktioniert es wieder.
+
+sign_in_only_cortexkit
+    all: Vorerst können nur Plugins von CortexKit diese Art von Anmeldung verwenden.
+
+starting
+    all: „Dienstverbindungen“ startet gerade.
+
+too_many_fonsos
+    all: Du hast mehr Fonsos, als in eine einzige Frage passen.
+
+too_many_plugins
+    all: Das sind zu viele Plugins auf einmal.
+        help: Wähle weniger aus.
+
+too_many_rules
+    all: Für diesen Dienst gibt es mehr Regeln, als angezeigt werden können.
+        help: Entferne einige, die du nicht mehr brauchst.
+
+tool_changed
+    all: Der Dienst hat model.json inzwischen geändert.
+        help: Sieh es dir noch einmal an, bevor du es erlaubst.
+
+tool_gone
+    all: Der Dienst bietet model.json nicht mehr an.
+
+tool_off
+    all: model.json ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
+        help: Schalte es zuerst ein.
+    without tool: Dieses Werkzeug ist ausgeschaltet, deshalb gibt es nichts zu erlauben.
+        help: Schalte es zuerst ein.
+
+tool_returns_secrets
+    all: model.json gibt Passwörter oder Schlüssel heraus und kann deshalb nicht erlaubt werden.
+
+vault_too_old
+    all: GitHub-Bots funktionieren nicht, weil der Zugangsdaten-Tresor für diese Version von „Dienstverbindungen“ zu alt ist.
+        help: Aktualisiere den Zugangsdaten-Tresor.
+
+watched_elsewhere
+    all: studio beobachtet GitHub für alle deine Computer.
+    watcher without a name: Ein anderer deiner Computer beobachtet GitHub.
+
+watching_not_allowed
+    all: GitHub wird noch nicht beobachtet, weil „Fonsos und Projekte“ es nicht erlaubt hat.
+
+watching_stalled
+    all: Bei GitHub und anderen Diensten wird gerade nicht nachgesehen. Das dauert schon 1:30.
+
+watching_stopped
+    all: GitHub und andere Dienste werden nicht mehr beobachtet.
+        help: Starte „Dienstverbindungen“ neu.
+
+watching_through_app
+    all: 2 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 0: 2 von 0 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 1: 2 von 1 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 5: 2 von 5 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 1000000: 2 von 1000000 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    without repositories: GitHub wird über die App von CortexKit beobachtet.
+    watched 0: 0 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    watched 1: 1 von 2 Repositorys wird über die GitHub-App von CortexKit beobachtet.
+    watched 5: 5 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    watched 1000000: 1000000 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+

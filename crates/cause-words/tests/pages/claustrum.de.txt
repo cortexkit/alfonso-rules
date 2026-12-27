@@ -42,13 +42,13 @@ earlier_recovery_key
         help: Prüfe, welcher Wiederherstellungsschlüssel diesen Tresor öffnet. Ein neuerer funktioniert vielleicht nicht mehr.
 
 empty_vault_key_missing
-    all: Der Schlüssel für diesen leeren Tresor fehlt.
-        help: Fang mit einem neuen Tresor von vorn an.
+    all: Der Schlüssel dieses Tresors fehlt.
+        help: Du hast in diesem Tresor noch nichts gespeichert. Fang mit einem neuen Tresor von vorn an.
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
     all: Der Zugangsdaten-Tresor prüft Berechtigungen, die widerrufen wurden, während er aus war.
-        help: Neue Berechtigungen müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        help: Einige Berechtigungen, die schon erteilt sind, müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
 key_file_missing

@@ -84,7 +84,7 @@ data_wont_open
 
 disk_full
     all: 磁盘空间不足，无法保存新的模型和价格。
-        help: 请腾出一些空间，“模型目录”随后会自动继续。
+        help: 请腾出一些空间，之后它会自动重试。
 
 disk_full_closed
     all: 磁盘已满，“模型目录”无法启动，因此没有可用的模型。
@@ -107,6 +107,17 @@ own_entries_not_backed_up
 proxy_unreachable
     all: “模型目录”无法通过这个网络的代理服务器。
         help: 请检查设置中的代理地址。如果是公司网络，可以找 IT 部门帮忙。
+
+restore_needs_update
+    all: 备份中的数据来自更新版本的“模型目录”，当前版本无法使用。正在换回你之前的数据。
+        help: 请安装最新版本，然后重新恢复。
+
+restore_not_confirmed
+    all: “模型目录”已经用上备份中的数据，但无法完成恢复。它会继续自动重试。
+        help: 请确认你的用户账户可以修改“模型目录”的文件。
+
+restore_unreadable
+    all: “模型目录”无法使用备份中的数据。正在换回你之前的数据。
 
 server_answer_unusable
     all: “模型目录”没有收到服务器的有效回应，会继续自动重试。

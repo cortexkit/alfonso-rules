@@ -42,13 +42,13 @@ earlier_recovery_key
         help: 请查看哪个恢复密钥能打开这个保险库。较新的那个可能已经无效。
 
 empty_vault_key_missing
-    all: 这个空保险库的密钥缺失。
-        help: 请用一个新的保险库重新开始。
+    all: 找不到这个保险库的密钥。
+        help: 你还没有在这个保险库中保存任何内容。请用一个新的保险库重新开始。
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
     all: “凭据保险库”正在检查它关闭期间被撤销的权限。
-        help: 新的权限需要等待。如果一直这样，请让 CortexKit 自行检查。
+        help: 一些已经授予的权限需要等待。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
 key_file_missing

@@ -44,9 +44,9 @@ deny_of_another_group = { $computer ->
        *[other] Algo que has prohibido en varios equipos ya no está prohibido en { $computer }, porque { $computer } ya no pertenece a ese grupo de equipos.
     }
     .help = { $computer ->
-        [here] Si todavía quieres prohibirlo, desactiva en este equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
-        [unnamed] Si todavía quieres prohibirlo, desactiva en ese equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
-       *[other] Si todavía quieres prohibirlo, desactiva en { $computer } la capacidad de tus Fonsos de escribir correos con Apple Mail.
+        [here] Si todavía quieres prohibirlo, desactiva en este equipo la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
+        [unnamed] Si todavía quieres prohibirlo, desactiva en ese equipo la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
+       *[other] Si todavía quieres prohibirlo, desactiva en { $computer } la capacidad de tus Fonsos de escribir y enviar correos con Apple Mail.
     }
 deny_without_effect = { $computer ->
         [here] La prohibición que configuraste en varios equipos no se aplica en este equipo o se aplica solo en parte.
@@ -192,9 +192,9 @@ mail_text_left_no_permission = Es posible que el texto de un correo siga en Mail
     }
 mail_text_left = Es posible que el texto de un correo siga en Mail, como la firma «Alfonso temporary text».
     .help = { $computer ->
-        [here] Abre Mail en este equipo y Alfonso lo quitará.
-        [unnamed] Abre Mail en ese equipo y Alfonso lo quitará.
-       *[other] Abre Mail en { $computer } y Alfonso lo quitará.
+        [here] Abre Mail en este equipo y Alfonso quitará la firma.
+        [unnamed] Abre Mail en ese equipo y Alfonso quitará la firma.
+       *[other] Abre Mail en { $computer } y Alfonso quitará la firma.
     }
 service_too_old = { -cortexkit } es demasiado antiguo para «{ -browser-and-computer-use }», así que algunas cosas no funcionan.
     .help = Actualiza { -cortexkit }.
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] «{ -browser-and-computer-use }» no puede garantizar que esta capacidad use en { $computer } solo las aplicaciones y los sitios web permitidos, así que sigue desactivada.
     }
     .help = Usa esta capacidad en otro equipo.
-mail_may_still_finish = El acceso está desactivado. Como mucho, Apple Mail podría terminar de enviar un correo o de guardar un borrador que ya tenía.
+mail_may_still_finish = Lo que desactivaste o revocaste ya no vale. Como mucho, todavía se enviará o se guardará como borrador un correo que Apple Mail ya tenía.
 store_setup_needed = { $store ->
         [calendar] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus calendarios.
         [contacts] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus contactos.
@@ -456,7 +456,7 @@ email_permissions_unavailable = Lo que has permitido o prohibido para el envío 
         [unnamed] Comprueba que el disco de ese equipo no esté lleno. Después, vuelve a intentarlo.
        *[other] Comprueba que el disco de { $computer } no esté lleno. Después, vuelve a intentarlo.
     }
-permission_gone = Este permiso ya no existe, o no vale en varios equipos.
+permission_gone = Este permiso ya no existe, o solo vale en un equipo.
     .help = Vuelve a mirar tus permisos.
 permission_not_removed = No se pudo guardar la revocación, así que es posible que este permiso aún valga.
     .help = { $computer ->
@@ -525,9 +525,9 @@ mail_text_may_be_left = { $computer ->
        *[other] Es posible que el texto de un correo siga en Mail en { $computer }, como la firma «Alfonso temporary text».
     }
     .help = { $computer ->
-        [here] Abre Mail en este equipo y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
-        [unnamed] Abre Mail en ese equipo y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
-       *[other] Abre Mail en { $computer } y Alfonso lo quitará si tiene permiso para controlar Mail. Si no, elimina la firma en los ajustes de Mail.
+        [here] Abre Mail en este equipo y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
+        [unnamed] Abre Mail en ese equipo y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
+       *[other] Abre Mail en { $computer } y Alfonso quitará la firma si tiene permiso para controlar Mail. Si no, elimínala en los ajustes de Mail.
     }
 chrome_folder_open = { $computer ->
         [here] Otros programas de este equipo pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.

@@ -44,9 +44,9 @@ deny_of_another_group = { $computer ->
        *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur { $computer }, car { $computer } ne fait plus partie de ce groupe d’ordinateurs.
     }
     .help = { $computer ->
-        [here] Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
-        [unnamed] Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
-       *[other] Si vous le voulez toujours, désactivez sur { $computer } la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+        [here] Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
+        [unnamed] Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
+       *[other] Si vous le voulez toujours, désactivez sur { $computer } la capacité de vos Fonsos à écrire et à envoyer des e-mails avec Apple Mail.
     }
 deny_without_effect = { $computer ->
         [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, ou seulement en partie.
@@ -192,9 +192,9 @@ mail_text_left_no_permission = Le texte d’un e-mail est peut-être resté dans
     }
 mail_text_left = Le texte d’un e-mail est peut-être resté dans Mail, comme signature « Alfonso temporary text ».
     .help = { $computer ->
-        [here] Ouvrez Mail sur cet ordinateur, et Alfonso le retirera.
-        [unnamed] Ouvrez Mail sur l’ordinateur, et Alfonso le retirera.
-       *[other] Ouvrez Mail sur { $computer }, et Alfonso le retirera.
+        [here] Ouvrez Mail sur cet ordinateur, et Alfonso retirera la signature.
+        [unnamed] Ouvrez Mail sur l’ordinateur, et Alfonso retirera la signature.
+       *[other] Ouvrez Mail sur { $computer }, et Alfonso retirera la signature.
     }
 service_too_old = { -cortexkit } est trop ancien pour « { -browser-and-computer-use } », donc certaines choses ne fonctionnent pas.
     .help = Mettez { -cortexkit } à jour.
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] « { -browser-and-computer-use } » ne peut pas garantir que cette capacité n’utilise sur { $computer } que les applications et les sites web autorisés. Elle reste donc désactivée.
     }
     .help = Utilisez cette capacité sur un autre ordinateur.
-mail_may_still_finish = L’accès est désactivé. Apple Mail peut encore envoyer un e-mail ou enregistrer un brouillon, mais seulement s’il l’avait déjà reçu.
+mail_may_still_finish = Ce que vous avez désactivé ou révoqué ne compte plus. Tout au plus, un e-mail qu’Apple Mail avait déjà reçu sera encore envoyé ou enregistré comme brouillon.
 store_setup_needed = { $store ->
         [calendar] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos calendriers.
         [contacts] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos contacts.
@@ -456,7 +456,7 @@ email_permissions_unavailable = Ce que vous avez autorisé ou interdit pour l’
         [unnamed] Vérifiez que le disque de l’ordinateur n’est pas plein. Puis réessayez.
        *[other] Vérifiez que le disque de { $computer } n’est pas plein. Puis réessayez.
     }
-permission_gone = Cette autorisation n’existe plus, ou elle ne s’applique pas sur plusieurs ordinateurs.
+permission_gone = Cette autorisation n’existe plus, ou elle ne vaut que sur un seul ordinateur.
     .help = Regardez à nouveau vos autorisations.
 permission_not_removed = La révocation n’a pas pu être enregistrée, donc cette autorisation s’applique peut-être encore.
     .help = { $computer ->
@@ -525,9 +525,9 @@ mail_text_may_be_left = { $computer ->
        *[other] Le texte d’un e-mail est peut-être resté dans Mail sur { $computer }, comme signature « Alfonso temporary text ».
     }
     .help = { $computer ->
-        [here] Ouvrez Mail sur cet ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
-        [unnamed] Ouvrez Mail sur l’ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
-       *[other] Ouvrez Mail sur { $computer }, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+        [here] Ouvrez Mail sur cet ordinateur, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
+        [unnamed] Ouvrez Mail sur l’ordinateur, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
+       *[other] Ouvrez Mail sur { $computer }, et Alfonso retirera la signature s’il est autorisé à contrôler Mail. Sinon, supprimez-la dans les réglages de Mail.
     }
 chrome_folder_open = { $computer ->
         [here] D’autres programmes de cet ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.

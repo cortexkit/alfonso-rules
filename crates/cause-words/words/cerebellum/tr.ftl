@@ -44,9 +44,9 @@ deny_of_another_group = { $computer ->
        *[other] Birden fazla bilgisayar için koyduğunuz bir yasak { $computer } bilgisayarında artık geçerli değil, çünkü { $computer } artık o bilgisayar grubunda değil.
     }
     .help = { $computer ->
-        [here] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini bu bilgisayarda kapatın.
-        [unnamed] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini o bilgisayarda kapatın.
-       *[other] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini { $computer } bilgisayarında kapatın.
+        [here] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma ve gönderme yeteneğini bu bilgisayarda kapatın.
+        [unnamed] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma ve gönderme yeteneğini o bilgisayarda kapatın.
+       *[other] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma ve gönderme yeteneğini { $computer } bilgisayarında kapatın.
     }
 deny_without_effect = { $computer ->
         [here] Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda ya hiç geçerli değil ya da yalnızca kısmen geçerli.
@@ -192,9 +192,9 @@ mail_text_left_no_permission = Bir e-postanın metni Mail uygulamasında kalmı�
     }
 mail_text_left = Bir e-postanın metni, Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
     .help = { $computer ->
-        [here] Bu bilgisayarda Mail uygulamasını açın. Alfonso ardından onu kaldırır.
-        [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso ardından onu kaldırır.
-       *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso ardından onu kaldırır.
+        [here] Bu bilgisayarda Mail uygulamasını açın. Alfonso ardından imzayı kaldırır.
+        [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso ardından imzayı kaldırır.
+       *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso ardından imzayı kaldırır.
     }
 service_too_old = { -cortexkit }, { -browser-and-computer-use } için çok eski, bu yüzden bazı şeyler çalışmıyor.
     .help = { -cortexkit } yazılımını güncelleyin.
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] { -browser-and-computer-use }, bu yeteneğin { $computer } bilgisayarında yalnızca izin verilen uygulamaları ve web sitelerini kullanmasını sağlayamıyor. Bu yüzden yetenek kapalı kalıyor.
     }
     .help = Bu yeteneği başka bir bilgisayarda kullanın.
-mail_may_still_finish = Erişim kapatıldı. Apple Mail yalnızca daha önce aldığı bir e-postayı veya taslağı tamamlayabilir.
+mail_may_still_finish = Kapattığınız veya geri aldığınız şey artık geçerli değil. En fazla, Apple Mail uygulamasının zaten aldığı bir e-posta gönderilir veya taslak olarak kaydedilir.
 store_setup_needed = { $store ->
         [calendar] { -browser-and-computer-use } için takvimlerinizi okuma izni henüz verilmedi.
         [contacts] { -browser-and-computer-use } için kişilerinizi okuma izni henüz verilmedi.
@@ -456,7 +456,7 @@ email_permissions_unavailable = E-posta göndermek için verdiğiniz izinler ve 
         [unnamed] O bilgisayarın diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
        *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
     }
-permission_gone = Bu izin artık yok veya birden fazla bilgisayarda geçerli değil.
+permission_gone = Bu izin artık yok veya yalnızca bir bilgisayarda geçerli.
     .help = İzinlerinize yeniden bakın.
 permission_not_removed = Geri alma işlemi kaydedilemedi, bu yüzden bu izin hâlâ geçerli olabilir.
     .help = { $computer ->
@@ -525,9 +525,9 @@ mail_text_may_be_left = { $computer ->
        *[other] Bir e-postanın metni, { $computer } bilgisayarındaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
     }
     .help = { $computer ->
-        [here] Bu bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
-        [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
-       *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+        [here] Bu bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa imzayı kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+        [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa imzayı kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+       *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa imzayı kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
     }
 chrome_folder_open = { $computer ->
         [here] Bu bilgisayardaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.

@@ -59,9 +59,9 @@ deny_of_another_group = { $computer ->
        *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer } any more, because { $computer } isn’t in that group of computers any more.
     }
     .help = { $computer ->
-        [here] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on this computer.
-        [unnamed] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on that computer.
-       *[other] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on { $computer }.
+        [here] If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on this computer.
+        [unnamed] If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on that computer.
+       *[other] If you still want that, switch off your Fonsos’ ability to write and send emails with Apple Mail on { $computer }.
     }
 # The accounts here are email accounts: it can’t be forbidden for only one of them.
 deny_without_effect = { $computer ->
@@ -225,9 +225,9 @@ mail_text_left_no_permission = The text of an email may be left in Mail, and Alf
 # “Alfonso temporary text” is the name of the signature and stays in English in every language.
 mail_text_left = The text of an email may be left in Mail, as the signature “Alfonso temporary text”.
     .help = { $computer ->
-        [here] Open Mail on this computer, and Alfonso removes it.
-        [unnamed] Open Mail on that computer, and Alfonso removes it.
-       *[other] Open Mail on { $computer }, and Alfonso removes it.
+        [here] Open Mail on this computer, and Alfonso removes the signature.
+        [unnamed] Open Mail on that computer, and Alfonso removes the signature.
+       *[other] Open Mail on { $computer }, and Alfonso removes the signature.
     }
 service_too_old = { -cortexkit } is too old for { -browser-and-computer-use }, so some things don’t work.
     .help = Update { -cortexkit }.
@@ -359,8 +359,7 @@ reach_unenforceable = { $computer ->
     .help = Use this ability on another computer.
 # Good news: the person switched off an ability or revoked a permission for sending email, and that has worked. Only what Apple Mail
 # already had may still go out or be saved as a draft. It must not sound like an error.
-mail_may_still_finish = Access is off. At most, Apple Mail still finishes an email or a draft that it already had.
-
+mail_may_still_finish = What you switched off or revoked no longer counts. At most, one email that Apple Mail already had is still sent or saved as a draft.
 # --- Reading what is on the person’s computer. { $store } says what: calendars, contacts, mail, chats of Apple’s app Messages, or reminders.
 # Messages has its own name in each language on a Mac.
 
@@ -529,7 +528,7 @@ email_permissions_unavailable = What you allowed or forbade for sending emails c
         [unnamed] Check that the disk of that computer isn’t full. Then try again.
        *[other] Check that the disk of { $computer } isn’t full. Then try again.
     }
-permission_gone = This permission isn’t there any more, or it doesn’t count on several computers.
+permission_gone = This permission isn’t there any more, or it counts on one computer only.
     .help = Look at your permissions again.
 permission_not_removed = Revoking this permission couldn’t be saved, so it may still count.
     .help = { $computer ->
@@ -615,9 +614,9 @@ mail_text_may_be_left = { $computer ->
        *[other] The text of an email may be left in Mail on { $computer }, as the signature “Alfonso temporary text”.
     }
     .help = { $computer ->
-        [here] Open Mail on this computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
-        [unnamed] Open Mail on that computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
-       *[other] Open Mail on { $computer }, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+        [here] Open Mail on this computer, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
+        [unnamed] Open Mail on that computer, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
+       *[other] Open Mail on { $computer }, and Alfonso removes the signature if it’s allowed to control Mail. Otherwise, delete it in the settings of Mail.
     }
 # Windows only. A Chrome that was installed for one person only lies in a folder that every program of this person can change.
 chrome_folder_open = { $computer ->

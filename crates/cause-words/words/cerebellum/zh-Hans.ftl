@@ -44,9 +44,9 @@ deny_of_another_group = { $computer ->
        *[other] 你对多台电脑设置的一项禁止在 { $computer } 上不再有效，因为 { $computer } 已不在那组电脑中。
     }
     .help = { $computer ->
-        [here] 如果你仍想禁止，请在这台电脑上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
-        [unnamed] 如果你仍想禁止，请在那台电脑上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
-       *[other] 如果你仍想禁止，请在 { $computer } 上关闭你的 Fonso 用 Apple Mail 写邮件的能力。
+        [here] 如果你仍想禁止，请在这台电脑上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
+        [unnamed] 如果你仍想禁止，请在那台电脑上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
+       *[other] 如果你仍想禁止，请在 { $computer } 上关闭你的 Fonso 用 Apple Mail 写邮件和发送邮件的能力。
     }
 deny_without_effect = { $computer ->
         [here] 你对多台电脑设置的一项禁止在这台电脑上没有生效，或只有一部分生效。
@@ -192,9 +192,9 @@ mail_text_left_no_permission = 某封邮件的文字可能还留在“邮件”�
     }
 mail_text_left = 某封邮件的文字可能还留在“邮件”应用中，也就是签名“Alfonso temporary text”。
     .help = { $computer ->
-        [here] 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除它。
-        [unnamed] 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除它。
-       *[other] 请在 { $computer } 上打开“邮件”应用，Alfonso 随后会移除它。
+        [here] 请在这台电脑上打开“邮件”应用，Alfonso 随后会移除这个签名。
+        [unnamed] 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除这个签名。
+       *[other] 请在 { $computer } 上打开“邮件”应用，Alfonso 随后会移除这个签名。
     }
 service_too_old = { -cortexkit } 的版本对“{ -browser-and-computer-use }”来说太旧，因此有些功能无法使用。
     .help = 请更新 { -cortexkit }。
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] “{ -browser-and-computer-use }”无法确保这项能力在 { $computer } 上只使用允许的应用和网站，因此它保持关闭。
     }
     .help = 请在另一台电脑上使用这项能力。
-mail_may_still_finish = 访问权限已关闭。Apple Mail 最多只会处理完之前已收到的一封邮件或一份草稿。
+mail_may_still_finish = 你关闭或撤销的内容已不再有效。Apple Mail 最多还会发送一封之前已收到的邮件，或把它存为草稿。
 store_setup_needed = { $store ->
         [calendar] “{ -browser-and-computer-use }”还没有获准读取你的日历。
         [contacts] “{ -browser-and-computer-use }”还没有获准读取你的联系人。
@@ -456,7 +456,7 @@ email_permissions_unavailable = 你为发送邮件允许或禁止的内容目前
         [unnamed] 请检查那台电脑的磁盘是否已满。然后重试。
        *[other] 请检查 { $computer } 的磁盘是否已满。然后重试。
     }
-permission_gone = 这项权限已经不存在，或者它不适用于多台电脑。
+permission_gone = 这项权限已经不存在，或者它只在一台电脑上有效。
     .help = 请重新查看你的权限。
 permission_not_removed = 撤销未能保存，因此这项权限可能仍然有效。
     .help = { $computer ->
@@ -525,9 +525,9 @@ mail_text_may_be_left = { $computer ->
        *[other] 某封邮件的文字可能还留在 { $computer } 的“邮件”应用中，也就是签名“Alfonso temporary text”。
     }
     .help = { $computer ->
-        [here] 请在这台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
-        [unnamed] 请在那台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
-       *[other] 请在 { $computer } 上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这段文字。否则，请在“邮件”的设置中删除该签名。
+        [here] 请在这台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
+        [unnamed] 请在那台电脑上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
+       *[other] 请在 { $computer } 上打开“邮件”应用。如果 Alfonso 获准控制“邮件”，它会移除这个签名。否则，请在“邮件”的设置中删除它。
     }
 chrome_folder_open = { $computer ->
         [here] 这台电脑上的其他程序可以更改你的 Fonso 使用的 Chrome。Alfonso 只检查 Chrome 的主文件，因此未必能发现所有更改。

@@ -141,11 +141,11 @@ prompt_too_large
 
 provider_verification_required
     all: Z.AI pide que verifiques primero tu cuenta.
-        help: Entra en tu cuenta de Z.AI y haz lo que te pida allí. Después, vuelve a intentarlo.
+        help: Abre tu cuenta de Z.AI en tus sesiones y claves, y sigue las instrucciones del proveedor. Después, vuelve a intentarlo.
     provider without a name: Newer Than This pide que verifiques primero tu cuenta.
-        help: Entra en tu cuenta de Newer Than This y haz lo que te pida allí. Después, vuelve a intentarlo.
+        help: Abre tu cuenta de Newer Than This en tus sesiones y claves, y sigue las instrucciones del proveedor. Después, vuelve a intentarlo.
     without provider: El proveedor de este modelo pide que verifiques primero tu cuenta.
-        help: Entra en tu cuenta en el sitio web del proveedor y haz lo que te pida allí. Después, vuelve a intentarlo.
+        help: Abre la cuenta en tus sesiones y claves, y sigue las instrucciones del proveedor. Después, vuelve a intentarlo.
 
 quality_unavailable
     all: Ninguno de los modelos que se pueden usar en este momento es lo bastante bueno para esto.

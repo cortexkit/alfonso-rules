@@ -29,7 +29,16 @@ effort_unavailable = { $provider ->
        *[other] Seçilen { $provider } modelinde, bu model için ayarlanan düşünme düzeyi yok.
     }
     .help = Başka bir düşünme düzeyi veya başka bir model seçin.
-engine_unavailable = Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
+engine_unavailable = { $kind ->
+        [missing] Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
+        [transcribe] Modellerinizden hiçbiri şu anda bir kaydı metne dönüştüremiyor.
+        [stream_transcribe] Modellerinizden hiçbiri şu anda konuşmayı anında metne dönüştüremiyor.
+        [synthesize] Modellerinizden hiçbiri şu anda metin seslendiremiyor.
+        [image] Modellerinizden hiçbiri şu anda resim oluşturamıyor.
+        [video] Modellerinizden hiçbiri şu anda video oluşturamıyor.
+        [realtime] Modellerinizden hiçbiri şu anda sesli arama yapamıyor.
+       *[other] Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
+    }
 keys_withheld = { $category ->
         [llm-gateway] { -ai-model-routing } bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         [media-provider] { -ai-model-routing } bölümünün resim, video ve konuşma için hangi anahtarların kayıtlı olduğunu görme izni yok.
@@ -100,8 +109,8 @@ provider_verification_required = { $company ->
        *[other] { $company } önce hesabınızı doğrulamanızı istiyor.
     }
     .help = { $company ->
-        [missing] Sağlayıcının web sitesinde hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
-       *[other] { $company } üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+        [missing] Oturumlarınızda ve anahtarlarınızda bu hesabı açın ve sağlayıcının yönergelerini izleyin. Ardından yeniden deneyin.
+       *[other] Oturumlarınızda ve anahtarlarınızda { $company } hesabınızı açın ve sağlayıcının yönergelerini izleyin. Ardından yeniden deneyin.
     }
 quality_unavailable = Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.
     .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.

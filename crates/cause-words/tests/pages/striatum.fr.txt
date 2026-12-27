@@ -141,11 +141,11 @@ prompt_too_large
 
 provider_verification_required
     all: Z.AI demande que vous validiez d’abord votre compte.
-        help: Allez dans votre compte Z.AI et faites ce qui y est demandé. Réessayez ensuite.
+        help: Ouvrez votre compte Z.AI dans vos sessions et vos clés, et suivez les instructions du fournisseur. Réessayez ensuite.
     provider without a name: Newer Than This demande que vous validiez d’abord votre compte.
-        help: Allez dans votre compte Newer Than This et faites ce qui y est demandé. Réessayez ensuite.
+        help: Ouvrez votre compte Newer Than This dans vos sessions et vos clés, et suivez les instructions du fournisseur. Réessayez ensuite.
     without provider: Le fournisseur de ce modèle demande que vous validiez d’abord votre compte.
-        help: Allez dans votre compte sur le site du fournisseur et faites ce qui y est demandé. Réessayez ensuite.
+        help: Ouvrez ce compte dans vos sessions et vos clés, et suivez les instructions du fournisseur. Réessayez ensuite.
 
 quality_unavailable
     all: Aucun des modèles utilisables en ce moment n’est assez bon pour cela.

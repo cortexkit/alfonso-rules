@@ -29,7 +29,16 @@ effort_unavailable = { $provider ->
        *[other] El modelo elegido de { $provider } no tiene el nivel de razonamiento que se ha fijado para él.
     }
     .help = Elige otro nivel u otro modelo.
-engine_unavailable = Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
+engine_unavailable = { $kind ->
+        [missing] Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
+        [transcribe] Ninguno de tus modelos puede convertir una grabación en texto en este momento.
+        [stream_transcribe] Ninguno de tus modelos puede convertir la voz en texto al instante en este momento.
+        [synthesize] Ninguno de tus modelos puede leer texto en voz alta en este momento.
+        [image] Ninguno de tus modelos puede crear imágenes en este momento.
+        [video] Ninguno de tus modelos puede crear vídeos en este momento.
+        [realtime] Ninguno de tus modelos puede hacer una llamada de voz en este momento.
+       *[other] Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
+    }
 keys_withheld = { $category ->
         [llm-gateway] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
         [media-provider] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
@@ -100,8 +109,8 @@ provider_verification_required = { $company ->
        *[other] { $company } pide que verifiques primero tu cuenta.
     }
     .help = { $company ->
-        [missing] Entra en tu cuenta en el sitio web del proveedor y haz lo que te pida allí. Después, vuelve a intentarlo.
-       *[other] Entra en tu cuenta de { $company } y haz lo que te pida allí. Después, vuelve a intentarlo.
+        [missing] Abre la cuenta en tus sesiones y claves, y sigue las instrucciones del proveedor. Después, vuelve a intentarlo.
+       *[other] Abre tu cuenta de { $company } en tus sesiones y claves, y sigue las instrucciones del proveedor. Después, vuelve a intentarlo.
     }
 quality_unavailable = Ninguno de los modelos que se pueden usar en este momento es lo bastante bueno para esto.
     .help = Permite más modelos en los ajustes de «{ -ai-model-routing }» o inicia sesión en otra cuenta.

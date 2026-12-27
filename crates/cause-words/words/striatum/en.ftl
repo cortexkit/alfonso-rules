@@ -34,7 +34,16 @@ effort_unavailable = { $provider ->
     }
     .help = Choose another effort or another model.
 # Only for making or understanding images, video and speech, for example when a voice message is to become text.
-engine_unavailable = None of your models for images, video and speech can do this right now.
+engine_unavailable = { $kind ->
+        [missing] None of your models for images, video and speech can do this right now.
+        [transcribe] None of your models can turn a recording into text right now.
+        [stream_transcribe] None of your models can turn live speech into text right now.
+        [synthesize] None of your models can read text aloud right now.
+        [image] None of your models can make images right now.
+        [video] None of your models can make videos right now.
+        [realtime] None of your models can take a voice call right now.
+       *[other] None of your models for images, video and speech can do this right now.
+    }
 # Nobody knows whether such a key is saved: this part may not even look. So no sentence may say that there is one, or none. The last form is
 # for the companies with models of their own.
 keys_withheld = { $category ->
@@ -116,8 +125,8 @@ provider_verification_required = { $company ->
        *[other] { $company } asks you to confirm your account first.
     }
     .help = { $company ->
-        [missing] Go to your account on the company’s website and do what it asks there. Then try again.
-       *[other] Go to your account at { $company } and do what it asks there. Then try again.
+        [missing] Open the account in your sign-ins and keys, and follow the company’s instructions. Then try again.
+       *[other] Open your { $company } account in your sign-ins and keys, and follow the company’s instructions. Then try again.
     }
 quality_unavailable = No model that can be used right now is good enough for this.
     .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.

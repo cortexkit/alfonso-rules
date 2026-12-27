@@ -29,7 +29,16 @@ effort_unavailable = { $provider ->
        *[other] 所选的 { $provider } 模型不支持为它设置的思考强度。
     }
     .help = 请选择另一个思考强度或另一个模型。
-engine_unavailable = 你用于图像、视频和语音的模型目前都做不了这件事。
+engine_unavailable = { $kind ->
+        [missing] 你用于图像、视频和语音的模型目前都做不了这件事。
+        [transcribe] 你的模型目前都无法把录音转成文字。
+        [stream_transcribe] 你的模型目前都无法把语音实时转成文字。
+        [synthesize] 你的模型目前都无法朗读文字。
+        [image] 你的模型目前都无法生成图像。
+        [video] 你的模型目前都无法生成视频。
+        [realtime] 你的模型目前都无法进行语音通话。
+       *[other] 你用于图像、视频和语音的模型目前都做不了这件事。
+    }
 keys_withheld = { $category ->
         [llm-gateway] “{ -ai-model-routing }”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
         [media-provider] “{ -ai-model-routing }”没有权限查看你为图像、视频和语音保存了哪些密钥。
@@ -100,8 +109,8 @@ provider_verification_required = { $company ->
        *[other] { $company } 要求你先验证账户。
     }
     .help = { $company ->
-        [missing] 请在提供商的网站上进入你的账户，按那里的要求操作，然后重试。
-       *[other] 请进入你在 { $company } 的账户，按那里的要求操作，然后重试。
+        [missing] 请在你的登录和密钥中打开该账户，按提供商的说明操作，然后重试。
+       *[other] 请在你的登录和密钥中打开你的 { $company } 账户，按提供商的说明操作，然后重试。
     }
 quality_unavailable = 目前可用的模型都不够好，做不了这件事。
     .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。

@@ -141,11 +141,11 @@ prompt_too_large
 
 provider_verification_required
     all: Z.AI verlangt, dass du zuerst dein Konto bestätigst.
-        help: Geh zu deinem Konto bei Z.AI und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+        help: Öffne dein Konto bei Z.AI in deinen Anmeldungen und Schlüsseln und folge den Anweisungen dort. Versuch es dann noch einmal.
     provider without a name: Newer Than This verlangt, dass du zuerst dein Konto bestätigst.
-        help: Geh zu deinem Konto bei Newer Than This und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+        help: Öffne dein Konto bei Newer Than This in deinen Anmeldungen und Schlüsseln und folge den Anweisungen dort. Versuch es dann noch einmal.
     without provider: Der Anbieter dieses Modells verlangt, dass du zuerst dein Konto bestätigst.
-        help: Geh auf der Website des Anbieters zu deinem Konto und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+        help: Öffne das Konto bei deinen Anmeldungen und Schlüsseln und folge den Anweisungen des Anbieters. Versuch es dann noch einmal.
 
 quality_unavailable
     all: Keines der Modelle, die gerade verwendet werden können, ist gut genug dafür.

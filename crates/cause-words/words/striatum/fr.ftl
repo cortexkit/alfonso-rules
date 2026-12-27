@@ -29,7 +29,16 @@ effort_unavailable = { $provider ->
        *[other] Le modèle { $provider } choisi ne propose pas le niveau de réflexion réglé pour lui.
     }
     .help = Choisissez un autre niveau ou un autre modèle.
-engine_unavailable = Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
+engine_unavailable = { $kind ->
+        [missing] Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
+        [transcribe] Aucun de vos modèles ne peut convertir un enregistrement en texte en ce moment.
+        [stream_transcribe] Aucun de vos modèles ne peut convertir la voix en texte en direct en ce moment.
+        [synthesize] Aucun de vos modèles ne peut lire un texte à voix haute en ce moment.
+        [image] Aucun de vos modèles ne peut créer d’images en ce moment.
+        [video] Aucun de vos modèles ne peut créer de vidéos en ce moment.
+        [realtime] Aucun de vos modèles ne peut prendre un appel vocal en ce moment.
+       *[other] Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
+    }
 keys_withheld = { $category ->
         [llm-gateway] « { -ai-model-routing } » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
         [media-provider] « { -ai-model-routing } » n’a pas l’autorisation de voir quelles clés sont enregistrées pour les images, la vidéo et la voix.
@@ -100,8 +109,8 @@ provider_verification_required = { $company ->
        *[other] { $company } demande que vous validiez d’abord votre compte.
     }
     .help = { $company ->
-        [missing] Allez dans votre compte sur le site du fournisseur et faites ce qui y est demandé. Réessayez ensuite.
-       *[other] Allez dans votre compte { $company } et faites ce qui y est demandé. Réessayez ensuite.
+        [missing] Ouvrez ce compte dans vos sessions et vos clés, et suivez les instructions du fournisseur. Réessayez ensuite.
+       *[other] Ouvrez votre compte { $company } dans vos sessions et vos clés, et suivez les instructions du fournisseur. Réessayez ensuite.
     }
 quality_unavailable = Aucun des modèles utilisables en ce moment n’est assez bon pour cela.
     .help = Autorisez davantage de modèles dans les réglages de « { -ai-model-routing } » ou connectez-vous à un autre compte.

@@ -55,7 +55,22 @@
     {
       "code": "engine_unavailable",
       "group": "other",
-      "about": "No eligible engine can handle this request."
+      "about": "No eligible engine can handle this request.",
+      "values": [
+        {
+          "name": "kind",
+          "type": "choice",
+          "options": [
+            "transcribe",
+            "stream_transcribe",
+            "synthesize",
+            "image",
+            "video",
+            "realtime"
+          ],
+          "optional": true
+        }
+      ]
     },
     {
       "code": "keys_withheld",

@@ -141,11 +141,11 @@ prompt_too_large
 
 provider_verification_required
     all: Z.AI önce hesabınızı doğrulamanızı istiyor.
-        help: Z.AI üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+        help: Oturumlarınızda ve anahtarlarınızda Z.AI hesabınızı açın ve sağlayıcının yönergelerini izleyin. Ardından yeniden deneyin.
     provider without a name: Newer Than This önce hesabınızı doğrulamanızı istiyor.
-        help: Newer Than This üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+        help: Oturumlarınızda ve anahtarlarınızda Newer Than This hesabınızı açın ve sağlayıcının yönergelerini izleyin. Ardından yeniden deneyin.
     without provider: Bu modelin sağlayıcısı önce hesabınızı doğrulamanızı istiyor.
-        help: Sağlayıcının web sitesinde hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+        help: Oturumlarınızda ve anahtarlarınızda bu hesabı açın ve sağlayıcının yönergelerini izleyin. Ardından yeniden deneyin.
 
 quality_unavailable
     all: Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.

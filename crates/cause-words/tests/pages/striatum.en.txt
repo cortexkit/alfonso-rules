@@ -141,11 +141,11 @@ prompt_too_large
 
 provider_verification_required
     all: Z.AI asks you to confirm your account first.
-        help: Go to your account at Z.AI and do what it asks there. Then try again.
+        help: Open your Z.AI account in your sign-ins and keys, and follow the company’s instructions. Then try again.
     provider without a name: Newer Than This asks you to confirm your account first.
-        help: Go to your account at Newer Than This and do what it asks there. Then try again.
+        help: Open your Newer Than This account in your sign-ins and keys, and follow the company’s instructions. Then try again.
     without provider: The company behind this model asks you to confirm your account first.
-        help: Go to your account on the company’s website and do what it asks there. Then try again.
+        help: Open the account in your sign-ins and keys, and follow the company’s instructions. Then try again.
 
 quality_unavailable
     all: No model that can be used right now is good enough for this.

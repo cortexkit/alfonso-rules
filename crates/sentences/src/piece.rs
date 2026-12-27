@@ -56,7 +56,8 @@ pub enum Piece {
         /// What of it is shown.
         form: TimeForm,
     },
-    /// How long something takes.
+    /// How long something takes, to the millisecond. An app shows seconds at the smallest and rounds up, so that nobody reads "Try again
+    /// in 0 seconds".
     Duration(Millis),
 }
 

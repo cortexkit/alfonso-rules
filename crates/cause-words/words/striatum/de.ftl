@@ -29,7 +29,16 @@ effort_unavailable = { $provider ->
        *[other] Das gewählte Modell von { $provider } gibt es nicht mit dem Denkaufwand, der dafür eingestellt ist.
     }
     .help = Wähle einen anderen Denkaufwand oder ein anderes Modell.
-engine_unavailable = Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
+engine_unavailable = { $kind ->
+        [missing] Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
+        [transcribe] Keines deiner Modelle kann im Moment eine Aufnahme in Text umwandeln.
+        [stream_transcribe] Keines deiner Modelle kann im Moment Gesprochenes sofort in Text umwandeln.
+        [synthesize] Keines deiner Modelle kann im Moment Text vorlesen.
+        [image] Keines deiner Modelle kann im Moment Bilder erzeugen.
+        [video] Keines deiner Modelle kann im Moment Videos erzeugen.
+        [realtime] Keines deiner Modelle kann im Moment einen Sprachanruf führen.
+       *[other] Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
+    }
 keys_withheld = { $category ->
         [llm-gateway] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
         [media-provider] „{ -ai-model-routing }“ darf nicht sehen, welche Schlüssel für Bilder, Videos und Sprache gespeichert sind.
@@ -100,8 +109,8 @@ provider_verification_required = { $company ->
        *[other] { $company } verlangt, dass du zuerst dein Konto bestätigst.
     }
     .help = { $company ->
-        [missing] Geh auf der Website des Anbieters zu deinem Konto und erledige, was dort verlangt wird. Versuch es dann noch einmal.
-       *[other] Geh zu deinem Konto bei { $company } und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+        [missing] Öffne das Konto bei deinen Anmeldungen und Schlüsseln und folge den Anweisungen des Anbieters. Versuch es dann noch einmal.
+       *[other] Öffne dein Konto bei { $company } in deinen Anmeldungen und Schlüsseln und folge den Anweisungen dort. Versuch es dann noch einmal.
     }
 quality_unavailable = Keines der Modelle, die gerade verwendet werden können, ist gut genug dafür.
     .help = Erlaube in den Einstellungen von „{ -ai-model-routing }“ mehr Modelle oder melde dich bei einem weiteren Konto an.

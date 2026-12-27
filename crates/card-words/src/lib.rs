@@ -21,7 +21,7 @@ mod text;
 
 use cause_words::PhraseProblem;
 pub use cause_words::{Reader, Where, on_computer, system_question, system_reason};
-use sentences::{EnglishZone, Language, Piece, Sentence, english};
+use sentences::{EnglishZone, Language, Piece, Sentence, TimeForm, english};
 use serde_json::Value;
 use std::fmt;
 use text::Source;
@@ -255,6 +255,8 @@ impl Words {
 
     /// Each text that differs from its filed English in a result from [`explain`] or [`explain_notice`] in English.
     /// Straight and curly English apostrophes and quotation marks count as the same character.
+    /// In a zone without an offset, " UTC" may follow a filed moment: whoever files a card doesn't know the reader's zone,
+    /// so the English has to name its own. The apps never write it, because they know the zone.
     /// Stand-alone preview notes and texts shown as written are not compared.
     pub fn differences(&self, zone: EnglishZone) -> impl Iterator<Item = Difference<'_>> {
         let texts = (self.language == Language::English).then_some(&self.texts);
@@ -263,22 +265,26 @@ impl Words {
             let Text::Ours(paragraphs) = &at.text else {
                 return None;
             };
-            let rendered = paragraphs
+            let is_utc = zone.offset.local_minus_utc() == 0;
+            let marked = paragraphs
                 .iter()
                 .map(|p| {
                     p.lines
                         .iter()
-                        .map(|line| english(line, zone))
+                        .map(|line| match is_utc {
+                            true => english(&with_marked_moments(line), zone),
+                            false => english(line, zone),
+                        })
                         .collect::<Vec<_>>()
                         .join("\n")
                 })
                 .collect::<Vec<_>>()
                 .join("\n\n");
-            let index = different_at(filed, &rendered)?;
+            let index = different_at(filed, &marked)?;
             Some(Difference {
                 path: &at.path,
                 filed,
-                rendered,
+                rendered: marked.replace(AFTER_A_MOMENT, ""),
                 index,
             })
         })
@@ -298,6 +304,22 @@ pub struct Difference<'a> {
     pub index: usize,
 }
 
+/// Stands behind a moment only while two texts are compared. It's no character of any language, and no text can contain it on purpose.
+const AFTER_A_MOMENT: char = '\u{FDD0}';
+
+fn with_marked_moments(sentence: &Sentence) -> Sentence {
+    let mut marked = sentence.clone();
+    marked.pieces = (sentence.pieces.iter().cloned())
+        .flat_map(|piece| {
+            let is_moment = matches!(&piece, Piece::Time { form: TimeForm::Moment, .. });
+            let mark = is_moment.then(|| Piece::Words(AFTER_A_MOMENT.into()));
+            [Some(piece), mark]
+        })
+        .flatten()
+        .collect();
+    marked
+}
+
 fn different_at(filed: &str, rendered: &str) -> Option<usize> {
     let mark = |ch| match ch {
         '’' => '\'',
@@ -308,7 +330,15 @@ fn different_at(filed: &str, rendered: &str) -> Option<usize> {
     let mut rendered = rendered.chars();
     let mut at = 0;
     loop {
-        match (filed.next(), rendered.next()) {
+        let mut next = rendered.next();
+        if next == Some(AFTER_A_MOMENT) {
+            if let Some(rest) = filed.as_str().strip_prefix(" UTC") {
+                at += filed.as_str().len() - rest.len();
+                filed = rest.chars();
+            }
+            next = rendered.next();
+        }
+        match (filed.next(), next) {
             (None, None) => return None,
             (Some(one), Some(two)) if mark(one) == mark(two) => at += 1,
             _ => return Some(at),

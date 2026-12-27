@@ -587,6 +587,39 @@ fn the_proof_equates_only_straight_and_curly_english_marks() {
 }
 
 #[test]
+fn a_filed_moment_may_name_its_zone() {
+    // 14 November 2023, 22:13 UTC
+    let at = 1_699_999_980_000_i64;
+    let card = |title: &str| json!({"kind":"consent","title":title,"words":{"title":{"code":"card_time","values":{"at":at}}}});
+    let proof = |title: &str, minutes: i32| {
+        let zone = EnglishZone {
+            offset: chrono::FixedOffset::east_opt(minutes * 60).unwrap(),
+            now: 1_800_000_000_000,
+        };
+        let words = explain(&card(title), "example", &reader(Language::English)).unwrap();
+        words
+            .first_difference(zone)
+            .map(|diff| (diff.index, diff.rendered))
+    };
+    assert_eq!(proof("14 Nov 2023, 22:13", 0), None);
+    assert_eq!(proof("14 Nov 2023, 22:13 UTC", 0), None);
+    let ours = |text: &str| text.to_owned();
+    assert_eq!(
+        proof("14 Nov 2023, 22:13 CET", 0),
+        Some((18, ours("14 Nov 2023, 22:13")))
+    );
+    assert_eq!(
+        proof("14 Nov 2023, 22:14 UTC", 0),
+        Some((17, ours("14 Nov 2023, 22:13")))
+    );
+    // In another zone it isn't the same moment.
+    assert_eq!(
+        proof("14 Nov 2023, 23:13 UTC", 60),
+        Some((18, ours("14 Nov 2023, 23:13")))
+    );
+}
+
+#[test]
 fn pages_of_a_whole_card() {
     use std::{fmt::Write as _, fs, path::Path};
     for language in Language::ALL {

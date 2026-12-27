@@ -65,6 +65,8 @@ fn a_decimal_comma_becomes_a_point_with_the_same_digits() {
     for text in ["1,234", "0.35", "5,", ",5", "a,b"] {
         assert_eq!(pointed(text), None, "{text}");
     }
-    assert!(asks_for_point(&write_with_point("0.35")));
-    assert_eq!(write_with_point("0.35"), "Write it with a point: 0.35");
+    assert_eq!(
+        write_with_point("0.35", crate::Language::English),
+        "Write it with a point: 0.35"
+    );
 }

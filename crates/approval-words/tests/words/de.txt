@@ -1204,7 +1204,7 @@ settings/effect_waits_start
   $module=wernicke → „Chatbots“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
 
 settings/file_adopts
-  Übernimmt diese Datei so, wie sie von Hand geändert wurde
+  Übernimmt diese Datei so, wie sie jetzt ist
 
 settings/file_gone
   Akzeptiert, dass es diese Datei nicht mehr gibt

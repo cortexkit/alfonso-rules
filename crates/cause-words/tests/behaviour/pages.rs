@@ -8,11 +8,11 @@ use cause_words::{
     Asked, Group, PhraseProblem, Reader, Told, Where, command_title, known_name, link_title,
     phrase, system_question,
 };
-use cortexkit_causes::{CauseList, Text, ThingOf, ValueSpec, ValueType};
+use cortexkit_causes::{CauseList, PhraseDefinition, Text, ThingOf, ValueSpec, ValueType};
 use sentences::{Language, Of, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
 
-use crate::told_when;
+use crate::{history, questions, told_when};
 
 #[test]
 fn all_sentences_read_as_they_did() {
@@ -101,7 +101,20 @@ fn module(module: &str, language: Language) -> String {
     for definition in list.phrases.iter().filter(|phrase| !phrase.retired) {
         let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
         let mut before = BTreeSet::new();
-        let mut samples = samples(&definition.values, language);
+        let questions = (module == "callosum")
+            .then(|| questions::samples(definition, language))
+            .flatten();
+        let is_question = questions.is_some();
+        let permissions = (module == "cingulate")
+            .then(|| history::samples(&definition.code, language))
+            .flatten();
+        let is_permission = permissions.is_some();
+        let mut samples = match questions.or(permissions) {
+            Some(all) => (all.into_iter())
+                .map(|(label, values)| (label, values, Where::Here))
+                .collect(),
+            None => samples(&definition.values, language),
+        };
         // The question of the CortexKit service: whoever asks can be a program whose path nobody knows.
         if module == "subc"
             && let Some((_, full, on)) = samples.first().cloned()
@@ -112,13 +125,23 @@ fn module(module: &str, language: Language) -> String {
             pathless.remove("program");
             samples.push(("who program without its path".to_owned(), pathless, on));
         }
+        if module == "plexus" {
+            samples.extend(rows(definition));
+        }
         for (label, mut values, on) in samples {
+            if module == "cingulate" && !is_permission {
+                for (name, value) in &mut values {
+                    if let Some(better) = history::value(&definition.code, name) {
+                        *value = better;
+                    }
+                }
+            }
             for value in values.values_mut() {
                 if let Some(object) = value.as_object_mut()
                     && let Some(id) = object.get("id").cloned()
                 {
-                    // The service sends our own English names of parts, so its questions are read with the names in each language.
-                    let known = (module == "subc")
+                    // These two send our own English names of parts, so their phrases are read with the names in each language.
+                    let known = matches!(module, "cingulate" | "subc")
                         .then(|| match id.as_str() {
                             Some("c1") => Some("studio".to_owned()),
                             Some(id) => known_name(Of::Module, id, Language::English),
@@ -185,10 +208,12 @@ fn module(module: &str, language: Language) -> String {
                 Err(PhraseProblem::Untranslated) => "(not translated)".to_owned(),
                 // An optional value can belong to only some of the forms, and nobody sends it with the others.
                 Err(PhraseProblem::Unused(name))
-                    if definition
-                        .values
-                        .iter()
-                        .any(|value| value.name == name && value.optional) =>
+                    if !is_question
+                        && !is_permission
+                        && definition
+                            .values
+                            .iter()
+                            .any(|value| value.name == name && value.optional) =>
                 {
                     continue;
                 }
@@ -281,6 +306,44 @@ fn write(
     if before.insert(lines.clone()) {
         let _ = write!(page, "    {label}: {lines}");
     }
+}
+
+/// What the rows of Service Connections need beside the samples of single values: an address belongs to some places and not to others, and two
+/// numbers in one sentence each choose a form.
+fn rows(definition: &PhraseDefinition) -> Vec<(String, Map<String, Value>, Where)> {
+    let named = |name: &str| definition.values.iter().find(|value| value.name == name);
+    let full: Map<String, Value> = (definition.values.iter())
+        .map(|value| (value.name.clone(), forms(value).remove(0).1))
+        .collect();
+    let mut rows = Vec::new();
+    if let (Some(place), Some(address)) = (named("place"), named("address"))
+        && address.optional
+    {
+        let mut without = full.clone();
+        without.remove("address");
+        if place.optional {
+            without.remove("place");
+            rows.push(("without a place".to_owned(), without, Where::Here));
+        } else {
+            for (word, chosen) in forms(place) {
+                without.insert("place".to_owned(), chosen);
+                let label = format!("place {word} without an address");
+                rows.push((label, without.clone(), Where::Here));
+            }
+        }
+    }
+    if named("actions").is_some() && named("connections").is_some() {
+        for actions in [1, 1_000_000] {
+            for connections in [1, 1_000_000] {
+                let mut both = full.clone();
+                both.insert("actions".to_owned(), json!(actions));
+                both.insert("connections".to_owned(), json!(connections));
+                let label = format!("actions {actions}, connections {connections}");
+                rows.push((label, both, Where::Here));
+            }
+        }
+    }
+    rows
 }
 
 /// The label of a set of parts of CortexKit with one that somebody else made.

@@ -4,6 +4,7 @@
 //! The reads of how an ask ended are `alfonso-wire`'s, which passes this module on
 //! under its own.
 
+use chat_words::{Filling, Language, Of, facts, name, text};
 use serde::Deserialize;
 use serde_json::{Map, Value};
 
@@ -35,35 +36,33 @@ impl Recipient {
         }
     }
 
-    fn known(&self) -> Option<&str> {
-        self.name.as_deref().filter(|name| !name.trim().is_empty())
+    fn known(&self) -> Option<Filling> {
+        Filling::name(self.name.as_deref()?, Of::Fonso, self.agent.as_deref())
     }
 
     /// Over the question, once it was asked.
-    pub fn asked(&self) -> String {
-        format!("Asked {}", self.known().unwrap_or("another Fonso"))
+    pub fn asked(&self, language: Language) -> String {
+        text(&facts::ask_recipient_asked(language, self.known()))
     }
 
     /// Under the question, while the Fonso hasn't answered.
-    pub fn waits(&self) -> String {
-        match self.known() {
-            Some(name) => format!("Waits for {name}"),
-            None => "Waits for its answer".into(),
-        }
+    pub fn waits(&self, language: Language) -> String {
+        text(&facts::ask_recipient_waits(language, self.known()))
     }
 
     /// That the Fonso answered.
-    pub fn answered(&self) -> String {
-        format!("{} answered", self.known().unwrap_or("It"))
+    pub fn answered(&self, language: Language) -> String {
+        text(&facts::ask_recipient_answered(language, None, self.known()))
     }
 
     /// The line in the opened question that stands where the person would answer
     /// their own. `asker` is the Fonso that asked.
-    pub fn not_yours(&self, asker: &str) -> String {
-        match self.known() {
-            Some(name) => format!("{asker} asked {name}, not you. {name} answers it."),
-            None => format!("{asker} asked another Fonso, not you. That Fonso answers it."),
-        }
+    pub fn not_yours(&self, asker: &str, language: Language) -> String {
+        text(&facts::ask_not_yours(
+            language,
+            name(asker, Of::Fonso),
+            self.known(),
+        ))
     }
 }
 
@@ -172,13 +171,13 @@ pub fn form_answers(text: &str) -> Option<Vec<(String, String)>> {
 impl Standing {
     /// The state line, as the phone words it, and whether it is in the
     /// accent ink that marks an ask waiting on the person.
-    pub fn words(&self) -> (String, bool) {
+    pub fn words(&self, language: Language) -> (String, bool) {
         let words = match self {
-            Self::Checking => "Checking\u{2026}".into(),
-            Self::NotFiled => "This ask wasn\u{2019}t filed.".into(),
-            Self::Open => return ("Waiting for your answer".into(), true),
-            Self::With(fonso) => fonso.waits(),
-            Self::Ended(Ended::Pruned) => "Closed".into(),
+            Self::Checking => text(&facts::ask_checking(language)),
+            Self::NotFiled => text(&facts::ask_not_filed(language)),
+            Self::Open => return (text(&facts::ask_open(language)), true),
+            Self::With(fonso) => fonso.waits(language),
+            Self::Ended(Ended::Pruned) => text(&facts::ask_pruned(language)),
             Self::Ended(Ended::Closed {
                 closing,
                 answer,
@@ -187,25 +186,33 @@ impl Standing {
                 recipient,
             }) => match closing {
                 Closing::Answered { .. } => {
-                    let who = match recipient {
-                        Some(fonso) => fonso.answered(),
-                        None => "You answered".into(),
-                    };
-                    match answer {
-                        Some(label) if !form && options.contains(label) => {
-                            format!("{who} \u{b7} {label}")
+                    // The record gives only labels, not a choice ID. Both sides
+                    // are the service's original text and neither is translated.
+                    let option = answer
+                        .as_ref()
+                        .filter(|label| !form && options.contains(label))
+                        .map(|label| name(label, Of::Other));
+                    text(&match recipient {
+                        Some(fonso) => {
+                            facts::ask_recipient_answered(language, option, fonso.known())
                         }
-                        _ => who,
-                    }
+                        None => facts::ask_person_answered(language, option),
+                    })
                 }
-                Closing::WithFonso => recipient.clone().unwrap_or_default().waits(),
-                Closing::Dismissed { .. } => "Dismissed".into(),
-                Closing::Cancelled { .. } => "Cancelled".into(),
-                Closing::Proceeded { with, .. } => match (form, with) {
-                    (true, _) => "No answer \u{b7} went ahead with the recommended answers".into(),
-                    (false, Some(with)) => format!("No answer \u{b7} went ahead with {with}"),
-                    (false, None) => "No answer \u{b7} went ahead".into(),
-                },
+                Closing::WithFonso => text(&facts::ask_recipient_waits(
+                    language,
+                    recipient.as_ref().and_then(Recipient::known),
+                )),
+                Closing::Dismissed { .. } => text(&facts::ask_dismissed(language)),
+                Closing::Cancelled { .. } => text(&facts::ask_cancelled(language)),
+                Closing::Proceeded { with, .. } => text(&if *form {
+                    facts::ask_form_default(language)
+                } else {
+                    facts::ask_question_default(
+                        language,
+                        with.as_deref().map(|option| name(option, Of::Other)),
+                    )
+                }),
             },
         };
         (words, false)

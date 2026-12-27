@@ -19,7 +19,7 @@ impl One<'_> {
     pub(super) fn call(&self) -> Made {
         let tool = self.word("tool");
         if tool.is_empty() {
-            return self.line(CANT_SHOW);
+            return self.unsupported();
         }
         let read;
         let input: Option<&Input> = match self.content().get("input").and_then(Value::as_object) {
@@ -116,8 +116,10 @@ impl One<'_> {
         let question = [word(input, "question"), word(input, "title")]
             .into_iter()
             .find(|question| !question.is_empty())
-            .unwrap_or("A question")
-            .to_owned();
+            .map_or_else(
+                || text(&list::ask_name_missing(self.setting.language)),
+                str::to_owned,
+            );
         let questions = input.get("questions").and_then(Value::as_array);
         let questions = questions.map(|questions| questions.len() as u64);
         let questions = questions.or_else(|| {
@@ -134,8 +136,9 @@ impl One<'_> {
             question,
             recipient: recipient.clone(),
             stub: false,
-            count: (questions > 1).then(|| format!("{questions} questions")),
-            answers: answers(&standing),
+            count: (questions > 1)
+                .then(|| text(&list::ask_part_count(self.setting.language, questions))),
+            answers: answers(&standing, self.setting.language),
             open: match standing {
                 Standing::Open => Some(true),
                 Standing::With(_) | Standing::Ended(_) => Some(false),
@@ -145,8 +148,8 @@ impl One<'_> {
                 // Until more is known, only that the Fonso asked. Where the record
                 // says whom, the heading has said so already.
                 Standing::Checking if recipient.is_some() => String::new(),
-                Standing::Checking => "Asked".into(),
-                standing => standing.words().0,
+                Standing::Checking => text(&list::ask_filed(self.setting.language)),
+                standing => standing.words(self.setting.language).0,
             },
         };
         let mut made = Made::from(Item::Ask(card));
@@ -207,7 +210,7 @@ impl One<'_> {
             let name = self.outside.name(by_id);
             named(name.unwrap_or_else(|| by_id.to_owned()), None)
         } else if input.contains_key("external") {
-            named("Another session".into(), None)
+            named(text(&list::another_session(self.setting.language)), None)
         } else if failed || went.is_empty() {
             None
         } else {
@@ -222,7 +225,7 @@ impl One<'_> {
             // opens its own words and no conversation. So does one of which
             // isn't known yet whom it reached.
             Some(Party::Alfonso { name, .. }) if !failed => opens::Opens::Sent {
-                to: name.clone(),
+                to: Some(name.clone()),
                 message: Some(self.in_record("messageId"))
                     .filter(|message| !message.is_empty())
                     .map(str::to_owned),
@@ -262,7 +265,8 @@ impl One<'_> {
         let part = self.entry.part.as_deref();
         let mark: Option<CallMark> = state.and_then(|state| state.call_mark(CallName { part, id }));
         let name_of = |id: &str| self.outside.name(id);
-        let row = tools::row(tool, input, &self.setting.ask_to, &name_of);
+        let language = self.setting.language;
+        let row = tools::row(tool, input, &self.setting.ask_to, &name_of, language);
         let sum = tools::sum(tool, input);
         let call_key = self.call_key();
         let pin = Some(self.word("schemaPin")).filter(|pin| !pin.is_empty());
@@ -270,15 +274,18 @@ impl One<'_> {
         let failed = self.entry.state == State::Failed;
         let doing = running.then(|| Doing {
             key: call_key.map(str::to_owned),
-            only_names: tools::only_names(tool, &row, &sum),
-            words: tools::doing(tool, &row, &sum),
+            only_names: tools::only_names(&row, &sum),
+            words: tools::doing(tool, &row, &sum, language),
         });
         let muted = |words: String| Some(Trailing::Text(Note::new(words, Tone::Muted)));
         let trailing = match self.entry.state {
             State::Running => Some(Trailing::Running { elapsed: None }),
             State::Unanswered => muted(self.unanswered()),
-            State::Failed => Some(Trailing::Text(Note::new("Failed", Tone::Danger))),
-            _ if not_filed => muted("Not filed".into()),
+            State::Failed => Some(Trailing::Text(Note::new(
+                text(&chat_words::rows::call_failed(language)),
+                Tone::Danger,
+            ))),
+            _ if not_filed => muted(text(&list::ask_not_filed(language))),
             _ => row.trailing,
         };
         let (began, ended) = (self.millis("startedAtMs"), self.millis("finishedAtMs"));
@@ -298,7 +305,9 @@ impl One<'_> {
             body: row.body,
             preview: None,
             took: match (began, ended) {
-                (Some(began), Some(ended)) if ended >= began => lasted(ended.saturating_sub(began)),
+                (Some(began), Some(ended)) if ended >= began => {
+                    lasted(ended.saturating_sub(began), language)
+                }
                 _ => String::new(),
             },
             tokens: mark.and_then(|mark| mark.tokens),
@@ -326,7 +335,7 @@ impl One<'_> {
     fn unanswered(&self) -> String {
         let said = [self.word("unanswered"), self.word("reason")];
         let said = said.into_iter().find(|why| !why.is_empty());
-        unanswered_words(said.unwrap_or_default())
+        unanswered_words(said.unwrap_or_default(), self.setting.language)
     }
 
     /// Where the row of a web search that went on after its spending was
@@ -368,7 +377,7 @@ pub(super) fn opened(standing: &Standing, ask: &str, question: &str) -> Opens {
 
 /// The answers, as the ask itself holds them. One answer of another Fonso has that
 /// Fonso's name before it, as the card has no line of its own for who answered.
-fn answers(standing: &Standing) -> Vec<(Option<String>, String)> {
+fn answers(standing: &Standing, language: crate::Language) -> Vec<(Option<String>, String)> {
     let Standing::Ended(Ended::Closed {
         closing: Closing::Answered { .. },
         answer: Some(answer),
@@ -386,7 +395,10 @@ fn answers(standing: &Standing) -> Vec<(Option<String>, String)> {
             pairs.map(|(asked, said)| (Some(asked), said)).collect()
         }
         None => match recipient {
-            Some(fonso) => vec![(None, format!("{} \u{b7} {answer}", fonso.answered()))],
+            Some(fonso) => vec![(
+                None,
+                [fonso.answered(language).as_str(), answer].join(" · "),
+            )],
             None => vec![(None, answer.clone())],
         },
     }

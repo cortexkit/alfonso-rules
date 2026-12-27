@@ -33,6 +33,8 @@ macro_rules! fixture_bytes {
     };
 }
 
+pub use chat_words::Language;
+
 // First, so every module after it can use `log_line!` unqualified.
 #[macro_use]
 pub mod log;

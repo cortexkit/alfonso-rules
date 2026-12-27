@@ -3,6 +3,8 @@
 //! Voice and Media refusing a voice message or ending dictation, which
 //! can't pause.
 
+use chat_words::{Filling, Held, Language, Of, facts, name, text};
+
 use crate::clock::Zone;
 use crate::money;
 use serde::Deserialize;
@@ -10,9 +12,10 @@ use serde::Deserialize;
 /// A final account refusal, not a pause. A new request needs its own
 /// spending check; neither a quota reset nor another sign-in clears this one.
 pub const PLACEMENT_CHANGED: &str = "spending_placement_changed";
-pub const DIFFERENT_COST: &str =
-    "The spending check was for a different key or cost. Send it again to check the current cost.";
-pub const DIFFERENT_COST_END: &str = "No answer: the spending check was for a different key or cost. Send a new message to check the current cost.";
+/// A message lost its previous spending check before it could be sent.
+pub fn different_cost(language: Language) -> String {
+    text(&facts::spend_send_changed(language))
+}
 
 /// A limit on spending that stopped or paused work.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
@@ -55,79 +58,67 @@ fn stop(reason: Option<&str>) -> Stop {
     }
 }
 
-const TOTALS_UNSEEN: &str = "Paused: CortexKit can\u{2019}t see what your other computers have \
-                             spent. You chose to stop paid work until they\u{2019}re connected \
-                             again. It goes on by itself then";
-const HELD: &str = "Paused: a spending limit holds this work for now. It goes on by itself";
-
 const MINUTE: i64 = 60_000;
 const HOUR: i64 = 60 * MINUTE;
 const DAY: i64 = 24 * HOUR;
 
 /// What a delegated worker's row says while a spending limit holds it.
-pub const WORKER_STATE: &str = "Paused: spending limit";
+pub fn worker_state(language: Language) -> String {
+    text(&facts::spend_worker(language))
+}
 
 /// A voice message Voice and Media wouldn't turn into text.
-pub const VOICE_MESSAGE: &str = "Not turned into text: a spending limit was reached.";
+pub fn voice_message(language: Language) -> String {
+    text(&facts::spend_voice_limit(language))
+}
 
 /// The same, while an approval card for the limit is open.
-pub const VOICE_MESSAGE_CARD: &str =
-    "Not turned into text: a spending limit was reached. Approve the card, then try again.";
+pub fn voice_message_card(language: Language) -> String {
+    text(&facts::spend_voice_card(language))
+}
 
 /// The same, held back while no limit may be reached at all: `reason` is the
 /// Spending Tracker's, as Voice and Media passes it on. None when a limit is
 /// the reason.
-pub fn voice_message_held(reason: Option<&str>) -> Option<&'static str> {
-    match stop(reason) {
-        Stop::Limit => None,
-        Stop::TotalsUnseen => Some(
-            "Not turned into text: what your other computers have spent can\u{2019}t be checked \
-             right now.",
-        ),
-        Stop::Unknown => Some("Not turned into text: a spending limit holds it back for now."),
-    }
+pub fn voice_message_held(reason: Option<&str>, language: Language) -> Option<String> {
+    Some(text(&match stop(reason) {
+        Stop::Limit => return None,
+        Stop::TotalsUnseen => facts::spend_voice_offline(language),
+        Stop::Unknown => facts::spend_voice_unknown(language),
+    }))
 }
 
 /// A voice message that Voice and Media took and then ended at a limit, before
 /// it was sent to a provider: `reason` and `scope` are those of its ending. An
 /// ending without a reason comes from a Voice and Media that leaves it out, so
 /// it doesn't say that the limit was reached.
-pub fn voice_message_ended(reason: Option<&str>, scope: Option<&str>) -> &'static str {
-    match voice_message_held(Some(reason.unwrap_or_default())) {
+pub fn voice_message_ended(
+    reason: Option<&str>,
+    scope: Option<&str>,
+    language: Language,
+) -> String {
+    match voice_message_held(Some(reason.unwrap_or_default()), language) {
         Some(held) => held,
-        None if scope == Some("sign_in") => {
-            "Not turned into text: the key that would pay for it has reached its spending limit."
-        }
-        None => VOICE_MESSAGE,
+        None if scope == Some("sign_in") => text(&facts::spend_voice_key(language)),
+        None => voice_message(language),
     }
 }
 
 /// Dictation Voice and Media ended at a limit; what was heard stays.
-pub const DICTATION: &str = "Dictation stopped: a spending limit was reached.";
+pub fn dictation(language: Language) -> String {
+    text(&facts::spend_dictation_limit(language))
+}
 
 /// What dictation that Voice and Media ended says, from its ending's failure
 /// code and the Spending Tracker's reason in it: none for any failure but a
 /// spending limit. An ending without a reason comes from a Voice and Media
 /// that leaves it out, so it doesn't say that the limit was reached.
-pub fn dictation_ended(code: &str, reason: Option<&str>) -> Option<&'static str> {
+pub fn dictation_ended(code: &str, reason: Option<&str>, language: Language) -> Option<String> {
     (code == "spend_limit_reached").then(|| match reason.map(|reason| stop(Some(reason))) {
-        Some(Stop::Limit) => DICTATION,
-        Some(Stop::TotalsUnseen) => {
-            "Dictation stopped: what your other computers have spent can\u{2019}t be checked right now."
-        }
-        Some(Stop::Unknown) | None => "Dictation stopped: a spending limit holds it back for now.",
+        Some(Stop::Limit) => dictation(language),
+        Some(Stop::TotalsUnseen) => text(&facts::spend_dictation_offline(language)),
+        Some(Stop::Unknown) | None => text(&facts::spend_dictation_unknown(language)),
     })
-}
-
-/// What any limit this app can't name says.
-const UNNAMED: &str = "Paused: a spending limit was reached.";
-
-fn period(limit: &SpendLimit) -> Option<(&'static str, &'static str)> {
-    match limit.period.as_str() {
-        "day" => Some(("daily", "today")),
-        "month" => Some(("monthly", "this month")),
-        _ => None,
-    }
 }
 
 /// Whether the limit still has money left, before rounding. The most that the
@@ -138,125 +129,132 @@ fn has_room(limit: &SpendLimit) -> bool {
 }
 
 /// Who reached which limit, or whose next step doesn't fit into what is left.
-fn reached(limit: &SpendLimit) -> String {
-    let Some((adjective, _)) = period(limit) else {
-        return UNNAMED.into();
-    };
-    let limits = format!(
-        "{} {adjective} spending limit",
-        money::of_nanos(limit.limit_nanos)
-    );
-    if has_room(limit) {
-        let (step, whose) = match limit.scope.as_str() {
-            "alfonso" => ("the Fonso\u{2019}s next step", format!("its {limits}")),
-            "project" => ("the next step", format!("the project\u{2019}s {limits}")),
-            "sign_in" => (
-                "the next step",
-                format!("the {limits} of the Fonso\u{2019}s sign-in"),
-            ),
-            "overall" => ("the next step", format!("your {limits}")),
-            _ => return UNNAMED.into(),
+fn reached(limit: &SpendLimit, language: Language) -> String {
+    let sentence: fn(Language, Filling) -> chat_words::Sentence =
+        match (limit.scope.as_str(), limit.period.as_str(), has_room(limit)) {
+            ("alfonso", "day", false) => facts::spend_agent_daily_reached,
+            ("alfonso", "month", false) => facts::spend_agent_monthly_reached,
+            ("project", "day", false) => facts::spend_project_daily_reached,
+            ("project", "month", false) => facts::spend_project_monthly_reached,
+            ("sign_in", "day", false) => facts::spend_sign_in_daily_reached,
+            ("sign_in", "month", false) => facts::spend_sign_in_monthly_reached,
+            ("overall", "day", false) => facts::spend_overall_daily_reached,
+            ("overall", "month", false) => facts::spend_overall_monthly_reached,
+            ("alfonso", "day", true) => facts::spend_agent_daily_short,
+            ("alfonso", "month", true) => facts::spend_agent_monthly_short,
+            ("project", "day", true) => facts::spend_project_daily_short,
+            ("project", "month", true) => facts::spend_project_monthly_short,
+            ("sign_in", "day", true) => facts::spend_sign_in_daily_short,
+            ("sign_in", "month", true) => facts::spend_sign_in_monthly_short,
+            ("overall", "day", true) => facts::spend_overall_daily_short,
+            ("overall", "month", true) => facts::spend_overall_monthly_short,
+            _ => return text(&facts::run_spending_paused(language)),
         };
-        return format!("Paused: {step} could cost more than {whose} has left.");
-    }
-    match limit.scope.as_str() {
-        "alfonso" => format!("Paused: the Fonso reached its {limits}."),
-        "project" => format!("Paused: the project reached its {limits}."),
-        "sign_in" => format!("Paused: the Fonso\u{2019}s sign-in reached its {limits}."),
-        "overall" => format!("Paused: your {limits} is reached."),
-        _ => UNNAMED.into(),
-    }
+    text(&sentence(language, amount(limit.limit_nanos, language)))
+}
+
+fn amount(nanos: u64, language: Language) -> Filling {
+    name(&money::of_nanos(nanos, language), Of::Other)
 }
 
 /// Even after a run ends, some of the total can still be set aside for it.
 /// What remains can include estimates, so neither amount is a bill.
-fn spent(limit: &SpendLimit) -> Option<String> {
-    let (_, when) = period(limit)?;
+fn spent(limit: &SpendLimit, language: Language) -> Option<String> {
     matches!(
         limit.scope.as_str(),
         "alfonso" | "project" | "sign_in" | "overall"
     )
     .then_some(())?;
-    let amount = money::of_nanos(limit.spent_nanos);
-    match limit.held_nanos.filter(|held| *held <= limit.spent_nanos) {
-        Some(0) => Some(format!("{amount} counted {when}.")),
-        Some(held) => {
-            let reserved = if money::cents(held) == 0 {
-                "less than $0.01".to_owned()
-            } else {
-                money::of_nanos(held)
-            };
-            Some(format!(
-                "{amount} counted {when}, including {reserved} set aside."
-            ))
-        }
-        None => Some(format!("{amount} is spent or held back {when}.")),
-    }
+    type Counted = fn(Language, Held, Filling) -> chat_words::Sentence;
+    type Reserved = fn(Language, Filling, Filling) -> chat_words::Sentence;
+    let (counted, reserved): (Counted, Reserved) = match limit.period.as_str() {
+        "day" => (
+            facts::spend_counted_today,
+            facts::spend_counted_today_reserved,
+        ),
+        "month" => (
+            facts::spend_counted_month,
+            facts::spend_counted_month_reserved,
+        ),
+        _ => return None,
+    };
+    let total = amount(limit.spent_nanos, language);
+    Some(text(
+        &match limit.held_nanos.filter(|held| *held <= limit.spent_nanos) {
+            Some(0) => counted(language, Held::No, total),
+            Some(held) if money::cents(held) == 0 => counted(language, Held::Tiny, total),
+            Some(held) => reserved(language, amount(held, language), total),
+            None => counted(language, Held::Unreported, total),
+        },
+    ))
 }
 
 /// When the limit resets, as the usage-limit line says it: "in 2 h 14 min,
 /// at 00:00", "in 3 days, on Fri at 00:00".
-fn resets_in(resets_at: i64, now: i64, zone: Zone) -> Option<Result<String, String>> {
+fn resets_in(resets_at: i64, now: i64, zone: Zone, language: Language) -> Option<String> {
     let at = zone.at(resets_at)?;
     let left = resets_at.saturating_sub(now);
-    let clock = || crate::clock::clock(resets_at, zone);
-    let day = || at.format("%a");
-    Some(match left {
-        ..=0 if zone.at(now)?.date_naive() == at.date_naive() => Err(format!("at {}", clock())),
-        ..=0 => Err(format!("on {} at {}", day(), clock())),
-        1..MINUTE => Ok("in under a minute".into()),
-        MINUTE..HOUR => Ok(format!("in {} min", left / MINUTE)),
-        HOUR..DAY => {
-            let hours = left / HOUR;
-            let minutes = left % HOUR / MINUTE;
-            if minutes == 0 {
-                Ok(format!("in {hours} h, at {}", clock()))
-            } else {
-                Ok(format!("in {hours} h {minutes} min, at {}", clock()))
-            }
+    let clock = || Filling::words(crate::clock::time(&at, false, language));
+    let day = || Filling::words(crate::clock::weekday(at.date_naive(), language));
+    let whole = |value: i64| u64::try_from(value).unwrap_or_default();
+    Some(text(&match left {
+        ..=0 if zone.at(now)?.date_naive() == at.date_naive() => {
+            facts::spend_reset_today(language, clock())
         }
-        _ => {
-            let days = left / DAY;
-            let unit = if days == 1 { "day" } else { "days" };
-            Ok(format!("in {days} {unit}, on {} at {}", day(), clock()))
-        }
-    })
+        ..=0 => facts::spend_reset_past(language, clock(), day()),
+        1..MINUTE => facts::spend_reset_soon(language),
+        MINUTE..HOUR => facts::spend_reset_minutes(language, whole(left / MINUTE)),
+        HOUR..DAY => facts::spend_reset_hours(
+            language,
+            clock(),
+            whole(left / HOUR),
+            whole(left % HOUR / MINUTE),
+        ),
+        _ => facts::spend_reset_days(language, clock(), whole(left / DAY), day()),
+    }))
 }
 
 /// The reset ends the period. A release of held money can let work continue
 /// sooner, and even a fresh period might not have room for the next step.
-fn goes_on(limit: &SpendLimit, card: bool, now: i64, zone: Zone) -> Option<String> {
-    let span = match resets_in(limit.resets_at_ms, now, zone)? {
-        Ok(span) => span,
-        Err(at) => return Some(format!("The limit reset {at}.")),
-    };
-    let when = if card {
-        "It resumes when you approve the card or there’s room under the limit."
+fn resumes(card: bool, language: Language) -> String {
+    text(&if card {
+        facts::spend_resume_card(language)
     } else {
-        "It resumes when there’s room under the limit."
-    };
-    Some(format!("{when} The limit resets {span}."))
+        facts::spend_resume_room(language)
+    })
 }
 
 /// The sentences for work paused at `limit`: who reached which limit or whose
 /// next step doesn't fit, what counts against the limit, and when it resets. `card` says an approval
 /// card for it is open.
-pub fn paused(limit: &SpendLimit, card: bool, now: i64, zone: Zone) -> String {
-    let goes_on_by_itself = match stop(limit.reason.as_deref()) {
+pub fn paused(limit: &SpendLimit, card: bool, now: i64, zone: Zone, language: Language) -> String {
+    use facts::{SpendPauseOfflineCard, SpendPauseUnknownCard};
+    let card_choice = match stop(limit.reason.as_deref()) {
         Stop::Limit => None,
-        Stop::TotalsUnseen => Some(TOTALS_UNSEEN),
-        Stop::Unknown => Some(HELD),
+        Stop::TotalsUnseen => Some(facts::spend_pause_offline(
+            language,
+            if card {
+                SpendPauseOfflineCard::Shown
+            } else {
+                SpendPauseOfflineCard::Other
+            },
+        )),
+        Stop::Unknown => Some(facts::spend_pause_unknown(
+            language,
+            if card {
+                SpendPauseUnknownCard::Shown
+            } else {
+                SpendPauseUnknownCard::Other
+            },
+        )),
     };
-    if let Some(words) = goes_on_by_itself {
-        let or_card = if card {
-            ", or when you approve the card"
-        } else {
-            ""
-        };
-        return format!("{words}{or_card}.");
+    if let Some(sentence) = card_choice {
+        return text(&sentence);
     }
-    let mut words = reached(limit);
-    for sentence in [spent(limit), goes_on(limit, card, now, zone)]
+    let reset = resets_in(limit.resets_at_ms, now, zone, language);
+    let resume = (reset.is_some() && limit.resets_at_ms > now).then(|| resumes(card, language));
+    let mut words = reached(limit, language);
+    for sentence in [spent(limit, language), resume, reset]
         .into_iter()
         .flatten()
     {

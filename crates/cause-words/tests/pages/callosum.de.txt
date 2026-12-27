@@ -598,6 +598,50 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: Den neuen Signaturschlüssel deines CortexKit-Kontos auf diesem Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: Darf Alfonso auf diesem Computer Genehmigungsanfragen von „studio“ beantworten?
+
+allow_device_actions (sentence)
+    availability available, has_more no: Darf „Pixel 9“ das auf diesem Computer wieder tun: Read files, Send messages?
+    availability available, has_more yes, more 1: Darf „Pixel 9“ das auf diesem Computer wieder tun: Read files, Send messages und 1 weitere?
+    availability available, has_more yes, more 5: Darf „Pixel 9“ das auf diesem Computer wieder tun: Read files, Send messages und 5 weitere?
+    availability future_listed, has_more no: Darf „Pixel 9“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: Read files, Send messages?
+    availability future_listed, has_more yes, more 1: Darf „Pixel 9“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: Read files, Send messages und 1 weitere?
+    availability future_listed, has_more yes, more 5: Darf „Pixel 9“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: Read files, Send messages und 5 weitere?
+    availability future_unlisted: Darf „Pixel 9“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind?
+    availability available, but no actions: Darf „Pixel 9“ das auf diesem Computer wieder tun?
+    availability available, has_more yes, but no more: Darf „Pixel 9“ das auf diesem Computer wieder tun: Read files, Send messages und weitere?
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: Darf „Pixel 9“ (Schlüssel 4f7k) auf diesem Computer Anmeldungen und Schlüssel verwenden?
+    identity key_only: Darf das Gerät mit dem Schlüssel 4f7k auf diesem Computer Anmeldungen und Schlüssel verwenden?
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: Darf „studio“ (Schlüssel 4f7k) neue Telefone, Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Telefone und Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds phones_and_desktops: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+    kinds phones_and_computers: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Computer zu diesem Computer hinzufügen? Die Telefone können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds desktops_and_computers: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds phones: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+    kinds desktops: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+    kinds computers: Darf „studio“ (Schlüssel 4f7k) neue Computer zu diesem Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+
+allow_sharing_switch (sentence)
+    count 1: Für „studio“ (Schlüssel 4f7k) auf diesem Computer erlauben: Files (1 Aktion)?
+    count 5: Für „studio“ (Schlüssel 4f7k) auf diesem Computer erlauben: Files (5 Aktionen)?
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+    computers no, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+    computers no, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+    computers no, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen?
+    computers yes, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    computers yes, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    computers yes, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    computers yes, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+
 ask_until_then (sentence)
     all: Fonsos auf c1 fragen dich bis dahin jedes Mal
     target without a name: Fonsos auf c2 fragen dich bis dahin jedes Mal
@@ -606,16 +650,192 @@ back_in_account (value)
     all: c1, seit dem 15/01/2027 wieder in deinem Konto
     target without a name: c2, seit dem 15/01/2027 wieder in deinem Konto
 
+choose_computer_hub (sentence)
+    choice set: „studio“ zur Zentrale für alle deine Computer machen?
+    choice clear: Keine Zentrale mehr für deine Computer verwenden?
+    choice set, but no target: Einen Computer zur Zentrale für alle deine Computer machen?
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: „Pixel 9“ (iOS, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class phone, platform android: „Pixel 9“ (Android, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class phone, platform macos: „Pixel 9“ (macOS, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class phone, platform windows: „Pixel 9“ (Windows, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class phone, platform linux: „Pixel 9“ (Linux, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class phone, platform unknown: „Pixel 9“ (unbekanntes System, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.
+    class app, platform ios: „Pixel 9“ (iOS, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+    class app, platform android: „Pixel 9“ (Android, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+    class app, platform macos: „Pixel 9“ (macOS, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+    class app, platform windows: „Pixel 9“ (Windows, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+    class app, platform linux: „Pixel 9“ (Linux, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+    class app, platform unknown: „Pixel 9“ (unbekanntes System, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Desktop-Apps. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort vielleicht eine Bestätigung.
+
 could_not_reach (label)
     all: Nicht erreichbar
+
+give_device_more_operations (sentence)
+    count 1: „Pixel 9“ Zugriff auf 1 weitere Aktion geben?
+    count 5: „Pixel 9“ Zugriff auf 5 weitere Aktionen geben?
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: Telefonen, die ein anderer Computer hinzufügt, über die Gruppe „Family“ Zugriff auf 1 weitere Aktion geben?
+    class phone, count 5: Telefonen, die ein anderer Computer hinzufügt, über die Gruppe „Family“ Zugriff auf 5 weitere Aktionen geben?
+    class app, count 1: Desktop-Apps, die ein anderer Computer hinzufügt, über die Gruppe „Family“ Zugriff auf 1 weitere Aktion geben?
+    class app, count 5: Desktop-Apps, die ein anderer Computer hinzufügt, über die Gruppe „Family“ Zugriff auf 5 weitere Aktionen geben?
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, used_by future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
+    grant operation, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
+    grant operation, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more no, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, used_by future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more yes, more 1, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 1 weiteres Gerät sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant share_sheet, has_more yes, more 5, used_by current: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: Der Gruppe „Family“ 1 weitere Aktion im Teilen-Menü geben? Die Gruppe gilt für Pixel 9, iPad und 5 weitere Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, used_by current, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für einige deiner Geräte.
+    grant operation, used_by current_and_future, but no devices: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für einige deiner Geräte sowie für Geräte, die ein anderer Computer hinzufügt.
+    grant operation, has_more yes, used_by current, but no more: Der Gruppe „Family“ 1 weitere Aktion geben? Die Gruppe gilt für Pixel 9, iPad und weitere Geräte.
 
 go_on_asking (sentence)
     all: Fonsos auf c1 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
     target without a name: Fonsos auf c2 fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
 
+introduce_two_computers (sentence)
+    all: „studio“ und „attic“ miteinander koppeln? Dieser Computer bürgt dann für beide. Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+
+join_computer_to_account (sentence)
+    all: Darf der Computer „Pixel 9“ (Android) deinem Konto beitreten und sich mit deinen anderen Geräten verbinden?
+
+join_device_to_account (sentence)
+    all: Darf „Pixel 9“ (Android) deinem Konto beitreten?
+
+keep_account_device (sentence)
+    request membership: „Pixel 9“ (Android) in deinem Konto behalten? Jemand hat beantragt, das Gerät zu entfernen.
+    request sign_in: Die Anmeldung von „Pixel 9“ (Android) so lassen, wie sie ist? Jemand hat beantragt, sie zu ersetzen.
+
+keep_replaced_computer (sentence)
+    identity named: Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die studio übernommen hat, bleiben dort.
+    identity unnamed: Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+
+pair_computer (sentence)
+    access pair_only, introduces none: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access pair_only, introduces some, others 1: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access pair_only, introduces some, others 5: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices, introduces none: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices, introduces some, others 1: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices, introduces some, others 5: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices_and_computers, introduces none: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. Auch Telefone und Alfonso darf „studio“ hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices_and_computers, introduces some, others 1: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. Auch Telefone und Alfonso darf „studio“ hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_devices_and_computers, introduces some, others 5: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. Auch Telefone und Alfonso darf „studio“ hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_computers, introduces none: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann hier andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_computers, introduces some, others 1: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann hier andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access add_computers, introduces some, others 5: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ darf dann hier andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers no, introduces none: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers no, introduces some, others 1: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers no, introduces some, others 5: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers yes, introduces none: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers yes, introduces some, others 1: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso, answers yes, introduces some, others 5: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers no, introduces none: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers no, introduces some, others 1: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers no, introduces some, others 5: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers yes, introduces none: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. „studio“ ist dann auch mit deinem anderen Computer gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: Diesen Computer und Alfonso mit „studio“ (Schlüssel 4f7k) koppeln? Alfonso kann „studio“ dann verwenden und Bestätigungsanfragen von dort beantworten. „studio“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „studio“ selbst. „studio“ ist dann auch mit deinen 5 anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+    access pair_only, introduces some, but no others: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „studio“ ist dann auch mit deinen anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
+
+pair_device_with_computers (sentence)
+    class phone, targets none: Dem Telefon „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff geben? Das gilt für keinen Computer, weil im Moment keiner verfügbar ist.
+    class phone, targets listed: Dem Telefon „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf diese Computer geben: "studio" (key 7c1e), "attic" (key 09bd)? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
+    class app, targets none: Der Desktop-App „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff geben? Das gilt für keinen Computer, weil im Moment keiner verfügbar ist.
+    class app, targets listed: Der Desktop-App „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf diese Computer geben: "studio" (key 7c1e), "attic" (key 09bd)? Für Anmeldungen und Schlüssel ist auf jedem Computer vielleicht noch eine Bestätigung nötig.
+    class phone, targets listed, but no computers: Dem Telefon „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf deine Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
+
+pair_introduced_computer (sentence)
+    here named: „garden“ mit „studio“ (Schlüssel 4f7k) koppeln? „attic“ bürgt für „studio“. „studio“ teilt dann genauso viel wie ein Computer, den du von Hand koppelst.
+    here this_computer: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „attic“ bürgt für „studio“. „studio“ teilt dann genauso viel wie ein Computer, den du von Hand koppelst.
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof verified: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof waiting: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät kann nichts genehmigen, bis Googles Schlüsselliste geladen ist. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof unlocked: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Der Bootloader ist entsperrt, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof no_hardware: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Es gibt keine sichere Hardware, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof other_app: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das ist nicht unsere App, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof withdrawn: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Der Schlüssel des Geräts wurde widerrufen, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class phone, proof not_proven: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Es ist nicht nachgewiesen, dass die App echt ist, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves no, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“.
+    access group, approves yes, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access group, approves yes, class phone, proof verified: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt den Zugriff der Gruppe „Family“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access group, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access group, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access none, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof verified: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Die veröffentlichte Version der App ist überprüft. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof waiting: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät kann nichts genehmigen, bis Googles Schlüsselliste geladen ist. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof unlocked: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Der Bootloader ist entsperrt, deshalb kann das Gerät nichts genehmigen. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof no_hardware: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Es gibt keine sichere Hardware, deshalb kann das Gerät nichts genehmigen. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof other_app: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das ist nicht unsere App, deshalb kann das Gerät nichts genehmigen. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof withdrawn: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Der Schlüssel des Geräts wurde widerrufen, deshalb kann das Gerät nichts genehmigen. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class app, proof not_proven: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Es ist nicht nachgewiesen, dass die App echt ist, deshalb kann das Gerät nichts genehmigen. Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves no, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Für das Gerät werden keine Aktionen freigegeben.
+    access none, approves yes, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access none, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access none, approves yes, class app, proof verified: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Die veröffentlichte Version der App ist überprüft. Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access none, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof waiting: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät kann nichts genehmigen, bis Googles Schlüsselliste geladen ist. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof unlocked: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Bootloader ist entsperrt, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof no_hardware: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es gibt keine sichere Hardware, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof other_app: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das ist nicht unsere App, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof withdrawn: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Der Schlüssel des Geräts wurde widerrufen, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves no, class sim, proof not_proven: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Es ist nicht nachgewiesen, dass die App echt ist, deshalb kann das Gerät nichts genehmigen. Das Gerät bekommt die Aktionen, die seine Module angeben.
+    access declared, approves yes, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class app, proof none: „Pixel 9“ (Schlüssel 4f7k) als App koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class sim, proof none: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access declared, approves yes, class sim, proof verified: „Pixel 9“ (Schlüssel 4f7k) als simuliertes Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt die Aktionen, die seine Module angeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+    access group, approves no, class phone, proof none, but no group: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Zugriff einer Gruppe.
+
+record_phone_release_build (sentence)
+    verification waiting: Für „Pixel 9“ (Schlüssel 4f7k) eine veröffentlichte Version der App festhalten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+    verification verified: Für „Pixel 9“ (Schlüssel 4f7k) eine überprüfte veröffentlichte Version der App festhalten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+
+remove_account_device (sentence)
+    all: „Pixel 9“ (Android) aus deinem Konto entfernen?
+
 removed_allowed_again (value)
     all: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf c1 wieder gelten, bis der andere Computer eingeschaltet ist
     target without a name: Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf c2 wieder gelten, bis der andere Computer eingeschaltet ist
+
+restore_device_access (sentence)
+    shows_count no: „Pixel 9“ alles zurückgeben, was hier ausgeschaltet wurde?
+    count 1, shows_count yes: „Pixel 9“ alles zurückgeben, was hier ausgeschaltet wurde (1 Aktion)?
+    count 5, shows_count yes: „Pixel 9“ alles zurückgeben, was hier ausgeschaltet wurde (5 Aktionen)?
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: Dem Telefon „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf 1 Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
+    class phone, count 5: Dem Telefon „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf 5 Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
+    class app, count 1: Der Desktop-App „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf 1 Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer vielleicht noch eine Bestätigung nötig.
+    class app, count 5: Der Desktop-App „Pixel 9“ (Schlüssel 4f7k) den Standardzugriff auf 5 Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer vielleicht noch eine Bestätigung nötig.
+
+set_device_class (sentence)
+    class phone: „Pixel 9“ als Telefon festlegen?
+    class sim: „Pixel 9“ als simuliertes Telefon festlegen?
+    class app: „Pixel 9“ als App festlegen?
+    class computer: „Pixel 9“ als Computer festlegen?
+
+set_local_approval_key (sentence)
+    change register: Darf Alfonso mit diesem Schlüssel Anfragen von diesem Computer genehmigen?
+    change replace: Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von diesem Computer genehmigt?
 
 stop_asking (sentence)
     all: Fonsos auf c1 fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
@@ -638,6 +858,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: Dürfen Fonsos auf c1 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
     target without a name: Dürfen Fonsos auf c2 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
+
+use_shared_permissions_before_sync (sentence)
+    all: Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.
 
 use_them_now (button)
     all: Jetzt nutzen

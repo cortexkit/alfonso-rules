@@ -120,8 +120,15 @@ a_worker_wants_to_run (sentence)
 action (label)
     all: Action
 
+all_settings (value)
+    all: Credential Vault: all settings
+    module without a name: newer-than-this: all settings
+
 allow_once (button)
     all: Allow once
+
+also_in_worktrees (label)
+    all: Also in its worktrees
 
 always_allow_changes (button)
     all: Always allow changes to model.json
@@ -147,6 +154,71 @@ always_allow_reading_everything_in (button)
 always_let_programs_run_outside (button)
     all: Always let these programs run outside the sandbox in this project
 
+always_programs (label)
+    all: Always allowed programs
+
+answer_allowed (value)
+    all: Allowed
+
+answer_always (value)
+    all: Always allowed
+
+answer_deleted (value)
+    all: Deleted
+
+answer_for_a_day (value)
+    all: Allowed for a day
+
+answer_for_an_hour (value)
+    all: Allowed for an hour
+
+answer_for_this_run (value)
+    all: Allowed for this run
+
+answer_for_this_task (value)
+    all: Allowed for this task
+
+answer_for_this_worker (value)
+    all: Allowed for this worker
+
+answer_in_part (value)
+    all: Allowed in part
+
+answer_not_allowed (value)
+    all: Not allowed
+
+answer_once (value)
+    all: Allowed once
+
+automation_version (value)
+    all: Version 2 on studio
+    computer without a name: Version 2 on c2
+    version 0: Version 0 on studio
+    version 1: Version 1 on studio
+    version 5: Version 5 on studio
+    version 1000000: Version 1000000 on studio
+
+back_to_version (label)
+    all: Goes back to version
+
+can_change (value)
+    all: Can change: Read issues, Close issues
+
+can_change_label (label)
+    all: Can change
+
+can_read (value)
+    all: Can read: Read issues, Close issues
+
+can_read_label (label)
+    all: Can read
+
+can_send (value)
+    all: Can send: Read issues, Close issues
+
+can_send_label (label)
+    all: Can send
+
 changes_files (value)
     all: Changes files
 
@@ -156,8 +228,17 @@ command (label)
 command_not_read_in_full (sentence)
     all: AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
 
+computers (label)
+    all: Computers
+
 covers (label)
     all: Covers
+
+covers_fonso_only (value)
+    all: Covers only this Fonso, not its workers
+
+covers_workers (value)
+    all: Covers the Fonso and all its workers
 
 do_not_allow (button)
     all: Don’t allow
@@ -183,17 +264,252 @@ fonso_note (label)
 fonso_permission (title)
     all: Fonso permission
 
+for_a_day (value)
+    all: For a day
+
+for_an_hour (value)
+    all: For an hour
+
+history_change_files (title)
+    all: Change 2 files
+    count 0: Change 0 files
+    count 1: Change 1 files
+    count 5: Change 5 files
+    count 1000000: Change 1000000 files
+
+history_change_files_in (title)
+    all: Change 2 files under /Users/zoe/garden
+    count 0: Change 0 files under /Users/zoe/garden
+    count 1: Change 1 files under /Users/zoe/garden
+    count 5: Change 5 files under /Users/zoe/garden
+    count 1000000: Change 1000000 files under /Users/zoe/garden
+
+history_change_path (title)
+    all: Change /Users/zoe/garden/plan.md
+
+history_change_service_settings (title)
+    all: Change settings of the CortexKit service
+
+history_change_settings (title)
+    all: Change settings of Approvals, Usage Limits
+
+history_change_unnamed_file (title)
+    all: Change a file
+
+history_deleted (title)
+    all: History deleted
+
+history_give_program_more_access (title)
+    all: Give harbour-cli more access to the vault
+
+history_install_automation (title)
+    all: Install the automation “Morning report v2”
+
+history_install_package (title)
+    all: Install garden-tools v2.1
+
+history_let_program_use_vault (title)
+    all: Let the new program harbour-cli use the vault
+
+history_permission (title)
+    named, none, read, fonso, computers 1: Gmail: read. For Cedar, on Studio.
+    named, none, read, fonso, computers 1: Gmail: read. For Marble, on Studio.
+    named, none, read, fonso, computers 1: mail-1: read. For Marble, on Studio.
+    secret, none, sent_only_to, fonso, computers 1: Secret orchard, sent only to example.com. For Cedar, on Studio.
+    secret, none, sent_only_to, fonso, computers 2: Secret weather-key, sent only to api.weather.example/v1. For Cedar, on 2 computers.
+    named, in, read_change, fonso_and_workers, computers 2: GitHub in example/shop: read and change. For Juniper and its workers, on 2 computers.
+    named, in, read_change, fonso, computers 1: Gmail in work: read and change. For Cedar, on Study.
+    named, to, send, fonso, computers 1: Gmail to anna@example.com: send. For Cedar, on Studio.
+    named, on, all_three, project, computers 1: Browser on example.com: read, change and send. For garden, on Studio.
+    named, in, named, automation, computers 1: GitHub in example/shop: Read issues, Close issues. For the automation Morning report, on Studio.
+    named, in, change, package, computers 1: Files in /Users/zoe/garden: change. For toolbox, on Studio.
+    named, none, nothing, computer, computers 1: Calendar. For the whole computer, on Studio.
+    secret, none, sign_in_to, fonso, computers 1: Secret shop-login, to sign in to example.com, shop.example.com. For Cedar, on Studio.
+    secret, none, sudo_on, fonso, computers 1: Secret admin-password, used by sudo on Studio. For Cedar, on Studio.
+    secret, none, ssh_for, fonso_and_workers, computers 1: Secret server-key, used by SSH for anna@server.example.com:22. For Cedar and its workers, on Studio.
+    named, none, nothing, fonso, computers 1: Gmail. For Juniper, on studio.
+    named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. For Juniper, on studio.
+    named, none, read, fonso, computers 1: Gmail: read. For Juniper, on studio.
+    named, none, change, fonso, computers 1: Gmail: change. For Juniper, on studio.
+    named, none, send, fonso, computers 1: Gmail: send. For Juniper, on studio.
+    named, none, read_change, fonso, computers 1: Gmail: read and change. For Juniper, on studio.
+    named, none, read_send, fonso, computers 1: Gmail: read and send. For Juniper, on studio.
+    named, none, change_send, fonso, computers 1: Gmail: change and send. For Juniper, on studio.
+    named, none, all_three, fonso, computers 1: Gmail: read, change and send. For Juniper, on studio.
+    named, none, sent_only_to, fonso, computers 1: Gmail, sent only to api.example.com, files.example.com. For Juniper, on studio.
+    named, none, sign_in_to, fonso, computers 1: Gmail, to sign in to example.com, shop.example.com. For Juniper, on studio.
+    named, none, sudo_on, fonso, computers 1: Gmail, used by sudo on studio. For Juniper, on studio.
+    named, none, ssh_for, fonso, computers 1: Gmail, used by SSH for anna@server.example.com:22. For Juniper, on studio.
+    secret, none, read, fonso, computers 1: Secret weather-key: read. For Juniper, on studio.
+    named, in, read, fonso, computers 1: GitHub in example/shop: read. For Juniper, on studio.
+    secret, in, read, fonso, computers 1: Secret weather-key in example/shop: read. For Juniper, on studio.
+    named, to, read, fonso, computers 1: Gmail to anna@example.com: read. For Juniper, on studio.
+    secret, to, read, fonso, computers 1: Secret weather-key to anna@example.com: read. For Juniper, on studio.
+    named, on, read, fonso, computers 1: Browser on example.com: read. For Juniper, on studio.
+    secret, on, read, fonso, computers 1: Secret weather-key on example.com: read. For Juniper, on studio.
+    named, in, read_change, fonso, computers 1: GitHub in example/shop: read and change. For Juniper, on studio.
+    named, in, read_change, fonso, computers 5: GitHub in example/shop: read and change. For Juniper, on 5 computers.
+    named, in, read_change, fonso_and_workers, computers 1: GitHub in example/shop: read and change. For Juniper and its workers, on studio.
+    named, in, read_change, fonso_and_workers, computers 5: GitHub in example/shop: read and change. For Juniper and its workers, on 5 computers.
+    named, in, read_change, project, computers 1: GitHub in example/shop: read and change. For garden, on studio.
+    named, in, read_change, project, computers 5: GitHub in example/shop: read and change. For garden, on 5 computers.
+    named, in, read_change, package, computers 1: GitHub in example/shop: read and change. For toolbox, on studio.
+    named, in, read_change, package, computers 5: GitHub in example/shop: read and change. For toolbox, on 5 computers.
+    named, in, read_change, automation, computers 1: GitHub in example/shop: read and change. For the automation Morning report, on studio.
+    named, in, read_change, automation, computers 5: GitHub in example/shop: read and change. For the automation Morning report, on 5 computers.
+    named, in, read_change, computer, computers 1: GitHub in example/shop: read and change. For the whole computer, on studio.
+    named, in, read_change, computer, computers 5: GitHub in example/shop: read and change. For the whole computer, on 5 computers.
+    named, none, read, fonso, computers 1, but no computer: Gmail: read. For Juniper, on a computer.
+    named, none, read, computer, computers 1, but no computer: Gmail: read. For the whole computer, on a computer.
+    secret, none, ssh_for, fonso, computers 1, but no host: Secret weather-key, used by SSH for one account on another computer. For Juniper, on studio.
+    secret, none, sent_only_to, fonso, computers 1, but no places: Secret weather-key, sent only to certain places. For Juniper, on studio.
+    secret, none, sign_in_to, fonso, computers 1, but no places: Secret weather-key, to sign in to certain places. For Juniper, on studio.
+    named, in, read, fonso, computers 1, but no resource: GitHub in one place: read. For Juniper, on studio.
+    named, on, read, fonso, computers 1, but no resource: Browser on one website: read. For Juniper, on studio.
+    named, to, send, fonso, computers 1, but no resource: Gmail to one recipient: send. For Juniper, on studio.
+    secret, none, sudo_on, fonso, computers 1, but no sudo_computer: Secret weather-key, used by sudo on a computer. For Juniper, on studio.
+    named, none, read, automation, computers 1, but no who: Gmail: read. For an automation, on studio.
+    named, none, read, fonso, computers 1, but no who: Gmail: read. For a Fonso, on studio.
+    named, none, read, fonso_and_workers, computers 1, but no who: Gmail: read. For a Fonso and its workers, on studio.
+    named, none, read, package, computers 1, but no who: Gmail: read. For a package, on studio.
+    named, none, read, project, computers 1, but no who: Gmail: read. For a project, on studio.
+
+history_permissions (title)
+    count 2, fonsos 2, computers 1: 2 permissions for 2 Fonsos, on Studio.
+    count 2, fonsos 2, computers 2: 2 permissions for 2 Fonsos, on 2 computers.
+    count 5, computers 1: 5 permissions, on Studio.
+    count 3, automations 1, computers 1: 3 permissions for 1 automation, on Studio.
+    count 4, fonsos 1, automations 2, computers 2: 4 permissions for 1 Fonso and 2 automations, on 2 computers.
+    count 1, computers 1: 1 permissions, on studio.
+    count 5, computers 5: 5 permissions, on 5 computers.
+    count 1, fonsos 1, computers 1: 1 permissions for 1 Fonso, on studio.
+    count 5, fonsos 5, computers 5: 5 permissions for 5 Fonsos, on 5 computers.
+    count 1, automations 1, computers 1: 1 permissions for 1 automation, on studio.
+    count 5, automations 5, computers 5: 5 permissions for 5 automations, on 5 computers.
+    count 1, fonsos 1, automations 1, computers 1: 1 permissions for 1 Fonso and 1 automation, on studio.
+    count 5, fonsos 5, automations 5, computers 5: 5 permissions for 5 Fonsos and 5 automations, on 5 computers.
+    count 5, computers 1, but no computer: 5 permissions, on a computer.
+
+history_read_files (title)
+    all: Read 2 files
+    count 0: Read 0 files
+    count 1: Read 1 files
+    count 5: Read 5 files
+    count 1000000: Read 1000000 files
+
+history_read_files_in (title)
+    all: Read 2 files under /Users/zoe/garden
+    count 0: Read 0 files under /Users/zoe/garden
+    count 1: Read 1 files under /Users/zoe/garden
+    count 5: Read 5 files under /Users/zoe/garden
+    count 1000000: Read 1000000 files under /Users/zoe/garden
+
+history_read_path (title)
+    all: Read /Users/zoe/garden/plan.md
+
+history_read_unnamed_file (title)
+    all: Read a file
+
+history_recovery_file (title)
+    all: Make a recovery passkey file for studio
+    computer without a name: Make a recovery passkey file for c2
+
+history_run_command (title)
+    all: Run: npm test
+
+history_run_command_more (title)
+    all: Run: npm test…
+
+history_run_outside_sandbox (title)
+    all: Run a command outside the sandbox
+
+history_sign_in_with (title)
+    all: Sign in to api.example.com, files.example.com with “weather-key”
+
+history_use_secret (title)
+    all: Use “weather-key” for api.example.com, files.example.com
+
+history_use_secret_for_ssh (title)
+    all: Use “weather-key” for SSH to anna@server.example.com
+
+history_use_secret_for_sudo (title)
+    all: Use “weather-key” for sudo
+
+history_use_secrets (title)
+    all: Use 2 saved secrets
+    count 0: Use 0 saved secrets
+    count 1: Use 1 saved secrets
+    count 5: Use 5 saved secrets
+    count 1000000: Use 1000000 saved secrets
+
+holder_computer (label)
+    all: This computer
+
+how_long (label)
+    all: How long
+
 macos_permission (title)
     all: macOS permission
 
+may_read_category (value)
+    all: read every entry of Work logins
+
+may_read_entry (value)
+    all: read harbour-token
+
+may_see_category (value)
+    all: see every entry of Work logins
+
+may_see_entry (value)
+    all: see that harbour-token exists
+
+module_declares (value)
+    all: Credential Vault: what the module declares
+    module without a name: newer-than-this: what the module declares
+    without module: what the module declares
+
+named_in (value)
+    all: GitHub in example/shop
+
+named_on (value)
+    all: Browser on example.com
+
+named_secret (value)
+    all: Secret weather-key
+
+named_to (value)
+    all: Gmail to anna@example.com
+
+new_program (label)
+    all: New program
+
+once (value)
+    all: Once
+
+program (value)
+    all: Credential Vault: program /usr/local/bin/harbour
+    module without a name: newer-than-this: program /usr/local/bin/harbour
+
+program_changed (value)
+    all: Credential Vault: its program changed
+    module without a name: newer-than-this: its program changed
+
 program_needs_folder (sentence)
     all: model.json needs macOS permission to access model.json
+
+project (label)
+    all: Project
 
 reads_files (value)
     all: Reads files
 
 reason (label)
     all: Reason
+
+reviewed_program (value)
+    all: Credential Vault: the reviewed program
+    module without a name: newer-than-this: the reviewed program
+    without module: the reviewed program
 
 run_once (button)
     all: Run once
@@ -209,11 +525,53 @@ runs_outside_sandbox_level (sentence)
     level standard: Runs outside the “Standard” sandbox, with full access to your logins and files.
     level strict: Runs outside the “Strict” sandbox, with full access to your logins and files.
 
+safety_level (value)
+    all: Safety level
+
+sent_to (value)
+    all: Sent only to api.example.com, files.example.com
+
+service_settings (value)
+    all: Credential Vault: the CortexKit service
+    module without a name: newer-than-this: the CortexKit service
+    without module: the CortexKit service
+
 session_permission (title)
     all: Session permission
 
+setting (label)
+    all: Setting
+
+setting_name (value)
+    all: Credential Vault: Interval (project garden)
+    module without a name: newer-than-this: Interval (project garden)
+    without project: Credential Vault: Interval
+
+settings_file (label)
+    all: Settings file
+
+settings_file_accepted (value)
+    all: Accepts settings.json in /Users/zoe/garden as it is now
+
+settings_file_changes (value)
+    all: Changes settings.json in /Users/zoe/garden
+
+settings_file_deletion_accepted (value)
+    all: Accepts that settings.json in /Users/zoe/garden was deleted
+
+settings_file_only (value)
+    all: Credential Vault: settings file changed; no setting changed
+    module without a name: newer-than-this: settings file changed; no setting changed
+    without module: settings file changed; no setting changed
+
 shell_command (label)
     all: Shell command
+
+sign_in_with_this_login (value)
+    all: Sign in with this login
+
+until_revoked (value)
+    all: Until you revoke it
 
 until_worker_ends_changes (button)
     all: Until this worker ends, allow changes to model.json
@@ -232,6 +590,17 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Until this worker ends, allow reading everything in model.json
+
+used_by_ssh_for (value)
+    all: Used by SSH for anna@server.example.com:2
+    port 0: Used by SSH for anna@server.example.com:0
+    port 1: Used by SSH for anna@server.example.com:1
+    port 5: Used by SSH for anna@server.example.com:5
+    port 1000000: Used by SSH for anna@server.example.com:1000000
+
+used_by_sudo_on (value)
+    all: Used by sudo on studio
+    computer without a name: Used by sudo on c2
 
 wants_to_change (sentence)
     all: model.json wants to change model.json
@@ -303,6 +672,9 @@ wants_to_run (sentence)
     all: model.json wants to run: model.json
     without asker: A Fonso wants to run: model.json
     who session: A quick session wants to run: model.json
+
+what_for (label)
+    all: What for
 
 worker_permission (title)
     all: Worker permission

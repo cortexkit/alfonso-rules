@@ -243,16 +243,16 @@ fn shared_fixture(name: &str) -> String {
 fn a_recorded_message_that_was_kept_too_long_says_what_kept_it() {
     for (recorded, reason) in [
         (
-            fixture!("chat-list-kept-ends-v1-pretag/nobody-there.json"),
+            fixture!("chat-list-kept-ends-v2/nobody-there.json"),
             "This Fonso was restarting and didn\u{2019}t come back in time.",
         ),
         (
-            fixture!("chat-list-kept-ends-v1-pretag/moving.json"),
+            fixture!("chat-list-kept-ends-v2/moving.json"),
             "This Fonso was still moving or changing its program.",
         ),
         (
-            fixture!("chat-list-kept-ends-v1-pretag/folder-gone.json"),
-            "This chat\u{2019}s folder isn\u{2019}t there any more. Put it back, then send again.",
+            fixture!("chat-list-kept-ends-v2/folder-gone.json"),
+            "This chat works in /home/mara/meadow, and that folder isn\u{2019}t there any more. Put it back, then send again.",
         ),
     ] {
         let sending = recorded_sending(recorded);
@@ -338,7 +338,11 @@ fn what_a_chat_draws_nothing_for_changes_no_row() {
     for bench in [&whole, &down, &up] {
         same("parts", &parts(&bench.making), &parts(&without.making));
         for (at, level) in Level::ALL.into_iter().enumerate() {
-            same(level.name(), &bench.lists[at], &without.lists[at]);
+            same(
+                &level.name(crate::Language::English),
+                &bench.lists[at],
+                &without.lists[at],
+            );
         }
     }
     // A step is attempted again, and this time it only closes its turn.

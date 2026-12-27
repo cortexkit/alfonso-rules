@@ -5,14 +5,15 @@
 //! top ([`super::super::fold::summed_with`]) and in steps
 //! ([`super::View`]).
 
+use chat_words::{KnownSummary, Language, rows, text};
 use std::collections::HashSet;
 
 use crate::chat_levels::Kind;
 use crate::context::TokenCount;
 use crate::rows::fold::{LONG, NAMED, lasted};
 use crate::rows::items::{Call, Entry, Item};
-use crate::rows::tools;
-use crate::summed::Words;
+use crate::rows::tools::{self, Did as StepDid};
+use crate::summed::{self, Words};
 use crate::transcript::CallFacts;
 
 /// What a stretch did, for its line. It names no call: a stretch can hold
@@ -55,13 +56,7 @@ enum Adds {
 /// One more of a kind of thing, with the words the kind is said in.
 #[derive(Clone, Debug, PartialEq)]
 struct Did {
-    key: String,
-    verb: String,
-    noun: Option<(String, String)>,
-    once: bool,
-    /// Worded by the shared chat library, which counts each thing named
-    /// once and each call that names none as one more.
-    library: bool,
+    phrase: Phrase,
     /// What it acted on, so that the same thing counts once.
     things: Vec<String>,
     /// How the call went, for the line's failures, time and cost.
@@ -71,14 +66,52 @@ struct Did {
     tokens: Option<TokenCount>,
 }
 
+/// How a line of folded tool calls words one kind and which calls count together. The original
+/// service words identify only unknown summaries; they aren't our own sentences.
+#[derive(Clone, Debug, PartialEq)]
+enum Phrase {
+    Local {
+        key: String,
+        did: StepDid,
+        once: bool,
+    },
+    Known(KnownSummary),
+    Unknown {
+        verb: String,
+        nouns: Option<(String, String)>,
+    },
+}
+
+impl Phrase {
+    fn same_kind(&self, other: &Self) -> bool {
+        match (self, other) {
+            (Self::Local { key: a, .. }, Self::Local { key: b, .. }) => a == b,
+            (Self::Known(a), Self::Known(b)) => a.kind == b.kind,
+            (Self::Unknown { .. }, Self::Unknown { .. }) => self == other,
+            _ => false,
+        }
+    }
+
+    fn words(&self, count: usize, language: Language) -> String {
+        match self {
+            Self::Local { did, once, .. } => did.phrase(if *once { 1 } else { count }, language),
+            Self::Known(known) => text(&known.folded(count as u64, language)),
+            Self::Unknown { verb, nouns } => summed::unknown_phrase(
+                verb,
+                nouns
+                    .as_ref()
+                    .map(|(one, many)| (one.as_str(), many.as_str())),
+                count,
+                language,
+            ),
+        }
+    }
+}
+
 impl Did {
-    fn of(key: &str, verb: &str, noun: Option<(&str, &str)>) -> Self {
+    fn of(phrase: Phrase) -> Self {
         Self {
-            key: key.to_string(),
-            verb: verb.to_string(),
-            noun: noun.map(|(one, many)| (one.to_string(), many.to_string())),
-            once: false,
-            library: false,
+            phrase,
             things: Vec::new(),
             failed: false,
             began: None,
@@ -87,36 +120,42 @@ impl Did {
         }
     }
 
-    /// A call the shared chat library worded. Calls with the same verb and
-    /// nouns are one kind whatever tool made them, as the library folds
-    /// them; never one kind with a call worded by [`tools::sum`].
+    fn local(key: &str, did: StepDid) -> Self {
+        Self::of(Phrase::Local {
+            key: key.to_owned(),
+            did,
+            once: false,
+        })
+    }
+
+    /// A call the shared service worded, separate from calls named by the app.
     fn worded(words: Words) -> Self {
-        let noun = words.one.as_deref().zip(words.many.as_deref());
-        let key = format!("\u{1f}library\u{1f}{}\u{1f}{noun:?}", words.verb);
+        let phrase = summed::known(&words).map_or_else(
+            || Phrase::Unknown {
+                verb: words.verb,
+                nouns: words.one.zip(words.many),
+            },
+            Phrase::Known,
+        );
         Self {
-            library: true,
             things: words.same.iter().map(ToString::to_string).collect(),
-            ..Self::of(&key, &words.verb, noun)
+            ..Self::of(phrase)
         }
     }
 
     fn call(call: &Call, words: Option<Words>) -> Self {
         let did = match (words, &call.sum) {
             (Some(words), _) => Self::worded(words),
-            (None, Some(sum)) => {
-                let noun = sum.noun.as_ref();
-                Self {
+            (None, Some(sum)) => Self {
+                things: sum.thing.iter().cloned().collect(),
+                ..Self::of(Phrase::Local {
+                    key: sum.key.clone(),
+                    did: sum.did.clone(),
                     once: sum.once,
-                    things: sum.thing.iter().cloned().collect(),
-                    ..Self::of(
-                        &sum.key,
-                        &sum.verb,
-                        noun.map(|(one, many)| (one.as_str(), many.as_str())),
-                    )
-                }
-            }
+                })
+            },
             // A call that says nothing about itself still counts as a call.
-            (None, None) => Self::of("call", "Made", Some(("call", "calls"))),
+            (None, None) => Self::local("call", StepDid::GenericCalls),
         };
         Self {
             failed: call.failed,
@@ -158,7 +197,7 @@ impl Counted {
             Item::Message(_) => (
                 Some(Kind::Sent),
                 // A PM is a message to another Alfonso.
-                Adds::Did(Box::new(Did::of("pm", "Sent", Some(("PM", "PMs"))))),
+                Adds::Did(Box::new(Did::local("pm", StepDid::PmSend))),
             ),
             Item::Arrivals(arrivals) => {
                 (Some(Kind::Arrivals), Adds::Arrived(arrivals.rows.len()))
@@ -190,11 +229,7 @@ impl Counted {
 /// One kind of thing a stretch did.
 #[derive(Clone, Debug)]
 struct Done {
-    key: String,
-    verb: String,
-    noun: Option<(String, String)>,
-    once: bool,
-    library: bool,
+    phrase: Phrase,
     things: HashSet<String>,
     times: usize,
     /// How many of them named no thing.
@@ -203,24 +238,18 @@ struct Done {
 
 impl Done {
     /// The kind in words, with the `more` of it that another tally counted.
-    fn phrase(&self, more: Option<&Done>) -> String {
+    fn phrase(&self, more: Option<&Done>, language: Language) -> String {
         let named =
             self.things.len() + more.map_or(0, |more| more.things.difference(&self.things).count());
         let sum = |of: fn(&Done) -> usize| of(self) + more.map_or(0, of);
-        let n = if self.library {
+        let n = if !matches!(self.phrase, Phrase::Local { .. }) {
             named + sum(|done| done.unnamed)
         } else if named == 0 {
             sum(|done| done.times)
         } else {
             named
         };
-        match &self.noun {
-            None if n > 1 && !self.once => format!("{} {n} times", self.verb),
-            None => self.verb.clone(),
-            Some((one, many)) => {
-                format!("{} {n} {}", self.verb, if n == 1 { one } else { many })
-            }
-        }
+        self.phrase.words(n, language)
     }
 }
 
@@ -271,15 +300,15 @@ impl Tally {
             }
             Adds::Did(did) => did,
         };
-        let at = match self.kinds.iter().position(|done| done.key == did.key) {
+        let at = match self
+            .kinds
+            .iter()
+            .position(|done| done.phrase.same_kind(&did.phrase))
+        {
             Some(at) => at,
             None => {
                 self.kinds.push(Done {
-                    key: did.key.clone(),
-                    verb: did.verb.clone(),
-                    noun: did.noun.clone(),
-                    once: did.once,
-                    library: did.library,
+                    phrase: did.phrase.clone(),
                     things: HashSet::new(),
                     times: 0,
                     unnamed: 0,
@@ -305,37 +334,37 @@ impl Tally {
         self.tokens = together(self.tokens, did.tokens);
     }
 
-    fn kind(&self, key: &str) -> Option<&Done> {
-        self.kinds.iter().find(|done| done.key == key)
+    fn kind(&self, phrase: &Phrase) -> Option<&Done> {
+        self.kinds.iter().find(|done| done.phrase.same_kind(phrase))
     }
 
     /// What this tally and the parts after it, tallied in `more`, did
     /// together. Neither is copied: this one can hold the name of every
     /// file a long stretch read, and `more` is only what can still change.
-    pub fn summary(&self, more: &Tally) -> Summary {
+    pub fn summary(&self, more: &Tally, language: Language) -> Summary {
         let mut phrases: Vec<String> = self
             .kinds
             .iter()
-            .map(|done| done.phrase(more.kind(&done.key)))
+            .map(|done| done.phrase(more.kind(&done.phrase), language))
             .chain(
                 more.kinds
                     .iter()
-                    .filter(|done| self.kind(&done.key).is_none())
-                    .map(|done| done.phrase(None)),
+                    .filter(|done| self.kind(&done.phrase).is_none())
+                    .map(|done| done.phrase(None, language)),
             )
             .collect();
         let arrived = self.arrived + more.arrived;
         if arrived > 0 {
-            phrases.push(format!("{arrived} arrived"));
+            phrases.push(text(&rows::stretch_arrived(language, arrived as u64)));
         }
         // A stretch that only thought still did something.
         if phrases.is_empty() && (self.thought || more.thought) {
-            phrases.push("Thought".into());
+            phrases.push(text(&rows::stretch_thought(language)));
         }
         if phrases.len() > NAMED {
             let more = phrases.len() - NAMED;
             phrases.truncate(NAMED);
-            phrases.push(format!("and {more} more"));
+            phrases.push(text(&rows::stretch_more(language, more as u64)));
         }
         let span = earlier(self.first, more.first)
             .zip(later(self.last, more.last))
@@ -344,7 +373,7 @@ impl Tally {
             phrases,
             failed: self.failed + more.failed,
             long: span.filter(|(first, last)| last - first > LONG),
-            took: span.map_or_else(String::new, |(first, last)| lasted(last - first)),
+            took: span.map_or_else(String::new, |(first, last)| lasted(last - first, language)),
             tokens: together(self.tokens, more.tokens),
         }
     }

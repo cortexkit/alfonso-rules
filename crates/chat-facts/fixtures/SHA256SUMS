@@ -14,6 +14,9 @@ f3bf8ed43350a02862adbe25e88f16e40b9e474c8f3fb6c702da35b965c64ec7  chat-levels-v1
 9df6d2ffaf2bc49d3742c014e99c9bceb624ab21fbe5133679e052a1bbed20a5  chat-levels-v1/SHA256SUMS
 5afb21d4f5e83a000aa19b734196a3d34ca78e4cf9ed6ee26c8f6bb134cc4262  chat-levels-v1/chat-levels.json
 4d754c97f1fd2e0a3218d30e61251d0e5f8ff6c842abcef4cf727d715eeb6293  chat-levels-v1/tool-kinds.json
+94f98e44fe9c0aa5858177e3c1fb8ae305d4625ed2d8fe38e488d4b503e334b9  chat-list-folder-gone-v2/direct.json
+bdf858ce3ddd405805a36d49ad5781e704eba8d51f87021d2dcc621372481a25  chat-list-folder-gone-v2/queued.json
+937cf72a26f895d57fec31ec7aeaa74715ea7433ff211c51908255c48bfa6d41  chat-list-folder-gone-v2/without-path.json
 71a7e973186b972e0352b35e500200585f01bc6fc9e5e63114322f2e83844d1e  chat-list-holds-v1-pretag/from-the-backup.json
 f9b360396beb543881264afea496b8965a28d9211bf97ab6a53f1215884df165  chat-list-holds-v1-pretag/locked-vault.json
 2e0a367e85b0acccebe1a74fa27deee97bcccd61647fa09dd6d8896543a28902  chat-list-holds-v1-pretag/paused-at-a-limit.json
@@ -52,9 +55,15 @@ b67abad9a22035bef6f270927238120491e0783863baebd04890047ab2c75be7  chat-list-rest
 bf404a2c2abf3aacf13107b54ca08dc960339c8e6e5862dd401fb616460555b5  chat-list-restoring-v1-pretag/send-restoring.request.json
 bd72901c985520078d2ec7df708b6834405137169a47929c83138b8e2209a506  chat-list-restoring-v1-pretag/send-still-used.json
 5a5bdd313fc6d9525ff316669ec24aa59aeca6c59d9b7bec7ffc0485a17c12bc  chat-list-restoring-v1-pretag/send-still-used.request.json
+293ac46dcfcf480429649fcd8dfe089cf46ac0201b5cde0ed48dbe77e7286718  chat-list-spend-check-end-v1/started.json
+237d247ee2d476506ee6d87d496e2780fd9d97b5c38f0160948aacc1094d6a9a  chat-list-spend-check-end-v1/unstarted.json
 1f9538008e0f39f8d633b8e8ff169cc2b916b6353da0c42ba24b60c4e553696e  chat-list-spending-placement-v1/direct.json
 b88fb8adf9db708187bb2b3bb99898399fb098d0e779d8c88a2a9b39918ca011  chat-list-spending-placement-v1/queued.json
 e416f5c89e4bc5a0ae87f46b686f9886c2a22ea3734a7133fd9df86220eee40a  chat-list-spending-placement-v1/resumed.json
+7725740079a167b5a0c0894d13492c3c59c171dfa160a1ee19983e54af0e7a3c  chat-list-spending-unsettled-v1/paused.json
+3b7b04815fca1aa2b6cbe03c9feaca7c027770a0774797ea53265bf9a5b3872c  chat-list-spending-unsettled-v1/queued.json
+ab9cb9b3689b01f6a039e41466b7bd1fda0df2b700ddf15198eb43b14f20f1df  chat-list-spending-unsettled-v1/stored.json
+43d7dde9d335aa4a704d9bd099cf0a273b88d06d216df69a36217d015d19e143  chat-list-spending-unsettled-v1/unsent.json
 7cf4ee2497af0ef542cf3ba1b9c737db9307511ca615cfcac98079918bc158d6  ck-setup-stream-v1/bad-args.jsonl
 a103795cc4f712db64468d15256e0c7621d158641905c1706887223ad37d9dca  ck-setup-stream-v1/bad-command.jsonl
 235ffd4091ec3b4265947ab250183f27e9a1174df1dcd74bd6c4977f986129e5  ck-setup-stream-v1/bootstrap-cannot-write.jsonl

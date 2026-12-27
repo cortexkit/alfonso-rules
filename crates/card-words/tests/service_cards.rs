@@ -168,7 +168,7 @@ fn an_installation_without_words_for_its_rows_stays_english() {
 }
 
 #[test]
-fn each_phrase_and_each_permission_stands_on_a_card() {
+fn each_phrase_and_each_permission_stands_on_a_card_or_a_row() {
     fn walk(value: &Value, codes: &mut BTreeSet<String>, choices: &mut BTreeSet<String>) {
         match value {
             Value::Object(fields) => {
@@ -196,12 +196,21 @@ fn each_phrase_and_each_permission_stands_on_a_card() {
         .unwrap();
     let options = missing["values"][0]["options"].as_array().unwrap();
     let permissions: BTreeSet<_> = options.iter().map(text).collect();
-    assert_eq!((listed.len(), permissions.len()), (77, 63));
+    assert_eq!((listed.len(), permissions.len()), (140, 63));
 
     let (mut codes, mut choices) = (BTreeSet::new(), BTreeSet::new());
     for (_, card) in all() {
         walk(&card["words"], &mut codes, &mut choices);
     }
+    let on_cards = codes.len();
+    for row in json_at("fixtures/permission-rows/plexus.json")["result"]["grants"]
+        .as_array()
+        .unwrap()
+    {
+        walk(&row["words"], &mut codes, &mut choices);
+    }
+    // No phrase of a row is one of a card, too.
+    assert_eq!((on_cards, codes.len()), (77, 140));
     assert_eq!(codes, listed);
     assert_eq!(choices, permissions);
 }

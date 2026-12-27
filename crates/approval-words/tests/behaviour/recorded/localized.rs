@@ -7,8 +7,8 @@ use std::{
     path::{Path, PathBuf},
 };
 
-use approval_words::{App, CardWording, Headline, glance, page};
-use phone_approval::At;
+use approval_words::{App, CardWording, CheckTitle, Headline, check, glance, page};
+use phone_approval::{At, CardText, Check, CheckAbout, CheckId, Place, Who};
 use sentences::Language;
 use serde_json::{Value, json, value::to_raw_value};
 
@@ -311,4 +311,56 @@ fn an_output_that_no_row_repeats_keeps_the_card_english() {
     );
     card["facts"][0]["value"] = json!("Something else");
     assert!(!is_there(&card));
+}
+
+/// The system's window has the words of the page behind it, and only while that page shows the card that was tapped.
+#[test]
+fn the_window_of_the_system_says_the_card_in_the_same_language() {
+    let app = App {
+        language: Language::French,
+        ..APP
+    };
+    let mut card = example();
+    // Any phrase that stands alone will do for the question.
+    for name in ["title", "prompt"] {
+        card[name] = json!("Not now");
+        card["words"][name] = json!({"code": "not_now"});
+    }
+    let replay = Replay::new(&card);
+    let reading = replay.core.reading().unwrap();
+    let what = reading.page().what.clone().unwrap();
+    let question = what.title.clone().or(what.prompt.clone()).unwrap();
+    let option = reading.page().options[0].label.clone();
+    let mut asked = Check {
+        number: CheckId::for_tests(1),
+        question: question.clone(),
+        who: Who::NotNamed,
+        place: Place::On("studio".into()),
+        option: option.clone(),
+        about: CheckAbout::TheCard,
+    };
+    let shown = page(&reading, &app).card.expect("the page is in French");
+    let ours = |text: &CardText| {
+        let At::Card(path) = &text.at else {
+            panic!("a text of the card")
+        };
+        let Some(CardWording::Ours(paragraphs)) = shown.get(path) else {
+            panic!("words of the service")
+        };
+        super::text(&paragraphs[0].lines[0])
+    };
+
+    let said = check(&asked, Some(&reading), &app);
+    let CheckTitle::App(title) = said.title else {
+        panic!("not in English")
+    };
+    assert_eq!(super::text(&title), ours(&question));
+    assert_ne!(super::text(&title), question.text);
+    assert!(super::text(&said.line).contains(&ours(&option)));
+
+    // The card has changed since.
+    asked.question.text.push('?');
+    let said = check(&asked, Some(&reading), &app);
+    assert_eq!(said.title, CheckTitle::Card(asked.question.clone()));
+    assert!(super::text(&said.line).contains(&option.text));
 }

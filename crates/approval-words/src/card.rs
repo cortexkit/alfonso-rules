@@ -3,7 +3,9 @@
 use std::{collections::BTreeMap, sync::Arc};
 
 use card_words::{Reader, Text};
-use phone_approval::{At, CardText, Change, GlanceLine, GlanceReading, PageReading, Silence};
+use phone_approval::{
+    At, CardText, Change, Check, CheckAbout, GlanceLine, GlanceReading, PageReading, Silence,
+};
 use sentences::{Filling, Language, Of, Piece, Sentence};
 
 use crate::{App, OptionWords, parts};
@@ -158,8 +160,37 @@ pub(crate) fn for_glance(
     read(reading.served(), [text], lang, app)
 }
 
+/// What stands on the system's window for this check. Only if the page still shows the card that was tapped: the window is about that one.
+pub(crate) fn for_check(
+    reading: &PageReading<'_>,
+    check: &Check,
+    lang: Language,
+    app: &App<'_>,
+) -> Option<CardSays> {
+    let page = reading.page();
+    let what = page.what.as_deref()?;
+    let mut texts = Vec::new();
+    if let Some(media) = &what.media {
+        texts.push(&media.output);
+    }
+    if check.about == CheckAbout::TheCard && !check.question.text.is_empty() {
+        let mut questions = what.title.iter().chain(&what.prompt);
+        texts.push(questions.find(|text| **text == check.question)?);
+    }
+    if !check.option.text.is_empty() {
+        let mut labels = page.options.iter().map(|option| &option.label);
+        texts.push(labels.find(|label| **label == check.option)?);
+    }
+    read(reading.served(), texts, lang, app)
+}
+
 /// A card label sometimes also fills a place in a sentence of the app. Keep the translated pieces, including their names and values.
 pub(crate) fn translated(card: Option<&CardSays>, text: &CardText) -> Option<Filling> {
+    sentence(card, text).map(Filling::words)
+}
+
+/// A text of the card as one sentence, for a place that has room for no more.
+pub(crate) fn sentence(card: Option<&CardSays>, text: &CardText) -> Option<Sentence> {
     let card = card?;
     let Text::Ours(paragraphs) = card.for_text(text)? else {
         return None;
@@ -173,10 +204,10 @@ pub(crate) fn translated(card: Option<&CardSays>, text: &CardText) -> Option<Fil
             pieces.extend(line.pieces.iter().cloned());
         }
     }
-    Some(Filling::words(Sentence {
+    Some(Sentence {
         language: card.language,
         pieces,
-    }))
+    })
 }
 
 pub(crate) fn quoted(card: Option<&CardSays>, text: &CardText, lang: Language) -> Option<Filling> {

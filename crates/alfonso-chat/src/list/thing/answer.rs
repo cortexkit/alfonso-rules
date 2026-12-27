@@ -21,9 +21,10 @@ impl One<'_> {
         let record = record.and_then(|record| serde_json::from_value(record).ok());
         let said = record.as_ref().and_then(said_on_call);
         let Some(said) = said.map(str::trim).filter(|said| !said.is_empty()) else {
-            return self.line("From your call");
+            return self.line(&text(&list::from_your_call(self.setting.language)));
         };
-        let mut made = self.bubble(said.to_owned(), "Said on a call", false);
+        let label = text(&list::said_on_call(self.setting.language));
+        let mut made = self.bubble(said.to_owned(), &label, false);
         made.ties.wrote = Some(self.message().to_owned());
         made.ties.from_a_call = self.setting.call_cards.then(|| PassedOn {
             message: self.message().to_owned(),
@@ -55,8 +56,8 @@ impl One<'_> {
         let began = self.setting.clock(Some(call.started_at_ms));
         let mut made = Made::from(Item::CallCard(CallCard {
             id: self.key.clone(),
-            title: call.title(),
-            under: call.under(began),
+            title: call.title(self.setting.language),
+            under: call.under(began, self.setting.language),
             call: Arc::new(call),
             passed_on: Vec::new(),
         }));
@@ -91,9 +92,10 @@ impl One<'_> {
         let Some(wake) = came.wake.as_ref().filter(|wake| !wake.items.is_empty()) else {
             let text = came.words.as_deref().unwrap_or_default();
             if text.is_empty() {
-                return self.line(CANT_SHOW);
+                return self.unsupported();
             }
-            let mut made = self.bubble(text.to_owned(), "On an ask", false);
+            let label = chat_words::text(&list::on_ask(self.setting.language));
+            let mut made = self.bubble(text.to_owned(), &label, false);
             made.ties.wrote = Some(self.message().to_owned());
             return made;
         };
@@ -126,15 +128,17 @@ impl One<'_> {
     fn answered(&self, ask: &str, question: &str, answer: &Answer, came: &Came) -> Made {
         let answer = match answer {
             Answer::Option(words) | Answer::Text(words) => words.clone(),
-            Answer::Form { answered, total } => {
-                format!("Answered {answered} of {total} questions")
-            }
+            Answer::Form { answered, total } => text(&list::form_answered(
+                self.setting.language,
+                *answered,
+                *total,
+            )),
         };
         let body = came.words.clone();
         let body = Body::Text(Words::whole(body.unwrap_or_else(|| answer.as_str().into())));
         let time = self.time();
         let woke = (came.woke() && !time.is_empty())
-            .then(|| words::woke_line(&self.setting.speaker, &time));
+            .then(|| words::woke_line(&self.setting.speaker, &time, self.setting.language));
         let mut made = Made::from(Item::Ask(AskCard {
             id: self.key.clone(),
             // How it ended is for the ask to say once it is open. Here is
@@ -148,7 +152,7 @@ impl One<'_> {
                 title: question.to_owned(),
                 time,
                 woke,
-                reason: Some(words::ASK_UNAVAILABLE.into()),
+                reason: Some(words::ask_unavailable(self.setting.language).into()),
                 body,
                 origin: words::LinkOrigin::default(),
             })),

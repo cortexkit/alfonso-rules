@@ -120,8 +120,15 @@ a_worker_wants_to_run (sentence)
 action (label)
     all: Acción
 
+all_settings (value)
+    all: «Bóveda de credenciales»: todos los ajustes
+    module without a name: «newer-than-this»: todos los ajustes
+
 allow_once (button)
     all: Permitir una vez
+
+also_in_worktrees (label)
+    all: También en las copias de trabajo del proyecto
 
 always_allow_changes (button)
     all: Permitir siempre modificar model.json
@@ -147,6 +154,71 @@ always_allow_reading_everything_in (button)
 always_let_programs_run_outside (button)
     all: Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto
 
+always_programs (label)
+    all: Programas permitidos siempre
+
+answer_allowed (value)
+    all: Permitido
+
+answer_always (value)
+    all: Permitido siempre
+
+answer_deleted (value)
+    all: Eliminado
+
+answer_for_a_day (value)
+    all: Permitido durante un día
+
+answer_for_an_hour (value)
+    all: Permitido durante una hora
+
+answer_for_this_run (value)
+    all: Permitido para esta ejecución
+
+answer_for_this_task (value)
+    all: Permitido para esta tarea
+
+answer_for_this_worker (value)
+    all: Permitido hasta que termine este agente auxiliar
+
+answer_in_part (value)
+    all: Permitido en parte
+
+answer_not_allowed (value)
+    all: No permitido
+
+answer_once (value)
+    all: Permitido una vez
+
+automation_version (value)
+    all: Versión 2 en studio
+    computer without a name: Versión 2 en c2
+    version 0: Versión 0 en studio
+    version 1: Versión 1 en studio
+    version 5: Versión 5 en studio
+    version 1000000: Versión 1000000 en studio
+
+back_to_version (label)
+    all: Volver a la versión
+
+can_change (value)
+    all: Puede modificar: Read issues, Close issues
+
+can_change_label (label)
+    all: Puede modificar
+
+can_read (value)
+    all: Puede leer: Read issues, Close issues
+
+can_read_label (label)
+    all: Puede leer
+
+can_send (value)
+    all: Puede enviar: Read issues, Close issues
+
+can_send_label (label)
+    all: Puede enviar
+
 changes_files (value)
     all: Modificar archivos
 
@@ -156,8 +228,17 @@ command (label)
 command_not_read_in_full (sentence)
     all: «Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
 
+computers (label)
+    all: Equipos
+
 covers (label)
     all: Se aplica a
+
+covers_fonso_only (value)
+    all: Se aplica solo a este Fonso, no a sus agentes auxiliares
+
+covers_workers (value)
+    all: Se aplica al Fonso y a todos sus agentes auxiliares
 
 do_not_allow (button)
     all: No permitir
@@ -183,17 +264,262 @@ fonso_note (label)
 fonso_permission (title)
     all: Permiso para un Fonso
 
+for_a_day (value)
+    all: Durante un día
+
+for_an_hour (value)
+    all: Durante una hora
+
+history_change_files (title)
+    all: Modificar 2 archivos
+    count 0: Modificar 0 archivos
+    count 1: Modificar 1 archivo
+    count 5: Modificar 5 archivos
+    count 1000000: Modificar 1000000 de archivos
+
+history_change_files_in (title)
+    all: Modificar 2 archivos dentro de /Users/zoe/garden
+    count 0: Modificar 0 archivos dentro de /Users/zoe/garden
+    count 1: Modificar 1 archivo dentro de /Users/zoe/garden
+    count 5: Modificar 5 archivos dentro de /Users/zoe/garden
+    count 1000000: Modificar 1000000 de archivos dentro de /Users/zoe/garden
+
+history_change_path (title)
+    all: Modificar /Users/zoe/garden/plan.md
+
+history_change_service_settings (title)
+    all: Modificar ajustes del servicio de CortexKit
+
+history_change_settings (title)
+    all: Modificar ajustes de Approvals, Usage Limits
+
+history_change_unnamed_file (title)
+    all: Modificar un archivo
+
+history_deleted (title)
+    all: Historial eliminado
+
+history_give_program_more_access (title)
+    all: Dar al programa «harbour-cli» más acceso a la bóveda
+
+history_install_automation (title)
+    all: Instalar la automatización «Morning report v2»
+
+history_install_package (title)
+    all: Instalar garden-tools v2.1
+
+history_let_program_use_vault (title)
+    all: Dejar que el programa nuevo «harbour-cli» use la bóveda
+
+history_permission (title)
+    named, none, read, fonso, computers 1: Gmail: leer. Para Cedar, en Studio.
+    named, none, read, fonso, computers 1: Gmail: leer. Para Marble, en Studio.
+    named, none, read, fonso, computers 1: mail-1: leer. Para Marble, en Studio.
+    secret, none, sent_only_to, fonso, computers 1: Secreto «orchard»: solo se envía a example.com. Para Cedar, en Studio.
+    secret, none, sent_only_to, fonso, computers 2: Secreto «weather-key»: solo se envía a api.weather.example/v1. Para Cedar, en 2 equipos.
+    named, in, read_change, fonso_and_workers, computers 2: GitHub (example/shop): leer y modificar. Para Juniper y todos sus agentes auxiliares, en 2 equipos.
+    named, in, read_change, fonso, computers 1: Gmail (work): leer y modificar. Para Cedar, en Study.
+    named, to, send, fonso, computers 1: Gmail (para anna@example.com): enviar. Para Cedar, en Studio.
+    named, on, all_three, project, computers 1: Browser (en example.com): leer, modificar y enviar. Para el proyecto «garden», en Studio.
+    named, in, named, automation, computers 1: GitHub (example/shop): Read issues, Close issues. Para la automatización «Morning report», en Studio.
+    named, in, change, package, computers 1: Files (/Users/zoe/garden): modificar. Para el paquete «toolbox», en Studio.
+    named, none, nothing, computer, computers 1: Calendar. Para todo el equipo Studio.
+    secret, none, sign_in_to, fonso, computers 1: Secreto «shop-login»: para iniciar sesión en example.com, shop.example.com. Para Cedar, en Studio.
+    secret, none, sudo_on, fonso, computers 1: Secreto «admin-password»: para sudo en Studio. Para Cedar, en Studio.
+    secret, none, ssh_for, fonso_and_workers, computers 1: Secreto «server-key»: para conexiones SSH a anna@server.example.com:22. Para Cedar y todos sus agentes auxiliares, en Studio.
+    named, none, nothing, fonso, computers 1: Gmail. Para Juniper, en studio.
+    named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. Para Juniper, en studio.
+    named, none, read, fonso, computers 1: Gmail: leer. Para Juniper, en studio.
+    named, none, change, fonso, computers 1: Gmail: modificar. Para Juniper, en studio.
+    named, none, send, fonso, computers 1: Gmail: enviar. Para Juniper, en studio.
+    named, none, read_change, fonso, computers 1: Gmail: leer y modificar. Para Juniper, en studio.
+    named, none, read_send, fonso, computers 1: Gmail: leer y enviar. Para Juniper, en studio.
+    named, none, change_send, fonso, computers 1: Gmail: modificar y enviar. Para Juniper, en studio.
+    named, none, all_three, fonso, computers 1: Gmail: leer, modificar y enviar. Para Juniper, en studio.
+    named, none, sent_only_to, fonso, computers 1: Gmail: solo se envía a api.example.com, files.example.com. Para Juniper, en studio.
+    named, none, sign_in_to, fonso, computers 1: Gmail: para iniciar sesión en example.com, shop.example.com. Para Juniper, en studio.
+    named, none, sudo_on, fonso, computers 1: Gmail: para sudo en studio. Para Juniper, en studio.
+    named, none, ssh_for, fonso, computers 1: Gmail: para conexiones SSH a anna@server.example.com:22. Para Juniper, en studio.
+    secret, none, read, fonso, computers 1: Secreto «weather-key»: leer. Para Juniper, en studio.
+    named, in, read, fonso, computers 1: GitHub (example/shop): leer. Para Juniper, en studio.
+    secret, in, read, fonso, computers 1: Secreto «weather-key» (example/shop): leer. Para Juniper, en studio.
+    named, to, read, fonso, computers 1: Gmail (para anna@example.com): leer. Para Juniper, en studio.
+    secret, to, read, fonso, computers 1: Secreto «weather-key» (para anna@example.com): leer. Para Juniper, en studio.
+    named, on, read, fonso, computers 1: Browser (en example.com): leer. Para Juniper, en studio.
+    secret, on, read, fonso, computers 1: Secreto «weather-key» (en example.com): leer. Para Juniper, en studio.
+    named, in, read_change, fonso, computers 1: GitHub (example/shop): leer y modificar. Para Juniper, en studio.
+    named, in, read_change, fonso, computers 5: GitHub (example/shop): leer y modificar. Para Juniper, en 5 equipos.
+    named, in, read_change, fonso, computers 1000000: GitHub (example/shop): leer y modificar. Para Juniper, en 1000000 de equipos.
+    named, in, read_change, fonso_and_workers, computers 1: GitHub (example/shop): leer y modificar. Para Juniper y todos sus agentes auxiliares, en studio.
+    named, in, read_change, fonso_and_workers, computers 5: GitHub (example/shop): leer y modificar. Para Juniper y todos sus agentes auxiliares, en 5 equipos.
+    named, in, read_change, fonso_and_workers, computers 1000000: GitHub (example/shop): leer y modificar. Para Juniper y todos sus agentes auxiliares, en 1000000 de equipos.
+    named, in, read_change, project, computers 1: GitHub (example/shop): leer y modificar. Para el proyecto «garden», en studio.
+    named, in, read_change, project, computers 5: GitHub (example/shop): leer y modificar. Para el proyecto «garden», en 5 equipos.
+    named, in, read_change, project, computers 1000000: GitHub (example/shop): leer y modificar. Para el proyecto «garden», en 1000000 de equipos.
+    named, in, read_change, package, computers 1: GitHub (example/shop): leer y modificar. Para el paquete «toolbox», en studio.
+    named, in, read_change, package, computers 5: GitHub (example/shop): leer y modificar. Para el paquete «toolbox», en 5 equipos.
+    named, in, read_change, package, computers 1000000: GitHub (example/shop): leer y modificar. Para el paquete «toolbox», en 1000000 de equipos.
+    named, in, read_change, automation, computers 1: GitHub (example/shop): leer y modificar. Para la automatización «Morning report», en studio.
+    named, in, read_change, automation, computers 5: GitHub (example/shop): leer y modificar. Para la automatización «Morning report», en 5 equipos.
+    named, in, read_change, automation, computers 1000000: GitHub (example/shop): leer y modificar. Para la automatización «Morning report», en 1000000 de equipos.
+    named, in, read_change, computer, computers 1: GitHub (example/shop): leer y modificar. Para todo el equipo studio.
+    named, in, read_change, computer, computers 5: GitHub (example/shop): leer y modificar. Para 5 equipos enteros.
+    named, in, read_change, computer, computers 1000000: GitHub (example/shop): leer y modificar. Para 1000000 de equipos enteros.
+    named, none, read, fonso, computers 1, but no computer: Gmail: leer. Para Juniper, en un equipo.
+    named, none, read, computer, computers 1, but no computer: Gmail: leer. Para un equipo entero.
+    secret, none, ssh_for, fonso, computers 1, but no host: Secreto «weather-key»: para conexiones SSH a otro equipo. Para Juniper, en studio.
+    secret, none, sent_only_to, fonso, computers 1, but no places: Secreto «weather-key»: solo se envía a ciertos destinos. Para Juniper, en studio.
+    secret, none, sign_in_to, fonso, computers 1, but no places: Secreto «weather-key»: para iniciar sesión en ciertos sitios web. Para Juniper, en studio.
+    named, in, read, fonso, computers 1, but no resource: GitHub (en un solo lugar): leer. Para Juniper, en studio.
+    named, on, read, fonso, computers 1, but no resource: Browser (en un solo sitio web): leer. Para Juniper, en studio.
+    named, to, send, fonso, computers 1, but no resource: Gmail (para un solo destinatario): enviar. Para Juniper, en studio.
+    secret, none, sudo_on, fonso, computers 1, but no sudo_computer: Secreto «weather-key»: para sudo en un equipo. Para Juniper, en studio.
+    named, none, read, automation, computers 1, but no who: Gmail: leer. Para una automatización, en studio.
+    named, none, read, fonso, computers 1, but no who: Gmail: leer. Para un Fonso, en studio.
+    named, none, read, fonso_and_workers, computers 1, but no who: Gmail: leer. Para un Fonso y todos sus agentes auxiliares, en studio.
+    named, none, read, package, computers 1, but no who: Gmail: leer. Para un paquete, en studio.
+    named, none, read, project, computers 1, but no who: Gmail: leer. Para un proyecto, en studio.
+
+history_permissions (title)
+    count 2, fonsos 2, computers 1: 2 permisos para 2 Fonsos, en Studio
+    count 2, fonsos 2, computers 2: 2 permisos para 2 Fonsos, en 2 equipos
+    count 5, computers 1: 5 permisos, en Studio
+    count 3, automations 1, computers 1: 3 permisos para 1 automatización, en Studio
+    count 4, fonsos 1, automations 2, computers 2: 4 permisos para 1 Fonso y 2 automatizaciones, en 2 equipos
+    count 1, computers 1: 1 permiso, en studio
+    count 5, computers 5: 5 permisos, en 5 equipos
+    count 1000000, computers 1000000: 1000000 de permisos, en 1000000 de equipos
+    count 1, fonsos 1, computers 1: 1 permiso para 1 Fonso, en studio
+    count 5, fonsos 5, computers 5: 5 permisos para 5 Fonsos, en 5 equipos
+    count 1000000, fonsos 1000000, computers 1000000: 1000000 de permisos para 1000000 de Fonsos, en 1000000 de equipos
+    count 1, automations 1, computers 1: 1 permiso para 1 automatización, en studio
+    count 5, automations 5, computers 5: 5 permisos para 5 automatizaciones, en 5 equipos
+    count 1000000, automations 1000000, computers 1000000: 1000000 de permisos para 1000000 de automatizaciones, en 1000000 de equipos
+    count 1, fonsos 1, automations 1, computers 1: 1 permiso para 1 Fonso y 1 automatización, en studio
+    count 5, fonsos 5, automations 5, computers 5: 5 permisos para 5 Fonsos y 5 automatizaciones, en 5 equipos
+    count 1000000, fonsos 1000000, automations 1000000, computers 1000000: 1000000 de permisos para 1000000 de Fonsos y 1000000 de automatizaciones, en 1000000 de equipos
+    count 5, computers 1, but no computer: 5 permisos, en un equipo
+
+history_read_files (title)
+    all: Leer 2 archivos
+    count 0: Leer 0 archivos
+    count 1: Leer 1 archivo
+    count 5: Leer 5 archivos
+    count 1000000: Leer 1000000 de archivos
+
+history_read_files_in (title)
+    all: Leer 2 archivos dentro de /Users/zoe/garden
+    count 0: Leer 0 archivos dentro de /Users/zoe/garden
+    count 1: Leer 1 archivo dentro de /Users/zoe/garden
+    count 5: Leer 5 archivos dentro de /Users/zoe/garden
+    count 1000000: Leer 1000000 de archivos dentro de /Users/zoe/garden
+
+history_read_path (title)
+    all: Leer /Users/zoe/garden/plan.md
+
+history_read_unnamed_file (title)
+    all: Leer un archivo
+
+history_recovery_file (title)
+    all: Crear un archivo de recuperación con llave de acceso para studio
+    computer without a name: Crear un archivo de recuperación con llave de acceso para c2
+
+history_run_command (title)
+    all: Ejecutar: npm test
+
+history_run_command_more (title)
+    all: Ejecutar: npm test…
+
+history_run_outside_sandbox (title)
+    all: Ejecutar un comando fuera del entorno aislado
+
+history_sign_in_with (title)
+    all: Iniciar sesión en api.example.com, files.example.com con «weather-key»
+
+history_use_secret (title)
+    all: Usar «weather-key» para api.example.com, files.example.com
+
+history_use_secret_for_ssh (title)
+    all: Usar «weather-key» para conectarse por SSH a anna@server.example.com
+
+history_use_secret_for_sudo (title)
+    all: Usar «weather-key» para sudo
+
+history_use_secrets (title)
+    all: Usar 2 secretos guardados
+    count 0: Usar 0 secretos guardados
+    count 1: Usar 1 secreto guardado
+    count 5: Usar 5 secretos guardados
+    count 1000000: Usar 1000000 de secretos guardados
+
+holder_computer (label)
+    all: Este equipo
+
+how_long (label)
+    all: Duración
+
 macos_permission (title)
     all: Permiso de macOS
 
+may_read_category (value)
+    all: Leer todos los secretos de «Work logins»
+
+may_read_entry (value)
+    all: Leer «harbour-token»
+
+may_see_category (value)
+    all: Ver qué secretos hay en «Work logins», sin leer su contenido
+
+may_see_entry (value)
+    all: Ver que «harbour-token» existe, sin leer su contenido
+
+module_declares (value)
+    all: «Bóveda de credenciales»: lo que el módulo dice que necesita
+    module without a name: «newer-than-this»: lo que el módulo dice que necesita
+    without module: Lo que el módulo dice que necesita
+
+named_in (value)
+    all: GitHub (example/shop)
+
+named_on (value)
+    all: Browser (en example.com)
+
+named_secret (value)
+    all: Secreto «weather-key»
+
+named_to (value)
+    all: Gmail (para anna@example.com)
+
+new_program (label)
+    all: Programa nuevo
+
+once (value)
+    all: Una vez
+
+program (value)
+    all: «Bóveda de credenciales»: programa /usr/local/bin/harbour
+    module without a name: «newer-than-this»: programa /usr/local/bin/harbour
+
+program_changed (value)
+    all: «Bóveda de credenciales»: su programa ha cambiado
+    module without a name: «newer-than-this»: su programa ha cambiado
+
 program_needs_folder (sentence)
     all: model.json necesita el permiso de macOS para acceder a model.json
+
+project (label)
+    all: Proyecto
 
 reads_files (value)
     all: Leer archivos
 
 reason (label)
     all: Motivo
+
+reviewed_program (value)
+    all: «Bóveda de credenciales»: el programa revisado
+    module without a name: «newer-than-this»: el programa revisado
+    without module: El programa revisado
 
 run_once (button)
     all: Ejecutar una vez
@@ -209,11 +535,53 @@ runs_outside_sandbox_level (sentence)
     level standard: Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
     level strict: Se ejecuta fuera del entorno aislado «Estricto», con acceso completo a tus credenciales y archivos.
 
+safety_level (value)
+    all: Nivel de seguridad
+
+sent_to (value)
+    all: Solo se envía a api.example.com, files.example.com
+
+service_settings (value)
+    all: «Bóveda de credenciales»: el servicio de CortexKit
+    module without a name: «newer-than-this»: el servicio de CortexKit
+    without module: El servicio de CortexKit
+
 session_permission (title)
     all: Permiso para un chat rápido
 
+setting (label)
+    all: Ajuste
+
+setting_name (value)
+    all: «Bóveda de credenciales»: Interval (proyecto «garden»)
+    module without a name: «newer-than-this»: Interval (proyecto «garden»)
+    without project: «Bóveda de credenciales»: Interval
+
+settings_file (label)
+    all: Archivo de ajustes
+
+settings_file_accepted (value)
+    all: Aceptar settings.json en /Users/zoe/garden tal como está
+
+settings_file_changes (value)
+    all: Modificar settings.json en /Users/zoe/garden
+
+settings_file_deletion_accepted (value)
+    all: Aceptar que settings.json se eliminó de /Users/zoe/garden
+
+settings_file_only (value)
+    all: «Bóveda de credenciales»: ha cambiado el archivo de ajustes, pero ningún ajuste
+    module without a name: «newer-than-this»: ha cambiado el archivo de ajustes, pero ningún ajuste
+    without module: Ha cambiado el archivo de ajustes, pero ningún ajuste
+
 shell_command (label)
     all: Comando de shell
+
+sign_in_with_this_login (value)
+    all: Iniciar sesión con este acceso
+
+until_revoked (value)
+    all: Hasta que lo revoques
 
 until_worker_ends_changes (button)
     all: Hasta que termine este agente auxiliar, permitir modificar model.json
@@ -232,6 +600,17 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
+
+used_by_ssh_for (value)
+    all: Lo usa SSH para anna@server.example.com:2
+    port 0: Lo usa SSH para anna@server.example.com:0
+    port 1: Lo usa SSH para anna@server.example.com:1
+    port 5: Lo usa SSH para anna@server.example.com:5
+    port 1000000: Lo usa SSH para anna@server.example.com:1000000
+
+used_by_sudo_on (value)
+    all: Lo usa sudo en studio
+    computer without a name: Lo usa sudo en c2
 
 wants_to_change (sentence)
     all: model.json quiere modificar model.json
@@ -303,6 +682,9 @@ wants_to_run (sentence)
     all: model.json quiere ejecutar: model.json
     without asker: Un Fonso quiere ejecutar: model.json
     who session: Un chat rápido quiere ejecutar: model.json
+
+what_for (label)
+    all: Para qué
 
 worker_permission (title)
     all: Permiso para un agente auxiliar

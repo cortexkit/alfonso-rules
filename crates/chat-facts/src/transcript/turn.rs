@@ -22,13 +22,14 @@ pub fn busy(activity: Option<&Activity>, run: Option<&LastRun>) -> bool {
 /// The run that Stop would end, where `sender` lets this app stop it: one that
 /// goes on, and of the paused ones those that hold a tool's result, wait for
 /// their runner to restart, wait for something that only the person can bring,
-/// a sign-in or room under a spending limit, wait for a spending check, or
+/// a sign-in or room under a spending limit, wait for a spending check or for earlier spending to be added up, or
 /// wait for one of the model's accounts. Without Stop, such a chat would stand until then: another model
 /// that the person picks meanwhile counts only from the next turn.
 pub fn stoppable<'a>(sender: &Sender, run: Option<&'a LastRun>) -> Option<&'a str> {
     let run = run?;
     let paused = run.state == "paused"
         && (run.at_spend_check()
+            || run.at_unsettled_spending()
             || matches!(
                 run.reason.as_deref(),
                 Some(

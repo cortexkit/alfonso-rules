@@ -47,7 +47,7 @@ impl SessionRef {
 /// `{"result": …}` (`mc-app-read-samples-v6`), as other modules do. A bare
 /// body, as Magic Context sent before it moved to llm-runner 0.8, is not
 /// read.
-pub fn result_of(body: &[u8]) -> Result<Vec<u8>, String> {
+pub fn result_of(body: &[u8], language: chat_words::Language) -> Result<Vec<u8>, String> {
     #[derive(serde::Deserialize)]
     struct Wrapped {
         result: Value,
@@ -55,10 +55,10 @@ pub fn result_of(body: &[u8]) -> Result<Vec<u8>, String> {
     serde_json::from_slice::<Wrapped>(body)
         .and_then(|wrapped| serde_json::to_vec(&wrapped.result))
         .map_err(|error| {
-            format!(
-                "a {module} reply this app cannot read: {error}",
-                module = crate::module_names::MAGIC_CONTEXT
-            )
+            chat_words::text(&chat_words::facts::context_unreadable(
+                language,
+                chat_words::name(&error.to_string(), chat_words::Of::Other),
+            ))
         })
 }
 

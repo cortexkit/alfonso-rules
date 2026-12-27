@@ -15,8 +15,11 @@ fn each_code_has_its_words_and_names_its_model_only_when_both_ids_came() {
     assert_eq!(ModelGone::of(Some("account_selection_final"), None), None);
     assert_eq!(ModelGone::of(None, Some(&detail)), None);
     for end in [ModelEnd::NotSignedIn, ModelEnd::Unknown] {
-        let words = format!("{}.", crate::phrases::capitalized(end.why()));
-        assert_eq!(end.sentence(), words);
+        let words = format!(
+            "{}.",
+            crate::phrases::capitalized(&end.why(crate::Language::English))
+        );
+        assert_eq!(end.sentence(crate::Language::English), words);
     }
 }
 
@@ -52,12 +55,18 @@ fn an_end_names_the_provider_or_the_model_and_the_computer_that_is_known() {
         };
         // The names say it all, so it is the same for a quick session.
         for whose in [Whose::Fonso, Whose::Session] {
-            assert_eq!(sign_in.sentence(whose, naming), no_key);
-            assert_eq!(retired.sentence(whose, naming), no_model);
+            assert_eq!(
+                sign_in.sentence(whose, naming, crate::Language::English),
+                no_key
+            );
+            assert_eq!(
+                retired.sentence(whose, naming, crate::Language::English),
+                no_model
+            );
         }
     }
     assert_eq!(
-        sign_in.why(Whose::Fonso, Naming::default()),
+        sign_in.why(Whose::Fonso, Naming::default(), crate::Language::English),
         "no key or sign-in for Anthropic is left"
     );
 }
@@ -78,7 +87,7 @@ fn a_held_name_takes_the_place_of_the_one_made_from_the_id() {
             computer: Some("Studio"),
             models: Some(&names),
         };
-        retired.sentence(Whose::Fonso, naming)
+        retired.sentence(Whose::Fonso, naming, crate::Language::English)
     };
     assert_eq!(retired.id().as_deref(), Some("openai/o9-mini"));
     assert_eq!(
@@ -115,8 +124,14 @@ fn an_end_without_names_reads_as_before() {
             "This session\u{2019}s model isn\u{2019}t available any more.",
         ),
     ] {
-        assert_eq!(gone.sentence(Whose::Fonso, naming), fonso);
-        assert_eq!(gone.sentence(Whose::Session, naming), session);
+        assert_eq!(
+            gone.sentence(Whose::Fonso, naming, crate::Language::English),
+            fonso
+        );
+        assert_eq!(
+            gone.sentence(Whose::Session, naming, crate::Language::English),
+            session
+        );
     }
 }
 
@@ -152,11 +167,19 @@ fn a_run_that_ended_for_its_model_says_which() {
             "No answer: this Fonso\u{2019}s model isn\u{2019}t available any more.",
         ),
     ] {
-        let ending = run(code, detail).ending_named(0, zone, "The other computer", naming);
+        let ending = run(code, detail).ending_named(
+            0,
+            zone,
+            "The other computer",
+            naming,
+            crate::Language::English,
+        );
         assert_eq!(ending.unwrap().words, words);
     }
     // Whoever can't say which computer it is leaves it out.
-    let ending = run("model_unknown", named).ending(0, zone).unwrap();
+    let ending = run("model_unknown", named)
+        .ending(0, zone, crate::Language::English)
+        .unwrap();
     assert_eq!(
         ending.words,
         "No answer: Claude Opus 5.6 isn\u{2019}t available any more."

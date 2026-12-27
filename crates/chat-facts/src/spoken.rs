@@ -6,22 +6,32 @@
 
 /// A verb with what it acts on: "Remove…" of `work laptop` is "Remove work
 /// laptop".
-pub fn on(words: &str, thing: &str) -> String {
-    format!("{} {thing}", bare(words))
+pub fn on(words: &str, thing: &str, language: chat_words::Language) -> String {
+    use chat_words::{Of, facts, name, text};
+    text(&facts::spoken_on(
+        language,
+        name(bare(words), Of::Other),
+        name(thing, Of::Other),
+    ))
 }
 
 /// Words no thing can follow in one sentence, such as "Try again" or "Details":
 /// "Try again: work laptop".
-pub fn about(words: &str, thing: &str) -> String {
-    format!("{}: {thing}", bare(words))
+pub fn about(words: &str, thing: &str, language: chat_words::Language) -> String {
+    use chat_words::{Of, facts, name, text};
+    text(&facts::spoken_about(
+        language,
+        name(bare(words), Of::Other),
+        name(thing, Of::Other),
+    ))
 }
 
 /// [`about`] a longer text, by its first words: "Read the notice: The tests
 /// passed on Linux…". A text that isn't there leaves the words alone.
-pub fn about_text(words: &str, text: &str) -> String {
+pub fn about_text(words: &str, text: &str, language: chat_words::Language) -> String {
     match start(text, FIRST_WORDS) {
         text if text.is_empty() => bare(words).to_owned(),
-        text => about(words, &text),
+        text => about(words, &text, language),
     }
 }
 

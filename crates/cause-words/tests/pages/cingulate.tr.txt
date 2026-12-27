@@ -120,8 +120,15 @@ a_worker_wants_to_run (sentence)
 action (label)
     all: İşlem
 
+all_settings (value)
+    all: Kimlik Bilgileri Kasası: tüm ayarlar
+    module without a name: newer-than-this: tüm ayarlar
+
 allow_once (button)
     all: Bir kez izin ver
+
+also_in_worktrees (label)
+    all: Projenin çalışma kopyalarında da
 
 always_allow_changes (button)
     all: Her zaman değiştirmeye izin ver: model.json
@@ -147,6 +154,71 @@ always_allow_reading_everything_in (button)
 always_let_programs_run_outside (button)
     all: Her zaman bu programların bu projede korumalı alanın dışında çalışmasına izin ver
 
+always_programs (label)
+    all: Her zaman izin verilen programlar
+
+answer_allowed (value)
+    all: İzin verildi
+
+answer_always (value)
+    all: Her zaman için izin verildi
+
+answer_deleted (value)
+    all: Silindi
+
+answer_for_a_day (value)
+    all: Bir günlüğüne izin verildi
+
+answer_for_an_hour (value)
+    all: Bir saatliğine izin verildi
+
+answer_for_this_run (value)
+    all: Bu çalıştırma için izin verildi
+
+answer_for_this_task (value)
+    all: Bu görev için izin verildi
+
+answer_for_this_worker (value)
+    all: Bu yardımcı ajanın işi bitene kadar izin verildi
+
+answer_in_part (value)
+    all: Kısmen izin verildi
+
+answer_not_allowed (value)
+    all: İzin verilmedi
+
+answer_once (value)
+    all: Bir kez izin verildi
+
+automation_version (value)
+    all: Sürüm 2, studio bilgisayarında
+    computer without a name: Sürüm 2, c2 bilgisayarında
+    version 0: Sürüm 0, studio bilgisayarında
+    version 1: Sürüm 1, studio bilgisayarında
+    version 5: Sürüm 5, studio bilgisayarında
+    version 1000000: Sürüm 1000000, studio bilgisayarında
+
+back_to_version (label)
+    all: Geri dönülecek sürüm
+
+can_change (value)
+    all: Değiştirebilir: Read issues, Close issues
+
+can_change_label (label)
+    all: Değiştirebilir
+
+can_read (value)
+    all: Okuyabilir: Read issues, Close issues
+
+can_read_label (label)
+    all: Okuyabilir
+
+can_send (value)
+    all: Gönderebilir: Read issues, Close issues
+
+can_send_label (label)
+    all: Gönderebilir
+
 changes_files (value)
     all: Dosyaları değiştirmek
 
@@ -156,8 +228,17 @@ command (label)
 command_not_read_in_full (sentence)
     all: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
 
+computers (label)
+    all: Bilgisayarlar
+
 covers (label)
     all: Kapsam
+
+covers_fonso_only (value)
+    all: Yalnızca bu Fonso için geçerli, yardımcı ajanları için değil
+
+covers_workers (value)
+    all: Fonso ve tüm yardımcı ajanları için geçerli
 
 do_not_allow (button)
     all: İzin verme
@@ -183,17 +264,252 @@ fonso_note (label)
 fonso_permission (title)
     all: Fonso için izin
 
+for_a_day (value)
+    all: Bir günlüğüne
+
+for_an_hour (value)
+    all: Bir saatliğine
+
+history_change_files (title)
+    all: 2 dosyayı değiştirmek
+    count 0: 0 dosyayı değiştirmek
+    count 1: 1 dosyayı değiştirmek
+    count 5: 5 dosyayı değiştirmek
+    count 1000000: 1000000 dosyayı değiştirmek
+
+history_change_files_in (title)
+    all: /Users/zoe/garden içindeki 2 dosyayı değiştirmek
+    count 0: /Users/zoe/garden içindeki 0 dosyayı değiştirmek
+    count 1: /Users/zoe/garden içindeki 1 dosyayı değiştirmek
+    count 5: /Users/zoe/garden içindeki 5 dosyayı değiştirmek
+    count 1000000: /Users/zoe/garden içindeki 1000000 dosyayı değiştirmek
+
+history_change_path (title)
+    all: Şunu değiştirmek: /Users/zoe/garden/plan.md
+
+history_change_service_settings (title)
+    all: CortexKit hizmetinin ayarlarını değiştirmek
+
+history_change_settings (title)
+    all: Ayarları değiştirmek: Approvals, Usage Limits
+
+history_change_unnamed_file (title)
+    all: Bir dosyayı değiştirmek
+
+history_deleted (title)
+    all: Geçmiş silindi
+
+history_give_program_more_access (title)
+    all: “harbour-cli” programına kasaya daha fazla erişim vermek
+
+history_install_automation (title)
+    all: “Morning report v2” otomasyonunu yüklemek
+
+history_install_package (title)
+    all: garden-tools v2.1 paketini yüklemek
+
+history_let_program_use_vault (title)
+    all: Yeni “harbour-cli” programının kasayı kullanmasını sağlamak
+
+history_permission (title)
+    named, none, read, fonso, computers 1: Gmail: okuma izni. Cedar için, Studio bilgisayarında.
+    named, none, read, fonso, computers 1: Gmail: okuma izni. Marble için, Studio bilgisayarında.
+    named, none, read, fonso, computers 1: mail-1: okuma izni. Marble için, Studio bilgisayarında.
+    secret, none, sent_only_to, fonso, computers 1: Gizli bilgi “orchard”, yalnızca şuraya gönderilir: example.com. Cedar için, Studio bilgisayarında.
+    secret, none, sent_only_to, fonso, computers 2: Gizli bilgi “weather-key”, yalnızca şuraya gönderilir: api.weather.example/v1. Cedar için, 2 bilgisayarda.
+    named, in, read_change, fonso_and_workers, computers 2: GitHub (example/shop): okuma ve değiştirme izni. Juniper ve yardımcı ajanları için, 2 bilgisayarda.
+    named, in, read_change, fonso, computers 1: Gmail (work): okuma ve değiştirme izni. Cedar için, Study bilgisayarında.
+    named, to, send, fonso, computers 1: Gmail (alıcı: anna@example.com): gönderme izni. Cedar için, Studio bilgisayarında.
+    named, on, all_three, project, computers 1: Browser (example.com sitesinde): okuma, değiştirme ve gönderme izni. “garden” projesi için, Studio bilgisayarında.
+    named, in, named, automation, computers 1: GitHub (example/shop): Read issues, Close issues. “Morning report” otomasyonu için, Studio bilgisayarında.
+    named, in, change, package, computers 1: Files (/Users/zoe/garden): değiştirme izni. “toolbox” paketi için, Studio bilgisayarında.
+    named, none, nothing, computer, computers 1: Calendar. Studio bilgisayarının tamamı için.
+    secret, none, sign_in_to, fonso, computers 1: Gizli bilgi “shop-login”, şurada oturum açmak için: example.com, shop.example.com. Cedar için, Studio bilgisayarında.
+    secret, none, sudo_on, fonso, computers 1: Gizli bilgi “admin-password”, Studio bilgisayarındaki sudo için. Cedar için, Studio bilgisayarında.
+    secret, none, ssh_for, fonso_and_workers, computers 1: Gizli bilgi “server-key”, şuraya SSH bağlantısı için: anna@server.example.com:22. Cedar ve yardımcı ajanları için, Studio bilgisayarında.
+    named, none, nothing, fonso, computers 1: Gmail. Juniper için, studio bilgisayarında.
+    named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. Juniper için, studio bilgisayarında.
+    named, none, read, fonso, computers 1: Gmail: okuma izni. Juniper için, studio bilgisayarında.
+    named, none, change, fonso, computers 1: Gmail: değiştirme izni. Juniper için, studio bilgisayarında.
+    named, none, send, fonso, computers 1: Gmail: gönderme izni. Juniper için, studio bilgisayarında.
+    named, none, read_change, fonso, computers 1: Gmail: okuma ve değiştirme izni. Juniper için, studio bilgisayarında.
+    named, none, read_send, fonso, computers 1: Gmail: okuma ve gönderme izni. Juniper için, studio bilgisayarında.
+    named, none, change_send, fonso, computers 1: Gmail: değiştirme ve gönderme izni. Juniper için, studio bilgisayarında.
+    named, none, all_three, fonso, computers 1: Gmail: okuma, değiştirme ve gönderme izni. Juniper için, studio bilgisayarında.
+    named, none, sent_only_to, fonso, computers 1: Gmail, yalnızca şuraya gönderilir: api.example.com, files.example.com. Juniper için, studio bilgisayarında.
+    named, none, sign_in_to, fonso, computers 1: Gmail, şurada oturum açmak için: example.com, shop.example.com. Juniper için, studio bilgisayarında.
+    named, none, sudo_on, fonso, computers 1: Gmail, studio bilgisayarındaki sudo için. Juniper için, studio bilgisayarında.
+    named, none, ssh_for, fonso, computers 1: Gmail, şuraya SSH bağlantısı için: anna@server.example.com:22. Juniper için, studio bilgisayarında.
+    secret, none, read, fonso, computers 1: Gizli bilgi “weather-key”: okuma izni. Juniper için, studio bilgisayarında.
+    named, in, read, fonso, computers 1: GitHub (example/shop): okuma izni. Juniper için, studio bilgisayarında.
+    secret, in, read, fonso, computers 1: Gizli bilgi “weather-key” (example/shop): okuma izni. Juniper için, studio bilgisayarında.
+    named, to, read, fonso, computers 1: Gmail (alıcı: anna@example.com): okuma izni. Juniper için, studio bilgisayarında.
+    secret, to, read, fonso, computers 1: Gizli bilgi “weather-key” (alıcı: anna@example.com): okuma izni. Juniper için, studio bilgisayarında.
+    named, on, read, fonso, computers 1: Browser (example.com sitesinde): okuma izni. Juniper için, studio bilgisayarında.
+    secret, on, read, fonso, computers 1: Gizli bilgi “weather-key” (example.com sitesinde): okuma izni. Juniper için, studio bilgisayarında.
+    named, in, read_change, fonso, computers 1: GitHub (example/shop): okuma ve değiştirme izni. Juniper için, studio bilgisayarında.
+    named, in, read_change, fonso, computers 5: GitHub (example/shop): okuma ve değiştirme izni. Juniper için, 5 bilgisayarda.
+    named, in, read_change, fonso_and_workers, computers 1: GitHub (example/shop): okuma ve değiştirme izni. Juniper ve yardımcı ajanları için, studio bilgisayarında.
+    named, in, read_change, fonso_and_workers, computers 5: GitHub (example/shop): okuma ve değiştirme izni. Juniper ve yardımcı ajanları için, 5 bilgisayarda.
+    named, in, read_change, project, computers 1: GitHub (example/shop): okuma ve değiştirme izni. “garden” projesi için, studio bilgisayarında.
+    named, in, read_change, project, computers 5: GitHub (example/shop): okuma ve değiştirme izni. “garden” projesi için, 5 bilgisayarda.
+    named, in, read_change, package, computers 1: GitHub (example/shop): okuma ve değiştirme izni. “toolbox” paketi için, studio bilgisayarında.
+    named, in, read_change, package, computers 5: GitHub (example/shop): okuma ve değiştirme izni. “toolbox” paketi için, 5 bilgisayarda.
+    named, in, read_change, automation, computers 1: GitHub (example/shop): okuma ve değiştirme izni. “Morning report” otomasyonu için, studio bilgisayarında.
+    named, in, read_change, automation, computers 5: GitHub (example/shop): okuma ve değiştirme izni. “Morning report” otomasyonu için, 5 bilgisayarda.
+    named, in, read_change, computer, computers 1: GitHub (example/shop): okuma ve değiştirme izni. studio bilgisayarının tamamı için.
+    named, in, read_change, computer, computers 5: GitHub (example/shop): okuma ve değiştirme izni. 5 bilgisayarın tamamı için.
+    named, none, read, fonso, computers 1, but no computer: Gmail: okuma izni. Juniper için, bir bilgisayarda.
+    named, none, read, computer, computers 1, but no computer: Gmail: okuma izni. Bir bilgisayarın tamamı için.
+    secret, none, ssh_for, fonso, computers 1, but no host: Gizli bilgi “weather-key”, başka bir bilgisayara SSH bağlantısı için. Juniper için, studio bilgisayarında.
+    secret, none, sent_only_to, fonso, computers 1, but no places: Gizli bilgi “weather-key”, yalnızca belirli yerlere gönderilir. Juniper için, studio bilgisayarında.
+    secret, none, sign_in_to, fonso, computers 1, but no places: Gizli bilgi “weather-key”, belirli sitelerde oturum açmak için. Juniper için, studio bilgisayarında.
+    named, in, read, fonso, computers 1, but no resource: GitHub (tek bir yerde): okuma izni. Juniper için, studio bilgisayarında.
+    named, on, read, fonso, computers 1, but no resource: Browser (tek bir sitede): okuma izni. Juniper için, studio bilgisayarında.
+    named, to, send, fonso, computers 1, but no resource: Gmail (tek bir alıcı): gönderme izni. Juniper için, studio bilgisayarında.
+    secret, none, sudo_on, fonso, computers 1, but no sudo_computer: Gizli bilgi “weather-key”, bir bilgisayardaki sudo için. Juniper için, studio bilgisayarında.
+    named, none, read, automation, computers 1, but no who: Gmail: okuma izni. Bir otomasyon için, studio bilgisayarında.
+    named, none, read, fonso, computers 1, but no who: Gmail: okuma izni. Bir Fonso için, studio bilgisayarında.
+    named, none, read, fonso_and_workers, computers 1, but no who: Gmail: okuma izni. Bir Fonso ve yardımcı ajanları için, studio bilgisayarında.
+    named, none, read, package, computers 1, but no who: Gmail: okuma izni. Bir paket için, studio bilgisayarında.
+    named, none, read, project, computers 1, but no who: Gmail: okuma izni. Bir proje için, studio bilgisayarında.
+
+history_permissions (title)
+    count 2, fonsos 2, computers 1: 2 Fonso için 2 izin, Studio bilgisayarında
+    count 2, fonsos 2, computers 2: 2 Fonso için 2 izin, 2 bilgisayarda
+    count 5, computers 1: 5 izin, Studio bilgisayarında
+    count 3, automations 1, computers 1: 1 otomasyon için 3 izin, Studio bilgisayarında
+    count 4, fonsos 1, automations 2, computers 2: 1 Fonso ve 2 otomasyon için 4 izin, 2 bilgisayarda
+    count 1, computers 1: 1 izin, studio bilgisayarında
+    count 5, computers 5: 5 izin, 5 bilgisayarda
+    count 1, fonsos 1, computers 1: 1 Fonso için 1 izin, studio bilgisayarında
+    count 5, fonsos 5, computers 5: 5 Fonso için 5 izin, 5 bilgisayarda
+    count 1, automations 1, computers 1: 1 otomasyon için 1 izin, studio bilgisayarında
+    count 5, automations 5, computers 5: 5 otomasyon için 5 izin, 5 bilgisayarda
+    count 1, fonsos 1, automations 1, computers 1: 1 Fonso ve 1 otomasyon için 1 izin, studio bilgisayarında
+    count 5, fonsos 5, automations 5, computers 5: 5 Fonso ve 5 otomasyon için 5 izin, 5 bilgisayarda
+    count 5, computers 1, but no computer: 5 izin, bir bilgisayarda
+
+history_read_files (title)
+    all: 2 dosyayı okumak
+    count 0: 0 dosyayı okumak
+    count 1: 1 dosyayı okumak
+    count 5: 5 dosyayı okumak
+    count 1000000: 1000000 dosyayı okumak
+
+history_read_files_in (title)
+    all: /Users/zoe/garden içindeki 2 dosyayı okumak
+    count 0: /Users/zoe/garden içindeki 0 dosyayı okumak
+    count 1: /Users/zoe/garden içindeki 1 dosyayı okumak
+    count 5: /Users/zoe/garden içindeki 5 dosyayı okumak
+    count 1000000: /Users/zoe/garden içindeki 1000000 dosyayı okumak
+
+history_read_path (title)
+    all: Şunu okumak: /Users/zoe/garden/plan.md
+
+history_read_unnamed_file (title)
+    all: Bir dosyayı okumak
+
+history_recovery_file (title)
+    all: studio bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
+    computer without a name: c2 bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
+
+history_run_command (title)
+    all: Şunu çalıştırmak: npm test
+
+history_run_command_more (title)
+    all: Şunu çalıştırmak: npm test…
+
+history_run_outside_sandbox (title)
+    all: Bir komutu korumalı alanın dışında çalıştırmak
+
+history_sign_in_with (title)
+    all: “weather-key” ile şurada oturum açmak: api.example.com, files.example.com
+
+history_use_secret (title)
+    all: “weather-key” gizli bilgisini şunun için kullanmak: api.example.com, files.example.com
+
+history_use_secret_for_ssh (title)
+    all: “weather-key” ile şuraya SSH bağlantısı kurmak: anna@server.example.com
+
+history_use_secret_for_sudo (title)
+    all: “weather-key” parolasını sudo için kullanmak
+
+history_use_secrets (title)
+    all: 2 kayıtlı gizli bilgiyi kullanmak
+    count 0: 0 kayıtlı gizli bilgiyi kullanmak
+    count 1: 1 kayıtlı gizli bilgiyi kullanmak
+    count 5: 5 kayıtlı gizli bilgiyi kullanmak
+    count 1000000: 1000000 kayıtlı gizli bilgiyi kullanmak
+
+holder_computer (label)
+    all: Bu bilgisayar
+
+how_long (label)
+    all: Geçerlilik süresi
+
 macos_permission (title)
     all: macOS izni
 
+may_read_category (value)
+    all: Şu gruptaki tüm gizli bilgileri okumak: “Work logins”
+
+may_read_entry (value)
+    all: Şu gizli bilgiyi okumak: “harbour-token”
+
+may_see_category (value)
+    all: Şu grupta hangi gizli bilgilerin bulunduğunu görmek (içeriklerini okumadan): “Work logins”
+
+may_see_entry (value)
+    all: Şu gizli bilginin var olduğunu, içeriğini okumadan görmek: “harbour-token”
+
+module_declares (value)
+    all: Kimlik Bilgileri Kasası: modülün bildirdiği ihtiyaçlar
+    module without a name: newer-than-this: modülün bildirdiği ihtiyaçlar
+    without module: Modülün bildirdiği ihtiyaçlar
+
+named_in (value)
+    all: GitHub (example/shop)
+
+named_on (value)
+    all: Browser (example.com sitesinde)
+
+named_secret (value)
+    all: Gizli bilgi “weather-key”
+
+named_to (value)
+    all: Gmail (alıcı: anna@example.com)
+
+new_program (label)
+    all: Yeni program
+
+once (value)
+    all: Bir kez
+
+program (value)
+    all: Kimlik Bilgileri Kasası: program /usr/local/bin/harbour
+    module without a name: newer-than-this: program /usr/local/bin/harbour
+
+program_changed (value)
+    all: Kimlik Bilgileri Kasası: programı değişti
+    module without a name: newer-than-this: programı değişti
+
 program_needs_folder (sentence)
     all: model.json programının şu klasöre erişebilmesi için macOS izni gerekiyor: model.json
+
+project (label)
+    all: Proje
 
 reads_files (value)
     all: Dosyaları okumak
 
 reason (label)
     all: Neden
+
+reviewed_program (value)
+    all: Kimlik Bilgileri Kasası: incelenen program
+    module without a name: newer-than-this: incelenen program
+    without module: İncelenen program
 
 run_once (button)
     all: Bir kez çalıştır
@@ -209,11 +525,53 @@ runs_outside_sandbox_level (sentence)
     level standard: “Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
     level strict: “Katı” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
 
+safety_level (value)
+    all: Güvenlik düzeyi
+
+sent_to (value)
+    all: Yalnızca şuraya gönderilir: api.example.com, files.example.com
+
+service_settings (value)
+    all: Kimlik Bilgileri Kasası: CortexKit hizmeti
+    module without a name: newer-than-this: CortexKit hizmeti
+    without module: CortexKit hizmeti
+
 session_permission (title)
     all: Hızlı sohbet için izin
 
+setting (label)
+    all: Ayar
+
+setting_name (value)
+    all: Kimlik Bilgileri Kasası: Interval (“garden” projesi)
+    module without a name: newer-than-this: Interval (“garden” projesi)
+    without project: Kimlik Bilgileri Kasası: Interval
+
+settings_file (label)
+    all: Ayar dosyası
+
+settings_file_accepted (value)
+    all: /Users/zoe/garden içindeki settings.json dosyasını olduğu gibi kabul etmek
+
+settings_file_changes (value)
+    all: /Users/zoe/garden içindeki settings.json dosyasını değiştirmek
+
+settings_file_deletion_accepted (value)
+    all: /Users/zoe/garden içindeki settings.json dosyasının silinmiş olduğunu kabul etmek
+
+settings_file_only (value)
+    all: Kimlik Bilgileri Kasası: ayar dosyası değişti, ama hiçbir ayar değişmedi
+    module without a name: newer-than-this: ayar dosyası değişti, ama hiçbir ayar değişmedi
+    without module: Ayar dosyası değişti, ama hiçbir ayar değişmedi
+
 shell_command (label)
     all: Kabuk komutu
+
+sign_in_with_this_login (value)
+    all: Bu giriş bilgisiyle oturum açmak
+
+until_revoked (value)
+    all: Siz geri alana kadar
 
 until_worker_ends_changes (button)
     all: Bu yardımcı ajanın işi bitene kadar değiştirmeye izin ver: model.json
@@ -232,6 +590,17 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: model.json içindeki her şey
+
+used_by_ssh_for (value)
+    all: SSH şunun için kullanır: anna@server.example.com:2
+    port 0: SSH şunun için kullanır: anna@server.example.com:0
+    port 1: SSH şunun için kullanır: anna@server.example.com:1
+    port 5: SSH şunun için kullanır: anna@server.example.com:5
+    port 1000000: SSH şunun için kullanır: anna@server.example.com:1000000
+
+used_by_sudo_on (value)
+    all: studio bilgisayarındaki sudo programı kullanır
+    computer without a name: c2 bilgisayarındaki sudo programı kullanır
 
 wants_to_change (sentence)
     all: model.json şunu değiştirmek istiyor: model.json
@@ -303,6 +672,9 @@ wants_to_run (sentence)
     all: model.json şunu çalıştırmak istiyor: model.json
     without asker: Bir Fonso şunu çalıştırmak istiyor: model.json
     who session: Bir hızlı sohbet şunu çalıştırmak istiyor: model.json
+
+what_for (label)
+    all: Ne için
 
 worker_permission (title)
     all: Yardımcı ajan için izin

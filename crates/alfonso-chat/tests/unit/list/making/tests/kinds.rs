@@ -7,9 +7,9 @@
 use super::recorded::Dice;
 use super::*;
 use crate::ask_calls::{Closing, Ended, Recipient};
-use crate::list::thing::CANT_SHOW;
+const CANT_SHOW: &str = "This version of Alfonso can’t show this.";
 use crate::opens::Opens;
-use crate::rows::items::{Delivery, Mark, SendingKind, Trailing};
+use crate::rows::items::{Delivery, Mark, Sending, SendingKind, Trailing};
 
 /// The one thing that an entry becomes.
 fn alone(entry: Entry) -> Item {
@@ -192,7 +192,7 @@ fn no_content_a_service_can_send_ends_the_app() {
         let mut entry = entry("a", kind, 1, content);
         entry.state = states[dice.below(states.len())];
         entry.at_ms = [None, Some(i64::MIN), Some(i64::MAX), Some(NOON)][dice.below(4)];
-        let made = thing(&entry, None, &setting(), &App::default());
+        let made = thing::thing(&entry, None, &setting(), &App::default());
         assert!(made.things.len() < 4);
     }
 }
@@ -247,7 +247,10 @@ fn a_message_says_which_modules_changed_it() {
                 let Item::User(message) = alone(entry) else {
                     panic!("{id} is no message");
                 };
-                changed.push((id, crate::words::changed_by(&message.changed_by)));
+                changed.push((
+                    id,
+                    crate::words::changed_by(&message.changed_by, crate::Language::English),
+                ));
             }
         }
         let says = |id: &str, words: Option<&str>| (id.to_owned(), words.map(str::to_owned));
@@ -357,11 +360,62 @@ fn spend_check_in_the_chat_distinguishes_waiting_refused_and_delivered_words() {
         bench.setting.now,
         bench.setting.zone,
         "this computer",
+        crate::Language::English,
     )
     .unwrap();
     assert_eq!(line.tone, LineTone::Stopped);
     assert_eq!(line.text, "Stopped: your spending couldn’t be checked.");
     assert!(line.actions.is_empty());
+}
+
+/// The message `c-1` of a recorded chat, as its row shows how it stands.
+fn how_c1_stands(recorded: &str) -> Sending {
+    let opened: Answer = serde_json::from_str(recorded).unwrap();
+    let mut entries = opened.entries.into_iter();
+    let Item::User(user) = alone(entries.find(|entry| entry.id == "c-1").unwrap()) else {
+        panic!("a message of the person");
+    };
+    user.sending.expect("it isn't in the chat yet")
+}
+
+macro_rules! recorded {
+    ($file:literal) => {
+        include_str!(concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../chat-facts/fixtures/",
+            $file
+        ))
+    };
+}
+
+#[test]
+fn a_message_that_waited_for_earlier_spending_says_so_and_never_names_a_limit() {
+    let waits = how_c1_stands(recorded!("chat-list-spending-unsettled-v1/queued.json"));
+    assert_eq!(waits.kind, SendingKind::Floating);
+    assert_eq!(
+        waits.text,
+        "Waiting: earlier spending is still being added up."
+    );
+    let ended = how_c1_stands(recorded!("chat-list-spending-unsettled-v1/unsent.json"));
+    assert_eq!(ended.kind, SendingKind::Failed);
+    assert_eq!(
+        ended.text,
+        "Your spending couldn’t be checked, so this wasn’t sent."
+    );
+}
+
+#[test]
+fn a_message_whose_folder_is_gone_names_the_folder_if_the_computer_did() {
+    let named = how_c1_stands(recorded!("chat-list-folder-gone-v2/queued.json"));
+    assert_eq!(
+        named.reason.unwrap(),
+        "This chat works in /example/project-moved, and that folder isn’t there any more. Put it back, then send again."
+    );
+    let without = how_c1_stands(recorded!("chat-list-folder-gone-v2/without-path.json"));
+    assert_eq!(
+        without.reason.unwrap(),
+        "This chat’s folder isn’t there any more. Put it back, then send again."
+    );
 }
 
 #[test]
@@ -441,7 +495,9 @@ fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
     assert_eq!(refused.kind, SendingKind::Failed);
     assert_eq!(
         refused.reason.as_deref(),
-        Some(crate::spend_pause::DIFFERENT_COST)
+        Some(
+            "The spending check was for a different key or cost. Send it again to check the current cost."
+        )
     );
     // The Fonso's model can't answer any more: another can be chosen here.
     // Even when the entry gives only the code, the choice is available.
@@ -901,7 +957,7 @@ fn a_message_to_another_fonso_names_whom_it_went_to() {
     answers.heard(About::Name, &["agt_1"]);
     assert_eq!(to(&answers), named("Ben"));
     let conversation = Opens::Sent {
-        to: "Ben".into(),
+        to: Some("Ben".into()),
         message: Some("pm_2".into()),
     };
     assert_eq!(opens(&answers), conversation);
@@ -988,7 +1044,11 @@ fn a_question_to_another_fonso_says_who_has_it() {
     // Nothing is read yet, and the fleet doesn't know the Fonso of the record.
     let first = card(&bench);
     assert_eq!(
-        (first.heading().as_str(), first.stands.as_str(), first.open),
+        (
+            first.heading(crate::Language::English).as_str(),
+            first.stands.as_str(),
+            first.open
+        ),
         ("Asked another Fonso", "", None)
     );
 
@@ -998,7 +1058,7 @@ fn a_question_to_another_fonso_says_who_has_it() {
         .insert("ask_hire".into(), Standing::With(ada()));
     bench.heard(About::Standing, &["ask_hire"]);
     let with = card(&bench);
-    assert_eq!(with.heading(), "Asked Ada");
+    assert_eq!(with.heading(crate::Language::English), "Asked Ada");
     assert_eq!(with.stands, "Waits for Ada");
     assert_eq!(with.open, Some(false), "it doesn't wait for the person");
     assert_eq!(with.opens.unwrap().outcome, crate::ask_calls::WITH_FONSO);
@@ -1009,7 +1069,7 @@ fn a_question_to_another_fonso_says_who_has_it() {
     fleet.insert("agent_bbbbbbbb".into(), "Adele".into());
     bench.heard(About::Name, &["agent_bbbbbbbb"]);
     let renamed = card(&bench);
-    assert_eq!(renamed.heading(), "Asked Adele");
+    assert_eq!(renamed.heading(crate::Language::English), "Asked Adele");
     assert_eq!(renamed.stands, "Waits for Adele");
 
     // The record's end says that what was read of the ask is out of date.
@@ -1033,7 +1093,7 @@ fn a_question_to_another_fonso_says_who_has_it() {
     bench.app.asks.insert("ask_hire".into(), by_ada);
     bench.heard(About::Standing, &["ask_hire"]);
     let by_ada = card(&bench);
-    assert_eq!(by_ada.heading(), "Asked Adele");
+    assert_eq!(by_ada.heading(crate::Language::English), "Asked Adele");
     assert_eq!(
         by_ada.answers,
         [(None, "Adele answered \u{b7} Continue".into())]
@@ -1046,13 +1106,13 @@ fn a_question_to_another_fonso_says_who_has_it() {
     bench.app.asks.insert("ask_hire".into(), Standing::Open);
     bench.heard(About::Standing, &["ask_hire"]);
     let passed_on = card(&bench);
-    assert_eq!(passed_on.heading(), "Asks you");
+    assert_eq!(passed_on.heading(crate::Language::English), "Asks you");
     assert_eq!(passed_on.stands, "Waiting for your answer");
     assert_eq!(passed_on.open, Some(true));
     bench.app.asks.insert("ask_hire".into(), answered(None));
     bench.heard(About::Standing, &["ask_hire"]);
     let by_person = card(&bench);
-    assert_eq!(by_person.heading(), "Asked you");
+    assert_eq!(by_person.heading(crate::Language::English), "Asked you");
     assert_eq!(by_person.answers, [(None, "Continue".into())]);
 }
 
@@ -1067,7 +1127,10 @@ fn an_older_service_leaves_the_card_as_it_was() {
         item => panic!("{item:?}"),
     };
     assert_eq!(
-        (card(&bench).heading(), card(&bench).stands),
+        (
+            card(&bench).heading(crate::Language::English),
+            card(&bench).stands
+        ),
         ("Asks you".into(), "Asked".into())
     );
     bench
@@ -1077,7 +1140,7 @@ fn an_older_service_leaves_the_card_as_it_was() {
     bench.heard(About::Standing, &["ask_hire"]);
     let pruned = card(&bench);
     assert_eq!(
-        (pruned.heading(), pruned.stands),
+        (pruned.heading(crate::Language::English), pruned.stands),
         ("Asked you".into(), "Closed".into())
     );
     assert_eq!((pruned.opens, pruned.recipient), (None, None));

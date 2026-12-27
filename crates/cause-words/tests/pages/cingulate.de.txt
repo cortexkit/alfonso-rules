@@ -120,8 +120,15 @@ a_worker_wants_to_run (sentence)
 action (label)
     all: Aktion
 
+all_settings (value)
+    all: „Zugangsdaten-Tresor“: alle Einstellungen
+    module without a name: „newer-than-this“: alle Einstellungen
+
 allow_once (button)
     all: Einmal erlauben
+
+also_in_worktrees (label)
+    all: Auch in den Arbeitskopien des Projekts
 
 always_allow_changes (button)
     all: Immer erlauben: Ändern von model.json
@@ -147,6 +154,71 @@ always_allow_reading_everything_in (button)
 always_let_programs_run_outside (button)
     all: Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt
 
+always_programs (label)
+    all: Immer erlaubte Programme
+
+answer_allowed (value)
+    all: Erlaubt
+
+answer_always (value)
+    all: Immer erlaubt
+
+answer_deleted (value)
+    all: Gelöscht
+
+answer_for_a_day (value)
+    all: Für einen Tag erlaubt
+
+answer_for_an_hour (value)
+    all: Für eine Stunde erlaubt
+
+answer_for_this_run (value)
+    all: Für diesen Durchlauf erlaubt
+
+answer_for_this_task (value)
+    all: Für diese Aufgabe erlaubt
+
+answer_for_this_worker (value)
+    all: Erlaubt, bis dieser Hilfsagent fertig ist
+
+answer_in_part (value)
+    all: Teilweise erlaubt
+
+answer_not_allowed (value)
+    all: Nicht erlaubt
+
+answer_once (value)
+    all: Einmal erlaubt
+
+automation_version (value)
+    all: Version 2 auf studio
+    computer without a name: Version 2 auf c2
+    version 0: Version 0 auf studio
+    version 1: Version 1 auf studio
+    version 5: Version 5 auf studio
+    version 1000000: Version 1000000 auf studio
+
+back_to_version (label)
+    all: Zurück auf Version
+
+can_change (value)
+    all: Kann ändern: Read issues, Close issues
+
+can_change_label (label)
+    all: Kann ändern
+
+can_read (value)
+    all: Kann lesen: Read issues, Close issues
+
+can_read_label (label)
+    all: Kann lesen
+
+can_send (value)
+    all: Kann senden: Read issues, Close issues
+
+can_send_label (label)
+    all: Kann senden
+
 changes_files (value)
     all: Dateien ändern
 
@@ -156,8 +228,17 @@ command (label)
 command_not_read_in_full (sentence)
     all: „Grundwerkzeuge für Agenten“ konnte nicht jeden Teil dieses Befehls lesen. Der Befehl verwendet deshalb vielleicht Dateien, die hier nicht gezeigt werden.
 
+computers (label)
+    all: Computer
+
 covers (label)
     all: Gilt für
+
+covers_fonso_only (value)
+    all: Gilt nur für diesen Fonso, nicht für seine Hilfsagenten
+
+covers_workers (value)
+    all: Gilt für den Fonso und alle seine Hilfsagenten
 
 do_not_allow (button)
     all: Nicht erlauben
@@ -183,17 +264,252 @@ fonso_note (label)
 fonso_permission (title)
     all: Berechtigung für einen Fonso
 
+for_a_day (value)
+    all: Für einen Tag
+
+for_an_hour (value)
+    all: Für eine Stunde
+
+history_change_files (title)
+    all: 2 Dateien ändern
+    count 0: 0 Dateien ändern
+    count 1: 1 Datei ändern
+    count 5: 5 Dateien ändern
+    count 1000000: 1000000 Dateien ändern
+
+history_change_files_in (title)
+    all: 2 Dateien unter /Users/zoe/garden ändern
+    count 0: 0 Dateien unter /Users/zoe/garden ändern
+    count 1: 1 Datei unter /Users/zoe/garden ändern
+    count 5: 5 Dateien unter /Users/zoe/garden ändern
+    count 1000000: 1000000 Dateien unter /Users/zoe/garden ändern
+
+history_change_path (title)
+    all: Ändern: /Users/zoe/garden/plan.md
+
+history_change_service_settings (title)
+    all: Einstellungen des CortexKit-Dienstes ändern
+
+history_change_settings (title)
+    all: Einstellungen von Approvals, Usage Limits ändern
+
+history_change_unnamed_file (title)
+    all: Eine Datei ändern
+
+history_deleted (title)
+    all: Verlauf gelöscht
+
+history_give_program_more_access (title)
+    all: Dem Programm „harbour-cli“ mehr Zugriff auf den Tresor geben
+
+history_install_automation (title)
+    all: Die Automatisierung „Morning report v2“ installieren
+
+history_install_package (title)
+    all: garden-tools v2.1 installieren
+
+history_let_program_use_vault (title)
+    all: Das neue Programm „harbour-cli“ den Tresor verwenden lassen
+
+history_permission (title)
+    named, none, read, fonso, computers 1: Gmail: lesen. Für Cedar, auf Studio.
+    named, none, read, fonso, computers 1: Gmail: lesen. Für Marble, auf Studio.
+    named, none, read, fonso, computers 1: mail-1: lesen. Für Marble, auf Studio.
+    secret, none, sent_only_to, fonso, computers 1: Geheimnis „orchard“: geht nur an example.com. Für Cedar, auf Studio.
+    secret, none, sent_only_to, fonso, computers 2: Geheimnis „weather-key“: geht nur an api.weather.example/v1. Für Cedar, auf 2 Computern.
+    named, in, read_change, fonso_and_workers, computers 2: GitHub (example/shop): lesen und ändern. Für Juniper mit allen eigenen Hilfsagenten, auf 2 Computern.
+    named, in, read_change, fonso, computers 1: Gmail (work): lesen und ändern. Für Cedar, auf Study.
+    named, to, send, fonso, computers 1: Gmail (an anna@example.com): senden. Für Cedar, auf Studio.
+    named, on, all_three, project, computers 1: Browser (auf example.com): lesen, ändern und senden. Für das Projekt „garden“, auf Studio.
+    named, in, named, automation, computers 1: GitHub (example/shop): Read issues, Close issues. Für die Automatisierung „Morning report“, auf Studio.
+    named, in, change, package, computers 1: Files (/Users/zoe/garden): ändern. Für das Paket „toolbox“, auf Studio.
+    named, none, nothing, computer, computers 1: Calendar. Für den ganzen Computer Studio.
+    secret, none, sign_in_to, fonso, computers 1: Geheimnis „shop-login“: zum Anmelden bei example.com, shop.example.com. Für Cedar, auf Studio.
+    secret, none, sudo_on, fonso, computers 1: Geheimnis „admin-password“: für sudo auf Studio. Für Cedar, auf Studio.
+    secret, none, ssh_for, fonso_and_workers, computers 1: Geheimnis „server-key“: für SSH-Verbindungen zu anna@server.example.com:22. Für Cedar mit allen eigenen Hilfsagenten, auf Studio.
+    named, none, nothing, fonso, computers 1: Gmail. Für Juniper, auf studio.
+    named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. Für Juniper, auf studio.
+    named, none, read, fonso, computers 1: Gmail: lesen. Für Juniper, auf studio.
+    named, none, change, fonso, computers 1: Gmail: ändern. Für Juniper, auf studio.
+    named, none, send, fonso, computers 1: Gmail: senden. Für Juniper, auf studio.
+    named, none, read_change, fonso, computers 1: Gmail: lesen und ändern. Für Juniper, auf studio.
+    named, none, read_send, fonso, computers 1: Gmail: lesen und senden. Für Juniper, auf studio.
+    named, none, change_send, fonso, computers 1: Gmail: ändern und senden. Für Juniper, auf studio.
+    named, none, all_three, fonso, computers 1: Gmail: lesen, ändern und senden. Für Juniper, auf studio.
+    named, none, sent_only_to, fonso, computers 1: Gmail: geht nur an api.example.com, files.example.com. Für Juniper, auf studio.
+    named, none, sign_in_to, fonso, computers 1: Gmail: zum Anmelden bei example.com, shop.example.com. Für Juniper, auf studio.
+    named, none, sudo_on, fonso, computers 1: Gmail: für sudo auf studio. Für Juniper, auf studio.
+    named, none, ssh_for, fonso, computers 1: Gmail: für SSH-Verbindungen zu anna@server.example.com:22. Für Juniper, auf studio.
+    secret, none, read, fonso, computers 1: Geheimnis „weather-key“: lesen. Für Juniper, auf studio.
+    named, in, read, fonso, computers 1: GitHub (example/shop): lesen. Für Juniper, auf studio.
+    secret, in, read, fonso, computers 1: Geheimnis „weather-key“ (example/shop): lesen. Für Juniper, auf studio.
+    named, to, read, fonso, computers 1: Gmail (an anna@example.com): lesen. Für Juniper, auf studio.
+    secret, to, read, fonso, computers 1: Geheimnis „weather-key“ (an anna@example.com): lesen. Für Juniper, auf studio.
+    named, on, read, fonso, computers 1: Browser (auf example.com): lesen. Für Juniper, auf studio.
+    secret, on, read, fonso, computers 1: Geheimnis „weather-key“ (auf example.com): lesen. Für Juniper, auf studio.
+    named, in, read_change, fonso, computers 1: GitHub (example/shop): lesen und ändern. Für Juniper, auf studio.
+    named, in, read_change, fonso, computers 5: GitHub (example/shop): lesen und ändern. Für Juniper, auf 5 Computern.
+    named, in, read_change, fonso_and_workers, computers 1: GitHub (example/shop): lesen und ändern. Für Juniper mit allen eigenen Hilfsagenten, auf studio.
+    named, in, read_change, fonso_and_workers, computers 5: GitHub (example/shop): lesen und ändern. Für Juniper mit allen eigenen Hilfsagenten, auf 5 Computern.
+    named, in, read_change, project, computers 1: GitHub (example/shop): lesen und ändern. Für das Projekt „garden“, auf studio.
+    named, in, read_change, project, computers 5: GitHub (example/shop): lesen und ändern. Für das Projekt „garden“, auf 5 Computern.
+    named, in, read_change, package, computers 1: GitHub (example/shop): lesen und ändern. Für das Paket „toolbox“, auf studio.
+    named, in, read_change, package, computers 5: GitHub (example/shop): lesen und ändern. Für das Paket „toolbox“, auf 5 Computern.
+    named, in, read_change, automation, computers 1: GitHub (example/shop): lesen und ändern. Für die Automatisierung „Morning report“, auf studio.
+    named, in, read_change, automation, computers 5: GitHub (example/shop): lesen und ändern. Für die Automatisierung „Morning report“, auf 5 Computern.
+    named, in, read_change, computer, computers 1: GitHub (example/shop): lesen und ändern. Für den ganzen Computer studio.
+    named, in, read_change, computer, computers 5: GitHub (example/shop): lesen und ändern. Für 5 ganze Computer.
+    named, none, read, fonso, computers 1, but no computer: Gmail: lesen. Für Juniper, auf einem Computer.
+    named, none, read, computer, computers 1, but no computer: Gmail: lesen. Für einen ganzen Computer.
+    secret, none, ssh_for, fonso, computers 1, but no host: Geheimnis „weather-key“: für SSH-Verbindungen zu einem anderen Computer. Für Juniper, auf studio.
+    secret, none, sent_only_to, fonso, computers 1, but no places: Geheimnis „weather-key“: geht nur an bestimmte Empfänger. Für Juniper, auf studio.
+    secret, none, sign_in_to, fonso, computers 1, but no places: Geheimnis „weather-key“: zum Anmelden bei bestimmten Websites. Für Juniper, auf studio.
+    named, in, read, fonso, computers 1, but no resource: GitHub (an einem einzigen Ort): lesen. Für Juniper, auf studio.
+    named, on, read, fonso, computers 1, but no resource: Browser (auf einer einzigen Website): lesen. Für Juniper, auf studio.
+    named, to, send, fonso, computers 1, but no resource: Gmail (an einen einzigen Empfänger): senden. Für Juniper, auf studio.
+    secret, none, sudo_on, fonso, computers 1, but no sudo_computer: Geheimnis „weather-key“: für sudo auf einem Computer. Für Juniper, auf studio.
+    named, none, read, automation, computers 1, but no who: Gmail: lesen. Für eine Automatisierung, auf studio.
+    named, none, read, fonso, computers 1, but no who: Gmail: lesen. Für einen Fonso, auf studio.
+    named, none, read, fonso_and_workers, computers 1, but no who: Gmail: lesen. Für einen Fonso mit allen eigenen Hilfsagenten, auf studio.
+    named, none, read, package, computers 1, but no who: Gmail: lesen. Für ein Paket, auf studio.
+    named, none, read, project, computers 1, but no who: Gmail: lesen. Für ein Projekt, auf studio.
+
+history_permissions (title)
+    count 2, fonsos 2, computers 1: 2 Berechtigungen für 2 Fonsos, auf Studio
+    count 2, fonsos 2, computers 2: 2 Berechtigungen für 2 Fonsos, auf 2 Computern
+    count 5, computers 1: 5 Berechtigungen, auf Studio
+    count 3, automations 1, computers 1: 3 Berechtigungen für 1 Automatisierung, auf Studio
+    count 4, fonsos 1, automations 2, computers 2: 4 Berechtigungen für 1 Fonso und 2 Automatisierungen, auf 2 Computern
+    count 1, computers 1: 1 Berechtigung, auf studio
+    count 5, computers 5: 5 Berechtigungen, auf 5 Computern
+    count 1, fonsos 1, computers 1: 1 Berechtigung für 1 Fonso, auf studio
+    count 5, fonsos 5, computers 5: 5 Berechtigungen für 5 Fonsos, auf 5 Computern
+    count 1, automations 1, computers 1: 1 Berechtigung für 1 Automatisierung, auf studio
+    count 5, automations 5, computers 5: 5 Berechtigungen für 5 Automatisierungen, auf 5 Computern
+    count 1, fonsos 1, automations 1, computers 1: 1 Berechtigung für 1 Fonso und 1 Automatisierung, auf studio
+    count 5, fonsos 5, automations 5, computers 5: 5 Berechtigungen für 5 Fonsos und 5 Automatisierungen, auf 5 Computern
+    count 5, computers 1, but no computer: 5 Berechtigungen, auf einem Computer
+
+history_read_files (title)
+    all: 2 Dateien lesen
+    count 0: 0 Dateien lesen
+    count 1: 1 Datei lesen
+    count 5: 5 Dateien lesen
+    count 1000000: 1000000 Dateien lesen
+
+history_read_files_in (title)
+    all: 2 Dateien unter /Users/zoe/garden lesen
+    count 0: 0 Dateien unter /Users/zoe/garden lesen
+    count 1: 1 Datei unter /Users/zoe/garden lesen
+    count 5: 5 Dateien unter /Users/zoe/garden lesen
+    count 1000000: 1000000 Dateien unter /Users/zoe/garden lesen
+
+history_read_path (title)
+    all: Lesen: /Users/zoe/garden/plan.md
+
+history_read_unnamed_file (title)
+    all: Eine Datei lesen
+
+history_recovery_file (title)
+    all: Wiederherstellungsdatei mit Passkey für studio erstellen
+    computer without a name: Wiederherstellungsdatei mit Passkey für c2 erstellen
+
+history_run_command (title)
+    all: Ausführen: npm test
+
+history_run_command_more (title)
+    all: Ausführen: npm test…
+
+history_run_outside_sandbox (title)
+    all: Einen Befehl außerhalb der Sandbox ausführen
+
+history_sign_in_with (title)
+    all: Mit „weather-key“ anmelden bei api.example.com, files.example.com
+
+history_use_secret (title)
+    all: „weather-key“ verwenden für api.example.com, files.example.com
+
+history_use_secret_for_ssh (title)
+    all: „weather-key“ verwenden für SSH zu anna@server.example.com
+
+history_use_secret_for_sudo (title)
+    all: „weather-key“ verwenden für sudo
+
+history_use_secrets (title)
+    all: 2 gespeicherte Geheimnisse verwenden
+    count 0: 0 gespeicherte Geheimnisse verwenden
+    count 1: 1 gespeichertes Geheimnis verwenden
+    count 5: 5 gespeicherte Geheimnisse verwenden
+    count 1000000: 1000000 gespeicherte Geheimnisse verwenden
+
+holder_computer (label)
+    all: Dieser Computer
+
+how_long (label)
+    all: Wie lange
+
 macos_permission (title)
     all: macOS-Berechtigung
 
+may_read_category (value)
+    all: Jedes Geheimnis in „Work logins“ lesen
+
+may_read_entry (value)
+    all: „harbour-token“ lesen
+
+may_see_category (value)
+    all: Sehen, welche Geheimnisse in „Work logins“ sind, ohne sie zu lesen
+
+may_see_entry (value)
+    all: Sehen, dass es „harbour-token“ gibt, ohne es zu lesen
+
+module_declares (value)
+    all: „Zugangsdaten-Tresor“: was dieser Teil nach eigenen Angaben braucht
+    module without a name: „newer-than-this“: was dieser Teil nach eigenen Angaben braucht
+    without module: Was der Teil nach eigenen Angaben braucht
+
+named_in (value)
+    all: GitHub (example/shop)
+
+named_on (value)
+    all: Browser (auf example.com)
+
+named_secret (value)
+    all: Geheimnis „weather-key“
+
+named_to (value)
+    all: Gmail (an anna@example.com)
+
+new_program (label)
+    all: Neues Programm
+
+once (value)
+    all: Einmal
+
+program (value)
+    all: „Zugangsdaten-Tresor“: Programm /usr/local/bin/harbour
+    module without a name: „newer-than-this“: Programm /usr/local/bin/harbour
+
+program_changed (value)
+    all: „Zugangsdaten-Tresor“: Das Programm dieses Teils hat sich geändert
+    module without a name: „newer-than-this“: Das Programm dieses Teils hat sich geändert
+
 program_needs_folder (sentence)
     all: model.json braucht die Berechtigung von macOS für den Zugriff auf model.json
+
+project (label)
+    all: Projekt
 
 reads_files (value)
     all: Dateien lesen
 
 reason (label)
     all: Grund
+
+reviewed_program (value)
+    all: „Zugangsdaten-Tresor“: das geprüfte Programm
+    module without a name: „newer-than-this“: das geprüfte Programm
+    without module: Das geprüfte Programm
 
 run_once (button)
     all: Einmal ausführen
@@ -209,11 +525,53 @@ runs_outside_sandbox_level (sentence)
     level standard: Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
     level strict: Läuft außerhalb der Sandbox „Streng“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
 
+safety_level (value)
+    all: Sicherheitsstufe
+
+sent_to (value)
+    all: Geht nur an api.example.com, files.example.com
+
+service_settings (value)
+    all: „Zugangsdaten-Tresor“: der CortexKit-Dienst
+    module without a name: „newer-than-this“: der CortexKit-Dienst
+    without module: Der CortexKit-Dienst
+
 session_permission (title)
     all: Berechtigung für einen Schnellchat
 
+setting (label)
+    all: Einstellung
+
+setting_name (value)
+    all: „Zugangsdaten-Tresor“: Interval (Projekt „garden“)
+    module without a name: „newer-than-this“: Interval (Projekt „garden“)
+    without project: „Zugangsdaten-Tresor“: Interval
+
+settings_file (label)
+    all: Einstellungsdatei
+
+settings_file_accepted (value)
+    all: settings.json in /Users/zoe/garden so akzeptieren, wie die Datei ist
+
+settings_file_changes (value)
+    all: settings.json in /Users/zoe/garden ändern
+
+settings_file_deletion_accepted (value)
+    all: Akzeptieren, dass settings.json in /Users/zoe/garden gelöscht wurde
+
+settings_file_only (value)
+    all: „Zugangsdaten-Tresor“: Einstellungsdatei geändert, aber keine Einstellung
+    module without a name: „newer-than-this“: Einstellungsdatei geändert, aber keine Einstellung
+    without module: Einstellungsdatei geändert, aber keine Einstellung
+
 shell_command (label)
     all: Shell-Befehl
+
+sign_in_with_this_login (value)
+    all: Mit diesem Login anmelden
+
+until_revoked (value)
+    all: Bis du sie widerrufst
 
 until_worker_ends_changes (button)
     all: Bis dieser Hilfsagent fertig ist, erlauben: Ändern von model.json
@@ -232,6 +590,17 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Bis dieser Hilfsagent fertig ist, erlauben: Lesen von allem in model.json
+
+used_by_ssh_for (value)
+    all: Wird von SSH für anna@server.example.com:2 verwendet
+    port 0: Wird von SSH für anna@server.example.com:0 verwendet
+    port 1: Wird von SSH für anna@server.example.com:1 verwendet
+    port 5: Wird von SSH für anna@server.example.com:5 verwendet
+    port 1000000: Wird von SSH für anna@server.example.com:1000000 verwendet
+
+used_by_sudo_on (value)
+    all: Wird von sudo auf studio verwendet
+    computer without a name: Wird von sudo auf c2 verwendet
 
 wants_to_change (sentence)
     all: model.json möchte ändern: model.json
@@ -303,6 +672,9 @@ wants_to_run (sentence)
     all: model.json möchte ausführen: model.json
     without asker: Ein Fonso möchte ausführen: model.json
     who session: Ein Schnellchat möchte ausführen: model.json
+
+what_for (label)
+    all: Wofür
 
 worker_permission (title)
     all: Berechtigung für einen Hilfsagenten

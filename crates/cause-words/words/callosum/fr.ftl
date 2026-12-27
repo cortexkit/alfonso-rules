@@ -506,3 +506,302 @@ use_permissions_here = Autoriser les Fonsos sur { $target } à utiliser ce que v
 use_them_now = Les utiliser maintenant
 wait_for_others = Attendre les autres
 what_can_happen = Ce qui peut arriver
+
+### Phrases: the questions of "Verify it's you"
+
+accept_new_account_key = Accepter la nouvelle clé de signature de votre compte CortexKit sur cet ordinateur ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
+allow_alfonso_to_answer_approvals = Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « { $target } » ?
+allow_device_actions = { $availability ->
+        [future_unlisted] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+        [future_listed] { $actions ->
+                [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+               *[other] { $has_more ->
+                        [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
+                        [yes] { $more ->
+                                [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et d’autres ?
+                                [one] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autre ?
+                                [many] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } d’autres ?
+                               *[other] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autres ?
+                            }
+                       *[no] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
+                    }
+            }
+       *[available] { $actions ->
+                [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur ?
+               *[other] { $has_more ->
+                        [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
+                        [yes] { $more ->
+                                [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et d’autres ?
+                                [one] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autre ?
+                                [many] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } d’autres ?
+                               *[other] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autres ?
+                            }
+                       *[no] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
+                    }
+            }
+    }
+allow_device_sign_ins_and_keys = { $identity ->
+        [named] { $device ->
+                [missing] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
+               *[other] Autoriser « { $device } » (clé { $key }) à utiliser les sessions et les clés sur cet ordinateur ?
+            }
+       *[key_only] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
+    }
+allow_named_computer_to_add_devices = { $kinds ->
+        [all] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [phones_and_desktops] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici.
+        [phones_and_computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à cet ordinateur ? Les téléphones pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [desktops_and_computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [phones] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones à cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+        [desktops] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau à cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+       *[computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux ordinateurs à cet ordinateur ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    }
+allow_sharing_switch = { $count ->
+        [one] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } action) ?
+        [many] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } d’actions) ?
+       *[other] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } actions) ?
+    }
+allow_unnamed_computer_to_add_devices = { $devices ->
+        [none] { $computers ->
+                [yes] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[no] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ?
+            }
+        [phones] { $computers ->
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+            }
+        [desktops] { $computers ->
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+            }
+       *[phones_and_desktops] { $computers ->
+                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
+            }
+    }
+choose_computer_hub = { $choice ->
+        [set] { $target ->
+                [missing] Faire d’un ordinateur le centre de tous vos ordinateurs ?
+               *[other] Faire de « { $target } » le centre de tous vos ordinateurs ?
+            }
+       *[clear] Arrêter d’utiliser un centre pour vos ordinateurs ?
+    }
+confirm_pairing_with_other_computer = Associer « { $device } » ({ $platform ->
+        [ios] iOS
+        [android] Android
+        [macos] macOS
+        [windows] Windows
+        [linux] Linux
+       *[unknown] système inconnu
+    }, clé { $key }) à « { $target } » ? Confirmez seulement si « { $device } » affiche le code { $digits }. { $class ->
+        [phone] L’appareil aura sur « { $target } » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+       *[app] L’appareil aura sur « { $target } » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    }
+give_device_more_operations = { $count ->
+        [one] Donner à « { $device } » l’accès à { $count } action supplémentaire ?
+        [many] Donner à « { $device } » l’accès à { $count } d’actions supplémentaires ?
+       *[other] Donner à « { $device } » l’accès à { $count } actions supplémentaires ?
+    }
+give_future_devices_more_operations = { $class ->
+        [phone] { $count ->
+                [one] Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } action supplémentaire ?
+                [many] Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } d’actions supplémentaires ?
+               *[other] Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } actions supplémentaires ?
+            }
+       *[app] { $count ->
+                [one] Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } action supplémentaire ?
+                [many] Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } d’actions supplémentaires ?
+               *[other] Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « { $group } », l’accès à { $count } actions supplémentaires ?
+            }
+    }
+give_group_operation = { $grant ->
+        [share_sheet] Donner au groupe « { $group } » 1 action supplémentaire dans le menu Partager ?
+       *[operation] Donner au groupe « { $group } » 1 action supplémentaire ?
+    } { $used_by ->
+        [future] Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
+        [current_and_future] { $devices ->
+                [missing] Ce groupe est utilisé par certains de vos appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+               *[other] { $has_more ->
+                        [missing] Ce groupe est utilisé par : { $devices }, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                        [yes] { $more ->
+                                [missing] Ce groupe est utilisé par : { $devices } et d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                                [one] Ce groupe est utilisé par : { $devices } et { $more } autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                                [many] Ce groupe est utilisé par : { $devices } et { $more } d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                               *[other] Ce groupe est utilisé par : { $devices } et { $more } autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                            }
+                       *[no] Ce groupe est utilisé par : { $devices }, ainsi que par les appareils qu’un autre ordinateur ajoute.
+                    }
+            }
+       *[current] { $devices ->
+                [missing] Ce groupe est utilisé par certains de vos appareils.
+               *[other] { $has_more ->
+                        [missing] Ce groupe est utilisé par : { $devices }.
+                        [yes] { $more ->
+                                [missing] Ce groupe est utilisé par : { $devices } et d’autres appareils.
+                                [one] Ce groupe est utilisé par : { $devices } et { $more } autre appareil.
+                                [many] Ce groupe est utilisé par : { $devices } et { $more } d’autres appareils.
+                               *[other] Ce groupe est utilisé par : { $devices } et { $more } autres appareils.
+                            }
+                       *[no] Ce groupe est utilisé par : { $devices }.
+                    }
+            }
+    }
+introduce_two_computers = Associer « { $left } » et « { $right } » entre eux ? Cet ordinateur se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+join_computer_to_account = Autoriser l’ordinateur « { $device } » ({ $platform }) à rejoindre votre compte et à se connecter à vos autres appareils ?
+join_device_to_account = Autoriser « { $device } » ({ $platform }) à rejoindre votre compte ?
+keep_account_device = { $request ->
+        [sign_in] Laisser la session de « { $device } » ({ $platform }) telle quelle ? Quelqu’un a demandé à la remplacer.
+       *[membership] Garder « { $device } » ({ $platform }) dans votre compte ? Quelqu’un a demandé à retirer cet appareil.
+    }
+keep_replaced_computer = { $identity ->
+        [named] { $target ->
+                [missing] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+               *[other] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par { $target } restent là-bas.
+            }
+       *[unnamed] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+    }
+pair_computer = { $access ->
+        [add_devices] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
+        [add_devices_and_computers] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
+        [add_computers] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [alfonso_and_add_computers] { $answers ->
+                [missing] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+                [yes] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+               *[no] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+            }
+        [alfonso] { $answers ->
+                [missing] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                [yes] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+               *[no] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+            }
+       *[pair_only] Associer cet ordinateur à « { $target } » (clé { $key }) ?
+    } { $introduces ->
+        [some] { $others ->
+                [missing] L’ordinateur « { $target } » sera alors aussi associé à vos autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+                [1] L’ordinateur « { $target } » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+                [many] L’ordinateur « { $target } » sera alors aussi associé à vos { $others } d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+               *[other] L’ordinateur « { $target } » sera alors aussi associé à vos { $others } autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+            }
+       *[none] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+    }
+pair_device_with_computers = { $class ->
+        [phone] { $targets ->
+                [none] Donner au téléphone « { $device } » (clé { $key }) l’accès standard ? Cela ne vaudra sur aucun ordinateur, car aucun n’est disponible en ce moment.
+               *[listed] { $computers ->
+                        [missing] Donner au téléphone « { $device } » (clé { $key }) l’accès standard à vos ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+                       *[other] Donner au téléphone « { $device } » (clé { $key }) l’accès standard à ces ordinateurs : { $computers } ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+                    }
+            }
+       *[app] { $targets ->
+                [none] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard ? Cela ne vaudra sur aucun ordinateur, car aucun n’est disponible en ce moment.
+               *[listed] { $computers ->
+                        [missing] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard à vos ordinateurs ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+                       *[other] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard à ces ordinateurs : { $computers } ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+                    }
+            }
+    }
+pair_introduced_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] Associer cet ordinateur à « { $target } » (clé { $key }) ? L’ordinateur « { $introducer } » se porte garant de « { $target } ». « { $target } » partagera comme un ordinateur que vous associez à la main.
+               *[other] Associer « { $local_computer } » à « { $target } » (clé { $key }) ? L’ordinateur « { $introducer } » se porte garant de « { $target } ». « { $target } » partagera comme un ordinateur que vous associez à la main.
+            }
+       *[this_computer] Associer cet ordinateur à « { $target } » (clé { $key }) ? L’ordinateur « { $introducer } » se porte garant de « { $target } ». « { $target } » partagera comme un ordinateur que vous associez à la main.
+    }
+pair_qr_device = { $proof ->
+        [verified] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } Il a été vérifié que l’application est une version publiée.
+        [waiting] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée.
+        [unlocked] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver.
+        [no_hardware] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver.
+        [other_app] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } Ce n’est pas notre application, donc l’appareil ne peut rien approuver.
+        [withdrawn] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver.
+        [not_proven] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            } Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver.
+       *[none] { $class ->
+                [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
+                [sim] Associer « { $device } » (clé { $key }) en tant que téléphone simulé ?
+               *[phone] Associer « { $device } » (clé { $key }) en tant que téléphone ?
+            }
+    } { $access ->
+        [group] { $group ->
+                [missing] { $approves ->
+                        [yes] L’appareil aura l’accès d’un groupe. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                       *[no] L’appareil aura l’accès d’un groupe.
+                    }
+               *[other] { $approves ->
+                        [yes] L’appareil aura l’accès du groupe « { $group } ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                       *[no] L’appareil aura l’accès du groupe « { $group } ».
+                    }
+            }
+        [none] { $approves ->
+                [yes] Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+               *[no] Aucune action ne sera partagée avec l’appareil.
+            }
+       *[declared] { $approves ->
+                [yes] L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+               *[no] L’appareil aura les actions que ses modules déclarent.
+            }
+    }
+record_phone_release_build = { $verification ->
+        [waiting] Enregistrer une version publiée de l’application pour « { $phone } » (clé { $key }) ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
+       *[verified] Enregistrer une version publiée et vérifiée de l’application pour « { $phone } » (clé { $key }) ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    }
+remove_account_device = Retirer « { $device } » ({ $platform }) de votre compte ?
+restore_device_access = { $shows_count ->
+        [yes] { $count ->
+                [missing] Rendre à « { $device } » tout ce qui a été désactivé ici ?
+                [one] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } action) ?
+                [many] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } d’actions) ?
+               *[other] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } actions) ?
+            }
+       *[no] Rendre à « { $device } » tout ce qui a été désactivé ici ?
+    }
+review_pair_device_with_computers = { $class ->
+        [phone] { $count ->
+                [one] Donner au téléphone « { $device } » (clé { $key }) l’accès standard à { $count } ordinateur ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+                [many] Donner au téléphone « { $device } » (clé { $key }) l’accès standard à { $count } d’ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+               *[other] Donner au téléphone « { $device } » (clé { $key }) l’accès standard à { $count } ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+            }
+       *[app] { $count ->
+                [one] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard à { $count } ordinateur ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+                [many] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard à { $count } d’ordinateurs ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+               *[other] Donner à l’application de bureau « { $device } » (clé { $key }) l’accès standard à { $count } ordinateurs ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+            }
+    }
+set_device_class = { $class ->
+        [phone] Définir « { $device } » comme téléphone ?
+        [sim] Définir « { $device } » comme téléphone simulé ?
+        [app] Définir « { $device } » comme application ?
+       *[computer] Définir « { $device } » comme ordinateur ?
+    }
+set_local_approval_key = { $change ->
+        [replace] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
+       *[register] Autoriser Alfonso à utiliser cette clé pour approuver les demandes de cet ordinateur ?
+    }
+use_shared_permissions_before_sync = Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.

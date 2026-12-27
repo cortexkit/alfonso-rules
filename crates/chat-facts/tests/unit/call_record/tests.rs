@@ -141,7 +141,10 @@ fn a_length_is_in_seconds_then_in_whole_minutes_then_with_hours() {
         (3_600_000, "Call \u{b7} 1 h"),
         (4_325_000, "Call \u{b7} 1 h 12 min"),
     ] {
-        assert_eq!(with("duration_ms", ms.into()).title(), words);
+        assert_eq!(
+            with("duration_ms", ms.into()).title(crate::Language::English),
+            words
+        );
     }
 }
 
@@ -150,12 +153,12 @@ fn a_card_says_when_no_words_were_kept() {
     let call = with("lines", json!([]));
     assert!(!call.has_words());
     assert_eq!(
-        call.under("14:06".into()),
+        call.under("14:06".into(), crate::Language::English),
         "14:06 \u{b7} What was said on this call wasn\u{2019}t kept."
     );
     let call = with("lines", data()["lines"].clone());
     assert_eq!(
-        call.under("14:06".into()),
+        call.under("14:06".into(), crate::Language::English),
         "14:06 \u{b7} Read the whole conversation"
     );
 }
@@ -163,14 +166,16 @@ fn a_card_says_when_no_words_were_kept() {
 #[test]
 fn a_page_says_that_the_start_is_missing() {
     assert_eq!(
-        START_MISSING,
+        start_missing(crate::Language::English),
         "The start of this call isn\u{2019}t here. Only the last part of a long call is kept."
     );
 }
 
 #[test]
 fn a_page_names_the_day_the_time_the_length_and_a_camera_that_was_on() {
-    let heading = |camera: Value, now| with("camera", camera).heading(now, Zone::Utc);
+    let heading = |camera: Value, now| {
+        with("camera", camera).heading(now, Zone::Utc, crate::Language::English)
+    };
     let on = json!(true);
     assert_eq!(
         heading(on.clone(), AT),
@@ -185,5 +190,8 @@ fn a_page_names_the_day_the_time_the_length_and_a_camera_that_was_on() {
     assert_eq!(day(AT + 30 * DAY), "24 Dec 2026, 14:06 \u{b7} 6 min");
     // A time that no calendar has is left out, not made up.
     let call = with("started_at_ms", i64::MAX.into());
-    assert_eq!(call.heading(AT, Zone::Utc), "6 min \u{b7} Camera on");
+    assert_eq!(
+        call.heading(AT, Zone::Utc, crate::Language::English),
+        "6 min \u{b7} Camera on"
+    );
 }

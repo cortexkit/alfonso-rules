@@ -18,7 +18,7 @@ fn a_name_is_made_of_an_id_only_where_there_are_words_in_it() {
 /// person, who knows it as CortexKit.
 #[test]
 fn the_service_that_runs_the_modules_is_cortexkit() {
-    assert_eq!(label("Subconscious"), "CortexKit");
+    assert_eq!(label("Subconscious", crate::Language::English), "CortexKit");
 }
 
 #[test]
@@ -44,15 +44,31 @@ fn fleet_names_match_the_names_recorded_by_setup() {
             .iter()
             .find(|part| part["module_id"] == id)
             .unwrap();
-        assert_eq!(label(id), part["name"].as_str().unwrap(), "{id}");
+        assert_eq!(
+            label(id, crate::Language::English),
+            part["name"].as_str().unwrap(),
+            "{id}"
+        );
     }
 }
 
 #[test]
 fn aliases_share_a_name_and_extensions_keep_their_fallback() {
-    assert_eq!(label("prefrontal-core"), "Agent Coordination");
-    assert_eq!(label("prefrontal"), "Agent Coordination");
-    assert_eq!(label("thalamus-harness"), "Third-Party Harnesses");
-    assert_eq!(plain("other-extension"), None);
-    assert_eq!(label("other-extension"), "other-extension");
+    assert_eq!(
+        label("prefrontal-core", crate::Language::English),
+        "Agent Coordination"
+    );
+    assert_eq!(
+        label("prefrontal", crate::Language::English),
+        "Agent Coordination"
+    );
+    assert_eq!(
+        label("thalamus-harness", crate::Language::English),
+        "Third-Party Harnesses"
+    );
+    assert_eq!(plain("other-extension", crate::Language::English), None);
+    assert_eq!(
+        label("other-extension", crate::Language::English),
+        "other-extension"
+    );
 }

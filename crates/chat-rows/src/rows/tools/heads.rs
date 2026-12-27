@@ -3,6 +3,7 @@
 //! these pages with. A tool that it gives a page later gets its row's words
 //! here, too, with a line in [`TOOLS`].
 
+use chat_words::{Language, Of, name, steps, text};
 use occipital_call_view::{Call, RawValue, Shown, choose};
 
 use super::{Input, Row, first_line, word};
@@ -68,6 +69,7 @@ pub(super) fn row(
     tool: &str,
     input: &Input,
     name_of: &dyn Fn(&str) -> Option<String>,
+    language: Language,
 ) -> Option<Row> {
     let key = view_key(tool);
     let (_, sign) = TOOLS.iter().find(|(named, _)| *named == key)?;
@@ -76,7 +78,8 @@ pub(super) fn row(
         ..RawValue::default()
     };
     // An id says nothing to a person.
-    let named = |id: &str| Some(name_of(id).unwrap_or_else(|| "a Fonso".into()));
+    let named =
+        |id: &str| Some(name_of(id).unwrap_or_else(|| text(&steps::name_missing(language))));
     let nothing = RawValue::default();
     let call = Call {
         runs: true,
@@ -90,23 +93,42 @@ pub(super) fn row(
     // A title can be the Fonso's own words, which go on for several lines in its
     // reply to a note.
     let title = first_line(&head.title).to_owned();
-    // A Fonso can say itself what the call is for.
+    // The dependency doesn't identify its own titles yet. If it returned a
+    // supplied description verbatim, keep the description as given.
     let said = [word(input, "description"), word(input, "title")].contains(&head.title.as_str());
     let code = !said && matches!(key, "aft_callgraph" | "ast_grep_search");
     let mut row = Row::new(*sign, title)
         .subtitle(head.beside.unwrap_or_default())
         .mono(code);
-    row.working = working(key, &row.title, said, input);
+    row.working = working(key, &row.title, said, input, language);
     Some(row)
 }
 
 /// What the call says while it runs, if its title can't stand for it.
-fn working(key: &str, title: &str, said: bool, input: &Input) -> Option<String> {
+fn working(
+    key: &str,
+    title: &str,
+    said: bool,
+    input: &Input,
+    language: Language,
+) -> Option<String> {
     match key {
         _ if said => return Some(title.to_owned()),
-        "aft_callgraph" => return Some(format!("Tracing {title}")),
-        "ast_grep_search" => return Some(format!("Searching {title}")),
-        "review" if word(input, "action") == "reply" => return Some("Answering a note".into()),
+        "aft_callgraph" => {
+            return Some(text(&steps::trace_symbol_now(
+                language,
+                name(title, Of::Other),
+            )));
+        }
+        "ast_grep_search" => {
+            return Some(text(&steps::search_pattern_now(
+                language,
+                name(title, Of::Other),
+            )));
+        }
+        "review" if word(input, "action") == "reply" => {
+            return Some(text(&steps::answer_review_now(language)));
+        }
         _ => {}
     }
     let (first, rest) = title.split_once(' ')?;

@@ -264,7 +264,7 @@ effect_waits_start = { $module ->
     [thalamus] “{ -third-party-harnesses }”没有运行，要等它启动后才会生效。
     [wernicke] “{ -chat-bots }”没有运行，要等它启动后才会生效。
 }
-file_adopts = 接受这个文件中手动做出的更改
+file_adopts = 接受这个文件现在的内容
 file_gone = 接受这个文件已不存在
 file_writes = 更改这个文件
 folders_projects = 项目

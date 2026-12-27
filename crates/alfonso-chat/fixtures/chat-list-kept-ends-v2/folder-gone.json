@@ -10,6 +10,7 @@
         "effectId": "app-e3d98872f75eaea0e89342192b7bdec5515a02cf5c7981e5e7aaf83a8324a95e",
         "endedAtMs": 1797940800000,
         "parts": [],
+        "path": "/home/mara/meadow",
         "reason": "runner_refused",
         "runnerCode": "invalid_params",
         "state": "unsent",

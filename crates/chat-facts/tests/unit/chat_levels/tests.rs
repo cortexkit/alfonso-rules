@@ -64,8 +64,8 @@ fn export_text() -> String {
         .map(|&kind| {
             serde_json::json!({
                 "id": kind_id(kind),
-                "label": kind.label(),
-                "short_form": kind.short_form(),
+                "label": kind.label(crate::Language::English),
+                "short_form": kind.short_form(crate::Language::English),
                 "can_stand_apart": kind.can_stand_apart(),
             })
         })
@@ -88,8 +88,8 @@ fn export_text() -> String {
             }
             serde_json::json!({
                 "id": level_id(level),
-                "name": level.name(),
-                "sentence": level.says("{agent}"),
+                "name": level.name(crate::Language::English),
+                "sentence": level.says("{agent}", crate::Language::English),
                 "defaults": Value::Object(defaults),
                 "stretches": stretches_id(view.stretches),
                 "bubbles": view.bubbles,
@@ -105,7 +105,7 @@ fn export_text() -> String {
         .map(|&choice| {
             serde_json::json!({
                 "id": stretches_id(choice),
-                "label": choice.label(),
+                "label": choice.label(crate::Language::English),
             })
         })
         .collect();
@@ -114,7 +114,7 @@ fn export_text() -> String {
         .map(|&width| {
             serde_json::json!({
                 "id": width_id(width),
-                "label": width.label(),
+                "label": width.label(crate::Language::English),
                 "points": width.points(),
                 "default": width == Width::default(),
             })

@@ -49,6 +49,9 @@ pub struct QueuedSend {
     /// `catalog_withdrawn`: what is wrong with the list of AI models, absent
     /// when it is withdrawn ([`super::ModelList`]).
     pub cause: Option<String>,
+    /// On cause [`FOLDER_GONE`]: the folder that the chat works in, where the runner has named it. Never guessed from other words.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub path: Option<String>,
     /// What else the runner said of the end, by its code: the model that is
     /// gone ([`ModelGone`]). Most ends have none.
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -61,21 +64,15 @@ pub const FOLDER_GONE: &str = "workdir_missing";
 
 /// Why a message wasn't taken when its chat's folder is gone. `path` is that
 /// folder, where the refusal names it.
-pub fn folder_gone(path: Option<&str>) -> String {
-    match path.map(str::trim).filter(|path| !path.is_empty()) {
-        Some(path) => format!(
-            "This chat works in {path}, and that folder isn\u{2019}t there any more. Put it back, \
-             then send again."
-        ),
-        None => "This chat\u{2019}s folder isn\u{2019}t there any more. Put it back, then send \
-                 again."
-            .into(),
-    }
+pub fn folder_gone(path: Option<&str>, language: chat_words::Language) -> String {
+    use chat_words::{Filling, Of, facts, text};
+    let path = path.and_then(|path| Filling::name(path, Of::Address, None));
+    text(&facts::send_folder_gone(language, path))
 }
 
 /// The members of a queued send that the entry of a message in the chat's
 /// list has too, under the same names.
-const ON_AN_ENTRY: [&str; 8] = [
+const ON_AN_ENTRY: [&str; 9] = [
     "held",
     "awaits",
     "reason",
@@ -83,6 +80,7 @@ const ON_AN_ENTRY: [&str; 8] = [
     "runnerCode",
     "retryAfterMs",
     "cause",
+    "path",
     "detail",
 ];
 
@@ -141,27 +139,28 @@ impl QueuedSend {
     /// What a message says that stays until its Fonso, called `whose`, wakes from
     /// a sleep that the person chose. Its hold has an end that moves on for as
     /// long as the sleep lasts, so no time is said.
-    pub fn sleep_words(&self, whose: &str) -> Option<String> {
+    pub fn sleep_words(&self, whose: &str, language: chat_words::Language) -> Option<String> {
+        use chat_words::{Of, facts, name, text};
         let wait = self.awaits.as_ref().filter(|_| self.state == "queued")?;
-        (wait.reason.as_deref() == Some("agent_asleep"))
-            .then(|| format!("This waits until {whose} wakes up."))
+        (wait.reason.as_deref() == Some("agent_asleep")).then(|| {
+            text(&facts::send_waits_for_wake(
+                language,
+                name(whose, Of::Fonso),
+            ))
+        })
     }
 
     /// What the runner waits for before it begins with the message, where that
     /// is something else than the turn before it.
-    pub fn wait_words(&self) -> Option<&'static str> {
+    pub fn wait_words(&self, language: chat_words::Language) -> Option<String> {
+        use chat_words::{facts, text};
         let runners = |wait: &&Awaits| self.runner_queued() && wait.party == "runner";
         let wait = self.awaits.as_ref().filter(runners)?;
-        match wait.reason.as_deref()? {
-            "runner_restart" => {
-                Some("The runner is restarting. Your message will start when it\u{2019}s ready.")
-            }
-            VAULT_UNAVAILABLE => Some(
-                "The Credential Vault on the Fonso\u{2019}s computer can\u{2019}t be reached \
-                 right now. Your message will start when it\u{2019}s back.",
-            ),
-            _ => None,
-        }
+        Some(text(&match wait.reason.as_deref()? {
+            "runner_restart" => facts::send_waits_for_runner(language),
+            VAULT_UNAVAILABLE => facts::send_waits_for_vault(language),
+            _ => return None,
+        }))
     }
 
     /// Whether the send ended without being delivered.

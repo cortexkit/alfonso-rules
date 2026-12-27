@@ -254,3 +254,303 @@ wants_to_run = { $who ->
        *[unnamed] Ein Fonso möchte ausführen: { $command }
     }
 worker_permission = Berechtigung für einen Hilfsagenten
+
+all_settings = „{ $module }“: alle Einstellungen
+also_in_worktrees = Auch in den Arbeitskopien des Projekts
+always_programs = Immer erlaubte Programme
+answer_allowed = Erlaubt
+answer_always = Immer erlaubt
+answer_deleted = Gelöscht
+answer_for_a_day = Für einen Tag erlaubt
+answer_for_an_hour = Für eine Stunde erlaubt
+answer_for_this_run = Für diesen Durchlauf erlaubt
+answer_for_this_task = Für diese Aufgabe erlaubt
+answer_for_this_worker = Erlaubt, bis dieser Hilfsagent fertig ist
+answer_in_part = Teilweise erlaubt
+answer_not_allowed = Nicht erlaubt
+answer_once = Einmal erlaubt
+automation_version = Version { $version } auf { $computer }
+back_to_version = Zurück auf Version
+can_change = Kann ändern: { $what }
+can_change_label = Kann ändern
+can_read = Kann lesen: { $what }
+can_read_label = Kann lesen
+can_send = Kann senden: { $what }
+can_send_label = Kann senden
+computers = Computer
+covers_fonso_only = Gilt nur für diesen Fonso, nicht für seine Hilfsagenten
+covers_workers = Gilt für den Fonso und alle seine Hilfsagenten
+for_a_day = Für einen Tag
+for_an_hour = Für eine Stunde
+history_change_files = { $count ->
+        [one] { $count } Datei ändern
+       *[other] { $count } Dateien ändern
+    }
+history_change_files_in = { $count ->
+        [one] { $count } Datei unter { $folder } ändern
+       *[other] { $count } Dateien unter { $folder } ändern
+    }
+history_change_path = Ändern: { $path }
+history_change_service_settings = Einstellungen des CortexKit-Dienstes ändern
+history_change_settings = Einstellungen von { $modules } ändern
+history_change_unnamed_file = Eine Datei ändern
+history_deleted = Verlauf gelöscht
+history_give_program_more_access = Dem Programm „{ $program }“ mehr Zugriff auf den Tresor geben
+history_install_automation = Die Automatisierung „{ $automation }“ installieren
+history_install_package = { $package } v{ $version } installieren
+history_let_program_use_vault = Das neue Programm „{ $program }“ den Tresor verwenden lassen
+history_permission = { $place ->
+        [none] { $is ->
+                [secret] Geheimnis „{ $subject }“
+               *[named] { $subject }
+            }
+        [to] { $is ->
+                [secret] Geheimnis „{ $subject }“
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (an einen einzigen Empfänger)
+               *[other] (an { $resource })
+            }
+        [on] { $is ->
+                [secret] Geheimnis „{ $subject }“
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (auf einer einzigen Website)
+               *[other] (auf { $resource })
+            }
+       *[in] { $is ->
+                [secret] Geheimnis „{ $subject }“
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (an einem einzigen Ort)
+               *[other] ({ $resource })
+            }
+    }{ $what ->
+        [nothing] .
+        [named] : { $named }.
+        [read] : lesen.
+        [change] : ändern.
+        [send] : senden.
+        [read_change] : lesen und ändern.
+        [read_send] : lesen und senden.
+        [change_send] : ändern und senden.
+        [all_three] : lesen, ändern und senden.
+        [sent_only_to] { $places ->
+                [missing] : geht nur an bestimmte Empfänger.
+               *[other] : geht nur an { $places }.
+            }
+        [sign_in_to] { $places ->
+                [missing] : zum Anmelden bei bestimmten Websites.
+               *[other] : zum Anmelden bei { $places }.
+            }
+        [sudo_on] { $sudo_computer ->
+                [missing] : für sudo auf einem Computer.
+                [unnamed] : für sudo auf einem Computer.
+               *[other] : für sudo auf { $sudo_computer }.
+            }
+       *[ssh_for] { $user ->
+                [missing] : für SSH-Verbindungen zu einem anderen Computer.
+               *[other] { $host ->
+                    [missing] : für SSH-Verbindungen zu einem anderen Computer.
+                   *[other] { $port ->
+                        [missing] : für SSH-Verbindungen zu einem anderen Computer.
+                       *[other] : für SSH-Verbindungen zu { $user }@{ $host }:{ $port }.
+                    }
+                }
+            }
+    } { $holder ->
+        [fonso] { $who ->
+                [missing] Für einen Fonso
+               *[other] Für { $who }
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        [fonso_and_workers] { $who ->
+                [missing] Für einen Fonso mit allen eigenen Hilfsagenten
+               *[other] Für { $who } mit allen eigenen Hilfsagenten
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        [project] { $who ->
+                [missing] Für ein Projekt
+               *[other] Für das Projekt „{ $who }“
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        [package] { $who ->
+                [missing] Für ein Paket
+               *[other] Für das Paket „{ $who }“
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        [automation] { $who ->
+                [missing] Für eine Automatisierung
+               *[other] Für die Automatisierung „{ $who }“
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+       *[computer] { $computers ->
+                [1] { $computer ->
+                        [missing] Für einen ganzen Computer
+                        [unnamed] Für einen ganzen Computer
+                       *[other] Für den ganzen Computer { $computer }
+                    }
+               *[other] Für { $computers } ganze Computer
+            }
+    }.
+history_permissions = { $fonsos ->
+        [missing] { $automations ->
+            [missing] { $count ->
+                [one] { $count } Berechtigung
+               *[other] { $count } Berechtigungen
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+           *[other] { $count ->
+                [one] { $count } Berechtigung
+               *[other] { $count } Berechtigungen
+            } für { $automations ->
+                [one] { $automations } Automatisierung
+               *[other] { $automations } Automatisierungen
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        }
+       *[other] { $automations ->
+            [missing] { $count ->
+                [one] { $count } Berechtigung
+               *[other] { $count } Berechtigungen
+            } für { $fonsos ->
+                [one] { $fonsos } Fonso
+               *[other] { $fonsos } Fonsos
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+           *[other] { $count ->
+                [one] { $count } Berechtigung
+               *[other] { $count } Berechtigungen
+            } für { $fonsos ->
+                [one] { $fonsos } Fonso
+               *[other] { $fonsos } Fonsos
+            } und { $automations ->
+                [one] { $automations } Automatisierung
+               *[other] { $automations } Automatisierungen
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] auf einem Computer
+                        [unnamed] auf einem Computer
+                       *[other] auf { $computer }
+                    }
+               *[other] auf { $computers } Computern
+            }
+        }
+    }
+history_read_files = { $count ->
+        [one] { $count } Datei lesen
+       *[other] { $count } Dateien lesen
+    }
+history_read_files_in = { $count ->
+        [one] { $count } Datei unter { $folder } lesen
+       *[other] { $count } Dateien unter { $folder } lesen
+    }
+history_read_path = Lesen: { $path }
+history_read_unnamed_file = Eine Datei lesen
+history_recovery_file = Wiederherstellungsdatei mit Passkey für { $computer } erstellen
+history_run_command = Ausführen: { $command }
+history_run_command_more = Ausführen: { $command }…
+history_run_outside_sandbox = Einen Befehl außerhalb der Sandbox ausführen
+history_sign_in_with = Mit „{ $secret }“ anmelden bei { $places }
+history_use_secret = „{ $secret }“ verwenden für { $places }
+history_use_secret_for_ssh = „{ $secret }“ verwenden für SSH zu { $user }@{ $host }
+history_use_secret_for_sudo = „{ $secret }“ verwenden für sudo
+history_use_secrets = { $count ->
+        [one] { $count } gespeichertes Geheimnis verwenden
+       *[other] { $count } gespeicherte Geheimnisse verwenden
+    }
+holder_computer = Dieser Computer
+how_long = Wie lange
+may_read_category = Jedes Geheimnis in „{ $category }“ lesen
+may_read_entry = „{ $entry }“ lesen
+may_see_category = Sehen, welche Geheimnisse in „{ $category }“ sind, ohne sie zu lesen
+may_see_entry = Sehen, dass es „{ $entry }“ gibt, ohne es zu lesen
+module_declares = { $module ->
+        [missing] Was der Teil nach eigenen Angaben braucht
+       *[other] „{ $module }“: was dieser Teil nach eigenen Angaben braucht
+    }
+named_in = { $subject } ({ $resource })
+named_on = { $subject } (auf { $resource })
+named_secret = Geheimnis „{ $secret }“
+named_to = { $subject } (an { $resource })
+new_program = Neues Programm
+once = Einmal
+program = „{ $module }“: Programm { $program }
+program_changed = „{ $module }“: Das Programm dieses Teils hat sich geändert
+project = Projekt
+reviewed_program = { $module ->
+        [missing] Das geprüfte Programm
+       *[other] „{ $module }“: das geprüfte Programm
+    }
+safety_level = Sicherheitsstufe
+sent_to = Geht nur an { $places }
+service_settings = { $module ->
+        [missing] Der CortexKit-Dienst
+       *[other] „{ $module }“: der CortexKit-Dienst
+    }
+setting = Einstellung
+setting_name = { $project ->
+        [missing] „{ $module }“: { $setting }
+       *[other] „{ $module }“: { $setting } (Projekt „{ $project }“)
+    }
+settings_file = Einstellungsdatei
+settings_file_accepted = { $file } in { $folder } so akzeptieren, wie die Datei ist
+settings_file_changes = { $file } in { $folder } ändern
+settings_file_deletion_accepted = Akzeptieren, dass { $file } in { $folder } gelöscht wurde
+settings_file_only = { $module ->
+        [missing] Einstellungsdatei geändert, aber keine Einstellung
+       *[other] „{ $module }“: Einstellungsdatei geändert, aber keine Einstellung
+    }
+sign_in_with_this_login = Mit diesem Login anmelden
+until_revoked = Bis du sie widerrufst
+used_by_ssh_for = Wird von SSH für { $user }@{ $host }:{ $port } verwendet
+used_by_sudo_on = Wird von sudo auf { $computer } verwendet
+what_for = Wofür

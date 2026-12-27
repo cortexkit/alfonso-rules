@@ -1,0 +1,2416 @@
+facts/account_limit
+    No answer: the Fonso’s account is at its 5-hour limit.
+    No answer: the Fonso’s account is at its weekly limit.
+    No answer: the Fonso’s account is at its monthly limit.
+    No answer: the Fonso’s account has used up its credits.
+    No answer: the Fonso’s account is at its usage limit.
+
+facts/account_reset_days
+    It resets in 3 days, on ‹reset_day› at ‹clock›.
+    It resets in 1 day, on ‹reset_day› at ‹clock›.
+    It resets in 2 days, on ‹reset_day› at ‹clock›.
+    It resets in 5 days, on ‹reset_day› at ‹clock›.
+
+facts/account_reset_hours
+    It resets in 3 h 3 min, at ‹clock›.
+    It resets in 3 h 1 min, at ‹clock›.
+    It resets in 3 h 2 min, at ‹clock›.
+    It resets in 3 h 5 min, at ‹clock›.
+    It resets in 1 h 3 min, at ‹clock›.
+    It resets in 1 h 1 min, at ‹clock›.
+    It resets in 1 h 2 min, at ‹clock›.
+    It resets in 1 h 5 min, at ‹clock›.
+    It resets in 2 h 3 min, at ‹clock›.
+    It resets in 2 h 1 min, at ‹clock›.
+    It resets in 2 h 2 min, at ‹clock›.
+    It resets in 2 h 5 min, at ‹clock›.
+    It resets in 5 h 3 min, at ‹clock›.
+    It resets in 5 h 1 min, at ‹clock›.
+    It resets in 5 h 2 min, at ‹clock›.
+    It resets in 5 h 5 min, at ‹clock›.
+
+facts/account_reset_minutes
+    It resets in 3 min.
+    It resets in 1 min.
+    It resets in 2 min.
+    It resets in 5 min.
+
+facts/account_reset_past
+    It reset on ‹reset_day› at ‹clock›.
+
+facts/account_reset_soon
+    It resets in under a minute.
+
+facts/account_reset_today
+    It reset at ‹clock›.
+
+facts/ask_cancelled
+    Cancelled
+
+facts/ask_checking
+    Checking…
+
+facts/ask_dismissed
+    Dismissed
+
+facts/ask_form_default
+    No answer · went ahead with the recommended answers
+
+facts/ask_not_filed
+    This ask wasn’t filed.
+
+facts/ask_not_yours
+    ‹asker› asked ‹recipient›, not you. ‹recipient› answers it.
+    ‹asker› asked another Fonso, not you. That Fonso answers it.
+
+facts/ask_open
+    Waiting for your answer
+
+facts/ask_person_answered
+    You answered · ‹option›
+    You answered
+
+facts/ask_pruned
+    Closed
+
+facts/ask_question_default
+    No answer · went ahead with ‹option›
+    No answer · went ahead
+
+facts/ask_recipient_answered
+    ‹recipient› answered · ‹option›
+    It answered · ‹option›
+    ‹recipient› answered
+    It answered
+
+facts/ask_recipient_asked
+    Asked ‹recipient›
+    Asked another Fonso
+
+facts/ask_recipient_waits
+    Waits for ‹recipient›
+    Waits for its answer
+
+facts/chat_archived
+    ‹agent› is archived.
+
+facts/chat_kind
+    What arrives from others
+    Commentary
+    Edits
+    Housekeeping
+    Other tools
+    Reading and searching
+    What comes with a result
+    Messages to other Fonsos
+    Commands
+    Thinking
+    Workers
+
+facts/chat_level
+    Activity
+    Conversation
+    Everything
+    Work
+
+facts/chat_level_activity
+    Messages, and between them one line for each stretch of work. A press opens it.
+
+facts/chat_level_conversation
+    Messages only. While ‹agent› works, one line says what it is doing.
+
+facts/chat_level_everything
+    Every call, housekeeping too, with all thinking, times, token costs and what arrived, in full.
+
+facts/chat_level_work
+    The newest stretch open, call by call, with thinking and the mark of what is to be dropped. Older stretches are one line.
+
+facts/chat_level_work_no_drops
+    The newest stretch open, call by call, with thinking. Older stretches are one line.
+
+facts/chat_looking
+    Looking for this chat…
+
+facts/chat_not_backed_up
+    This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+
+facts/chat_not_kept
+    This chat is no longer kept.
+
+facts/chat_not_readable
+    This chat can’t be shown in the app.
+
+facts/chat_restore_folder
+    This chat comes back once its folder is chosen on this computer. It was ‹path›.
+    This chat comes back once its folder is chosen on this computer.
+
+facts/chat_restore_in_use
+    The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
+
+facts/chat_restore_needs_owner
+    This chat can be read here, but nobody on this computer answers for its account yet.
+
+facts/chat_restore_retrying
+    This chat couldn’t be brought back from the backup yet. CortexKit keeps trying.
+
+facts/chat_restoring
+    This chat is being brought back from the backup.
+
+facts/chat_short_commentary
+    One line
+
+facts/chat_short_messages
+    One line each
+
+facts/chat_short_rides
+    A sign on the call
+
+facts/chat_short_shell
+    Without their output
+
+facts/chat_short_thinking
+    Three lines of each piece
+
+facts/chat_stretches
+    One line each
+    Not shown
+    Newest open, older one line
+    All open
+
+facts/chat_unlocking
+    This chat is still unlocking after a restart. It tries again by itself.
+
+facts/chat_unsupported
+    This chat runs on a server this app can’t read.
+
+facts/chat_width
+    Comfortable
+    Focused
+    Wide
+
+facts/choose_model
+    Choose a model…
+
+facts/computer_other_start
+    The other computer
+
+facts/computer_other_within
+    the other computer
+
+facts/computer_this_start
+    This computer
+
+facts/computer_this_within
+    this computer
+
+facts/context_unreadable
+    a Context and Memory Manager reply this app cannot read: ‹error›
+
+facts/decimal_with_point
+    Write it with a point: ‹number›
+
+facts/explanation_host
+    its host program
+
+facts/explanation_other
+    its ‹source›
+
+facts/explanation_plugin
+    its sign-in plugin
+
+facts/explanation_provider
+    the model’s provider
+
+facts/explanation_runner
+    its runner
+
+facts/file_image
+    Image
+
+facts/file_markdown
+    Markdown file
+
+facts/file_pdf
+    PDF
+
+facts/file_text
+    Text file
+
+facts/file_unknown
+    File
+
+facts/full_call_missing
+    The host did not return the full call.
+
+facts/full_call_unreadable
+    The full call could not be read.
+
+facts/full_message_missing
+    The host did not return this message.
+
+facts/host_note_continued_after_interruption
+    The reply was cut off, so the Fonso was asked to go on.
+
+facts/host_note_continued_after_output_limit
+    The reply reached its length limit, so the Fonso was asked to go on.
+
+facts/host_note_continued_after_restart
+    The Fonso’s host restarted, so the Fonso was asked to go on.
+
+facts/host_note_interrupted
+    You stopped the previous reply.
+
+facts/host_note_tool_interrupted
+    You stopped the reply during a tool call.
+
+facts/message_error_auth
+    The model’s provider needs signing in again.
+
+facts/message_error_length
+    The reply stopped at the model’s output limit.
+
+facts/message_error_refused
+    The model’s provider refused this request (3).
+    The model’s provider refused this request (1).
+    The model’s provider refused this request (2).
+    The model’s provider refused this request (5).
+    The model’s provider refused this request.
+
+facts/message_error_retry
+    The model’s provider couldn’t answer just now (3). Sending again may work.
+    The model’s provider couldn’t answer just now (1). Sending again may work.
+    The model’s provider couldn’t answer just now (2). Sending again may work.
+    The model’s provider couldn’t answer just now (5). Sending again may work.
+
+facts/message_error_unknown
+    The reply failed.
+
+facts/model_fallback_earlier
+    ‹answering› answered after ‹requested› refused an earlier request on cybersecurity grounds.
+    ‹answering› answered after ‹requested› refused an earlier request.
+
+facts/model_fallback_label
+    Answered by ‹answering› instead of ‹requested›
+
+facts/model_fallback_this
+    ‹answering› answered after ‹requested› refused this request on cybersecurity grounds.
+    ‹answering› answered after ‹requested› refused this request.
+
+facts/model_fallback_unspecified
+    Answered by ‹answering› instead of ‹requested›.
+
+facts/model_gone_sign_in_fonso
+    No answer: no key or sign-in is left for this Fonso’s model.
+    no key or sign-in is left for this Fonso’s model
+    No key or sign-in is left for this Fonso’s model.
+
+facts/model_gone_sign_in_provider
+    No answer: no key or sign-in for ‹provider› is left on ‹computer›.
+    no key or sign-in for ‹provider› is left on ‹computer›
+    No key or sign-in for ‹provider› is left on ‹computer›.
+    No answer: no key or sign-in for ‹provider› is left.
+    no key or sign-in for ‹provider› is left
+    No key or sign-in for ‹provider› is left.
+
+facts/model_gone_sign_in_session
+    No answer: no key or sign-in is left for this session’s model.
+    no key or sign-in is left for this session’s model
+    No key or sign-in is left for this session’s model.
+
+facts/model_gone_unknown_fonso
+    No answer: this Fonso’s model isn’t available any more.
+    this Fonso’s model isn’t available any more
+    This Fonso’s model isn’t available any more.
+
+facts/model_gone_unknown_model
+    No answer: ‹model› isn’t available on ‹computer› any more.
+    ‹model› isn’t available on ‹computer› any more
+    ‹model› isn’t available on ‹computer› any more.
+    No answer: ‹model› isn’t available any more.
+    ‹model› isn’t available any more
+    ‹model› isn’t available any more.
+
+facts/model_gone_unknown_session
+    No answer: this session’s model isn’t available any more.
+    this session’s model isn’t available any more
+    This session’s model isn’t available any more.
+
+facts/model_list_changed_before_send
+    The list of AI models changed before this message was sent.
+
+facts/model_list_not_sent
+    ‹computer› couldn’t check the list of AI models.
+
+facts/model_list_run_replaced
+    The reply stopped because the list of AI models changed. Send a message to continue.
+
+facts/model_list_run_stopped
+    The reply stopped: CortexKit no longer trusts its list of AI models.
+
+facts/model_list_run_unchecked
+    The reply stopped: ‹computer› couldn’t check the list of AI models.
+
+facts/model_list_waiting
+    ‹computer› can’t check the list of AI models right now.
+
+facts/model_list_withdrawn
+    CortexKit no longer trusts its list of AI models.
+
+facts/module_name
+    Agent Foundational Toolkit
+    Spending Tracker
+    Automations
+    Model Runner
+    Connected Devices
+    Browser and Computer Use
+    Approvals
+    Credential Vault
+    Voice and Media
+    CortexKit
+    Backup and Restore
+    Fonsos and Projects
+    Model Catalog
+    Usage Limits
+    Context and Memory Manager
+    Chat Views
+    Service Connections
+    Agent Coordination
+    AI Model Routing
+    Local AI Engine
+    Third-Party Harnesses
+
+facts/open_approval
+    Open the approval
+
+facts/open_ask
+    Open the ask
+
+facts/open_command_report
+    Read the command report
+
+facts/open_conversation
+    Open the conversation with ‹peer›
+    Open the conversation
+
+facts/open_notice
+    Read the notice
+
+facts/open_room
+    Open #‹room› at post 3
+    Open #‹room› at post 1
+    Open #‹room› at post 2
+    Open #‹room› at post 5
+    Open the room at post 3
+    Open the room at post 1
+    Open the room at post 2
+    Open the room at post 5
+
+facts/open_worker
+    Open the worker’s window
+
+facts/read_refused_busy
+    ‹service› is busy right now. The app tries again.
+
+facts/read_refused_gone
+    ‹service› doesn’t have ‹item› anymore.
+    ‹service› doesn’t have this chat anymore.
+
+facts/read_refused_other
+    ‹service› couldn’t give ‹item›.
+    ‹service› couldn’t give this chat.
+
+facts/read_refused_permission
+    This computer didn’t let this app read ‹item›.
+    This computer didn’t let this app read this chat.
+
+facts/read_refused_unsupported
+    ‹service› on this computer doesn’t give ‹item› yet.
+    ‹service› on this computer doesn’t give this chat yet.
+
+facts/reply_was_stopped
+    The reply was stopped before it finished.
+
+facts/retry_after
+    Retrying in ‹span›. Attempt 3.
+    Retrying in ‹span›. Attempt 1.
+    Retrying in ‹span›. Attempt 2.
+    Retrying in ‹span›. Attempt 5.
+    Retrying in ‹span›.
+
+facts/retry_now
+    Retrying now…
+
+facts/run_attachment_limit
+    The reply stopped: an attachment is more than this model can take.
+
+facts/run_compaction_failed
+    The Fonso couldn’t make room in its context, so the reply never started.
+
+facts/run_concurrency_full
+    No answer yet: this Fonso’s model account is busy with other replies. It’s checked again at ‹time›.
+    No answer yet: this Fonso’s model account is busy with other replies.
+
+facts/run_context_full
+    The Fonso’s context is full, so the reply ended here.
+
+facts/run_context_overflow
+    The reply didn’t fit in the Fonso’s context.
+
+facts/run_gives_up
+    It gives up at ‹time›.
+
+facts/run_interrupted
+    The reply was interrupted before it finished.
+
+facts/run_no_account
+    No answer: none of the Fonso’s accounts can take this turn.
+
+facts/run_no_account_yet
+    No answer yet: no account could take this turn.
+
+facts/run_no_vault
+    No answer: the Credential Vault on the Fonso’s computer couldn’t be reached.
+
+facts/run_not_checked
+    No answer: a part of CortexKit couldn’t check your message.
+
+facts/run_out_of_credit
+    No answer: the Fonso’s account is out of credit.
+
+facts/run_output_limit
+    The reply stopped: the model hit its output limit three times in a row.
+
+facts/run_plain_failure
+    The reply stopped because of an error.
+
+facts/run_provider_auth
+    The model’s provider needs you to sign in again.
+
+facts/run_provider_refused
+    The model’s provider refused the request.
+
+facts/run_provider_unavailable
+    The model’s provider isn’t available until ‹time›.
+    The model’s provider isn’t available right now.
+
+facts/run_proxy_refused
+    No answer: the proxy of the Fonso’s computer doesn’t let it reach the model’s provider. Whoever runs that network can allow it.
+
+facts/run_proxy_sign_in
+    No answer: the proxy of the Fonso’s computer wants a sign-in. Add it to the proxy settings of that computer.
+
+facts/run_proxy_unreachable
+    No answer: the proxy of the Fonso’s computer doesn’t answer. Check the network of that computer, or its proxy settings.
+
+facts/run_reasoning_deadline
+    The reply stopped: the model reached its time limit.
+
+facts/run_runner_crash
+    The Fonso’s runner restarted during this reply, so it didn’t finish.
+
+facts/run_scope_ended
+    The reply stopped because this chat’s connection to CortexKit ended. Send a message to go on.
+
+facts/run_sending_again
+    Sending again may work.
+
+facts/run_sending_again_after
+    No answer yet. Sending again works from ‹time›.
+
+facts/run_spending_paused
+    Paused: a spending limit was reached.
+
+facts/run_spending_unchecked
+    Stopped: your spending couldn’t be checked.
+
+facts/run_step_limit
+    The Fonso reached its step limit, so the reply ended here.
+
+facts/run_temporary_failure
+    A temporary error stopped the reply.
+
+facts/run_tls_expired
+    No answer: the certificate on the connection to the model’s provider has expired. Check the date and time of the Fonso’s computer.
+
+facts/run_tls_untrusted
+    No answer: the connection to the model’s provider isn’t trusted. A company network or an antivirus program may be inspecting it.
+
+facts/run_tls_wrong_host
+    No answer: something else answered in place of the model’s provider. Check the network of the Fonso’s computer, for example for a sign-in page.
+
+facts/run_tool_loop
+    The reply stopped: the Fonso kept repeating the same action with the same result.
+
+facts/run_wait_answer
+    Waiting for your answer.
+
+facts/run_wait_approval
+    Waiting for your approval.
+
+facts/run_wait_context_room
+    Waiting for room in its context.
+
+facts/run_wait_person
+    Waiting for you.
+
+facts/run_wait_summary
+    Waiting while its context is summarized.
+
+facts/run_wait_unknown
+    Waiting.
+
+facts/run_wait_until
+    Waiting until ‹time›.
+
+facts/send_folder_gone
+    This chat works in ‹path›, and that folder isn’t there any more. Put it back, then send again.
+    This chat’s folder isn’t there any more. Put it back, then send again.
+
+facts/send_hold_account
+    this Fonso’s last reply is paused until a model account has room
+    This Fonso’s last reply is paused until a model account has room.
+
+facts/send_hold_auth
+    this Fonso’s last reply is paused until its sign-in or key works again
+    This Fonso’s last reply is paused until its sign-in or key works again.
+
+facts/send_hold_line
+    Waiting for the Credential Vault
+    Waiting for this chat to come back
+    Waiting for the reply before it
+
+facts/send_hold_restart
+    this Fonso’s last reply goes on after a restart
+    This Fonso’s last reply goes on after a restart.
+
+facts/send_hold_spend_check
+    this Fonso’s last reply waits until your spending can be checked
+    This Fonso’s last reply waits until your spending can be checked.
+
+facts/send_hold_spending
+    a spending limit pauses this Fonso’s last reply
+    A spending limit pauses this Fonso’s last reply.
+
+facts/send_hold_spending_unsettled
+    this Fonso’s last reply waits until earlier spending is added up
+    This Fonso’s last reply waits until earlier spending is added up.
+
+facts/send_hold_tool
+    this Fonso’s last reply waits for an approval
+    This Fonso’s last reply waits for an approval.
+
+facts/send_hold_unknown
+    this Fonso’s last reply is paused
+    This Fonso’s last reply is paused.
+
+facts/send_hold_vault
+    It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+
+facts/send_waits_for_runner
+    The runner is restarting. Your message will start when it’s ready.
+
+facts/send_waits_for_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. Your message will start when it’s back.
+
+facts/send_waits_for_wake
+    This waits until ‹agent› wakes up.
+
+facts/spend_agent_daily_reached
+    Paused: the Fonso reached its ‹limit› daily spending limit.
+
+facts/spend_agent_daily_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› daily spending limit has left.
+
+facts/spend_agent_monthly_reached
+    Paused: the Fonso reached its ‹limit› monthly spending limit.
+
+facts/spend_agent_monthly_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› monthly spending limit has left.
+
+facts/spend_check_attention
+    The Spending Tracker may need attention. While it’s switched off, work goes on without limits.
+
+facts/spend_check_unsent
+    Your spending couldn’t be checked, so this wasn’t sent.
+
+facts/spend_check_wait
+    Waiting: your spending can’t be checked right now. It gives up at ‹time›.
+    Waiting: your spending can’t be checked right now.
+
+facts/spend_counted_month
+    ‹total› counted this month.
+    ‹total› counted this month, including less than $0.01 set aside.
+    ‹total› is spent or held back this month.
+
+facts/spend_counted_month_reserved
+    ‹total› counted this month, including ‹reserved› set aside.
+
+facts/spend_counted_today
+    ‹total› counted today.
+    ‹total› counted today, including less than $0.01 set aside.
+    ‹total› is spent or held back today.
+
+facts/spend_counted_today_reserved
+    ‹total› counted today, including ‹reserved› set aside.
+
+facts/spend_dictation_limit
+    Dictation stopped: a spending limit was reached.
+
+facts/spend_dictation_offline
+    Dictation stopped: what your other computers have spent can’t be checked right now.
+
+facts/spend_dictation_unknown
+    Dictation stopped: a spending limit holds it back for now.
+
+facts/spend_overall_daily_reached
+    Paused: your ‹limit› daily spending limit is reached.
+
+facts/spend_overall_daily_short
+    Paused: the next step could cost more than your ‹limit› daily spending limit has left.
+
+facts/spend_overall_monthly_reached
+    Paused: your ‹limit› monthly spending limit is reached.
+
+facts/spend_overall_monthly_short
+    Paused: the next step could cost more than your ‹limit› monthly spending limit has left.
+
+facts/spend_pause_offline
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then, or when you approve the card.
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then.
+
+facts/spend_pause_unknown
+    Paused: a spending limit holds this work for now. It goes on by itself, or when you approve the card.
+    Paused: a spending limit holds this work for now. It goes on by itself.
+
+facts/spend_project_daily_reached
+    Paused: the project reached its ‹limit› daily spending limit.
+
+facts/spend_project_daily_short
+    Paused: the next step could cost more than the project’s ‹limit› daily spending limit has left.
+
+facts/spend_project_monthly_reached
+    Paused: the project reached its ‹limit› monthly spending limit.
+
+facts/spend_project_monthly_short
+    Paused: the next step could cost more than the project’s ‹limit› monthly spending limit has left.
+
+facts/spend_reset_days
+    The limit resets in 3 days, on ‹reset_day› at ‹clock›.
+    The limit resets in 1 day, on ‹reset_day› at ‹clock›.
+    The limit resets in 2 days, on ‹reset_day› at ‹clock›.
+    The limit resets in 5 days, on ‹reset_day› at ‹clock›.
+
+facts/spend_reset_hours
+    The limit resets in 3 h 3 min, at ‹clock›.
+    The limit resets in 3 h 1 min, at ‹clock›.
+    The limit resets in 3 h 2 min, at ‹clock›.
+    The limit resets in 3 h 5 min, at ‹clock›.
+    The limit resets in 1 h 3 min, at ‹clock›.
+    The limit resets in 1 h 1 min, at ‹clock›.
+    The limit resets in 1 h 2 min, at ‹clock›.
+    The limit resets in 1 h 5 min, at ‹clock›.
+    The limit resets in 2 h 3 min, at ‹clock›.
+    The limit resets in 2 h 1 min, at ‹clock›.
+    The limit resets in 2 h 2 min, at ‹clock›.
+    The limit resets in 2 h 5 min, at ‹clock›.
+    The limit resets in 5 h 3 min, at ‹clock›.
+    The limit resets in 5 h 1 min, at ‹clock›.
+    The limit resets in 5 h 2 min, at ‹clock›.
+    The limit resets in 5 h 5 min, at ‹clock›.
+
+facts/spend_reset_minutes
+    The limit resets in 3 min.
+    The limit resets in 1 min.
+    The limit resets in 2 min.
+    The limit resets in 5 min.
+
+facts/spend_reset_past
+    The limit reset on ‹reset_day› at ‹clock›.
+
+facts/spend_reset_soon
+    The limit resets in under a minute.
+
+facts/spend_reset_today
+    The limit reset at ‹clock›.
+
+facts/spend_resume_card
+    It resumes when you approve the card or there’s room under the limit.
+
+facts/spend_resume_room
+    It resumes when there’s room under the limit.
+
+facts/spend_run_changed
+    No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
+
+facts/spend_send_changed
+    The spending check was for a different key or cost. Send it again to check the current cost.
+
+facts/spend_sign_in_daily_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› daily spending limit.
+
+facts/spend_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the Fonso’s sign-in has left.
+
+facts/spend_sign_in_monthly_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› monthly spending limit.
+
+facts/spend_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the Fonso’s sign-in has left.
+
+facts/spend_voice_card
+    Not turned into text: a spending limit was reached. Approve the card, then try again.
+
+facts/spend_voice_key
+    Not turned into text: the key that would pay for it has reached its spending limit.
+
+facts/spend_voice_limit
+    Not turned into text: a spending limit was reached.
+
+facts/spend_voice_offline
+    Not turned into text: what your other computers have spent can’t be checked right now.
+
+facts/spend_voice_unknown
+    Not turned into text: a spending limit holds it back for now.
+
+facts/spend_worker
+    Paused: spending limit
+
+facts/spending_unsettled_wait
+    Waiting: earlier spending is still being added up.
+
+facts/spoken_about
+    ‹action›: ‹target›
+
+facts/spoken_on
+    ‹action› ‹target›
+
+facts/step_error_auth
+    Failed: The model’s provider needs signing in again.
+
+facts/step_error_length
+    Failed: The reply stopped at the model’s output limit.
+
+facts/step_error_refused
+    Failed: The model’s provider refused this request (3).
+    Failed: The model’s provider refused this request (1).
+    Failed: The model’s provider refused this request (2).
+    Failed: The model’s provider refused this request (5).
+    Failed: The model’s provider refused this request.
+
+facts/step_error_retry
+    Failed: The model’s provider couldn’t answer just now (3). Sending again may work.
+    Failed: The model’s provider couldn’t answer just now (1). Sending again may work.
+    Failed: The model’s provider couldn’t answer just now (2). Sending again may work.
+    Failed: The model’s provider couldn’t answer just now (5). Sending again may work.
+
+facts/step_error_stopped
+    Failed: The reply was stopped before it finished.
+
+facts/step_error_unknown
+    Failed: The reply failed.
+
+facts/step_failed_no_reply
+    Failed, no reply
+
+facts/step_no_reply_saved
+    No reply saved
+
+facts/step_no_reply_saved_detail
+    The host saved no reply for this step, so the runner wrote this empty entry.
+
+facts/step_written_by_runner
+    Written by the runner
+
+facts/step_written_by_runner_detail
+    The runner wrote this empty entry. Its reason: ‹code›.
+
+facts/voice_call_heading
+    ‹began› · ‹duration› · Camera on
+    ‹began› · ‹duration›
+    ‹duration› · Camera on
+    ‹duration›
+
+facts/voice_call_not_kept
+    ‹began› · What was said on this call wasn’t kept.
+    What was said on this call wasn’t kept.
+
+facts/voice_call_opens
+    ‹began› · Read the whole conversation
+    Read the whole conversation
+
+facts/voice_call_start_missing
+    The start of this call isn’t here. Only the last part of a long call is kept.
+
+facts/voice_call_title
+    Call · ‹duration›
+
+facts/wait_account
+    Waiting for the Fonso’s account. Trying again at ‹time›.
+    Waiting for the Fonso’s account.
+
+facts/wait_account_search
+    Waiting for one of the Fonso’s accounts…
+
+facts/wait_automatic
+    The Fonso is waiting and continues by itself at ‹time›.
+    The Fonso is waiting and continues by itself.
+
+facts/wait_compaction
+    Making room in the Fonso’s context…
+
+facts/wait_concurrency
+    Waiting for the Fonso’s account, which is busy with other replies. Trying again at ‹time›.
+    Waiting for the Fonso’s account, which is busy with other replies.
+
+facts/wait_context_room
+    Waiting for room in the Fonso’s context…
+
+facts/wait_key_refused
+    The provider refused the key. Check it in Sign-ins & keys.
+
+facts/wait_network
+    The Fonso’s computer has no internet right now. It continues by itself.
+
+facts/wait_restart
+    Waiting for the Fonso’s runner to restart.
+
+facts/wait_retry
+    Waiting to try again at ‹time›.
+    Waiting to try again.
+
+facts/wait_sign_in
+    Waiting for you to sign in to “‹account›”.
+    Waiting for you to sign in to the model’s provider.
+
+facts/wait_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. It continues by itself.
+
+list/account_busy
+    This Fonso’s model account was busy with other replies when its turn came.
+
+list/account_limited
+    This Fonso’s model accounts were at their limit when its turn came.
+
+list/another_session
+    Another session
+
+list/ask_default_applied
+    The default applied.
+
+list/ask_filed
+    Asked
+
+list/ask_name_missing
+    A question
+
+list/ask_no_answer
+    No answer
+
+list/ask_not_filed
+    Not filed
+
+list/ask_part_count
+    3 questions
+    1 question
+    2 questions
+    5 questions
+
+list/attachment_unreadable
+    The Fonso’s host can’t read a file in this message.
+
+list/backup_restoring
+    This chat is being brought back from the backup.
+
+list/cannot_reach_views
+    Chat Views can’t be reached right now.
+
+list/command_ended
+    Ended
+
+list/command_exit
+    Exit ‹code›
+
+list/command_printed
+    Printed “‹output›”
+
+list/computer_restoring
+    ‹computer› is being brought back. You can go on writing when it’s done.
+
+list/delete_message
+    Delete
+
+list/edit_message
+    Edit
+
+list/elapsed_so_far
+    ‹duration› so far
+
+list/failed_no_reply
+    Failed, no reply
+
+list/file_gone
+    A file it carried is gone.
+
+list/file_size_bytes
+    ‹number› B
+
+list/file_size_kilobytes
+    ‹number› KB
+
+list/file_size_megabytes
+    ‹number› MB
+
+list/form_answered
+    Answered 3 of 3 questions
+    Answered 3 of 1 question
+    Answered 3 of 2 questions
+    Answered 3 of 5 questions
+    Answered 1 of 3 questions
+    Answered 1 of 1 question
+    Answered 1 of 2 questions
+    Answered 1 of 5 questions
+    Answered 2 of 3 questions
+    Answered 2 of 1 question
+    Answered 2 of 2 questions
+    Answered 2 of 5 questions
+    Answered 5 of 3 questions
+    Answered 5 of 1 question
+    Answered 5 of 2 questions
+    Answered 5 of 5 questions
+
+list/from_your_call
+    From your call
+
+list/host_handover
+    This Fonso’s host didn’t come back in time.
+
+list/host_policy
+    A policy on the Fonso’s host doesn’t allow this message.
+
+list/host_setup
+    The Fonso’s host isn’t set up correctly.
+
+list/host_version
+    The Fonso’s host runs a version that isn’t supported.
+
+list/message_expired
+    It waited too long to be delivered.
+
+list/message_superseded
+    Another message took its place.
+
+list/message_withdrawn
+    It was withdrawn before it reached this Fonso.
+
+list/moved
+    This Fonso now lives on another computer, and this app can’t read its chat there yet.
+
+list/no_allowed_account
+    There is no model account this Fonso may use.
+
+list/no_chosen_account
+    No model account could be chosen for this Fonso when its turn came.
+
+list/not_checked
+    A part of CortexKit couldn’t check your message.
+
+list/not_deleted
+    Not deleted: ‹reason›
+
+list/on_ask
+    On an ask
+
+list/program_not_running
+    ‹program› isn’t running right now. The chat goes on when it’s back.
+
+list/program_switched_off
+    The program for this chat was switched off.
+
+list/resend_message
+    Send again
+
+list/room_posts
+    3 posts
+    1 post
+    2 posts
+    5 posts
+
+list/runner_restarting
+    This Fonso was restarting and didn’t come back in time.
+
+list/said_on_call
+    Said on a call
+
+list/send_failed
+    Couldn’t be sent
+
+list/send_queued
+    Queued: sends when ‹recipient› finishes this turn
+
+list/send_sending
+    Sending…
+
+list/send_unconfirmed
+    May not have arrived
+
+list/sender_unknown
+    Unknown
+
+list/session_ended
+    The chat ended before it was delivered.
+
+list/session_moving
+    This Fonso was still moving or changing its program.
+
+list/stands_still
+    New messages aren’t coming in right now. The app tries again.
+
+list/steering_expired
+    The turn it was meant for ended first.
+
+list/still_running
+    Still running
+
+list/stopped_without_part
+    Stopped. The model doesn’t have this part.
+
+list/unreadable_part
+    This part of the chat can’t be read.
+
+list/unsupported_part
+    This version of Alfonso can’t show this.
+
+list/update_computer
+    Update CortexKit on ‹computer› to read this chat.
+
+list/vault_unreachable
+    The Credential Vault on the Fonso’s computer couldn’t be reached.
+
+list/views_not_running
+    Chat Views isn’t running right now.
+
+list/watch_matched
+    Watch matched
+
+list/withdraw_asking
+    Taking back…
+
+list/withdraw_checking
+    Checking whether the message was taken back…
+
+list/withdraw_delivered
+    Too late: the message was already delivered.
+
+list/withdraw_not_saved
+    Couldn’t save the change. The message is still waiting.
+
+list/withdraw_removed
+    Taken back
+
+list/withdraw_unavailable
+    The message is still waiting. Try again.
+
+list/withdraw_unsupported
+    This chat can’t take the message back.
+
+list/worker_failed
+    Failed
+
+list/worker_pending
+    Pending
+
+list/worker_running
+    Running
+
+list/worker_stopped
+    Stopped
+
+rows/approval_closed
+    This approval is no longer waiting.
+
+rows/ask_past_person
+    Asked you
+
+rows/ask_present_person
+    Asks you
+
+rows/ask_stub_fonso
+    Asked ‹recipient›: ‹question›
+    Asked another Fonso: ‹question›
+
+rows/ask_stub_person
+    Asked you: ‹question›
+
+rows/ask_unavailable
+    The ask can’t be opened.
+
+rows/call_failed
+    Failed
+
+rows/call_no_answer
+    No answer
+
+rows/call_not_run
+    Not run
+
+rows/call_refused
+    Refused
+
+rows/call_stopped
+    Stopped
+
+rows/command_ended
+    Ended · took ‹time›
+    Ended
+
+rows/command_exit
+    Exit ‹code› · took ‹time›
+    Exit ‹code›
+
+rows/command_failed
+    Failed · took ‹time›
+    Failed
+
+rows/command_killed
+    Killed after ‹time›
+    Killed
+
+rows/command_output_cut
+    The record holds only the end of the output.
+
+rows/command_running
+    Still running, ‹time› so far
+    Still running
+
+rows/command_timed_out
+    Timed out after ‹time›
+    Timed out
+
+rows/command_watch_matched
+    Watch matched · Still running, ‹time› so far
+    Watch matched · Still running
+
+rows/copy_card
+    Copy
+
+rows/delivery_arrived
+    Arrived ‹clock›
+    Arrived
+
+rows/delivery_with_result
+    Arrived with a result ‹clock›
+    Arrived with a result
+
+rows/delivery_woken
+    Woken ‹clock›
+    Woken
+
+rows/event_answered
+    Answered ‹clock›
+
+rows/event_asked
+    Asked ‹clock›
+
+rows/event_delivered
+    Delivered ‹clock›
+
+rows/event_posted
+    Posted ‹clock›
+
+rows/event_requested
+    Requested ‹clock›
+
+rows/event_sent
+    Sent ‹clock›
+
+rows/mark_approval
+    Approval
+
+rows/mark_ask
+    Your ask
+
+rows/mark_automation
+    Automation
+
+rows/mark_command
+    Command
+
+rows/mark_message
+    Message
+
+rows/mark_notice
+    Notice
+
+rows/mark_rooms
+    Rooms
+
+rows/mark_sidekick
+    Sidekick
+
+rows/mark_worker
+    Work delivered
+
+rows/mark_worker_asks
+    Worker asks
+
+rows/message_changed_by
+    Changed by ‹modules›
+
+rows/notice_excerpt
+    This is the start of the notice; the chat holds no more of it.
+
+rows/notice_others
+    This arrived together with 3 other things; all of it is shown.
+    This arrived together with 1 other thing; both are shown.
+    This arrived together with 2 other things; all of it is shown.
+    This arrived together with 5 other things; all of it is shown.
+
+rows/stretch_arrived
+    3 arrived
+    1 arrived
+    2 arrived
+    5 arrived
+
+rows/stretch_more
+    and 3 more
+    and 1 more
+    and 2 more
+    and 5 more
+
+rows/stretch_thought
+    Thought
+
+rows/thinking
+    Thinking
+
+rows/woke_line
+    Woke ‹agent› at ‹clock›
+
+rows/working
+    Working
+
+rows/writing
+    Writing
+
+served/change_automation_did
+    Changed 3 automations
+    Changed 3 flows
+    Changed 1 automation
+    Changed 1 flow
+    Changed 2 automations
+    Changed 2 flows
+    Changed 5 automations
+    Changed 5 flows
+
+served/change_automation_now
+    Changing ‹thing›
+    Changing
+
+served/check_automation_did
+    Checked automations 3 times
+    Checked flows 3 times
+    Checked automations
+    Checked flows
+    Checked automations 2 times
+    Checked flows 2 times
+    Checked automations 5 times
+    Checked flows 5 times
+
+served/check_automation_now
+    Checking automations ‹thing›
+    Checking automations
+    Checking flows ‹thing›
+    Checking flows
+
+served/check_command_did
+    Checked on 3 commands
+    Checked on 1 command
+    Checked on 2 commands
+    Checked on 5 commands
+
+served/check_command_now
+    Checking on ‹thing›
+    Checking on a command
+
+served/list_folder_did
+    Listed 3 folders
+    Listed 1 folder
+    Listed 2 folders
+    Listed 5 folders
+
+served/list_folder_now
+    Reading ‹thing›
+    Reading
+
+served/preview_automation_did
+    Previewed 3 automations
+    Previewed 3 flows
+    Previewed 1 automation
+    Previewed 1 flow
+    Previewed 2 automations
+    Previewed 2 flows
+    Previewed 5 automations
+    Previewed 5 flows
+
+served/preview_automation_now
+    Previewing ‹thing›
+    Previewing
+
+served/read_file_did
+    Read 3 files
+    Read 1 file
+    Read 2 files
+    Read 5 files
+
+served/read_file_now
+    Reading ‹thing›
+    Reading
+
+served/read_issue_did
+    Read 3 issues
+    Read 1 issue
+    Read 2 issues
+    Read 5 issues
+
+served/read_issue_now
+    Reading ‹thing›
+    Reading
+
+served/read_pull_request_did
+    Read 3 pull requests
+    Read 1 pull request
+    Read 2 pull requests
+    Read 5 pull requests
+
+served/read_pull_request_now
+    Reading ‹thing›
+    Reading
+
+served/read_result_did
+    Read 3 result parts
+    Read 1 result part
+    Read 2 result parts
+    Read 5 result parts
+
+served/read_result_now
+    Reading ‹thing›
+    Reading
+
+served/run_program_did
+    Ran 3 programs
+    Ran 1 program
+    Ran 2 programs
+    Ran 5 programs
+
+served/run_program_now
+    Running ‹thing›
+    Running
+
+served/search_code_did
+    Searched code 3 times
+    Searched code
+    Searched code 2 times
+    Searched code 5 times
+
+served/search_code_now
+    Searching code ‹thing›
+    Searching code
+
+served/search_did
+    Searched 3 times
+    Searched
+    Searched 2 times
+    Searched 5 times
+
+served/search_now
+    Searching ‹thing›
+    Searching
+
+served/search_web_did
+    Searched the web 3 times
+    Searched the web
+    Searched the web 2 times
+    Searched the web 5 times
+
+served/search_web_now
+    Searching the web ‹thing›
+    Searching the web
+
+served/stop_command_did
+    Stopped 3 commands
+    Stopped 1 command
+    Stopped 2 commands
+    Stopped 5 commands
+
+served/stop_command_now
+    Stopping ‹thing›
+    Stopping
+
+served/try_read_file_did
+    Tried to read 3 files
+    Tried to read 1 file
+    Tried to read 2 files
+    Tried to read 5 files
+
+served/try_read_file_now
+    Reading ‹thing›
+    Reading
+
+served/try_stop_command_did
+    Tried to stop 3 commands
+    Tried to stop 1 command
+    Tried to stop 2 commands
+    Tried to stop 5 commands
+
+served/try_stop_command_now
+    Stopping ‹thing›
+    Stopping
+
+served/wait_command_did
+    Waited for 3 commands
+    Waited for 1 command
+    Waited for 2 commands
+    Waited for 5 commands
+
+served/wait_command_now
+    Waiting for ‹thing›
+    Waiting for a command
+
+steps/answer_review_now
+    Answering a note
+
+steps/ask_closed_now
+    Closing the ask
+
+steps/ask_closed_title
+    Closed the ask
+
+steps/ask_fonso_now
+    Asking ‹recipient›
+    Asking its Fonso
+
+steps/ask_fonso_replied_now
+    Answering ‹recipient›’s note
+    Answering its Fonso’s note
+
+steps/ask_fonso_replied_title
+    Answered ‹recipient›’s note
+    Answered its Fonso’s note
+
+steps/ask_fonso_title
+    Asked ‹recipient›
+    Asked its Fonso
+
+steps/ask_listed_now
+    Listing asks
+
+steps/ask_listed_title
+    Listed asks
+
+steps/ask_made_did
+    Asked 3 questions
+    Asked 1 question
+    Asked 2 questions
+    Asked 5 questions
+
+steps/ask_person_now
+    Asking you
+
+steps/ask_person_replied_now
+    Answering your note on the ask
+
+steps/ask_person_replied_title
+    Answered your note on the ask
+
+steps/ask_person_title
+    Asked you
+
+steps/ask_read_now
+    Reading an ask
+
+steps/ask_read_title
+    Read an ask
+
+steps/ask_updated_did
+    Updated 3 asks
+    Updated 1 ask
+    Updated 2 asks
+    Updated 5 asks
+
+steps/ask_updated_now
+    Updating the ask
+
+steps/ask_updated_title
+    Updated the ask
+
+steps/automation_now
+    Managing automations
+
+steps/automation_title
+    Automation: ‹action›
+
+steps/board_changes
+    3 changes
+    1 change
+    2 changes
+    5 changes
+
+steps/board_read_did
+    Read the board 3 times
+    Read the board
+    Read the board 2 times
+    Read the board 5 times
+
+steps/board_read_now
+    Reading the board
+
+steps/board_read_title
+    Read the board
+
+steps/board_update_did
+    Updated the board 3 times
+    Updated the board
+    Updated the board 2 times
+    Updated the board 5 times
+
+steps/board_update_now
+    Updating the board
+
+steps/board_update_title
+    Update the board
+
+steps/browser_now
+    Using the browser
+
+steps/command_check_now
+    Checking a background command
+
+steps/command_check_title
+    Check a background command
+
+steps/command_stop_did
+    Stopped 3 commands
+    Stopped 1 command
+    Stopped 2 commands
+    Stopped 5 commands
+
+steps/command_stop_now
+    Stopping a background command
+
+steps/command_stop_title
+    Stop a background command
+
+steps/command_wait_did
+    Waited on 3 commands
+    Waited on 1 command
+    Waited on 2 commands
+    Waited on 5 commands
+
+steps/command_wait_now
+    Waiting for a background command
+
+steps/command_wait_title
+    Wait for a background command
+
+steps/computer_drag_title
+    Drag
+
+steps/computer_keys_title
+    Press keys
+
+steps/computer_list_title
+    List apps
+
+steps/computer_move_title
+    Move pointer
+
+steps/computer_now
+    Using the computer
+
+steps/computer_open_title
+    Open app
+
+steps/computer_press_title
+    Press
+
+steps/computer_read_now
+    Reading app
+
+steps/computer_read_title
+    Read app
+
+steps/computer_scroll_title
+    Scroll
+
+steps/computer_type_title
+    Type
+
+steps/computer_wait_title
+    Wait
+
+steps/edit_file_now
+    Editing ‹file›
+
+steps/edit_file_title
+    ‹file›
+
+steps/edit_files_did
+    Edited 3 files
+    Edited 1 file
+    Edited 2 files
+    Edited 5 files
+
+steps/fonsos_list_now
+    Listing Fonsos
+
+steps/fonsos_list_title
+    List Fonsos
+
+steps/generic_calls_did
+    Made 3 calls
+    Made 1 call
+    Made 2 calls
+    Made 5 calls
+
+steps/how_to_now
+    Looking up a how-to
+
+steps/how_to_title
+    Look up a how-to
+
+steps/memory_accept_did
+    Accepted 3 memory changes
+    Accepted 1 memory change
+    Accepted 2 memory changes
+    Accepted 5 memory changes
+
+steps/memory_accept_now
+    Accepting a proposed memory change
+
+steps/memory_accept_title
+    Accept a proposed memory change
+
+steps/memory_archive_did
+    Archived 3 memories
+    Archived 1 memory
+    Archived 2 memories
+    Archived 5 memories
+
+steps/memory_archive_now
+    Archiving a memory
+
+steps/memory_archive_title
+    Archive a memory
+
+steps/memory_keep_did
+    Kept 3 memories unchanged
+    Kept 1 memory unchanged
+    Kept 2 memories unchanged
+    Kept 5 memories unchanged
+
+steps/memory_keep_now
+    Keeping a memory unchanged
+
+steps/memory_keep_title
+    Keep a memory unchanged
+
+steps/memory_merge_did
+    Merged memories
+
+steps/memory_merge_now
+    Merging memories
+
+steps/memory_merge_title
+    Merge memories
+
+steps/memory_other_did
+    Managed memories
+
+steps/memory_other_now
+    Managing memories
+
+steps/memory_other_title
+    Manage memories
+
+steps/memory_read_did
+    Looked up memories
+
+steps/memory_read_now
+    Looking up memories
+
+steps/memory_read_title
+    Look up memories
+
+steps/memory_update_did
+    Updated 3 memories
+    Updated 1 memory
+    Updated 2 memories
+    Updated 5 memories
+
+steps/memory_update_now
+    Updating a memory
+
+steps/memory_update_title
+    Update a memory
+
+steps/memory_write_did
+    Saved 3 memories
+    Saved 1 memory
+    Saved 2 memories
+    Saved 5 memories
+
+steps/memory_write_now
+    Saving a memory
+
+steps/memory_write_title
+    Save a memory
+
+steps/message_discard_now
+    Discarding a message
+
+steps/message_discard_title
+    Discard a message
+
+steps/messages_read_now
+    Reading messages
+
+steps/messages_read_title
+    Read messages
+
+steps/name_missing
+    a Fonso
+
+steps/note_dismiss_now
+    Dismissing notes
+
+steps/note_dismiss_title
+    Dismiss notes
+
+steps/note_read_now
+    Reading notes
+
+steps/note_read_title
+    Read notes
+
+steps/note_update_now
+    Updating a note
+
+steps/note_update_title
+    Update a note
+
+steps/note_write_now
+    Writing a note
+
+steps/note_write_title
+    Note
+
+steps/notice_send_did
+    Sent 3 notices
+    Sent 1 notice
+    Sent 2 notices
+    Sent 5 notices
+
+steps/notice_send_now
+    Sending a notice
+
+steps/notice_send_title
+    Notify
+
+steps/outputs_stamp_count
+    3 outputs
+    1 output
+    2 outputs
+    5 outputs
+
+steps/outputs_stamp_did
+    Stamped old outputs
+
+steps/outputs_stamp_now
+    Stamping old outputs
+
+steps/outputs_stamp_title
+    Stamp old outputs
+
+steps/panel_ask_now
+    Asking the panel
+
+steps/panel_ask_title
+    Ask the panel
+
+steps/panel_list_now
+    Listing consults
+
+steps/panel_list_title
+    List consults
+
+steps/panel_pause_now
+    Pausing a consult
+
+steps/panel_pause_title
+    Pause a consult
+
+steps/panel_read_now
+    Reading a consult
+
+steps/panel_read_title
+    Read a consult
+
+steps/panel_resume_now
+    Resuming a consult
+
+steps/panel_resume_title
+    Resume a consult
+
+steps/panel_stop_now
+    Stopping a consult
+
+steps/panel_stop_title
+    Stop a consult
+
+steps/patch_many_now
+    Editing 3 files
+    Editing 1 file
+    Editing 2 files
+    Editing 5 files
+
+steps/patch_many_title
+    3 files
+    1 file
+    2 files
+    5 files
+
+steps/patch_now
+    Editing Patch
+
+steps/patch_title
+    Patch
+
+steps/pm_send_did
+    Sent 3 PMs
+    Sent 1 PM
+    Sent 2 PMs
+    Sent 5 PMs
+
+steps/program_more_did
+    Read 3 result parts
+    Read 1 result part
+    Read 2 result parts
+    Read 5 result parts
+
+steps/program_more_now
+    Reading more of a program’s result
+
+steps/program_more_title
+    Read more of a program’s result
+
+steps/program_run_did
+    Ran 3 programs
+    Ran 1 program
+    Ran 2 programs
+    Ran 5 programs
+
+steps/program_run_now
+    Running a program
+
+steps/program_run_title
+    Run a program
+
+steps/read_file_now
+    Reading ‹file›
+
+steps/read_file_title
+    ‹file›
+
+steps/read_files_did
+    Read 3 files
+    Read 1 file
+    Read 2 files
+    Read 5 files
+
+steps/read_history_now
+    Reading older history
+
+steps/read_history_title
+    Read older history
+
+steps/read_lines
+    lines 3–3
+    lines 3–1
+    lines 3–2
+    lines 3–5
+    lines 3–
+    lines 1–3
+    lines 1–1
+    lines 1–2
+    lines 1–5
+    lines 1–
+    lines 2–3
+    lines 2–1
+    lines 2–2
+    lines 2–5
+    lines 2–
+    lines 5–3
+    lines 5–1
+    lines 5–2
+    lines 5–5
+    lines 5–
+
+steps/read_symbol_now
+    Reading a symbol
+
+steps/read_symbol_title
+    Read a symbol
+
+steps/reminder_did
+    Set 3 timers
+    Set 1 timer
+    Set 2 timers
+    Set 5 timers
+
+steps/reminder_now
+    Setting a reminder
+
+steps/reminder_title
+    Set a reminder
+
+steps/research_now
+    Asking sidekick
+
+steps/research_tasks
+    3 tasks
+    1 task
+    2 tasks
+    5 tasks
+
+steps/research_title
+    Research
+
+steps/room_close_now
+    Closing a room
+
+steps/room_close_title
+    Closed a room
+
+steps/room_create_now
+    Opening a room
+
+steps/room_create_title
+    Opened a room
+
+steps/room_invite_now
+    Inviting to a room
+
+steps/room_invite_title
+    Invited to a room
+
+steps/room_join_now
+    Joining a room
+
+steps/room_join_title
+    Joined a room
+
+steps/room_leave_now
+    Managing rooms
+
+steps/room_leave_title
+    Left a room
+
+steps/room_list_now
+    Listing rooms
+
+steps/room_list_title
+    Listed rooms
+
+steps/room_mute_now
+    Muting a room
+
+steps/room_mute_title
+    Muted a room
+
+steps/room_post_did
+    Wrote to 3 channels
+    Wrote to 1 channel
+    Wrote to 2 channels
+    Wrote to 5 channels
+
+steps/room_post_now
+    Posting in a room
+
+steps/room_post_title
+    Room post
+
+steps/room_read_did
+    Read 3 channels
+    Read 1 channel
+    Read 2 channels
+    Read 5 channels
+
+steps/room_read_now
+    Reading a room
+
+steps/room_read_title
+    Read a room
+
+steps/room_unmute_now
+    Unmuting a room
+
+steps/room_unmute_title
+    Unmuted a room
+
+steps/room_urgent_now
+    Posting in a room
+
+steps/room_urgent_title
+    Room post · urgent
+
+steps/rooms_manage_did
+    Managed rooms
+
+steps/run_commands_did
+    Ran 3 commands
+    Ran 1 command
+    Ran 2 commands
+    Ran 5 commands
+
+steps/search_did
+    Searched 3 times
+    Searched 1 time
+    Searched 2 times
+    Searched 5 times
+
+steps/search_now
+    Searching ‹query›
+
+steps/search_pattern_now
+    Searching ‹pattern›
+
+steps/search_web_did
+    Searched the web 3 times
+    Searched the web
+    Searched the web 2 times
+    Searched the web 5 times
+
+steps/sidekick_did
+    Asked sidekick 3 times
+    Asked sidekick
+    Asked sidekick 2 times
+    Asked sidekick 5 times
+
+steps/trace_symbol_now
+    Tracing ‹symbol›
+
+steps/unknown_tool_did
+    Called ‹tool› 3 times
+    Called ‹tool›
+    Called ‹tool› 2 times
+    Called ‹tool› 5 times
+
+steps/unknown_tool_now
+    Calling ‹tool›
+
+steps/unseen_tool_now
+    Using ‹tool›
+
+steps/use_browser_did
+    Used the browser 3 times
+    Used the browser
+    Used the browser 2 times
+    Used the browser 5 times
+
+steps/use_computer_did
+    Used the computer 3 times
+    Used the computer
+    Used the computer 2 times
+    Used the computer 5 times
+
+steps/web_search_now
+    Searching the web
+
+steps/web_search_title
+    Web search
+
+steps/work_accept_now
+    Accepting a worker’s delivery
+
+steps/work_accept_title
+    Accept a worker’s delivery
+
+steps/work_answer_now
+    Answering a worker
+
+steps/work_answer_title
+    Answer a worker
+
+steps/work_list_now
+    Listing delegated work
+
+steps/work_list_title
+    List delegated work
+
+steps/work_other_did
+    Managed workers
+
+steps/work_other_now
+    Managing workers
+
+steps/work_other_title
+    Work: ‹action›
+
+steps/work_read_now
+    Reading a worker’s delivery
+
+steps/work_read_title
+    Read a worker’s delivery
+
+steps/work_reject_now
+    Rejecting a worker’s delivery
+
+steps/work_reject_title
+    Reject a worker’s delivery
+
+steps/work_run_did
+    Started 3 workers
+    Started 1 worker
+    Started 2 workers
+    Started 5 workers
+
+steps/work_run_now
+    Starting a worker
+
+steps/work_run_title
+    Start a worker
+
+steps/work_stop_now
+    Stopping a worker
+
+steps/work_stop_title
+    Stop a worker
+
+steps/work_wait_now
+    Waiting for a worker
+
+steps/work_wait_title
+    Wait for a worker
+
+steps/write_file_now
+    Writing ‹file›
+
+steps/write_file_title
+    ‹file›
+
+steps/write_files_did
+    Wrote 3 files
+    Wrote 1 file
+    Wrote 2 files
+    Wrote 5 files
+
+times/call_dated_clock
+    ‹date›, ‹clock›
+
+times/clock_minute
+    ‹hour_digits›:‹minute_digits›
+
+times/clock_second
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+
+times/date
+    3 Apr
+    3 Aug
+    3 Dec
+    3 Feb
+    3 Jan
+    3 Jul
+    3 Jun
+    3 Mar
+    3 May
+    3 Nov
+    3 Oct
+    3 Sep
+    1 Apr
+    1 Aug
+    1 Dec
+    1 Feb
+    1 Jan
+    1 Jul
+    1 Jun
+    1 Mar
+    1 May
+    1 Nov
+    1 Oct
+    1 Sep
+    2 Apr
+    2 Aug
+    2 Dec
+    2 Feb
+    2 Jan
+    2 Jul
+    2 Jun
+    2 Mar
+    2 May
+    2 Nov
+    2 Oct
+    2 Sep
+    5 Apr
+    5 Aug
+    5 Dec
+    5 Feb
+    5 Jan
+    5 Jul
+    5 Jun
+    5 Mar
+    5 May
+    5 Nov
+    5 Oct
+    5 Sep
+
+times/date_with_year
+    3 Apr ‹year›
+    3 Aug ‹year›
+    3 Dec ‹year›
+    3 Feb ‹year›
+    3 Jan ‹year›
+    3 Jul ‹year›
+    3 Jun ‹year›
+    3 Mar ‹year›
+    3 May ‹year›
+    3 Nov ‹year›
+    3 Oct ‹year›
+    3 Sep ‹year›
+    1 Apr ‹year›
+    1 Aug ‹year›
+    1 Dec ‹year›
+    1 Feb ‹year›
+    1 Jan ‹year›
+    1 Jul ‹year›
+    1 Jun ‹year›
+    1 Mar ‹year›
+    1 May ‹year›
+    1 Nov ‹year›
+    1 Oct ‹year›
+    1 Sep ‹year›
+    2 Apr ‹year›
+    2 Aug ‹year›
+    2 Dec ‹year›
+    2 Feb ‹year›
+    2 Jan ‹year›
+    2 Jul ‹year›
+    2 Jun ‹year›
+    2 Mar ‹year›
+    2 May ‹year›
+    2 Nov ‹year›
+    2 Oct ‹year›
+    2 Sep ‹year›
+    5 Apr ‹year›
+    5 Aug ‹year›
+    5 Dec ‹year›
+    5 Feb ‹year›
+    5 Jan ‹year›
+    5 Jul ‹year›
+    5 Jun ‹year›
+    5 Mar ‹year›
+    5 May ‹year›
+    5 Nov ‹year›
+    5 Oct ‹year›
+    5 Sep ‹year›
+
+times/dated_clock
+    ‹date› ‹clock›
+
+times/dollar_amount
+    $‹dollars›.‹cents›
+
+times/retry_minutes_seconds
+    3 min 3 s
+    3 min 1 s
+    3 min 2 s
+    3 min 5 s
+    1 min 3 s
+    1 min 1 s
+    1 min 2 s
+    1 min 5 s
+    2 min 3 s
+    2 min 1 s
+    2 min 2 s
+    2 min 5 s
+    5 min 3 s
+    5 min 1 s
+    5 min 2 s
+    5 min 5 s
+
+times/size
+    ‹amount› B
+    ‹amount› GB
+    ‹amount› KB
+    ‹amount› MB
+    ‹amount› TB
+
+times/size_suffix
+    B
+    GB
+    KB
+    MB
+    TB
+
+times/span_hours_minutes
+    3 h ‹minute_digits› m
+    1 h ‹minute_digits› m
+    2 h ‹minute_digits› m
+    5 h ‹minute_digits› m
+
+times/span_milliseconds
+    ‹milliseconds› ms
+
+times/span_minutes_seconds
+    3 m ‹second_digits› s
+    1 m ‹second_digits› s
+    2 m ‹second_digits› s
+    5 m ‹second_digits› s
+
+times/span_seconds
+    ‹seconds› s
+
+times/today
+    Today
+
+times/voice_hours
+    3 h
+    1 h
+    2 h
+    5 h
+
+times/voice_hours_minutes
+    3 h 3 min
+    3 h 1 min
+    3 h 2 min
+    3 h 5 min
+    1 h 3 min
+    1 h 1 min
+    1 h 2 min
+    1 h 5 min
+    2 h 3 min
+    2 h 1 min
+    2 h 2 min
+    2 h 5 min
+    5 h 3 min
+    5 h 1 min
+    5 h 2 min
+    5 h 5 min
+
+times/voice_minutes
+    3 min
+    1 min
+    2 min
+    5 min
+
+times/weekday_name
+    Fri
+    Mon
+    Sat
+    Sun
+    Thu
+    Tue
+    Wed
+
+times/yesterday
+    Yesterday
+

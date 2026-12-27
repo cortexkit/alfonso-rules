@@ -30,13 +30,19 @@ fn sent(id: &str, text: &str, kind: SendingKind, does: Option<Does>) -> Item {
 }
 
 fn standing_shown(items: &[Item]) -> Vec<bool> {
-    rows(items, &Level::Conversation.view(), &HashMap::new(), false)
-        .into_iter()
-        .filter_map(|row| match row.what {
-            What::Item(Item::User(user)) if user.sending.is_some() => Some(row.show_standing),
-            _ => None,
-        })
-        .collect()
+    rows(
+        items,
+        &Level::Conversation.view(),
+        &HashMap::new(),
+        false,
+        crate::Language::English,
+    )
+    .into_iter()
+    .filter_map(|row| match row.what {
+        What::Item(Item::User(user)) if user.sending.is_some() => Some(row.show_standing),
+        _ => None,
+    })
+    .collect()
 }
 
 #[test]

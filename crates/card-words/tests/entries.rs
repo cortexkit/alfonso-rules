@@ -1,0 +1,205 @@
+//! Entries in the history of answers. The invented ones take phrases of another kind; the recorded ones have their own.
+
+use std::{fs, path::Path};
+
+use card_words::{
+    Reader, Text, Unreadable, Where, Why, Words, explain_entry, on_computer, read_entry,
+};
+use sentences::{EnglishZone, Language, english};
+use serde_json::{Value, json};
+
+const KEEPER: &str = "cingulate";
+const GETS_NONE: &str = "Mara isn’t receiving messages.";
+const STAYS: &str = "Messages in shared rooms don’t leave this computer.";
+
+const fn reader(language: Language) -> Reader<'static> {
+    Reader {
+        language,
+        names: &(),
+    }
+}
+
+fn zone() -> EnglishZone {
+    EnglishZone {
+        offset: chrono::FixedOffset::east_opt(0).unwrap(),
+        now: 1_798_365_600_000,
+    }
+}
+
+fn gets_none() -> Value {
+    json!({"module": "prefrontal", "code": "fonso_gets_no_messages", "values": {"fonso": {"id": "head-a", "name": "Mara"}}})
+}
+
+fn stays() -> Value {
+    json!({"module": "prefrontal", "code": "rooms_stuck"})
+}
+
+/// An entry as it comes, with every text that can have words. The phrases are of another kind than those of a real history.
+fn good() -> Value {
+    json!({
+        "id": "el_7", "kind": "grant", "answeredAtMs": 1000,
+        "answeredBy": {"kind": "person", "device": "phone-1", "deviceName": "Zoe's phone"},
+        "title": "Allow this access?", "prompt": "Review what is asked.",
+        "target": {"kind": "grant", "label": "Grant"},
+        "subject": {"label": "Credential Vault"},
+        "summary": GETS_NONE,
+        "details": [{"label": "Mara", "value": STAYS}, {"label": GETS_NONE, "value": "Studio, Laptop"}],
+        "refused": [{"label": "seed-shop-key", "value": STAYS}],
+        "facts": [{"label": STAYS, "value": "Use this secret"}],
+        "picked": ["Garden beds", GETS_NONE],
+        "choice": {"id": "allow", "effect": "grant", "label": "Allow", "answer": STAYS, "standing": true},
+        "words": {
+            "summary": gets_none(),
+            "details": [{"label": "as_written", "value": stays()}, {"label": gets_none(), "value": "as_written"}],
+            "refused": [{"label": "as_written", "value": stays()}],
+            "facts": [{"label": stays(), "value": "as_written"}],
+            "picked": ["as_written", gets_none()],
+            "choice": {"answer": stays()},
+        },
+    })
+}
+
+fn german(entry: &Value) -> Option<Words> {
+    read_entry(entry, KEEPER, &Where::Here, &reader(Language::German))
+}
+
+fn said(text: Option<&Text>) -> String {
+    let Some(Text::Ours(paragraphs)) = text else {
+        panic!("a text of ours, not {text:?}")
+    };
+    let lines = paragraphs.iter().flat_map(|one| &one.lines);
+    lines.map(|line| english(line, zone())).collect()
+}
+
+fn refused(change: fn(&mut Value), path: &str, reason: Why) {
+    let mut entry = good();
+    change(&mut entry);
+    assert_eq!(german(&entry), None, "{path}");
+    let why = explain_entry(&entry, KEEPER, &Where::Here, &reader(Language::German));
+    let path = path.to_owned();
+    assert_eq!(why, Err(Unreadable { path, reason }));
+}
+
+#[test]
+fn an_entry_is_read_as_a_whole() {
+    let words = german(&good()).unwrap();
+    assert!(said(words.summary()).contains("Mara"));
+    assert!(said(words.answer()).contains("Computer"));
+    let (label, value) = words.detail(0).unwrap();
+    assert_eq!(label, &Text::AsWritten);
+    assert!(said(Some(value)).contains("Computer"));
+    let (label, value) = words.detail(1).unwrap();
+    assert!(said(Some(label)).contains("Mara"));
+    assert_eq!(value, &Text::AsWritten);
+    assert_eq!(words.detail(2), None);
+    assert!(said(words.refused(0).map(|(_, value)| value)).contains("Computer"));
+    assert!(said(words.fact(0).map(|(label, _)| label)).contains("Computer"));
+    assert_eq!(words.picked(0), Some(&Text::AsWritten));
+    assert!(said(words.picked(1)).contains("Mara"));
+}
+
+#[test]
+fn what_the_summary_says_too_can_lack_words_and_is_left_out_then() {
+    let words = german(&good()).unwrap();
+    for path in ["title", "prompt", "target/label", "subject/label"] {
+        assert_eq!(words.get(path), None, "{path}");
+    }
+    let mut entry = good();
+    entry["words"]["title"] = stays();
+    entry["words"]["subject"] = json!({"label": gets_none()});
+    entry["title"] = json!(STAYS);
+    entry["subject"]["label"] = json!(GETS_NONE);
+    let words = german(&entry).unwrap();
+    assert!(said(words.get("title")).contains("Computer"));
+    assert!(said(words.get("subject/label")).contains("Mara"));
+}
+
+#[test]
+fn an_entry_with_a_gap_stays_english() {
+    let none = |entry: &mut Value| drop(entry.as_object_mut().unwrap().remove("words"));
+    refused(none, "", Why::MissingWords);
+    let summary = |entry: &mut Value| entry["words"]["summary"] = Value::Null;
+    refused(summary, "summary", Why::BadText);
+    let answer = |entry: &mut Value| drop(entry["words"].as_object_mut().unwrap().remove("choice"));
+    refused(answer, "choice/answer", Why::MissingText);
+    let none_filed = |entry: &mut Value| {
+        entry["words"].as_object_mut().unwrap().remove("choice");
+        entry["choice"].as_object_mut().unwrap().remove("answer");
+    };
+    refused(none_filed, "choice/answer", Why::MissingText);
+    let row = |entry: &mut Value| drop(entry["words"]["details"].as_array_mut().unwrap().pop());
+    refused(row, "details/1/label", Why::MissingText);
+    let picked = |entry: &mut Value| {
+        entry["words"]["picked"]
+            .as_array_mut()
+            .unwrap()
+            .push(json!("as_written"));
+    };
+    refused(picked, "picked/2", Why::ExtraText);
+    let button = |entry: &mut Value| entry["words"]["choice"]["label"] = json!("as_written");
+    refused(button, "choice/label", Why::ExtraText);
+}
+
+#[test]
+fn a_phone_says_which_computer_it_is_also_in_english() {
+    let english = reader(Language::English);
+    assert_eq!(read_entry(&good(), KEEPER, &Where::Here, &english), None);
+    let studio = on_computer("Studio", Some("c-studio"), Language::English);
+    let words = read_entry(&good(), KEEPER, &studio, &english).unwrap();
+    assert_eq!(
+        said(words.answer()),
+        "Messages in shared rooms don’t leave Studio."
+    );
+    let words = explain_entry(&good(), KEEPER, &Where::Here, &english).unwrap();
+    assert_eq!(words.first_difference(zone()), None);
+}
+
+/// Every entry in the replies of one recording, whether it has words or not.
+fn recorded(recording: &str) -> Vec<(String, Value)> {
+    fn find(value: &Value, file: &str, found: &mut Vec<(String, Value)>) {
+        match value {
+            Value::Object(fields) if fields.contains_key("answeredAtMs") => {
+                found.push((format!("{file} {}", value["id"]), value.clone()));
+            }
+            Value::Object(fields) => (fields.values()).for_each(|one| find(one, file, found)),
+            Value::Array(all) => (all.iter()).for_each(|one| find(one, file, found)),
+            _ => {}
+        }
+    }
+    let folder = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("fixtures")
+        .join(recording);
+    let mut found = Vec::new();
+    for file in fs::read_dir(folder).unwrap() {
+        let path = file.unwrap().path();
+        if path.extension().is_some_and(|ends| ends == "json") {
+            let reply: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+            let name = path.file_stem().unwrap().to_str().unwrap();
+            find(&reply, name, &mut found);
+        }
+    }
+    found
+}
+
+/// Every recorded entry with words reads whole in every language, and its English is the one that came.
+#[test]
+fn the_recorded_entries_say_exactly_what_their_words_say() {
+    for (recording, with_words) in [("answer-history-words-v1", 33), ("answer-history-v1.5", 10)] {
+        let mut read = 0;
+        for (name, entry) in recorded(recording) {
+            if entry.get("words").is_none() {
+                assert_eq!(german(&entry), None, "{name}");
+                continue;
+            }
+            let words = explain_entry(&entry, KEEPER, &Where::Here, &reader(Language::English));
+            let words = words.unwrap_or_else(|wrong| panic!("{name}: {wrong:?}"));
+            assert_eq!(words.first_difference(zone()), None, "{name}");
+            for language in Language::ALL {
+                let has = read_entry(&entry, KEEPER, &Where::Here, &reader(language)).is_some();
+                assert_eq!(has, language != Language::English, "{name}");
+            }
+            read += 1;
+        }
+        assert_eq!(read, with_words, "{recording}");
+    }
+}

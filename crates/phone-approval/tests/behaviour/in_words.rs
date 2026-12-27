@@ -314,6 +314,92 @@ fn the_no_for_a_projects_file_leaves_the_file() {
     }
 }
 
+/// With a code beside the plan, the English next to it can say what it wants.
+#[test]
+fn a_code_says_what_the_no_does() {
+    let does = |card: &Value| {
+        let phone = Phone::signs(card);
+        (phone.signed().no_does, phone.approval.unknown().to_vec())
+    };
+    let sample = sample("config-plan-authors-v1/project-decline-does.json");
+    let mut cards = cards_of(&sample).into_iter();
+    let coded = cards.find(|card| card.get("declineDoes").is_some());
+    let project = coded.expect("the pending card").clone();
+    assert_eq!(does(&project), (NoDoes::LeavesTheFile, vec![]));
+    let other_words = with(project.clone(), |card| {
+        card["answerNote"] = json!("Nothing in the file changes if you decline.");
+        card["options"][1]["label"] = json!("Decline");
+    });
+    assert_eq!(does(&other_words), (NoDoes::LeavesTheFile, vec![]));
+    let own = with(project.clone(), |card| {
+        card["declineDoes"] = json!("restores_the_file")
+    });
+    assert_eq!(does(&own), (NoDoes::PutsBack, vec![]));
+    for code in [json!("deletes_the_file"), json!(7)] {
+        let newer = with(project.clone(), |card| card["declineDoes"] = code.clone());
+        let note = "declineDoes beside the plan".to_owned();
+        assert_eq!(does(&newer), (NoDoes::NotKnown, vec![note]));
+        assert!(Phone::signs(&newer).signed().yes.is_some());
+    }
+}
+
+/// Three cards that a real service filed and Approvals 0.90.0 serves. The yes is the answer that was recorded, but for the computer, the phone
+/// and the moment that are the test's own.
+#[test]
+fn the_cards_that_a_real_service_files_are_shown_whole_and_answered_as_recorded() {
+    for (file, title, to, no_does) in [
+        ("own-file", "Lines", "200", NoDoes::PutsBack),
+        (
+            "service-settings",
+            "Ask before restarting or stopping modules",
+            "On",
+            NoDoes::PutsBack,
+        ),
+        ("project-file", "Lines", "200", NoDoes::LeavesTheFile),
+    ] {
+        let sample = sample(&format!("config-plan-filed-v1/{file}.json"));
+        let cards = cards_of(&sample);
+        assert_eq!(cards.len(), 9, "{file}");
+        for card in &cards {
+            let mut phone = Phone::signs(card);
+            assert!(phone.approval.unknown().is_empty(), "{file}");
+            let shown = phone.signed();
+            assert_eq!(shown.no_does, no_does, "{file}");
+            let [row] = &rows(&phone)[..] else {
+                panic!("{file} has one change");
+            };
+            let words = row.words.as_ref().expect("the filing has words for it");
+            assert_eq!(text(&words.title), title, "{file}");
+            assert_eq!(text(&words.to), to, "{file}");
+            assert!(row.changed_by.is_some(), "{file}");
+
+            let (_, params) = answer_of(&phone.allows_and_signs()).expect("the yes");
+            let recorded = &sample["answers"][0]["answer"]["params"];
+            for member in ["choiceId", "elicitationId", "expectedRound"] {
+                assert_eq!(params[member], recorded[member], "{file} {member}");
+            }
+            let said = |params: &Value| -> Value {
+                serde_json::from_slice(&decode(&params["statement"])).unwrap()
+            };
+            let (ours, theirs) = (said(&params), said(recorded));
+            let names = |value: &Value| -> Vec<String> {
+                value.as_object().unwrap().keys().cloned().collect()
+            };
+            assert_eq!(names(&ours), names(&theirs), "{file}");
+            for member in [
+                "base_revision",
+                "decision",
+                "elicitation_id",
+                "plan_digest",
+                "round",
+                "v",
+            ] {
+                assert_eq!(ours[member], theirs[member], "{file} {member}");
+            }
+        }
+    }
+}
+
 /// The same plan is filed once more with other words. The open card keeps its id, and the person looks at the new words.
 #[test]
 fn other_words_come_under_the_same_id() {

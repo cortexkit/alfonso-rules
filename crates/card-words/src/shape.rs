@@ -13,6 +13,8 @@ enum Shape {
     Array(&'static Shape),
     Keyed(&'static str, &'static [Field]),
     Notes,
+    /// A text that can lack words. What the app does with it then is said where the shape is read.
+    TextOrNone,
     /// A text that belongs only to a card about a command outside the sandbox.
     SandboxText,
     Ignored,
@@ -136,6 +138,24 @@ const ROW: &[Field] = &[
     },
 ];
 
+const MAYBE_LABEL: &[Field] = &[field("label", "label", Shape::TextOrNone)];
+const FACTS: Shape = Shape::Array(&FACT);
+
+// An answer in the history. Its summary and its rows say what the title, the question and the target say, so those can lack words. The label
+// of the button isn't a text here, because the finished answer says more. Who answered, when and on which device is for the app.
+const ENTRY: &[Field] = &[
+    leaf("summary"),
+    field("title", "title", Shape::TextOrNone),
+    field("prompt", "prompt", Shape::TextOrNone),
+    field("target", "target", Shape::Fields(MAYBE_LABEL)),
+    field("subject", "subject", Shape::Fields(MAYBE_LABEL)),
+    field("details", "details", FACTS),
+    field("refused", "refused", FACTS),
+    field("facts", "facts", FACTS),
+    field("picked", "picked", STRINGS),
+    field("choice", "choice", Shape::Fields(&[leaf("answer")])),
+];
+
 const SANDBOX_ESCAPE: &str = "sandbox_escape";
 
 const MAX_WORDS_BYTES: usize = 262_144;
@@ -170,6 +190,19 @@ pub(crate) fn notice(
 
 pub(crate) fn row(row: &Value, from: Source<'_>, keep_filed: bool) -> Result<Words, Unreadable> {
     read(row, ROW, "subject_label", true, from, keep_filed)
+}
+
+pub(crate) fn entry(
+    entry: &Value,
+    from: Source<'_>,
+    keep_filed: bool,
+) -> Result<Words, Unreadable> {
+    let words = read(entry, ENTRY, "summary", true, from, keep_filed)?;
+    // Without it nobody could say in the person's language how the entry ended.
+    match words.answer() {
+        Some(_) => Ok(words),
+        None => Err(failure("choice/answer", Why::MissingText)),
+    }
 }
 
 fn read(
@@ -360,7 +393,10 @@ impl Walk<'_> {
         path: &str,
     ) -> Result<(), Unreadable> {
         match shape {
-            Shape::Text | Shape::SandboxText => {
+            Shape::TextOrNone if words.is_none() => {
+                card.as_str().ok_or_else(|| failure(path, Why::Shape))?;
+            }
+            Shape::Text | Shape::TextOrNone | Shape::SandboxText => {
                 let english = card.as_str().ok_or_else(|| failure(path, Why::Shape))?;
                 let Some(words) = words else {
                     return if english.is_empty() {

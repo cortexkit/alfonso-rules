@@ -13,6 +13,7 @@ use crate::rows::items::{
 use crate::transcript::Marks;
 use crate::wake::{WakeItem, WakeRecord, WakeRefs};
 use crate::words::{self, Body, Command, Words};
+use chat_words::{Filling, digits};
 use serde_json::json;
 
 /// How something reached the Fonso, and who sent it.
@@ -92,7 +93,7 @@ impl One<'_> {
             _ => None,
         });
         if let Some(note) = note {
-            return self.line(note.words());
+            return self.line(&note.words(self.setting.language));
         }
         let came = self.came();
         if let Some(record) = &came.record {
@@ -108,7 +109,7 @@ impl One<'_> {
             return self.prompt(&came.module).unwrap_or_default();
         }
         let Some(words) = &came.words else {
-            return self.line(CANT_SHOW);
+            return self.unsupported();
         };
         if let Some(from) = &came.marks.speaks_for {
             return Item::Message(Arrival {
@@ -127,7 +128,7 @@ impl One<'_> {
         if came.rode() {
             return items::Entry::Notice(Notice {
                 id: self.key.clone(),
-                from: sender(&came.module),
+                from: sender(&came.module, self.setting.language),
                 text: first_line(words).to_owned(),
                 whole: words.clone(),
                 time: self.time(),
@@ -135,7 +136,7 @@ impl One<'_> {
             })
             .into();
         }
-        let name = module_names::plain(&came.module).map(str::to_owned);
+        let name = module_names::plain(&came.module, self.setting.language);
         let mut row = self.row(
             format!("{}:0", self.key),
             Party::Mark(Mark::Notice, None),
@@ -167,9 +168,9 @@ impl One<'_> {
     fn prompt(&self, module: &str) -> Option<Made> {
         let time = self.entry.at_ms.map(|at| {
             let zone = self.setting.zone;
-            crate::clock::clock_seconds(at, zone)
+            crate::clock::clock_seconds(at, zone, self.setting.language)
         });
-        let from = PromptFrom::Module(sender(module));
+        let from = PromptFrom::Module(sender(module, self.setting.language));
         self.input(from, time.unwrap_or_default())
     }
 
@@ -210,7 +211,7 @@ impl One<'_> {
     fn together(&self, id: String, mut rows: Vec<Arrival>, came: &Came) -> Made {
         let time = self.time();
         if came.woke() && !time.is_empty() {
-            let woke = words::woke_line(&self.setting.speaker, &time);
+            let woke = words::woke_line(&self.setting.speaker, &time, self.setting.language);
             for row in &mut rows {
                 Arc::make_mut(&mut row.reading).woke = Some(woke.clone());
             }
@@ -249,7 +250,7 @@ impl One<'_> {
         Party::Alfonso {
             name: name
                 .or_else(|| self.outside.name(agent))
-                .unwrap_or_else(|| "Unknown".into()),
+                .unwrap_or_else(|| text(&list::sender_unknown(self.setting.language))),
             id: Some(agent.to_owned()).filter(|agent| !agent.is_empty()),
         }
     }
@@ -276,10 +277,11 @@ impl One<'_> {
                 let (from, to) = (item.from.as_ref().map(party), item.to.as_ref().map(party));
                 if from.is_none() || to.is_none() {
                     let name = named(&from).or_else(|| named(&to));
-                    reading.title = Some(name.unwrap_or_else(|| Mark::Message.name().into()));
+                    reading.title =
+                        Some(name.unwrap_or_else(|| Mark::Message.name(self.setting.language)));
                 }
                 row.from = from.unwrap_or_else(|| Party::Alfonso {
-                    name: "Unknown".into(),
+                    name: text(&list::sender_unknown(self.setting.language)),
                     id: None,
                 });
                 row.to = Some(to.unwrap_or_else(|| self.setting.addressee.clone()));
@@ -301,7 +303,7 @@ impl One<'_> {
                     row.text = said.to_owned();
                 }
                 if posts > 1 {
-                    row.lead = Some(format!("{posts} posts"));
+                    row.lead = Some(text(&list::room_posts(self.setting.language, posts)));
                 }
             }
             WakeRefs::WorkerQuestion { .. } => row.from = mark(Mark::WorkerAsks),
@@ -312,7 +314,7 @@ impl One<'_> {
                     && !how.contains(' ')
                 {
                     row.subject = Some(title.to_owned());
-                    row.text = capital(crate::work_phase::Phase::classify(how).1);
+                    row.text = work_label(how, self.setting.language);
                 }
             }
             WakeRefs::SidekickAnswer { .. } => {
@@ -329,8 +331,8 @@ impl One<'_> {
             } => {
                 row.from = mark(Mark::Ask);
                 if !by_person {
-                    row.subject = Some("No answer".into());
-                    row.lead = Some("The default applied.".into());
+                    row.subject = Some(text(&list::ask_no_answer(self.setting.language)));
+                    row.lead = Some(text(&list::ask_default_applied(self.setting.language)));
                     row.text = question.clone();
                 }
             }
@@ -374,7 +376,7 @@ impl One<'_> {
             |(item, _)| opens::opens(item, Some(record)),
         );
         let id = format!("{}:0", self.key);
-        let Some(command) = Command::from_record(record) else {
+        let Some(command) = Command::from_record(record, self.setting.language) else {
             let said = record.data.get("text").and_then(Value::as_str);
             let words = match (&came.words, said, wake) {
                 (Some(words), ..) => Words::whole(words.clone()),
@@ -382,7 +384,7 @@ impl One<'_> {
                 (None, None, Some((item, wake))) => Words::for_wake(item, wake, None),
                 (None, None, None) => Words::whole(""),
             };
-            let name = sender(&record.sender);
+            let name = sender(&record.sender, self.setting.language);
             let text = first_line(&words.text).to_owned();
             let from = Party::Mark(Mark::Notice, None);
             let mut row = self.row(id, from, Body::Text(words));
@@ -405,26 +407,30 @@ impl One<'_> {
         let about = about.unwrap_or_else(|| first_line(&command.command).to_owned());
         let took = |name: &str| record.data.get(name).and_then(millis);
         let took = took("duration_ms").or_else(|| took("elapsed_ms"));
-        let took = took.map(|ms| match running {
-            true => format!("{} so far", lasted(ms)),
-            false => lasted(ms),
+        let language = self.setting.language;
+        let took = took.map(|ms| {
+            let duration = lasted(ms, language);
+            if running {
+                text(&list::elapsed_so_far(language, name(&duration, Of::Other)))
+            } else {
+                duration
+            }
         });
         let seen = said("watch_match").filter(|seen| matched && !seen.is_empty());
-        let seen = seen.map(|seen| format!("Printed \u{201c}{seen}\u{201d}"));
+        let seen = seen
+            .and_then(|seen| Filling::quote(language, seen, None))
+            .map(|output| text(&list::command_printed(language, output)));
         let title = command.description.clone();
         let from = Party::Mark(Mark::Command, None);
         let mut row = self.row(id, from, Body::Command(command));
         let reading = Arc::make_mut(&mut row.reading);
         reading.opens = opens;
-        reading.title = Some(title.unwrap_or_else(|| Mark::Command.name().into()));
-        row.subject = Some(
-            match (matched, running) {
-                (true, _) => "Watch matched",
-                (false, true) => "Still running",
-                (false, false) => "Ended",
-            }
-            .into(),
-        );
+        reading.title = Some(title.unwrap_or_else(|| Mark::Command.name(self.setting.language)));
+        row.subject = Some(text(&match (matched, running) {
+            (true, _) => list::watch_matched(language),
+            (false, true) => list::still_running(language),
+            (false, false) => list::command_ended(language),
+        }));
         let parts = [Some(about), took, seen].into_iter().flatten();
         let parts: Vec<String> = parts.filter(|part| !part.is_empty()).collect();
         row.text = parts.join(" \u{b7} ");
@@ -433,19 +439,29 @@ impl One<'_> {
                 0 => Tone::Success,
                 _ => Tone::Danger,
             };
-            Note::new(format!("Exit {code}"), tone)
+            Note::new(text(&list::command_exit(language, digits(code))), tone)
         });
         row
     }
 }
 
 /// A module's name as the sender of a notice.
-fn sender(module: &str) -> String {
-    match module_names::plain(module) {
-        Some(name) => name.into(),
-        None if module.is_empty() => "Notice".into(),
+fn sender(module: &str, language: crate::Language) -> String {
+    match module_names::plain(module, language) {
+        Some(name) => name,
+        None if module.is_empty() => Mark::Notice.name(language),
         None => capital(module),
     }
+}
+
+fn work_label(state: &str, language: Language) -> String {
+    text(&match state {
+        "running" | "detached_running" | "completing" => list::worker_running(language),
+        "pending" | "detached_pending" => list::worker_pending(language),
+        "failed" | "error" => list::worker_failed(language),
+        "cancelled" | "interrupt" | "interrupted" => list::worker_stopped(language),
+        _ => return capital(state),
+    })
 }
 
 fn capital(word: &str) -> String {

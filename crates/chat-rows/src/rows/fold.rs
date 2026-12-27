@@ -21,6 +21,8 @@
 use std::collections::HashMap;
 use std::sync::Arc;
 
+use chat_words::{Language, Sentence, digits, text, times};
+
 use crate::transcript::CallFacts;
 
 use super::items::{Entry, Item, Pinned};
@@ -142,7 +144,14 @@ pub(super) fn shown<'a>(
     chosen: &HashMap<String, bool>,
     live: bool,
 ) -> Vec<Shown<'a>> {
-    shown_with(items, view, chosen, live, &crate::transcript::NoFacts)
+    shown_with(
+        items,
+        view,
+        chosen,
+        live,
+        &crate::transcript::NoFacts,
+        Language::English,
+    )
 }
 
 /// [`shown`], with each call whose view serves a `summary` that `facts`
@@ -154,6 +163,7 @@ pub(super) fn shown_with<'a>(
     chosen: &HashMap<String, bool>,
     live: bool,
     facts: &dyn CallFacts,
+    language: Language,
 ) -> Vec<Shown<'a>> {
     // What stands in the chat, in order: an item, a block of calls standing
     // apart, or the atoms of one stretch.
@@ -210,7 +220,7 @@ pub(super) fn shown_with<'a>(
     let summaries: Vec<Option<Summary>> = out
         .iter()
         .map(|one| match one {
-            Stands::Stretch(atoms) => Some(summed_with(atoms, facts)),
+            Stands::Stretch(atoms) => Some(summed_with(atoms, facts, language)),
             _ => None,
         })
         .collect();
@@ -425,14 +435,14 @@ pub(super) fn now(view: &View) -> Now {
 /// sent and each thing that arrived in it.
 #[cfg(test)]
 pub(super) fn summed(atoms: &[Atom]) -> Summary {
-    summed_with(atoms, &crate::transcript::NoFacts)
+    summed_with(atoms, &crate::transcript::NoFacts, Language::English)
 }
 
 /// [`summed`], with each call whose view serves a `summary` that `facts`
 /// hold worded by the shared chat library ([`tools::summarised`]).
 ///
 /// [`tools::summarised`]: super::tools::summarised
-pub(super) fn summed_with(atoms: &[Atom], facts: &dyn CallFacts) -> Summary {
+pub(super) fn summed_with(atoms: &[Atom], facts: &dyn CallFacts, language: Language) -> Summary {
     let mut tally = Tally::default();
     let mut calls = Vec::new();
     for atom in atoms {
@@ -444,7 +454,7 @@ pub(super) fn summed_with(atoms: &[Atom], facts: &dyn CallFacts) -> Summary {
             calls.extend(call.pinned.clone());
         }
     }
-    let did = tally.summary(&Tally::default());
+    let did = tally.summary(&Tally::default(), language);
     Summary {
         phrases: did.phrases,
         failed: did.failed,
@@ -458,21 +468,33 @@ pub(super) fn summed_with(atoms: &[Atom], facts: &dyn CallFacts) -> Summary {
 /// How long a call or a command took, or may take, in words: "840 ms",
 /// "3.2 s", "45 s", "2 m 05 s", "1 h 20 m". A line of the chat, the page
 /// opened from it and the call's window all say it this way.
-pub fn lasted(ms: i64) -> String {
+pub fn lasted(ms: i64, language: Language) -> String {
+    text(&duration(ms, language))
+}
+
+pub(crate) fn duration(ms: i64, language: Language) -> Sentence {
     if ms < 1_000 {
-        format!("{ms} ms")
+        times::span_milliseconds(language, digits(ms))
     } else if ms < 10_000 {
-        format!("{:.1} s", ms as f64 / 1_000.)
+        times::span_seconds(language, digits(format_args!("{:.1}", ms as f64 / 1_000.)))
     } else if ms < 60_000 {
-        format!("{:.0} s", ms as f64 / 1_000.)
+        times::span_seconds(language, digits(format_args!("{:.0}", ms as f64 / 1_000.)))
     } else if ms < 3_600_000 {
         // Rounded to whole seconds before it is split, so the seconds
         // never read 60.
         let seconds = (ms + 500) / 1_000;
-        format!("{} m {:02} s", seconds / 60, seconds % 60)
+        times::span_minutes_seconds(
+            language,
+            u64::try_from(seconds / 60).unwrap_or_default(),
+            digits(format_args!("{:02}", seconds % 60)),
+        )
     } else {
         let minutes = ms.saturating_add(30_000) / 60_000;
-        format!("{} h {:02} m", minutes / 60, minutes % 60)
+        times::span_hours_minutes(
+            language,
+            u64::try_from(minutes / 60).unwrap_or_default(),
+            digits(format_args!("{:02}", minutes % 60)),
+        )
     }
 }
 
@@ -492,9 +514,9 @@ pub fn thousands(n: u64) -> String {
 /// A replay has only entries, so it leaves the private mix of items and
 /// entries here and uses the same summary as the live chat.
 #[cfg(feature = "test-support")]
-pub fn summary_of(entries: &[Entry], facts: &dyn CallFacts) -> Summary {
+pub fn summary_of(entries: &[Entry], facts: &dyn CallFacts, language: Language) -> Summary {
     let atoms: Vec<_> = entries.iter().map(Atom::Entry).collect();
-    summed_with(&atoms, facts)
+    summed_with(&atoms, facts, language)
 }
 
 #[cfg(test)]

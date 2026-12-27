@@ -75,7 +75,13 @@ struct Pane {
 
 impl Pane {
     fn new() -> Self {
-        let levels = Level::ALL.map(|level| (level, steps::View::new(level.view()), Vec::new()));
+        let levels = Level::ALL.map(|level| {
+            (
+                level,
+                steps::View::new(level.view(), alfonso_chat_facts::Language::English),
+                Vec::new(),
+            )
+        });
         Self {
             held: Held::new(),
             revision: 0,
@@ -146,7 +152,10 @@ impl Pane {
         self.before = Before::default();
         self.arrived.clear();
         for (level, view, list) in &mut self.levels {
-            (*view, *list) = (steps::View::new(level.view()), Vec::new());
+            (*view, *list) = (
+                steps::View::new(level.view(), alfonso_chat_facts::Language::English),
+                Vec::new(),
+            );
         }
     }
 
@@ -365,10 +374,10 @@ impl Pane {
             }
             let rows: Vec<steps::Row> = view.rows().cloned().collect();
             same("rows by their changes", list, &rows);
-            let mut fresh = steps::View::new(level.view());
+            let mut fresh = steps::View::new(level.view(), alfonso_chat_facts::Language::English);
             fresh.update(making.parts(), &all);
             let fresh: Vec<steps::Row> = fresh.rows().cloned().collect();
-            same(level.name(), &rows, &fresh);
+            same(&level.name(crate::Language::English), &rows, &fresh);
         }
         self.keeps_what_shows();
     }

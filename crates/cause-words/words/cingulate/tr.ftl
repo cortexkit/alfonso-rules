@@ -194,3 +194,264 @@ wants_to_run = { $who ->
        *[unnamed] Bir Fonso şunu çalıştırmak istiyor: { $command }
     }
 worker_permission = Yardımcı ajan için izin
+
+all_settings = { $module }: tüm ayarlar
+also_in_worktrees = Projenin çalışma kopyalarında da
+always_programs = Her zaman izin verilen programlar
+answer_allowed = İzin verildi
+answer_always = Her zaman için izin verildi
+answer_deleted = Silindi
+answer_for_a_day = Bir günlüğüne izin verildi
+answer_for_an_hour = Bir saatliğine izin verildi
+answer_for_this_run = Bu çalıştırma için izin verildi
+answer_for_this_task = Bu görev için izin verildi
+answer_for_this_worker = Bu yardımcı ajanın işi bitene kadar izin verildi
+answer_in_part = Kısmen izin verildi
+answer_not_allowed = İzin verilmedi
+answer_once = Bir kez izin verildi
+automation_version = Sürüm { $version }, { $computer } bilgisayarında
+back_to_version = Geri dönülecek sürüm
+can_change = Değiştirebilir: { $what }
+can_change_label = Değiştirebilir
+can_read = Okuyabilir: { $what }
+can_read_label = Okuyabilir
+can_send = Gönderebilir: { $what }
+can_send_label = Gönderebilir
+computers = Bilgisayarlar
+covers_fonso_only = Yalnızca bu Fonso için geçerli, yardımcı ajanları için değil
+covers_workers = Fonso ve tüm yardımcı ajanları için geçerli
+for_a_day = Bir günlüğüne
+for_an_hour = Bir saatliğine
+history_change_files = { $count } dosyayı değiştirmek
+history_change_files_in = { $folder } içindeki { $count } dosyayı değiştirmek
+history_change_path = Şunu değiştirmek: { $path }
+history_change_service_settings = CortexKit hizmetinin ayarlarını değiştirmek
+history_change_settings = Ayarları değiştirmek: { $modules }
+history_change_unnamed_file = Bir dosyayı değiştirmek
+history_deleted = Geçmiş silindi
+history_give_program_more_access = “{ $program }” programına kasaya daha fazla erişim vermek
+history_install_automation = “{ $automation }” otomasyonunu yüklemek
+history_install_package = { $package } v{ $version } paketini yüklemek
+history_let_program_use_vault = Yeni “{ $program }” programının kasayı kullanmasını sağlamak
+history_permission = { $place ->
+        [none] { $is ->
+                [secret] Gizli bilgi “{ $subject }”
+               *[named] { $subject }
+            }
+        [to] { $is ->
+                [secret] Gizli bilgi “{ $subject }”
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (tek bir alıcı)
+               *[other] (alıcı: { $resource })
+            }
+        [on] { $is ->
+                [secret] Gizli bilgi “{ $subject }”
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (tek bir sitede)
+               *[other] ({ $resource } sitesinde)
+            }
+       *[in] { $is ->
+                [secret] Gizli bilgi “{ $subject }”
+               *[named] { $subject }
+            } { $resource ->
+                [missing] (tek bir yerde)
+               *[other] ({ $resource })
+            }
+    }{ $what ->
+        [nothing] .
+        [named] : { $named }.
+        [read] : okuma izni.
+        [change] : değiştirme izni.
+        [send] : gönderme izni.
+        [read_change] : okuma ve değiştirme izni.
+        [read_send] : okuma ve gönderme izni.
+        [change_send] : değiştirme ve gönderme izni.
+        [all_three] : okuma, değiştirme ve gönderme izni.
+        [sent_only_to] { $places ->
+                [missing] , yalnızca belirli yerlere gönderilir.
+               *[other] , yalnızca şuraya gönderilir: { $places }.
+            }
+        [sign_in_to] { $places ->
+                [missing] , belirli sitelerde oturum açmak için.
+               *[other] , şurada oturum açmak için: { $places }.
+            }
+        [sudo_on] { $sudo_computer ->
+                [missing] , bir bilgisayardaki sudo için.
+                [unnamed] , bir bilgisayardaki sudo için.
+               *[other] , { $sudo_computer } bilgisayarındaki sudo için.
+            }
+       *[ssh_for] { $user ->
+                [missing] , başka bir bilgisayara SSH bağlantısı için.
+               *[other] { $host ->
+                    [missing] , başka bir bilgisayara SSH bağlantısı için.
+                   *[other] { $port ->
+                        [missing] , başka bir bilgisayara SSH bağlantısı için.
+                       *[other] , şuraya SSH bağlantısı için: { $user }@{ $host }:{ $port }.
+                    }
+                }
+            }
+    } { $holder ->
+        [fonso] { $who ->
+                [missing] Bir Fonso için
+               *[other] { $who } için
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        [fonso_and_workers] { $who ->
+                [missing] Bir Fonso ve yardımcı ajanları için
+               *[other] { $who } ve yardımcı ajanları için
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        [project] { $who ->
+                [missing] Bir proje için
+               *[other] “{ $who }” projesi için
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        [package] { $who ->
+                [missing] Bir paket için
+               *[other] “{ $who }” paketi için
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        [automation] { $who ->
+                [missing] Bir otomasyon için
+               *[other] “{ $who }” otomasyonu için
+            }, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+       *[computer] { $computers ->
+                [1] { $computer ->
+                        [missing] Bir bilgisayarın tamamı için
+                        [unnamed] Bir bilgisayarın tamamı için
+                       *[other] { $computer } bilgisayarının tamamı için
+                    }
+               *[other] { $computers } bilgisayarın tamamı için
+            }
+    }.
+history_permissions = { $fonsos ->
+        [missing] { $automations ->
+            [missing] { $count } izin, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+           *[other] { $automations } otomasyon için { $count } izin, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        }
+       *[other] { $automations ->
+            [missing] { $fonsos } Fonso için { $count } izin, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+           *[other] { $fonsos } Fonso ve { $automations } otomasyon için { $count } izin, { $computers ->
+                [1] { $computer ->
+                        [missing] bir bilgisayarda
+                        [unnamed] bir bilgisayarda
+                       *[other] { $computer } bilgisayarında
+                    }
+               *[other] { $computers } bilgisayarda
+            }
+        }
+    }
+history_read_files = { $count } dosyayı okumak
+history_read_files_in = { $folder } içindeki { $count } dosyayı okumak
+history_read_path = Şunu okumak: { $path }
+history_read_unnamed_file = Bir dosyayı okumak
+history_recovery_file = { $computer } bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
+history_run_command = Şunu çalıştırmak: { $command }
+history_run_command_more = Şunu çalıştırmak: { $command }…
+history_run_outside_sandbox = Bir komutu korumalı alanın dışında çalıştırmak
+history_sign_in_with = “{ $secret }” ile şurada oturum açmak: { $places }
+history_use_secret = “{ $secret }” gizli bilgisini şunun için kullanmak: { $places }
+history_use_secret_for_ssh = “{ $secret }” ile şuraya SSH bağlantısı kurmak: { $user }@{ $host }
+history_use_secret_for_sudo = “{ $secret }” parolasını sudo için kullanmak
+history_use_secrets = { $count } kayıtlı gizli bilgiyi kullanmak
+holder_computer = Bu bilgisayar
+how_long = Geçerlilik süresi
+may_read_category = Şu gruptaki tüm gizli bilgileri okumak: “{ $category }”
+may_read_entry = Şu gizli bilgiyi okumak: “{ $entry }”
+may_see_category = Şu grupta hangi gizli bilgilerin bulunduğunu görmek (içeriklerini okumadan): “{ $category }”
+may_see_entry = Şu gizli bilginin var olduğunu, içeriğini okumadan görmek: “{ $entry }”
+module_declares = { $module ->
+        [missing] Modülün bildirdiği ihtiyaçlar
+       *[other] { $module }: modülün bildirdiği ihtiyaçlar
+    }
+named_in = { $subject } ({ $resource })
+named_on = { $subject } ({ $resource } sitesinde)
+named_secret = Gizli bilgi “{ $secret }”
+named_to = { $subject } (alıcı: { $resource })
+new_program = Yeni program
+once = Bir kez
+program = { $module }: program { $program }
+program_changed = { $module }: programı değişti
+project = Proje
+reviewed_program = { $module ->
+        [missing] İncelenen program
+       *[other] { $module }: incelenen program
+    }
+safety_level = Güvenlik düzeyi
+sent_to = Yalnızca şuraya gönderilir: { $places }
+service_settings = { $module ->
+        [missing] CortexKit hizmeti
+       *[other] { $module }: CortexKit hizmeti
+    }
+setting = Ayar
+setting_name = { $project ->
+        [missing] { $module }: { $setting }
+       *[other] { $module }: { $setting } (“{ $project }” projesi)
+    }
+settings_file = Ayar dosyası
+settings_file_accepted = { $folder } içindeki { $file } dosyasını olduğu gibi kabul etmek
+settings_file_changes = { $folder } içindeki { $file } dosyasını değiştirmek
+settings_file_deletion_accepted = { $folder } içindeki { $file } dosyasının silinmiş olduğunu kabul etmek
+settings_file_only = { $module ->
+        [missing] Ayar dosyası değişti, ama hiçbir ayar değişmedi
+       *[other] { $module }: ayar dosyası değişti, ama hiçbir ayar değişmedi
+    }
+sign_in_with_this_login = Bu giriş bilgisiyle oturum açmak
+until_revoked = Siz geri alana kadar
+used_by_ssh_for = SSH şunun için kullanır: { $user }@{ $host }:{ $port }
+used_by_sudo_on = { $computer } bilgisayarındaki sudo programı kullanır
+what_for = Ne için

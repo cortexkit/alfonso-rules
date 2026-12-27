@@ -60,7 +60,10 @@ fn says(thing: &Thing) -> String {
             Item::Message(sent) => format!("to another: {}", sent.text),
             Item::Ask(card) => format!("ask: {} ({})", card.question, card.stands),
             Item::Arrivals(card) => {
-                let how = card.delivery.as_ref().map(items::Delivery::label);
+                let how = card
+                    .delivery
+                    .as_ref()
+                    .map(|delivery| delivery.label(crate::Language::English));
                 let rows = card.rows.iter().map(|row| {
                     let said = [&row.subject, &row.lead, &Some(row.text.clone())];
                     let said = said.into_iter().flatten().cloned();
@@ -295,7 +298,7 @@ fn a_chat_without_say_shows_what_is_said_at_every_level() {
             _ => None,
         });
         let shown: Vec<String> = items.filter(to_the_person).collect();
-        assert_eq!(shown, expected, "{}", level.name());
+        assert_eq!(shown, expected, "{}", level.name(crate::Language::English));
     }
 }
 

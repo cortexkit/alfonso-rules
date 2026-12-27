@@ -58,7 +58,7 @@ fn fallback_note_names_both_models_and_why_in_one_sentence() {
     let names = opus_names();
     let said: Vec<String> = fallbacks
         .iter()
-        .map(|fallback| fallback_note(fallback, &names))
+        .map(|fallback| fallback_note(fallback, &names, crate::Language::English))
         .collect();
     assert_eq!(
         said,
@@ -71,13 +71,13 @@ fn fallback_note_names_both_models_and_why_in_one_sentence() {
     );
     // With no held catalog answer each model is its stored id.
     assert_eq!(
-        fallback_note(&fallbacks[1], &Names::new()),
+        fallback_note(&fallbacks[1], &Names::new(), crate::Language::English),
         "claude-opus-4-8 answered after claude-opus-5-5 refused an earlier request on cybersecurity grounds."
     );
     // An explicit no-name answer is not a name either.
     let unnamed = Names::from([("claude-opus-5-5".into(), None)]);
     assert_eq!(
-        fallback_note(&fallbacks[3], &unnamed),
+        fallback_note(&fallbacks[3], &unnamed, crate::Language::English),
         "claude-opus-4-8 answered after claude-opus-5-5 refused this request."
     );
 
@@ -86,13 +86,13 @@ fn fallback_note_names_both_models_and_why_in_one_sentence() {
     let mut round = fallbacks[1].clone();
     round.reason.as_mut().unwrap().category = Some("future_category".into());
     assert_eq!(
-        fallback_note(&round, &names),
+        fallback_note(&round, &names, crate::Language::English),
         "Claude Opus 4.8 answered after Claude Opus 5.5 refused an earlier request."
     );
     let mut unknown = fallbacks[0].clone();
     unknown.reason.as_mut().unwrap().cause = ModelFallbackCause::Other("future_cause".into());
     assert_eq!(
-        fallback_note(&unknown, &names),
+        fallback_note(&unknown, &names, crate::Language::English),
         "Answered by Claude Opus 4.8 instead of Claude Opus 5.5."
     );
 
@@ -107,7 +107,7 @@ fn fallback_note_names_both_models_and_why_in_one_sentence() {
         }),
     );
     assert_eq!(
-        fallback_note(&fallbacks[3], &variant),
+        fallback_note(&fallbacks[3], &variant, crate::Language::English),
         "Claude Opus 4.8 answered after Claude Opus 5.5 (xhigh) refused this request."
     );
 }

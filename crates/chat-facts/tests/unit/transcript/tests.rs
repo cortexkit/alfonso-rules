@@ -275,27 +275,27 @@ fn empty_step_words_distinguish_the_runner_from_the_model() {
     ))
     .unwrap();
     let rows = &decoded.messages;
-    assert_eq!(step_reply(rows, 0, false), None);
-    assert_eq!(step_reply(rows, 1, false), None);
+    assert_eq!(step_reply(rows, 0, false, crate::Language::English), None);
+    assert_eq!(step_reply(rows, 1, false, crate::Language::English), None);
     assert_eq!(
-        step_reply(rows, 2, false),
+        step_reply(rows, 2, false, crate::Language::English),
         Some(StepReply::RunnerWritten {
-            summary: "No reply saved",
+            summary: "No reply saved".into(),
             detail: "The host saved no reply for this step, so the runner wrote this empty entry."
                 .into(),
         })
     );
     assert_eq!(
-        step_reply(&rows[..4], 3, true),
+        step_reply(&rows[..4], 3, true, crate::Language::English),
         Some(StepReply::RunnerWritten {
-            summary: "Written by the runner",
+            summary: "Written by the runner".into(),
             detail: "The runner wrote this empty entry. Its reason: a_later_code.".into(),
         }),
         "a marked entry is already final even at the end of a running turn"
     );
-    assert_eq!(step_reply(rows, 4, true), None);
+    assert_eq!(step_reply(rows, 4, true, crate::Language::English), None);
     assert_eq!(
-        step_reply(rows, 4, false),
+        step_reply(rows, 4, false, crate::Language::English),
         Some(StepReply::Failed("Failed, no reply".into()))
     );
 }
@@ -654,8 +654,12 @@ fn a_run_stopped_by_an_attachment_limit_says_so() {
     let ending = |raw: &str| {
         let facts: Value = serde_json::from_str(raw).unwrap();
         let run: LastRun = serde_json::from_value(facts["lastRun"].clone()).unwrap();
-        run.ending(4_102_444_000_000, crate::clock::Zone::Local)
-            .unwrap()
+        run.ending(
+            4_102_444_000_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
+        .unwrap()
     };
     let media = ending(fixture!(
         "phone-reader-media-limit-v1/01-last-run-media-limit.json"
@@ -672,7 +676,7 @@ fn a_run_stopped_by_an_attachment_limit_says_so() {
     let provider = ending(fixture!(
         "phone-reader-media-limit-v1/02-last-run-provider-code-only.json"
     ));
-    assert_eq!(provider.words, PLAIN_FAILURE);
+    assert_eq!(provider.words, "The reply stopped because of an error.");
 }
 
 /// A run that ended on a wait for the model's accounts reads as waiting,
@@ -685,8 +689,12 @@ fn a_run_that_ended_on_the_models_accounts_waits_rather_than_fails() {
         let facts: Value = serde_json::from_str(raw).unwrap();
         let run: LastRun = serde_json::from_value(facts["lastRun"].clone()).unwrap();
         // Before the sample's reset time, so the time is named.
-        run.ending(4_102_444_000_000, crate::clock::Zone::Local)
-            .unwrap()
+        run.ending(
+            4_102_444_000_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
+        .unwrap()
     };
     let limit = ending(fixture!(
         "phone-reader-account-wait-v2/09-run-end-limit.json"
@@ -732,7 +740,10 @@ fn a_run_that_ended_on_the_models_accounts_waits_rather_than_fails() {
     changed["lastRun"]["error"]["cause"] = "spending_placement_changed".into();
     let refusal = ending(&changed.to_string());
     assert_eq!(refusal.tone, Tone::Failed);
-    assert_eq!(refusal.words, crate::spend_pause::DIFFERENT_COST_END);
+    assert_eq!(
+        refusal.words,
+        "No answer: the spending check was for a different key or cost. Send a new message to check the current cost."
+    );
     let resumed = ending(fixture!("chat-list-spending-placement-v1/resumed.json"));
     assert_eq!(resumed.tone, Tone::Failed);
     assert_eq!(
@@ -766,16 +777,29 @@ fn a_failed_opencode_reply_carries_the_error_its_host_stored() {
         (Some(529), Some(true))
     );
     assert!(
-        overloaded.summary().contains("may work"),
+        overloaded
+            .summary(crate::Language::English)
+            .contains("may work"),
         "{}",
-        overloaded.summary()
+        overloaded.summary(crate::Language::English)
     );
     let refused = by_id("failed-assistant-3");
     assert!(refused.message.contains("thinking"));
-    assert!(refused.summary().contains("refused this request (400)"));
-    assert!(by_id("failed-assistant-4").summary().contains("signing in"));
+    assert!(
+        refused
+            .summary(crate::Language::English)
+            .contains("refused this request (400)")
+    );
+    assert!(
+        by_id("failed-assistant-4")
+            .summary(crate::Language::English)
+            .contains("signing in")
+    );
     assert!(by_id("failed-assistant-5").message.is_empty());
-    assert_eq!(by_id("failed-assistant-7").summary(), "The reply failed.");
+    assert_eq!(
+        by_id("failed-assistant-7").summary(crate::Language::English),
+        "The reply failed."
+    );
     for id in ["completed-assistant", "user-question", "user-retry"] {
         let message = page.messages.iter().find(|m| m.message_id == id).unwrap();
         assert_eq!(message.error, None, "{id}");
@@ -797,7 +821,9 @@ fn each_recorded_run_ending_reads_in_words() {
         let page = page(bytes).unwrap();
         assert!(!page.messages.is_empty(), "expected recorded messages");
         assert!(page.unreadable.is_empty(), "{:?}", page.unreadable);
-        page.last_run.unwrap().ending(0, crate::clock::Zone::Local)
+        page.last_run
+            .unwrap()
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
     };
     let words = |bytes: &[u8]| ending(bytes).map(|ending| (ending.tone, ending.words));
     // A page's bytes, and the ending its line should say.
@@ -817,7 +843,7 @@ fn each_recorded_run_ending_reads_in_words() {
         (
             fixture_bytes!("phone-reader-run-endings-v1/03-error-provider-newest-page.json"),
             // A permanent error with no code: nothing says who stopped it.
-            Some((Tone::Failed, PLAIN_FAILURE)),
+            Some((Tone::Failed, "The reply stopped because of an error.")),
         ),
         (
             fixture_bytes!(
@@ -863,7 +889,7 @@ fn a_run_the_host_interrupted_reads_as_an_interruption() {
             "runId": "run_1", "state": "interrupted", "reason": reason,
         }))
         .unwrap();
-        run.ending(0, crate::clock::Zone::Local)
+        run.ending(0, crate::clock::Zone::Local, crate::Language::English)
             .map(|ending| (ending.tone, ending.words))
     };
     for reason in ["host_interrupted", "host_exited", "something_new"] {
@@ -897,10 +923,12 @@ fn an_account_search_wait_reads_one_line_without_a_time() {
             "awaits": {"party": "runner", "reason": reason, "sinceMs": 0, "nextMs": 5_000},
         }))
         .unwrap();
-        let ending = run.ending(1_000, crate::clock::Zone::Local).unwrap();
+        let ending = run
+            .ending(1_000, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap();
         assert_eq!(
             (ending.tone, ending.words.as_str()),
-            (Tone::Waiting, ACCOUNT_SEARCH_LINE),
+            (Tone::Waiting, "Waiting for one of the Fonso’s accounts…"),
             "{reason}"
         );
     }
@@ -918,7 +946,7 @@ fn each_other_run_ending_reads_in_words() {
     };
     let words = |bytes: &[u8], now: i64| {
         run(bytes)
-            .ending(now, crate::clock::Zone::Local)
+            .ending(now, crate::clock::Zone::Local, crate::Language::English)
             .map(|e| (e.tone, e.words))
     };
     let failed = |words: &str| Some((Tone::Failed, words.to_string()));
@@ -995,7 +1023,12 @@ fn each_other_run_ending_reads_in_words() {
         words(s("S8"), before),
         failed(&format!(
             "The model\u{2019}s provider isn\u{2019}t available until {}.",
-            moment(resets, before, crate::clock::Zone::Local)
+            moment(
+                resets,
+                before,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
         ))
     );
     assert_eq!(
@@ -1014,7 +1047,11 @@ fn each_other_run_ending_reads_in_words() {
             state: state.into(),
             ..Default::default()
         };
-        assert_eq!(run.ending(0, crate::clock::Zone::Local), None, "{state}");
+        assert_eq!(
+            run.ending(0, crate::clock::Zone::Local, crate::Language::English),
+            None,
+            "{state}"
+        );
     }
 }
 
@@ -1034,15 +1071,33 @@ fn a_later_moment_names_its_day_only_when_it_isnt_today() {
     };
     let (noon, evening, tomorrow) = (at(0, 12), at(0, 18), at(1, 18));
     assert_eq!(
-        moment(evening, noon, crate::clock::Zone::Local),
-        crate::clock::clock(evening, crate::clock::Zone::Local)
+        moment(
+            evening,
+            noon,
+            crate::clock::Zone::Local,
+            crate::Language::English
+        ),
+        crate::clock::clock(evening, crate::clock::Zone::Local, crate::Language::English)
     );
     assert_eq!(
-        moment(tomorrow, noon, crate::clock::Zone::Local),
+        moment(
+            tomorrow,
+            noon,
+            crate::clock::Zone::Local,
+            crate::Language::English
+        ),
         format!(
             "{} {}",
-            crate::clock::day(tomorrow, crate::clock::Zone::Local),
-            crate::clock::clock(tomorrow, crate::clock::Zone::Local)
+            crate::clock::day(
+                tomorrow,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            ),
+            crate::clock::clock(
+                tomorrow,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
         )
     );
 }
@@ -1225,7 +1280,9 @@ fn a_run_that_ran_out_of_credit_says_so() {
     )
     .unwrap();
     assert_eq!(page.last_run.as_ref(), Some(&out));
-    let ending = out.ending(0, crate::clock::Zone::Local).unwrap();
+    let ending = out
+        .ending(0, crate::clock::Zone::Local, crate::Language::English)
+        .unwrap();
     assert_eq!(ending.tone, Tone::Failed);
     assert_eq!(
         ending.words,
@@ -1235,8 +1292,11 @@ fn a_run_that_ran_out_of_credit_says_so() {
         "phone-reader-out-of-credit-v1/04-details-permanent-no-code.json"
     ));
     assert_eq!(
-        plain.ending(0, crate::clock::Zone::Local).unwrap().words,
-        PLAIN_FAILURE,
+        plain
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap()
+            .words,
+        "The reply stopped because of an error.",
         "an error with no code doesn't say the provider stopped it"
     );
 }
@@ -1266,7 +1326,9 @@ fn a_run_its_runner_stopped_says_why_in_its_own_words() {
         let error = run.error.as_ref().expect("the run ended in an error");
         assert_eq!(error.provider_code.as_deref(), Some(code));
         assert_eq!(error.class, "permanent", "{code}");
-        let ending = run.ending(0, crate::clock::Zone::Local).unwrap();
+        let ending = run
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap();
         assert_eq!(ending.tone, Tone::Stopped, "{code}");
         assert_eq!(ending.words, words, "{code}");
     }
@@ -1292,7 +1354,9 @@ fn a_permanent_error_blames_the_provider_only_where_the_provider_stopped_it() {
             "error": error, "reason": "error", "runId": "r", "state": "error"
         }))
         .unwrap();
-        let ending = run.ending(0, crate::clock::Zone::Local).unwrap();
+        let ending = run
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap();
         assert_eq!(ending.tone, Tone::Failed, "{code:?}");
         ending.words
     };
@@ -1361,7 +1425,9 @@ fn a_turn_that_lost_its_link_to_cortexkit_blames_nobody() {
         older("scope_parent_ended"),
     ] {
         let run: LastRun = serde_json::from_value(run).unwrap();
-        let ending = run.ending(0, crate::clock::Zone::Local).unwrap();
+        let ending = run
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap();
         assert_eq!(ending.tone, Tone::Stopped);
         assert_eq!(
             ending.words,
@@ -1394,7 +1460,9 @@ fn a_refused_key_is_not_a_sign_in_even_after_reopening() {
     ] {
         let body: serde_json::Value = serde_json::from_str(sample).unwrap();
         let run: LastRun = serde_json::from_value(body["lastRun"].clone()).unwrap();
-        let ending = run.ending(0, crate::clock::Zone::Local).unwrap();
+        let ending = run
+            .ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap();
         assert_eq!(ending.tone, Tone::Waiting);
         assert_eq!(ending.words, expected);
 
@@ -1405,7 +1473,12 @@ fn a_refused_key_is_not_a_sign_in_even_after_reopening() {
         .unwrap();
         assert_eq!(
             queued
-                .waits("Alma", 0, crate::clock::Zone::Local)
+                .waits(
+                    "Alma",
+                    0,
+                    crate::clock::Zone::Local,
+                    crate::Language::English
+                )
                 .unwrap()
                 .line,
             expected
@@ -1424,7 +1497,9 @@ fn a_code_newer_than_the_app_keeps_the_line_of_its_class() {
     }))
     .unwrap();
     assert_eq!(
-        run.ending(0, crate::clock::Zone::Local).unwrap().words,
+        run.ending(0, crate::clock::Zone::Local, crate::Language::English)
+            .unwrap()
+            .words,
         "The model\u{2019}s provider needs you to sign in again."
     );
 }
@@ -1443,7 +1518,11 @@ fn a_run_waiting_for_a_busy_account_never_reads_as_failed() {
     let paused = run_of(fixture!("phone-reader-capacity-wait-v1/01-paused.json"));
     // A second before the time the runner named.
     let ending = paused
-        .ending(1_795_342_189_183, crate::clock::Zone::Local)
+        .ending(
+            1_795_342_189_183,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
         .unwrap();
     assert_eq!(ending.tone, Tone::Waiting);
     assert!(
@@ -1458,25 +1537,41 @@ fn a_run_waiting_for_a_busy_account_never_reads_as_failed() {
         "phone-reader-capacity-wait-v1/02-paused-past-reset.json"
     ));
     assert_eq!(
-        past.ending(1_795_342_200_000, crate::clock::Zone::Local)
-            .unwrap()
-            .words,
+        past.ending(
+            1_795_342_200_000,
+            crate::clock::Zone::Local,
+            crate::Language::English
+        )
+        .unwrap()
+        .words,
         "Waiting for the Fonso\u{2019}s account, which is busy with other replies."
     );
     // The first sample read after its time has passed says the same.
     assert_eq!(
         paused
-            .ending(1_795_342_200_000, crate::clock::Zone::Local)
+            .ending(
+                1_795_342_200_000,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
             .unwrap()
             .words,
-        past.ending(1_795_342_200_000, crate::clock::Zone::Local)
-            .unwrap()
-            .words
+        past.ending(
+            1_795_342_200_000,
+            crate::clock::Zone::Local,
+            crate::Language::English
+        )
+        .unwrap()
+        .words
     );
 
     let ended = run_of(fixture!("phone-reader-capacity-wait-v1/03-run-end.json"));
     let ending = ended
-        .ending(1_795_342_189_183, crate::clock::Zone::Local)
+        .ending(
+            1_795_342_189_183,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
         .unwrap();
     assert_eq!(ending.tone, Tone::Waiting);
     assert!(
@@ -1489,7 +1584,11 @@ fn a_run_waiting_for_a_busy_account_never_reads_as_failed() {
     );
     assert_eq!(
         ended
-            .ending(1_795_342_200_000, crate::clock::Zone::Local)
+            .ending(
+                1_795_342_200_000,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
             .unwrap()
             .words,
         "No answer yet: this Fonso\u{2019}s model account is busy with other replies."
@@ -1518,7 +1617,11 @@ fn a_run_paused_on_an_account_limit_says_until_when_and_offers_no_stop() {
     assert_eq!(page.last_run.as_ref(), Some(&paused));
     // Before the named time, it names it.
     let ending = paused
-        .ending(1_790_000_000_000, crate::clock::Zone::Local)
+        .ending(
+            1_790_000_000_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
         .unwrap();
     assert_eq!(ending.tone, Tone::Waiting);
     assert!(
@@ -1530,7 +1633,11 @@ fn a_run_paused_on_an_account_limit_says_until_when_and_offers_no_stop() {
     );
     // Past it, or with no time named, it still waits, without a time.
     let late = paused
-        .ending(1_790_000_700_000, crate::clock::Zone::Local)
+        .ending(
+            1_790_000_700_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
         .unwrap();
     assert_eq!(late.tone, Tone::Waiting);
     assert_eq!(late.words, "Waiting for the Fonso\u{2019}s account.");
@@ -1563,7 +1670,11 @@ fn a_run_paused_on_an_account_limit_says_until_when_and_offers_no_stop() {
     ));
     assert_eq!(finished.resume_not_before_ms, None);
     assert_eq!(
-        finished.ending(1_790_000_700_000, crate::clock::Zone::Local),
+        finished.ending(
+            1_790_000_700_000,
+            crate::clock::Zone::Local,
+            crate::Language::English
+        ),
         None
     );
 }
@@ -1608,7 +1719,7 @@ fn a_run_is_worded_from_what_it_waits_on() {
         ))
         .unwrap();
         run_of(&raw)
-            .ending(since, crate::clock::Zone::Local)
+            .ending(since, crate::clock::Zone::Local, crate::Language::English)
             .and_then(|ending| ending.said)
     };
     let ending = |name: &str, seconds: i64| -> Option<(Tone, String)> {
@@ -1622,8 +1733,12 @@ fn a_run_is_worded_from_what_it_waits_on() {
             run.awaits.is_some() || name.contains("completed"),
             "{name} lost its awaits"
         );
-        run.ending(at(seconds), crate::clock::Zone::Local)
-            .map(|ending| (ending.tone, ending.words))
+        run.ending(
+            at(seconds),
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
+        .map(|ending| (ending.tone, ending.words))
     };
     let now = at(1);
     let waits = |words: String| Some((Tone::Waiting, words));
@@ -1635,7 +1750,12 @@ fn a_run_is_worded_from_what_it_waits_on() {
         ending("02-details-account-limit", 1),
         waits(format!(
             "Waiting for the Fonso\u{2019}s account. Trying again at {}.",
-            moment(at(30), now, crate::clock::Zone::Local)
+            moment(
+                at(30),
+                now,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
         ))
     );
     assert_eq!(
@@ -1651,7 +1771,12 @@ fn a_run_is_worded_from_what_it_waits_on() {
         ending("06-details-terminal-account-wait", 1),
         waits(format!(
             "No answer yet. Sending again works from {}.",
-            moment(at(30), now, crate::clock::Zone::Local)
+            moment(
+                at(30),
+                now,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
         ))
     );
     assert_eq!(
@@ -1673,7 +1798,7 @@ fn a_run_is_worded_from_what_it_waits_on() {
     // under it, never in it.
     let host = said("03-details-host-retry").expect("the host's words were lost");
     assert_eq!(
-        (host.text.as_str(), host.who()),
+        (host.text.as_str(), host.who(crate::Language::English)),
         ("Retrying in 2 seconds.", "its host program".to_string())
     );
     assert_eq!(said("02-details-account-limit"), None);
@@ -1707,7 +1832,11 @@ fn a_waits_own_words_are_quoted_and_an_unreadable_wait_is_left_out() {
     }))
     .unwrap();
     let ending = run
-        .ending(1_790_000_001_000, crate::clock::Zone::Local)
+        .ending(
+            1_790_000_001_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
         .unwrap();
     assert!(
         !ending.words.contains("work account to reset"),
@@ -1716,7 +1845,7 @@ fn a_waits_own_words_are_quoted_and_an_unreadable_wait_is_left_out() {
     );
     let said = ending.said.unwrap();
     assert_eq!(said.text, "Waiting for the work account to reset");
-    assert_eq!(said.who(), "its sign-in plugin");
+    assert_eq!(said.who(crate::Language::English), "its sign-in plugin");
     let unreadable: LastRun = serde_json::from_value(serde_json::json!({
         "runId": "r2",
         "state": "paused",
@@ -1728,7 +1857,11 @@ fn a_waits_own_words_are_quoted_and_an_unreadable_wait_is_left_out() {
     assert_eq!(unreadable.reason.as_deref(), Some("account_limit"));
     assert_eq!(
         unreadable
-            .ending(1_790_000_001_000, crate::clock::Zone::Local)
+            .ending(
+                1_790_000_001_000,
+                crate::clock::Zone::Local,
+                crate::Language::English
+            )
             .unwrap()
             .tone,
         Tone::Waiting
@@ -1747,8 +1880,12 @@ fn a_pause_without_words_shows_no_line() {
             "reason": reason,
         }))
         .unwrap();
-        run.ending(1_790_000_001_000, crate::clock::Zone::Local)
-            .map(|ending| ending.words)
+        run.ending(
+            1_790_000_001_000,
+            crate::clock::Zone::Local,
+            crate::Language::English,
+        )
+        .map(|ending| ending.words)
     };
     assert_eq!(
         paused(Some("account_limit")).as_deref(),
@@ -1772,7 +1909,7 @@ fn a_broca_calls_full_read_is_what_the_model_read() {
             env!("CARGO_MANIFEST_DIR")
         ))
         .unwrap();
-        let read = exact_message(&bytes, id).unwrap();
+        let read = exact_message(&bytes, id, crate::Language::English).unwrap();
         assert_eq!(read.unavailable, None, "{name}");
         match read.message.parts.into_iter().next() {
             Some(Part::Tool {
@@ -2062,7 +2199,7 @@ fn a_round_of_another_model_is_read_or_left_out_whole() {
 #[test]
 fn a_message_read_by_itself_has_its_calls_input_and_output() {
     let body = fixture_bytes!("phone-reader-unreadable-part-v1/02-exact-read.json");
-    let read = exact_message(body, "msg_b").unwrap();
+    let read = exact_message(body, "msg_b", crate::Language::English).unwrap();
     let Part::Tool {
         arguments: Some(input),
         content: Some(output),
@@ -2074,7 +2211,14 @@ fn a_message_read_by_itself_has_its_calls_input_and_output() {
     let input: Value = serde_json::from_str(input).unwrap();
     assert_eq!(input, serde_json::json!({"path": "shot.png"}));
     assert_eq!(output, "An image of 1200x800.");
-    assert!(exact_message(br#"{"result":{"messages":[]}}"#, "msg_b").is_err());
+    assert!(
+        exact_message(
+            br#"{"result":{"messages":[]}}"#,
+            "msg_b",
+            crate::Language::English
+        )
+        .is_err()
+    );
 }
 
 /// A read and a message are refused for the same reasons in different
@@ -2122,7 +2266,7 @@ fn every_recorded_refusal_of_a_chat_from_the_backup_names_what_it_waits_for() {
     ];
     let words = |refusal: &str| {
         let refusal = serde_json::from_str(refusal).unwrap();
-        Restoring::from_refusal(&refusal).map(|restoring| restoring.words())
+        Restoring::from_refusal(&refusal).map(|restoring| restoring.words(crate::Language::English))
     };
     for (refusals, expected) in cases {
         for refusal in refusals {

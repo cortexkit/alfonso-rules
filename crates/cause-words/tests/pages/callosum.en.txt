@@ -598,6 +598,50 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: Accept the new signing key of your CortexKit account on this computer? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: Let Alfonso on this computer answer approvals from “studio”?
+
+allow_device_actions (sentence)
+    availability available, has_more no: Let “Pixel 9” do this again here: Read files, Send messages?
+    availability available, has_more yes, more 1: Let “Pixel 9” do this again here: Read files, Send messages and 1 more?
+    availability available, has_more yes, more 5: Let “Pixel 9” do this again here: Read files, Send messages and 5 more?
+    availability future_listed, has_more no: Let “Pixel 9” use these actions here when they become available: Read files, Send messages?
+    availability future_listed, has_more yes, more 1: Let “Pixel 9” use these actions here when they become available: Read files, Send messages and 1 more?
+    availability future_listed, has_more yes, more 5: Let “Pixel 9” use these actions here when they become available: Read files, Send messages and 5 more?
+    availability future_unlisted: Let “Pixel 9” use these actions here when they become available?
+    availability available, but no actions: Let “Pixel 9” do this again here?
+    availability available, has_more yes, but no more: Let “Pixel 9” do this again here: Read files, Send messages and more?
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: Allow “Pixel 9” (4f7k) to use sign-ins and keys here?
+    identity key_only: Allow the device with key 4f7k to use sign-ins and keys here?
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: May “studio” (4f7k) add new phones, desktops and computers to this computer? Phones and desktops can then confirm things here, and computers share like ones you pair by hand.
+    kinds phones_and_desktops: May “studio” (4f7k) add new phones and desktops to this computer? They can then confirm things here.
+    kinds phones_and_computers: May “studio” (4f7k) add new phones and computers to this computer? Phones can then confirm things here, and computers share like ones you pair by hand.
+    kinds desktops_and_computers: May “studio” (4f7k) add new desktops and computers to this computer? Desktops can then confirm things here, and computers share like ones you pair by hand.
+    kinds phones: May “studio” (4f7k) add new phones to this computer? They can then confirm things here.
+    kinds desktops: May “studio” (4f7k) add new desktops to this computer? They can then confirm things here.
+    kinds computers: May “studio” (4f7k) add new computers to this computer? Computers then share like ones you pair by hand.
+
+allow_sharing_switch (sentence)
+    count 1: Allow “studio” (4f7k) on this computer: Files (1 operation)?
+    count 5: Allow “studio” (4f7k) on this computer: Files (5 operations)?
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: May the computer with key 4f7k confirm new phones for this computer? They can then confirm things here.
+    computers no, devices desktops: May the computer with key 4f7k confirm new desktops for this computer? They can then confirm things here.
+    computers no, devices phones_and_desktops: May the computer with key 4f7k confirm new phones and desktops for this computer? They can then confirm things here.
+    computers no, devices none: May the computer with key 4f7k add other computers here?
+    computers yes, devices phones: May the computer with key 4f7k confirm new phones for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+    computers yes, devices desktops: May the computer with key 4f7k confirm new desktops for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+    computers yes, devices phones_and_desktops: May the computer with key 4f7k confirm new phones and desktops for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+    computers yes, devices none: May the computer with key 4f7k add other computers here? They share like one you pair by hand.
+
 ask_until_then (sentence)
     all: Fonsos on c1 ask you each time until then
     target without a name: Fonsos on c2 ask you each time until then
@@ -606,16 +650,192 @@ back_in_account (value)
     all: c1, back in your account since 15/01/2027
     target without a name: c2, back in your account since 15/01/2027
 
+choose_computer_hub (sentence)
+    choice set: Make “studio” the hub for all your computers?
+    choice clear: Stop using a hub for your computers?
+    choice set, but no target: Make a computer the hub for all your computers?
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: Pair “Pixel 9” (ios, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class phone, platform android: Pair “Pixel 9” (android, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class phone, platform macos: Pair “Pixel 9” (macos, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class phone, platform windows: Pair “Pixel 9” (windows, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class phone, platform linux: Pair “Pixel 9” (linux, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class phone, platform unknown: Pair “Pixel 9” (unknown platform, key 4f7k) with “studio”? Only if it shows 482913. It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+    class app, platform ios: Pair “Pixel 9” (ios, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    class app, platform android: Pair “Pixel 9” (android, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    class app, platform macos: Pair “Pixel 9” (macos, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    class app, platform windows: Pair “Pixel 9” (windows, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    class app, platform linux: Pair “Pixel 9” (linux, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    class app, platform unknown: Pair “Pixel 9” (unknown platform, key 4f7k) with “studio”? Only if it shows 482913. It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+
 could_not_reach (label)
     all: Couldn’t reach
+
+give_device_more_operations (sentence)
+    count 1: Give “Pixel 9” access to 1 more operation?
+    count 5: Give “Pixel 9” access to 5 more operations?
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: Give phones that another computer adds 1 more operation with the “Family” group?
+    class phone, count 5: Give phones that another computer adds 5 more operations with the “Family” group?
+    class app, count 1: Give desktop apps that another computer adds 1 more operation with the “Family” group?
+    class app, count 5: Give desktop apps that another computer adds 5 more operations with the “Family” group?
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: Give the “Family” group 1 more operation (used by Pixel 9, iPad)?
+    grant operation, has_more no, used_by current_and_future: Give the “Family” group 1 more operation (used by Pixel 9, iPad and devices that another computer adds)?
+    grant operation, used_by future: Give the “Family” group 1 more operation (used by devices that another computer adds)?
+    grant operation, has_more yes, more 1, used_by current: Give the “Family” group 1 more operation (used by Pixel 9, iPad and 1 more)?
+    grant operation, has_more yes, more 1, used_by current_and_future: Give the “Family” group 1 more operation (used by Pixel 9, iPad and 1 more and devices that another computer adds)?
+    grant operation, has_more yes, more 5, used_by current: Give the “Family” group 1 more operation (used by Pixel 9, iPad and 5 more)?
+    grant operation, has_more yes, more 5, used_by current_and_future: Give the “Family” group 1 more operation (used by Pixel 9, iPad and 5 more and devices that another computer adds)?
+    grant share_sheet, has_more no, used_by current: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad)?
+    grant share_sheet, has_more no, used_by current_and_future: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad and devices that another computer adds)?
+    grant share_sheet, used_by future: Give the “Family” group 1 more share-sheet operation (used by devices that another computer adds)?
+    grant share_sheet, has_more yes, more 1, used_by current: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad and 1 more)?
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad and 1 more and devices that another computer adds)?
+    grant share_sheet, has_more yes, more 5, used_by current: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad and 5 more)?
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: Give the “Family” group 1 more share-sheet operation (used by Pixel 9, iPad and 5 more and devices that another computer adds)?
+    grant operation, used_by current, but no devices: Give the “Family” group 1 more operation (used by some of your devices)?
+    grant operation, used_by current_and_future, but no devices: Give the “Family” group 1 more operation (used by some of your devices and devices that another computer adds)?
+    grant operation, has_more yes, used_by current, but no more: Give the “Family” group 1 more operation (used by Pixel 9, iPad and more)?
 
 go_on_asking (sentence)
     all: Fonsos on c1 go on asking you each time until another of your computers is on.
     target without a name: Fonsos on c2 go on asking you each time until another of your computers is on.
 
+introduce_two_computers (sentence)
+    all: Pair “studio” and “attic” with each other? This computer then vouches for each of them. They share like computers you pair by hand.
+
+join_computer_to_account (sentence)
+    all: Let the computer “Pixel 9” (Android) join your account and connect to your other devices?
+
+join_device_to_account (sentence)
+    all: Let “Pixel 9” (Android) join your account?
+
+keep_account_device (sentence)
+    request membership: Keep “Pixel 9” (Android) in your account? Somebody asked to remove it.
+    request sign_in: Leave the sign-in of “Pixel 9” (Android) as it is? Somebody asked to replace it.
+
+keep_replaced_computer (sentence)
+    identity named: Keep this computer as a new one? The Fonsos and sign-ins that studio took over stay there.
+    identity unnamed: Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+
+pair_computer (sentence)
+    access pair_only, introduces none: Pair this computer with “studio” (key 4f7k)? Only if both computers show the code 482913.
+    access pair_only, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? It’s then also paired with your other computer. Only if both computers show the code 482913.
+    access pair_only, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? It’s then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access add_devices, introduces none: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 482913.
+    access add_devices, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. It’s then also paired with your other computer. Only if both show 482913.
+    access add_devices, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. It’s then also paired with your 5 other computers. Only if both show 482913.
+    access add_devices_and_computers, introduces none: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 1: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. It’s then also paired with your other computer. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 5: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. It’s then also paired with your 5 other computers. Only if both show 482913.
+    access add_computers, introduces none: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. Only if both show 482913.
+    access add_computers, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. It’s then also paired with your other computer. Only if both show 482913.
+    access add_computers, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. It’s then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso, answers no, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. It’s then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. It’s then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. It’s then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. It’s then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso_and_add_computers, answers no, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. It may add other computers here that share like it. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. It may add other computers here that share like it. It’s then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. It may add other computers here that share like it. It’s then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. It may add other computers here that share like it. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. It may add other computers here that share like it. It’s then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. It may add other computers here that share like it. It’s then also paired with your 5 other computers. Only if both show 482913.
+    access pair_only, introduces some, but no others: Pair this computer with “studio” (key 4f7k)? It’s then also paired with your other computers. Only if both computers show the code 482913.
+
+pair_device_with_computers (sentence)
+    class phone, targets none: Give phone “Pixel 9” (key 4f7k) standard access to no computers? None is available right now.
+    class phone, targets listed: Give phone “Pixel 9” (key 4f7k) standard access to: "studio" (key 7c1e), "attic" (key 09bd)? Each still has to confirm sign-ins and keys.
+    class app, targets none: Give desktop app “Pixel 9” (key 4f7k) standard access to no computers? None is available right now.
+    class app, targets listed: Give desktop app “Pixel 9” (key 4f7k) standard access to: "studio" (key 7c1e), "attic" (key 09bd)? Each may still have to confirm sign-ins and keys.
+    class phone, targets listed, but no computers: Give phone “Pixel 9” (key 4f7k) standard access to your computers? Each still has to confirm sign-ins and keys.
+
+pair_introduced_computer (sentence)
+    here named: Pair “garden” with “studio” (4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
+    here this_computer: Pair this computer with “studio” (4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access?
+    access group, approves no, class phone, proof verified: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)?
+    access group, approves no, class phone, proof waiting: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (it can’t approve until Google’s key list is loaded)?
+    access group, approves no, class phone, proof unlocked: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (bootloader unlocked, so it can’t approve)?
+    access group, approves no, class phone, proof no_hardware: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (no secure hardware, so it can’t approve)?
+    access group, approves no, class phone, proof other_app: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (not our app, so it can’t approve)?
+    access group, approves no, class phone, proof withdrawn: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (its key was withdrawn, so it can’t approve)?
+    access group, approves no, class phone, proof not_proven: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (the app isn’t proven, so it can’t approve)?
+    access group, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with “Family” access?
+    access group, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access?
+    access group, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class phone, proof verified: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access none, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared?
+    access none, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with no operations shared?
+    access none, approves no, class app, proof verified: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)?
+    access none, approves no, class app, proof waiting: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (it can’t approve until Google’s key list is loaded)?
+    access none, approves no, class app, proof unlocked: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (bootloader unlocked, so it can’t approve)?
+    access none, approves no, class app, proof no_hardware: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (no secure hardware, so it can’t approve)?
+    access none, approves no, class app, proof other_app: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (not our app, so it can’t approve)?
+    access none, approves no, class app, proof withdrawn: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (its key was withdrawn, so it can’t approve)?
+    access none, approves no, class app, proof not_proven: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (the app isn’t proven, so it can’t approve)?
+    access none, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared?
+    access none, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class app, proof verified: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access declared, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with the actions its modules declare?
+    access declared, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with the actions its modules declare?
+    access declared, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare?
+    access declared, approves no, class sim, proof verified: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (release build verified)?
+    access declared, approves no, class sim, proof waiting: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (it can’t approve until Google’s key list is loaded)?
+    access declared, approves no, class sim, proof unlocked: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (bootloader unlocked, so it can’t approve)?
+    access declared, approves no, class sim, proof no_hardware: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (no secure hardware, so it can’t approve)?
+    access declared, approves no, class sim, proof other_app: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (not our app, so it can’t approve)?
+    access declared, approves no, class sim, proof withdrawn: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (its key was withdrawn, so it can’t approve)?
+    access declared, approves no, class sim, proof not_proven: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (the app isn’t proven, so it can’t approve)?
+    access declared, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with the actions its modules declare? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with the actions its modules declare? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class sim, proof verified: Pair “Pixel 9” (key 4f7k) as a simulated phone with the actions its modules declare (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access group, approves no, class phone, proof none, but no group: Pair “Pixel 9” (key 4f7k) as a phone with a group’s access?
+
+record_phone_release_build (sentence)
+    verification waiting: Record a release build for “Pixel 9” (key 4f7k)? It can use sign-ins and keys and confirm things here once Google’s list of withdrawn keys is loaded.
+    verification verified: Record a verified release build for “Pixel 9” (key 4f7k)? It can then use sign-ins and keys and confirm things here.
+
+remove_account_device (sentence)
+    all: Remove “Pixel 9” (Android) from your account?
+
 removed_allowed_again (value)
     all: What you took away on another computer meanwhile would be allowed on c1 again until that computer is on
     target without a name: What you took away on another computer meanwhile would be allowed on c2 again until that computer is on
+
+restore_device_access (sentence)
+    shows_count no: Give “Pixel 9” back everything that was switched off here?
+    count 1, shows_count yes: Give “Pixel 9” back everything that was switched off here (1 action)?
+    count 5, shows_count yes: Give “Pixel 9” back everything that was switched off here (5 actions)?
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: Give phone “Pixel 9” (key 4f7k) standard access to 1 computers? Each still has to confirm sign-ins and keys.
+    class phone, count 5: Give phone “Pixel 9” (key 4f7k) standard access to 5 computers? Each still has to confirm sign-ins and keys.
+    class app, count 1: Give desktop app “Pixel 9” (key 4f7k) standard access to 1 computers? Each may still have to confirm sign-ins and keys.
+    class app, count 5: Give desktop app “Pixel 9” (key 4f7k) standard access to 5 computers? Each may still have to confirm sign-ins and keys.
+
+set_device_class (sentence)
+    class phone: Set “Pixel 9” as a phone?
+    class sim: Set “Pixel 9” as a simulated phone?
+    class app: Set “Pixel 9” as an app?
+    class computer: Set “Pixel 9” as a computer?
+
+set_local_approval_key (sentence)
+    change register: Let Alfonso use this key to approve requests from this computer?
+    change replace: Replace the approval key Alfonso uses to approve requests from this computer?
 
 stop_asking (sentence)
     all: Fonsos on c1 no longer ask about what you allowed for all your computers
@@ -638,6 +858,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: Let Fonsos on c1 use what you allowed for all your computers?
     target without a name: Let Fonsos on c2 use what you allowed for all your computers?
+
+use_shared_permissions_before_sync (sentence)
+    all: Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.
 
 use_them_now (button)
     all: Use them now

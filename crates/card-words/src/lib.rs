@@ -103,7 +103,8 @@ pub enum OfComparison {
 }
 
 impl Words {
-    /// The title. An empty filed title can stay as written.
+    /// The title of a card or a notice. An empty filed title can stay as written. An entry of the history can lack its title, so ask
+    /// [`Self::get`] there.
     pub fn title(&self) -> &Text {
         self.get("title").unwrap_or(&Text::AsWritten)
     }
@@ -145,10 +146,7 @@ impl Words {
     }
     /// The label and value of a fact, in the order of the card. Use [`Self::get`] for just one cell.
     pub fn fact(&self, at: usize) -> Option<(&Text, &Text)> {
-        Some((
-            self.get(&format!("facts/{at}/label"))?,
-            self.get(&format!("facts/{at}/value"))?,
-        ))
+        self.pair("facts", at)
     }
     /// A text of the option with this id, not its position on the card.
     pub fn option(&self, id: &str, of: OfOption) -> Option<&Text> {
@@ -223,10 +221,7 @@ impl Words {
     }
     /// The label and value of a capability row, in filing order.
     pub fn capability(&self, at: usize) -> Option<(&Text, &Text)> {
-        Some((
-            self.get(&format!("capabilities/rows/{at}/label"))?,
-            self.get(&format!("capabilities/rows/{at}/value"))?,
-        ))
+        self.pair("capabilities/rows", at)
     }
     /// The label above the author's explanation.
     pub fn explanation(&self) -> Option<&Text> {
@@ -248,6 +243,30 @@ impl Words {
     pub fn dry_run_problem(&self, at: usize) -> Option<&Text> {
         self.get(&format!("dry_run_text/problems/{at}"))
     }
+    /// What was asked, on an entry of the history.
+    pub fn summary(&self) -> Option<&Text> {
+        self.get("summary")
+    }
+    /// How an entry of the history ended, such as "Allowed for a day".
+    pub fn answer(&self) -> Option<&Text> {
+        self.get("choice/answer")
+    }
+    /// A row of an entry of the history, as label and value.
+    pub fn detail(&self, at: usize) -> Option<(&Text, &Text)> {
+        self.pair("details", at)
+    }
+    /// A row of what the person left out when they allowed the rest, on an entry of the history.
+    pub fn refused(&self, at: usize) -> Option<(&Text, &Text)> {
+        self.pair("refused", at)
+    }
+    /// One thing that the person picked, on an entry of the history.
+    pub fn picked(&self, at: usize) -> Option<&Text> {
+        self.get(&format!("picked/{at}"))
+    }
+    fn pair(&self, list: &str, at: usize) -> Option<(&Text, &Text)> {
+        let part = |name| self.get(&format!("{list}/{at}/{name}"));
+        Some((part("label")?, part("value")?))
+    }
     /// A text at a path such as `picks/calendars/rows/work/label`.
     pub fn get(&self, path: &str) -> Option<&Text> {
         self.texts
@@ -260,7 +279,7 @@ impl Words {
     pub fn all(&self) -> impl Iterator<Item = (&str, &Text)> {
         self.texts.iter().map(|at| (at.path.as_str(), &at.text))
     }
-    /// The filed text in a result from [`explain`], [`explain_notice`] or [`explain_row`]. A preview note has no matching filed text.
+    /// The filed text in a result from [`explain`], [`explain_notice`], [`explain_row`] or [`explain_entry`]. A preview note has no matching filed text.
     pub fn filed(&self, path: &str) -> Option<&str> {
         self.texts
             .iter()
@@ -274,7 +293,7 @@ impl Words {
         self.differences(zone).next()
     }
 
-    /// Each text that differs from its filed English in a result from [`explain`], [`explain_notice`] or [`explain_row`] in English.
+    /// Each text that differs from its filed English in a result from [`explain`], [`explain_notice`], [`explain_row`] or [`explain_entry`] in English.
     /// Straight and curly English apostrophes and quotation marks count as the same character.
     /// In a zone without an offset, " UTC" may follow a filed moment: whoever files a card doesn't know the reader's zone,
     /// so the English has to name its own. The apps never write it, because they know the zone.
@@ -500,6 +519,27 @@ pub fn read_row(row: &Value, kept_by: &str, on: &Where, reader: &Reader<'_>) -> 
     shape::row(row, from, false).ok()
 }
 
+/// Reads one entry of the history of answers in the person's language. `kept_by` is the module that keeps the history.
+///
+/// `on` is the computer whose history it is, as in [`read_notice`], and English is read by the same rule. Each entry is for itself: `None`
+/// for one means that it's shown as it came, as English, and says nothing about the others.
+///
+/// Three texts can come without words, and then the app doesn't show them, because [`Words::summary`] and the rows say the same: `title`,
+/// `prompt` and `target/label`. A `subject/label` without words is a name and stays as it came.
+///
+/// Only for showing. What a person can still take back is decided by the entry itself.
+pub fn read_entry(entry: &Value, kept_by: &str, on: &Where, reader: &Reader<'_>) -> Option<Words> {
+    if reader.language == Language::English && *on == Where::Here {
+        return None;
+    }
+    let from = Source {
+        filed_by: kept_by,
+        on: Some(on),
+        reader,
+    };
+    shape::entry(entry, from, false).ok()
+}
+
 /// Reads the `words` that stand beside a single text, such as the question of "Verify it's you", in the person's language. `filed_by` is the
 /// module that asks, and `on` the computer that asks, as in [`read_notice`].
 ///
@@ -572,6 +612,21 @@ pub fn explain_row(
         reader: &only_filed(reader),
     };
     shape::row(row, from, true)
+}
+
+/// The same for an entry of the history of answers. Filed English is the one for [`Where::Here`].
+pub fn explain_entry(
+    entry: &Value,
+    kept_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Result<Words, Unreadable> {
+    let from = Source {
+        filed_by: kept_by,
+        on: Some(on),
+        reader: &only_filed(reader),
+    };
+    shape::entry(entry, from, true)
 }
 
 fn only_filed(reader: &Reader<'_>) -> Reader<'static> {

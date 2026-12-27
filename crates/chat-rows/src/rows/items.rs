@@ -88,15 +88,20 @@ pub enum Preview {
 pub struct Sum {
     /// Gathers calls of one kind.
     pub key: String,
-    pub verb: String,
-    /// The noun for one and for several. A kind with none is said by its
-    /// verb alone ("Updated the board").
-    pub noun: Option<(String, String)>,
-    /// Said once however many times it happened, with no "N times".
+    /// Picks the phrase for the count, independently of the row's title.
+    pub did: super::tools::Did,
+    /// Do not repeat this phrase or give it a count, even if several calls match.
     pub once: bool,
     /// Where a kind names things, the one this call touched, so the same
     /// file read twice counts once.
     pub thing: Option<String>,
+}
+
+impl Sum {
+    /// What this kind of work says in a folded stretch for the given count.
+    pub fn phrase(&self, count: usize, language: alfonso_chat_facts::Language) -> String {
+        self.did.phrase(if self.once { 1 } else { count }, language)
+    }
 }
 
 /// One tool call, as its row.
@@ -358,20 +363,31 @@ pub struct AskCard {
 
 impl AskCard {
     /// Whom the Fonso asked, over the question.
-    pub fn heading(&self) -> String {
+    pub fn heading(&self, language: alfonso_chat_facts::Language) -> String {
         match &self.recipient {
-            Some(fonso) => fonso.asked(),
-            None if !self.answers.is_empty() || self.open == Some(false) => "Asked you".into(),
-            None => "Asks you".into(),
+            Some(fonso) => fonso.asked(language),
+            None if !self.answers.is_empty() || self.open == Some(false) => {
+                chat_words::text(&chat_words::rows::ask_past_person(language))
+            }
+            None => chat_words::text(&chat_words::rows::ask_present_person(language)),
         }
     }
 
     /// The line that a card is where the ask was answered further down.
-    pub fn stub_line(&self) -> String {
-        match &self.recipient {
-            Some(fonso) => format!("{}: {}", fonso.asked(), self.question),
-            None => format!("Asked you: {}", self.question),
-        }
+    pub fn stub_line(&self, language: alfonso_chat_facts::Language) -> String {
+        use chat_words::{Filling, Of, name, rows, text};
+        let question = name(&self.question, Of::Other);
+        text(&match &self.recipient {
+            Some(fonso) => rows::ask_stub_fonso(
+                language,
+                question,
+                fonso
+                    .name
+                    .as_deref()
+                    .and_then(|name| Filling::name(name, Of::Fonso, None)),
+            ),
+            None => rows::ask_stub_person(language, question),
+        })
     }
 }
 
@@ -629,6 +645,8 @@ pub struct Line {
     /// The line's sign, when it is not its tone's own.
     pub icon: Option<Sign>,
     pub text: String,
+    /// A cancellation duplicates the stop already shown under a partial reply.
+    pub cancelled: bool,
     /// Countdown words change without changing this row's place or quote.
     pub countdown: bool,
     /// A second sentence of the app's own: why another model answered.

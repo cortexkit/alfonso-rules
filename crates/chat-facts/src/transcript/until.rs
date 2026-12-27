@@ -4,12 +4,12 @@
 //! Views holds one that it accepted before. A person can't tell the two apart, so both
 //! read in the words here.
 
+use chat_words::{HoldForm, Language, facts, text};
 use serde::{Deserialize, Serialize};
 
 use super::ending::account_words;
-use super::spend_check::{self, SPEND_CHECK};
+use super::spend_check::{self, SPEND_CHECK, UNSETTLED};
 use super::{Awaits, QueuedSend, Restoring, Zone};
-use crate::phrases::sentence;
 
 /// The runner's word for a chat whose key it doesn't have yet.
 pub const KEY_UNAVAILABLE: &str = "key_unavailable";
@@ -32,7 +32,7 @@ pub enum Until {
 
 impl Until {
     /// What a last reply paused for `cause` makes a message wait for. None for a
-    /// restart, which is over soon, and for a cause that this app doesn't know:
+    /// restart and for spending that is still being added up, which are over soon, and for a cause that this app doesn't know:
     /// nobody knows what that one waits for.
     pub fn of_pause(cause: Option<&str>) -> Option<Self> {
         matches!(
@@ -43,36 +43,43 @@ impl Until {
     }
 
     /// The status line under a message that waits for this.
-    pub fn line(self) -> &'static str {
-        match self {
-            Self::VaultOpens => "Waiting for the Credential Vault",
-            Self::ChatIsBack => "Waiting for this chat to come back",
-            Self::ReplyGoesOn => "Waiting for the reply before it",
-        }
+    pub fn line(self, language: Language) -> String {
+        use facts::SendHoldLineUntil;
+        let until = match self {
+            Self::VaultOpens => SendHoldLineUntil::Vault,
+            Self::ChatIsBack => SendHoldLineUntil::Restore,
+            Self::ReplyGoesOn => SendHoldLineUntil::Other,
+        };
+        text(&facts::send_hold_line(language, until))
     }
 }
 
 /// What ends the wait for the vault, under its line.
-pub const VAULT_LOCKED: &str = "It\u{2019}s locked or still starting on the Fonso\u{2019}s \
-                                computer. Your message goes out by itself once it opens.";
+pub fn vault_locked(language: Language) -> String {
+    text(&facts::send_hold_vault(language))
+}
 
 /// What a paused reply waits for, by the pause's reason. Stop under that reply
 /// frees the chat at once.
-pub fn paused_words(cause: Option<&str>) -> &'static str {
-    match cause {
+pub fn paused_words(cause: Option<&str>, language: Language) -> String {
+    paused_form(cause, HoldForm::Part, language)
+}
+
+fn paused_form(cause: Option<&str>, form: HoldForm, language: Language) -> String {
+    let sentence: fn(Language, HoldForm) -> chat_words::Sentence = match cause {
         // A refused key gives the same cause as a missing sign-in, and only the reply's own line can tell them apart.
-        Some("auth_required") => {
-            "this Fonso\u{2019}s last reply is paused until its sign-in or key works again"
-        }
+        Some("auth_required") => facts::send_hold_auth,
         Some("account_limit" | "account_limit_exhausted" | "concurrency_full") => {
-            "this Fonso\u{2019}s last reply is paused until a model account has room"
+            facts::send_hold_account
         }
-        Some("spend_limit") => "a spending limit pauses this Fonso\u{2019}s last reply",
-        Some(SPEND_CHECK) => "this Fonso’s last reply waits until your spending can be checked",
-        Some("tool_held") => "this Fonso\u{2019}s last reply waits for an approval",
-        Some("restart") => "this Fonso\u{2019}s last reply goes on after a restart",
-        _ => "this Fonso\u{2019}s last reply is paused",
-    }
+        Some("spend_limit") => facts::send_hold_spending,
+        Some(SPEND_CHECK) => facts::send_hold_spend_check,
+        Some(UNSETTLED) => facts::send_hold_spending_unsettled,
+        Some("tool_held") => facts::send_hold_tool,
+        Some("restart") => facts::send_hold_restart,
+        _ => facts::send_hold_unknown,
+    };
+    text(&sentence(language, form))
 }
 
 /// What stands under a message that waits for something other than the turn before
@@ -89,52 +96,61 @@ impl QueuedSend {
     /// What Chat Views holds this message for, however long that takes, and what
     /// has to happen first. None for a message it gives up after a while, and for
     /// a wait that this app has no words for.
-    pub fn held_until(&self) -> Option<(Until, String)> {
+    pub fn held_until(&self, language: Language) -> Option<(Until, String)> {
         let wait: &Awaits = self.awaits.as_ref().filter(|_| self.held())?;
         let cause = wait.cause.as_deref();
         Some(match wait.reason.as_deref()? {
-            KEY_UNAVAILABLE => (Until::VaultOpens, VAULT_LOCKED.into()),
-            RUN_PAUSED => (Until::of_pause(cause)?, sentence(paused_words(cause))),
-            _ => (Until::ChatIsBack, Restoring::from_wait(wait)?.words()),
+            KEY_UNAVAILABLE => (Until::VaultOpens, vault_locked(language)),
+            RUN_PAUSED => (
+                Until::of_pause(cause)?,
+                paused_form(cause, HoldForm::Sentence, language),
+            ),
+            _ => (
+                Until::ChatIsBack,
+                Restoring::from_wait(wait)?.words(language),
+            ),
         })
     }
 
     /// This message, not the turn ahead of it, needs an account. A sign-in
     /// needs the person; the runner's next check needs no action.
-    fn account_wait(&self, now: i64, zone: Zone) -> Option<String> {
+    fn account_wait(&self, now: i64, zone: Zone, language: Language) -> Option<String> {
         let wait = self.awaits.as_ref().filter(|_| self.runner_queued())?;
         match (wait.party.as_str(), wait.reason.as_deref()?) {
-            ("runner", "account_limit") => Some(account_words(wait.next_ms, now, zone)),
+            ("runner", "account_limit") => Some(account_words(wait.next_ms, now, zone, language)),
             ("person", "auth_required") => {
                 let person = wait.person.as_ref().filter(|p| p.action == "sign_in")?;
-                Some(person.sign_in_words())
+                Some(person.sign_in_words(language))
             }
             _ => None,
         }
     }
 
-    fn spend_check(&self, now: i64, zone: Zone) -> Option<String> {
+    fn spend_check(&self, now: i64, zone: Zone, language: Language) -> Option<String> {
         let wait = self.awaits.as_ref().filter(|_| self.state == "queued")?;
-        (wait.party == "runner" && wait.reason.as_deref() == Some(SPEND_CHECK))
-            .then(|| spend_check::wait_words(Some(wait), now, zone))
+        match wait.reason.as_deref().filter(|_| wait.party == "runner")? {
+            SPEND_CHECK => Some(spend_check::wait_words(Some(wait), now, zone, language)),
+            UNSETTLED => Some(spend_check::unsettled_words(language)),
+            _ => None,
+        }
     }
 
     /// Everything that can stand under this message in the place of "Sending…",
     /// or of the turn it waits for: a sleeping Fonso, called `whose`
     /// ([`Self::sleep_words`]), a wait without an end ([`Self::held_until`]), or
     /// what its runner waits for ([`Self::wait_words`]).
-    pub fn waits(&self, whose: &str, now: i64, zone: Zone) -> Option<Waits> {
-        if let Some((until, reason)) = self.held_until() {
+    pub fn waits(&self, whose: &str, now: i64, zone: Zone, language: Language) -> Option<Waits> {
+        if let Some((until, reason)) = self.held_until(language) {
             return Some(Waits {
-                line: until.line().into(),
+                line: until.line(language),
                 reason: Some(reason),
             });
         }
         let line = self
-            .sleep_words(whose)
-            .or_else(|| self.spend_check(now, zone))
-            .or_else(|| self.account_wait(now, zone))
-            .or_else(|| self.wait_words().map(str::to_owned))?;
+            .sleep_words(whose, language)
+            .or_else(|| self.spend_check(now, zone, language))
+            .or_else(|| self.account_wait(now, zone, language))
+            .or_else(|| self.wait_words(language))?;
         Some(Waits { line, reason: None })
     }
 }

@@ -1,5 +1,7 @@
 //! A runner's short retry wait, measured from when the app received it.
 
+use chat_words::{Filling, Language, digits, facts, text, times};
+
 use super::{Awaits, Ending, LastRun, Tone};
 
 impl LastRun {
@@ -16,11 +18,17 @@ impl LastRun {
     }
 
     /// The retry line and the app-clock millisecond when its words change.
-    pub fn retry_at(&self, received: i64, now: i64) -> Option<(Ending, Option<i64>)> {
+    pub fn retry_at(
+        &self,
+        received: i64,
+        now: i64,
+        language: Language,
+    ) -> Option<(Ending, Option<i64>)> {
         let wait = self.retry_wait()?;
-        let (words, next) = words(wait, received, now)?;
+        let (words, next) = words(wait, received, now, language)?;
         Some((
             Ending {
+                cancelled: false,
                 words,
                 tone: Tone::Waiting,
                 said: wait.message.clone(),
@@ -51,8 +59,13 @@ fn retry_key(run: &LastRun) -> Option<(&str, i64, Option<u32>)> {
     Some((&run.run_id, wait.since_ms, wait.attempt))
 }
 
-fn words(wait: &Awaits, received: i64, now: i64) -> Option<(String, Option<i64>)> {
-    let retrying = || Some(("Retrying now…".into(), None));
+fn words(
+    wait: &Awaits,
+    received: i64,
+    now: i64,
+    language: Language,
+) -> Option<(String, Option<i64>)> {
+    let retrying = || Some((text(&facts::retry_now(language)), None));
     let Some(next) = wait.next_ms else {
         return retrying();
     };
@@ -68,16 +81,15 @@ fn words(wait: &Awaits, received: i64, now: i64) -> Option<(String, Option<i64>)
         return retrying();
     }
     let remaining = (left - 1) / 1_000 + 1;
-    let minutes = remaining / 60;
-    let seconds = remaining % 60;
-    let mut words = match (minutes, seconds) {
-        (0, _) => format!("Retrying in {seconds} s."),
-        (_, 0) => format!("Retrying in {minutes} min."),
-        _ => format!("Retrying in {minutes} min {seconds} s."),
+    let minutes = u64::try_from(remaining / 60).ok()?;
+    let seconds = u64::try_from(remaining % 60).ok()?;
+    let span = match (minutes, seconds) {
+        (0, _) => times::span_seconds(language, digits(seconds)),
+        (_, 0) => times::voice_minutes(language, minutes),
+        _ => times::retry_minutes_seconds(language, minutes, seconds),
     };
-    if let Some(attempt) = wait.attempt.filter(|&n| n >= 2) {
-        words.push_str(&format!(" Attempt {attempt}."));
-    }
+    let attempt = wait.attempt.filter(|&n| n >= 2).map(u64::from);
+    let words = text(&facts::retry_after(language, attempt, Filling::words(span)));
     let next_change = now.max(received).saturating_add((left - 1) % 1_000 + 1);
     Some((words, Some(next_change)))
 }

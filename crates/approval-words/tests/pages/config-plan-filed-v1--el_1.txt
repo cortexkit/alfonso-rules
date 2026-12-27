@@ -1,0 +1,220 @@
+=== own-file.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== own-file.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== own-file.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+Yes: Approve with your fingerprint
+
+=== project-file.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Project setting
+New source: Project setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Details: Exact values
+Files: Settings files
+File: Accepts this file as it is now
+Scope: Project
+Projects: Projects
+
+=== project-file.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Project setting
+New source: Project setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Details: Exact values
+Files: Settings files
+File: Accepts this file as it is now
+Scope: Project
+Projects: Projects
+
+=== project-file.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Keep the approved ones
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Project setting
+New source: Project setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Details: Exact values
+Projects: Projects
+If not: If you keep the approved ones, the file stays as it is and its new values have no effect.
+Not shown: Parts this app can’t show
+No yes: There’s more in this request than this version of Alfonso can show, so it can’t be allowed here.
+
+=== project-file.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Keep the approved ones
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Project setting
+New source: Project setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Details: Exact values
+Files: Settings files
+File: Accepts this file as it is now
+Scope: Project
+Projects: Projects
+If not: If you keep the approved ones, the file stays as it is and its new values have no effect.
+Yes: Use the new settings with your fingerprint
+
+=== service-settings.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+
+=== service-settings.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A setting was changed in CortexKit’s files
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+
+=== service-settings.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Undo the change
+Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+Yes: Approve with your fingerprint

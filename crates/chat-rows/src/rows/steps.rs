@@ -47,6 +47,8 @@ use super::items::{Entry, Item};
 pub struct Row {
     /// Names the row for as long as the chat holds it.
     pub key: Arc<str>,
+    /// The language the app used to word this row, including when it falls back to English.
+    pub language: chat_words::Language,
     pub above: Above,
     pub what: What,
     /// The key of the stretch's line it stands under, if one is drawn.

@@ -134,9 +134,9 @@ fn chat_receipt(receipt: &Map<String, Value>) -> Verdict {
             (Why::HostRefused(text(receipt, "cause")), Again::No)
         }
         ("not_delivered", reason)
-            if reason == Some(SPEND_CHECK_UNAVAILABLE)
-                || receipt.get("runnerCode").and_then(Value::as_str)
-                    == Some(SPEND_CHECK_UNAVAILABLE) =>
+            if [reason, receipt.get("runnerCode").and_then(Value::as_str)]
+                .into_iter()
+                .any(is_spending_unchecked) =>
         {
             (Why::SpendCheckUnavailable, NEW_ID)
         }
@@ -250,13 +250,17 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
     let named = number(detail, "retryAfterMs").or_else(|| number(detail, "retry_after_ms"));
 
     if !is_room
-        && (code == SPEND_CHECK_UNAVAILABLE
-            || (code == "runner_refused"
-                && runner_code.as_deref() == Some(SPEND_CHECK_UNAVAILABLE)))
+        && let Some(code) = [
+            Some(code),
+            runner_code.as_deref().filter(|_| code == "runner_refused"),
+        ]
+        .into_iter()
+        .flatten()
+        .find(|code| is_spending_unchecked(Some(code)))
     {
         return Verdict::Refused(Passing {
             by: ForNow::SpendCheck,
-            code: SPEND_CHECK_UNAVAILABLE.into(),
+            code: code.into(),
             named,
         });
     }
@@ -422,7 +426,12 @@ const NOT_BACKED_UP: &str = "session_not_backed_up";
 const RUN_PAUSED: &str = "run_paused";
 /// A module that has to see each message before the Fonso gets it wasn't there, took too long or gave no usable answer.
 const NOT_CHECKED: &str = "pre_user_unavailable";
-const SPEND_CHECK_UNAVAILABLE: &str = "spend_check_unavailable";
+
+/// Whether spending couldn't be checked, or earlier spending wasn't added up in time to do it. For the message it's the same: it waits and
+/// goes again, and no limit was reached.
+fn is_spending_unchecked(code: Option<&str>) -> bool {
+    matches!(code, Some("spend_check_unavailable" | "spending_unsettled"))
+}
 
 /// Whether this cause says that the folder of the chat isn't there. The runner calls it like the first one, and Chat Views, when
 /// a file should go there, like the second one.
@@ -507,7 +516,10 @@ pub(crate) fn unsent(unsent: &Unsent) -> Stop {
     let passing = |by| (Why::Refused { by, until: None }, NEW_ID);
     let (why, again) = if unsent.reason.as_deref() == Some("host_refused") {
         (Why::HostRefused(unsent.cause.clone()), Again::No)
-    } else if [runner_code, unsent.reason.as_deref()].contains(&Some(SPEND_CHECK_UNAVAILABLE)) {
+    } else if [runner_code, unsent.reason.as_deref()]
+        .into_iter()
+        .any(is_spending_unchecked)
+    {
         (Why::SpendCheckUnavailable, NEW_ID)
     } else if let Some(by) = account {
         // The pause counts from the end of the message, not from the moment at which somebody reads it.
@@ -533,7 +545,8 @@ pub(crate) fn unsent(unsent: &Unsent) -> Stop {
     } else if unsent.reason.as_deref() == Some("session_moving") {
         (Why::WasMoving, NEW_ID)
     } else if unsent.cause.as_deref().is_some_and(is_folder_gone) {
-        (Why::NoFolder { path: None }, NEW_ID)
+        let path = (unsent.path.clone()).filter(|path| !path.trim().is_empty());
+        (Why::NoFolder { path }, NEW_ID)
     } else if unsent.cause.as_deref() == Some("switched_off") {
         // The code beside it is another one when the message was already accepted (`provider_error`) than when it's refused at once.
         (Why::ProgramSwitchedOff { harness: None }, NEW_ID)

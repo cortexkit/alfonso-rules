@@ -37,8 +37,7 @@ fn read(id: &str, path: &str) -> Entry {
         Kind::Reads,
         Some(Sum {
             key: "read".into(),
-            verb: "Read".into(),
-            noun: Some(("file".into(), "files".into())),
+            did: super::super::tools::Did::ReadFiles,
             once: false,
             thing: Some(path.into()),
         }),
@@ -51,8 +50,7 @@ fn ran(id: &str) -> Entry {
         Kind::Shell,
         Some(Sum {
             key: "bash".into(),
-            verb: "Ran".into(),
-            noun: Some(("command".into(), "commands".into())),
+            did: super::super::tools::Did::RunCommands,
             once: false,
             thing: None,
         }),
@@ -65,8 +63,12 @@ fn verb_only(id: &str, group: Kind, key: &str, verb: &str, once: bool) -> Entry 
         group,
         Some(Sum {
             key: key.into(),
-            verb: verb.into(),
-            noun: None,
+            did: match key {
+                "stamp" => super::super::tools::Did::OutputsStamp,
+                "board" => super::super::tools::Did::BoardUpdate,
+                "web" => super::super::tools::Did::SearchWeb,
+                _ => super::super::tools::Did::TestOnly(verb.into()),
+            },
             once,
             thing: None,
         }),
@@ -315,13 +317,13 @@ fn a_stretchs_time_and_cost_come_from_its_calls() {
 
 #[test]
 fn lengths_of_time_read_in_words() {
-    assert_eq!(lasted(840), "840 ms");
-    assert_eq!(lasted(3_240), "3.2 s");
-    assert_eq!(lasted(45_400), "45 s");
-    assert_eq!(lasted(125_000), "2 m 05 s");
+    assert_eq!(lasted(840, Language::English), "840 ms");
+    assert_eq!(lasted(3_240, Language::English), "3.2 s");
+    assert_eq!(lasted(45_400, Language::English), "45 s");
+    assert_eq!(lasted(125_000, Language::English), "2 m 05 s");
     // Rounded before it is split: never "1 m 60 s".
-    assert_eq!(lasted(119_600), "2 m 00 s");
-    assert_eq!(lasted(4_800_000), "1 h 20 m");
+    assert_eq!(lasted(119_600, Language::English), "2 m 00 s");
+    assert_eq!(lasted(4_800_000, Language::English), "1 h 20 m");
 }
 
 fn ids(shown: &[Shown]) -> Vec<String> {

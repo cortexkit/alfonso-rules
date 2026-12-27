@@ -4,28 +4,33 @@
 
 /// `names` as a sentence lists them: "A", "A and B", "A, B and C". Nothing
 /// when there are none.
-pub fn and_list<T: AsRef<str>>(names: &[T]) -> String {
-    listed(names, "and")
+pub fn and_list<T: AsRef<str>>(names: &[T], language: chat_words::Language) -> String {
+    let names = chat_words::Filling::names(
+        language,
+        names.iter().map(AsRef::as_ref),
+        chat_words::Of::Other,
+    );
+    listed(names, language)
 }
 
 /// The same as a choice: "A", "A or B", "A, B or C".
-pub fn or_list<T: AsRef<str>>(names: &[T]) -> String {
-    listed(names, "or")
+pub fn or_list<T: AsRef<str>>(names: &[T], language: chat_words::Language) -> String {
+    let names = chat_words::Filling::alternatives(
+        language,
+        names.iter().map(AsRef::as_ref),
+        chat_words::Of::Other,
+    );
+    listed(names, language)
 }
 
-fn listed<T: AsRef<str>>(names: &[T], last_joined_by: &str) -> String {
-    let mut said = String::new();
-    for (at, name) in names.iter().enumerate() {
-        if at > 0 && at + 1 == names.len() {
-            said.push(' ');
-            said.push_str(last_joined_by);
-            said.push(' ');
-        } else if at > 0 {
-            said.push_str(", ");
-        }
-        said.push_str(name.as_ref());
-    }
-    said
+fn listed(names: Option<chat_words::Filling>, language: chat_words::Language) -> String {
+    let Some(names) = names else {
+        return String::new();
+    };
+    chat_words::text(&chat_words::Sentence {
+        language,
+        pieces: names.pieces().to_vec(),
+    })
 }
 
 /// `words` with its first letter a capital, to start a sentence or a title.

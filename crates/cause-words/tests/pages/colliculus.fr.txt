@@ -255,6 +255,10 @@ spending_total_unknown
     all: On ne sait pas en ce moment combien vos autres ordinateurs ont dépensé, donc votre limite ne peut pas être vérifiée.
         help: Réessayez quand vos autres ordinateurs seront connectés.
 
+spending_unsettled
+    all: « Suivi des dépenses » additionne encore ce que vous avez dépensé jusqu’ici. Vos limites ne peuvent donc pas encore être vérifiées.
+        help: Réessayez dans un instant.
+
 starting
     all: « Voix et médias » démarre.
         help: Réessayez dans un instant.

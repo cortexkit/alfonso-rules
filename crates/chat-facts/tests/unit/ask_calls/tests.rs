@@ -111,18 +111,24 @@ fn a_question_with_another_fonso_names_it_where_it_can() {
         name: Some("Ada".into()),
     };
     let nobody = Recipient::default();
-    let says = |fonso: &Recipient| [fonso.asked(), fonso.waits(), fonso.answered()];
+    let says = |fonso: &Recipient| {
+        [
+            fonso.asked(crate::Language::English),
+            fonso.waits(crate::Language::English),
+            fonso.answered(crate::Language::English),
+        ]
+    };
     assert_eq!(says(&ada), ["Asked Ada", "Waits for Ada", "Ada answered"]);
     assert_eq!(
         says(&nobody),
         ["Asked another Fonso", "Waits for its answer", "It answered"]
     );
     assert_eq!(
-        ada.not_yours("Birch"),
+        ada.not_yours("Birch", crate::Language::English),
         "Birch asked Ada, not you. Ada answers it."
     );
     assert_eq!(
-        nobody.not_yours("Birch"),
+        nobody.not_yours("Birch", crate::Language::English),
         "Birch asked another Fonso, not you. That Fonso answers it."
     );
     let fleet = |id: &str| (id == "agent_b").then(|| "Adele".to_owned());
@@ -130,7 +136,10 @@ fn a_question_with_another_fonso_names_it_where_it_can() {
     assert_eq!(ada.named(|_| None), ada);
     assert!(Standing::With(ada.clone()).opens());
     // The accent marks what waits for the person, which this doesn't.
-    assert_eq!(Standing::With(ada).words(), ("Waits for Ada".into(), false));
+    assert_eq!(
+        Standing::With(ada).words(crate::Language::English),
+        ("Waits for Ada".into(), false)
+    );
 }
 
 /// The row carries the ask's own id and how it ended, with its time. An

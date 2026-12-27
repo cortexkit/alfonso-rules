@@ -255,6 +255,10 @@ spending_total_unknown
     all: Im Moment ist nicht bekannt, wie viel deine anderen Computer ausgegeben haben, deshalb kann dein Limit nicht geprüft werden.
         help: Versuch es noch einmal, wenn deine anderen Computer verbunden sind.
 
+spending_unsettled
+    all: „Ausgabenübersicht“ rechnet deine bisherigen Ausgaben noch zusammen. Deshalb können deine Limits noch nicht geprüft werden.
+        help: Versuch es gleich noch einmal.
+
 starting
     all: „Sprache und Medien“ startet gerade.
         help: Versuch es gleich noch einmal.

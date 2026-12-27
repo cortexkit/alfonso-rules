@@ -13,11 +13,11 @@ bf404a2c2abf3aacf13107b54ca08dc960339c8e6e5862dd401fb616460555b5  chat-list-fold
 f9b360396beb543881264afea496b8965a28d9211bf97ab6a53f1215884df165  chat-list-holds-v1/locked-vault.json
 2e0a367e85b0acccebe1a74fa27deee97bcccd61647fa09dd6d8896543a28902  chat-list-holds-v1/paused-at-a-limit.json
 030e7b0170f1b05cf0e594055abe275e39830ff1c8ed2f699fb214d2435bc5d8  chat-list-holds-v1/paused-for-a-sign-in.json
-337f4337fc1d01aad2173b710276455ea83959d1dc647e21107b2545abf90197  chat-list-kept-ends-v1/README.md
-94d902d2566c5d0ac588c6127c4877317641f902ebfad8b89593f5a0543eb61c  chat-list-kept-ends-v1/SHA256SUMS
-3b6ec6336371919f60bf2ac90bb9f1e7382aa497e133f4cc4f71e2459aad0e79  chat-list-kept-ends-v1/folder-gone.json
-df8c75da8fc965ff24ee213039c9b227bcd27a48497bab2e3b056e42da093a8c  chat-list-kept-ends-v1/moving.json
-84b1476724178ea8a337f95988cae04f822ff80cff156d9b49977506f1160996  chat-list-kept-ends-v1/nobody-there.json
+0ea252a606f73efee438550e15d29bb213a01abccd1a9c8f9080f14aabbc8f56  chat-list-kept-ends-v2/README.md
+21feed4bc56864c368f6c76d86a3ce7ae4cbb21fd02cd30ff3108bc29191d4be  chat-list-kept-ends-v2/SHA256SUMS
+87564ac0e16fb77424d2315f09e113bd888530373fe0664a5be018ca9f45cf5a  chat-list-kept-ends-v2/folder-gone.json
+df8c75da8fc965ff24ee213039c9b227bcd27a48497bab2e3b056e42da093a8c  chat-list-kept-ends-v2/moving.json
+84b1476724178ea8a337f95988cae04f822ff80cff156d9b49977506f1160996  chat-list-kept-ends-v2/nobody-there.json
 d0cddcb953cc6b564b443a1b18b50eead1c9e9f30e0464236b96cac91217d4bb  chat-list-queued-refusals-v1/README.md
 f4a70866aeea60989f66f3fc5185ce1bc752d874b8c663a2e92853177d956f97  chat-list-queued-refusals-v1/SHA256SUMS
 234334a573125f5a8186cf0b22de85ff19e626ce05f6ad9749bf819af418a01c  chat-list-queued-refusals-v1/model-unknown.json

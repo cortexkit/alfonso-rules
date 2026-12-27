@@ -20,32 +20,25 @@ pub enum Phase {
 }
 
 impl Phase {
-    /// A state and its plain name. Older work kinds have states of their own;
-    /// keep those names, and leave an unfamiliar word as it came.
-    pub fn classify(state: &str) -> (Self, &str) {
+    /// The broad state, even when older kinds of work report it differently.
+    pub fn of(state: &str) -> Self {
         use Phase::*;
         match state {
-            "running" | "detached_running" | "completing" => (Running, "running"),
-            "waiting" => (WorkerWaiting, state),
-            "answered" | "done" | "settled" | "completed" | "merged" => (Done, state),
-            "delivered" => (Delivered, state),
-            "pending" | "detached_pending" => (Waiting, "pending"),
-            "open" | "queued" | "starting" => (Waiting, state),
+            "running" | "detached_running" | "completing" => Running,
+            "waiting" => WorkerWaiting,
+            "answered" | "done" | "settled" | "completed" | "merged" => Done,
+            "delivered" => Delivered,
+            "pending" | "detached_pending" | "open" | "queued" | "starting" => Waiting,
             "parked" | "awaiting_owner" | "approval" | "clarify" | "mint_pending"
-            | "awaiting_rulings" | "awaiting_approval" | "awaiting_decisions" | "ready" => {
-                (OnOwner, state)
+            | "awaiting_rulings" | "awaiting_approval" | "awaiting_decisions" | "ready" => OnOwner,
+            "paused" => Paused,
+            "failed" | "error" => Failed,
+            "cancelled" | "interrupt" | "interrupted" | "discarded" | "rejected" | "superseded" => {
+                Stopped
             }
-            "paused" => (Paused, state),
-            "failed" | "error" => (Failed, "failed"),
-            "cancelled" | "interrupt" | "interrupted" => (Stopped, "stopped"),
-            "discarded" | "rejected" | "superseded" => (Stopped, state),
-            "skipped" => (Skipped, state),
-            _ => (Other, state),
+            "skipped" => Skipped,
+            _ => Other,
         }
-    }
-
-    pub fn of(state: &str) -> Self {
-        Self::classify(state).0
     }
 
     /// A worker may still be using its session even when waiting or paused.

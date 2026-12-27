@@ -512,3 +512,281 @@ which_fonsos_may_use = Which Fonsos may use { $plugins }?
 which_fonsos_after_update = Which Fonsos may use { $plugins } after this update? Access ends for anyone not picked.
 more_fonsos_may_use = Give more Fonsos access to { $plugin }?
 keep_their_access = Fonsos that already use it keep their access.
+
+# --- Rows on the page of the permissions
+
+# A row has a heading and a line below it, and room for about two lines on a phone. Most rows say what a Fonso may do without asking the person, or what it
+# may never do. “Without asking” has to stay: without it a row would only say that the Fonso has the plugin.
+# { $plugin } is a plugin’s name, such as Mail. { $tool } is a tool’s name as the service has it, such as “Save note”. { $who } is the name of one Fonso.
+# { $address } is where something goes, and { $place } says how far that reaches: “exact” is this address or website alone, “subdomains” is a website with
+# everything below it, and “everyone_at” is each mailbox at a domain, so anyone who has an address there. No form may sound smaller than it is.
+# “For example.com” means where it goes, never that it’s done on behalf of somebody. So the other languages speak of the destination.
+
+# The line below the name of a plugin that this Fonso may use at all. Its tools can still ask.
+row_can_use_plugin = Can use { $plugin }.
+# A heading: the plugin, and the one tool that the row is about, as in “Mail: Save note”.
+row_tool = { $plugin }: { $tool }
+# The same heading when the row is about every tool of the plugin. The other languages say “all tools”, as the line below it does.
+row_all_tools = { $plugin }: All actions
+# One Fonso may use this one tool without asking, wherever it goes.
+row_may_use_tool = { $who } may use “{ $tool }” in { $plugin } without asking
+# One Fonso may use this one tool without asking when it goes to this place, and only then.
+row_may_use_tool_for = { $place ->
+        [subdomains] { $who } may use “{ $tool }” in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] { $who } may use “{ $tool }” in { $plugin } for anyone at { $address } without asking
+       *[exact] { $who } may use “{ $tool }” in { $plugin } for { $address } without asking
+    }
+# One Fonso may use every tool of the plugin without asking, wherever it goes.
+row_may_use_all = { $who } may use all tools in { $plugin } without asking
+# One Fonso may use every tool of the plugin without asking when it goes to this place.
+row_may_use_all_for = { $place ->
+        [subdomains] { $who } may use all tools in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] { $who } may use all tools in { $plugin } for anyone at { $address } without asking
+       *[exact] { $who } may use all tools in { $plugin } for { $address } without asking
+    }
+# What one Fonso may do without asking. { $what } is an English verb out of the plugin’s own description, such as “send mail to” with the address behind it, or
+# “save a draft” without one. It’s English in every language, so the others say “this” and set it apart. The address and its place come together or not at all.
+# If one comes without the other, the row stays in the English that was sent, because then nobody knows how far it reaches. That’s why the choice by the address
+# stands outside.
+row_may_do = { $address ->
+        [missing] { $who } may { $what } without asking
+       *[other] { $place ->
+                [missing] { $who } may { $what } without asking
+                [subdomains] { $who } may { $what } { $address } and its subdomains without asking
+                [everyone_at] { $who } may { $what } anyone at { $address } without asking
+               *[exact] { $who } may { $what } { $address } without asking
+            }
+    }
+# One Fonso may not use this one tool, wherever it goes.
+row_may_not_use_tool = { $who } may not use “{ $tool }” in { $plugin }
+# One Fonso may not use this one tool when it goes to this place, and only then.
+row_may_not_use_tool_for = { $place ->
+        [subdomains] { $who } may not use “{ $tool }” in { $plugin } for { $address } and its subdomains
+        [everyone_at] { $who } may not use “{ $tool }” in { $plugin } for anyone at { $address }
+       *[exact] { $who } may not use “{ $tool }” in { $plugin } for { $address }
+    }
+# One Fonso may not use any tool of the plugin, wherever it goes.
+row_may_not_use_all = { $who } may not use any tool in { $plugin }
+# One Fonso may not use any tool of the plugin when it goes to this place.
+row_may_not_use_all_for = { $place ->
+        [subdomains] { $who } may not use any tool in { $plugin } for { $address } and its subdomains
+        [everyone_at] { $who } may not use any tool in { $plugin } for anyone at { $address }
+       *[exact] { $who } may not use any tool in { $plugin } for { $address }
+    }
+# The same as row_may_do for what one Fonso may not do.
+row_may_not_do = { $address ->
+        [missing] { $who } may not { $what }
+       *[other] { $place ->
+                [missing] { $who } may not { $what }
+                [subdomains] { $who } may not { $what } { $address } and its subdomains
+                [everyone_at] { $who } may not { $what } anyone at { $address }
+               *[exact] { $who } may not { $what } { $address }
+            }
+    }
+# Every Fonso may use this one tool without asking, wherever it goes.
+row_may_use_tool_any = Any Fonso may use “{ $tool }” in { $plugin } without asking
+# Every Fonso may use this one tool without asking when it goes to this place, and only then.
+row_may_use_tool_for_any = { $place ->
+        [subdomains] Any Fonso may use “{ $tool }” in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] Any Fonso may use “{ $tool }” in { $plugin } for anyone at { $address } without asking
+       *[exact] Any Fonso may use “{ $tool }” in { $plugin } for { $address } without asking
+    }
+# Every Fonso may use every tool of the plugin without asking, wherever it goes.
+row_may_use_all_any = Any Fonso may use all tools in { $plugin } without asking
+# Every Fonso may use every tool of the plugin without asking when it goes to this place.
+row_may_use_all_for_any = { $place ->
+        [subdomains] Any Fonso may use all tools in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] Any Fonso may use all tools in { $plugin } for anyone at { $address } without asking
+       *[exact] Any Fonso may use all tools in { $plugin } for { $address } without asking
+    }
+# The same as row_may_do for every Fonso.
+row_may_do_any = { $address ->
+        [missing] Any Fonso may { $what } without asking
+       *[other] { $place ->
+                [missing] Any Fonso may { $what } without asking
+                [subdomains] Any Fonso may { $what } { $address } and its subdomains without asking
+                [everyone_at] Any Fonso may { $what } anyone at { $address } without asking
+               *[exact] Any Fonso may { $what } { $address } without asking
+            }
+    }
+# No Fonso at all may use this one tool.
+row_may_not_use_tool_any = No Fonso may use “{ $tool }” in { $plugin }
+# No Fonso at all may use this one tool when it goes to this place, and only then.
+row_may_not_use_tool_for_any = { $place ->
+        [subdomains] No Fonso may use “{ $tool }” in { $plugin } for { $address } and its subdomains
+        [everyone_at] No Fonso may use “{ $tool }” in { $plugin } for anyone at { $address }
+       *[exact] No Fonso may use “{ $tool }” in { $plugin } for { $address }
+    }
+# No Fonso at all may use any tool of the plugin.
+row_may_not_use_all_any = No Fonso may use any tool in { $plugin }
+# No Fonso at all may use any tool of the plugin when it goes to this place.
+row_may_not_use_all_for_any = { $place ->
+        [subdomains] No Fonso may use any tool in { $plugin } for { $address } and its subdomains
+        [everyone_at] No Fonso may use any tool in { $plugin } for anyone at { $address }
+       *[exact] No Fonso may use any tool in { $plugin } for { $address }
+    }
+# The same as row_may_do for what no Fonso at all may do.
+row_may_not_do_any = { $address ->
+        [missing] No Fonso may { $what }
+       *[other] { $place ->
+                [missing] No Fonso may { $what }
+                [subdomains] No Fonso may { $what } { $address } and its subdomains
+                [everyone_at] No Fonso may { $what } anyone at { $address }
+               *[exact] No Fonso may { $what } { $address }
+            }
+    }
+# Tool calls that don’t come from a Fonso may use this one tool without asking, wherever it goes.
+row_may_use_tool_no_fonso = Calls without a Fonso may use “{ $tool }” in { $plugin } without asking
+# Tool calls that don’t come from a Fonso may use this one tool without asking when it goes to this place, and only then.
+row_may_use_tool_for_no_fonso = { $place ->
+        [subdomains] Calls without a Fonso may use “{ $tool }” in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] Calls without a Fonso may use “{ $tool }” in { $plugin } for anyone at { $address } without asking
+       *[exact] Calls without a Fonso may use “{ $tool }” in { $plugin } for { $address } without asking
+    }
+# Tool calls that don’t come from a Fonso may use every tool of the plugin without asking, wherever it goes.
+row_may_use_all_no_fonso = Calls without a Fonso may use all tools in { $plugin } without asking
+# Tool calls that don’t come from a Fonso may use every tool of the plugin without asking when it goes to this place.
+row_may_use_all_for_no_fonso = { $place ->
+        [subdomains] Calls without a Fonso may use all tools in { $plugin } for { $address } and its subdomains without asking
+        [everyone_at] Calls without a Fonso may use all tools in { $plugin } for anyone at { $address } without asking
+       *[exact] Calls without a Fonso may use all tools in { $plugin } for { $address } without asking
+    }
+# The same as row_may_do for tool calls that don’t come from a Fonso.
+row_may_do_no_fonso = { $address ->
+        [missing] Calls without a Fonso may { $what } without asking
+       *[other] { $place ->
+                [missing] Calls without a Fonso may { $what } without asking
+                [subdomains] Calls without a Fonso may { $what } { $address } and its subdomains without asking
+                [everyone_at] Calls without a Fonso may { $what } anyone at { $address } without asking
+               *[exact] Calls without a Fonso may { $what } { $address } without asking
+            }
+    }
+# Tool calls that don’t come from a Fonso may not use this one tool, wherever it goes.
+row_may_not_use_tool_no_fonso = Calls without a Fonso may not use “{ $tool }” in { $plugin }
+# Tool calls that don’t come from a Fonso may not use this one tool when it goes to this place, and only then.
+row_may_not_use_tool_for_no_fonso = { $place ->
+        [subdomains] Calls without a Fonso may not use “{ $tool }” in { $plugin } for { $address } and its subdomains
+        [everyone_at] Calls without a Fonso may not use “{ $tool }” in { $plugin } for anyone at { $address }
+       *[exact] Calls without a Fonso may not use “{ $tool }” in { $plugin } for { $address }
+    }
+# Tool calls that don’t come from a Fonso may not use any tool of the plugin, wherever it goes.
+row_may_not_use_all_no_fonso = Calls without a Fonso may not use any tool in { $plugin }
+# Tool calls that don’t come from a Fonso may not use any tool of the plugin when it goes to this place.
+row_may_not_use_all_for_no_fonso = { $place ->
+        [subdomains] Calls without a Fonso may not use any tool in { $plugin } for { $address } and its subdomains
+        [everyone_at] Calls without a Fonso may not use any tool in { $plugin } for anyone at { $address }
+       *[exact] Calls without a Fonso may not use any tool in { $plugin } for { $address }
+    }
+# The same as row_may_do for what tool calls that don’t come from a Fonso may not do.
+row_may_not_do_no_fonso = { $address ->
+        [missing] Calls without a Fonso may not { $what }
+       *[other] { $place ->
+                [missing] Calls without a Fonso may not { $what }
+                [subdomains] Calls without a Fonso may not { $what } { $address } and its subdomains
+                [everyone_at] Calls without a Fonso may not { $what } anyone at { $address }
+               *[exact] Calls without a Fonso may not { $what } { $address }
+            }
+    }
+# The line below a mail plugin. { $from } is the person’s own address, from which the email goes. { $place } says who gets it: “exact” is one address,
+# “everyone_at” is anyone with an address at this domain, and “anyone” is everybody. Only “anyone” comes without an address. If the address is missing
+# otherwise, the sentence says so.
+row_may_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } may send email from { $from } to one address that isn’t shown here, without asking
+               *[other] { $who } may send email from { $from } to { $address } without asking
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } may send email from { $from } to anyone at one domain that isn’t shown here, without asking
+               *[other] { $who } may send email from { $from } to anyone at { $address } without asking
+            }
+       *[anyone] { $who } may send email from { $from } to anyone without asking
+    }
+# The same for what the Fonso may not do. “Anyone” means that no email at all goes out from this address.
+row_may_not_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } may not send email from { $from } to one address that isn’t shown here
+               *[other] { $who } may not send email from { $from } to { $address }
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } may not send email from { $from } to anyone at one domain that isn’t shown here
+               *[other] { $who } may not send email from { $from } to anyone at { $address }
+            }
+       *[anyone] { $who } may not send email from { $from } to anyone
+    }
+# A heading for all connections that have the same label, a short word such as “github”. The label is no name of one connection.
+row_connections = { $label } connections
+# The line below that heading. { $actions } counts the different actions that may be used, not how often.
+row_label_use = { $actions ->
+        [one] { $connections ->
+                [one] Can use { $actions } action on { $connections } connection.
+               *[other] Can use { $actions } action on { $connections } connections.
+            }
+       *[other] { $connections ->
+                [one] Can use { $actions } actions on { $connections } connection.
+               *[other] Can use { $actions } actions on { $connections } connections.
+            }
+    }
+# The same for looking whether something is new at these connections.
+row_label_check = { $connections ->
+        [one] Can check { $connections } connection for changes.
+       *[other] Can check { $connections } connections for changes.
+    }
+# The same for reading what has happened at these connections.
+row_label_events = { $connections ->
+        [one] Can read what happened on { $connections } connection.
+       *[other] Can read what happened on { $connections } connections.
+    }
+# A heading: searching the web is a permission of its own.
+row_web_search = Web search
+# A heading: searching the public code on GitHub.
+row_code_search = GitHub code search
+# The line below “Web search”.
+row_can_search_web = Can search the web.
+# The line below “GitHub code search”.
+row_can_search_code = Can search public code on GitHub.
+# This one and the next seven stand alone under the name of a search or a plugin. They say what a Fonso on another of the person’s computers may do, or never
+# may. They are abilities and no orders, so the other languages say “may” and “may never”. This one: it may search the web.
+row_paired_search_web = search the web
+# It may search the public code on GitHub.
+row_paired_search_code = search public code
+# It may read with the plugin.
+row_paired_read = read from { $plugin }
+# It may change something with the plugin. The words leave open what, so none of them says only “edit”.
+row_paired_change = make changes in { $plugin }
+# It may never search the web.
+row_paired_never_search_web = never search the web
+# It may never search the public code on GitHub.
+row_paired_never_search_code = never search public code
+# It may never read with the plugin.
+row_paired_never_read = never read from { $plugin }
+# It may never change something with the plugin.
+row_paired_never_change = never make changes in { $plugin }
+# A heading. { $bot } is the name of a GitHub bot as GitHub shows it, such as “robin[bot]”. The Fonso writes there under this name.
+row_bot_speak_heading = Speak as { $bot }
+# The line below it when the bot has no repository at the moment. Nothing is broken.
+row_bot_speak = { $bot } can comment, review, react, edit, close and reopen issues and pull requests. No repository is bound to it now.
+# The same heading with the repositories where it counts, such as example/shop.
+row_bot_speak_on_heading = Speak as { $bot } on { $repositories }
+# The same line with the repositories where it counts.
+row_bot_speak_on = { $bot } can comment, review, react, edit, close and reopen issues and pull requests on { $repositories }.
+# A heading: “open” is what somebody does here, not which issues they are. It means creating new ones.
+row_bot_issues_heading = Open issues as { $bot }
+# The line below it when the bot has no repository at the moment.
+row_bot_issues = { $bot } can open new issues. No repository is bound to it now.
+# The same line with the repositories where it counts.
+row_bot_issues_on = { $bot } can open new issues on { $repositories }.
+# A heading: here, too, “open” means creating new ones.
+row_bot_pull_requests_heading = Open pull requests as { $bot }
+# The line below it when the bot has no repository at the moment.
+row_bot_pull_requests = { $bot } can open new pull requests. No repository is bound to it now.
+# The same line with the repositories where it counts.
+row_bot_pull_requests_on = { $bot } can open new pull requests on { $repositories }.
+# The line below the name of the bot that reads and reacts at GitHub for the automations. It says what is allowed and is no order.
+row_bot_default = Read issues and comments, and add reactions, as { $bot }
+# Beside a permission that counts on all of the person’s computers, while one of them is still getting the newest list from the others. Nothing is wrong: the
+# permission doesn’t count there yet, and until then the person is asked.
+row_catching_up = { $computer ->
+        [here] Doesn’t count yet: this computer is still catching up with your other computers. Until then, you’re asked.
+        [unnamed] Doesn’t count yet: that computer is still catching up with your other computers. Until then, you’re asked.
+       *[other] Doesn’t count yet: { $computer } is still catching up with your other computers. Until then, you’re asked.
+    }

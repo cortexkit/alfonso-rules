@@ -2,18 +2,29 @@
 
 use std::{borrow::Cow, sync::Arc};
 
-/// Copies the words the card holds.
-pub const COPY_HINT: &str = "Copy";
+use chat_words::{Filling, Language, Of, digits, name, rows, text};
 
-use crate::rows::fold::lasted;
+use crate::rows::fold::duration;
 use crate::{
     notices::NoticeRecord,
     transcript::Key,
     wake::{WakeItem, WakeRecord},
 };
 
-pub const APPROVAL_CLOSED: &str = "This approval is no longer waiting.";
-pub const ASK_UNAVAILABLE: &str = "The ask can’t be opened.";
+/// Copies the words the card holds.
+pub fn copy_hint(language: Language) -> String {
+    text(&rows::copy_card(language))
+}
+
+/// The explanation when a card's approval is already closed.
+pub fn approval_closed(language: Language) -> String {
+    text(&rows::approval_closed(language))
+}
+
+/// The explanation when a question's details are not available.
+pub fn ask_unavailable(language: Language) -> String {
+    text(&rows::ask_unavailable(language))
+}
 
 /// The mark identifies what the words are about, independently of the title.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -31,19 +42,19 @@ pub enum Mark {
 }
 
 impl Mark {
-    pub fn name(self) -> &'static str {
-        match self {
-            Self::Message => "Message",
-            Self::Rooms => "Rooms",
-            Self::Worker => "Work delivered",
-            Self::WorkerAsks => "Worker asks",
-            Self::Sidekick => "Sidekick",
-            Self::Approval => "Approval",
-            Self::Flow => "Flow",
-            Self::Ask => "Your ask",
-            Self::Command => "Command",
-            Self::Notice => "Notice",
-        }
+    pub fn name(self, language: Language) -> String {
+        text(&match self {
+            Self::Message => rows::mark_message(language),
+            Self::Rooms => rows::mark_rooms(language),
+            Self::Worker => rows::mark_worker(language),
+            Self::WorkerAsks => rows::mark_worker_asks(language),
+            Self::Sidekick => rows::mark_sidekick(language),
+            Self::Approval => rows::mark_approval(language),
+            Self::Flow => rows::mark_automation(language),
+            Self::Ask => rows::mark_ask(language),
+            Self::Command => rows::mark_command(language),
+            Self::Notice => rows::mark_notice(language),
+        })
     }
 
     /// In a chat card, a sentence goes over the words rather than beside
@@ -63,12 +74,17 @@ pub enum Delivery {
 }
 
 impl Delivery {
-    pub fn label(&self) -> &'static str {
-        match self {
-            Self::Woken(_) => "Woken",
-            Self::Arrived(_) => "Arrived",
-            Self::WithResult(_) => "Arrived with a result",
-        }
+    /// What kind of delivery this is, without its time.
+    pub fn label(&self, language: Language) -> String {
+        self.placed(None, true, language)
+    }
+
+    fn placed(&self, clock: Option<Filling>, single: bool, language: Language) -> String {
+        text(&match self {
+            Self::Woken(_) => rows::delivery_woken(language, clock),
+            Self::WithResult(_) if single => rows::delivery_with_result(language, clock),
+            Self::Arrived(_) | Self::WithResult(_) => rows::delivery_arrived(language, clock),
+        })
     }
 
     fn time(&self) -> &str {
@@ -79,45 +95,48 @@ impl Delivery {
 }
 
 /// A group already names its delivery. A single card has no heading, so
-/// its time hint also says how it arrived. Compare clocks as displayed.
+/// its time hint also says how it arrived. `same_minute` is calculated from the
+/// two times in the display's zone, not by comparing their rendered words.
 pub fn time_hint(
     mark: Mark,
     item: &str,
     delivery: Option<&Delivery>,
     single: bool,
+    same_minute: bool,
+    language: Language,
 ) -> Option<String> {
-    let verb = match mark {
-        Mark::WorkerAsks => "Asked",
-        Mark::Rooms => "Posted",
-        Mark::Worker | Mark::Sidekick => "Delivered",
-        Mark::Ask => "Answered",
-        Mark::Approval => "Requested",
-        Mark::Message | Mark::Command | Mark::Notice | Mark::Flow => "Sent",
+    let event = || {
+        let clock = name(item, Of::Other);
+        text(&match mark {
+            Mark::WorkerAsks => rows::event_asked(language, clock),
+            Mark::Rooms => rows::event_posted(language, clock),
+            Mark::Worker | Mark::Sidekick => rows::event_delivered(language, clock),
+            Mark::Ask => rows::event_answered(language, clock),
+            Mark::Approval => rows::event_requested(language, clock),
+            Mark::Message | Mark::Command | Mark::Notice | Mark::Flow => {
+                rows::event_sent(language, clock)
+            }
+        })
     };
     let Some(how) = delivery.filter(|how| !how.time().is_empty()) else {
-        return (!item.is_empty()).then(|| format!("{verb} {item}"));
+        return (!item.is_empty()).then(event);
     };
-    let at = how.time();
-    let label = if !single && matches!(how, Delivery::WithResult(_)) {
-        "Arrived"
+    let placed = || how.placed(Some(name(how.time(), Of::Other)), single, language);
+    Some(if item.is_empty() || (single && same_minute) {
+        placed()
+    } else if same_minute {
+        event()
     } else {
-        how.label()
-    };
-    Some(if item.is_empty() || (single && at == item) {
-        format!("{label} {at}")
-    } else if at == item {
-        format!("{verb} {item}")
-    } else {
-        format!("{verb} {item} · {label} {at}")
+        [event(), placed()].join(" · ")
     })
 }
 
 /// The line under a message of the person's that installed modules changed
 /// before the model got it, by the names of those modules. None for a message
 /// that nobody changed.
-pub fn changed_by<T: AsRef<str>>(names: &[T]) -> Option<String> {
-    let names = crate::phrases::and_list(names);
-    (!names.is_empty()).then(|| format!("Changed by {names}"))
+pub fn changed_by<T: AsRef<str>>(names: &[T], language: crate::Language) -> Option<String> {
+    let modules = Filling::names(language, names.iter().map(AsRef::as_ref), Of::Module)?;
+    Some(text(&rows::message_changed_by(language, modules)))
 }
 
 /// Whose words a link stands in, as far as the place that draws them knows.
@@ -235,19 +254,12 @@ impl Words {
         }
     }
 
-    pub fn cut_note(&self) -> Option<&'static str> {
-        self.excerpt
-            .then_some("This is the start of the notice; the chat holds no more of it.")
+    pub fn cut_note(&self, language: Language) -> Option<String> {
+        self.excerpt.then(|| text(&rows::notice_excerpt(language)))
     }
 
-    pub fn others_note(&self) -> Option<String> {
-        match self.others {
-            0 => None,
-            1 => Some("This arrived together with 1 other thing; both are shown.".into()),
-            n => Some(format!(
-                "This arrived together with {n} other things; all of it is shown."
-            )),
-        }
+    pub fn others_note(&self, language: Language) -> Option<String> {
+        (self.others != 0).then(|| text(&rows::notice_others(language, self.others)))
     }
 }
 
@@ -263,7 +275,7 @@ pub struct Command {
 impl Command {
     /// Uses the shell module's notice, not the tool result that only said the
     /// command went to the background.
-    pub fn from_record(record: &NoticeRecord) -> Option<Self> {
+    pub fn from_record(record: &NoticeRecord, language: Language) -> Option<Self> {
         super::opens::command_task(record)?;
         let text = |key| record.data.get(key).and_then(serde_json::Value::as_str);
         let number = |key| record.data.get(key).and_then(serde_json::Value::as_i64);
@@ -274,34 +286,20 @@ impl Command {
         } else {
             number("duration_ms")
         };
-        let time = ms.filter(|ms| *ms >= 0).map(lasted);
-        let standing = if running {
-            let line = time.map_or_else(
-                || "Still running".into(),
-                |t| format!("Still running, {t} so far"),
-            );
-            if text("watch_reason") == Some("pattern_match") {
-                format!("Watch matched · {line}")
-            } else {
-                line
+        let time = ms
+            .filter(|ms| *ms >= 0)
+            .map(|ms| Filling::words(duration(ms, language)));
+        let standing = chat_words::text(&match (running, status, number("exit_code")) {
+            (true, _, _) if text("watch_reason") == Some("pattern_match") => {
+                rows::command_watch_matched(language, time)
             }
-        } else if matches!(status, Some("killed" | "timed_out")) {
-            let kind = if status == Some("killed") {
-                "Killed"
-            } else {
-                "Timed out"
-            };
-            time.map_or_else(|| kind.into(), |t| format!("{kind} after {t}"))
-        } else {
-            let ended = number("exit_code").map_or_else(
-                || match status {
-                    Some("failed") => "Failed".into(),
-                    _ => "Ended".into(),
-                },
-                |code| format!("Exit {code}"),
-            );
-            time.map_or_else(|| ended.clone(), |t| format!("{ended} · took {t}"))
-        };
+            (true, _, _) => rows::command_running(language, time),
+            (false, Some("killed"), _) => rows::command_killed(language, time),
+            (false, Some("timed_out"), _) => rows::command_timed_out(language, time),
+            (false, _, Some(code)) => rows::command_exit(language, digits(code), time),
+            (false, Some("failed"), None) => rows::command_failed(language, time),
+            (false, _, None) => rows::command_ended(language, time),
+        });
         Some(Self {
             command: text("command")?.into(),
             description: text("description")
@@ -317,9 +315,8 @@ impl Command {
         })
     }
 
-    pub fn cut_note(&self) -> Option<&'static str> {
-        self.cut
-            .then_some("The record holds only the end of the output.")
+    pub fn cut_note(&self, language: Language) -> Option<String> {
+        self.cut.then(|| text(&rows::command_output_cut(language)))
     }
 
     pub fn copy_text(&self) -> String {
@@ -331,8 +328,12 @@ impl Command {
     }
 }
 
-pub fn woke_line(name: &str, clock: &str) -> String {
-    format!("Woke {name} at {clock}")
+pub fn woke_line(agent: &str, clock: &str, language: Language) -> String {
+    text(&rows::woke_line(
+        language,
+        name(agent, Of::Fonso),
+        digits(clock),
+    ))
 }
 
 /// The person's words, apart from the lines they start with that quote the

@@ -97,12 +97,18 @@ pub fn made_of_id(id: &str) -> String {
 }
 
 /// Uses only held catalog answers; provider labels are not part of a model's name.
-pub fn fallback_words(requested: &str, answered: &str, names: &Names) -> String {
-    format!(
-        "Answered by {} instead of {}",
-        named(answered, names),
-        named(requested, names)
-    )
+pub fn fallback_words(
+    requested: &str,
+    answered: &str,
+    names: &Names,
+    language: chat_words::Language,
+) -> String {
+    use chat_words::{Of, facts, name, text};
+    text(&facts::model_fallback_label(
+        language,
+        name(&named(answered, names), Of::Model),
+        name(&named(requested, names), Of::Model),
+    ))
 }
 
 /// The one sentence under a reply that another model wrote: which model
@@ -112,29 +118,43 @@ pub fn fallback_words(requested: &str, answered: &str, names: &Names) -> String 
 /// app has no words for, or no recorded reason, says only which model
 /// answered instead of which. Each model is named by the catalog answers held
 /// now, and by its stored id where none names it.
-pub fn fallback_note(fallback: &ModelFallback, names: &Names) -> String {
-    let refused = match fallback.reason.as_ref().map(|reason| &reason.cause) {
-        Some(ModelFallbackCause::RefusedHere) => "this request",
-        Some(ModelFallbackCause::Round) => "an earlier request",
-        Some(ModelFallbackCause::Other(_)) | None => {
-            return format!(
-                "{}.",
-                fallback_words(&fallback.requested, &fallback.answered, names)
-            );
-        }
-    };
-    let grounds = match fallback
+pub fn fallback_note(
+    fallback: &ModelFallback,
+    names: &Names,
+    language: chat_words::Language,
+) -> String {
+    use chat_words::{Of, facts, name, text};
+    let cyber = fallback
         .reason
         .as_ref()
         .and_then(|reason| reason.category.as_deref())
-    {
-        Some("cyber") => " on cybersecurity grounds",
-        _ => "",
-    };
-    format!(
-        "{} answered after {} refused {refused}{grounds}.",
-        named(&fallback.answered, names),
-        named(&fallback.requested, names)
+        == Some("cyber");
+    let answering = name(&named(&fallback.answered, names), Of::Model);
+    let requested = name(&named(&fallback.requested, names), Of::Model);
+    text(
+        &match fallback.reason.as_ref().map(|reason| &reason.cause) {
+            Some(ModelFallbackCause::RefusedHere) => {
+                use facts::ModelFallbackThisCyber;
+                let grounds = if cyber {
+                    ModelFallbackThisCyber::Reported
+                } else {
+                    ModelFallbackThisCyber::Other
+                };
+                facts::model_fallback_this(language, answering, grounds, requested)
+            }
+            Some(ModelFallbackCause::Round) => {
+                use facts::ModelFallbackEarlierCyber;
+                let grounds = if cyber {
+                    ModelFallbackEarlierCyber::Reported
+                } else {
+                    ModelFallbackEarlierCyber::Other
+                };
+                facts::model_fallback_earlier(language, answering, grounds, requested)
+            }
+            Some(ModelFallbackCause::Other(_)) | None => {
+                facts::model_fallback_unspecified(language, answering, requested)
+            }
+        },
     )
 }
 

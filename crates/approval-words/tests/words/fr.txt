@@ -1215,7 +1215,7 @@ settings/effect_waits_start
   $module=wernicke → « Robots de discussion » est à l’arrêt, la modification attend donc son démarrage.
 
 settings/file_adopts
-  Conservation du fichier tel qu’il a été modifié à la main
+  Conservation du fichier tel qu’il est maintenant
 
 settings/file_gone
   Prise en compte de l’absence de ce fichier

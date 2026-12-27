@@ -212,8 +212,34 @@ fn the_cards_of_approvals_read_whole_in_every_language() {
     whole_cards::pages("approvals-cards", FILED_BY, &cards, zone());
 }
 
+/// The recorded replies whose entries have words, as paths below this crate's `Cargo.toml`.
+fn history_replies() -> Vec<String> {
+    let of = |folder: &str, names: &[&str]| -> Vec<String> {
+        let path = |name| format!("fixtures/{folder}/{name}.json");
+        names.iter().map(path).collect()
+    };
+    let words = ["deleted", "lifted", "permission-requests", "saved-answers"];
+    let newer = ["deleted", "given", "members", "pages"];
+    [
+        of("answer-history-words-v1", &words),
+        of("answer-history-v1.5", &newer),
+    ]
+    .concat()
+}
+
+fn words_in(value: &Value, found: &mut Vec<Value>) {
+    match value {
+        Value::Object(fields) => match fields.get("words") {
+            Some(words) => found.push(words.clone()),
+            None => (fields.values()).for_each(|one| words_in(one, found)),
+        },
+        Value::Array(all) => (all.iter()).for_each(|one| words_in(one, found)),
+        _ => {}
+    }
+}
+
 #[test]
-fn each_phrase_of_approvals_stands_on_a_card() {
+fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
     fn walk(value: &Value, codes: &mut BTreeSet<String>, levels: &mut BTreeSet<String>) {
         match value {
             Value::Object(fields) => {
@@ -238,7 +264,16 @@ fn each_phrase_of_approvals_stands_on_a_card() {
     for (_, card) in cards {
         walk(&card["words"], &mut codes, &mut levels);
     }
-    assert_eq!(listed.len(), 77);
+    assert_eq!(codes.len(), 77);
+    let mut history = Vec::new();
+    for reply in history_replies() {
+        words_in(&json_at(&reply), &mut history);
+    }
+    assert_eq!(history.len(), 43);
+    for words in &history {
+        walk(words, &mut codes, &mut levels);
+    }
+    assert_eq!(listed.len(), 162);
     assert_eq!(codes, listed);
     assert_eq!(levels.len(), 3);
 }

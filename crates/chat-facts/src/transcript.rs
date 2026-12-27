@@ -4,6 +4,8 @@
 //! message that is still read by itself ([`exact_params`]).
 
 use crate::activity::Activity;
+use chat_words::{Language, Of, facts, name, text};
+
 use crate::clock::Zone;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::Value;
@@ -23,17 +25,18 @@ mod spend_check;
 pub mod turn;
 mod until;
 pub use account_limit::AccountLimitReset;
-pub use ending::WAS_STOPPED;
-pub use ending::{ACCOUNT_SEARCH_LINE, Ending, MEDIA_LIMIT, NOT_CHECKED, Tone, VAULT_UNAVAILABLE};
+pub use ending::{
+    Ending, NOT_CHECKED, Tone, VAULT_UNAVAILABLE, account_search_line, media_limit, was_stopped,
+};
 pub use fallback::{FallbackRound, RoundEnd};
-pub use model_gone::{CHOOSE_MODEL, ModelEnd, ModelGone, Naming, Whose};
+pub use model_gone::{ModelEnd, ModelGone, Naming, Whose, choose_model};
 pub use model_list::WITHDRAWN as MODEL_LIST_WITHDRAWN;
 pub use model_list::{ModelList, computer_label, computer_within};
 pub use queued::{FOLDER_GONE, HoldWindow, QueuedSend, folder_gone};
 pub use reply_method::ReplyMethod;
 pub use running::{CallFacts, NoFacts, Running, moving_words};
-pub use spend_check::{SPEND_CHECK_UNAVAILABLE, SPEND_CHECK_UNSENT};
-pub use until::{KEY_UNAVAILABLE, RUN_PAUSED, Until, VAULT_LOCKED, Waits, paused_words};
+pub use spend_check::{SPEND_CHECK_UNAVAILABLE, is_spending_unchecked, spend_check_unsent};
+pub use until::{KEY_UNAVAILABLE, RUN_PAUSED, Until, Waits, paused_words, vault_locked};
 
 #[cfg(test)]
 #[path = "../tests/unit/transcript/spend_limit_tests.rs"]
@@ -371,20 +374,18 @@ impl HostNote {
     }
 
     /// What happened, in the phone's words for it.
-    pub fn words(self) -> &'static str {
-        match self {
-            Self::Interrupted => "You stopped the previous reply.",
-            Self::InterruptedForToolUse => "You stopped the reply during a tool call.",
+    pub fn words(self, language: Language) -> String {
+        text(&match self {
+            Self::Interrupted => facts::host_note_interrupted(language),
+            Self::InterruptedForToolUse => facts::host_note_tool_interrupted(language),
             Self::ContinuedAfterInterruption => {
-                "The reply was cut off, so the Fonso was asked to go on."
+                facts::host_note_continued_after_interruption(language)
             }
-            Self::ContinuedAfterRestart => {
-                "The Fonso\u{2019}s host restarted, so the Fonso was asked to go on."
-            }
+            Self::ContinuedAfterRestart => facts::host_note_continued_after_restart(language),
             Self::ContinuedAfterOutputLimit => {
-                "The reply reached its length limit, so the Fonso was asked to go on."
+                facts::host_note_continued_after_output_limit(language)
             }
-        }
+        })
     }
 }
 
@@ -536,10 +537,7 @@ pub enum StepReply {
     Failed(String),
     /// The runner wrote the empty entry itself, so nothing failed. `summary`
     /// is the row's quiet line and `detail` what it says when opened.
-    RunnerWritten {
-        summary: &'static str,
-        detail: String,
-    },
+    RunnerWritten { summary: String, detail: String },
 }
 
 /// Whether the message at `at` is a step with no reply, and of which kind.
@@ -552,7 +550,12 @@ pub enum StepReply {
 /// An empty entry the runner marks as its own is neither: Thalamus writes
 /// one where Claude Code saved no reply for a step that finished, so that the
 /// run always names a reply. Whatever its code, it is not a failure.
-pub fn step_reply(messages: &[Message], at: usize, in_turn: bool) -> Option<StepReply> {
+pub fn step_reply(
+    messages: &[Message],
+    at: usize,
+    in_turn: bool,
+    language: Language,
+) -> Option<StepReply> {
     let message = messages.get(at)?;
     if message.role != Role::Assistant {
         return None;
@@ -562,24 +565,26 @@ pub fn step_reply(messages: &[Message], at: usize, in_turn: bool) -> Option<Step
     {
         let (summary, detail) = match &entry.code {
             RunnerEntryCode::HostStoredNoReply => (
-                "No reply saved",
-                "The host saved no reply for this step, so the runner wrote this empty entry."
-                    .into(),
+                text(&facts::step_no_reply_saved(language)),
+                text(&facts::step_no_reply_saved_detail(language)),
             ),
             RunnerEntryCode::Other(code) => (
-                "Written by the runner",
-                format!("The runner wrote this empty entry. Its reason: {code}."),
+                text(&facts::step_written_by_runner(language)),
+                text(&facts::step_written_by_runner_detail(
+                    language,
+                    name(code, Of::Other),
+                )),
             ),
         };
         return Some(StepReply::RunnerWritten { summary, detail });
     }
     if let Some(error) = &message.error {
-        return Some(StepReply::Failed(format!("Failed: {}", error.summary())));
+        return Some(StepReply::Failed(error.summary_form(language, true)));
     }
     // The host can store the newest reply before its first part arrives.
     // Until the turn ends, an unmarked empty reply there may still be written.
     (message.parts.is_empty() && (at + 1 < messages.len() || !in_turn))
-        .then(|| StepReply::Failed("Failed, no reply".into()))
+        .then(|| StepReply::Failed(text(&facts::step_failed_no_reply(language))))
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize, PartialEq, Eq)]
@@ -691,24 +696,33 @@ impl MessageError {
     /// What failed, in this app's own words: the provider's or host's text
     /// is quoted apart from it ([`MessageError::said`]), never shown as
     /// the app's.
-    pub fn summary(&self) -> String {
-        match (self.name.as_str(), self.status_code) {
-            ("APIError", Some(status)) if self.is_retryable == Some(true) => format!(
-                "The model\u{2019}s provider couldn\u{2019}t answer just now ({status}). Sending again may work."
-            ),
-            ("APIError", Some(status)) => {
-                format!("The model\u{2019}s provider refused this request ({status}).")
+    pub fn summary(&self, language: Language) -> String {
+        self.summary_form(language, false)
+    }
+
+    fn summary_form(&self, language: Language, as_step: bool) -> String {
+        text(&match (self.name.as_str(), self.status_code, as_step) {
+            ("APIError", Some(status), true) if self.is_retryable == Some(true) => {
+                facts::step_error_retry(language, u64::from(status))
             }
-            ("APIError", None) => "The model\u{2019}s provider refused this request.".into(),
-            ("ProviderAuthError", _) => {
-                "The model\u{2019}s provider needs signing in again.".into()
+            ("APIError", Some(status), false) if self.is_retryable == Some(true) => {
+                facts::message_error_retry(language, u64::from(status))
             }
-            ("MessageAbortedError", _) => WAS_STOPPED.into(),
-            ("MessageOutputLengthError", _) => {
-                "The reply stopped at the model\u{2019}s output limit.".into()
+            ("APIError", status, true) => {
+                facts::step_error_refused(language, status.map(u64::from))
             }
-            _ => "The reply failed.".into(),
-        }
+            ("APIError", status, false) => {
+                facts::message_error_refused(language, status.map(u64::from))
+            }
+            ("ProviderAuthError", _, true) => facts::step_error_auth(language),
+            ("ProviderAuthError", _, false) => facts::message_error_auth(language),
+            ("MessageAbortedError", _, true) => facts::step_error_stopped(language),
+            ("MessageAbortedError", _, false) => facts::reply_was_stopped(language),
+            ("MessageOutputLengthError", _, true) => facts::step_error_length(language),
+            ("MessageOutputLengthError", _, false) => facts::message_error_length(language),
+            (_, _, true) => facts::step_error_unknown(language),
+            (_, _, false) => facts::message_error_unknown(language),
+        })
     }
 }
 
@@ -1092,7 +1106,10 @@ impl RunSpendLimit {
 fn optional_awaits<'de, D: Deserializer<'de>>(d: D) -> Result<Option<Awaits>, D::Error> {
     let mut value = Value::deserialize(d)?;
     if let Some(wait) = value.as_object_mut()
-        && wait.get("reason").and_then(Value::as_str) == Some(spend_check::SPEND_CHECK)
+        && matches!(
+            wait.get("reason").and_then(Value::as_str),
+            Some(spend_check::SPEND_CHECK | spend_check::UNSETTLED)
+        )
         && wait.get("sinceMs").is_none_or(Value::is_null)
     {
         // The reason and deadline still count, but an undated wait has no age.
@@ -1166,21 +1183,21 @@ pub struct Said {
 impl Said {
     /// Whose words these are, for "Show what … said" and the quote's
     /// caption: "its runner", "the model's provider".
-    pub fn who(&self) -> String {
-        who_said(&self.from)
+    pub fn who(&self, language: Language) -> String {
+        who_said(&self.from, language)
     }
 }
 
 /// Whose words a quote of `from` holds: the runner, a sign-in plugin, the
 /// host program running the Alfonso, or the model's provider.
-pub fn who_said(from: &str) -> String {
-    match from {
-        "runner" => "its runner".into(),
-        "plugin" => "its sign-in plugin".into(),
-        "host" => "its host program".into(),
-        "provider" => "the model\u{2019}s provider".into(),
-        other => format!("its {}", other.replace('_', " ")),
-    }
+pub fn who_said(from: &str, language: Language) -> String {
+    text(&match from {
+        "runner" => facts::explanation_runner(language),
+        "plugin" => facts::explanation_plugin(language),
+        "host" => facts::explanation_host(language),
+        "provider" => facts::explanation_provider(language),
+        other => facts::explanation_other(language, name(&other.replace('_', " "), Of::Other)),
+    })
 }
 
 /// What made a run fail.
@@ -1269,7 +1286,10 @@ pub struct NotReadable {
 
 impl NotReadable {
     pub const CODE: &'static str = "chat_not_readable";
-    pub const WORDS: &'static str = "This chat can't be shown in the app.";
+    /// What an app says when the owner has declined to let apps read this chat.
+    pub fn words(language: Language) -> String {
+        text(&facts::chat_not_readable(language))
+    }
 
     pub fn from_code(op: &'static str, code: &str, message: &str) -> Option<Self> {
         (code == Self::CODE).then(|| Self {
@@ -1295,8 +1315,8 @@ pub fn archived_chat_id(refusal: &subc_protocol::ErrorBody) -> Option<&str> {
         .filter(|id| !id.is_empty())
 }
 
-pub fn archived_words(name: &str) -> String {
-    format!("{name} is archived.")
+pub fn archived_words(agent: &str, language: Language) -> String {
+    text(&facts::chat_archived(language, name(agent, Of::Fonso)))
 }
 
 /// Why a chat read was refused for a moment after a restart: the chat's
@@ -1326,8 +1346,8 @@ impl Unlocking {
 
     /// One sentence for both causes, the same as the phone app's: a person
     /// can do nothing different about either.
-    pub fn words(self) -> &'static str {
-        "This chat is still unlocking after a restart. It tries again by itself."
+    pub fn words(self, language: Language) -> String {
+        text(&facts::chat_unlocking(language))
     }
 }
 
@@ -1389,36 +1409,28 @@ impl Restoring {
     }
 
     /// The sentences agreed with the phones.
-    pub fn words(&self) -> String {
-        match (self.reason.as_deref(), self.path.as_deref()) {
-            (Some("needs_folder"), Some(path)) => format!(
-                "This chat comes back once its folder is chosen on this computer. It was {path}."
+    pub fn words(&self, language: Language) -> String {
+        text(&match self.reason.as_deref() {
+            Some("needs_folder") => facts::chat_restore_folder(
+                language,
+                self.path.as_deref().map(|path| name(path, Of::Address)),
             ),
-            (Some("needs_folder"), None) => {
-                "This chat comes back once its folder is chosen on this computer.".into()
-            }
-            (Some("still_used"), _) => {
-                "The computer that the backup is from still uses this chat. It comes back here a \
-                 few minutes after CortexKit stops there."
-                    .into()
-            }
-            (Some("failing"), _) => "This chat couldn\u{2019}t be brought back from the backup \
-                                     yet. CortexKit keeps trying."
-                .into(),
+            Some("still_used") => facts::chat_restore_in_use(language),
+            Some("failing") => facts::chat_restore_retrying(language),
             // Only for a message: the chat itself is there to read.
-            (Some("needs_owner"), _) => "This chat can be read here, but nobody on this computer \
-                                         answers for its account yet."
-                .into(),
-            _ => "This chat is being brought back from the backup.".into(),
-        }
+            Some("needs_owner") => facts::chat_restore_needs_owner(language),
+            _ => facts::chat_restoring(language),
+        })
     }
 }
 
 /// The refusal of a chat whose messages are neither here nor in the backup.
 /// It never changes by itself.
 pub const NOT_BACKED_UP: &str = "session_not_backed_up";
-pub const NOT_BACKED_UP_WORDS: &str = "This chat\u{2019}s messages are missing on this computer, \
-                                       and the backup doesn\u{2019}t hold them.";
+/// A chat is lost on this computer and the backup doesn't have its messages.
+pub fn not_backed_up_words(language: Language) -> String {
+    text(&facts::chat_not_backed_up(language))
+}
 
 /// Why a chat read failed. `NotReadable` is the one refusal that is final:
 /// the chat's owner lets no app read it, so the app stops reading that chat.
@@ -1465,13 +1477,13 @@ pub enum Readable {
 impl Readable {
     /// The empty transcript pane's sentence while its chat cannot be read:
     /// shown for Alfonso chats, steps, runs and delegated work.
-    pub fn waiting(self) -> Option<&'static str> {
-        match self {
-            Self::Unrecorded => Some("Looking for this chat…"),
-            Self::Unsupported => Some("This chat runs on a server this app can't read."),
-            Self::NotReadable => Some(NotReadable::WORDS),
-            Self::Ready => None,
-        }
+    pub fn waiting(self, language: Language) -> Option<String> {
+        Some(text(&match self {
+            Self::Unrecorded => facts::chat_looking(language),
+            Self::Unsupported => facts::chat_unsupported(language),
+            Self::NotReadable => facts::chat_not_readable(language),
+            Self::Ready => return None,
+        }))
     }
 }
 
@@ -1531,25 +1543,27 @@ pub struct ExactMessage {
 /// Decodes the exact reader's reply, wrapped in `result` like every
 /// Occipital reply, preserving an unavailable result's reason rather than
 /// treating its page row as a complete call.
-pub fn exact_message(body: &[u8], message_id: &str) -> Result<ExactMessage, String> {
-    let value: Value =
-        serde_json::from_slice(body).map_err(|_| "The full call could not be read.")?;
-    let inner = value
-        .get("result")
-        .ok_or("The full call could not be read.")?;
+pub fn exact_message(
+    body: &[u8],
+    message_id: &str,
+    language: Language,
+) -> Result<ExactMessage, String> {
+    let unreadable = || text(&facts::full_call_unreadable(language));
+    let value: Value = serde_json::from_slice(body).map_err(|_| unreadable())?;
+    let inner = value.get("result").ok_or_else(unreadable)?;
     let unavailable = inner
         .get("fullContentUnavailable")
         .and_then(Value::as_str)
         .map(str::to_string);
     if inner.get("fullContent").and_then(Value::as_bool) != Some(true) && unavailable.is_none() {
-        return Err("The host did not return the full call.".into());
+        return Err(text(&facts::full_call_missing(language)));
     }
     let rows = inner.get("messages").and_then(Value::as_array);
     let (messages, _) = messages(rows.cloned().unwrap_or_default());
     let message = messages
         .into_iter()
         .find(|message| message.message_id == message_id)
-        .ok_or_else(|| "The host did not return this message.".to_string())?;
+        .ok_or_else(|| text(&facts::full_message_missing(language)))?;
     Ok(ExactMessage {
         message,
         unavailable,

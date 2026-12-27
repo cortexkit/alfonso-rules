@@ -46,8 +46,8 @@ pub enum NoDoes {
     NotKnown,
 }
 
-/// What the computer says about a project's file. It has no code for it, only these three texts, always in English. The app says the same
-/// in its own words, so that nobody can write another meaning onto a button.
+/// What an older computer says about a project's file. It has no code for it, only these three texts, always in English. The app says the
+/// same in its own words, so that nobody can write another meaning onto a button.
 const ANSWERS: [(&str, &str); 2] = [
     ("approve", "Use the new settings"),
     ("decline", "Keep the approved ones"),
@@ -61,6 +61,17 @@ impl NoDoes {
         label: impl Fn(&str) -> Option<&'a str>,
         unknown: &mut Vec<String>,
     ) -> Self {
+        // A newer one says it by a code, and its English beside it can then change.
+        if card.has("declineDoes") {
+            return match card.glance::<String>("declineDoes").as_deref() {
+                Some("restores_the_file") => Self::PutsBack,
+                Some("leaves_the_file") => Self::LeavesTheFile,
+                _ => {
+                    unknown.push("declineDoes beside the plan".to_owned());
+                    Self::NotKnown
+                }
+            };
+        }
         if !card.has("answerNote") {
             return Self::PutsBack;
         }

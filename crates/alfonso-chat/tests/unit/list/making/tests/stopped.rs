@@ -2,7 +2,6 @@
 //! `fixtures/chat-list-stopped-v2` on two devices, and made-up ones.
 
 use super::*;
-use crate::transcript::WAS_STOPPED;
 
 const SAYS: &str = "Stopped. The model doesn\u{2019}t have this part.";
 
@@ -32,7 +31,7 @@ fn words(state: State) -> Entry {
 fn stands_at_every_level(bench: &Bench, key: &str) {
     for (level, list) in Level::ALL.into_iter().zip(&bench.lists) {
         let at = list.iter().position(|row| &*row.key == key);
-        let at = at.unwrap_or_else(|| panic!("{key} at {}", level.name()));
+        let at = at.unwrap_or_else(|| panic!("{key} at {}", level.name(crate::Language::English)));
         assert!(list[at].stopped && list[at].stretch.is_none());
         assert_eq!(*list[at + 1].key, *format!("{key}:stopped"));
         assert!(!list[at + 1].stopped);
@@ -243,25 +242,26 @@ fn a_message_that_waits_stands_under_the_line() {
 /// words it was stopped at show, their line has said it already.
 #[test]
 fn a_stop_is_told_once() {
-    let ends = |words: &str| {
-        let line = line("run-ending:r1".into(), LineTone::Stopped, words.into());
+    let ends = |cancelled: bool, words: &str| {
+        let mut line = line("run-ending:r1".into(), LineTone::Stopped, words.into());
+        line.cancelled = cancelled;
         Some(Arc::new(Item::Line(line)))
     };
     let mut bench = Bench::of(vec![person("p", 1, "Go"), words(State::Writing)]);
     // Both arrive at once.
-    bench.ending = ends(WAS_STOPPED);
+    bench.ending = ends(true, "The reply was stopped before it finished.");
     bench.notice(vec![words(State::Stopped)]);
     let told = ["p:person", "stopped m#1:passage", "m#1:passage:stopped"];
     assert_eq!(keys(&bench), told);
 
     // Any other ending has something of its own to say.
-    bench.ending = ends("The reply was interrupted before it finished.");
+    bench.ending = ends(false, "The reply was interrupted before it finished.");
     bench.draw();
     let both = [told.as_slice(), &["run-ending:r1"]].concat();
     assert_eq!(keys(&bench), both);
 
     // Without the words nothing else says it.
-    bench.ending = ends(WAS_STOPPED);
+    bench.ending = ends(true, "The reply was stopped before it finished.");
     bench.takes_back("m#1");
     assert_eq!(keys(&bench), ["p:person", "run-ending:r1"]);
 }

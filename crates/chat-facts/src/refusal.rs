@@ -1,6 +1,8 @@
 //! Why a request failed, what that means for the chat, and in which words the
 //! person reads it.
 
+use chat_words::{Language, Of, facts, name, text};
+
 use crate::transcript::{NotReadable, archived_chat_id};
 use subc_protocol::ErrorBody;
 
@@ -18,7 +20,10 @@ pub enum Refusal {
     Other(String),
 }
 
-pub const CHAT_NO_LONGER_KEPT: &str = "This chat is no longer kept.";
+/// A chat is no longer held by the service that ran it.
+pub fn chat_no_longer_kept(language: Language) -> String {
+    text(&facts::chat_not_kept(language))
+}
 
 /// What a failed read or watch says about a chat that no app may read. `op`
 /// is what was asked, by its name on the wire.
@@ -63,6 +68,14 @@ pub fn not_offered(code: &str) -> bool {
     )
 }
 
+/// What a service was asked to read.
+pub enum ReadSubject<'a> {
+    /// The chat open in the app.
+    Chat,
+    /// An item whose display name comes from outside the sentence.
+    Named(&'a str),
+}
+
 /// Words for a read of `what` that the module `module_id`, called `who` in
 /// front of the person, answered with the refusal `code`. Only promise
 /// another attempt if the caller will make one without a press: `retries`.
@@ -72,11 +85,17 @@ pub fn not_offered(code: &str) -> bool {
 pub fn read_refusal(
     module_id: &str,
     who: &str,
-    what: &str,
+    what: ReadSubject<'_>,
     code: &str,
     retries: bool,
     gone: Option<&str>,
+    language: Language,
 ) -> Option<String> {
+    let subject = || match what {
+        ReadSubject::Chat => None,
+        ReadSubject::Named(what) => Some(name(what, Of::Other)),
+    };
+    let service = || name(who, Of::Module);
     Some(match code {
         // The daemon can also refuse an existing route while its module restarts.
         "module_reloading" | "module_warming" => return None,
@@ -91,13 +110,15 @@ pub fn read_refusal(
         ) || code.ends_with("_required")
             || code.ends_with("_not_admitted") =>
         {
-            format!("This computer didn’t let this app read {what}.")
+            text(&facts::read_refused_permission(language, subject()))
         }
         // Check operation names before `unknown_`: the call isn't offered,
         // rather than the item it asks for being gone.
-        _ if not_offered(code) => {
-            format!("{who} on this computer doesn’t give {what} yet.")
-        }
+        _ if not_offered(code) => text(&facts::read_refused_unsupported(
+            language,
+            subject(),
+            service(),
+        )),
         // The module understood the read but no longer recognises the item.
         _ if matches!(
             code,
@@ -107,7 +128,7 @@ pub fn read_refusal(
             || code.ends_with("_not_found") =>
         {
             gone.map_or_else(
-                || format!("{who} doesn’t have {what} anymore."),
+                || text(&facts::read_refused_gone(language, subject(), service())),
                 str::to_owned,
             )
         }
@@ -123,8 +144,8 @@ pub fn read_refusal(
                 && (code != "store_busy"
                     || !matches!(module_id, "prefrontal" | "prefrontal-core")) =>
         {
-            format!("{who} is busy right now. The app tries again.")
+            text(&facts::read_refused_busy(language, service()))
         }
-        _ => format!("{who} couldn’t give {what}."),
+        _ => text(&facts::read_refused_other(language, subject(), service())),
     })
 }

@@ -26,7 +26,10 @@ read.
 are missing here.
 
 `config-plan-authors-v1` says who changed a setting and what the two answers do, **from before its tag.** Its `SHA256SUMS` begins with
-`cbed5934` and names one more file, with what the service refuses.
+`5e856ea0` and names two more files: what the service refuses, and a filing whose code no app sees before the answer.
+
+`config-plan-filed-v1` holds three cards that Connected Devices' own code has filed, as Approvals 0.90.0 serves them: a person's own settings,
+those of the CortexKit service, and the file of a project. Its `SHA256SUMS` begins with `99c82827`.
 
 `config-field-texts` is from Connected Devices (Callosum), given out on 24 December 2026, before that repository had a tag for it: what it
 files for 19 changes of settings, with their words and directions. **It has no served card, so the frame around it is made up:**

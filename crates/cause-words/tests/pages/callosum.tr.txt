@@ -598,6 +598,50 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: CortexKit hesabınızın yeni imza anahtarı bu bilgisayarda kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: Bu bilgisayardaki Alfonso, “studio” bilgisayarından gelen onay isteklerini cevaplayabilsin mi?
+
+allow_device_actions (sentence)
+    availability available, has_more no: “Pixel 9” cihazı bu bilgisayarda şunları yeniden yapabilsin mi: Read files, Send messages?
+    availability available, has_more yes, more 1: “Pixel 9” cihazı bu bilgisayarda şunları yeniden yapabilsin mi: Read files, Send messages ve 1 işlem daha?
+    availability available, has_more yes, more 5: “Pixel 9” cihazı bu bilgisayarda şunları yeniden yapabilsin mi: Read files, Send messages ve 5 işlem daha?
+    availability future_listed, has_more no: “Pixel 9” cihazı, kullanıma sunulduklarında şu işlemleri bu bilgisayarda yapabilsin mi: Read files, Send messages?
+    availability future_listed, has_more yes, more 1: “Pixel 9” cihazı, kullanıma sunulduklarında şu işlemleri bu bilgisayarda yapabilsin mi: Read files, Send messages ve 1 işlem daha?
+    availability future_listed, has_more yes, more 5: “Pixel 9” cihazı, kullanıma sunulduklarında şu işlemleri bu bilgisayarda yapabilsin mi: Read files, Send messages ve 5 işlem daha?
+    availability future_unlisted: “Pixel 9” cihazı, kullanıma sunulduklarında bu işlemleri bu bilgisayarda yapabilsin mi?
+    availability available, but no actions: “Pixel 9” cihazı bunu bu bilgisayarda yeniden yapabilsin mi?
+    availability available, has_more yes, but no more: “Pixel 9” cihazı bu bilgisayarda şunları yeniden yapabilsin mi: Read files, Send messages ve başka işlemler?
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: “Pixel 9” cihazı (anahtarı: 4f7k) bu bilgisayarda oturumları ve anahtarları kullanabilsin mi?
+    identity key_only: Anahtarı 4f7k olan cihaz bu bilgisayarda oturumları ve anahtarları kullanabilsin mi?
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar, masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    kinds phones_and_desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    kinds phones_and_computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ve bilgisayarlar ekleyebilsin mi? Telefonlar bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    kinds desktops_and_computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    kinds phones: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    kinds desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    kinds computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni bilgisayarlar ekleyebilsin mi? Bunlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+
+allow_sharing_switch (sentence)
+    count 1: “studio” bilgisayarına (anahtarı: 4f7k) bu bilgisayarda şunun için izin verilsin mi: Files (1 işlem)?
+    count 5: “studio” bilgisayarına (anahtarı: 4f7k) bu bilgisayarda şunun için izin verilsin mi: Files (5 işlem)?
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi?
+    computers yes, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    computers yes, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    computers yes, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+    computers yes, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+
 ask_until_then (sentence)
     all: c1 bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
     target without a name: c2 bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
@@ -606,16 +650,192 @@ back_in_account (value)
     all: c1, 15/01/2027 tarihinden beri yeniden hesabınızda
     target without a name: c2, 15/01/2027 tarihinden beri yeniden hesabınızda
 
+choose_computer_hub (sentence)
+    choice set: “studio” bilgisayarı tüm bilgisayarlarınızın merkezi olsun mu?
+    choice clear: Bilgisayarlarınız için merkez kullanımı durdurulsun mu?
+    choice set, but no target: Bir bilgisayar tüm bilgisayarlarınızın merkezi olsun mu?
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: “Pixel 9” cihazı (iOS, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class phone, platform android: “Pixel 9” cihazı (Android, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class phone, platform macos: “Pixel 9” cihazı (macOS, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class phone, platform windows: “Pixel 9” cihazı (Windows, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class phone, platform linux: “Pixel 9” cihazı (Linux, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class phone, platform unknown: “Pixel 9” cihazı (bilinmeyen sistem, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.
+    class app, platform ios: “Pixel 9” cihazı (iOS, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+    class app, platform android: “Pixel 9” cihazı (Android, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+    class app, platform macos: “Pixel 9” cihazı (macOS, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+    class app, platform windows: “Pixel 9” cihazı (Windows, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+    class app, platform linux: “Pixel 9” cihazı (Linux, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+    class app, platform unknown: “Pixel 9” cihazı (bilinmeyen sistem, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında masaüstü uygulamalarına verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekebilir.
+
 could_not_reach (label)
     all: Ulaşılamadı
+
+give_device_more_operations (sentence)
+    count 1: “Pixel 9” cihazına 1 ek işlem için erişim verilsin mi?
+    count 5: “Pixel 9” cihazına 5 ek işlem için erişim verilsin mi?
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: Başka bir bilgisayarın eklediği telefonlara “Family” grubuyla 1 ek işlem için erişim verilsin mi?
+    class phone, count 5: Başka bir bilgisayarın eklediği telefonlara “Family” grubuyla 5 ek işlem için erişim verilsin mi?
+    class app, count 1: Başka bir bilgisayarın eklediği masaüstü uygulamalarına “Family” grubuyla 1 ek işlem için erişim verilsin mi?
+    class app, count 5: Başka bir bilgisayarın eklediği masaüstü uygulamalarına “Family” grubuyla 5 ek işlem için erişim verilsin mi?
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
+    grant operation, used_by future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
+    grant operation, has_more yes, more 1, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant operation, has_more yes, more 1, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant operation, has_more yes, more 5, used_by current: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant operation, has_more yes, more 5, used_by current_and_future: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant share_sheet, has_more no, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad.
+    grant share_sheet, used_by future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için geçerli.
+    grant share_sheet, has_more yes, more 1, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 1 cihaz daha.
+    grant share_sheet, has_more yes, more 5, used_by current: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: “Family” grubuna Paylaş menüsünde 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve şu cihazlar için geçerli: Pixel 9, iPad ve 5 cihaz daha.
+    grant operation, used_by current, but no devices: “Family” grubuna 1 işlem daha verilsin mi? Grup, bazı cihazlarınız için geçerli.
+    grant operation, used_by current_and_future, but no devices: “Family” grubuna 1 işlem daha verilsin mi? Grup, başka bir bilgisayarın eklediği cihazlar için ve bazı cihazlarınız için geçerli.
+    grant operation, has_more yes, used_by current, but no more: “Family” grubuna 1 işlem daha verilsin mi? Grup şu cihazlar için geçerli: Pixel 9, iPad ve başka cihazlar.
 
 go_on_asking (sentence)
     all: c1 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
     target without a name: c2 bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
 
+introduce_two_computers (sentence)
+    all: “studio” ile “attic” birbiriyle eşleştirilsin mi? Bu bilgisayar bundan sonra ikisine de kefil olur. İkisi, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+
+join_computer_to_account (sentence)
+    all: “Pixel 9” bilgisayarı (Android) hesabınıza katılıp diğer cihazlarınıza bağlanabilsin mi?
+
+join_device_to_account (sentence)
+    all: “Pixel 9” cihazı (Android) hesabınıza katılabilsin mi?
+
+keep_account_device (sentence)
+    request membership: “Pixel 9” cihazı (Android) hesabınızda kalsın mı? Biri bu cihazı kaldırmak istedi.
+    request sign_in: “Pixel 9” cihazının (Android) oturumu olduğu gibi kalsın mı? Biri bu oturumu yenisiyle değiştirmek istedi.
+
+keep_replaced_computer (sentence)
+    identity named: Bu bilgisayar yeni bir bilgisayar olarak kalsın mı? studio bilgisayarının devraldığı Fonsolar ve oturumlar orada kalır.
+    identity unnamed: Bu bilgisayar yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
+
+pair_computer (sentence)
+    access pair_only, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access pair_only, introduces some, others 1: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access pair_only, introduces some, others 5: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices, introduces some, others 1: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices, introduces some, others 5: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices_and_computers, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra kendisi gibi paylaşım yapan bilgisayarlar ekleyebilir. Telefonları ve Alfonso uygulamasını da ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices_and_computers, introduces some, others 1: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra kendisi gibi paylaşım yapan bilgisayarlar ekleyebilir. Telefonları ve Alfonso uygulamasını da ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_devices_and_computers, introduces some, others 5: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra kendisi gibi paylaşım yapan bilgisayarlar ekleyebilir. Telefonları ve Alfonso uygulamasını da ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_computers, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra buraya başka bilgisayarlar ekleyebilir. Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_computers, introduces some, others 1: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra buraya başka bilgisayarlar ekleyebilir. Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access add_computers, introduces some, others 5: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “studio” bundan sonra buraya başka bilgisayarlar ekleyebilir. Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers no, introduces none: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers no, introduces some, others 1: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers no, introduces some, others 5: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers yes, introduces none: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers yes, introduces some, others 1: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso, answers yes, introduces some, others 5: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers no, introduces none: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers no, introduces some, others 1: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers no, introduces some, others 5: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers yes, introduces none: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Böylece “studio” diğer bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: Bu bilgisayar ve Alfonso, “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Alfonso bundan sonra “studio” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. “studio”, buraya kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir. Böylece “studio” diğer 5 bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+    access pair_only, introduces some, but no others: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Böylece “studio” diğer bilgisayarlarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
+
+pair_device_with_computers (sentence)
+    class phone, targets none: “Pixel 9” telefonuna (anahtarı: 4f7k) standart erişim verilsin mi? Şu anda kullanılabilir bilgisayar olmadığı için bu, hiçbir bilgisayarda geçerli olmaz.
+    class phone, targets listed: “Pixel 9” telefonuna (anahtarı: 4f7k) şu bilgisayarlarda standart erişim verilsin mi: "studio" (key 7c1e), "attic" (key 09bd)? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+    class app, targets none: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) standart erişim verilsin mi? Şu anda kullanılabilir bilgisayar olmadığı için bu, hiçbir bilgisayarda geçerli olmaz.
+    class app, targets listed: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) şu bilgisayarlarda standart erişim verilsin mi: "studio" (key 7c1e), "attic" (key 09bd)? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
+    class phone, targets listed, but no computers: “Pixel 9” telefonuna (anahtarı: 4f7k) bilgisayarlarınızda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+
+pair_introduced_computer (sentence)
+    here named: “garden” bilgisayarı “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
+    here this_computer: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof verified: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof waiting: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Google’ın anahtar listesi yüklenene kadar cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof unlocked: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Önyükleyicinin kilidi açık, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof no_hardware: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Güvenli donanım yok, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof other_app: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Bu bizim uygulamamız değil, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof withdrawn: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihazın anahtarı geçersiz kılınmış, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class phone, proof not_proven: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Uygulamanın gerçek olduğu kanıtlanmadı, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır.
+    access group, approves no, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır.
+    access group, approves yes, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access group, approves yes, class phone, proof verified: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz “Family” grubunun erişimini alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access group, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access group, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access none, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof verified: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof waiting: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Google’ın anahtar listesi yüklenene kadar cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof unlocked: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Önyükleyicinin kilidi açık, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof no_hardware: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Güvenli donanım yok, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof other_app: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Bu bizim uygulamamız değil, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof withdrawn: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihazın anahtarı geçersiz kılınmış, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class app, proof not_proven: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Uygulamanın gerçek olduğu kanıtlanmadı, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves no, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz.
+    access none, approves yes, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access none, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access none, approves yes, class app, proof verified: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access none, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazla hiçbir işlem paylaşılmaz. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof waiting: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Google’ın anahtar listesi yüklenene kadar cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof unlocked: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Önyükleyicinin kilidi açık, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof no_hardware: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Güvenli donanım yok, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof other_app: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Bu bizim uygulamamız değil, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof withdrawn: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihazın anahtarı geçersiz kılınmış, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves no, class sim, proof not_proven: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın gerçek olduğu kanıtlanmadı, bu yüzden cihaz hiçbir şeyi onaylayamaz. Cihaz, modüllerinin bildirdiği işlemleri yapabilir.
+    access declared, approves yes, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class app, proof none: “Pixel 9” (anahtarı: 4f7k) uygulama olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class sim, proof none: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access declared, approves yes, class sim, proof verified: “Pixel 9” (anahtarı: 4f7k) simüle edilmiş telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz, modüllerinin bildirdiği işlemleri yapabilir. Cihaz bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    access group, approves no, class phone, proof none, but no group: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz bir grubun erişimini alır.
+
+record_phone_release_build (sentence)
+    verification waiting: “Pixel 9” telefonu (anahtarı: 4f7k) için uygulamanın yayımlanmış bir sürümü kaydedilsin mi? Telefon ancak Google’ın geçersiz kılınmış anahtarlar listesi yüklendikten sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+    verification verified: “Pixel 9” telefonu (anahtarı: 4f7k) için uygulamanın yayımlanmış ve doğrulanmış bir sürümü kaydedilsin mi? Telefon bundan sonra burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
+
+remove_account_device (sentence)
+    all: “Pixel 9” cihazı (Android) hesabınızdan kaldırılsın mı?
+
 removed_allowed_again (value)
     all: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c1 bilgisayarında yeniden geçerli olacak
     target without a name: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c2 bilgisayarında yeniden geçerli olacak
+
+restore_device_access (sentence)
+    shows_count no: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı?
+    count 1, shows_count yes: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı (1 işlem)?
+    count 5, shows_count yes: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı (5 işlem)?
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: “Pixel 9” telefonuna (anahtarı: 4f7k) 1 bilgisayarda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+    class phone, count 5: “Pixel 9” telefonuna (anahtarı: 4f7k) 5 bilgisayarda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+    class app, count 1: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) 1 bilgisayarda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
+    class app, count 5: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) 5 bilgisayarda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
+
+set_device_class (sentence)
+    class phone: “Pixel 9” telefon olarak ayarlansın mı?
+    class sim: “Pixel 9” simüle edilmiş telefon olarak ayarlansın mı?
+    class app: “Pixel 9” uygulama olarak ayarlansın mı?
+    class computer: “Pixel 9” bilgisayar olarak ayarlansın mı?
+
+set_local_approval_key (sentence)
+    change register: Alfonso, bu bilgisayardan gelen istekleri onaylamak için bu anahtarı kullanabilsin mi?
+    change replace: Alfonso uygulamasının bu bilgisayardan gelen istekleri onaylamak için kullandığı onay anahtarı değiştirilsin mi?
 
 stop_asking (sentence)
     all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
@@ -638,6 +858,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
     target without a name: c2 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için verdiğiniz izinleri kullanabilsin mi?
+
+use_shared_permissions_before_sync (sentence)
+    all: Tüm bilgisayarlarınız için verdiğiniz izinler burada yeniden kullanılsın mı? Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar burada yeniden geçerli olur.
 
 use_them_now (button)
     all: Şimdi kullan

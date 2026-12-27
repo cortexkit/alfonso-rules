@@ -491,3 +491,267 @@ use_permissions_here = 要允许 { $target } 上的 Fonso 使用适用于你所�
 use_them_now = 立即使用
 wait_for_others = 等待其他电脑
 what_can_happen = 可能发生的情况
+
+### Phrases: the questions of "Verify it's you"
+
+accept_new_account_key = 要在这台电脑上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
+allow_alfonso_to_answer_approvals = 要允许这台电脑上的 Alfonso 回答来自“{ $target }”的批准请求吗？
+allow_device_actions = { $availability ->
+        [future_unlisted] 要允许“{ $device }”在这些操作可用后，在这台电脑上使用它们吗？
+        [future_listed] { $actions ->
+                [missing] 要允许“{ $device }”在这些操作可用后，在这台电脑上使用它们吗？
+               *[other] { $has_more ->
+                        [missing] 要允许“{ $device }”在以下操作可用后，在这台电脑上使用它们吗：{ $actions }？
+                        [yes] { $more ->
+                                [missing] 要允许“{ $device }”在以下操作可用后，在这台电脑上使用它们吗：{ $actions }，以及其他操作？
+                               *[other] 要允许“{ $device }”在以下操作可用后，在这台电脑上使用它们吗：{ $actions }，以及另外 { $more } 项？
+                            }
+                       *[no] 要允许“{ $device }”在以下操作可用后，在这台电脑上使用它们吗：{ $actions }？
+                    }
+            }
+       *[available] { $actions ->
+                [missing] 要重新允许“{ $device }”在这台电脑上这样做吗？
+               *[other] { $has_more ->
+                        [missing] 要重新允许“{ $device }”在这台电脑上执行以下操作吗：{ $actions }？
+                        [yes] { $more ->
+                                [missing] 要重新允许“{ $device }”在这台电脑上执行以下操作吗：{ $actions }，以及其他操作？
+                               *[other] 要重新允许“{ $device }”在这台电脑上执行以下操作吗：{ $actions }，以及另外 { $more } 项？
+                            }
+                       *[no] 要重新允许“{ $device }”在这台电脑上执行以下操作吗：{ $actions }？
+                    }
+            }
+    }
+allow_device_sign_ins_and_keys = { $identity ->
+        [named] { $device ->
+                [missing] 要允许密钥为 { $key } 的设备在这台电脑上使用登录和密钥吗？
+               *[other] 要允许“{ $device }”（密钥 { $key }）在这台电脑上使用登录和密钥吗？
+            }
+       *[key_only] 要允许密钥为 { $key } 的设备在这台电脑上使用登录和密钥吗？
+    }
+allow_named_computer_to_add_devices = { $kinds ->
+        [all] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+        [phones_and_desktops] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机和桌面应用吗？之后，它们可以在这里进行确认。
+        [phones_and_computers] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机和电脑吗？之后，手机可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+        [desktops_and_computers] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+        [phones] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机吗？之后，它们可以在这里进行确认。
+        [desktops] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的桌面应用吗？之后，它们可以在这里进行确认。
+       *[computers] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
+    }
+allow_sharing_switch = 要允许“{ $target }”（密钥 { $key }）在这台电脑上使用以下内容吗：{ $switch }（{ $count } 项操作）？
+allow_unnamed_computer_to_add_devices = { $devices ->
+        [none] { $computers ->
+                [yes] 要允许密钥为 { $key } 的电脑在这里添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+               *[no] 要允许密钥为 { $key } 的电脑在这里添加其他电脑吗？
+            }
+        [phones] { $computers ->
+                [yes] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+               *[no] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。
+            }
+        [desktops] { $computers ->
+                [yes] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+               *[no] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。
+            }
+       *[phones_and_desktops] { $computers ->
+                [yes] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+               *[no] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。
+            }
+    }
+choose_computer_hub = { $choice ->
+        [set] { $target ->
+                [missing] 要把一台电脑设为你所有电脑的中心吗？
+               *[other] 要把“{ $target }”设为你所有电脑的中心吗？
+            }
+       *[clear] 要停止为你的电脑使用中心吗？
+    }
+confirm_pairing_with_other_computer = 要把“{ $device }”（{ $platform ->
+        [ios] iOS
+        [android] Android
+        [macos] macOS
+        [windows] Windows
+        [linux] Linux
+       *[unknown] 未知系统
+    }，密钥 { $key }）与“{ $target }”配对吗？请仅在“{ $device }”上显示验证码 { $digits } 时确认。{ $class ->
+        [phone] 该设备会在“{ $target }”上获得手机的标准访问权限。要使用登录和密钥，还需要在“{ $target }”上确认。
+       *[app] 该设备会在“{ $target }”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“{ $target }”上确认。
+    }
+give_device_more_operations = 要让“{ $device }”再多使用 { $count } 项操作吗？
+give_future_devices_more_operations = { $class ->
+        [phone] 要通过“{ $group }”组，让其他电脑添加的手机再多使用 { $count } 项操作吗？
+       *[app] 要通过“{ $group }”组，让其他电脑添加的桌面应用再多使用 { $count } 项操作吗？
+    }
+give_group_operation = { $grant ->
+        [share_sheet] 要在共享菜单中为“{ $group }”组再增加 1 项操作吗？
+       *[operation] 要为“{ $group }”组再增加 1 项操作吗？
+    }{ $used_by ->
+        [future] 使用该组的是其他电脑添加的设备。
+        [current_and_future] { $devices ->
+                [missing] 使用该组的设备：你的一些设备，以及其他电脑添加的设备。
+               *[other] { $has_more ->
+                        [missing] 使用该组的设备：{ $devices }，以及其他电脑添加的设备。
+                        [yes] { $more ->
+                                [missing] 使用该组的设备：{ $devices }、更多设备，以及其他电脑添加的设备。
+                               *[other] 使用该组的设备：{ $devices }、另外 { $more } 台设备，以及其他电脑添加的设备。
+                            }
+                       *[no] 使用该组的设备：{ $devices }，以及其他电脑添加的设备。
+                    }
+            }
+       *[current] { $devices ->
+                [missing] 使用该组的设备：你的一些设备。
+               *[other] { $has_more ->
+                        [missing] 使用该组的设备：{ $devices }。
+                        [yes] { $more ->
+                                [missing] 使用该组的设备：{ $devices }，以及更多设备。
+                               *[other] 使用该组的设备：{ $devices }，以及另外 { $more } 台设备。
+                            }
+                       *[no] 使用该组的设备：{ $devices }。
+                    }
+            }
+    }
+introduce_two_computers = 要把“{ $left }”和“{ $right }”相互配对吗？之后，这台电脑会分别为它们担保。它们的共享方式与你手动配对的电脑相同。
+join_computer_to_account = 要允许电脑“{ $device }”（{ $platform }）加入你的账户并连接你的其他设备吗？
+join_device_to_account = 要允许“{ $device }”（{ $platform }）加入你的账户吗？
+keep_account_device = { $request ->
+        [sign_in] 要让“{ $device }”（{ $platform }）的登录保持不变吗？有人请求更换这个登录。
+       *[membership] 要把“{ $device }”（{ $platform }）保留在你的账户中吗？有人请求移除这台设备。
+    }
+keep_replaced_computer = { $identity ->
+        [named] { $target ->
+                [missing] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+               *[other] 要把这台电脑作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录会留在那里。
+            }
+       *[unnamed] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+    }
+pair_computer = { $access ->
+        [add_devices] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。
+        [add_devices_and_computers] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。
+        [add_computers] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
+        [alfonso_and_add_computers] { $answers ->
+                [missing] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                [yes] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+               *[no] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+            }
+        [alfonso] { $answers ->
+                [missing] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。
+                [yes] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。
+               *[no] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。
+            }
+       *[pair_only] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？
+    }{ $introduces ->
+        [some] { $others ->
+                [missing] 这样，“{ $target }”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
+                [1] 这样，“{ $target }”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
+               *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
+            }
+       *[none] 请仅在两台电脑都显示验证码 { $digits } 时确认。
+    }
+pair_device_with_computers = { $class ->
+        [phone] { $targets ->
+                [none] 要授予手机“{ $device }”（密钥 { $key }）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
+               *[listed] { $computers ->
+                        [missing] 要授予手机“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+                       *[other] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑的标准访问权限吗：{ $computers }？要使用登录和密钥，仍需在每台电脑上确认。
+                    }
+            }
+       *[app] { $targets ->
+                [none] 要授予桌面应用“{ $device }”（密钥 { $key }）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
+               *[listed] { $computers ->
+                        [missing] 要授予桌面应用“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+                       *[other] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑的标准访问权限吗：{ $computers }？要使用登录和密钥，可能仍需在每台电脑上确认。
+                    }
+            }
+    }
+pair_introduced_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。“{ $target }”的共享方式与你手动配对的电脑相同。
+               *[other] 要把“{ $local_computer }”与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。“{ $target }”的共享方式与你手动配对的电脑相同。
+            }
+       *[this_computer] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。“{ $target }”的共享方式与你手动配对的电脑相同。
+    }
+pair_qr_device = { $proof ->
+        [verified] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }已验证该应用是正式发布版本。
+        [waiting] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。
+        [unlocked] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }引导加载程序已解锁，因此该设备无法批准任何请求。
+        [no_hardware] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }没有安全硬件，因此该设备无法批准任何请求。
+        [other_app] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }这不是我们的应用，因此该设备无法批准任何请求。
+        [withdrawn] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }该设备的密钥已被撤销，因此该设备无法批准任何请求。
+        [not_proven] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }无法证明该应用是真实的，因此该设备无法批准任何请求。
+       *[none] { $class ->
+                [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
+                [sim] 要把“{ $device }”（密钥 { $key }）作为模拟手机配对吗？
+               *[phone] 要把“{ $device }”（密钥 { $key }）作为手机配对吗？
+            }
+    }{ $access ->
+        [group] { $group ->
+                [missing] { $approves ->
+                        [yes] 该设备会获得一个组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+                       *[no] 该设备会获得一个组的访问权限。
+                    }
+               *[other] { $approves ->
+                        [yes] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+                       *[no] 该设备会获得“{ $group }”组的访问权限。
+                    }
+            }
+        [none] { $approves ->
+                [yes] 不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+               *[no] 不会与该设备共享任何操作。
+            }
+       *[declared] { $approves ->
+                [yes] 该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+               *[no] 该设备可以使用其模块声明的操作。
+            }
+    }
+record_phone_release_build = { $verification ->
+        [waiting] 要为“{ $phone }”（密钥 { $key }）记录该应用的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
+       *[verified] 要为“{ $phone }”（密钥 { $key }）记录该应用已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
+    }
+remove_account_device = 要从你的账户中移除“{ $device }”（{ $platform }）吗？
+restore_device_access = { $shows_count ->
+        [yes] { $count ->
+                [missing] 要为“{ $device }”重新开启在这里关闭的所有内容吗？
+               *[other] 要为“{ $device }”重新开启在这里关闭的所有内容吗（{ $count } 项操作）？
+            }
+       *[no] 要为“{ $device }”重新开启在这里关闭的所有内容吗？
+    }
+review_pair_device_with_computers = { $class ->
+        [phone] 要授予手机“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    }
+set_device_class = { $class ->
+        [phone] 要把“{ $device }”设为手机吗？
+        [sim] 要把“{ $device }”设为模拟手机吗？
+        [app] 要把“{ $device }”设为应用吗？
+       *[computer] 要把“{ $device }”设为电脑吗？
+    }
+set_local_approval_key = { $change ->
+        [replace] 要更换 Alfonso 用来批准来自这台电脑的请求的批准密钥吗？
+       *[register] 要允许 Alfonso 使用这个密钥批准来自这台电脑的请求吗？
+    }
+use_shared_permissions_before_sync = 要在这里重新使用适用于你所有电脑的权限吗？如果重新使用，你这段时间在另一台电脑上撤销的权限会在这里重新生效，直到撤销权限的那台电脑开机。

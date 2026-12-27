@@ -11,7 +11,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-asleep-v1-pretag` | Chat Views | `chat-list-asleep-v1` |
 | `chat-list-changed-by-v1` | Chat Views | `chat-list-changed-by-v1` (recording version) |
 | `chat-list-draft-6` | Chat Views | `chat-list-draft-7` |
-| `chat-list-kept-ends-v1-pretag` | Chat Views | `chat-list-kept-ends-v1` |
+| `chat-list-kept-ends-v2` | Chat Views | the same |
 | `chat-list-played-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-queued-refusals-v1-pretag` | Chat Views | `chat-list-queued-refusals-v1` (before tagging) |
 | `chat-list-stop-all-v1-pretag` | Chat Views | `chat-list-stop-all-v1` (before tagging) |
@@ -27,7 +27,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `phone-reader-antigravity-v2` | Chat Views | `phone-reader-antigravity-v2` |
 | `phone-reader-antigravity-v3` | Chat Views | `phone-reader-antigravity-v3` |
 | `phone-reader-basal-tool-views-v2` | Chat Views | `phone-reader-basal-tool-views-v2` |
-| `phone-reader-basal-tool-views-v3` | Chat Views | `phone-reader-basal-tool-views-v3` |
+| `phone-reader-basal-tool-views-v4` | Chat Views | `phone-reader-basal-tool-views-v4` |
 | `phone-reader-broca-renumber-v1` | Chat Views | `phone-reader-broca-renumber-v1` |
 | `phone-reader-chat-arrival-v2` | Chat Views | `phone-reader-chat-arrival-v2` |
 | `phone-reader-claude-code-v1` | Chat Views | `phone-reader-claude-code-v1` (recording version) |

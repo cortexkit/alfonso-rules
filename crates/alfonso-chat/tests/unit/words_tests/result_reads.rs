@@ -1,13 +1,13 @@
 //! A program whose result is too large for its reply, and the calls that
 //! read on in it: the same tool, worded as reads and never counted as
-//! programs (`fixtures/phone-reader-basal-tool-views-v3`).
+//! programs (`fixtures/phone-reader-basal-tool-views-v4`).
 
 use super::*;
 
 /// The recorded calls in the chat's order, with every view and record held.
 fn recorded() -> (Vec<Entry>, HeldFacts) {
     let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("fixtures/phone-reader-basal-tool-views-v3");
+        .join("fixtures/phone-reader-basal-tool-views-v4");
     let read = |file: &str| std::fs::read(path.join(file)).unwrap();
     let calls = calls_of(&read("01-page.json"));
     let views = tool_display::views(&read("02-views.json")).unwrap();
@@ -38,8 +38,8 @@ fn reading_on_in_a_programs_result_counts_as_a_read_and_not_as_a_program() {
         })
         .collect();
     let expected = [
-        ("flow-list", Kind::Housekeeping, "Checked flows"),
-        ("flow-enable", Kind::Edits, "Changed 1 flow"),
+        ("flow-list", Kind::Housekeeping, "Checked automations"),
+        ("flow-enable", Kind::Edits, "Changed 1 automation"),
         ("program-failed", Kind::Shell, "Ran 1 program"),
         ("program-ok", Kind::Shell, "Ran 1 program"),
         ("program-held", Kind::Shell, "Ran 1 program"),
@@ -52,8 +52,8 @@ fn reading_on_in_a_programs_result_counts_as_a_read_and_not_as_a_program() {
     assert_eq!(
         line(&calls, &facts),
         [
-            "Checked flows",
-            "Changed 1 flow",
+            "Checked automations",
+            "Changed 1 automation",
             "Ran 4 programs",
             "Read 2 result parts"
         ]

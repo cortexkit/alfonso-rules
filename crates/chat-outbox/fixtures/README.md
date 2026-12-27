@@ -13,7 +13,7 @@ A file without a line fails a test there.
 | `phone-reader-send-runner-moving-v2` | `occipital` | `e8c75ced65139560f3a4d11313de971b0439e1b5` | the same |
 | `chat-list-asleep-v1`, `chat-list-holds-v1` | `occipital` | `723cb59771935d7c3ff9b653bc492a96015fda76` | the same |
 | `chat-list-folder-gone-v1` | `occipital` | `702e0705b4375072311a0bebd3341f3b089e8af0` | the same |
-| `chat-list-kept-ends-v1` | `occipital` | `23d5c4c221f6aae74455827f913379c012e4f662` | the same |
+| `chat-list-kept-ends-v2` | `occipital` | `b1e30ac83b7aa730c1de4ea928487379084e129a` | the same |
 | `chat-list-queued-refusals-v1` | `occipital` | `409c889befc17916b7a690e1d54df9320c7eee84` | the same |
 | `chat-list-restoring-v1` | `occipital` | `147eb3d8df657b8bcd6702e7718113887d305986` | the same |
 | `chat-list-spending-placement-v1` | `occipital` | `2cbb56f63a7035ac24c2dc5f01ed0efbfb3c6d93` | the same |

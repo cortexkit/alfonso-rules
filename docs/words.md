@@ -14,6 +14,9 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/cause-words/words/names.json` | Which id belongs to which part, the names of providers and programs, and the companies behind providers. They're the same in all languages |
 | `crates/approval-words/words/approval`, `signed`, `settings`, `media` and `glance` | The app’s own words on the page, in a system prompt and in the list of approvals |
 | `crates/approval-words/words/terms` | The words that the approval page shares across those folders, such as “Unnamed service” and the different ways of saying “this device” |
+| `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
+| `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |
+| `crates/chat-words/words/rows`, `facts`, `list`, and `times` | Other words of the chat: cards, waits and endings, list messages, and clocks and lengths of time |
 
 A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`, `fr.ftl` and `zh-Hans.ftl`. The folder of a part has two more:
 
@@ -21,6 +24,10 @@ A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`,
 - `steps.json` says what the button beside a sentence does, for example `"vault_locked": "unlock_vault"`.
 
 It can also have `no_retry.json`: the codes for which another try never helps, although nothing was started. They get no "Try again".
+
+**A chat step has three forms.** Its title (`_title`) is short enough for a narrow row. The running line (`_now`) tells what the Fonso is doing now. The phrase in a folded stretch (`_did`) tells what the Fonso did, often with a count: “Read 3 files”. Write each form as a whole; the app never changes a verb from one form into another. A name or file can stand in any of the three. Keep it as a value and make the words around it fit. If a file name or a command stands on its own, it is shown as supplied, not translated.
+
+The chat starts with English. A new language needs every chat folder, so one chat does not mix app-written text from different languages. The original words of a person, a Fonso or a service aren't translated. If the chat doesn't recognize the four words of a service summary, it keeps that summary's original English wording.
 
 ## What a good sentence is
 

@@ -4,6 +4,7 @@
 //! No `running` means that no call is known to run, which is not the same as idle:
 //! the agent may be thinking.
 
+use chat_words::{Filling, Language, Of, name, rows, steps, text};
 use occipital_lang::chat;
 use serde_json::Value;
 
@@ -70,23 +71,43 @@ impl CallFacts for NoFacts {
 /// word it, or "Thinking" while no call is known to run. The line adds the
 /// one trailing ellipsis, so the words end without one, even where the
 /// library cut a long name short with its own.
-pub fn moving_words(running: Option<&Running>, facts: &dyn CallFacts) -> String {
-    let words = running.map(|call| {
-        chat::call_words(
-            &call.tool,
-            call.pin.as_deref().and_then(|pin| facts.summary(pin)),
-            facts.record(&call.call_key),
-            facts.start(&call.call_key),
-        )
-    });
-    let line = chat::moving_line(words.as_ref());
+pub fn moving_words(
+    running: Option<&Running>,
+    facts: &dyn CallFacts,
+    language: Language,
+) -> String {
+    let Some(call) = running else {
+        return text(&rows::thinking(language));
+    };
+    let summary = call.pin.as_deref().and_then(|pin| facts.summary(pin));
+    let Some(summary) = summary else {
+        return text(&steps::unseen_tool_now(
+            language,
+            name(&call.tool, Of::Other),
+        ));
+    };
+    let words = chat::call_words(
+        &call.tool,
+        Some(summary),
+        facts.record(&call.call_key),
+        facts.start(&call.call_key),
+    );
+    let line = chat::moving_line(Some(&words));
+    if let Some(known) = crate::summed::known(&words) {
+        let thing = line
+            .what
+            .as_deref()
+            .and_then(|thing| Filling::name(without_ellipsis(thing), Of::Other, None));
+        return text(&known.running(thing, language));
+    }
+    // Unknown summaries stay with the wording the shared library gave them.
     let whole = match line.what {
         Some(what) => format!("{} {what}", line.now),
         None => line.now,
     };
-    whole
-        .trim_end()
-        .trim_end_matches('\u{2026}')
-        .trim_end()
-        .to_owned()
+    without_ellipsis(&whole).to_owned()
+}
+
+fn without_ellipsis(whole: &str) -> &str {
+    whole.trim_end().trim_end_matches('\u{2026}').trim_end()
 }

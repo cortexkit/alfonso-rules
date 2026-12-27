@@ -2,14 +2,23 @@ use super::*;
 
 #[test]
 fn a_name_starts_with_the_word_on_the_screen_and_ends_with_the_thing() {
-    assert_eq!(on("Remove…", "work laptop"), "Remove work laptop");
-    assert_eq!(about("Try again", "work laptop"), "Try again: work laptop");
+    assert_eq!(
+        on("Remove…", "work laptop", crate::Language::English),
+        "Remove work laptop"
+    );
+    assert_eq!(
+        about("Try again", "work laptop", crate::Language::English),
+        "Try again: work laptop"
+    );
 }
 
 #[test]
 fn a_text_that_is_not_there_leaves_the_words_alone() {
-    assert_eq!(about_text("Edit", " "), "Edit");
-    assert_eq!(about_text("Edit", "See you at ten"), "Edit: See you at ten");
+    assert_eq!(about_text("Edit", " ", crate::Language::English), "Edit");
+    assert_eq!(
+        about_text("Edit", "See you at ten", crate::Language::English),
+        "Edit: See you at ten"
+    );
 }
 
 #[test]

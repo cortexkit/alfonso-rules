@@ -1,5 +1,7 @@
 //! The end of a run that used up its account's allowance.
 
+use chat_words::{Filling, Language, facts, text};
+
 use super::{Ending, LastRun, RunError, Tone, Zone};
 
 const MINUTE: i64 = 60_000;
@@ -29,23 +31,25 @@ impl RunError {
         self.resets_at_ms.map(AccountLimitReset)
     }
 
-    pub(super) fn account_limit_ending(&self, now: i64, zone: Zone) -> Ending {
-        let mut words = match self.limit_window.as_deref() {
-            Some("five_hour") => "No answer: the Fonso’s account is at its 5-hour limit.",
-            Some("seven_day") => "No answer: the Fonso’s account is at its weekly limit.",
-            Some("monthly") => "No answer: the Fonso’s account is at its monthly limit.",
-            Some("credit") => "No answer: the Fonso’s account has used up its credits.",
-            _ => "No answer: the Fonso’s account is at its usage limit.",
-        }
-        .to_owned();
+    pub(super) fn account_limit_ending(&self, now: i64, zone: Zone, language: Language) -> Ending {
+        use facts::AccountLimitWindow;
+        let window = match self.limit_window.as_deref() {
+            Some("five_hour") => AccountLimitWindow::FiveHour,
+            Some("seven_day") => AccountLimitWindow::SevenDay,
+            Some("monthly") => AccountLimitWindow::Monthly,
+            Some("credit") => AccountLimitWindow::Credit,
+            _ => AccountLimitWindow::Other,
+        };
+        let mut words = text(&facts::account_limit(language, window));
         if let Some(sentence) = self
             .limit_reset()
-            .and_then(|reset| reset.sentence(now, zone))
+            .and_then(|reset| reset.sentence(now, zone, language))
         {
             words.push(' ');
             words.push_str(&sentence);
         }
         Ending {
+            cancelled: false,
             words,
             tone: Tone::Waiting,
             said: None,
@@ -54,33 +58,27 @@ impl RunError {
 }
 
 impl AccountLimitReset {
-    fn sentence(self, now: i64, zone: Zone) -> Option<String> {
+    fn sentence(self, now: i64, zone: Zone, language: Language) -> Option<String> {
         let at = zone.at(self.0)?;
         let left = self.0.saturating_sub(now);
-        let clock = || crate::clock::clock(self.0, zone);
-        let day = || at.format("%a");
-        Some(match left {
+        let clock = || Filling::words(crate::clock::time(&at, false, language));
+        let day = || Filling::words(crate::clock::weekday(at.date_naive(), language));
+        let whole = |value: i64| u64::try_from(value).unwrap_or_default();
+        Some(text(&match left {
             ..=0 if zone.at(now)?.date_naive() == at.date_naive() => {
-                format!("It reset at {}.", clock())
+                facts::account_reset_today(language, clock())
             }
-            ..=0 => format!("It reset on {} at {}.", day(), clock()),
-            1..MINUTE => "It resets in under a minute.".into(),
-            MINUTE..HOUR => format!("It resets in {} min.", left / MINUTE),
-            HOUR..DAY => {
-                let hours = left / HOUR;
-                let minutes = left % HOUR / MINUTE;
-                if minutes == 0 {
-                    format!("It resets in {hours} h, at {}.", clock())
-                } else {
-                    format!("It resets in {hours} h {minutes} min, at {}.", clock())
-                }
-            }
-            _ => {
-                let days = left / DAY;
-                let unit = if days == 1 { "day" } else { "days" };
-                format!("It resets in {days} {unit}, on {} at {}.", day(), clock())
-            }
-        })
+            ..=0 => facts::account_reset_past(language, clock(), day()),
+            1..MINUTE => facts::account_reset_soon(language),
+            MINUTE..HOUR => facts::account_reset_minutes(language, whole(left / MINUTE)),
+            HOUR..DAY => facts::account_reset_hours(
+                language,
+                clock(),
+                whole(left / HOUR),
+                whole(left % HOUR / MINUTE),
+            ),
+            _ => facts::account_reset_days(language, clock(), whole(left / DAY), day()),
+        }))
     }
 
     /// The next countdown boundary, or the reset itself in the last minute.

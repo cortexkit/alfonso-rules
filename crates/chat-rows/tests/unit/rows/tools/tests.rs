@@ -6,7 +6,7 @@ fn input(json: &str) -> Input {
 
 /// A call's row where no Fonso's name is known.
 fn row(tool: &str, input: &Input, ask_to: &AskTo) -> Row {
-    super::row(tool, input, ask_to, &|_| None)
+    super::row(tool, input, ask_to, &|_| None, crate::Language::English)
 }
 
 #[test]
@@ -71,7 +71,10 @@ fn a_file_tools_row_is_the_files_name_then_its_folder() {
         sum.thing.as_deref(),
         Some("/Users/ada/Work/app/src/layout.rs")
     );
-    assert_eq!(doing("read", &row, &sum), "Reading layout.rs");
+    assert_eq!(
+        doing("read", &row, &sum, crate::Language::English),
+        "Reading layout.rs"
+    );
 }
 
 /// A Fonso on Windows names its files as Windows does, and its chat may be
@@ -98,12 +101,12 @@ fn a_file_from_windows_is_named_as_one_from_a_mac_is() {
         given.insert("path".into(), path.into());
         let row = row("read", &given, &AskTo::Person);
         assert_eq!((row.title.as_str(), row.subtitle.as_str()), (name, folder));
-        let doing = doing("read", &row, &sum("read", &given));
+        let doing = doing("read", &row, &sum("read", &given), crate::Language::English);
         assert_eq!(doing, format!("Reading {name}"));
     }
     let several = |paths: &[&str]| {
         let paths: Vec<String> = paths.iter().map(|path| (*path).to_owned()).collect();
-        patch(&paths).subtitle
+        patch(&paths, crate::Language::English).subtitle
     };
     assert_eq!(
         several(&[
@@ -123,14 +126,25 @@ fn a_row_that_already_names_its_verb_reads_in_the_present_once() {
     let asking = input(r#"{"question": "Which name?"}"#);
     let row = self::row("ask", &asking, &AskTo::Person);
     assert_eq!(row.title, "Asked you");
-    assert_eq!(doing("ask", &row, &sum("ask", &asking)), "Asking you");
+    assert_eq!(
+        doing("ask", &row, &sum("ask", &asking), crate::Language::English),
+        "Asking you"
+    );
     let closing = input(r#"{"action": "dismiss", "id": "ask_1"}"#);
     let row = self::row("ask", &closing, &AskTo::Person);
-    assert_eq!(doing("ask", &row, &sum("ask", &closing)), "Closing the ask");
+    assert_eq!(
+        doing("ask", &row, &sum("ask", &closing), crate::Language::English),
+        "Closing the ask"
+    );
     let room = input(r#"{"room_id": "rm_1"}"#);
     let row = self::row("room_wait", &room, &AskTo::Person);
     assert_eq!(
-        doing("room_wait", &row, &sum("room_wait", &room)),
+        doing(
+            "room_wait",
+            &row,
+            &sum("room_wait", &room),
+            crate::Language::English
+        ),
         "Reading a room"
     );
 }
@@ -157,16 +171,16 @@ fn an_asks_row_names_whom_the_chat_asks() {
         (
             "append",
             &named,
-            "Answered Clio's note",
-            "Answering Clio's note",
+            "Answered Clio’s note",
+            "Answering Clio’s note",
         ),
         ("", &unknown, "Asked its Fonso", "Asking its Fonso"),
         ("create", &unknown, "Asked its Fonso", "Asking its Fonso"),
         (
             "append",
             &unknown,
-            "Answered its Fonso's note",
-            "Answering its Fonso's note",
+            "Answered its Fonso’s note",
+            "Answering its Fonso’s note",
         ),
         ("update", &person, "Updated the ask", "Updating the ask"),
         ("update", &named, "Updated the ask", "Updating the ask"),
@@ -192,7 +206,7 @@ fn an_asks_row_names_whom_the_chat_asks() {
         let row = row("ask", &given, ask_to);
         assert_eq!(row.title, title, "{action} to {ask_to:?}");
         assert_eq!(
-            doing("ask", &row, &sum("ask", &given)),
+            doing("ask", &row, &sum("ask", &given), crate::Language::English),
             working,
             "{action} to {ask_to:?}"
         );
@@ -206,15 +220,10 @@ fn an_asks_row_names_whom_the_chat_asks() {
 fn a_stretch_of_memory_calls_counts_each_action_as_what_it_did() {
     let phrase = |action: &str, n: usize| {
         let sum = sum("ctx_memory", &input(&format!(r#"{{"action":"{action}"}}"#)));
-        match &sum.noun {
-            Some((one, many)) => {
-                format!("{} {n} {}", sum.verb, if n == 1 { one } else { many })
-            }
-            None => {
-                assert!(sum.once, "{action}: a countless phrase is said once");
-                sum.verb.clone()
-            }
+        if matches!(action, "merge" | "get" | "review_later") {
+            assert!(sum.once, "{action}: a countless phrase is said once");
         }
+        sum.phrase(n, Language::English)
     };
     assert_eq!(phrase("write", 2), "Saved 2 memories");
     assert_eq!(phrase("update", 1), "Updated 1 memory");
@@ -238,7 +247,12 @@ fn an_unknown_memory_action_keeps_the_generic_words() {
     let row = row("ctx_memory", &given, &AskTo::Person);
     assert_eq!(row.title, "Manage memories");
     assert_eq!(
-        doing("ctx_memory", &row, &sum("ctx_memory", &given)),
+        doing(
+            "ctx_memory",
+            &row,
+            &sum("ctx_memory", &given),
+            crate::Language::English
+        ),
         "Managing memories"
     );
 }
@@ -256,7 +270,12 @@ fn each_known_memory_action_names_what_it_does() {
         let row = row("ctx_memory", &given, &AskTo::Person);
         assert_eq!(row.title, title, "{action}");
         assert_eq!(
-            doing("ctx_memory", &row, &sum("ctx_memory", &given)),
+            doing(
+                "ctx_memory",
+                &row,
+                &sum("ctx_memory", &given),
+                crate::Language::English
+            ),
             working,
             "{action}"
         );
@@ -270,17 +289,17 @@ fn sentence_titled_tool_rows_have_their_own_working_words() {
         (
             "work",
             r#"{"action":"settle"}"#,
-            "Accepting a worker's delivery",
+            "Accepting a worker’s delivery",
         ),
         (
             "work",
             r#"{"action":"reject"}"#,
-            "Rejecting a worker's delivery",
+            "Rejecting a worker’s delivery",
         ),
         (
             "work",
             r#"{"action":"show"}"#,
-            "Reading a worker's delivery",
+            "Reading a worker’s delivery",
         ),
         ("work", r#"{"action":"prompt"}"#, "Answering a worker"),
         ("work", r#"{"action":"wait"}"#, "Waiting for a worker"),
@@ -351,7 +370,7 @@ fn sentence_titled_tool_rows_have_their_own_working_words() {
             r#"{"action":"create","template":"remind-at"}"#,
             "Setting a reminder",
         ),
-        ("flow", r#"{"action":"list"}"#, "Managing flows"),
+        ("flow", r#"{"action":"list"}"#, "Managing automations"),
         ("notify", r#"{"title":"A notice"}"#, "Sending a notice"),
         ("knowhow", r#"{"query":"Help"}"#, "Looking up a how-to"),
         ("peer_list", "{}", "Listing Fonsos"),
@@ -360,7 +379,12 @@ fn sentence_titled_tool_rows_have_their_own_working_words() {
     for (tool, json, expected) in cases {
         let input = input(json);
         assert_eq!(
-            doing(tool, &row(tool, &input, &AskTo::Person), &sum(tool, &input)),
+            doing(
+                tool,
+                &row(tool, &input, &AskTo::Person),
+                &sum(tool, &input),
+                crate::Language::English
+            ),
             expected,
             "{tool} {json}"
         );
@@ -373,7 +397,12 @@ fn a_command_is_named_by_what_it_is_for_or_else_by_its_first_line() {
     let row = self::row("bash", &described, &AskTo::Person);
     assert_eq!((row.title.as_str(), row.mono), ("Run the tests", false));
     assert_eq!(
-        doing("bash", &row, &sum("bash", &described)),
+        doing(
+            "bash",
+            &row,
+            &sum("bash", &described),
+            crate::Language::English
+        ),
         "Run the tests"
     );
     let bare = input(r#"{"command": "\ncargo test --locked\nls"}"#);
@@ -514,8 +543,11 @@ fn an_unknown_tool_shows_by_its_name() {
     assert_eq!(row.title, "a_new_tool");
     assert_eq!(row.subtitle, "the first words");
     let sum = sum("a_new_tool", &given);
-    assert_eq!(sum.verb, "Called a_new_tool");
-    assert_eq!(doing("a_new_tool", &row, &sum), "Calling a_new_tool");
+    assert_eq!(sum.phrase(1, Language::English), "Called a_new_tool");
+    assert_eq!(
+        doing("a_new_tool", &row, &sum, crate::Language::English),
+        "Calling a_new_tool"
+    );
 }
 
 #[test]

@@ -324,16 +324,18 @@ fn a_model_that_was_changed_unseen_counts_as_soon_as_the_chat_says_it() {
 fn a_message_that_its_chat_lists_as_undelivered_says_why() {
     for (raw, why) in [
         (
-            include_str!("../../fixtures/chat-list-kept-ends-v1/nobody-there.json"),
+            include_str!("../../fixtures/chat-list-kept-ends-v2/nobody-there.json"),
             Why::NotDelivered(Some("runner_unavailable".into())),
         ),
         (
-            include_str!("../../fixtures/chat-list-kept-ends-v1/moving.json"),
+            include_str!("../../fixtures/chat-list-kept-ends-v2/moving.json"),
             Why::WasMoving,
         ),
         (
-            include_str!("../../fixtures/chat-list-kept-ends-v1/folder-gone.json"),
-            Why::NoFolder { path: None },
+            include_str!("../../fixtures/chat-list-kept-ends-v2/folder-gone.json"),
+            Why::NoFolder {
+                path: Some("/home/mara/meadow".into()),
+            },
         ),
     ] {
         let mut app = App::at_studio();

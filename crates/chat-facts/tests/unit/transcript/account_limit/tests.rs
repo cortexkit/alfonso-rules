@@ -34,7 +34,9 @@ fn account_limit_ending_names_the_published_window() {
     ] {
         let mut facts: Value = serde_json::from_str(sample).unwrap();
         let run: LastRun = serde_json::from_value(facts["lastRun"].take()).unwrap();
-        let ending = run.ending(now, Zone::Utc).unwrap();
+        let ending = run
+            .ending(now, Zone::Utc, crate::Language::English)
+            .unwrap();
         assert_eq!(ending.words, expected);
         assert_eq!(ending.tone, Tone::Waiting);
         assert_eq!(ending.said, run.awaits.and_then(|awaits| awaits.message));
@@ -49,7 +51,9 @@ fn account_limit_ending_does_not_call_a_routing_recheck_a_reset() {
     let now = 1_767_225_600_000;
     assert_eq!(run.awaits.as_ref().unwrap().next_ms, Some(now + 120_000));
     assert!(run.account_limit_reset().is_none());
-    let ending = run.ending(now, Zone::Utc).unwrap();
+    let ending = run
+        .ending(now, Zone::Utc, crate::Language::English)
+        .unwrap();
     assert_eq!(
         ending.words,
         "No answer: the Fonso’s account is at its weekly limit."
@@ -78,7 +82,12 @@ fn account_limit_ending_without_a_reset_names_open_windows() {
                 "error": {"class": "transient", "providerCode": "account_limit_exhausted", "limitWindow": window}
             }))
             .unwrap();
-        assert_eq!(run.ending(RESET, Zone::Utc).unwrap().words, expected);
+        assert_eq!(
+            run.ending(RESET, Zone::Utc, crate::Language::English)
+                .unwrap()
+                .words,
+            expected
+        );
         assert!(run.account_limit_reset().is_none());
     }
 }
@@ -97,7 +106,12 @@ fn account_limit_ending_words_each_reset_span() {
         (0, "It reset at 08:14."),
         (-DAY, "It reset on Fri at 08:14."),
     ] {
-        assert_eq!(reset.sentence(RESET - left, Zone::Utc).unwrap(), expected);
+        assert_eq!(
+            reset
+                .sentence(RESET - left, Zone::Utc, crate::Language::English)
+                .unwrap(),
+            expected
+        );
     }
 }
 

@@ -153,7 +153,11 @@ fn states_read_without_the_session_kind_member() {
             sample["response"]["result"].get("session_kind").is_none(),
             "the sample still carries the member"
         );
-        let body = result_of(&serde_json::to_vec(&sample["response"]).unwrap()).unwrap();
+        let body = result_of(
+            &serde_json::to_vec(&sample["response"]).unwrap(),
+            crate::Language::English,
+        )
+        .unwrap();
         let States::Ready {
             messages,
             unreadable,
@@ -180,7 +184,11 @@ fn states_read_without_the_session_kind_member() {
 fn the_tagged_states_sample_marks_the_parts_the_model_never_received() {
     let sample: Value =
         serde_json::from_str(fixture!("mc-app-read-samples-v26/states-not-sent.json")).unwrap();
-    let body = result_of(&serde_json::to_vec(&sample["response"]).unwrap()).unwrap();
+    let body = result_of(
+        &serde_json::to_vec(&sample["response"]).unwrap(),
+        crate::Language::English,
+    )
+    .unwrap();
     let States::Ready {
         messages,
         unreadable,
@@ -215,7 +223,11 @@ fn state_items_keep_user_text_origins() {
     let mut sample: Value =
         serde_json::from_str(fixture!("mc-app-read-samples-v18/states.json")).unwrap();
     let read = |sample: &Value| {
-        let body = result_of(&serde_json::to_vec(&sample["response"]).unwrap()).unwrap();
+        let body = result_of(
+            &serde_json::to_vec(&sample["response"]).unwrap(),
+            crate::Language::English,
+        )
+        .unwrap();
         let States::Ready {
             messages,
             unreadable,

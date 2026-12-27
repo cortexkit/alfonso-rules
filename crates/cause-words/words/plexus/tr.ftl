@@ -487,3 +487,201 @@ which_fonsos_after_update = { $plugins ->
     }
 more_fonsos_may_use = Başka Fonsolara da { $plugin } erişimi verilsin mi?
 keep_their_access = Buna zaten erişimi olan Fonsolar erişimini korur.
+
+# --- Rows on the page of the permissions
+
+row_can_use_plugin = { $plugin } eklentisini kullanabilir.
+row_tool = { $plugin }: { $tool }
+row_all_tools = { $plugin }: Tüm araçlar
+row_may_use_tool = { $who }, size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+row_may_use_tool_for = { $place ->
+        [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+        [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+       *[exact] { $who }, hedef { $address } ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+    }
+row_may_use_all = { $who }, size sormadan { $plugin } içindeki tüm araçları kullanabilir
+row_may_use_all_for = { $place ->
+        [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+        [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+       *[exact] { $who }, hedef { $address } ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+    }
+row_may_do = { $address ->
+        [missing] { $who }, size sormadan şunu yapabilir: “{ $what }”
+       *[other] { $place ->
+                [missing] { $who }, size sormadan şunu yapabilir: “{ $what }”
+                [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “{ $what }”
+                [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “{ $what }”
+               *[exact] { $who }, hedef { $address } ise size sormadan şunu yapabilir: “{ $what }”
+            }
+    }
+row_may_not_use_tool = { $who } şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+row_may_not_use_tool_for = { $place ->
+        [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+        [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+       *[exact] { $who }, hedef { $address } ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+    }
+row_may_not_use_all = { $who }, { $plugin } içindeki hiçbir aracı kullanamaz
+row_may_not_use_all_for = { $place ->
+        [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise { $plugin } içindeki hiçbir aracı kullanamaz
+        [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise { $plugin } içindeki hiçbir aracı kullanamaz
+       *[exact] { $who }, hedef { $address } ise { $plugin } içindeki hiçbir aracı kullanamaz
+    }
+row_may_not_do = { $address ->
+        [missing] { $who } şunu yapamaz: “{ $what }”
+       *[other] { $place ->
+                [missing] { $who } şunu yapamaz: “{ $what }”
+                [subdomains] { $who }, hedef { $address } veya herhangi bir alt alan adı ise şunu yapamaz: “{ $what }”
+                [everyone_at] { $who }, hedef { $address } alan adındaki herhangi bir adres ise şunu yapamaz: “{ $what }”
+               *[exact] { $who }, hedef { $address } ise şunu yapamaz: “{ $what }”
+            }
+    }
+row_may_use_tool_any = Tüm Fonsolar, size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+row_may_use_tool_for_any = { $place ->
+        [subdomains] Tüm Fonsolar, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+        [everyone_at] Tüm Fonsolar, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+       *[exact] Tüm Fonsolar, hedef { $address } ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+    }
+row_may_use_all_any = Tüm Fonsolar, size sormadan { $plugin } içindeki tüm araçları kullanabilir
+row_may_use_all_for_any = { $place ->
+        [subdomains] Tüm Fonsolar, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+        [everyone_at] Tüm Fonsolar, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+       *[exact] Tüm Fonsolar, hedef { $address } ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+    }
+row_may_do_any = { $address ->
+        [missing] Tüm Fonsolar, size sormadan şunu yapabilir: “{ $what }”
+       *[other] { $place ->
+                [missing] Tüm Fonsolar, size sormadan şunu yapabilir: “{ $what }”
+                [subdomains] Tüm Fonsolar, hedef { $address } veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “{ $what }”
+                [everyone_at] Tüm Fonsolar, hedef { $address } alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “{ $what }”
+               *[exact] Tüm Fonsolar, hedef { $address } ise size sormadan şunu yapabilir: “{ $what }”
+            }
+    }
+row_may_not_use_tool_any = Hiçbir Fonso, { $plugin } içindeki “{ $tool }” aracını kullanamaz
+row_may_not_use_tool_for_any = { $place ->
+        [subdomains] Hiçbir Fonso, hedef { $address } veya herhangi bir alt alan adı ise { $plugin } içindeki “{ $tool }” aracını kullanamaz
+        [everyone_at] Hiçbir Fonso, hedef { $address } alan adındaki herhangi bir adres ise { $plugin } içindeki “{ $tool }” aracını kullanamaz
+       *[exact] Hiçbir Fonso, hedef { $address } ise { $plugin } içindeki “{ $tool }” aracını kullanamaz
+    }
+row_may_not_use_all_any = Hiçbir Fonso, { $plugin } içindeki hiçbir aracı kullanamaz
+row_may_not_use_all_for_any = { $place ->
+        [subdomains] Hiçbir Fonso, hedef { $address } veya herhangi bir alt alan adı ise { $plugin } içindeki hiçbir aracı kullanamaz
+        [everyone_at] Hiçbir Fonso, hedef { $address } alan adındaki herhangi bir adres ise { $plugin } içindeki hiçbir aracı kullanamaz
+       *[exact] Hiçbir Fonso, hedef { $address } ise { $plugin } içindeki hiçbir aracı kullanamaz
+    }
+row_may_not_do_any = { $address ->
+        [missing] Hiçbir Fonso şunu yapamaz: “{ $what }”
+       *[other] { $place ->
+                [missing] Hiçbir Fonso şunu yapamaz: “{ $what }”
+                [subdomains] Hiçbir Fonso, hedef { $address } veya herhangi bir alt alan adı ise şunu yapamaz: “{ $what }”
+                [everyone_at] Hiçbir Fonso, hedef { $address } alan adındaki herhangi bir adres ise şunu yapamaz: “{ $what }”
+               *[exact] Hiçbir Fonso, hedef { $address } ise şunu yapamaz: “{ $what }”
+            }
+    }
+row_may_use_tool_no_fonso = Fonso olmadan yapılan araç çağrıları, size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+row_may_use_tool_for_no_fonso = { $place ->
+        [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+        [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+       *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise size sormadan { $plugin } içindeki “{ $tool }” aracını kullanabilir
+    }
+row_may_use_all_no_fonso = Fonso olmadan yapılan araç çağrıları, size sormadan { $plugin } içindeki tüm araçları kullanabilir
+row_may_use_all_for_no_fonso = { $place ->
+        [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+        [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+       *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise size sormadan { $plugin } içindeki tüm araçları kullanabilir
+    }
+row_may_do_no_fonso = { $address ->
+        [missing] Fonso olmadan yapılan araç çağrıları, size sormadan şunu yapabilir: “{ $what }”
+       *[other] { $place ->
+                [missing] Fonso olmadan yapılan araç çağrıları, size sormadan şunu yapabilir: “{ $what }”
+                [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “{ $what }”
+                [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “{ $what }”
+               *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise size sormadan şunu yapabilir: “{ $what }”
+            }
+    }
+row_may_not_use_tool_no_fonso = Fonso olmadan yapılan araç çağrıları şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+row_may_not_use_tool_for_no_fonso = { $place ->
+        [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+        [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+       *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise şunu kullanamaz: { $plugin } içindeki “{ $tool }” aracı
+    }
+row_may_not_use_all_no_fonso = Fonso olmadan yapılan araç çağrıları, { $plugin } içindeki hiçbir aracı kullanamaz
+row_may_not_use_all_for_no_fonso = { $place ->
+        [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise { $plugin } içindeki hiçbir aracı kullanamaz
+        [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise { $plugin } içindeki hiçbir aracı kullanamaz
+       *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise { $plugin } içindeki hiçbir aracı kullanamaz
+    }
+row_may_not_do_no_fonso = { $address ->
+        [missing] Fonso olmadan yapılan araç çağrıları şunu yapamaz: “{ $what }”
+       *[other] { $place ->
+                [missing] Fonso olmadan yapılan araç çağrıları şunu yapamaz: “{ $what }”
+                [subdomains] Fonso olmadan yapılan araç çağrıları, hedef { $address } veya herhangi bir alt alan adı ise şunu yapamaz: “{ $what }”
+                [everyone_at] Fonso olmadan yapılan araç çağrıları, hedef { $address } alan adındaki herhangi bir adres ise şunu yapamaz: “{ $what }”
+               *[exact] Fonso olmadan yapılan araç çağrıları, hedef { $address } ise şunu yapamaz: “{ $what }”
+            }
+    }
+row_may_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who }, size sormadan { $from } adresinden burada belirtilmeyen bir adrese e-posta gönderebilir
+               *[other] { $who }, size sormadan { $from } adresinden { $address } adresine e-posta gönderebilir
+            }
+        [everyone_at] { $address ->
+                [missing] { $who }, size sormadan { $from } adresinden burada belirtilmeyen bir alan adındaki herkese e-posta gönderebilir
+               *[other] { $who }, size sormadan { $from } adresinden { $address } alan adındaki herkese e-posta gönderebilir
+            }
+       *[anyone] { $who }, size sormadan { $from } adresinden herkese e-posta gönderebilir
+    }
+row_may_not_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who }, { $from } adresinden burada belirtilmeyen bir adrese e-posta gönderemez
+               *[other] { $who }, { $from } adresinden { $address } adresine e-posta gönderemez
+            }
+        [everyone_at] { $address ->
+                [missing] { $who }, { $from } adresinden burada belirtilmeyen bir alan adındaki hiç kimseye e-posta gönderemez
+               *[other] { $who }, { $from } adresinden { $address } alan adındaki hiç kimseye e-posta gönderemez
+            }
+       *[anyone] { $who }, { $from } adresinden hiç kimseye e-posta gönderemez
+    }
+row_connections = “{ $label }” bağlantıları
+row_label_use = { $connections } bağlantıda { $actions } işlemi kullanabilir.
+row_label_check = { $connections } bağlantıda değişiklik olup olmadığını kontrol edebilir.
+row_label_events = { $connections } bağlantıda neler olduğunu okuyabilir.
+row_web_search = Web araması
+row_code_search = GitHub kod araması
+row_can_search_web = Web’de arama yapabilir.
+row_can_search_code = GitHub üzerindeki herkese açık kodlarda arama yapabilir.
+row_paired_search_web = Web’de arama yapabilir
+row_paired_search_code = Herkese açık kodlarda arama yapabilir
+row_paired_read = { $plugin } verilerini okuyabilir
+row_paired_change = { $plugin } içinde değişiklik yapabilir
+row_paired_never_search_web = Web’de hiçbir zaman arama yapamaz
+row_paired_never_search_code = Herkese açık kodlarda hiçbir zaman arama yapamaz
+row_paired_never_read = { $plugin } verilerini hiçbir zaman okuyamaz
+row_paired_never_change = { $plugin } içinde hiçbir zaman değişiklik yapamaz
+row_bot_speak_heading = { $bot } olarak yazmak
+row_bot_speak = { $bot }, “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda bu bota bağlı bir depo yok.
+row_bot_speak_on_heading = { $repositories ->
+        [one] { $repositories } deposunda { $bot } olarak yazmak
+       *[other] Şu depolarda { $bot } olarak yazmak: { $repositories }
+    }
+row_bot_speak_on = { $repositories ->
+        [one] { $bot }, { $repositories } deposundaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir.
+       *[other] { $bot }, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: { $repositories }.
+    }
+row_bot_issues_heading = { $bot } olarak “issue” açmak
+row_bot_issues = { $bot } yeni “issue” kayıtları açabilir. Şu anda bu bota bağlı bir depo yok.
+row_bot_issues_on = { $repositories ->
+        [one] { $bot }, { $repositories } deposunda yeni “issue” kayıtları açabilir.
+       *[other] { $bot } şu depolarda yeni “issue” kayıtları açabilir: { $repositories }.
+    }
+row_bot_pull_requests_heading = { $bot } olarak “pull request” açmak
+row_bot_pull_requests = { $bot } yeni “pull request” kayıtları açabilir. Şu anda bu bota bağlı bir depo yok.
+row_bot_pull_requests_on = { $repositories ->
+        [one] { $bot }, { $repositories } deposunda yeni “pull request” kayıtları açabilir.
+       *[other] { $bot } şu depolarda yeni “pull request” kayıtları açabilir: { $repositories }.
+    }
+row_bot_default = { $bot } olarak “issue” kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
+row_catching_up = { $computer ->
+        [here] Henüz geçerli değil: Bu bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
+        [unnamed] Henüz geçerli değil: O bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
+       *[other] Henüz geçerli değil: { $computer }, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
+    }

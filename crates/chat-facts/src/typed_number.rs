@@ -87,17 +87,14 @@ pub fn pointed(text: &str) -> Option<String> {
     (between && ungrouped(text).is_none()).then(|| format!("{before}.{after}"))
 }
 
-const WRITE_WITH_POINT: &str = "Write it with a point: ";
-
 /// What a number typed with a decimal comma says, with the person's own
 /// digits as [`pointed`] gives them.
-pub fn write_with_point(pointed: &str) -> String {
-    format!("{WRITE_WITH_POINT}{pointed}")
-}
-
-/// Whether `words` are those of [`write_with_point`].
-pub fn asks_for_point(words: &str) -> bool {
-    words.starts_with(WRITE_WITH_POINT)
+pub fn write_with_point(pointed: &str, language: chat_words::Language) -> String {
+    use chat_words::{Of, facts, name, text};
+    text(&facts::decimal_with_point(
+        language,
+        name(pointed, Of::Other),
+    ))
 }
 
 #[cfg(test)]

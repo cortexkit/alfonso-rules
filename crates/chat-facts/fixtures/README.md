@@ -58,4 +58,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `phone-reader-wake-ask-answer-v1` | Chat Views | `phone-reader-wake-ask-answer-v1` |
 | `phone-reader-wake-notice-record-v2` | Chat Views | `phone-reader-wake-notice-record-v2` |
 | `phone-reader-wake-records-v1` | Chat Views | `phone-reader-wake-records-v1` |
+| `chat-list-spending-unsettled-v1` | Chat Views | Invented chats for the half minute until earlier spending is added up: a paused reply, a queued send, and the end before and after the message was stored |
+| `chat-list-folder-gone-v2` | Chat Views | A message refused because its chat's folder is gone, at once and when its turn came, with the folder named and without |
+| `chat-list-spend-check-end-v1` | Chat Views | The end of a wait for the spending check, before and after the message was stored |
 | `spend-check-wait-v1` | Chat Views | Invented chats from a simulated runner: an open-ended pause, a bounded pause and a queued send |

@@ -93,7 +93,7 @@ fn a_held_message_says_what_ends_its_wait() {
             reason: Some(words.into()),
         };
         assert_eq!(
-            held(recorded, cause).waits("Alma", 0, Zone::Utc),
+            held(recorded, cause).waits("Alma", 0, Zone::Utc, crate::Language::English),
             Some(expected),
             "{cause:?}"
         );
@@ -113,13 +113,29 @@ fn an_unknown_wait_has_no_words() {
         (VAULT, ("key_unavailable", "brand_new")),
     ] {
         assert_eq!(
-            held(recorded, change).waits("Alma", 0, Zone::Utc),
+            held(recorded, change).waits("Alma", 0, Zone::Utc, crate::Language::English),
             None,
             "{change:?}"
         );
     }
     let mut taken = held(SIGN_IN, ("auth_required", "auth_required"));
-    assert!(taken.waits("Alma", 0, Zone::Utc).is_some());
+    assert!(
+        taken
+            .waits("Alma", 0, Zone::Utc, crate::Language::English)
+            .is_some()
+    );
     taken.held = None;
-    assert_eq!(taken.waits("Alma", 0, Zone::Utc), None);
+    assert_eq!(
+        taken.waits("Alma", 0, Zone::Utc, crate::Language::English),
+        None
+    );
+}
+
+#[test]
+fn a_message_behind_a_reply_that_waits_for_earlier_spending_is_not_held_for_long() {
+    assert_eq!(Until::of_pause(Some("spending_unsettled")), None);
+    assert_eq!(
+        paused_words(Some("spending_unsettled"), crate::Language::English),
+        "this Fonso’s last reply waits until earlier spending is added up"
+    );
 }

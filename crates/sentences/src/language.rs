@@ -179,6 +179,19 @@ impl Language {
         }
     }
 
+    /// What stands before the last one of several choices, with its spaces.
+    pub(crate) fn or_before(self, last: &str) -> &'static str {
+        match self {
+            Self::English => " or ",
+            Self::Turkish => " veya ",
+            Self::Spanish if begins_with_spanish_o(last) => " u ",
+            Self::Spanish => " o ",
+            Self::German => " oder ",
+            Self::French => " ou ",
+            Self::SimplifiedChinese => "或",
+        }
+    }
+
     /// A joining word between two names, with the spaces that it needs beside these names. Chinese has a space between its own signs and Latin
     /// letters or numbers, and none between two of its signs: "studio 和 laptop", but "小明和小红".
     pub(crate) fn beside_names(self, before: &str, join: &str, after: &str) -> String {
@@ -261,4 +274,17 @@ fn begins_with_spanish_i(name: &str) -> bool {
         Some('i') => !matches!(letters.next(), Some('a' | 'e' | 'o' | 'á' | 'é' | 'ó')),
         _ => false,
     }
+}
+
+/// Spanish says "u" instead of "o" before the sound of an o: "Ada u Olga", "mujeres u hombres", "7 u 8".
+fn begins_with_spanish_o(name: &str) -> bool {
+    let mut letters = name
+        .chars()
+        .filter(|letter| letter.is_alphanumeric())
+        .flat_map(char::to_lowercase);
+    let mut first = letters.next();
+    if first == Some('h') {
+        first = letters.next();
+    }
+    matches!(first, Some('o' | 'ó' | '8'))
 }

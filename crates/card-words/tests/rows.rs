@@ -150,17 +150,29 @@ fn a_row_with_a_gap_stays_english() {
 }
 
 /// Every row that a keeper of permissions has recorded reads whole in every language, and its English is the one that came. Only the lists
-/// of programs differ: the recording joins them with a comma, and a sentence with "and".
+/// of programs differ: the recording joins them with a comma, and a sentence with "and". A row that came without words stays as it came.
 #[test]
 fn the_recorded_rows_say_exactly_what_their_words_say() {
     let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/permission-rows");
-    let mut read = 0;
+    let (mut read, mut without_words) = (0, Vec::new());
     for file in fs::read_dir(folder).unwrap() {
         let path = file.unwrap().path();
         let keeper = path.file_stem().unwrap().to_str().unwrap().to_owned();
         let list: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        // A recording is the list, or the whole reply with it.
+        let list = list.get("result").unwrap_or(&list);
         for row in list["grants"].as_array().unwrap() {
             let id = &row["id"];
+            if row.get("words").is_none() {
+                for language in Language::ALL {
+                    let why = explain_row(row, &keeper, &Where::Here, &reader(language));
+                    assert_eq!(why.unwrap_err().reason, Why::MissingWords, "{keeper} {id}");
+                    let words = read_row(row, &keeper, &Where::Here, &reader(language));
+                    assert_eq!(words, None, "{keeper} {id}");
+                }
+                without_words.push(id.as_str().unwrap().to_owned());
+                continue;
+            }
             let words = explain_row(row, &keeper, &Where::Here, &reader(Language::English));
             let words = words.unwrap_or_else(|wrong| panic!("{keeper} {id}: {wrong:?}"));
             let differs = words.first_difference(zone()).is_some();
@@ -176,7 +188,72 @@ fn the_recorded_rows_say_exactly_what_their_words_say() {
             read += 1;
         }
     }
-    assert_eq!(read, 24);
+    assert_eq!(read, 116);
+    // A name that was cut, a bot whose name nobody knows, and too many repositories.
+    assert_eq!(
+        without_words,
+        ["plxr_sample_57", "plx_sample_77", "plx_sample_78"]
+    );
+}
+
+/// An address and how far it reaches come together. With only one of them the sentence would allow or forbid more than the row does.
+#[test]
+fn a_row_with_half_of_its_destination_stays_english() {
+    let is_said = |code: &str, values: Value| {
+        let mut row = good();
+        row["words"]["scope_label"] = json!({"module": "plexus", "code": code, "values": values});
+        german(&row).is_some()
+    };
+    let cedar = json!({"id": "agent-cedar", "name": "Cedar"});
+    let anna = "anna@example.com";
+    for (code, who) in [
+        ("row_may_do", true),
+        ("row_may_not_do", true),
+        ("row_may_do_any", false),
+        ("row_may_not_do_any", false),
+        ("row_may_do_no_fonso", false),
+        ("row_may_not_do_no_fonso", false),
+    ] {
+        let said = |mut values: Value| {
+            if who {
+                values["who"] = cedar.clone();
+            }
+            is_said(code, values)
+        };
+        let what = "send mail to";
+        assert!(said(json!({"what": "save a draft"})), "{code}");
+        assert!(
+            said(json!({"what": what, "place": "exact", "address": anna})),
+            "{code}"
+        );
+        assert!(!said(json!({"what": what, "place": "exact"})), "{code}");
+        assert!(!said(json!({"what": what, "address": anna})), "{code}");
+    }
+    for code in ["row_may_email", "row_may_not_email"] {
+        let from = "me@example.com";
+        assert!(is_said(
+            code,
+            json!({"who": cedar, "from": from, "place": "anyone"})
+        ));
+        assert!(!is_said(
+            code,
+            json!({"who": cedar, "from": from, "place": "anyone", "address": anna})
+        ));
+    }
+}
+
+/// The computer that hasn't caught up is the one where the row is, and a phone says its name.
+#[test]
+fn a_phone_says_which_computer_is_catching_up() {
+    let mut row = good();
+    row["problem"] = json!({"reason": "catching_up", "text": "Doesn't count yet: this computer is still catching up with your other computers. Until then, you're asked."});
+    row["words"]["problem"] = json!({"module": "plexus", "code": "row_catching_up"});
+    let studio = on_computer("Studio", Some("c-studio"), Language::English);
+    let words = read_row(&row, KEEPER, &studio, &reader(Language::English)).unwrap();
+    assert_eq!(
+        said(words.problem()),
+        "Doesn’t count yet: Studio is still catching up with your other computers. Until then, you’re asked."
+    );
 }
 
 /// A row with this line of a refusal in it.

@@ -9,8 +9,14 @@ fn input(json: &str) -> Input {
 fn said(tool: &str, given: &str) -> (String, String, String) {
     let given = input(given);
     let names = |id: &str| (id == "agent_a1a1a1a1a1a1a1a1").then(|| "Wren".to_owned());
-    let row = tools::row(tool, &given, &AskTo::Person, &names);
-    let doing = doing(tool, &row, &sum(tool, &given));
+    let row = tools::row(
+        tool,
+        &given,
+        &AskTo::Person,
+        &names,
+        crate::Language::English,
+    );
+    let doing = doing(tool, &row, &sum(tool, &given), crate::Language::English);
     (row.title, row.subtitle, doing)
 }
 
@@ -540,13 +546,22 @@ fn a_tool_without_words_says_what_heads_the_page_behind_its_row() {
 #[test]
 fn a_tool_nobody_has_words_for_shows_by_its_name() {
     let given = input(r#"{"station":"Quill Point","query":"wind"}"#);
-    let row = tools::row("lookup_tide", &given, &AskTo::Person, &|_| None);
+    let row = tools::row(
+        "lookup_tide",
+        &given,
+        &AskTo::Person,
+        &|_| None,
+        crate::Language::English,
+    );
     assert_eq!(row.title, "lookup_tide");
     assert_eq!(row.subtitle, "Quill Point");
     assert_eq!(row.icon, Sign::Wrench);
     let sum = sum("lookup_tide", &given);
-    assert_eq!(doing("lookup_tide", &row, &sum), "Calling lookup_tide");
-    assert!(only_names("lookup_tide", &row, &sum));
+    assert_eq!(
+        doing("lookup_tide", &row, &sum, crate::Language::English),
+        "Calling lookup_tide"
+    );
+    assert!(only_names(&row, &sum));
 }
 
 /// The input arrives piece by piece, and the words come with the piece that

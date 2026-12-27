@@ -501,3 +501,298 @@ use_permissions_here = ¿Permitir que los Fonsos en { $target } usen lo que perm
 use_them_now = Usarlos ahora
 wait_for_others = Esperar a los otros equipos
 what_can_happen = Qué puede pasar
+
+### Phrases: the questions of "Verify it's you"
+
+accept_new_account_key = ¿Aceptar en este equipo la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
+allow_alfonso_to_answer_approvals = ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «{ $target }»?
+allow_device_actions = { $availability ->
+        [future_unlisted] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+        [future_listed] { $actions ->
+                [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+               *[other] { $has_more ->
+                        [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
+                        [yes] { $more ->
+                                [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y más?
+                               *[other] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y { $more } más?
+                            }
+                       *[no] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
+                    }
+            }
+       *[available] { $actions ->
+                [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo?
+               *[other] { $has_more ->
+                        [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
+                        [yes] { $more ->
+                                [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y más?
+                               *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y { $more } más?
+                            }
+                       *[no] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
+                    }
+            }
+    }
+allow_device_sign_ins_and_keys = { $identity ->
+        [named] { $device ->
+                [missing] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
+               *[other] ¿Permitir que «{ $device }» (clave { $key }) use las sesiones y las claves de API en este equipo?
+            }
+       *[key_only] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
+    }
+allow_named_computer_to_add_devices = { $kinds ->
+        [all] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+        [phones_and_desktops] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+        [phones_and_computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+        [desktops_and_computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+        [phones] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas aquí.
+        [desktops] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+       *[computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+    }
+allow_sharing_switch = { $count ->
+        [one] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acción)?
+        [many] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } de acciones)?
+       *[other] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acciones)?
+    }
+allow_unnamed_computer_to_add_devices = { $devices ->
+        [none] { $computers ->
+                [yes] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[no] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos?
+            }
+        [phones] { $computers ->
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí.
+            }
+        [desktops] { $computers ->
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[no] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+            }
+       *[phones_and_desktops] { $computers ->
+                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+            }
+    }
+choose_computer_hub = { $choice ->
+        [set] { $target ->
+                [missing] ¿Convertir un equipo en el centro de todos tus equipos?
+               *[other] ¿Convertir «{ $target }» en el centro de todos tus equipos?
+            }
+       *[clear] ¿Dejar de usar un centro para tus equipos?
+    }
+confirm_pairing_with_other_computer = ¿Vincular «{ $device }» ({ $platform ->
+        [ios] iOS
+        [android] Android
+        [macos] macOS
+        [windows] Windows
+        [linux] Linux
+       *[unknown] sistema desconocido
+    }, clave { $key }) con «{ $target }»? Confirma solo si en «{ $device }» aparece el código { $digits }. { $class ->
+        [phone] El dispositivo tendrá en «{ $target }» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+       *[app] El dispositivo tendrá en «{ $target }» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    }
+give_device_more_operations = { $count ->
+        [one] ¿Dar a «{ $device }» acceso a { $count } acción más?
+        [many] ¿Dar a «{ $device }» acceso a { $count } de acciones más?
+       *[other] ¿Dar a «{ $device }» acceso a { $count } acciones más?
+    }
+give_future_devices_more_operations = { $class ->
+        [phone] { $count ->
+                [one] ¿Dar a los teléfonos que añada otro equipo, con el grupo «{ $group }», acceso a { $count } acción más?
+                [many] ¿Dar a los teléfonos que añada otro equipo, con el grupo «{ $group }», acceso a { $count } de acciones más?
+               *[other] ¿Dar a los teléfonos que añada otro equipo, con el grupo «{ $group }», acceso a { $count } acciones más?
+            }
+       *[app] { $count ->
+                [one] ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «{ $group }», acceso a { $count } acción más?
+                [many] ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «{ $group }», acceso a { $count } de acciones más?
+               *[other] ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «{ $group }», acceso a { $count } acciones más?
+            }
+    }
+give_group_operation = { $grant ->
+        [share_sheet] ¿Dar al grupo «{ $group }» 1 acción más en el menú Compartir?
+       *[operation] ¿Dar al grupo «{ $group }» 1 acción más?
+    } { $used_by ->
+        [future] Usan este grupo los dispositivos que añada otro equipo.
+        [current_and_future] { $devices ->
+                [missing] Usan este grupo algunos de tus dispositivos, además de los dispositivos que añada otro equipo.
+               *[other] { $has_more ->
+                        [missing] Usan este grupo: { $devices }, además de los dispositivos que añada otro equipo.
+                        [yes] { $more ->
+                                [missing] Usan este grupo: { $devices } y más dispositivos, además de los dispositivos que añada otro equipo.
+                                [one] Usan este grupo: { $devices } y { $more } dispositivo más, además de los dispositivos que añada otro equipo.
+                                [many] Usan este grupo: { $devices } y { $more } de dispositivos más, además de los dispositivos que añada otro equipo.
+                               *[other] Usan este grupo: { $devices } y { $more } dispositivos más, además de los dispositivos que añada otro equipo.
+                            }
+                       *[no] Usan este grupo: { $devices }, además de los dispositivos que añada otro equipo.
+                    }
+            }
+       *[current] { $devices ->
+                [missing] Usan este grupo algunos de tus dispositivos.
+               *[other] { $has_more ->
+                        [missing] Usan este grupo: { $devices }.
+                        [yes] { $more ->
+                                [missing] Usan este grupo: { $devices } y más dispositivos.
+                                [one] Usan este grupo: { $devices } y { $more } dispositivo más.
+                                [many] Usan este grupo: { $devices } y { $more } de dispositivos más.
+                               *[other] Usan este grupo: { $devices } y { $more } dispositivos más.
+                            }
+                       *[no] Usan este grupo: { $devices }.
+                    }
+            }
+    }
+introduce_two_computers = ¿Vincular «{ $left }» y «{ $right }» entre sí? Este equipo responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+join_computer_to_account = ¿Permitir que el equipo «{ $device }» ({ $platform }) se una a tu cuenta y se conecte a tus otros dispositivos?
+join_device_to_account = ¿Permitir que «{ $device }» ({ $platform }) se una a tu cuenta?
+keep_account_device = { $request ->
+        [sign_in] ¿Dejar la sesión de «{ $device }» ({ $platform }) como está? Alguien ha pedido sustituirla por otra.
+       *[membership] ¿Conservar «{ $device }» ({ $platform }) en tu cuenta? Alguien ha pedido quitar ese dispositivo.
+    }
+keep_replaced_computer = { $identity ->
+        [named] { $target ->
+                [missing] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+               *[other] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a { $target } se quedan allí.
+            }
+       *[unnamed] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+    }
+pair_computer = { $access ->
+        [add_devices] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
+        [add_devices_and_computers] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
+        [add_computers] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano.
+        [alfonso_and_add_computers] { $answers ->
+                [missing] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+                [yes] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+               *[no] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+            }
+        [alfonso] { $answers ->
+                [missing] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                [yes] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+               *[no] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+            }
+       *[pair_only] ¿Vincular este equipo con «{ $target }» (clave { $key })?
+    } { $introduces ->
+        [some] { $others ->
+                [missing] El equipo «{ $target }» también quedará vinculado con tus otros equipos. Confirma solo si los dos equipos muestran el código { $digits }.
+                [1] El equipo «{ $target }» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código { $digits }.
+                [many] El equipo «{ $target }» también quedará vinculado con tus otros { $others } de equipos. Confirma solo si los dos equipos muestran el código { $digits }.
+               *[other] El equipo «{ $target }» también quedará vinculado con tus otros { $others } equipos. Confirma solo si los dos equipos muestran el código { $digits }.
+            }
+       *[none] Confirma solo si los dos equipos muestran el código { $digits }.
+    }
+pair_device_with_computers = { $class ->
+        [phone] { $targets ->
+                [none] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar? No valdrá en ningún equipo, porque ahora mismo no hay ninguno disponible.
+               *[listed] { $computers ->
+                        [missing] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar a tus equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+                       *[other] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar a estos equipos: { $computers }? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+                    }
+            }
+       *[app] { $targets ->
+                [none] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar? No valdrá en ningún equipo, porque ahora mismo no hay ninguno disponible.
+               *[listed] { $computers ->
+                        [missing] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar a tus equipos? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+                       *[other] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar a estos equipos: { $computers }? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+                    }
+            }
+    }
+pair_introduced_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $introducer }» responde por «{ $target }». «{ $target }» compartirá igual que un equipo que vinculas a mano.
+               *[other] ¿Vincular «{ $local_computer }» con «{ $target }» (clave { $key })? «{ $introducer }» responde por «{ $target }». «{ $target }» compartirá igual que un equipo que vinculas a mano.
+            }
+       *[this_computer] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $introducer }» responde por «{ $target }». «{ $target }» compartirá igual que un equipo que vinculas a mano.
+    }
+pair_qr_device = { $proof ->
+        [verified] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } Se ha verificado que la aplicación es una versión publicada.
+        [waiting] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google.
+        [unlocked] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada.
+        [no_hardware] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } No hay hardware seguro, así que el dispositivo no puede aprobar nada.
+        [other_app] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } No es nuestra aplicación, así que el dispositivo no puede aprobar nada.
+        [withdrawn] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada.
+        [not_proven] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            } No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada.
+       *[none] { $class ->
+                [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
+                [sim] ¿Vincular «{ $device }» (clave { $key }) como teléfono simulado?
+               *[phone] ¿Vincular «{ $device }» (clave { $key }) como teléfono?
+            }
+    } { $access ->
+        [group] { $group ->
+                [missing] { $approves ->
+                        [yes] El dispositivo tendrá el acceso de un grupo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                       *[no] El dispositivo tendrá el acceso de un grupo.
+                    }
+               *[other] { $approves ->
+                        [yes] El dispositivo tendrá el acceso del grupo «{ $group }». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                       *[no] El dispositivo tendrá el acceso del grupo «{ $group }».
+                    }
+            }
+        [none] { $approves ->
+                [yes] No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+               *[no] No se compartirá ninguna acción con el dispositivo.
+            }
+       *[declared] { $approves ->
+                [yes] El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+               *[no] El dispositivo tendrá las acciones que declaran sus módulos.
+            }
+    }
+record_phone_release_build = { $verification ->
+        [waiting] ¿Registrar una versión publicada de la aplicación para «{ $phone }» (clave { $key })? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
+       *[verified] ¿Registrar una versión publicada y verificada de la aplicación para «{ $phone }» (clave { $key })? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    }
+remove_account_device = ¿Quitar «{ $device }» ({ $platform }) de tu cuenta?
+restore_device_access = { $shows_count ->
+        [yes] { $count ->
+                [missing] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
+                [one] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acción)?
+                [many] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } de acciones)?
+               *[other] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acciones)?
+            }
+       *[no] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
+    }
+review_pair_device_with_computers = { $class ->
+        [phone] { $count ->
+                [one] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar a { $count } equipo? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+                [many] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar a { $count } de equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+               *[other] ¿Dar al teléfono «{ $device }» (clave { $key }) acceso estándar a { $count } equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+            }
+       *[app] { $count ->
+                [one] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar a { $count } equipo? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+                [many] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar a { $count } de equipos? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+               *[other] ¿Dar a la aplicación de escritorio «{ $device }» (clave { $key }) acceso estándar a { $count } equipos? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+            }
+    }
+set_device_class = { $class ->
+        [phone] ¿Definir «{ $device }» como teléfono?
+        [sim] ¿Definir «{ $device }» como teléfono simulado?
+        [app] ¿Definir «{ $device }» como aplicación?
+       *[computer] ¿Definir «{ $device }» como equipo?
+    }
+set_local_approval_key = { $change ->
+        [replace] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
+       *[register] ¿Permitir que Alfonso use esta clave para aprobar las solicitudes de este equipo?
+    }
+use_shared_permissions_before_sync = ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.

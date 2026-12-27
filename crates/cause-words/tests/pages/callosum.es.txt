@@ -598,6 +598,53 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: ¿Aceptar en este equipo la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «studio»?
+
+allow_device_actions (sentence)
+    availability available, has_more no: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages?
+    availability available, has_more yes, more 1: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages y 1 más?
+    availability available, has_more yes, more 5: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages y 5 más?
+    availability available, has_more yes, more 1000000: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages y 1000000 más?
+    availability future_listed, has_more no: ¿Permitir que «Pixel 9» use estas acciones en este equipo cuando estén disponibles: Read files, Send messages?
+    availability future_listed, has_more yes, more 1: ¿Permitir que «Pixel 9» use estas acciones en este equipo cuando estén disponibles: Read files, Send messages y 1 más?
+    availability future_listed, has_more yes, more 5: ¿Permitir que «Pixel 9» use estas acciones en este equipo cuando estén disponibles: Read files, Send messages y 5 más?
+    availability future_listed, has_more yes, more 1000000: ¿Permitir que «Pixel 9» use estas acciones en este equipo cuando estén disponibles: Read files, Send messages y 1000000 más?
+    availability future_unlisted: ¿Permitir que «Pixel 9» use estas acciones en este equipo cuando estén disponibles?
+    availability available, but no actions: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo?
+    availability available, has_more yes, but no more: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages y más?
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: ¿Permitir que «Pixel 9» (clave 4f7k) use las sesiones y las claves de API en este equipo?
+    identity key_only: ¿Permitir que el dispositivo con la clave 4f7k use las sesiones y las claves de API en este equipo?
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: ¿Permitir que «studio» (clave 4f7k) añada a este equipo teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+    kinds phones_and_desktops: ¿Permitir que «studio» (clave 4f7k) añada a este equipo teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+    kinds phones_and_computers: ¿Permitir que «studio» (clave 4f7k) añada a este equipo teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+    kinds desktops_and_computers: ¿Permitir que «studio» (clave 4f7k) añada a este equipo aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+    kinds phones: ¿Permitir que «studio» (clave 4f7k) añada a este equipo teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas aquí.
+    kinds desktops: ¿Permitir que «studio» (clave 4f7k) añada a este equipo aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+    kinds computers: ¿Permitir que «studio» (clave 4f7k) añada a este equipo equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+
+allow_sharing_switch (sentence)
+    count 1: ¿Permitir esto a «studio» (clave 4f7k) en este equipo: Files (1 acción)?
+    count 5: ¿Permitir esto a «studio» (clave 4f7k) en este equipo: Files (5 acciones)?
+    count 1000000: ¿Permitir esto a «studio» (clave 4f7k) en este equipo: Files (1000000 de acciones)?
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí.
+    computers no, devices desktops: ¿Permitir que el equipo con la clave 4f7k confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+    computers no, devices phones_and_desktops: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+    computers no, devices none: ¿Permitir que el equipo con la clave 4f7k añada aquí otros equipos?
+    computers yes, devices phones: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+    computers yes, devices desktops: ¿Permitir que el equipo con la clave 4f7k confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+    computers yes, devices phones_and_desktops: ¿Permitir que el equipo con la clave 4f7k confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+    computers yes, devices none: ¿Permitir que el equipo con la clave 4f7k añada aquí otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+
 ask_until_then (sentence)
     all: Hasta entonces, los Fonsos en c1 te preguntan cada vez
     target without a name: Hasta entonces, los Fonsos en c2 te preguntan cada vez
@@ -606,16 +653,210 @@ back_in_account (value)
     all: c1, de vuelta en tu cuenta desde el 15/01/2027
     target without a name: c2, de vuelta en tu cuenta desde el 15/01/2027
 
+choose_computer_hub (sentence)
+    choice set: ¿Convertir «studio» en el centro de todos tus equipos?
+    choice clear: ¿Dejar de usar un centro para tus equipos?
+    choice set, but no target: ¿Convertir un equipo en el centro de todos tus equipos?
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: ¿Vincular «Pixel 9» (iOS, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class phone, platform android: ¿Vincular «Pixel 9» (Android, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class phone, platform macos: ¿Vincular «Pixel 9» (macOS, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class phone, platform windows: ¿Vincular «Pixel 9» (Windows, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class phone, platform linux: ¿Vincular «Pixel 9» (Linux, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class phone, platform unknown: ¿Vincular «Pixel 9» (sistema desconocido, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.
+    class app, platform ios: ¿Vincular «Pixel 9» (iOS, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    class app, platform android: ¿Vincular «Pixel 9» (Android, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    class app, platform macos: ¿Vincular «Pixel 9» (macOS, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    class app, platform windows: ¿Vincular «Pixel 9» (Windows, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    class app, platform linux: ¿Vincular «Pixel 9» (Linux, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+    class app, platform unknown: ¿Vincular «Pixel 9» (sistema desconocido, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de las aplicaciones de escritorio. Para usar las sesiones y las claves de API, es posible que necesite una confirmación allí.
+
 could_not_reach (label)
     all: No se pudo contactar con
+
+give_device_more_operations (sentence)
+    count 1: ¿Dar a «Pixel 9» acceso a 1 acción más?
+    count 5: ¿Dar a «Pixel 9» acceso a 5 acciones más?
+    count 1000000: ¿Dar a «Pixel 9» acceso a 1000000 de acciones más?
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: ¿Dar a los teléfonos que añada otro equipo, con el grupo «Family», acceso a 1 acción más?
+    class phone, count 5: ¿Dar a los teléfonos que añada otro equipo, con el grupo «Family», acceso a 5 acciones más?
+    class phone, count 1000000: ¿Dar a los teléfonos que añada otro equipo, con el grupo «Family», acceso a 1000000 de acciones más?
+    class app, count 1: ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «Family», acceso a 1 acción más?
+    class app, count 5: ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «Family», acceso a 5 acciones más?
+    class app, count 1000000: ¿Dar a las aplicaciones de escritorio que añada otro equipo, con el grupo «Family», acceso a 1000000 de acciones más?
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
+    grant operation, used_by future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
+    grant operation, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
+    grant operation, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
+    grant operation, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more no, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad, además de los dispositivos que añada otro equipo.
+    grant share_sheet, used_by future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 1, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1 dispositivo más.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1 dispositivo más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 5, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 5 dispositivos más.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 5 dispositivos más, además de los dispositivos que añada otro equipo.
+    grant share_sheet, has_more yes, more 1000000, used_by current: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más.
+    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: ¿Dar al grupo «Family» 1 acción más en el menú Compartir? Usan este grupo: Pixel 9, iPad y 1000000 de dispositivos más, además de los dispositivos que añada otro equipo.
+    grant operation, used_by current, but no devices: ¿Dar al grupo «Family» 1 acción más? Usan este grupo algunos de tus dispositivos.
+    grant operation, used_by current_and_future, but no devices: ¿Dar al grupo «Family» 1 acción más? Usan este grupo algunos de tus dispositivos, además de los dispositivos que añada otro equipo.
+    grant operation, has_more yes, used_by current, but no more: ¿Dar al grupo «Family» 1 acción más? Usan este grupo: Pixel 9, iPad y más dispositivos.
 
 go_on_asking (sentence)
     all: Los Fonsos en c1 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
     target without a name: Los Fonsos en c2 seguirán preguntándote cada vez hasta que otro de tus equipos esté encendido.
 
+introduce_two_computers (sentence)
+    all: ¿Vincular «studio» y «attic» entre sí? Este equipo responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+
+join_computer_to_account (sentence)
+    all: ¿Permitir que el equipo «Pixel 9» (Android) se una a tu cuenta y se conecte a tus otros dispositivos?
+
+join_device_to_account (sentence)
+    all: ¿Permitir que «Pixel 9» (Android) se una a tu cuenta?
+
+keep_account_device (sentence)
+    request membership: ¿Conservar «Pixel 9» (Android) en tu cuenta? Alguien ha pedido quitar ese dispositivo.
+    request sign_in: ¿Dejar la sesión de «Pixel 9» (Android) como está? Alguien ha pedido sustituirla por otra.
+
+keep_replaced_computer (sentence)
+    identity named: ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a studio se quedan allí.
+    identity unnamed: ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+
+pair_computer (sentence)
+    access pair_only, introduces none: ¿Vincular este equipo con «studio» (clave 4f7k)? Confirma solo si los dos equipos muestran el código 482913.
+    access pair_only, introduces some, others 1: ¿Vincular este equipo con «studio» (clave 4f7k)? El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access pair_only, introduces some, others 5: ¿Vincular este equipo con «studio» (clave 4f7k)? El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access pair_only, introduces some, others 1000000: ¿Vincular este equipo con «studio» (clave 4f7k)? El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices, introduces none: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices, introduces some, others 1: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices, introduces some, others 5: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices, introduces some, others 1000000: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices_and_computers, introduces none: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir equipos, que compartirán igual que «studio». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices_and_computers, introduces some, others 1: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir equipos, que compartirán igual que «studio». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices_and_computers, introduces some, others 5: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir equipos, que compartirán igual que «studio». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_devices_and_computers, introduces some, others 1000000: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir equipos, que compartirán igual que «studio». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas. El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_computers, introduces none: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano. Confirma solo si los dos equipos muestran el código 482913.
+    access add_computers, introduces some, others 1: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano. El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access add_computers, introduces some, others 5: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano. El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access add_computers, introduces some, others 1000000: ¿Vincular este equipo con «studio» (clave 4f7k)? «studio» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano. El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers no, introduces none: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers no, introduces some, others 1: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers no, introduces some, others 5: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers no, introduces some, others 1000000: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers yes, introduces none: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers yes, introduces some, others 1: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers yes, introduces some, others 5: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso, answers yes, introduces some, others 1000000: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers no, introduces none: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 5: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1000000: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio». «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers yes, introduces none: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tu otro equipo. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tus otros 5 equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1000000: ¿Vincular este equipo y Alfonso con «studio» (clave 4f7k)? Alfonso podrá entonces usar «studio» y responder a sus solicitudes de confirmación. «studio» podrá añadir aquí otros equipos, que compartirán igual que «studio». El equipo «studio» también quedará vinculado con tus otros 1000000 de equipos. Confirma solo si los dos equipos muestran el código 482913.
+    access pair_only, introduces some, but no others: ¿Vincular este equipo con «studio» (clave 4f7k)? El equipo «studio» también quedará vinculado con tus otros equipos. Confirma solo si los dos equipos muestran el código 482913.
+
+pair_device_with_computers (sentence)
+    class phone, targets none: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar? No valdrá en ningún equipo, porque ahora mismo no hay ninguno disponible.
+    class phone, targets listed: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar a estos equipos: "studio" (key 7c1e), "attic" (key 09bd)? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+    class app, targets none: ¿Dar a la aplicación de escritorio «Pixel 9» (clave 4f7k) acceso estándar? No valdrá en ningún equipo, porque ahora mismo no hay ninguno disponible.
+    class app, targets listed: ¿Dar a la aplicación de escritorio «Pixel 9» (clave 4f7k) acceso estándar a estos equipos: "studio" (key 7c1e), "attic" (key 09bd)? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+    class phone, targets listed, but no computers: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar a tus equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+
+pair_introduced_computer (sentence)
+    here named: ¿Vincular «garden» con «studio» (clave 4f7k)? «attic» responde por «studio». «studio» compartirá igual que un equipo que vinculas a mano.
+    here this_computer: ¿Vincular este equipo con «studio» (clave 4f7k)? «attic» responde por «studio». «studio» compartirá igual que un equipo que vinculas a mano.
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof waiting: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof unlocked: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof no_hardware: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? No hay hardware seguro, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof other_app: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? No es nuestra aplicación, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof withdrawn: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class phone, proof not_proven: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada. El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves no, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá el acceso del grupo «Family».
+    access group, approves yes, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso del grupo «Family». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access group, approves yes, class phone, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá el acceso del grupo «Family». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access group, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá el acceso del grupo «Family». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access group, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá el acceso del grupo «Family». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access none, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? Se ha verificado que la aplicación es una versión publicada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof waiting: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof unlocked: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof no_hardware: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No hay hardware seguro, así que el dispositivo no puede aprobar nada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof other_app: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No es nuestra aplicación, así que el dispositivo no puede aprobar nada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof withdrawn: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class app, proof not_proven: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada. No se compartirá ninguna acción con el dispositivo.
+    access none, approves no, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No se compartirá ninguna acción con el dispositivo.
+    access none, approves yes, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access none, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access none, approves yes, class app, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? Se ha verificado que la aplicación es una versión publicada. No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access none, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof waiting: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo no podrá aprobar nada hasta que se cargue la lista de claves de Google. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof unlocked: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El gestor de arranque está desbloqueado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof no_hardware: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No hay hardware seguro, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof other_app: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No es nuestra aplicación, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof withdrawn: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? La clave del dispositivo se ha revocado, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves no, class sim, proof not_proven: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? No está demostrado que la aplicación sea auténtica, así que el dispositivo no puede aprobar nada. El dispositivo tendrá las acciones que declaran sus módulos.
+    access declared, approves yes, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class app, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como aplicación? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class sim, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access declared, approves yes, class sim, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono simulado? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá las acciones que declaran sus módulos. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+    access group, approves no, class phone, proof none, but no group: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso de un grupo.
+
+record_phone_release_build (sentence)
+    verification waiting: ¿Registrar una versión publicada de la aplicación para «Pixel 9» (clave 4f7k)? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
+    verification verified: ¿Registrar una versión publicada y verificada de la aplicación para «Pixel 9» (clave 4f7k)? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+
+remove_account_device (sentence)
+    all: ¿Quitar «Pixel 9» (Android) de tu cuenta?
+
 removed_allowed_again (value)
     all: Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en c1 hasta que ese otro equipo esté encendido
     target without a name: Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en c2 hasta que ese otro equipo esté encendido
+
+restore_device_access (sentence)
+    shows_count no: ¿Devolver a «Pixel 9» todo lo que se desactivó aquí?
+    count 1, shows_count yes: ¿Devolver a «Pixel 9» todo lo que se desactivó aquí (1 acción)?
+    count 5, shows_count yes: ¿Devolver a «Pixel 9» todo lo que se desactivó aquí (5 acciones)?
+    count 1000000, shows_count yes: ¿Devolver a «Pixel 9» todo lo que se desactivó aquí (1000000 de acciones)?
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar a 1 equipo? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+    class phone, count 5: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar a 5 equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+    class phone, count 1000000: ¿Dar al teléfono «Pixel 9» (clave 4f7k) acceso estándar a 1000000 de equipos? Para las sesiones y las claves de API, aún hará falta una confirmación en cada equipo.
+    class app, count 1: ¿Dar a la aplicación de escritorio «Pixel 9» (clave 4f7k) acceso estándar a 1 equipo? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+    class app, count 5: ¿Dar a la aplicación de escritorio «Pixel 9» (clave 4f7k) acceso estándar a 5 equipos? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+    class app, count 1000000: ¿Dar a la aplicación de escritorio «Pixel 9» (clave 4f7k) acceso estándar a 1000000 de equipos? Para las sesiones y las claves de API, es posible que aún haga falta una confirmación en cada equipo.
+
+set_device_class (sentence)
+    class phone: ¿Definir «Pixel 9» como teléfono?
+    class sim: ¿Definir «Pixel 9» como teléfono simulado?
+    class app: ¿Definir «Pixel 9» como aplicación?
+    class computer: ¿Definir «Pixel 9» como equipo?
+
+set_local_approval_key (sentence)
+    change register: ¿Permitir que Alfonso use esta clave para aprobar las solicitudes de este equipo?
+    change replace: ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
 
 stop_asking (sentence)
     all: Los Fonsos en c1 dejan de preguntarte por lo que permitiste para todos tus equipos
@@ -638,6 +879,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: ¿Permitir que los Fonsos en c1 usen lo que permitiste para todos tus equipos?
     target without a name: ¿Permitir que los Fonsos en c2 usen lo que permitiste para todos tus equipos?
+
+use_shared_permissions_before_sync (sentence)
+    all: ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.
 
 use_them_now (button)
     all: Usarlos ahora

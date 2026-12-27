@@ -40,11 +40,11 @@ use self::ties::{Index, Stale, Thread};
 use super::follow::Target;
 use super::pace::Front;
 use super::shown::Unsent;
-use super::thing::{self, Does, Made, Outside, Setting, line, thing};
+use super::thing::{self, Does, Made, Outside, Setting, line, thing_with_clock};
 use crate::model_names;
 use crate::rows::items::{self, Item, LineTone, PassedOn};
 use crate::rows::steps::{Gap, Laid, LaidThing, Parts, Thing, Touched};
-use crate::transcript::{ModelFallback, WAS_STOPPED};
+use crate::{Language, transcript::ModelFallback};
 
 /// What a chat's things are made from.
 #[derive(Clone, Copy)]
@@ -135,6 +135,10 @@ struct Row {
     /// The key of its call.
     call: Option<String>,
     made: Made,
+    /// Together with `spot`, identifies the app-made words held in this row.
+    made_in: Option<Language>,
+    /// The entry's timestamp when its current row was made.
+    at_ms: Option<i64>,
     asked: Vec<Question>,
     stands: Stands,
     /// Its things as they stand in this chat, and the keys of their parts.
@@ -256,6 +260,8 @@ impl Row {
             waits: false,
             call: None,
             made: Made::default(),
+            made_in: None,
+            at_ms: None,
             asked: Vec::new(),
             stands: Stands::default(),
             shown: Vec::new(),
@@ -267,7 +273,11 @@ impl Row {
     }
 
     /// Its things under what the rules say of it.
-    fn stand(&mut self) {
+    fn stand(&mut self, language: Language) {
+        if self.given.is_none() && self.made_in != Some(language) {
+            self.shown.clear();
+            return;
+        }
         self.shown.clone_from(&self.made.things);
         let Some(first) = self.shown.first_mut() else {
             return;
@@ -305,7 +315,7 @@ impl Row {
         if self.stands.note
             && let Some((_, models)) = &self.made.ties.stood_in
         {
-            let note = note(first.id(), models);
+            let note = note(first.id(), models, language);
             self.shown.push(note);
         }
         if self.stands.ends_stopped
@@ -314,7 +324,7 @@ impl Row {
             let line = line(
                 format!("{}:stopped", first.id()),
                 LineTone::Quiet,
-                thing::STOPPED.to_owned(),
+                chat_words::text(&chat_words::list::stopped_without_part(language)),
             );
             self.shown.push(Thing::Item(Arc::new(Item::Line(line))));
         }
@@ -326,8 +336,8 @@ impl Row {
 ///
 /// It is named after what it stands under. So where the step says one more
 /// thing, this line goes and another comes, and no row moves past others.
-fn note(under: &str, models: &ModelFallback) -> Thing {
-    let words = model_names::fallback_note(models, &model_names::Names::new());
+fn note(under: &str, models: &ModelFallback, language: Language) -> Thing {
+    let words = model_names::fallback_note(models, &model_names::Names::new(), language);
     Thing::Item(Arc::new(Item::Line(items::Line {
         models: Some(models.clone()),
         ..line(format!("{under}:fallback"), LineTone::Model, words)
@@ -336,7 +346,7 @@ fn note(under: &str, models: &ModelFallback) -> Thing {
 
 /// Whether this line at a chat's end says that the person stopped the turn.
 fn is_a_stop(ending: &Item) -> bool {
-    matches!(ending, Item::Line(line) if line.text == WAS_STOPPED)
+    matches!(ending, Item::Line(line) if line.cancelled)
 }
 
 impl Making {
@@ -630,8 +640,10 @@ impl Making {
         let is_set = |setting: &Setting| setting.is_same(seen.setting);
         if !self.setting.as_ref().is_some_and(is_set) {
             self.setting = Some(seen.setting.clone());
-            let made = self.rows.iter().filter(|row| !row.waits);
-            work.make.extend(made.map(|row| row.spot.clone()));
+            for row in self.rows.iter_mut().filter(|row| !row.waits) {
+                row.made_in = None;
+                work.make.insert(row.spot.clone());
+            }
         }
         while let Some(spot) = work.make.pop_first() {
             self.make(&spot, seen, work);
@@ -661,7 +673,18 @@ impl Making {
             outside: seen.outside,
             asked: RefCell::default(),
         };
-        let made = thing(entry, words.as_deref(), seen.setting, &noting);
+        let clock = if row.made_in == Some(seen.setting.language) && row.at_ms == entry.at_ms {
+            row.made.things.first().and_then(|thing| match thing {
+                Thing::Item(item) => match &**item {
+                    Item::Said(said) => Some(said.time.as_str()),
+                    _ => None,
+                },
+                _ => None,
+            })
+        } else {
+            None
+        };
+        let made = thing_with_clock(entry, words.as_deref(), seen.setting, &noting, clock);
         work.made += 1;
         self.asked.forget(spot, &row.asked);
         row.asked = self
@@ -670,6 +693,8 @@ impl Making {
         self.index.untie(spot, &row.made.ties, &mut work.rules);
         self.index.tie(spot, &made.ties, &mut work.rules);
         row.made = made;
+        row.made_in = Some(seen.setting.language);
+        row.at_ms = entry.at_ms;
         row.stands = Stands::default();
         row.open = words.is_some()
             || matches!(
@@ -784,7 +809,7 @@ impl Making {
         );
         for at in &work.lay {
             if let Some(row) = self.rows.get_mut(*at) {
-                row.stand();
+                row.stand(seen.setting.language);
             }
         }
         // Rows that change with nothing that stays between them are laid out

@@ -44,20 +44,22 @@ impl Kind {
         Kind::Other,
     ];
 
-    pub fn label(self) -> &'static str {
-        match self {
-            Kind::Thinking => "Thinking",
-            Kind::Commentary => "Commentary",
-            Kind::Shell => "Commands",
-            Kind::Edits => "Edits",
-            Kind::Reads => "Reading and searching",
-            Kind::Workers => "Workers",
-            Kind::Sent => "Messages to other Fonsos",
-            Kind::Arrivals => "What arrives from others",
-            Kind::Rides => "What comes with a result",
-            Kind::Housekeeping => "Housekeeping",
-            Kind::Other => "Other tools",
-        }
+    pub fn label(self, language: chat_words::Language) -> String {
+        use chat_words::{ChatKind as Word, facts, text};
+        let kind = match self {
+            Self::Thinking => Word::Thinking,
+            Self::Commentary => Word::Commentary,
+            Self::Shell => Word::Shell,
+            Self::Edits => Word::Edits,
+            Self::Reads => Word::Reads,
+            Self::Workers => Word::Workers,
+            Self::Sent => Word::Sent,
+            Self::Arrivals => Word::Arrivals,
+            Self::Rides => Word::Rides,
+            Self::Housekeeping => Word::Housekeeping,
+            Self::Other => Word::OtherTools,
+        };
+        text(&facts::chat_kind(language, kind))
     }
 
     /// Whether the kind can stand outside the stretch of work it happened
@@ -68,15 +70,19 @@ impl Kind {
     }
 
     /// What the kind's short form is, for the kinds that have one.
-    pub fn short_form(self) -> Option<&'static str> {
-        match self {
-            Kind::Thinking => Some("Three lines of each piece"),
-            Kind::Commentary => Some("One line"),
-            Kind::Shell => Some("Without their output"),
-            Kind::Sent | Kind::Arrivals => Some("One line each"),
-            Kind::Rides => Some("A sign on the call"),
-            Kind::Edits | Kind::Reads | Kind::Workers | Kind::Housekeeping | Kind::Other => None,
-        }
+    pub fn short_form(self, language: chat_words::Language) -> Option<String> {
+        use chat_words::{facts, text};
+        let sentence = match self {
+            Self::Thinking => facts::chat_short_thinking(language),
+            Self::Commentary => facts::chat_short_commentary(language),
+            Self::Shell => facts::chat_short_shell(language),
+            Self::Sent | Self::Arrivals => facts::chat_short_messages(language),
+            Self::Rides => facts::chat_short_rides(language),
+            Self::Edits | Self::Reads | Self::Workers | Self::Housekeeping | Self::Other => {
+                return None;
+            }
+        };
+        Some(text(&sentence))
     }
 
     /// The kinds that are the work itself, which the Activity level counts
@@ -157,13 +163,15 @@ pub enum Stretches {
 impl Stretches {
     pub const ALL: [Self; 4] = [Self::Hidden, Self::Collapsed, Self::Older, Self::Open];
 
-    pub fn label(self) -> &'static str {
-        match self {
-            Stretches::Hidden => "Not shown",
-            Stretches::Collapsed => "One line each",
-            Stretches::Older => "Newest open, older one line",
-            Stretches::Open => "All open",
-        }
+    pub fn label(self, language: chat_words::Language) -> String {
+        use chat_words::{Stretches as Word, facts, text};
+        let kind = match self {
+            Self::Hidden => Word::Hidden,
+            Self::Collapsed => Word::Collapsed,
+            Self::Older => Word::Older,
+            Self::Open => Word::Open,
+        };
+        text(&facts::chat_stretches(language, kind))
     }
 }
 
@@ -235,33 +243,34 @@ impl Level {
         Level::Everything,
     ];
 
-    pub fn name(self) -> &'static str {
-        match self {
-            Level::Conversation => "Conversation",
-            Level::Activity => "Activity",
-            Level::Work => "Work",
-            Level::Everything => "Everything",
-        }
+    pub fn name(self, language: chat_words::Language) -> String {
+        use chat_words::{Level as Word, facts, text};
+        let kind = match self {
+            Self::Conversation => Word::Conversation,
+            Self::Activity => Word::Activity,
+            Self::Work => Word::Work,
+            Self::Everything => Word::Everything,
+        };
+        text(&facts::chat_level(language, kind))
     }
 
     /// What the level shows, in a sentence that names the chat's Fonso.
-    pub fn says(self, agent: &str) -> String {
-        match self {
-            Level::Conversation => {
-                format!("Messages only. While {agent} works, one line says what it is doing.")
-            }
-            Level::Activity => "Messages, and between them one line for each stretch of work. A press opens it.".into(),
-            Level::Work => "The newest stretch open, call by call, with thinking and the mark of what is to be dropped. Older stretches are one line.".into(),
-            Level::Everything => "Every call, housekeeping too, with all thinking, times, token costs and what arrived, in full.".into(),
-        }
+    pub fn says(self, agent: &str, language: chat_words::Language) -> String {
+        use chat_words::{Of, facts, name, text};
+        text(&match self {
+            Self::Conversation => facts::chat_level_conversation(language, name(agent, Of::Fonso)),
+            Self::Activity => facts::chat_level_activity(language),
+            Self::Work => facts::chat_level_work(language),
+            Self::Everything => facts::chat_level_everything(language),
+        })
     }
 
     /// [`Self::says`] for a chat that never marks what is to be dropped from
     /// its context, as a quick session's never does.
-    pub fn says_without_drops(self, agent: &str) -> String {
+    pub fn says_without_drops(self, agent: &str, language: chat_words::Language) -> String {
         match self {
-            Level::Work => "The newest stretch open, call by call, with thinking. Older stretches are one line.".into(),
-            _ => self.says(agent),
+            Self::Work => chat_words::text(&chat_words::facts::chat_level_work_no_drops(language)),
+            _ => self.says(agent, language),
         }
     }
 
@@ -337,12 +346,14 @@ pub enum Width {
 impl Width {
     pub const ALL: [Self; 3] = [Self::Focused, Self::Comfortable, Self::Wide];
 
-    pub fn label(self) -> &'static str {
-        match self {
-            Self::Focused => "Focused",
-            Self::Comfortable => "Comfortable",
-            Self::Wide => "Wide",
-        }
+    pub fn label(self, language: chat_words::Language) -> String {
+        use chat_words::{Width as Word, facts, text};
+        let kind = match self {
+            Self::Focused => Word::Focused,
+            Self::Comfortable => Word::Comfortable,
+            Self::Wide => Word::Wide,
+        };
+        text(&facts::chat_width(language, kind))
     }
 
     pub fn points(self) -> f32 {

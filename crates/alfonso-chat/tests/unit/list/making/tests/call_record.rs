@@ -3,7 +3,7 @@
 //! `fixtures/chat-list-voice-call-v2`, and what becomes of made-up ones.
 
 use super::*;
-use crate::call_record::{START_MISSING, Who};
+use crate::call_record::{Who, start_missing};
 use crate::rows::items::{CallCard, PassedOn};
 
 /// The record as it stands on an entry, from the request that wrote it.
@@ -79,7 +79,10 @@ fn each_recorded_call_is_a_card_with_everything_that_was_said() {
         bench.set();
         card(&bench)
     };
-    let heading = |card: &CallCard| card.call.heading(1_800_000_000_000, Zone::Utc);
+    let heading = |card: &CallCard| {
+        card.call
+            .heading(1_800_000_000_000, Zone::Utc, crate::Language::English)
+    };
 
     let camera = made(camera);
     assert_eq!(camera.title, "Call \u{b7} 45 s");
@@ -115,7 +118,7 @@ fn each_recorded_call_is_a_card_with_everything_that_was_said() {
     assert_eq!(heading(&long), "Today, 08:00 \u{b7} 40 s");
     assert_eq!((long.call.omitted_lines, long.call.lines.len()), (134, 266));
     assert_eq!(long.call.lines[0].text, "What about chapter 68?");
-    assert!(START_MISSING.starts_with("The start of this call"));
+    assert!(start_missing(crate::Language::English).starts_with("The start of this call"));
 }
 
 /// A recorded answer about a chat, shown in the view it was asked in.

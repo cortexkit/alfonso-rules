@@ -120,8 +120,15 @@ a_worker_wants_to_run (sentence)
 action (label)
     all: 操作
 
+all_settings (value)
+    all: “凭据保险库”：所有设置
+    module without a name: “newer-than-this”：所有设置
+
 allow_once (button)
     all: 允许一次
+
+also_in_worktrees (label)
+    all: 也适用于项目的工作树
 
 always_allow_changes (button)
     all: 始终允许更改 model.json
@@ -147,6 +154,71 @@ always_allow_reading_everything_in (button)
 always_let_programs_run_outside (button)
     all: 始终允许在此项目中于沙盒之外运行这些程序
 
+always_programs (label)
+    all: 始终允许的程序
+
+answer_allowed (value)
+    all: 已允许
+
+answer_always (value)
+    all: 始终允许
+
+answer_deleted (value)
+    all: 已删除
+
+answer_for_a_day (value)
+    all: 已允许，一天内有效
+
+answer_for_an_hour (value)
+    all: 已允许，一小时内有效
+
+answer_for_this_run (value)
+    all: 已允许，仅限这次运行
+
+answer_for_this_task (value)
+    all: 已允许，用于此任务
+
+answer_for_this_worker (value)
+    all: 已允许，到这个辅助智能体结束工作为止
+
+answer_in_part (value)
+    all: 部分允许
+
+answer_not_allowed (value)
+    all: 未允许
+
+answer_once (value)
+    all: 已允许一次
+
+automation_version (value)
+    all: studio 上的版本 2
+    computer without a name: c2 上的版本 2
+    version 0: studio 上的版本 0
+    version 1: studio 上的版本 1
+    version 5: studio 上的版本 5
+    version 1000000: studio 上的版本 1000000
+
+back_to_version (label)
+    all: 恢复到版本
+
+can_change (value)
+    all: 可以更改：Read issues, Close issues
+
+can_change_label (label)
+    all: 可以更改
+
+can_read (value)
+    all: 可以读取：Read issues, Close issues
+
+can_read_label (label)
+    all: 可以读取
+
+can_send (value)
+    all: 可以发送：Read issues, Close issues
+
+can_send_label (label)
+    all: 可以发送
+
 changes_files (value)
     all: 更改文件
 
@@ -156,8 +228,17 @@ command (label)
 command_not_read_in_full (sentence)
     all: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
 
+computers (label)
+    all: 电脑
+
 covers (label)
     all: 适用范围
+
+covers_fonso_only (value)
+    all: 仅适用于这个 Fonso，不包括它的辅助智能体
+
+covers_workers (value)
+    all: 适用于这个 Fonso 和它的所有辅助智能体
 
 do_not_allow (button)
     all: 不允许
@@ -183,17 +264,252 @@ fonso_note (label)
 fonso_permission (title)
     all: Fonso 的权限
 
+for_a_day (value)
+    all: 一天内
+
+for_an_hour (value)
+    all: 一小时内
+
+history_change_files (title)
+    all: 更改 2 个文件
+    count 0: 更改 0 个文件
+    count 1: 更改 1 个文件
+    count 5: 更改 5 个文件
+    count 1000000: 更改 1000000 个文件
+
+history_change_files_in (title)
+    all: 更改 /Users/zoe/garden 中的 2 个文件
+    count 0: 更改 /Users/zoe/garden 中的 0 个文件
+    count 1: 更改 /Users/zoe/garden 中的 1 个文件
+    count 5: 更改 /Users/zoe/garden 中的 5 个文件
+    count 1000000: 更改 /Users/zoe/garden 中的 1000000 个文件
+
+history_change_path (title)
+    all: 更改 /Users/zoe/garden/plan.md
+
+history_change_service_settings (title)
+    all: 更改 CortexKit 服务的设置
+
+history_change_settings (title)
+    all: 更改以下部分的设置：Approvals, Usage Limits
+
+history_change_unnamed_file (title)
+    all: 更改一个文件
+
+history_deleted (title)
+    all: 历史记录已删除
+
+history_give_program_more_access (title)
+    all: 给程序“harbour-cli”更多保险库访问权限
+
+history_install_automation (title)
+    all: 安装自动化“Morning report v2”
+
+history_install_package (title)
+    all: 安装 garden-tools v2.1
+
+history_let_program_use_vault (title)
+    all: 让新程序“harbour-cli”使用保险库
+
+history_permission (title)
+    named, none, read, fonso, computers 1: Gmail：读取。适用于 Cedar，在 Studio 上。
+    named, none, read, fonso, computers 1: Gmail：读取。适用于 Marble，在 Studio 上。
+    named, none, read, fonso, computers 1: mail-1：读取。适用于 Marble，在 Studio 上。
+    secret, none, sent_only_to, fonso, computers 1: 机密信息“orchard”：仅发送给 example.com。适用于 Cedar，在 Studio 上。
+    secret, none, sent_only_to, fonso, computers 2: 机密信息“weather-key”：仅发送给 api.weather.example/v1。适用于 Cedar，在 2 台电脑上。
+    named, in, read_change, fonso_and_workers, computers 2: GitHub（example/shop）：读取和更改。适用于 Juniper 及其辅助智能体，在 2 台电脑上。
+    named, in, read_change, fonso, computers 1: Gmail（work）：读取和更改。适用于 Cedar，在 Study 上。
+    named, to, send, fonso, computers 1: Gmail（发送给 anna@example.com）：发送。适用于 Cedar，在 Studio 上。
+    named, on, all_three, project, computers 1: Browser（在 example.com 上）：读取、更改和发送。适用于项目“garden”，在 Studio 上。
+    named, in, named, automation, computers 1: GitHub（example/shop）：Read issues, Close issues。适用于自动化“Morning report”，在 Studio 上。
+    named, in, change, package, computers 1: Files（/Users/zoe/garden）：更改。适用于软件包“toolbox”，在 Studio 上。
+    named, none, nothing, computer, computers 1: Calendar。适用于整台电脑 Studio。
+    secret, none, sign_in_to, fonso, computers 1: 机密信息“shop-login”：用于登录 example.com, shop.example.com。适用于 Cedar，在 Studio 上。
+    secret, none, sudo_on, fonso, computers 1: 机密信息“admin-password”：供 Studio 上的 sudo 使用。适用于 Cedar，在 Studio 上。
+    secret, none, ssh_for, fonso_and_workers, computers 1: 机密信息“server-key”：用于通过 SSH 连接 anna@server.example.com:22。适用于 Cedar 及其辅助智能体，在 Studio 上。
+    named, none, nothing, fonso, computers 1: Gmail。适用于 Juniper，在 studio 上。
+    named, none, named, fonso, computers 1: Gmail：Read issues, Close issues。适用于 Juniper，在 studio 上。
+    named, none, read, fonso, computers 1: Gmail：读取。适用于 Juniper，在 studio 上。
+    named, none, change, fonso, computers 1: Gmail：更改。适用于 Juniper，在 studio 上。
+    named, none, send, fonso, computers 1: Gmail：发送。适用于 Juniper，在 studio 上。
+    named, none, read_change, fonso, computers 1: Gmail：读取和更改。适用于 Juniper，在 studio 上。
+    named, none, read_send, fonso, computers 1: Gmail：读取和发送。适用于 Juniper，在 studio 上。
+    named, none, change_send, fonso, computers 1: Gmail：更改和发送。适用于 Juniper，在 studio 上。
+    named, none, all_three, fonso, computers 1: Gmail：读取、更改和发送。适用于 Juniper，在 studio 上。
+    named, none, sent_only_to, fonso, computers 1: Gmail：仅发送给 api.example.com, files.example.com。适用于 Juniper，在 studio 上。
+    named, none, sign_in_to, fonso, computers 1: Gmail：用于登录 example.com, shop.example.com。适用于 Juniper，在 studio 上。
+    named, none, sudo_on, fonso, computers 1: Gmail：供 studio 上的 sudo 使用。适用于 Juniper，在 studio 上。
+    named, none, ssh_for, fonso, computers 1: Gmail：用于通过 SSH 连接 anna@server.example.com:22。适用于 Juniper，在 studio 上。
+    secret, none, read, fonso, computers 1: 机密信息“weather-key”：读取。适用于 Juniper，在 studio 上。
+    named, in, read, fonso, computers 1: GitHub（example/shop）：读取。适用于 Juniper，在 studio 上。
+    secret, in, read, fonso, computers 1: 机密信息“weather-key”（example/shop）：读取。适用于 Juniper，在 studio 上。
+    named, to, read, fonso, computers 1: Gmail（发送给 anna@example.com）：读取。适用于 Juniper，在 studio 上。
+    secret, to, read, fonso, computers 1: 机密信息“weather-key”（发送给 anna@example.com）：读取。适用于 Juniper，在 studio 上。
+    named, on, read, fonso, computers 1: Browser（在 example.com 上）：读取。适用于 Juniper，在 studio 上。
+    secret, on, read, fonso, computers 1: 机密信息“weather-key”（在 example.com 上）：读取。适用于 Juniper，在 studio 上。
+    named, in, read_change, fonso, computers 1: GitHub（example/shop）：读取和更改。适用于 Juniper，在 studio 上。
+    named, in, read_change, fonso, computers 5: GitHub（example/shop）：读取和更改。适用于 Juniper，在 5 台电脑上。
+    named, in, read_change, fonso_and_workers, computers 1: GitHub（example/shop）：读取和更改。适用于 Juniper 及其辅助智能体，在 studio 上。
+    named, in, read_change, fonso_and_workers, computers 5: GitHub（example/shop）：读取和更改。适用于 Juniper 及其辅助智能体，在 5 台电脑上。
+    named, in, read_change, project, computers 1: GitHub（example/shop）：读取和更改。适用于项目“garden”，在 studio 上。
+    named, in, read_change, project, computers 5: GitHub（example/shop）：读取和更改。适用于项目“garden”，在 5 台电脑上。
+    named, in, read_change, package, computers 1: GitHub（example/shop）：读取和更改。适用于软件包“toolbox”，在 studio 上。
+    named, in, read_change, package, computers 5: GitHub（example/shop）：读取和更改。适用于软件包“toolbox”，在 5 台电脑上。
+    named, in, read_change, automation, computers 1: GitHub（example/shop）：读取和更改。适用于自动化“Morning report”，在 studio 上。
+    named, in, read_change, automation, computers 5: GitHub（example/shop）：读取和更改。适用于自动化“Morning report”，在 5 台电脑上。
+    named, in, read_change, computer, computers 1: GitHub（example/shop）：读取和更改。适用于整台电脑 studio。
+    named, in, read_change, computer, computers 5: GitHub（example/shop）：读取和更改。适用于整台电脑，共 5 台。
+    named, none, read, fonso, computers 1, but no computer: Gmail：读取。适用于 Juniper，在一台电脑上。
+    named, none, read, computer, computers 1, but no computer: Gmail：读取。适用于一整台电脑。
+    secret, none, ssh_for, fonso, computers 1, but no host: 机密信息“weather-key”：用于通过 SSH 连接另一台电脑。适用于 Juniper，在 studio 上。
+    secret, none, sent_only_to, fonso, computers 1, but no places: 机密信息“weather-key”：仅发送给特定的接收方。适用于 Juniper，在 studio 上。
+    secret, none, sign_in_to, fonso, computers 1, but no places: 机密信息“weather-key”：用于登录特定的网站。适用于 Juniper，在 studio 上。
+    named, in, read, fonso, computers 1, but no resource: GitHub（在一个位置）：读取。适用于 Juniper，在 studio 上。
+    named, on, read, fonso, computers 1, but no resource: Browser（在一个网站上）：读取。适用于 Juniper，在 studio 上。
+    named, to, send, fonso, computers 1, but no resource: Gmail（发送给一个收件人）：发送。适用于 Juniper，在 studio 上。
+    secret, none, sudo_on, fonso, computers 1, but no sudo_computer: 机密信息“weather-key”：供一台电脑上的 sudo 使用。适用于 Juniper，在 studio 上。
+    named, none, read, automation, computers 1, but no who: Gmail：读取。适用于一项自动化，在 studio 上。
+    named, none, read, fonso, computers 1, but no who: Gmail：读取。适用于一个 Fonso，在 studio 上。
+    named, none, read, fonso_and_workers, computers 1, but no who: Gmail：读取。适用于一个 Fonso 及其辅助智能体，在 studio 上。
+    named, none, read, package, computers 1, but no who: Gmail：读取。适用于一个软件包，在 studio 上。
+    named, none, read, project, computers 1, but no who: Gmail：读取。适用于一个项目，在 studio 上。
+
+history_permissions (title)
+    count 2, fonsos 2, computers 1: 2 项权限，适用于 2 个 Fonso，在 Studio 上
+    count 2, fonsos 2, computers 2: 2 项权限，适用于 2 个 Fonso，在 2 台电脑上
+    count 5, computers 1: 5 项权限，在 Studio 上
+    count 3, automations 1, computers 1: 3 项权限，适用于 1 项自动化，在 Studio 上
+    count 4, fonsos 1, automations 2, computers 2: 4 项权限，适用于 1 个 Fonso 和 2 项自动化，在 2 台电脑上
+    count 1, computers 1: 1 项权限，在 studio 上
+    count 5, computers 5: 5 项权限，在 5 台电脑上
+    count 1, fonsos 1, computers 1: 1 项权限，适用于 1 个 Fonso，在 studio 上
+    count 5, fonsos 5, computers 5: 5 项权限，适用于 5 个 Fonso，在 5 台电脑上
+    count 1, automations 1, computers 1: 1 项权限，适用于 1 项自动化，在 studio 上
+    count 5, automations 5, computers 5: 5 项权限，适用于 5 项自动化，在 5 台电脑上
+    count 1, fonsos 1, automations 1, computers 1: 1 项权限，适用于 1 个 Fonso 和 1 项自动化，在 studio 上
+    count 5, fonsos 5, automations 5, computers 5: 5 项权限，适用于 5 个 Fonso 和 5 项自动化，在 5 台电脑上
+    count 5, computers 1, but no computer: 5 项权限，在一台电脑上
+
+history_read_files (title)
+    all: 读取 2 个文件
+    count 0: 读取 0 个文件
+    count 1: 读取 1 个文件
+    count 5: 读取 5 个文件
+    count 1000000: 读取 1000000 个文件
+
+history_read_files_in (title)
+    all: 读取 /Users/zoe/garden 中的 2 个文件
+    count 0: 读取 /Users/zoe/garden 中的 0 个文件
+    count 1: 读取 /Users/zoe/garden 中的 1 个文件
+    count 5: 读取 /Users/zoe/garden 中的 5 个文件
+    count 1000000: 读取 /Users/zoe/garden 中的 1000000 个文件
+
+history_read_path (title)
+    all: 读取 /Users/zoe/garden/plan.md
+
+history_read_unnamed_file (title)
+    all: 读取一个文件
+
+history_recovery_file (title)
+    all: 为 studio 创建用于恢复的通行密钥文件
+    computer without a name: 为 c2 创建用于恢复的通行密钥文件
+
+history_run_command (title)
+    all: 运行：npm test
+
+history_run_command_more (title)
+    all: 运行：npm test…
+
+history_run_outside_sandbox (title)
+    all: 在沙盒之外运行一条命令
+
+history_sign_in_with (title)
+    all: 用“weather-key”登录 api.example.com, files.example.com
+
+history_use_secret (title)
+    all: 将“weather-key”用于 api.example.com, files.example.com
+
+history_use_secret_for_ssh (title)
+    all: 用“weather-key”通过 SSH 连接 anna@server.example.com
+
+history_use_secret_for_sudo (title)
+    all: 将“weather-key”用于 sudo
+
+history_use_secrets (title)
+    all: 使用 2 个已保存的机密信息
+    count 0: 使用 0 个已保存的机密信息
+    count 1: 使用 1 个已保存的机密信息
+    count 5: 使用 5 个已保存的机密信息
+    count 1000000: 使用 1000000 个已保存的机密信息
+
+holder_computer (label)
+    all: 这台电脑
+
+how_long (label)
+    all: 有效时长
+
 macos_permission (title)
     all: macOS 权限
 
+may_read_category (value)
+    all: 读取“Work logins”中所有机密信息的内容
+
+may_read_entry (value)
+    all: 读取“harbour-token”的内容
+
+may_see_category (value)
+    all: 查看“Work logins”中有哪些机密信息，但不能读取内容
+
+may_see_entry (value)
+    all: 查看“harbour-token”是否存在，但不能读取内容
+
+module_declares (value)
+    all: “凭据保险库”：模块声明的需求
+    module without a name: “newer-than-this”：模块声明的需求
+    without module: 模块声明的需求
+
+named_in (value)
+    all: GitHub（example/shop）
+
+named_on (value)
+    all: Browser（在 example.com 上）
+
+named_secret (value)
+    all: 机密信息“weather-key”
+
+named_to (value)
+    all: Gmail（发送给 anna@example.com）
+
+new_program (label)
+    all: 新程序
+
+once (value)
+    all: 一次
+
+program (value)
+    all: “凭据保险库”：程序 /usr/local/bin/harbour
+    module without a name: “newer-than-this”：程序 /usr/local/bin/harbour
+
+program_changed (value)
+    all: “凭据保险库”：它的程序有变化
+    module without a name: “newer-than-this”：它的程序有变化
+
 program_needs_folder (sentence)
     all: model.json 需要 macOS 的权限才能访问 model.json
+
+project (label)
+    all: 项目
 
 reads_files (value)
     all: 读取文件
 
 reason (label)
     all: 原因
+
+reviewed_program (value)
+    all: “凭据保险库”：审阅过的程序
+    module without a name: “newer-than-this”：审阅过的程序
+    without module: 审阅过的程序
 
 run_once (button)
     all: 运行一次
@@ -209,11 +525,53 @@ runs_outside_sandbox_level (sentence)
     level standard: 在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
     level strict: 在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
 
+safety_level (value)
+    all: 安全级别
+
+sent_to (value)
+    all: 仅发送给 api.example.com, files.example.com
+
+service_settings (value)
+    all: “凭据保险库”：CortexKit 服务
+    module without a name: “newer-than-this”：CortexKit 服务
+    without module: CortexKit 服务
+
 session_permission (title)
     all: 快速聊天的权限
 
+setting (label)
+    all: 设置
+
+setting_name (value)
+    all: “凭据保险库”：Interval（项目“garden”）
+    module without a name: “newer-than-this”：Interval（项目“garden”）
+    without project: “凭据保险库”：Interval
+
+settings_file (label)
+    all: 设置文件
+
+settings_file_accepted (value)
+    all: 按原样接受 /Users/zoe/garden 中的 settings.json
+
+settings_file_changes (value)
+    all: 更改 /Users/zoe/garden 中的 settings.json
+
+settings_file_deletion_accepted (value)
+    all: 接受 /Users/zoe/garden 中的 settings.json 已被删除
+
+settings_file_only (value)
+    all: “凭据保险库”：设置文件有变化，但没有设置被更改
+    module without a name: “newer-than-this”：设置文件有变化，但没有设置被更改
+    without module: 设置文件有变化，但没有设置被更改
+
 shell_command (label)
     all: Shell 命令
+
+sign_in_with_this_login (value)
+    all: 用这个登录信息登录
+
+until_revoked (value)
+    all: 直到你撤销
 
 until_worker_ends_changes (button)
     all: 在这个辅助智能体结束工作之前允许更改 model.json
@@ -232,6 +590,17 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: 在这个辅助智能体结束工作之前允许读取 model.json 中的所有内容
+
+used_by_ssh_for (value)
+    all: 供 SSH 用于 anna@server.example.com:2
+    port 0: 供 SSH 用于 anna@server.example.com:0
+    port 1: 供 SSH 用于 anna@server.example.com:1
+    port 5: 供 SSH 用于 anna@server.example.com:5
+    port 1000000: 供 SSH 用于 anna@server.example.com:1000000
+
+used_by_sudo_on (value)
+    all: 供 studio 上的 sudo 使用
+    computer without a name: 供 c2 上的 sudo 使用
 
 wants_to_change (sentence)
     all: model.json 想更改 model.json
@@ -303,6 +672,9 @@ wants_to_run (sentence)
     all: model.json 想运行：model.json
     without asker: 一个 Fonso 想运行：model.json
     who session: 一个快速聊天想运行：model.json
+
+what_for (label)
+    all: 用途
 
 worker_permission (title)
     all: 辅助智能体的权限

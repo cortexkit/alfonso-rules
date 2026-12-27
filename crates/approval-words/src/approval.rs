@@ -4,7 +4,7 @@ use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
     FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, NoDoes, Offer, OnlyDecline,
     Outcome, Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence,
-    State, TextIs, Thing, Ticked, TicksAllow, ToRead, What, Who, Without,
+    State, TextIs, Thing, Ticked, TicksAllow, ToRead, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
@@ -267,9 +267,9 @@ pub struct CheckWords {
 /// Where the title of a check came from.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum CheckTitle {
-    /// The card's own question, unchanged.
+    /// The card's own question as it came, in English.
     Card(CardText),
-    /// The app's explanation of what is being confirmed.
+    /// What is being confirmed, in the person's language: the app's explanation, or the card's question if it can be read in that language.
     App(Sentence),
 }
 
@@ -382,10 +382,13 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
 
 /// Translate the system prompt for a check the approval rules have already asked for.
 ///
-/// `about` is what the page says when the check is asked for: [`Page::what`](phone_approval::Page::what). A media spending card has no
-/// words of its own in the [`Check`], so its prompt is made from [`What::media`](phone_approval::What::media).
-pub fn check(check: &Check, about: Option<&What>, app: &App<'_>) -> CheckWords {
+/// `reading` is the page when the check is asked for. A media spending card has no words of its own in the [`Check`], so its prompt is made
+/// from [`What::media`](phone_approval::What::media). The texts of the card stand there in the person's language, if it can be read.
+pub fn check(check: &Check, reading: Option<&PageReading<'_>>, app: &App<'_>) -> CheckWords {
     let lang = crate::language(app.language);
+    let about = reading.and_then(|reading| reading.page().what.as_deref());
+    let card = reading.and_then(|reading| card::for_check(reading, check, lang, app));
+    let card = card.as_ref();
     let place = match &check.place {
         Place::On(name) => w::approval::check_on(lang, home_name(Some(name), None)),
         Place::EveryComputer { .. } => w::signed::check_everywhere(lang),
@@ -396,14 +399,14 @@ pub fn check(check: &Check, about: Option<&What>, app: &App<'_>) -> CheckWords {
         // A prompt that is cut loses its end, so the cost stands before the place.
         let cost = media::cost_line(lang, media.estimate_nanos, media.reservation_nanos());
         return CheckWords {
-            title: CheckTitle::App(media::question(media, Some(&check.who), None, app)),
+            title: CheckTitle::App(media::question(media, Some(&check.who), card, app)),
             line: w::approval::parts(lang, cost.fill(), place),
         };
     }
     let who = requester(Some(&check.who));
     let who = (who.kind != w::Asker::Nobody)
         .then(|| w::approval::check_requester(lang, who.kind, who.fonso, who.program).fill());
-    let line = match (who, quoted(lang, Some(&check.option.text))) {
+    let line = match (who, card::quoted(card, &check.option, lang)) {
         (Some(who), Some(choice)) => w::approval::check_line(lang, choice, place, who),
         (None, Some(choice)) => w::approval::check_line_nobody(lang, choice, place),
         (Some(who), None) => w::approval::parts(lang, who, place),
@@ -411,7 +414,8 @@ pub fn check(check: &Check, about: Option<&What>, app: &App<'_>) -> CheckWords {
     };
     let title = match check.about {
         CheckAbout::TheCard if !check.question.text.trim().is_empty() => {
-            CheckTitle::Card(check.question.clone())
+            card::sentence(card, &check.question)
+                .map_or_else(|| CheckTitle::Card(check.question.clone()), CheckTitle::App)
         }
         CheckAbout::TheCard => CheckTitle::App(w::approval::check_title(lang)),
         CheckAbout::Programs { with_worktrees } => CheckTitle::App(render(

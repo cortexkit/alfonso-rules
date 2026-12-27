@@ -1,15 +1,17 @@
 //! The model a Fonso is set to can't answer any more, as its runner says when
 //! it refuses a message, ends one that waited, or ends a run.
 
+use chat_words::{Filling, Language, ModelGoneForm, Of, facts, name, text};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 
 use crate::model_names::{self, Names};
-use crate::phrases::capitalized;
 use crate::provider_names;
 
 /// The choice under a message that ended for this: it opens the list of models.
-pub const CHOOSE_MODEL: &str = "Choose a model\u{2026}";
+pub fn choose_model(language: Language) -> String {
+    text(&facts::choose_model(language))
+}
 
 /// Which of the two ends it is.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -33,19 +35,18 @@ impl ModelEnd {
 
     /// Why nothing was answered, to stand inside a sentence about a Fonso, where
     /// nothing more is known than this ([`ModelGone::why`]).
-    pub fn why(self) -> &'static str {
-        match self {
-            Self::NotSignedIn => "no key or sign-in is left for this Fonso\u{2019}s model",
-            Self::Unknown => "this Fonso\u{2019}s model isn\u{2019}t available any more",
-        }
+    pub fn why(self, language: Language) -> String {
+        text(&unnamed(Whose::Fonso, self, ModelGoneForm::Part, language))
     }
 
     /// The same as a sentence of its own.
-    pub fn sentence(self) -> &'static str {
-        match self {
-            Self::NotSignedIn => "No key or sign-in is left for this Fonso\u{2019}s model.",
-            Self::Unknown => "This Fonso\u{2019}s model isn\u{2019}t available any more.",
-        }
+    pub fn sentence(self, language: Language) -> String {
+        text(&unnamed(
+            Whose::Fonso,
+            self,
+            ModelGoneForm::Sentence,
+            language,
+        ))
     }
 }
 
@@ -103,49 +104,62 @@ impl ModelGone {
     /// name or the model's. The end alone where the runner named neither, and
     /// for a provider that this app has no name for: its id says nothing to a
     /// person. The model that the chat has by now is never named in its place.
-    pub fn why(&self, whose: Whose, naming: Naming<'_>) -> String {
-        self.named(naming).unwrap_or_else(|| {
-            match (whose, self.end) {
-                (Whose::Fonso, end) => end.why(),
-                (Whose::Session, ModelEnd::NotSignedIn) => {
-                    "no key or sign-in is left for this session\u{2019}s model"
-                }
-                (Whose::Session, ModelEnd::Unknown) => {
-                    "this session\u{2019}s model isn\u{2019}t available any more"
-                }
-            }
-            .to_owned()
-        })
+    pub fn why(&self, whose: Whose, naming: Naming<'_>, language: Language) -> String {
+        self.render(whose, naming, ModelGoneForm::Part, language)
     }
 
     /// The same as a sentence of its own.
-    pub fn sentence(&self, whose: Whose, naming: Naming<'_>) -> String {
-        let why = self.why(whose, naming);
-        // A model's name keeps the letter it begins with.
-        let begins_with_a_name = self.end == ModelEnd::Unknown && self.named(naming).is_some();
-        if begins_with_a_name {
-            format!("{why}.")
-        } else {
-            format!("{}.", capitalized(&why))
-        }
+    pub fn sentence(&self, whose: Whose, naming: Naming<'_>, language: Language) -> String {
+        self.render(whose, naming, ModelGoneForm::Sentence, language)
     }
 
-    fn named(&self, naming: Naming<'_>) -> Option<String> {
+    pub(super) fn no_answer(&self, whose: Whose, naming: Naming<'_>, language: Language) -> String {
+        self.render(whose, naming, ModelGoneForm::NoAnswer, language)
+    }
+
+    fn render(
+        &self,
+        whose: Whose,
+        naming: Naming<'_>,
+        form: ModelGoneForm,
+        language: Language,
+    ) -> String {
+        text(
+            &self
+                .named(naming, form, language)
+                .unwrap_or_else(|| unnamed(whose, self.end, form, language)),
+        )
+    }
+
+    fn named(
+        &self,
+        naming: Naming<'_>,
+        form: ModelGoneForm,
+        language: Language,
+    ) -> Option<chat_words::Sentence> {
         let (provider, model) = self.model.as_ref()?;
-        let on = naming.computer.map(|computer| format!(" on {computer}"));
-        let on = on.unwrap_or_default();
+        let computer = naming
+            .computer
+            .and_then(|computer| Filling::name(computer, Of::Computer, None));
         match self.end {
             ModelEnd::NotSignedIn => {
                 let provider = provider_names::known(provider)?;
-                Some(format!("no key or sign-in for {provider} is left{on}"))
+                Some(facts::model_gone_sign_in_provider(
+                    language,
+                    computer,
+                    form,
+                    name(&provider, Of::Provider),
+                ))
             }
             ModelEnd::Unknown => {
                 let model = match naming.models {
                     Some(names) => model_names::shown(model, Some(provider), names),
                     None => model_names::made_of_id(model),
                 };
-                (!model.trim().is_empty())
-                    .then(|| format!("{model} isn\u{2019}t available{on} any more"))
+                let model = Filling::name(&model, Of::Model, None)?;
+                Some(facts::model_gone_unknown_model(
+                    language, computer, model, form,
+                ))
             }
         }
     }
@@ -156,6 +170,21 @@ impl ModelGone {
             .as_ref()
             .is_some_and(|(p, m)| p == provider && m == model)
     }
+}
+
+fn unnamed(
+    whose: Whose,
+    end: ModelEnd,
+    form: ModelGoneForm,
+    language: Language,
+) -> chat_words::Sentence {
+    let sentence = match (whose, end) {
+        (Whose::Fonso, ModelEnd::NotSignedIn) => facts::model_gone_sign_in_fonso,
+        (Whose::Fonso, ModelEnd::Unknown) => facts::model_gone_unknown_fonso,
+        (Whose::Session, ModelEnd::NotSignedIn) => facts::model_gone_sign_in_session,
+        (Whose::Session, ModelEnd::Unknown) => facts::model_gone_unknown_session,
+    };
+    sentence(language, form)
 }
 
 #[cfg(test)]

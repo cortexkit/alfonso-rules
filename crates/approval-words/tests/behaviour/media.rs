@@ -6,7 +6,7 @@ use crate::page;
 use approval_words::{App, CheckTitle, Covers, LabelledWords, MediaWords, Shown, check};
 use phone_approval::{
     CardText, Check, CheckAbout, CheckId, Fonso, Kind, Media, MediaKind, MediaLimit, MediaReason,
-    MediaRule, Offer, Page, Place, SpendingFor, What, Who,
+    MediaRule, Offer, Page, PageReading, Place, SpendingFor, What, Who,
 };
 use sentences::{Of, Piece, Sentence};
 
@@ -115,16 +115,17 @@ fn about(media: Media) -> What {
     }
 }
 
+fn page_about(media: Media) -> Page {
+    Page {
+        who: Some(asks()),
+        what: Some(Arc::new(about(media))),
+        options: vec![offer("allow_once", true), offer("deny", false)],
+        ..blank()
+    }
+}
+
 fn shown(media: Media, app: &App<'_>) -> Shown {
-    page(
-        &Page {
-            who: Some(asks()),
-            what: Some(Arc::new(about(media))),
-            options: vec![offer("allow_once", true), offer("deny", false)],
-            ..blank()
-        },
-        app,
-    )
+    page(&page_about(media), app)
 }
 
 fn words(media: Media, app: &App<'_>) -> MediaWords {
@@ -621,8 +622,8 @@ fn the_system_prompt_says_what_is_made_and_what_it_costs() {
         },
         about: CheckAbout::TheCard,
     };
-    let what = about(media());
-    let said = check(&asked, Some(&what), &APP);
+    let reading = PageReading::without_served(page_about(media()));
+    let said = check(&asked, Some(&reading), &APP);
     let CheckTitle::App(title) = said.title else {
         panic!("the card has no words for it");
     };

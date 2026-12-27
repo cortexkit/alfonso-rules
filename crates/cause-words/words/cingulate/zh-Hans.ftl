@@ -191,3 +191,264 @@ wants_to_run = { $who ->
        *[unnamed] 一个 Fonso 想运行：{ $command }
     }
 worker_permission = 辅助智能体的权限
+
+all_settings = “{ $module }”：所有设置
+also_in_worktrees = 也适用于项目的工作树
+always_programs = 始终允许的程序
+answer_allowed = 已允许
+answer_always = 始终允许
+answer_deleted = 已删除
+answer_for_a_day = 已允许，一天内有效
+answer_for_an_hour = 已允许，一小时内有效
+answer_for_this_run = 已允许，仅限这次运行
+answer_for_this_task = 已允许，用于此任务
+answer_for_this_worker = 已允许，到这个辅助智能体结束工作为止
+answer_in_part = 部分允许
+answer_not_allowed = 未允许
+answer_once = 已允许一次
+automation_version = { $computer } 上的版本 { $version }
+back_to_version = 恢复到版本
+can_change = 可以更改：{ $what }
+can_change_label = 可以更改
+can_read = 可以读取：{ $what }
+can_read_label = 可以读取
+can_send = 可以发送：{ $what }
+can_send_label = 可以发送
+computers = 电脑
+covers_fonso_only = 仅适用于这个 Fonso，不包括它的辅助智能体
+covers_workers = 适用于这个 Fonso 和它的所有辅助智能体
+for_a_day = 一天内
+for_an_hour = 一小时内
+history_change_files = 更改 { $count } 个文件
+history_change_files_in = 更改 { $folder } 中的 { $count } 个文件
+history_change_path = 更改 { $path }
+history_change_service_settings = 更改 CortexKit 服务的设置
+history_change_settings = 更改以下部分的设置：{ $modules }
+history_change_unnamed_file = 更改一个文件
+history_deleted = 历史记录已删除
+history_give_program_more_access = 给程序“{ $program }”更多保险库访问权限
+history_install_automation = 安装自动化“{ $automation }”
+history_install_package = 安装 { $package } v{ $version }
+history_let_program_use_vault = 让新程序“{ $program }”使用保险库
+history_permission = { $place ->
+        [none] { $is ->
+                [secret] 机密信息“{ $subject }”
+               *[named] { $subject }
+            }
+        [to] { $is ->
+                [secret] 机密信息“{ $subject }”
+               *[named] { $subject }
+            }{ $resource ->
+                [missing] （发送给一个收件人）
+               *[other] （发送给 { $resource }）
+            }
+        [on] { $is ->
+                [secret] 机密信息“{ $subject }”
+               *[named] { $subject }
+            }{ $resource ->
+                [missing] （在一个网站上）
+               *[other] （在 { $resource } 上）
+            }
+       *[in] { $is ->
+                [secret] 机密信息“{ $subject }”
+               *[named] { $subject }
+            }{ $resource ->
+                [missing] （在一个位置）
+               *[other] （{ $resource }）
+            }
+    }{ $what ->
+        [nothing] 。
+        [named] ：{ $named }。
+        [read] ：读取。
+        [change] ：更改。
+        [send] ：发送。
+        [read_change] ：读取和更改。
+        [read_send] ：读取和发送。
+        [change_send] ：更改和发送。
+        [all_three] ：读取、更改和发送。
+        [sent_only_to] { $places ->
+                [missing] ：仅发送给特定的接收方。
+               *[other] ：仅发送给 { $places }。
+            }
+        [sign_in_to] { $places ->
+                [missing] ：用于登录特定的网站。
+               *[other] ：用于登录 { $places }。
+            }
+        [sudo_on] { $sudo_computer ->
+                [missing] ：供一台电脑上的 sudo 使用。
+                [unnamed] ：供一台电脑上的 sudo 使用。
+               *[other] ：供 { $sudo_computer } 上的 sudo 使用。
+            }
+       *[ssh_for] { $user ->
+                [missing] ：用于通过 SSH 连接另一台电脑。
+               *[other] { $host ->
+                    [missing] ：用于通过 SSH 连接另一台电脑。
+                   *[other] { $port ->
+                        [missing] ：用于通过 SSH 连接另一台电脑。
+                       *[other] ：用于通过 SSH 连接 { $user }@{ $host }:{ $port }。
+                    }
+                }
+            }
+    }{ $holder ->
+        [fonso] { $who ->
+                [missing] 适用于一个 Fonso
+               *[other] 适用于 { $who }
+            }，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        [fonso_and_workers] { $who ->
+                [missing] 适用于一个 Fonso 及其辅助智能体
+               *[other] 适用于 { $who } 及其辅助智能体
+            }，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        [project] { $who ->
+                [missing] 适用于一个项目
+               *[other] 适用于项目“{ $who }”
+            }，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        [package] { $who ->
+                [missing] 适用于一个软件包
+               *[other] 适用于软件包“{ $who }”
+            }，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        [automation] { $who ->
+                [missing] 适用于一项自动化
+               *[other] 适用于自动化“{ $who }”
+            }，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+       *[computer] { $computers ->
+                [1] { $computer ->
+                        [missing] 适用于一整台电脑
+                        [unnamed] 适用于一整台电脑
+                       *[other] 适用于整台电脑 { $computer }
+                    }
+               *[other] 适用于整台电脑，共 { $computers } 台
+            }
+    }。
+history_permissions = { $fonsos ->
+        [missing] { $automations ->
+            [missing] { $count } 项权限，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+           *[other] { $count } 项权限，适用于 { $automations } 项自动化，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        }
+       *[other] { $automations ->
+            [missing] { $count } 项权限，适用于 { $fonsos } 个 Fonso，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+           *[other] { $count } 项权限，适用于 { $fonsos } 个 Fonso 和 { $automations } 项自动化，{ $computers ->
+                [1] { $computer ->
+                        [missing] 在一台电脑上
+                        [unnamed] 在一台电脑上
+                       *[other] 在 { $computer } 上
+                    }
+               *[other] 在 { $computers } 台电脑上
+            }
+        }
+    }
+history_read_files = 读取 { $count } 个文件
+history_read_files_in = 读取 { $folder } 中的 { $count } 个文件
+history_read_path = 读取 { $path }
+history_read_unnamed_file = 读取一个文件
+history_recovery_file = 为 { $computer } 创建用于恢复的通行密钥文件
+history_run_command = 运行：{ $command }
+history_run_command_more = 运行：{ $command }…
+history_run_outside_sandbox = 在沙盒之外运行一条命令
+history_sign_in_with = 用“{ $secret }”登录 { $places }
+history_use_secret = 将“{ $secret }”用于 { $places }
+history_use_secret_for_ssh = 用“{ $secret }”通过 SSH 连接 { $user }@{ $host }
+history_use_secret_for_sudo = 将“{ $secret }”用于 sudo
+history_use_secrets = 使用 { $count } 个已保存的机密信息
+holder_computer = 这台电脑
+how_long = 有效时长
+may_read_category = 读取“{ $category }”中所有机密信息的内容
+may_read_entry = 读取“{ $entry }”的内容
+may_see_category = 查看“{ $category }”中有哪些机密信息，但不能读取内容
+may_see_entry = 查看“{ $entry }”是否存在，但不能读取内容
+module_declares = { $module ->
+        [missing] 模块声明的需求
+       *[other] “{ $module }”：模块声明的需求
+    }
+named_in = { $subject }（{ $resource }）
+named_on = { $subject }（在 { $resource } 上）
+named_secret = 机密信息“{ $secret }”
+named_to = { $subject }（发送给 { $resource }）
+new_program = 新程序
+once = 一次
+program = “{ $module }”：程序 { $program }
+program_changed = “{ $module }”：它的程序有变化
+project = 项目
+reviewed_program = { $module ->
+        [missing] 审阅过的程序
+       *[other] “{ $module }”：审阅过的程序
+    }
+safety_level = 安全级别
+sent_to = 仅发送给 { $places }
+service_settings = { $module ->
+        [missing] CortexKit 服务
+       *[other] “{ $module }”：CortexKit 服务
+    }
+setting = 设置
+setting_name = { $project ->
+        [missing] “{ $module }”：{ $setting }
+       *[other] “{ $module }”：{ $setting }（项目“{ $project }”）
+    }
+settings_file = 设置文件
+settings_file_accepted = 按原样接受 { $folder } 中的 { $file }
+settings_file_changes = 更改 { $folder } 中的 { $file }
+settings_file_deletion_accepted = 接受 { $folder } 中的 { $file } 已被删除
+settings_file_only = { $module ->
+        [missing] 设置文件有变化，但没有设置被更改
+       *[other] “{ $module }”：设置文件有变化，但没有设置被更改
+    }
+sign_in_with_this_login = 用这个登录信息登录
+until_revoked = 直到你撤销
+used_by_ssh_for = 供 SSH 用于 { $user }@{ $host }:{ $port }
+used_by_sudo_on = 供 { $computer } 上的 sudo 使用
+what_for = 用途

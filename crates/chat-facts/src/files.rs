@@ -107,14 +107,15 @@ pub fn is_video(name: &str, mime: Option<&str>) -> bool {
 }
 
 /// A nameless chat attachment still names its kind in the chip and reader.
-pub fn chat_file_name(mime: Option<&str>) -> &'static str {
-    match kind_for("file", mime.unwrap_or_default(), "") {
-        Kind::Text => "Text file",
-        Kind::Markdown => "Markdown file",
-        Kind::Pdf => "PDF",
-        Kind::Image => "Image",
-        _ => "File",
-    }
+pub fn chat_file_name(mime: Option<&str>, language: chat_words::Language) -> String {
+    use chat_words::{facts, text};
+    text(&match kind_for("file", mime.unwrap_or_default(), "") {
+        Kind::Text => facts::file_text(language),
+        Kind::Markdown => facts::file_markdown(language),
+        Kind::Pdf => facts::file_pdf(language),
+        Kind::Image => facts::file_image(language),
+        _ => facts::file_unknown(language),
+    })
 }
 
 #[cfg(test)]

@@ -326,13 +326,18 @@ impl Sample {
     }
 
     /// The rows' things that the chat of a Fonso named Alma has for it, from the top.
-    pub fn things(&self) -> Vec<crate::rows::steps::Thing> {
-        self.things_at(0, crate::clock::Zone::Utc)
+    pub fn things(&self, language: alfonso_chat_facts::Language) -> Vec<crate::rows::steps::Thing> {
+        self.things_at(0, crate::clock::Zone::Utc, language)
     }
 
     /// The same as somebody reads it at `now`: times of another day have their
     /// day.
-    pub fn things_at(&self, now: i64, zone: crate::clock::Zone) -> Vec<crate::rows::steps::Thing> {
+    pub fn things_at(
+        &self,
+        now: i64,
+        zone: crate::clock::Zone,
+        language: alfonso_chat_facts::Language,
+    ) -> Vec<crate::rows::steps::Thing> {
         use super::shared::{Drawn, Held, View};
         use super::thing::{Outside, SentHere, Setting};
         use crate::ask_calls::Standing;
@@ -372,6 +377,7 @@ impl Sample {
             prompts: false,
             chat: None,
             zone,
+            language,
             now,
         };
         let mut held = Held::new();

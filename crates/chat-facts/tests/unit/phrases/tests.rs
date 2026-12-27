@@ -11,12 +11,21 @@ fn sentences_get_one_stop_each() {
 
 #[test]
 fn names_read_as_a_sentence_lists_them() {
-    assert_eq!(and_list::<&str>(&[]), "");
-    assert_eq!(and_list(&["Alma"]), "Alma");
-    assert_eq!(and_list(&["Alma", "Mae"]), "Alma and Mae");
-    assert_eq!(and_list(&["Alma", "Mae", "Clio"]), "Alma, Mae and Clio");
+    assert_eq!(and_list::<&str>(&[], crate::Language::English), "");
+    assert_eq!(and_list(&["Alma"], crate::Language::English), "Alma");
     assert_eq!(
-        or_list(&["macOS".to_owned(), "Windows".into(), "Linux".into()]),
+        and_list(&["Alma", "Mae"], crate::Language::English),
+        "Alma and Mae"
+    );
+    assert_eq!(
+        and_list(&["Alma", "Mae", "Clio"], crate::Language::English),
+        "Alma, Mae and Clio"
+    );
+    assert_eq!(
+        or_list(
+            &["macOS".to_owned(), "Windows".into(), "Linux".into()],
+            crate::Language::English
+        ),
         "macOS, Windows or Linux"
     );
 }

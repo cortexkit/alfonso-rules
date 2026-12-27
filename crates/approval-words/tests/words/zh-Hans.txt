@@ -1201,7 +1201,7 @@ settings/effect_waits_start
   $module=wernicke → “聊天机器人”没有运行，要等它启动后才会生效。
 
 settings/file_adopts
-  接受这个文件中手动做出的更改
+  接受这个文件现在的内容
 
 settings/file_gone
   接受这个文件已不存在

@@ -116,21 +116,20 @@ const PINS: [&str; 3] = ["read-view", "flow-view", "send-view"];
 
 fn call(id: String, of: &mut Numbers) -> Entry {
     let at = [0, 1_000, 5_000, 900_000][of.below(4)];
-    let sum = |key: &str, verb: &str, noun: Option<(&str, &str)>, thing: Option<&str>| Sum {
+    use crate::rows::tools::Did;
+    let sum = |key: &str, did: Did, thing: Option<&str>| Sum {
         key: key.into(),
-        verb: verb.into(),
-        noun: noun.map(|(one, many)| (one.into(), many.into())),
+        did,
         once: key == "board",
         thing: thing.map(str::to_string),
     };
-    let files = Some(("file", "files"));
     let sum = match of.below(8) {
-        0 | 1 => Some(sum("read", "Read", files, Some("a.rs"))),
-        2 => Some(sum("read", "Read", files, Some("b.rs"))),
-        3 => Some(sum("read", "Read", files, Some(""))),
-        4 => Some(sum("bash", "Ran", Some(("command", "commands")), None)),
-        5 => Some(sum("board", "Updated the board", None, None)),
-        6 => Some(sum("web", "Searched the web", None, None)),
+        0 | 1 => Some(sum("read", Did::ReadFiles, Some("a.rs"))),
+        2 => Some(sum("read", Did::ReadFiles, Some("b.rs"))),
+        3 => Some(sum("read", Did::ReadFiles, Some(""))),
+        4 => Some(sum("bash", Did::RunCommands, None)),
+        5 => Some(sum("board", Did::BoardUpdate, None)),
+        6 => Some(sum("web", Did::SearchWeb, None)),
         _ => None,
     };
     Entry::Call(Call {
@@ -242,6 +241,7 @@ fn thing(id: String, of: &mut Numbers) -> New {
             tone: LineTone::Quiet,
             icon: None,
             text: text.clone(),
+            cancelled: false,
             countdown: false,
             more: None,
             actions: Vec::new(),

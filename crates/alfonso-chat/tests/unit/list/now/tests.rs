@@ -70,7 +70,10 @@ impl Desk {
 
     /// The line at the chat's end that says why the run ended or waits.
     fn line(&self) -> Option<String> {
-        let ending = self.now.ending_run()?.ending(RECEIVED, Zone::Utc);
+        let ending = self
+            .now
+            .ending_run()?
+            .ending(RECEIVED, Zone::Utc, crate::Language::English);
         ending.map(|line| line.words)
     }
 }
@@ -365,7 +368,10 @@ fn a_wait_told_again_goes_on_counting_down() {
     let words = |desk: &Desk, now: i64| {
         let run = desk.now.ending_run().unwrap();
         let received = desk.now.retry_received_at().unwrap();
-        run.retry_at(received, now).unwrap().0.words
+        run.retry_at(received, now, crate::Language::English)
+            .unwrap()
+            .0
+            .words
     };
     let mut desk = Desk::of(&wait(500, 2));
     assert_eq!(words(&desk, RECEIVED), "Retrying in 8 s. Attempt 2.");
@@ -475,7 +481,11 @@ fn a_running_call_is_worded_from_its_own_records() {
         "none is sent yet"
     );
     assert_eq!(facts.summary("tp1:bash:a:1"), Some(&json!("beside")));
-    let words = moving_words(desk.now.running(), &desk.now.call_facts(&NoFacts));
+    let words = moving_words(
+        desk.now.running(),
+        &desk.now.call_facts(&NoFacts),
+        alfonso_chat_facts::Language::English,
+    );
     assert_eq!(words, "Using bash");
 }
 
@@ -657,7 +667,9 @@ fn the_line_at_the_end_never_contradicts_the_rows_above_it() {
                     .any(|row| goes_on(row));
                 let run = desk.now.last_run.as_ref().unwrap();
                 let over = !matches!(run.state.as_str(), "active" | "paused");
-                let words = run.ending(RECEIVED, Zone::Utc).map(|line| line.words);
+                let words = run
+                    .ending(RECEIVED, Zone::Utc, crate::Language::English)
+                    .map(|line| line.words);
                 if going && over {
                     assert_eq!(desk.line(), None, "{chat}, {name}");
                     held_back += usize::from(words.is_some());

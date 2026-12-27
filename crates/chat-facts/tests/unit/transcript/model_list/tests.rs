@@ -45,8 +45,9 @@ fn a_stopped_reply_says_what_is_wrong_with_the_model_list_and_stays_calm() {
         ),
     ] {
         assert_eq!(
-            run.ending_on(0, Zone::Utc, "Studio"),
+            run.ending_on(0, Zone::Utc, "Studio", crate::Language::English),
             Some(Ending {
+                cancelled: false,
                 tone: Tone::Stopped,
                 words: words.into(),
                 said: None,
@@ -68,7 +69,9 @@ fn a_stopped_reply_never_offers_to_send_the_message_again() {
         assert_eq!(awaits.party, "caller");
         awaits.next_ms = next;
         assert_eq!(
-            run.ending(0, Zone::Utc).unwrap().words,
+            run.ending(0, Zone::Utc, crate::Language::English)
+                .unwrap()
+                .words,
             "A temporary error stopped the reply."
         );
     }
@@ -78,17 +81,40 @@ fn a_stopped_reply_never_offers_to_send_the_message_again() {
 /// serves are told apart.
 #[test]
 fn a_computer_without_a_name_is_this_one_or_the_other_one() {
-    assert_eq!(computer_label(Some("Studio"), true), "Studio");
-    assert_eq!(computer_label(None, false), "This computer");
-    assert_eq!(computer_label(Some(" "), true), "The other computer");
+    assert_eq!(
+        computer_label(Some("Studio"), true, crate::Language::English),
+        "Studio"
+    );
+    assert_eq!(
+        computer_label(None, false, crate::Language::English),
+        "This computer"
+    );
+    assert_eq!(
+        computer_label(Some(" "), true, crate::Language::English),
+        "The other computer"
+    );
     // Inside a sentence, the person's own computer needs no name.
-    assert_eq!(computer_within(Some("Studio"), true), "Studio");
-    assert_eq!(computer_within(Some("Studio"), false), "this computer");
-    assert_eq!(computer_within(None, false), "this computer");
-    assert_eq!(computer_within(Some(" "), true), "the other computer");
+    assert_eq!(
+        computer_within(Some("Studio"), true, crate::Language::English),
+        "Studio"
+    );
+    assert_eq!(
+        computer_within(Some("Studio"), false, crate::Language::English),
+        "this computer"
+    );
+    assert_eq!(
+        computer_within(None, false, crate::Language::English),
+        "this computer"
+    );
+    assert_eq!(
+        computer_within(Some(" "), true, crate::Language::English),
+        "the other computer"
+    );
     let run = recorded_run(UNREADABLE_PAGE);
     assert_eq!(
-        run.ending(0, Zone::Utc).unwrap().words,
+        run.ending(0, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words,
         "The reply stopped: This computer couldn\u{2019}t check the list of AI models."
     );
 }

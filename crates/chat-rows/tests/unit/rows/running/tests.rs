@@ -3,7 +3,7 @@ use super::*;
 const BEGAN: i64 = 1_797_249_600_000;
 
 fn after(ms: i64) -> Option<String> {
-    so_far(BEGAN, BEGAN + ms)
+    so_far(BEGAN, BEGAN + ms, crate::Language::English)
 }
 
 #[test]
@@ -24,7 +24,11 @@ fn a_running_call_counts_from_its_third_second_on() {
     ] {
         assert_eq!(after(ms).as_deref(), words, "after {ms} ms");
     }
-    assert_eq!(so_far(0, BEGAN), None, "nobody knows when it began");
+    assert_eq!(
+        so_far(0, BEGAN, crate::Language::English),
+        None,
+        "nobody knows when it began"
+    );
     assert_eq!(changes_in(0, BEGAN), None);
 }
 

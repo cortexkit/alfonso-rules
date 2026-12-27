@@ -424,3 +424,189 @@ which_fonsos_may_use = 哪些 Fonso 可以使用 { $plugins }？
 which_fonsos_after_update = 这次更新后，哪些 Fonso 可以使用 { $plugins }？没有选中的 Fonso 会失去访问权限。
 more_fonsos_may_use = 要让更多 Fonso 访问 { $plugin } 吗？
 keep_their_access = 已经有访问权限的 Fonso 会保留权限。
+
+# --- Rows on the page of the permissions
+
+row_can_use_plugin = 可以使用 { $plugin }。
+row_tool = { $plugin }：{ $tool }
+row_all_tools = { $plugin }：所有工具
+row_may_use_tool = { $who } 可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+row_may_use_tool_for = { $place ->
+        [subdomains] { $who } 在目标为 { $address } 或其任何子域名时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+        [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+       *[exact] { $who } 在目标为 { $address } 时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+    }
+row_may_use_all = { $who } 可以使用 { $plugin } 中的所有工具，无需询问你
+row_may_use_all_for = { $place ->
+        [subdomains] { $who } 在目标为 { $address } 或其任何子域名时可以使用 { $plugin } 中的所有工具，无需询问你
+        [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时可以使用 { $plugin } 中的所有工具，无需询问你
+       *[exact] { $who } 在目标为 { $address } 时可以使用 { $plugin } 中的所有工具，无需询问你
+    }
+row_may_do = { $address ->
+        [missing] { $who } 可以执行以下操作，无需询问你：“{ $what }”
+       *[other] { $place ->
+                [missing] { $who } 可以执行以下操作，无需询问你：“{ $what }”
+                [subdomains] { $who } 在目标为 { $address } 或其任何子域名时可以执行以下操作，无需询问你：“{ $what }”
+                [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时可以执行以下操作，无需询问你：“{ $what }”
+               *[exact] { $who } 在目标为 { $address } 时可以执行以下操作，无需询问你：“{ $what }”
+            }
+    }
+row_may_not_use_tool = { $who } 不能使用 { $plugin } 中的“{ $tool }”
+row_may_not_use_tool_for = { $place ->
+        [subdomains] { $who } 在目标为 { $address } 或其任何子域名时不能使用 { $plugin } 中的“{ $tool }”
+        [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时不能使用 { $plugin } 中的“{ $tool }”
+       *[exact] { $who } 在目标为 { $address } 时不能使用 { $plugin } 中的“{ $tool }”
+    }
+row_may_not_use_all = { $who } 不能使用 { $plugin } 中的任何工具
+row_may_not_use_all_for = { $place ->
+        [subdomains] { $who } 在目标为 { $address } 或其任何子域名时不能使用 { $plugin } 中的任何工具
+        [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时不能使用 { $plugin } 中的任何工具
+       *[exact] { $who } 在目标为 { $address } 时不能使用 { $plugin } 中的任何工具
+    }
+row_may_not_do = { $address ->
+        [missing] { $who } 不能执行以下操作：“{ $what }”
+       *[other] { $place ->
+                [missing] { $who } 不能执行以下操作：“{ $what }”
+                [subdomains] { $who } 在目标为 { $address } 或其任何子域名时不能执行以下操作：“{ $what }”
+                [everyone_at] { $who } 在目标为 { $address } 的任何邮箱地址时不能执行以下操作：“{ $what }”
+               *[exact] { $who } 在目标为 { $address } 时不能执行以下操作：“{ $what }”
+            }
+    }
+row_may_use_tool_any = 所有 Fonso 都可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+row_may_use_tool_for_any = { $place ->
+        [subdomains] 所有 Fonso 在目标为 { $address } 或其任何子域名时都可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+        [everyone_at] 所有 Fonso 在目标为 { $address } 的任何邮箱地址时都可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+       *[exact] 所有 Fonso 在目标为 { $address } 时都可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+    }
+row_may_use_all_any = 所有 Fonso 都可以使用 { $plugin } 中的所有工具，无需询问你
+row_may_use_all_for_any = { $place ->
+        [subdomains] 所有 Fonso 在目标为 { $address } 或其任何子域名时都可以使用 { $plugin } 中的所有工具，无需询问你
+        [everyone_at] 所有 Fonso 在目标为 { $address } 的任何邮箱地址时都可以使用 { $plugin } 中的所有工具，无需询问你
+       *[exact] 所有 Fonso 在目标为 { $address } 时都可以使用 { $plugin } 中的所有工具，无需询问你
+    }
+row_may_do_any = { $address ->
+        [missing] 所有 Fonso 都可以执行以下操作，无需询问你：“{ $what }”
+       *[other] { $place ->
+                [missing] 所有 Fonso 都可以执行以下操作，无需询问你：“{ $what }”
+                [subdomains] 所有 Fonso 在目标为 { $address } 或其任何子域名时都可以执行以下操作，无需询问你：“{ $what }”
+                [everyone_at] 所有 Fonso 在目标为 { $address } 的任何邮箱地址时都可以执行以下操作，无需询问你：“{ $what }”
+               *[exact] 所有 Fonso 在目标为 { $address } 时都可以执行以下操作，无需询问你：“{ $what }”
+            }
+    }
+row_may_not_use_tool_any = 任何 Fonso 都不能使用 { $plugin } 中的“{ $tool }”
+row_may_not_use_tool_for_any = { $place ->
+        [subdomains] 任何 Fonso 在目标为 { $address } 或其任何子域名时都不能使用 { $plugin } 中的“{ $tool }”
+        [everyone_at] 任何 Fonso 在目标为 { $address } 的任何邮箱地址时都不能使用 { $plugin } 中的“{ $tool }”
+       *[exact] 任何 Fonso 在目标为 { $address } 时都不能使用 { $plugin } 中的“{ $tool }”
+    }
+row_may_not_use_all_any = 任何 Fonso 都不能使用 { $plugin } 中的任何工具
+row_may_not_use_all_for_any = { $place ->
+        [subdomains] 任何 Fonso 在目标为 { $address } 或其任何子域名时都不能使用 { $plugin } 中的任何工具
+        [everyone_at] 任何 Fonso 在目标为 { $address } 的任何邮箱地址时都不能使用 { $plugin } 中的任何工具
+       *[exact] 任何 Fonso 在目标为 { $address } 时都不能使用 { $plugin } 中的任何工具
+    }
+row_may_not_do_any = { $address ->
+        [missing] 任何 Fonso 都不能执行以下操作：“{ $what }”
+       *[other] { $place ->
+                [missing] 任何 Fonso 都不能执行以下操作：“{ $what }”
+                [subdomains] 任何 Fonso 在目标为 { $address } 或其任何子域名时都不能执行以下操作：“{ $what }”
+                [everyone_at] 任何 Fonso 在目标为 { $address } 的任何邮箱地址时都不能执行以下操作：“{ $what }”
+               *[exact] 任何 Fonso 在目标为 { $address } 时都不能执行以下操作：“{ $what }”
+            }
+    }
+row_may_use_tool_no_fonso = 不属于任何 Fonso 的工具调用可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+row_may_use_tool_for_no_fonso = { $place ->
+        [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+        [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+       *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时可以使用 { $plugin } 中的“{ $tool }”，无需询问你
+    }
+row_may_use_all_no_fonso = 不属于任何 Fonso 的工具调用可以使用 { $plugin } 中的所有工具，无需询问你
+row_may_use_all_for_no_fonso = { $place ->
+        [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时可以使用 { $plugin } 中的所有工具，无需询问你
+        [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时可以使用 { $plugin } 中的所有工具，无需询问你
+       *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时可以使用 { $plugin } 中的所有工具，无需询问你
+    }
+row_may_do_no_fonso = { $address ->
+        [missing] 不属于任何 Fonso 的工具调用可以执行以下操作，无需询问你：“{ $what }”
+       *[other] { $place ->
+                [missing] 不属于任何 Fonso 的工具调用可以执行以下操作，无需询问你：“{ $what }”
+                [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时可以执行以下操作，无需询问你：“{ $what }”
+                [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时可以执行以下操作，无需询问你：“{ $what }”
+               *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时可以执行以下操作，无需询问你：“{ $what }”
+            }
+    }
+row_may_not_use_tool_no_fonso = 不属于任何 Fonso 的工具调用不能使用 { $plugin } 中的“{ $tool }”
+row_may_not_use_tool_for_no_fonso = { $place ->
+        [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时不能使用 { $plugin } 中的“{ $tool }”
+        [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时不能使用 { $plugin } 中的“{ $tool }”
+       *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时不能使用 { $plugin } 中的“{ $tool }”
+    }
+row_may_not_use_all_no_fonso = 不属于任何 Fonso 的工具调用不能使用 { $plugin } 中的任何工具
+row_may_not_use_all_for_no_fonso = { $place ->
+        [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时不能使用 { $plugin } 中的任何工具
+        [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时不能使用 { $plugin } 中的任何工具
+       *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时不能使用 { $plugin } 中的任何工具
+    }
+row_may_not_do_no_fonso = { $address ->
+        [missing] 不属于任何 Fonso 的工具调用不能执行以下操作：“{ $what }”
+       *[other] { $place ->
+                [missing] 不属于任何 Fonso 的工具调用不能执行以下操作：“{ $what }”
+                [subdomains] 不属于任何 Fonso 的工具调用在目标为 { $address } 或其任何子域名时不能执行以下操作：“{ $what }”
+                [everyone_at] 不属于任何 Fonso 的工具调用在目标为 { $address } 的任何邮箱地址时不能执行以下操作：“{ $what }”
+               *[exact] 不属于任何 Fonso 的工具调用在目标为 { $address } 时不能执行以下操作：“{ $what }”
+            }
+    }
+row_may_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } 可以从 { $from } 向一个此处未注明的地址发送邮件，无需询问你
+               *[other] { $who } 可以从 { $from } 向 { $address } 发送邮件，无需询问你
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } 可以从 { $from } 向一个此处未注明的域名的任何人发送邮件，无需询问你
+               *[other] { $who } 可以从 { $from } 向 { $address } 的任何人发送邮件，无需询问你
+            }
+       *[anyone] { $who } 可以从 { $from } 向任何人发送邮件，无需询问你
+    }
+row_may_not_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } 不能从 { $from } 向一个此处未注明的地址发送邮件
+               *[other] { $who } 不能从 { $from } 向 { $address } 发送邮件
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } 不能从 { $from } 向一个此处未注明的域名的任何人发送邮件
+               *[other] { $who } 不能从 { $from } 向 { $address } 的任何人发送邮件
+            }
+       *[anyone] { $who } 不能从 { $from } 向任何人发送邮件
+    }
+row_connections = “{ $label }”连接
+row_label_use = 可以在 { $connections } 个连接上使用 { $actions } 项操作。
+row_label_check = 可以检查 { $connections } 个连接有没有变化。
+row_label_events = 可以读取 { $connections } 个连接上发生过的事情。
+row_web_search = 网页搜索
+row_code_search = GitHub 代码搜索
+row_can_search_web = 可以搜索网页。
+row_can_search_code = 可以搜索 GitHub 上的公开代码。
+row_paired_search_web = 可以搜索网页
+row_paired_search_code = 可以搜索公开代码
+row_paired_read = 可以读取 { $plugin } 中的数据
+row_paired_change = 可以在 { $plugin } 中进行更改
+row_paired_never_search_web = 永远不能搜索网页
+row_paired_never_search_code = 永远不能搜索公开代码
+row_paired_never_read = 永远不能读取 { $plugin } 中的数据
+row_paired_never_change = 永远不能在 { $plugin } 中进行更改
+row_bot_speak_heading = 以 { $bot } 的身份发言
+row_bot_speak = { $bot } 可以评论、审阅、编辑、关闭和重新打开议题和拉取请求，并添加表情回应。目前没有为它分配代码仓库。
+row_bot_speak_on_heading = 以 { $bot } 的身份在 { $repositories } 中发言
+row_bot_speak_on = { $bot } 可以在 { $repositories } 中评论、审阅、编辑、关闭和重新打开议题和拉取请求，并添加表情回应。
+row_bot_issues_heading = 以 { $bot } 的身份创建议题
+row_bot_issues = { $bot } 可以创建新议题。目前没有为它分配代码仓库。
+row_bot_issues_on = { $bot } 可以在 { $repositories } 中创建新议题。
+row_bot_pull_requests_heading = 以 { $bot } 的身份创建拉取请求
+row_bot_pull_requests = { $bot } 可以创建新的拉取请求。目前没有为它分配代码仓库。
+row_bot_pull_requests_on = { $bot } 可以在 { $repositories } 中创建新的拉取请求。
+row_bot_default = 可以用 { $bot } 的身份读取议题和评论，并添加表情回应
+row_catching_up = { $computer ->
+        [here] 尚未生效：这台电脑仍在接收你其他电脑上的权限。在完成之前，会先询问你。
+        [unnamed] 尚未生效：那台电脑仍在接收你其他电脑上的权限。在完成之前，会先询问你。
+       *[other] 尚未生效：{ $computer } 仍在接收你其他电脑上的权限。在完成之前，会先询问你。
+    }

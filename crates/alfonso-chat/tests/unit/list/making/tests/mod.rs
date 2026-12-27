@@ -8,7 +8,9 @@
 
 mod call_record;
 mod costs;
+mod english;
 mod kinds;
+mod locale;
 pub(in crate::list) mod made_up;
 pub(in crate::list) mod recorded;
 mod rules;
@@ -103,6 +105,7 @@ pub(in crate::list) fn setting() -> Setting {
         prompts: false,
         chat: Some(("broca".into(), "made-up".into())),
         zone: Zone::Utc,
+        language: alfonso_chat_facts::Language::English,
         now: NOON,
     }
 }
@@ -127,7 +130,8 @@ pub(in crate::list) struct Bench {
 
 impl Bench {
     pub fn new() -> Self {
-        let levels = Level::ALL.map(|level| steps::View::new(level.view()));
+        let levels = Level::ALL
+            .map(|level| steps::View::new(level.view(), alfonso_chat_facts::Language::English));
         Self {
             held: Held::new(),
             app: App::default(),
@@ -254,10 +258,11 @@ impl Bench {
             }
             let rows: Vec<steps::Row> = level.rows().cloned().collect();
             same("rows by their changes", list, &rows);
-            let mut fresh = steps::View::new(settings.view());
+            let mut fresh =
+                steps::View::new(settings.view(), alfonso_chat_facts::Language::English);
             fresh.update(anew.parts(), &all);
             let fresh: Vec<steps::Row> = fresh.rows().cloned().collect();
-            same(settings.name(), &rows, &fresh);
+            same(&settings.name(crate::Language::English), &rows, &fresh);
         }
     }
 

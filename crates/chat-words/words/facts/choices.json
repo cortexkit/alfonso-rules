@@ -1,0 +1,10 @@
+{
+  "module": ["prefrontal", "broca", "thalamus", "insula", "claustrum", "callosum", "entorhinal", "astrocyte", "basal", "occipital", "colliculus", "engram", "plexus", "cingulate", "fusiform", "striatum", "magic_context", "cerebellum", "synapse", "aft", "core"],
+  "chat_kind": ["thinking", "commentary", "shell", "edits", "reads", "workers", "sent", "arrivals", "rides", "housekeeping", "other_tools"],
+  "stretches": ["hidden", "collapsed", "older", "open"],
+  "level": ["conversation", "activity", "work", "everything"],
+  "width": ["focused", "comfortable", "wide"],
+  "model_gone_form": ["part", "no_answer", "sentence"],
+  "held": ["no", "unreported", "tiny"],
+  "hold_form": ["part", "sentence"]
+}

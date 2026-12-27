@@ -660,3 +660,342 @@ wait_for_others = Wait for the others
 
 # Stands before the risk of the yes.
 what_can_happen = What can happen
+
+### Phrases: the questions of "Verify it's you"
+
+# A value that comes only with some words of a choice has a `[missing]` form here, because the list calls it optional. If a program leaves out
+# such a value by mistake, this form doesn’t have the English that the program sent, and the app shows the program’s English instead.
+
+# Asked when the CortexKit account presents another signing key. Yes trusts that key on this computer; the warning tells the person when it is safe to do so.
+accept_new_account_key = Accept the new signing key of your CortexKit account on this computer? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+
+# Asked before Alfonso can answer another computer's approval requests. Yes lets Alfonso on this computer answer them; target is the name of the computer that sends the requests.
+allow_alfonso_to_answer_approvals = Let Alfonso on this computer answer approvals from “{ $target }”?
+
+# Asked when turning actions back on for a paired device. Yes lets device use the actions here. Availability distinguishes actions available now, future actions with titles, and future actions without titles. Actions is the ready comma-separated list of titles; has_more says whether more counts omitted titles.
+allow_device_actions = { $availability ->
+        [future_unlisted] Let “{ $device }” use these actions here when they become available?
+        [future_listed] { $actions ->
+                [missing] Let “{ $device }” use these actions here when they become available?
+               *[other] { $has_more ->
+                        [missing] Let “{ $device }” use these actions here when they become available: { $actions }?
+                        [yes] { $more ->
+                                [missing] Let “{ $device }” use these actions here when they become available: { $actions } and more?
+                               *[other] Let “{ $device }” use these actions here when they become available: { $actions } and { $more } more?
+                            }
+                       *[no] Let “{ $device }” use these actions here when they become available: { $actions }?
+                    }
+            }
+       *[available] { $actions ->
+                [missing] Let “{ $device }” do this again here?
+               *[other] { $has_more ->
+                        [missing] Let “{ $device }” do this again here: { $actions }?
+                        [yes] { $more ->
+                                [missing] Let “{ $device }” do this again here: { $actions } and more?
+                               *[other] Let “{ $device }” do this again here: { $actions } and { $more } more?
+                            }
+                       *[no] Let “{ $device }” do this again here: { $actions }?
+                    }
+            }
+    }
+
+# Asked before a paired device can use the computer's sign-ins and keys. Yes allows that use. Identity says whether device is supplied as a name or only key is shown; key is the displayed short key fingerprint.
+allow_device_sign_ins_and_keys = { $identity ->
+        [named] { $device ->
+                [missing] Allow the device with key { $key } to use sign-ins and keys here?
+               *[other] Allow “{ $device }” ({ $key }) to use sign-ins and keys here?
+            }
+       *[key_only] Allow the device with key { $key } to use sign-ins and keys here?
+    }
+
+# Asked before a paired computer can add devices here. Yes lets the named target computer with the short fingerprint key add the kinds listed. New phones and desktops can confirm things here; new computers share as if paired by hand.
+allow_named_computer_to_add_devices = { $kinds ->
+        [all] May “{ $target }” ({ $key }) add new phones, desktops and computers to this computer? Phones and desktops can then confirm things here, and computers share like ones you pair by hand.
+        [phones_and_desktops] May “{ $target }” ({ $key }) add new phones and desktops to this computer? They can then confirm things here.
+        [phones_and_computers] May “{ $target }” ({ $key }) add new phones and computers to this computer? Phones can then confirm things here, and computers share like ones you pair by hand.
+        [desktops_and_computers] May “{ $target }” ({ $key }) add new desktops and computers to this computer? Desktops can then confirm things here, and computers share like ones you pair by hand.
+        [phones] May “{ $target }” ({ $key }) add new phones to this computer? They can then confirm things here.
+        [desktops] May “{ $target }” ({ $key }) add new desktops to this computer? They can then confirm things here.
+       *[computers] May “{ $target }” ({ $key }) add new computers to this computer? Computers then share like ones you pair by hand.
+    }
+
+# Asked before turning on a sharing switch for a paired computer. Yes lets the target computer, identified by its name and key fingerprint, use the actions under switch (its title). Count is the number of operations being shared.
+allow_sharing_switch = { $count ->
+        [one] Allow “{ $target }” ({ $key }) on this computer: { $switch } ({ $count } operation)?
+       *[other] Allow “{ $target }” ({ $key }) on this computer: { $switch } ({ $count } operations)?
+    }
+
+# Asked before a paired computer without a name can add devices here. Yes lets the computer with the short fingerprint key add the selected devices (phones, desktops, both, or neither). Computers says whether it can also add other computers.
+allow_unnamed_computer_to_add_devices = { $devices ->
+        [none] { $computers ->
+                [yes] May the computer with key { $key } add other computers here? They share like one you pair by hand.
+               *[no] May the computer with key { $key } add other computers here?
+            }
+        [phones] { $computers ->
+                [yes] May the computer with key { $key } confirm new phones for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+               *[no] May the computer with key { $key } confirm new phones for this computer? They can then confirm things here.
+            }
+        [desktops] { $computers ->
+                [yes] May the computer with key { $key } confirm new desktops for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+               *[no] May the computer with key { $key } confirm new desktops for this computer? They can then confirm things here.
+            }
+       *[phones_and_desktops] { $computers ->
+                [yes] May the computer with key { $key } confirm new phones and desktops for this computer? They can then confirm things here. And add other computers? They share like one you pair by hand.
+               *[no] May the computer with key { $key } confirm new phones and desktops for this computer? They can then confirm things here.
+            }
+    }
+
+# Asked when changing the hub for a person's computers. Yes makes the named target computer the hub or stops using a hub, depending on choice.
+choose_computer_hub = { $choice ->
+        [set] { $target ->
+                [missing] Make a computer the hub for all your computers?
+               *[other] Make “{ $target }” the hub for all your computers?
+            }
+       *[clear] Stop using a hub for your computers?
+    }
+
+# Asked while pairing a device to another computer. Yes pairs it if the displayed digits match. Device and target are names; platform is the device's operating system, key its short fingerprint. Class says whether the device is a phone or desktop app and how it can gain access to sign-ins and keys.
+confirm_pairing_with_other_computer = Pair “{ $device }” ({ $platform ->
+        [ios] ios
+        [android] android
+        [macos] macos
+        [windows] windows
+        [linux] linux
+       *[unknown] unknown platform
+    }, key { $key }) with “{ $target }”? Only if it shows { $digits }. { $class ->
+        [phone] It gets standard phone access there. To use sign-ins and keys, it needs a confirmation there.
+       *[app] It gets standard desktop app access there. To use sign-ins and keys, it may need a confirmation there.
+    }
+
+# Asked when assigning a group that gives a paired device wider access. Yes gives the named device count additional operations.
+give_device_more_operations = { $count ->
+        [one] Give “{ $device }” access to { $count } more operation?
+       *[other] Give “{ $device }” access to { $count } more operations?
+    }
+
+# Asked when widening the default permissions of devices added by another computer. Yes gives those devices count additional operations through the named group. Class says phones or desktop apps.
+give_future_devices_more_operations = { $class ->
+        [phone] { $count ->
+                [one] Give phones that another computer adds { $count } more operation with the “{ $group }” group?
+               *[other] Give phones that another computer adds { $count } more operations with the “{ $group }” group?
+            }
+       *[app] { $count ->
+                [one] Give desktop apps that another computer adds { $count } more operation with the “{ $group }” group?
+               *[other] Give desktop apps that another computer adds { $count } more operations with the “{ $group }” group?
+            }
+    }
+
+# Asked before adding one operation to the named group. Yes allows the operation or adds it to the share sheet, according to grant. Used_by distinguishes current devices, future devices, or both. Devices is the ready comma-separated list; has_more says whether more counts omitted devices.
+give_group_operation = Give the “{ $group }” group { $grant ->
+        [share_sheet] 1 more share-sheet operation
+       *[operation] 1 more operation
+    } { $used_by ->
+        [future] (used by devices that another computer adds)?
+        [current_and_future] { $devices ->
+                [missing] (used by some of your devices and devices that another computer adds)?
+               *[other] { $has_more ->
+                        [missing] (used by { $devices } and devices that another computer adds)?
+                        [yes] { $more ->
+                                [missing] (used by { $devices } and more and devices that another computer adds)?
+                               *[other] (used by { $devices } and { $more } more and devices that another computer adds)?
+                            }
+                       *[no] (used by { $devices } and devices that another computer adds)?
+                    }
+            }
+       *[current] { $devices ->
+                [missing] (used by some of your devices)?
+               *[other] { $has_more ->
+                        [missing] (used by { $devices })?
+                        [yes] { $more ->
+                                [missing] (used by { $devices } and more)?
+                               *[other] (used by { $devices } and { $more } more)?
+                            }
+                       *[no] (used by { $devices })?
+                    }
+            }
+    }
+
+# Asked when the person wants two already paired computers to pair with each other. Yes has this computer vouch for them both; left and right are their names.
+introduce_two_computers = Pair “{ $left }” and “{ $right }” with each other? This computer then vouches for each of them. They share like computers you pair by hand.
+
+# Asked when approving a computer's request to join and connect to other devices. Yes gives it both kinds of access. Device is its name and platform is its displayed operating system.
+join_computer_to_account = Let the computer “{ $device }” ({ $platform }) join your account and connect to your other devices?
+
+# Asked when approving a device's request to join the account. Yes lets it join. Device is its name and platform is its displayed operating system.
+join_device_to_account = Let “{ $device }” ({ $platform }) join your account?
+
+# Asked when rejecting a request to remove a device or replace its sign-in. Yes keeps the device or its current sign-in, according to request. Device and platform are its displayed name and operating system.
+keep_account_device = { $request ->
+        [sign_in] Leave the sign-in of “{ $device }” ({ $platform }) as it is? Somebody asked to replace it.
+       *[membership] Keep “{ $device }” ({ $platform }) in your account? Somebody asked to remove it.
+    }
+
+# Asked on a computer that another computer took over. Yes keeps this one as a new computer, without bringing its Fonsos or sign-ins back. Identity says whether target, the name of the other computer, is available.
+keep_replaced_computer = { $identity ->
+        [named] { $target ->
+                [missing] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+               *[other] Keep this computer as a new one? The Fonsos and sign-ins that { $target } took over stay there.
+            }
+       *[unnamed] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+    }
+
+# Asked before two computers pair. Yes pairs with the named target computer and short fingerprint key, only if the digits shown match. Access says what else the pairing allows; answers says whether Alfonso can answer confirmations there. Introduces says whether others, the number of the person's other computers paired along with this one, is shown.
+pair_computer = { $access ->
+        [add_devices] Pair this computer with “{ $target }” (key { $key })? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here.
+        [add_devices_and_computers] Pair with “{ $target }” (key { $key })? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here.
+        [add_computers] Pair this computer with “{ $target }” (key { $key })? It may then add other computers here. They share like one you pair by hand.
+        [alfonso_and_add_computers] { $answers ->
+                [missing] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. It may add other computers here that share like it.
+                [yes] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it and answer its confirmations. It may add other computers here that share like it.
+               *[no] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. It may add other computers here that share like it.
+            }
+        [alfonso] { $answers ->
+                [missing] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
+                [yes] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it and answer its confirmations.
+               *[no] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
+            }
+       *[pair_only] Pair this computer with “{ $target }” (key { $key })?
+    } { $introduces ->
+        [some] { $others ->
+                [missing] It’s then also paired with your other computers.
+                [1] It’s then also paired with your other computer.
+               *[other] It’s then also paired with your { $others } other computers.
+            } { $access ->
+                [add_devices] Only if both show { $digits }.
+                [add_devices_and_computers] Only if both show { $digits }.
+                [add_computers] Only if both show { $digits }.
+                [alfonso_and_add_computers] Only if both show { $digits }.
+                [alfonso] Only if both computers show the code { $digits }.
+               *[pair_only] Only if both computers show the code { $digits }.
+            }
+       *[none] { $access ->
+                [add_devices] Only if both show { $digits }.
+                [add_devices_and_computers] Only if both show { $digits }.
+                [add_computers] Only if both show { $digits }.
+                [alfonso_and_add_computers] Only if both show { $digits }.
+                [alfonso] Only if both computers show the code { $digits }.
+               *[pair_only] Only if both computers show the code { $digits }.
+            }
+    }
+
+# Asked before pairing a phone or desktop app to multiple computers. Yes gives the named device standard access. Class says phone or desktop app, key is its short fingerprint, and targets says whether computers are listed. Computers is the ready comma-separated list with quotes and short keys to distinguish duplicate names.
+pair_device_with_computers = { $class ->
+        [phone] { $targets ->
+                [none] Give phone “{ $device }” (key { $key }) standard access to no computers? None is available right now.
+               *[listed] { $computers ->
+                        [missing] Give phone “{ $device }” (key { $key }) standard access to your computers? Each still has to confirm sign-ins and keys.
+                       *[other] Give phone “{ $device }” (key { $key }) standard access to: { $computers }? Each still has to confirm sign-ins and keys.
+                    }
+            }
+       *[app] { $targets ->
+                [none] Give desktop app “{ $device }” (key { $key }) standard access to no computers? None is available right now.
+               *[listed] { $computers ->
+                        [missing] Give desktop app “{ $device }” (key { $key }) standard access to your computers? Each may still have to confirm sign-ins and keys.
+                       *[other] Give desktop app “{ $device }” (key { $key }) standard access to: { $computers }? Each may still have to confirm sign-ins and keys.
+                    }
+            }
+    }
+
+# Asked on receiving a request from a computer that vouches for another one. Yes pairs with target, the new computer's name, whose short fingerprint is key. Introducer is the name of the computer vouching for it. Here says whether local_computer, this computer's name, is supplied.
+pair_introduced_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] Pair this computer with “{ $target }” ({ $key })? “{ $introducer }” vouches for it. It shares like a computer you pair by hand.
+               *[other] Pair “{ $local_computer }” with “{ $target }” ({ $key })? “{ $introducer }” vouches for it. It shares like a computer you pair by hand.
+            }
+       *[this_computer] Pair this computer with “{ $target }” ({ $key })? “{ $introducer }” vouches for it. It shares like a computer you pair by hand.
+    }
+
+# Asked before pairing a device by QR code. Yes pairs device, its name, with the displayed short fingerprint key. Class says what kind of device it is; access says where its permissions come from, and group names that group when used. Proof describes the app's release verification; approves says whether the device can also use sign-ins and keys and confirm things here.
+pair_qr_device = Pair “{ $device }” (key { $key }) as { $class ->
+        [app] an app
+        [sim] a simulated phone
+       *[phone] a phone
+    } { $access ->
+        [group] { $group ->
+                [missing] with a group’s { $proof ->
+                        [verified] access (release build verified)
+                        [waiting] access (it can’t approve until Google’s key list is loaded)
+                        [unlocked] access (bootloader unlocked, so it can’t approve)
+                        [no_hardware] access (no secure hardware, so it can’t approve)
+                        [other_app] access (not our app, so it can’t approve)
+                        [withdrawn] access (its key was withdrawn, so it can’t approve)
+                        [not_proven] access (the app isn’t proven, so it can’t approve)
+                       *[none] access
+                    }
+               *[other] with “{ $group }” { $proof ->
+                        [verified] access (release build verified)
+                        [waiting] access (it can’t approve until Google’s key list is loaded)
+                        [unlocked] access (bootloader unlocked, so it can’t approve)
+                        [no_hardware] access (no secure hardware, so it can’t approve)
+                        [other_app] access (not our app, so it can’t approve)
+                        [withdrawn] access (its key was withdrawn, so it can’t approve)
+                        [not_proven] access (the app isn’t proven, so it can’t approve)
+                       *[none] access
+                    }
+            }
+        [none] with no operations { $proof ->
+                [verified] shared (release build verified)
+                [waiting] shared (it can’t approve until Google’s key list is loaded)
+                [unlocked] shared (bootloader unlocked, so it can’t approve)
+                [no_hardware] shared (no secure hardware, so it can’t approve)
+                [other_app] shared (not our app, so it can’t approve)
+                [withdrawn] shared (its key was withdrawn, so it can’t approve)
+                [not_proven] shared (the app isn’t proven, so it can’t approve)
+               *[none] shared
+            }
+       *[declared] with the actions its modules { $proof ->
+                [verified] declare (release build verified)
+                [waiting] declare (it can’t approve until Google’s key list is loaded)
+                [unlocked] declare (bootloader unlocked, so it can’t approve)
+                [no_hardware] declare (no secure hardware, so it can’t approve)
+                [other_app] declare (not our app, so it can’t approve)
+                [withdrawn] declare (its key was withdrawn, so it can’t approve)
+                [not_proven] declare (the app isn’t proven, so it can’t approve)
+               *[none] declare
+            }
+    }{ $approves ->
+        [yes] ? It can then use sign-ins and keys and confirm things here.
+       *[no] ?
+    }
+
+# Asked when checking the release build on an already paired phone. Yes records that proof and lets the phone use sign-ins and keys and confirm things here once verified. Phone is its name, key is its short fingerprint, and verification says whether Google's list is still needed.
+record_phone_release_build = { $verification ->
+        [waiting] Record a release build for “{ $phone }” (key { $key })? It can use sign-ins and keys and confirm things here once Google’s list of withdrawn keys is loaded.
+       *[verified] Record a verified release build for “{ $phone }” (key { $key })? It can then use sign-ins and keys and confirm things here.
+    }
+
+# Asked when approving an account device removal. Yes removes it. Device is its name and platform is its displayed operating system.
+remove_account_device = Remove “{ $device }” ({ $platform }) from your account?
+
+# Asked before resetting a paired device's access on this computer. Yes gives the named device back everything switched off here. Shows_count says whether count, the number of actions restored now, is shown.
+restore_device_access = { $shows_count ->
+        [yes] { $count ->
+                [missing] Give “{ $device }” back everything that was switched off here?
+                [one] Give “{ $device }” back everything that was switched off here ({ $count } action)?
+               *[other] Give “{ $device }” back everything that was switched off here ({ $count } actions)?
+            }
+       *[no] Give “{ $device }” back everything that was switched off here?
+    }
+
+# The question above the full list of computers when pairing to more than a short prompt can show. Yes gives the named device standard access to count computers. Key is its short fingerprint; class says phone or desktop app and how it can gain access to sign-ins and keys.
+review_pair_device_with_computers = { $class ->
+        [phone] Give phone “{ $device }” (key { $key }) standard access to { $count } computers? Each still has to confirm sign-ins and keys.
+       *[app] Give desktop app “{ $device }” (key { $key }) standard access to { $count } computers? Each may still have to confirm sign-ins and keys.
+    }
+
+# Asked when declaring the kind of a paired device for the first time. Yes sets class, the kind, for the named device.
+set_device_class = { $class ->
+        [phone] Set “{ $device }” as a phone?
+        [sim] Set “{ $device }” as a simulated phone?
+        [app] Set “{ $device }” as an app?
+       *[computer] Set “{ $device }” as a computer?
+    }
+
+# Asked before Alfonso gains a key for answering approval requests from this computer. Yes authorizes that key. Change says whether this is the first key or a replacement for the existing key.
+set_local_approval_key = { $change ->
+        [replace] Replace the approval key Alfonso uses to approve requests from this computer?
+       *[register] Let Alfonso use this key to approve requests from this computer?
+    }
+
+# Asked before a returned computer uses shared permissions without hearing from the other computers. Yes starts using them here again; the warning says that permissions taken away meanwhile can count here temporarily.
+use_shared_permissions_before_sync = Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.

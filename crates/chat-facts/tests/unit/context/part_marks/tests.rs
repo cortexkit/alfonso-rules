@@ -9,7 +9,7 @@ fn message(recording: &[u8], id: &str) -> MessageState {
     let sample: serde_json::Value = serde_json::from_slice(recording).unwrap();
     let body = serde_json::to_vec(&sample["response"]).unwrap();
     let body = if sample["response"].get("result").is_some() {
-        result_of(&body).unwrap()
+        result_of(&body, crate::Language::English).unwrap()
     } else {
         body
     };

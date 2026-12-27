@@ -255,6 +255,10 @@ spending_total_unknown
     all: It isn’t known at the moment what your other computers have spent, so your limit can’t be checked.
         help: Try again when your other computers are connected.
 
+spending_unsettled
+    all: Spending Tracker is still adding up what you’ve spent so far, so your limits can’t be checked yet.
+        help: Try again in a moment.
+
 starting
     all: Voice and Media is starting.
         help: Try again in a moment.

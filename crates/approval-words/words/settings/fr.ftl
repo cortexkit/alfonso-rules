@@ -264,7 +264,7 @@ effect_waits_start = { $module ->
     [thalamus] « { -third-party-harnesses } » est à l’arrêt, la modification attend donc son démarrage.
     [wernicke] « { -chat-bots } » est à l’arrêt, la modification attend donc son démarrage.
 }
-file_adopts = Conservation du fichier tel qu’il a été modifié à la main
+file_adopts = Conservation du fichier tel qu’il est maintenant
 file_gone = Prise en compte de l’absence de ce fichier
 file_writes = Modification de ce fichier
 folders_projects = Projets

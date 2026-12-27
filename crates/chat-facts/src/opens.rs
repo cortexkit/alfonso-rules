@@ -21,7 +21,7 @@ pub enum Opens {
     /// record named one; without it the conversation opens at its newest
     /// message.
     Sent {
-        to: String,
+        to: Option<String>,
         message: Option<String>,
     },
     Room {
@@ -120,26 +120,30 @@ pub fn command_task(record: &NoticeRecord) -> Option<&str> {
 
 impl Opens {
     /// Uses already known peer and room names, not reference ids.
-    pub fn spoken_label(&self, peer: Option<&str>, room_name: Option<&str>) -> String {
-        match self {
-            Self::Conversation { .. } => peer.map_or_else(
-                || "Open the conversation".into(),
-                |peer| format!("Open the conversation with {peer}"),
+    pub fn spoken_label(
+        &self,
+        peer: Option<&str>,
+        room_name: Option<&str>,
+        language: chat_words::Language,
+    ) -> String {
+        use chat_words::{Of, facts, name, text};
+        let with_peer = |peer: Option<&str>| {
+            facts::open_conversation(language, peer.map(|peer| name(peer, Of::Fonso)))
+        };
+        text(&match self {
+            Self::Conversation { .. } => with_peer(peer),
+            Self::Sent { to, .. } => with_peer(to.as_deref()),
+            Self::Room { seq, .. } => facts::open_room(
+                language,
+                room_name.map(|room| name(room.trim_start_matches('#'), Of::Other)),
+                *seq,
             ),
-            Self::Sent { to, .. } if to != "Unknown" => {
-                format!("Open the conversation with {to}")
-            }
-            Self::Sent { .. } => "Open the conversation".into(),
-            Self::Room { seq, .. } => match room_name {
-                Some(name) => format!("Open #{} at post {seq}", name.trim_start_matches('#')),
-                None => format!("Open the room at post {seq}"),
-            },
-            Self::Work { .. } | Self::Sidekick { .. } => "Open the worker’s window".into(),
-            Self::Command { .. } => "Read the command report".into(),
-            Self::Ask { .. } => "Open the ask".into(),
-            Self::Approval { .. } => "Open the approval".into(),
-            Self::Words => "Read the notice".into(),
-        }
+            Self::Work { .. } | Self::Sidekick { .. } => facts::open_worker(language),
+            Self::Command { .. } => facts::open_command_report(language),
+            Self::Ask { .. } => facts::open_ask(language),
+            Self::Approval { .. } => facts::open_approval(language),
+            Self::Words => facts::open_notice(language),
+        })
     }
 }
 

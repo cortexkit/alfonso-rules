@@ -43,14 +43,15 @@ fn published_details_and_watch_replies_say_what_the_retry_is_doing() {
         ("21-details-retry-cleared", "22-watch-retry-cleared", None),
     ] {
         for run in [detail(details), recorded_run(&sample(watch))] {
-            let actual = run.retry_at(RECEIVED, RECEIVED);
+            let actual = run.retry_at(RECEIVED, RECEIVED, crate::Language::English);
             assert_eq!(
                 actual.as_ref().map(|(line, _)| line.words.as_str()),
                 expected,
                 "{details} / {watch}"
             );
             assert_eq!(
-                run.ending(RECEIVED, Zone::Utc).map(|line| line.words),
+                run.ending(RECEIVED, Zone::Utc, crate::Language::English)
+                    .map(|line| line.words),
                 expected.map(str::to_owned)
             );
             if let Some((line, next)) = actual {
@@ -96,7 +97,7 @@ fn countdown_uses_app_time_and_changes_at_the_exact_second_boundary() {
         wait.next_ms = Some(wait.since_ms + length);
         wait.attempt = attempt;
         run.awaits = Some(wait.clone());
-        let actual = run.retry_at(RECEIVED, RECEIVED + elapsed);
+        let actual = run.retry_at(RECEIVED, RECEIVED + elapsed, crate::Language::English);
         assert_eq!(
             actual
                 .as_ref()
@@ -111,13 +112,22 @@ fn countdown_uses_app_time_and_changes_at_the_exact_second_boundary() {
 fn countdown_leaves_other_parties_reasons_and_ended_runs_to_their_own_words() {
     let mut run = detail("15-details-provider-retry");
     run.state = "completed".into();
-    assert_eq!(run.retry_at(RECEIVED, RECEIVED), None);
-    assert_eq!(run.ending(RECEIVED, Zone::Utc), None);
+    assert_eq!(
+        run.retry_at(RECEIVED, RECEIVED, crate::Language::English),
+        None
+    );
+    assert_eq!(
+        run.ending(RECEIVED, Zone::Utc, crate::Language::English),
+        None
+    );
     run.state = "active".into();
     run.awaits.as_mut().unwrap().party = "other".into();
-    assert_eq!(run.retry_at(RECEIVED, RECEIVED), None);
+    assert_eq!(
+        run.retry_at(RECEIVED, RECEIVED, crate::Language::English),
+        None
+    );
     assert!(
-        run.ending(RECEIVED, Zone::Utc)
+        run.ending(RECEIVED, Zone::Utc, crate::Language::English)
             .unwrap()
             .words
             .starts_with("Waiting")
@@ -125,8 +135,14 @@ fn countdown_leaves_other_parties_reasons_and_ended_runs_to_their_own_words() {
     let wait = run.awaits.as_mut().unwrap();
     wait.party = "runner".into();
     wait.reason = Some("tool_held".into());
-    assert_eq!(run.retry_at(RECEIVED, RECEIVED), None);
-    assert_eq!(run.ending(RECEIVED, Zone::Utc), None);
+    assert_eq!(
+        run.retry_at(RECEIVED, RECEIVED, crate::Language::English),
+        None
+    );
+    assert_eq!(
+        run.ending(RECEIVED, Zone::Utc, crate::Language::English),
+        None
+    );
 }
 
 #[test]
@@ -190,8 +206,14 @@ fn restart_pause_and_restart_loop_say_what_the_run_is_doing() {
         ),
     ] {
         for run in [recorded_run(&read(details)), recorded_run(&read(watch))] {
-            assert!(run.retry_at(RECEIVED, RECEIVED).is_none(), "{details}");
-            let line = run.ending(RECEIVED, Zone::Utc).unwrap();
+            assert!(
+                run.retry_at(RECEIVED, RECEIVED, crate::Language::English)
+                    .is_none(),
+                "{details}"
+            );
+            let line = run
+                .ending(RECEIVED, Zone::Utc, crate::Language::English)
+                .unwrap();
             assert_eq!((line.words.as_str(), line.tone), (words, tone), "{watch}");
         }
     }

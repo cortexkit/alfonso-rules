@@ -92,7 +92,7 @@ fn running() -> HeldFacts {
 
 /// What a recorded page's chat draws, from the top.
 fn things(page: &[u8]) -> Vec<Thing> {
-    Sample::checked(&serde_json::from_slice(page).unwrap()).things()
+    Sample::checked(&serde_json::from_slice(page).unwrap()).things(crate::Language::English)
 }
 
 fn calls_of(page: &[u8]) -> Vec<Entry> {
@@ -135,7 +135,7 @@ fn rekeyed(entry: &Entry, key: &str) -> Entry {
 }
 
 fn line(entries: &[Entry], facts: &dyn CallFacts) -> Vec<String> {
-    summary_of(entries, facts).phrases
+    summary_of(entries, facts, alfonso_chat_facts::Language::English).phrases
 }
 
 /// Settings under which every kind shows and folds into its stretch, and
@@ -169,7 +169,14 @@ fn chat(entries: Vec<Entry>) -> Vec<Item> {
 
 /// Each stretch line's key and words among `items`' rows.
 fn stretch_lines(items: &[Item], facts: &dyn CallFacts) -> (Vec<String>, Vec<Vec<String>>) {
-    let rows = rows_with(items, &every_kind_folded(), &HashMap::new(), false, facts);
+    let rows = rows_with(
+        items,
+        &every_kind_folded(),
+        &HashMap::new(),
+        false,
+        facts,
+        alfonso_chat_facts::Language::English,
+    );
     let keys = rows.iter().map(|row| row.key.clone()).collect();
     let lines = rows
         .iter()
@@ -210,7 +217,10 @@ fn each_recorded_automations_call_collapses_to_its_table_words_finished_and_runn
     // keep their mark, and the stretch still counts them.
     let failed: Vec<bool> = calls.iter().map(|entry| call(entry).failed).collect();
     assert_eq!(failed, [false, true, true, false, false]);
-    assert_eq!(summary_of(&calls, &finished()).failed, 2);
+    assert_eq!(
+        summary_of(&calls, &finished(), alfonso_chat_facts::Language::English).failed,
+        2
+    );
 }
 
 #[test]
@@ -291,13 +301,20 @@ fn a_stretch_mixing_summarised_and_unsummarised_calls_keeps_each_calls_own_words
     view.kind_mut(Kind::Other).show = false;
     let items = chat(calls);
     let words = |facts: &HeldFacts| -> Vec<Vec<String>> {
-        rows_with(&items, &view, &HashMap::new(), false, facts)
-            .into_iter()
-            .filter_map(|one| match &one.what {
-                What::Stretch { summary, .. } => Some(summary.phrases.clone()),
-                _ => None,
-            })
-            .collect()
+        rows_with(
+            &items,
+            &view,
+            &HashMap::new(),
+            false,
+            facts,
+            alfonso_chat_facts::Language::English,
+        )
+        .into_iter()
+        .filter_map(|one| match &one.what {
+            What::Stretch { summary, .. } => Some(summary.phrases.clone()),
+            _ => None,
+        })
+        .collect()
     };
     assert_eq!(
         words(&all),
@@ -344,7 +361,7 @@ fn a_view_or_record_arriving_after_its_call_rewords_the_line_in_place() {
 #[test]
 fn a_call_whose_view_serves_no_summary_keeps_todays_words_exactly() {
     let calls = calls();
-    let today = summary_of(&calls, &NoFacts);
+    let today = summary_of(&calls, &NoFacts, alfonso_chat_facts::Language::English);
     assert_eq!(today.phrases, ["Set 2 timers", "Ran 3 programs"]);
     // Records held, but no view's summary: nothing is the library's.
     let mut records_only = finished();
@@ -353,7 +370,10 @@ fn a_call_whose_view_serves_no_summary_keeps_todays_words_exactly() {
         assert!(tools::summarised(call(entry), &records_only).is_none());
         assert!(tools::summarised(call(entry), &NoFacts).is_none());
     }
-    assert_eq!(summary_of(&calls, &records_only), today);
+    assert_eq!(
+        summary_of(&calls, &records_only, alfonso_chat_facts::Language::English),
+        today
+    );
     let items = chat(calls);
     assert_eq!(
         stretch_lines(&items, &records_only),

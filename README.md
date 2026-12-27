@@ -20,6 +20,7 @@
 | [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
 | [`alfonso-chat-rows`](crates/chat-rows) | The rows a chat has and the words they show, from its messages and calls | `alfonso-chat` |
 | [`alfonso-chat-facts`](crates/chat-facts) | What a chat's records say: messages, calls, activity, limits and time | `alfonso-chat`, `alfonso-chat-rows` |
+| [`chat-words`](crates/chat-words) | The app’s own words in a chat: dates and times, waits, steps, folded work and the list | `alfonso-chat` and the chat rule crates |
 | [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
@@ -57,6 +58,32 @@ id, so a face or symbol can stand beside it. Use the sentence's language to draw
 even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It is drawn
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.32.0
+
+**A chat has a language.** Pass `sentences::Language::English` when you make a chat's `Setting`, start a row view, or call a helper that gives chat text on its own. Only English is ready for the chat now. The chat still gives finished text; draw it without translating it again.
+
+When a language becomes available, make the parts with the new `Setting` before you pass `ViewChange::Language` and those parts to the view. Keep the public row and stretch IDs for navigation. Use the language and stable name from `Held::drawing_key()` in drawing and measurement caches, and keep checking when the row’s contents change.
+
+The English of a chat changes in few places: apostrophes are typographic everywhere, "flow" is "automation" (an older summary keeps its word), one question is "1 question" and one post "1 post", and "Checking on" or "Waiting for" without a thing says "a command". [`crates/chat-words/tests/pages/en.txt`](crates/chat-words/tests/pages/en.txt) has every sentence of a chat in each of its forms.
+
+**The system's window at a check says the card in the person's language, too.** `approval_words::check` takes the reading of the page,
+as `approval_words::page` does, in the place of `Page::what`. `CheckTitle::App` is then also the card's own question, if it can be read.
+
+**The questions of “Verify it’s you” that Connected Devices asks can be read in all six languages:** who gets what on which computer, before the person says yes.
+
+**An entry in the history of answers can be read in the person's language:** `card_words::read_entry`, for a computer whose Approvals sends `words` with an entry.
+An entry without them, or with one that can't be read, is shown as it came, in English. The 85 phrases for it have their words in all six languages.
+
+**The rows of Service Connections on the page of the permissions can be read in all six languages:** what each Fonso may do without asking, and what it may never do. `card_words::read_row` gives them as soon as the rows have `words`; an app changes nothing.
+
+**What the "no" of a settings card does is read by its code** (`declineDoes`), where the computer sends one, and by its three English texts otherwise. `NoDoes` stays as it is.
+
+**A chat says when it waits until earlier spending is added up** (`spending_unsettled`): half a minute at most, no limit, nothing to do. If that took too long, the end reads like that of any spending check that failed. `LastRun::at_unsettled_spending` and `is_spending_unchecked` are new.
+
+**A message that was refused because its chat's folder is gone names the folder,** if the computer did: `QueuedSend::path` and `Unsent::path` are new. If you build one of them by hand, name the field.
+
+**The line of an accepted settings file** says that it's accepted as it is now. It no longer says that somebody changed it by hand, because a Fonso can have done that, too.
 
 ### Moving to 0.31.0
 

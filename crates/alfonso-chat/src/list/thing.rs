@@ -36,19 +36,21 @@ use crate::rows::items::{
 use crate::rows::steps::Thing;
 use crate::rows::tools::AskTo;
 use crate::transcript::{
-    CHOOSE_MODEL, FOLDER_GONE, Key, Message, ModelFallback, ModelGone, NOT_CHECKED, Naming, Part,
-    QueuedSend, Restoring, SPEND_CHECK_UNAVAILABLE, SPEND_CHECK_UNSENT, StepReply,
-    VAULT_UNAVAILABLE, Whose, computer_label, folder_gone, step_reply, who_said,
+    FOLDER_GONE, Key, Message, ModelFallback, ModelGone, NOT_CHECKED, Naming, Part, QueuedSend,
+    Restoring, StepReply, VAULT_UNAVAILABLE, Whose, choose_model, computer_label, folder_gone,
+    is_spending_unchecked, spend_check_unsent, step_reply, who_said,
 };
+use chat_words::{Language, Of, list, name, text};
 
 /// What stands for an entry whose kind, state or reason is newer than this
 /// version.
-pub const CANT_SHOW: &str = "This version of Alfonso can\u{2019}t show this.";
+pub fn cant_show(language: Language) -> String {
+    text(&list::unsupported_part(language))
+}
 /// What stands for a message or a part whose stored data is damaged.
-const CANT_READ: &str = "This part of the chat can\u{2019}t be read.";
-const NO_REPLY: &str = "Failed, no reply";
-/// Stands under the words that the person stopped the Fonso at.
-pub(super) const STOPPED: &str = "Stopped. The model doesn\u{2019}t have this part.";
+fn cant_read(language: Language) -> String {
+    text(&list::unreadable_part(language))
+}
 
 /// What the app knows beside the chat. An answer can change while the chat
 /// stays as it is: the app then says so ([`super::making::Making::heard`]).
@@ -161,6 +163,8 @@ pub struct Setting {
     /// Where the chat's files are read from.
     pub chat: Option<Key>,
     pub zone: Zone,
+    /// The language of every word the app writes in this chat.
+    pub language: Language,
     /// The app's clock. Only its day counts: a time on another day is given
     /// with its day.
     pub now: i64,
@@ -182,12 +186,15 @@ impl Setting {
             && self.prompts == other.prompts
             && self.chat == other.chat
             && zone(self) == zone(other)
+            && self.language == other.language
             && day_of(self.now, self.zone) == day_of(other.now, other.zone)
     }
 
     /// The time beside a row. Empty for an entry without one.
     fn clock(&self, at: Option<i64>) -> String {
-        at.map_or_else(String::new, |at| written_at(at, self.now, self.zone))
+        at.map_or_else(String::new, |at| {
+            written_at(at, self.now, self.zone, self.language)
+        })
     }
 }
 
@@ -305,12 +312,24 @@ const KINDS: [&str; 16] = [
 /// ([`super::pace`]): they stand in the place of all the entry holds, and
 /// more of them are expected.
 pub fn thing(entry: &Entry, words: Option<&str>, setting: &Setting, outside: &dyn Outside) -> Made {
+    thing_with_clock(entry, words, setting, outside, None)
+}
+
+/// A live reply that still has the same timestamp can keep its clock label.
+pub(super) fn thing_with_clock(
+    entry: &Entry,
+    words: Option<&str>,
+    setting: &Setting,
+    outside: &dyn Outside,
+    clock: Option<&str>,
+) -> Made {
     let one = One {
         entry,
         words,
         setting,
         outside,
         key: key(&entry.id, entry.kind),
+        clock,
     };
     let mut made = match (entry.state, entry.kind) {
         // Neither is ever in a chat's list. Should one be, there is nothing
@@ -320,7 +339,7 @@ pub fn thing(entry: &Entry, words: Option<&str>, setting: &Setting, outside: &dy
         // a chat.
         (_, Kind::Closing) => Made::default(),
         (_, Kind::Instructions) => one.instructions(),
-        (State::Other, _) => one.line(CANT_SHOW),
+        (State::Other, _) => one.unsupported(),
         (_, Kind::Person) => one.person(),
         // What a call handed over while it ran, and the call itself once it
         // had ended.
@@ -333,8 +352,8 @@ pub fn thing(entry: &Entry, words: Option<&str>, setting: &Setting, outside: &dy
         (_, Kind::Call) => one.call(),
         (_, Kind::File) => one.file_of_a_reply(),
         (_, Kind::Empty) => one.empty(),
-        (_, Kind::Unreadable) => one.line(CANT_READ),
-        _ => one.call_card().unwrap_or_else(|| one.line(CANT_SHOW)),
+        (_, Kind::Unreadable) => one.line(&cant_read(setting.language)),
+        _ => one.call_card().unwrap_or_else(|| one.unsupported()),
     };
     made.whole = length_if_cut(entry);
     made.ties.stopped = entry.state == State::Stopped && !made.things.is_empty();
@@ -363,6 +382,7 @@ struct One<'a> {
     setting: &'a Setting,
     outside: &'a dyn Outside,
     key: String,
+    clock: Option<&'a str>,
 }
 
 impl From<Thing> for Made {
@@ -401,6 +421,7 @@ pub(super) fn line(id: String, tone: LineTone, text: String) -> Line {
         tone,
         icon: None,
         text,
+        cancelled: false,
         countdown: false,
         more: None,
         actions: Vec::new(),
@@ -424,7 +445,8 @@ impl One<'_> {
     }
 
     fn time(&self) -> String {
-        self.setting.clock(self.entry.at_ms)
+        self.clock
+            .map_or_else(|| self.setting.clock(self.entry.at_ms), str::to_owned)
     }
 
     /// The stored message's name, or what the entry goes by without one.
@@ -465,6 +487,10 @@ impl One<'_> {
         parts.filter_map(|part| serde_json::from_value(part.clone()).ok())
     }
 
+    fn unsupported(&self) -> Made {
+        self.line(&cant_show(self.setting.language))
+    }
+
     fn line(&self, text: &str) -> Made {
         Item::Line(line(self.key.clone(), LineTone::Quiet, text.to_owned())).into()
     }
@@ -474,7 +500,7 @@ impl One<'_> {
         let files = self.files();
         let sending = self.sending();
         if text.is_empty() && quote.is_none() && files.is_empty() && sending.is_none() {
-            return self.line(CANT_SHOW);
+            return self.unsupported();
         }
         let mut made = Made::from(Item::User(User {
             id: self.key.clone(),
@@ -553,7 +579,9 @@ impl One<'_> {
             _ => None,
         };
         Some(MessageFile {
-            name: name.unwrap_or_else(|| crate::files::chat_file_name(mime.as_deref()).into()),
+            name: name.unwrap_or_else(|| {
+                crate::files::chat_file_name(mime.as_deref(), self.setting.language)
+            }),
             mime,
             bytes,
             picture,
@@ -567,50 +595,57 @@ impl One<'_> {
     /// How a message stands that the Fonso hasn't read. None for one it has.
     fn sending(&self) -> Option<Sending> {
         let whose = &self.setting.waits_for;
+        let language = self.setting.language;
+        let say = |phrase: fn(Language) -> chat_words::Sentence| text(&phrase(language));
         let (kind, text, reason) = match self.entry.state {
             State::Waiting => {
                 let send = self.send("queued");
                 let send = send.as_ref();
-                match send.and_then(|send| send.waits(whose, self.setting.now, self.setting.zone)) {
+                match send.and_then(|send| {
+                    send.waits(
+                        whose,
+                        self.setting.now,
+                        self.setting.zone,
+                        self.setting.language,
+                    )
+                }) {
                     // It looks as it does for the app that still holds one itself.
                     Some(waits) if waits.reason.is_some() => {
                         (SendingKind::TemporaryRefusal, waits.line, waits.reason)
                     }
                     Some(waits) => (SendingKind::Floating, waits.line, None),
                     None if send.is_some_and(QueuedSend::held) => {
-                        (SendingKind::Floating, "Sending\u{2026}".into(), None)
+                        (SendingKind::Floating, say(list::send_sending), None)
                     }
                     None => {
-                        let text = format!("Queued: sends when {whose} finishes this turn");
+                        let text = text(&list::send_queued(language, name(whose, Of::Fonso)));
                         (SendingKind::Floating, text, None)
                     }
                 }
             }
-            State::Unknown => (
-                SendingKind::Unconfirmed,
-                "May not have arrived".into(),
-                None,
-            ),
+            State::Unknown => (SendingKind::Unconfirmed, say(list::send_unconfirmed), None),
             State::Refused => {
                 let send = self.send("unsent");
                 let send = send.as_ref();
                 let spend_check = send.is_some_and(|send| {
-                    [send.reason.as_deref(), send.runner_code.as_deref()]
-                        .contains(&Some(SPEND_CHECK_UNAVAILABLE))
+                    let codes = [send.reason.as_deref(), send.runner_code.as_deref()];
+                    codes.into_iter().any(is_spending_unchecked)
                 });
                 let (text, reason) = if spend_check {
-                    (SPEND_CHECK_UNSENT, None)
+                    (spend_check_unsent(self.setting.language), None)
                 } else {
                     (
-                        "Couldn\u{2019}t be sent",
+                        say(list::send_failed),
                         send.and_then(|send| {
                             let model_gone = send.model_gone();
-                            model_gone
-                                .map_or_else(|| refusal(send), |gone| Some(self.model_gone(&gone)))
+                            model_gone.map_or_else(
+                                || refusal(send, self.setting.language),
+                                |gone| Some(self.model_gone(&gone)),
+                            )
                         }),
                     )
                 };
-                (SendingKind::Failed, text.into(), reason)
+                (SendingKind::Failed, text, reason)
             }
             _ => return None,
         };
@@ -629,19 +664,17 @@ impl One<'_> {
             use items::Does::{DeleteWaiting, EditWaiting};
             let note = match here.withdrawal {
                 Some(Withdrawal::Ineligible) => return Some(sending),
-                Some(Withdrawal::Asking) => Some("Taking back…"),
-                Some(Withdrawal::Checking) => Some("Checking whether the message was taken back…"),
-                Some(Withdrawal::Delivered) => Some("Too late: the message was already delivered."),
-                Some(Withdrawal::Removed) => Some("Taken back"),
-                Some(Withdrawal::Unsupported) => Some("This chat can’t take the message back."),
-                Some(Withdrawal::Unavailable) => Some("The message is still waiting. Try again."),
-                Some(Withdrawal::NotSaved) => {
-                    Some("Couldn’t save the change. The message is still waiting.")
-                }
+                Some(Withdrawal::Asking) => Some(say(list::withdraw_asking)),
+                Some(Withdrawal::Checking) => Some(say(list::withdraw_checking)),
+                Some(Withdrawal::Delivered) => Some(say(list::withdraw_delivered)),
+                Some(Withdrawal::Removed) => Some(say(list::withdraw_removed)),
+                Some(Withdrawal::Unsupported) => Some(say(list::withdraw_unsupported)),
+                Some(Withdrawal::Unavailable) => Some(say(list::withdraw_unavailable)),
+                Some(Withdrawal::NotSaved) => Some(say(list::withdraw_not_saved)),
                 None => None,
             };
             if let Some(note) = note {
-                sending.text = note.into();
+                sending.text = note;
                 sending.reason = None;
             }
             if matches!(
@@ -663,12 +696,12 @@ impl One<'_> {
                 // text. A device with just the entry can still delete it.
                 if is_sent_here {
                     sending.actions.push(Action {
-                        label: "Edit".into(),
+                        label: say(list::edit_message),
                         does: Some(EditWaiting),
                     });
                 }
                 sending.actions.push(Action {
-                    label: "Delete".into(),
+                    label: say(list::delete_message),
                     does: Some(DeleteWaiting),
                 });
             }
@@ -691,24 +724,27 @@ impl One<'_> {
         };
         let comes_back = self.setting.takes_back && !is_sent_here;
         if comes_back && goes_again {
-            offer("Send again", items::Does::TryAgain);
+            offer(&say(list::resend_message), items::Does::TryAgain);
         }
         // Another model can be picked for whoever sent it.
         let model_gone = self
             .send("unsent")
             .is_some_and(|send| send.model_gone().is_some());
         if self.entry.state == State::Refused && !is_sent_here && model_gone {
-            offer(CHOOSE_MODEL, items::Does::ChooseModel);
+            offer(
+                &choose_model(self.setting.language),
+                items::Does::ChooseModel,
+            );
         }
         if comes_back && goes_again {
-            offer("Edit", items::Does::Edit);
+            offer(&say(list::edit_message), items::Does::Edit);
         }
         if comes_back && is_over {
-            offer("Delete", items::Does::Delete);
+            offer(&say(list::delete_message), items::Does::Delete);
         }
         if let Some(why) = here.not_deleted {
             sending.kind = SendingKind::Failed;
-            sending.text = format!("Not deleted: {why}");
+            sending.text = chat_words::text(&list::not_deleted(language, name(&why, Of::Other)));
         }
         Some(sending)
     }
@@ -725,7 +761,7 @@ impl One<'_> {
             computer: computer.as_deref(),
             models: models.as_ref(),
         };
-        gone.sentence(Whose::Fonso, naming)
+        gone.sentence(Whose::Fonso, naming, self.setting.language)
     }
 
     /// What is known of a message on its way, in this state.
@@ -805,25 +841,30 @@ impl One<'_> {
         if let Some(error) = step.as_ref().and_then(|step| step.error.as_ref()) {
             return Item::Line(Line {
                 said: error.said().map(|words| SaidBy {
-                    from: who_said("provider"),
+                    from: who_said("provider", self.setting.language),
                     text: words.to_owned(),
                     open: false,
                 }),
-                ..line(id, LineTone::Failed, error.summary())
+                ..line(id, LineTone::Failed, error.summary(self.setting.language))
             })
             .into();
         }
         let wrote = step.filter(|step| step.runner_entry.is_some());
         match (wrote, self.word("reason")) {
-            (None, "") => Item::Line(line(id, LineTone::Failed, NO_REPLY.to_owned())).into(),
-            (None, _) => self.line(CANT_SHOW),
-            (Some(wrote), _) => match step_reply(&[wrote], 0, false) {
+            (None, "") => Item::Line(line(
+                id,
+                LineTone::Failed,
+                text(&list::failed_no_reply(self.setting.language)),
+            ))
+            .into(),
+            (None, _) => self.unsupported(),
+            (Some(wrote), _) => match step_reply(&[wrote], 0, false, self.setting.language) {
                 Some(StepReply::RunnerWritten { summary, detail }) => Item::Line(Line {
                     more: Some(detail),
-                    ..line(id, LineTone::Quiet, summary.to_owned())
+                    ..line(id, LineTone::Quiet, summary)
                 })
                 .into(),
-                _ => self.line(CANT_SHOW),
+                _ => self.unsupported(),
             },
         }
     }
@@ -832,63 +873,49 @@ impl One<'_> {
 /// Why a message will not be delivered, for the line under it, unless it is that
 /// its model can't answer any more ([`One::model_gone`]). None for a reason this
 /// version doesn't know: that it couldn't be sent is said anyway.
-fn refusal(send: &QueuedSend) -> Option<String> {
+fn refusal(send: &QueuedSend, language: Language) -> Option<String> {
     if let Some(list) = send.model_list() {
-        return Some(list.given_back(computer_label(None, false)));
+        return Some(list.given_back(&computer_label(None, false, language), language));
     }
     if send.cause.as_deref() == Some(FOLDER_GONE) {
-        return Some(folder_gone(None));
+        return Some(folder_gone(send.path.as_deref(), language));
     }
     if send.program_switched_off() {
-        return Some("The program for this chat was switched off.".into());
+        return Some(text(&list::program_switched_off(language)));
     }
     if let Some(restoring) = Restoring::from_end(send) {
-        return Some(restoring.words());
+        return Some(restoring.words(language));
     }
     let words = match send.runner_code.as_deref() {
-        Some("account_limit_exhausted") => {
-            "This Fonso\u{2019}s model accounts were at their limit when its turn came."
-        }
-        Some("account_selection_refused") => {
-            "No model account could be chosen for this Fonso when its turn came."
-        }
-        Some("concurrency_full") => {
-            "This Fonso\u{2019}s model account was busy with other replies when its turn came."
-        }
+        Some("account_limit_exhausted") => list::account_limited(language),
+        Some("account_selection_refused") => list::no_chosen_account(language),
+        Some("concurrency_full") => list::account_busy(language),
         Some("account_selection_final") => match send.cause.as_deref() {
-            Some(crate::spend_pause::PLACEMENT_CHANGED) => crate::spend_pause::DIFFERENT_COST,
-            _ => "There is no model account this Fonso may use.",
+            Some(crate::spend_pause::PLACEMENT_CHANGED) => {
+                return Some(crate::spend_pause::different_cost(language));
+            }
+            _ => list::no_allowed_account(language),
         },
-        Some(NOT_CHECKED) => "A part of CortexKit couldn\u{2019}t check your message.",
-        Some(VAULT_UNAVAILABLE) => {
-            "The Credential Vault on the Fonso\u{2019}s computer couldn\u{2019}t be reached."
-        }
+        Some(NOT_CHECKED) => list::not_checked(language),
+        Some(VAULT_UNAVAILABLE) => list::vault_unreachable(language),
         _ => match (send.reason.as_deref()?, send.cause.as_deref()) {
             ("host_refused", Some("attachment_unreadable")) => {
-                "The Fonso\u{2019}s host can\u{2019}t read a file in this message."
+                list::attachment_unreadable(language)
             }
-            ("host_refused", Some("host_configuration_invalid")) => {
-                "The Fonso\u{2019}s host isn\u{2019}t set up correctly."
-            }
-            ("host_refused", Some("host_version_unsupported")) => {
-                "The Fonso\u{2019}s host runs a version that isn\u{2019}t supported."
-            }
-            ("host_refused", Some("host_policy_refused")) => {
-                "A policy on the Fonso\u{2019}s host doesn\u{2019}t allow this message."
-            }
-            ("handover_failed", _) => "This Fonso\u{2019}s host didn\u{2019}t come back in time.",
-            ("runner_unavailable", _) => {
-                "This Fonso was restarting and didn\u{2019}t come back in time."
-            }
-            ("session_moving", _) => "This Fonso was still moving or changing its program.",
-            ("withdrawn", _) => "It was withdrawn before it reached this Fonso.",
-            ("superseded", _) => "Another message took its place.",
-            ("expired" | "hold_expired", _) => "It waited too long to be delivered.",
-            ("steer_expired", _) => "The turn it was meant for ended first.",
-            ("session_ended", _) => "The chat ended before it was delivered.",
-            ("template_part_gone", _) => "A file it carried is gone.",
+            ("host_refused", Some("host_configuration_invalid")) => list::host_setup(language),
+            ("host_refused", Some("host_version_unsupported")) => list::host_version(language),
+            ("host_refused", Some("host_policy_refused")) => list::host_policy(language),
+            ("handover_failed", _) => list::host_handover(language),
+            ("runner_unavailable", _) => list::runner_restarting(language),
+            ("session_moving", _) => list::session_moving(language),
+            ("withdrawn", _) => list::message_withdrawn(language),
+            ("superseded", _) => list::message_superseded(language),
+            ("expired" | "hold_expired", _) => list::message_expired(language),
+            ("steer_expired", _) => list::steering_expired(language),
+            ("session_ended", _) => list::session_ended(language),
+            ("template_part_gone", _) => list::file_gone(language),
             _ => return None,
         },
     };
-    Some(words.into())
+    Some(text(&words))
 }

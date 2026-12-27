@@ -433,6 +433,14 @@ public_mail_domain
 reading_fails
     all: Die Issues von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject pull_requests: Die Pull Requests von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject builds: Die Builds von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject releases: Die Releases von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
+    subject something: Etwas von a.txt, b.txt und c.txt lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
+        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
     repositories 1 of 1: Die Issues von a.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
     repositories 2 of 2: Die Issues von a.txt und b.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
@@ -442,14 +450,6 @@ reading_fails
     repositories 2 of 7: Die Issues von a.txt, b.txt und noch 5 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
     repositories 2 of 1000002: Die Issues von a.txt, b.txt und noch 1000000 lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
-        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject pull_requests: Die Pull Requests von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
-        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject builds: Die Builds von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
-        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject releases: Die Releases von a.txt, b.txt und c.txt lassen sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
-        help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
-    subject something: Etwas von a.txt, b.txt und c.txt lässt sich bei GitHub nicht lesen, deshalb gibt es dazu keine Hinweise.
         help: Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
 
 relay_not_for_account
@@ -615,15 +615,15 @@ watching_stopped
 
 watching_through_app
     all: 2 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    repositories 0: 2 von 0 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    repositories 1: 2 von 1 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    repositories 5: 2 von 5 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    repositories 1000000: 2 von 1000000 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    without repositories: GitHub wird über die App von CortexKit beobachtet.
     watched 0: 0 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     watched 1: 1 von 2 Repositorys wird über die GitHub-App von CortexKit beobachtet.
     watched 5: 5 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     watched 1000000: 1000000 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    without watched: GitHub wird über die App von CortexKit beobachtet.
+    repositories 0: 2 von 0 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 1: 2 von 1 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 5: 2 von 5 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 1000000: 2 von 1000000 Repositorys werden über die GitHub-App von CortexKit beobachtet.
 
 Phrases
 
@@ -770,6 +770,299 @@ preview_is_cut (sentence)
 reads_only (sentence)
     all: Das Werkzeug liest nur Daten aus Bike Rides und ändert nichts.
 
+row_all_tools (label)
+    all: Bike Rides: Alle Werkzeuge
+
+row_bot_default (sentence)
+    all: Darf als model.json Issues und Kommentare lesen und Reaktionen hinzufügen
+
+row_bot_issues (sentence)
+    all: model.json darf neue Issues eröffnen. Im Moment ist diesem Bot kein Repository zugeordnet.
+
+row_bot_issues_heading (label)
+    all: Als model.json Issues eröffnen
+
+row_bot_issues_on (sentence)
+    all: model.json darf in a.txt, b.txt und c.txt neue Issues eröffnen.
+    repositories 1 of 1: model.json darf in a.txt neue Issues eröffnen.
+    repositories 2 of 2: model.json darf in a.txt und b.txt neue Issues eröffnen.
+    repositories 2 of 3: model.json darf in a.txt, b.txt und noch 1 neue Issues eröffnen.
+    repositories 2 of 7: model.json darf in a.txt, b.txt und noch 5 neue Issues eröffnen.
+    repositories 2 of 1000002: model.json darf in a.txt, b.txt und noch 1000000 neue Issues eröffnen.
+
+row_bot_pull_requests (sentence)
+    all: model.json darf neue Pull Requests eröffnen. Im Moment ist diesem Bot kein Repository zugeordnet.
+
+row_bot_pull_requests_heading (label)
+    all: Als model.json Pull Requests eröffnen
+
+row_bot_pull_requests_on (sentence)
+    all: model.json darf in a.txt, b.txt und c.txt neue Pull Requests eröffnen.
+    repositories 1 of 1: model.json darf in a.txt neue Pull Requests eröffnen.
+    repositories 2 of 2: model.json darf in a.txt und b.txt neue Pull Requests eröffnen.
+    repositories 2 of 3: model.json darf in a.txt, b.txt und noch 1 neue Pull Requests eröffnen.
+    repositories 2 of 7: model.json darf in a.txt, b.txt und noch 5 neue Pull Requests eröffnen.
+    repositories 2 of 1000002: model.json darf in a.txt, b.txt und noch 1000000 neue Pull Requests eröffnen.
+
+row_bot_speak (sentence)
+    all: model.json darf Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen. Im Moment ist diesem Bot kein Repository zugeordnet.
+
+row_bot_speak_heading (label)
+    all: Als model.json schreiben
+
+row_bot_speak_on (sentence)
+    all: model.json darf in a.txt, b.txt und c.txt Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+    repositories 1 of 1: model.json darf in a.txt Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+    repositories 2 of 2: model.json darf in a.txt und b.txt Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+    repositories 2 of 3: model.json darf in a.txt, b.txt und noch 1 Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+    repositories 2 of 7: model.json darf in a.txt, b.txt und noch 5 Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+    repositories 2 of 1000002: model.json darf in a.txt, b.txt und noch 1000000 Issues und Pull Requests kommentieren, prüfen, mit Reaktionen versehen, bearbeiten, schließen und wieder öffnen.
+
+row_bot_speak_on_heading (label)
+    all: Als model.json in a.txt, b.txt und c.txt schreiben
+    repositories 1 of 1: Als model.json in a.txt schreiben
+    repositories 2 of 2: Als model.json in a.txt und b.txt schreiben
+    repositories 2 of 3: Als model.json in a.txt, b.txt und noch 1 schreiben
+    repositories 2 of 7: Als model.json in a.txt, b.txt und noch 5 schreiben
+    repositories 2 of 1000002: Als model.json in a.txt, b.txt und noch 1000000 schreiben
+
+row_can_search_code (sentence)
+    all: Darf öffentlichen Code auf GitHub durchsuchen.
+
+row_can_search_web (sentence)
+    all: Darf im Web suchen.
+
+row_can_use_plugin (sentence)
+    all: Darf Bike Rides verwenden.
+
+row_catching_up (sentence)
+    all: Gilt noch nicht: Dieser Computer bekommt gerade noch die Berechtigungen deiner anderen Computer. Bis dahin wirst du gefragt.
+    on studio: Gilt noch nicht: studio bekommt gerade noch die Berechtigungen deiner anderen Computer. Bis dahin wirst du gefragt.
+    on one without a name: Gilt noch nicht: Der Computer bekommt gerade noch die Berechtigungen deiner anderen Computer. Bis dahin wirst du gefragt.
+
+row_code_search (label)
+    all: Codesuche auf GitHub
+
+row_connections (label)
+    all: Verbindungen „model.json“
+
+row_label_check (sentence)
+    all: Darf 2 Verbindungen auf Änderungen prüfen.
+    connections 0: Darf 0 Verbindungen auf Änderungen prüfen.
+    connections 1: Darf 1 Verbindung auf Änderungen prüfen.
+    connections 5: Darf 5 Verbindungen auf Änderungen prüfen.
+    connections 1000000: Darf 1000000 Verbindungen auf Änderungen prüfen.
+
+row_label_events (sentence)
+    all: Darf lesen, was bei 2 Verbindungen passiert ist.
+    connections 0: Darf lesen, was bei 0 Verbindungen passiert ist.
+    connections 1: Darf lesen, was bei 1 Verbindung passiert ist.
+    connections 5: Darf lesen, was bei 5 Verbindungen passiert ist.
+    connections 1000000: Darf lesen, was bei 1000000 Verbindungen passiert ist.
+
+row_label_use (sentence)
+    all: Darf 2 Aktionen bei 2 Verbindungen verwenden.
+    actions 0: Darf 0 Aktionen bei 2 Verbindungen verwenden.
+    actions 1: Darf 1 Aktion bei 2 Verbindungen verwenden.
+    actions 5: Darf 5 Aktionen bei 2 Verbindungen verwenden.
+    actions 1000000: Darf 1000000 Aktionen bei 2 Verbindungen verwenden.
+    connections 0: Darf 2 Aktionen bei 0 Verbindungen verwenden.
+    connections 1: Darf 2 Aktionen bei 1 Verbindung verwenden.
+    connections 5: Darf 2 Aktionen bei 5 Verbindungen verwenden.
+    connections 1000000: Darf 2 Aktionen bei 1000000 Verbindungen verwenden.
+    actions 1, connections 1: Darf 1 Aktion bei 1 Verbindung verwenden.
+    actions 1, connections 1000000: Darf 1 Aktion bei 1000000 Verbindungen verwenden.
+    actions 1000000, connections 1: Darf 1000000 Aktionen bei 1 Verbindung verwenden.
+    actions 1000000, connections 1000000: Darf 1000000 Aktionen bei 1000000 Verbindungen verwenden.
+
+row_may_do (sentence)
+    all: f1 darf ohne Rückfrage Folgendes tun, wenn das Ziel model.json ist: „model.json“
+    who without a name: f2 darf ohne Rückfrage Folgendes tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: f1 darf ohne Rückfrage Folgendes tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: f1 darf ohne Rückfrage Folgendes tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: f1 darf ohne Rückfrage Folgendes tun: „model.json“
+
+row_may_do_any (sentence)
+    all: Jeder Fonso darf ohne Rückfrage Folgendes tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: Jeder Fonso darf ohne Rückfrage Folgendes tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: Jeder Fonso darf ohne Rückfrage Folgendes tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: Jeder Fonso darf ohne Rückfrage Folgendes tun: „model.json“
+
+row_may_do_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage Folgendes tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage Folgendes tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage Folgendes tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage Folgendes tun: „model.json“
+
+row_may_email (sentence)
+    all: f1 darf ohne Rückfrage E-Mails von model.json an model.json senden
+    who without a name: f2 darf ohne Rückfrage E-Mails von model.json an model.json senden
+    place everyone_at: f1 darf ohne Rückfrage E-Mails von model.json an jede Adresse bei model.json senden
+    without address: f1 darf ohne Rückfrage E-Mails von model.json an eine Adresse senden, die hier nicht angegeben ist
+    place everyone_at without an address: f1 darf ohne Rückfrage E-Mails von model.json an jede Adresse bei einer Domain senden, die hier nicht angegeben ist
+    place anyone without an address: f1 darf ohne Rückfrage E-Mails von model.json senden, egal an wen
+
+row_may_not_do (sentence)
+    all: f1 darf Folgendes nicht tun, wenn das Ziel model.json ist: „model.json“
+    who without a name: f2 darf Folgendes nicht tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: f1 darf Folgendes nicht tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: f1 darf Folgendes nicht tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: f1 darf Folgendes nicht tun: „model.json“
+
+row_may_not_do_any (sentence)
+    all: Kein Fonso darf Folgendes tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: Kein Fonso darf Folgendes tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: Kein Fonso darf Folgendes tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: Kein Fonso darf Folgendes tun: „model.json“
+
+row_may_not_do_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen Folgendes nicht tun, wenn das Ziel model.json ist: „model.json“
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen Folgendes nicht tun, wenn das Ziel model.json oder irgendeine Subdomain davon ist: „model.json“
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen Folgendes nicht tun, wenn das Ziel irgendeine Adresse bei model.json ist: „model.json“
+    without a place: Werkzeugaufrufe ohne Fonso dürfen Folgendes nicht tun: „model.json“
+
+row_may_not_email (sentence)
+    all: f1 darf keine E-Mails von model.json an model.json senden
+    who without a name: f2 darf keine E-Mails von model.json an model.json senden
+    place everyone_at: f1 darf keine E-Mails von model.json an Adressen bei model.json senden
+    without address: f1 darf keine E-Mails von model.json an eine Adresse senden, die hier nicht angegeben ist
+    place everyone_at without an address: f1 darf keine E-Mails von model.json an Adressen bei einer Domain senden, die hier nicht angegeben ist
+    place anyone without an address: f1 darf keine E-Mails von model.json senden, egal an wen
+
+row_may_not_use_all (sentence)
+    all: f1 darf kein Werkzeug in Bike Rides verwenden
+    who without a name: f2 darf kein Werkzeug in Bike Rides verwenden
+
+row_may_not_use_all_any (sentence)
+    all: Kein Fonso darf irgendein Werkzeug in Bike Rides verwenden
+
+row_may_not_use_all_for (sentence)
+    all: f1 darf kein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json ist
+    who without a name: f2 darf kein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: f1 darf kein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: f1 darf kein Werkzeug in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_all_for_any (sentence)
+    all: Kein Fonso darf irgendein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Kein Fonso darf irgendein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Kein Fonso darf irgendein Werkzeug in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_all_for_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen kein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen kein Werkzeug in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen kein Werkzeug in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_all_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen kein Werkzeug in Bike Rides verwenden
+
+row_may_not_use_tool (sentence)
+    all: f1 darf „model.json“ in Bike Rides nicht verwenden
+    who without a name: f2 darf „model.json“ in Bike Rides nicht verwenden
+
+row_may_not_use_tool_any (sentence)
+    all: Kein Fonso darf „model.json“ in Bike Rides verwenden
+
+row_may_not_use_tool_for (sentence)
+    all: f1 darf „model.json“ in Bike Rides nicht verwenden, wenn das Ziel model.json ist
+    who without a name: f2 darf „model.json“ in Bike Rides nicht verwenden, wenn das Ziel model.json ist
+    place subdomains: f1 darf „model.json“ in Bike Rides nicht verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: f1 darf „model.json“ in Bike Rides nicht verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_tool_for_any (sentence)
+    all: Kein Fonso darf „model.json“ in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Kein Fonso darf „model.json“ in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Kein Fonso darf „model.json“ in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_tool_for_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen „model.json“ in Bike Rides nicht verwenden, wenn das Ziel model.json ist
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen „model.json“ in Bike Rides nicht verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen „model.json“ in Bike Rides nicht verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_not_use_tool_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen „model.json“ in Bike Rides nicht verwenden
+
+row_may_use_all (sentence)
+    all: f1 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden
+    who without a name: f2 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden
+
+row_may_use_all_any (sentence)
+    all: Jeder Fonso darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden
+
+row_may_use_all_for (sentence)
+    all: f1 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json ist
+    who without a name: f2 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: f1 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: f1 darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_all_for_any (sentence)
+    all: Jeder Fonso darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Jeder Fonso darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Jeder Fonso darf ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_all_for_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage alle Werkzeuge in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_all_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage alle Werkzeuge in Bike Rides verwenden
+
+row_may_use_tool (sentence)
+    all: f1 darf ohne Rückfrage „model.json“ in Bike Rides verwenden
+    who without a name: f2 darf ohne Rückfrage „model.json“ in Bike Rides verwenden
+
+row_may_use_tool_any (sentence)
+    all: Jeder Fonso darf ohne Rückfrage „model.json“ in Bike Rides verwenden
+
+row_may_use_tool_for (sentence)
+    all: f1 darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json ist
+    who without a name: f2 darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: f1 darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: f1 darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_tool_for_any (sentence)
+    all: Jeder Fonso darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Jeder Fonso darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Jeder Fonso darf ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_tool_for_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json ist
+    place subdomains: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel model.json oder irgendeine Subdomain davon ist
+    place everyone_at: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage „model.json“ in Bike Rides verwenden, wenn das Ziel irgendeine Adresse bei model.json ist
+
+row_may_use_tool_no_fonso (sentence)
+    all: Werkzeugaufrufe ohne Fonso dürfen ohne Rückfrage „model.json“ in Bike Rides verwenden
+
+row_paired_change (sentence)
+    all: Darf Änderungen in Bike Rides vornehmen
+
+row_paired_never_change (sentence)
+    all: Darf nie Änderungen in Bike Rides vornehmen
+
+row_paired_never_read (sentence)
+    all: Darf nie Daten aus Bike Rides lesen
+
+row_paired_never_search_code (sentence)
+    all: Darf nie öffentlichen Code durchsuchen
+
+row_paired_never_search_web (sentence)
+    all: Darf nie im Web suchen
+
+row_paired_read (sentence)
+    all: Darf Daten aus Bike Rides lesen
+
+row_paired_search_code (sentence)
+    all: Darf öffentlichen Code durchsuchen
+
+row_paired_search_web (sentence)
+    all: Darf im Web suchen
+
+row_tool (label)
+    all: Bike Rides: model.json
+
+row_web_search (label)
+    all: Websuche
+
 secret_is_hidden (sentence)
     all: Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist.
 
@@ -835,11 +1128,11 @@ signed_in_without (sentence)
 
 signed_in_without_permissions (sentence)
     all: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
-    how allow: Du hast dich bei model.json angemeldet, aber das ist dort noch nicht erlaubt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
     permissions from chat_spaces: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“.
     permissions from groups_write: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“.
     permissions from todos_write: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“.
     permissions cut: Du hast dich bei model.json angemeldet, aber Folgendes ist dort noch nicht angekreuzt: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1.
+    how allow: Du hast dich bei model.json angemeldet, aber das ist dort noch nicht erlaubt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
 
 skill_has_scripts (sentence)
     all: Der Skill „model.json“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt, aber ein Fonso kann sie ausführen.

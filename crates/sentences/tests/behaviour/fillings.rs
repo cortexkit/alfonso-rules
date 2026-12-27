@@ -165,3 +165,41 @@ fn a_currency_is_three_letters() {
         assert_eq!(Filling::money(1, wrong), None, "{wrong:?}");
     }
 }
+
+#[test]
+fn alternatives_join_at_the_last_visible_name() {
+    use sentences::{Filling, Language, Of, Sentence, text};
+
+    for (language, last, expected) in [
+        (Language::English, "Olga", "Ada, Beatrice or Olga"),
+        (Language::Spanish, "Olga", "Ada, Beatrice u Olga"),
+        (Language::Spanish, "Horacio", "Ada, Beatrice u Horacio"),
+        (Language::Spanish, "Hugo", "Ada, Beatrice o Hugo"),
+    ] {
+        let filling =
+            Filling::alternatives(language, ["Ada", "Beatrice", "\u{202e}", last], Of::Other)
+                .unwrap();
+        let sentence = Sentence {
+            language,
+            pieces: filling.pieces().to_vec(),
+        };
+        assert_eq!(text(&sentence), expected);
+    }
+}
+
+#[test]
+fn addresses_keep_a_long_path_and_its_own_quotes_but_not_invisible_marks() {
+    use sentences::{Filling, Of, Piece};
+
+    let path = format!("/work/{}/Sam's \"Report\".txt", "parent/".repeat(80));
+    let with_invisible = format!("\u{202e}{path}\n");
+    let filling = Filling::name(&with_invisible, Of::Address, None).unwrap();
+    assert_eq!(
+        filling.pieces(),
+        &[Piece::Name {
+            text: path,
+            of: Of::Address,
+            id: None
+        }]
+    );
+}

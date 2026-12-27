@@ -598,6 +598,50 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: 要在这台电脑上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: 要允许这台电脑上的 Alfonso 回答来自“studio”的批准请求吗？
+
+allow_device_actions (sentence)
+    availability available, has_more no: 要重新允许“Pixel 9”在这台电脑上执行以下操作吗：Read files, Send messages？
+    availability available, has_more yes, more 1: 要重新允许“Pixel 9”在这台电脑上执行以下操作吗：Read files, Send messages，以及另外 1 项？
+    availability available, has_more yes, more 5: 要重新允许“Pixel 9”在这台电脑上执行以下操作吗：Read files, Send messages，以及另外 5 项？
+    availability future_listed, has_more no: 要允许“Pixel 9”在以下操作可用后，在这台电脑上使用它们吗：Read files, Send messages？
+    availability future_listed, has_more yes, more 1: 要允许“Pixel 9”在以下操作可用后，在这台电脑上使用它们吗：Read files, Send messages，以及另外 1 项？
+    availability future_listed, has_more yes, more 5: 要允许“Pixel 9”在以下操作可用后，在这台电脑上使用它们吗：Read files, Send messages，以及另外 5 项？
+    availability future_unlisted: 要允许“Pixel 9”在这些操作可用后，在这台电脑上使用它们吗？
+    availability available, but no actions: 要重新允许“Pixel 9”在这台电脑上这样做吗？
+    availability available, has_more yes, but no more: 要重新允许“Pixel 9”在这台电脑上执行以下操作吗：Read files, Send messages，以及其他操作？
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: 要允许“Pixel 9”（密钥 4f7k）在这台电脑上使用登录和密钥吗？
+    identity key_only: 要允许密钥为 4f7k 的设备在这台电脑上使用登录和密钥吗？
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds phones_and_desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机和桌面应用吗？之后，它们可以在这里进行确认。
+    kinds phones_and_computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机和电脑吗？之后，手机可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds desktops_and_computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds phones: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机吗？之后，它们可以在这里进行确认。
+    kinds desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的桌面应用吗？之后，它们可以在这里进行确认。
+    kinds computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
+
+allow_sharing_switch (sentence)
+    count 1: 要允许“studio”（密钥 4f7k）在这台电脑上使用以下内容吗：Files（1 项操作）？
+    count 5: 要允许“studio”（密钥 4f7k）在这台电脑上使用以下内容吗：Files（5 项操作）？
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。
+    computers no, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。
+    computers no, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。
+    computers no, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？
+    computers yes, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+    computers yes, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+    computers yes, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+    computers yes, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
+
 ask_until_then (sentence)
     all: 在此之前，c1 上的 Fonso 每次都会询问你
     target without a name: 在此之前，c2 上的 Fonso 每次都会询问你
@@ -606,16 +650,192 @@ back_in_account (value)
     all: c1，自 15/01/2027 起重新加入你的账户
     target without a name: c2，自 15/01/2027 起重新加入你的账户
 
+choose_computer_hub (sentence)
+    choice set: 要把“studio”设为你所有电脑的中心吗？
+    choice clear: 要停止为你的电脑使用中心吗？
+    choice set, but no target: 要把一台电脑设为你所有电脑的中心吗？
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class phone, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class phone, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class phone, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class phone, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class phone, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
+    class app, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class app, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class app, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class app, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class app, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class app, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+
 could_not_reach (label)
     all: 无法连接
+
+give_device_more_operations (sentence)
+    count 1: 要让“Pixel 9”再多使用 1 项操作吗？
+    count 5: 要让“Pixel 9”再多使用 5 项操作吗？
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: 要通过“Family”组，让其他电脑添加的手机再多使用 1 项操作吗？
+    class phone, count 5: 要通过“Family”组，让其他电脑添加的手机再多使用 5 项操作吗？
+    class app, count 1: 要通过“Family”组，让其他电脑添加的桌面应用再多使用 1 项操作吗？
+    class app, count 5: 要通过“Family”组，让其他电脑添加的桌面应用再多使用 5 项操作吗？
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad。
+    grant operation, has_more no, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
+    grant operation, used_by future: 要为“Family”组再增加 1 项操作吗？使用该组的是其他电脑添加的设备。
+    grant operation, has_more yes, more 1, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
+    grant operation, has_more yes, more 1, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
+    grant operation, has_more yes, more 5, used_by current: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
+    grant operation, has_more yes, more 5, used_by current_and_future: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
+    grant share_sheet, has_more no, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad。
+    grant share_sheet, has_more no, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及其他电脑添加的设备。
+    grant share_sheet, used_by future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的是其他电脑添加的设备。
+    grant share_sheet, has_more yes, more 1, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 1 台设备。
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 1 台设备，以及其他电脑添加的设备。
+    grant share_sheet, has_more yes, more 5, used_by current: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及另外 5 台设备。
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: 要在共享菜单中为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad、另外 5 台设备，以及其他电脑添加的设备。
+    grant operation, used_by current, but no devices: 要为“Family”组再增加 1 项操作吗？使用该组的设备：你的一些设备。
+    grant operation, used_by current_and_future, but no devices: 要为“Family”组再增加 1 项操作吗？使用该组的设备：你的一些设备，以及其他电脑添加的设备。
+    grant operation, has_more yes, used_by current, but no more: 要为“Family”组再增加 1 项操作吗？使用该组的设备：Pixel 9, iPad，以及更多设备。
 
 go_on_asking (sentence)
     all: c1 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
     target without a name: c2 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
 
+introduce_two_computers (sentence)
+    all: 要把“studio”和“attic”相互配对吗？之后，这台电脑会分别为它们担保。它们的共享方式与你手动配对的电脑相同。
+
+join_computer_to_account (sentence)
+    all: 要允许电脑“Pixel 9”（Android）加入你的账户并连接你的其他设备吗？
+
+join_device_to_account (sentence)
+    all: 要允许“Pixel 9”（Android）加入你的账户吗？
+
+keep_account_device (sentence)
+    request membership: 要把“Pixel 9”（Android）保留在你的账户中吗？有人请求移除这台设备。
+    request sign_in: 要让“Pixel 9”（Android）的登录保持不变吗？有人请求更换这个登录。
+
+keep_replaced_computer (sentence)
+    identity named: 要把这台电脑作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录会留在那里。
+    identity unnamed: 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+
+pair_computer (sentence)
+    access pair_only, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示验证码 482913 时确认。
+    access pair_only, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access pair_only, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices_and_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access add_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access pair_only, introduces some, but no others: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+
+pair_device_with_computers (sentence)
+    class phone, targets none: 要授予手机“Pixel 9”（密钥 4f7k）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
+    class phone, targets listed: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑的标准访问权限吗："studio" (key 7c1e), "attic" (key 09bd)？要使用登录和密钥，仍需在每台电脑上确认。
+    class app, targets none: 要授予桌面应用“Pixel 9”（密钥 4f7k）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
+    class app, targets listed: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑的标准访问权限吗："studio" (key 7c1e), "attic" (key 09bd)？要使用登录和密钥，可能仍需在每台电脑上确认。
+    class phone, targets listed, but no computers: 要授予手机“Pixel 9”（密钥 4f7k）对你的电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+
+pair_introduced_computer (sentence)
+    here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
+    here this_computer: 要把这台电脑与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof verified: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof waiting: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof unlocked: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？引导加载程序已解锁，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof no_hardware: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？没有安全硬件，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？这不是我们的应用，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class phone, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
+    access group, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。
+    access group, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。
+    access group, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access group, approves yes, class phone, proof verified: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access group, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access group, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access none, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。
+    access none, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。
+    access none, approves no, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。
+    access none, approves no, class app, proof waiting: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class app, proof unlocked: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？引导加载程序已解锁，因此该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class app, proof no_hardware: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？没有安全硬件，因此该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class app, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？这不是我们的应用，因此该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class app, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class app, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。不会与该设备共享任何操作。
+    access none, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。
+    access none, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access none, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access none, approves yes, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access none, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备可以使用其模块声明的操作。
+    access declared, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof waiting: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？在 Google 的密钥列表加载完成之前，该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof unlocked: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？引导加载程序已解锁，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof no_hardware: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？没有安全硬件，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？这不是我们的应用，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves no, class sim, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备可以使用其模块声明的操作。
+    access declared, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access declared, approves yes, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备可以使用其模块声明的操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
+    access group, approves no, class phone, proof none, but no group: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得一个组的访问权限。
+
+record_phone_release_build (sentence)
+    verification waiting: 要为“Pixel 9”（密钥 4f7k）记录该应用的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
+    verification verified: 要为“Pixel 9”（密钥 4f7k）记录该应用已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
+
+remove_account_device (sentence)
+    all: 要从你的账户中移除“Pixel 9”（Android）吗？
+
 removed_allowed_again (value)
     all: 如果现在重新使用权限，你这段时间在另一台电脑上撤销的权限会在 c1 上重新生效，直到撤销权限的那台电脑开机
     target without a name: 如果现在重新使用权限，你这段时间在另一台电脑上撤销的权限会在 c2 上重新生效，直到撤销权限的那台电脑开机
+
+restore_device_access (sentence)
+    shows_count no: 要为“Pixel 9”重新开启在这里关闭的所有内容吗？
+    count 1, shows_count yes: 要为“Pixel 9”重新开启在这里关闭的所有内容吗（1 项操作）？
+    count 5, shows_count yes: 要为“Pixel 9”重新开启在这里关闭的所有内容吗（5 项操作）？
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: 要授予手机“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+    class phone, count 5: 要授予手机“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+    class app, count 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    class app, count 5: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+
+set_device_class (sentence)
+    class phone: 要把“Pixel 9”设为手机吗？
+    class sim: 要把“Pixel 9”设为模拟手机吗？
+    class app: 要把“Pixel 9”设为应用吗？
+    class computer: 要把“Pixel 9”设为电脑吗？
+
+set_local_approval_key (sentence)
+    change register: 要允许 Alfonso 使用这个密钥批准来自这台电脑的请求吗？
+    change replace: 要更换 Alfonso 用来批准来自这台电脑的请求的批准密钥吗？
 
 stop_asking (sentence)
     all: 对于你已允许用于所有电脑的事项，c1 上的 Fonso 不再询问你
@@ -638,6 +858,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: 要允许 c1 上的 Fonso 使用适用于你所有电脑的权限吗？
     target without a name: 要允许 c2 上的 Fonso 使用适用于你所有电脑的权限吗？
+
+use_shared_permissions_before_sync (sentence)
+    all: 要在这里重新使用适用于你所有电脑的权限吗？如果重新使用，你这段时间在另一台电脑上撤销的权限会在这里重新生效，直到撤销权限的那台电脑开机。
 
 use_them_now (button)
     all: 立即使用

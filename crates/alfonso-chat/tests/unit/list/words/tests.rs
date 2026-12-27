@@ -16,6 +16,7 @@ fn said(failure: &Failure) -> String {
             fonso: "Sam",
             computer: "Workshop",
         },
+        crate::Language::English,
     )
 }
 
@@ -38,7 +39,7 @@ fn a_restore_is_named_only_when_the_computer_says_so() {
                     "Workshop is being brought back. You can go on writing when it’s done."
                 );
                 assert_eq!(
-                    over_rows(None, Some(&failure)),
+                    over_rows(None, Some(&failure), crate::Language::English),
                     "This chat is being brought back from the backup."
                 );
             } else {
@@ -63,7 +64,7 @@ fn every_failure_has_a_sentence_without_the_services_own_words() {
     for (failure, sentence) in [
         (
             refused("chat_not_readable", None),
-            "This chat can't be shown in the app.",
+            "This chat can’t be shown in the app.",
         ),
         (
             refused("session_held_elsewhere", archive()),

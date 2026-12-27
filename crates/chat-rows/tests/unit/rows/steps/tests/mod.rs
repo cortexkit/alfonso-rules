@@ -136,6 +136,7 @@ fn grouped(view: &View, parts: &Parts) -> Vec<rows::Row> {
             What::End => (row.key.to_string(), rows::What::End),
         };
         out.push(rows::Row {
+            language: row.language,
             key,
             above,
             what,
@@ -206,6 +207,7 @@ pub(in crate::rows) fn equal<T: PartialEq + std::fmt::Debug>(
 /// only its change sets keep up to date.
 pub(in crate::rows) struct Watched {
     settings: Settings,
+    language: crate::Language,
     chosen: HashMap<Arc<str>, bool>,
     working: bool,
     pub(in crate::rows) view: View,
@@ -229,7 +231,8 @@ fn goes_on(changes: &ChangeSet) -> Vec<(Arc<str>, Arc<str>)> {
 impl Watched {
     pub(in crate::rows) fn new(settings: Settings) -> Self {
         Self {
-            view: View::new(settings.clone()),
+            view: View::new(settings.clone(), crate::Language::English),
+            language: crate::Language::English,
             settings,
             chosen: HashMap::new(),
             working: false,
@@ -257,7 +260,14 @@ impl Watched {
             .iter()
             .map(|(key, open)| (key.to_string(), *open))
             .collect();
-        let expected = rows_with(items, &self.settings, &chosen, self.working, facts);
+        let expected = rows_with(
+            items,
+            &self.settings,
+            &chosen,
+            self.working,
+            facts,
+            self.language,
+        );
         equal("in steps", &grouped(&self.view, parts), &expected)?;
         apply(&mut self.list, changes)?;
         equal("by the changes", &self.list, &rows)?;
@@ -325,6 +335,7 @@ impl Watched {
     fn set(&mut self, parts: &Parts, change: ViewChange) -> ChangeSet {
         match &change {
             ViewChange::Level(settings) => self.settings = settings.clone(),
+            ViewChange::Language(language) => self.language = *language,
             ViewChange::Opened { key, open } => {
                 self.chosen.insert(key.clone(), *open);
             }
@@ -526,13 +537,13 @@ fn a_view_given_other_parts_names_only_the_rows_that_differ() {
         let (whole, touched) = of(&items);
         let (rest, of_the_rest) = of(&items[2..]);
         let (again, of_the_other) = of(&items);
-        let mut view = View::new(settings.clone());
+        let mut view = View::new(settings.clone(), crate::Language::English);
         view.update(&whole, &touched);
         assert!(whole.get("m-u0").is_some());
         assert!(view.rows().any(|row| row.key.as_ref() != "end"));
         assert!(view.update(&again, &of_the_other).is_empty());
         view.update(&rest, &of_the_rest);
-        let mut anew = View::new(settings);
+        let mut anew = View::new(settings, crate::Language::English);
         anew.update(&rest, &of_the_rest);
         let rows = |view: &View| view.rows().cloned().collect::<Vec<Row>>();
         assert!(rows(&view) == rows(&anew));

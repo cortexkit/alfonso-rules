@@ -18,7 +18,7 @@ fn a_peer_message_opens_at_its_message_id() {
         }
     );
     assert_eq!(
-        dest.spoken_label(Some("Abel"), None),
+        dest.spoken_label(Some("Abel"), None, crate::Language::English),
         "Open the conversation with Abel"
     );
 }
@@ -40,19 +40,22 @@ fn a_sent_message_names_its_recipient_and_its_id_from_the_send_reply() {
     assert_eq!(sent_message_id("queued pmid=42"), None);
 
     let sent = Opens::Sent {
-        to: "Abel".into(),
+        to: Some("Abel".into()),
         message: None,
     };
     // The card is the sender's own, so its label names the recipient.
     assert_eq!(
-        sent.spoken_label(Some("Clio"), None),
+        sent.spoken_label(Some("Clio"), None, crate::Language::English),
         "Open the conversation with Abel"
     );
     let unknown = Opens::Sent {
-        to: "Unknown".into(),
+        to: None,
         message: None,
     };
-    assert_eq!(unknown.spoken_label(None, None), "Open the conversation");
+    assert_eq!(
+        unknown.spoken_label(None, None, crate::Language::English),
+        "Open the conversation"
+    );
 }
 
 #[test]
@@ -76,7 +79,7 @@ fn a_fold_of_posts_opens_at_the_first_post() {
         }
     );
     assert_eq!(
-        dest.spoken_label(None, Some("#builds")),
+        dest.spoken_label(None, Some("#builds"), crate::Language::English),
         "Open #builds at post 40"
     );
 }
@@ -102,7 +105,10 @@ fn delivered_work_keeps_both_work_references() {
             task: Some("bg_example".into())
         }
     );
-    assert_eq!(dest.spoken_label(None, None), "Open the worker’s window");
+    assert_eq!(
+        dest.spoken_label(None, None, crate::Language::English),
+        "Open the worker’s window"
+    );
 
     let calls = notices::decode(&wake::sample("03-notices-riding-wake.json")).unwrap();
     let riding = calls["ck_one"][0].wake.as_ref().unwrap();
@@ -144,7 +150,10 @@ fn a_notice_or_digest_opens_its_words() {
         title: "Daily review".into(),
     };
     assert_eq!(opens(&digest, None), Opens::Words);
-    assert_eq!(Opens::Words.spoken_label(None, None), "Read the notice");
+    assert_eq!(
+        Opens::Words.spoken_label(None, None, crate::Language::English),
+        "Read the notice"
+    );
 }
 
 #[test]

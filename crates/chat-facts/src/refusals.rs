@@ -3,7 +3,10 @@
 
 use std::collections::{HashMap, HashSet};
 
-use crate::transcript::{Key, NotReadable, archived_words};
+use crate::{
+    Language,
+    transcript::{Key, NotReadable, archived_words},
+};
 
 #[derive(Default)]
 pub struct Refusals {
@@ -21,10 +24,10 @@ impl Refusals {
     }
 
     /// Why nothing of the chat is read. `name` is its Fonso's.
-    pub fn words(&self, chat: &Key, name: &str) -> Option<String> {
+    pub fn words(&self, chat: &Key, name: &str, language: Language) -> Option<String> {
         self.by.get(chat).map(|archive| match archive {
-            Some(_) => archived_words(name),
-            None => NotReadable::WORDS.into(),
+            Some(_) => archived_words(name, language),
+            None => NotReadable::words(language),
         })
     }
 

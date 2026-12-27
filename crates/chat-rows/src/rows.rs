@@ -16,6 +16,7 @@ pub mod running;
 pub mod steps;
 pub mod tools;
 
+use chat_words::Language;
 use std::collections::HashMap;
 
 use crate::transcript::CallFacts;
@@ -51,6 +52,8 @@ pub enum Room {
 pub struct Row {
     /// Names the row for as long as the chat holds it.
     pub key: String,
+    /// The language the app used to word this row.
+    pub language: Language,
     pub above: Room,
     pub what: What,
     /// The summary line above this set of calls and other work, if drawn.
@@ -88,8 +91,21 @@ impl Row {
 /// `items` as rows under `view`. `chosen` holds the stretches the person
 /// opened or shut, true for open, and `live` is whether the Alfonso works.
 #[cfg(any(test, feature = "test-support"))]
-pub fn rows(items: &[Item], view: &View, chosen: &HashMap<String, bool>, live: bool) -> Vec<Row> {
-    rows_with(items, view, chosen, live, &crate::transcript::NoFacts)
+pub fn rows(
+    items: &[Item],
+    view: &View,
+    chosen: &HashMap<String, bool>,
+    live: bool,
+    language: Language,
+) -> Vec<Row> {
+    rows_with(
+        items,
+        view,
+        chosen,
+        live,
+        &crate::transcript::NoFacts,
+        language,
+    )
 }
 
 /// [`rows`], with each call whose view serves a `summary` that `facts`
@@ -101,11 +117,13 @@ pub fn rows_with(
     chosen: &HashMap<String, bool>,
     live: bool,
     facts: &dyn CallFacts,
+    language: Language,
 ) -> Vec<Row> {
     let mut rows = Vec::new();
     let mut push = |key: String, above: Room, what: What, stretch: Option<String>| {
         rows.push(Row {
             key,
+            language,
             above,
             what,
             stretch,
@@ -113,7 +131,7 @@ pub fn rows_with(
         })
     };
     let mut any = false;
-    for one in shown_with(items, view, chosen, live, facts) {
+    for one in shown_with(items, view, chosen, live, facts, language) {
         any = true;
         match one {
             Shown::Item(item) => push(

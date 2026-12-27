@@ -101,6 +101,8 @@ pub struct Unsent {
     pub runner_code: Option<String>,
     /// More about the reason.
     pub cause: Option<String>,
+    /// The folder that it's about, when it's named.
+    pub path: Option<String>,
     /// The provider and the model that it's about, when both are named.
     pub model: Option<(String, String)>,
     /// How long after [`ended_at`](Self::ended_at) it may go again.
@@ -173,6 +175,7 @@ impl Shows {
                 reason: text(content, "reason"),
                 runner_code: text(content, "runnerCode"),
                 cause: text(content, "cause"),
+                path: text(content, "path"),
                 model: (content.get("detail").and_then(Value::as_object)).and_then(model),
                 retry_after: number(content, "retryAfterMs"),
                 ended_at: number(content, "endedAtMs"),

@@ -248,8 +248,7 @@ impl Replay {
             .iter()
             .find(|action| matches!(action, Action::Check(_)))
         {
-            let page = self.page();
-            let said = check(prompt, page.what.as_deref(), &APP);
+            let said = check(prompt, self.core.reading().as_ref(), &APP);
             let title = match said.title {
                 CheckTitle::App(sentence) => text(&sentence),
                 CheckTitle::Card(card) => card.text,

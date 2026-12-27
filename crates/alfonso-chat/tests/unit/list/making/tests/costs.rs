@@ -1,4 +1,4 @@
-//! How much is made again for each kind of change, counted and never timed.
+//! How much of a chat's list is recomputed for each kind of change.
 
 use super::*;
 
@@ -96,4 +96,64 @@ fn another_setting_or_day_makes_everything_again() {
     bench.setting.now += 24 * 60 * 60 * 1_000;
     assert_eq!(bench.set().messages, 2);
     assert_eq!(time(&bench), "14 Dec 12:00");
+}
+
+#[test]
+fn a_changed_reply_timestamp_does_not_keep_its_old_clock() {
+    let mut entry = reply("r", 1, "Hello!");
+    let mut bench = Bench::of(vec![entry.clone()]);
+    let time = |bench: &Bench| match bench.item("r:passage") {
+        Item::Said(said) => said.time,
+        item => panic!("{item:?}"),
+    };
+    assert_eq!(time(&bench), "12:00");
+    entry.at_ms = Some(NOON + 60_000);
+    let touched = bench.notice(vec![entry]);
+    assert_eq!(touched.messages, 1);
+    assert_eq!(time(&bench), "12:01");
+}
+
+/// Time the same live growth that the counted test uses, without the test
+/// harness's whole-list comparisons and copies inside the timed interval.
+#[test]
+#[ignore = "timing comparison; run in release on the same host"]
+fn live_word_timing() {
+    use std::{hint::black_box, time::Instant};
+
+    const WORDS: u64 = 512;
+    const SAMPLES: usize = 9;
+    let mut making_times = [0; SAMPLES];
+    let mut view_times = [0; SAMPLES];
+    for (making_time, view_time) in making_times.iter_mut().zip(&mut view_times) {
+        let mut bench = long();
+        for onto in 1..=WORDS {
+            let after = bench.held.resume(View::Full).unwrap().1;
+            let mut notice = answer(after + 1);
+            notice.after = Some(after);
+            notice.growth = vec![grown("m3000", onto, " word")];
+            assert_eq!(bench.held.noticed(&notice), Taken::Done);
+            let runs = bench.held.runs(bench.view);
+            let cut = bench.drawn.next(&bench.held, &runs);
+            let seen = seen(&bench.held, &bench.setting, &bench.app);
+            let news = whole(cut.as_ref(), bench.ending.as_ref());
+
+            let start = Instant::now();
+            let touched = black_box(bench.making.update(seen, news));
+            let made = Instant::now();
+            for view in &mut bench.levels {
+                black_box(view.update(bench.making.parts(), &touched));
+            }
+            let drawn = Instant::now();
+            *making_time += (made - start).as_nanos();
+            *view_time += (drawn - made).as_nanos();
+            assert_eq!((touched.messages, touched.parts()), (1, 1));
+        }
+    }
+    making_times.sort_unstable();
+    view_times.sort_unstable();
+    eprintln!(
+        "live word (median of {SAMPLES} x {WORDS}, ns/word): making {}, views {}",
+        making_times[SAMPLES / 2] / u128::from(WORDS),
+        view_times[SAMPLES / 2] / u128::from(WORDS),
+    );
 }

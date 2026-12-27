@@ -264,7 +264,7 @@ effect_waits_start = { $module ->
     [thalamus] { -third-party-harnesses } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [wernicke] { -chat-bots } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
 }
-file_adopts = Bu dosyanın elle değiştirilmiş hâlini kabul eder
+file_adopts = Bu dosyayı şu anki hâliyle kabul eder
 file_gone = Bu dosyanın zaten kaldırıldığını kabul eder
 file_writes = Bu dosyayı değiştirir
 folders_projects = Projeler

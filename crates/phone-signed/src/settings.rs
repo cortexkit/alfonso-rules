@@ -324,9 +324,9 @@ pub struct File {
 pub enum FileOperation {
     /// The computer writes the change into it.
     Write,
-    /// Somebody has changed it by hand, and it's accepted as it is.
+    /// A person or a Fonso has changed it, and it's accepted as it is.
     Adopt,
-    /// Somebody has deleted it by hand, and that's accepted.
+    /// A person or a Fonso has deleted it, and that's accepted.
     Removed,
 }
 

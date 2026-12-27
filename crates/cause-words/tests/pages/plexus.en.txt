@@ -433,6 +433,14 @@ public_mail_domain
 reading_fails
     all: The issues of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject pull_requests: The pull requests of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject builds: The builds of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject releases: The releases of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject something: Something of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about it.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 1 of 1: The issues of a.txt can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 2 of 2: The issues of a.txt and b.txt can’t be read at GitHub, so there are no notices about them.
@@ -442,14 +450,6 @@ reading_fails
     repositories 2 of 7: The issues of a.txt, b.txt and 5 more can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 2 of 1000002: The issues of a.txt, b.txt and 1000000 more can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject pull_requests: The pull requests of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject builds: The builds of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject releases: The releases of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject something: Something of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about it.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
 
 relay_not_for_account
@@ -615,15 +615,15 @@ watching_stopped
 
 watching_through_app
     all: 2 of 2 repositories are watched through the GitHub app of CortexKit.
-    repositories 0: 2 of 0 repositories are watched through the GitHub app of CortexKit.
-    repositories 1: 2 of 1 repositories are watched through the GitHub app of CortexKit.
-    repositories 5: 2 of 5 repositories are watched through the GitHub app of CortexKit.
-    repositories 1000000: 2 of 1000000 repositories are watched through the GitHub app of CortexKit.
-    without repositories: GitHub is watched through the app of CortexKit.
     watched 0: 0 of 2 repositories are watched through the GitHub app of CortexKit.
     watched 1: 1 of 2 repositories is watched through the GitHub app of CortexKit.
     watched 5: 5 of 2 repositories are watched through the GitHub app of CortexKit.
     watched 1000000: 1000000 of 2 repositories are watched through the GitHub app of CortexKit.
+    without watched: GitHub is watched through the app of CortexKit.
+    repositories 0: 2 of 0 repositories are watched through the GitHub app of CortexKit.
+    repositories 1: 2 of 1 repositories are watched through the GitHub app of CortexKit.
+    repositories 5: 2 of 5 repositories are watched through the GitHub app of CortexKit.
+    repositories 1000000: 2 of 1000000 repositories are watched through the GitHub app of CortexKit.
 
 Phrases
 
@@ -770,6 +770,299 @@ preview_is_cut (sentence)
 reads_only (sentence)
     all: This tool reads data from Bike Rides and changes nothing.
 
+row_all_tools (label)
+    all: Bike Rides: All actions
+
+row_bot_default (sentence)
+    all: Read issues and comments, and add reactions, as model.json
+
+row_bot_issues (sentence)
+    all: model.json can open new issues. No repository is bound to it now.
+
+row_bot_issues_heading (label)
+    all: Open issues as model.json
+
+row_bot_issues_on (sentence)
+    all: model.json can open new issues on a.txt, b.txt and c.txt.
+    repositories 1 of 1: model.json can open new issues on a.txt.
+    repositories 2 of 2: model.json can open new issues on a.txt and b.txt.
+    repositories 2 of 3: model.json can open new issues on a.txt, b.txt and 1 more.
+    repositories 2 of 7: model.json can open new issues on a.txt, b.txt and 5 more.
+    repositories 2 of 1000002: model.json can open new issues on a.txt, b.txt and 1000000 more.
+
+row_bot_pull_requests (sentence)
+    all: model.json can open new pull requests. No repository is bound to it now.
+
+row_bot_pull_requests_heading (label)
+    all: Open pull requests as model.json
+
+row_bot_pull_requests_on (sentence)
+    all: model.json can open new pull requests on a.txt, b.txt and c.txt.
+    repositories 1 of 1: model.json can open new pull requests on a.txt.
+    repositories 2 of 2: model.json can open new pull requests on a.txt and b.txt.
+    repositories 2 of 3: model.json can open new pull requests on a.txt, b.txt and 1 more.
+    repositories 2 of 7: model.json can open new pull requests on a.txt, b.txt and 5 more.
+    repositories 2 of 1000002: model.json can open new pull requests on a.txt, b.txt and 1000000 more.
+
+row_bot_speak (sentence)
+    all: model.json can comment, review, react, edit, close and reopen issues and pull requests. No repository is bound to it now.
+
+row_bot_speak_heading (label)
+    all: Speak as model.json
+
+row_bot_speak_on (sentence)
+    all: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt, b.txt and c.txt.
+    repositories 1 of 1: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt.
+    repositories 2 of 2: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt and b.txt.
+    repositories 2 of 3: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt, b.txt and 1 more.
+    repositories 2 of 7: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt, b.txt and 5 more.
+    repositories 2 of 1000002: model.json can comment, review, react, edit, close and reopen issues and pull requests on a.txt, b.txt and 1000000 more.
+
+row_bot_speak_on_heading (label)
+    all: Speak as model.json on a.txt, b.txt and c.txt
+    repositories 1 of 1: Speak as model.json on a.txt
+    repositories 2 of 2: Speak as model.json on a.txt and b.txt
+    repositories 2 of 3: Speak as model.json on a.txt, b.txt and 1 more
+    repositories 2 of 7: Speak as model.json on a.txt, b.txt and 5 more
+    repositories 2 of 1000002: Speak as model.json on a.txt, b.txt and 1000000 more
+
+row_can_search_code (sentence)
+    all: Can search public code on GitHub.
+
+row_can_search_web (sentence)
+    all: Can search the web.
+
+row_can_use_plugin (sentence)
+    all: Can use Bike Rides.
+
+row_catching_up (sentence)
+    all: Doesn’t count yet: this computer is still catching up with your other computers. Until then, you’re asked.
+    on studio: Doesn’t count yet: studio is still catching up with your other computers. Until then, you’re asked.
+    on one without a name: Doesn’t count yet: that computer is still catching up with your other computers. Until then, you’re asked.
+
+row_code_search (label)
+    all: GitHub code search
+
+row_connections (label)
+    all: model.json connections
+
+row_label_check (sentence)
+    all: Can check 2 connections for changes.
+    connections 0: Can check 0 connections for changes.
+    connections 1: Can check 1 connection for changes.
+    connections 5: Can check 5 connections for changes.
+    connections 1000000: Can check 1000000 connections for changes.
+
+row_label_events (sentence)
+    all: Can read what happened on 2 connections.
+    connections 0: Can read what happened on 0 connections.
+    connections 1: Can read what happened on 1 connection.
+    connections 5: Can read what happened on 5 connections.
+    connections 1000000: Can read what happened on 1000000 connections.
+
+row_label_use (sentence)
+    all: Can use 2 actions on 2 connections.
+    actions 0: Can use 0 actions on 2 connections.
+    actions 1: Can use 1 action on 2 connections.
+    actions 5: Can use 5 actions on 2 connections.
+    actions 1000000: Can use 1000000 actions on 2 connections.
+    connections 0: Can use 2 actions on 0 connections.
+    connections 1: Can use 2 actions on 1 connection.
+    connections 5: Can use 2 actions on 5 connections.
+    connections 1000000: Can use 2 actions on 1000000 connections.
+    actions 1, connections 1: Can use 1 action on 1 connection.
+    actions 1, connections 1000000: Can use 1 action on 1000000 connections.
+    actions 1000000, connections 1: Can use 1000000 actions on 1 connection.
+    actions 1000000, connections 1000000: Can use 1000000 actions on 1000000 connections.
+
+row_may_do (sentence)
+    all: f1 may model.json model.json without asking
+    who without a name: f2 may model.json model.json without asking
+    place subdomains: f1 may model.json model.json and its subdomains without asking
+    place everyone_at: f1 may model.json anyone at model.json without asking
+    without a place: f1 may model.json without asking
+
+row_may_do_any (sentence)
+    all: Any Fonso may model.json model.json without asking
+    place subdomains: Any Fonso may model.json model.json and its subdomains without asking
+    place everyone_at: Any Fonso may model.json anyone at model.json without asking
+    without a place: Any Fonso may model.json without asking
+
+row_may_do_no_fonso (sentence)
+    all: Calls without a Fonso may model.json model.json without asking
+    place subdomains: Calls without a Fonso may model.json model.json and its subdomains without asking
+    place everyone_at: Calls without a Fonso may model.json anyone at model.json without asking
+    without a place: Calls without a Fonso may model.json without asking
+
+row_may_email (sentence)
+    all: f1 may send email from model.json to model.json without asking
+    who without a name: f2 may send email from model.json to model.json without asking
+    place everyone_at: f1 may send email from model.json to anyone at model.json without asking
+    without address: f1 may send email from model.json to one address that isn’t shown here, without asking
+    place everyone_at without an address: f1 may send email from model.json to anyone at one domain that isn’t shown here, without asking
+    place anyone without an address: f1 may send email from model.json to anyone without asking
+
+row_may_not_do (sentence)
+    all: f1 may not model.json model.json
+    who without a name: f2 may not model.json model.json
+    place subdomains: f1 may not model.json model.json and its subdomains
+    place everyone_at: f1 may not model.json anyone at model.json
+    without a place: f1 may not model.json
+
+row_may_not_do_any (sentence)
+    all: No Fonso may model.json model.json
+    place subdomains: No Fonso may model.json model.json and its subdomains
+    place everyone_at: No Fonso may model.json anyone at model.json
+    without a place: No Fonso may model.json
+
+row_may_not_do_no_fonso (sentence)
+    all: Calls without a Fonso may not model.json model.json
+    place subdomains: Calls without a Fonso may not model.json model.json and its subdomains
+    place everyone_at: Calls without a Fonso may not model.json anyone at model.json
+    without a place: Calls without a Fonso may not model.json
+
+row_may_not_email (sentence)
+    all: f1 may not send email from model.json to model.json
+    who without a name: f2 may not send email from model.json to model.json
+    place everyone_at: f1 may not send email from model.json to anyone at model.json
+    without address: f1 may not send email from model.json to one address that isn’t shown here
+    place everyone_at without an address: f1 may not send email from model.json to anyone at one domain that isn’t shown here
+    place anyone without an address: f1 may not send email from model.json to anyone
+
+row_may_not_use_all (sentence)
+    all: f1 may not use any tool in Bike Rides
+    who without a name: f2 may not use any tool in Bike Rides
+
+row_may_not_use_all_any (sentence)
+    all: No Fonso may use any tool in Bike Rides
+
+row_may_not_use_all_for (sentence)
+    all: f1 may not use any tool in Bike Rides for model.json
+    who without a name: f2 may not use any tool in Bike Rides for model.json
+    place subdomains: f1 may not use any tool in Bike Rides for model.json and its subdomains
+    place everyone_at: f1 may not use any tool in Bike Rides for anyone at model.json
+
+row_may_not_use_all_for_any (sentence)
+    all: No Fonso may use any tool in Bike Rides for model.json
+    place subdomains: No Fonso may use any tool in Bike Rides for model.json and its subdomains
+    place everyone_at: No Fonso may use any tool in Bike Rides for anyone at model.json
+
+row_may_not_use_all_for_no_fonso (sentence)
+    all: Calls without a Fonso may not use any tool in Bike Rides for model.json
+    place subdomains: Calls without a Fonso may not use any tool in Bike Rides for model.json and its subdomains
+    place everyone_at: Calls without a Fonso may not use any tool in Bike Rides for anyone at model.json
+
+row_may_not_use_all_no_fonso (sentence)
+    all: Calls without a Fonso may not use any tool in Bike Rides
+
+row_may_not_use_tool (sentence)
+    all: f1 may not use “model.json” in Bike Rides
+    who without a name: f2 may not use “model.json” in Bike Rides
+
+row_may_not_use_tool_any (sentence)
+    all: No Fonso may use “model.json” in Bike Rides
+
+row_may_not_use_tool_for (sentence)
+    all: f1 may not use “model.json” in Bike Rides for model.json
+    who without a name: f2 may not use “model.json” in Bike Rides for model.json
+    place subdomains: f1 may not use “model.json” in Bike Rides for model.json and its subdomains
+    place everyone_at: f1 may not use “model.json” in Bike Rides for anyone at model.json
+
+row_may_not_use_tool_for_any (sentence)
+    all: No Fonso may use “model.json” in Bike Rides for model.json
+    place subdomains: No Fonso may use “model.json” in Bike Rides for model.json and its subdomains
+    place everyone_at: No Fonso may use “model.json” in Bike Rides for anyone at model.json
+
+row_may_not_use_tool_for_no_fonso (sentence)
+    all: Calls without a Fonso may not use “model.json” in Bike Rides for model.json
+    place subdomains: Calls without a Fonso may not use “model.json” in Bike Rides for model.json and its subdomains
+    place everyone_at: Calls without a Fonso may not use “model.json” in Bike Rides for anyone at model.json
+
+row_may_not_use_tool_no_fonso (sentence)
+    all: Calls without a Fonso may not use “model.json” in Bike Rides
+
+row_may_use_all (sentence)
+    all: f1 may use all tools in Bike Rides without asking
+    who without a name: f2 may use all tools in Bike Rides without asking
+
+row_may_use_all_any (sentence)
+    all: Any Fonso may use all tools in Bike Rides without asking
+
+row_may_use_all_for (sentence)
+    all: f1 may use all tools in Bike Rides for model.json without asking
+    who without a name: f2 may use all tools in Bike Rides for model.json without asking
+    place subdomains: f1 may use all tools in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: f1 may use all tools in Bike Rides for anyone at model.json without asking
+
+row_may_use_all_for_any (sentence)
+    all: Any Fonso may use all tools in Bike Rides for model.json without asking
+    place subdomains: Any Fonso may use all tools in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: Any Fonso may use all tools in Bike Rides for anyone at model.json without asking
+
+row_may_use_all_for_no_fonso (sentence)
+    all: Calls without a Fonso may use all tools in Bike Rides for model.json without asking
+    place subdomains: Calls without a Fonso may use all tools in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: Calls without a Fonso may use all tools in Bike Rides for anyone at model.json without asking
+
+row_may_use_all_no_fonso (sentence)
+    all: Calls without a Fonso may use all tools in Bike Rides without asking
+
+row_may_use_tool (sentence)
+    all: f1 may use “model.json” in Bike Rides without asking
+    who without a name: f2 may use “model.json” in Bike Rides without asking
+
+row_may_use_tool_any (sentence)
+    all: Any Fonso may use “model.json” in Bike Rides without asking
+
+row_may_use_tool_for (sentence)
+    all: f1 may use “model.json” in Bike Rides for model.json without asking
+    who without a name: f2 may use “model.json” in Bike Rides for model.json without asking
+    place subdomains: f1 may use “model.json” in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: f1 may use “model.json” in Bike Rides for anyone at model.json without asking
+
+row_may_use_tool_for_any (sentence)
+    all: Any Fonso may use “model.json” in Bike Rides for model.json without asking
+    place subdomains: Any Fonso may use “model.json” in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: Any Fonso may use “model.json” in Bike Rides for anyone at model.json without asking
+
+row_may_use_tool_for_no_fonso (sentence)
+    all: Calls without a Fonso may use “model.json” in Bike Rides for model.json without asking
+    place subdomains: Calls without a Fonso may use “model.json” in Bike Rides for model.json and its subdomains without asking
+    place everyone_at: Calls without a Fonso may use “model.json” in Bike Rides for anyone at model.json without asking
+
+row_may_use_tool_no_fonso (sentence)
+    all: Calls without a Fonso may use “model.json” in Bike Rides without asking
+
+row_paired_change (sentence)
+    all: make changes in Bike Rides
+
+row_paired_never_change (sentence)
+    all: never make changes in Bike Rides
+
+row_paired_never_read (sentence)
+    all: never read from Bike Rides
+
+row_paired_never_search_code (sentence)
+    all: never search public code
+
+row_paired_never_search_web (sentence)
+    all: never search the web
+
+row_paired_read (sentence)
+    all: read from Bike Rides
+
+row_paired_search_code (sentence)
+    all: search public code
+
+row_paired_search_web (sentence)
+    all: search the web
+
+row_tool (label)
+    all: Bike Rides: model.json
+
+row_web_search (label)
+    all: Web search
+
 secret_is_hidden (sentence)
     all: Something that looks like a password or key will be sent. It’s only hidden here.
 
@@ -835,11 +1128,11 @@ signed_in_without (sentence)
 
 signed_in_without_permissions (sentence)
     all: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
-    how allow: You signed in at model.json, but this isn’t allowed there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
     permissions from chat_spaces: You signed in at model.json, but this isn’t ticked there yet: “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory”, “See your personal and public profile information”, “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels” and “See details of your private channels”.
     permissions from groups_write: You signed in at model.json, but this isn’t ticked there yet: “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access”, “Create, edit, and delete lists as you”, “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace” and “See your to-dos”.
     permissions from todos_write: You signed in at model.json, but this isn’t ticked there yet: “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”.
     permissions cut: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email” and 1 more.
+    how allow: You signed in at model.json, but this isn’t allowed there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
 
 skill_has_scripts (sentence)
     all: The skill “model.json” includes script files. They don’t run by themselves, but a Fonso can run them.

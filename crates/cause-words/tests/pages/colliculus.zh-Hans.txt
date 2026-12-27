@@ -255,6 +255,10 @@ spending_total_unknown
     all: 目前不知道你的其他电脑支出了多少，因此无法检查你的限额。
         help: 请在你的其他电脑连接后重试。
 
+spending_unsettled
+    all: “支出跟踪”还在统计你到目前为止的支出，所以暂时无法检查你的限额。
+        help: 请稍后重试。
+
 starting
     all: “语音与媒体”正在启动。
         help: 请稍后重试。

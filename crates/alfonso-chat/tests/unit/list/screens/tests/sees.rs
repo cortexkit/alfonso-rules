@@ -317,6 +317,6 @@ fn rule_7_the_rows_of_a_chat_cover_all_its_entries() {
             assert!(oldest <= next && oldest <= newest, "{}", row.key);
             next = newest + 1;
         }
-        assert_eq!(next, ids.len(), "{}", level.name());
+        assert_eq!(next, ids.len(), "{}", level.name(crate::Language::English));
     }
 }

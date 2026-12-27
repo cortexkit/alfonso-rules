@@ -19,6 +19,6 @@ fn a_size_reads_in_its_own_unit_and_never_as_a_thousand_of_one() {
         (31_200_000_000, "31.2 GB"),
         (100_000_000_000, "100 GB"),
     ] {
-        assert_eq!(size(bytes), words, "{bytes}");
+        assert_eq!(size(bytes, crate::Language::English), words, "{bytes}");
     }
 }

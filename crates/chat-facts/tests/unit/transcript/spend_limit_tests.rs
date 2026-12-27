@@ -39,7 +39,9 @@ const NOW: i64 = 1_900_000_300_000 - 2 * 60_000 - 30_000;
 #[test]
 fn a_run_paused_at_a_limit_says_which_and_when_it_goes_on() {
     let open = run("01-last-run-paused-card-open.json");
-    let ending = open.ending(NOW, Zone::Utc).unwrap();
+    let ending = open
+        .ending(NOW, Zone::Utc, crate::Language::English)
+        .unwrap();
     assert_eq!(ending.tone, Tone::Waiting);
     assert_eq!(
         ending.words,
@@ -49,7 +51,10 @@ fn a_run_paused_at_a_limit_says_which_and_when_it_goes_on() {
     );
     let closed = run("02-last-run-paused-no-card.json");
     assert_eq!(
-        closed.ending(NOW, Zone::Utc).unwrap().words,
+        closed
+            .ending(NOW, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words,
         "Paused: the next step could cost more than the project\u{2019}s $0.20 daily spending \
          limit has left. $0.19 is spent or held back today. It resumes when there’s room \
          under the limit. The limit resets in 2 min."
@@ -57,7 +62,10 @@ fn a_run_paused_at_a_limit_says_which_and_when_it_goes_on() {
     assert_eq!(closed.spend_limit_paused().unwrap().scope, "project");
     // After the reset, the line says it reset, at the time it did.
     assert_eq!(
-        closed.ending(1_900_000_360_000, Zone::Utc).unwrap().words,
+        closed
+            .ending(1_900_000_360_000, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words,
         "Paused: the next step could cost more than the project\u{2019}s $0.20 daily spending \
          limit has left. $0.19 is spent or held back today. The limit reset at 17:51."
     );
@@ -82,7 +90,10 @@ fn a_hold_is_part_of_the_total_and_the_reset_is_not_a_retry_time() {
     ] {
         run["spendLimit"]["heldNanos"] = held.into();
         let read: LastRun = serde_json::from_value(run.clone()).unwrap();
-        let words = read.ending(NOW, Zone::Utc).unwrap().words;
+        let words = read
+            .ending(NOW, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words;
         assert!(words.contains(expected), "{words}");
         assert!(
             words.ends_with(
@@ -101,7 +112,7 @@ fn a_finished_run_has_no_limit_line() {
     );
     assert_eq!(done.spend_limit, None);
     assert_eq!(done.spend_limit_paused(), None);
-    assert_eq!(done.ending(NOW, Zone::Utc), None);
+    assert_eq!(done.ending(NOW, Zone::Utc, crate::Language::English), None);
 }
 
 #[test]
@@ -113,7 +124,9 @@ fn a_limit_this_app_cannot_read_leaves_the_pause_in_plain_words() {
     assert_eq!(run.spend_limit, None);
     assert_eq!(run.state, "paused");
     assert_eq!(
-        run.ending(NOW, Zone::Utc).unwrap().words,
+        run.ending(NOW, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words,
         "Paused: a spending limit was reached."
     );
 }

@@ -453,3 +453,213 @@ which_fonsos_may_use = ¿Qué Fonsos pueden usar { $plugins }?
 which_fonsos_after_update = ¿Qué Fonsos pueden usar { $plugins } después de esta actualización? Los que no elijas pierden el acceso.
 more_fonsos_may_use = ¿Dar acceso a { $plugin } a más Fonsos?
 keep_their_access = Los Fonsos que ya tienen acceso lo conservan.
+
+# --- Rows on the page of the permissions
+
+row_can_use_plugin = Puede usar { $plugin }.
+row_tool = { $plugin }: { $tool }
+row_all_tools = { $plugin }: Todas las herramientas
+row_may_use_tool = { $who } puede, sin preguntarte, usar «{ $tool }» en { $plugin }
+row_may_use_tool_for = { $place ->
+        [subdomains] { $who } puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] { $who } puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] { $who } puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_use_all = { $who } puede, sin preguntarte, usar todas las herramientas de { $plugin }
+row_may_use_all_for = { $place ->
+        [subdomains] { $who } puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] { $who } puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] { $who } puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address }
+    }
+row_may_do = { $address ->
+        [missing] { $who } puede, sin preguntarte, hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] { $who } puede, sin preguntarte, hacer esto: «{ $what }»
+                [subdomains] { $who } puede, sin preguntarte, hacer esto con destino a { $address } y a cualquiera de sus subdominios: «{ $what }»
+                [everyone_at] { $who } puede, sin preguntarte, hacer esto con destino a cualquier dirección de { $address }: «{ $what }»
+               *[exact] { $who } puede, sin preguntarte, hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_not_use_tool = { $who } no puede usar «{ $tool }» en { $plugin }
+row_may_not_use_tool_for = { $place ->
+        [subdomains] { $who } no puede usar «{ $tool }» en { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] { $who } no puede usar «{ $tool }» en { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] { $who } no puede usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_not_use_all = { $who } no puede usar ninguna herramienta de { $plugin }
+row_may_not_use_all_for = { $place ->
+        [subdomains] { $who } no puede usar ninguna herramienta de { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] { $who } no puede usar ninguna herramienta de { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] { $who } no puede usar ninguna herramienta de { $plugin } con destino a { $address }
+    }
+row_may_not_do = { $address ->
+        [missing] { $who } no puede hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] { $who } no puede hacer esto: «{ $what }»
+                [subdomains] { $who } no puede hacer esto con destino a { $address } ni a ninguno de sus subdominios: «{ $what }»
+                [everyone_at] { $who } no puede hacer esto con destino a ninguna dirección de { $address }: «{ $what }»
+               *[exact] { $who } no puede hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_use_tool_any = Cualquier Fonso puede, sin preguntarte, usar «{ $tool }» en { $plugin }
+row_may_use_tool_for_any = { $place ->
+        [subdomains] Cualquier Fonso puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] Cualquier Fonso puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] Cualquier Fonso puede, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_use_all_any = Cualquier Fonso puede, sin preguntarte, usar todas las herramientas de { $plugin }
+row_may_use_all_for_any = { $place ->
+        [subdomains] Cualquier Fonso puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] Cualquier Fonso puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] Cualquier Fonso puede, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address }
+    }
+row_may_do_any = { $address ->
+        [missing] Cualquier Fonso puede, sin preguntarte, hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] Cualquier Fonso puede, sin preguntarte, hacer esto: «{ $what }»
+                [subdomains] Cualquier Fonso puede, sin preguntarte, hacer esto con destino a { $address } y a cualquiera de sus subdominios: «{ $what }»
+                [everyone_at] Cualquier Fonso puede, sin preguntarte, hacer esto con destino a cualquier dirección de { $address }: «{ $what }»
+               *[exact] Cualquier Fonso puede, sin preguntarte, hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_not_use_tool_any = Ningún Fonso puede usar «{ $tool }» en { $plugin }
+row_may_not_use_tool_for_any = { $place ->
+        [subdomains] Ningún Fonso puede usar «{ $tool }» en { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] Ningún Fonso puede usar «{ $tool }» en { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] Ningún Fonso puede usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_not_use_all_any = Ningún Fonso puede usar ninguna herramienta de { $plugin }
+row_may_not_use_all_for_any = { $place ->
+        [subdomains] Ningún Fonso puede usar ninguna herramienta de { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] Ningún Fonso puede usar ninguna herramienta de { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] Ningún Fonso puede usar ninguna herramienta de { $plugin } con destino a { $address }
+    }
+row_may_not_do_any = { $address ->
+        [missing] Ningún Fonso puede hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] Ningún Fonso puede hacer esto: «{ $what }»
+                [subdomains] Ningún Fonso puede hacer esto con destino a { $address } ni a ninguno de sus subdominios: «{ $what }»
+                [everyone_at] Ningún Fonso puede hacer esto con destino a ninguna dirección de { $address }: «{ $what }»
+               *[exact] Ningún Fonso puede hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_use_tool_no_fonso = Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar «{ $tool }» en { $plugin }
+row_may_use_tool_for_no_fonso = { $place ->
+        [subdomains] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_use_all_no_fonso = Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar todas las herramientas de { $plugin }
+row_may_use_all_for_no_fonso = { $place ->
+        [subdomains] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address } y a cualquiera de sus subdominios
+        [everyone_at] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar todas las herramientas de { $plugin } con destino a cualquier dirección de { $address }
+       *[exact] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, usar todas las herramientas de { $plugin } con destino a { $address }
+    }
+row_may_do_no_fonso = { $address ->
+        [missing] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, hacer esto: «{ $what }»
+                [subdomains] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, hacer esto con destino a { $address } y a cualquiera de sus subdominios: «{ $what }»
+                [everyone_at] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, hacer esto con destino a cualquier dirección de { $address }: «{ $what }»
+               *[exact] Las llamadas a herramientas hechas sin un Fonso pueden, sin preguntarte, hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_not_use_tool_no_fonso = Las llamadas a herramientas hechas sin un Fonso no pueden usar «{ $tool }» en { $plugin }
+row_may_not_use_tool_for_no_fonso = { $place ->
+        [subdomains] Las llamadas a herramientas hechas sin un Fonso no pueden usar «{ $tool }» en { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] Las llamadas a herramientas hechas sin un Fonso no pueden usar «{ $tool }» en { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] Las llamadas a herramientas hechas sin un Fonso no pueden usar «{ $tool }» en { $plugin } con destino a { $address }
+    }
+row_may_not_use_all_no_fonso = Las llamadas a herramientas hechas sin un Fonso no pueden usar ninguna herramienta de { $plugin }
+row_may_not_use_all_for_no_fonso = { $place ->
+        [subdomains] Las llamadas a herramientas hechas sin un Fonso no pueden usar ninguna herramienta de { $plugin } con destino a { $address } ni a ninguno de sus subdominios
+        [everyone_at] Las llamadas a herramientas hechas sin un Fonso no pueden usar ninguna herramienta de { $plugin } con destino a ninguna dirección de { $address }
+       *[exact] Las llamadas a herramientas hechas sin un Fonso no pueden usar ninguna herramienta de { $plugin } con destino a { $address }
+    }
+row_may_not_do_no_fonso = { $address ->
+        [missing] Las llamadas a herramientas hechas sin un Fonso no pueden hacer esto: «{ $what }»
+       *[other] { $place ->
+                [missing] Las llamadas a herramientas hechas sin un Fonso no pueden hacer esto: «{ $what }»
+                [subdomains] Las llamadas a herramientas hechas sin un Fonso no pueden hacer esto con destino a { $address } ni a ninguno de sus subdominios: «{ $what }»
+                [everyone_at] Las llamadas a herramientas hechas sin un Fonso no pueden hacer esto con destino a ninguna dirección de { $address }: «{ $what }»
+               *[exact] Las llamadas a herramientas hechas sin un Fonso no pueden hacer esto con destino a { $address }: «{ $what }»
+            }
+    }
+row_may_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } puede, sin preguntarte, enviar correos desde { $from } a una dirección que no se indica aquí
+               *[other] { $who } puede, sin preguntarte, enviar correos desde { $from } a { $address }
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } puede, sin preguntarte, enviar correos desde { $from } a cualquier dirección de un dominio que no se indica aquí
+               *[other] { $who } puede, sin preguntarte, enviar correos desde { $from } a cualquier dirección de { $address }
+            }
+       *[anyone] { $who } puede, sin preguntarte, enviar correos desde { $from } a cualquier persona
+    }
+row_may_not_email = { $place ->
+        [exact] { $address ->
+                [missing] { $who } no puede enviar correos desde { $from } a una dirección que no se indica aquí
+               *[other] { $who } no puede enviar correos desde { $from } a { $address }
+            }
+        [everyone_at] { $address ->
+                [missing] { $who } no puede enviar correos desde { $from } a nadie de un dominio que no se indica aquí
+               *[other] { $who } no puede enviar correos desde { $from } a nadie de { $address }
+            }
+       *[anyone] { $who } no puede enviar correos desde { $from } a nadie
+    }
+row_connections = Conexiones «{ $label }»
+row_label_use = { $actions ->
+        [one] { $connections ->
+                [one] Puede usar { $actions } acción en { $connections } conexión.
+                [many] Puede usar { $actions } acción en { $connections } de conexiones.
+               *[other] Puede usar { $actions } acción en { $connections } conexiones.
+            }
+        [many] { $connections ->
+                [one] Puede usar { $actions } de acciones en { $connections } conexión.
+                [many] Puede usar { $actions } de acciones en { $connections } de conexiones.
+               *[other] Puede usar { $actions } de acciones en { $connections } conexiones.
+            }
+       *[other] { $connections ->
+                [one] Puede usar { $actions } acciones en { $connections } conexión.
+                [many] Puede usar { $actions } acciones en { $connections } de conexiones.
+               *[other] Puede usar { $actions } acciones en { $connections } conexiones.
+            }
+    }
+row_label_check = { $connections ->
+        [one] Puede comprobar si hay cambios en { $connections } conexión.
+        [many] Puede comprobar si hay cambios en { $connections } de conexiones.
+       *[other] Puede comprobar si hay cambios en { $connections } conexiones.
+    }
+row_label_events = { $connections ->
+        [one] Puede leer lo que ha pasado en { $connections } conexión.
+        [many] Puede leer lo que ha pasado en { $connections } de conexiones.
+       *[other] Puede leer lo que ha pasado en { $connections } conexiones.
+    }
+row_web_search = Búsqueda web
+row_code_search = Búsqueda de código en GitHub
+row_can_search_web = Puede buscar en la web.
+row_can_search_code = Puede buscar en el código público de GitHub.
+row_paired_search_web = Puede buscar en la web
+row_paired_search_code = Puede buscar en código público
+row_paired_read = Puede leer datos de { $plugin }
+row_paired_change = Puede hacer cambios en { $plugin }
+row_paired_never_search_web = Nunca puede buscar en la web
+row_paired_never_search_code = Nunca puede buscar en código público
+row_paired_never_read = Nunca puede leer datos de { $plugin }
+row_paired_never_change = Nunca puede hacer cambios en { $plugin }
+row_bot_speak_heading = Escribir como { $bot }
+row_bot_speak = { $bot } puede comentar, revisar, editar, cerrar y reabrir issues y pull requests, y reaccionar a ellos. Ahora mismo no tiene ningún repositorio asignado.
+row_bot_speak_on_heading = Escribir como { $bot } en { $repositories }
+row_bot_speak_on = { $bot } puede comentar, revisar, editar, cerrar y reabrir issues y pull requests de { $repositories }, y reaccionar a ellos.
+row_bot_issues_heading = Abrir issues como { $bot }
+row_bot_issues = { $bot } puede abrir issues nuevos. Ahora mismo no tiene ningún repositorio asignado.
+row_bot_issues_on = { $bot } puede abrir issues nuevos en { $repositories }.
+row_bot_pull_requests_heading = Abrir pull requests como { $bot }
+row_bot_pull_requests = { $bot } puede abrir pull requests nuevos. Ahora mismo no tiene ningún repositorio asignado.
+row_bot_pull_requests_on = { $bot } puede abrir pull requests nuevos en { $repositories }.
+row_bot_default = Puede leer issues y comentarios, y añadir reacciones, como { $bot }
+row_catching_up = { $computer ->
+        [here] Todavía no vale: este equipo aún está recibiendo los permisos de tus otros equipos. Hasta que termine, se te pregunta.
+        [unnamed] Todavía no vale: ese equipo aún está recibiendo los permisos de tus otros equipos. Hasta que termine, se te pregunta.
+       *[other] Todavía no vale: { $computer } aún está recibiendo los permisos de tus otros equipos. Hasta que termine, se te pregunta.
+    }

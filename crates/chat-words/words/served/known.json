@@ -1,0 +1,145 @@
+[
+  {
+    "verb": "Checked on",
+    "now": "Checking on",
+    "one": "command",
+    "many": "commands",
+    "is": "check_command"
+  },
+  {
+    "verb": "Listed",
+    "now": "Reading",
+    "one": "folder",
+    "many": "folders",
+    "is": "list_folder"
+  },
+  {
+    "verb": "Read",
+    "now": "Reading",
+    "one": "file",
+    "many": "files",
+    "is": "read_file"
+  },
+  {
+    "verb": "Read",
+    "now": "Reading",
+    "one": "issue",
+    "many": "issues",
+    "is": "read_issue"
+  },
+  {
+    "verb": "Read",
+    "now": "Reading",
+    "one": "pull request",
+    "many": "pull requests",
+    "is": "read_pull_request"
+  },
+  {
+    "verb": "Searched",
+    "now": "Searching",
+    "one": "",
+    "many": "",
+    "is": "search"
+  },
+  {
+    "verb": "Stopped",
+    "now": "Stopping",
+    "one": "command",
+    "many": "commands",
+    "is": "stop_command"
+  },
+  {
+    "verb": "Tried to read",
+    "now": "Reading",
+    "one": "file",
+    "many": "files",
+    "is": "try_read_file"
+  },
+  {
+    "verb": "Tried to stop",
+    "now": "Stopping",
+    "one": "command",
+    "many": "commands",
+    "is": "try_stop_command"
+  },
+  {
+    "verb": "Waited for",
+    "now": "Waiting for",
+    "one": "command",
+    "many": "commands",
+    "is": "wait_command"
+  },
+  {
+    "verb": "Changed",
+    "now": "Changing",
+    "one": "flow",
+    "many": "flows",
+    "is": "change_automation",
+    "historical": true
+  },
+  {
+    "verb": "Changed",
+    "now": "Changing",
+    "one": "automation",
+    "many": "automations",
+    "is": "change_automation"
+  },
+  {
+    "verb": "Checked flows",
+    "now": "Checking flows",
+    "one": "",
+    "many": "",
+    "is": "check_automation",
+    "historical": true
+  },
+  {
+    "verb": "Checked automations",
+    "now": "Checking automations",
+    "one": "",
+    "many": "",
+    "is": "check_automation"
+  },
+  {
+    "verb": "Previewed",
+    "now": "Previewing",
+    "one": "flow",
+    "many": "flows",
+    "is": "preview_automation",
+    "historical": true
+  },
+  {
+    "verb": "Previewed",
+    "now": "Previewing",
+    "one": "automation",
+    "many": "automations",
+    "is": "preview_automation"
+  },
+  {
+    "verb": "Ran",
+    "now": "Running",
+    "one": "program",
+    "many": "programs",
+    "is": "run_program"
+  },
+  {
+    "verb": "Read",
+    "now": "Reading",
+    "one": "result part",
+    "many": "result parts",
+    "is": "read_result"
+  },
+  {
+    "verb": "Searched code",
+    "now": "Searching code",
+    "one": "",
+    "many": "",
+    "is": "search_code"
+  },
+  {
+    "verb": "Searched the web",
+    "now": "Searching the web",
+    "one": "",
+    "many": "",
+    "is": "search_web"
+  }
+]

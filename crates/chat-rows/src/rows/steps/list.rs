@@ -30,6 +30,14 @@ pub struct Held {
     pub beside: Beside,
 }
 
+impl Held {
+    /// The language and stable name of the row for a drawing or measurement cache.
+    /// Use the revision or other content checks to reject measurements of changed rows.
+    pub fn drawing_key(&self) -> (chat_words::Language, &str) {
+        (self.row.language, &self.name)
+    }
+}
+
 /// What a row draws of the rows around it.
 ///
 /// Settings can keep what came with a result short: then it is a sign on its

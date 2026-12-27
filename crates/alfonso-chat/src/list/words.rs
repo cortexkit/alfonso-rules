@@ -6,11 +6,15 @@
 
 use super::follow::Failure;
 use crate::module_names::{made_of_id, plain};
-use crate::refusal::{CHAT_NO_LONGER_KEPT, Refusal, moved_away, not_offered, read_refusal};
-use crate::transcript::{
-    NOT_BACKED_UP, NOT_BACKED_UP_WORDS, NotReadable, Restoring, Unlocking, archived_chat_id,
-    archived_words,
+use crate::refusal::{
+    ReadSubject, Refusal, chat_no_longer_kept, moved_away, not_offered, read_refusal,
 };
+use crate::transcript::{
+    NOT_BACKED_UP, NotReadable, Restoring, Unlocking, archived_chat_id, archived_words,
+    not_backed_up_words,
+};
+use alfonso_chat_facts::Language;
+use chat_words::{Of, list, name, text};
 use occipital_chat_list::Entry;
 use subc_protocol::ErrorBody;
 
@@ -24,19 +28,20 @@ pub struct Names<'a> {
 }
 
 /// Stands over a chat whose rows are there while nothing new comes to it.
-pub const STANDS_STILL: &str =
-    "New messages aren\u{2019}t coming in right now. The app tries again.";
+pub fn stands_still(language: Language) -> String {
+    text(&list::stands_still(language))
+}
 
 /// The sentence for `failure`. Its code and the service's own words are for
 /// the log, and the app writes them there.
-pub fn words(failure: &Failure, names: Names<'_>) -> String {
+pub fn words(failure: &Failure, names: Names<'_>, language: Language) -> String {
     let Failure::Refused {
         code,
         message,
         detail,
     } = failure
     else {
-        return "Chat Views can’t be reached right now.".into();
+        return text(&list::cannot_reach_views(language));
     };
     let refusal = ErrorBody {
         code: code.clone(),
@@ -45,46 +50,48 @@ pub fn words(failure: &Failure, names: Names<'_>) -> String {
     };
     // An archived chat is refused with the code of one that moved away.
     if archived_chat_id(&refusal).is_some() {
-        return archived_words(names.fonso);
+        return archived_words(names.fonso, language);
     }
     if code == NotReadable::CODE {
-        return NotReadable::WORDS.into();
+        return NotReadable::words(language);
     }
     if code == NOT_BACKED_UP {
-        return NOT_BACKED_UP_WORDS.into();
+        return not_backed_up_words(language);
     }
     if let Some(unlocking) = Unlocking::from_refusal(&refusal) {
-        return unlocking.words().into();
+        return unlocking.words(language);
     }
     if computer_restore(&refusal) {
-        return format!(
-            "{} is being brought back. You can go on writing when it’s done.",
-            names.computer
-        );
+        return text(&list::computer_restoring(
+            language,
+            name(names.computer, Of::Computer),
+        ));
     }
     if let Some(restoring) = Restoring::from_refusal(&refusal) {
-        return restoring.words();
+        return restoring.words(language);
     }
     if let Some(program) = away(&refusal) {
-        return not_running(program);
+        return not_running(program, language);
     }
     if moved_away(&Refusal::Module(refusal)) {
-        return "This Fonso now lives on another computer, and this app can’t read its chat \
-                there yet."
-            .into();
+        return text(&list::moved(language));
     }
     if not_offered(code) {
-        return format!("Update CortexKit on {} to read this chat.", names.computer);
+        return text(&list::update_computer(
+            language,
+            name(names.computer, Of::Computer),
+        ));
     }
     read_refusal(
         "occipital",
-        "Chat Views",
-        "this chat",
+        &crate::module_names::label("occipital", language),
+        ReadSubject::Chat,
         code,
         true,
-        Some(CHAT_NO_LONGER_KEPT),
+        Some(&chat_no_longer_kept(language)),
+        language,
     )
-    .unwrap_or_else(|| "Chat Views isn’t running right now.".into())
+    .unwrap_or_else(|| text(&list::views_not_running(language)))
 }
 
 /// The program that runs the chat, where Chat Views says that it isn't running
@@ -113,21 +120,21 @@ fn computer_restore(refusal: &ErrorBody) -> bool {
 
 /// What stands over the rows of a chat to which nothing new comes: which
 /// program isn't running, where the chat's own entry or the `failure` of its
-/// watch says so, and otherwise [`STANDS_STILL`].
-pub fn over_rows(chat: Option<&Entry>, failure: Option<&Failure>) -> String {
+/// watch says so, and otherwise [`stands_still`].
+pub fn over_rows(chat: Option<&Entry>, failure: Option<&Failure>, language: Language) -> String {
     let said = |refusal: ErrorBody| {
         if computer_restore(&refusal) {
-            return Some("This chat is being brought back from the backup.".to_owned());
+            return Some(text(&list::backup_restoring(language)));
         }
-        let unlocking = Unlocking::from_refusal(&refusal).map(|it| it.words().to_owned());
+        let unlocking = Unlocking::from_refusal(&refusal).map(|it| it.words(language));
         unlocking
-            .or_else(|| Restoring::from_refusal(&refusal).map(|it| it.words()))
-            .or_else(|| away(&refusal).map(not_running))
+            .or_else(|| Restoring::from_refusal(&refusal).map(|it| it.words(language)))
+            .or_else(|| away(&refusal).map(|program| not_running(program, language)))
     };
     chat.and_then(trouble)
         .and_then(said)
         .or_else(|| failure.and_then(refusal).and_then(said))
-        .unwrap_or_else(|| STANDS_STILL.into())
+        .unwrap_or_else(|| stands_still(language))
 }
 
 fn refusal(failure: &Failure) -> Option<ErrorBody> {
@@ -157,9 +164,12 @@ pub fn trouble(chat: &Entry) -> Option<ErrorBody> {
     })
 }
 
-fn not_running(program: &str) -> String {
-    let program = plain(program).map_or_else(|| made_of_id(program), str::to_owned);
-    format!("{program} isn’t running right now. The chat goes on when it’s back.")
+fn not_running(program: &str, language: Language) -> String {
+    let program = plain(program, language).unwrap_or_else(|| made_of_id(program));
+    text(&list::program_not_running(
+        language,
+        name(&program, Of::Module),
+    ))
 }
 
 /// Whether the service said that the chat itself is gone, so that a copy an

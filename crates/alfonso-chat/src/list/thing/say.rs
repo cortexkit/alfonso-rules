@@ -5,6 +5,8 @@ use super::*;
 use crate::rows::items::{Changes, Sent};
 use crate::transcript::{SayMedia, SayReply};
 
+use chat_words::digits;
+
 impl One<'_> {
     pub(super) fn say(&self) -> Made {
         let under = self.sent_with();
@@ -62,7 +64,9 @@ impl One<'_> {
 
     fn one_sent(&self, media: SayMedia) -> Sent {
         Sent {
-            note: media.byte_count.map(size),
+            note: media
+                .byte_count
+                .map(|bytes| size(bytes, self.setting.language)),
             media,
             message: Some(self.message().to_owned()),
             stored_chat: self.setting.chat.clone(),
@@ -75,7 +79,7 @@ impl One<'_> {
         content.insert("type".into(), "file".into());
         let file = serde_json::from_value(Value::Object(content)).ok();
         let Some(file) = file.and_then(|part| self.file(0, part)) else {
-            return self.line(CANT_SHOW);
+            return self.unsupported();
         };
         let media = SayMedia {
             kind: "file".into(),
@@ -95,10 +99,13 @@ impl One<'_> {
 }
 
 /// A file's size in words: "837 KB".
-fn size(bytes: u64) -> String {
-    match bytes {
-        0..1_000 => format!("{bytes} B"),
-        1_000..1_000_000 => format!("{} KB", (bytes + 500) / 1_000),
-        _ => format!("{:.1} MB", bytes as f64 / 1_000_000.),
-    }
+fn size(bytes: u64, language: Language) -> String {
+    text(&match bytes {
+        0..1_000 => list::file_size_bytes(language, digits(bytes)),
+        1_000..1_000_000 => list::file_size_kilobytes(language, digits((bytes + 500) / 1_000)),
+        _ => list::file_size_megabytes(
+            language,
+            digits(format_args!("{:.1}", bytes as f64 / 1_000_000.)),
+        ),
+    })
 }

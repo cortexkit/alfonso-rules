@@ -226,7 +226,7 @@ impl Block {
     fn new(entries: Vec<Entry>) -> Self {
         let mut block = Self {
             parts: Parts::default(),
-            view: View::new(settings()),
+            view: View::new(settings(), crate::Language::English),
             list: List::default(),
         };
         block.take(entries);
@@ -356,7 +356,7 @@ fn a_row_is_drawn_again_when_it_is_asked_for() {
 #[test]
 fn another_view_keeps_the_rows_that_are_the_same() {
     let mut block = Block::new(vec![call("a"), call("b")]);
-    block.view = View::new(settings());
+    block.view = View::new(settings(), crate::Language::English);
     let open = |key: &str, open| ViewChange::Opened {
         key: key.into(),
         open,

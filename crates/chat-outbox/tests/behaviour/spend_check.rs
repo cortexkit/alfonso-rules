@@ -1,7 +1,7 @@
-use chat_outbox::{ForNow, Offers, PausedBy, Shows, State, Why, WithoutEnd};
+use chat_outbox::{ForNow, Offers, PausedBy, Shows, State, WaitsFor, Why, WithoutEnd};
 use serde_json::{Value, json};
 
-use crate::support::{App, AsId, MINUTE, id_in, sent};
+use crate::support::{App, AsId, MINUTE, SECOND, id_in, sent};
 
 #[test]
 fn spend_check_receipt_or_list_refusal_needs_a_new_id() {
@@ -10,6 +10,7 @@ fn spend_check_receipt_or_list_refusal_needs_a_new_id() {
         Some(
             r#"{"ok":false,"code":"not_delivered","reason":"error","runnerCode":"spend_check_unavailable","terminal":true}"#,
         ),
+        Some(r#"{"ok":false,"code":"not_delivered","reason":"spending_unsettled"}"#),
         None,
     ] {
         let mut app = App::at_studio();
@@ -86,5 +87,69 @@ fn spend_check_own_wait_is_bounded_but_the_wait_behind_a_reply_isnt() {
             behind.without_end,
             expected.map(|by| WithoutEnd::Refusal(ForNow::ReplyPaused(by)))
         );
+    }
+}
+
+fn recorded(file: &str, folder: &str) -> Shows {
+    let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../chat-facts/fixtures");
+    let read = std::fs::read_to_string(path.join(folder).join(file)).unwrap();
+    let chat: Value = serde_json::from_str(&read).unwrap();
+    let mut entries = chat["entries"].as_array().unwrap().iter();
+    let entry = entries.find(|entry| entry["id"] == "c-1").unwrap();
+    let content = entry["content"].as_object().unwrap();
+    Shows::read(entry["state"].as_str().unwrap_or("settled"), content)
+}
+
+/// Only the message that never reached the chat can go again. The one that is stored has arrived, whatever became of the reply.
+#[test]
+fn earlier_spending_that_was_not_added_up_in_time_sends_only_what_never_arrived() {
+    let of = |file| recorded(file, "chat-list-spending-unsettled-v1");
+    let mut app = App::at_studio();
+    app.has_taken("m1");
+    let waits = of("queued.json");
+    let Shows::Waits { awaits: Some(own) } = &waits else {
+        panic!("a queued send has its own wait");
+    };
+    assert_eq!(
+        (own.reason.as_str(), &own.without_end),
+        ("spending_unsettled", &None)
+    );
+    app.shows(&[("m1", waits)]);
+    assert!(!app.offers("m1").send_again);
+    app.shows(&[("m1", of("unsent.json"))]);
+    assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
+    let actions = app.wants_again("m1", "m2");
+    assert_eq!(id_in(&sent(&actions[1..])), "m2".as_id());
+
+    let mut app = App::at_studio();
+    app.has_taken("m1");
+    app.shows(&[("m1", of("stored.json"))]);
+    assert!(!app.is_there("m1"));
+}
+
+#[test]
+fn a_direct_refusal_for_unsettled_spending_tries_again_by_itself() {
+    let mut app = App::at_studio();
+    let request = app.sends("m1");
+    assert_eq!(app.refuses(&request, "spending_unsettled", ""), []);
+    assert_eq!(app.waits(10 * SECOND), []);
+    let WaitsFor::Refusal { by, .. } = app.waits_for("m1") else {
+        panic!("it goes again by itself");
+    };
+    assert_eq!(by, ForNow::SpendCheck);
+}
+
+#[test]
+fn a_message_whose_folder_is_gone_names_the_folder_if_the_computer_did() {
+    for (file, folder) in [
+        ("queued.json", Some("/example/project-moved")),
+        ("without-path.json", None),
+    ] {
+        let mut app = App::at_studio();
+        app.has_taken("m1");
+        app.shows(&[("m1", recorded(file, "chat-list-folder-gone-v2"))]);
+        let path = folder.map(str::to_owned);
+        assert_eq!(app.why("m1"), Why::NoFolder { path });
+        assert!(app.offers("m1").send_again);
     }
 }

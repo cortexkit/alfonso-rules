@@ -19,9 +19,14 @@ pub fn cents(nanos: u64) -> u64 {
 }
 
 /// An amount in cents as the page writes it: "$1,234.50".
-pub fn dollars(cents: u64) -> String {
+pub fn dollars(cents: u64, language: chat_words::Language) -> String {
+    use chat_words::{digits, text, times};
     let whole = (cents / 100).to_string();
-    format!("${}.{:02}", group_digits(&whole), cents % 100)
+    text(&times::dollar_amount(
+        language,
+        digits(format_args!("{:02}", cents % 100)),
+        digits(group_digits(&whole)),
+    ))
 }
 
 /// Group a decimal string without first converting a reported count to a
@@ -38,8 +43,8 @@ pub fn group_digits(whole: &str) -> String {
 }
 
 /// An amount of nanodollars as the page writes it, a part of a cent dropped.
-pub fn of_nanos(nanos: u64) -> String {
-    dollars(cents(nanos))
+pub fn of_nanos(nanos: u64, language: chat_words::Language) -> String {
+    dollars(cents(nanos), language)
 }
 
 /// An amount in cents as a limit's field holds it: "10.00", with no

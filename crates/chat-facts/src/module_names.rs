@@ -1,116 +1,40 @@
 //! Names shown to the person, separate from the ids used on the wire and in logs.
 
-/// A fleet module name as a literal, for messages built with `concat!`.
-#[macro_export]
-macro_rules! module_name {
-    (PREFRONTAL) => {
-        "Agent Coordination"
-    };
-    (BROCA) => {
-        "Model Runner"
-    };
-    (THALAMUS) => {
-        "Third-Party Harnesses"
-    };
-    (INSULA) => {
-        "Usage Limits"
-    };
-    (CLAUSTRUM) => {
-        "Credential Vault"
-    };
-    (CALLOSUM) => {
-        "Connected Devices"
-    };
-    (ENTORHINAL) => {
-        "Fonsos and Projects"
-    };
-    (ASTROCYTE) => {
-        "Spending Tracker"
-    };
-    (BASAL) => {
-        "Automations"
-    };
-    (OCCIPITAL) => {
-        "Chat Views"
-    };
-    (COLLICULUS) => {
-        "Voice and Media"
-    };
-    (ENGRAM) => {
-        "Backup and Restore"
-    };
-    (PLEXUS) => {
-        "Service Connections"
-    };
-    (CINGULATE) => {
-        "Approvals"
-    };
-    (FUSIFORM) => {
-        "Model Catalog"
-    };
-    (STRIATUM) => {
-        "AI Model Routing"
-    };
-    (MAGIC_CONTEXT) => {
-        "Context and Memory Manager"
-    };
-    (CEREBELLUM) => {
-        "Browser and Computer Use"
-    };
-    (SYNAPSE) => {
-        "Local AI Engine"
-    };
-    (AFT) => {
-        "Agent Foundational Toolkit"
-    };
-    (DAEMON) => {
-        "CortexKit"
-    };
-}
+use chat_words::{Language, Module, facts, text};
 
-macro_rules! fleet_names {
-    ($($name:ident => $($id:literal)|+),+ $(,)?) => {
-        $(pub const $name: &str = module_name!($name);)+
-
-        /// A known fleet module's name. Other modules can supply their own name.
-        pub fn plain(module_id: &str) -> Option<&'static str> {
-            match module_id {
-                $($($id)|+ => Some($name),)+
-                _ => None,
-            }
-        }
+/// A known module's name. Other services can supply their own name.
+pub fn plain(module_id: &str, language: Language) -> Option<String> {
+    let module = match module_id {
+        "prefrontal" | "prefrontal-core" => Module::Prefrontal,
+        "broca" => Module::Broca,
+        "thalamus" | "thalamus-harness" => Module::Thalamus,
+        "insula" => Module::Insula,
+        "claustrum" => Module::Claustrum,
+        "callosum" => Module::Callosum,
+        "entorhinal" => Module::Entorhinal,
+        "astrocyte" => Module::Astrocyte,
+        "basal" => Module::Basal,
+        "occipital" => Module::Occipital,
+        "colliculus" => Module::Colliculus,
+        "engram" => Module::Engram,
+        "plexus" => Module::Plexus,
+        "cingulate" => Module::Cingulate,
+        "fusiform" => Module::Fusiform,
+        "striatum" => Module::Striatum,
+        "magic-context" | "mc" => Module::MagicContext,
+        "synapse" => Module::Synapse,
+        "aft" => Module::Aft,
+        "cerebellum" => Module::Cerebellum,
+        // The daemon logs this ID, though the person knows it as CortexKit.
+        "Subconscious" => Module::Core,
+        _ => return None,
     };
-}
-
-fleet_names! {
-    PREFRONTAL => "prefrontal" | "prefrontal-core",
-    BROCA => "broca",
-    THALAMUS => "thalamus" | "thalamus-harness",
-    INSULA => "insula",
-    CLAUSTRUM => "claustrum",
-    CALLOSUM => "callosum",
-    ENTORHINAL => "entorhinal",
-    ASTROCYTE => "astrocyte",
-    BASAL => "basal",
-    OCCIPITAL => "occipital",
-    COLLICULUS => "colliculus",
-    ENGRAM => "engram",
-    PLEXUS => "plexus",
-    CINGULATE => "cingulate",
-    FUSIFORM => "fusiform",
-    STRIATUM => "striatum",
-    MAGIC_CONTEXT => "magic-context" | "mc",
-    SYNAPSE => "synapse",
-    AFT => "aft",
-    CEREBELLUM => "cerebellum",
-    // The service that runs the modules, by the name the log gives it. A
-    // person knows it as CortexKit.
-    DAEMON => "Subconscious",
+    Some(text(&facts::module_name(language, module)))
 }
 
 /// A module's name where no name has been supplied by the catalog.
-pub fn label(module_id: &str) -> &str {
-    plain(module_id).unwrap_or(module_id)
+pub fn label(module_id: &str, language: Language) -> String {
+    plain(module_id, language).unwrap_or_else(|| module_id.to_owned())
 }
 
 /// Words made of a module's id, where nobody supplied a name and a person

@@ -7,18 +7,19 @@
 
 use serde_json::Value;
 
-use crate::clock::{Zone, clock, day, day_of};
+use chat_words::{Filling, Language, Of, Sentence, digits, facts, text, times};
+
+use crate::clock::{Zone, date, day_of, time};
 
 /// The module that writes the record, and its view in the one version read
 /// here. Another version can mean something else by the same names.
 const WRITER: &str = "colliculus";
 const VIEW: &str = "nv1:colliculus:call:1";
 
-const NOT_KEPT: &str = "What was said on this call wasn\u{2019}t kept.";
-const OPENS: &str = "Read the whole conversation";
 /// Stands above the first words of a call whose beginning is missing.
-pub const START_MISSING: &str =
-    "The start of this call isn\u{2019}t here. Only the last part of a long call is kept.";
+pub fn start_missing(language: Language) -> String {
+    text(&facts::voice_call_start_missing(language))
+}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Who {
@@ -112,14 +113,14 @@ impl CallRecord {
     }
 
     /// How long it took: "45 s", "6 min", "1 h 12 min".
-    fn length(&self) -> String {
+    fn length(&self, language: Language) -> Sentence {
         let seconds = self.duration_ms / 1_000;
         let minutes = seconds / 60;
         match (minutes / 60, minutes % 60) {
-            (0, 0) => format!("{seconds} s"),
-            (0, minutes) => format!("{minutes} min"),
-            (hours, 0) => format!("{hours} h"),
-            (hours, minutes) => format!("{hours} h {minutes} min"),
+            (0, 0) => times::span_seconds(language, digits(seconds)),
+            (0, minutes) => times::voice_minutes(language, minutes),
+            (hours, 0) => times::voice_hours(language, hours),
+            (hours, minutes) => times::voice_hours_minutes(language, hours, minutes),
         }
     }
 
@@ -129,53 +130,64 @@ impl CallRecord {
     }
 
     /// The card's first line.
-    pub fn title(&self) -> String {
-        joined(["Call".into(), self.length()])
+    pub fn title(&self, language: Language) -> String {
+        text(&facts::voice_call_title(
+            language,
+            Filling::words(self.length(language)),
+        ))
     }
 
     /// The card's second line. `began` is when the call began, as the chat
     /// says the time of a message.
-    pub fn under(&self, began: String) -> String {
-        let says = if self.has_words() { OPENS } else { NOT_KEPT };
-        joined([began, says.into()])
+    pub fn under(&self, began: String, language: Language) -> String {
+        let began = Filling::name(&began, Of::Other, None);
+        text(&if self.has_words() {
+            facts::voice_call_opens(language, began)
+        } else {
+            facts::voice_call_not_kept(language, began)
+        })
     }
 
     /// The line under the title of the page that holds what was said:
     /// "Today, 14:06 · 6 min · Camera on".
-    pub fn heading(&self, now: i64, zone: Zone) -> String {
+    pub fn heading(&self, now: i64, zone: Zone, language: Language) -> String {
+        use facts::VoiceCallHeadingCamera;
+
         let at = self.started_at_ms;
-        let began = [day_name(at, now, zone), clock(at, zone)];
-        let began = began.into_iter().filter(|words| !words.is_empty());
-        let began = began.collect::<Vec<_>>().join(", ");
-        let camera = match self.camera {
-            Some(true) => "Camera on",
-            _ => "",
+        let began = zone.at(at).map(|time_of_day| {
+            let clock = time(&time_of_day, false, language);
+            if let Some(day) = day_name(at, now, zone, language) {
+                times::call_dated_clock(language, Filling::words(clock), Filling::words(day))
+            } else {
+                clock
+            }
+        });
+        let camera = if self.camera == Some(true) {
+            VoiceCallHeadingCamera::On
+        } else {
+            VoiceCallHeadingCamera::Other
         };
-        joined([began, self.length(), camera.into()])
+        text(&facts::voice_call_heading(
+            language,
+            began.map(Filling::words),
+            camera,
+            Filling::words(self.length(language)),
+        ))
     }
 }
 
 /// "Today", "Yesterday", or the date, with its year when that isn't this one.
-fn day_name(ms: i64, now: i64, zone: Zone) -> String {
+fn day_name(ms: i64, now: i64, zone: Zone, language: Language) -> Option<Sentence> {
     use chrono::Datelike as _;
-    let (Some(then), Some(today)) = (day_of(ms, zone), day_of(now, zone)) else {
-        return String::new();
-    };
-    if then == today {
-        "Today".into()
+    let (then, today) = (day_of(ms, zone)?, day_of(now, zone)?);
+    Some(if then == today {
+        times::today(language)
     } else if Some(then) == today.pred_opt() {
-        "Yesterday".into()
-    } else if then.year() == today.year() {
-        day(ms, zone)
+        times::yesterday(language)
     } else {
-        format!("{} {}", day(ms, zone), then.year())
-    }
-}
-
-/// The parts that say something, with a dot between them.
-fn joined<const N: usize>(parts: [String; N]) -> String {
-    let parts: Vec<String> = parts.into_iter().filter(|part| !part.is_empty()).collect();
-    parts.join(" \u{b7} ")
+        let year = (then.year() != today.year()).then(|| digits(then.year()));
+        date(then, year, language)
+    })
 }
 
 /// Logs what is wrong with a record. It is read again whenever its row is

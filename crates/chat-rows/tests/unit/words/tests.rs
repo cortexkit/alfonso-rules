@@ -33,11 +33,22 @@ fn time_hints_keep_the_delivery_distinct_from_the_item() {
         (Mark::Notice, "", Some(&arrived), true, "Arrived 21:08"),
     ] {
         assert_eq!(
-            time_hint(mark, time, delivery, single).as_deref(),
+            time_hint(
+                mark,
+                time,
+                delivery,
+                single,
+                delivery.is_some_and(|how| how.time() == time),
+                Language::English
+            )
+            .as_deref(),
             Some(expected)
         );
     }
-    assert_eq!(time_hint(Mark::Message, "", None, true), None);
+    assert_eq!(
+        time_hint(Mark::Message, "", None, true, false, Language::English),
+        None
+    );
 }
 
 #[test]
@@ -81,7 +92,7 @@ fn words_keep_the_whole_batch_and_seek_to_the_items_first_words() {
         Some("Here are the numbers you asked")
     );
     assert_eq!(
-        words.others_note().as_deref(),
+        words.others_note(Language::English).as_deref(),
         Some("This arrived together with 39 other things; all of it is shown.")
     );
     assert!(!words.excerpt);
@@ -94,7 +105,7 @@ fn the_excerpt_is_used_only_without_the_delivery_and_says_it_is_a_preview() {
     let words = Words::for_wake(&wake.items[0], wake, None);
     assert_eq!(words.text.as_ref(), "Delivered: the flaky test is fixed.");
     assert_eq!(
-        words.cut_note(),
+        words.cut_note(Language::English).as_deref(),
         Some("This is the start of the notice; the chat holds no more of it.")
     );
     assert_eq!(words.seek, None);
@@ -108,17 +119,37 @@ fn command_words_keep_the_recorded_command_state_output_and_cut_flag() {
         &std::fs::read(samples.join("02-wake-records-with-notices.json")).unwrap(),
     )
     .unwrap();
-    let command = |id| Command::from_record(&records[id]).unwrap();
+    let command = |id| Command::from_record(&records[id], Language::English).unwrap();
     let failed = command("msg_3");
     assert_eq!(failed.command, "cargo build --release");
     assert_eq!(failed.standing, "Exit 1 · took 3 m 00 s");
     assert_eq!(failed.output, "Compiling release…\nerror: build failed\n");
     assert_eq!(
-        failed.cut_note(),
+        failed.copy_text(),
+        "cargo build --release\n\nExit 1 · took 3 m 00 s\n\nCompiling release…\nerror: build failed\n"
+    );
+    for language in Language::ALL
+        .into_iter()
+        .filter(|language| *language != Language::English && chat_words::has(*language))
+    {
+        let translated = Command::from_record(&records["msg_3"], language).unwrap();
+        assert_ne!(translated.standing, failed.standing);
+        assert_eq!(translated.command, failed.command);
+        assert_eq!(translated.output, failed.output);
+        assert_eq!(
+            translated.copy_text(),
+            format!(
+                "{}\n\n{}\n\n{}",
+                failed.command, translated.standing, failed.output
+            )
+        );
+    }
+    assert_eq!(
+        failed.cut_note(Language::English).as_deref(),
         Some("The record holds only the end of the output.")
     );
     assert_eq!(command("msg_2").standing, "Exit 0 · took 22 m 00 s");
-    assert_eq!(command("msg_2").cut_note(), None);
+    assert_eq!(command("msg_2").cut_note(Language::English), None);
     assert_eq!(command("msg_4").standing, "Killed after 3 m 00 s");
     assert_eq!(command("msg_5").standing, "Timed out after 30 m 00 s");
     assert_eq!(
@@ -128,7 +159,11 @@ fn command_words_keep_the_recorded_command_state_output_and_cut_flag() {
 
     let calls =
         notices::decode(&std::fs::read(samples.join("03-notices-riding.json")).unwrap()).unwrap();
-    let running = Command::from_record(calls["ck_one"][0].notice_record.as_ref().unwrap()).unwrap();
+    let running = Command::from_record(
+        calls["ck_one"][0].notice_record.as_ref().unwrap(),
+        Language::English,
+    )
+    .unwrap();
     assert_eq!(running.standing, "Still running, 20 m 00 s so far");
     assert!(running.output.is_empty());
 }

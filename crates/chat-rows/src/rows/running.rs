@@ -7,6 +7,8 @@
 
 use std::time::Duration;
 
+use chat_words::{Language, digits, text, times};
+
 /// A call that is over sooner than this shows no number, so that short ones
 /// don't flash one.
 const FROM_MS: i64 = 3_000;
@@ -20,19 +22,28 @@ const HOUR: i64 = 60 * MINUTE;
 ///
 /// Unlike the time of an ended call it isn't rounded, so it never says more
 /// than has passed.
-pub fn so_far(began: i64, now: i64) -> Option<String> {
+pub fn so_far(began: i64, now: i64, language: Language) -> Option<String> {
     let ms = now.checked_sub(began).filter(|_| began > 0)?;
     if ms < FROM_MS {
         return None;
     }
     let of = |unit: i64, whole: i64| ms % whole / unit;
-    Some(if ms < MINUTE {
-        format!("{} s", ms / SECOND)
+    let count = |unit| u64::try_from(ms / unit).unwrap_or_default();
+    Some(text(&if ms < MINUTE {
+        times::span_seconds(language, digits(ms / SECOND))
     } else if ms < HOUR {
-        format!("{} m {:02} s", ms / MINUTE, of(SECOND, MINUTE))
+        times::span_minutes_seconds(
+            language,
+            count(MINUTE),
+            digits(format_args!("{:02}", of(SECOND, MINUTE))),
+        )
     } else {
-        format!("{} h {:02} m", ms / HOUR, of(MINUTE, HOUR))
-    })
+        times::span_hours_minutes(
+            language,
+            count(HOUR),
+            digits(format_args!("{:02}", of(MINUTE, HOUR))),
+        )
+    }))
 }
 
 /// How long until [`so_far`] says something else. None when it never does. For

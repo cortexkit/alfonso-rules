@@ -90,7 +90,12 @@ fn say_v4_keeps_the_served_part_kind_across_plan_changes_and_exact_reads() {
     let read_say = |name| read(&pin("say-v4", name));
     let recorded = read_say("01-newest-page");
     let without_say = read_say("04-newest-page-plan-without-say");
-    let exact = exact_message(&pin("say-v4", "02-exact-read"), "m2").unwrap();
+    let exact = exact_message(
+        &pin("say-v4", "02-exact-read"),
+        "m2",
+        crate::Language::English,
+    )
+    .unwrap();
     let row_m2 = row(&recorded, "m2");
     assert_eq!(row_m2.reply_method, Say);
     assert_eq!(row(&without_say, "m2"), row_m2);
@@ -108,7 +113,12 @@ fn say_v4_keeps_the_served_part_kind_across_plan_changes_and_exact_reads() {
         Some(Part::Tool { tool, finished_at_ms: None, .. }) if tool == "say"));
 
     let with_records = read_say("07-newest-page-with-records");
-    let exact = exact_message(&pin("say-v4", "08-exact-read-with-records"), "m2").unwrap();
+    let exact = exact_message(
+        &pin("say-v4", "08-exact-read-with-records"),
+        "m2",
+        crate::Language::English,
+    )
+    .unwrap();
     let row_m2 = row(&with_records, "m2");
     assert_eq!(row_m2.reply_method, Unknown);
     assert_eq!(exact.message.reply_method, Unknown);

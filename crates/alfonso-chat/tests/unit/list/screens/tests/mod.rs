@@ -272,7 +272,7 @@ struct Pane {
 impl Pane {
     fn new(level: Level) -> Self {
         Self {
-            rows: steps::View::new(level.view()),
+            rows: steps::View::new(level.view(), alfonso_chat_facts::Language::English),
             list: Vec::new(),
             level,
             taken: 0,
@@ -352,7 +352,7 @@ impl Pane {
             let below = before.iter().skip_while(|key| *key != top);
             self.top = below.clone().find(has).cloned();
         }
-        let mut anew = steps::View::new(self.level.view());
+        let mut anew = steps::View::new(self.level.view(), alfonso_chat_facts::Language::English);
         anew.set(parts, ViewChange::Working(self.works));
         let anew: Vec<Row> = anew.rows().cloned().collect();
         same("rows by their changes", &self.list, &anew);

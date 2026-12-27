@@ -1,6 +1,12 @@
 //! What fills a place in a sentence.
 
-use crate::{Language, Millis, Of, Piece, Sentence, TimeForm, outside};
+use crate::{Language, Millis, Of, Piece, Sentence, TimeForm, outside, outside_up_to};
+
+enum Join {
+    All,
+    Any,
+    First,
+}
 
 /// What stands in one place of a sentence, and by what the sentence may choose its form.
 ///
@@ -46,13 +52,15 @@ pub enum Where {
 
 impl Filling {
     /// A name, or `None` if nothing of it can be seen. `id` is what the app can look up; it's never shown.
+    /// An address has room for a complete ordinary path or URL, but still goes through the same safety checks.
     pub fn name(text: &str, of: Of, id: Option<&str>) -> Option<Self> {
         let id = id.map(str::to_owned);
-        Some(Self::of(Piece::Name {
-            text: outside(text)?,
-            of,
-            id,
-        }))
+        let text = if of == Of::Address {
+            outside_up_to(text, 4096)?
+        } else {
+            outside(text)?
+        };
+        Some(Self::of(Piece::Name { text, of, id }))
     }
 
     /// A name followed by a mark that distinguishes it from others with the same name. The whole piece is still one name.
@@ -76,7 +84,16 @@ impl Filling {
         names: impl IntoIterator<Item = &'a str>,
         of: Of,
     ) -> Option<Self> {
-        Self::row(language, names, of, true)
+        Self::row(language, names, of, Join::All)
+    }
+
+    /// Choices joined with the language's word for “or”; invisible names are left out.
+    pub fn alternatives<'a>(
+        language: Language,
+        names: impl IntoIterator<Item = &'a str>,
+        of: Of,
+    ) -> Option<Self> {
+        Self::row(language, names, of, Join::Any)
     }
 
     /// The beginning of a longer list, for a sentence that goes on with "and 3 more": "A, B".
@@ -85,7 +102,7 @@ impl Filling {
         names: impl IntoIterator<Item = &'a str>,
         of: Of,
     ) -> Option<Self> {
-        Self::row(language, names, of, false)
+        Self::row(language, names, of, Join::First)
     }
 
     /// A list of names that already carry their identities, and how many names were left out. A neutral word from
@@ -120,12 +137,16 @@ impl Filling {
         language: Language,
         names: impl IntoIterator<Item = &'a str>,
         of: Of,
-        is_whole: bool,
+        join: Join,
     ) -> Option<Self> {
         let names: Vec<String> = names.into_iter().filter_map(outside).collect();
         let (last, others) = names.split_last()?;
         let (before_last, before) = language.between_names(last);
-        let before_last = if is_whole { before_last } else { before };
+        let before_last = match join {
+            Join::All => before_last,
+            Join::Any => language.or_before(last),
+            Join::First => before,
+        };
         let mut pieces: Vec<Piece> = Vec::with_capacity(names.len() * 2);
         for (at, name) in names.iter().enumerate() {
             if at > 0 {

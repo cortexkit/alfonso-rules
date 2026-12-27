@@ -598,6 +598,53 @@ wrong_kind_of_device
 
 Phrases
 
+accept_new_account_key (sentence)
+    all: Accepter la nouvelle clé de signature de votre compte CortexKit sur cet ordinateur ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
+
+allow_alfonso_to_answer_approvals (sentence)
+    all: Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « studio » ?
+
+allow_device_actions (sentence)
+    availability available, has_more no: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur : Read files, Send messages ?
+    availability available, has_more yes, more 1: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur : Read files, Send messages et 1 autre ?
+    availability available, has_more yes, more 5: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur : Read files, Send messages et 5 autres ?
+    availability available, has_more yes, more 1000000: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur : Read files, Send messages et 1000000 d’autres ?
+    availability future_listed, has_more no: Autoriser « Pixel 9 » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : Read files, Send messages ?
+    availability future_listed, has_more yes, more 1: Autoriser « Pixel 9 » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : Read files, Send messages et 1 autre ?
+    availability future_listed, has_more yes, more 5: Autoriser « Pixel 9 » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : Read files, Send messages et 5 autres ?
+    availability future_listed, has_more yes, more 1000000: Autoriser « Pixel 9 » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : Read files, Send messages et 1000000 d’autres ?
+    availability future_unlisted: Autoriser « Pixel 9 » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+    availability available, but no actions: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur ?
+    availability available, has_more yes, but no more: Autoriser à nouveau « Pixel 9 » à faire ceci sur cet ordinateur : Read files, Send messages et d’autres ?
+
+allow_device_sign_ins_and_keys (sentence)
+    identity named: Autoriser « Pixel 9 » (clé 4f7k) à utiliser les sessions et les clés sur cet ordinateur ?
+    identity key_only: Autoriser l’appareil avec la clé 4f7k à utiliser les sessions et les clés sur cet ordinateur ?
+
+allow_named_computer_to_add_devices (sentence)
+    kinds all: Autoriser « studio » (clé 4f7k) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    kinds phones_and_desktops: Autoriser « studio » (clé 4f7k) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici.
+    kinds phones_and_computers: Autoriser « studio » (clé 4f7k) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à cet ordinateur ? Les téléphones pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    kinds desktops_and_computers: Autoriser « studio » (clé 4f7k) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    kinds phones: Autoriser « studio » (clé 4f7k) à ajouter de nouveaux téléphones à cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+    kinds desktops: Autoriser « studio » (clé 4f7k) à ajouter de nouvelles applications de bureau à cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+    kinds computers: Autoriser « studio » (clé 4f7k) à ajouter de nouveaux ordinateurs à cet ordinateur ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+
+allow_sharing_switch (sentence)
+    count 1: Autoriser ceci pour « studio » (clé 4f7k) sur cet ordinateur : Files (1 action) ?
+    count 5: Autoriser ceci pour « studio » (clé 4f7k) sur cet ordinateur : Files (5 actions) ?
+    count 1000000: Autoriser ceci pour « studio » (clé 4f7k) sur cet ordinateur : Files (1000000 d’actions) ?
+
+allow_unnamed_computer_to_add_devices (sentence)
+    computers no, devices phones: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+    computers no, devices desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+    computers no, devices phones_and_desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
+    computers no, devices none: Autoriser l’ordinateur avec la clé 4f7k à ajouter d’autres ordinateurs ici ?
+    computers yes, devices phones: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    computers yes, devices desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    computers yes, devices phones_and_desktops: Autoriser l’ordinateur avec la clé 4f7k à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+    computers yes, devices none: Autoriser l’ordinateur avec la clé 4f7k à ajouter d’autres ordinateurs ici ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+
 ask_until_then (sentence)
     all: D’ici là, les Fonsos sur c1 vous demandent votre accord à chaque fois
     target without a name: D’ici là, les Fonsos sur c2 vous demandent votre accord à chaque fois
@@ -606,16 +653,210 @@ back_in_account (value)
     all: c1, de retour dans votre compte depuis le 15/01/2027
     target without a name: c2, de retour dans votre compte depuis le 15/01/2027
 
+choose_computer_hub (sentence)
+    choice set: Faire de « studio » le centre de tous vos ordinateurs ?
+    choice clear: Arrêter d’utiliser un centre pour vos ordinateurs ?
+    choice set, but no target: Faire d’un ordinateur le centre de tous vos ordinateurs ?
+
+confirm_pairing_with_other_computer (sentence)
+    class phone, platform ios: Associer « Pixel 9 » (iOS, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class phone, platform android: Associer « Pixel 9 » (Android, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class phone, platform macos: Associer « Pixel 9 » (macOS, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class phone, platform windows: Associer « Pixel 9 » (Windows, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class phone, platform linux: Associer « Pixel 9 » (Linux, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class phone, platform unknown: Associer « Pixel 9 » (système inconnu, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.
+    class app, platform ios: Associer « Pixel 9 » (iOS, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    class app, platform android: Associer « Pixel 9 » (Android, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    class app, platform macos: Associer « Pixel 9 » (macOS, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    class app, platform windows: Associer « Pixel 9 » (Windows, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    class app, platform linux: Associer « Pixel 9 » (Linux, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+    class app, platform unknown: Associer « Pixel 9 » (système inconnu, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des applications de bureau. Pour utiliser les sessions et les clés, il lui faudra peut-être une confirmation là-bas.
+
 could_not_reach (label)
     all: Connexion impossible avec
+
+give_device_more_operations (sentence)
+    count 1: Donner à « Pixel 9 » l’accès à 1 action supplémentaire ?
+    count 5: Donner à « Pixel 9 » l’accès à 5 actions supplémentaires ?
+    count 1000000: Donner à « Pixel 9 » l’accès à 1000000 d’actions supplémentaires ?
+
+give_future_devices_more_operations (sentence)
+    class phone, count 1: Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « Family », l’accès à 1 action supplémentaire ?
+    class phone, count 5: Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « Family », l’accès à 5 actions supplémentaires ?
+    class phone, count 1000000: Donner aux téléphones ajoutés par un autre ordinateur, avec le groupe « Family », l’accès à 1000000 d’actions supplémentaires ?
+    class app, count 1: Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « Family », l’accès à 1 action supplémentaire ?
+    class app, count 5: Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « Family », l’accès à 5 actions supplémentaires ?
+    class app, count 1000000: Donner aux applications de bureau ajoutées par un autre ordinateur, avec le groupe « Family », l’accès à 1000000 d’actions supplémentaires ?
+
+give_group_operation (sentence)
+    grant operation, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad.
+    grant operation, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, used_by future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
+    grant operation, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
+    grant operation, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
+    grant operation, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more no, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad.
+    grant share_sheet, has_more no, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, used_by future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 1, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil.
+    grant share_sheet, has_more yes, more 1, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1 autre appareil, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 5, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils.
+    grant share_sheet, has_more yes, more 5, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 5 autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant share_sheet, has_more yes, more 1000000, used_by current: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils.
+    grant share_sheet, has_more yes, more 1000000, used_by current_and_future: Donner au groupe « Family » 1 action supplémentaire dans le menu Partager ? Ce groupe est utilisé par : Pixel 9, iPad et 1000000 d’autres appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, used_by current, but no devices: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par certains de vos appareils.
+    grant operation, used_by current_and_future, but no devices: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par certains de vos appareils, ainsi que par les appareils qu’un autre ordinateur ajoute.
+    grant operation, has_more yes, used_by current, but no more: Donner au groupe « Family » 1 action supplémentaire ? Ce groupe est utilisé par : Pixel 9, iPad et d’autres appareils.
 
 go_on_asking (sentence)
     all: Les Fonsos sur c1 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
     target without a name: Les Fonsos sur c2 continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
 
+introduce_two_computers (sentence)
+    all: Associer « studio » et « attic » entre eux ? Cet ordinateur se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+
+join_computer_to_account (sentence)
+    all: Autoriser l’ordinateur « Pixel 9 » (Android) à rejoindre votre compte et à se connecter à vos autres appareils ?
+
+join_device_to_account (sentence)
+    all: Autoriser « Pixel 9 » (Android) à rejoindre votre compte ?
+
+keep_account_device (sentence)
+    request membership: Garder « Pixel 9 » (Android) dans votre compte ? Quelqu’un a demandé à retirer cet appareil.
+    request sign_in: Laisser la session de « Pixel 9 » (Android) telle quelle ? Quelqu’un a demandé à la remplacer.
+
+keep_replaced_computer (sentence)
+    identity named: Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par studio restent là-bas.
+    identity unnamed: Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+
+pair_computer (sentence)
+    access pair_only, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access pair_only, introduces some, others 1: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access pair_only, introduces some, others 5: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access pair_only, introduces some, others 1000000: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices, introduces some, others 1: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices, introduces some, others 5: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices, introduces some, others 1000000: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices_and_computers, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter des ordinateurs, qui partageront comme « studio ». « studio » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices_and_computers, introduces some, others 1: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter des ordinateurs, qui partageront comme « studio ». « studio » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices_and_computers, introduces some, others 5: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter des ordinateurs, qui partageront comme « studio ». « studio » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_devices_and_computers, introduces some, others 1000000: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter des ordinateurs, qui partageront comme « studio ». « studio » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations. L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_computers, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_computers, introduces some, others 1: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_computers, introduces some, others 5: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access add_computers, introduces some, others 1000000: Associer cet ordinateur à « studio » (clé 4f7k) ? « studio » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers no, introduces none: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers no, introduces some, others 1: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers no, introduces some, others 5: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers no, introduces some, others 1000000: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers yes, introduces none: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers yes, introduces some, others 1: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers yes, introduces some, others 5: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso, answers yes, introduces some, others 1000000: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers no, introduces none: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 5: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1000000: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio ». « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers yes, introduces none: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à votre autre ordinateur. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à vos 5 autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1000000: Associer cet ordinateur et Alfonso à « studio » (clé 4f7k) ? Alfonso pourra alors utiliser « studio » et répondre à ses demandes de confirmation. « studio » pourra ajouter ici d’autres ordinateurs, qui partageront comme « studio ». L’ordinateur « studio » sera alors aussi associé à vos 1000000 d’autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+    access pair_only, introduces some, but no others: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « studio » sera alors aussi associé à vos autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code 482913.
+
+pair_device_with_computers (sentence)
+    class phone, targets none: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard ? Cela ne vaudra sur aucun ordinateur, car aucun n’est disponible en ce moment.
+    class phone, targets listed: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard à ces ordinateurs : "studio" (key 7c1e), "attic" (key 09bd) ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+    class app, targets none: Donner à l’application de bureau « Pixel 9 » (clé 4f7k) l’accès standard ? Cela ne vaudra sur aucun ordinateur, car aucun n’est disponible en ce moment.
+    class app, targets listed: Donner à l’application de bureau « Pixel 9 » (clé 4f7k) l’accès standard à ces ordinateurs : "studio" (key 7c1e), "attic" (key 09bd) ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+    class phone, targets listed, but no computers: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard à vos ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+
+pair_introduced_computer (sentence)
+    here named: Associer « garden » à « studio » (clé 4f7k) ? L’ordinateur « attic » se porte garant de « studio ». « studio » partagera comme un ordinateur que vous associez à la main.
+    here this_computer: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « attic » se porte garant de « studio ». « studio » partagera comme un ordinateur que vous associez à la main.
+
+pair_qr_device (sentence)
+    access group, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Il a été vérifié que l’application est une version publiée. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof waiting: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof unlocked: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof no_hardware: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof other_app: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Ce n’est pas notre application, donc l’appareil ne peut rien approuver. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof withdrawn: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class phone, proof not_proven: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver. L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura l’accès du groupe « Family ».
+    access group, approves no, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura l’accès du groupe « Family ».
+    access group, approves yes, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès du groupe « Family ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access group, approves yes, class phone, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Il a été vérifié que l’application est une version publiée. L’appareil aura l’accès du groupe « Family ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access group, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura l’accès du groupe « Family ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access group, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura l’accès du groupe « Family ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access none, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Il a été vérifié que l’application est une version publiée. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof waiting: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof unlocked: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof no_hardware: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof other_app: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Ce n’est pas notre application, donc l’appareil ne peut rien approuver. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof withdrawn: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class app, proof not_proven: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver. Aucune action ne sera partagée avec l’appareil.
+    access none, approves no, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Aucune action ne sera partagée avec l’appareil.
+    access none, approves yes, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access none, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access none, approves yes, class app, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? Il a été vérifié que l’application est une version publiée. Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access none, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof waiting: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil ne peut rien approuver tant que la liste de clés de Google n’est pas chargée. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof unlocked: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Le programme d’amorçage est déverrouillé, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof no_hardware: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il n’y a pas de matériel sécurisé, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof other_app: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Ce n’est pas notre application, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof withdrawn: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? La clé de l’appareil a été révoquée, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves no, class sim, proof not_proven: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Rien ne prouve que l’application est authentique, donc l’appareil ne peut rien approuver. L’appareil aura les actions que ses modules déclarent.
+    access declared, approves yes, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class app, proof none: Associer « Pixel 9 » (clé 4f7k) en tant qu’application ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class sim, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access declared, approves yes, class sim, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone simulé ? Il a été vérifié que l’application est une version publiée. L’appareil aura les actions que ses modules déclarent. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+    access group, approves no, class phone, proof none, but no group: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès d’un groupe.
+
+record_phone_release_build (sentence)
+    verification waiting: Enregistrer une version publiée de l’application pour « Pixel 9 » (clé 4f7k) ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
+    verification verified: Enregistrer une version publiée et vérifiée de l’application pour « Pixel 9 » (clé 4f7k) ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+
+remove_account_device (sentence)
+    all: Retirer « Pixel 9 » (Android) de votre compte ?
+
 removed_allowed_again (value)
     all: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur c1, jusqu’à ce que cet autre ordinateur soit allumé
     target without a name: Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur c2, jusqu’à ce que cet autre ordinateur soit allumé
+
+restore_device_access (sentence)
+    shows_count no: Rendre à « Pixel 9 » tout ce qui a été désactivé ici ?
+    count 1, shows_count yes: Rendre à « Pixel 9 » tout ce qui a été désactivé ici (1 action) ?
+    count 5, shows_count yes: Rendre à « Pixel 9 » tout ce qui a été désactivé ici (5 actions) ?
+    count 1000000, shows_count yes: Rendre à « Pixel 9 » tout ce qui a été désactivé ici (1000000 d’actions) ?
+
+review_pair_device_with_computers (sentence)
+    class phone, count 1: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard à 1 ordinateur ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+    class phone, count 5: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard à 5 ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+    class phone, count 1000000: Donner au téléphone « Pixel 9 » (clé 4f7k) l’accès standard à 1000000 d’ordinateurs ? Pour les sessions et les clés, il faudra encore une confirmation sur chaque ordinateur.
+    class app, count 1: Donner à l’application de bureau « Pixel 9 » (clé 4f7k) l’accès standard à 1 ordinateur ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+    class app, count 5: Donner à l’application de bureau « Pixel 9 » (clé 4f7k) l’accès standard à 5 ordinateurs ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+    class app, count 1000000: Donner à l’application de bureau « Pixel 9 » (clé 4f7k) l’accès standard à 1000000 d’ordinateurs ? Pour les sessions et les clés, il faudra peut-être encore une confirmation sur chaque ordinateur.
+
+set_device_class (sentence)
+    class phone: Définir « Pixel 9 » comme téléphone ?
+    class sim: Définir « Pixel 9 » comme téléphone simulé ?
+    class app: Définir « Pixel 9 » comme application ?
+    class computer: Définir « Pixel 9 » comme ordinateur ?
+
+set_local_approval_key (sentence)
+    change register: Autoriser Alfonso à utiliser cette clé pour approuver les demandes de cet ordinateur ?
+    change replace: Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
 
 stop_asking (sentence)
     all: Les Fonsos sur c1 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
@@ -638,6 +879,9 @@ use_permissions_again (title)
 use_permissions_here (sentence)
     all: Autoriser les Fonsos sur c1 à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
     target without a name: Autoriser les Fonsos sur c2 à utiliser ce que vous avez autorisé pour tous vos ordinateurs ?
+
+use_shared_permissions_before_sync (sentence)
+    all: Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.
 
 use_them_now (button)
     all: Les utiliser maintenant

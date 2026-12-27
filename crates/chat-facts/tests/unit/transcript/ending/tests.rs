@@ -11,7 +11,8 @@ fn a_wait_for_the_internet_names_the_computer_and_no_time() {
     }))
     .unwrap();
     assert_eq!(
-        run.ending(0, Zone::Utc).map(|ending| ending.words),
+        run.ending(0, Zone::Utc, crate::Language::English)
+            .map(|ending| ending.words),
         Some(
             "The Fonso\u{2019}s computer has no internet right now. It continues by itself.".into()
         )
@@ -23,7 +24,11 @@ fn a_wait_for_the_internet_names_the_computer_and_no_time() {
 #[test]
 fn a_wait_for_the_vault_says_so_until_the_runner_gives_up() {
     let run = |run| serde_json::from_value::<LastRun>(run).unwrap();
-    let words = |run: LastRun| run.ending(0, Zone::Utc).unwrap().words;
+    let words = |run: LastRun| {
+        run.ending(0, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .words
+    };
     let waiting = run(serde_json::json!({
         "runId": "r1", "state": "active",
         "awaits": {
@@ -55,8 +60,9 @@ fn reasoning_deadline_is_a_stop_not_a_provider_refusal() {
     }))
     .unwrap();
     assert_eq!(
-        run.ending(0, Zone::Utc),
+        run.ending(0, Zone::Utc, crate::Language::English),
         Some(Ending {
+            cancelled: false,
             tone: Tone::Stopped,
             words: "The reply stopped: the model reached its time limit.".into(),
             said: None,

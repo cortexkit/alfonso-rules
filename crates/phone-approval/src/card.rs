@@ -215,7 +215,7 @@ const SETTINGS_YES: &str = "approve";
 
 /// Every member that is read here, or that is known and isn't shown. `scope`, `duration` and `argsDigest` are the asker's own
 /// data: whatever a yes allows is in the title, the prompt, the facts and the texts of the options.
-const KNOWN: [&str; 94] = [
+const KNOWN: [&str; 95] = [
     "answerSeq",
     "answerNote",
     "answeredAtMs",
@@ -239,6 +239,7 @@ const KNOWN: [&str; 94] = [
     "comparison",
     "configPlan",
     "createdAtMs",
+    "declineDoes",
     "dedupKey",
     "default",
     "dryRunText",
@@ -508,7 +509,7 @@ impl Card {
                     }
                     _ => {
                         // Only a card of settings has these. On another one nobody reads them, so note their names.
-                        for name in ["changedBy", "answerNote"] {
+                        for name in ["changedBy", "answerNote", "declineDoes"] {
                             if card.has(name) {
                                 unknown.push(format!("card.{name}"));
                             }

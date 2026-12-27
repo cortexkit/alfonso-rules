@@ -165,6 +165,8 @@ impl Stand {
 pub enum ViewChange {
     /// The settings of its level, or of another one.
     Level(Settings),
+    /// The app's language changed. Use parts made in the new language.
+    Language(chat_words::Language),
     /// The person opened or shut the stretch whose line has this key.
     Opened { key: Arc<str>, open: bool },
     /// What the person did to the stretches with these keys no longer
@@ -181,13 +183,14 @@ pub enum ViewChange {
 #[derive(Clone, Debug)]
 pub struct View {
     settings: Settings,
+    language: chat_words::Language,
     /// What the person last did to each stretch, by its key, true for open.
     chosen: HashMap<Arc<str>, bool>,
     /// The chosen stretches that left the chat, the last one to go last.
     away: VecDeque<Arc<str>>,
     working: bool,
-    /// The parts' revision the rows were made from.
-    seen: Option<u64>,
+    /// The parts' revision and the language the rows were made with.
+    seen: Option<(u64, chat_words::Language)>,
     /// By the place of each stand's first part.
     stands: BTreeMap<Order, Stand>,
     /// The stretches with something to say for themselves.
@@ -225,6 +228,7 @@ struct Pass {
 
 /// Stands being made, from one place on.
 struct Run {
+    language: chat_words::Language,
     /// The stand the last part went into, by its first part.
     stand: Option<(Order, Stand)>,
     /// Whether all its parts so far are settled.
@@ -236,8 +240,9 @@ struct Run {
 }
 
 impl Run {
-    fn new(stand: Option<(Order, Stand)>, went: Goes) -> Self {
+    fn new(stand: Option<(Order, Stand)>, went: Goes, language: chat_words::Language) -> Self {
         Self {
+            language,
             stand,
             settling: true,
             open: Tally::default(),
@@ -278,6 +283,7 @@ impl Run {
         if kind.is_some() {
             stand.members.push((part.at, part.key.clone()));
             if stand.kind == Kind::Stretch {
+                stand.summary = None;
                 let tally = if self.settling {
                     &mut stand.settled.tally
                 } else {
@@ -297,8 +303,10 @@ impl Run {
         let open = std::mem::take(&mut self.open);
         self.settling = true;
         if let Some((at, mut stand)) = self.stand.take() {
-            let summary = stand.settled.tally.summary(&open);
-            stand.summary = (!summary.phrases.is_empty()).then(|| Arc::new(summary));
+            if stand.kind == Kind::Stretch && stand.summary.is_none() {
+                let summary = stand.settled.tally.summary(&open, self.language);
+                stand.summary = (!summary.phrases.is_empty()).then(|| Arc::new(summary));
+            }
             self.done.push((at, stand));
         }
     }
@@ -332,9 +340,10 @@ fn before(part: &Part, went: Goes) -> Goes {
 }
 
 impl View {
-    pub fn new(settings: Settings) -> Self {
+    pub fn new(settings: Settings, language: chat_words::Language) -> Self {
         Self {
             settings,
+            language,
             chosen: HashMap::new(),
             away: VecDeque::new(),
             working: false,
@@ -352,14 +361,15 @@ impl View {
     /// rows again, and names those that differ.
     pub fn update(&mut self, parts: &Parts, touched: &Touched) -> ChangeSet {
         let mut pass = Pass::default();
-        let next = self.seen == Some(touched.from) && touched.to == parts.revision();
+        let revision = (parts.revision(), self.language);
+        let next = self.seen == Some((touched.from, self.language)) && touched.to == revision.0;
         if next && !touched.all {
             let places: Vec<Order> = touched.places.iter().copied().collect();
             let mut at = 0;
             while at < places.len() {
                 self.run(parts, &places, &mut at, &mut pass);
             }
-        } else if next || self.seen != Some(parts.revision()) {
+        } else if next || self.seen != Some(revision) {
             self.anew(parts, &mut pass);
         }
         self.finish(parts, pass, &touched.redrawn)
@@ -368,11 +378,15 @@ impl View {
     /// Takes a change that comes from the view's reader.
     pub fn set(&mut self, parts: &Parts, change: ViewChange) -> ChangeSet {
         let mut pass = Pass::default();
-        let mut anew = self.seen != Some(parts.revision());
+        let mut anew = self.seen != Some((parts.revision(), self.language));
         match change {
             ViewChange::Level(settings) => {
                 self.settings = settings;
                 anew = true;
+            }
+            ViewChange::Language(language) => {
+                anew |= self.language != language;
+                self.language = language;
             }
             ViewChange::Opened { key, open } => {
                 let stretch = self.stretch(parts, &key).map(|(at, _)| at);
@@ -562,22 +576,33 @@ impl View {
         let (mut run, start) = match held.settled.to.filter(|to| *to < first) {
             Some(to) => {
                 let mut stand = held;
-                said = stand.summary.take();
+                said = stand.summary.clone();
                 rest = stand.members.split_off(stand.settled.members);
+                // A live reply can change without changing the entirely
+                // settled stretch before it. Keep its already rendered line.
+                if !rest.is_empty() {
+                    stand.summary = None;
+                }
                 stand.stale = Stale::After(to);
                 let went = stand.settled.went;
-                (Run::new(Some((from, stand)), went), Bound::Excluded(to))
+                (
+                    Run::new(Some((from, stand)), went, self.language),
+                    Bound::Excluded(to),
+                )
             }
             // The chat's start holds no part, so it is always there.
             None if held.kind == Kind::Top => {
                 let top = Some((from, Stand::top()));
-                (Run::new(top, Goes::Nowhere), Bound::Excluded(from))
+                (
+                    Run::new(top, Goes::Nowhere, self.language),
+                    Bound::Excluded(from),
+                )
             }
             // Nothing before its first part changed, nor did that part, so
             // it begins a stand again.
             None => {
                 old.extend(held.rows().cloned());
-                let run = Run::new(None, held.went);
+                let run = Run::new(None, held.went, self.language);
                 went.push(held);
                 (run, Bound::Included(from))
             }
@@ -824,7 +849,7 @@ impl View {
     /// Makes the rows of the stands that changed and finds what is new in
     /// them.
     fn finish(&mut self, parts: &Parts, mut pass: Pass, redrawn: &BTreeSet<Arc<str>>) -> ChangeSet {
-        self.seen = Some(parts.revision());
+        self.seen = Some((parts.revision(), self.language));
         let goes_on = self.go_on(parts, &mut pass);
         // How a stretch stands depends on the rest of the chat in two ways
         // only: whether it is the newest, and whether the Fonso works in it.
@@ -913,6 +938,7 @@ impl View {
             (form, &key, &stand.summary)
         {
             stand.line = Some(Row {
+                language: self.language,
                 key: key.clone(),
                 above: Above::Room(Room::Apart),
                 what: What::Line {
@@ -955,6 +981,7 @@ impl View {
             stand.rows.push((
                 *at,
                 Row {
+                    language: self.language,
                     key: part.key.clone(),
                     above,
                     what,
@@ -1063,6 +1090,7 @@ impl View {
         let last = self.stands.values().rev().find_map(Stand::last);
         let mut above = last.map(|row| row.key.clone());
         let row = |key: &str, above: Room, what: What| Row {
+            language: self.language,
             key: key.into(),
             above: Above::Room(above),
             what,

@@ -29,7 +29,9 @@ fn run(recorded: &str) -> Value {
 }
 
 fn check_line(run: &LastRun, now: i64, words: &str, next: Option<i64>) {
-    let ending = run.ending(now, Zone::Utc).unwrap();
+    let ending = run
+        .ending(now, Zone::Utc, crate::Language::English)
+        .unwrap();
     assert_eq!(ending.tone, Tone::Waiting);
     assert_eq!(ending.words, words);
     assert_eq!(run.spend_check_next_change(now), next);
@@ -99,12 +101,16 @@ fn spend_check_on_a_queued_send_has_its_own_deadline() {
     let queued = fixture!("spend-check-wait-v1/queued.json");
     let entry: Entry = serde_json::from_value(entry(queued, "c-1")).unwrap();
     let send = QueuedSend::of_entry(&entry).unwrap();
-    assert_eq!(send.held_until(), None);
-    let waits = send.waits("Alma", START, Zone::Utc).unwrap();
+    assert_eq!(send.held_until(crate::Language::English), None);
+    let waits = send
+        .waits("Alma", START, Zone::Utc, crate::Language::English)
+        .unwrap();
     assert_eq!(waits.line, BOUNDED);
     assert_eq!(waits.reason, None);
     assert_eq!(
-        send.waits("Alma", AT_MINUTE, Zone::Utc).unwrap().line,
+        send.waits("Alma", AT_MINUTE, Zone::Utc, crate::Language::English)
+            .unwrap()
+            .line,
         SHORT
     );
     assert!(!send.unsent(), "only the computer can end this wait");
@@ -148,8 +154,66 @@ fn spend_check_error_stops_a_run_without_suggesting_a_resend() {
         "awaits": {"party": "caller", "sinceMs": START, "nextMs": AT_MINUTE}
     }))
     .unwrap();
-    let ending = stopped.ending(START, Zone::Utc).unwrap();
+    let ending = stopped
+        .ending(START, Zone::Utc, crate::Language::English)
+        .unwrap();
     assert_eq!(ending.tone, Tone::Stopped);
     assert_eq!(ending.words, "Stopped: your spending couldn’t be checked.");
     assert_eq!(stopped.spend_check_next_change(START), None);
+}
+
+/// The half minute until earlier spending is added up is no limit and no failing check, and the line needs no clock.
+#[test]
+fn a_reply_waits_until_earlier_spending_is_added_up() {
+    const LINE: &str = "Waiting: earlier spending is still being added up.";
+    let paused: LastRun =
+        serde_json::from_value(run(fixture!("chat-list-spending-unsettled-v1/paused.json")))
+            .unwrap();
+    let sender = Sender {
+        interrupt: true,
+        ..Sender::default()
+    };
+    assert_eq!(
+        turn::stoppable(&sender, Some(&paused)),
+        Some("example-paused-run")
+    );
+    assert!(!paused.at_spend_check());
+    for now in [1_900_000_000_000, 1_900_000_029_999, 1_900_000_120_000] {
+        check_line(&paused, now, LINE, None);
+    }
+    let mut undated = run(fixture!("chat-list-spending-unsettled-v1/paused.json"));
+    undated["awaits"].as_object_mut().unwrap().remove("sinceMs");
+    check_line(&serde_json::from_value(undated).unwrap(), 0, LINE, None);
+
+    let queued = fixture!("chat-list-spending-unsettled-v1/queued.json");
+    let entry: Entry = serde_json::from_value(entry(queued, "c-1")).unwrap();
+    let send = QueuedSend::of_entry(&entry).unwrap();
+    let waits = send.waits("Alma", START, Zone::Utc, crate::Language::English);
+    assert_eq!(waits.unwrap().line, LINE);
+}
+
+/// Whether the message was stored decides whether it can go again, and that's in its own entry. Both waits end with the same line.
+#[test]
+fn a_check_that_never_came_ends_the_reply_and_only_an_unstored_message_can_go_again() {
+    for (stored, unsent) in [
+        (
+            fixture!("chat-list-spend-check-end-v1/started.json"),
+            fixture!("chat-list-spend-check-end-v1/unstarted.json"),
+        ),
+        (
+            fixture!("chat-list-spending-unsettled-v1/stored.json"),
+            fixture!("chat-list-spending-unsettled-v1/unsent.json"),
+        ),
+    ] {
+        let ended: LastRun = serde_json::from_value(run(stored)).unwrap();
+        let ending = ended.ending(START, Zone::Utc, crate::Language::English);
+        assert_eq!(
+            ending.unwrap().words,
+            "Stopped: your spending couldn’t be checked."
+        );
+        let entry: Entry = serde_json::from_value(entry(unsent, "c-1")).unwrap();
+        let send = QueuedSend::of_entry(&entry).unwrap();
+        assert!(send.unsent() && is_spending_unchecked(send.runner_code.as_deref()));
+    }
+    assert!(!is_spending_unchecked(Some("spend_limit")) && !is_spending_unchecked(None));
 }

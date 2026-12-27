@@ -54,10 +54,10 @@ app_missing = { $app ->
     .help = 请再次运行初始设置，它会装回正确的应用。
 app_not_placed = 应用的新版本已下载，但未能安装。
     .help = 请重新开始更新。
-app_only = 安全级别不允许用这种方式把你的电脑合并到一起。
+app_only = 安全级别不允许用这种方式让你的电脑加入同一组。
     .help = 请在 Alfonso 中操作。
 app_state_unknown = 无法确定应用是否打开着，因此更新没有动它。
-    .help = 应用的新版本会随下一次更新一起安装。
+    .help = 下一次更新会包含应用的新版本。
 approval_timed_out = 没有人及时回答“请验证身份”。
     .help = 请重试并回答问题。
 approved_settings_unreadable = { -cortexkit } 无法读取你已批准的设置。
@@ -69,22 +69,22 @@ asked_too_often = 刚才对“请验证身份”的回答是“否”，因此�
     }
 backup_not_possible = { -cortexkit } 未能在更新前创建备份，因此没有更新任何内容。
     .help = 在决定不备份就更新之前，请先检查磁盘是否已满。
-bad_args = 这个版本的 { -cortexkit } 看不懂这个请求，因此无法合并你的电脑。
+bad_args = 当前运行的 { -cortexkit } 版本无法识别这个请求，所以不能让你的电脑加入同一组。
     .help = 请更新 { -cortexkit }。
 bootstrap_release_mismatch = 这个安装程序与它要安装的 { -cortexkit } 版本不匹配。
     .help = 请下载最新的安装程序，然后运行那一个。
-cancel_hub_unavailable = 还不能取消合并，因为连接不上你的主电脑。
+cancel_hub_unavailable = 还不能取消加入，因为连接不上你的主电脑。
     .help = 请稍后重试。
-cancel_unconfirmed = 无法确定合并是否已取消。
+cancel_unconfirmed = 无法确定是否已取消加入。
     .help = 重试之前，请先查看你正在使用哪台主电脑。
-cancel_verify_declined = 合并没有取消，因为没有确认是你本人。
+cancel_verify_declined = 没有取消加入，因为没有确认是你本人。
     .help = 如果你想取消，请重试并回答问题。
 cancel_verify_unavailable = { $computer ->
-        [here] 合并没有取消，因为未能在这台电脑上显示“请验证身份”。
-        [unnamed] 合并没有取消，因为未能在那台电脑上显示“请验证身份”。
-       *[other] 合并没有取消，因为未能在 { $computer } 上显示“请验证身份”。
+        [here] 没有取消加入，因为未能在这台电脑上显示“请验证身份”。
+        [unnamed] 没有取消加入，因为未能在那台电脑上显示“请验证身份”。
+       *[other] 没有取消加入，因为未能在 { $computer } 上显示“请验证身份”。
     }
-    .help = 当你在那台电脑旁时，请重试。
+    .help = 请到无法显示验证提示的那台电脑前重试。
 cannot_verify = { $computer ->
         [here] 未能在这台电脑上显示“请验证身份”，因此没有批准任何内容。
         [unnamed] 未能在那台电脑上显示“请验证身份”，因此没有批准任何内容。
@@ -109,7 +109,7 @@ check_timed_out = { $module ->
        *[other] 对“{ $module }”的检查花了太长时间。
     }
     .help = 请稍后让 { -cortexkit } 再次自行检查。
-ckni = 合并你的电脑需要你回答一些问题，而这个程序无法向你提问。
+ckni = 让你的电脑加入同一组，需要你回答一些问题，而这个程序无法向你提问。
     .help = 请在 Alfonso 中操作。
 computer_not_supported = { -cortexkit } 不提供适用于这类电脑的版本。
 computer_unavailable = { $computer ->
@@ -133,7 +133,7 @@ daemon_not_answering = { -cortexkit } 服务没有回应。
     .help = 请再次启动这项服务。如果一直这样，请到 cortexkit.io/support 寻求帮助。
 daemon_override_not_answering = 为这次检查选择的 { -cortexkit } 服务没有回应。
     .help = 请检查选择的服务是否正确。
-declined = 没有合并你的电脑，因为没有确认是你本人。
+declined = 你的电脑没有加入同一组，因为没有确认是你本人。
     .help = 请重试并回答问题。
 devices_unavailable = 还无法显示你已配对的电脑，因为“{ -connected-devices }”没有回应。
     .help = 请稍后重试。
@@ -171,7 +171,7 @@ fix_not_available = 这个问题没有可以选择的修复。
     .help = 请阅读检查给出的建议。
 fix_not_safe_to_run = 没有进行修复，因为当时这样做并不安全。
     .help = 再次尝试修复之前，请让 { -cortexkit } 再次自行检查。
-fix_not_verified = 未能为修复停止这个部分，因为没有确认是你本人。
+fix_not_verified = 修复前未能停止这个部分，因为没有确认是你本人。
     .help = 请重试并回答问题。
 fix_plan_changed = 这项修复现在要做的，与你查看过的不同。
     .help = 请让 { -cortexkit } 再次自行检查，并查看新的修复。
@@ -183,7 +183,7 @@ fix_restart_failed = 修复之后，未能让这个部分回到之前运行或�
     .help = 请查看它是否正在运行，如果需要，请启动它。
 fix_risky_not_allowed = 这项修复有风险，因此只有你允许时才会进行。
     .help = 允许之前，请先阅读它会做什么。
-fix_stop_failed = 未能为修复停止这个部分。
+fix_stop_failed = 修复前未能停止这个部分。
     .help = 再次尝试修复之前，请让 { -cortexkit } 再次自行检查。
 folder_has_unknown_files = 用于 { -cortexkit } 的文件夹不是空的，而初始设置不认识里面的内容。
 folder_permissions = { $computer ->
@@ -213,9 +213,9 @@ hub_change_refused = “{ -connected-devices }”拒绝切换到另一台主电�
 hub_change_unconfirmed = 无法确定你现在使用的是哪台主电脑。
     .help = 重试之前，请先查看一下。
 hub_changed = { $computer ->
-        [missing] 在你合并两台电脑时，另一台电脑换了主电脑。
-        [unnamed] 在你合并两台电脑时，另一台电脑换了主电脑。
-       *[other] 在你合并两台电脑时，{ $computer } 换了主电脑。
+        [missing] 在你把两台电脑加入同一组时，另一台电脑换了主电脑。
+        [unnamed] 在你把两台电脑加入同一组时，另一台电脑换了主电脑。
+       *[other] 在你把两台电脑加入同一组时，{ $computer } 换了主电脑。
     }
     .help = 请重试，并再看一下会一起过来的内容。
 hub_not_named = { $computer ->
@@ -331,7 +331,7 @@ issue_sign_in_unavailable = 未能发布报告，因为 GitHub CLI 没有登录�
     .help = 请在 GitHub CLI 中登录，然后重试。
 join_agent_archived_in_fleet = 一个本应一起过来的 Fonso 在你的另一台电脑上已归档。
     .help = 请先在那里恢复这个 Fonso，然后重试。
-join_agent_conflict = 一个本应一起过来的 Fonso，在你的其他电脑上职责不同，或向另一个 Fonso 汇报。
+join_agent_conflict = 一个本应一起过来的 Fonso 在你的其他电脑上职责不同，或向另一个 Fonso 汇报。
     .help = 请发送一份诊断报告，以便找出原因。
 join_agent_held_in_fleet = 一个本应一起过来的 Fonso 已经在你的另一台电脑上运行。
     .help = 请发送一份诊断报告，以便找出原因。
@@ -342,9 +342,9 @@ join_agent_name_unavailable = { $computer ->
     }
     .help = 请给它换一个名称，然后重试。
 join_agent_retired_in_fleet = { $computer ->
-        [here] 一个在这台电脑上工作的 Fonso，在你的其他电脑上已退休。
-        [unnamed] 一个在那台电脑上工作的 Fonso，在你的其他电脑上已退休。
-       *[other] 一个在 { $computer } 上工作的 Fonso，在你的其他电脑上已退休。
+        [here] 一个在这台电脑上工作的 Fonso 在你的其他电脑上已退休。
+        [unnamed] 一个在那台电脑上工作的 Fonso 在你的其他电脑上已退休。
+       *[other] 一个在 { $computer } 上工作的 Fonso 在你的其他电脑上已退休。
     }
     .help = { $computer ->
         [here] 请让它在这台电脑上也退休，然后重试。
@@ -357,15 +357,15 @@ join_archived_agents_present = { $computer ->
        *[other] { $computer } 上的一个 Fonso 已归档，因此不能一起过来。
     }
     .help = 请先恢复这个 Fonso，然后重试。
-join_hub_replaced = 你现在使用的主电脑与开始合并时不同。
+join_hub_replaced = 你现在使用的主电脑与开始加入时不同。
     .help = 请重新选择之前的主电脑，然后再试一次。
 join_member_removed = { $computer ->
-        [here] 这台电脑早些时候已从你的其他电脑中移除。
-        [unnamed] 那台电脑早些时候已从你的其他电脑中移除。
-       *[other] { $computer } 早些时候已从你的其他电脑中移除。
+        [here] 这台电脑早些时候已从你的电脑组中移除。
+        [unnamed] 那台电脑早些时候已从你的电脑组中移除。
+       *[other] { $computer } 早些时候已从你的电脑组中移除。
     }
     .help = 请在其中一台上再次允许它，然后重试。
-join_not_cancellable = 你的电脑已经开始合并，不能再取消。
+join_not_cancellable = 让你的电脑加入同一组的流程已经开始，不能再取消。
 join_record_refused = 你的其他电脑没有接受某项本应一起过来的内容。
     .help = 请发送一份诊断报告，以便找出原因。
 join_residence_unknown = { $computer ->
@@ -374,14 +374,14 @@ join_residence_unknown = { $computer ->
        *[other] { -cortexkit } 还不能确定有哪些 Fonso 在 { $computer } 上运行。
     }
     .help = 请稍后重试。
-join_unconfirmed = 无法确定你的电脑是否已开始合并。
+join_unconfirmed = 无法确定是否已开始让你的电脑加入同一组。
     .help = 重试之前，请先查看你正在使用哪台主电脑。
 list_not_usable = 未能使用新版本的列表。
     .help = 请稍后重试。
 lists_parted = { $computer ->
-        [missing] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但这个版本的 { -cortexkit } 无法把这些列表重新合在一起。
-        [unnamed] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但这个版本的 { -cortexkit } 无法把这些列表重新合在一起。
-       *[other] { $computer } 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但这个版本的 { -cortexkit } 无法把这些列表重新合在一起。
+        [missing] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
+        [unnamed] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
+       *[other] { $computer } 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
     }
 message_hub_missing = 还不能共享聊天室、文件夹和记忆，因为你的电脑中还没有主电脑。
     .help = 请选择你的主电脑。
@@ -457,13 +457,13 @@ module_restarting = { $module ->
        *[other] “{ $module }”正在重新启动。
     }
 module_setting_invalid = { $module ->
-        [missing] 已保存的设置中有一项的值，这个版本不接受。
-       *[other] “{ $module }”已保存的设置中有一项的值，这个版本不接受。
+        [missing] 已保存的设置中有一项的值，当前运行的版本不接受。
+       *[other] “{ $module }”已保存的设置中有一项的值，当前运行的版本不接受。
     }
     .help = 请更正这个值，或移除这项设置。
 module_setting_unknown = { $module ->
-        [missing] 已保存的设置中有一项，这个版本不认识。
-       *[other] 已保存的设置中有一项，这个版本的“{ $module }”不认识。
+        [missing] 当前运行的版本无法识别一项已保存的设置。
+       *[other] 当前运行的“{ $module }”版本无法识别一项已保存的设置。
     }
     .help = 请更正它的名称，或移除这项设置。
 module_settings_problems_partial = 设置中的问题太多，无法一次全部显示。
@@ -493,8 +493,8 @@ module_unknown_state = { $module ->
     }
     .help = 请检查是否有更新。
 module_unrecognized = { $module ->
-        [missing] 有一个已安装的部分，这个 { -cortexkit } 不认识。
-       *[other] { -cortexkit } 不认识已安装的这个“{ $module }”。
+        [missing] 有一个已安装的部分，但此处运行的 { -cortexkit } 无法识别它。
+       *[other] { -cortexkit } 无法识别已安装的“{ $module }”。
     }
     .help = 请再次运行初始设置，它会装回正确的部分。
 module_unresponsive = { $module ->
@@ -506,9 +506,9 @@ module_waits_for_approval = 你批准之后，“{ $module }”的新版本才�
     .help = 请查看正在等待你批准的更改。
 modules_unavailable = 未能检查 { -cortexkit } 的各个部分，因为它的服务没有回应。
     .help = 请重新启动这项服务，其间你的 Fonso 会暂停一分钟。然后让 { -cortexkit } 再次自行检查。
-move_wait_expired = 更换主电脑花的时间比预期长。它并没有停止。
+move_wait_expired = 更换主电脑花的时间比预期长。更换仍在进行。
     .help = 请稍后查看你正在使用哪台主电脑。
-move_waits_for_join = 主电脑的更换无法完成，因为新的主电脑还不知道你的这些电脑是一起的。
+move_waits_for_join = 主电脑的更换无法完成，因为新的主电脑还没有识别出这些电脑属于同一组。
     .help = { $computer ->
         [missing] 你可以把之前那台重新设为主电脑。
         [unnamed] 你可以把之前那台重新设为主电脑。
@@ -521,7 +521,7 @@ needs_pairing_again = { $computer ->
     }
     .help = 请将这两台电脑配对。
 network_inspected = 你的网络中有程序或设备会查看加密连接的内容。{ -cortexkit } 仍然可以连接。
-network_inspection_blocks = { -cortexkit } 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而它的证书不受信任。
+network_inspection_blocks = { -cortexkit } 无法连接，因为你的网络中有程序或设备会查看加密连接的内容，而发起连接的电脑不信任它的证书。
     .help = { $computer ->
         [here] 这台电脑必须信任这个证书。请询问管理你网络的人。
         [unnamed] 那台电脑必须信任这个证书。请询问管理你网络的人。
@@ -536,8 +536,8 @@ new_version_not_running = { $data_updated ->
     .help = 请让 { -cortexkit } 自行检查，找出问题所在。
 new_version_put_back = “{ $module }”的新版本无法工作，因此已换回旧版本。
     .help = 有更新的版本时，请再次更新。
-no_join_pending = 已经没有等待你回答的电脑合并请求。
-    .help = 如果你仍想合并它们，请从头开始。
+no_join_pending = 已经没有等待你回答的加入请求。
+    .help = 如果你仍想让这些电脑加入同一组，请从头开始。
 no_module_checks = { $module ->
         [missing] 目前还没有针对这个部分的检查。
        *[other] 目前还没有针对“{ $module }”的检查。
@@ -556,7 +556,7 @@ not_paired = { $computer ->
        *[other] 你选择的电脑没有与 { $computer } 配对。
     }
     .help = 请先将这两台电脑配对，然后重试。
-nothing_to_cancel = 没有电脑在等待合并，因此没有什么可取消的。
+nothing_to_cancel = 没有电脑在等待加入，因此没有什么可取消的。
 old_hub_unknown = { -cortexkit } 未能查明你现在使用的是哪台主电脑。
     .help = 请稍后重试。
 old_version_kept = 更新停止了，因此这个部分仍是旧版本。
@@ -611,12 +611,12 @@ pending_writes = { $count ->
        *[other] 有 { $count } 项更改还没有送达你之前的主电脑。
     }
     .help = { $computer ->
-        [missing] 请重新选择之前的主电脑，并稍等片刻。然后再次合并你的电脑。
-        [unnamed] 请重新选择之前的主电脑，并稍等片刻。然后再次合并你的电脑。
-       *[other] 请重新选择 { $computer } 作为主电脑，并稍等片刻。然后再次合并你的电脑。
+        [missing] 请重新选择之前的主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
+        [unnamed] 请重新选择之前的主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
+       *[other] 请重新选择 { $computer } 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
     }
 permissions_not_checked = 在 Windows 上，{ -cortexkit } 还不检查谁可以访问它的文件夹。
-permissions_went_back = 更新恢复了你权限的一份较早副本。你撤销过的一些权限可能又生效了。
+permissions_went_back = 更新恢复了较早保存的一份权限副本。你撤销过的一些权限可能又生效了。
     .help = 请仔细查看你的权限，并撤销你不想要的权限。
 plan_changed = { $earlier_update ->
         [missing] 在你查看之后，更新计划有了变化。
@@ -744,8 +744,8 @@ proxy_setting_invalid = { -cortexkit } 无法使用已保存的代理设置。
     .help = 请更正代理设置。
 proxy_sign_in = 你网络的代理服务器要求登录，因此无法连接。
     .help = { $setting ->
-        [missing] 请检查代理设置中的名称和密码。
-       *[other] 请检查设置 { $setting } 中的名称和密码。
+        [missing] 请检查代理设置中的用户名和密码。
+       *[other] 请检查设置 { $setting } 中的用户名和密码。
     }
 proxy_sign_in_unsupported = 你网络的代理服务器要求的登录方式，{ -cortexkit } 不支持，因此无法连接。
     .help = { $setting ->
@@ -759,10 +759,10 @@ proxy_terminal_only = { $setting ->
     .help = 如果它们也应该使用代理服务器，请再次运行初始设置。
 release_list_too_old = 新版本的列表已过时，因此目前无法更新任何内容。
     .help = 请稍后重试。
-release_not_published = 适用于这个系统的更新还不完整。
+release_not_published = 适用于这个系统的更新还有一部分尚未提供。
     .help = 请稍后重试。
 release_withdrawn = 等待安装的新版本已不再提供。
-    .help = 下一次更新会带来当前的版本。
+    .help = 下一次更新会提供届时可用的版本。
 report_changed = 会一起过来的内容在此期间有了变化。
     .help = 请重试，并查看新的列表。
 report_of_another_hub = 这份列表列出的是会一起过来的内容，但它对应的主电脑不是你正在使用的那台。
@@ -844,8 +844,8 @@ several_computers = 你已配对的电脑中有几台叫这个名称。
 signature_not_accepted = 无法确认应用确实来自 { -cortexkit }，因此没有打开它。
     .help = 打开应用之前，请先再次运行初始设置，它会装回正确的应用。
 stack_container_unproven = { $program ->
-        [missing] 没有停止一个程序，因为无法确定它是否属于这个 { -cortexkit }。
-       *[other] 没有停止 { $program }，因为无法确定它是否属于这个 { -cortexkit }。
+        [missing] 没有停止一个程序，因为无法确定它是否属于此次安装的 { -cortexkit }。
+       *[other] 没有停止 { $program }，因为无法确定它是否属于此次安装的 { -cortexkit }。
     }
 stack_executable_changed = { $program ->
         [missing] 没有停止一个程序，因为它已经不是 { -cortexkit } 启动的那个程序。
@@ -860,14 +860,14 @@ stack_manager_error = 无法确定系统是否完成了 { -cortexkit } 的请求
 stack_presence_declined = 没有启动或停止 { -cortexkit }，因为没有确认是你本人。
     .help = 请重试并回答问题。
 stack_presence_unavailable = 没有启动或停止 { -cortexkit }，因为“请验证身份”无法使用。
-    .help = 请在电脑自己的屏幕上重试。
+    .help = 请到那台电脑前重试。
 stack_roster_malformed = { -cortexkit } 所启动程序的记录已损坏。
     .help = 请让 { -cortexkit } 自行检查。
-stack_roster_unknown_version = 这个版本的 { -cortexkit } 读不了它所启动程序的记录。
+stack_roster_unknown_version = 当前运行的 { -cortexkit } 版本读不了它所启动程序的记录。
     .help = 请检查是否有更新。
 stack_roster_unreadable = 无法读取 { -cortexkit } 所启动程序的记录。
     .help = 请让 { -cortexkit } 自行检查。
-status_unread = { -cortexkit } 未能查明是否有电脑在等待合并。
+status_unread = { -cortexkit } 未能查明是否有电脑在等待加入。
     .help = 请稍后重试。
 still_connecting = { $computer ->
         [here] { $main_computer ->
@@ -929,9 +929,9 @@ unfinished_confirm_not_set_up = { $computer ->
     }
     .help = 请再次运行初始设置，它会补上缺少的部分。
 unfinished_confirm_outdated = { $computer ->
-        [here] 只能在这台电脑自己的屏幕上回答“请验证身份”，不能从别处回答。
-        [unnamed] 只能在那台电脑自己的屏幕上回答“请验证身份”，不能从别处回答。
-       *[other] 只能在 { $computer } 自己的屏幕上回答“请验证身份”，不能从别处回答。
+        [here] 只能在这台电脑前回答“请验证身份”，不能从别处回答。
+        [unnamed] 只能在那台电脑前回答“请验证身份”，不能从别处回答。
+       *[other] 只能在 { $computer } 前回答“请验证身份”，不能从别处回答。
     }
     .help = 如果你也想从其他设备上回答，请再次运行初始设置。
 unfinished_powershell = { $computer ->
@@ -944,7 +944,7 @@ unfinished_ranking_model = 按含义搜索可以使用，但还不能把最好�
     .help = 请再次运行初始设置，它会下载为此需要的模型。
 unfinished_recovery_key_change = 你的恢复密钥还没有更换完成。
     .help = 在依靠恢复密钥之前，请先检查它。
-unfinished_recovery_key_conflict = 你的电脑上有不同的恢复密钥。
+unfinished_recovery_key_conflict = 你的电脑各自使用的恢复密钥不同。
     .help = 请查看每台电脑上是哪个恢复密钥。
 unfinished_recovery_key_elsewhere = { $computer ->
         [here] 这台电脑没有恢复密钥，但你的另一台电脑有。
@@ -1057,7 +1057,7 @@ vault_password_needed = 输入保险库的密码之后，它才能读取你已�
     .help = 请输入保险库的密码。
 vault_waits_for_password = 保险库正在等待密码。
     .help = 请解锁保险库，然后重试。
-verify_cancelled = 还没有得到有效的回答，“请验证身份”就关闭了。
+verify_cancelled = 还没有任何回答生效，“请验证身份”就关闭了。
     .help = 如果你仍想继续，请重试。
 verify_declined = 对“请验证身份”的回答是“否”。
 verify_setup_needed = { $computer ->

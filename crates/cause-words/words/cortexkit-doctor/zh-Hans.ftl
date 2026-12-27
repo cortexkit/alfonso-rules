@@ -15,7 +15,7 @@ not_checked_maybe_in_use = { $module ->
     .help = 要检查数据库，{ -cortexkit } 需要让这个部分停止一段时间。它会先询问你。
 not_checked_needs_start = { $module ->
         [missing] { -cortexkit } 某个部分的数据库要等那个部分再启动一次之后才能检查。
-       *[other] “{ $module }”的数据库要等它再启动一次之后才能检查。
+       *[other] “{ $module }”要再启动一次，之后才能检查其数据库。
     }
     .help = 请启动这个部分。之后要检查数据库，{ -cortexkit } 需要让它停止一段时间。它会先询问你。
 not_checked_network_disk = { $module ->

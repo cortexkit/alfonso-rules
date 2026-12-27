@@ -26,7 +26,7 @@ not_verified
 
 permission_too_large
     all: 这项权限无法确认。它太长，或取代了太多以前的权限。
-        help: 请撤销它，然后重新允许，尽量减少其中的内容。
+        help: 请撤销它，然后再次允许，尽量减少其中的内容。
 
 permissions_expired
     all: 给你其他电脑的 2 项权限在发送之前就已过期。
@@ -140,7 +140,7 @@ command (label)
     all: 命令
 
 command_not_read_in_full (sentence)
-    all: “智能体基础工具”没能读懂这条命令的每个部分，因此它可能会使用这里没有显示的文件。
+    all: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
 
 covers (label)
     all: 适用范围
@@ -188,9 +188,9 @@ runs_command (value)
     all: 运行命令
 
 runs_outside_sandbox (sentence)
-    all: 在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
-    level standard: 在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
-    level strict: 在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
+    all: 在“仅凭据”沙盒之外运行，可以完全访问你的登录信息和文件。
+    level standard: 在“标准”沙盒之外运行，可以完全访问你的登录信息和文件。
+    level strict: 在“严格”沙盒之外运行，可以完全访问你的登录信息和文件。
 
 session_permission (title)
     all: 快速聊天的权限
@@ -203,12 +203,12 @@ wants_to_change (sentence)
     without asker: 一个 Fonso 想更改 model.json
 
 wants_to_change_in (sentence)
-    all: model.json 想更改 2 个文件或文件夹，位于 model.json
-    without asker: 一个 Fonso 想更改 2 个文件或文件夹，位于 model.json
-    count 0: model.json 想更改 0 个文件或文件夹，位于 model.json
-    count 1: model.json 想更改 1 个文件或文件夹，位于 model.json
-    count 5: model.json 想更改 5 个文件或文件夹，位于 model.json
-    count 1000000: model.json 想更改 1000000 个文件或文件夹，位于 model.json
+    all: model.json 想更改 model.json 中的 2 个文件或文件夹
+    without asker: 一个 Fonso 想更改 model.json 中的 2 个文件或文件夹
+    count 0: model.json 想更改 model.json 中的 0 个文件或文件夹
+    count 1: model.json 想更改 model.json 中的 1 个文件或文件夹
+    count 5: model.json 想更改 model.json 中的 5 个文件或文件夹
+    count 1000000: model.json 想更改 model.json 中的 1000000 个文件或文件夹
 
 wants_to_change_these (sentence)
     all: model.json 想更改 2 个文件或文件夹：a.txt、b.txt和c.txt
@@ -232,12 +232,12 @@ wants_to_read (sentence)
     without asker: 一个 Fonso 想读取 model.json
 
 wants_to_read_in (sentence)
-    all: model.json 想读取 2 个文件或文件夹，位于 model.json
-    without asker: 一个 Fonso 想读取 2 个文件或文件夹，位于 model.json
-    count 0: model.json 想读取 0 个文件或文件夹，位于 model.json
-    count 1: model.json 想读取 1 个文件或文件夹，位于 model.json
-    count 5: model.json 想读取 5 个文件或文件夹，位于 model.json
-    count 1000000: model.json 想读取 1000000 个文件或文件夹，位于 model.json
+    all: model.json 想读取 model.json 中的 2 个文件或文件夹
+    without asker: 一个 Fonso 想读取 model.json 中的 2 个文件或文件夹
+    count 0: model.json 想读取 model.json 中的 0 个文件或文件夹
+    count 1: model.json 想读取 model.json 中的 1 个文件或文件夹
+    count 5: model.json 想读取 model.json 中的 5 个文件或文件夹
+    count 1000000: model.json 想读取 model.json 中的 1000000 个文件或文件夹
 
 wants_to_read_these (sentence)
     all: model.json 想读取 2 个文件或文件夹：a.txt、b.txt和c.txt

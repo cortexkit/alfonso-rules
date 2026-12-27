@@ -16,7 +16,7 @@ never_started = “{ -approvals }”还没有启动过，因此没有可检查�
 not_verified = 身份验证没有完成，因此没有更改任何内容。
     .help = 请重试。
 permission_too_large = 这项权限无法确认。它太长，或取代了太多以前的权限。
-    .help = 请撤销它，然后重新允许，尽量减少其中的内容。
+    .help = 请撤销它，然后再次允许，尽量减少其中的内容。
 permissions_expired = 给你其他电脑的 { $count } 项权限在发送之前就已过期。
     .help = 请确保那些电脑在线，并在再次询问时允许。
 removals_waiting = 你在六天多以前撤销了 { $count } 项权限，但“{ $module }”还没有确认。在它确认之前，它可能仍会使用这些权限。
@@ -51,7 +51,7 @@ always_allow_reading_in = 始终允许读取 { $folder } 中的所有内容
 always_allow_this_command = 始终允许运行这条命令
 changes_files = 更改文件
 command = 命令
-command_not_read_in_full = “{ -agent-foundational-toolkit }”没能读懂这条命令的每个部分，因此它可能会使用这里没有显示的文件。
+command_not_read_in_full = “{ -agent-foundational-toolkit }”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
 covers = 适用范围
 do_not_allow = 不允许
 do_not_run = 不运行
@@ -68,9 +68,9 @@ run_once = 运行一次
 run_one_command_outside_sandbox = 要在沙盒之外运行一条命令吗？
 runs_command = 运行命令
 runs_outside_sandbox = { $level ->
-        [credentials] 在“仅凭据”沙盒之外运行，可以完全访问你的凭据和文件。
-        [strict] 在“严格”沙盒之外运行，可以完全访问你的凭据和文件。
-       *[standard] 在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+        [credentials] 在“仅凭据”沙盒之外运行，可以完全访问你的登录信息和文件。
+        [strict] 在“严格”沙盒之外运行，可以完全访问你的登录信息和文件。
+       *[standard] 在“标准”沙盒之外运行，可以完全访问你的登录信息和文件。
     }
 session_permission = 快速聊天的权限
 shell_command = Shell 命令
@@ -84,11 +84,11 @@ wants_to_change = { $who ->
     }
 wants_to_change_in = { $who ->
         [named] { $asker ->
-            [missing] 一个 Fonso 想更改 { $count } 个文件或文件夹，位于 { $folder }
-           *[other] { $asker } 想更改 { $count } 个文件或文件夹，位于 { $folder }
+            [missing] 一个 Fonso 想更改 { $folder } 中的 { $count } 个文件或文件夹
+           *[other] { $asker } 想更改 { $folder } 中的 { $count } 个文件或文件夹
         }
-        [session] 一个快速聊天想更改 { $count } 个文件或文件夹，位于 { $folder }
-       *[unnamed] 一个 Fonso 想更改 { $count } 个文件或文件夹，位于 { $folder }
+        [session] 一个快速聊天想更改 { $folder } 中的 { $count } 个文件或文件夹
+       *[unnamed] 一个 Fonso 想更改 { $folder } 中的 { $count } 个文件或文件夹
     }
 wants_to_change_these = { $who ->
         [named] { $asker ->
@@ -116,11 +116,11 @@ wants_to_read = { $who ->
     }
 wants_to_read_in = { $who ->
         [named] { $asker ->
-            [missing] 一个 Fonso 想读取 { $count } 个文件或文件夹，位于 { $folder }
-           *[other] { $asker } 想读取 { $count } 个文件或文件夹，位于 { $folder }
+            [missing] 一个 Fonso 想读取 { $folder } 中的 { $count } 个文件或文件夹
+           *[other] { $asker } 想读取 { $folder } 中的 { $count } 个文件或文件夹
         }
-        [session] 一个快速聊天想读取 { $count } 个文件或文件夹，位于 { $folder }
-       *[unnamed] 一个 Fonso 想读取 { $count } 个文件或文件夹，位于 { $folder }
+        [session] 一个快速聊天想读取 { $folder } 中的 { $count } 个文件或文件夹
+       *[unnamed] 一个 Fonso 想读取 { $folder } 中的 { $count } 个文件或文件夹
     }
 wants_to_read_these = { $who ->
         [named] { $asker ->

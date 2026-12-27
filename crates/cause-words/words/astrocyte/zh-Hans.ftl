@@ -5,21 +5,21 @@ breakdown_unavailable = 这份报告无法使用这个类别。
 breakdowns_incompatible = 这些类别不能在同一份报告中一起使用。
     .help = 请选择其他组合。
 call_not_found = “{ -spending-tracker }”找不到这个请求。
-combined_read_unavailable = “{ -spending-tracker }”未能汇总你所有电脑的数据。
+combined_read_unavailable = “{ -spending-tracker }”未能获取你所有电脑的数据。
     .help = 请只选择一台电脑，或稍后重试。
 filter_empty = 有一个筛选条件没有选择任何值。
     .help = 请选择一个值，或移除这个筛选条件。
 freshness_unknown = “{ -spending-tracker }”未能检查自己的记录是否最新。
     .help = 如果一直这样，请让 CortexKit 自行检查。
-history_not_supported = 这个版本的“{ -spending-tracker }”无法显示该程序的缓存历史记录。
+history_not_supported = 当前运行的“{ -spending-tracker }”版本无法显示该程序的缓存历史记录。
 hour_offset_unsupported = 只有整个时段内与 UTC 的时差都是整小时，才有按小时的数据。
     .help = 请选择按天的数据，或使用 UTC。
 invalid_date_range = 报告的开始日期必须早于结束日期。
 limits_not_updated = “{ -spending-tracker }”未能更新总额。支出可能会超出某项限额。
 limits_use_utc = { $computer ->
-        [here] 这台电脑的时区未知。每日和每月的支出限额在 UTC 午夜重新开始。
-        [unnamed] 那台电脑的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
-       *[other] { $computer } 的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
+        [here] 这台电脑的时区未知。每日和每月的支出限额在 UTC 时间的午夜重置。
+        [unnamed] 那台电脑的时区未知。那里每日和每月的支出限额在 UTC 时间的午夜重置。
+       *[other] { $computer } 的时区未知。那里每日和每月的支出限额在 UTC 时间的午夜重置。
     }
     .help = { $computer ->
         [here] 请检查这台电脑的时区。
@@ -51,12 +51,12 @@ records_late = { $program ->
     }
 records_skipped = { $program ->
         [missing] { $module ->
-            [missing] “{ -spending-tracker }”未能读取一些新记录。支出可能不完整。
-           *[other] “{ -spending-tracker }”未能读取来自“{ $module }”的一些新记录。支出可能不完整。
+            [missing] “{ -spending-tracker }”未能读取一些新记录。支出记录可能不完整。
+           *[other] “{ -spending-tracker }”未能读取来自“{ $module }”的一些新记录。支出记录可能不完整。
         }
        *[other] { $module ->
-            [missing] “{ -spending-tracker }”未能读取来自 { $program } 的一些新记录。支出可能不完整。
-           *[other] “{ -spending-tracker }”未能读取来自“{ $module }”中 { $program } 的一些新记录。支出可能不完整。
+            [missing] “{ -spending-tracker }”未能读取来自 { $program } 的一些新记录。支出记录可能不完整。
+           *[other] “{ -spending-tracker }”未能读取来自“{ $module }”中 { $program } 的一些新记录。支出记录可能不完整。
         }
     }
     .help = 请查看 CortexKit 有没有更新。
@@ -226,7 +226,7 @@ price_unknown = 这个请求的价格未知。
 provider = 提供商
 request_cost = 这个请求可能要花费 { $amount }。
 reserved = 已预留
-resume_search = 如果 Fonso 已不再等待，等它重新继续时，这次搜索才会运行。
+resume_search = 如果 Fonso 已不再等待，等它继续这次搜索时，搜索才会运行。
 rule_asks = 一项媒体规则要求批准。
 run_above_limit = { $period ->
         [day] 要允许这次运行今天最多比限额多花 { $extra } 吗？
@@ -248,4 +248,4 @@ step_above_total = { $period ->
     }
 step_cost = 下一个步骤可能要花费 { $amount }。
 step_title = 要允许这个步骤额外支出 { $extra } 吗？
-tracker = { -spending-tracker }
+tracker = “{ -spending-tracker }”

@@ -1,7 +1,7 @@
 plan_used_up = { $window ->
         [missing] { $provider ->
                 [missing] Se ha agotado el límite de tu suscripción.
-               *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+               *[other] Por ahora se ha agotado el límite de tu suscripción de { $provider }.
             }
         [five_hour] { $provider ->
                 [missing] Se ha agotado tu límite de cinco horas.
@@ -17,20 +17,20 @@ plan_used_up = { $window ->
             }
        *[other] { $provider ->
                 [missing] Se ha agotado el límite de tu suscripción.
-               *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+               *[other] Por ahora se ha agotado el límite de tu suscripción de { $provider }.
             }
     }
     .help = { $until ->
         [missing] Espera a que el límite se renueve o elige un modelo de otra suscripción.
-       *[other] Volverá a estar disponible en este momento: { $until }. Hasta entonces puedes elegir un modelo de otra suscripción.
+       *[other] Próxima renovación del límite: { $until }. Hasta entonces puedes elegir un modelo de otra suscripción.
     }
 waits_for_plan = { $provider ->
         [missing] Se ha agotado el límite de tu suscripción. Esto continuará por sí solo cuando el límite se renueve.
-       *[other] Tu suscripción de { $provider } se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
+       *[other] Se ha agotado el límite de tu suscripción de { $provider }. Esto continuará por sí solo cuando el límite se renueve.
     }
     .help = { $until ->
         [missing] También puedes elegir un modelo de otra suscripción.
-       *[other] El límite se renueva en este momento: { $until }. También puedes elegir un modelo de otra suscripción.
+       *[other] Próxima renovación del límite: { $until }. También puedes elegir un modelo de otra suscripción.
     }
 sign_in_ended = { $provider ->
         [missing] La sesión para este modelo ya no es válida.
@@ -61,7 +61,7 @@ access_ended = { $company ->
        *[other] { $company } le ha retirado el acceso a esta cuenta.
     }
     .help = { $company ->
-        [missing] Solo el proveedor de este modelo puede cambiarlo. Mientras tanto, elige otro modelo.
+        [missing] Solo la empresa que ofrece este modelo puede cambiarlo. Mientras tanto, elige otro modelo.
        *[other] Solo { $company } puede cambiarlo. Mientras tanto, elige otro modelo.
     }
 places_taken = Este modelo está escribiendo demasiadas respuestas a la vez, así que esta no pudo empezar.
@@ -207,21 +207,21 @@ message_too_long = { $limit ->
     .help = Envía uno más corto o pon el texto en un archivo.
 
 chat_moving = Este chat se está trasladando.
-    .help = Vuelve a enviar tu mensaje cuando haya llegado.
+    .help = Vuelve a enviar tu mensaje cuando termine el traslado del chat.
 chat_elsewhere = { $place ->
-        [missing] Este chat está ahora en otro de tus equipos.
-        [unnamed] Este chat está ahora en otro de tus equipos.
-       *[other] Este chat está ahora en { $place }.
+        [missing] Este chat continúa en otro de tus equipos.
+        [unnamed] Este chat continúa en otro de tus equipos.
+       *[other] Este chat continúa en { $place }.
     }
 chat_switched = { $program ->
-        [missing] Este chat está ahora en otro programa.
-       *[other] Este chat está ahora en { $program }.
+        [missing] Este chat continúa ahora en otro programa.
+       *[other] Este chat continúa ahora en { $program }.
     }
     .help = Vuelve a abrirlo para ver los mensajes más recientes.
 chat_deleted = Este chat ya no se conserva.
 message_expired = Este mensaje esperó más de lo permitido, así que no se envió.
 chat_on_hold = Este chat está en pausa. Tu mensaje espera hasta que se reanude.
-chat_at_work = En este chat se está preparando una respuesta. Lo que quieres hacer solo es posible cuando está en reposo.
+chat_at_work = Este chat está ocupado. Solo puedes hacer eso cuando el chat deje de trabajar.
     .help = Espera la respuesta o detenla.
 chat_without_fonso = { $computer ->
         [here] Nadie lleva este chat en este equipo.
@@ -303,7 +303,7 @@ tool_uncertain = { $tool ->
         [missing] No se sabe si la herramienta hizo su trabajo.
        *[other] No se sabe si { $tool } hizo su trabajo.
     }
-    .help = Mira el resultado antes de que se vuelva a hacer.
+    .help = Comprueba el resultado antes de que se vuelva a usar la herramienta.
 newer_part_needed = { $part ->
         [missing] Una parte de { -cortexkit } es demasiado antigua para esto.
        *[other] La versión de «{ $part }» es demasiado antigua para esto.

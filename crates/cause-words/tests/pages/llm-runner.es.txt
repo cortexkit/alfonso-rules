@@ -4,7 +4,7 @@ access_ended
     provider without a name: Newer Than This le ha retirado el acceso a esta cuenta.
         help: Solo Newer Than This puede cambiarlo. Mientras tanto, elige otro modelo.
     without provider: Esta cuenta ya no tiene permiso para usar el modelo.
-        help: Solo el proveedor de este modelo puede cambiarlo. Mientras tanto, elige otro modelo.
+        help: Solo la empresa que ofrece este modelo puede cambiarlo. Mientras tanto, elige otro modelo.
 
 answer_too_long
     all: La respuesta llegó a su longitud máxima y por eso se corta.
@@ -15,29 +15,29 @@ chat_at_its_ceiling
         help: Empieza un chat nuevo.
 
 chat_at_work
-    all: En este chat se está preparando una respuesta. Lo que quieres hacer solo es posible cuando está en reposo.
+    all: Este chat está ocupado. Solo puedes hacer eso cuando el chat deje de trabajar.
         help: Espera la respuesta o detenla.
 
 chat_deleted
     all: Este chat ya no se conserva.
 
 chat_elsewhere
-    all: Este chat está ahora en studio.
-    place without a name: Este chat está ahora en otro de tus equipos.
+    all: Este chat continúa en studio.
+    place without a name: Este chat continúa en otro de tus equipos.
 
 chat_moving
     all: Este chat se está trasladando.
-        help: Vuelve a enviar tu mensaje cuando haya llegado.
+        help: Vuelve a enviar tu mensaje cuando termine el traslado del chat.
 
 chat_on_hold
     all: Este chat está en pausa. Tu mensaje espera hasta que se reanude.
 
 chat_switched
-    all: Este chat está ahora en Claude Code.
+    all: Este chat continúa ahora en Claude Code.
         help: Vuelve a abrirlo para ver los mensajes más recientes.
-    program without a name: Este chat está ahora en newer-than-this.
+    program without a name: Este chat continúa ahora en newer-than-this.
         help: Vuelve a abrirlo para ver los mensajes más recientes.
-    without program: Este chat está ahora en otro programa.
+    without program: Este chat continúa ahora en otro programa.
         help: Vuelve a abrirlo para ver los mensajes más recientes.
 
 chat_too_long
@@ -228,19 +228,19 @@ places_taken
 
 plan_used_up
     all: Se ha agotado tu límite de cinco horas de Z.AI.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
     provider without a name: Se ha agotado tu límite de cinco horas de Newer Than This.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
     without provider: Se ha agotado tu límite de cinco horas.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
     without until: Se ha agotado tu límite de cinco horas de Z.AI.
         help: Espera a que el límite se renueve o elige un modelo de otra suscripción.
     window seven_day: Se ha agotado tu límite semanal de Z.AI.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
     window monthly: Se ha agotado tu límite mensual de Z.AI.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    window other: Tu suscripción de Z.AI se ha agotado por ahora.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    window other: Por ahora se ha agotado el límite de tu suscripción de Z.AI.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
 
 program_broken
     all: Este chat funciona con Claude Code, que no se inicia.
@@ -429,9 +429,9 @@ tool_not_run
 
 tool_uncertain
     all: No se sabe si model.json hizo su trabajo.
-        help: Mira el resultado antes de que se vuelva a hacer.
+        help: Comprueba el resultado antes de que se vuelva a usar la herramienta.
     without tool: No se sabe si la herramienta hizo su trabajo.
-        help: Mira el resultado antes de que se vuelva a hacer.
+        help: Comprueba el resultado antes de que se vuelva a usar la herramienta.
 
 waits_for_account
     all: Aún no hay ninguna cuenta libre. Esto continuará por sí solo cuando haya una.
@@ -440,13 +440,13 @@ waits_for_place
     all: Este modelo está escribiendo demasiadas respuestas a la vez. Esto continuará por sí solo cuando haya sitio.
 
 waits_for_plan
-    all: Tu suscripción de Z.AI se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
-        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
-    provider without a name: Tu suscripción de Newer Than This se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
-        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
+    all: Se ha agotado el límite de tu suscripción de Z.AI. Esto continuará por sí solo cuando el límite se renueve.
+        help: Próxima renovación del límite: 09:00. También puedes elegir un modelo de otra suscripción.
+    provider without a name: Se ha agotado el límite de tu suscripción de Newer Than This. Esto continuará por sí solo cuando el límite se renueve.
+        help: Próxima renovación del límite: 09:00. También puedes elegir un modelo de otra suscripción.
     without provider: Se ha agotado el límite de tu suscripción. Esto continuará por sí solo cuando el límite se renueve.
-        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
-    without until: Tu suscripción de Z.AI se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
+        help: Próxima renovación del límite: 09:00. También puedes elegir un modelo de otra suscripción.
+    without until: Se ha agotado el límite de tu suscripción de Z.AI. Esto continuará por sí solo cuando el límite se renueve.
         help: También puedes elegir un modelo de otra suscripción.
 
 waits_for_sign_in

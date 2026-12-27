@@ -1,5 +1,5 @@
 account_not_enabled
-    all: «Compilaciones remotas» no está disponible para esta cuenta.
+    all: Esta cuenta no tiene acceso a «Compilaciones remotas».
         help: Inicia sesión con una cuenta que tenga acceso.
 
 account_unavailable
@@ -32,7 +32,7 @@ job_store_missing
         help: La próxima vez que se inicie, «Compilaciones remotas» guardará los demás archivos en una carpeta aparte y empezará un historial nuevo. Las compilaciones anteriores no estarán en el historial nuevo.
 
 job_store_newer
-    all: El historial de compilaciones se guardó con una versión más reciente de «Compilaciones remotas». Esta versión no puede abrirlo.
+    all: El historial de compilaciones se guardó con una versión más reciente de «Compilaciones remotas». La versión en uso no puede abrirlo.
         help: Actualiza «Compilaciones remotas».
 
 job_store_not_created
@@ -54,7 +54,7 @@ low_disk_space
         help: Libera espacio hasta que haya al menos 5 MB.
 
 module_not_ready
-    all: «Compilaciones remotas» no está listo para iniciar compilaciones.
+    all: El servicio de «Compilaciones remotas» no está listo para iniciar compilaciones.
         help: Espera un momento. Si sigue así, reinicia «Compilaciones remotas».
 
 sign_in_required
@@ -66,7 +66,7 @@ sign_in_unconfirmed
         help: Comprueba la conexión de red y que tengas la sesión abierta en CortexKit.
 
 update_required
-    all: Los servidores de compilación ya no aceptan esta versión de «Compilaciones remotas».
+    all: Los servidores de compilación ya no aceptan la versión en uso de «Compilaciones remotas».
         help: Actualiza «Compilaciones remotas».
 
 vault_locked

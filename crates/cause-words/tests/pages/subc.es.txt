@@ -1,14 +1,14 @@
 part_busy
-    all: «Bóveda de credenciales» está ocupado con otra cosa en este momento.
+    all: La parte «Bóveda de credenciales» está ocupada con otra cosa en este momento.
         help: Vuelve a intentarlo en un momento.
-    module without a name: «newer-than-this» está ocupado con otra cosa en este momento.
+    module without a name: La parte «newer-than-this» está ocupada con otra cosa en este momento.
         help: Vuelve a intentarlo en un momento.
 
 part_coming_back
     all: Los datos de «Bóveda de credenciales» se están restaurando desde una copia de seguridad. Puede tardar horas.
-        help: Después, «Bóveda de credenciales» volverá a iniciarse. Inténtalo de nuevo entonces.
+        help: Después, «Bóveda de credenciales» volverá a iniciarse. Repite entonces lo que habías pedido.
     module without a name: Los datos de «newer-than-this» se están restaurando desde una copia de seguridad. Puede tardar horas.
-        help: Después, «newer-than-this» volverá a iniciarse. Inténtalo de nuevo entonces.
+        help: Después, «newer-than-this» volverá a iniciarse. Repite entonces lo que habías pedido.
 
 part_needs_update
     all: «Bóveda de credenciales» necesita otra parte de CortexKit que falta o es demasiado antigua.
@@ -17,14 +17,14 @@ part_needs_update
         help: Comprueba si hay actualizaciones y si está todo instalado.
 
 part_not_installed
-    all: «Bóveda de credenciales» no está instalado en este equipo.
-        help: Instálalo si quieres usarlo.
-    on studio: «Bóveda de credenciales» no está instalado en studio.
-        help: Instálalo si quieres usarlo.
-    on one without a name: «Bóveda de credenciales» no está instalado en ese equipo.
-        help: Instálalo si quieres usarlo.
-    module without a name: «newer-than-this» no está instalado en este equipo.
-        help: Instálalo si quieres usarlo.
+    all: La parte «Bóveda de credenciales» no está instalada en este equipo.
+        help: Instala esa parte si quieres usarla.
+    on studio: La parte «Bóveda de credenciales» no está instalada en studio.
+        help: Instala esa parte si quieres usarla.
+    on one without a name: La parte «Bóveda de credenciales» no está instalada en ese equipo.
+        help: Instala esa parte si quieres usarla.
+    module without a name: La parte «newer-than-this» no está instalada en este equipo.
+        help: Instala esa parte si quieres usarla.
 
 part_settings_unreadable
     all: CortexKit no puede leer los ajustes que aprobaste, así que «Bóveda de credenciales» no puede iniciarse.
@@ -42,17 +42,17 @@ part_starting
 
 part_stopped
     all: «Bóveda de credenciales» no está en marcha.
-        help: Vuelve a iniciarlo. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
+        help: Vuelve a iniciar esa parte. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
         command: ck doctor
     module without a name: «newer-than-this» no está en marcha.
-        help: Vuelve a iniciarlo. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
+        help: Vuelve a iniciar esa parte. Si se detiene otra vez, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 part_switched_off
-    all: «Bóveda de credenciales» está desactivado.
-        help: Actívalo si quieres usarlo.
-    module without a name: «newer-than-this» está desactivado.
-        help: Actívalo si quieres usarlo.
+    all: La parte «Bóveda de credenciales» está desactivada.
+        help: Activa esa parte si quieres usarla.
+    module without a name: La parte «newer-than-this» está desactivada.
+        help: Activa esa parte si quieres usarla.
 
 part_waits_for_settings
     all: «Bóveda de credenciales» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
@@ -97,11 +97,11 @@ verify_no_password
 
 verify_nobody_here
     all: Nadie ha iniciado sesión en este equipo, así que no se pudo mostrar «Verifica que eres tú».
-        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+        help: Inicia sesión desde la pantalla de ese equipo y vuelve a intentarlo.
     on studio: Nadie ha iniciado sesión en studio, así que no se pudo mostrar «Verifica que eres tú».
-        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+        help: Inicia sesión desde la pantalla de ese equipo y vuelve a intentarlo.
     on one without a name: Nadie ha iniciado sesión en ese equipo, así que no se pudo mostrar «Verifica que eres tú».
-        help: Inicia sesión directamente en el equipo y vuelve a intentarlo.
+        help: Inicia sesión desde la pantalla de ese equipo y vuelve a intentarlo.
 
 verify_not_for_root
     all: CortexKit funciona en este equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
@@ -129,7 +129,7 @@ verify_wait_a_moment
         help: Vuelve a intentarlo en 2:30.
 
 verify_withdrawn
-    all: «Verifica que eres tú» se cerró antes de que se aceptara una respuesta.
+    all: «Verifica que eres tú» se cerró antes de que la respuesta surtiera efecto.
         help: Vuelve a intentarlo si todavía quieres hacerlo.
 
 verify_wrong_password
@@ -154,10 +154,10 @@ ask_add_parts (system_reason)
         alone: ¿Añadir «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» a CortexKit? Atención: lo pide un programa desconocido.
 
 ask_approve_review (system_reason)
-    all: aprobar la solicitud de studio. Comprueba antes que studio muestra el mismo código: 4F7K-92QD
-        alone: ¿Aprobar la solicitud de studio? Comprueba antes que studio muestra el mismo código: 4F7K-92QD
-    computer without a name: aprobar la solicitud de c2. Comprueba antes que c2 muestra el mismo código: 4F7K-92QD
-        alone: ¿Aprobar la solicitud de c2? Comprueba antes que c2 muestra el mismo código: 4F7K-92QD
+    all: aprobar la solicitud de studio. Comprueba antes que el código de la pantalla de studio coincide con este: 4F7K-92QD
+        alone: ¿Aprobar la solicitud de studio? Comprueba antes que el código de la pantalla de studio coincide con este: 4F7K-92QD
+    computer without a name: aprobar la solicitud de c2. Comprueba antes que el código de la pantalla de c2 coincide con este: 4F7K-92QD
+        alone: ¿Aprobar la solicitud de c2? Comprueba antes que el código de la pantalla de c2 coincide con este: 4F7K-92QD
 
 ask_change_level (system_reason)
     all: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 2 ajustes. Lo pide Alfonso
@@ -188,40 +188,40 @@ ask_change_level (system_reason)
         alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Atención: programa desconocido.
 
 ask_control_parts (system_reason)
-    all: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Lo pide Alfonso
-        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Lo pide Alfonso.
-    who program: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit. Atención: programa desconocido
-        alone: ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de CortexKit? Atención: programa desconocido.
+    all: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Lo pide Alfonso
+        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Lo pide Alfonso.
+    who program: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit. Atención: programa desconocido
+        alone: ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de CortexKit? Atención: programa desconocido.
 
 ask_delete_account (system_reason)
     all: eliminar tu cuenta de CortexKit. Una vez que empiece la eliminación, no se podrá deshacer
         alone: ¿Eliminar tu cuenta de CortexKit? Una vez que empiece la eliminación, no se podrá deshacer.
 
 ask_keep_level (system_reason)
-    all: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Lo pide Alfonso
-        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Lo pide Alfonso.
-    who program: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. Atención: lo pide un programa desconocido
-        alone: ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. Atención: lo pide un programa desconocido.
+    all: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Lo pide Alfonso
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Lo pide Alfonso.
+    who program: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Atención: programa desconocido
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Atención: programa desconocido.
 
 ask_prepare_update (system_reason)
-    all: preparar y comprobar una actualización del servicio de CortexKit. Lo pide Alfonso
-        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Lo pide Alfonso.
-    who program: preparar y comprobar una actualización del servicio de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: preparar y comprobar una actualización del servicio de CortexKit. Atención: lo pide un programa desconocido
-        alone: ¿Preparar y comprobar una actualización del servicio de CortexKit? Atención: lo pide un programa desconocido.
+    all: preparar una actualización del servicio de CortexKit. Se comprueba antes de iniciarlo. Lo pide Alfonso
+        alone: ¿Preparar una actualización del servicio de CortexKit? Se comprueba antes de iniciarlo. Lo pide Alfonso.
+    who program: preparar una actualización del servicio de CortexKit. Se comprueba antes de iniciarlo. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Preparar una actualización del servicio de CortexKit? Se comprueba antes de iniciarlo. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: preparar una actualización del servicio de CortexKit. Se comprueba antes de iniciarlo. Atención: programa desconocido
+        alone: ¿Preparar una actualización del servicio de CortexKit? Se comprueba antes de iniciarlo. Atención: programa desconocido.
 
 ask_protection_off (system_reason)
-    all: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Lo pide Alfonso
-        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Lo pide Alfonso.
-    who program: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: desactivar la protección de ajustes de CortexKit. Cualquier programa podrá cambiarlos. Atención: programa desconocido
-        alone: ¿Desactivar la protección de ajustes de CortexKit? Cualquier programa podrá cambiarlos. Atención: programa desconocido.
+    all: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Lo pide Alfonso
+        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Lo pide Alfonso.
+    who program: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Atención: programa desconocido
+        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Atención: programa desconocido.
 
 ask_protection_on (system_reason)
     all: activar la protección de los ajustes. Un cambio solo valdrá si lo apruebas. Lo pide Alfonso

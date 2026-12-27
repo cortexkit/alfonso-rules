@@ -1,4 +1,4 @@
-account_not_enabled = «{ -remote-builds }» no está disponible para esta cuenta.
+account_not_enabled = Esta cuenta no tiene acceso a «{ -remote-builds }».
     .help = Inicia sesión con una cuenta que tenga acceso.
 account_unavailable = El servicio de cuentas no pudo confirmar tu sesión para «{ -remote-builds }».
     .help = Comprueba la conexión de red. «{ -remote-builds }» lo seguirá intentando.
@@ -18,7 +18,7 @@ job_records_kept = «{ -remote-builds }» empezó un nuevo historial de compilac
     }
 job_store_missing = Falta el archivo principal del historial de compilaciones.
     .help = La próxima vez que se inicie, «{ -remote-builds }» guardará los demás archivos en una carpeta aparte y empezará un historial nuevo. Las compilaciones anteriores no estarán en el historial nuevo.
-job_store_newer = El historial de compilaciones se guardó con una versión más reciente de «{ -remote-builds }». Esta versión no puede abrirlo.
+job_store_newer = El historial de compilaciones se guardó con una versión más reciente de «{ -remote-builds }». La versión en uso no puede abrirlo.
     .help = Actualiza «{ -remote-builds }».
 job_store_not_created = { $computer ->
         [here] En este equipo aún no hay ningún historial de compilaciones que comprobar.
@@ -33,13 +33,13 @@ low_disk_space = { $computer ->
        *[other] En { $computer } solo quedan { $free } para archivos de compilación. Es posible que fallen las subidas grandes.
     }
     .help = Libera espacio hasta que haya al menos { $minimum }.
-module_not_ready = «{ -remote-builds }» no está listo para iniciar compilaciones.
+module_not_ready = El servicio de «{ -remote-builds }» no está listo para iniciar compilaciones.
     .help = Espera un momento. Si sigue así, reinicia «{ -remote-builds }».
 sign_in_required = Tienes que iniciar sesión en { -cortexkit } para iniciar compilaciones.
     .help = Inicia sesión para empezar compilaciones nuevas.
 sign_in_unconfirmed = «{ -remote-builds }» no pudo confirmar tu sesión.
     .help = Comprueba la conexión de red y que tengas la sesión abierta en { -cortexkit }.
-update_required = Los servidores de compilación ya no aceptan esta versión de «{ -remote-builds }».
+update_required = Los servidores de compilación ya no aceptan la versión en uso de «{ -remote-builds }».
     .help = Actualiza «{ -remote-builds }».
 vault_locked = No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
     .help = { $computer ->

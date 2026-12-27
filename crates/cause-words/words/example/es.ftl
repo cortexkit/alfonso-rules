@@ -1,4 +1,4 @@
-answered_slowly = { $fonso } tardó { $took } en responder en { $project }. { $project } es grande.
+answered_slowly = { $fonso } tardó { $took } en responder en { $project }. Es un proyecto grande.
 backup_away = { $computer ->
         [unnamed] No se puede conectar con uno de tus equipos.
        *[other] No se puede conectar con { $computer }.
@@ -16,7 +16,7 @@ no_space = Al disco le quedan { $free } y se necesitan { $needed }.
 refused = { $why ->
         [missing] { $company } se negó: «{ $said }»
         [too_long] El texto es demasiado largo para { $model }. { $company } dice: «{ $said }»
-        [too_many] Hubo demasiadas peticiones para { $model }. { $company } dice: «{ $said }»
+        [too_many] Hubo demasiadas solicitudes para { $model }. { $company } dice: «{ $said }»
        *[other] { $company } se negó a usar { $model }: «{ $said }»
     }
 spent = El límite de { $amount } está agotado.
@@ -49,13 +49,17 @@ allow_settings_change = { $count ->
        *[other] ¿Permitir el cambio de { $count } ajustes para { $plugin }?
     }
 always_allow_recipient = { $where ->
-    [this_computer] Permitir siempre correos a { $recipient } en este equipo
-   *[signed_computers] Permitir siempre correos a { $recipient }
+    [this_computer] Permitir siempre enviar correos a { $recipient } en este equipo
+   *[signed_computers] Permitir siempre enviar correos a { $recipient }
 }
 amount = { $amount }
 calendar_heading = Calendarios
 calendar_noun = calendarios
-card_count = { $count } calendarios
+card_count = { $count ->
+    [one] { $count } calendario
+    [many] { $count } de calendarios
+   *[other] { $count } calendarios
+}
 card_ignored_optional = Continúa.
 card_names = { $names }
 card_optional = { $folder ->
@@ -84,7 +88,7 @@ report_interval = El informe ahora se ejecuta cada { $interval }.
 run_over_daily_limit = ¿Permitir que esta ejecución gaste { $amount } por encima del límite de hoy?
 send = Enviar
 send_email = Enviar un correo
-send_one_email = Enviar un correo a { $recipient }
+send_one_email = Enviar un solo correo a { $recipient }
 sudo_password = Contraseña de sudo
 total_with_run = Total con esta ejecución
 update_report = ¿Actualizar { $report }?

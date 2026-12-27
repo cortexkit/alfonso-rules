@@ -1,14 +1,14 @@
 backup_waits
-    all: No se hace copia de seguridad de 2 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
-    chats 0: No se hace copia de seguridad de 0 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
-    chats 1: No se hace copia de seguridad de un chat desde este momento: 09:00. Se volverá a intentar automáticamente.
-    chats 5: No se hace copia de seguridad de 5 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
-    chats 1000000: No se hace copia de seguridad de 1000000 de chats desde este momento: 09:00. Se volverá a intentar automáticamente.
-    without chats: No se hace copia de seguridad de algunos chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    all: 2 chats llevan tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
+    chats 0: 0 chats llevan tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
+    chats 1: Un chat lleva tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
+    chats 5: 5 chats llevan tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
+    chats 1000000: 1000000 de chats llevan tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
+    without chats: Algunos chats llevan tiempo sin copiarse. Sin copia de seguridad desde: 09:00. Se volverá a intentar automáticamente.
     without since: Hace más de una hora que no se hace copia de seguridad de 2 chats. Se volverá a intentar automáticamente.
 
 bus_not_reachable
-    all: No se puede conectar con el Bus de mensajes. Los chats siguen en marcha, pero es posible que sus novedades lleguen tarde.
+    all: No se puede conectar con el «Bus de mensajes». Los chats siguen en marcha, pero es posible que sus novedades lleguen tarde.
 
 cleanup_waits
     all: Las copias de los chats eliminados aún no se han quitado de Claude Code. Se volverá a intentar automáticamente.
@@ -30,8 +30,8 @@ company_forbids
         help: Pregunta a la persona que administra el equipo.
 
 data_from_much_older
-    all: Estos chats vienen de una versión demasiado antigua para esta.
-        help: Instala primero una versión intermedia y después esta. Tus chats se conservan.
+    all: Estos chats vienen de una versión demasiado antigua para la versión en uso.
+        help: Instala primero una versión intermedia y después vuelve a instalar la que usas ahora. Tus chats se conservan.
 
 data_not_open
     all: Los chats aún no están abiertos. Después de una actualización puede tardar un momento.
@@ -93,7 +93,7 @@ install_took_too_long
 
 installation_damaged
     all: Falta una parte de «Programas de agentes de terceros» o se ha modificado.
-        help: Vuelve a instalarlo. Tus chats se conservan.
+        help: Repite la instalación. Tus chats se conservan.
 
 login_part_failed
     all: Claude Code no pudo iniciar sesión en Z.AI.
@@ -112,17 +112,17 @@ machine_settings_in_way
         help: Mueve ese archivo a otro sitio o pregunta a la persona que administra el equipo.
 
 moved_chats_differ
-    all: 2 chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+    all: 2 chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-    chats 0: 0 chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+    chats 0: 0 chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-    chats 1: Un chat trasladado llegó distinto de como se envió, así que permanece cerrado.
+    chats 1: Un chat trasladado no coincide con lo que se envió, así que permanece cerrado.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-    chats 5: 5 chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+    chats 5: 5 chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-    chats 1000000: 1000000 de chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+    chats 1000000: 1000000 de chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-    without chats: Algunos chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+    without chats: Algunos chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
         help: Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
 
 newer_cortexkit_needed
@@ -156,9 +156,9 @@ program_does_not_start
         help: Vuelve a instalarlo.
 
 program_has_fault
-    all: Claude Code model.json tiene un fallo conocido, así que no se usa.
+    all: La versión model.json de Claude Code tiene un fallo conocido, así que no se usa.
         help: Instala otra versión de Claude Code.
-    program without a name: newer-than-this model.json tiene un fallo conocido, así que no se usa.
+    program without a name: La versión model.json de newer-than-this tiene un fallo conocido, así que no se usa.
         help: Instala otra versión de newer-than-this.
 
 program_in_use
@@ -262,7 +262,7 @@ service_not_connected
     all: «Programas de agentes de terceros» ha perdido la conexión con CortexKit. Se restablecerá automáticamente.
 
 service_too_old
-    all: CortexKit es demasiado antiguo para esta versión de «Programas de agentes de terceros».
+    all: CortexKit es demasiado antiguo para la versión en uso de «Programas de agentes de terceros».
         help: Instala las actualizaciones.
 
 setting_unusable
@@ -291,17 +291,17 @@ start_unclear
 
 steps_refused
     all: 2 chats no pudieron avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
     chats 0: 0 chats no pudieron avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
     chats 1: Un chat no pudo avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
     chats 5: 5 chats no pudieron avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
     chats 1000000: 1000000 de chats no pudieron avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
     without chats: Algunos chats no pudieron avanzar varias veces seguidas.
-        help: Mira en el chat. Allí se explica por qué.
+        help: Abre cada chat para ver el motivo.
 
 usage_records_closed
     all: En este momento no se puede registrar lo que cuestan las respuestas de los programas de agentes, así que es posible que «Control de gastos» muestre de menos.
@@ -311,7 +311,7 @@ usage_reports_wait
     all: Los informes sobre tus cuentas esperan a «Enrutamiento de modelos de IA». Se enviarán más tarde automáticamente.
 
 vault_not_answering
-    all: «Programas de agentes de terceros» espera a la Bóveda de credenciales, así que aún no empieza ningún chat en los programas de agentes.
+    all: «Programas de agentes de terceros» espera a la «Bóveda de credenciales», así que aún no empieza ningún chat en los programas de agentes.
         help: Si la bóveda está bloqueada, desbloquéala.
 
 version_list_damaged

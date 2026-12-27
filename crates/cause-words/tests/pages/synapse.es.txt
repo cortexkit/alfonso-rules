@@ -8,7 +8,7 @@ could_not_start
         command: ck doctor
 
 data_from_newer_version
-    all: Una versión más reciente de «Motor de IA local» ya ha modificado sus datos, así que esta no puede iniciarse.
+    all: Una versión más reciente de «Motor de IA local» ya ha modificado sus datos y la versión en uso no puede iniciarse.
         help: Actualiza CortexKit.
 
 data_in_use
@@ -49,9 +49,9 @@ download_lost_connection
 
 download_refused
     all: El sitio que ofrece Claude Opus 5 rechazó la descarga (model.json).
-        help: Vuelve a intentarlo más tarde. Continuará donde se quedó.
+        help: Vuelve a intentar la descarga más tarde. Continuará donde se quedó.
     without status: El sitio que ofrece Claude Opus 5 rechazó la descarga.
-        help: Vuelve a intentarlo más tarde. Continuará donde se quedó.
+        help: Vuelve a intentar la descarga más tarde. Continuará donde se quedó.
 
 engine_part_missing
     all: En este equipo falta una parte de «Motor de IA local», así que algunos modelos, o todos, no pueden funcionar.
@@ -123,14 +123,14 @@ model_not_downloaded
         help: Descarga primero el modelo.
 
 model_paused
-    all: Los modelos del Neural Engine están en pausa hasta este momento: 09:00.
+    all: Los modelos del Neural Engine están en pausa. Fin de la pausa: 09:00.
         help: La pausa terminará automáticamente.
 
 model_resting
     all: Claude Opus 5 falló dos veces seguidas y ahora está en pausa.
-        help: Podrás volver a usarlo a partir de este momento: 09:00.
+        help: El modelo podrá volver a usarse. Disponible de nuevo a partir de: 09:00.
     without model: El modelo falló dos veces seguidas y ahora está en pausa.
-        help: Podrás volver a usarlo a partir de este momento: 09:00.
+        help: El modelo podrá volver a usarse. Disponible de nuevo a partir de: 09:00.
     without until: Claude Opus 5 falló dos veces seguidas y ahora está en pausa.
         help: Podrás volver a usarlo después de diez minutos.
 
@@ -198,5 +198,5 @@ work_crashed
 
 work_interrupted
     all: «Motor de IA local» se reinició antes de que esto terminara.
-        help: Vuelve a iniciarlo.
+        help: Vuelve a iniciar lo que habías pedido.
 

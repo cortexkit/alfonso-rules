@@ -1,5 +1,5 @@
 account_gone
-    all: Esta cuenta ya no existe.
+    all: Esta cuenta ya no está disponible.
 
 address_not_allowed
     all: La dirección de Z.AI en los ajustes no se puede usar.
@@ -12,9 +12,9 @@ address_not_allowed
         help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
 
 answer_not_understood
-    all: Z.AI respondió de una forma que esta versión de «Límites de uso» no puede leer.
+    all: Z.AI respondió de una forma que la versión en uso de «Límites de uso» no puede leer.
         help: Actualiza «Límites de uso».
-    provider without a name: Newer Than This respondió de una forma que esta versión de «Límites de uso» no puede leer.
+    provider without a name: Newer Than This respondió de una forma que la versión en uso de «Límites de uso» no puede leer.
         help: Actualiza «Límites de uso».
 
 failed_inside
@@ -96,8 +96,8 @@ not_from_here
     all: Los restablecimientos guardados solo se pueden usar en Alfonso.
 
 not_set_up
-    all: No hay ninguna sesión ni ninguna clave de API de Z.AI.
-    provider without a name: No hay ninguna sesión ni ninguna clave de API de Newer Than This.
+    all: No hay ninguna sesión ni ninguna clave de API guardada para Z.AI.
+    provider without a name: No hay ninguna sesión ni ninguna clave de API guardada para Newer Than This.
 
 old_settings_file
     all: Todavía hay un archivo de ajustes de una versión antigua. Ya no se usa.
@@ -124,9 +124,9 @@ program_not_running
         help: Inicia newer-than-this en este equipo.
 
 provider_asks_to_wait
-    all: Z.AI volverá a responder en este momento: 09:00.
-    provider without a name: Newer Than This volverá a responder en este momento: 09:00.
-    without until: Z.AI no responderá a más preguntas durante un rato.
+    all: Z.AI volverá a responder más adelante. Fin de la espera: 09:00.
+    provider without a name: Newer Than This volverá a responder más adelante. Fin de la espera: 09:00.
+    without until: Z.AI no responderá a más solicitudes durante un rato.
 
 provider_has_a_fault
     all: Z.AI tiene un problema en este momento.
@@ -137,7 +137,7 @@ provider_unreachable
     provider without a name: No se puede conectar con Newer Than This en este momento.
 
 readings_stopped
-    all: Última lectura de los límites: 09:00.
+    all: No se han leído los límites desde entonces: 09:00.
         help: Reinicia «Límites de uso».
 
 refused
@@ -166,7 +166,7 @@ reset_refused
     without said: Z.AI se negó a usar el restablecimiento.
 
 reset_used_recently
-    all: Hace poco se usó un restablecimiento guardado en esta cuenta. El siguiente será posible en este momento: 09:00.
+    all: Hace poco se usó un restablecimiento guardado en esta cuenta. Próximo restablecimiento posible: 09:00.
     without until: Hace poco se usó un restablecimiento guardado en esta cuenta. Espera un poco antes del siguiente.
 
 resets_held_back
@@ -188,21 +188,21 @@ sign_in_ended
         help: Vuelve a iniciar sesión.
 
 vault_locked
-    all: La Bóveda de credenciales está bloqueada, así que faltan límites o son antiguos.
+    all: La «Bóveda de credenciales» está bloqueada, así que faltan datos sobre los límites o no están al día.
         help: Desbloquéala.
 
 vault_no_access
-    all: La Bóveda de credenciales no deja que «Límites de uso» lea ninguna sesión.
+    all: La «Bóveda de credenciales» no deja que «Límites de uso» lea ninguna sesión.
         help: Revisa los permisos de «Límites de uso».
 
 vault_refused
-    all: La Bóveda de credenciales no entrega lo que está guardado para Z.AI.
+    all: La «Bóveda de credenciales» no entrega lo que está guardado para Z.AI.
         help: Vuelve a iniciar sesión o vuelve a guardar la clave de API.
-    provider without a name: La Bóveda de credenciales no entrega lo que está guardado para Newer Than This.
+    provider without a name: La «Bóveda de credenciales» no entrega lo que está guardado para Newer Than This.
         help: Vuelve a iniciar sesión o vuelve a guardar la clave de API.
 
 vault_silent
-    all: La Bóveda de credenciales no responde, así que faltan límites o son antiguos.
+    all: La «Bóveda de credenciales» no responde, así que faltan datos sobre los límites o no están al día.
 
 web_login_ended
     all: La sesión web de Z.AI ya no es válida.

@@ -33,11 +33,11 @@ caller_not_allowed
         command: ck doctor --issue
 
 catalog_not_confirmed
-    all: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+    all: La primera lista de modelos aún no está disponible, así que no hay modelos disponibles.
         help: Comprueba la conexión a internet de este equipo. Después, la lista se cargará automáticamente.
-    on studio: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+    on studio: La primera lista de modelos aún no está disponible, así que no hay modelos disponibles.
         help: Comprueba la conexión a internet de studio. Después, la lista se cargará automáticamente.
-    on one without a name: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+    on one without a name: La primera lista de modelos aún no está disponible, así que no hay modelos disponibles.
         help: Comprueba la conexión a internet de ese equipo. Después, la lista se cargará automáticamente.
 
 catalog_reloading
@@ -95,24 +95,24 @@ effort_unavailable
 
 engine_unavailable
     all: Ninguno de tus modelos puede convertir una grabación en texto en este momento.
-    kind stream_transcribe: Ninguno de tus modelos puede convertir la voz en texto al instante en este momento.
+    kind stream_transcribe: Ahora mismo, ninguno de tus modelos puede pasar a texto lo que se dice en directo.
     kind synthesize: Ninguno de tus modelos puede leer texto en voz alta en este momento.
     kind image: Ninguno de tus modelos puede crear imágenes en este momento.
     kind video: Ninguno de tus modelos puede crear vídeos en este momento.
-    kind realtime: Ninguno de tus modelos puede hacer una llamada de voz en este momento.
+    kind realtime: Ninguno de tus modelos puede atender una llamada de voz en este momento.
     without kind: Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
 
 keys_withheld
-    all: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
-        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
-    on studio: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
-        help: Permítelo en studio, en los ajustes de «Enrutamiento de modelos de IA».
-    on one without a name: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
-        help: Permítelo en ese equipo, en los ajustes de «Enrutamiento de modelos de IA».
-    category llm-provider: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para proveedores de IA como Anthropic.
-        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
-    category media-provider: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
-        help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    all: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permite esa consulta en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    on studio: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permite esa consulta en studio, en los ajustes de «Enrutamiento de modelos de IA».
+    on one without a name: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        help: Permite esa consulta en ese equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    category llm-provider: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para proveedores de IA como Anthropic.
+        help: Permite esa consulta en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
+    category media-provider: «Enrutamiento de modelos de IA» no tiene permiso para consultar las claves de API que pueda haber guardadas para imágenes, vídeo y voz.
+        help: Permite esa consulta en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
 
 loading_data
     all: «Enrutamiento de modelos de IA» todavía se está iniciando y está cargando sus datos.
@@ -144,11 +144,11 @@ logins_refresh_delayed
 
 logins_stale
     all: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en este equipo.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «Bóveda de credenciales» esté en marcha y desbloqueada en este equipo.
     on studio: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en studio.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «Bóveda de credenciales» esté en marcha y desbloqueada en studio.
     on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
-        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en ese equipo.
+        help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «Bóveda de credenciales» esté en marcha y desbloqueada en ese equipo.
 
 logins_unreadable
     all: «Enrutamiento de modelos de IA» no pudo leer todas las entradas de la «Bóveda de credenciales».
@@ -270,11 +270,11 @@ quality_unavailable
 
 quota_exhausted
     all: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
     provider without a name: El límite de este modelo en tu suscripción de Newer Than This se ha agotado por ahora.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
     without provider: Se ha agotado el límite de este modelo.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+        help: Próxima renovación del límite: 09:00. Hasta entonces puedes elegir otro modelo.
     without when: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
         help: Espera a que el límite se renueve o elige otro modelo.
 

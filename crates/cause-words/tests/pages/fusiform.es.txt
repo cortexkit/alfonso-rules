@@ -74,7 +74,7 @@ data_damaged_closed
         help: Restaura una copia de seguridad o empieza con datos vacíos. El catálogo se vuelve a cargar automáticamente. De la copia solo se recuperan tus propias valoraciones, marcas y correcciones.
 
 data_from_newer_version
-    all: La versión de «Catálogo de modelos» es más antigua que sus datos, así que no hay modelos disponibles.
+    all: Los datos son de una versión de «Catálogo de modelos» más reciente que la versión en uso, así que no hay modelos disponibles.
         help: Instala la versión más reciente.
 
 data_wont_open
@@ -87,7 +87,7 @@ disk_full
 
 disk_full_closed
     all: El disco está lleno. Por eso «Catálogo de modelos» no puede iniciarse y no hay modelos disponibles.
-        help: Libera espacio. Se iniciará automáticamente en menos de un minuto.
+        help: Libera espacio. Se iniciará automáticamente en un minuto como máximo.
 
 file_not_saved
     all: «Catálogo de modelos» no puede guardar uno de sus archivos. Lo sigue intentando automáticamente.
@@ -108,7 +108,7 @@ proxy_unreachable
         help: Revisa la dirección del proxy en los ajustes. En la red de una empresa, el departamento de informática puede ayudarte.
 
 restore_needs_update
-    all: Los datos de la copia de seguridad son de una versión más reciente de «Catálogo de modelos», así que esta no puede usarlos. Se están recuperando tus datos anteriores.
+    all: Los datos de la copia de seguridad son de una versión más reciente de «Catálogo de modelos» y la versión en uso no puede usarlos. Se han vuelto a poner en su sitio tus datos anteriores.
         help: Instala la versión más reciente y vuelve a intentar la restauración.
 
 restore_not_confirmed
@@ -116,7 +116,7 @@ restore_not_confirmed
         help: Comprueba que tu cuenta de usuario puede modificar los archivos de «Catálogo de modelos».
 
 restore_unreadable
-    all: «Catálogo de modelos» no puede usar los datos de la copia de seguridad. Se están recuperando tus datos anteriores.
+    all: «Catálogo de modelos» no puede usar los datos de la copia de seguridad. Se han vuelto a poner en su sitio tus datos anteriores.
 
 server_answer_unusable
     all: «Catálogo de modelos» no recibe una respuesta útil de su servidor. Lo sigue intentando automáticamente.

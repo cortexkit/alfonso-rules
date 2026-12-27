@@ -19,10 +19,10 @@ setting_unusable = { $effect ->
     .help = Corrígelo en los ajustes.
 settings_not_approved = Los ajustes de «{ -third-party-harnesses }» esperan tu aprobación. Hasta entonces se aplican los valores predeterminados.
     .help = Revísalos y apruébalos.
-vault_not_answering = «{ -third-party-harnesses }» espera a la { -credential-vault }, así que aún no empieza ningún chat en los programas de agentes.
+vault_not_answering = «{ -third-party-harnesses }» espera a la «{ -credential-vault }», así que aún no empieza ningún chat en los programas de agentes.
     .help = Si la bóveda está bloqueada, desbloquéala.
-data_from_much_older = Estos chats vienen de una versión demasiado antigua para esta.
-    .help = Instala primero una versión intermedia y después esta. Tus chats se conservan.
+data_from_much_older = Estos chats vienen de una versión demasiado antigua para la versión en uso.
+    .help = Instala primero una versión intermedia y después vuelve a instalar la que usas ahora. Tus chats se conservan.
 older_programs_running = Algunos programas de agentes que inició una versión anterior siguen trabajando. Cuando terminen, los chats nuevos empezarán automáticamente.
 folder_closed = La carpeta con tus chats no se puede abrir con tu cuenta de usuario: { $folder }.
     .help = Da permiso a tu cuenta de usuario para leer y escribir ahí.
@@ -34,9 +34,9 @@ start_unclear = «{ -third-party-harnesses }» no se inicia y no se pudo averigu
 start_failed = «{ -third-party-harnesses }» no pudo iniciarse. Se volverá a intentar automáticamente.
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 service_not_connected = «{ -third-party-harnesses }» ha perdido la conexión con { -cortexkit }. Se restablecerá automáticamente.
-service_too_old = { -cortexkit } es demasiado antiguo para esta versión de «{ -third-party-harnesses }».
+service_too_old = { -cortexkit } es demasiado antiguo para la versión en uso de «{ -third-party-harnesses }».
     .help = Instala las actualizaciones.
-bus_not_reachable = No se puede conectar con el { -message-bus }. Los chats siguen en marcha, pero es posible que sus novedades lleguen tarde.
+bus_not_reachable = No se puede conectar con el «{ -message-bus }». Los chats siguen en marcha, pero es posible que sus novedades lleguen tarde.
 program_not_ready = { $program ->
         [missing] Uno de los programas de agentes aún no está en marcha. Se volverá a intentar automáticamente.
        *[other] { $program } aún no está en marcha. Se volverá a intentar automáticamente.
@@ -71,10 +71,10 @@ restored_chats_unread = { $chats ->
     }
     .help = Vuelve a recuperarlos de la copia de seguridad.
 moved_chats_differ = { $chats ->
-        [missing] Algunos chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
-        [one] Un chat trasladado llegó distinto de como se envió, así que permanece cerrado.
-        [many] { $chats } de chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
-       *[other] { $chats } chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
+        [missing] Algunos chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
+        [one] Un chat trasladado no coincide con lo que se envió, así que permanece cerrado.
+        [many] { $chats } de chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
+       *[other] { $chats } chats trasladados no coinciden con lo que se envió, así que permanecen cerrados.
     }
     .help = Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
 backup_waits = { $since ->
@@ -85,10 +85,10 @@ backup_waits = { $since ->
                *[other] Hace más de una hora que no se hace copia de seguridad de { $chats } chats. Se volverá a intentar automáticamente.
             }
        *[other] { $chats ->
-                [missing] No se hace copia de seguridad de algunos chats desde este momento: { $since }. Se volverá a intentar automáticamente.
-                [one] No se hace copia de seguridad de un chat desde este momento: { $since }. Se volverá a intentar automáticamente.
-                [many] No se hace copia de seguridad de { $chats } de chats desde este momento: { $since }. Se volverá a intentar automáticamente.
-               *[other] No se hace copia de seguridad de { $chats } chats desde este momento: { $since }. Se volverá a intentar automáticamente.
+                [missing] Algunos chats llevan tiempo sin copiarse. Sin copia de seguridad desde: { $since }. Se volverá a intentar automáticamente.
+                [one] Un chat lleva tiempo sin copiarse. Sin copia de seguridad desde: { $since }. Se volverá a intentar automáticamente.
+                [many] { $chats } de chats llevan tiempo sin copiarse. Sin copia de seguridad desde: { $since }. Se volverá a intentar automáticamente.
+               *[other] { $chats } chats llevan tiempo sin copiarse. Sin copia de seguridad desde: { $since }. Se volverá a intentar automáticamente.
             }
     }
 login_part_failed = { $company ->
@@ -107,7 +107,7 @@ steps_refused = { $chats ->
         [many] { $chats } de chats no pudieron avanzar varias veces seguidas.
        *[other] { $chats } chats no pudieron avanzar varias veces seguidas.
     }
-    .help = Mira en el chat. Allí se explica por qué.
+    .help = Abre cada chat para ver el motivo.
 
 program_missing = { $program } no está instalado.
     .help = Instálalo para usarlo en tus chats.
@@ -125,7 +125,7 @@ program_too_old = { $needed ->
        *[other] { $program } es demasiado antiguo para { -cortexkit }. Hace falta la versión { $needed } o una más reciente.
     }
     .help = Actualiza { $program }.
-program_has_fault = { $program } { $version } tiene un fallo conocido, así que no se usa.
+program_has_fault = La versión { $version } de { $program } tiene un fallo conocido, así que no se usa.
     .help = Instala otra versión de { $program }.
 program_does_not_start = { $program } está instalado, pero no se inicia.
     .help = Vuelve a instalarlo.
@@ -176,7 +176,7 @@ newer_cortexkit_needed = { $program ->
     }
     .help = Instala las actualizaciones.
 installation_damaged = Falta una parte de «{ -third-party-harnesses }» o se ha modificado.
-    .help = Vuelve a instalarlo. Tus chats se conservan.
+    .help = Repite la instalación. Tus chats se conservan.
 others_can_read = { $computer ->
         [here] Otras personas que usan este equipo pueden leer tus chats: { $folder }.
         [unnamed] Otras personas que usan ese equipo pueden leer tus chats: { $folder }.

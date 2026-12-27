@@ -53,15 +53,15 @@ app_proof_missing = El teléfono no pudo demostrar que usa una versión publicad
     .help = Instala Alfonso desde la tienda de aplicaciones del teléfono y empieza de nuevo.
 backup_list_old = Falta la lista de lo que las copias de seguridad deben incluir de «{ -connected-devices }», o está anticuada. Es posible que en las copias hechas desde entonces falten tus dispositivos vinculados.
     .help = Reinicia «{ -connected-devices }».
-bus_unreachable = «{ -connected-devices }» lleva { $for } sin poder conectar con el { -message-bus }. Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
-    .help = Comprueba que el { -message-bus } esté en marcha.
+bus_unreachable = «{ -connected-devices }» lleva { $for } sin poder conectar con el «{ -message-bus }». Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
+    .help = Comprueba que el «{ -message-bus }» esté en marcha.
 changes_full = { $computer ->
         [here] Un dispositivo vinculado no puede cambiar nada en este equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
         [unnamed] Un dispositivo vinculado no puede cambiar nada en ese equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
        *[other] Un dispositivo vinculado no puede cambiar nada en { $computer }, porque demasiados de sus cambios anteriores siguen sin confirmar.
     }
     .help = Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
-check_failed = «{ -connected-devices }» no pudo revisarse a sí mismo.
+check_failed = «{ -connected-devices }» no pudo comprobar su propio estado.
     .help = Si sigue así, reinicia «{ -connected-devices }».
 check_unfinished = Esta vez no se pudieron comprobar los datos de «{ -connected-devices }». Eso no significa que tengan algún problema.
     .help = Deja que CortexKit se revise a sí mismo otra vez.
@@ -89,7 +89,7 @@ computer_hung_up = { $target ->
         [unnamed] La conexión con ese equipo se cerró sin indicar el motivo.
        *[other] La conexión con { $target } se cerró sin indicar el motivo.
     }
-computer_lists_failed = Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que falte algo suyo.
+computer_lists_failed = Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que aquí no se muestre todo lo que ofrece.
     .help = Actualiza CortexKit en los dos equipos.
 computer_needs_permission = { $computer ->
         [here] { $target ->
@@ -115,9 +115,9 @@ computer_needs_update = { $target ->
     }
     .help = Actualízala allí.
 computer_removed = { $computer ->
-        [here] Este equipo se quitó de tu cuenta.
-        [unnamed] Ese equipo se quitó de tu cuenta.
-       *[other] { $computer } se quitó de tu cuenta.
+        [here] Se ha quitado este equipo de tu cuenta.
+        [unnamed] Se ha quitado ese equipo de tu cuenta.
+       *[other] Se ha quitado el equipo { $computer } de tu cuenta.
     }
     .help = { $computer ->
         [here] Para volver a añadirlo, inicia sesión en él y después vincúlalo.
@@ -125,14 +125,14 @@ computer_removed = { $computer ->
        *[other] Para volver a añadirlo, inicia sesión allí y después vincúlalo.
     }
 computer_replaced = { $computer ->
-        [here] Otro de tus equipos sustituyó a este el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
-        [unnamed] Otro de tus equipos sustituyó a ese equipo el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
-       *[other] Otro de tus equipos sustituyó a { $computer } el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
+        [here] Otro de tus equipos sustituyó a este el { DAY($at) }. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
+        [unnamed] Otro de tus equipos sustituyó a ese equipo el { DAY($at) }. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
+       *[other] Otro de tus equipos sustituyó a { $computer } el { DAY($at) }. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
     }
     .help = { $computer ->
-        [here] También puedes conservar este equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
-        [unnamed] También puedes conservar ese equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
-       *[other] También puedes conservar { $computer } como un equipo nuevo. Sus Fonsos se quedan en el otro.
+        [here] También puedes conservar este equipo como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
+        [unnamed] También puedes conservar ese equipo como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
+       *[other] También puedes conservar { $computer } como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
     }
 computer_restarting = { $target ->
         [unnamed] CortexKit se está reiniciando en ese equipo.
@@ -151,9 +151,9 @@ device_key_unusable = Este dispositivo no pudo usar su propia clave.
     .help = Reinicia la aplicación. Si sigue así, vuelve a vincular el dispositivo.
 device_link_failed = La conexión con un dispositivo vinculado terminó con un error.
     .help = Si sigue así, actualiza CortexKit en los dos dispositivos.
-device_list_missing = La lista de tus dispositivos aún no ha llegado.
+device_list_missing = Aún no se ha podido leer la lista de tus dispositivos.
     .help = Comprueba la conexión a internet y espera un momento.
-device_needs_update = Esta versión de Alfonso es demasiado antigua para esto.
+device_needs_update = La versión en uso de Alfonso es demasiado antigua para esto.
     .help = Actualiza Alfonso.
 device_not_pairable = El dispositivo que elegiste no se puede vincular en este momento.
     .help = Mira la lista otra vez y vuelve a elegirlo.
@@ -197,7 +197,7 @@ identity_of_another_computer = { $computer ->
         [unnamed] Recupera los datos de la bóveda propios de ese equipo.
        *[other] Recupera los datos de la bóveda propios de { $computer }.
     }
-identity_waiting = «{ -connected-devices }» espera a la { -credential-vault }. Hasta que responda, ningún dispositivo puede conectarse.
+identity_waiting = «{ -connected-devices }» espera a la «{ -credential-vault }». Hasta que responda, ningún dispositivo puede conectarse.
 internal_fault = Se produjo un error en «{ -connected-devices }».
     .help = Si vuelve a pasar, envía un informe de diagnóstico.
 no_answer_in_time = { $target ->
@@ -214,9 +214,9 @@ no_network_address = { $computer ->
 no_way_to_computer = No se pudo establecer ninguna conexión con el equipo.
     .help = Comprueba la conexión a internet de los dos dispositivos.
 nobody_can_connect = { $computer ->
-        [here] En este momento ningún teléfono puede conectar con este equipo.
-        [unnamed] En este momento ningún teléfono puede conectar con ese equipo.
-       *[other] En este momento ningún teléfono puede conectar con { $computer }.
+        [here] En este momento, un teléfono no puede conectarse a este equipo.
+        [unnamed] En este momento, un teléfono no puede conectarse a ese equipo.
+       *[other] En este momento, un teléfono no puede conectarse a { $computer }.
     }
     .help = Comprueba la conexión a internet del equipo.
 not_allowed_there = { $device ->
@@ -264,8 +264,8 @@ not_paired = { $target ->
     }
     .help = Vincúlalos.
 not_sent = { $target ->
-        [unnamed] La conexión con ese equipo se perdió antes de enviar esto.
-       *[other] La conexión con { $target } se perdió antes de enviar esto.
+        [unnamed] La conexión con ese equipo se perdió antes de que se enviara esto.
+       *[other] La conexión con { $target } se perdió antes de que se enviara esto.
     }
 older_data_here = { $computer ->
         [here] Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
@@ -292,7 +292,7 @@ pairing_changed_meanwhile = { $target ->
         [unnamed] La vinculación con ese equipo cambió mientras tanto, así que no se hizo nada.
        *[other] La vinculación con { $target } cambió mientras tanto, así que no se hizo nada.
     }
-    .help = Mira el dispositivo otra vez y repítelo.
+    .help = Vuelve a mirar el dispositivo y repite lo que habías pedido.
 pairing_declined = { $where ->
         [here] Rechazaste la vinculación.
         [there] La vinculación se rechazó en el otro dispositivo.
@@ -326,8 +326,8 @@ part_not_offered = { $target ->
        *[other] { $target } no ofrece «{ $part }».
     }
 part_restoring = { $target ->
-        [unnamed] «{ $part }» se está recuperando de una copia de seguridad en ese equipo. Puede tardar horas.
-       *[other] «{ $part }» se está recuperando de una copia de seguridad en { $target }. Puede tardar horas.
+        [unnamed] Los datos de «{ $part }» se están restaurando desde una copia de seguridad en ese equipo. Puede tardar horas.
+       *[other] Los datos de «{ $part }» se están restaurando desde una copia de seguridad en { $target }. Puede tardar horas.
     }
 part_starting = { $target ->
         [unnamed] «{ $part }» se está iniciando en ese equipo.
@@ -340,9 +340,9 @@ permissions_paused = { $computer ->
     }
     .help = Enciende otro de tus equipos.
 permissions_unread = { $computer ->
-        [here] Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque aquí no se pueden leer los cambios de tus otros equipos desde: { $since }.
-        [unnamed] Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque allí no se pueden leer los cambios de tus otros equipos desde: { $since }.
-       *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque allí no se pueden leer los cambios de tus otros equipos desde: { $since }.
+        [here] Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: { $since }.
+        [unnamed] Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: { $since }.
+       *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: { $since }.
     }
     .help = Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
 phone_not_verified = { $computer ->
@@ -418,8 +418,8 @@ sign_in_needed = { $computer ->
        *[other] Vuelve a iniciar sesión allí.
     }
 some_devices_cannot_connect = { $count ->
-        [one] Uno de los { $total } dispositivos vinculados no se puede conectar.
-       *[other] { $count } de los { $total } dispositivos vinculados no se pueden conectar.
+        [one] Dispositivos vinculados: { $total }. No se puede conectar uno.
+       *[other] Dispositivos vinculados: { $total }. No se pueden conectar: { $count }.
     }
     .help = Mira los dispositivos para ver el motivo de cada uno.
 still_starting = { $target ->
@@ -479,11 +479,11 @@ unpaired_device_fault = Un dispositivo que aún no está vinculado no se puede c
     .help = Mira el dispositivo para ver el motivo.
 unpaired_record_damaged = El registro de los dispositivos que desvinculaste está dañado o no se puede leer. Hasta que se repare, no se pueden recuperar dispositivos vinculados de una copia de seguridad. Todo lo demás funciona.
     .help = Envía un informe de diagnóstico para que se pueda reparar.
-vault_too_old = «{ -connected-devices }» no puede iniciarse, porque la { -credential-vault } es demasiado antigua.
-    .help = Actualiza la { -credential-vault }.
+vault_too_old = «{ -connected-devices }» no puede iniciarse, porque la «{ -credential-vault }» es demasiado antigua.
+    .help = Actualiza la «{ -credential-vault }».
 words_wrong = Las palabras escritas no coinciden con las del teléfono.
     .help = Empieza de nuevo con otro código.
-wrong_kind_of_device = El dispositivo es de otro tipo que el que elegiste.
+wrong_kind_of_device = El tipo de dispositivo no coincide con el que elegiste.
     .help = Elige el tipo correcto y empieza de nuevo.
 
 ### Phrases: the texts of the card that a computer files after its return into the account
@@ -499,5 +499,5 @@ unreached_computers = { $computers }
 use_permissions_again = ¿Volver a usar los permisos para todos tus equipos?
 use_permissions_here = ¿Permitir que los Fonsos en { $target } usen lo que permitiste para todos tus equipos?
 use_them_now = Usarlos ahora
-wait_for_others = Esperar a los demás
+wait_for_others = Esperar a los otros equipos
 what_can_happen = Qué puede pasar

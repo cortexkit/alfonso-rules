@@ -1,7 +1,7 @@
 answered_slowly
-    all: Lark tardó 1:30 en responder en garden. garden es grande.
-    fonso without a name: Un Fonso tardó 1:30 en responder en garden. garden es grande.
-    project without a name: Lark tardó 1:30 en responder en un proyecto. Un proyecto es grande.
+    all: Lark tardó 1:30 en responder en garden. Es un proyecto grande.
+    fonso without a name: Un Fonso tardó 1:30 en responder en garden. Es un proyecto grande.
+    project without a name: Lark tardó 1:30 en responder en un proyecto. Es un proyecto grande.
 
 backup_away
     all: No se puede conectar con studio.
@@ -31,7 +31,7 @@ only_in_part
 refused
     all: El texto es demasiado largo para Claude Opus 5. Z.AI dice: «Not today.»
     provider without a name: El texto es demasiado largo para Claude Opus 5. Newer Than This dice: «Not today.»
-    why too_many: Hubo demasiadas peticiones para Claude Opus 5. Z.AI dice: «Not today.»
+    why too_many: Hubo demasiadas solicitudes para Claude Opus 5. Z.AI dice: «Not today.»
     why other: Z.AI se negó a usar Claude Opus 5: «Not today.»
     without why: Z.AI se negó: «Not today.»
 
@@ -98,8 +98,8 @@ allow_settings_change (system_reason)
         alone: ¿Permitir el cambio de 1000000 de ajustes para model.json?
 
 always_allow_recipient (button)
-    all: Permitir siempre correos a model.json
-    where this_computer: Permitir siempre correos a model.json en este equipo
+    all: Permitir siempre enviar correos a model.json
+    where this_computer: Permitir siempre enviar correos a model.json en este equipo
 
 amount (value)
     all: 20 USD
@@ -113,9 +113,9 @@ calendar_noun (label)
 card_count (value)
     all: 2 calendarios
     count 0: 0 calendarios
-    count 1: 1 calendarios
+    count 1: 1 calendario
     count 5: 5 calendarios
-    count 1000000: 1000000 calendarios
+    count 1000000: 1000000 de calendarios
 
 card_ignored_optional (sentence)
     without folder: Continúa.
@@ -201,7 +201,7 @@ send_email (title)
     all: Enviar un correo
 
 send_one_email (sentence)
-    all: Enviar un correo a model.json
+    all: Enviar un solo correo a model.json
 
 sudo_password (label)
     all: Contraseña de sudo

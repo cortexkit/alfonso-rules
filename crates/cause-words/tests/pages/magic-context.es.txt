@@ -26,7 +26,7 @@ chats_unreadable
         command: ck doctor
 
 function_unknown
-    all: Esta versión de «Gestor de contexto y memoria» todavía no puede hacer eso.
+    all: La versión en uso de «Gestor de contexto y memoria» todavía no puede hacer eso.
         help: Actualiza «Gestor de contexto y memoria».
 
 head_changed_meanwhile
@@ -39,7 +39,7 @@ memories_unreadable
         command: ck doctor
 
 memory_gone
-    all: Este recuerdo ya no existe.
+    all: Este recuerdo ya no está disponible.
 
 project_without_chats
     all: Ningún chat de garden ha usado aún «Gestor de contexto y memoria».
@@ -51,5 +51,5 @@ search_unreadable
         command: ck doctor
 
 summary_gone
-    all: Este resumen ya no existe.
+    all: Este resumen ya no está disponible.
 

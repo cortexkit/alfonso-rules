@@ -18,7 +18,7 @@ admission_conflict = Algo falló al elegir una cuenta. El error es nuestro, no t
     .help = Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
 caller_not_allowed = No está permitido usar ninguna de tus cuentas para esto.
     .help = Volver a iniciar sesión no cambiará nada. Elige otro modelo. Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
-catalog_not_confirmed = La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
+catalog_not_confirmed = La primera lista de modelos aún no está disponible, así que no hay modelos disponibles.
     .help = { $computer ->
         [here] Comprueba la conexión a internet de este equipo. Después, la lista se cargará automáticamente.
         [unnamed] Comprueba la conexión a internet de ese equipo. Después, la lista se cargará automáticamente.
@@ -63,11 +63,11 @@ effort_unavailable = { $provider ->
 engine_unavailable = { $kind ->
         [missing] Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
         [transcribe] Ninguno de tus modelos puede convertir una grabación en texto en este momento.
-        [stream_transcribe] Ninguno de tus modelos puede convertir la voz en texto al instante en este momento.
+        [stream_transcribe] Ahora mismo, ninguno de tus modelos puede pasar a texto lo que se dice en directo.
         [synthesize] Ninguno de tus modelos puede leer texto en voz alta en este momento.
         [image] Ninguno de tus modelos puede crear imágenes en este momento.
         [video] Ninguno de tus modelos puede crear vídeos en este momento.
-        [realtime] Ninguno de tus modelos puede hacer una llamada de voz en este momento.
+        [realtime] Ninguno de tus modelos puede atender una llamada de voz en este momento.
        *[other] Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
     }
 history_access = «{ -ai-model-routing }» no puede iniciarse, porque no se pudo leer su archivo de historial.
@@ -78,14 +78,14 @@ history_copy_found = Se encontró un segundo archivo de historial de «{ -ai-mod
 history_repair_pending = «{ -ai-model-routing }» empezará con un historial vacío la próxima vez que se inicie.
     .help = No tienes que reparar nada.
 keys_withheld = { $category ->
-        [llm-gateway] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
-        [media-provider] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
-       *[other] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para proveedores de IA como Anthropic.
+        [llm-gateway] «{ -ai-model-routing }» no tiene permiso para consultar las claves de API que pueda haber guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
+        [media-provider] «{ -ai-model-routing }» no tiene permiso para consultar las claves de API que pueda haber guardadas para imágenes, vídeo y voz.
+       *[other] «{ -ai-model-routing }» no tiene permiso para consultar las claves de API que pueda haber guardadas para proveedores de IA como Anthropic.
     }
     .help = { $computer ->
-        [here] Permítelo en este equipo, en los ajustes de «{ -ai-model-routing }».
-        [unnamed] Permítelo en ese equipo, en los ajustes de «{ -ai-model-routing }».
-       *[other] Permítelo en { $computer }, en los ajustes de «{ -ai-model-routing }».
+        [here] Permite esa consulta en este equipo, en los ajustes de «{ -ai-model-routing }».
+        [unnamed] Permite esa consulta en ese equipo, en los ajustes de «{ -ai-model-routing }».
+       *[other] Permite esa consulta en { $computer }, en los ajustes de «{ -ai-model-routing }».
     }
 loading_data = «{ -ai-model-routing }» todavía se está iniciando y está cargando sus datos.
     .help = Vuelve a intentarlo en un momento.
@@ -103,9 +103,9 @@ logins_refresh_delayed = «{ -ai-model-routing }» está esperando novedades de 
     .help = Se volverá a intentar automáticamente.
 logins_stale = «{ -ai-model-routing }» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
     .help = { $computer ->
-        [here] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en este equipo.
-        [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en ese equipo.
-       *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en { $computer }.
+        [here] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «{ -credential-vault }» esté en marcha y desbloqueada en este equipo.
+        [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «{ -credential-vault }» esté en marcha y desbloqueada en ese equipo.
+       *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la «{ -credential-vault }» esté en marcha y desbloqueada en { $computer }.
     }
 logins_unreadable = «{ -ai-model-routing }» no pudo leer todas las entradas de la «{ -credential-vault }».
     .help = Lo que sí pudo leer se puede seguir usando.
@@ -198,7 +198,7 @@ quota_exhausted = { $provider ->
     }
     .help = { $when ->
         [missing] Espera a que el límite se renueve o elige otro modelo.
-       *[other] Volverá a estar disponible en este momento: { $when }. Hasta entonces puedes elegir otro modelo.
+       *[other] Próxima renovación del límite: { $when }. Hasta entonces puedes elegir otro modelo.
     }
 quota_reserved = { $provider ->
         [missing] Lo que queda de tu suscripción se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.

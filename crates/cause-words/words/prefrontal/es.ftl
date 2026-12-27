@@ -6,9 +6,9 @@ app_mixes_up_skills = Hay dos habilidades con el mismo nombre y esta aplicación
     .help = Actualiza la aplicación.
 app_repeated_wrongly = La aplicación envió esto dos veces con contenido distinto.
     .help = Vuelve a intentarlo.
-app_too_old_for_change = Esta aplicación es demasiado antigua para este cambio.
+app_too_old_for_change = La versión en uso de la aplicación es demasiado antigua para este cambio.
     .help = Actualiza la aplicación y vuelve a intentarlo.
-asker_gone = El trabajo que preguntó esto ha terminado, así que tu respuesta ya no puede llegarle.
+asker_gone = La tarea para la que se hizo esta pregunta ha terminado, así que ya no puede recibir tu respuesta.
     .help = Si todavía importa, díselo al Fonso en su chat.
 automation_being_set_up = Esta automatización todavía se está configurando.
     .help = Vuelve a mirar en un momento.
@@ -31,7 +31,7 @@ automation_not_possible_here = { $computer ->
 automation_refused = No se pudo activar esta automatización.
 background_work_failing = Algunos trabajos que «{ -agent-coordination }» hace con regularidad en segundo plano fallan una y otra vez. Se volverá a intentar automáticamente.
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
-bus_unreachable = «{ -agent-coordination }» no puede conectar con el { -message-bus }, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo.
+bus_unreachable = «{ -agent-coordination }» no puede conectar con el «{ -message-bus }», así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo.
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 change_not_confirmed = Se respondió que no a «Verifica que eres tú».
 change_not_made = No se pudo conectar con una parte de { -cortexkit }, así que no se cambió nada.
@@ -41,7 +41,7 @@ change_unknown = Aún no se sabe si este cambio se hizo.
 chat_already_here = Uno de estos chats ya se había importado.
     .help = Déjalo fuera y vuelve a intentarlo.
 chat_module_unusable = «{ $module }» tiene permiso para mirar tus chats, pero en este no puede hacerlo, así que el chat no empezó.
-    .help = Actualiza «{ $module }» o desactívalo.
+    .help = Actualiza «{ $module }» o desactiva esa parte.
 chat_state_unreadable = Los mensajes para un Fonso esperan porque su programa no indica si está ocupado. Se conservan.
 chat_was_replaced = Este Fonso siguió en otro chat, así que no se cambió nada.
     .help = Vuelve a intentarlo.
@@ -137,29 +137,29 @@ health_outdated = El estado de «{ -agent-coordination }» no se actualiza desde
 hire_chat_not_started = No se pudo iniciar el chat.
     .help = { $again ->
         [by_itself] Se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo.
+       *[other] Jubila a este Fonso y contrata uno nuevo.
     }
 hire_choices_open = En esta tarjeta todavía queda algo por elegir.
     .help = Elígelo y aprueba después la contratación.
 hire_first_message_unsent = El chat empezó, pero no se pudo enviar su primer mensaje.
     .help = { $again ->
         [by_itself] Se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo.
+       *[other] Jubila a este Fonso y contrata uno nuevo.
     }
 hire_folder_left_project = La carpeta en la que empieza este Fonso ya no pertenece a su proyecto.
     .help = { $again ->
         [by_itself] Vuelve a añadirla al proyecto. Después se volverá a intentar automáticamente.
-       *[other] Vuelve a añadirla al proyecto. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Vuelve a añadirla al proyecto. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_folder_missing = La carpeta en la que empieza este Fonso ya no está.
     .help = { $again ->
         [by_itself] Devuélvela a su sitio. Después se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo con otra carpeta.
+       *[other] Jubila a este Fonso y contrata uno nuevo con otra carpeta.
     }
 hire_folder_not_approved = La carpeta en la que empieza este Fonso no está aprobada para su proyecto.
     .help = { $again ->
         [by_itself] Apruébala en el proyecto. Después se volverá a intentar automáticamente.
-       *[other] Apruébala en el proyecto. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Apruébala en el proyecto. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_install_changed = Lo que instala esta «persona» ha cambiado, así que no se contrató a nadie.
     .help = Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
@@ -172,13 +172,13 @@ hire_model_not_offered = { $computer ->
        *[other] El modelo de este Fonso ya no está disponible en { $computer }.
     }
     .help = { $again ->
-        [by_itself] Se volverá a intentar automáticamente. Si el modelo no va a volver, jubila este Fonso y contrata uno nuevo con otro modelo.
-       *[other] Jubila este Fonso y contrata uno nuevo con otro modelo.
+        [by_itself] Se volverá a intentar automáticamente. Si el modelo no va a volver, jubila a este Fonso y contrata uno nuevo con otro modelo.
+       *[other] Jubila a este Fonso y contrata uno nuevo con otro modelo.
     }
 hire_own_folder_unavailable = No se puede abrir la carpeta propia de este Fonso.
     .help = { $again ->
         [by_itself] Comprueba que el disco funcione y que quede espacio libre. El inicio se volverá a intentar automáticamente.
-       *[other] Comprueba que el disco funcione y que quede espacio libre. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Comprueba que el disco funcione y que quede espacio libre. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_persona_changed = Esta «persona» cambió después de proponerse la contratación, así que no se contrató a nadie.
     .help = Pide que te la vuelvan a proponer para ver la versión nueva.
@@ -187,24 +187,24 @@ hire_persona_not_allowed = No se puede contratar un Fonso con esta «persona».
 hire_persona_not_ready = La «persona» de este Fonso aún no está lista.
     .help = { $again ->
         [by_itself] Se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo.
+       *[other] Jubila a este Fonso y contrata uno nuevo.
     }
 hire_place_not_possible = Aquí no se puede contratar un Fonso como este.
     .help = Elige otro proyecto u otro espacio de trabajo.
 hire_program_busy = El programa con el que funciona el chat de este Fonso está ocupado.
     .help = { $again ->
         [by_itself] Se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo.
+       *[other] Jubila a este Fonso y contrata uno nuevo.
     }
 hire_program_too_old = El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
     .help = { $again ->
         [by_itself] Instala las actualizaciones. Después se volverá a intentar automáticamente.
-       *[other] Instala las actualizaciones. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Instala las actualizaciones. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_program_unreachable = El programa con el que funciona el chat de este Fonso no responde.
     .help = { $again ->
         [by_itself] Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
-       *[other] Jubila este Fonso y contrata uno nuevo.
+       *[other] Jubila a este Fonso y contrata uno nuevo.
     }
 hire_proposal_closed = Esta propuesta ya no está abierta.
 hire_publisher_unconfirmed = Esta «persona» trae habilidades de un editor que aún no has confirmado, así que no se contrató a nadie.
@@ -217,26 +217,26 @@ hire_workspace_folder_elsewhere = { $computer ->
     .help = { $computer ->
         [here] { $again ->
                 [by_itself] Elige una carpeta que esté en este equipo. Después se volverá a intentar automáticamente.
-               *[other] Elige una carpeta que esté en este equipo. Después, jubila este Fonso y contrata uno nuevo.
+               *[other] Elige una carpeta que esté en este equipo. Después, jubila a este Fonso y contrata uno nuevo.
             }
         [unnamed] { $again ->
                 [by_itself] Elige una carpeta que esté en ese equipo. Después se volverá a intentar automáticamente.
-               *[other] Elige una carpeta que esté en ese equipo. Después, jubila este Fonso y contrata uno nuevo.
+               *[other] Elige una carpeta que esté en ese equipo. Después, jubila a este Fonso y contrata uno nuevo.
             }
        *[other] { $again ->
                 [by_itself] Elige una carpeta que esté en { $computer }. Después se volverá a intentar automáticamente.
-               *[other] Elige una carpeta que esté en { $computer }. Después, jubila este Fonso y contrata uno nuevo.
+               *[other] Elige una carpeta que esté en { $computer }. Después, jubila a este Fonso y contrata uno nuevo.
             }
     }
 hire_workspace_folder_not_approved = La carpeta del espacio de trabajo aún no está aprobada.
     .help = { $again ->
         [by_itself] Apruébala en el espacio de trabajo. Después se volverá a intentar automáticamente.
-       *[other] Apruébala en el espacio de trabajo. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Apruébala en el espacio de trabajo. Después, jubila a este Fonso y contrata uno nuevo.
     }
 hire_workspace_without_folder = El espacio de trabajo aún no tiene carpeta.
     .help = { $again ->
         [by_itself] Elige una para el espacio de trabajo. Después se volverá a intentar automáticamente.
-       *[other] Elige una para el espacio de trabajo. Después, jubila este Fonso y contrata uno nuevo.
+       *[other] Elige una para el espacio de trabajo. Después, jubila a este Fonso y contrata uno nuevo.
     }
 import_cannot_repeat = Volver a intentarlo no sirve para la importación de este chat.
     .help = Empieza una importación nueva para él.
@@ -245,7 +245,7 @@ import_chat_too_new = Este chat viene de una versión de su programa que { -cort
 import_chat_unreadable = No se pudo convertir este chat, así que no se creó nada para él.
 import_copy_changed = Este chat cambió después de comprobarse, así que su importación se detuvo.
     .help = Empieza una importación nueva para él.
-import_gone = Esta importación ya no existe.
+import_gone = Esta importación ya no está disponible.
     .help = Vuelve a mirar tus importaciones.
 import_main_fonso_gone = El Fonso del que iba a depender este chat está jubilado.
     .help = Vuelve a importar el chat.
@@ -281,12 +281,12 @@ import_stopped = La importación de este chat se detuvo.
 import_stopped_early = La importación se detuvo antes de crear un Fonso para este chat.
     .help = Vuelve a intentarlo.
 import_stopped_for_good = La importación de este chat se detuvo después de crear su Fonso y no puede seguir.
-    .help = Jubila ese Fonso y vuelve a importar el chat.
+    .help = Jubila a ese Fonso y vuelve a importar el chat.
 import_summaries_stopped = La importación se detuvo mientras copiaba los resúmenes de este chat.
     .help = Vuelve a intentarlo. La importación sigue donde se quedó, con el mismo Fonso.
 import_undo_history_stopped = La importación se detuvo mientras copiaba el historial para deshacer cambios de este chat.
     .help = Vuelve a intentarlo. La importación sigue donde se quedó, con el mismo Fonso.
-import_waits_for_main_fonso = Este chat espera al responsable de su proyecto, cuya importación se detuvo.
+import_waits_for_main_fonso = Este chat espera al Fonso principal de su proyecto, cuya importación se detuvo.
     .help = Primero, vuelve a intentar esa importación.
 internal_fault = «{ -agent-coordination }» tiene un fallo interno y ahora mismo no puede hacerlo todo.
     .help = Reinicia «{ -agent-coordination }».
@@ -311,7 +311,7 @@ no_model_available = No había ningún modelo disponible para esta tarea.
     .help = Pídele al Fonso de la tarea que la vuelva a iniciar más tarde.
 no_model_fits = Ninguno de los modelos que permites puede hacer esta tarea.
     .help = Permite más modelos o inicia sesión en otra cuenta.
-no_model_free = Todos los modelos que podrían hacer esta tarea están ocupados o han agotado su límite.
+no_model_free = Ahora mismo, todos los modelos que podrían hacer esta tarea están ocupados o han agotado su límite.
     .help = Pídele al Fonso de la tarea que la vuelva a iniciar más tarde.
 no_program_fits = { $computer ->
         [here] Ningún programa de este equipo puede ejecutar esta tarea.
@@ -380,7 +380,7 @@ persona_only_for_fonsos = Esta «persona» solo sirve para Fonsos, no para chats
     .help = Elige otra «persona».
 persona_option_fixed = Esta opción no se puede cambiar en una «persona» propia.
 persona_option_taken = La «persona» en la que se basa esta ya tiene una opción con este nombre.
-    .help = Ponle otro nombre a la tuya.
+    .help = Ponle otro nombre a tu opción.
 persona_part_missing = { $computer ->
         [here] Algo que necesita esta «persona» no está disponible en este equipo.
         [unnamed] Algo que necesita esta «persona» no está disponible en ese equipo.
@@ -401,7 +401,7 @@ program_already_used = { $fonso ->
     }
 program_cannot_host = { $program } no puede llevar el chat de este Fonso.
     .help = Elige otro programa.
-program_change_gone = Este cambio ya no existe.
+program_change_gone = Este cambio ya no está disponible.
 program_change_needs_part = { $module ->
         [missing] Una parte de { -cortexkit } no está en marcha, así que el cambio al otro programa no puede empezar.
        *[other] «{ $module }» no está en marcha, así que el cambio al otro programa no puede empezar.
@@ -449,16 +449,16 @@ project_has_fonso = { $fonso ->
        *[other] Este proyecto ya tiene responsable: { $fonso }.
     }
     .help = { $fonso ->
-        [missing] Contrata el Fonso nuevo de forma que dependa del responsable del proyecto.
-        [unnamed] Contrata el Fonso nuevo de forma que dependa del responsable del proyecto.
-       *[other] Contrata el Fonso nuevo de forma que dependa de { $fonso }.
+        [missing] Contrata al Fonso nuevo de forma que dependa del responsable del proyecto.
+        [unnamed] Contrata al Fonso nuevo de forma que dependa del responsable del proyecto.
+       *[other] Contrata al Fonso nuevo de forma que dependa de { $fonso }.
     }
 project_has_unfinished_hire = { $fonso ->
-        [unnamed] Se contrató un Fonso para este proyecto, pero esa contratación no terminó.
-       *[other] Se contrató a { $fonso } para este proyecto, pero esa contratación no terminó.
+        [unnamed] Se empezó a contratar un Fonso para este proyecto, pero la contratación no terminó.
+       *[other] Se empezó a contratar a { $fonso } para este proyecto, pero la contratación no terminó.
     }
     .help = { $fonso ->
-        [unnamed] Jubila ese Fonso y contrata después uno nuevo.
+        [unnamed] Jubila a ese Fonso y contrata después uno nuevo.
        *[other] Jubila a { $fonso } y contrata después un Fonso nuevo.
     }
 project_unknown_here = { $computer ->
@@ -473,7 +473,7 @@ project_without_fonso = Este proyecto aún no tiene un responsable del que pueda
     .help = Primero, contrata al responsable del proyecto.
 projects_unreadable = Ahora mismo no se pueden leer tus proyectos, así que no empezó nada.
     .help = Vuelve a intentarlo en un momento.
-purpose_missing = Di para qué está este Fonso.
+purpose_missing = Di qué tarea tendrá este Fonso.
 purpose_too_long = { $most ->
         [missing] Lo que has escrito sobre la función de este Fonso es demasiado largo.
         [one] Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo { $most } carácter.
@@ -484,7 +484,7 @@ question_answered = Esta pregunta ya tiene respuesta.
 question_changed = Esta pregunta cambió mientras respondías.
     .help = Vuelve a mirarla y responde después.
 question_closed = Esta pregunta ya está cerrada.
-question_gone = Esta pregunta ya no existe.
+question_gone = Esta pregunta ya no está disponible.
 question_not_saved = No se pudo guardar esto.
     .help = Vuelve a intentarlo.
 question_not_yours = No te corresponde a ti responder a esta pregunta.
@@ -516,8 +516,8 @@ release_without_changes = No ha cambiado nada desde la última vez que se public
 reports_in_a_circle = Estos Fonsos dependerían el uno del otro.
     .help = Elige otro Fonso del que dependa.
 reports_to_needs_update = Para que un Fonso dependa de otro hace falta una versión más reciente de { -cortexkit }.
-    .help = Actualiza { -cortexkit } o contrata el Fonso sin que dependa de nadie.
-reports_to_not_possible = Ningún Fonso puede depender del que elegiste.
+    .help = Actualiza { -cortexkit } o contrata al Fonso sin que dependa de nadie.
+reports_to_not_possible = Este Fonso no puede depender del que elegiste.
     .help = Elige otro del mismo espacio de trabajo.
 request_slow = Una solicitud a «{ -agent-coordination }» está tardando mucho más de lo normal.
 restore_cut_off = La restauración se quedó a medias, así que tus Fonsos aún no han vuelto.
@@ -526,14 +526,14 @@ restore_cut_off = La restauración se quedó a medias, así que tus Fonsos aún 
         [unnamed] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en ese equipo siguen ahí.
        *[other] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en { $computer } siguen ahí.
     }
-review_gone = Esta revisión ya no existe.
+review_gone = Esta revisión ya no está disponible.
 review_note_too_long = Esta nota es demasiado larga.
     .help = Acórtala o escribe dos.
 room_being_created = Esta sala todavía se está creando.
     .help = Vuelve a intentarlo en un momento.
 room_being_repaired = Esta sala ya se está reparando.
     .help = Recibirás un aviso cuando esté lista.
-room_busy = Esta sala está muy ocupada ahora mismo.
+room_busy = Hay demasiada actividad en esta sala ahora mismo.
     .help = Vuelve a intentarlo en un momento.
 room_by_invitation = Solo puedes entrar en esta sala con una invitación.
     .help = Pídesela a alguien que ya esté en la sala.
@@ -568,7 +568,7 @@ room_fonso_place_unknown = { $fonso ->
        *[other] Ahora mismo no se puede conectar con { $fonso }.
     }
     .help = Vuelve a intentarlo en un minuto.
-room_gone = Esta sala ya no existe.
+room_gone = Esta sala ya no está disponible.
 room_member_stays = { $who ->
         [you] No puedes quitarte de una sala. En lugar de eso, sal de ella.
         [person] De una sala solo se pueden quitar Fonsos.
@@ -623,14 +623,14 @@ session_starts_with_text = El primer mensaje de un chat rápido tiene que ser te
     .help = Envía los archivos con el mensaje siguiente.
 settings_changed_meanwhile = Estos ajustes han cambiado desde que los abriste.
     .help = Vuelve a mirarlos y haz después tu cambio.
-shared_rooms_unreachable = Las salas compartidas no llegan a tus otros equipos. Los mensajes esperan hasta que vuelva la conexión.
+shared_rooms_unreachable = No hay conexión con tus otros equipos para las salas compartidas. Los mensajes esperan hasta que vuelva la conexión.
 skill_unreadable = Ahora mismo no se puede leer esta habilidad.
     .help = Vuelve a intentarlo.
 starts_failed = «{ -agent-coordination }» no pudo iniciarse bien varias veces, así que solo lee y no cambia nada.
     .help = Instala una versión más reciente o deja que { -cortexkit } se revise a sí mismo.
 switch_check_stalled = La comprobación de la memoria de este Fonso no terminó en una hora, así que no ha cambiado nada.
     .help = Vuelve a intentarlo más tarde.
-switch_part_not_understood = «{ $module }» dio una respuesta que esta versión de { -cortexkit } no puede leer.
+switch_part_not_understood = «{ $module }» dio una respuesta que la versión en uso de { -cortexkit } no puede leer.
     .help = Actualiza { -cortexkit } y vuelve a intentarlo.
 switch_part_refused = «{ $module }» rechazó un paso del cambio a otro programa.
 switch_part_silent = «{ $module }» no respondió durante diez minutos, así que el cambio a otro programa se detuvo.
@@ -656,7 +656,7 @@ task_account_used_up = La cuenta de esta tarea ha agotado su límite.
 task_changed_at_start = Esta tarea se modificó mientras se elegía su modelo, así que no empezó.
     .help = Pídele a su Fonso que la vuelva a iniciar.
 task_cost_changed = Lo que puede costar esta tarea ha cambiado desde que se aprobó, así que se detuvo antes del paso siguiente.
-    .help = Pídele a su Fonso que la vuelva a iniciar. Entonces se comprobará otra vez el gasto.
+    .help = Pídele a su Fonso que la vuelva a iniciar. Entonces se volverá a comprobar cuánto puede costar.
 task_ended_without_result = Esta tarea terminó con un error y no entregó nada.
 task_failed = Esta tarea terminó con un error.
 task_files_not_copied = No se pudieron copiar los archivos para esta tarea.
@@ -704,7 +704,7 @@ tools_with_same_name = { $tool ->
     .help = Desactiva una de ellas.
 turn_failed = La última respuesta terminó con un error.
     .help = Vuelve a escribir para continuar.
-updates_waiting = Las novedades de «{ -agent-coordination }» llegan despacio, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo durante un rato.
+updates_waiting = Los cambios de «{ -agent-coordination }» tardan en enviarse, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo durante un rato.
 upload_damaged = Este archivo no llegó completo.
     .help = Adjúntalo otra vez.
 upload_gone = El archivo ya no está.
@@ -766,7 +766,7 @@ change_not_possible = Se abandonó el cambio de { $from } a { $to }. { $why ->
 change_part_failed = { $how ->
         [refused] «{ $module }» rechazó un paso del cambio a { $to }, así que no se trasladó nada.
         [silent] «{ $module }» no respondió durante diez minutos, así que se abandonó el cambio a { $to } y no se trasladó nada.
-       *[not_understood] «{ $module }» dio una respuesta que esta versión de { -cortexkit } no puede leer, así que se abandonó el cambio a { $to } y no se trasladó nada.
+       *[not_understood] «{ $module }» dio una respuesta que la versión en uso de { -cortexkit } no puede leer, así que se abandonó el cambio a { $to } y no se trasladó nada.
     }
 change_stalled = { $step ->
         [summary] El resumen del historial no avanzó en una hora, así que se abandonó el cambio a { $to }.
@@ -776,13 +776,13 @@ change_stalled = { $step ->
 change_stuck = El cambio de { $fonso } a { $to } se quedó a medias
 change_stuck_more = Los mensajes esperan hasta que termine el cambio. Abre la página de { $fonso } para ver por qué se detuvo y vuelve a intentarlo allí.
 change_turn_paused = { $why ->
-        [limit] Hay una respuesta a medias que espera a que se renueve el límite de la cuenta, y un cambio solo puede empezar después de una respuesta. Detén esa respuesta y vuelve a intentarlo.
-        [spending] Hay una respuesta a medias que espera tu decisión sobre un límite de gasto, y un cambio solo puede empezar después de una respuesta. Decide o detén esa respuesta, y vuelve a intentarlo.
-        [sign_in] Hay una respuesta a medias que espera a que vuelvas a iniciar sesión, y un cambio solo puede empezar después de una respuesta. Inicia sesión o detén esa respuesta, y vuelve a intentarlo.
-       *[other] Hay una respuesta en pausa, y un cambio solo puede empezar después de una respuesta. Detén esa respuesta y vuelve a intentarlo.
+        [limit] Hay una respuesta a medias que espera a que se renueve el límite de la cuenta, y el cambio solo puede empezar cuando termine la respuesta en curso. Detén esa respuesta y vuelve a intentarlo.
+        [spending] Hay una respuesta a medias que espera tu decisión sobre un límite de gasto, y el cambio solo puede empezar cuando termine la respuesta en curso. Decide o detén esa respuesta, y vuelve a intentarlo.
+        [sign_in] Hay una respuesta a medias que espera a que vuelvas a iniciar sesión en la cuenta del modelo, y el cambio solo puede empezar cuando termine la respuesta en curso. Inicia sesión o detén esa respuesta, y vuelve a intentarlo.
+       *[other] Hay una respuesta en pausa, y el cambio solo puede empezar cuando termine la respuesta en curso. Detén esa respuesta y vuelve a intentarlo.
     }
 change_turn_too_long = Después de 15 minutos aún había una respuesta en curso, así que se abandonó el cambio a { $to }. Vuelve a intentarlo cuando haya terminado.
-change_waits = { $to } aún no está listo para { $fonso }
+change_waits = { $to } aún no puede recibir a { $fonso }
 change_waits_more = El chat está guardado y el cambio continuará por sí solo en cuanto { $to } responda. No tienes que hacer nada.
 chat_module_gone = { $how ->
         [removed] { $computer ->
@@ -820,7 +820,7 @@ fonso_chat_not_started_more = Los mensajes en espera se conservan. El próximo i
 fonso_chat_refuses_messages = El chat de { $fonso } rechaza los mensajes
 fonso_chat_refuses_messages_more = { $waiting ->
         [1] El mensaje en espera se conserva.
-       *[other] Los { $waiting } mensajes en espera se conservan.
+       *[other] Se conservan todos los mensajes en espera ({ $waiting }).
     } El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de { $fonso }.
 fonso_files_kept = { $computer ->
         [here] Los archivos propios de { $fonso } siguen en este equipo
@@ -833,21 +833,21 @@ fonso_files_stayed = { $computer ->
         [unnamed] Los archivos propios de { $fonso } se quedaron en el equipo anterior
        *[other] Los archivos propios de { $fonso } se quedaron en { $computer }
     }
-fonso_files_stayed_more = Están en { $folder }. Copia los que hagan falta en el equipo nuevo y pregúntale allí a { $fonso } en qué carpeta trabaja.
+fonso_files_stayed_more = Están en { $folder }. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a { $fonso } en qué carpeta trabaja.
 fonso_folder_not_approved = { $fonso } espera a que apruebes su carpeta
 fonso_folder_not_approved_more = { $waiting ->
         [1] El mensaje en espera se conserva.
-       *[other] Los { $waiting } mensajes en espera se conservan.
+       *[other] Se conservan todos los mensajes en espera ({ $waiting }).
     } En cuanto apruebes la carpeta en su proyecto, se enviará todo.
 fonso_gets_no_messages = { $fonso } no recibe mensajes
 fonso_gets_no_messages_more = El programa con el que funciona el chat los rechaza una y otra vez. { $waiting ->
-        [1] El mensaje en espera se conserva y se volverá a intentar enviarlo.
-       *[other] Los { $waiting } mensajes en espera se conservan y se volverá a intentar enviarlos.
+        [1] Se conserva el mensaje en espera y se volverá a intentar el envío.
+       *[other] Se conservan todos los mensajes en espera ({ $waiting }) y se volverá a intentar el envío.
     }
 fonso_messages_on_hold = Los mensajes para { $fonso } están retenidos
 fonso_messages_on_hold_more = El programa con el que funciona el chat los rechazó, y volver a intentarlo no sirve. { $waiting ->
         [1] El mensaje en espera se conserva.
-       *[other] Los { $waiting } mensajes en espera se conservan.
+       *[other] Se conservan todos los mensajes en espera ({ $waiting }).
     } Todo se enviará cuando el chat se configure de nuevo, por ejemplo, cuando { $fonso } cambie a otro programa.
 fonso_needs_sign_in = { $fonso } necesita que inicies sesión
 fonso_needs_sign_in_more = { $computer ->
@@ -860,7 +860,8 @@ fonso_needs_spending_check_more = La aprobación anterior ya no vale para este t
 fonso_runs_again = { $fonso } vuelve a funcionar y los mensajes en espera se están enviando
 fonso_turns_fail = { $count ->
         [1] { $fonso } no puede responder: la última respuesta terminó con un error
-       *[other] { $fonso } no puede responder: las últimas { $count } respuestas terminaron con un error
+        [many] { $fonso } no puede responder: las últimas { $count } de respuestas terminaron con un error
+   *[other] { $fonso } no puede responder: las últimas { $count } respuestas terminaron con un error
     }
 fonso_turns_fail_more = Inicio: { $since }. Los mensajes esperan hasta que una respuesta vuelva a funcionar.
 fonso_waits_for_answer = { $fonso } lleva { $waited } esperando tu respuesta
@@ -869,9 +870,9 @@ fonso_waits_for_module_more = Permítelo allí o dale otra «persona» a { $fons
 fonso_without_account = { $fonso } no puede funcionar porque no hay ninguna cuenta libre para su modelo
 fonso_without_account_more = Los mensajes se conservan y se enviarán en cuanto quede libre una cuenta o cuando elijas otro modelo.
 fonsos_reported_elsewhere = { $computer ->
-        [here] Varios Fonsos de este equipo aparecieron a la vez en otro
-        [unnamed] Varios Fonsos de un equipo aparecieron a la vez en otro
-       *[other] Varios Fonsos de { $computer } aparecieron a la vez en otro equipo
+        [here] Varios Fonsos de este equipo se detectaron a la vez en otro
+        [unnamed] Varios Fonsos de un equipo se detectaron a la vez en otro
+       *[other] Varios Fonsos de { $computer } se detectaron a la vez en otro equipo
     }
 fonsos_reported_elsewhere_more = No es un traslado normal, así que no se cerró ninguno de sus chats. Mira en la página de cada uno dónde funciona. Si alguno se ha trasladado de verdad, reinicia «{ -agent-coordination }» cuando termine el traslado.
 fonsos_without_chat = { $fonsos ->
@@ -900,16 +901,17 @@ hook_message_read = Puede leer tus mensajes.
 hook_new = Nuevo:
 hook_only_count = { $count ->
         [one] Solo para { $count } herramienta.
-       *[other] Solo para { $count } herramientas.
+        [many] Solo para { $count } de herramientas.
+   *[other] Solo para { $count } herramientas.
     }
 hook_only_tools = Solo para { $tools }.
 hook_result_add = Puede leer los resultados de las herramientas y añadirles texto.
 hook_result_change = Puede leer los resultados de las herramientas y modificarlos antes de que los vea el modelo o un programa.
 hook_result_read = Puede leer los resultados de las herramientas.
 hook_tools = { $what ->
-        [call_stop] Llamadas a herramientas que puede detener
-        [call_ask] Llamadas a herramientas sobre las que puede preguntarte
-        [call_change] Llamadas a herramientas que puede modificar
+        [call_stop] Herramientas cuyas llamadas puede detener
+        [call_ask] Herramientas sobre cuyas llamadas puede preguntarte
+        [call_change] Herramientas cuyas llamadas puede modificar
         [result_change] Herramientas cuyos resultados puede leer y modificar
         [result_add] Herramientas cuyos resultados puede leer y a los que puede añadir texto
        *[result_read] Herramientas cuyos resultados puede leer
@@ -921,7 +923,8 @@ hook_waits_results = Si el módulo no está en marcha, el modelo no recibe los r
 import_brought_nothing = { $chats ->
         [0] No se pudieron traer los recuerdos y las notas de tus proyectos
         [1] No se pudo traer el chat
-       *[other] No se trajo ninguno de los { $chats } chats
+        [many] No se trajo ninguno de los { $chats } de chats
+   *[other] No se trajo ninguno de los { $chats } chats
     }
 import_brought_nothing_more = { $again ->
         [yes] Mira en la importación qué la detuvo y vuelve a intentarlo.
@@ -931,16 +934,19 @@ import_finished = { $computer ->
         [here] { $chats ->
             [0] Ya están aquí los recuerdos y las notas de tus proyectos
             [1] El chat ya está aquí
+            [many] Los { $chats } de chats ya están aquí
            *[other] Los { $chats } chats ya están aquí
         }
         [unnamed] { $chats ->
             [0] Se han traído los recuerdos y las notas de tus proyectos
             [1] Se ha traído el chat
+            [many] Se han traído los { $chats } de chats
            *[other] Se han traído los { $chats } chats
         }
        *[other] { $chats ->
             [0] Ya están en { $computer } los recuerdos y las notas de tus proyectos
             [1] El chat ya está en { $computer }
+            [many] Los { $chats } de chats ya están en { $computer }
            *[other] Los { $chats } chats ya están en { $computer }
         }
     }
@@ -949,24 +955,28 @@ import_finished_in_part_more = { $again ->
         [yes] Mira en la importación qué detuvo los demás y vuelve a intentarlo con ellos.
        *[no] Mira en la importación qué detuvo los demás.
     }
-import_finished_more = Todos los Fonsos de estos proyectos pueden usarlos.
+import_finished_more = Todos los Fonsos de estos proyectos pueden usar esos recuerdos y notas.
 import_long_chats = Un chat largo puede tardar unos minutos en mostrar todos sus mensajes.
 import_projects_failed = { $projects ->
         [1] No se pudieron traer los recuerdos y las notas de un proyecto.
-       *[other] No se pudieron traer los recuerdos y las notas de { $projects } proyectos.
+        [many] No se pudieron traer los recuerdos y las notas de { $projects } de proyectos.
+   *[other] No se pudieron traer los recuerdos y las notas de { $projects } proyectos.
     }
-import_projects_in_part = Recuerdos y notas importados: { $ready } de { $projects } proyectos
+import_projects_in_part = Proyectos con recuerdos y notas importados: { $ready } de { $projects }
 import_projects_missing = { $computer ->
         [here] { $chats ->
             [1] El chat ya está aquí, pero falta algo
+            [many] Los { $chats } de chats ya están aquí, pero falta algo
            *[other] Los { $chats } chats ya están aquí, pero falta algo
         }
         [unnamed] { $chats ->
             [1] Se ha traído el chat, pero falta algo
+            [many] Se han traído los { $chats } de chats, pero falta algo
            *[other] Se han traído los { $chats } chats, pero falta algo
         }
        *[other] { $chats ->
             [1] El chat ya está en { $computer }, pero falta algo
+            [many] Los { $chats } de chats ya están en { $computer }, pero falta algo
            *[other] Los { $chats } chats ya están en { $computer }, pero falta algo
         }
     }
@@ -1034,15 +1044,15 @@ program_takes_no_messages = A «{ $module }» no le llegan los mensajes
 program_takes_no_messages_more = { $fonsos ->
         [one] { $fonsos } lleva { $stuck } sin recibir mensajes.
        *[other] { $fonsos } llevan { $stuck } sin recibir mensajes.
-    } Los mensajes esperan y llegarán cuando vuelva a funcionar.
+    } Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
 records_set_back = Los registros de { -cortexkit } son de un momento anterior
 records_set_back_more = Falta lo que pasó entre estos dos momentos: { $from } y { $to }. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
-retire_fonso = ¿Jubilar el Fonso contratado { $fonso }?
+retire_fonso = ¿Jubilar al Fonso contratado { $fonso }?
 retire_means = La jubilación es definitiva. El chat del Fonso se elimina, su trabajo se detiene y sus preguntas se cierran, así que guarda antes lo que aún necesites del chat.
 room_copy_removed = { $computer ->
-        [here] La sala «{ $room }» ya no está en este equipo: su copia no se pudo reconstruir
-        [unnamed] La sala «{ $room }» ya no está en un equipo: su copia no se pudo reconstruir
-       *[other] La sala «{ $room }» ya no está en { $computer }: su copia no se pudo reconstruir
+        [here] Se quitó de este equipo la copia de la sala «{ $room }» porque no se pudo reconstruir
+        [unnamed] Se quitó de un equipo la copia de la sala «{ $room }» porque no se pudo reconstruir
+       *[other] Se quitó de { $computer } la copia de la sala «{ $room }» porque no se pudo reconstruir
     }
 room_flows_again = Los mensajes vuelven a circular.
 room_gets_nothing = { $computer ->
@@ -1053,15 +1063,15 @@ room_gets_nothing = { $computer ->
 room_holds_posts = La sala «{ $room }» retiene mensajes
 room_holds_posts_more = Desde hace diez minutos no se sabe en qué equipo están algunos de los miembros. Los mensajes se enviarán en cuanto se sepa.
 room_only_here = { $computer ->
-        [here] La sala «{ $room }» ya solo existe en este equipo, con todo su historial
-        [unnamed] La sala «{ $room }» ya solo existe en un equipo, con todo su historial
-       *[other] La sala «{ $room }» ya solo existe en { $computer }, con todo su historial
+        [here] La sala «{ $room }» sigue activa solo en este equipo, con todo su historial
+        [unnamed] La sala «{ $room }» sigue activa solo en un equipo, con todo su historial
+       *[other] La sala «{ $room }» sigue activa solo en { $computer }, con todo su historial
     }
 room_only_here_more = Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
 room_partly_rebuilt = { $computer ->
-        [here] La sala «{ $room }» solo se ha reconstruido en parte en este equipo
-        [unnamed] La sala «{ $room }» solo se ha reconstruido en parte en un equipo
-       *[other] La sala «{ $room }» solo se ha reconstruido en parte en { $computer }
+        [here] La copia de la sala «{ $room }» solo se ha reconstruido en parte en este equipo
+        [unnamed] La copia de la sala «{ $room }» solo se ha reconstruido en parte en un equipo
+       *[other] La copia de la sala «{ $room }» solo se ha reconstruido en parte en { $computer }
     }
 room_partly_rebuilt_more = { $before ->
         [missing] Mensajes recuperados: { $back }.
@@ -1079,15 +1089,15 @@ room_posts_carried = { $computer ->
        *[other] Los mensajes que solo tenía { $computer } ya están en tus otros equipos.
     }
 room_rebuilt = { $computer ->
-        [here] La sala «{ $room }» se ha reconstruido en este equipo
-        [unnamed] La sala «{ $room }» se ha reconstruido en un equipo
-       *[other] La sala «{ $room }» se ha reconstruido en { $computer }
+        [here] La copia de la sala «{ $room }» se ha reconstruido en este equipo
+        [unnamed] La copia de la sala «{ $room }» se ha reconstruido en un equipo
+       *[other] La copia de la sala «{ $room }» se ha reconstruido en { $computer }
     }
 room_rebuilt_more = Contiene todos los mensajes que comparten tus equipos.
 room_still_damaged = { $computer ->
-        [here] La sala «{ $room }» sigue dañada en este equipo
-        [unnamed] La sala «{ $room }» sigue dañada en un equipo
-       *[other] La sala «{ $room }» sigue dañada en { $computer }
+        [here] La copia de la sala «{ $room }» sigue dañada en este equipo
+        [unnamed] La copia de la sala «{ $room }» sigue dañada en un equipo
+       *[other] La copia de la sala «{ $room }» sigue dañada en { $computer }
     }
 room_still_damaged_more = { $computer ->
         [here] Los mensajes de aquí no han cambiado.
@@ -1124,9 +1134,9 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = El próximo mensaje por enviar lo escribió otro equipo.
 runs_scripts = Ejecuta scripts: { $scripts }
 spend_limit_too_little_left = { $period ->
-        [day] El límite de gasto quizá no alcance para el siguiente paso: { $limit } al día
-        [month] El límite de gasto quizá no alcance para el siguiente paso: { $limit } al mes
-       *[other] El límite de gasto quizá no alcance para el siguiente paso: { $limit } por periodo
+        [day] El siguiente paso puede superar lo que queda. Límite de gasto: { $limit } al día
+        [month] El siguiente paso puede superar lo que queda. Límite de gasto: { $limit } al mes
+       *[other] El siguiente paso puede superar lo que queda. Límite de gasto: { $limit } por periodo
     }
 spend_limit_too_little_left_more = { $covers ->
         [everything] El límite cuenta todo el trabajo de pago.
@@ -1140,10 +1150,10 @@ spend_limit_too_little_left_more = { $covers ->
         }
         [sign_in] { $name ->
             [missing] El límite cuenta lo que se gasta con una de tus cuentas conectadas.
-           *[other] El límite cuenta lo que se gasta con la cuenta conectada { $name }.
+           *[other] El límite cuenta lo que se gasta con la sesión { $name }.
         }
        *[other] El límite cuenta una parte de tu trabajo de pago.
-    } Queda { $left }. Usado o reservado para trabajo en curso: { $used }. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: { $resets }.
+    } Restante: { $left }. Usado o reservado para trabajo en curso: { $used }. El trabajo continuará por sí solo cuando termine otro trabajo, cuando subas el límite o cuando el límite se renueve. Renovación: { $resets }.
 spend_limit_used_up = { $period ->
         [day] Límite de gasto agotado: { $limit } al día
         [month] Límite de gasto agotado: { $limit } al mes
@@ -1161,14 +1171,11 @@ spend_limit_used_up_more = { $covers ->
         }
         [sign_in] { $name ->
             [missing] El límite cuenta lo que se gasta con una de tus cuentas conectadas.
-           *[other] El límite cuenta lo que se gasta con la cuenta conectada { $name }.
+           *[other] El límite cuenta lo que se gasta con la sesión { $name }.
         }
        *[other] El límite cuenta una parte de tu trabajo de pago.
     } Usado o reservado para trabajo en curso: { $used }. El trabajo de pago se rechaza hasta que el límite se renueve o hasta que lo subas. Renovación: { $resets }.
-turn_too_long = { $requested ->
-        [many] La última solicitud tenía unos { $requested } de tokens, más de los { $window } que admite el modelo.
-       *[other] La última solicitud tenía unos { $requested } tokens, más de los { $window } que admite el modelo.
-    }
+turn_too_long = La última solicitud superó el máximo del modelo. Tokens aproximados de la solicitud: { $requested }. Máximo del modelo: { $window }.
 turn_too_long_unknown = La última solicitud era más larga de lo que admite el modelo.
 work_stuck = { $kind ->
         [worker] Un agente auxiliar de { $fonso } no avanza
@@ -1180,10 +1187,12 @@ work_stuck_more = No hubo ningún avance durante { $stuck }, y { $fonso } no lo 
 work_waits_for_any_room = Hay trabajo esperando un modelo libre
 work_waits_for_any_room_more = { $count ->
         [1] Hay una tarea en espera.
-       *[other] Hay { $count } tareas en espera.
+        [many] Hay { $count } de tareas en espera.
+   *[other] Hay { $count } tareas en espera.
     } Inicio de la espera: { $since }. Todos los modelos que puede usar este trabajo están ocupados o han agotado su límite. Próximo intento: { $next }. El trabajo continuará por sí solo.
 work_waits_for_room = Hay trabajo esperando a que { $model } quede libre
 work_waits_for_room_more = { $count ->
         [1] Hay una tarea en espera.
-       *[other] Hay { $count } tareas en espera.
+        [many] Hay { $count } de tareas en espera.
+   *[other] Hay { $count } tareas en espera.
     } Inicio de la espera: { $since }. Próximo intento: { $next }. El trabajo continuará por sí solo.

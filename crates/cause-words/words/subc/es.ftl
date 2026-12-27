@@ -1,23 +1,23 @@
-part_busy = «{ $module }» está ocupado con otra cosa en este momento.
+part_busy = La parte «{ $module }» está ocupada con otra cosa en este momento.
     .help = Vuelve a intentarlo en un momento.
 part_coming_back = Los datos de «{ $module }» se están restaurando desde una copia de seguridad. Puede tardar horas.
-    .help = Después, «{ $module }» volverá a iniciarse. Inténtalo de nuevo entonces.
+    .help = Después, «{ $module }» volverá a iniciarse. Repite entonces lo que habías pedido.
 part_needs_update = «{ $module }» necesita otra parte de { -cortexkit } que falta o es demasiado antigua.
     .help = Comprueba si hay actualizaciones y si está todo instalado.
 part_not_installed = { $computer ->
-        [here] «{ $module }» no está instalado en este equipo.
-        [unnamed] «{ $module }» no está instalado en ese equipo.
-       *[other] «{ $module }» no está instalado en { $computer }.
+        [here] La parte «{ $module }» no está instalada en este equipo.
+        [unnamed] La parte «{ $module }» no está instalada en ese equipo.
+       *[other] La parte «{ $module }» no está instalada en { $computer }.
     }
-    .help = Instálalo si quieres usarlo.
+    .help = Instala esa parte si quieres usarla.
 part_settings_unreadable = { -cortexkit } no puede leer los ajustes que aprobaste, así que «{ $module }» no puede iniciarse.
     .help = Vuelve a aprobar los ajustes o deja que { -cortexkit } se revise a sí mismo.
 part_starting = «{ $module }» todavía se está iniciando.
     .help = Vuelve a intentarlo en un momento.
 part_stopped = «{ $module }» no está en marcha.
-    .help = Vuelve a iniciarlo. Si se detiene otra vez, deja que { -cortexkit } se revise a sí mismo.
-part_switched_off = «{ $module }» está desactivado.
-    .help = Actívalo si quieres usarlo.
+    .help = Vuelve a iniciar esa parte. Si se detiene otra vez, deja que { -cortexkit } se revise a sí mismo.
+part_switched_off = La parte «{ $module }» está desactivada.
+    .help = Activa esa parte si quieres usarla.
 part_waits_for_settings = «{ $module }» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
     .help = Revisa los cambios que esperan tu aprobación.
 update_cut_off = La última actualización terminó sin comunicar el resultado.
@@ -44,7 +44,7 @@ verify_nobody_here = { $computer ->
         [unnamed] Nadie ha iniciado sesión en ese equipo, así que no se pudo mostrar «Verifica que eres tú».
        *[other] Nadie ha iniciado sesión en { $computer }, así que no se pudo mostrar «Verifica que eres tú».
     }
-    .help = Inicia sesión directamente en el equipo y vuelve a intentarlo.
+    .help = Inicia sesión desde la pantalla de ese equipo y vuelve a intentarlo.
 verify_not_for_root = { $computer ->
         [here] { -cortexkit } funciona en este equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
         [unnamed] { -cortexkit } funciona en ese equipo con la cuenta «root», y «Verifica que eres tú» no sirve para esa cuenta.
@@ -62,7 +62,7 @@ verify_timed_out = Nadie respondió a tiempo a «Verifica que eres tú».
     .help = Vuelve a intentarlo y responde a la pregunta.
 verify_wait_a_moment = Se respondió varias veces que no a «Verifica que eres tú», así que la próxima pregunta tiene que esperar.
     .help = Vuelve a intentarlo en { LEFT($until) }.
-verify_withdrawn = «Verifica que eres tú» se cerró antes de que se aceptara una respuesta.
+verify_withdrawn = «Verifica que eres tú» se cerró antes de que la respuesta surtiera efecto.
     .help = Vuelve a intentarlo si todavía quieres hacerlo.
 verify_wrong_password = La contraseña no se confirmó.
     .help = Vuelve a intentarlo con la contraseña con la que inicias sesión en el equipo.
@@ -83,8 +83,8 @@ ask_add_parts = añadir { WORDS($parts, -cortexkit-part) } a { -cortexkit }. { $
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_approve_review = aprobar la solicitud de { $computer }. Comprueba antes que { $computer } muestra el mismo código: { $code }
-    .alone = ¿Aprobar la solicitud de { $computer }? Comprueba antes que { $computer } muestra el mismo código: { $code }
+ask_approve_review = aprobar la solicitud de { $computer }. Comprueba antes que el código de la pantalla de { $computer } coincide con este: { $code }
+    .alone = ¿Aprobar la solicitud de { $computer }? Comprueba antes que el código de la pantalla de { $computer } coincide con este: { $code }
 ask_change_level = { $from ->
         [missing] fijar el nivel de seguridad en «{ $to ->
                 [open] Abierto
@@ -173,7 +173,7 @@ ask_change_level = { $from ->
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_control_parts = permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de { -cortexkit }. { $who ->
+ask_control_parts = permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de { -cortexkit }. { $who ->
         [alfonso] Lo pide Alfonso
         [unknown] Atención: programa desconocido
        *[program] { $program ->
@@ -181,7 +181,7 @@ ask_control_parts = permitir hasta 30 minutos: detener, iniciar, reiniciar, reem
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Permitir hasta 30 minutos: detener, iniciar, reiniciar, reemplazar partes de { -cortexkit }? { $who ->
+    .alone = ¿Permitir por hasta 30 min: detener, iniciar, reiniciar y sustituir partes de { -cortexkit }? { $who ->
         [alfonso] Lo pide Alfonso.
         [unknown] Atención: programa desconocido.
        *[program] { $program ->
@@ -191,39 +191,7 @@ ask_control_parts = permitir hasta 30 minutos: detener, iniciar, reiniciar, reem
     }
 ask_delete_account = eliminar tu cuenta de { -cortexkit }. Una vez que empiece la eliminación, no se podrá deshacer
     .alone = ¿Eliminar tu cuenta de { -cortexkit }? Una vez que empiece la eliminación, no se podrá deshacer.
-ask_keep_level = mantener este nivel de seguridad tras actualizar. Ahora no cambia nada. { $who ->
-        [alfonso] Lo pide Alfonso
-        [unknown] Atención: lo pide un programa desconocido
-       *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido
-           *[other] Lo pide el programa «{ $program }»
-        }
-    }
-    .alone = ¿Mantener este nivel de seguridad tras actualizar? Ahora no cambia nada. { $who ->
-        [alfonso] Lo pide Alfonso.
-        [unknown] Atención: lo pide un programa desconocido.
-       *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido.
-           *[other] Lo pide el programa «{ $program }».
-        }
-    }
-ask_prepare_update = preparar y comprobar una actualización del servicio de { -cortexkit }. { $who ->
-        [alfonso] Lo pide Alfonso
-        [unknown] Atención: lo pide un programa desconocido
-       *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido
-           *[other] Lo pide el programa «{ $program }»
-        }
-    }
-    .alone = ¿Preparar y comprobar una actualización del servicio de { -cortexkit }? { $who ->
-        [alfonso] Lo pide Alfonso.
-        [unknown] Atención: lo pide un programa desconocido.
-       *[program] { $program ->
-            [missing] Atención: lo pide un programa desconocido.
-           *[other] Lo pide el programa «{ $program }».
-        }
-    }
-ask_protection_off = desactivar la protección de ajustes de { -cortexkit }. Cualquier programa podrá cambiarlos. { $who ->
+ask_keep_level = mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. { $who ->
         [alfonso] Lo pide Alfonso
         [unknown] Atención: programa desconocido
        *[program] { $program ->
@@ -231,7 +199,39 @@ ask_protection_off = desactivar la protección de ajustes de { -cortexkit }. Cua
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Desactivar la protección de ajustes de { -cortexkit }? Cualquier programa podrá cambiarlos. { $who ->
+    .alone = ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. { $who ->
+        [alfonso] Lo pide Alfonso.
+        [unknown] Atención: programa desconocido.
+       *[program] { $program ->
+            [missing] Atención: programa desconocido.
+           *[other] Lo pide el programa «{ $program }».
+        }
+    }
+ask_prepare_update = preparar una actualización del servicio de { -cortexkit }. Se comprueba antes de iniciarlo. { $who ->
+        [alfonso] Lo pide Alfonso
+        [unknown] Atención: programa desconocido
+       *[program] { $program ->
+            [missing] Atención: programa desconocido
+           *[other] Lo pide el programa «{ $program }»
+        }
+    }
+    .alone = ¿Preparar una actualización del servicio de { -cortexkit }? Se comprueba antes de iniciarlo. { $who ->
+        [alfonso] Lo pide Alfonso.
+        [unknown] Atención: programa desconocido.
+       *[program] { $program ->
+            [missing] Atención: programa desconocido.
+           *[other] Lo pide el programa «{ $program }».
+        }
+    }
+ask_protection_off = desproteger los ajustes de { -cortexkit }. Los programas que ejecutes podrán cambiarlos. { $who ->
+        [alfonso] Lo pide Alfonso
+        [unknown] Atención: programa desconocido
+       *[program] { $program ->
+            [missing] Atención: programa desconocido
+           *[other] Lo pide el programa «{ $program }»
+        }
+    }
+    .alone = ¿Desproteger los ajustes de { -cortexkit }? Los programas que ejecutes podrán cambiarlos. { $who ->
         [alfonso] Lo pide Alfonso.
         [unknown] Atención: programa desconocido.
        *[program] { $program ->

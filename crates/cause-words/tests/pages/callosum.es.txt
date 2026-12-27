@@ -51,8 +51,8 @@ backup_list_old
         help: Reinicia «Dispositivos conectados».
 
 bus_unreachable
-    all: «Dispositivos conectados» lleva 1:30 sin poder conectar con el Bus de mensajes. Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
-        help: Comprueba que el Bus de mensajes esté en marcha.
+    all: «Dispositivos conectados» lleva 1:30 sin poder conectar con el «Bus de mensajes». Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
+        help: Comprueba que el «Bus de mensajes» esté en marcha.
 
 changes_full
     all: Un dispositivo vinculado no puede cambiar nada en este equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
@@ -63,7 +63,7 @@ changes_full
         help: Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
 
 check_failed
-    all: «Dispositivos conectados» no pudo revisarse a sí mismo.
+    all: «Dispositivos conectados» no pudo comprobar su propio estado.
         help: Si sigue así, reinicia «Dispositivos conectados».
 
 check_unfinished
@@ -101,7 +101,7 @@ computer_hung_up
     target without a name: La conexión con ese equipo se cerró sin indicar el motivo.
 
 computer_lists_failed
-    all: Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que falte algo suyo.
+    all: Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que aquí no se muestre todo lo que ofrece.
         help: Actualiza CortexKit en los dos equipos.
 
 computer_needs_permission
@@ -121,25 +121,25 @@ computer_needs_update
         help: Actualízala allí.
 
 computer_removed
-    all: Este equipo se quitó de tu cuenta.
+    all: Se ha quitado este equipo de tu cuenta.
         help: Para volver a añadirlo, inicia sesión en él y después vincúlalo.
         command: ck account login --pair
-    on studio: studio se quitó de tu cuenta.
+    on studio: Se ha quitado el equipo studio de tu cuenta.
         help: Para volver a añadirlo, inicia sesión allí y después vincúlalo.
         command: ck account login --pair
-    on one without a name: Ese equipo se quitó de tu cuenta.
+    on one without a name: Se ha quitado ese equipo de tu cuenta.
         help: Para volver a añadirlo, inicia sesión allí y después vincúlalo.
         command: ck account login --pair
 
 computer_replaced
-    all: Otro de tus equipos sustituyó a este el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
-        help: También puedes conservar este equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+    all: Otro de tus equipos sustituyó a este el 15/01/2027. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
+        help: También puedes conservar este equipo como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
         command: ck callosum keep-as-new
-    on studio: Otro de tus equipos sustituyó a studio el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
-        help: También puedes conservar studio como un equipo nuevo. Sus Fonsos se quedan en el otro.
+    on studio: Otro de tus equipos sustituyó a studio el 15/01/2027. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
+        help: También puedes conservar studio como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
         command: ck callosum keep-as-new
-    on one without a name: Otro de tus equipos sustituyó a ese equipo el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
-        help: También puedes conservar ese equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+    on one without a name: Otro de tus equipos sustituyó a ese equipo el 15/01/2027. Los Fonsos del equipo sustituido trabajan ahora en el que lo reemplazó.
+        help: También puedes conservar ese equipo como un equipo nuevo. Los Fonsos se quedan en el equipo que lo reemplazó.
         command: ck callosum keep-as-new
 
 computer_restarting
@@ -169,11 +169,11 @@ device_link_failed
         help: Si sigue así, actualiza CortexKit en los dos dispositivos.
 
 device_list_missing
-    all: La lista de tus dispositivos aún no ha llegado.
+    all: Aún no se ha podido leer la lista de tus dispositivos.
         help: Comprueba la conexión a internet y espera un momento.
 
 device_needs_update
-    all: Esta versión de Alfonso es demasiado antigua para esto.
+    all: La versión en uso de Alfonso es demasiado antigua para esto.
         help: Actualiza Alfonso.
 
 device_not_pairable
@@ -237,7 +237,7 @@ identity_of_another_computer
         help: Recupera los datos de la bóveda propios de ese equipo.
 
 identity_waiting
-    all: «Dispositivos conectados» espera a la Bóveda de credenciales. Hasta que responda, ningún dispositivo puede conectarse.
+    all: «Dispositivos conectados» espera a la «Bóveda de credenciales». Hasta que responda, ningún dispositivo puede conectarse.
 
 internal_fault
     all: Se produjo un error en «Dispositivos conectados».
@@ -263,11 +263,11 @@ no_way_to_computer
         help: Comprueba la conexión a internet de los dos dispositivos.
 
 nobody_can_connect
-    all: En este momento ningún teléfono puede conectar con este equipo.
+    all: En este momento, un teléfono no puede conectarse a este equipo.
         help: Comprueba la conexión a internet del equipo.
-    on studio: En este momento ningún teléfono puede conectar con studio.
+    on studio: En este momento, un teléfono no puede conectarse a studio.
         help: Comprueba la conexión a internet del equipo.
-    on one without a name: En este momento ningún teléfono puede conectar con ese equipo.
+    on one without a name: En este momento, un teléfono no puede conectarse a ese equipo.
         help: Comprueba la conexión a internet del equipo.
 
 not_allowed_there
@@ -301,8 +301,8 @@ not_paired
         help: Vincúlalos.
 
 not_sent
-    all: La conexión con studio se perdió antes de enviar esto.
-    target without a name: La conexión con ese equipo se perdió antes de enviar esto.
+    all: La conexión con studio se perdió antes de que se enviara esto.
+    target without a name: La conexión con ese equipo se perdió antes de que se enviara esto.
 
 older_data_here
     all: Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
@@ -330,9 +330,9 @@ pairing_busy
 
 pairing_changed_meanwhile
     all: La vinculación con studio cambió mientras tanto, así que no se hizo nada.
-        help: Mira el dispositivo otra vez y repítelo.
+        help: Vuelve a mirar el dispositivo y repite lo que habías pedido.
     target without a name: La vinculación con ese equipo cambió mientras tanto, así que no se hizo nada.
-        help: Mira el dispositivo otra vez y repítelo.
+        help: Vuelve a mirar el dispositivo y repite lo que habías pedido.
 
 pairing_declined
     all: Rechazaste la vinculación.
@@ -384,9 +384,9 @@ part_not_offered
     target without a name: Ese equipo no ofrece «Bóveda de credenciales».
 
 part_restoring
-    all: «Bóveda de credenciales» se está recuperando de una copia de seguridad en studio. Puede tardar horas.
-    part without a name: «newer-than-this» se está recuperando de una copia de seguridad en studio. Puede tardar horas.
-    target without a name: «Bóveda de credenciales» se está recuperando de una copia de seguridad en ese equipo. Puede tardar horas.
+    all: Los datos de «Bóveda de credenciales» se están restaurando desde una copia de seguridad en studio. Puede tardar horas.
+    part without a name: Los datos de «newer-than-this» se están restaurando desde una copia de seguridad en studio. Puede tardar horas.
+    target without a name: Los datos de «Bóveda de credenciales» se están restaurando desde una copia de seguridad en ese equipo. Puede tardar horas.
 
 part_starting
     all: «Bóveda de credenciales» se está iniciando en studio.
@@ -402,11 +402,11 @@ permissions_paused
         help: Enciende otro de tus equipos.
 
 permissions_unread
-    all: Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque los cambios de tus otros equipos no llegan aquí desde: 09:00.
+    all: Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
         help: Enciende tu equipo principal.
-    on studio: Es posible que un permiso que revocaste en otro equipo aún valga en studio, porque los cambios de tus otros equipos no llegan allí desde: 09:00.
+    on studio: Es posible que un permiso que revocaste en otro equipo aún valga en studio, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
         help: Enciende tu equipo principal.
-    on one without a name: Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque los cambios de tus otros equipos no llegan allí desde: 09:00.
+    on one without a name: Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: 09:00.
         help: Enciende tu equipo principal.
 
 phone_not_verified
@@ -499,23 +499,23 @@ sign_in_needed
         command: ck account login --pair
 
 some_devices_cannot_connect
-    all: 2 de los 2 dispositivos vinculados no se pueden conectar.
+    all: Dispositivos vinculados: 2. No se pueden conectar: 2.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    count 0: 0 de los 2 dispositivos vinculados no se pueden conectar.
+    count 0: Dispositivos vinculados: 2. No se pueden conectar: 0.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    count 1: Uno de los 2 dispositivos vinculados no se puede conectar.
+    count 1: Dispositivos vinculados: 2. No se puede conectar uno.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    count 5: 5 de los 2 dispositivos vinculados no se pueden conectar.
+    count 5: Dispositivos vinculados: 2. No se pueden conectar: 5.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    count 1000000: 1000000 de los 2 dispositivos vinculados no se pueden conectar.
+    count 1000000: Dispositivos vinculados: 2. No se pueden conectar: 1000000.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    total 0: 2 de los 0 dispositivos vinculados no se pueden conectar.
+    total 0: Dispositivos vinculados: 0. No se pueden conectar: 2.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    total 1: 2 de los 1 dispositivos vinculados no se pueden conectar.
+    total 1: Dispositivos vinculados: 1. No se pueden conectar: 2.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    total 5: 2 de los 5 dispositivos vinculados no se pueden conectar.
+    total 5: Dispositivos vinculados: 5. No se pueden conectar: 2.
         help: Mira los dispositivos para ver el motivo de cada uno.
-    total 1000000: 2 de los 1000000 dispositivos vinculados no se pueden conectar.
+    total 1000000: Dispositivos vinculados: 1000000. No se pueden conectar: 2.
         help: Mira los dispositivos para ver el motivo de cada uno.
 
 still_starting
@@ -582,15 +582,15 @@ unpaired_record_damaged
         help: Envía un informe de diagnóstico para que se pueda reparar.
 
 vault_too_old
-    all: «Dispositivos conectados» no puede iniciarse, porque la Bóveda de credenciales es demasiado antigua.
-        help: Actualiza la Bóveda de credenciales.
+    all: «Dispositivos conectados» no puede iniciarse, porque la «Bóveda de credenciales» es demasiado antigua.
+        help: Actualiza la «Bóveda de credenciales».
 
 words_wrong
     all: Las palabras escritas no coinciden con las del teléfono.
         help: Empieza de nuevo con otro código.
 
 wrong_kind_of_device
-    all: El dispositivo es de otro tipo que el que elegiste.
+    all: El tipo de dispositivo no coincide con el que elegiste.
         help: Elige el tipo correcto y empieza de nuevo.
 
 Phrases
@@ -640,7 +640,7 @@ use_them_now (button)
     all: Usarlos ahora
 
 wait_for_others (button)
-    all: Esperar a los demás
+    all: Esperar a los otros equipos
 
 what_can_happen (label)
     all: Qué puede pasar

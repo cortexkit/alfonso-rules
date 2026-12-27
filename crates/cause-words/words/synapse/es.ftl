@@ -2,7 +2,7 @@ busy = «{ -local-ai-engine }» tiene demasiado que hacer en este momento.
     .help = Vuelve a intentarlo en un momento.
 could_not_start = «{ -local-ai-engine }» no puede iniciarse.
     .help = Se volverá a intentar automáticamente. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
-data_from_newer_version = Una versión más reciente de «{ -local-ai-engine }» ya ha modificado sus datos, así que esta no puede iniciarse.
+data_from_newer_version = Una versión más reciente de «{ -local-ai-engine }» ya ha modificado sus datos y la versión en uso no puede iniciarse.
     .help = Actualiza { -cortexkit }.
 data_in_use = «{ -local-ai-engine }» no puede iniciarse porque otro programa está usando sus datos.
     .help = Se volverá a intentar automáticamente. Si sigue así, reinicia el equipo.
@@ -28,7 +28,7 @@ download_refused = { $status ->
         [missing] El sitio que ofrece { $model } rechazó la descarga.
        *[other] El sitio que ofrece { $model } rechazó la descarga ({ $status }).
     }
-    .help = Vuelve a intentarlo más tarde. Continuará donde se quedó.
+    .help = Vuelve a intentar la descarga más tarde. Continuará donde se quedó.
 engine_part_missing = { $computer ->
         [here] En este equipo falta una parte de «{ -local-ai-engine }», así que algunos modelos, o todos, no pueden funcionar.
         [unnamed] En ese equipo falta una parte de «{ -local-ai-engine }», así que algunos modelos, o todos, no pueden funcionar.
@@ -87,7 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $model } aún no está en { $computer }.
     }
     .help = Descarga primero el modelo.
-model_paused = Los modelos del Neural Engine están en pausa hasta este momento: { $until }.
+model_paused = Los modelos del Neural Engine están en pausa. Fin de la pausa: { $until }.
     .help = La pausa terminará automáticamente.
 model_resting = { $model ->
         [missing] El modelo falló dos veces seguidas y ahora está en pausa.
@@ -95,7 +95,7 @@ model_resting = { $model ->
     }
     .help = { $until ->
         [missing] Podrás volver a usarlo después de diez minutos.
-       *[other] Podrás volver a usarlo a partir de este momento: { $until }.
+       *[other] El modelo podrá volver a usarse. Disponible de nuevo a partir de: { $until }.
     }
 model_too_big = { $memory ->
         [missing] { $model } necesita más memoria de la que hay.
@@ -153,4 +153,4 @@ took_too_long = «{ -local-ai-engine }» no respondió a tiempo.
 work_crashed = El modelo falló mientras trabajaba en esto.
     .help = Vuelve a intentarlo. Si falla siempre, la causa es este texto o esta grabación.
 work_interrupted = «{ -local-ai-engine }» se reinició antes de que esto terminara.
-    .help = Vuelve a iniciarlo.
+    .help = Vuelve a iniciar lo que habías pedido.

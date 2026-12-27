@@ -80,7 +80,7 @@ bot_permissions_waiting
         command: ck doctor
 
 bus_unreachable
-    all: «Conexiones con servicios» lleva 1:30 sin poder conectar con el Bus de mensajes. Los avisos llegarán más tarde a tus Fonsos.
+    all: «Conexiones con servicios» lleva 1:30 sin poder conectar con el «Bus de mensajes». Los avisos llegarán más tarde a tus Fonsos.
         help: Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
@@ -122,23 +122,23 @@ certificate_expired
         help: Comprueba que la fecha y la hora de este equipo sean correctas.
 
 certificate_untrusted
-    all: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+    all: No se puede conectar con a.txt, b.txt y c.txt porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    on studio: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+    on studio: No se puede conectar con a.txt, b.txt y c.txt porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, studio también tiene que confiar en su certificado.
-    on one without a name: No se puede conectar con a.txt, b.txt y c.txt porque un certificado no es de confianza.
+    on one without a name: No se puede conectar con a.txt, b.txt y c.txt porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, ese equipo también tiene que confiar en su certificado.
-    services 1 of 1: No se puede conectar con a.txt porque un certificado no es de confianza.
+    services 1 of 1: No se puede conectar con a.txt porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    services 2 of 2: No se puede conectar con a.txt y b.txt porque un certificado no es de confianza.
+    services 2 of 2: No se puede conectar con a.txt y b.txt porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    services 2 of 3: No se puede conectar con a.txt, b.txt y 1 más porque un certificado no es de confianza.
+    services 2 of 3: No se puede conectar con a.txt, b.txt y 1 más porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    services 2 of 7: No se puede conectar con a.txt, b.txt y 5 más porque un certificado no es de confianza.
+    services 2 of 7: No se puede conectar con a.txt, b.txt y 5 más porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    services 2 of 1000002: No se puede conectar con a.txt, b.txt y 1000000 más porque un certificado no es de confianza.
+    services 2 of 1000002: No se puede conectar con a.txt, b.txt y 1000000 más porque el equipo no confía en un certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
-    without services: No hay conexión con este servicio, porque su certificado no es de confianza.
+    without services: No hay conexión con este servicio porque el equipo no confía en su certificado.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
 
 certificate_wrong_host
@@ -165,7 +165,7 @@ check_not_completed
     all: No se ha cambiado nada, porque no se terminó de verificar que eres tú.
 
 connection_gone
-    all: Esta conexión ya no existe.
+    all: Esta conexión ya no está disponible.
 
 denial_not_passed_on
     all: Es posible que algo que has prohibido aún no esté prohibido en tus otros equipos, porque «Dispositivos conectados» no lo ha transmitido.
@@ -188,11 +188,11 @@ email_allowed_on_card
         help: Permítelo en la tarjeta de aprobación de un correo o prohíbelo aquí.
 
 fault_recovered
-    all: «Conexiones con servicios» tuvo un error y ya lo ha corregido.
+    all: «Conexiones con servicios» tuvo un error y ya lo ha corregido automáticamente.
 
 fonso_gone
-    all: Lark ya no existe.
-    fonso without a name: Este Fonso ya no existe.
+    all: Lark ya no está disponible.
+    fonso without a name: Este Fonso ya no está disponible.
 
 fonsos_unavailable
     all: «Fonsos y proyectos» no responde, así que no se pueden mostrar tus Fonsos.
@@ -243,7 +243,7 @@ hub_unreachable
         command: ck doctor
 
 key_gone
-    all: La clave de API que elegiste ya no existe.
+    all: La clave de API que elegiste ya no está disponible.
         help: Elige otra o vuelve a guardarla.
 
 keys_not_allowed
@@ -251,7 +251,7 @@ keys_not_allowed
         help: Mira los permisos de «Conexiones con servicios».
 
 keys_unavailable
-    all: La Bóveda de credenciales no responde, así que no se pueden leer tus claves de API.
+    all: La «Bóveda de credenciales» no responde, así que no se pueden leer tus claves de API.
         help: Vuelve a intentarlo en un momento.
 
 list_damaged
@@ -296,7 +296,7 @@ newer_version_for_denial
         help: Actualiza «Conexiones con servicios».
     on studio: Algo que has prohibido en otro equipo no se puede leer en studio, así que allí no está prohibido.
         help: Actualiza «Conexiones con servicios».
-    on one without a name: Algo que has prohibido no se puede leer en un equipo, así que allí no está prohibido.
+    on one without a name: Algo que has prohibido no se puede leer en ese equipo, así que allí no está prohibido.
         help: Actualiza «Conexiones con servicios».
 
 newer_version_for_device
@@ -332,7 +332,7 @@ only_on_this_computer
     on one without a name: Esto solo funciona en la aplicación Alfonso de ese mismo equipo.
 
 permission_outdated
-    all: Lo que confirmaste ya no está al día, así que no se ha permitido nada.
+    all: Lo que confirmaste ha cambiado, así que no se ha permitido nada.
         help: Vuelve a abrirlo y confírmalo otra vez.
 
 plugin_conflicts
@@ -500,7 +500,7 @@ server_name_taken
         help: Elige otro nombre.
 
 service_changed_tools
-    all: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que no llegan algunas de sus notificaciones.
+    all: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que no llegan algunos de sus avisos.
         help: Actualiza «Conexiones con servicios».
     affects code_search: model.json ha cambiado algo que «Conexiones con servicios» necesita, así que la búsqueda en código público no funciona.
         help: Actualiza «Conexiones con servicios».
@@ -508,7 +508,7 @@ service_changed_tools
         help: Actualiza «Conexiones con servicios».
 
 service_lost_tools
-    all: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que no llegan algunas de sus notificaciones.
+    all: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que no llegan algunos de sus avisos.
     affects code_search: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que la búsqueda en código público no funciona.
     affects web_search: En este momento, model.json no ofrece algo que «Conexiones con servicios» necesita, así que la búsqueda web con ese servicio no funciona.
 
@@ -532,19 +532,19 @@ sign_in_broken
 
 sign_in_elsewhere
     all: Las sesiones de a.txt, b.txt y c.txt se guardan en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     services 1 of 1: La sesión de a.txt se guarda en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     services 2 of 2: Las sesiones de a.txt y b.txt se guardan en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     services 2 of 3: Las sesiones de a.txt, b.txt y 1 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     services 2 of 7: Las sesiones de a.txt, b.txt y 5 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     services 2 of 1000002: Las sesiones de a.txt, b.txt y 1000000 más se guardan en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
     without services: Esta sesión se guarda en otro de tus equipos, con el que ahora no se puede conectar.
-        help: Volverá a funcionar cuando ese equipo esté encendido.
+        help: Podrás volver a conectarte cuando ese equipo esté encendido.
 
 sign_in_only_cortexkit
     all: Por ahora, solo los complementos de CortexKit pueden usar este tipo de sesión.
@@ -581,8 +581,8 @@ tool_returns_secrets
     all: model.json devuelve contraseñas o claves de API, así que no se puede permitir.
 
 vault_too_old
-    all: Los bots de GitHub no funcionan, porque la Bóveda de credenciales es demasiado antigua para esta versión de «Conexiones con servicios».
-        help: Actualiza la Bóveda de credenciales.
+    all: Los bots de GitHub no funcionan, porque la «Bóveda de credenciales» es demasiado antigua para la versión en uso de «Conexiones con servicios».
+        help: Actualiza la «Bóveda de credenciales».
 
 watched_elsewhere
     all: studio vigila GitHub para todos tus equipos.
@@ -643,14 +643,14 @@ allow_tool_once_cut (sentence)
     all: ¿Permitir que model.json se ejecute una vez en Bike Rides? Aquí no se muestra todo lo que se enviará, porque es demasiado largo.
 
 already_installed (sentence)
-    all: model.json: ya está instalado y no cambia.
+    all: model.json: el complemento ya está instalado y no se modifica.
 
 also_waiting (label)
     all: También en espera
 
 always_allow_emails (button)
-    all: Permitir siempre correos a model.json en este equipo
-    without where: Permitir siempre correos a model.json
+    all: Permitir siempre enviar correos a model.json en este equipo
+    without where: Permitir siempre enviar correos a model.json
 
 always_allow_this (button)
     all: Permitir siempre que f1 use esta herramienta en este equipo
@@ -748,7 +748,7 @@ on_that_page (label)
     all: En esa página
 
 preview_is_cut (sentence)
-    all: Aquí no se muestra todo, solo los primeros 5 MB de 5 MB
+    all: Solo se muestra el principio: 5 MB de 5 MB.
 
 reads_only (sentence)
     all: La herramienta solo lee datos de Bike Rides y no modifica nada.
@@ -766,7 +766,7 @@ send_this_email_with (sentence)
     all: ¿Enviar este correo con Bike Rides?
 
 sends_nothing (sentence)
-    all: (no se envía información)
+    all: (sin datos adicionales)
 
 server_tools_ask_first (sentence)
     all: Sus herramientas se muestran cuando te conectas. Cada una te pregunta antes, salvo que el servicio indique que solo lee.
@@ -830,7 +830,7 @@ skill_has_scripts (sentence)
 
 skills_have_scripts (sentence)
     all: Estas habilidades incluyen archivos de script: a.txt, b.txt y c.txt. No se ejecutan por sí solos.
-    skills 1 of 1: Estas habilidades incluyen archivos de script: a.txt. No se ejecutan por sí solos.
+    skills 1 of 1: Esta habilidad incluye archivos de script: a.txt. No se ejecutan por sí solos.
     skills 2 of 2: Estas habilidades incluyen archivos de script: a.txt y b.txt. No se ejecutan por sí solos.
     skills 2 of 3: Estas habilidades incluyen archivos de script: a.txt, b.txt y 1 más. No se ejecutan por sí solos.
     skills 2 of 7: Estas habilidades incluyen archivos de script: a.txt, b.txt y 5 más. No se ejecutan por sí solos.

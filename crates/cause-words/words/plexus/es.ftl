@@ -8,8 +8,8 @@ certificate_expired = { $services ->
        *[other] Comprueba que la fecha y la hora de { $computer } sean correctas.
     }
 certificate_untrusted = { $services ->
-        [missing] No hay conexión con este servicio, porque su certificado no es de confianza.
-       *[other] No se puede conectar con { $services } porque un certificado no es de confianza.
+        [missing] No hay conexión con este servicio porque el equipo no confía en su certificado.
+       *[other] No se puede conectar con { $services } porque el equipo no confía en un certificado.
     }
     .help = { $computer ->
         [here] Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado.
@@ -45,7 +45,7 @@ sign_in_elsewhere = { $services ->
         [one] La sesión de { $services } se guarda en otro de tus equipos, con el que ahora no se puede conectar.
        *[other] Las sesiones de { $services } se guardan en otro de tus equipos, con el que ahora no se puede conectar.
     }
-    .help = Volverá a funcionar cuando ese equipo esté encendido.
+    .help = Podrás volver a conectarte cuando ese equipo esté encendido.
 
 asks_each_time = { $tool ->
         [missing] Esta herramienta puede destruir algo, así que te pregunta cada vez.
@@ -62,7 +62,7 @@ catching_up = { $computer ->
 changed_meanwhile = Esto ha cambiado mientras tanto, así que no se ha hecho nada.
     .help = Vuelve a mirarlo y decide de nuevo.
 check_not_completed = No se ha cambiado nada, porque no se terminó de verificar que eres tú.
-connection_gone = Esta conexión ya no existe.
+connection_gone = Esta conexión ya no está disponible.
 destination_unusable = { $kind ->
         [email] Esto no es una dirección de correo ni un dominio que se pueda usar aquí.
         [web_host] Esto no es la dirección de un sitio web que se pueda usar aquí.
@@ -77,9 +77,9 @@ device_unknown = { $computer ->
 email_allowed_on_card = Aquí no se puede permitir el envío de correos.
     .help = Permítelo en la tarjeta de aprobación de un correo o prohíbelo aquí.
 fonso_gone = { $fonso ->
-        [missing] Este Fonso ya no existe.
-        [unnamed] Este Fonso ya no existe.
-       *[other] { $fonso } ya no existe.
+        [missing] Este Fonso ya no está disponible.
+        [unnamed] Este Fonso ya no está disponible.
+       *[other] { $fonso } ya no está disponible.
     }
 fonsos_unavailable = «{ -fonsos-and-projects }» no responde, así que no se pueden mostrar tus Fonsos.
     .help = Vuelve a intentarlo en un momento.
@@ -95,9 +95,9 @@ forbidden_here = { $target ->
     .help = Quita antes esa prohibición.
 keys_not_allowed = «{ -service-connections }» no tiene permiso para ver tus claves de API en la bóveda.
     .help = Mira los permisos de «{ -service-connections }».
-key_gone = La clave de API que elegiste ya no existe.
+key_gone = La clave de API que elegiste ya no está disponible.
     .help = Elige otra o vuelve a guardarla.
-keys_unavailable = La { -credential-vault } no responde, así que no se pueden leer tus claves de API.
+keys_unavailable = La «{ -credential-vault }» no responde, así que no se pueden leer tus claves de API.
     .help = Vuelve a intentarlo en un momento.
 local_program_changed = Los ajustes de este programa han cambiado desde que los miraste.
     .help = Vuelve a mirarlos antes de permitir el programa.
@@ -119,7 +119,7 @@ only_on_this_computer = { $computer ->
         [unnamed] Esto solo funciona en la aplicación Alfonso de ese mismo equipo.
        *[other] Esto solo funciona en la aplicación Alfonso de { $computer }.
     }
-permission_outdated = Lo que confirmaste ya no está al día, así que no se ha permitido nada.
+permission_outdated = Lo que confirmaste ha cambiado, así que no se ha permitido nada.
     .help = Vuelve a abrirlo y confírmalo otra vez.
 plugin_gone = { $plugin ->
         [missing] Este complemento ya no está instalado.
@@ -203,11 +203,11 @@ bot_permissions_waiting = { $computer ->
        *[other] Los permisos nuevos para los bots de GitHub aún no valen en { $computer }.
     }
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo. Lo que permitiste antes sigue valiendo.
-bus_unreachable = «{ -service-connections }» lleva { $for } sin poder conectar con el { -message-bus }. Los avisos llegarán más tarde a tus Fonsos.
+bus_unreachable = «{ -service-connections }» lleva { $for } sin poder conectar con el «{ -message-bus }». Los avisos llegarán más tarde a tus Fonsos.
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 denial_not_passed_on = Es posible que algo que has prohibido aún no esté prohibido en tus otros equipos, porque «{ -connected-devices }» no lo ha transmitido.
     .help = Comprueba que «{ -connected-devices }» esté en marcha. Mientras no lo haya transmitido, prohíbelo directamente en los otros equipos.
-fault_recovered = «{ -service-connections }» tuvo un error y ya lo ha corregido.
+fault_recovered = «{ -service-connections }» tuvo un error y ya lo ha corregido automáticamente.
 github_app_sign_in = No llegan avisos de GitHub, porque la aplicación de GitHub de { -cortexkit } ya no está conectada.
     .help = Vuelve a conectar GitHub.
 github_key_sign_in = { $repositories ->
@@ -223,7 +223,7 @@ hub_unreachable = { $computer ->
     .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 newer_version_for_denial = { $computer ->
         [here] Algo que has prohibido en otro equipo no se puede leer en este, así que aquí no está prohibido.
-        [unnamed] Algo que has prohibido no se puede leer en un equipo, así que allí no está prohibido.
+        [unnamed] Algo que has prohibido no se puede leer en ese equipo, así que allí no está prohibido.
        *[other] Algo que has prohibido en otro equipo no se puede leer en { $computer }, así que allí no está prohibido.
     }
     .help = Actualiza «{ -service-connections }».
@@ -273,13 +273,13 @@ repositories_unknown = { $repositories ->
 repositories_unreadable = La clave de API de GitHub guardada no puede leer { $repositories }, así que no llegan avisos de allí.
     .help = Dale acceso a la clave en GitHub o guarda otra.
 service_changed_tools = { $affects ->
-        [notices] { $service } ha cambiado algo que «{ -service-connections }» necesita, así que no llegan algunas de sus notificaciones.
+        [notices] { $service } ha cambiado algo que «{ -service-connections }» necesita, así que no llegan algunos de sus avisos.
         [code_search] { $service } ha cambiado algo que «{ -service-connections }» necesita, así que la búsqueda en código público no funciona.
        *[other] { $service } ha cambiado algo que «{ -service-connections }» necesita, así que la búsqueda web con ese servicio no funciona.
     }
     .help = Actualiza «{ -service-connections }».
 service_lost_tools = { $affects ->
-        [notices] En este momento, { $service } no ofrece algo que «{ -service-connections }» necesita, así que no llegan algunas de sus notificaciones.
+        [notices] En este momento, { $service } no ofrece algo que «{ -service-connections }» necesita, así que no llegan algunos de sus avisos.
         [code_search] En este momento, { $service } no ofrece algo que «{ -service-connections }» necesita, así que la búsqueda en código público no funciona.
        *[other] En este momento, { $service } no ofrece algo que «{ -service-connections }» necesita, así que la búsqueda web con ese servicio no funciona.
     }
@@ -289,8 +289,8 @@ sign_in_broken = { $services ->
     }
     .help = Vuelve a iniciar sesión o a guardar la clave.
 starting = «{ -service-connections }» se está iniciando.
-vault_too_old = Los bots de GitHub no funcionan, porque la { -credential-vault } es demasiado antigua para esta versión de «{ -service-connections }».
-    .help = Actualiza la { -credential-vault }.
+vault_too_old = Los bots de GitHub no funcionan, porque la «{ -credential-vault }» es demasiado antigua para la versión en uso de «{ -service-connections }».
+    .help = Actualiza la «{ -credential-vault }».
 watched_elsewhere = { $watcher ->
         [missing] Otro de tus equipos vigila GitHub.
         [unnamed] Otro de tus equipos vigila GitHub.
@@ -362,17 +362,17 @@ always_allow_this_fonso = { $where ->
 will_send = Se enviará
 what_it_sends = Qué se envía
 tool_in_plugin = { $tool } en { $plugin }
-preview_is_cut = Aquí no se muestra todo, solo los primeros { $shown } de { $total }
+preview_is_cut = Solo se muestra el principio: { $shown } de { $total }.
 unseen_characters = Los caracteres que no se ven se muestran como códigos, por ejemplo \u202e.
-sends_nothing = (no se envía información)
+sends_nothing = (sin datos adicionales)
 
 send_email_with = Enviar un correo con { $plugin }
 send_this_email_with = ¿Enviar este correo con { $plugin }?
 send = Enviar
 do_not_send = No enviar
 always_allow_emails = { $where ->
-        [missing] Permitir siempre correos a { $address }
-       *[this_computer] Permitir siempre correos a { $address } en este equipo
+        [missing] Permitir siempre enviar correos a { $address }
+       *[this_computer] Permitir siempre enviar correos a { $address } en este equipo
     }
 signature = Firma
 none_added = No se ha añadido ninguna
@@ -433,10 +433,13 @@ server_tools_ask_first = Sus herramientas se muestran cuando te conectas. Cada u
 server_tools_with_exceptions = Sus herramientas se muestran cuando te conectas. Las que modifican datos te preguntan antes. Si el servicio indica que no eliminan ni sobrescriben nada, estas no preguntan: { $tools }.
 sign_in_access = Permisos de la sesión: { WORDS($permissions, -plexus-permission) }
 sign_in_access_names = Permisos de la sesión: { $names }
-already_installed = { $plugin }: ya está instalado y no cambia.
+already_installed = { $plugin }: el complemento ya está instalado y no se modifica.
 no_service_connection = No añade ninguna conexión con un servicio.
 skill_has_scripts = La habilidad «{ $skill }» incluye archivos de script. No se ejecutan por sí solos.
-skills_have_scripts = Estas habilidades incluyen archivos de script: { $skills }. No se ejecutan por sí solos.
+skills_have_scripts = { $skills ->
+        [one] Esta habilidad incluye archivos de script: { $skills }. No se ejecutan por sí solos.
+       *[other] Estas habilidades incluyen archivos de script: { $skills }. No se ejecutan por sí solos.
+    }
 which_fonsos_may_use = ¿Qué Fonsos pueden usar { $plugins }?
 which_fonsos_after_update = ¿Qué Fonsos pueden usar { $plugins } después de esta actualización? Los que no elijas pierden el acceso.
 more_fonsos_may_use = ¿Dar acceso a { $plugin } a más Fonsos?

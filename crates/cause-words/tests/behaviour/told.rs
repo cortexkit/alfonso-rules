@@ -12,6 +12,36 @@ fn says(entry: Value) -> String {
     text(&told(ENGLISH, &entry).says)
 }
 
+/// Only a page that this crate knows is ever opened, and without one there's no button.
+#[test]
+fn the_page_of_a_provider_comes_from_this_crate_alone() {
+    let credit = |provider: Value| {
+        let entry = json!({"code": "provider_credit_used_up", "group": "limit", "module": "colliculus",
+            "values": {"provider": provider, "page": "https://example.com", "url": "https://example.com"}});
+        let told = told(ENGLISH, &entry);
+        (told.step, told.page)
+    };
+    let named = |id: &str| credit(json!({"id": id, "name": "https://example.com"}));
+    assert_eq!(
+        named("elevenlabs"),
+        (
+            Some(Step::OpenProvider),
+            Some("https://elevenlabs.io/app/subscription")
+        )
+    );
+    for unknown in ["a-provider-of-tomorrow", "ElevenLabs", "elevenlabs\t", ""] {
+        assert_eq!(named(unknown), (None, None), "{unknown:?}");
+    }
+    let signed_out = told(
+        ENGLISH,
+        &json!({"code": "sign_in_ended", "group": "sign_in", "values": {"provider": {"id": "openai"}}}),
+    );
+    assert_eq!(
+        (signed_out.step, signed_out.page),
+        (Some(Step::SignInAgain), None)
+    );
+}
+
 #[test]
 fn a_known_code_has_its_own_sentence_and_step() {
     let entry = json!({"code": "sign_in_ended", "group": "sign_in", "values": {"provider": {"id": "claude"}}});

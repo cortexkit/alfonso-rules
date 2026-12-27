@@ -1,0 +1,12 @@
+{
+  "module": {
+    "lamp": "usage-limits"
+  },
+  "provider": {
+    "openai": "OpenAI"
+  },
+  "page": {
+    "nobody": "https://example.com",
+    "openai": "http://example.com"
+  }
+}

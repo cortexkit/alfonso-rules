@@ -228,3 +228,5 @@ An app can keep sentences of its own in the same files. Then the English file sa
 ## Where names come from
 
 The names of providers in `names.json` began with those of [models.dev](https://models.dev) (MIT, `crates/cause-words/LICENSE-MODELS-DEV`). Where the apps already show another name, that one stands there: "Claude" for `anthropic`, "Codex" for `codex`. A provider that isn't in the list is called by its id in words: `kimi-for-coding` is "Kimi For Coding".
+
+`page` has the page of a provider on which a person sees their account there and pays. The button for the step `open_provider` leads to it, and for a provider without a page there's no such button. An address belongs in it only when somebody has opened it, and for an id that can stand for a subscription and for a key it has to be the page that is right for that id. No cause can bring an address of its own.

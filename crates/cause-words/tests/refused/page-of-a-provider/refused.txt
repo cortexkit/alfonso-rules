@@ -1,0 +1,2 @@
+names.json:6: the page of `openai` isn’t a plain address with `https://`
+names.json:9: `nobody` has a page and no name under `provider`

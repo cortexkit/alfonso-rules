@@ -5,7 +5,7 @@ use sentences::{Filling, Kind, Language, Of, Said, Table, Where};
 
 use crate::{
     Quote, Reader, fill,
-    listed::{COMPANY, Note, PROVIDER},
+    listed::{COMPANY, Note, PAGE, PROVIDER},
 };
 
 /// The name under which a cause of one part of CortexKit says that it's about another part.
@@ -113,6 +113,27 @@ pub fn known_name(of: Of, id: &str, language: Language) -> Option<String> {
         Of::Program => same_everywhere("program", id).map(str::to_owned),
         Of::Module => part(id, language),
         Of::Fonso | Of::Computer | Of::Project | Of::Model | Of::Other => None,
+    }
+}
+
+/// The page on which a person sees their account at this provider and pays, for a button that isn't about a cause. `None` if this crate
+/// doesn't know one, and then there's no such button.
+///
+/// ```
+/// use cause_words::provider_page;
+///
+/// assert_eq!(provider_page("elevenlabs"), Some("https://elevenlabs.io/app/subscription"));
+/// assert_eq!(provider_page("nobody-knows-it"), None);
+/// ```
+pub fn provider_page(id: &str) -> Option<&'static str> {
+    same_everywhere(PAGE, id)
+}
+
+/// The page of the provider that this cause names.
+pub(crate) fn page_of(cause: &Cause) -> Option<&'static str> {
+    match cause.values.get(PROVIDER)? {
+        Value::Thing { id, .. } => provider_page(id),
+        _ => None,
     }
 }
 

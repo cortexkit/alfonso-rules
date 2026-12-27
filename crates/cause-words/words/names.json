@@ -203,6 +203,7 @@
     "ollama-cloud": "Ollama Cloud",
     "openai": "OpenAI",
     "openai-codex": "Codex",
+    "openai-platform": "OpenAI Platform",
     "opencode": "OpenCode",
     "opencode-go": "OpenCode Go",
     "openreason": "OpenReason",
@@ -239,6 +240,7 @@
     "siliconflow": "SiliconFlow",
     "siliconflow-cn": "SiliconFlow (China)",
     "snowflake-cortex": "Snowflake Cortex",
+    "soniox": "Soniox",
     "stackit": "STACKIT",
     "standardcompute": "Standard Compute",
     "stepfun": "StepFun (China)",
@@ -296,5 +298,24 @@
     "claude": "Anthropic",
     "codex": "OpenAI",
     "openai-codex": "OpenAI"
+  },
+  "page": {
+    "codex": "https://chatgpt.com/codex/settings/usage",
+    "cohere": "https://dashboard.cohere.com/billing",
+    "deepseek": "https://platform.deepseek.com/usage",
+    "elevenlabs": "https://elevenlabs.io/app/subscription",
+    "fireworks-ai": "https://app.fireworks.ai/account/billing",
+    "google": "https://aistudio.google.com/usage",
+    "groq": "https://console.groq.com/settings/billing",
+    "mistral": "https://admin.mistral.ai/organization/billing",
+    "moonshotai": "https://platform.kimi.ai/console",
+    "openai": "https://platform.openai.com/settings/organization/billing/overview",
+    "openai-codex": "https://chatgpt.com/codex/settings/usage",
+    "openai-platform": "https://platform.openai.com/settings/organization/billing/overview",
+    "openrouter": "https://openrouter.ai/settings/credits",
+    "soniox": "https://console.soniox.com",
+    "togetherai": "https://api.together.ai/settings/billing",
+    "xai": "https://console.x.ai",
+    "zai": "https://z.ai/manage-apikey/billing"
   }
 }

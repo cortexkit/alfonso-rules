@@ -64,7 +64,7 @@ use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_u
 pub use cortexkit_causes::{Cause, Causes, Group, Started};
 #[cfg(feature = "lists")]
 pub use known::lists;
-pub use known::{known_name, table};
+pub use known::{known_name, provider_page, table};
 pub use listed::Step;
 #[cfg(feature = "lists")]
 pub use lists::{line_of, line_of_error};
@@ -142,6 +142,9 @@ pub struct Told {
     pub quotes: Vec<Quote>,
     /// What a button can do about it.
     pub step: Option<Step>,
+    /// Where [`Step::OpenProvider`] leads: the page on which the person sees their account at the provider and pays, with `https://`. It
+    /// stands in this crate and never comes from the cause. Every such step has one, because without a page there's no step.
+    pub page: Option<&'static str>,
     /// The id of the part of CortexKit that [`step`](Self::step) is about. Mostly it's [`module`](Self::module), but the CortexKit
     /// service, for one, also says that another part has stopped, and then only that part may be restarted.
     pub about: String,
@@ -217,6 +220,10 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
     let about = about.unwrap_or_else(|| module.to_owned());
     // No button of a cause restarts the service itself, because that would stop every part of CortexKit.
     let restarts_all = note.step == Some(Step::RestartModule) && SERVICE.contains(&about.as_str());
+    let page = (note.step == Some(Step::OpenProvider))
+        .then(|| known::page_of(cause))
+        .flatten();
+    let leads_nowhere = note.step == Some(Step::OpenProvider) && page.is_none();
     Told {
         module: module.to_owned(),
         code: cause.code.clone(),
@@ -233,7 +240,8 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         },
         link,
         quotes,
-        step: note.step.filter(|_| !restarts_all),
+        step: note.step.filter(|_| !restarts_all && !leads_nowhere),
+        page,
         about,
         // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
         // also when the app thinks that it has only asked a question.

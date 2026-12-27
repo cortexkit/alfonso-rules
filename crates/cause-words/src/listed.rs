@@ -54,7 +54,7 @@ steps! {
     DownloadModel "download_model",
     /// The page with the limit that is used up.
     RaiseLimit "raise_limit",
-    /// The provider's own page on the web.
+    /// The provider's own page on the web, [`Told::page`](crate::Told::page).
     OpenProvider "open_provider",
     /// The person's Fonsos, to wake those that are asleep.
     OpenFonsos "open_fonsos",
@@ -70,6 +70,8 @@ pub const COMPUTER: &str = "computer";
 pub const COMPANY: &str = "company";
 /// The name of the provider in a list.
 pub const PROVIDER: &str = "provider";
+/// Where `names.json` has the page of a provider on which a person sees their account and pays.
+pub const PAGE: &str = "page";
 
 /// The values of a code as a table of words has them.
 pub fn wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {

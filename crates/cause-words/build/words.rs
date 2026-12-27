@@ -14,7 +14,7 @@ use serde_json::Value;
 use cortexkit_causes::{CauseList, Group, ThingOf};
 
 use super::{
-    listed::{COMPANY, COMPUTER, Note, Step, known_group, wants},
+    listed::{COMPANY, COMPUTER, Note, PAGE, Step, known_group, wants},
     lists,
 };
 
@@ -245,6 +245,17 @@ impl Names {
                             line,
                         },
                     });
+                } else if kind == PAGE {
+                    let is_plain = name.chars().all(|c| c.is_ascii_graphic());
+                    if !is_plain || !name.starts_with("https://") {
+                        let what =
+                            format!("the page of `{id}` isn’t a plain address with `https://`");
+                        problems.push(problem(file, line, what));
+                    } else if json["provider"][id].is_null() {
+                        let what = format!("`{id}` has a page and no name under `provider`");
+                        problems.push(problem(file, line, what));
+                    }
+                    names.same.push_str(&format!("{kind}\t{id}\t{name}\n"));
                 } else if !ThingOf::KNOWN.contains(&kind.as_str()) && kind != COMPANY
                     || name.is_empty()
                     || name.contains(['\t', '\n'])

@@ -287,7 +287,7 @@ ask_reload = redémarrer « { $module } » pour que cette partie relise ses 
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_remove_parts = retirer { WORDS($parts, -cortexkit-part) } de { -cortexkit }. { $who ->
+ask_remove_parts = retirer { WORDS($parts, -cortexkit-part) } de { -cortexkit }. Les données restent sur cet ordinateur. { $who ->
         [alfonso] Demandé par Alfonso
         [unknown] Attention : un programme inconnu le demande
        *[program] { $program ->
@@ -295,7 +295,7 @@ ask_remove_parts = retirer { WORDS($parts, -cortexkit-part) } de { -cortexkit }.
            *[other] Demandé par le programme « { $program } »
         }
     }
-    .alone = Retirer { WORDS($parts, -cortexkit-part) } de { -cortexkit } ? { $who ->
+    .alone = Retirer { WORDS($parts, -cortexkit-part) } de { -cortexkit } ? Les données restent sur cet ordinateur. { $who ->
         [alfonso] Demandé par Alfonso.
         [unknown] Attention : un programme inconnu le demande.
        *[program] { $program ->

@@ -285,7 +285,7 @@ ask_reload = „{ $module }“ neu starten, damit dieser Teil seine Einstellunge
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_remove_parts = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen. { $who ->
+ask_remove_parts = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen. Die Daten bleiben auf diesem Computer. { $who ->
         [alfonso] Angefordert von Alfonso
         [unknown] Achtung: Das will ein unbekanntes Programm
        *[program] { $program ->
@@ -293,7 +293,7 @@ ask_remove_parts = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfern
            *[other] Angefordert vom Programm „{ $program }“
         }
     }
-    .alone = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen? { $who ->
+    .alone = { WORDS($parts, -cortexkit-part) } aus { -cortexkit } entfernen? Die Daten bleiben auf diesem Computer. { $who ->
         [alfonso] Angefordert von Alfonso.
         [unknown] Achtung: Das will ein unbekanntes Programm.
        *[program] { $program ->

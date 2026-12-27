@@ -292,7 +292,7 @@ ask_reload = { $module } bölümünü, ayarlarını yeniden okuması için yenid
 ask_remove_parts = { $parts ->
         [one] { -cortexkit } kurulumundan { WORDS($parts, -cortexkit-part) } bölümünü kaldırmak
        *[other] { -cortexkit } kurulumundan şu bölümleri kaldırmak: { WORDS($parts, -cortexkit-part) }
-    }. { $who ->
+    }. Verileri silinmez. { $who ->
         [alfonso] İsteyen: Alfonso
         [unknown] Dikkat: Bilinmeyen bir program istiyor
        *[program] { $program ->
@@ -303,7 +303,7 @@ ask_remove_parts = { $parts ->
     .alone = { $parts ->
         [one] { -cortexkit } kurulumundan { WORDS($parts, -cortexkit-part) } bölümü kaldırılsın mı?
        *[other] { -cortexkit } kurulumundan şu bölümler kaldırılsın mı: { WORDS($parts, -cortexkit-part) }?
-    } { $who ->
+    } Verileri silinmez. { $who ->
         [alfonso] İsteyen: Alfonso.
         [unknown] Dikkat: Bilinmeyen bir program istiyor.
        *[program] { $program ->

@@ -283,7 +283,7 @@ ask_reload = 重新启动“{ $module }”，让它重新读取自己的设置�
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_remove_parts = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }。{ $who ->
+ask_remove_parts = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }。数据会保留在这台电脑上。{ $who ->
         [alfonso] 请求来自 Alfonso
         [unknown] 警告：请求来自未知程序
        *[program] { $program ->
@@ -291,7 +291,7 @@ ask_remove_parts = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) 
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }吗？{ $who ->
+    .alone = 从 { -cortexkit } 中移除{ WORDS($parts, -cortexkit-part) }吗？数据会保留在这台电脑上。{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->

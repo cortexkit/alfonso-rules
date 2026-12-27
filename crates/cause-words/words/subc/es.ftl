@@ -287,7 +287,7 @@ ask_reload = reiniciar «{ $module }» para que vuelva a leer sus ajustes. { $wh
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_remove_parts = quitar { WORDS($parts, -cortexkit-part) } de { -cortexkit }. { $who ->
+ask_remove_parts = quitar { WORDS($parts, -cortexkit-part) } de { -cortexkit }. Los datos se quedan en este equipo. { $who ->
         [alfonso] Lo pide Alfonso
         [unknown] Atención: lo pide un programa desconocido
        *[program] { $program ->
@@ -295,7 +295,7 @@ ask_remove_parts = quitar { WORDS($parts, -cortexkit-part) } de { -cortexkit }. 
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Quitar { WORDS($parts, -cortexkit-part) } de { -cortexkit }? { $who ->
+    .alone = ¿Quitar { WORDS($parts, -cortexkit-part) } de { -cortexkit }? Los datos se quedan en este equipo. { $who ->
         [alfonso] Lo pide Alfonso.
         [unknown] Atención: lo pide un programa desconocido.
        *[program] { $program ->

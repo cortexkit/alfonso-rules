@@ -331,8 +331,8 @@ ask_reload = restart { $module } so that it reads its settings again. { $who ->
            *[other] Requested by the program “{ $program }”.
         }
     }
-# The parts are uninstalled. The sentence doesn’t say what happens to their data, because the service doesn’t say it either.
-ask_remove_parts = remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }. { $who ->
+# The parts are uninstalled. Their data folders and their own settings files stay, and adding a part again finds both.
+ask_remove_parts = remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }. The data stays on this computer. { $who ->
         [alfonso] Requested by Alfonso
         [unknown] Warning: an unknown program wants this
        *[program] { $program ->
@@ -340,7 +340,7 @@ ask_remove_parts = remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }
            *[other] Requested by the program “{ $program }”
         }
     }
-    .alone = Remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }? { $who ->
+    .alone = Remove { WORDS($parts, -cortexkit-part) } from { -cortexkit }? The data stays on this computer. { $who ->
         [alfonso] Requested by Alfonso.
         [unknown] Warning: an unknown program wants this.
        *[program] { $program ->

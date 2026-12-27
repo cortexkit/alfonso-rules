@@ -68,7 +68,7 @@ key_retired = { $computer ->
         [unnamed] Le compte n’accepte plus l’ancienne clé de l’ordinateur.
        *[other] Le compte n’accepte plus l’ancienne clé de { $computer }.
     }
-    .help = L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
+    .help = L’ordinateur a peut-être été retiré du compte, ou le compte a peut-être été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
 missing_machine_name = { $computer ->
         [here] Cet ordinateur n’a pas de nom.
         [unnamed] Un ordinateur n’a pas de nom.

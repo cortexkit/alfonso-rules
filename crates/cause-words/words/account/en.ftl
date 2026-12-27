@@ -73,7 +73,7 @@ key_retired = { $computer ->
         [unnamed] The account no longer accepts that computer’s old key.
        *[other] The account no longer accepts the old key of { $computer }.
     }
-    .help = The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
+    .help = The computer may have been removed from the account, or the account may have been reset. Sign in again to get a new key.
 # The app itself may still know a name for the other computer.
 missing_machine_name = { $computer ->
         [here] This computer has no name.
@@ -94,7 +94,7 @@ pair_request_held = { $computer ->
         [unnamed] Your request to add a computer is saved but can’t be finished yet.
        *[other] Your request to add { $computer } is saved but can’t be finished yet.
     }
-    .help = Check the request before you continue it. It may have gone through all the same.
+    .help = Check the request before you continue it. It may have been carried out already.
 rate_limited = The account service is getting too many requests.
     .help = Wait a little before continuing.
 signin_context_required = This sign-in is too old or can’t add a computer.

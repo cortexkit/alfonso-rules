@@ -88,7 +88,7 @@ pair_request_held = { $computer ->
         [unnamed] Bir bilgisayarı ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
        *[other] { $computer } bilgisayarını ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
     }
-    .help = Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
+    .help = Devam etmeden önce isteğe bakın. İstek çoktan yerine getirilmiş olabilir.
 rate_limited = Hesap hizmetine çok fazla istek geliyor.
     .help = Devam etmeden önce biraz bekleyin.
 signin_context_required = Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.

@@ -131,11 +131,11 @@ pair_reply_unconfirmed
 
 pair_request_held
     all: Bu bilgisayarı ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
-        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
+        help: Devam etmeden önce isteğe bakın. İstek çoktan yerine getirilmiş olabilir.
     on studio: studio bilgisayarını ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
-        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
+        help: Devam etmeden önce isteğe bakın. İstek çoktan yerine getirilmiş olabilir.
     on one without a name: Bir bilgisayarı ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
-        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
+        help: Devam etmeden önce isteğe bakın. İstek çoktan yerine getirilmiş olabilir.
 
 rate_limited
     all: Hesap hizmetine çok fazla istek geliyor.

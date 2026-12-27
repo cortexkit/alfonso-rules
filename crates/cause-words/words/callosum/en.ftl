@@ -633,11 +633,11 @@ could_not_reach = Couldn’t reach
 # What happens without an answer: until another of the person's computers is on, Fonsos on this computer go on asking each time.
 go_on_asking = Fonsos on { $target } go on asking you each time until another of your computers is on.
 
-# The risk: what the person took away on another computer, while this one was out of the account, is allowed on this one again until that computer is on.
-removed_allowed_again = What you took away on another computer meanwhile is allowed on { $target } again until that computer is on
+# The risk: what the person took away on another computer, while this one was out of the account, would be allowed on this one again until that computer is on.
+removed_allowed_again = What you took away on another computer meanwhile would be allowed on { $target } again until that computer is on
 
-# What the yes means: Fonsos on this computer stop asking for what the person allowed on all computers. A line below the button, without a full stop.
-stop_asking = Fonsos on { $target } stop asking for what you allowed on all your computers
+# What the yes means: Fonsos on this computer no longer ask about what the person allowed for all computers. A line below the button, without a full stop.
+stop_asking = Fonsos on { $target } no longer ask about what you allowed for all your computers
 
 # Stands before the name of the computer that asks.
 this_computer = This computer
@@ -648,8 +648,8 @@ unreached_computers = { $computers }
 # The question of the card: may this computer use the permissions for all the person's computers again, before it has heard from the others?
 use_permissions_again = Use the permissions for all your computers again?
 
-# The question with the computer's name: may Fonsos on it use what the person allowed on all computers?
-use_permissions_here = Let Fonsos on { $target } use what you allowed on all your computers?
+# The question with the computer's name: may Fonsos on it use what the person allowed for all computers?
+use_permissions_here = Let Fonsos on { $target } use what you allowed for all your computers?
 
 # The yes. "Them" are the permissions for all the person's computers.
 use_them_now = Use them now

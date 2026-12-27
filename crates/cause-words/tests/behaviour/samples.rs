@@ -2,7 +2,7 @@
 
 use std::{fs, path::Path};
 
-use cause_words::{Asked, Causes, Group, Reader, Told, Where, tell};
+use cause_words::{Asked, Causes, Group, Reader, Step, Told, Where, tell};
 use cortexkit_causes::CauseList;
 use sentences::{Kind, Language, Of, text};
 use serde_json::Value;
@@ -164,4 +164,17 @@ fn what_usage_limits_answers_has_its_own_sentences() {
             assert_eq!(told.says.language, language, "{}", told.code);
         }
     }
+}
+
+/// Usage Limits isn't well for two reasons at once, and each has its own sentence. When it's well, nothing is said.
+#[test]
+fn the_health_of_usage_limits_names_every_reason() {
+    let causes = Causes::from_object(&in_folder("quota-wire-v7", "health-vault-locked.json"));
+    let told = told(&causes.unwrap());
+    assert!(told.iter().all(|told| told.is_known));
+    let codes: Vec<&str> = told.iter().map(|told| told.code.as_str()).collect();
+    assert_eq!(codes, ["vault_locked", "resets_held_back"]);
+    let steps: Vec<_> = told.iter().map(|told| told.step).collect();
+    assert_eq!(steps, [Some(Step::UnlockVault), Some(Step::OpenSettings)]);
+    assert!(Causes::from_object(&in_folder("quota-wire-v7", "health-ok.json")).is_none());
 }

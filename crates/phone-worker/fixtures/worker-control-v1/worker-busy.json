@@ -1,0 +1,18 @@
+{
+  "frame": "error",
+  "reply": {
+    "code": "worker_busy",
+    "detail": {
+      "retry_after_ms": 1000
+    },
+    "message": "This worker is in the middle of another change. Try again in a moment."
+  },
+  "request": {
+    "method": "worker.control",
+    "params": {
+      "action": "pause",
+      "worker": "bg_no_run"
+    }
+  },
+  "route": "local_desktop"
+}

@@ -1,0 +1,19 @@
+[package]
+name = "phone-worker"
+description = "Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

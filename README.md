@@ -17,6 +17,7 @@
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 | [`phone-approval-fakes`](crates/phone-approval-fakes) | Only for tests: a pretend phone with a clock, invented cards, and the recorded answers for an approval page | the tests of the apps |
 | [`chat-outbox`](crates/chat-outbox) | Messages to a Fonso and posts in a room that have to arrive, and only once: what is stored, what is sent when, what is shown, and what a person can still do with a message | computers, Android; the iPhone next |
+| [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |

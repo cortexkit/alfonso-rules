@@ -1,0 +1,15 @@
+{
+  "frame": "error",
+  "reply": {
+    "code": "pause_unsupported",
+    "message": "This kind of worker can't be paused. You can let it finish or cancel it."
+  },
+  "request": {
+    "method": "worker.control",
+    "params": {
+      "action": "pause",
+      "worker": "bg_unsupported"
+    }
+  },
+  "route": "local_desktop"
+}

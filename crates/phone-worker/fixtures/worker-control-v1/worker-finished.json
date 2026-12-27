@@ -1,0 +1,15 @@
+{
+  "frame": "error",
+  "reply": {
+    "code": "worker_finished",
+    "message": "This worker has already ended."
+  },
+  "request": {
+    "method": "worker.control",
+    "params": {
+      "action": "cancel",
+      "worker": "bg_finished"
+    }
+  },
+  "route": "local_desktop"
+}

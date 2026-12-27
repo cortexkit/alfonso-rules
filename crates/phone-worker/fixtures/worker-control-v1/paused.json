@@ -1,0 +1,21 @@
+{
+  "frame": "response",
+  "reply": {
+    "result": {
+      "actions": [
+        "resume",
+        "cancel"
+      ],
+      "paused_by": "person",
+      "state": "paused",
+      "worker": "bg_worker_control"
+    }
+  },
+  "request": {
+    "method": "worker.control_state",
+    "params": {
+      "worker": "bg_worker_control"
+    }
+  },
+  "route": "local_desktop"
+}

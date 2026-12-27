@@ -60,6 +60,7 @@ readings_stopped = Sınırlar en son şu zamanda okundu: { $since }.
     .help = { -usage-limits } bölümünü yeniden başlatın.
 refused = { $company } bu hesabın sınırlarını göstermeyi reddetti.
 reset_answer_missing = { $company } tarafından açık bir yanıt gelmedi.
+reset_not_on_plan = { $company }, bu hesabın planıyla sıfırlama hakkı kullanılmasına izin vermiyor. Hiçbir hak kullanılmadı.
 reset_not_recorded = { $provider } için bir sıfırlama hakkı kullanıldı, ama { -usage-limits } bunu kaydedemedi.
     .help = Bir tane daha kullanmadan önce hesaba bakın.
 reset_refused = { $company } sıfırlama hakkını kullanmayı reddetti.

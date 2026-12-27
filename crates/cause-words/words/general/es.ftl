@@ -15,6 +15,7 @@ other = «{ $module }» tiene un problema.
 
 names_and_more = { $names } y { $count } más
 doubt = Es posible que se haya hecho de todos modos. Compruébalo antes de volver a intentarlo.
+doubt_same_again = Es posible que se haya hecho. Puedes volver a intentarlo sin riesgo: no se hará dos veces.
 command_title = { $computer ->
         [here] En un terminal de este equipo:
         [unnamed] En un terminal del equipo:

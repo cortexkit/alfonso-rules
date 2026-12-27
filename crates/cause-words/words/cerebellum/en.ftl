@@ -7,13 +7,18 @@
 # may still count, and something that they FORBADE and that isn’t forbidden. The last two are dangers. “May still count” is no “still
 # counts”. An “approval card” is the question that a Fonso puts to the person, with “Allow” and “Don’t allow”.
 
-# The help shows the address of the support page and also has it as a link, because somebody may want to type it on another device.
+# Switched off, nothing on that computer can use the permission. That’s the one thing that helps at once, so it stands first. The help shows the
+# address of the support page and also has it as a link, because somebody may want to type it on another device.
 removal_refused = { $computer ->
         [here] A permission that you revoked still counts on this computer, because revoking it couldn’t be saved.
         [unnamed] A permission that you revoked still counts on that computer, because revoking it couldn’t be saved.
        *[other] A permission that you revoked still counts on { $computer }, because revoking it couldn’t be saved.
     }
-    .help = Trying again won’t help. Ask for help at cortexkit.io/support.
+    .help = { $computer ->
+        [here] Switch { -browser-and-computer-use } off for now, so that nothing can use the permission. Then ask for help at cortexkit.io/support.
+        [unnamed] Switch { -browser-and-computer-use } off on that computer for now, so that nothing can use the permission. Then ask for help at cortexkit.io/support.
+       *[other] Switch { -browser-and-computer-use } off on { $computer } for now, so that nothing can use the permission. Then ask for help at cortexkit.io/support.
+    }
     .link = https://cortexkit.io/support
 shared_change_not_saved = { $computer ->
         [here] A change to the permissions shared between your computers couldn’t be saved, so the older ones still count on this computer.
@@ -30,28 +35,45 @@ removal_unfinished = { $computer ->
         [unnamed] A permission that you revoked may still count on that computer, because revoking it isn’t finished. What you allowed on approval cards waits for that.
        *[other] A permission that you revoked may still count on { $computer }, because revoking it isn’t finished. What you allowed on approval cards waits for that.
     }
-    .help = If this lasts longer than a few minutes, restart { -connected-devices }.
+    .help = { $computer ->
+        [here] Until that’s done, switch { -browser-and-computer-use } off. If this lasts longer than a few minutes, restart { -connected-devices }.
+        [unnamed] Until that’s done, switch { -browser-and-computer-use } off on that computer. If this lasts longer than a few minutes, restart { -connected-devices }.
+       *[other] Until that’s done, switch { -browser-and-computer-use } off on { $computer }. If this lasts longer than a few minutes, restart { -connected-devices }.
+    }
 # “Forbidden” is what the button “Don’t allow” does.
 deny_unread = { $computer ->
         [here] Something that you have forbidden on several computers isn’t forbidden on this computer, because this version of { -browser-and-computer-use } can’t read that.
         [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them, because this version of { -browser-and-computer-use } can’t read that.
        *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer }, because this version of { -browser-and-computer-use } can’t read that.
     }
-    .help = Update { -browser-and-computer-use }.
-# The person’s own computers form a group. This one has left it.
+    .help = { $computer ->
+        [here] Update { -browser-and-computer-use }. Until then, switch it off if no Fonso may do that.
+        [unnamed] Update { -browser-and-computer-use }. Until then, switch it off there if no Fonso may do that.
+       *[other] Update { -browser-and-computer-use }. Until then, switch it off on { $computer } if no Fonso may do that.
+    }
+# The person’s own computers form a group. This one has left it. Only sending emails with Apple Mail can be forbidden for several computers, so the
+# help speaks of that. For one computer alone nothing can be forbidden, only switched off.
 deny_of_another_group = { $computer ->
         [here] Something that you have forbidden on several computers isn’t forbidden on this computer any more, because this computer isn’t in that group of computers any more.
         [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them any more, because it isn’t in that group of computers any more.
        *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer } any more, because { $computer } isn’t in that group of computers any more.
     }
-    .help = Forbid it again if you still want that.
+    .help = { $computer ->
+        [here] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on this computer.
+        [unnamed] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on that computer.
+       *[other] If you still want that, switch off your Fonsos’ ability to write emails with Apple Mail on { $computer }.
+    }
 # The accounts here are email accounts: it can’t be forbidden for only one of them.
 deny_without_effect = { $computer ->
         [here] Something that you have forbidden on several computers isn’t forbidden on this computer, or only in part.
         [unnamed] Something that you have forbidden on several computers isn’t forbidden on one of them, or only in part.
        *[other] Something that you have forbidden on several computers isn’t forbidden on { $computer }, or only in part.
     }
-    .help = On several computers at once, you can only forbid sending emails with Apple Mail, and only for all email accounts together.
+    .help = { $computer ->
+        [here] On several computers at once, you can only forbid sending emails with Apple Mail, for all email accounts together. For anything else, revoke the permission on this computer, or switch the ability off.
+        [unnamed] On several computers at once, you can only forbid sending emails with Apple Mail, for all email accounts together. For anything else, revoke the permission on that computer, or switch the ability off there.
+       *[other] On several computers at once, you can only forbid sending emails with Apple Mail, for all email accounts together. For anything else, revoke the permission on { $computer }, or switch the ability off there.
+    }
 # Accounts are the users that can sign in to the computer.
 permissions_were_open = { $computer ->
         [here] Other accounts on this computer could change your saved permissions. They can’t any more.
@@ -59,19 +81,29 @@ permissions_were_open = { $computer ->
        *[other] Other accounts on { $computer } could change your saved permissions. They can’t any more.
     }
     .help = Look through your permissions, because another account may have changed them.
-# Whatever the person decided, it’s the decision that may not count yet. A thing that they revoked may still be allowed.
+# Whatever the person decided, it’s the decision that may not count yet. A thing that they revoked may still be allowed. The help doesn’t say
+# “forbid”, because nothing can be forbidden for one computer alone.
 signer_unread = { $computer ->
         [here] If you allow, forbid or revoke something with one of your phones or computers, that may not count on this computer yet, because this version of { -browser-and-computer-use } can’t check it.
         [unnamed] If you allow, forbid or revoke something with one of your phones or computers, that may not count on one of your computers yet, because this version of { -browser-and-computer-use } can’t check it.
        *[other] If you allow, forbid or revoke something with one of your phones or computers, that may not count on { $computer } yet, because this version of { -browser-and-computer-use } can’t check it.
     }
-    .help = Update { -browser-and-computer-use }.
+    .help = { $computer ->
+        [here] Update { -browser-and-computer-use }. Until then, allow or revoke it on this computer itself.
+        [unnamed] Update { -browser-and-computer-use }. Until then, allow or revoke it on that computer itself.
+       *[other] Update { -browser-and-computer-use }. Until then, allow or revoke it on { $computer } itself.
+    }
+# As above, the help can’t say “forbid”.
 connected_devices_silent = { $computer ->
         [here] { -connected-devices } doesn’t answer, so this computer doesn’t hear what you allow, forbid or revoke on your other devices.
         [unnamed] { -connected-devices } doesn’t answer, so that computer doesn’t hear what you allow, forbid or revoke on your other devices.
        *[other] { -connected-devices } doesn’t answer, so { $computer } doesn’t hear what you allow, forbid or revoke on your other devices.
     }
-    .help = If this lasts, restart { -connected-devices }.
+    .help = { $computer ->
+        [here] Until it answers, allow or revoke things on this computer itself. If this lasts, restart { -connected-devices }.
+        [unnamed] Until it answers, allow or revoke things on that computer itself. If this lasts, restart { -connected-devices }.
+       *[other] Until it answers, allow or revoke things on { $computer } itself. If this lasts, restart { -connected-devices }.
+    }
 # As above, it’s the decision that doesn’t count yet.
 permission_dated_ahead = { $computer ->
         [here] One of your decisions to allow, forbid or revoke something doesn’t count on this computer yet, because its date is in the future.
@@ -123,34 +155,36 @@ removals_still_checked = What you allowed on approval cards doesn’t count for 
     }
 # A restart finishes the change. That’s the real cure here.
 permission_change_interrupted = A change to your permissions was interrupted, so for now you can’t allow or revoke anything for websites and apps.
-    .help = Restart { -browser-and-computer-use }. That finishes the change.
+    .help = Restart { -browser-and-computer-use } to finish the change. If that doesn’t help, ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+# In this one and the next three, a permission doesn’t count, but something forbidden does. So nothing is allowed that shouldn’t be.
 shared_permissions_unreadable = { $computer ->
-        [here] The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
-        [unnamed] The permissions shared between your computers can’t be read, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
-       *[other] The permissions shared between your computers can’t be read, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+        [here] The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+        [unnamed] The permissions shared between your computers can’t be read, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+       *[other] The permissions shared between your computers can’t be read, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
     }
     .help = Restart { -browser-and-computer-use }. If that doesn’t help, ask for help at cortexkit.io/support.
     .link = https://cortexkit.io/support
 shared_permissions_newer = { $computer ->
-        [here] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
-        [unnamed] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
-       *[other] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+        [here] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+        [unnamed] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+       *[other] A newer version of { -browser-and-computer-use } saved the permissions shared between your computers, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
     }
     .help = Update { -browser-and-computer-use }.
 shared_permissions_not_opened = { $computer ->
-        [here] The permissions shared between your computers couldn’t be saved, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either.
-        [unnamed] The permissions shared between your computers couldn’t be saved, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either.
-       *[other] The permissions shared between your computers couldn’t be saved, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either.
+        [here] The permissions shared between your computers couldn’t be saved, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+        [unnamed] The permissions shared between your computers couldn’t be saved, so none of them counts on that computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+       *[other] The permissions shared between your computers couldn’t be saved, so none of them counts on { $computer }. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
     }
     .help = { $computer ->
-        [here] Check that the disk of this computer isn’t full.
-        [unnamed] Check that the disk of that computer isn’t full.
-       *[other] Check that the disk of { $computer } isn’t full.
+        [here] Check that the disk of this computer isn’t full. It’s tried again by itself.
+        [unnamed] Check that the disk of that computer isn’t full. It’s tried again by itself.
+       *[other] Check that the disk of { $computer } isn’t full. It’s tried again by itself.
     }
 shared_permissions_missing = { $computer ->
-        [here] The permissions shared between your computers are missing on this computer, so none of them counts here.
-        [unnamed] The permissions shared between your computers are missing on that computer, so none of them counts there.
-       *[other] The permissions shared between your computers are missing on { $computer }, so none of them counts there.
+        [here] The permissions shared between your computers are missing on this computer, so none of them counts here. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+        [unnamed] The permissions shared between your computers are missing on that computer, so none of them counts there. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
+       *[other] The permissions shared between your computers are missing on { $computer }, so none of them counts there. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
     }
     .help = If this lasts longer than a few minutes, restart { -connected-devices }.
 shared_permissions_paused = { $computer ->
@@ -217,7 +251,8 @@ activity_not_saved = What your Fonsos do in browsers and apps can’t be written
        *[other] Check that the disk of { $computer } isn’t full.
     }
 calls_not_saved = { -browser-and-computer-use } turns down everything that your Fonsos ask for, because it can’t save its records.
-    .help = If this lasts, free up disk space and restart { -browser-and-computer-use }.
+    .help = If this lasts, free up disk space and restart { -browser-and-computer-use }. If that doesn’t help, let { -cortexkit } check itself.
+    .command = ck doctor
 cards_newer = Your Fonsos can’t ask you for anything new, because a newer version of { -browser-and-computer-use } saved the list of open approval cards.
     .help = Update { -browser-and-computer-use }.
 cards_unreadable = Your Fonsos can’t ask you for anything new, because the list of open approval cards can’t be read.
@@ -235,7 +270,7 @@ chrome_not_listened = { $computer ->
        *[other] If this lasts, restart { $computer }.
     }
 # It remembers which chats have seen something private, such as an email.
-private_record_unreadable = { -browser-and-computer-use } can’t read which chats have seen something private, such as an email. For now, it treats all chats as private.
+private_record_unreadable = { -browser-and-computer-use } can’t read which chats have seen something private, such as an email. For now, it treats all chats as private, so you may be asked before a chat goes to an AI provider.
     .help = Let { -cortexkit } check itself. It says what to do.
     .command = ck doctor
 computer_id_missing = { $computer ->
@@ -249,7 +284,7 @@ computer_id_missing = { $computer ->
        *[other] Restart { $computer }. If that doesn’t help, ask for help at cortexkit.io/support.
     }
     .link = https://cortexkit.io/support
-shared_permissions_nearly_full = There’s hardly any room left for changes to the permissions shared between your computers.
+shared_permissions_nearly_full = There’s hardly any room left for changes to the permissions shared between your computers. Everything still works.
     .help = Revoking permissions frees no room. Ask for help at cortexkit.io/support before it’s full.
     .link = https://cortexkit.io/support
 action_doesnt_end = An action in an app or a browser doesn’t end, so the next ones may have to wait.
@@ -480,7 +515,7 @@ check_unavailable = { $computer ->
         [unnamed] If the screen of that computer is locked, unlock it. Then try again.
        *[other] If the screen of { $computer } is locked, unlock it. Then try again.
     }
-check_failed = “Verify it’s you” couldn’t be shown, because of a fault in { -cortexkit }.
+check_failed = “Verify it’s you” couldn’t be shown, because of a fault of ours.
     .help = Try again. If this continues, look for a newer version.
 
 # --- Revoking or confirming a permission that the person gave earlier.
@@ -498,10 +533,11 @@ permission_gone = This permission isn’t there any more, or it doesn’t count 
     .help = Look at your permissions again.
 permission_not_removed = Revoking this permission couldn’t be saved, so it may still count.
     .help = { $computer ->
-        [here] Check that the disk of this computer isn’t full. Then try again.
-        [unnamed] Check that the disk of that computer isn’t full. Then try again.
-       *[other] Check that the disk of { $computer } isn’t full. Then try again.
+        [here] Check that the disk of this computer isn’t full, then try again. If that doesn’t help, ask for help at cortexkit.io/support.
+        [unnamed] Check that the disk of that computer isn’t full, then try again. If that doesn’t help, ask for help at cortexkit.io/support.
+       *[other] Check that the disk of { $computer } isn’t full, then try again. If that doesn’t help, ask for help at cortexkit.io/support.
     }
+    .link = https://cortexkit.io/support
 shared_permission_unusable = { $computer ->
         [here] This permission is shared between your computers, but this computer can’t use it.
         [unnamed] This permission is shared between your computers, but one of them can’t use it.
@@ -511,4 +547,105 @@ shared_permission_unusable = { $computer ->
         [here] Check that this computer is still connected to your other computers.
         [unnamed] Check that the computer is still connected to your others.
        *[other] Check that { $computer } is still connected to your other computers.
+    }
+
+# --- What a check of this part finds. Some of it can only be so on Windows.
+
+# An older version was put back after a newer one had saved its data.
+data_newer = { $computer ->
+        [here] A newer version of { -browser-and-computer-use } saved its data on this computer, and this version can’t open it.
+        [unnamed] A newer version of { -browser-and-computer-use } saved its data on that computer, and this version can’t open it.
+       *[other] A newer version of { -browser-and-computer-use } saved its data on { $computer }, and this version can’t open it.
+    }
+    .help = Update { -browser-and-computer-use }.
+# One of the files with permissions, open approval cards or records of what is private is damaged. “For example”, because it needn’t be the
+# permissions.
+data_unreadable = { $computer ->
+        [here] { -browser-and-computer-use } can’t read a part of its data on this computer, for example permissions. So it turns down some of what your Fonsos ask for.
+        [unnamed] { -browser-and-computer-use } can’t read a part of its data on that computer, for example permissions. So it turns down some of what your Fonsos ask for.
+       *[other] { -browser-and-computer-use } can’t read a part of its data on { $computer }, for example permissions. So it turns down some of what your Fonsos ask for.
+    }
+    .help = Bring { -browser-and-computer-use } back from a backup.
+# Reading, not changing: other people with an account on the same computer could look at what is saved.
+data_folder_open = { $computer ->
+        [here] Other accounts on this computer can read what { -browser-and-computer-use } has saved.
+        [unnamed] Other accounts on that computer can read what { -browser-and-computer-use } has saved.
+       *[other] Other accounts on { $computer } can read what { -browser-and-computer-use } has saved.
+    }
+    .help = Let { -cortexkit } check itself. It can prevent that from now on.
+    .command = ck doctor
+# The same trouble and the same sentence as permission_files_unsafe, but here with what to do.
+permission_folder_unsafe = { $computer ->
+        [here] Your saved permissions don’t count at the moment, because other accounts on this computer could change them.
+        [unnamed] Your saved permissions don’t count at the moment, because other accounts on that computer could change them.
+       *[other] Your saved permissions don’t count at the moment, because other accounts on { $computer } could change them.
+    }
+    .help = Make sure that only your own account can change the folder that they’re saved in. Then restart { -browser-and-computer-use }.
+# The browser that Fonsos have for themselves, not the person’s own Chrome.
+fonso_browser_moved = { $computer ->
+        [here] Your Fonsos can’t open their browser on this computer, because its folder was moved or brought back from a backup.
+        [unnamed] Your Fonsos can’t open their browser on that computer, because its folder was moved or brought back from a backup.
+       *[other] Your Fonsos can’t open their browser on { $computer }, because its folder was moved or brought back from a backup.
+    }
+    .help = Ask a Fonso to use its browser. You then get an approval card, where you can say that the folder is right.
+# A small program that belongs to Browser and Computer Use is gone.
+calendar_reader_missing = { $computer ->
+        [here] A part of { -browser-and-computer-use } is missing on this computer, so your Fonsos can’t read your calendars, reminders or contacts.
+        [unnamed] A part of { -browser-and-computer-use } is missing on that computer, so your Fonsos can’t read your calendars, reminders or contacts.
+       *[other] A part of { -browser-and-computer-use } is missing on { $computer }, so your Fonsos can’t read your calendars, reminders or contacts.
+    }
+    .help = Set { -browser-and-computer-use } up again. That puts the missing part back.
+    .command = ck setup cerebellum
+# As the one above, for Apple’s apps Mail and Messages.
+mail_reader_missing = { $computer ->
+        [here] A part of { -browser-and-computer-use } is missing on this computer, so your Fonsos can’t read your mail or your chats in Messages.
+        [unnamed] A part of { -browser-and-computer-use } is missing on that computer, so your Fonsos can’t read your mail or your chats in Messages.
+       *[other] A part of { -browser-and-computer-use } is missing on { $computer }, so your Fonsos can’t read your mail or your chats in Messages.
+    }
+    .help = Set { -browser-and-computer-use } up again. That puts the missing part back.
+    .command = ck setup cerebellum
+# The check can’t see whether Alfonso may control Mail. “Alfonso temporary text” is the name of the signature and stays in English in every
+# language.
+mail_text_may_be_left = { $computer ->
+        [here] The text of an email may be left in Mail on this computer, as the signature “Alfonso temporary text”.
+        [unnamed] The text of an email may be left in Mail on that computer, as the signature “Alfonso temporary text”.
+       *[other] The text of an email may be left in Mail on { $computer }, as the signature “Alfonso temporary text”.
+    }
+    .help = { $computer ->
+        [here] Open Mail on this computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+        [unnamed] Open Mail on that computer, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+       *[other] Open Mail on { $computer }, and Alfonso removes it if it’s allowed to control Mail. Otherwise, delete the signature in the settings of Mail.
+    }
+# Windows only. A Chrome that was installed for one person only lies in a folder that every program of this person can change.
+chrome_folder_open = { $computer ->
+        [here] Other programs on this computer can change the Chrome that your Fonsos use. Alfonso checks only Chrome’s main file, so it wouldn’t notice every change.
+        [unnamed] Other programs on that computer can change the Chrome that your Fonsos use. Alfonso checks only Chrome’s main file, so it wouldn’t notice every change.
+       *[other] Other programs on { $computer } can change the Chrome that your Fonsos use. Alfonso checks only Chrome’s main file, so it wouldn’t notice every change.
+    }
+    .help = Install Chrome for all users of the computer. Then it’s protected against that.
+# Windows only. Only information: nothing is known to be wrong.
+chrome_folder_not_checked = { $computer ->
+        [here] It couldn’t be checked whether other programs on this computer can change the Chrome that your Fonsos use. That doesn’t mean that something is wrong.
+        [unnamed] It couldn’t be checked whether other programs on that computer can change the Chrome that your Fonsos use. That doesn’t mean that something is wrong.
+       *[other] It couldn’t be checked whether other programs on { $computer } can change the Chrome that your Fonsos use. That doesn’t mean that something is wrong.
+    }
+# Windows only. The settings name a Chrome in another folder than the protected one.
+chrome_for_everyone_not_used = { $computer ->
+        [here] This computer has a Chrome that is protected against changes, but your Fonsos use another one.
+        [unnamed] That computer has a Chrome that is protected against changes, but your Fonsos use another one.
+       *[other] { $computer } has a Chrome that is protected against changes, but your Fonsos use another one.
+    }
+    .help = Choose the Chrome that is installed for all users.
+# Windows only. A window of the Fonsos’ own Chrome, not of the person’s.
+fonso_chrome_left_open = { $computer ->
+        [here] A Chrome window that was opened for a Fonso may still be open on this computer.
+        [unnamed] A Chrome window that was opened for a Fonso may still be open on that computer.
+       *[other] A Chrome window that was opened for a Fonso may still be open on { $computer }.
+    }
+    .help = Close it, or restart { -browser-and-computer-use }.
+# Windows only. Only information.
+fonso_chrome_not_checked = { $computer ->
+        [here] It couldn’t be found out whether a Chrome window that was opened for a Fonso on this computer is still in use. That doesn’t mean that something is wrong.
+        [unnamed] It couldn’t be found out whether a Chrome window that was opened for a Fonso on that computer is still in use. That doesn’t mean that something is wrong.
+       *[other] It couldn’t be found out whether a Chrome window that was opened for a Fonso on { $computer } is still in use. That doesn’t mean that something is wrong.
     }

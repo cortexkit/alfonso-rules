@@ -140,6 +140,10 @@ reset_answer_missing
     all: Z.AI tarafından açık bir yanıt gelmedi.
     provider without a name: Newer Than This tarafından açık bir yanıt gelmedi.
 
+reset_not_on_plan
+    all: Z.AI, bu hesabın planıyla sıfırlama hakkı kullanılmasına izin vermiyor. Hiçbir hak kullanılmadı.
+    provider without a name: Newer Than This, bu hesabın planıyla sıfırlama hakkı kullanılmasına izin vermiyor. Hiçbir hak kullanılmadı.
+
 reset_not_recorded
     all: Z.AI için bir sıfırlama hakkı kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
         help: Bir tane daha kullanmadan önce hesaba bakın.

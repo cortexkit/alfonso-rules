@@ -140,6 +140,10 @@ reset_answer_missing
     all: Von Z.AI kam keine klare Antwort.
     provider without a name: Von Newer Than This kam keine klare Antwort.
 
+reset_not_on_plan
+    all: Z.AI erlaubt mit dem Tarif dieses Kontos keinen gespeicherten Reset. Es wurde nichts verwendet.
+    provider without a name: Newer Than This erlaubt mit dem Tarif dieses Kontos keinen gespeicherten Reset. Es wurde nichts verwendet.
+
 reset_not_recorded
     all: Der Reset für Z.AI wurde verwendet, aber „Nutzungslimits“ konnte das nicht aufschreiben.
         help: Sieh dir das Konto an, bevor du einen weiteren verwendest.

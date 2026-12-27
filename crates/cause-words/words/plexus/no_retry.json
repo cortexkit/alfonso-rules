@@ -1,0 +1,18 @@
+[
+  "asks_each_time",
+  "connection_gone",
+  "email_allowed_on_card",
+  "fonso_gone",
+  "local_program_gone",
+  "newer_version_for_denial",
+  "newer_version_for_device",
+  "only_on_this_computer",
+  "plugin_gone",
+  "plugin_invalid",
+  "server_already_added",
+  "service_changed_tools",
+  "sign_in_only_cortexkit",
+  "tool_gone",
+  "tool_returns_secrets",
+  "vault_too_old"
+]

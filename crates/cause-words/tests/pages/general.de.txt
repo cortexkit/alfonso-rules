@@ -84,6 +84,7 @@ other
 
 doubt
     Vielleicht hat es trotzdem geklappt. Sieh nach, bevor du es noch einmal versuchst.
+    Vielleicht hat es geklappt. Du kannst es gefahrlos noch einmal versuchen: Doppelt passiert es nicht.
 
 command_title
     In einem Terminal auf diesem Computer:

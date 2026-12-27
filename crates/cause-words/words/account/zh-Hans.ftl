@@ -6,7 +6,11 @@ account_key_mismatch = { $computer ->
         [unnamed] 那台电脑不认识该账户的签名密钥。
        *[other] { $computer } 不认识该账户的签名密钥。
     }
-    .help = 只有在你重置过账户时，才接受新密钥。否则请停下来寻求帮助。
+    .help = { $computer ->
+        [here] 这种情况绝不会自行发生。请不要在这台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+        [unnamed] 这种情况绝不会自行发生。请不要在那台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+       *[other] 这种情况绝不会自行发生。请不要在 { $computer } 上登录，并前往 cortexkit.io/support 寻求帮助。
+    }
 account_mismatch = 这次登录与预期的账户不符。
     .help = 请检查账户，然后重新登录。
 address_has_account = 这个地址已有 CortexKit 账户。

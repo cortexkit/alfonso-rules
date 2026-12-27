@@ -4,13 +4,14 @@ use std::{fs, path::PathBuf, process::Command};
 
 use serde_json::{Value, json};
 
-/// The list of Usage Limits as the words have it, changed.
+/// The first causes of Usage Limits as the words have them, changed. The lines that the tests expect stay the same when the list grows.
 fn list(change: impl Fn(&mut Value)) -> String {
     let path = concat!(
         env!("CARGO_MANIFEST_DIR"),
         "/../cause-words/words/insula/causes.json"
     );
     let mut list: Value = serde_json::from_str(&fs::read_to_string(path).unwrap()).unwrap();
+    list["causes"].as_array_mut().unwrap().truncate(30);
     change(&mut list);
     serde_json::to_string_pretty(&list).unwrap()
 }
@@ -52,7 +53,7 @@ fn a_list_that_the_words_know_is_right() {
     assert_eq!(
         (said.as_str(), end),
         (
-            "1.json: all 37 causes of insula have their words\n",
+            "1.json: all 30 causes of insula have their words\n",
             Some(0)
         )
     );
@@ -80,7 +81,7 @@ fn whatever_a_person_would_not_read_rightly_is_found_with_its_line() {
                     .unwrap()
                     .push(json!({"code": "zebra", "group": "other", "about": "New."}));
             }) as fn(&mut Value),
-            "1.json:411: `zebra` has no words\n",
+            "1.json:343: `zebra` has no words\n",
         ),
         (
             "group",
@@ -133,7 +134,7 @@ fn one_wrong_list_among_several_is_enough() {
     let wrong = list(|list| code(list, "account_gone")["group"] = json!("input"));
     let (said, end) = check("several", &[wrong, list(|_| ())]);
     assert_eq!(end, Some(1));
-    assert!(said.contains("2.json: all 37 causes of insula"));
+    assert!(said.contains("2.json: all 30 causes of insula"));
     let output = Command::new(env!("CARGO_BIN_EXE_cause-check"))
         .arg("nowhere.json")
         .output()

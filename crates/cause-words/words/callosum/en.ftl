@@ -1,0 +1,616 @@
+# "This device" is the one that has asked. "The device" and "the phone" are the other one. A phone reads most of these sentences, and the
+# computer that they’re about is somewhere else.
+
+# The account of this computer was deleted, so the computer is signed out. Pairings stay.
+account_deleted = { $computer ->
+        [here] This computer is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+        [unnamed] That computer is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+       *[other] { $computer } is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+    }
+# The account presents another signing key than the one this computer knows. An account's key never changes, so there's no harmless reason, and
+# this can be an attack. Exact and calm. `account_key_mismatch` in the list of the account has the same help.
+account_key_changed = { $computer ->
+        [here] Your account shows a different signing key than the one known to this computer, so the computer doesn’t connect to the account.
+        [unnamed] Your account shows a different signing key than the one known to that computer, so the computer doesn’t connect to the account.
+       *[other] Your account shows a different signing key than the one known to { $computer }, so the computer doesn’t connect to the account.
+    }
+    .help = { $computer ->
+        [here] This never happens by itself. Don’t sign in on this computer, and ask for help at cortexkit.io/support.
+        [unnamed] This never happens by itself. Don’t sign in on that computer, and ask for help at cortexkit.io/support.
+       *[other] This never happens by itself. Don’t sign in on { $computer }, and ask for help at cortexkit.io/support.
+    }
+    .link = https://cortexkit.io/support
+# The account service refused this computer's connection. Direct connections go on working.
+account_refused_computer = { $computer ->
+        [here] Your CortexKit account refused this computer’s connection. Direct connections still work.
+        [unnamed] Your CortexKit account refused that computer’s connection. Direct connections still work.
+       *[other] Your CortexKit account refused the connection of { $computer }. Direct connections still work.
+    }
+    .help = Check that the computer is still one of your devices.
+# The account service couldn't be reached. Devices still connect directly in the same network. A phone can say the first form, too.
+account_unreachable = { $computer ->
+        [here] { $since ->
+                [missing] Your CortexKit account can’t be reached at the moment. On the same network, your devices still connect.
+               *[other] Your CortexKit account hasn’t been reached since { $since }. On the same network, your devices still connect.
+            }
+        [unnamed] { $since ->
+                [missing] That computer can’t reach your CortexKit account at the moment. On the same network, your devices still connect.
+               *[other] That computer hasn’t reached your CortexKit account since { $since }. On the same network, your devices still connect.
+            }
+       *[other] { $since ->
+                [missing] { $computer } can’t reach your CortexKit account at the moment. On the same network, your devices still connect.
+               *[other] { $computer } hasn’t reached your CortexKit account since { $since }. On the same network, your devices still connect.
+            }
+    }
+    .help = Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+# Connected Devices can't accept direct connections at the address in its settings. Devices connect through the account meanwhile.
+# $address is an address with a port, for example 0.0.0.0:7841.
+address_unusable = { $why ->
+        [in_use] Another program uses { $address }, so devices connect through your account and not directly.
+        [not_here] { $computer ->
+                [here] This computer doesn’t have the address { $address }, so devices connect through your account and not directly.
+                [unnamed] That computer doesn’t have the address { $address }, so devices connect through your account and not directly.
+               *[other] { $computer } doesn’t have the address { $address }, so devices connect through your account and not directly.
+            }
+        [not_allowed] { $computer ->
+                [here] This computer doesn’t allow { $address }, so devices connect through your account and not directly.
+                [unnamed] That computer doesn’t allow { $address }, so devices connect through your account and not directly.
+               *[other] { $computer } doesn’t allow { $address }, so devices connect through your account and not directly.
+            }
+       *[other] { $address } can’t be used, so devices connect through your account and not directly.
+    }
+    .help = Free the port or change the address, then restart { -connected-devices }.
+# No valid proof came that the phone runs a released version of Alfonso. It isn't said that the app is a false one.
+app_proof_missing = The phone couldn’t prove that it runs a released version of Alfonso.
+    .help = Install Alfonso from the phone’s app store, then start again.
+# The file that tells Backup and Restore what to save of Connected Devices is missing or old, so backups made since then may lack the paired
+# devices. A restart writes it anew.
+backup_list_old = The list of what to back up for { -connected-devices } is missing or out of date. Backups made since then may leave out your paired devices.
+    .help = Restart { -connected-devices }.
+# The message bus on this computer doesn't answer Connected Devices, so other parts don't hear about removed devices.
+bus_unreachable = { -connected-devices } hasn’t reached the { -message-bus } for { $for }. Until it does, other parts of CortexKit don’t hear which devices you’ve removed.
+    .help = Check that the { -message-bus } is running.
+# A paired device has so many unconfirmed changes here that this computer takes no more from it. The two devices confirm them, not the person.
+changes_full = { $computer ->
+        [here] A paired device can’t change anything on this computer, because too many of its earlier changes are still unconfirmed.
+        [unnamed] A paired device can’t change anything on that computer, because too many of its earlier changes are still unconfirmed.
+       *[other] A paired device can’t change anything on { $computer }, because too many of its earlier changes are still unconfirmed.
+    }
+    .help = Open Alfonso on that device and leave it open for a minute.
+# Connected Devices couldn't check its own state, so nothing is known about it.
+check_failed = { -connected-devices } couldn’t check itself.
+    .help = If this continues, restart { -connected-devices }.
+# A check of Connected Devices' data couldn't be done this time. Nothing is known to be wrong, and the sentence says so: `check_failed` reads
+# much the same and has other help.
+check_unfinished = The data of { -connected-devices } couldn’t be checked this time. That doesn’t mean that something is wrong with it.
+    .help = Let CortexKit check itself again.
+    .command = ck doctor
+# The pairing code is too old, or a newer one has replaced it.
+code_expired = This code isn’t valid any more.
+    .help = Show a new one on the computer.
+# The computer in the pairing code isn't one of the account's computers, so the app doesn't connect to it.
+code_not_from_account = The computer that shows this code isn’t in your account.
+    .help = Check that both are signed in to the same account.
+# The pairing code comes from a newer version than this app knows.
+code_too_new = This code comes from a newer version of CortexKit.
+    .help = Update Alfonso.
+# What was scanned isn't a pairing code.
+code_unknown = This isn’t a pairing code.
+    .help = Scan the one that the computer shows.
+# The two devices computed different codes. Somebody may have got in between. Nothing was paired. Never softer than this.
+codes_differ = The codes on the two devices don’t match, so nothing was paired. Somebody may have got in between them.
+    .help = Try it again on a network that you trust.
+# The computer can't be reached. Whether it's off, asleep or offline can't be known from here.
+computer_away = { $target ->
+        [unnamed] { $since ->
+                [missing] That computer can’t be reached. It may be off, asleep or offline.
+               *[other] That computer hasn’t been reached since { $since }. It may be off, asleep or offline.
+            }
+       *[other] { $since ->
+                [missing] { $target } can’t be reached. It may be off, asleep or offline.
+               *[other] { $target } hasn’t been reached since { $since }. It may be off, asleep or offline.
+            }
+    }
+# Something at the computer's address closed the connection without a word. The cause can't be known, and neither can it be known that it was
+# the computer itself.
+computer_hung_up = { $target ->
+        [unnamed] The connection to that computer was closed without a reason being given.
+       *[other] The connection to { $target } was closed without a reason being given.
+    }
+# Two paired computers couldn't exchange the lists of what they offer each other, so something of the other computer can be missing here.
+computer_lists_failed = A paired computer couldn’t say what it offers, so something of it may be missing.
+    .help = Update CortexKit on both computers.
+# The target computer doesn't let this computer add devices of that kind.
+computer_needs_permission = { $computer ->
+        [here] { $target ->
+                [unnamed] Another computer doesn’t let this computer add devices.
+               *[other] { $target } doesn’t let this computer add devices.
+            }
+        [unnamed] { $target ->
+                [unnamed] Another computer doesn’t let that computer add devices.
+               *[other] { $target } doesn’t let that computer add devices.
+            }
+       *[other] { $target ->
+                [unnamed] Another computer doesn’t let { $computer } add devices.
+               *[other] { $target } doesn’t let { $computer } add devices.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Allow it there.
+       *[other] Allow it on { $target }.
+    }
+# The computer's CortexKit is too old for this device or for what was asked. Nothing was done.
+computer_needs_update = { $target ->
+        [unnamed] CortexKit on that computer is too old for this.
+       *[other] CortexKit on { $target } is too old for this.
+    }
+    .help = Update it there.
+# This computer was taken out of the account. Add it again with a sign-in, then pair it again.
+computer_removed = { $computer ->
+        [here] This computer was removed from your account.
+        [unnamed] That computer was removed from your account.
+       *[other] { $computer } was removed from your account.
+    }
+    .help = { $computer ->
+        [here] To add it again, sign in here, then pair it.
+        [unnamed] To add it again, sign in there, then pair it.
+       *[other] To add it again, sign in there, then pair it.
+    }
+    .command = ck account login --pair
+# This computer's data was brought to another computer, and its Fonsos work there now.
+computer_replaced = { $computer ->
+        [here] Another of your computers replaced this one on { DAY($at) }. Its Fonsos work on the other one now.
+        [unnamed] Another of your computers replaced that computer on { DAY($at) }. Its Fonsos work on the other one now.
+       *[other] Another of your computers replaced { $computer } on { DAY($at) }. Its Fonsos work on the other one now.
+    }
+    .help = { $computer ->
+        [here] You can also keep this computer as a new one. Its Fonsos stay on the other one.
+        [unnamed] You can also keep that computer as a new one. Its Fonsos stay on the other one.
+       *[other] You can also keep { $computer } as a new one. Its Fonsos stay on the other one.
+    }
+    .command = ck callosum keep-as-new
+# The computer said that CortexKit restarts there. It comes back within a minute.
+computer_restarting = { $target ->
+        [unnamed] CortexKit is restarting on that computer.
+       *[other] CortexKit is restarting on { $target }.
+    }
+    .help = Try again in a minute.
+# The connection ended before the answer came. The work may have happened; the app says so below.
+connection_lost = { $target ->
+        [unnamed] The connection to that computer was lost before the answer came.
+       *[other] The connection to { $target } was lost before the answer came.
+    }
+# The device or its place in the account changed while it was being paired. Nothing was paired.
+device_changed = Something about the device changed during the pairing, so it wasn’t paired.
+    .help = Start again.
+# The device isn't in the account any more, or it was removed during the pairing.
+device_gone = The device isn’t in your account any more, so it wasn’t paired.
+    .help = Check that it’s signed in to your account.
+# The program couldn't use this device's own key.
+device_key_unusable = This device couldn’t use its own key.
+    .help = Start the app again. If this continues, pair the device again.
+# A connection to a paired device ended because one side sent something that the other can't accept. It clears after the next good connection.
+device_link_failed = The connection to a paired device ended with an error.
+    .help = If this continues, update CortexKit on both devices.
+# This device is in the account but hasn't read the account's list of devices yet.
+device_list_missing = The list of your devices hasn’t arrived yet.
+    .help = Check the internet connection and wait a moment.
+# This device's program is too old for the computer or for the account service. Nothing was done.
+device_needs_update = This version of Alfonso is too old for this.
+    .help = Update Alfonso.
+# The device that was chosen can't be paired now, for example because it's paired already or left the account.
+device_not_pairable = The device that you chose can’t be paired at the moment.
+    .help = Look at the list again, then choose it once more.
+# The saved devices and permission groups couldn't be read or applied.
+device_settings_unread = The saved settings of your paired devices couldn’t be read.
+    .help = Restart { -connected-devices }. If this continues, let CortexKit check itself.
+    .command = ck doctor
+# No device is connected, and at least one can't be used until something changes. A device that sleeps or is off never causes this. The others
+# may be able to connect.
+devices_cannot_connect = None of your paired devices is connected, and at least one of them can’t connect.
+    .help = Look at the devices to see the reason.
+# An older device list was put back, and nobody can tell which of its devices were unpaired since, so none may connect.
+devices_held = An older device list was put back, and it isn’t known which devices you had unpaired since. So no device may connect.
+    .help = Pair the devices again that you want to use.
+# The record of what devices did here was changed or lost a part. Nothing can be repaired by the person; a report helps.
+history_broken = { $computer ->
+        [here] The record of what devices did on this computer is damaged. Something in it was changed or is missing.
+        [unnamed] The record of what devices did on that computer is damaged. Something in it was changed or is missing.
+       *[other] The record of what devices did on { $computer } is damaged. Something in it was changed or is missing.
+    }
+    .help = Send a diagnostic report, so that the cause can be found.
+# What devices do here isn't being recorded at the moment. The devices work.
+history_not_kept = { $computer ->
+        [here] What devices do on this computer isn’t being recorded at the moment.
+        [unnamed] What devices do on that computer isn’t being recorded at the moment.
+       *[other] What devices do on { $computer } isn’t being recorded at the moment.
+    }
+    .help = Let CortexKit check itself.
+    .command = ck doctor
+# Another computer runs with the same identity, usually after a home folder was copied. Whose computer it is isn't known, so the sentence never
+# says that it's the person's. Devices reach now one, now the other. There's no command, because nobody could tell on which of the two it has to be
+# typed.
+identity_in_two_places = { $computer ->
+        [here] Another computer uses the same CortexKit identity as this one, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+        [unnamed] Another computer uses the same CortexKit identity as that computer, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+       *[other] Another computer uses the same CortexKit identity as { $computer }, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+    }
+    .help = Remove CortexKit from the one that you don’t want to keep. Its settings and data stay.
+# The vault doesn't have this computer's key any more, so no paired device can connect. Put the vault's earlier data back.
+identity_missing = { $computer ->
+        [here] This computer’s identity isn’t in the vault any more, so no device can connect to the computer.
+        [unnamed] That computer’s identity isn’t in the vault any more, so no device can connect to the computer.
+       *[other] The identity of { $computer } isn’t in the vault any more, so no device can connect to the computer.
+    }
+    .help = Put the vault’s earlier data back.
+# The vault's data is from another computer, so no paired device can connect. Put this computer's own vault data back.
+identity_of_another_computer = { $computer ->
+        [here] The vault on this computer holds the identity of another computer, so no device can connect.
+        [unnamed] The vault on that computer holds the identity of another computer, so no device can connect.
+       *[other] The vault on { $computer } holds the identity of another computer, so no device can connect.
+    }
+    .help = { $computer ->
+        [here] Put back the vault data that belongs to this computer.
+        [unnamed] Put back the vault data that belongs to that computer.
+       *[other] Put back the vault data that belongs to { $computer }.
+    }
+# The vault hasn't answered yet, so this computer's key isn't loaded and no device can connect.
+identity_waiting = { -connected-devices } is waiting for the { -credential-vault }. Until it answers, no device can connect.
+# A fault of Connected Devices that the person can't solve.
+internal_fault = { -connected-devices } made a mistake.
+    .help = If this happens again, send a diagnostic report.
+# No answer came in time. The work may have happened; the app says so below.
+no_answer_in_time = { $target ->
+        [unnamed] That computer didn’t answer in time.
+       *[other] { $target } didn’t answer in time.
+    }
+# This device has no network.
+no_network = This device isn’t connected to a network.
+# The computer's network interfaces couldn't be listed, so its addresses may be out of date for other devices.
+no_network_address = { $computer ->
+        [here] This computer’s network addresses couldn’t be read, so devices may not find it directly.
+        [unnamed] That computer’s network addresses couldn’t be read, so devices may not find it directly.
+       *[other] The network addresses of { $computer } couldn’t be read, so devices may not find it directly.
+    }
+    .help = Check the computer’s network connection.
+# Neither a direct connection nor one through the account could be opened.
+no_way_to_computer = No connection to the computer could be opened.
+    .help = Check the internet connection of both devices.
+# A phone couldn't reach this computer: no address accepts connections, and the account isn't connected.
+nobody_can_connect = { $computer ->
+        [here] A phone can’t reach this computer at the moment.
+        [unnamed] A phone can’t reach that computer at the moment.
+       *[other] A phone can’t reach { $computer } at the moment.
+    }
+    .help = Check the internet connection of the computer.
+# The computer doesn't allow this device to do that. With `device`, it's a computer that isn't allowed to: the one that was asked first and passes
+# the answer on.
+not_allowed_there = { $device ->
+        [missing] { $target ->
+                [unnamed] That computer doesn’t allow this device to do that.
+               *[other] { $target } doesn’t allow this device to do that.
+            }
+        [unnamed] { $target ->
+                [unnamed] That computer isn’t allowed to do that on the other one.
+               *[other] That computer isn’t allowed to do that on { $target }.
+            }
+       *[other] { $target ->
+                [unnamed] { $device } isn’t allowed to do that on the other computer.
+               *[other] { $device } isn’t allowed to do that on { $target }.
+            }
+    }
+    .help = { $device ->
+        [missing] { $target ->
+                [unnamed] Allow it for this device there.
+               *[other] Allow it for this device on { $target }.
+            }
+        [unnamed] { $target ->
+                [unnamed] Allow it on the other computer.
+               *[other] Allow it for that computer on { $target }.
+            }
+       *[other] { $target ->
+                [unnamed] Allow it for { $device } on the other computer.
+               *[other] Allow it for { $device } on { $target }.
+            }
+    }
+# Only certain programs on this computer may ask for that. Nothing was done.
+not_from_this_program = This program isn’t allowed to ask for that.
+# This computer isn't in a CortexKit account yet, so it can't pair with anything.
+not_in_account = { $computer ->
+        [here] This computer isn’t in your CortexKit account yet.
+        [unnamed] That computer isn’t in your CortexKit account yet.
+       *[other] { $computer } isn’t in your CortexKit account yet.
+    }
+    .help = { $computer ->
+        [here] Sign in here first.
+        [unnamed] Sign in there first.
+       *[other] Sign in there first.
+    }
+    .command = ck account login --pair
+# This device has no pairing with the computer.
+not_paired = { $target ->
+        [unnamed] This device isn’t paired with that computer.
+       *[other] This device isn’t paired with { $target }.
+    }
+    .help = Pair them.
+# The connection ended before the change was sent. Nothing was done; the same can be sent again.
+not_sent = { $target ->
+        [unnamed] The connection to that computer was lost before this was sent.
+       *[other] The connection to { $target } was lost before this was sent.
+    }
+# A paired device knows a newer key of this computer than the computer itself, usually after an older backup was put back. What that device seals
+# for the computer can't be opened there until the two are paired again. Nobody has to know what “sealed” is, so the sentence says what may not
+# arrive.
+older_data_here = { $computer ->
+        [here] A paired device knows newer keys of this computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+        [unnamed] A paired device knows newer keys of that computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+       *[other] A paired device knows newer keys of { $computer } than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+    }
+    .help = Unpair the two, then pair them again.
+# The computer no longer knows how an earlier change ended.
+outcome_forgotten = { $target ->
+        [unnamed] That computer no longer knows how this ended.
+       *[other] { $target } no longer knows how this ended.
+    }
+    .help = Look there to see how it stands.
+# The device is already paired in another way, for example as a computer.
+paired_otherwise = The device is already paired in another way.
+    .help = Unpair it first.
+# Another pairing is going on. It ends after a few minutes at most.
+pairing_busy = { $for ->
+        [missing] Another pairing is still going on.
+       *[other] Another pairing is still going on. Try again in { $for }.
+    }
+# The two devices were unpaired or paired again while the person was asked. Nothing was changed.
+pairing_changed_meanwhile = { $target ->
+        [unnamed] The pairing with that computer changed in the meantime, so nothing was done.
+       *[other] The pairing with { $target } changed in the meantime, so nothing was done.
+    }
+    .help = Look at the device again, then repeat it.
+# Somebody said no, on this device or on the other one. Nothing was paired.
+pairing_declined = { $where ->
+        [here] You declined the pairing.
+        [there] The pairing was declined on the other device.
+       *[other] The pairing was declined.
+    }
+# Nobody answered in time. Nothing was paired.
+pairing_expired = Nobody answered in time, so nothing was paired.
+    .help = Start again on both devices.
+# The pairing failed for a reason that the person can't change.
+pairing_failed = The pairing failed.
+    .help = Start again on both devices.
+# The other device couldn't finish the pairing, or the connection to it was lost.
+pairing_failed_there = { $target ->
+        [unnamed] The pairing with that computer couldn’t be finished.
+       *[other] The pairing with { $target } couldn’t be finished.
+    }
+    .help = Look there for the reason.
+# The pairing broke off on this device. The other one may show it as paired.
+pairing_interrupted = The pairing was interrupted.
+    .help = If the other device shows this one as paired, unpair it there. Then start again.
+# The person didn't confirm the words on this device. Nothing was saved here.
+pairing_not_confirmed = You didn’t confirm the words, so nothing was paired here.
+    .help = If the computer shows this device as paired, unpair it there.
+# This pairing has ended: its time was over, it was stopped, or a newer one took its place. Nothing was paired. Never as if two devices had been
+# unpaired.
+pairing_over = This pairing attempt is over.
+    .help = Start a new one.
+# The computer ended the pairing: somebody declined there, the words were typed wrong, or it couldn't finish. Only the computer knows which, so
+# the sentence must not sound as if somebody had said no.
+pairing_refused = The computer ended this pairing attempt.
+    .help = Look at the computer for the reason, then start again with a new code.
+# The other device took the connection, but no pairing came of it. The cause can't be known.
+pairing_unanswered = The other device didn’t finish the pairing.
+    .help = Start again with a new code.
+# The part of CortexKit that was asked doesn't answer on that computer.
+part_not_answering = { $target ->
+        [unnamed] { $part } doesn’t answer on that computer.
+       *[other] { $part } doesn’t answer on { $target }.
+    }
+# The computer doesn't have the part that was asked, or doesn't offer it to this device.
+part_not_offered = { $target ->
+        [unnamed] That computer doesn’t offer { $part }.
+       *[other] { $target } doesn’t offer { $part }.
+    }
+# The data of that part is being brought back from a backup on that computer, which can take hours. Nothing was done, and what was asked for
+# isn't done later either.
+part_restoring = { $target ->
+        [unnamed] On that computer, { $part } is being brought back from a backup. This can take hours.
+       *[other] On { $target }, { $part } is being brought back from a backup. This can take hours.
+    }
+# The part of CortexKit that was asked is starting on that computer. Nothing was done; the same can be asked again.
+part_starting = { $target ->
+        [unnamed] { $part } is starting on that computer.
+       *[other] { $part } is starting on { $target }.
+    }
+# This computer is back in the account and waits to hear from another computer which shared permissions were taken away meanwhile. Shared
+# permissions are those that the person has given for all computers at once.
+permissions_paused = { $computer ->
+        [here] Permissions that you gave for all your computers don’t count on this computer for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+        [unnamed] Permissions that you gave for all your computers don’t count on that computer for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+       *[other] Permissions that you gave for all your computers don’t count on { $computer } for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+    }
+    .help = Turn on another of your computers.
+# Changes to shared permissions from the person's other computers couldn't be read since the given time, so one that was taken away can still count
+# here. That's the danger, so it stands first. “Elsewhere” in the second form, because “another computer” and “that computer” would sound like one.
+permissions_unread = { $computer ->
+        [here] A permission that you revoked on another computer may still count on this computer, because changes from your other computers haven’t arrived here since { $since }.
+        [unnamed] A permission that you revoked elsewhere may still count on that computer, because changes from your other computers haven’t arrived there since { $since }.
+       *[other] A permission that you revoked on another computer may still count on { $computer }, because changes from your other computers haven’t arrived there since { $since }.
+    }
+    .help = Turn your main computer on.
+# The phone isn't a paired and verified phone here any more.
+phone_not_verified = { $computer ->
+        [here] The phone is no longer paired and verified on this computer.
+        [unnamed] The phone is no longer paired and verified on that computer.
+       *[other] The phone is no longer paired and verified on { $computer }.
+    }
+    .help = Pair it again.
+# Another program had the usual port, so Connected Devices took the next free one. Nothing to do, except for a firewall rule. Both are port numbers
+# and stand as they are, without separators.
+port_moved = Port { $taken } was in use, so { -connected-devices } uses port { $used }.
+    .help = There’s nothing to do, unless you’ve made a firewall rule for the old port. Then change it.
+# The person switched off tools of other computers in the settings of this computer. Nothing was done.
+remote_tools_off = { $computer ->
+        [here] Tools on other computers are switched off for this computer.
+        [unnamed] Tools on other computers are switched off for that computer.
+       *[other] Tools on other computers are switched off for { $computer }.
+    }
+    .help = You can switch them on in the settings of { -connected-devices }.
+# A shared permission was taken away in a form that this version can't read, so it may still count here until the update.
+removal_too_new = { $computer ->
+        [here] This computer can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+        [unnamed] That computer can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+       *[other] { $computer } can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+    }
+    .help = { $computer ->
+        [here] Update CortexKit on this computer. Until then, the permission may still count here.
+        [unnamed] Update CortexKit on the computer with the older version. Until then, the permission may still count there.
+       *[other] Update CortexKit on { $computer }. Until then, the permission may still count there.
+    }
+# The computer proved that it no longer accepts this device. Pair it again.
+removed_by_computer = { $target ->
+        [unnamed] That computer no longer accepts this device.
+       *[other] { $target } no longer accepts this device.
+    }
+    .help = Pair them again.
+# The router ended the port mapping. Devices still connect in the local network and through the account.
+router_port_lost = The router no longer lets your devices in directly from outside, so from there they connect through your account.
+    .help = Check the UPnP setting of your router.
+# The other computer has the same id as another one of the person's, usually because it's a copy of it.
+same_computer_id = { $target ->
+        [unnamed] That computer has the same ID as another of your computers. One of them is probably a copy of the other.
+       *[other] { $target } has the same ID as another of your computers. One of them is probably a copy of the other.
+    }
+    .help = Set up CortexKit from scratch on the copy.
+# The saved request to join an account can't be read, so this computer can't sign in before it's removed.
+saved_request_unreadable = { $computer ->
+        [here] This computer’s saved request to join your account can’t be read.
+        [unnamed] That computer’s saved request to join your account can’t be read.
+       *[other] The saved request of { $computer } to join your account can’t be read.
+    }
+    .help = { $computer ->
+        [here] Remove the request, then sign in again.
+        [unnamed] Remove the request there, then sign in again.
+       *[other] Remove the request there, then sign in again.
+    }
+    .command = ck callosum join cancel
+# Connected Devices runs with its built-in settings until the person approves the saved ones.
+settings_not_approved = { -connected-devices } uses its built-in settings until you approve yours.
+    .help = Look at your settings and approve them.
+# The settings of Connected Devices have a mistake, so they aren't used.
+settings_refused = The settings of { -connected-devices } have a mistake, so they aren’t used.
+    .help = Correct them.
+# The switch for something shared with a device doesn't exist any more. Nothing was changed.
+sharing_switch_gone = This switch isn’t there any more for that device.
+    .help = Look at the device again.
+# The sign-in to the account couldn't be renewed and ends soon. Connected Devices goes on trying.
+sign_in_ending = { $computer ->
+        [here] The sign-in to your CortexKit account couldn’t be renewed. It ends on { DAY($at) }.
+        [unnamed] That computer’s sign-in to your CortexKit account couldn’t be renewed. It ends on { DAY($at) }.
+       *[other] The sign-in of { $computer } to your CortexKit account couldn’t be renewed. It ends on { DAY($at) }.
+    }
+    .help = { $computer ->
+        [here] It’s tried again by itself. If the sign-in has ended, sign in again.
+        [unnamed] It’s tried again by itself. If the sign-in has ended, sign in there again.
+       *[other] It’s tried again by itself. If the sign-in has ended, sign in there again.
+    }
+    .command = ck account login --pair
+# Only a part of this computer's sign-in to the account is left, for example after a restore. Sign in again.
+sign_in_needed = { $computer ->
+        [here] This computer has to sign in to your CortexKit account again.
+        [unnamed] That computer has to sign in to your CortexKit account again.
+       *[other] { $computer } has to sign in to your CortexKit account again.
+    }
+    .help = { $computer ->
+        [here] Sign in again.
+        [unnamed] Sign in there again.
+       *[other] Sign in there again.
+    }
+    .command = ck account login --pair
+# Some paired devices can't be used until something changes. A device that sleeps or is off doesn't count.
+some_devices_cannot_connect = { $count ->
+        [one] One of { $total } paired devices can’t connect.
+       *[other] { $count } of { $total } paired devices can’t connect.
+    }
+    .help = Look at the devices to see the reason for each.
+# CortexKit is starting on the computer. Nothing was done; the same can be asked again.
+still_starting = { $target ->
+        [unnamed] CortexKit is still starting on that computer.
+       *[other] CortexKit is still starting on { $target }.
+    }
+# The database of Connected Devices with the paired devices and their permissions is damaged or can't be read. A backup doesn't bring it back: the
+# person starts with an empty one and pairs the devices again. The button below the sentence opens the page that says how.
+store_damaged = { $computer ->
+        [here] The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+        [unnamed] The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+       *[other] The data about your paired devices on { $computer } is damaged or can’t be read. What each device was allowed to do is gone, too.
+    }
+    .help = A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+    .link = https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+# The log of recent changes beside the database has grown over 256 MiB. A restart of Connected Devices shrinks it.
+store_log_large = The database of { -connected-devices } takes up much more space than it needs.
+    .help = Restart { -connected-devices }.
+# The computer was removed from the account. Nothing was done.
+target_left_account = { $target ->
+        [unnamed] That computer isn’t in your account any more.
+       *[other] { $target } isn’t in your account any more.
+    }
+# What was sent, or the answer to it, is larger than the connection takes.
+too_large = { $most ->
+        [missing] That’s too large for the connection.
+       *[other] That’s too large for the connection. At most { $most } are possible.
+    }
+# The computer takes no more changes from this device, because too many earlier ones are unconfirmed. Nothing was done. The two devices confirm
+# them, not the person. With `device`, that's the computer that was asked first and passes the answer on. It confirms them
+# without an app, as long as it's on.
+too_many_unconfirmed = { $device ->
+        [missing] { $target ->
+                [unnamed] That computer takes no more changes from this device, because too many earlier ones are still unconfirmed.
+               *[other] { $target } takes no more changes from this device, because too many earlier ones are still unconfirmed.
+            }
+        [unnamed] { $target ->
+                [unnamed] That computer can’t send any more changes to the other one, because too many earlier ones are still unconfirmed.
+               *[other] { $target } takes no more changes from that computer, because too many earlier ones are still unconfirmed.
+            }
+       *[other] { $target ->
+                [unnamed] The other computer takes no more changes from { $device }, because too many earlier ones are still unconfirmed.
+               *[other] { $target } takes no more changes from { $device }, because too many earlier ones are still unconfirmed.
+            }
+    }
+    .help = { $device ->
+        [missing] Leave the app open for a minute, so that they’re confirmed.
+        [unnamed] Leave that computer on for a minute, so that they’re confirmed.
+       *[other] Leave { $device } on for a minute, so that they’re confirmed.
+    }
+# Too much goes on between the two devices at once. Nothing was done; the same can be asked again.
+too_much_at_once = { $target ->
+        [unnamed] Too much is going on with that computer at once.
+       *[other] Too much is going on with { $target } at once.
+    }
+    .help = Wait a moment.
+# An older device list was put back. Devices that had been unpaired since were unpaired again. Nothing to do.
+unpaired_again = { $count ->
+        [one] A device that you had unpaired was unpaired again, after an older device list was put back.
+       *[other] { $count } devices that you had unpaired were unpaired again, after an older device list was put back.
+    }
+    .help = { $count ->
+        [one] If you want to use it, pair it again.
+       *[other] If you want to use one of them, pair it again.
+    }
+# A device that isn't paired yet can't be used until something changes. The paired ones are fine.
+unpaired_device_fault = A device that isn’t paired yet can’t connect.
+    .help = Look at the device to see the reason.
+# The record of unpaired devices is damaged or can't be read. Everything else works, but paired devices can't be brought back from a backup until
+# it's repaired.
+unpaired_record_damaged = The record of the devices that you unpaired is damaged or can’t be read. Until it’s repaired, paired devices can’t be brought back from a backup. Everything else works.
+    .help = Send a diagnostic report, so that it can be repaired.
+# The vault is too old for this version of Connected Devices, so no device can connect. Update the vault.
+vault_too_old = { -connected-devices } can’t start, because the { -credential-vault } is too old.
+    .help = Update the { -credential-vault }.
+# The four words that were typed don't match the ones on the phone. Nothing was paired.
+words_wrong = The words that were typed don’t match the ones on the phone.
+    .help = Start again with a new code.
+# The device isn't of the kind that was chosen, for example a computer and not a phone.
+wrong_kind_of_device = The device is of another kind than you chose.
+    .help = Choose the right kind and start again.

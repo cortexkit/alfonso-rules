@@ -1,0 +1,11 @@
+[
+  "agent_moved",
+  "agent_retired",
+  "approval_declined",
+  "approval_expired",
+  "flow_not_found",
+  "flow_removed",
+  "managed_copy",
+  "persona_unknown",
+  "run_engine_mismatch"
+]

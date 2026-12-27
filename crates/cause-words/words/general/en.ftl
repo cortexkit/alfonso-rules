@@ -34,6 +34,8 @@ other = { $module } has a problem.
 names_and_more = { $names } and { $count } more
 # Below a sentence, when nobody knows whether the request was carried out.
 doubt = It may have gone through. Look before you try again.
+# The same place, when this very request can go out again and is never done a second time.
+doubt_same_again = It may have worked. You can safely try again: it can’t happen twice.
 # Above a command that the person copies into a terminal. The command stands on its own line below.
 command_title = { $computer ->
         [here] In a terminal on this computer:

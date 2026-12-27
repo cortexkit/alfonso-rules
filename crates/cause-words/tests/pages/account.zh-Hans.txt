@@ -7,11 +7,14 @@ account_deletion_pending
 
 account_key_mismatch
     all: 这台电脑不认识该账户的签名密钥。
-        help: 只有在你重置过账户时，才接受新密钥。否则请停下来寻求帮助。
+        help: 这种情况绝不会自行发生。请不要在这台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
     on studio: studio 不认识该账户的签名密钥。
-        help: 只有在你重置过账户时，才接受新密钥。否则请停下来寻求帮助。
+        help: 这种情况绝不会自行发生。请不要在 studio 上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
     on one without a name: 那台电脑不认识该账户的签名密钥。
-        help: 只有在你重置过账户时，才接受新密钥。否则请停下来寻求帮助。
+        help: 这种情况绝不会自行发生。请不要在那台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
 
 account_mismatch
     all: 这次登录与预期的账户不符。

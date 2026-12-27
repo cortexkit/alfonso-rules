@@ -1,13 +1,19 @@
 account_deleted = This CortexKit account no longer exists.
 account_deletion_pending = This account is waiting to be deleted.
     .help = Check the deletion request before continuing.
-# The account signs with a key of its own. A new key is right only if the person has reset the account.
+# The account signs with a key of its own, and that never changes. So there's no harmless reason for this, and it can be an attack. The help is the
+# same as that of `account_key_changed` in the list of Connected Devices.
 account_key_mismatch = { $computer ->
         [here] This computer doesn’t recognize the account’s signing key.
         [unnamed] A computer doesn’t recognize the account’s signing key.
        *[other] { $computer } doesn’t recognize the account’s signing key.
     }
-    .help = Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+    .help = { $computer ->
+        [here] This never happens by itself. Don’t sign in on this computer, and ask for help at cortexkit.io/support.
+        [unnamed] This never happens by itself. Don’t sign in on that computer, and ask for help at cortexkit.io/support.
+       *[other] This never happens by itself. Don’t sign in on { $computer }, and ask for help at cortexkit.io/support.
+    }
+    .link = https://cortexkit.io/support
 account_mismatch = The sign-in doesn’t match the expected account.
     .help = Check the account and sign in again.
 # The email address that the person has typed.

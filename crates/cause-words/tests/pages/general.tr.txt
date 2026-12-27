@@ -84,6 +84,7 @@ other
 
 doubt
     Yine de gerçekleşmiş olabilir. Yeniden denemeden önce kontrol edin.
+    Gerçekleşmiş olabilir. Güvenle yeniden deneyebilirsiniz: iki kez gerçekleşmez.
 
 command_title
     Bu bilgisayardaki bir terminalde:

@@ -57,6 +57,22 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.18.0
+
+`cause_words::Asked` has `same_again`: whether exactly this request can go out once more and is never done twice, because it has an id that the
+part still knows. Then `Told::can_try_again` is true also where nobody knows what became of the first one, and `Told::doubt` says that it's
+safe. **Say `true` only for as long as the part's own contract does.** Usage Limits says 24 hours after the press for a saved reset. An app that
+never sends the same request again says `false`, and nothing changes.
+
+`Told::can_try_again` can be false now although nothing was started: some causes stay as they are, however often somebody tries, such as
+`reset_not_on_plan` of Usage Limits. Most lists have some, in their `no_retry.json`: what doesn't exist any more, what a version, a plan or a rule
+doesn't allow, and what is too large.
+
+One list is new: `callosum` (Connected Devices).
+
+In `alfonso-chat`, a sample of a chat whose reply numbers only some of its parts shows them by their place in the reply. Before, two of them could
+stand on one place.
+
 ### Moving to 0.17.0
 
 `cause_words::Told` has `about` beside `step`: the id of the part of CortexKit that the button is for. **Restart `about`, not `module`,** and open its

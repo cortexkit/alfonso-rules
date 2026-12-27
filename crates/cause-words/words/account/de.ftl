@@ -6,7 +6,11 @@ account_key_mismatch = { $computer ->
         [unnamed] Ein Computer kennt den Signaturschlüssel des Kontos nicht.
        *[other] { $computer } kennt den Signaturschlüssel des Kontos nicht.
     }
-    .help = Akzeptiere den neuen Schlüssel nur, wenn du das Konto zurückgesetzt hast. Sonst brich ab und hol dir Hilfe.
+    .help = { $computer ->
+        [here] Das passiert nie von allein. Melde dich auf diesem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+        [unnamed] Das passiert nie von allein. Melde dich auf dem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+       *[other] Das passiert nie von allein. Melde dich auf { $computer } nicht an und hol dir Hilfe auf cortexkit.io/support.
+    }
 account_mismatch = Die Anmeldung passt nicht zum erwarteten Konto.
     .help = Prüfe das Konto und melde dich neu an.
 address_has_account = Zu dieser Adresse gibt es schon ein CortexKit-Konto.

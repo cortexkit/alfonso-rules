@@ -140,6 +140,10 @@ reset_answer_missing
     all: Aucune réponse claire n’est venue de Z.AI.
     provider without a name: Aucune réponse claire n’est venue de Newer Than This.
 
+reset_not_on_plan
+    all: Z.AI n’autorise pas de réinitialisation en réserve avec le forfait de ce compte. Rien n’a été utilisé.
+    provider without a name: Newer Than This n’autorise pas de réinitialisation en réserve avec le forfait de ce compte. Rien n’a été utilisé.
+
 reset_not_recorded
     all: La réinitialisation pour Z.AI a été utilisée, mais « Limites d’utilisation » n’a pas pu le noter.
         help: Regardez le compte avant d’en utiliser une autre.

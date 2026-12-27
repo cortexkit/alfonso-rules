@@ -1,0 +1,593 @@
+account_deleted
+    all: 这台电脑已退出登录，因为它的 CortexKit 账户已被删除。它的设备配对会保留。
+    on studio: studio 已退出登录，因为它的 CortexKit 账户已被删除。它的设备配对会保留。
+    on one without a name: 那台电脑已退出登录，因为它的 CortexKit 账户已被删除。它的设备配对会保留。
+
+account_key_changed
+    all: 你的账户出示的签名密钥与这台电脑所知的不同，因此电脑没有连接到账户。
+        help: 这种情况绝不会自行发生。请不要在这台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on studio: 你的账户出示的签名密钥与 studio 所知的不同，因此电脑没有连接到账户。
+        help: 这种情况绝不会自行发生。请不要在 studio 上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+    on one without a name: 你的账户出示的签名密钥与那台电脑所知的不同，因此电脑没有连接到账户。
+        help: 这种情况绝不会自行发生。请不要在那台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: 你的 CortexKit 账户拒绝了这台电脑的连接。直接连接仍然可用。
+        help: 请检查这台电脑是否仍在你的设备之中。
+    on studio: 你的 CortexKit 账户拒绝了 studio 的连接。直接连接仍然可用。
+        help: 请检查这台电脑是否仍在你的设备之中。
+    on one without a name: 你的 CortexKit 账户拒绝了那台电脑的连接。直接连接仍然可用。
+        help: 请检查这台电脑是否仍在你的设备之中。
+
+account_unreachable
+    all: 自 09:00 起一直连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
+        help: 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
+    on studio: studio 自 09:00 起一直连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
+        help: 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
+    on one without a name: 那台电脑自 09:00 起一直连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
+        help: 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
+    without since: 目前连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
+        help: 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
+
+address_unusable
+    all: 另一个程序正在使用 model.json，因此设备通过你的账户连接，而不是直接连接。
+        help: 请释放该端口或更改地址，然后重新启动“已连接的设备”。
+    why not_allowed: 这台电脑不允许使用 model.json，因此设备通过你的账户连接，而不是直接连接。
+        help: 请释放该端口或更改地址，然后重新启动“已连接的设备”。
+    why not_here: 这台电脑没有 model.json 这个地址，因此设备通过你的账户连接，而不是直接连接。
+        help: 请释放该端口或更改地址，然后重新启动“已连接的设备”。
+    why other: model.json 无法使用，因此设备通过你的账户连接，而不是直接连接。
+        help: 请释放该端口或更改地址，然后重新启动“已连接的设备”。
+
+app_proof_missing
+    all: 手机未能证明它运行的是正式发布的 Alfonso 版本。
+        help: 请从手机的应用商店安装 Alfonso，然后重新开始。
+
+backup_list_old
+    all: “已连接的设备”的备份内容列表缺失或已过时。在那之后创建的备份中可能缺少你已配对的设备。
+        help: 请重新启动“已连接的设备”。
+
+bus_unreachable
+    all: “已连接的设备”已有 1:30 连接不上“消息总线”。在此期间，CortexKit 的其他部分不会得知你移除了哪些设备。
+        help: 请检查“消息总线”是否正在运行。
+
+changes_full
+    all: 一台已配对的设备无法在这台电脑上更改任何内容，因为它之前的更改中还有太多未经确认。
+        help: 请在那台设备上打开 Alfonso，并保持打开一分钟。
+    on studio: 一台已配对的设备无法在 studio 上更改任何内容，因为它之前的更改中还有太多未经确认。
+        help: 请在那台设备上打开 Alfonso，并保持打开一分钟。
+    on one without a name: 一台已配对的设备无法在那台电脑上更改任何内容，因为它之前的更改中还有太多未经确认。
+        help: 请在那台设备上打开 Alfonso，并保持打开一分钟。
+
+check_failed
+    all: “已连接的设备”未能检查自身状态。
+        help: 如果一直这样，请重新启动“已连接的设备”。
+
+check_unfinished
+    all: 这次未能检查“已连接的设备”的数据。这并不表示数据有问题。
+        help: 请让 CortexKit 再次自行检查。
+        command: ck doctor
+
+code_expired
+    all: 这个配对码已失效。
+        help: 请在电脑上显示一个新的配对码。
+
+code_not_from_account
+    all: 显示这个配对码的电脑不在你的账户中。
+        help: 请检查两台设备登录的是否是同一个账户。
+
+code_too_new
+    all: 这个配对码来自较新版本的 CortexKit。
+        help: 请更新 Alfonso。
+
+code_unknown
+    all: 这不是配对码。
+        help: 请扫描电脑上显示的配对码。
+
+codes_differ
+    all: 两台设备上显示的验证码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
+        help: 请在你信任的网络中重试。
+
+computer_away
+    all: studio 自 09:00 起一直连接不上。它可能已关机、处于睡眠状态或离线。
+    without since: studio 连接不上。它可能已关机、处于睡眠状态或离线。
+    target without a name: 那台电脑自 09:00 起一直连接不上。它可能已关机、处于睡眠状态或离线。
+
+computer_hung_up
+    all: 与 studio 的连接被关闭，没有说明原因。
+    target without a name: 与那台电脑的连接被关闭，没有说明原因。
+
+computer_lists_failed
+    all: 一台已配对的电脑未能告知它提供哪些内容，因此可能缺少它的某些内容。
+        help: 请在两台电脑上更新 CortexKit。
+
+computer_needs_permission
+    all: studio 不允许这台电脑添加设备。
+        help: 请在 studio 上允许。
+    on studio: studio 不允许 studio 添加设备。
+        help: 请在 studio 上允许。
+    on one without a name: studio 不允许那台电脑添加设备。
+        help: 请在 studio 上允许。
+    target without a name: 另一台电脑不允许这台电脑添加设备。
+        help: 请在另一台电脑上允许。
+
+computer_needs_update
+    all: studio 上的 CortexKit 版本太旧，无法这样做。
+        help: 请在那里更新。
+    target without a name: 那台电脑上的 CortexKit 版本太旧，无法这样做。
+        help: 请在那里更新。
+
+computer_removed
+    all: 这台电脑已从你的账户中移除。
+        help: 要重新添加，请在这台电脑上登录，然后配对。
+        command: ck account login --pair
+    on studio: studio 已从你的账户中移除。
+        help: 要重新添加，请在那台电脑上登录，然后配对。
+        command: ck account login --pair
+    on one without a name: 那台电脑已从你的账户中移除。
+        help: 要重新添加，请在那台电脑上登录，然后配对。
+        command: ck account login --pair
+
+computer_replaced
+    all: 你的另一台电脑已于 15/01/2027 取代了这台电脑。它的 Fonso 现在在另一台电脑上工作。
+        help: 你也可以把这台电脑作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
+        command: ck callosum keep-as-new
+    on studio: 你的另一台电脑已于 15/01/2027 取代了 studio。它的 Fonso 现在在另一台电脑上工作。
+        help: 你也可以把 studio 作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
+        command: ck callosum keep-as-new
+    on one without a name: 你的另一台电脑已于 15/01/2027 取代了那台电脑。它的 Fonso 现在在另一台电脑上工作。
+        help: 你也可以把被取代的电脑作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: studio 上的 CortexKit 正在重新启动。
+        help: 请一分钟后重试。
+    target without a name: 那台电脑上的 CortexKit 正在重新启动。
+        help: 请一分钟后重试。
+
+connection_lost
+    all: 与 studio 的连接在收到回应之前中断了。
+    target without a name: 与那台电脑的连接在收到回应之前中断了。
+
+device_changed
+    all: 配对期间设备的信息发生了变化，因此没有配对。
+        help: 请重新开始。
+
+device_gone
+    all: 要配对的设备已不在你的账户中，因此没有配对。
+        help: 请检查它是否登录了你的账户。
+
+device_key_unusable
+    all: 这台设备未能使用自己的密钥。
+        help: 请重新启动应用。如果一直这样，请重新配对这台设备。
+
+device_link_failed
+    all: 与一台已配对设备的连接因错误而结束。
+        help: 如果一直这样，请在两台设备上更新 CortexKit。
+
+device_list_missing
+    all: 你的设备列表还没有收到。
+        help: 请检查网络连接，并稍等片刻。
+
+device_needs_update
+    all: 这个版本的 Alfonso 太旧，无法这样做。
+        help: 请更新 Alfonso。
+
+device_not_pairable
+    all: 你选择的设备目前无法配对。
+        help: 请再看一下列表，然后重新选择。
+
+device_settings_unread
+    all: 未能读取已配对设备的已保存设置。
+        help: 请重新启动“已连接的设备”。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+
+devices_cannot_connect
+    all: 你的已配对设备都没有连接，而且至少有一台无法连接。
+        help: 请查看各台设备，了解原因。
+
+devices_held
+    all: 一份较旧的设备列表被恢复了，无法得知你在那之后取消了哪些设备的配对。因此不允许任何设备连接。
+        help: 请重新配对你想使用的设备。
+
+history_broken
+    all: 设备在这台电脑上所做操作的记录已损坏。其中有内容被改动或缺失。
+        help: 请发送一份诊断报告，以便找出原因。
+    on studio: 设备在 studio 上所做操作的记录已损坏。其中有内容被改动或缺失。
+        help: 请发送一份诊断报告，以便找出原因。
+    on one without a name: 设备在那台电脑上所做操作的记录已损坏。其中有内容被改动或缺失。
+        help: 请发送一份诊断报告，以便找出原因。
+
+history_not_kept
+    all: 目前没有记录设备在这台电脑上所做的操作。
+        help: 请让 CortexKit 自行检查。
+        command: ck doctor
+    on studio: 目前没有记录设备在 studio 上所做的操作。
+        help: 请让 CortexKit 自行检查。
+        command: ck doctor
+    on one without a name: 目前没有记录设备在那台电脑上所做的操作。
+        help: 请让 CortexKit 自行检查。
+        command: ck doctor
+
+identity_in_two_places
+    all: 另一台电脑与这台电脑使用同一个 CortexKit 身份。例如，复制用户文件夹后就会这样。在解决之前，你的设备有时会连接到其中一台，有时会连接到另一台。
+        help: 请从你不想保留 CortexKit 的那台电脑上将它移除。那里的设置和数据会保留。
+    on studio: 另一台电脑与 studio 使用同一个 CortexKit 身份。例如，复制用户文件夹后就会这样。在解决之前，你的设备有时会连接到其中一台，有时会连接到另一台。
+        help: 请从你不想保留 CortexKit 的那台电脑上将它移除。那里的设置和数据会保留。
+    on one without a name: 另一台电脑与那台电脑使用同一个 CortexKit 身份。例如，复制用户文件夹后就会这样。在解决之前，你的设备有时会连接到其中一台，有时会连接到另一台。
+        help: 请从你不想保留 CortexKit 的那台电脑上将它移除。那里的设置和数据会保留。
+
+identity_missing
+    all: 这台电脑的身份已不在保险库中，因此没有设备能连接到该电脑。
+        help: 请恢复保险库之前的数据。
+    on studio: studio 的身份已不在保险库中，因此没有设备能连接到该电脑。
+        help: 请恢复保险库之前的数据。
+    on one without a name: 那台电脑的身份已不在保险库中，因此没有设备能连接到该电脑。
+        help: 请恢复保险库之前的数据。
+
+identity_of_another_computer
+    all: 这台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复这台电脑自己的保险库数据。
+    on studio: studio 上的保险库存有另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复 studio 自己的保险库数据。
+    on one without a name: 那台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复那台电脑自己的保险库数据。
+
+identity_waiting
+    all: “已连接的设备”正在等待“凭据保险库”。在它回应之前，没有设备能够连接。
+
+internal_fault
+    all: “已连接的设备”出了错。
+        help: 如果再次出现，请发送一份诊断报告。
+
+no_answer_in_time
+    all: studio 没有及时回应。
+    target without a name: 那台电脑没有及时回应。
+
+no_network
+    all: 这台设备没有连接到任何网络。
+
+no_network_address
+    all: 未能读取这台电脑的网络地址，因此设备可能无法直接找到它。
+        help: 请检查电脑的网络连接。
+    on studio: 未能读取 studio 的网络地址，因此设备可能无法直接找到它。
+        help: 请检查电脑的网络连接。
+    on one without a name: 未能读取那台电脑的网络地址，因此设备可能无法直接找到它。
+        help: 请检查电脑的网络连接。
+
+no_way_to_computer
+    all: 未能与电脑建立任何连接。
+        help: 请检查两台设备的互联网连接。
+
+nobody_can_connect
+    all: 手机目前连接不上这台电脑。
+        help: 请检查电脑的互联网连接。
+    on studio: 手机目前连接不上 studio。
+        help: 请检查电脑的互联网连接。
+    on one without a name: 手机目前连接不上那台电脑。
+        help: 请检查电脑的互联网连接。
+
+not_allowed_there
+    all: studio 不允许 studio 这样做。
+        help: 请在 studio 上为 studio 允许此操作。
+    device without a name: studio 不允许那台电脑这样做。
+        help: 请在 studio 上为那台电脑允许此操作。
+    without device: studio 不允许这台设备这样做。
+        help: 请在 studio 上为这台设备允许此操作。
+    target without a name: 另一台电脑不允许 studio 这样做。
+        help: 请在另一台电脑上为 studio 允许此操作。
+
+not_from_this_program
+    all: 这个程序无权请求此操作。
+
+not_in_account
+    all: 这台电脑还不在你的 CortexKit 账户中。
+        help: 请先在这台电脑上登录。
+        command: ck account login --pair
+    on studio: studio 还不在你的 CortexKit 账户中。
+        help: 请先在那台电脑上登录。
+        command: ck account login --pair
+    on one without a name: 那台电脑还不在你的 CortexKit 账户中。
+        help: 请先在那台电脑上登录。
+        command: ck account login --pair
+
+not_paired
+    all: 这台设备没有与 studio 配对。
+        help: 请将它们配对。
+    target without a name: 这台设备没有与那台电脑配对。
+        help: 请将它们配对。
+
+not_sent
+    all: 与 studio 的连接在发送之前就中断了。
+    target without a name: 与那台电脑的连接在发送之前就中断了。
+
+older_data_here
+    all: 一台已配对的设备知道这台电脑的密钥，而且比电脑自己所知的更新。可能有一份较旧的备份被恢复了。目前，那台设备发来的通知和消息可能无法送达该电脑。
+        help: 请取消它们的配对，然后重新配对。
+    on studio: 一台已配对的设备知道 studio 的密钥，而且比电脑自己所知的更新。可能有一份较旧的备份被恢复了。目前，那台设备发来的通知和消息可能无法送达该电脑。
+        help: 请取消它们的配对，然后重新配对。
+    on one without a name: 一台已配对的设备知道那台电脑的密钥，而且比电脑自己所知的更新。可能有一份较旧的备份被恢复了。目前，那台设备发来的通知和消息可能无法送达该电脑。
+        help: 请取消它们的配对，然后重新配对。
+
+outcome_forgotten
+    all: studio 已不记得这件事的结果。
+        help: 请在那里查看目前的状态。
+    target without a name: 那台电脑已不记得这件事的结果。
+        help: 请在那里查看目前的状态。
+
+paired_otherwise
+    all: 该设备已经以其他方式配对。
+        help: 请先取消它的配对。
+
+pairing_busy
+    all: 另一次配对仍在进行中。请在 1:30 后重试。
+    without for: 另一次配对仍在进行中。
+
+pairing_changed_meanwhile
+    all: 与 studio 的配对在此期间发生了变化，因此没有进行任何更改。
+        help: 请再看一下该设备，然后重新操作。
+    target without a name: 与那台电脑的配对在此期间发生了变化，因此没有进行任何更改。
+        help: 请再看一下该设备，然后重新操作。
+
+pairing_declined
+    all: 你拒绝了配对。
+    where there: 配对在另一台设备上被拒绝。
+    where unknown: 配对被拒绝。
+
+pairing_expired
+    all: 没有人及时回应，因此没有配对。
+        help: 请在两台设备上重新开始。
+
+pairing_failed
+    all: 配对失败。
+        help: 请在两台设备上重新开始。
+
+pairing_failed_there
+    all: 与 studio 的配对未能完成。
+        help: 请在那里查看原因。
+    target without a name: 与那台电脑的配对未能完成。
+        help: 请在那里查看原因。
+
+pairing_interrupted
+    all: 配对中断了。
+        help: 如果另一台设备显示已与这台设备配对，请在那里取消配对。然后重新开始。
+
+pairing_not_confirmed
+    all: 你没有确认这些词，因此这里没有配对。
+        help: 如果电脑显示已与这台设备配对，请在那里取消配对。
+
+pairing_over
+    all: 这次配对尝试已结束。
+        help: 请重新开始一次配对。
+
+pairing_refused
+    all: 电脑结束了这次配对尝试。
+        help: 请在电脑上查看原因，然后用新的配对码重新开始。
+
+pairing_unanswered
+    all: 另一台设备没有完成配对。
+        help: 请用新的配对码重新开始。
+
+part_not_answering
+    all: studio 上的“凭据保险库”没有回应。
+    part without a name: studio 上的“newer-than-this”没有回应。
+    target without a name: 那台电脑上的“凭据保险库”没有回应。
+
+part_not_offered
+    all: studio 不提供“凭据保险库”。
+    part without a name: studio 不提供“newer-than-this”。
+    target without a name: 那台电脑不提供“凭据保险库”。
+
+part_restoring
+    all: studio 上的“凭据保险库”正在从备份中恢复。这可能需要几个小时。
+    part without a name: studio 上的“newer-than-this”正在从备份中恢复。这可能需要几个小时。
+    target without a name: 那台电脑上的“凭据保险库”正在从备份中恢复。这可能需要几个小时。
+
+part_starting
+    all: studio 上的“凭据保险库”正在启动。
+    part without a name: studio 上的“newer-than-this”正在启动。
+    target without a name: 那台电脑上的“凭据保险库”正在启动。
+
+permissions_paused
+    all: 你为所有电脑授予的权限暂时在这台电脑上不生效。它曾有一段时间不在你的账户中，需要先向你的另一台电脑询问，你在那之后是否撤销过权限。
+        help: 请打开你的另一台电脑。
+    on studio: 你为所有电脑授予的权限暂时在 studio 上不生效。它曾有一段时间不在你的账户中，需要先向你的另一台电脑询问，你在那之后是否撤销过权限。
+        help: 请打开你的另一台电脑。
+    on one without a name: 你为所有电脑授予的权限暂时在那台电脑上不生效。它曾有一段时间不在你的账户中，需要先向你的另一台电脑询问，你在那之后是否撤销过权限。
+        help: 请打开你的另一台电脑。
+
+permissions_unread
+    all: 你在另一台电脑上撤销的一项权限在这台电脑上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
+        help: 请打开你的主电脑。
+    on studio: 你在另一台电脑上撤销的一项权限在 studio 上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
+        help: 请打开你的主电脑。
+    on one without a name: 你在别处撤销的一项权限在那台电脑上可能仍然有效，因为自 09:00 起，它一直没有收到你其他电脑上的更改。
+        help: 请打开你的主电脑。
+
+phone_not_verified
+    all: 该手机在这台电脑上已不再是已配对且通过验证的手机。
+        help: 请重新配对。
+    on studio: 该手机在 studio 上已不再是已配对且通过验证的手机。
+        help: 请重新配对。
+    on one without a name: 该手机在那台电脑上已不再是已配对且通过验证的手机。
+        help: 请重新配对。
+
+port_moved
+    all: 端口 model.json 已被占用，因此“已连接的设备”使用端口 model.json。
+        help: 无需任何操作，除非你为原来的端口设置过防火墙规则。如果设置过，请更改那条规则。
+
+remote_tools_off
+    all: 这台电脑不能使用其他电脑上的工具，因为此功能已关闭。
+        help: 你可以在“已连接的设备”的设置中开启此功能。
+    on studio: studio 不能使用其他电脑上的工具，因为此功能已关闭。
+        help: 你可以在“已连接的设备”的设置中开启此功能。
+    on one without a name: 那台电脑不能使用其他电脑上的工具，因为此功能已关闭。
+        help: 你可以在“已连接的设备”的设置中开启此功能。
+
+removal_too_new
+    all: 这台电脑读不出你撤销了哪项权限，因为撤销是在装有较新版本 CortexKit 的电脑上进行的。
+        help: 请更新这台电脑上的 CortexKit。在那之前，这项权限在这里可能仍然有效。
+    on studio: studio 读不出你撤销了哪项权限，因为撤销是在装有较新版本 CortexKit 的电脑上进行的。
+        help: 请更新 studio 上的 CortexKit。在那之前，这项权限在那里可能仍然有效。
+    on one without a name: 那台电脑读不出你撤销了哪项权限，因为撤销是在装有较新版本 CortexKit 的电脑上进行的。
+        help: 请更新版本较旧的那台电脑上的 CortexKit。在那之前，这项权限在那里可能仍然有效。
+
+removed_by_computer
+    all: studio 不再接受这台设备。
+        help: 请将它们重新配对。
+    target without a name: 那台电脑不再接受这台设备。
+        help: 请将它们重新配对。
+
+router_port_lost
+    all: 路由器不再让你的设备从外部直接连入，因此它们在外部时通过你的账户连接。
+        help: 请检查路由器的 UPnP 设置。
+
+same_computer_id
+    all: studio 与你的另一台电脑 ID 相同。其中一台很可能是另一台的副本。
+        help: 请在作为副本的电脑上从头设置 CortexKit。
+    target without a name: 那台电脑与你的另一台电脑 ID 相同。其中一台很可能是另一台的副本。
+        help: 请在作为副本的电脑上从头设置 CortexKit。
+
+saved_request_unreadable
+    all: 这台电脑加入你账户的已保存请求无法读取。
+        help: 请移除该请求，然后重新登录。
+        command: ck callosum join cancel
+    on studio: studio 加入你账户的已保存请求无法读取。
+        help: 请在那台电脑上移除该请求，然后重新登录。
+        command: ck callosum join cancel
+    on one without a name: 那台电脑加入你账户的已保存请求无法读取。
+        help: 请在那台电脑上移除该请求，然后重新登录。
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: 在你批准自己的设置之前，“已连接的设备”使用默认设置。
+        help: 请查看并批准你的设置。
+
+settings_refused
+    all: “已连接的设备”的设置有错误，因此没有使用这些设置。
+        help: 请更正设置。
+
+sharing_switch_gone
+    all: 那台设备已没有这个开关。
+        help: 请再看一下该设备。
+
+sign_in_ending
+    all: 你的 CortexKit 账户登录未能续期。登录将于 15/01/2027 失效。
+        help: 它会自动重试。如果登录已失效，请重新登录。
+        command: ck account login --pair
+    on studio: studio 的 CortexKit 账户登录未能续期。登录将于 15/01/2027 失效。
+        help: 它会自动重试。如果登录已失效，请在那台电脑上重新登录。
+        command: ck account login --pair
+    on one without a name: 那台电脑的 CortexKit 账户登录未能续期。登录将于 15/01/2027 失效。
+        help: 它会自动重试。如果登录已失效，请在那台电脑上重新登录。
+        command: ck account login --pair
+
+sign_in_needed
+    all: 这台电脑需要重新登录你的 CortexKit 账户。
+        help: 请重新登录。
+        command: ck account login --pair
+    on studio: studio 需要重新登录你的 CortexKit 账户。
+        help: 请在那台电脑上重新登录。
+        command: ck account login --pair
+    on one without a name: 那台电脑需要重新登录你的 CortexKit 账户。
+        help: 请在那台电脑上重新登录。
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: 2 台已配对的设备中有 2 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    count 0: 2 台已配对的设备中有 0 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    count 1: 2 台已配对的设备中有 1 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    count 5: 2 台已配对的设备中有 5 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    count 1000000: 2 台已配对的设备中有 1000000 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    total 0: 0 台已配对的设备中有 2 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    total 1: 1 台已配对的设备中有 2 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    total 5: 5 台已配对的设备中有 2 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+    total 1000000: 1000000 台已配对的设备中有 2 台无法连接。
+        help: 请查看各台设备，了解各自的原因。
+
+still_starting
+    all: studio 上的 CortexKit 仍在启动。
+    target without a name: 那台电脑上的 CortexKit 仍在启动。
+
+store_damaged
+    all: 这台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: studio 上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: 那台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也已丢失。
+        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: “已连接的设备”的数据库占用的空间远远超过所需。
+        help: 请重新启动“已连接的设备”。
+
+target_left_account
+    all: studio 已不在你的账户中。
+    target without a name: 那台电脑已不在你的账户中。
+
+too_large
+    all: 内容太大，无法通过这个连接传输。最多 5 MB。
+    without most: 内容太大，无法通过这个连接传输。
+
+too_many_unconfirmed
+    all: studio 不再接受 studio 的更改，因为之前的更改中还有太多未经确认。
+        help: 请让 studio 保持开机一分钟，以便确认这些更改。
+    device without a name: studio 不再接受那台电脑的更改，因为之前的更改中还有太多未经确认。
+        help: 请让那台电脑保持开机一分钟，以便确认这些更改。
+    without device: studio 不再接受这台设备的更改，因为之前的更改中还有太多未经确认。
+        help: 请让应用保持打开一分钟，以便确认这些更改。
+    target without a name: 另一台电脑不再接受 studio 的更改，因为之前的更改中还有太多未经确认。
+        help: 请让 studio 保持开机一分钟，以便确认这些更改。
+
+too_much_at_once
+    all: 与 studio 同时进行的事情太多。
+        help: 请稍等片刻。
+    target without a name: 与那台电脑同时进行的事情太多。
+        help: 请稍等片刻。
+
+unpaired_again
+    all: 一份较旧的设备列表被恢复了。你之前已取消配对的 2 台设备因此再次被取消配对。
+        help: 如果你想使用其中的设备，请重新配对。
+    count 0: 一份较旧的设备列表被恢复了。你之前已取消配对的 0 台设备因此再次被取消配对。
+        help: 如果你想使用其中的设备，请重新配对。
+    count 1: 一份较旧的设备列表被恢复了。你之前已取消配对的 1 台设备因此再次被取消配对。
+        help: 如果你想使用其中的设备，请重新配对。
+    count 5: 一份较旧的设备列表被恢复了。你之前已取消配对的 5 台设备因此再次被取消配对。
+        help: 如果你想使用其中的设备，请重新配对。
+    count 1000000: 一份较旧的设备列表被恢复了。你之前已取消配对的 1000000 台设备因此再次被取消配对。
+        help: 如果你想使用其中的设备，请重新配对。
+
+unpaired_device_fault
+    all: 一台尚未配对的设备无法连接。
+        help: 请查看该设备，了解原因。
+
+unpaired_record_damaged
+    all: 已取消配对设备的记录已损坏或无法读取。在修复之前，无法从备份中恢复已配对的设备。其他功能都正常。
+        help: 请发送一份诊断报告，以便修复。
+
+vault_too_old
+    all: “已连接的设备”无法启动，因为“凭据保险库”版本太旧。
+        help: 请更新“凭据保险库”。
+
+words_wrong
+    all: 输入的词与手机上显示的不一致。
+        help: 请用新的配对码重新开始。
+
+wrong_kind_of_device
+    all: 该设备与你选择的类型不同。
+        help: 请选择正确的类型，然后重新开始。
+

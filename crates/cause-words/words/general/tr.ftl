@@ -15,6 +15,7 @@ other = { $module } bir sorun yaşıyor.
 
 names_and_more = { $names } ve { $count } tane daha
 doubt = Yine de gerçekleşmiş olabilir. Yeniden denemeden önce kontrol edin.
+doubt_same_again = Gerçekleşmiş olabilir. Güvenle yeniden deneyebilirsiniz: iki kez gerçekleşmez.
 command_title = { $computer ->
         [here] Bu bilgisayardaki bir terminalde:
         [unnamed] Bilgisayardaki bir terminalde:

@@ -1,0 +1,483 @@
+account_deleted = { $computer ->
+        [here] Este equipo ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+        [unnamed] Ese equipo ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+       *[other] { $computer } ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+    }
+account_key_changed = { $computer ->
+        [here] Tu cuenta presenta una clave de firma distinta de la que conoce este equipo, así que el equipo no se conecta a la cuenta.
+        [unnamed] Tu cuenta presenta una clave de firma distinta de la que conoce ese equipo, así que el equipo no se conecta a la cuenta.
+       *[other] Tu cuenta presenta una clave de firma distinta de la que conoce { $computer }, así que el equipo no se conecta a la cuenta.
+    }
+    .help = { $computer ->
+        [here] Esto nunca ocurre por sí solo. No inicies sesión en este equipo y pide ayuda en cortexkit.io/support.
+        [unnamed] Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
+       *[other] Esto nunca ocurre por sí solo. No inicies sesión en { $computer } y pide ayuda en cortexkit.io/support.
+    }
+account_refused_computer = { $computer ->
+        [here] Tu cuenta de CortexKit rechazó la conexión de este equipo. Las conexiones directas siguen funcionando.
+        [unnamed] Tu cuenta de CortexKit rechazó la conexión de ese equipo. Las conexiones directas siguen funcionando.
+       *[other] Tu cuenta de CortexKit rechazó la conexión de { $computer }. Las conexiones directas siguen funcionando.
+    }
+    .help = Comprueba que el equipo siga siendo uno de tus dispositivos.
+account_unreachable = { $computer ->
+        [here] { $since ->
+                [missing] No hay conexión con tu cuenta de CortexKit en este momento. En la misma red, tus dispositivos se siguen conectando.
+               *[other] No hay conexión con tu cuenta de CortexKit desde: { $since }. En la misma red, tus dispositivos se siguen conectando.
+            }
+        [unnamed] { $since ->
+                [missing] Ese equipo no tiene conexión con tu cuenta de CortexKit en este momento. En la misma red, tus dispositivos se siguen conectando.
+               *[other] Ese equipo no tiene conexión con tu cuenta de CortexKit desde: { $since }. En la misma red, tus dispositivos se siguen conectando.
+            }
+       *[other] { $since ->
+                [missing] { $computer } no tiene conexión con tu cuenta de CortexKit en este momento. En la misma red, tus dispositivos se siguen conectando.
+               *[other] { $computer } no tiene conexión con tu cuenta de CortexKit desde: { $since }. En la misma red, tus dispositivos se siguen conectando.
+            }
+    }
+    .help = Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+address_unusable = { $why ->
+        [in_use] Otro programa usa { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+        [not_here] { $computer ->
+                [here] Este equipo no tiene la dirección { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+                [unnamed] Ese equipo no tiene la dirección { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+               *[other] { $computer } no tiene la dirección { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+            }
+        [not_allowed] { $computer ->
+                [here] Este equipo no permite usar { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+                [unnamed] Ese equipo no permite usar { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+               *[other] { $computer } no permite usar { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+            }
+       *[other] No se puede usar { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+    }
+    .help = Libera el puerto o cambia la dirección y reinicia «{ -connected-devices }».
+app_proof_missing = El teléfono no pudo demostrar que usa una versión publicada de Alfonso.
+    .help = Instala Alfonso desde la tienda de aplicaciones del teléfono y empieza de nuevo.
+backup_list_old = Falta la lista de lo que las copias de seguridad deben incluir de «{ -connected-devices }», o está anticuada. Es posible que en las copias hechas desde entonces falten tus dispositivos vinculados.
+    .help = Reinicia «{ -connected-devices }».
+bus_unreachable = «{ -connected-devices }» lleva { $for } sin poder conectar con el { -message-bus }. Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
+    .help = Comprueba que el { -message-bus } esté en marcha.
+changes_full = { $computer ->
+        [here] Un dispositivo vinculado no puede cambiar nada en este equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
+        [unnamed] Un dispositivo vinculado no puede cambiar nada en ese equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
+       *[other] Un dispositivo vinculado no puede cambiar nada en { $computer }, porque demasiados de sus cambios anteriores siguen sin confirmar.
+    }
+    .help = Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
+check_failed = «{ -connected-devices }» no pudo revisarse a sí mismo.
+    .help = Si sigue así, reinicia «{ -connected-devices }».
+check_unfinished = Esta vez no se pudieron comprobar los datos de «{ -connected-devices }». Eso no significa que tengan algún problema.
+    .help = Deja que CortexKit se revise a sí mismo otra vez.
+code_expired = Este código ya no es válido.
+    .help = Muestra uno nuevo en el equipo.
+code_not_from_account = El equipo que muestra este código no está en tu cuenta.
+    .help = Comprueba que los dos tengan la sesión iniciada en la misma cuenta.
+code_too_new = Este código viene de una versión más reciente de CortexKit.
+    .help = Actualiza Alfonso.
+code_unknown = Esto no es un código de vinculación.
+    .help = Escanea el que muestra el equipo.
+codes_differ = Los códigos de los dos dispositivos no coinciden, así que no se vinculó nada. Es posible que alguien se haya interpuesto entre ellos.
+    .help = Vuelve a intentarlo en una red de confianza.
+computer_away = { $target ->
+        [unnamed] { $since ->
+                [missing] No se puede conectar con ese equipo. Es posible que esté apagado, en reposo o sin conexión.
+               *[other] No hay conexión con ese equipo desde: { $since }. Es posible que esté apagado, en reposo o sin conexión.
+            }
+       *[other] { $since ->
+                [missing] No se puede conectar con { $target }. Es posible que esté apagado, en reposo o sin conexión.
+               *[other] No hay conexión con { $target } desde: { $since }. Es posible que esté apagado, en reposo o sin conexión.
+            }
+    }
+computer_hung_up = { $target ->
+        [unnamed] La conexión con ese equipo se cerró sin indicar el motivo.
+       *[other] La conexión con { $target } se cerró sin indicar el motivo.
+    }
+computer_lists_failed = Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que falte algo suyo.
+    .help = Actualiza CortexKit en los dos equipos.
+computer_needs_permission = { $computer ->
+        [here] { $target ->
+                [unnamed] Otro equipo no permite que este equipo añada dispositivos.
+               *[other] { $target } no permite que este equipo añada dispositivos.
+            }
+        [unnamed] { $target ->
+                [unnamed] Otro equipo no permite que ese equipo añada dispositivos.
+               *[other] { $target } no permite que ese equipo añada dispositivos.
+            }
+       *[other] { $target ->
+                [unnamed] Otro equipo no permite que { $computer } añada dispositivos.
+               *[other] { $target } no permite que { $computer } añada dispositivos.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Permítelo allí.
+       *[other] Permítelo en { $target }.
+    }
+computer_needs_update = { $target ->
+        [unnamed] La versión de CortexKit de ese equipo es demasiado antigua para esto.
+       *[other] La versión de CortexKit de { $target } es demasiado antigua para esto.
+    }
+    .help = Actualízala allí.
+computer_removed = { $computer ->
+        [here] Este equipo se quitó de tu cuenta.
+        [unnamed] Ese equipo se quitó de tu cuenta.
+       *[other] { $computer } se quitó de tu cuenta.
+    }
+    .help = { $computer ->
+        [here] Para volver a añadirlo, inicia sesión en él y después vincúlalo.
+        [unnamed] Para volver a añadirlo, inicia sesión allí y después vincúlalo.
+       *[other] Para volver a añadirlo, inicia sesión allí y después vincúlalo.
+    }
+computer_replaced = { $computer ->
+        [here] Otro de tus equipos sustituyó a este el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
+        [unnamed] Otro de tus equipos sustituyó a ese equipo el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
+       *[other] Otro de tus equipos sustituyó a { $computer } el { DAY($at) }. Ahora sus Fonsos trabajan en el otro.
+    }
+    .help = { $computer ->
+        [here] También puedes conservar este equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+        [unnamed] También puedes conservar ese equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+       *[other] También puedes conservar { $computer } como un equipo nuevo. Sus Fonsos se quedan en el otro.
+    }
+computer_restarting = { $target ->
+        [unnamed] CortexKit se está reiniciando en ese equipo.
+       *[other] CortexKit se está reiniciando en { $target }.
+    }
+    .help = Vuelve a intentarlo en un minuto.
+connection_lost = { $target ->
+        [unnamed] La conexión con ese equipo se perdió antes de que llegara la respuesta.
+       *[other] La conexión con { $target } se perdió antes de que llegara la respuesta.
+    }
+device_changed = Algo del dispositivo cambió durante la vinculación, así que no se vinculó.
+    .help = Empieza de nuevo.
+device_gone = El dispositivo ya no está en tu cuenta, así que no se vinculó.
+    .help = Comprueba que tenga la sesión iniciada en tu cuenta.
+device_key_unusable = Este dispositivo no pudo usar su propia clave.
+    .help = Reinicia la aplicación. Si sigue así, vuelve a vincular el dispositivo.
+device_link_failed = La conexión con un dispositivo vinculado terminó con un error.
+    .help = Si sigue así, actualiza CortexKit en los dos dispositivos.
+device_list_missing = La lista de tus dispositivos aún no ha llegado.
+    .help = Comprueba la conexión a internet y espera un momento.
+device_needs_update = Esta versión de Alfonso es demasiado antigua para esto.
+    .help = Actualiza Alfonso.
+device_not_pairable = El dispositivo que elegiste no se puede vincular en este momento.
+    .help = Mira la lista otra vez y vuelve a elegirlo.
+device_settings_unread = No se pudieron leer los ajustes guardados de tus dispositivos vinculados.
+    .help = Reinicia «{ -connected-devices }». Si sigue así, deja que CortexKit se revise a sí mismo.
+devices_cannot_connect = Ninguno de tus dispositivos vinculados está conectado, y al menos uno no se puede conectar.
+    .help = Mira los dispositivos para ver el motivo.
+devices_held = Se recuperó una lista de dispositivos antigua y no se sabe cuáles habías desvinculado desde entonces. Por eso no se permite que se conecte ningún dispositivo.
+    .help = Vuelve a vincular los dispositivos que quieras usar.
+history_broken = { $computer ->
+        [here] El registro de lo que hicieron los dispositivos en este equipo está dañado. Algo en él se modificó o falta.
+        [unnamed] El registro de lo que hicieron los dispositivos en ese equipo está dañado. Algo en él se modificó o falta.
+       *[other] El registro de lo que hicieron los dispositivos en { $computer } está dañado. Algo en él se modificó o falta.
+    }
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+history_not_kept = { $computer ->
+        [here] En este momento no se registra lo que hacen los dispositivos en este equipo.
+        [unnamed] En este momento no se registra lo que hacen los dispositivos en ese equipo.
+       *[other] En este momento no se registra lo que hacen los dispositivos en { $computer }.
+    }
+    .help = Deja que CortexKit se revise a sí mismo.
+identity_in_two_places = { $computer ->
+        [here] Otro equipo usa la misma identidad de CortexKit que este. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+        [unnamed] Otro equipo usa la misma identidad de CortexKit que ese equipo. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+       *[other] Otro equipo usa la misma identidad de CortexKit que { $computer }. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+    }
+    .help = Quita CortexKit del equipo en el que no quieras conservarlo. Sus ajustes y datos se conservan.
+identity_missing = { $computer ->
+        [here] La identidad de este equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+        [unnamed] La identidad de ese equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+       *[other] La identidad de { $computer } ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+    }
+    .help = Recupera los datos anteriores de la bóveda.
+identity_of_another_computer = { $computer ->
+        [here] La bóveda de este equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+        [unnamed] La bóveda de ese equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+       *[other] La bóveda de { $computer } contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+    }
+    .help = { $computer ->
+        [here] Recupera los datos de la bóveda propios de este equipo.
+        [unnamed] Recupera los datos de la bóveda propios de ese equipo.
+       *[other] Recupera los datos de la bóveda propios de { $computer }.
+    }
+identity_waiting = «{ -connected-devices }» espera a la { -credential-vault }. Hasta que responda, ningún dispositivo puede conectarse.
+internal_fault = Se produjo un error en «{ -connected-devices }».
+    .help = Si vuelve a pasar, envía un informe de diagnóstico.
+no_answer_in_time = { $target ->
+        [unnamed] Ese equipo no respondió a tiempo.
+       *[other] { $target } no respondió a tiempo.
+    }
+no_network = Este dispositivo no está conectado a ninguna red.
+no_network_address = { $computer ->
+        [here] No se pudieron leer las direcciones de red de este equipo, así que es posible que los dispositivos no lo encuentren directamente.
+        [unnamed] No se pudieron leer las direcciones de red de ese equipo, así que es posible que los dispositivos no lo encuentren directamente.
+       *[other] No se pudieron leer las direcciones de red de { $computer }, así que es posible que los dispositivos no lo encuentren directamente.
+    }
+    .help = Comprueba la conexión de red del equipo.
+no_way_to_computer = No se pudo establecer ninguna conexión con el equipo.
+    .help = Comprueba la conexión a internet de los dos dispositivos.
+nobody_can_connect = { $computer ->
+        [here] En este momento ningún teléfono puede conectar con este equipo.
+        [unnamed] En este momento ningún teléfono puede conectar con ese equipo.
+       *[other] En este momento ningún teléfono puede conectar con { $computer }.
+    }
+    .help = Comprueba la conexión a internet del equipo.
+not_allowed_there = { $device ->
+        [missing] { $target ->
+                [unnamed] Ese equipo no permite que este dispositivo haga eso.
+               *[other] { $target } no permite que este dispositivo haga eso.
+            }
+        [unnamed] { $target ->
+                [unnamed] Ese equipo no tiene permiso para hacer eso en el otro.
+               *[other] Ese equipo no tiene permiso para hacer eso en { $target }.
+            }
+       *[other] { $target ->
+                [unnamed] { $device } no tiene permiso para hacer eso en el otro equipo.
+               *[other] { $device } no tiene permiso para hacer eso en { $target }.
+            }
+    }
+    .help = { $device ->
+        [missing] { $target ->
+                [unnamed] Permíteselo a este dispositivo allí.
+               *[other] Permíteselo a este dispositivo en { $target }.
+            }
+        [unnamed] { $target ->
+                [unnamed] Permítelo en el otro equipo.
+               *[other] Permíteselo a ese equipo en { $target }.
+            }
+       *[other] { $target ->
+                [unnamed] Permíteselo a { $device } en el otro equipo.
+               *[other] Permíteselo a { $device } en { $target }.
+            }
+    }
+not_from_this_program = Este programa no tiene permiso para pedir eso.
+not_in_account = { $computer ->
+        [here] Este equipo aún no está en tu cuenta de CortexKit.
+        [unnamed] Ese equipo aún no está en tu cuenta de CortexKit.
+       *[other] { $computer } aún no está en tu cuenta de CortexKit.
+    }
+    .help = { $computer ->
+        [here] Primero inicia sesión en él.
+        [unnamed] Primero inicia sesión allí.
+       *[other] Primero inicia sesión allí.
+    }
+not_paired = { $target ->
+        [unnamed] Este dispositivo no está vinculado con ese equipo.
+       *[other] Este dispositivo no está vinculado con { $target }.
+    }
+    .help = Vincúlalos.
+not_sent = { $target ->
+        [unnamed] La conexión con ese equipo se perdió antes de enviar esto.
+       *[other] La conexión con { $target } se perdió antes de enviar esto.
+    }
+older_data_here = { $computer ->
+        [here] Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+        [unnamed] Un dispositivo vinculado conoce claves de ese equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+       *[other] Un dispositivo vinculado conoce claves de { $computer } más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+    }
+    .help = Desvincula los dos y vuelve a vincularlos.
+outcome_forgotten = { $target ->
+        [unnamed] Ese equipo ya no sabe cómo terminó esto.
+       *[other] { $target } ya no sabe cómo terminó esto.
+    }
+    .help = Mira allí cómo quedó.
+paired_otherwise = El dispositivo ya está vinculado de otra forma.
+    .help = Primero desvincúlalo.
+pairing_busy = { $for ->
+        [missing] Otra vinculación sigue en curso.
+       *[other] Otra vinculación sigue en curso. Vuelve a intentarlo dentro de { $for }.
+    }
+pairing_changed_meanwhile = { $target ->
+        [unnamed] La vinculación con ese equipo cambió mientras tanto, así que no se hizo nada.
+       *[other] La vinculación con { $target } cambió mientras tanto, así que no se hizo nada.
+    }
+    .help = Mira el dispositivo otra vez y repítelo.
+pairing_declined = { $where ->
+        [here] Rechazaste la vinculación.
+        [there] La vinculación se rechazó en el otro dispositivo.
+       *[other] La vinculación se rechazó.
+    }
+pairing_expired = Nadie respondió a tiempo, así que no se vinculó nada.
+    .help = Empieza de nuevo en los dos dispositivos.
+pairing_failed = La vinculación falló.
+    .help = Empieza de nuevo en los dos dispositivos.
+pairing_failed_there = { $target ->
+        [unnamed] La vinculación con ese equipo no se pudo completar.
+       *[other] La vinculación con { $target } no se pudo completar.
+    }
+    .help = Mira allí el motivo.
+pairing_interrupted = La vinculación se interrumpió.
+    .help = Si el otro dispositivo muestra este como vinculado, desvincúlalo allí. Después empieza de nuevo.
+pairing_not_confirmed = No confirmaste las palabras, así que aquí no se vinculó nada.
+    .help = Si el equipo muestra este dispositivo como vinculado, desvincúlalo allí.
+pairing_over = Este intento de vinculación ha terminado.
+    .help = Empieza uno nuevo.
+pairing_refused = El equipo puso fin a este intento de vinculación.
+    .help = Mira el motivo en el equipo y empieza de nuevo con otro código.
+pairing_unanswered = El otro dispositivo no completó la vinculación.
+    .help = Empieza de nuevo con otro código.
+part_not_answering = { $target ->
+        [unnamed] «{ $part }» no responde en ese equipo.
+       *[other] «{ $part }» no responde en { $target }.
+    }
+part_not_offered = { $target ->
+        [unnamed] Ese equipo no ofrece «{ $part }».
+       *[other] { $target } no ofrece «{ $part }».
+    }
+part_restoring = { $target ->
+        [unnamed] «{ $part }» se está recuperando de una copia de seguridad en ese equipo. Puede tardar horas.
+       *[other] «{ $part }» se está recuperando de una copia de seguridad en { $target }. Puede tardar horas.
+    }
+part_starting = { $target ->
+        [unnamed] «{ $part }» se está iniciando en ese equipo.
+       *[other] «{ $part }» se está iniciando en { $target }.
+    }
+permissions_paused = { $computer ->
+        [here] Los permisos que diste para todos tus equipos no valen por ahora en este equipo. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+        [unnamed] Los permisos que diste para todos tus equipos no valen por ahora en ese equipo. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+       *[other] Los permisos que diste para todos tus equipos no valen por ahora en { $computer }. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+    }
+    .help = Enciende otro de tus equipos.
+permissions_unread = { $computer ->
+        [here] Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque los cambios de tus otros equipos no llegan aquí desde: { $since }.
+        [unnamed] Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque los cambios de tus otros equipos no llegan allí desde: { $since }.
+       *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque los cambios de tus otros equipos no llegan allí desde: { $since }.
+    }
+    .help = Enciende tu equipo principal.
+phone_not_verified = { $computer ->
+        [here] El teléfono ya no está vinculado y verificado en este equipo.
+        [unnamed] El teléfono ya no está vinculado y verificado en ese equipo.
+       *[other] El teléfono ya no está vinculado y verificado en { $computer }.
+    }
+    .help = Vuelve a vincularlo.
+port_moved = El puerto { $taken } estaba ocupado, así que «{ -connected-devices }» usa el puerto { $used }.
+    .help = No tienes que hacer nada, salvo si creaste una regla del cortafuegos para el puerto anterior. En ese caso, cámbiala.
+remote_tools_off = { $computer ->
+        [here] Las herramientas de otros equipos están desactivadas para este equipo.
+        [unnamed] Las herramientas de otros equipos están desactivadas para ese equipo.
+       *[other] Las herramientas de otros equipos están desactivadas para { $computer }.
+    }
+    .help = Puedes activarlas en los ajustes de «{ -connected-devices }».
+removal_too_new = { $computer ->
+        [here] Este equipo no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+        [unnamed] Ese equipo no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+       *[other] { $computer } no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+    }
+    .help = { $computer ->
+        [here] Actualiza CortexKit en este equipo. Hasta entonces, es posible que el permiso aún valga aquí.
+        [unnamed] Actualiza CortexKit en el equipo que tiene la versión antigua. Hasta entonces, es posible que el permiso aún valga allí.
+       *[other] Actualiza CortexKit en { $computer }. Hasta entonces, es posible que el permiso aún valga allí.
+    }
+removed_by_computer = { $target ->
+        [unnamed] Ese equipo ya no acepta este dispositivo.
+       *[other] { $target } ya no acepta este dispositivo.
+    }
+    .help = Vuelve a vincularlos.
+router_port_lost = El router ya no deja entrar directamente a tus dispositivos desde fuera, así que desde fuera se conectan a través de tu cuenta.
+    .help = Comprueba el ajuste UPnP de tu router.
+same_computer_id = { $target ->
+        [unnamed] Ese equipo tiene el mismo ID que otro de tus equipos. Probablemente uno de ellos es una copia del otro.
+       *[other] { $target } tiene el mismo ID que otro de tus equipos. Probablemente uno de ellos es una copia del otro.
+    }
+    .help = Configura CortexKit desde cero en la copia.
+saved_request_unreadable = { $computer ->
+        [here] No se puede leer la solicitud guardada de este equipo para unirse a tu cuenta.
+        [unnamed] No se puede leer la solicitud guardada de ese equipo para unirse a tu cuenta.
+       *[other] No se puede leer la solicitud guardada de { $computer } para unirse a tu cuenta.
+    }
+    .help = { $computer ->
+        [here] Quita la solicitud y vuelve a iniciar sesión.
+        [unnamed] Quita allí la solicitud y vuelve a iniciar sesión.
+       *[other] Quita allí la solicitud y vuelve a iniciar sesión.
+    }
+settings_not_approved = «{ -connected-devices }» usa los ajustes predeterminados hasta que apruebes los tuyos.
+    .help = Revisa tus ajustes y apruébalos.
+settings_refused = Los ajustes de «{ -connected-devices }» tienen un error, así que no se usan.
+    .help = Corrígelos.
+sharing_switch_gone = Esta opción ya no existe para ese dispositivo.
+    .help = Mira el dispositivo otra vez.
+sign_in_ending = { $computer ->
+        [here] No se pudo renovar la sesión en tu cuenta de CortexKit. Termina el { DAY($at) }.
+        [unnamed] No se pudo renovar la sesión de ese equipo en tu cuenta de CortexKit. Termina el { DAY($at) }.
+       *[other] No se pudo renovar la sesión de { $computer } en tu cuenta de CortexKit. Termina el { DAY($at) }.
+    }
+    .help = { $computer ->
+        [here] Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión.
+        [unnamed] Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión allí.
+       *[other] Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión allí.
+    }
+sign_in_needed = { $computer ->
+        [here] Este equipo tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+        [unnamed] Ese equipo tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+       *[other] { $computer } tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+    }
+    .help = { $computer ->
+        [here] Vuelve a iniciar sesión.
+        [unnamed] Vuelve a iniciar sesión allí.
+       *[other] Vuelve a iniciar sesión allí.
+    }
+some_devices_cannot_connect = { $count ->
+        [one] Uno de los { $total } dispositivos vinculados no se puede conectar.
+       *[other] { $count } de los { $total } dispositivos vinculados no se pueden conectar.
+    }
+    .help = Mira los dispositivos para ver el motivo de cada uno.
+still_starting = { $target ->
+        [unnamed] CortexKit aún se está iniciando en ese equipo.
+       *[other] CortexKit aún se está iniciando en { $target }.
+    }
+store_damaged = { $computer ->
+        [here] Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+        [unnamed] Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+       *[other] Los datos sobre tus dispositivos vinculados en { $computer } están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+    }
+    .help = No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+store_log_large = La base de datos de «{ -connected-devices }» ocupa mucho más espacio del necesario.
+    .help = Reinicia «{ -connected-devices }».
+target_left_account = { $target ->
+        [unnamed] Ese equipo ya no está en tu cuenta.
+       *[other] { $target } ya no está en tu cuenta.
+    }
+too_large = { $most ->
+        [missing] Esto es demasiado grande para la conexión.
+       *[other] Esto es demasiado grande para la conexión. El máximo es { $most }.
+    }
+too_many_unconfirmed = { $device ->
+        [missing] { $target ->
+                [unnamed] Ese equipo no acepta más cambios de este dispositivo, porque demasiados cambios anteriores siguen sin confirmar.
+               *[other] { $target } no acepta más cambios de este dispositivo, porque demasiados cambios anteriores siguen sin confirmar.
+            }
+        [unnamed] { $target ->
+                [unnamed] Ese equipo no puede enviar más cambios al otro, porque demasiados cambios anteriores siguen sin confirmar.
+               *[other] { $target } no acepta más cambios de ese equipo, porque demasiados cambios anteriores siguen sin confirmar.
+            }
+       *[other] { $target ->
+                [unnamed] El otro equipo no acepta más cambios de { $device }, porque demasiados cambios anteriores siguen sin confirmar.
+               *[other] { $target } no acepta más cambios de { $device }, porque demasiados cambios anteriores siguen sin confirmar.
+            }
+    }
+    .help = { $device ->
+        [missing] Deja la aplicación abierta un minuto para que se confirmen.
+        [unnamed] Deja ese equipo encendido un minuto para que se confirmen.
+       *[other] Deja { $device } encendido un minuto para que se confirmen.
+    }
+too_much_at_once = { $target ->
+        [unnamed] Hay demasiadas cosas en curso a la vez con ese equipo.
+       *[other] Hay demasiadas cosas en curso a la vez con { $target }.
+    }
+    .help = Espera un momento.
+unpaired_again = { $count ->
+        [one] Se recuperó una lista de dispositivos antigua. Por eso se volvió a desvincular un dispositivo que ya habías desvinculado.
+        [many] Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular { $count } de dispositivos que ya habías desvinculado.
+       *[other] Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular { $count } dispositivos que ya habías desvinculado.
+    }
+    .help = { $count ->
+        [one] Si quieres usarlo, vuelve a vincularlo.
+       *[other] Si quieres usar alguno, vuelve a vincularlo.
+    }
+unpaired_device_fault = Un dispositivo que aún no está vinculado no se puede conectar.
+    .help = Mira el dispositivo para ver el motivo.
+unpaired_record_damaged = El registro de los dispositivos que desvinculaste está dañado o no se puede leer. Hasta que se repare, no se pueden recuperar dispositivos vinculados de una copia de seguridad. Todo lo demás funciona.
+    .help = Envía un informe de diagnóstico para que se pueda reparar.
+vault_too_old = «{ -connected-devices }» no puede iniciarse, porque la { -credential-vault } es demasiado antigua.
+    .help = Actualiza la { -credential-vault }.
+words_wrong = Las palabras escritas no coinciden con las del teléfono.
+    .help = Empieza de nuevo con otro código.
+wrong_kind_of_device = El dispositivo es de otro tipo que el que elegiste.
+    .help = Elige el tipo correcto y empieza de nuevo.

@@ -7,11 +7,14 @@ account_deletion_pending
 
 account_key_mismatch
     all: Este equipo no reconoce la clave de firma de la cuenta.
-        help: Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en este equipo y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
     on studio: studio no reconoce la clave de firma de la cuenta.
-        help: Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en studio y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
     on one without a name: Un equipo no reconoce la clave de firma de la cuenta.
-        help: Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 account_mismatch
     all: La sesión no es de la cuenta esperada.

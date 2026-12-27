@@ -84,6 +84,7 @@ other
 
 doubt
     It may have gone through. Look before you try again.
+    It may have worked. You can safely try again: it can’t happen twice.
 
 command_title
     In a terminal on this computer:

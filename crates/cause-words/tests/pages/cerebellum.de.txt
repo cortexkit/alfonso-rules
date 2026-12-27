@@ -83,9 +83,21 @@ calendar_missing
     on one without a name: Auf dem Computer gibt es keinen Kalender, der gelesen werden kann.
         help: Installiere GNOME Calendar oder Evolution und füg einen Kalender hinzu. Versuch es dann noch einmal.
 
+calendar_reader_missing
+    all: Auf diesem Computer fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine Kalender, Erinnerungen und Kontakte nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
+    on studio: Auf studio fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine Kalender, Erinnerungen und Kontakte nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
+    on one without a name: Auf dem Computer fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine Kalender, Erinnerungen und Kontakte nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
+
 calls_not_saved
     all: „Browser- und Computernutzung“ lehnt alles ab, worum deine Fonsos bitten, weil sich nichts darüber speichern lässt.
-        help: Falls das so bleibt, schaff etwas Speicherplatz und starte „Browser- und Computernutzung“ neu.
+        help: Falls das so bleibt, schaff etwas Speicherplatz und starte „Browser- und Computernutzung“ neu. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 cards_newer
     all: Deine Fonsos können dich um nichts Neues bitten, weil eine neuere Version von „Browser- und Computernutzung“ die Liste der offenen Genehmigungskarten gespeichert hat.
@@ -101,7 +113,7 @@ check_declined
         help: Versuch es noch einmal, falls du die Fähigkeit noch einschalten willst.
 
 check_failed
-    all: „Bestätige, dass du es bist“ konnte wegen eines Fehlers in CortexKit nicht angezeigt werden.
+    all: „Bestätige, dass du es bist“ konnte wegen eines Fehlers von uns nicht angezeigt werden.
         help: Versuch es noch einmal. Falls das so bleibt, sieh nach, ob es eine neuere Version gibt.
 
 check_not_completed
@@ -115,6 +127,27 @@ check_unavailable
         help: Falls der Bildschirm von studio gesperrt ist, entsperre ihn. Versuch es dann noch einmal.
     on one without a name: „Bestätige, dass du es bist“ kann auf dem Computer im Moment nicht angezeigt werden.
         help: Falls der Bildschirm des Computers gesperrt ist, entsperre ihn. Versuch es dann noch einmal.
+
+chrome_folder_not_checked
+    all: Es konnte nicht geprüft werden, ob andere Programme auf diesem Computer das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
+    on studio: Es konnte nicht geprüft werden, ob andere Programme auf studio das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
+    on one without a name: Es konnte nicht geprüft werden, ob andere Programme auf dem Computer das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
+
+chrome_folder_open
+    all: Andere Programme auf diesem Computer können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+        help: Installiere Chrome für alle Benutzer des Computers. Dann ist es davor geschützt.
+    on studio: Andere Programme auf studio können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+        help: Installiere Chrome für alle Benutzer des Computers. Dann ist es davor geschützt.
+    on one without a name: Andere Programme auf dem Computer können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+        help: Installiere Chrome für alle Benutzer des Computers. Dann ist es davor geschützt.
+
+chrome_for_everyone_not_used
+    all: Auf diesem Computer gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
+        help: Wähle das Chrome, das für alle Benutzer installiert ist.
+    on studio: Auf studio gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
+        help: Wähle das Chrome, das für alle Benutzer installiert ist.
+    on one without a name: Auf dem Computer gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
+        help: Wähle das Chrome, das für alle Benutzer installiert ist.
 
 chrome_not_listened
     all: Deine Fonsos erreichen dein Chrome auf diesem Computer nicht, weil die Verbindung zur Alfonso-Erweiterung nicht hergestellt werden konnte.
@@ -137,11 +170,11 @@ computer_id_missing
 
 connected_devices_silent
     all: „Verbundene Geräte“ antwortet nicht, deshalb erfährt dieser Computer nicht, was du auf deinen anderen Geräten erlaubst, verbietest oder widerrufst.
-        help: Falls das so bleibt, starte „Verbundene Geräte“ neu.
+        help: Erlaube oder widerrufe etwas so lange direkt auf diesem Computer. Falls das so bleibt, starte „Verbundene Geräte“ neu.
     on studio: „Verbundene Geräte“ antwortet nicht, deshalb erfährt studio nicht, was du auf deinen anderen Geräten erlaubst, verbietest oder widerrufst.
-        help: Falls das so bleibt, starte „Verbundene Geräte“ neu.
+        help: Erlaube oder widerrufe etwas so lange direkt auf studio. Falls das so bleibt, starte „Verbundene Geräte“ neu.
     on one without a name: „Verbundene Geräte“ antwortet nicht, deshalb erfährt der Computer nicht, was du auf deinen anderen Geräten erlaubst, verbietest oder widerrufst.
-        help: Falls das so bleibt, starte „Verbundene Geräte“ neu.
+        help: Erlaube oder widerrufe etwas so lange direkt auf dem Computer. Falls das so bleibt, starte „Verbundene Geräte“ neu.
 
 contacts_missing
     all: Auf diesem Computer gibt es kein Adressbuch, das gelesen werden kann.
@@ -150,6 +183,33 @@ contacts_missing
         help: Installiere GNOME Contacts oder Evolution und füg ein Adressbuch hinzu. Versuch es dann noch einmal.
     on one without a name: Auf dem Computer gibt es kein Adressbuch, das gelesen werden kann.
         help: Installiere GNOME Contacts oder Evolution und füg ein Adressbuch hinzu. Versuch es dann noch einmal.
+
+data_folder_open
+    all: Andere Benutzerkonten auf diesem Computer können lesen, was „Browser- und Computernutzung“ gespeichert hat.
+        help: Lass CortexKit sich selbst prüfen. Es kann das künftig verhindern.
+        command: ck doctor
+    on studio: Andere Benutzerkonten auf studio können lesen, was „Browser- und Computernutzung“ gespeichert hat.
+        help: Lass CortexKit sich selbst prüfen. Es kann das künftig verhindern.
+        command: ck doctor
+    on one without a name: Andere Benutzerkonten auf dem Computer können lesen, was „Browser- und Computernutzung“ gespeichert hat.
+        help: Lass CortexKit sich selbst prüfen. Es kann das künftig verhindern.
+        command: ck doctor
+
+data_newer
+    all: Eine neuere Version von „Browser- und Computernutzung“ hat auf diesem Computer ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
+        help: Aktualisiere „Browser- und Computernutzung“.
+    on studio: Eine neuere Version von „Browser- und Computernutzung“ hat auf studio ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
+        help: Aktualisiere „Browser- und Computernutzung“.
+    on one without a name: Eine neuere Version von „Browser- und Computernutzung“ hat auf dem Computer ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
+        help: Aktualisiere „Browser- und Computernutzung“.
+
+data_unreadable
+    all: „Browser- und Computernutzung“ kann auf diesem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+        help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
+    on studio: „Browser- und Computernutzung“ kann auf studio einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+        help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
+    on one without a name: „Browser- und Computernutzung“ kann auf dem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+        help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
 
 deleted_fonso_browser_left
     all: Der Browser eines gelöschten Fonso konnte noch nicht entfernt werden, deshalb sind die Anmeldungen darin vielleicht noch auf diesem Computer.
@@ -165,27 +225,27 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Etwas, das du auf mehreren Computern verboten hast, ist auf diesem Computer nicht mehr verboten, weil er nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Verbiete es noch einmal, falls du das noch willst.
+        help: Falls du das noch willst, schalte auf diesem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
     on studio: Etwas, das du auf mehreren Computern verboten hast, ist auf studio nicht mehr verboten, weil studio nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Verbiete es noch einmal, falls du das noch willst.
+        help: Falls du das noch willst, schalte auf studio die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
     on one without a name: Etwas, das du auf mehreren Computern verboten hast, ist auf einem davon nicht mehr verboten, weil dieser Computer nicht mehr zu dieser Gruppe von Computern gehört.
-        help: Verbiete es noch einmal, falls du das noch willst.
+        help: Falls du das noch willst, schalte auf dem Computer die Fähigkeit deiner Fonsos aus, E-Mails mit Apple Mail zu schreiben.
 
 deny_unread
     all: Etwas, das du auf mehreren Computern verboten hast, ist auf diesem Computer nicht verboten, weil diese Version von „Browser- und Computernutzung“ das Verbot nicht lesen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Schalte es bis dahin aus, falls kein Fonso das tun darf.
     on studio: Etwas, das du auf mehreren Computern verboten hast, ist auf studio nicht verboten, weil diese Version von „Browser- und Computernutzung“ das Verbot nicht lesen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Schalte es bis dahin auf studio aus, falls kein Fonso das tun darf.
     on one without a name: Etwas, das du auf mehreren Computern verboten hast, ist auf einem davon nicht verboten, weil diese Version von „Browser- und Computernutzung“ das Verbot nicht lesen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Schalte es bis dahin dort aus, falls kein Fonso das tun darf.
 
 deny_without_effect
     all: Etwas, das du auf mehreren Computern verboten hast, ist auf diesem Computer nicht oder nur teilweise verboten.
-        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen.
+        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen. Bei allem anderen widerrufe auf diesem Computer die Berechtigung oder schalte die Fähigkeit aus.
     on studio: Etwas, das du auf mehreren Computern verboten hast, ist auf studio nicht oder nur teilweise verboten.
-        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen.
+        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen. Bei allem anderen widerrufe auf studio die Berechtigung oder schalte die Fähigkeit aus.
     on one without a name: Etwas, das du auf mehreren Computern verboten hast, ist auf einem davon nicht oder nur teilweise verboten.
-        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen.
+        help: Auf mehreren Computern zugleich kannst du nur das Senden von E-Mails mit Apple Mail verbieten, und das nur für alle E-Mail-Konten zusammen. Bei allem anderen widerrufe auf dem Computer die Berechtigung oder schalte die Fähigkeit aus.
 
 email_permissions_unavailable
     all: Was du für das Senden von E-Mails erlaubt oder verboten hast, kann im Moment weder gelesen noch geändert werden.
@@ -203,6 +263,27 @@ email_still_handed_over
     on one without a name: Was du auf Genehmigungskarten erlaubt hast, gilt vorerst nicht, weil Apple Mail noch mit einer E-Mail beschäftigt ist.
         help: Falls das länger als ein paar Minuten dauert, beende Mail auf dem Computer und öffne es wieder.
 
+fonso_browser_moved
+    all: Deine Fonsos können ihren Browser auf diesem Computer nicht öffnen, weil sein Ordner verschoben oder aus einer Sicherung zurückgeholt wurde.
+        help: Bitte einen Fonso, seinen Browser zu verwenden. Du bekommst dann eine Genehmigungskarte und kannst dort angeben, dass der Ordner der richtige ist.
+    on studio: Deine Fonsos können ihren Browser auf studio nicht öffnen, weil sein Ordner verschoben oder aus einer Sicherung zurückgeholt wurde.
+        help: Bitte einen Fonso, seinen Browser zu verwenden. Du bekommst dann eine Genehmigungskarte und kannst dort angeben, dass der Ordner der richtige ist.
+    on one without a name: Deine Fonsos können ihren Browser auf dem Computer nicht öffnen, weil sein Ordner verschoben oder aus einer Sicherung zurückgeholt wurde.
+        help: Bitte einen Fonso, seinen Browser zu verwenden. Du bekommst dann eine Genehmigungskarte und kannst dort angeben, dass der Ordner der richtige ist.
+
+fonso_chrome_left_open
+    all: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf diesem Computer vielleicht noch offen.
+        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+    on studio: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf studio vielleicht noch offen.
+        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+    on one without a name: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf dem Computer vielleicht noch offen.
+        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+
+fonso_chrome_not_checked
+    all: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf diesem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+    on studio: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf studio für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+    on one without a name: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf dem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+
 mail_may_still_finish
     all: Der Zugriff ist ausgeschaltet. Apple Mail bringt höchstens noch eine E-Mail oder einen Entwurf zu Ende, die es schon vorher bekommen hat.
 
@@ -213,6 +294,17 @@ mail_missing
         help: Öffne Mail auf studio, füg ein E-Mail-Konto hinzu und warte, bis deine E-Mails da sind. Versuch es dann noch einmal.
     on one without a name: In Apple Mail auf dem Computer gibt es keine E-Mails.
         help: Öffne Mail auf dem Computer, füg ein E-Mail-Konto hinzu und warte, bis deine E-Mails da sind. Versuch es dann noch einmal.
+
+mail_reader_missing
+    all: Auf diesem Computer fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine E-Mails und deine Chats in „Nachrichten“ nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
+    on studio: Auf studio fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine E-Mails und deine Chats in „Nachrichten“ nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
+    on one without a name: Auf dem Computer fehlt ein Teil von „Browser- und Computernutzung“, deshalb können deine Fonsos deine E-Mails und deine Chats in „Nachrichten“ nicht lesen.
+        help: Führe die Einrichtung von „Browser- und Computernutzung“ noch einmal aus. Damit kommt der fehlende Teil zurück.
+        command: ck setup cerebellum
 
 mail_text_left
     all: Der Text einer E-Mail steht vielleicht noch in Mail, und zwar als Signatur „Alfonso temporary text“.
@@ -229,6 +321,14 @@ mail_text_left_no_permission
         help: Lösche in Mail auf studio die Signatur „Alfonso temporary text“.
     on one without a name: Der Text einer E-Mail steht vielleicht noch in Mail, und Alfonso darf ihn nicht entfernen.
         help: Lösche in Mail auf dem Computer die Signatur „Alfonso temporary text“.
+
+mail_text_may_be_left
+    all: Der Text einer E-Mail steht vielleicht noch in Mail auf diesem Computer, und zwar als Signatur „Alfonso temporary text“.
+        help: Öffne Mail auf diesem Computer. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
+    on studio: Der Text einer E-Mail steht vielleicht noch in Mail auf studio, und zwar als Signatur „Alfonso temporary text“.
+        help: Öffne Mail auf studio. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
+    on one without a name: Der Text einer E-Mail steht vielleicht noch in Mail auf dem Computer, und zwar als Signatur „Alfonso temporary text“.
+        help: Öffne Mail auf dem Computer. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
 
 message_service_unreachable
     all: „Browser- und Computernutzung“ erfährt im Moment nichts von den anderen Teilen von CortexKit. Eine Berechtigung, die du widerrufst, gilt deshalb vielleicht noch eine Weile.
@@ -261,7 +361,8 @@ nothing_to_pick
 
 permission_change_interrupted
     all: Eine Änderung an deinen Berechtigungen wurde unterbrochen, deshalb kannst du für Websites und Apps vorerst nichts erlauben oder widerrufen.
-        help: Starte „Browser- und Computernutzung“ neu. Damit wird die Änderung abgeschlossen.
+        help: Starte „Browser- und Computernutzung“ neu, damit die Änderung abgeschlossen wird. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 permission_dated_ahead
     all: Eine deiner Entscheidungen, etwas zu erlauben, zu verbieten oder zu widerrufen, gilt auf diesem Computer noch nicht, weil ihr Datum in der Zukunft liegt.
@@ -282,17 +383,28 @@ permission_files_unsafe
         help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
         command: ck doctor
 
+permission_folder_unsafe
+    all: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf diesem Computer sie ändern könnten.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
+    on studio: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf studio sie ändern könnten.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
+    on one without a name: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf dem Computer sie ändern könnten.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
+
 permission_gone
     all: Diese Berechtigung gibt es nicht mehr, oder sie gilt nicht auf mehreren Computern.
         help: Sieh dir deine Berechtigungen noch einmal an.
 
 permission_not_removed
     all: Der Widerruf konnte nicht gespeichert werden, deshalb gilt diese Berechtigung vielleicht noch.
-        help: Prüfe, ob der Speicher dieses Computers voll ist. Versuch es dann noch einmal.
+        help: Prüfe, ob der Speicher dieses Computers voll ist, und versuch es dann noch einmal. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
     on studio: Der Widerruf konnte nicht gespeichert werden, deshalb gilt diese Berechtigung vielleicht noch.
-        help: Prüfe, ob der Speicher von studio voll ist. Versuch es dann noch einmal.
+        help: Prüfe, ob der Speicher von studio voll ist, und versuch es dann noch einmal. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
     on one without a name: Der Widerruf konnte nicht gespeichert werden, deshalb gilt diese Berechtigung vielleicht noch.
-        help: Prüfe, ob der Speicher des Computers voll ist. Versuch es dann noch einmal.
+        help: Prüfe, ob der Speicher des Computers voll ist, und versuch es dann noch einmal. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 permissions_unreadable
     all: Deine gespeicherten Berechtigungen können nicht gelesen werden, deshalb fragen deine Fonsos noch einmal nach allem, was du schon erlaubt hattest.
@@ -316,7 +428,7 @@ platform_unlisted
         help: Verwende sie auf einem Computer, den sie unterstützt.
 
 private_record_unreadable
-    all: „Browser- und Computernutzung“ kann nicht lesen, in welchen Chats etwas Privates vorkam, zum Beispiel eine E-Mail. Deshalb gelten vorerst alle Chats als privat.
+    all: „Browser- und Computernutzung“ kann nicht lesen, in welchen Chats etwas Privates vorkam, zum Beispiel eine E-Mail. Vorerst gelten alle Chats als privat. Deshalb wirst du vielleicht gefragt, bevor ein Chat an einen KI-Anbieter geht.
         help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
         command: ck doctor
 
@@ -366,22 +478,22 @@ removal_not_saved
 
 removal_refused
     all: Eine Berechtigung, die du widerrufen hast, gilt auf diesem Computer weiterhin, weil der Widerruf nicht gespeichert werden konnte.
-        help: Ein neuer Versuch hilft nicht. Hol dir Hilfe auf cortexkit.io/support.
+        help: Schalte „Browser- und Computernutzung“ vorerst aus, damit nichts die Berechtigung nutzen kann. Hol dir dann Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
     on studio: Eine Berechtigung, die du widerrufen hast, gilt auf studio weiterhin, weil der Widerruf nicht gespeichert werden konnte.
-        help: Ein neuer Versuch hilft nicht. Hol dir Hilfe auf cortexkit.io/support.
+        help: Schalte „Browser- und Computernutzung“ auf studio vorerst aus, damit nichts die Berechtigung nutzen kann. Hol dir dann Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
     on one without a name: Eine Berechtigung, die du widerrufen hast, gilt auf dem Computer weiterhin, weil der Widerruf nicht gespeichert werden konnte.
-        help: Ein neuer Versuch hilft nicht. Hol dir Hilfe auf cortexkit.io/support.
+        help: Schalte „Browser- und Computernutzung“ auf dem Computer vorerst aus, damit nichts die Berechtigung nutzen kann. Hol dir dann Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
 
 removal_unfinished
     all: Eine Berechtigung, die du widerrufen hast, gilt auf diesem Computer vielleicht noch, weil der Widerruf nicht abgeschlossen ist. Was du auf Genehmigungskarten erlaubt hast, muss so lange warten.
-        help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
+        help: Schalte „Browser- und Computernutzung“ so lange aus. Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
     on studio: Eine Berechtigung, die du widerrufen hast, gilt auf studio vielleicht noch, weil der Widerruf nicht abgeschlossen ist. Was du auf Genehmigungskarten erlaubt hast, muss so lange warten.
-        help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
+        help: Schalte „Browser- und Computernutzung“ auf studio so lange aus. Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
     on one without a name: Eine Berechtigung, die du widerrufen hast, gilt auf dem Computer vielleicht noch, weil der Widerruf nicht abgeschlossen ist. Was du auf Genehmigungskarten erlaubt hast, muss so lange warten.
-        help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
+        help: Schalte „Browser- und Computernutzung“ auf dem Computer so lange aus. Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
 
 removals_still_checked
     all: Was du auf Genehmigungskarten erlaubt hast, gilt vorerst nicht, weil „Browser- und Computernutzung“ noch prüft, was du widerrufen hast.
@@ -438,33 +550,33 @@ shared_permission_unusable
         help: Prüfe, ob der Computer noch mit deinen anderen Computern verbunden ist.
 
 shared_permissions_missing
-    all: Die gemeinsamen Berechtigungen deiner Computer fehlen auf diesem Computer, deshalb gilt hier keine davon.
+    all: Die gemeinsamen Berechtigungen deiner Computer fehlen auf diesem Computer, deshalb gilt hier keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
-    on studio: Die gemeinsamen Berechtigungen deiner Computer fehlen auf studio, deshalb gilt dort keine davon.
+    on studio: Die gemeinsamen Berechtigungen deiner Computer fehlen auf studio, deshalb gilt dort keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
-    on one without a name: Die gemeinsamen Berechtigungen deiner Computer fehlen auf einem der Computer, deshalb gilt dort keine davon.
+    on one without a name: Die gemeinsamen Berechtigungen deiner Computer fehlen auf einem der Computer, deshalb gilt dort keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Falls das länger als ein paar Minuten dauert, starte „Verbundene Geräte“ neu.
 
 shared_permissions_nearly_full
-    all: Für Änderungen an den gemeinsamen Berechtigungen deiner Computer ist fast kein Platz mehr.
+    all: Für Änderungen an den gemeinsamen Berechtigungen deiner Computer ist fast kein Platz mehr. Noch funktioniert alles.
         help: Durch Widerrufen wird kein Platz frei. Hol dir Hilfe auf cortexkit.io/support, bevor alles voll ist.
         link: https://cortexkit.io/support
 
 shared_permissions_newer
-    all: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    all: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Aktualisiere „Browser- und Computernutzung“.
-    on studio: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    on studio: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Aktualisiere „Browser- und Computernutzung“.
-    on one without a name: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    on one without a name: Eine neuere Version von „Browser- und Computernutzung“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Aktualisiere „Browser- und Computernutzung“.
 
 shared_permissions_not_opened
-    all: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
-        help: Prüfe, ob der Speicher dieses Computers voll ist.
-    on studio: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
-        help: Prüfe, ob der Speicher von studio voll ist.
-    on one without a name: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
-        help: Prüfe, ob der Speicher des Computers voll ist.
+    all: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        help: Prüfe, ob der Speicher dieses Computers voll ist. Es wird automatisch noch einmal versucht.
+    on studio: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        help: Prüfe, ob der Speicher von studio voll ist. Es wird automatisch noch einmal versucht.
+    on one without a name: Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        help: Prüfe, ob der Speicher des Computers voll ist. Es wird automatisch noch einmal versucht.
 
 shared_permissions_paused
     all: Die gemeinsamen Berechtigungen deiner Computer gelten auf diesem Computer erst wieder, wenn hier alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
@@ -475,23 +587,23 @@ shared_permissions_paused
         help: Falls das so bleibt, prüfe, ob der Computer online ist.
 
 shared_permissions_unreadable
-    all: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    all: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Starte „Browser- und Computernutzung“ neu. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
-    on studio: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    on studio: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf studio keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Starte „Browser- und Computernutzung“ neu. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
-    on one without a name: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden.
+    on one without a name: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
         help: Starte „Browser- und Computernutzung“ neu. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
 
 signer_unread
     all: Wenn du mit einem deiner Telefone oder Computer etwas erlaubst, verbietest oder widerrufst, gilt das auf diesem Computer vielleicht noch nicht, weil diese Version von „Browser- und Computernutzung“ es nicht prüfen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Erlaube oder widerrufe es bis dahin direkt auf diesem Computer.
     on studio: Wenn du mit einem deiner Telefone oder Computer etwas erlaubst, verbietest oder widerrufst, gilt das auf studio vielleicht noch nicht, weil diese Version von „Browser- und Computernutzung“ es nicht prüfen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Erlaube oder widerrufe es bis dahin direkt auf studio.
     on one without a name: Wenn du mit einem deiner Telefone oder Computer etwas erlaubst, verbietest oder widerrufst, gilt das auf einem deiner Computer vielleicht noch nicht, weil diese Version von „Browser- und Computernutzung“ es nicht prüfen kann.
-        help: Aktualisiere „Browser- und Computernutzung“.
+        help: Aktualisiere „Browser- und Computernutzung“. Erlaube oder widerrufe es bis dahin direkt auf dem Computer.
 
 still_starting
     all: „Browser- und Computernutzung“ braucht lange zum Starten und lehnt bis dahin alles ab, worum deine Fonsos bitten.

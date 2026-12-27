@@ -25,6 +25,7 @@ fn told(causes: &Causes) -> Vec<Told> {
     let asked = Asked {
         module: "insula",
         changes: true,
+        same_again: false,
         on: Where::Here,
     };
     tell(
@@ -117,6 +118,7 @@ fn what_usage_limits_answers_has_its_own_sentences() {
         "error-reset_answer_missing.json",
         "error-reset_refused.json",
         "nothing-to-reset.json",
+        "error-reset_not_on_plan.json",
     ] {
         let answer = in_folder("quota-wire-v7", name);
         let at = answer.get("detail").unwrap_or(&answer["result"]);
@@ -129,6 +131,7 @@ fn what_usage_limits_answers_has_its_own_sentences() {
         "No clear answer came from Anthropic.",
         "Anthropic refused to use the reset.",
         "This Claude account has no saved reset left.",
+        "Anthropic doesn’t allow a saved reset with this account’s plan. Nothing was used.",
     ];
     let english: Vec<String> = answers.iter().map(|its| text(&told(its)[0].says)).collect();
     assert_eq!(english, says);
@@ -136,14 +139,18 @@ fn what_usage_limits_answers_has_its_own_sentences() {
     let doubts = answers.iter().map(|its| told(its)[0].doubt.is_some());
     assert_eq!(
         doubts.collect::<Vec<_>>(),
-        [false, false, false, true, false, false]
+        [false, false, false, true, false, false, false]
     );
+    // Nothing was started at either of the two, and only at the first one another try can end differently.
+    let again = |place: usize| told(&answers[place])[0].can_try_again;
+    assert!(again(4) && !again(6));
 
     for causes in &answers {
         for language in Language::ALL {
             let asked = Asked {
                 module: "insula",
                 changes: true,
+                same_again: false,
                 on: Where::Here,
             };
             let reader = Reader {

@@ -1,3 +1,5 @@
+use std::{fs, path::Path};
+
 use cause_words::{Asked, Causes, Reader, Step, Where, command_title, on_computer, tell};
 use sentences::{Language, Of, Piece, text};
 use serde_json::{Value, json};
@@ -56,6 +58,7 @@ fn a_command_for_a_computer_that_the_person_chooses_names_none() {
         let asked = Asked {
             module: "plexus",
             changes: false,
+            same_again: false,
             on: on_computer("studio", Some("c1"), ENGLISH),
         };
         let told = told_when(ENGLISH, &entry, &asked);
@@ -305,6 +308,7 @@ fn a_sentence_says_on_which_computer_it_is() {
         let asked = Asked {
             module: "insula",
             changes: false,
+            same_again: false,
             on,
         };
         text(&told_when(language, &entry, &asked).help.unwrap())
@@ -357,6 +361,7 @@ fn a_later_cause_neither_offers_another_try_nor_doubts() {
         let asked = Asked {
             module: "insula",
             changes: true,
+            same_again: false,
             on: Where::Here,
         };
         let reader = Reader {
@@ -372,14 +377,16 @@ fn a_later_cause_neither_offers_another_try_nor_doubts() {
 
 #[test]
 fn only_what_cannot_harm_is_offered_again() {
-    let ask = |started: Option<&str>, changes| {
-        let mut entry = json!({"code": "x", "group": "connection"});
+    let ask = |code: &str, started: Option<&str>, changes, same_again| {
+        let provider = json!({"provider": {"id": "claude"}});
+        let mut entry = json!({"code": code, "group": "connection", "values": provider});
         if let Some(started) = started {
             entry["started"] = json!(started);
         }
         let asked = Asked {
             module: "insula",
             changes,
+            same_again,
             on: Where::Here,
         };
         let told = told_when(ENGLISH, &entry, &asked);
@@ -400,11 +407,54 @@ fn only_what_cannot_harm_is_offered_again() {
         (Some("perhaps"), true, false, doubt()),
     ] {
         assert_eq!(
-            ask(started, changes),
+            ask("x", started, changes, false),
             (again, says),
             "{started:?} {changes}"
         );
     }
+
+    // The part knows this very request again, so the person can press once more without a look at what became of it.
+    let safely = "It may have worked. You can safely try again: it can’t happen twice.".to_owned();
+    for started in ["unknown", "perhaps"] {
+        let told = ask("x", Some(started), true, true);
+        assert_eq!(told, (true, Some(safely.clone())), "{started}");
+    }
+    // What has happened isn't offered again, also when it would do nothing.
+    assert_eq!(ask("x", Some("yes"), true, true), (false, None));
+    // Nothing was started, and the same request would end in the same way.
+    let not_on_plan = ask("reset_not_on_plan", Some("no"), true, true);
+    assert_eq!(not_on_plan, (false, None));
+}
+
+/// A cause without "Try again" must not ask for it in its words either.
+#[test]
+fn where_no_other_try_helps_no_sentence_asks_for_one() {
+    let mut lists = 0;
+    for folder in fs::read_dir(Path::new(env!("CARGO_MANIFEST_DIR")).join("words")).unwrap() {
+        let folder = folder.unwrap().path();
+        let Ok(codes) = fs::read_to_string(folder.join("no_retry.json")) else {
+            continue;
+        };
+        lists += 1;
+        let codes: Vec<String> = serde_json::from_str(&codes).unwrap();
+        let english = fs::read_to_string(folder.join("en.ftl")).unwrap();
+        for code in codes {
+            let begins = format!("{code} = ");
+            let mut lines = english
+                .lines()
+                .skip_while(|line| !line.starts_with(&begins));
+            let mut its = lines.next().unwrap().to_owned();
+            // Everything that belongs to a sentence stands deeper than its id.
+            lines
+                .take_while(|line| line.starts_with(' '))
+                .for_each(|line| its.push_str(line));
+            assert!(
+                !its.to_lowercase().contains("try again"),
+                "{folder:?} {its}"
+            );
+        }
+    }
+    assert!(lists > 1);
 }
 
 #[test]
@@ -421,6 +471,7 @@ fn an_entry_that_cannot_be_read_is_left_out_and_the_others_count() {
     let asked = Asked {
         module: "insula",
         changes: false,
+        same_again: false,
         on: Where::Here,
     };
     let told = tell(
@@ -477,6 +528,7 @@ fn where_a_provider_does_something_its_company_does_it() {
     let asked = Asked {
         module: "insula",
         changes: false,
+        same_again: false,
         on: Where::Here,
     };
     let reader = Reader {

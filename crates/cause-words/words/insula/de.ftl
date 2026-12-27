@@ -60,6 +60,7 @@ readings_stopped = Seit { $since } wurden keine Limits mehr gelesen.
     .help = Starte „{ -usage-limits }“ neu.
 refused = { $company } hat es abgelehnt, die Limits dieses Kontos zu zeigen.
 reset_answer_missing = Von { $company } kam keine klare Antwort.
+reset_not_on_plan = { $company } erlaubt mit dem Tarif dieses Kontos keinen gespeicherten Reset. Es wurde nichts verwendet.
 reset_not_recorded = Der Reset für { $provider } wurde verwendet, aber „{ -usage-limits }“ konnte das nicht aufschreiben.
     .help = Sieh dir das Konto an, bevor du einen weiteren verwendest.
 reset_refused = { $company } hat es abgelehnt, den Reset zu verwenden.

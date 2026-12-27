@@ -3,7 +3,11 @@ removal_refused = { $computer ->
         [unnamed] Une autorisation que vous avez révoquée s’applique toujours sur l’ordinateur, car la révocation n’a pas pu être enregistrée.
        *[other] Une autorisation que vous avez révoquée s’applique toujours sur { $computer }, car la révocation n’a pas pu être enregistrée.
     }
-    .help = Réessayer ne servira à rien. Demandez de l’aide sur cortexkit.io/support.
+    .help = { $computer ->
+        [here] Désactivez « { -browser-and-computer-use } » pour l’instant, afin que rien ne puisse utiliser l’autorisation. Demandez ensuite de l’aide sur cortexkit.io/support.
+        [unnamed] Désactivez « { -browser-and-computer-use } » sur l’ordinateur pour l’instant, afin que rien ne puisse utiliser l’autorisation. Demandez ensuite de l’aide sur cortexkit.io/support.
+       *[other] Désactivez « { -browser-and-computer-use } » sur { $computer } pour l’instant, afin que rien ne puisse utiliser l’autorisation. Demandez ensuite de l’aide sur cortexkit.io/support.
+    }
 shared_change_not_saved = { $computer ->
         [here] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur cet ordinateur.
         [unnamed] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’un de ces ordinateurs.
@@ -19,25 +23,41 @@ removal_unfinished = { $computer ->
         [unnamed] Une autorisation que vous avez révoquée s’applique peut-être encore sur l’ordinateur, car la révocation n’est pas terminée. Ce que vous avez autorisé sur des cartes d’approbation attend qu’elle le soit.
        *[other] Une autorisation que vous avez révoquée s’applique peut-être encore sur { $computer }, car la révocation n’est pas terminée. Ce que vous avez autorisé sur des cartes d’approbation attend qu’elle le soit.
     }
-    .help = Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
+    .help = { $computer ->
+        [here] D’ici là, désactivez « { -browser-and-computer-use } ». Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
+        [unnamed] D’ici là, désactivez « { -browser-and-computer-use } » sur l’ordinateur. Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
+       *[other] D’ici là, désactivez « { -browser-and-computer-use } » sur { $computer }. Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
+    }
 deny_unread = { $computer ->
         [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
         [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
        *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur { $computer }, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
     }
-    .help = Mettez « { -browser-and-computer-use } » à jour.
+    .help = { $computer ->
+        [here] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le si aucun Fonso ne doit faire cela.
+        [unnamed] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le là-bas si aucun Fonso ne doit faire cela.
+       *[other] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le sur { $computer } si aucun Fonso ne doit faire cela.
+    }
 deny_of_another_group = { $computer ->
         [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur cet ordinateur, car celui-ci ne fait plus partie de ce groupe d’ordinateurs.
         [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’un d’eux, car celui-ci ne fait plus partie du groupe.
        *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur { $computer }, car { $computer } ne fait plus partie de ce groupe d’ordinateurs.
     }
-    .help = Interdisez-le à nouveau si vous le voulez toujours.
+    .help = { $computer ->
+        [here] Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+        [unnamed] Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+       *[other] Si vous le voulez toujours, désactivez sur { $computer } la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
+    }
 deny_without_effect = { $computer ->
         [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, ou seulement en partie.
         [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, ou seulement en partie.
        *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur { $computer }, ou seulement en partie.
     }
-    .help = Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble.
+    .help = { $computer ->
+        [here] Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble. Pour le reste, révoquez l’autorisation ou désactivez la capacité sur cet ordinateur.
+        [unnamed] Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble. Pour le reste, révoquez l’autorisation ou désactivez la capacité sur l’ordinateur.
+       *[other] Sur plusieurs ordinateurs à la fois, vous ne pouvez interdire que l’envoi d’e-mails avec Apple Mail, et seulement pour tous les comptes de messagerie ensemble. Pour le reste, révoquez l’autorisation ou désactivez la capacité sur { $computer }.
+    }
 permissions_were_open = { $computer ->
         [here] D’autres comptes de cet ordinateur pouvaient modifier vos autorisations enregistrées. Ce n’est plus possible.
         [unnamed] D’autres comptes de l’ordinateur pouvaient modifier vos autorisations enregistrées. Ce n’est plus possible.
@@ -49,13 +69,21 @@ signer_unread = { $computer ->
         [unnamed] Si vous autorisez, interdisez ou révoquez quelque chose avec l’un de vos téléphones ou ordinateurs, cela ne s’applique peut-être pas encore sur l’un de vos ordinateurs, car cette version de « { -browser-and-computer-use } » ne peut pas le vérifier.
        *[other] Si vous autorisez, interdisez ou révoquez quelque chose avec l’un de vos téléphones ou ordinateurs, cela ne s’applique peut-être pas encore sur { $computer }, car cette version de « { -browser-and-computer-use } » ne peut pas le vérifier.
     }
-    .help = Mettez « { -browser-and-computer-use } » à jour.
+    .help = { $computer ->
+        [here] Mettez « { -browser-and-computer-use } » à jour. D’ici là, autorisez-le ou révoquez-le directement sur cet ordinateur.
+        [unnamed] Mettez « { -browser-and-computer-use } » à jour. D’ici là, autorisez-le ou révoquez-le directement sur l’ordinateur.
+       *[other] Mettez « { -browser-and-computer-use } » à jour. D’ici là, autorisez-le ou révoquez-le directement sur { $computer }.
+    }
 connected_devices_silent = { $computer ->
         [here] « { -connected-devices } » ne répond pas, donc cet ordinateur ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
         [unnamed] « { -connected-devices } » ne répond pas, donc l’ordinateur ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
        *[other] « { -connected-devices } » ne répond pas, donc { $computer } ne reçoit pas ce que vous autorisez, interdisez ou révoquez sur vos autres appareils.
     }
-    .help = Si cela continue, redémarrez « { -connected-devices } ».
+    .help = { $computer ->
+        [here] En attendant, autorisez ou révoquez directement sur cet ordinateur. Si cela continue, redémarrez « { -connected-devices } ».
+        [unnamed] En attendant, autorisez ou révoquez directement sur l’ordinateur. Si cela continue, redémarrez « { -connected-devices } ».
+       *[other] En attendant, autorisez ou révoquez directement sur { $computer }. Si cela continue, redémarrez « { -connected-devices } ».
+    }
 permission_dated_ahead = { $computer ->
         [here] L’une de vos décisions d’autoriser, d’interdire ou de révoquer quelque chose ne s’applique pas encore sur cet ordinateur, car sa date est dans le futur.
         [unnamed] L’une de vos décisions d’autoriser, d’interdire ou de révoquer quelque chose ne s’applique pas encore sur l’ordinateur, car sa date est dans le futur.
@@ -101,33 +129,33 @@ removals_still_checked = Ce que vous avez autorisé sur des cartes d’approbati
        *[other] Si cela continue, redémarrez { $computer }.
     }
 permission_change_interrupted = Une modification de vos autorisations a été interrompue. Pour l’instant, vous ne pouvez donc rien autoriser ni révoquer pour les sites web et les applications.
-    .help = Redémarrez « { -browser-and-computer-use } ». Cela terminera la modification.
+    .help = Redémarrez « { -browser-and-computer-use } » pour terminer la modification. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
 shared_permissions_unreadable = { $computer ->
-        [here] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-        [unnamed] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-       *[other] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        [here] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+       *[other] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Redémarrez « { -browser-and-computer-use } ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
 shared_permissions_newer = { $computer ->
-        [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-       *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+       *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Mettez « { -browser-and-computer-use } » à jour.
 shared_permissions_not_opened = { $computer ->
-        [here] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-        [unnamed] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
-       *[other] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails.
+        [here] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+       *[other] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = { $computer ->
-        [here] Vérifiez que le disque de cet ordinateur n’est pas plein.
-        [unnamed] Vérifiez que le disque de l’ordinateur n’est pas plein.
-       *[other] Vérifiez que le disque de { $computer } n’est pas plein.
+        [here] Vérifiez que le disque de cet ordinateur n’est pas plein. Un nouvel essai se fera automatiquement.
+        [unnamed] Vérifiez que le disque de l’ordinateur n’est pas plein. Un nouvel essai se fera automatiquement.
+       *[other] Vérifiez que le disque de { $computer } n’est pas plein. Un nouvel essai se fera automatiquement.
     }
 shared_permissions_missing = { $computer ->
-        [here] Les autorisations partagées entre vos ordinateurs manquent sur cet ordinateur, donc aucune ne s’y applique.
-        [unnamed] Les autorisations partagées entre vos ordinateurs manquent sur l’un de ces ordinateurs, donc aucune ne s’y applique.
-       *[other] Les autorisations partagées entre vos ordinateurs manquent sur { $computer }, donc aucune ne s’y applique.
+        [here] Les autorisations partagées entre vos ordinateurs manquent sur cet ordinateur, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs manquent sur l’un de ces ordinateurs, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+       *[other] Les autorisations partagées entre vos ordinateurs manquent sur { $computer }, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
 shared_permissions_paused = { $computer ->
@@ -185,7 +213,7 @@ activity_not_saved = Ce que font vos Fonsos dans les navigateurs et les applicat
        *[other] Vérifiez que le disque de { $computer } n’est pas plein.
     }
 calls_not_saved = « { -browser-and-computer-use } » refuse tout ce que demandent vos Fonsos, car il ne peut rien enregistrer à ce sujet.
-    .help = Si cela continue, libérez de la place sur le disque et redémarrez « { -browser-and-computer-use } ».
+    .help = Si cela continue, libérez de la place sur le disque et redémarrez « { -browser-and-computer-use } ». Si cela n’aide pas, laissez { -cortexkit } se vérifier lui-même.
 cards_newer = Vos Fonsos ne peuvent rien vous demander de nouveau, car une version plus récente de « { -browser-and-computer-use } » a enregistré la liste des cartes d’approbation ouvertes.
     .help = Mettez « { -browser-and-computer-use } » à jour.
 cards_unreadable = Vos Fonsos ne peuvent rien vous demander de nouveau, car la liste des cartes d’approbation ouvertes ne peut pas être lue.
@@ -200,7 +228,7 @@ chrome_not_listened = { $computer ->
         [unnamed] Si cela continue, redémarrez l’ordinateur.
        *[other] Si cela continue, redémarrez { $computer }.
     }
-private_record_unreadable = « { -browser-and-computer-use } » ne peut pas lire dans quelles discussions quelque chose de privé est apparu, comme un e-mail. Pour l’instant, toutes les discussions sont considérées comme privées.
+private_record_unreadable = « { -browser-and-computer-use } » ne peut pas lire dans quelles discussions quelque chose de privé est apparu, comme un e-mail. Pour l’instant, toutes les discussions sont considérées comme privées, donc on vous demandera peut-être votre accord avant d’en envoyer une à un fournisseur d’IA.
     .help = Laissez { -cortexkit } se vérifier lui-même. Il vous dira quoi faire.
 computer_id_missing = { $computer ->
         [here] L’identifiant de cet ordinateur ne peut pas être lu, donc les autorisations ne peuvent être ni enregistrées ni révoquées durablement.
@@ -212,7 +240,7 @@ computer_id_missing = { $computer ->
         [unnamed] Redémarrez l’ordinateur. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
        *[other] Redémarrez { $computer }. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
     }
-shared_permissions_nearly_full = Il n’y a presque plus de place pour modifier les autorisations partagées entre vos ordinateurs.
+shared_permissions_nearly_full = Il n’y a presque plus de place pour modifier les autorisations partagées entre vos ordinateurs. Pour l’instant, tout fonctionne.
     .help = Révoquer des autorisations ne libère pas de place. Demandez de l’aide sur cortexkit.io/support avant qu’il n’y en ait plus du tout.
 action_doesnt_end = Une action dans une application ou un navigateur ne se termine pas, donc les suivantes devront peut-être attendre.
     .help = Si cela dure plus de quelques minutes, redémarrez « { -browser-and-computer-use } ».
@@ -418,7 +446,7 @@ check_unavailable = { $computer ->
         [unnamed] Si l’écran de l’ordinateur est verrouillé, déverrouillez-le. Puis réessayez.
        *[other] Si l’écran de { $computer } est verrouillé, déverrouillez-le. Puis réessayez.
     }
-check_failed = « Confirmez que c’est vous » n’a pas pu s’afficher à cause d’une erreur de { -cortexkit }.
+check_failed = « Confirmez que c’est vous » n’a pas pu s’afficher à cause d’une erreur de notre part.
     .help = Réessayez. Si cela continue, regardez s’il existe une version plus récente.
 deny_needs_your_device = Vous avez interdit cela sur plusieurs de vos ordinateurs, donc vous ne pouvez pas simplement lever cette interdiction.
     .help = Choisissez « Autoriser à nouveau » et confirmez que c’est vous.
@@ -432,9 +460,9 @@ permission_gone = Cette autorisation n’existe plus, ou elle ne s’applique pa
     .help = Regardez à nouveau vos autorisations.
 permission_not_removed = La révocation n’a pas pu être enregistrée, donc cette autorisation s’applique peut-être encore.
     .help = { $computer ->
-        [here] Vérifiez que le disque de cet ordinateur n’est pas plein. Puis réessayez.
-        [unnamed] Vérifiez que le disque de l’ordinateur n’est pas plein. Puis réessayez.
-       *[other] Vérifiez que le disque de { $computer } n’est pas plein. Puis réessayez.
+        [here] Vérifiez que le disque de cet ordinateur n’est pas plein, puis réessayez. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+        [unnamed] Vérifiez que le disque de l’ordinateur n’est pas plein, puis réessayez. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
+       *[other] Vérifiez que le disque de { $computer } n’est pas plein, puis réessayez. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
     }
 shared_permission_unusable = { $computer ->
         [here] Cette autorisation est partagée entre vos ordinateurs, mais cet ordinateur ne peut pas l’utiliser.
@@ -445,4 +473,84 @@ shared_permission_unusable = { $computer ->
         [here] Vérifiez que cet ordinateur est toujours connecté à vos autres ordinateurs.
         [unnamed] Vérifiez que l’ordinateur est toujours connecté à vos autres ordinateurs.
        *[other] Vérifiez que { $computer } est toujours connecté à vos autres ordinateurs.
+    }
+data_newer = { $computer ->
+        [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur cet ordinateur, et celle-ci ne peut pas les ouvrir.
+        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur l’ordinateur, et celle-ci ne peut pas les ouvrir.
+       *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur { $computer }, et celle-ci ne peut pas les ouvrir.
+    }
+    .help = Mettez « { -browser-and-computer-use } » à jour.
+data_unreadable = { $computer ->
+        [here] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur cet ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+        [unnamed] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur l’ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+       *[other] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur { $computer }, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+    }
+    .help = Restaurez « { -browser-and-computer-use } » depuis une sauvegarde.
+data_folder_open = { $computer ->
+        [here] D’autres comptes de cet ordinateur peuvent lire ce que « { -browser-and-computer-use } » a enregistré.
+        [unnamed] D’autres comptes de l’ordinateur peuvent lire ce que « { -browser-and-computer-use } » a enregistré.
+       *[other] D’autres comptes de { $computer } peuvent lire ce que « { -browser-and-computer-use } » a enregistré.
+    }
+    .help = Laissez { -cortexkit } se vérifier lui-même. Il peut l’empêcher à l’avenir.
+permission_folder_unsafe = { $computer ->
+        [here] Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de cet ordinateur pourraient les modifier.
+        [unnamed] Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de l’ordinateur pourraient les modifier.
+       *[other] Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de { $computer } pourraient les modifier.
+    }
+    .help = Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « { -browser-and-computer-use } ».
+fonso_browser_moved = { $computer ->
+        [here] Vos Fonsos ne peuvent pas ouvrir leur navigateur sur cet ordinateur, car le dossier du navigateur a été déplacé ou restauré depuis une sauvegarde.
+        [unnamed] Vos Fonsos ne peuvent pas ouvrir leur navigateur sur l’ordinateur, car le dossier du navigateur a été déplacé ou restauré depuis une sauvegarde.
+       *[other] Vos Fonsos ne peuvent pas ouvrir leur navigateur sur { $computer }, car le dossier du navigateur a été déplacé ou restauré depuis une sauvegarde.
+    }
+    .help = Demandez à un Fonso d’utiliser son navigateur. Vous recevrez une carte d’approbation où vous pourrez indiquer que le dossier est le bon.
+calendar_reader_missing = { $computer ->
+        [here] Il manque un composant de « { -browser-and-computer-use } » sur cet ordinateur, donc vos Fonsos ne peuvent pas lire vos calendriers, vos rappels ni vos contacts.
+        [unnamed] Il manque un composant de « { -browser-and-computer-use } » sur l’ordinateur, donc vos Fonsos ne peuvent pas lire vos calendriers, vos rappels ni vos contacts.
+       *[other] Il manque un composant de « { -browser-and-computer-use } » sur { $computer }, donc vos Fonsos ne peuvent pas lire vos calendriers, vos rappels ni vos contacts.
+    }
+    .help = Relancez l’installation de « { -browser-and-computer-use } ». Cela remet en place le composant manquant.
+mail_reader_missing = { $computer ->
+        [here] Il manque un composant de « { -browser-and-computer-use } » sur cet ordinateur, donc vos Fonsos ne peuvent pas lire vos e-mails ni vos discussions dans « Messages ».
+        [unnamed] Il manque un composant de « { -browser-and-computer-use } » sur l’ordinateur, donc vos Fonsos ne peuvent pas lire vos e-mails ni vos discussions dans « Messages ».
+       *[other] Il manque un composant de « { -browser-and-computer-use } » sur { $computer }, donc vos Fonsos ne peuvent pas lire vos e-mails ni vos discussions dans « Messages ».
+    }
+    .help = Relancez l’installation de « { -browser-and-computer-use } ». Cela remet en place le composant manquant.
+mail_text_may_be_left = { $computer ->
+        [here] Le texte d’un e-mail est peut-être resté dans Mail sur cet ordinateur, comme signature « Alfonso temporary text ».
+        [unnamed] Le texte d’un e-mail est peut-être resté dans Mail sur l’ordinateur, comme signature « Alfonso temporary text ».
+       *[other] Le texte d’un e-mail est peut-être resté dans Mail sur { $computer }, comme signature « Alfonso temporary text ».
+    }
+    .help = { $computer ->
+        [here] Ouvrez Mail sur cet ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+        [unnamed] Ouvrez Mail sur l’ordinateur, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+       *[other] Ouvrez Mail sur { $computer }, et Alfonso le retirera s’il est autorisé à contrôler Mail. Sinon, supprimez la signature dans les réglages de Mail.
+    }
+chrome_folder_open = { $computer ->
+        [here] D’autres programmes de cet ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
+        [unnamed] D’autres programmes de l’ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
+       *[other] D’autres programmes de { $computer } peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
+    }
+    .help = Installez Chrome pour tous les utilisateurs de l’ordinateur. Il sera alors protégé.
+chrome_folder_not_checked = { $computer ->
+        [here] Il n’a pas été possible de vérifier si d’autres programmes de cet ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Cela ne veut pas dire qu’il y a un problème.
+        [unnamed] Il n’a pas été possible de vérifier si d’autres programmes de l’ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Cela ne veut pas dire qu’il y a un problème.
+       *[other] Il n’a pas été possible de vérifier si d’autres programmes de { $computer } peuvent modifier le Chrome que vos Fonsos utilisent. Cela ne veut pas dire qu’il y a un problème.
+    }
+chrome_for_everyone_not_used = { $computer ->
+        [here] Il y a sur cet ordinateur un Chrome protégé contre les modifications, mais vos Fonsos en utilisent un autre.
+        [unnamed] Il y a sur l’ordinateur un Chrome protégé contre les modifications, mais vos Fonsos en utilisent un autre.
+       *[other] Il y a sur { $computer } un Chrome protégé contre les modifications, mais vos Fonsos en utilisent un autre.
+    }
+    .help = Choisissez le Chrome installé pour tous les utilisateurs.
+fonso_chrome_left_open = { $computer ->
+        [here] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur cet ordinateur.
+        [unnamed] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur l’ordinateur.
+       *[other] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur { $computer }.
+    }
+    .help = Fermez-la ou redémarrez « { -browser-and-computer-use } ».
+fonso_chrome_not_checked = { $computer ->
+        [here] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur cet ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
+        [unnamed] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur l’ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
+       *[other] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur { $computer } est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
     }

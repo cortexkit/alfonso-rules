@@ -7,11 +7,14 @@ account_deletion_pending
 
 account_key_mismatch
     all: Dieser Computer kennt den Signaturschlüssel des Kontos nicht.
-        help: Akzeptiere den neuen Schlüssel nur, wenn du das Konto zurückgesetzt hast. Sonst brich ab und hol dir Hilfe.
+        help: Das passiert nie von allein. Melde dich auf diesem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
     on studio: studio kennt den Signaturschlüssel des Kontos nicht.
-        help: Akzeptiere den neuen Schlüssel nur, wenn du das Konto zurückgesetzt hast. Sonst brich ab und hol dir Hilfe.
+        help: Das passiert nie von allein. Melde dich auf studio nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
     on one without a name: Ein Computer kennt den Signaturschlüssel des Kontos nicht.
-        help: Akzeptiere den neuen Schlüssel nur, wenn du das Konto zurückgesetzt hast. Sonst brich ab und hol dir Hilfe.
+        help: Das passiert nie von allein. Melde dich auf dem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 account_mismatch
     all: Die Anmeldung passt nicht zum erwarteten Konto.

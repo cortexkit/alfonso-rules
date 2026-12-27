@@ -60,6 +60,7 @@ readings_stopped = Última lectura de los límites: { $since }.
     .help = Reinicia «{ -usage-limits }».
 refused = { $company } se negó a mostrar los límites de esta cuenta.
 reset_answer_missing = No llegó ninguna respuesta clara de { $company }.
+reset_not_on_plan = { $company } no permite un restablecimiento guardado con el plan de esta cuenta. No se usó nada.
 reset_not_recorded = El restablecimiento de { $provider } se usó, pero «{ -usage-limits }» no pudo anotarlo.
     .help = Mira la cuenta antes de usar otro.
 reset_refused = { $company } se negó a usar el restablecimiento.

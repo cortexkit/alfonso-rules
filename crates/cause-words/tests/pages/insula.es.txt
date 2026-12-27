@@ -140,6 +140,10 @@ reset_answer_missing
     all: No llegó ninguna respuesta clara de Z.AI.
     provider without a name: No llegó ninguna respuesta clara de Newer Than This.
 
+reset_not_on_plan
+    all: Z.AI no permite un restablecimiento guardado con el plan de esta cuenta. No se usó nada.
+    provider without a name: Newer Than This no permite un restablecimiento guardado con el plan de esta cuenta. No se usó nada.
+
 reset_not_recorded
     all: El restablecimiento de Z.AI se usó, pero «Límites de uso» no pudo anotarlo.
         help: Mira la cuenta antes de usar otro.

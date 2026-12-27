@@ -1,0 +1,593 @@
+account_deleted
+    all: Dieser Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
+    on studio: studio ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
+    on one without a name: Der Computer ist abgemeldet, weil sein CortexKit-Konto gelöscht wurde. Seine Kopplungen bleiben bestehen.
+
+account_key_changed
+    all: Dein Konto weist sich mit einem anderen Signaturschlüssel aus als mit dem, den dieser Computer kennt. Deshalb verbindet sich der Computer nicht mit dem Konto.
+        help: Das passiert nie von allein. Melde dich auf diesem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Dein Konto weist sich mit einem anderen Signaturschlüssel aus als mit dem, den studio kennt. Deshalb verbindet sich der Computer nicht mit dem Konto.
+        help: Das passiert nie von allein. Melde dich auf studio nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Dein Konto weist sich mit einem anderen Signaturschlüssel aus als mit dem, den der Computer kennt. Deshalb verbindet sich der Computer nicht mit dem Konto.
+        help: Das passiert nie von allein. Melde dich auf dem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: Dein CortexKit-Konto hat die Verbindung dieses Computers abgelehnt. Direkte Verbindungen funktionieren weiterhin.
+        help: Prüfe, ob der Computer noch zu deinen Geräten gehört.
+    on studio: Dein CortexKit-Konto hat die Verbindung von studio abgelehnt. Direkte Verbindungen funktionieren weiterhin.
+        help: Prüfe, ob der Computer noch zu deinen Geräten gehört.
+    on one without a name: Dein CortexKit-Konto hat die Verbindung des Computers abgelehnt. Direkte Verbindungen funktionieren weiterhin.
+        help: Prüfe, ob der Computer noch zu deinen Geräten gehört.
+
+account_unreachable
+    all: Dein CortexKit-Konto ist seit 09:00 nicht erreichbar. Im selben Netzwerk verbinden sich deine Geräte weiterhin.
+        help: Prüfe, ob eine Firewall oder ein Proxy rdv.cortexkit.io blockiert.
+    on studio: studio kann dein CortexKit-Konto seit 09:00 nicht erreichen. Im selben Netzwerk verbinden sich deine Geräte weiterhin.
+        help: Prüfe, ob eine Firewall oder ein Proxy rdv.cortexkit.io blockiert.
+    on one without a name: Der Computer kann dein CortexKit-Konto seit 09:00 nicht erreichen. Im selben Netzwerk verbinden sich deine Geräte weiterhin.
+        help: Prüfe, ob eine Firewall oder ein Proxy rdv.cortexkit.io blockiert.
+    without since: Dein CortexKit-Konto ist im Moment nicht erreichbar. Im selben Netzwerk verbinden sich deine Geräte weiterhin.
+        help: Prüfe, ob eine Firewall oder ein Proxy rdv.cortexkit.io blockiert.
+
+address_unusable
+    all: Ein anderes Programm verwendet model.json, deshalb verbinden sich Geräte über dein Konto und nicht direkt.
+        help: Gib den Port frei oder ändere die Adresse. Starte dann „Verbundene Geräte“ neu.
+    why not_allowed: Dieser Computer lässt model.json nicht zu, deshalb verbinden sich Geräte über dein Konto und nicht direkt.
+        help: Gib den Port frei oder ändere die Adresse. Starte dann „Verbundene Geräte“ neu.
+    why not_here: Dieser Computer hat die Adresse model.json nicht, deshalb verbinden sich Geräte über dein Konto und nicht direkt.
+        help: Gib den Port frei oder ändere die Adresse. Starte dann „Verbundene Geräte“ neu.
+    why other: model.json kann nicht verwendet werden, deshalb verbinden sich Geräte über dein Konto und nicht direkt.
+        help: Gib den Port frei oder ändere die Adresse. Starte dann „Verbundene Geräte“ neu.
+
+app_proof_missing
+    all: Das Telefon konnte nicht nachweisen, dass darauf eine veröffentlichte Version von Alfonso läuft.
+        help: Installiere Alfonso aus dem App-Store des Telefons und fang dann neu an.
+
+backup_list_old
+    all: Die Liste, was von „Verbundene Geräte“ gesichert werden soll, fehlt oder ist veraltet. In Sicherungen, die seitdem gemacht wurden, fehlen vielleicht deine gekoppelten Geräte.
+        help: Starte „Verbundene Geräte“ neu.
+
+bus_unreachable
+    all: „Verbundene Geräte“ kann den Nachrichtenbus nicht erreichen. Das dauert schon 1:30. So lange erfahren andere Teile von CortexKit nicht, welche Geräte du entfernt hast.
+        help: Prüfe, ob der Nachrichtenbus läuft.
+
+changes_full
+    all: Ein gekoppeltes Gerät kann auf diesem Computer nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
+        help: Öffne Alfonso auf dem Gerät und lass es eine Minute lang offen.
+    on studio: Ein gekoppeltes Gerät kann auf studio nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
+        help: Öffne Alfonso auf dem Gerät und lass es eine Minute lang offen.
+    on one without a name: Ein gekoppeltes Gerät kann auf dem Computer nichts ändern, weil zu viele seiner früheren Änderungen noch unbestätigt sind.
+        help: Öffne Alfonso auf dem Gerät und lass es eine Minute lang offen.
+
+check_failed
+    all: „Verbundene Geräte“ konnte sich nicht selbst prüfen.
+        help: Falls das so bleibt, starte „Verbundene Geräte“ neu.
+
+check_unfinished
+    all: Die Daten von „Verbundene Geräte“ konnten diesmal nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
+        help: Lass CortexKit sich noch einmal selbst prüfen.
+        command: ck doctor
+
+code_expired
+    all: Dieser Code gilt nicht mehr.
+        help: Lass dir auf dem Computer einen neuen anzeigen.
+
+code_not_from_account
+    all: Der Computer, der diesen Code zeigt, ist nicht in deinem Konto.
+        help: Prüfe, ob beide Geräte mit demselben Konto angemeldet sind.
+
+code_too_new
+    all: Dieser Code kommt aus einer neueren Version von CortexKit.
+        help: Aktualisiere Alfonso.
+
+code_unknown
+    all: Das ist kein Kopplungscode.
+        help: Scanne den Code, den der Computer zeigt.
+
+codes_differ
+    all: Die Codes auf den beiden Geräten stimmen nicht überein, deshalb wurde nichts gekoppelt. Vielleicht hat sich jemand dazwischengeschaltet.
+        help: Versuch es noch einmal in einem Netzwerk, dem du vertraust.
+
+computer_away
+    all: studio ist seit 09:00 nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+    without since: studio ist nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+    target without a name: Der Computer ist seit 09:00 nicht erreichbar. Vielleicht ist er ausgeschaltet, im Ruhezustand oder offline.
+
+computer_hung_up
+    all: Die Verbindung zu studio wurde ohne Angabe von Gründen beendet.
+    target without a name: Die Verbindung zum Computer wurde ohne Angabe von Gründen beendet.
+
+computer_lists_failed
+    all: Ein gekoppelter Computer konnte nicht mitteilen, was er anbietet. Vielleicht fehlt deshalb etwas von ihm.
+        help: Aktualisiere CortexKit auf beiden Computern.
+
+computer_needs_permission
+    all: studio erlaubt diesem Computer nicht, Geräte hinzuzufügen.
+        help: Erlaube es auf studio.
+    on studio: studio erlaubt studio nicht, Geräte hinzuzufügen.
+        help: Erlaube es auf studio.
+    on one without a name: studio erlaubt dem Computer nicht, Geräte hinzuzufügen.
+        help: Erlaube es auf studio.
+    target without a name: Ein anderer Computer erlaubt diesem Computer nicht, Geräte hinzuzufügen.
+        help: Erlaube es dort.
+
+computer_needs_update
+    all: CortexKit ist auf studio zu alt dafür.
+        help: Aktualisiere es dort.
+    target without a name: CortexKit ist auf dem Computer zu alt dafür.
+        help: Aktualisiere es dort.
+
+computer_removed
+    all: Dieser Computer wurde aus deinem Konto entfernt.
+        help: Um ihn wieder hinzuzufügen, melde dich hier an und kopple ihn dann.
+        command: ck account login --pair
+    on studio: studio wurde aus deinem Konto entfernt.
+        help: Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
+        command: ck account login --pair
+    on one without a name: Der Computer wurde aus deinem Konto entfernt.
+        help: Um ihn wieder hinzuzufügen, melde dich dort an und kopple ihn dann.
+        command: ck account login --pair
+
+computer_replaced
+    all: Ein anderer deiner Computer hat diesen am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
+        help: Du kannst diesen Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+        command: ck callosum keep-as-new
+    on studio: Ein anderer deiner Computer hat studio am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
+        help: Du kannst studio auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+        command: ck callosum keep-as-new
+    on one without a name: Ein anderer deiner Computer hat den Computer am 15/01/2027 ersetzt. Seine Fonsos arbeiten jetzt auf dem anderen.
+        help: Du kannst den Computer auch als neuen Computer behalten. Seine Fonsos bleiben auf dem anderen.
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: CortexKit startet auf studio gerade neu.
+        help: Versuch es in einer Minute noch einmal.
+    target without a name: CortexKit startet auf dem Computer gerade neu.
+        help: Versuch es in einer Minute noch einmal.
+
+connection_lost
+    all: Die Verbindung zu studio ist abgebrochen, bevor die Antwort da war.
+    target without a name: Die Verbindung zum Computer ist abgebrochen, bevor die Antwort da war.
+
+device_changed
+    all: Während der Kopplung hat sich etwas an dem Gerät geändert, deshalb wurde es nicht gekoppelt.
+        help: Fang neu an.
+
+device_gone
+    all: Das Gerät ist nicht mehr in deinem Konto, deshalb wurde es nicht gekoppelt.
+        help: Prüfe, ob es mit deinem Konto angemeldet ist.
+
+device_key_unusable
+    all: Dieses Gerät konnte seinen eigenen Schlüssel nicht verwenden.
+        help: Starte die App neu. Falls das so bleibt, kopple das Gerät neu.
+
+device_link_failed
+    all: Die Verbindung zu einem gekoppelten Gerät wurde durch einen Fehler beendet.
+        help: Falls das so bleibt, aktualisiere CortexKit auf beiden Geräten.
+
+device_list_missing
+    all: Die Liste deiner Geräte ist noch nicht angekommen.
+        help: Prüfe die Internetverbindung und warte einen Moment.
+
+device_needs_update
+    all: Diese Version von Alfonso ist zu alt dafür.
+        help: Aktualisiere Alfonso.
+
+device_not_pairable
+    all: Das Gerät, das du gewählt hast, kann im Moment nicht gekoppelt werden.
+        help: Sieh dir die Liste noch einmal an und wähle es dann neu.
+
+device_settings_unread
+    all: Die gespeicherten Einstellungen deiner gekoppelten Geräte konnten nicht gelesen werden.
+        help: Starte „Verbundene Geräte“ neu. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+devices_cannot_connect
+    all: Keines deiner gekoppelten Geräte ist verbunden, und mindestens eines kann sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht, warum.
+
+devices_held
+    all: Eine ältere Geräteliste wurde wieder eingespielt, und es ist nicht bekannt, welche Geräte du seitdem entkoppelt hast. Deshalb darf sich kein Gerät verbinden.
+        help: Kopple die Geräte neu, die du verwenden möchtest.
+
+history_broken
+    all: Die Aufzeichnung darüber, was Geräte auf diesem Computer getan haben, ist beschädigt. Etwas darin wurde verändert oder fehlt.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+    on studio: Die Aufzeichnung darüber, was Geräte auf studio getan haben, ist beschädigt. Etwas darin wurde verändert oder fehlt.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+    on one without a name: Die Aufzeichnung darüber, was Geräte auf dem Computer getan haben, ist beschädigt. Etwas darin wurde verändert oder fehlt.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+
+history_not_kept
+    all: Was Geräte auf diesem Computer tun, wird im Moment nicht aufgezeichnet.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on studio: Was Geräte auf studio tun, wird im Moment nicht aufgezeichnet.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on one without a name: Was Geräte auf dem Computer tun, wird im Moment nicht aufgezeichnet.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+identity_in_two_places
+    all: Ein anderer Computer verwendet dieselbe CortexKit-Identität wie dieser. Das passiert zum Beispiel, wenn ein Benutzerordner kopiert wurde. Solange das so ist, erreichen deine Geräte mal den einen, mal den anderen.
+        help: Entferne CortexKit von dem Computer, auf dem du es nicht behalten möchtest. Die Einstellungen und Daten dort bleiben erhalten.
+    on studio: Ein anderer Computer verwendet dieselbe CortexKit-Identität wie studio. Das passiert zum Beispiel, wenn ein Benutzerordner kopiert wurde. Solange das so ist, erreichen deine Geräte mal den einen, mal den anderen.
+        help: Entferne CortexKit von dem Computer, auf dem du es nicht behalten möchtest. Die Einstellungen und Daten dort bleiben erhalten.
+    on one without a name: Ein anderer Computer verwendet dieselbe CortexKit-Identität wie der Computer. Das passiert zum Beispiel, wenn ein Benutzerordner kopiert wurde. Solange das so ist, erreichen deine Geräte mal den einen, mal den anderen.
+        help: Entferne CortexKit von dem Computer, auf dem du es nicht behalten möchtest. Die Einstellungen und Daten dort bleiben erhalten.
+
+identity_missing
+    all: Die Identität dieses Computers ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
+        help: Stell die früheren Daten des Tresors wieder her.
+    on studio: Die Identität von studio ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
+        help: Stell die früheren Daten des Tresors wieder her.
+    on one without a name: Die Identität des Computers ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
+        help: Stell die früheren Daten des Tresors wieder her.
+
+identity_of_another_computer
+    all: Im Tresor auf diesem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
+        help: Stell die eigenen Tresordaten dieses Computers wieder her.
+    on studio: Im Tresor auf studio liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
+        help: Stell die eigenen Tresordaten von studio wieder her.
+    on one without a name: Im Tresor auf dem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
+        help: Stell die eigenen Tresordaten des Computers wieder her.
+
+identity_waiting
+    all: „Verbundene Geräte“ wartet auf den Zugangsdaten-Tresor. Bis er antwortet, kann sich kein Gerät verbinden.
+
+internal_fault
+    all: In „Verbundene Geräte“ ist ein Fehler aufgetreten.
+        help: Falls es noch einmal passiert, schick einen Diagnosebericht.
+
+no_answer_in_time
+    all: studio hat nicht rechtzeitig geantwortet.
+    target without a name: Der Computer hat nicht rechtzeitig geantwortet.
+
+no_network
+    all: Dieses Gerät ist mit keinem Netzwerk verbunden.
+
+no_network_address
+    all: Die Netzwerkadressen dieses Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
+        help: Prüfe die Netzwerkverbindung des Computers.
+    on studio: Die Netzwerkadressen von studio konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
+        help: Prüfe die Netzwerkverbindung des Computers.
+    on one without a name: Die Netzwerkadressen des Computers konnten nicht gelesen werden. Vielleicht finden Geräte ihn deshalb nicht direkt.
+        help: Prüfe die Netzwerkverbindung des Computers.
+
+no_way_to_computer
+    all: Es ließ sich keine Verbindung zum Computer herstellen.
+        help: Prüfe die Internetverbindung beider Geräte.
+
+nobody_can_connect
+    all: Ein Telefon kann diesen Computer im Moment nicht erreichen.
+        help: Prüfe die Internetverbindung des Computers.
+    on studio: Ein Telefon kann studio im Moment nicht erreichen.
+        help: Prüfe die Internetverbindung des Computers.
+    on one without a name: Ein Telefon kann den Computer im Moment nicht erreichen.
+        help: Prüfe die Internetverbindung des Computers.
+
+not_allowed_there
+    all: studio darf das auf studio nicht tun.
+        help: Erlaube es studio auf studio.
+    device without a name: Der Computer darf das auf studio nicht tun.
+        help: Erlaube es dem Computer auf studio.
+    without device: studio erlaubt diesem Gerät das nicht.
+        help: Erlaube es diesem Gerät auf studio.
+    target without a name: studio darf das auf dem anderen Computer nicht tun.
+        help: Erlaube es studio auf dem anderen Computer.
+
+not_from_this_program
+    all: Dieses Programm darf das nicht anfordern.
+
+not_in_account
+    all: Dieser Computer ist noch nicht in deinem CortexKit-Konto.
+        help: Melde dich zuerst hier an.
+        command: ck account login --pair
+    on studio: studio ist noch nicht in deinem CortexKit-Konto.
+        help: Melde dich zuerst dort an.
+        command: ck account login --pair
+    on one without a name: Der Computer ist noch nicht in deinem CortexKit-Konto.
+        help: Melde dich zuerst dort an.
+        command: ck account login --pair
+
+not_paired
+    all: Dieses Gerät ist nicht mit studio gekoppelt.
+        help: Kopple die beiden.
+    target without a name: Dieses Gerät ist nicht mit dem Computer gekoppelt.
+        help: Kopple die beiden.
+
+not_sent
+    all: Die Verbindung zu studio ist abgebrochen, bevor das gesendet wurde.
+    target without a name: Die Verbindung zum Computer ist abgebrochen, bevor das gesendet wurde.
+
+older_data_here
+    all: Ein gekoppeltes Gerät kennt neuere Schlüssel dieses Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
+        help: Entkopple die beiden und kopple sie dann neu.
+    on studio: Ein gekoppeltes Gerät kennt neuere Schlüssel von studio als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
+        help: Entkopple die beiden und kopple sie dann neu.
+    on one without a name: Ein gekoppeltes Gerät kennt neuere Schlüssel des Computers als der Computer selbst. Vielleicht wurde eine ältere Sicherung wieder eingespielt. Mitteilungen und Nachrichten von diesem Gerät kommen vorerst vielleicht nicht auf dem Computer an.
+        help: Entkopple die beiden und kopple sie dann neu.
+
+outcome_forgotten
+    all: studio weiß nicht mehr, wie das ausgegangen ist.
+        help: Sieh dort nach, wie es steht.
+    target without a name: Der Computer weiß nicht mehr, wie das ausgegangen ist.
+        help: Sieh dort nach, wie es steht.
+
+paired_otherwise
+    all: Das Gerät ist schon auf eine andere Art gekoppelt.
+        help: Entkopple es zuerst.
+
+pairing_busy
+    all: Eine andere Kopplung läuft noch. Versuch es in 1:30 noch einmal.
+    without for: Eine andere Kopplung läuft noch.
+
+pairing_changed_meanwhile
+    all: An der Kopplung mit studio hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
+        help: Sieh dir das Gerät noch einmal an und wiederhole es dann.
+    target without a name: An der Kopplung mit dem Computer hat sich inzwischen etwas geändert, deshalb wurde nichts unternommen.
+        help: Sieh dir das Gerät noch einmal an und wiederhole es dann.
+
+pairing_declined
+    all: Du hast die Kopplung abgelehnt.
+    where there: Die Kopplung wurde auf dem anderen Gerät abgelehnt.
+    where unknown: Die Kopplung wurde abgelehnt.
+
+pairing_expired
+    all: Niemand hat rechtzeitig geantwortet, deshalb wurde nichts gekoppelt.
+        help: Fang auf beiden Geräten neu an.
+
+pairing_failed
+    all: Die Kopplung hat nicht geklappt.
+        help: Fang auf beiden Geräten neu an.
+
+pairing_failed_there
+    all: Die Kopplung mit studio konnte nicht abgeschlossen werden.
+        help: Sieh dort nach, woran es lag.
+    target without a name: Die Kopplung mit dem Computer konnte nicht abgeschlossen werden.
+        help: Sieh dort nach, woran es lag.
+
+pairing_interrupted
+    all: Die Kopplung wurde unterbrochen.
+        help: Falls das andere Gerät dieses hier als gekoppelt anzeigt, entkopple es dort. Fang dann neu an.
+
+pairing_not_confirmed
+    all: Du hast die Wörter nicht bestätigt, deshalb wurde hier nichts gekoppelt.
+        help: Falls der Computer dieses Gerät als gekoppelt anzeigt, entkopple es dort.
+
+pairing_over
+    all: Dieser Kopplungsversuch ist beendet.
+        help: Starte einen neuen.
+
+pairing_refused
+    all: Der Computer hat diesen Kopplungsversuch beendet.
+        help: Sieh am Computer nach, woran es lag, und fang dann mit einem neuen Code an.
+
+pairing_unanswered
+    all: Das andere Gerät hat die Kopplung nicht abgeschlossen.
+        help: Fang noch einmal mit einem neuen Code an.
+
+part_not_answering
+    all: „Zugangsdaten-Tresor“ antwortet auf studio nicht.
+    part without a name: „newer-than-this“ antwortet auf studio nicht.
+    target without a name: „Zugangsdaten-Tresor“ antwortet auf dem Computer nicht.
+
+part_not_offered
+    all: studio bietet „Zugangsdaten-Tresor“ nicht an.
+    part without a name: studio bietet „newer-than-this“ nicht an.
+    target without a name: Der Computer bietet „Zugangsdaten-Tresor“ nicht an.
+
+part_restoring
+    all: „Zugangsdaten-Tresor“ wird auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+    part without a name: „newer-than-this“ wird auf studio gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+    target without a name: „Zugangsdaten-Tresor“ wird auf dem Computer gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
+
+part_starting
+    all: „Zugangsdaten-Tresor“ startet gerade auf studio.
+    part without a name: „newer-than-this“ startet gerade auf studio.
+    target without a name: „Zugangsdaten-Tresor“ startet gerade auf dem Computer.
+
+permissions_paused
+    all: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf diesem Computer vorerst nicht. Der Computer war eine Zeit lang nicht in deinem Konto und muss erst einen anderen deiner Computer fragen, ob du seitdem welche widerrufen hast.
+        help: Schalte einen anderen deiner Computer ein.
+    on studio: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf studio vorerst nicht. Der Computer war eine Zeit lang nicht in deinem Konto und muss erst einen anderen deiner Computer fragen, ob du seitdem welche widerrufen hast.
+        help: Schalte einen anderen deiner Computer ein.
+    on one without a name: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf dem Computer vorerst nicht. Der Computer war eine Zeit lang nicht in deinem Konto und muss erst einen anderen deiner Computer fragen, ob du seitdem welche widerrufen hast.
+        help: Schalte einen anderen deiner Computer ein.
+
+permissions_unread
+    all: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf diesem Computer vielleicht noch, weil Änderungen von deinen anderen Computern hier seit 09:00 nicht mehr ankommen.
+        help: Schalte deinen Hauptcomputer ein.
+    on studio: Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf studio vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr ankommen.
+        help: Schalte deinen Hauptcomputer ein.
+    on one without a name: Eine Berechtigung, die du anderswo widerrufen hast, gilt auf dem Computer vielleicht noch, weil Änderungen von deinen anderen Computern dort seit 09:00 nicht mehr ankommen.
+        help: Schalte deinen Hauptcomputer ein.
+
+phone_not_verified
+    all: Das Telefon gilt auf diesem Computer nicht mehr als gekoppelt und überprüft.
+        help: Kopple es neu.
+    on studio: Das Telefon gilt auf studio nicht mehr als gekoppelt und überprüft.
+        help: Kopple es neu.
+    on one without a name: Das Telefon gilt auf dem Computer nicht mehr als gekoppelt und überprüft.
+        help: Kopple es neu.
+
+port_moved
+    all: Port model.json war belegt, deshalb verwendet „Verbundene Geräte“ den Port model.json.
+        help: Du musst nichts tun, außer wenn du für den alten Port eine Firewall-Regel angelegt hast. Ändere sie dann.
+
+remote_tools_off
+    all: Werkzeuge auf anderen Computern sind für diesen Computer ausgeschaltet.
+        help: Du kannst sie in den Einstellungen von „Verbundene Geräte“ einschalten.
+    on studio: Werkzeuge auf anderen Computern sind für studio ausgeschaltet.
+        help: Du kannst sie in den Einstellungen von „Verbundene Geräte“ einschalten.
+    on one without a name: Werkzeuge auf anderen Computern sind für den Computer ausgeschaltet.
+        help: Du kannst sie in den Einstellungen von „Verbundene Geräte“ einschalten.
+
+removal_too_new
+    all: Dieser Computer kann nicht lesen, welche Berechtigung du widerrufen hast, weil das auf einem Computer mit einer neueren Version von CortexKit geschehen ist.
+        help: Aktualisiere CortexKit auf diesem Computer. Bis dahin gilt die Berechtigung hier vielleicht noch.
+    on studio: studio kann nicht lesen, welche Berechtigung du widerrufen hast, weil das auf einem Computer mit einer neueren Version von CortexKit geschehen ist.
+        help: Aktualisiere CortexKit auf studio. Bis dahin gilt die Berechtigung dort vielleicht noch.
+    on one without a name: Der Computer kann nicht lesen, welche Berechtigung du widerrufen hast, weil das auf einem Computer mit einer neueren Version von CortexKit geschehen ist.
+        help: Aktualisiere CortexKit auf dem Computer mit der älteren Version. Bis dahin gilt die Berechtigung dort vielleicht noch.
+
+removed_by_computer
+    all: studio akzeptiert dieses Gerät nicht mehr.
+        help: Kopple die beiden neu.
+    target without a name: Der Computer akzeptiert dieses Gerät nicht mehr.
+        help: Kopple die beiden neu.
+
+router_port_lost
+    all: Der Router lässt deine Geräte von außen nicht mehr direkt herein, deshalb verbinden sie sich von dort über dein Konto.
+        help: Prüfe die UPnP-Einstellung deines Routers.
+
+same_computer_id
+    all: studio hat dieselbe ID wie ein anderer deiner Computer. Wahrscheinlich ist einer von ihnen eine Kopie des anderen.
+        help: Richte CortexKit auf der Kopie ganz neu ein.
+    target without a name: Der Computer hat dieselbe ID wie ein anderer deiner Computer. Wahrscheinlich ist einer von ihnen eine Kopie des anderen.
+        help: Richte CortexKit auf der Kopie ganz neu ein.
+
+saved_request_unreadable
+    all: Die gespeicherte Anfrage dieses Computers, deinem Konto beizutreten, kann nicht gelesen werden.
+        help: Entferne die Anfrage und melde dich dann neu an.
+        command: ck callosum join cancel
+    on studio: Die gespeicherte Anfrage von studio, deinem Konto beizutreten, kann nicht gelesen werden.
+        help: Entferne die Anfrage dort und melde dich dann neu an.
+        command: ck callosum join cancel
+    on one without a name: Die gespeicherte Anfrage des Computers, deinem Konto beizutreten, kann nicht gelesen werden.
+        help: Entferne die Anfrage dort und melde dich dann neu an.
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: „Verbundene Geräte“ verwendet die Standardeinstellungen, bis du deine eigenen genehmigst.
+        help: Sieh dir deine Einstellungen an und genehmige sie.
+
+settings_refused
+    all: Die Einstellungen von „Verbundene Geräte“ enthalten einen Fehler und werden deshalb nicht verwendet.
+        help: Korrigiere sie.
+
+sharing_switch_gone
+    all: Diesen Schalter gibt es für das Gerät nicht mehr.
+        help: Sieh dir das Gerät noch einmal an.
+
+sign_in_ending
+    all: Die Anmeldung bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich neu an.
+        command: ck account login --pair
+    on studio: Die Anmeldung von studio bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
+        command: ck account login --pair
+    on one without a name: Die Anmeldung des Computers bei deinem CortexKit-Konto konnte nicht erneuert werden. Sie endet am 15/01/2027.
+        help: Es wird automatisch noch einmal versucht. Falls die Anmeldung abgelaufen ist, melde dich dort neu an.
+        command: ck account login --pair
+
+sign_in_needed
+    all: Dieser Computer muss sich neu bei deinem CortexKit-Konto anmelden.
+        help: Melde dich neu an.
+        command: ck account login --pair
+    on studio: studio muss sich neu bei deinem CortexKit-Konto anmelden.
+        help: Melde dich dort neu an.
+        command: ck account login --pair
+    on one without a name: Der Computer muss sich neu bei deinem CortexKit-Konto anmelden.
+        help: Melde dich dort neu an.
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: 2 von 2 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    count 0: 0 von 2 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    count 1: Eines von 2 gekoppelten Geräten kann sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    count 5: 5 von 2 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    count 1000000: 1000000 von 2 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    total 0: 2 von 0 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    total 1: 2 von 1 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    total 5: 2 von 5 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+    total 1000000: 2 von 1000000 gekoppelten Geräten können sich nicht verbinden.
+        help: Sieh dir die Geräte an. Dort steht jeweils, warum.
+
+still_starting
+    all: CortexKit startet auf studio noch.
+    target without a name: CortexKit startet auf dem Computer noch.
+
+store_damaged
+    all: Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: Die Daten über deine gekoppelten Geräte auf studio sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte sind verloren.
+        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: Die Datenbank von „Verbundene Geräte“ belegt viel mehr Speicherplatz als nötig.
+        help: Starte „Verbundene Geräte“ neu.
+
+target_left_account
+    all: studio ist nicht mehr in deinem Konto.
+    target without a name: Der Computer ist nicht mehr in deinem Konto.
+
+too_large
+    all: Das ist zu groß für die Verbindung. Höchstens 5 MB sind möglich.
+    without most: Das ist zu groß für die Verbindung.
+
+too_many_unconfirmed
+    all: studio nimmt von studio keine Änderungen mehr an, weil zu viele frühere noch unbestätigt sind.
+        help: Lass studio eine Minute lang an, damit sie bestätigt werden.
+    device without a name: studio nimmt vom Computer keine Änderungen mehr an, weil zu viele frühere noch unbestätigt sind.
+        help: Lass den Computer eine Minute lang an, damit sie bestätigt werden.
+    without device: studio nimmt von diesem Gerät keine Änderungen mehr an, weil zu viele frühere noch unbestätigt sind.
+        help: Lass die App eine Minute lang offen, damit sie bestätigt werden.
+    target without a name: Der andere Computer nimmt von studio keine Änderungen mehr an, weil zu viele frühere noch unbestätigt sind.
+        help: Lass studio eine Minute lang an, damit sie bestätigt werden.
+
+too_much_at_once
+    all: Mit studio läuft gerade zu viel gleichzeitig.
+        help: Warte einen Moment.
+    target without a name: Mit dem Computer läuft gerade zu viel gleichzeitig.
+        help: Warte einen Moment.
+
+unpaired_again
+    all: Eine ältere Geräteliste wurde wieder eingespielt. 2 Geräte, die du entkoppelt hattest, wurden deshalb noch einmal entkoppelt.
+        help: Wenn du eines davon verwenden möchtest, kopple es neu.
+    count 0: Eine ältere Geräteliste wurde wieder eingespielt. 0 Geräte, die du entkoppelt hattest, wurden deshalb noch einmal entkoppelt.
+        help: Wenn du eines davon verwenden möchtest, kopple es neu.
+    count 1: Eine ältere Geräteliste wurde wieder eingespielt. Ein Gerät, das du entkoppelt hattest, wurde deshalb noch einmal entkoppelt.
+        help: Wenn du es verwenden möchtest, kopple es neu.
+    count 5: Eine ältere Geräteliste wurde wieder eingespielt. 5 Geräte, die du entkoppelt hattest, wurden deshalb noch einmal entkoppelt.
+        help: Wenn du eines davon verwenden möchtest, kopple es neu.
+    count 1000000: Eine ältere Geräteliste wurde wieder eingespielt. 1000000 Geräte, die du entkoppelt hattest, wurden deshalb noch einmal entkoppelt.
+        help: Wenn du eines davon verwenden möchtest, kopple es neu.
+
+unpaired_device_fault
+    all: Ein Gerät, das noch nicht gekoppelt ist, kann sich nicht verbinden.
+        help: Sieh dir das Gerät an. Dort steht, warum.
+
+unpaired_record_damaged
+    all: Die Aufzeichnung der Geräte, die du entkoppelt hast, ist beschädigt oder nicht lesbar. Bis sie repariert ist, lassen sich gekoppelte Geräte nicht aus einer Sicherung zurückholen. Alles andere funktioniert.
+        help: Schick einen Diagnosebericht, damit sie repariert werden kann.
+
+vault_too_old
+    all: „Verbundene Geräte“ kann nicht starten, weil der Zugangsdaten-Tresor zu alt ist.
+        help: Aktualisiere den Zugangsdaten-Tresor.
+
+words_wrong
+    all: Die eingegebenen Wörter stimmen nicht mit denen auf dem Telefon überein.
+        help: Fang noch einmal mit einem neuen Code an.
+
+wrong_kind_of_device
+    all: Das Gerät ist von anderer Art, als du gewählt hast.
+        help: Wähle die richtige Art und fang neu an.
+

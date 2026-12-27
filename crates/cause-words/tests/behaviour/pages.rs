@@ -21,6 +21,7 @@ fn all_sentences_read_as_they_did() {
             ("astrocyte", module("astrocyte", language)),
             ("basal", module("basal", language)),
             ("broca", module("broca", language)),
+            ("callosum", module("callosum", language)),
             ("cerebellum", module("cerebellum", language)),
             ("cingulate", module("cingulate", language)),
             ("claustrum", module("claustrum", language)),
@@ -74,6 +75,7 @@ fn module(module: &str, language: Language) -> String {
             let asked = Asked {
                 module,
                 changes: false,
+                same_again: false,
                 on,
             };
             let told = told_when(language, &entry, &asked);
@@ -95,6 +97,7 @@ fn general(language: Language) -> String {
             let asked = Asked {
                 module,
                 changes: false,
+                same_again: false,
                 on: Where::Here,
             };
             let told = told_when(language, &entry, &asked);
@@ -106,10 +109,17 @@ fn general(language: Language) -> String {
     let asked = Asked {
         module: "insula",
         changes: true,
+        same_again: false,
         on: Where::Here,
     };
     let doubt = told_when(language, &unsure, &asked).doubt.unwrap();
-    let _ = writeln!(page, "doubt\n    {}\n\ncommand_title", shown(&doubt));
+    let same_again = Asked {
+        same_again: true,
+        ..asked
+    };
+    let safely = told_when(language, &unsure, &same_again).doubt.unwrap();
+    let _ = writeln!(page, "doubt\n    {}\n    {}", shown(&doubt), shown(&safely));
+    let _ = writeln!(page, "\ncommand_title");
     for on in [
         Where::Here,
         cause_words::on_computer("studio", Some("c1"), language),

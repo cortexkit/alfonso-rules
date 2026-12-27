@@ -1,0 +1,21 @@
+{
+  "address_unusable": "open_settings",
+  "backup_list_old": "restart_module",
+  "check_failed": "restart_module",
+  "code_too_new": "update_app",
+  "computer_lists_failed": "open_updates",
+  "computer_needs_update": "open_updates",
+  "computer_removed": "sign_in_to_cortexkit",
+  "device_link_failed": "open_updates",
+  "device_needs_update": "update_app",
+  "device_settings_unread": "restart_module",
+  "not_in_account": "sign_in_to_cortexkit",
+  "remote_tools_off": "open_settings",
+  "removal_too_new": "open_updates",
+  "settings_not_approved": "open_settings",
+  "settings_refused": "open_settings",
+  "sign_in_ending": "sign_in_to_cortexkit",
+  "sign_in_needed": "sign_in_to_cortexkit",
+  "store_log_large": "restart_module",
+  "vault_too_old": "open_updates"
+}

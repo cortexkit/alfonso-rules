@@ -15,6 +15,7 @@ other = “{ $module }”出了问题。
 
 names_and_more = { $names }以及另外 { $count } 个
 doubt = 这件事可能已经完成了。请先查看一下，再决定是否重试。
+doubt_same_again = 这件事可能已经完成了。你可以放心重试：不会重复执行。
 command_title = { $computer ->
         [here] 在这台电脑的终端中：
         [unnamed] 在电脑的终端中：

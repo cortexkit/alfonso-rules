@@ -1,0 +1,22 @@
+[
+  "ability_host_unavailable",
+  "ability_not_installed",
+  "ability_permissions_newer",
+  "ability_unknown",
+  "ability_version_revoked",
+  "cards_newer",
+  "data_newer",
+  "deny_needs_your_device",
+  "deny_unread",
+  "deny_without_effect",
+  "permission_gone",
+  "platform_unlisted",
+  "reach_unenforceable",
+  "removal_newer",
+  "removal_refused",
+  "service_too_old",
+  "shared_permissions_newer",
+  "signer_unread",
+  "store_format_unknown",
+  "store_unsupported"
+]

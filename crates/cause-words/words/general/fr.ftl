@@ -19,6 +19,7 @@ names_and_more = { $names } et { $count ->
        *[other] { $count } autres
     }
 doubt = C’est peut-être fait malgré tout. Vérifiez avant de réessayer.
+doubt_same_again = C’est peut-être fait. Vous pouvez réessayer sans risque : cela ne se fera pas deux fois.
 command_title = { $computer ->
         [here] Dans un terminal sur cet ordinateur :
         [unnamed] Dans un terminal sur l’ordinateur :

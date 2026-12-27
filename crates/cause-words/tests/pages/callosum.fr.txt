@@ -1,0 +1,589 @@
+account_deleted
+    all: Cet ordinateur est déconnecté de son compte CortexKit, car ce compte a été supprimé. Ses appareils associés le restent.
+    on studio: studio est déconnecté de son compte CortexKit, car ce compte a été supprimé. Ses appareils associés le restent.
+    on one without a name: L’ordinateur est déconnecté de son compte CortexKit, car ce compte a été supprimé. Ses appareils associés le restent.
+
+account_key_changed
+    all: Votre compte présente une clé de signature différente de celle que cet ordinateur connaît, donc l’ordinateur ne se connecte pas au compte.
+        help: Cela n’arrive jamais tout seul. Ne vous connectez pas sur cet ordinateur et demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Votre compte présente une clé de signature différente de celle que studio connaît, donc l’ordinateur ne se connecte pas au compte.
+        help: Cela n’arrive jamais tout seul. Ne vous connectez pas sur studio et demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Votre compte présente une clé de signature différente de celle que l’ordinateur connaît, donc l’ordinateur ne se connecte pas au compte.
+        help: Cela n’arrive jamais tout seul. Ne vous connectez pas sur l’ordinateur et demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: Votre compte CortexKit a refusé la connexion de cet ordinateur. Les connexions directes fonctionnent toujours.
+        help: Vérifiez que l’ordinateur fait toujours partie de vos appareils.
+    on studio: Votre compte CortexKit a refusé la connexion de studio. Les connexions directes fonctionnent toujours.
+        help: Vérifiez que l’ordinateur fait toujours partie de vos appareils.
+    on one without a name: Votre compte CortexKit a refusé la connexion de l’ordinateur. Les connexions directes fonctionnent toujours.
+        help: Vérifiez que l’ordinateur fait toujours partie de vos appareils.
+
+account_unreachable
+    all: Votre compte CortexKit n’est pas joignable depuis ce moment : 09:00. Sur un même réseau, vos appareils se connectent toujours entre eux.
+        help: Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
+    on studio: studio n’arrive pas à joindre votre compte CortexKit depuis ce moment : 09:00. Sur un même réseau, vos appareils se connectent toujours entre eux.
+        help: Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
+    on one without a name: L’ordinateur n’arrive pas à joindre votre compte CortexKit depuis ce moment : 09:00. Sur un même réseau, vos appareils se connectent toujours entre eux.
+        help: Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
+    without since: Votre compte CortexKit n’est pas joignable en ce moment. Sur un même réseau, vos appareils se connectent toujours entre eux.
+        help: Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
+
+address_unusable
+    all: Un autre programme utilise model.json, donc les appareils se connectent via votre compte et non directement.
+        help: Libérez le port ou changez l’adresse, puis redémarrez « Appareils connectés ».
+    why not_allowed: Cet ordinateur n’autorise pas model.json, donc les appareils se connectent via votre compte et non directement.
+        help: Libérez le port ou changez l’adresse, puis redémarrez « Appareils connectés ».
+    why not_here: Cet ordinateur n’a pas l’adresse model.json, donc les appareils se connectent via votre compte et non directement.
+        help: Libérez le port ou changez l’adresse, puis redémarrez « Appareils connectés ».
+    why other: model.json ne peut pas être utilisé, donc les appareils se connectent via votre compte et non directement.
+        help: Libérez le port ou changez l’adresse, puis redémarrez « Appareils connectés ».
+
+app_proof_missing
+    all: Le téléphone n’a pas pu prouver qu’il utilise une version publiée d’Alfonso.
+        help: Installez Alfonso depuis la boutique d’applications du téléphone, puis recommencez.
+
+backup_list_old
+    all: La liste de ce qu’il faut sauvegarder pour « Appareils connectés » manque ou n’est plus à jour. Vos appareils associés manquent peut-être dans les sauvegardes faites depuis.
+        help: Redémarrez « Appareils connectés ».
+
+bus_unreachable
+    all: « Appareils connectés » n’arrive plus à joindre le Bus de messages depuis 1:30. Pendant ce temps, les autres parties de CortexKit n’apprennent pas quels appareils vous avez retirés.
+        help: Vérifiez que le Bus de messages est en marche.
+
+changes_full
+    all: Un appareil associé ne peut rien modifier sur cet ordinateur, car trop de ses modifications précédentes ne sont pas encore confirmées.
+        help: Ouvrez Alfonso sur cet appareil et laissez-le ouvert une minute.
+    on studio: Un appareil associé ne peut rien modifier sur studio, car trop de ses modifications précédentes ne sont pas encore confirmées.
+        help: Ouvrez Alfonso sur cet appareil et laissez-le ouvert une minute.
+    on one without a name: Un appareil associé ne peut rien modifier sur l’ordinateur, car trop de ses modifications précédentes ne sont pas encore confirmées.
+        help: Ouvrez Alfonso sur cet appareil et laissez-le ouvert une minute.
+
+check_failed
+    all: « Appareils connectés » n’a pas pu se vérifier.
+        help: Si cela continue, redémarrez « Appareils connectés ».
+
+check_unfinished
+    all: Les données de « Appareils connectés » n’ont pas pu être vérifiées cette fois-ci. Cela ne veut pas dire qu’elles ont un problème.
+        help: Laissez CortexKit se vérifier lui-même encore une fois.
+        command: ck doctor
+
+code_expired
+    all: Ce code n’est plus valable.
+        help: Affichez-en un nouveau sur l’ordinateur.
+
+code_not_from_account
+    all: L’ordinateur qui affiche ce code n’est pas dans votre compte.
+        help: Vérifiez que les deux sont connectés au même compte.
+
+code_too_new
+    all: Ce code vient d’une version plus récente de CortexKit.
+        help: Mettez Alfonso à jour.
+
+code_unknown
+    all: Ce n’est pas un code d’association.
+        help: Scannez celui que l’ordinateur affiche.
+
+codes_differ
+    all: Les codes des deux appareils ne correspondent pas, donc rien n’a été associé. Quelqu’un s’est peut-être glissé entre les deux.
+        help: Réessayez sur un réseau de confiance.
+
+computer_away
+    all: studio n’est pas joignable depuis ce moment : 09:00. Il est peut-être éteint, en veille ou hors ligne.
+    without since: studio n’est pas joignable. Il est peut-être éteint, en veille ou hors ligne.
+    target without a name: L’ordinateur n’est pas joignable depuis ce moment : 09:00. Il est peut-être éteint, en veille ou hors ligne.
+
+computer_hung_up
+    all: La connexion à studio a été fermée sans qu’aucune raison soit donnée.
+    target without a name: La connexion à l’ordinateur a été fermée sans qu’aucune raison soit donnée.
+
+computer_lists_failed
+    all: Un ordinateur associé n’a pas pu indiquer ce qu’il propose, donc il manque peut-être quelque chose venant de lui.
+        help: Mettez CortexKit à jour sur les deux ordinateurs.
+
+computer_needs_permission
+    all: studio n’autorise pas cet ordinateur à ajouter des appareils.
+        help: Autorisez-le sur studio.
+    on studio: studio n’autorise pas studio à ajouter des appareils.
+        help: Autorisez-le sur studio.
+    on one without a name: studio n’autorise pas l’ordinateur à ajouter des appareils.
+        help: Autorisez-le sur studio.
+    target without a name: Un autre ordinateur n’autorise pas cet ordinateur à ajouter des appareils.
+        help: Autorisez-le là-bas.
+
+computer_needs_update
+    all: La version de CortexKit sur studio est trop ancienne pour cela.
+        help: Mettez-la à jour là-bas.
+    target without a name: La version de CortexKit sur l’ordinateur est trop ancienne pour cela.
+        help: Mettez-la à jour là-bas.
+
+computer_removed
+    all: Cet ordinateur a été retiré de votre compte.
+        help: Pour l’ajouter à nouveau, connectez-vous ici, puis associez-le.
+        command: ck account login --pair
+    on studio: studio a été retiré de votre compte.
+        help: Pour l’ajouter à nouveau, connectez-vous là-bas, puis associez-le.
+        command: ck account login --pair
+    on one without a name: L’ordinateur a été retiré de votre compte.
+        help: Pour l’ajouter à nouveau, connectez-vous là-bas, puis associez-le.
+        command: ck account login --pair
+
+computer_replaced
+    all: Un autre de vos ordinateurs a remplacé celui-ci le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
+        help: Vous pouvez aussi garder cet ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+        command: ck callosum keep-as-new
+    on studio: Un autre de vos ordinateurs a remplacé studio le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
+        help: Vous pouvez aussi garder studio comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+        command: ck callosum keep-as-new
+    on one without a name: Un autre de vos ordinateurs a remplacé l’ordinateur le 15/01/2027. Ses Fonsos travaillent maintenant sur l’autre.
+        help: Vous pouvez aussi garder l’ordinateur comme nouvel ordinateur. Ses Fonsos restent sur l’autre.
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: CortexKit redémarre sur studio.
+        help: Réessayez dans une minute.
+    target without a name: CortexKit redémarre sur l’ordinateur.
+        help: Réessayez dans une minute.
+
+connection_lost
+    all: La connexion à studio a été perdue avant l’arrivée de la réponse.
+    target without a name: La connexion à l’ordinateur a été perdue avant l’arrivée de la réponse.
+
+device_changed
+    all: Quelque chose a changé sur l’appareil pendant l’association, donc il n’a pas été associé.
+        help: Recommencez.
+
+device_gone
+    all: L’appareil n’est plus dans votre compte, donc il n’a pas été associé.
+        help: Vérifiez qu’il est connecté à votre compte.
+
+device_key_unusable
+    all: Cet appareil n’a pas pu utiliser sa propre clé.
+        help: Relancez l’application. Si cela continue, associez l’appareil à nouveau.
+
+device_link_failed
+    all: La connexion à un appareil associé s’est terminée par une erreur.
+        help: Si cela continue, mettez CortexKit à jour sur les deux appareils.
+
+device_list_missing
+    all: La liste de vos appareils n’est pas encore arrivée.
+        help: Vérifiez la connexion à internet et attendez un instant.
+
+device_needs_update
+    all: Cette version d’Alfonso est trop ancienne pour cela.
+        help: Mettez Alfonso à jour.
+
+device_not_pairable
+    all: L’appareil que vous avez choisi ne peut pas être associé en ce moment.
+        help: Regardez à nouveau la liste, puis choisissez-le encore une fois.
+
+device_settings_unread
+    all: Les réglages enregistrés de vos appareils associés n’ont pas pu être lus.
+        help: Redémarrez « Appareils connectés ». Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+devices_cannot_connect
+    all: Aucun de vos appareils associés n’est connecté, et au moins l’un d’eux ne peut pas se connecter.
+        help: Regardez les appareils pour voir la raison.
+
+devices_held
+    all: Une ancienne liste d’appareils a été remise en place, et on ne sait pas lesquels vous aviez dissociés depuis. Aucun appareil n’est donc autorisé à se connecter.
+        help: Associez à nouveau les appareils que vous voulez utiliser.
+
+history_broken
+    all: Le journal de ce que les appareils ont fait sur cet ordinateur est endommagé. Quelque chose y a été modifié ou y manque.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+    on studio: Le journal de ce que les appareils ont fait sur studio est endommagé. Quelque chose y a été modifié ou y manque.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+    on one without a name: Le journal de ce que les appareils ont fait sur l’ordinateur est endommagé. Quelque chose y a été modifié ou y manque.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+
+history_not_kept
+    all: Ce que font les appareils sur cet ordinateur n’est pas enregistré en ce moment.
+        help: Laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    on studio: Ce que font les appareils sur studio n’est pas enregistré en ce moment.
+        help: Laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    on one without a name: Ce que font les appareils sur l’ordinateur n’est pas enregistré en ce moment.
+        help: Laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+identity_in_two_places
+    all: Un autre ordinateur utilise la même identité CortexKit que celui-ci. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+        help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
+    on studio: Un autre ordinateur utilise la même identité CortexKit que studio. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+        help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
+    on one without a name: Un autre ordinateur utilise la même identité CortexKit que l’ordinateur. Cela arrive par exemple après la copie d’un dossier utilisateur. Tant que c’est le cas, vos appareils joignent tantôt l’un, tantôt l’autre.
+        help: Retirez CortexKit de l’ordinateur où vous ne voulez pas le garder. Ses réglages et ses données y restent.
+
+identity_missing
+    all: L’identité de cet ordinateur n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+        help: Remettez en place les données précédentes du coffre.
+    on studio: L’identité de studio n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+        help: Remettez en place les données précédentes du coffre.
+    on one without a name: L’identité de l’ordinateur n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+        help: Remettez en place les données précédentes du coffre.
+
+identity_of_another_computer
+    all: Le coffre de cet ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
+        help: Remettez en place les données du coffre qui appartiennent à cet ordinateur.
+    on studio: Le coffre de studio contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
+        help: Remettez en place les données du coffre qui appartiennent à studio.
+    on one without a name: Le coffre de l’ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
+        help: Remettez en place les données du coffre qui appartiennent à l’ordinateur.
+
+identity_waiting
+    all: « Appareils connectés » attend le Coffre d’identifiants. Tant qu’il ne répond pas, aucun appareil ne peut se connecter.
+
+internal_fault
+    all: Une erreur s’est produite dans « Appareils connectés ».
+        help: Si cela se reproduit, envoyez un rapport de diagnostic.
+
+no_answer_in_time
+    all: studio n’a pas répondu à temps.
+    target without a name: L’ordinateur n’a pas répondu à temps.
+
+no_network
+    all: Cet appareil n’est connecté à aucun réseau.
+
+no_network_address
+    all: Les adresses réseau de cet ordinateur n’ont pas pu être lues, donc les appareils ne le trouveront peut-être pas directement.
+        help: Vérifiez la connexion réseau de l’ordinateur.
+    on studio: Les adresses réseau de studio n’ont pas pu être lues, donc les appareils ne le trouveront peut-être pas directement.
+        help: Vérifiez la connexion réseau de l’ordinateur.
+    on one without a name: Les adresses réseau de l’ordinateur n’ont pas pu être lues, donc les appareils ne le trouveront peut-être pas directement.
+        help: Vérifiez la connexion réseau de l’ordinateur.
+
+no_way_to_computer
+    all: Aucune connexion à l’ordinateur n’a pu être établie.
+        help: Vérifiez la connexion à internet des deux appareils.
+
+nobody_can_connect
+    all: Aucun téléphone ne peut joindre cet ordinateur en ce moment.
+        help: Vérifiez la connexion à internet de l’ordinateur.
+    on studio: Aucun téléphone ne peut joindre studio en ce moment.
+        help: Vérifiez la connexion à internet de l’ordinateur.
+    on one without a name: Aucun téléphone ne peut joindre l’ordinateur en ce moment.
+        help: Vérifiez la connexion à internet de l’ordinateur.
+
+not_allowed_there
+    all: studio n’est pas autorisé à faire cela sur studio.
+        help: Donnez cette autorisation à studio sur studio.
+    device without a name: L’ordinateur n’est pas autorisé à faire cela sur studio.
+        help: Donnez-lui cette autorisation sur studio.
+    without device: studio n’autorise pas cet appareil à faire cela.
+        help: Donnez cette autorisation à cet appareil sur studio.
+    target without a name: studio n’est pas autorisé à faire cela sur l’autre ordinateur.
+        help: Donnez cette autorisation à studio sur l’autre ordinateur.
+
+not_from_this_program
+    all: Ce programme n’est pas autorisé à demander cela.
+
+not_in_account
+    all: Cet ordinateur n’est pas encore dans votre compte CortexKit.
+        help: Connectez-vous d’abord ici.
+        command: ck account login --pair
+    on studio: studio n’est pas encore dans votre compte CortexKit.
+        help: Connectez-vous d’abord là-bas.
+        command: ck account login --pair
+    on one without a name: L’ordinateur n’est pas encore dans votre compte CortexKit.
+        help: Connectez-vous d’abord là-bas.
+        command: ck account login --pair
+
+not_paired
+    all: Cet appareil n’est pas associé à studio.
+        help: Associez-les.
+    target without a name: Cet appareil n’est pas associé à l’ordinateur.
+        help: Associez-les.
+
+not_sent
+    all: La connexion à studio a été perdue avant l’envoi.
+    target without a name: La connexion à l’ordinateur a été perdue avant l’envoi.
+
+older_data_here
+    all: Un appareil associé connaît des clés de cet ordinateur plus récentes que celles que l’ordinateur connaît lui-même. Une ancienne sauvegarde a peut-être été restaurée. Pour l’instant, les notifications et les messages de cet appareil n’arrivent peut-être pas jusqu’à l’ordinateur.
+        help: Dissociez-les, puis associez-les à nouveau.
+    on studio: Un appareil associé connaît des clés de studio plus récentes que celles que l’ordinateur connaît lui-même. Une ancienne sauvegarde a peut-être été restaurée. Pour l’instant, les notifications et les messages de cet appareil n’arrivent peut-être pas jusqu’à l’ordinateur.
+        help: Dissociez-les, puis associez-les à nouveau.
+    on one without a name: Un appareil associé connaît des clés de l’ordinateur plus récentes que celles que l’ordinateur connaît lui-même. Une ancienne sauvegarde a peut-être été restaurée. Pour l’instant, les notifications et les messages de cet appareil n’arrivent peut-être pas jusqu’à l’ordinateur.
+        help: Dissociez-les, puis associez-les à nouveau.
+
+outcome_forgotten
+    all: studio ne sait plus comment cela s’est terminé.
+        help: Regardez là-bas où cela en est.
+    target without a name: L’ordinateur ne sait plus comment cela s’est terminé.
+        help: Regardez là-bas où cela en est.
+
+paired_otherwise
+    all: L’appareil est déjà associé d’une autre façon.
+        help: Dissociez-le d’abord.
+
+pairing_busy
+    all: Une autre association est encore en cours. Réessayez dans 1:30.
+    without for: Une autre association est encore en cours.
+
+pairing_changed_meanwhile
+    all: L’association avec studio a changé entre-temps, donc rien n’a été fait.
+        help: Regardez à nouveau l’appareil, puis recommencez.
+    target without a name: L’association avec l’ordinateur a changé entre-temps, donc rien n’a été fait.
+        help: Regardez à nouveau l’appareil, puis recommencez.
+
+pairing_declined
+    all: Vous avez refusé l’association.
+    where there: L’association a été refusée sur l’autre appareil.
+    where unknown: L’association a été refusée.
+
+pairing_expired
+    all: Personne n’a répondu à temps, donc rien n’a été associé.
+        help: Recommencez sur les deux appareils.
+
+pairing_failed
+    all: L’association a échoué.
+        help: Recommencez sur les deux appareils.
+
+pairing_failed_there
+    all: L’association avec studio n’a pas pu aboutir.
+        help: Regardez là-bas pour connaître la raison.
+    target without a name: L’association avec l’ordinateur n’a pas pu aboutir.
+        help: Regardez là-bas pour connaître la raison.
+
+pairing_interrupted
+    all: L’association a été interrompue.
+        help: Si l’autre appareil affiche celui-ci comme associé, dissociez-le là-bas. Puis recommencez.
+
+pairing_not_confirmed
+    all: Vous n’avez pas confirmé les mots, donc rien n’a été associé ici.
+        help: Si l’ordinateur affiche cet appareil comme associé, dissociez-le là-bas.
+
+pairing_over
+    all: Cette tentative d’association est terminée.
+        help: Commencez-en une nouvelle.
+
+pairing_refused
+    all: L’ordinateur a mis fin à cette tentative d’association.
+        help: Regardez sur l’ordinateur pour connaître la raison, puis recommencez avec un nouveau code.
+
+pairing_unanswered
+    all: L’autre appareil n’a pas terminé l’association.
+        help: Recommencez avec un nouveau code.
+
+part_not_answering
+    all: « Coffre d’identifiants » ne répond pas sur studio.
+    part without a name: « newer-than-this » ne répond pas sur studio.
+    target without a name: « Coffre d’identifiants » ne répond pas sur l’ordinateur.
+
+part_not_offered
+    all: studio ne propose pas « Coffre d’identifiants ».
+    part without a name: studio ne propose pas « newer-than-this ».
+    target without a name: L’ordinateur ne propose pas « Coffre d’identifiants ».
+
+part_restoring
+    all: « Coffre d’identifiants » est en cours de restauration depuis une sauvegarde sur studio. Cela peut prendre des heures.
+    part without a name: « newer-than-this » est en cours de restauration depuis une sauvegarde sur studio. Cela peut prendre des heures.
+    target without a name: « Coffre d’identifiants » est en cours de restauration depuis une sauvegarde sur l’ordinateur. Cela peut prendre des heures.
+
+part_starting
+    all: « Coffre d’identifiants » démarre sur studio.
+    part without a name: « newer-than-this » démarre sur studio.
+    target without a name: « Coffre d’identifiants » démarre sur l’ordinateur.
+
+permissions_paused
+    all: Les autorisations que vous avez données pour tous vos ordinateurs ne comptent pas pour l’instant sur cet ordinateur. L’ordinateur a été absent de votre compte pendant un temps et doit d’abord demander à un autre de vos ordinateurs si vous en avez révoqué depuis.
+        help: Allumez un autre de vos ordinateurs.
+    on studio: Les autorisations que vous avez données pour tous vos ordinateurs ne comptent pas pour l’instant sur studio. L’ordinateur a été absent de votre compte pendant un temps et doit d’abord demander à un autre de vos ordinateurs si vous en avez révoqué depuis.
+        help: Allumez un autre de vos ordinateurs.
+    on one without a name: Les autorisations que vous avez données pour tous vos ordinateurs ne comptent pas pour l’instant sur l’ordinateur. L’ordinateur a été absent de votre compte pendant un temps et doit d’abord demander à un autre de vos ordinateurs si vous en avez révoqué depuis.
+        help: Allumez un autre de vos ordinateurs.
+
+permissions_unread
+    all: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur cet ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
+        help: Allumez votre ordinateur principal.
+    on studio: Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur studio, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
+        help: Allumez votre ordinateur principal.
+    on one without a name: Une autorisation que vous avez révoquée ailleurs s’applique peut-être encore sur l’ordinateur, car les changements de vos autres ordinateurs n’y arrivent plus depuis ce moment : 09:00.
+        help: Allumez votre ordinateur principal.
+
+phone_not_verified
+    all: Le téléphone n’est plus associé et vérifié sur cet ordinateur.
+        help: Associez-le à nouveau.
+    on studio: Le téléphone n’est plus associé et vérifié sur studio.
+        help: Associez-le à nouveau.
+    on one without a name: Le téléphone n’est plus associé et vérifié sur l’ordinateur.
+        help: Associez-le à nouveau.
+
+port_moved
+    all: Le port model.json était occupé, donc « Appareils connectés » utilise le port model.json.
+        help: Il n’y a rien à faire, sauf si vous avez créé une règle de pare-feu pour l’ancien port. Dans ce cas, modifiez-la.
+
+remote_tools_off
+    all: Les outils des autres ordinateurs sont désactivés pour cet ordinateur.
+        help: Vous pouvez les activer dans les réglages de « Appareils connectés ».
+    on studio: Les outils des autres ordinateurs sont désactivés pour studio.
+        help: Vous pouvez les activer dans les réglages de « Appareils connectés ».
+    on one without a name: Les outils des autres ordinateurs sont désactivés pour l’ordinateur.
+        help: Vous pouvez les activer dans les réglages de « Appareils connectés ».
+
+removal_too_new
+    all: Cet ordinateur ne peut pas lire quelle autorisation vous avez révoquée, car cela a été fait sur un ordinateur avec une version plus récente de CortexKit.
+        help: Mettez CortexKit à jour sur cet ordinateur. D’ici là, l’autorisation s’y applique peut-être encore.
+    on studio: studio ne peut pas lire quelle autorisation vous avez révoquée, car cela a été fait sur un ordinateur avec une version plus récente de CortexKit.
+        help: Mettez CortexKit à jour sur studio. D’ici là, l’autorisation s’y applique peut-être encore.
+    on one without a name: L’ordinateur ne peut pas lire quelle autorisation vous avez révoquée, car cela a été fait sur un ordinateur avec une version plus récente de CortexKit.
+        help: Mettez CortexKit à jour sur l’ordinateur qui a l’ancienne version. D’ici là, l’autorisation s’y applique peut-être encore.
+
+removed_by_computer
+    all: studio n’accepte plus cet appareil.
+        help: Associez-les à nouveau.
+    target without a name: L’ordinateur n’accepte plus cet appareil.
+        help: Associez-les à nouveau.
+
+router_port_lost
+    all: Depuis l’extérieur, le routeur ne laisse plus entrer vos appareils directement, donc ils se connectent via votre compte.
+        help: Vérifiez le réglage UPnP de votre routeur.
+
+same_computer_id
+    all: studio a le même identifiant qu’un autre de vos ordinateurs. L’un des deux est probablement une copie de l’autre.
+        help: Configurez CortexKit à partir de zéro sur la copie.
+    target without a name: L’ordinateur a le même identifiant qu’un autre de vos ordinateurs. L’un des deux est probablement une copie de l’autre.
+        help: Configurez CortexKit à partir de zéro sur la copie.
+
+saved_request_unreadable
+    all: La demande enregistrée de cet ordinateur pour rejoindre votre compte ne peut pas être lue.
+        help: Retirez la demande, puis reconnectez-vous.
+        command: ck callosum join cancel
+    on studio: La demande enregistrée de studio pour rejoindre votre compte ne peut pas être lue.
+        help: Retirez la demande là-bas, puis reconnectez-vous.
+        command: ck callosum join cancel
+    on one without a name: La demande enregistrée de l’ordinateur pour rejoindre votre compte ne peut pas être lue.
+        help: Retirez la demande là-bas, puis reconnectez-vous.
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: « Appareils connectés » utilise les réglages par défaut tant que vous n’avez pas approuvé les vôtres.
+        help: Regardez vos réglages et approuvez-les.
+
+settings_refused
+    all: Les réglages de « Appareils connectés » contiennent une erreur, donc ils ne sont pas utilisés.
+        help: Corrigez-les.
+
+sharing_switch_gone
+    all: Cette option n’existe plus pour cet appareil.
+        help: Regardez à nouveau l’appareil.
+
+sign_in_ending
+    all: La session sur votre compte CortexKit n’a pas pu être renouvelée. Elle se termine le 15/01/2027.
+        help: Un nouvel essai se fera automatiquement. Si la session est terminée, reconnectez-vous.
+        command: ck account login --pair
+    on studio: La session de studio sur votre compte CortexKit n’a pas pu être renouvelée. Elle se termine le 15/01/2027.
+        help: Un nouvel essai se fera automatiquement. Si la session est terminée, reconnectez-vous là-bas.
+        command: ck account login --pair
+    on one without a name: La session de l’ordinateur sur votre compte CortexKit n’a pas pu être renouvelée. Elle se termine le 15/01/2027.
+        help: Un nouvel essai se fera automatiquement. Si la session est terminée, reconnectez-vous là-bas.
+        command: ck account login --pair
+
+sign_in_needed
+    all: Cet ordinateur doit se reconnecter à votre compte CortexKit.
+        help: Reconnectez-vous.
+        command: ck account login --pair
+    on studio: studio doit se reconnecter à votre compte CortexKit.
+        help: Reconnectez-vous là-bas.
+        command: ck account login --pair
+    on one without a name: L’ordinateur doit se reconnecter à votre compte CortexKit.
+        help: Reconnectez-vous là-bas.
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: 2 des 2 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    count 0: Un des 2 appareils associés ne peut pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    count 5: 5 des 2 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    count 1000000: 1000000 des 2 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    total 0: 2 des 0 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    total 1: 2 des 1 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    total 5: 2 des 5 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+    total 1000000: 2 des 1000000 appareils associés ne peuvent pas se connecter.
+        help: Regardez les appareils pour voir la raison de chacun.
+
+still_starting
+    all: CortexKit est encore en train de démarrer sur studio.
+    target without a name: CortexKit est encore en train de démarrer sur l’ordinateur.
+
+store_damaged
+    all: Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: Les données sur vos appareils associés sur studio sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil sont perdues, elles aussi.
+        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: La base de données de « Appareils connectés » prend beaucoup plus de place que nécessaire.
+        help: Redémarrez « Appareils connectés ».
+
+target_left_account
+    all: studio n’est plus dans votre compte.
+    target without a name: L’ordinateur n’est plus dans votre compte.
+
+too_large
+    all: C’est trop volumineux pour la connexion. Le maximum est de 5 MB.
+    without most: C’est trop volumineux pour la connexion.
+
+too_many_unconfirmed
+    all: studio n’accepte plus de modifications de studio, car trop de modifications précédentes ne sont pas encore confirmées.
+        help: Laissez studio allumé une minute pour qu’elles soient confirmées.
+    device without a name: studio n’accepte plus de modifications de l’ordinateur, car trop de modifications précédentes ne sont pas encore confirmées.
+        help: Laissez l’ordinateur allumé une minute pour qu’elles soient confirmées.
+    without device: studio n’accepte plus de modifications de cet appareil, car trop de modifications précédentes ne sont pas encore confirmées.
+        help: Laissez l’application ouverte une minute pour qu’elles soient confirmées.
+    target without a name: L’autre ordinateur n’accepte plus de modifications de studio, car trop de modifications précédentes ne sont pas encore confirmées.
+        help: Laissez studio allumé une minute pour qu’elles soient confirmées.
+
+too_much_at_once
+    all: Trop de choses sont en cours en même temps avec studio.
+        help: Attendez un instant.
+    target without a name: Trop de choses sont en cours en même temps avec l’ordinateur.
+        help: Attendez un instant.
+
+unpaired_again
+    all: Une ancienne liste d’appareils a été remise en place. 2 appareils que vous aviez dissociés ont donc été dissociés à nouveau.
+        help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
+    count 0: Une ancienne liste d’appareils a été remise en place. Un appareil que vous aviez dissocié a donc été dissocié à nouveau.
+        help: Si vous voulez l’utiliser, associez-le à nouveau.
+    count 5: Une ancienne liste d’appareils a été remise en place. 5 appareils que vous aviez dissociés ont donc été dissociés à nouveau.
+        help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
+    count 1000000: Une ancienne liste d’appareils a été remise en place. 1000000 d’appareils que vous aviez dissociés ont donc été dissociés à nouveau.
+        help: Si vous voulez utiliser l’un d’eux, associez-le à nouveau.
+
+unpaired_device_fault
+    all: Un appareil qui n’est pas encore associé ne peut pas se connecter.
+        help: Regardez l’appareil pour voir la raison.
+
+unpaired_record_damaged
+    all: Le registre des appareils que vous avez dissociés est endommagé ou illisible. Tant qu’il n’est pas réparé, aucun appareil associé ne peut être récupéré depuis une sauvegarde. Tout le reste fonctionne.
+        help: Envoyez un rapport de diagnostic pour qu’il puisse être réparé.
+
+vault_too_old
+    all: « Appareils connectés » ne peut pas démarrer, car le Coffre d’identifiants est trop ancien.
+        help: Mettez le Coffre d’identifiants à jour.
+
+words_wrong
+    all: Les mots saisis ne correspondent pas à ceux du téléphone.
+        help: Recommencez avec un nouveau code.
+
+wrong_kind_of_device
+    all: L’appareil n’est pas du type que vous avez choisi.
+        help: Choisissez le bon type et recommencez.
+

@@ -7,11 +7,14 @@ account_deletion_pending
 
 account_key_mismatch
     all: Bu bilgisayar hesabın imza anahtarını tanımıyor.
-        help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
+        help: Bu hiçbir zaman kendi kendine olmaz. Bu bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
     on studio: studio bilgisayarı hesabın imza anahtarını tanımıyor.
-        help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
+        help: Bu hiçbir zaman kendi kendine olmaz. studio bilgisayarında oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
     on one without a name: Bir bilgisayar hesabın imza anahtarını tanımıyor.
-        help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
+        help: Bu hiçbir zaman kendi kendine olmaz. O bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
 
 account_mismatch
     all: Açılan oturum, beklenen hesaba ait değil.

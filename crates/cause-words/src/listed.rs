@@ -134,6 +134,8 @@ pub struct Note {
     pub step: Option<Step>,
     /// Whether nobody sends it any more.
     pub is_retired: bool,
+    /// Whether another try can't help, although nothing was started.
+    pub never_again: bool,
 }
 
 const NO_STEP: u32 = 0xff;
@@ -147,6 +149,7 @@ impl Note {
         place(group).unwrap_or_default()
             | place(step).unwrap_or(NO_STEP) << 8
             | u32::from(self.is_retired) << 16
+            | u32::from(self.never_again) << 17
     }
 
     /// From that number.
@@ -156,6 +159,7 @@ impl Note {
             group: known_group(Group::KNOWN.get(place(0)).copied().unwrap_or_default()),
             step: Step::ALL.get(place(8)).copied(),
             is_retired: number >> 16 & 1 == 1,
+            never_again: number >> 17 & 1 == 1,
         }
     }
 }

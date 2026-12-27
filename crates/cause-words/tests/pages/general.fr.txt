@@ -84,6 +84,7 @@ other
 
 doubt
     C’est peut-être fait malgré tout. Vérifiez avant de réessayer.
+    C’est peut-être fait. Vous pouvez réessayer sans risque : cela ne se fera pas deux fois.
 
 command_title
     Dans un terminal sur cet ordinateur :

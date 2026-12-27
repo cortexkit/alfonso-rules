@@ -60,6 +60,7 @@ readings_stopped = 自 { $since } 起就没有读取到限额。
     .help = 请重新启动“{ -usage-limits }”。
 refused = { $company } 拒绝显示这个账户的限额。
 reset_answer_missing = { $company } 没有给出明确的回应。
+reset_not_on_plan = { $company } 不允许这个账户的套餐使用已存的重置机会。没有用掉任何机会。
 reset_not_recorded = { $provider } 的重置机会已使用，但“{ -usage-limits }”未能记录下来。
     .help = 请先查看这个账户，再使用下一次。
 reset_refused = { $company } 拒绝使用这次重置机会。

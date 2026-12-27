@@ -1,0 +1,9 @@
+[
+  "chat_at_its_ceiling",
+  "chat_deleted",
+  "chat_elsewhere",
+  "file_too_large",
+  "message_already_started",
+  "message_too_long",
+  "program_not_allowed"
+]

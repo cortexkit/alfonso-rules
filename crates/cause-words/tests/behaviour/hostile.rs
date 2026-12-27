@@ -213,6 +213,7 @@ fn read_and_tell(detail: &Value) -> usize {
     let asked = Asked {
         module: "example",
         changes: true,
+        same_again: false,
         on: Where::Here,
     };
     let reader = Reader {

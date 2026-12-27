@@ -7,11 +7,14 @@ account_deletion_pending
 
 account_key_mismatch
     all: This computer doesn’t recognize the account’s signing key.
-        help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+        help: This never happens by itself. Don’t sign in on this computer, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
     on studio: studio doesn’t recognize the account’s signing key.
-        help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+        help: This never happens by itself. Don’t sign in on studio, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
     on one without a name: A computer doesn’t recognize the account’s signing key.
-        help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+        help: This never happens by itself. Don’t sign in on that computer, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
 
 account_mismatch
     all: The sign-in doesn’t match the expected account.

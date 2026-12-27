@@ -69,6 +69,8 @@ readings_stopped = No limits have been read since { $since }.
 refused = { $company } refused to show the limits of this account.
 # No answer, or one that says nothing usable. The app says below it that the reset may have been used all the same.
 reset_answer_missing = No clear answer came from { $company }.
+# No other try helps, so there’s no button for it.
+reset_not_on_plan = { $company } doesn’t allow a saved reset with this account’s plan. Nothing was used.
 # The reset is gone for sure. Only the note about it is missing, so nothing warns before the next one.
 reset_not_recorded = The reset for { $provider } was used, but { -usage-limits } couldn’t write that down.
     .help = Look at the account before you use another one.

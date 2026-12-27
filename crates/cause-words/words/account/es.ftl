@@ -6,7 +6,11 @@ account_key_mismatch = { $computer ->
         [unnamed] Un equipo no reconoce la clave de firma de la cuenta.
        *[other] { $computer } no reconoce la clave de firma de la cuenta.
     }
-    .help = Acepta la clave nueva solo si has restablecido la cuenta. Si no, detente y pide ayuda.
+    .help = { $computer ->
+        [here] Esto nunca ocurre por sí solo. No inicies sesión en este equipo y pide ayuda en cortexkit.io/support.
+        [unnamed] Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
+       *[other] Esto nunca ocurre por sí solo. No inicies sesión en { $computer } y pide ayuda en cortexkit.io/support.
+    }
 account_mismatch = La sesión no es de la cuenta esperada.
     .help = Comprueba la cuenta y vuelve a iniciar sesión.
 address_has_account = Esta dirección ya tiene una cuenta de CortexKit.

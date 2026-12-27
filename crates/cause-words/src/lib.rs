@@ -16,7 +16,7 @@
 //!     {"code": "from_next_year", "group": "limit"},
 //! ]});
 //! let causes = Causes::from_detail(&detail).unwrap();
-//! let asked = Asked { module: "insula", changes: false, on: Where::Here };
+//! let asked = Asked { module: "insula", changes: false, same_again: false, on: Where::Here };
 //! let reader = Reader { language: Language::choose(["de-AT"]), names: &() };
 //! let told = tell(&causes, &asked, &reader);
 //!
@@ -82,6 +82,11 @@ pub struct Asked<'a> {
     pub module: &'a str,
     /// Whether the request could cost or change something. A question changes nothing and can be asked again.
     pub changes: bool,
+    /// Whether exactly this request can go out once more and is never done twice, because it has an id that the part still knows.
+    ///
+    /// **Only for as long as the part's own contract says,** counted from the first sending; Usage Limits says 24 hours for a saved
+    /// reset. If a part says nothing about it, this is `false`.
+    pub same_again: bool,
     /// The computer that this is about.
     pub on: Where,
 }
@@ -197,6 +202,7 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
             group: known_group(cause.group.as_str()),
             step: None,
             is_retired: false,
+            never_again: false,
         };
         let said = general(note.group, module, reader);
         known::Words {
@@ -231,15 +237,24 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         about,
         // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
         // also when the app thinks that it has only asked a question.
-        can_try_again: match started {
-            Some(Started::NO) => true,
-            Some(_) => false,
-            None => !asked.changes,
-        },
+        can_try_again: !note.never_again
+            && match started {
+                Some(Started::NO) => true,
+                Some(Started::YES) => false,
+                Some(_) => asked.same_again,
+                None => !asked.changes,
+            },
         doubt: match started {
             None | Some(Started::NO | Started::YES) => None,
             // "unknown", or a word that is newer than this crate and must not read as if nothing had happened.
-            Some(_) => known::general("doubt", reader.language, &[]).map(|said| said.says),
+            Some(_) => {
+                let doubt = if asked.same_again && !note.never_again {
+                    "doubt_same_again"
+                } else {
+                    "doubt"
+                };
+                known::general(doubt, reader.language, &[]).map(|said| said.says)
+            }
         },
     }
 }

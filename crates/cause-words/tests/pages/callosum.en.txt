@@ -1,0 +1,593 @@
+account_deleted
+    all: This computer is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+    on studio: studio is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+    on one without a name: That computer is signed out, because its CortexKit account was deleted. Its paired devices stay paired.
+
+account_key_changed
+    all: Your account shows a different signing key than the one known to this computer, so the computer doesn’t connect to the account.
+        help: This never happens by itself. Don’t sign in on this computer, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Your account shows a different signing key than the one known to studio, so the computer doesn’t connect to the account.
+        help: This never happens by itself. Don’t sign in on studio, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Your account shows a different signing key than the one known to that computer, so the computer doesn’t connect to the account.
+        help: This never happens by itself. Don’t sign in on that computer, and ask for help at cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: Your CortexKit account refused this computer’s connection. Direct connections still work.
+        help: Check that the computer is still one of your devices.
+    on studio: Your CortexKit account refused the connection of studio. Direct connections still work.
+        help: Check that the computer is still one of your devices.
+    on one without a name: Your CortexKit account refused that computer’s connection. Direct connections still work.
+        help: Check that the computer is still one of your devices.
+
+account_unreachable
+    all: Your CortexKit account hasn’t been reached since 09:00. On the same network, your devices still connect.
+        help: Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+    on studio: studio hasn’t reached your CortexKit account since 09:00. On the same network, your devices still connect.
+        help: Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+    on one without a name: That computer hasn’t reached your CortexKit account since 09:00. On the same network, your devices still connect.
+        help: Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+    without since: Your CortexKit account can’t be reached at the moment. On the same network, your devices still connect.
+        help: Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+
+address_unusable
+    all: Another program uses model.json, so devices connect through your account and not directly.
+        help: Free the port or change the address, then restart Connected Devices.
+    why not_allowed: This computer doesn’t allow model.json, so devices connect through your account and not directly.
+        help: Free the port or change the address, then restart Connected Devices.
+    why not_here: This computer doesn’t have the address model.json, so devices connect through your account and not directly.
+        help: Free the port or change the address, then restart Connected Devices.
+    why other: model.json can’t be used, so devices connect through your account and not directly.
+        help: Free the port or change the address, then restart Connected Devices.
+
+app_proof_missing
+    all: The phone couldn’t prove that it runs a released version of Alfonso.
+        help: Install Alfonso from the phone’s app store, then start again.
+
+backup_list_old
+    all: The list of what to back up for Connected Devices is missing or out of date. Backups made since then may leave out your paired devices.
+        help: Restart Connected Devices.
+
+bus_unreachable
+    all: Connected Devices hasn’t reached the Message Bus for 1:30. Until it does, other parts of CortexKit don’t hear which devices you’ve removed.
+        help: Check that the Message Bus is running.
+
+changes_full
+    all: A paired device can’t change anything on this computer, because too many of its earlier changes are still unconfirmed.
+        help: Open Alfonso on that device and leave it open for a minute.
+    on studio: A paired device can’t change anything on studio, because too many of its earlier changes are still unconfirmed.
+        help: Open Alfonso on that device and leave it open for a minute.
+    on one without a name: A paired device can’t change anything on that computer, because too many of its earlier changes are still unconfirmed.
+        help: Open Alfonso on that device and leave it open for a minute.
+
+check_failed
+    all: Connected Devices couldn’t check itself.
+        help: If this continues, restart Connected Devices.
+
+check_unfinished
+    all: The data of Connected Devices couldn’t be checked this time. That doesn’t mean that something is wrong with it.
+        help: Let CortexKit check itself again.
+        command: ck doctor
+
+code_expired
+    all: This code isn’t valid any more.
+        help: Show a new one on the computer.
+
+code_not_from_account
+    all: The computer that shows this code isn’t in your account.
+        help: Check that both are signed in to the same account.
+
+code_too_new
+    all: This code comes from a newer version of CortexKit.
+        help: Update Alfonso.
+
+code_unknown
+    all: This isn’t a pairing code.
+        help: Scan the one that the computer shows.
+
+codes_differ
+    all: The codes on the two devices don’t match, so nothing was paired. Somebody may have got in between them.
+        help: Try it again on a network that you trust.
+
+computer_away
+    all: studio hasn’t been reached since 09:00. It may be off, asleep or offline.
+    without since: studio can’t be reached. It may be off, asleep or offline.
+    target without a name: That computer hasn’t been reached since 09:00. It may be off, asleep or offline.
+
+computer_hung_up
+    all: The connection to studio was closed without a reason being given.
+    target without a name: The connection to that computer was closed without a reason being given.
+
+computer_lists_failed
+    all: A paired computer couldn’t say what it offers, so something of it may be missing.
+        help: Update CortexKit on both computers.
+
+computer_needs_permission
+    all: studio doesn’t let this computer add devices.
+        help: Allow it on studio.
+    on studio: studio doesn’t let studio add devices.
+        help: Allow it on studio.
+    on one without a name: studio doesn’t let that computer add devices.
+        help: Allow it on studio.
+    target without a name: Another computer doesn’t let this computer add devices.
+        help: Allow it there.
+
+computer_needs_update
+    all: CortexKit on studio is too old for this.
+        help: Update it there.
+    target without a name: CortexKit on that computer is too old for this.
+        help: Update it there.
+
+computer_removed
+    all: This computer was removed from your account.
+        help: To add it again, sign in here, then pair it.
+        command: ck account login --pair
+    on studio: studio was removed from your account.
+        help: To add it again, sign in there, then pair it.
+        command: ck account login --pair
+    on one without a name: That computer was removed from your account.
+        help: To add it again, sign in there, then pair it.
+        command: ck account login --pair
+
+computer_replaced
+    all: Another of your computers replaced this one on 15/01/2027. Its Fonsos work on the other one now.
+        help: You can also keep this computer as a new one. Its Fonsos stay on the other one.
+        command: ck callosum keep-as-new
+    on studio: Another of your computers replaced studio on 15/01/2027. Its Fonsos work on the other one now.
+        help: You can also keep studio as a new one. Its Fonsos stay on the other one.
+        command: ck callosum keep-as-new
+    on one without a name: Another of your computers replaced that computer on 15/01/2027. Its Fonsos work on the other one now.
+        help: You can also keep that computer as a new one. Its Fonsos stay on the other one.
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: CortexKit is restarting on studio.
+        help: Try again in a minute.
+    target without a name: CortexKit is restarting on that computer.
+        help: Try again in a minute.
+
+connection_lost
+    all: The connection to studio was lost before the answer came.
+    target without a name: The connection to that computer was lost before the answer came.
+
+device_changed
+    all: Something about the device changed during the pairing, so it wasn’t paired.
+        help: Start again.
+
+device_gone
+    all: The device isn’t in your account any more, so it wasn’t paired.
+        help: Check that it’s signed in to your account.
+
+device_key_unusable
+    all: This device couldn’t use its own key.
+        help: Start the app again. If this continues, pair the device again.
+
+device_link_failed
+    all: The connection to a paired device ended with an error.
+        help: If this continues, update CortexKit on both devices.
+
+device_list_missing
+    all: The list of your devices hasn’t arrived yet.
+        help: Check the internet connection and wait a moment.
+
+device_needs_update
+    all: This version of Alfonso is too old for this.
+        help: Update Alfonso.
+
+device_not_pairable
+    all: The device that you chose can’t be paired at the moment.
+        help: Look at the list again, then choose it once more.
+
+device_settings_unread
+    all: The saved settings of your paired devices couldn’t be read.
+        help: Restart Connected Devices. If this continues, let CortexKit check itself.
+        command: ck doctor
+
+devices_cannot_connect
+    all: None of your paired devices is connected, and at least one of them can’t connect.
+        help: Look at the devices to see the reason.
+
+devices_held
+    all: An older device list was put back, and it isn’t known which devices you had unpaired since. So no device may connect.
+        help: Pair the devices again that you want to use.
+
+history_broken
+    all: The record of what devices did on this computer is damaged. Something in it was changed or is missing.
+        help: Send a diagnostic report, so that the cause can be found.
+    on studio: The record of what devices did on studio is damaged. Something in it was changed or is missing.
+        help: Send a diagnostic report, so that the cause can be found.
+    on one without a name: The record of what devices did on that computer is damaged. Something in it was changed or is missing.
+        help: Send a diagnostic report, so that the cause can be found.
+
+history_not_kept
+    all: What devices do on this computer isn’t being recorded at the moment.
+        help: Let CortexKit check itself.
+        command: ck doctor
+    on studio: What devices do on studio isn’t being recorded at the moment.
+        help: Let CortexKit check itself.
+        command: ck doctor
+    on one without a name: What devices do on that computer isn’t being recorded at the moment.
+        help: Let CortexKit check itself.
+        command: ck doctor
+
+identity_in_two_places
+    all: Another computer uses the same CortexKit identity as this one, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+        help: Remove CortexKit from the one that you don’t want to keep. Its settings and data stay.
+    on studio: Another computer uses the same CortexKit identity as studio, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+        help: Remove CortexKit from the one that you don’t want to keep. Its settings and data stay.
+    on one without a name: Another computer uses the same CortexKit identity as that computer, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
+        help: Remove CortexKit from the one that you don’t want to keep. Its settings and data stay.
+
+identity_missing
+    all: This computer’s identity isn’t in the vault any more, so no device can connect to the computer.
+        help: Put the vault’s earlier data back.
+    on studio: The identity of studio isn’t in the vault any more, so no device can connect to the computer.
+        help: Put the vault’s earlier data back.
+    on one without a name: That computer’s identity isn’t in the vault any more, so no device can connect to the computer.
+        help: Put the vault’s earlier data back.
+
+identity_of_another_computer
+    all: The vault on this computer holds the identity of another computer, so no device can connect.
+        help: Put back the vault data that belongs to this computer.
+    on studio: The vault on studio holds the identity of another computer, so no device can connect.
+        help: Put back the vault data that belongs to studio.
+    on one without a name: The vault on that computer holds the identity of another computer, so no device can connect.
+        help: Put back the vault data that belongs to that computer.
+
+identity_waiting
+    all: Connected Devices is waiting for the Credential Vault. Until it answers, no device can connect.
+
+internal_fault
+    all: Connected Devices made a mistake.
+        help: If this happens again, send a diagnostic report.
+
+no_answer_in_time
+    all: studio didn’t answer in time.
+    target without a name: That computer didn’t answer in time.
+
+no_network
+    all: This device isn’t connected to a network.
+
+no_network_address
+    all: This computer’s network addresses couldn’t be read, so devices may not find it directly.
+        help: Check the computer’s network connection.
+    on studio: The network addresses of studio couldn’t be read, so devices may not find it directly.
+        help: Check the computer’s network connection.
+    on one without a name: That computer’s network addresses couldn’t be read, so devices may not find it directly.
+        help: Check the computer’s network connection.
+
+no_way_to_computer
+    all: No connection to the computer could be opened.
+        help: Check the internet connection of both devices.
+
+nobody_can_connect
+    all: A phone can’t reach this computer at the moment.
+        help: Check the internet connection of the computer.
+    on studio: A phone can’t reach studio at the moment.
+        help: Check the internet connection of the computer.
+    on one without a name: A phone can’t reach that computer at the moment.
+        help: Check the internet connection of the computer.
+
+not_allowed_there
+    all: studio isn’t allowed to do that on studio.
+        help: Allow it for studio on studio.
+    device without a name: That computer isn’t allowed to do that on studio.
+        help: Allow it for that computer on studio.
+    without device: studio doesn’t allow this device to do that.
+        help: Allow it for this device on studio.
+    target without a name: studio isn’t allowed to do that on the other computer.
+        help: Allow it for studio on the other computer.
+
+not_from_this_program
+    all: This program isn’t allowed to ask for that.
+
+not_in_account
+    all: This computer isn’t in your CortexKit account yet.
+        help: Sign in here first.
+        command: ck account login --pair
+    on studio: studio isn’t in your CortexKit account yet.
+        help: Sign in there first.
+        command: ck account login --pair
+    on one without a name: That computer isn’t in your CortexKit account yet.
+        help: Sign in there first.
+        command: ck account login --pair
+
+not_paired
+    all: This device isn’t paired with studio.
+        help: Pair them.
+    target without a name: This device isn’t paired with that computer.
+        help: Pair them.
+
+not_sent
+    all: The connection to studio was lost before this was sent.
+    target without a name: The connection to that computer was lost before this was sent.
+
+older_data_here
+    all: A paired device knows newer keys of this computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+        help: Unpair the two, then pair them again.
+    on studio: A paired device knows newer keys of studio than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+        help: Unpair the two, then pair them again.
+    on one without a name: A paired device knows newer keys of that computer than the computer itself. Maybe an older backup was put back. For now, notifications and messages from that device may not reach the computer.
+        help: Unpair the two, then pair them again.
+
+outcome_forgotten
+    all: studio no longer knows how this ended.
+        help: Look there to see how it stands.
+    target without a name: That computer no longer knows how this ended.
+        help: Look there to see how it stands.
+
+paired_otherwise
+    all: The device is already paired in another way.
+        help: Unpair it first.
+
+pairing_busy
+    all: Another pairing is still going on. Try again in 1:30.
+    without for: Another pairing is still going on.
+
+pairing_changed_meanwhile
+    all: The pairing with studio changed in the meantime, so nothing was done.
+        help: Look at the device again, then repeat it.
+    target without a name: The pairing with that computer changed in the meantime, so nothing was done.
+        help: Look at the device again, then repeat it.
+
+pairing_declined
+    all: You declined the pairing.
+    where there: The pairing was declined on the other device.
+    where unknown: The pairing was declined.
+
+pairing_expired
+    all: Nobody answered in time, so nothing was paired.
+        help: Start again on both devices.
+
+pairing_failed
+    all: The pairing failed.
+        help: Start again on both devices.
+
+pairing_failed_there
+    all: The pairing with studio couldn’t be finished.
+        help: Look there for the reason.
+    target without a name: The pairing with that computer couldn’t be finished.
+        help: Look there for the reason.
+
+pairing_interrupted
+    all: The pairing was interrupted.
+        help: If the other device shows this one as paired, unpair it there. Then start again.
+
+pairing_not_confirmed
+    all: You didn’t confirm the words, so nothing was paired here.
+        help: If the computer shows this device as paired, unpair it there.
+
+pairing_over
+    all: This pairing attempt is over.
+        help: Start a new one.
+
+pairing_refused
+    all: The computer ended this pairing attempt.
+        help: Look at the computer for the reason, then start again with a new code.
+
+pairing_unanswered
+    all: The other device didn’t finish the pairing.
+        help: Start again with a new code.
+
+part_not_answering
+    all: Credential Vault doesn’t answer on studio.
+    part without a name: newer-than-this doesn’t answer on studio.
+    target without a name: Credential Vault doesn’t answer on that computer.
+
+part_not_offered
+    all: studio doesn’t offer Credential Vault.
+    part without a name: studio doesn’t offer newer-than-this.
+    target without a name: That computer doesn’t offer Credential Vault.
+
+part_restoring
+    all: On studio, Credential Vault is being brought back from a backup. This can take hours.
+    part without a name: On studio, newer-than-this is being brought back from a backup. This can take hours.
+    target without a name: On that computer, Credential Vault is being brought back from a backup. This can take hours.
+
+part_starting
+    all: Credential Vault is starting on studio.
+    part without a name: newer-than-this is starting on studio.
+    target without a name: Credential Vault is starting on that computer.
+
+permissions_paused
+    all: Permissions that you gave for all your computers don’t count on this computer for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+        help: Turn on another of your computers.
+    on studio: Permissions that you gave for all your computers don’t count on studio for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+        help: Turn on another of your computers.
+    on one without a name: Permissions that you gave for all your computers don’t count on that computer for now. It was out of your account for a while and first has to ask another of your computers whether you’ve revoked any since.
+        help: Turn on another of your computers.
+
+permissions_unread
+    all: A permission that you revoked on another computer may still count on this computer, because changes from your other computers haven’t arrived here since 09:00.
+        help: Turn your main computer on.
+    on studio: A permission that you revoked on another computer may still count on studio, because changes from your other computers haven’t arrived there since 09:00.
+        help: Turn your main computer on.
+    on one without a name: A permission that you revoked elsewhere may still count on that computer, because changes from your other computers haven’t arrived there since 09:00.
+        help: Turn your main computer on.
+
+phone_not_verified
+    all: The phone is no longer paired and verified on this computer.
+        help: Pair it again.
+    on studio: The phone is no longer paired and verified on studio.
+        help: Pair it again.
+    on one without a name: The phone is no longer paired and verified on that computer.
+        help: Pair it again.
+
+port_moved
+    all: Port model.json was in use, so Connected Devices uses port model.json.
+        help: There’s nothing to do, unless you’ve made a firewall rule for the old port. Then change it.
+
+remote_tools_off
+    all: Tools on other computers are switched off for this computer.
+        help: You can switch them on in the settings of Connected Devices.
+    on studio: Tools on other computers are switched off for studio.
+        help: You can switch them on in the settings of Connected Devices.
+    on one without a name: Tools on other computers are switched off for that computer.
+        help: You can switch them on in the settings of Connected Devices.
+
+removal_too_new
+    all: This computer can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+        help: Update CortexKit on this computer. Until then, the permission may still count here.
+    on studio: studio can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+        help: Update CortexKit on studio. Until then, the permission may still count there.
+    on one without a name: That computer can’t read which permission you revoked, because that was done on a computer with a newer CortexKit.
+        help: Update CortexKit on the computer with the older version. Until then, the permission may still count there.
+
+removed_by_computer
+    all: studio no longer accepts this device.
+        help: Pair them again.
+    target without a name: That computer no longer accepts this device.
+        help: Pair them again.
+
+router_port_lost
+    all: The router no longer lets your devices in directly from outside, so from there they connect through your account.
+        help: Check the UPnP setting of your router.
+
+same_computer_id
+    all: studio has the same ID as another of your computers. One of them is probably a copy of the other.
+        help: Set up CortexKit from scratch on the copy.
+    target without a name: That computer has the same ID as another of your computers. One of them is probably a copy of the other.
+        help: Set up CortexKit from scratch on the copy.
+
+saved_request_unreadable
+    all: This computer’s saved request to join your account can’t be read.
+        help: Remove the request, then sign in again.
+        command: ck callosum join cancel
+    on studio: The saved request of studio to join your account can’t be read.
+        help: Remove the request there, then sign in again.
+        command: ck callosum join cancel
+    on one without a name: That computer’s saved request to join your account can’t be read.
+        help: Remove the request there, then sign in again.
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: Connected Devices uses its built-in settings until you approve yours.
+        help: Look at your settings and approve them.
+
+settings_refused
+    all: The settings of Connected Devices have a mistake, so they aren’t used.
+        help: Correct them.
+
+sharing_switch_gone
+    all: This switch isn’t there any more for that device.
+        help: Look at the device again.
+
+sign_in_ending
+    all: The sign-in to your CortexKit account couldn’t be renewed. It ends on 15/01/2027.
+        help: It’s tried again by itself. If the sign-in has ended, sign in again.
+        command: ck account login --pair
+    on studio: The sign-in of studio to your CortexKit account couldn’t be renewed. It ends on 15/01/2027.
+        help: It’s tried again by itself. If the sign-in has ended, sign in there again.
+        command: ck account login --pair
+    on one without a name: That computer’s sign-in to your CortexKit account couldn’t be renewed. It ends on 15/01/2027.
+        help: It’s tried again by itself. If the sign-in has ended, sign in there again.
+        command: ck account login --pair
+
+sign_in_needed
+    all: This computer has to sign in to your CortexKit account again.
+        help: Sign in again.
+        command: ck account login --pair
+    on studio: studio has to sign in to your CortexKit account again.
+        help: Sign in there again.
+        command: ck account login --pair
+    on one without a name: That computer has to sign in to your CortexKit account again.
+        help: Sign in there again.
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: 2 of 2 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    count 0: 0 of 2 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    count 1: One of 2 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    count 5: 5 of 2 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    count 1000000: 1000000 of 2 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    total 0: 2 of 0 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    total 1: 2 of 1 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    total 5: 2 of 5 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+    total 1000000: 2 of 1000000 paired devices can’t connect.
+        help: Look at the devices to see the reason for each.
+
+still_starting
+    all: CortexKit is still starting on studio.
+    target without a name: CortexKit is still starting on that computer.
+
+store_damaged
+    all: The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: The data about your paired devices on studio is damaged or can’t be read. What each device was allowed to do is gone, too.
+        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do is gone, too.
+        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: The database of Connected Devices takes up much more space than it needs.
+        help: Restart Connected Devices.
+
+target_left_account
+    all: studio isn’t in your account any more.
+    target without a name: That computer isn’t in your account any more.
+
+too_large
+    all: That’s too large for the connection. At most 5 MB are possible.
+    without most: That’s too large for the connection.
+
+too_many_unconfirmed
+    all: studio takes no more changes from studio, because too many earlier ones are still unconfirmed.
+        help: Leave studio on for a minute, so that they’re confirmed.
+    device without a name: studio takes no more changes from that computer, because too many earlier ones are still unconfirmed.
+        help: Leave that computer on for a minute, so that they’re confirmed.
+    without device: studio takes no more changes from this device, because too many earlier ones are still unconfirmed.
+        help: Leave the app open for a minute, so that they’re confirmed.
+    target without a name: The other computer takes no more changes from studio, because too many earlier ones are still unconfirmed.
+        help: Leave studio on for a minute, so that they’re confirmed.
+
+too_much_at_once
+    all: Too much is going on with studio at once.
+        help: Wait a moment.
+    target without a name: Too much is going on with that computer at once.
+        help: Wait a moment.
+
+unpaired_again
+    all: 2 devices that you had unpaired were unpaired again, after an older device list was put back.
+        help: If you want to use one of them, pair it again.
+    count 0: 0 devices that you had unpaired were unpaired again, after an older device list was put back.
+        help: If you want to use one of them, pair it again.
+    count 1: A device that you had unpaired was unpaired again, after an older device list was put back.
+        help: If you want to use it, pair it again.
+    count 5: 5 devices that you had unpaired were unpaired again, after an older device list was put back.
+        help: If you want to use one of them, pair it again.
+    count 1000000: 1000000 devices that you had unpaired were unpaired again, after an older device list was put back.
+        help: If you want to use one of them, pair it again.
+
+unpaired_device_fault
+    all: A device that isn’t paired yet can’t connect.
+        help: Look at the device to see the reason.
+
+unpaired_record_damaged
+    all: The record of the devices that you unpaired is damaged or can’t be read. Until it’s repaired, paired devices can’t be brought back from a backup. Everything else works.
+        help: Send a diagnostic report, so that it can be repaired.
+
+vault_too_old
+    all: Connected Devices can’t start, because the Credential Vault is too old.
+        help: Update the Credential Vault.
+
+words_wrong
+    all: The words that were typed don’t match the ones on the phone.
+        help: Start again with a new code.
+
+wrong_kind_of_device
+    all: The device is of another kind than you chose.
+        help: Choose the right kind and start again.
+

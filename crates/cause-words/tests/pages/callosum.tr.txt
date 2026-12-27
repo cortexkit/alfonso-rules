@@ -1,0 +1,593 @@
+account_deleted
+    all: Bu bilgisayarın CortexKit hesabı silindi, bu yüzden oturumu kapatıldı. Cihaz eşleştirmeleri korunuyor.
+    on studio: studio bilgisayarının CortexKit hesabı silindi, bu yüzden oturumu kapatıldı. Cihaz eşleştirmeleri korunuyor.
+    on one without a name: O bilgisayarın CortexKit hesabı silindi, bu yüzden oturumu kapatıldı. Cihaz eşleştirmeleri korunuyor.
+
+account_key_changed
+    all: Hesabınız, bu bilgisayarın bildiğinden farklı bir imza anahtarı gösteriyor. Bu yüzden bilgisayar hesaba bağlanmıyor.
+        help: Bu hiçbir zaman kendi kendine olmaz. Bu bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    on studio: Hesabınız, studio bilgisayarının bildiğinden farklı bir imza anahtarı gösteriyor. Bu yüzden bilgisayar hesaba bağlanmıyor.
+        help: Bu hiçbir zaman kendi kendine olmaz. studio bilgisayarında oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+    on one without a name: Hesabınız, o bilgisayarın bildiğinden farklı bir imza anahtarı gösteriyor. Bu yüzden bilgisayar hesaba bağlanmıyor.
+        help: Bu hiçbir zaman kendi kendine olmaz. O bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: CortexKit hesabınız bu bilgisayarın bağlantısını reddetti. Doğrudan bağlantılar çalışmaya devam ediyor.
+        help: Bilgisayarın hâlâ cihazlarınız arasında olup olmadığına bakın.
+    on studio: CortexKit hesabınız studio bilgisayarının bağlantısını reddetti. Doğrudan bağlantılar çalışmaya devam ediyor.
+        help: Bilgisayarın hâlâ cihazlarınız arasında olup olmadığına bakın.
+    on one without a name: CortexKit hesabınız o bilgisayarın bağlantısını reddetti. Doğrudan bağlantılar çalışmaya devam ediyor.
+        help: Bilgisayarın hâlâ cihazlarınız arasında olup olmadığına bakın.
+
+account_unreachable
+    all: CortexKit hesabınıza şu zamandan beri ulaşılamıyor: 09:00. Aynı ağdaki cihazlarınız yine de birbirine bağlanır.
+        help: Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
+    on studio: studio bilgisayarı CortexKit hesabınıza şu zamandan beri ulaşamıyor: 09:00. Aynı ağdaki cihazlarınız yine de birbirine bağlanır.
+        help: Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
+    on one without a name: O bilgisayar CortexKit hesabınıza şu zamandan beri ulaşamıyor: 09:00. Aynı ağdaki cihazlarınız yine de birbirine bağlanır.
+        help: Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
+    without since: CortexKit hesabınıza şu anda ulaşılamıyor. Aynı ağdaki cihazlarınız yine de birbirine bağlanır.
+        help: Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
+
+address_unusable
+    all: model.json adresini başka bir program kullanıyor. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
+        help: Bağlantı noktasını boşaltın veya adresi değiştirin, ardından Bağlı Cihazlar bölümünü yeniden başlatın.
+    why not_allowed: Bu bilgisayar model.json adresinin kullanılmasına izin vermiyor. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
+        help: Bağlantı noktasını boşaltın veya adresi değiştirin, ardından Bağlı Cihazlar bölümünü yeniden başlatın.
+    why not_here: model.json adresi bu bilgisayarda yok. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
+        help: Bağlantı noktasını boşaltın veya adresi değiştirin, ardından Bağlı Cihazlar bölümünü yeniden başlatın.
+    why other: model.json adresi kullanılamıyor. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
+        help: Bağlantı noktasını boşaltın veya adresi değiştirin, ardından Bağlı Cihazlar bölümünü yeniden başlatın.
+
+app_proof_missing
+    all: Telefon, yayımlanmış bir Alfonso sürümü çalıştırdığını kanıtlayamadı.
+        help: Alfonso uygulamasını telefonun uygulama mağazasından yükleyin, ardından baştan başlayın.
+
+backup_list_old
+    all: Bağlı Cihazlar için neyin yedekleneceğini belirten liste yok veya güncel değil. Liste bu durumdayken alınan yedeklerde eşleştirilmiş cihazlarınız eksik olabilir.
+        help: Bağlı Cihazlar bölümünü yeniden başlatın.
+
+bus_unreachable
+    all: Bağlı Cihazlar, Mesaj Yolu bölümüne ulaşamıyor. Geçen süre: 1:30. Bağlantı kurulana kadar diğer CortexKit bölümleri hangi cihazları kaldırdığınızı öğrenemez.
+        help: Mesaj Yolu bölümünün çalışıp çalışmadığına bakın.
+
+changes_full
+    all: Eşleştirilmiş bir cihaz bu bilgisayarda hiçbir şeyi değiştiremiyor, çünkü teyit edilmeyi bekleyen çok fazla değişikliği var.
+        help: O cihazda Alfonso uygulamasını açın ve bir dakika açık bırakın.
+    on studio: Eşleştirilmiş bir cihaz studio bilgisayarında hiçbir şeyi değiştiremiyor, çünkü teyit edilmeyi bekleyen çok fazla değişikliği var.
+        help: O cihazda Alfonso uygulamasını açın ve bir dakika açık bırakın.
+    on one without a name: Eşleştirilmiş bir cihaz o bilgisayarda hiçbir şeyi değiştiremiyor, çünkü teyit edilmeyi bekleyen çok fazla değişikliği var.
+        help: O cihazda Alfonso uygulamasını açın ve bir dakika açık bırakın.
+
+check_failed
+    all: Bağlı Cihazlar kendini denetleyemedi.
+        help: Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+
+check_unfinished
+    all: Bağlı Cihazlar verileri bu kez denetlenemedi. Bu, verilerde bir sorun olduğu anlamına gelmez.
+        help: CortexKit kendini bir kez daha denetlesin.
+        command: ck doctor
+
+code_expired
+    all: Bu kod artık geçerli değil.
+        help: Bilgisayarda yeni bir kod gösterin.
+
+code_not_from_account
+    all: Bu kodu gösteren bilgisayar hesabınızda değil.
+        help: İkisinde de aynı hesapla oturum açıldığından emin olun.
+
+code_too_new
+    all: Bu kod, daha yeni bir CortexKit sürümünden geliyor.
+        help: Alfonso uygulamasını güncelleyin.
+
+code_unknown
+    all: Bu bir eşleştirme kodu değil.
+        help: Bilgisayarın gösterdiği kodu tarayın.
+
+codes_differ
+    all: İki cihazdaki kodlar birbirini tutmuyor, bu yüzden eşleştirme yapılmadı. Araya biri girmiş olabilir.
+        help: Güvendiğiniz bir ağda yeniden deneyin.
+
+computer_away
+    all: studio bilgisayarına şu zamandan beri ulaşılamıyor: 09:00. Kapalı, uykuda veya çevrim dışı olabilir.
+    without since: studio bilgisayarına ulaşılamıyor. Kapalı, uykuda veya çevrim dışı olabilir.
+    target without a name: O bilgisayara şu zamandan beri ulaşılamıyor: 09:00. Kapalı, uykuda veya çevrim dışı olabilir.
+
+computer_hung_up
+    all: studio bilgisayarıyla kurulan bağlantı, neden belirtilmeden kapatıldı.
+    target without a name: O bilgisayarla kurulan bağlantı, neden belirtilmeden kapatıldı.
+
+computer_lists_failed
+    all: Eşleştirilmiş bir bilgisayar neler sunduğunu bildiremedi, bu yüzden ona ait bir şey eksik olabilir.
+        help: CortexKit yazılımını iki bilgisayarda da güncelleyin.
+
+computer_needs_permission
+    all: studio bilgisayarı, bu bilgisayarın cihaz eklemesine izin vermiyor.
+        help: Bu izni studio bilgisayarında verin.
+    on studio: studio bilgisayarı, studio bilgisayarının cihaz eklemesine izin vermiyor.
+        help: Bu izni studio bilgisayarında verin.
+    on one without a name: studio bilgisayarı, o bilgisayarın cihaz eklemesine izin vermiyor.
+        help: Bu izni studio bilgisayarında verin.
+    target without a name: Başka bir bilgisayar, bu bilgisayarın cihaz eklemesine izin vermiyor.
+        help: Bu izni orada verin.
+
+computer_needs_update
+    all: studio bilgisayarındaki CortexKit bunun için çok eski.
+        help: CortexKit yazılımını orada güncelleyin.
+    target without a name: O bilgisayardaki CortexKit bunun için çok eski.
+        help: CortexKit yazılımını orada güncelleyin.
+
+computer_removed
+    all: Bu bilgisayar hesabınızdan kaldırıldı.
+        help: Yeniden eklemek için bu bilgisayarda oturum açın, ardından bilgisayarı eşleştirin.
+        command: ck account login --pair
+    on studio: studio bilgisayarı hesabınızdan kaldırıldı.
+        help: Yeniden eklemek için o bilgisayarda oturum açın, ardından bilgisayarı eşleştirin.
+        command: ck account login --pair
+    on one without a name: O bilgisayar hesabınızdan kaldırıldı.
+        help: Yeniden eklemek için o bilgisayarda oturum açın, ardından bilgisayarı eşleştirin.
+        command: ck account login --pair
+
+computer_replaced
+    all: Bu bilgisayarın yerini 15/01/2027 tarihinde başka bir bilgisayarınız aldı. Fonsoları artık diğerinde çalışıyor.
+        help: Bu bilgisayarı yeni bir bilgisayar olarak da kullanabilirsiniz. Fonsoları diğerinde kalır.
+        command: ck callosum keep-as-new
+    on studio: studio bilgisayarının yerini 15/01/2027 tarihinde başka bir bilgisayarınız aldı. Fonsoları artık diğerinde çalışıyor.
+        help: studio bilgisayarını yeni bir bilgisayar olarak da kullanabilirsiniz. Fonsoları diğerinde kalır.
+        command: ck callosum keep-as-new
+    on one without a name: O bilgisayarın yerini 15/01/2027 tarihinde başka bir bilgisayarınız aldı. Fonsoları artık diğerinde çalışıyor.
+        help: O bilgisayarı yeni bir bilgisayar olarak da kullanabilirsiniz. Fonsoları diğerinde kalır.
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: CortexKit studio bilgisayarında yeniden başlatılıyor.
+        help: Bir dakika sonra yeniden deneyin.
+    target without a name: CortexKit o bilgisayarda yeniden başlatılıyor.
+        help: Bir dakika sonra yeniden deneyin.
+
+connection_lost
+    all: studio bilgisayarıyla bağlantı, yanıt gelmeden koptu.
+    target without a name: O bilgisayarla bağlantı, yanıt gelmeden koptu.
+
+device_changed
+    all: Eşleştirme sırasında cihazla ilgili bir şey değişti, bu yüzden cihaz eşleştirilmedi.
+        help: Baştan başlayın.
+
+device_gone
+    all: Cihaz artık hesabınızda değil, bu yüzden eşleştirilmedi.
+        help: Cihazda sizin hesabınızla oturum açıldığından emin olun.
+
+device_key_unusable
+    all: Bu cihaz kendi anahtarını kullanamadı.
+        help: Uygulamayı yeniden başlatın. Sorun sürerse cihazı yeniden eşleştirin.
+
+device_link_failed
+    all: Eşleştirilmiş bir cihazla kurulan bağlantı bir hata yüzünden kesildi.
+        help: Sorun sürerse CortexKit yazılımını iki cihazda da güncelleyin.
+
+device_list_missing
+    all: Cihazlarınızın listesi henüz gelmedi.
+        help: İnternet bağlantısını kontrol edip biraz bekleyin.
+
+device_needs_update
+    all: Bu Alfonso sürümü bunun için çok eski.
+        help: Alfonso uygulamasını güncelleyin.
+
+device_not_pairable
+    all: Seçtiğiniz cihaz şu anda eşleştirilemiyor.
+        help: Listeye yeniden bakın, ardından cihazı bir daha seçin.
+
+device_settings_unread
+    all: Eşleştirilmiş cihazlarınızın kayıtlı ayarları okunamadı.
+        help: Bağlı Cihazlar bölümünü yeniden başlatın. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+devices_cannot_connect
+    all: Eşleştirilmiş cihazlarınızın hiçbiri bağlı değil ve en az biri bağlanamıyor.
+        help: Nedenini görmek için cihazlara bakın.
+
+devices_held
+    all: Eski bir cihaz listesi geri yüklendi ve o zamandan beri hangi cihazların eşleştirmesini kaldırdığınız bilinmiyor. Bu yüzden hiçbir cihazın bağlanmasına izin verilmiyor.
+        help: Kullanmak istediğiniz cihazları yeniden eşleştirin.
+
+history_broken
+    all: Cihazların bu bilgisayarda yaptıklarının kaydı bozulmuş. Kayıttaki bir şey değiştirilmiş veya eksik.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+    on studio: Cihazların studio bilgisayarında yaptıklarının kaydı bozulmuş. Kayıttaki bir şey değiştirilmiş veya eksik.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+    on one without a name: Cihazların o bilgisayarda yaptıklarının kaydı bozulmuş. Kayıttaki bir şey değiştirilmiş veya eksik.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+
+history_not_kept
+    all: Cihazların bu bilgisayarda yaptıkları şu anda kaydedilmiyor.
+        help: CortexKit kendini denetlesin.
+        command: ck doctor
+    on studio: Cihazların studio bilgisayarında yaptıkları şu anda kaydedilmiyor.
+        help: CortexKit kendini denetlesin.
+        command: ck doctor
+    on one without a name: Cihazların o bilgisayarda yaptıkları şu anda kaydedilmiyor.
+        help: CortexKit kendini denetlesin.
+        command: ck doctor
+
+identity_in_two_places
+    all: Başka bir bilgisayar, bu bilgisayarla aynı CortexKit kimliğini kullanıyor. Örneğin bir kullanıcı klasörü kopyalandığında böyle olur. Durum böyle kaldıkça cihazlarınız bazen birine, bazen diğerine bağlanır.
+        help: CortexKit yazılımını, kalmasını istemediğiniz bilgisayardan kaldırın. Oradaki ayarlar ve veriler korunur.
+    on studio: Başka bir bilgisayar, studio bilgisayarıyla aynı CortexKit kimliğini kullanıyor. Örneğin bir kullanıcı klasörü kopyalandığında böyle olur. Durum böyle kaldıkça cihazlarınız bazen birine, bazen diğerine bağlanır.
+        help: CortexKit yazılımını, kalmasını istemediğiniz bilgisayardan kaldırın. Oradaki ayarlar ve veriler korunur.
+    on one without a name: Başka bir bilgisayar, o bilgisayarla aynı CortexKit kimliğini kullanıyor. Örneğin bir kullanıcı klasörü kopyalandığında böyle olur. Durum böyle kaldıkça cihazlarınız bazen birine, bazen diğerine bağlanır.
+        help: CortexKit yazılımını, kalmasını istemediğiniz bilgisayardan kaldırın. Oradaki ayarlar ve veriler korunur.
+
+identity_missing
+    all: Bu bilgisayarın kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+        help: Kasanın önceki verilerini geri yükleyin.
+    on studio: studio bilgisayarının kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+        help: Kasanın önceki verilerini geri yükleyin.
+    on one without a name: O bilgisayarın kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+        help: Kasanın önceki verilerini geri yükleyin.
+
+identity_of_another_computer
+    all: Bu bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
+        help: Bu bilgisayarın kendi kasa verilerini geri yükleyin.
+    on studio: studio bilgisayarındaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
+        help: studio bilgisayarının kendi kasa verilerini geri yükleyin.
+    on one without a name: O bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
+        help: O bilgisayarın kendi kasa verilerini geri yükleyin.
+
+identity_waiting
+    all: Bağlı Cihazlar, Kimlik Bilgileri Kasası bölümünü bekliyor. Yanıt gelene kadar hiçbir cihaz bağlanamaz.
+
+internal_fault
+    all: Bağlı Cihazlar bölümünde bir hata oluştu.
+        help: Aynı şey yeniden olursa bir tanılama raporu gönderin.
+
+no_answer_in_time
+    all: studio bilgisayarı zamanında yanıt vermedi.
+    target without a name: O bilgisayar zamanında yanıt vermedi.
+
+no_network
+    all: Bu cihaz bir ağa bağlı değil.
+
+no_network_address
+    all: Bu bilgisayarın ağ adresleri okunamadı, bu yüzden cihazlar onu doğrudan bulamayabilir.
+        help: Bilgisayarın ağ bağlantısını kontrol edin.
+    on studio: studio bilgisayarının ağ adresleri okunamadı, bu yüzden cihazlar onu doğrudan bulamayabilir.
+        help: Bilgisayarın ağ bağlantısını kontrol edin.
+    on one without a name: O bilgisayarın ağ adresleri okunamadı, bu yüzden cihazlar onu doğrudan bulamayabilir.
+        help: Bilgisayarın ağ bağlantısını kontrol edin.
+
+no_way_to_computer
+    all: Bilgisayarla bağlantı kurulamadı.
+        help: İki cihazın da internet bağlantısını kontrol edin.
+
+nobody_can_connect
+    all: Telefonlar şu anda bu bilgisayara ulaşamıyor.
+        help: Bilgisayarın internet bağlantısını kontrol edin.
+    on studio: Telefonlar şu anda studio bilgisayarına ulaşamıyor.
+        help: Bilgisayarın internet bağlantısını kontrol edin.
+    on one without a name: Telefonlar şu anda o bilgisayara ulaşamıyor.
+        help: Bilgisayarın internet bağlantısını kontrol edin.
+
+not_allowed_there
+    all: studio bilgisayarının studio bilgisayarında bunu yapma izni yok.
+        help: studio bilgisayarına bu izni studio bilgisayarında verin.
+    device without a name: O bilgisayarın studio bilgisayarında bunu yapma izni yok.
+        help: Bu izni studio bilgisayarında verin.
+    without device: studio bilgisayarı bu cihazın bunu yapmasına izin vermiyor.
+        help: Bu cihaza studio bilgisayarında izin verin.
+    target without a name: studio bilgisayarının diğer bilgisayarda bunu yapma izni yok.
+        help: studio bilgisayarına bu izni diğer bilgisayarda verin.
+
+not_from_this_program
+    all: Bu programın bunu istemeye izni yok.
+
+not_in_account
+    all: Bu bilgisayar henüz CortexKit hesabınızda değil.
+        help: Önce bu bilgisayarda oturum açın.
+        command: ck account login --pair
+    on studio: studio bilgisayarı henüz CortexKit hesabınızda değil.
+        help: Önce o bilgisayarda oturum açın.
+        command: ck account login --pair
+    on one without a name: O bilgisayar henüz CortexKit hesabınızda değil.
+        help: Önce o bilgisayarda oturum açın.
+        command: ck account login --pair
+
+not_paired
+    all: Bu cihaz studio bilgisayarıyla eşleştirilmemiş.
+        help: İkisini eşleştirin.
+    target without a name: Bu cihaz o bilgisayarla eşleştirilmemiş.
+        help: İkisini eşleştirin.
+
+not_sent
+    all: studio bilgisayarıyla bağlantı, bu gönderilmeden koptu.
+    target without a name: O bilgisayarla bağlantı, bu gönderilmeden koptu.
+
+older_data_here
+    all: Eşleştirilmiş bir cihaz, bu bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
+        help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+    on studio: Eşleştirilmiş bir cihaz, studio bilgisayarının daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
+        help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+    on one without a name: Eşleştirilmiş bir cihaz, o bilgisayarın daha yeni anahtarlarını biliyor, bilgisayarın kendisi ise bilmiyor. Belki daha eski bir yedek geri yüklenmiştir. Şimdilik o cihazdan gelen bildirimler ve mesajlar bilgisayara ulaşmayabilir.
+        help: İkisinin eşleştirmesini kaldırın, ardından ikisini yeniden eşleştirin.
+
+outcome_forgotten
+    all: studio bilgisayarı bunun nasıl sonuçlandığını artık bilmiyor.
+        help: Şu anki durumu orada kontrol edin.
+    target without a name: O bilgisayar bunun nasıl sonuçlandığını artık bilmiyor.
+        help: Şu anki durumu orada kontrol edin.
+
+paired_otherwise
+    all: Cihaz zaten başka bir şekilde eşleştirilmiş.
+        help: Önce bu eşleştirmeyi kaldırın.
+
+pairing_busy
+    all: Başka bir eşleştirme hâlâ sürüyor. 1:30 sonra yeniden deneyin.
+    without for: Başka bir eşleştirme hâlâ sürüyor.
+
+pairing_changed_meanwhile
+    all: studio bilgisayarıyla eşleştirmeniz bu arada değişti, bu yüzden hiçbir işlem yapılmadı.
+        help: Cihaza yeniden bakın, ardından işlemi tekrarlayın.
+    target without a name: O bilgisayarla eşleştirmeniz bu arada değişti, bu yüzden hiçbir işlem yapılmadı.
+        help: Cihaza yeniden bakın, ardından işlemi tekrarlayın.
+
+pairing_declined
+    all: Eşleştirmeyi reddettiniz.
+    where there: Eşleştirme diğer cihazda reddedildi.
+    where unknown: Eşleştirme reddedildi.
+
+pairing_expired
+    all: Kimse zamanında cevap vermedi, bu yüzden eşleştirme yapılmadı.
+        help: İki cihazda da baştan başlayın.
+
+pairing_failed
+    all: Eşleştirme başarısız oldu.
+        help: İki cihazda da baştan başlayın.
+
+pairing_failed_there
+    all: studio bilgisayarıyla eşleştirme tamamlanamadı.
+        help: Nedenini öğrenmek için oraya bakın.
+    target without a name: O bilgisayarla eşleştirme tamamlanamadı.
+        help: Nedenini öğrenmek için oraya bakın.
+
+pairing_interrupted
+    all: Eşleştirme yarıda kesildi.
+        help: Diğer cihaz bu cihazı eşleştirilmiş olarak gösteriyorsa eşleştirmeyi orada kaldırın. Ardından baştan başlayın.
+
+pairing_not_confirmed
+    all: Kelimeleri onaylamadınız, bu yüzden burada eşleştirme yapılmadı.
+        help: Bilgisayar bu cihazı eşleştirilmiş olarak gösteriyorsa eşleştirmeyi orada kaldırın.
+
+pairing_over
+    all: Bu eşleştirme denemesi sona erdi.
+        help: Yeni bir eşleştirme başlatın.
+
+pairing_refused
+    all: Bilgisayar bu eşleştirme denemesini sonlandırdı.
+        help: Nedenini öğrenmek için bilgisayara bakın, ardından yeni bir kodla baştan başlayın.
+
+pairing_unanswered
+    all: Diğer cihaz eşleştirmeyi tamamlamadı.
+        help: Yeni bir kodla baştan başlayın.
+
+part_not_answering
+    all: Kimlik Bilgileri Kasası studio bilgisayarında yanıt vermiyor.
+    part without a name: newer-than-this studio bilgisayarında yanıt vermiyor.
+    target without a name: Kimlik Bilgileri Kasası o bilgisayarda yanıt vermiyor.
+
+part_not_offered
+    all: studio bilgisayarı Kimlik Bilgileri Kasası bölümünü sunmuyor.
+    part without a name: studio bilgisayarı newer-than-this bölümünü sunmuyor.
+    target without a name: O bilgisayar Kimlik Bilgileri Kasası bölümünü sunmuyor.
+
+part_restoring
+    all: Kimlik Bilgileri Kasası studio bilgisayarında yedekten geri yükleniyor. Bu, saatler sürebilir.
+    part without a name: newer-than-this studio bilgisayarında yedekten geri yükleniyor. Bu, saatler sürebilir.
+    target without a name: Kimlik Bilgileri Kasası o bilgisayarda yedekten geri yükleniyor. Bu, saatler sürebilir.
+
+part_starting
+    all: Kimlik Bilgileri Kasası studio bilgisayarında başlatılıyor.
+    part without a name: newer-than-this studio bilgisayarında başlatılıyor.
+    target without a name: Kimlik Bilgileri Kasası o bilgisayarda başlatılıyor.
+
+permissions_paused
+    all: Tüm bilgisayarlarınız için verdiğiniz izinler bu bilgisayarda şimdilik geçerli değil. Bilgisayar bir süre hesabınızda değildi. O arada bir izni geri alıp almadığınızı önce başka bir bilgisayarınızdan öğrenmesi gerekiyor.
+        help: Başka bir bilgisayarınızı açın.
+    on studio: Tüm bilgisayarlarınız için verdiğiniz izinler studio bilgisayarında şimdilik geçerli değil. Bilgisayar bir süre hesabınızda değildi. O arada bir izni geri alıp almadığınızı önce başka bir bilgisayarınızdan öğrenmesi gerekiyor.
+        help: Başka bir bilgisayarınızı açın.
+    on one without a name: Tüm bilgisayarlarınız için verdiğiniz izinler o bilgisayarda şimdilik geçerli değil. Bilgisayar bir süre hesabınızda değildi. O arada bir izni geri alıp almadığınızı önce başka bir bilgisayarınızdan öğrenmesi gerekiyor.
+        help: Başka bir bilgisayarınızı açın.
+
+permissions_unread
+    all: Başka bir bilgisayarda geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri buraya ulaşmıyor: 09:00.
+        help: Ana bilgisayarınızı açın.
+    on studio: Başka bir bilgisayarda geri aldığınız bir izin studio bilgisayarında hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: 09:00.
+        help: Ana bilgisayarınızı açın.
+    on one without a name: Başka bir yerde geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü diğer bilgisayarlarınızdaki değişiklikler şu zamandan beri oraya ulaşmıyor: 09:00.
+        help: Ana bilgisayarınızı açın.
+
+phone_not_verified
+    all: Telefon artık bu bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
+        help: Telefonu yeniden eşleştirin.
+    on studio: Telefon artık studio bilgisayarında eşleştirilmiş ve doğrulanmış sayılmıyor.
+        help: Telefonu yeniden eşleştirin.
+    on one without a name: Telefon artık o bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
+        help: Telefonu yeniden eşleştirin.
+
+port_moved
+    all: model.json numaralı bağlantı noktası doluydu, bu yüzden Bağlı Cihazlar artık model.json numaralı bağlantı noktasını kullanıyor.
+        help: Eski bağlantı noktası için bir güvenlik duvarı kuralı oluşturmadıysanız bir şey yapmanız gerekmez. Oluşturduysanız o kuralı değiştirin.
+
+remote_tools_off
+    all: Diğer bilgisayarlardaki araçlar bu bilgisayar için kapalı.
+        help: Bunları Bağlı Cihazlar ayarlarından açabilirsiniz.
+    on studio: Diğer bilgisayarlardaki araçlar studio bilgisayarı için kapalı.
+        help: Bunları Bağlı Cihazlar ayarlarından açabilirsiniz.
+    on one without a name: Diğer bilgisayarlardaki araçlar o bilgisayar için kapalı.
+        help: Bunları Bağlı Cihazlar ayarlarından açabilirsiniz.
+
+removal_too_new
+    all: Bu bilgisayar hangi izni geri aldığınızı okuyamıyor, çünkü izin daha yeni bir CortexKit kullanan bir bilgisayarda geri alındı.
+        help: Bu bilgisayarda CortexKit yazılımını güncelleyin. O zamana kadar izin burada hâlâ geçerli olabilir.
+    on studio: studio bilgisayarı hangi izni geri aldığınızı okuyamıyor, çünkü izin daha yeni bir CortexKit kullanan bir bilgisayarda geri alındı.
+        help: studio bilgisayarında CortexKit yazılımını güncelleyin. O zamana kadar izin orada hâlâ geçerli olabilir.
+    on one without a name: O bilgisayar hangi izni geri aldığınızı okuyamıyor, çünkü izin daha yeni bir CortexKit kullanan bir bilgisayarda geri alındı.
+        help: Eski sürümü kullanan bilgisayarda CortexKit yazılımını güncelleyin. O zamana kadar izin orada hâlâ geçerli olabilir.
+
+removed_by_computer
+    all: studio bilgisayarı artık bu cihazı kabul etmiyor.
+        help: İkisini yeniden eşleştirin.
+    target without a name: O bilgisayar artık bu cihazı kabul etmiyor.
+        help: İkisini yeniden eşleştirin.
+
+router_port_lost
+    all: Yönlendirici, dışarıdaki cihazlarınızın doğrudan bağlanmasına artık izin vermiyor, bu yüzden dışarıdan hesabınız üzerinden bağlanıyorlar.
+        help: Yönlendiricinizin UPnP ayarını kontrol edin.
+
+same_computer_id
+    all: studio bilgisayarının kimliği, başka bir bilgisayarınızınkiyle aynı. Büyük olasılıkla biri diğerinin kopyası.
+        help: Kopya olan bilgisayarda CortexKit yazılımını sıfırdan kurun.
+    target without a name: O bilgisayarın kimliği, başka bir bilgisayarınızınkiyle aynı. Büyük olasılıkla biri diğerinin kopyası.
+        help: Kopya olan bilgisayarda CortexKit yazılımını sıfırdan kurun.
+
+saved_request_unreadable
+    all: Bu bilgisayarın hesabınıza katılmak için kaydettiği istek okunamıyor.
+        help: İsteği kaldırın, ardından yeniden oturum açın.
+        command: ck callosum join cancel
+    on studio: studio bilgisayarının hesabınıza katılmak için kaydettiği istek okunamıyor.
+        help: İsteği orada kaldırın, ardından yeniden oturum açın.
+        command: ck callosum join cancel
+    on one without a name: O bilgisayarın hesabınıza katılmak için kaydettiği istek okunamıyor.
+        help: İsteği orada kaldırın, ardından yeniden oturum açın.
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: Siz kendi ayarlarınızı onaylayana kadar Bağlı Cihazlar varsayılan ayarları kullanıyor.
+        help: Ayarlarınıza bakıp onaylayın.
+
+settings_refused
+    all: Bağlı Cihazlar ayarlarında bir hata var, bu yüzden bu ayarlar kullanılmıyor.
+        help: Ayarları düzeltin.
+
+sharing_switch_gone
+    all: Bu seçenek o cihaz için artık yok.
+        help: Cihaza yeniden bakın.
+
+sign_in_ending
+    all: CortexKit hesabınızdaki oturum yenilenemedi. Oturumun biteceği gün: 15/01/2027.
+        help: Otomatik olarak yeniden denenecek. Oturum sona ermişse yeniden oturum açın.
+        command: ck account login --pair
+    on studio: studio bilgisayarının CortexKit hesabınızdaki oturumu yenilenemedi. Oturumun biteceği gün: 15/01/2027.
+        help: Otomatik olarak yeniden denenecek. Oturum sona ermişse o bilgisayarda yeniden oturum açın.
+        command: ck account login --pair
+    on one without a name: O bilgisayarın CortexKit hesabınızdaki oturumu yenilenemedi. Oturumun biteceği gün: 15/01/2027.
+        help: Otomatik olarak yeniden denenecek. Oturum sona ermişse o bilgisayarda yeniden oturum açın.
+        command: ck account login --pair
+
+sign_in_needed
+    all: Bu bilgisayarda CortexKit hesabınızla yeniden oturum açılması gerekiyor.
+        help: Yeniden oturum açın.
+        command: ck account login --pair
+    on studio: studio bilgisayarında CortexKit hesabınızla yeniden oturum açılması gerekiyor.
+        help: Orada yeniden oturum açın.
+        command: ck account login --pair
+    on one without a name: O bilgisayarda CortexKit hesabınızla yeniden oturum açılması gerekiyor.
+        help: Orada yeniden oturum açın.
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: Eşleştirilmiş 2 cihazdan 2 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    count 0: Eşleştirilmiş 2 cihazdan 0 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    count 1: Eşleştirilmiş 2 cihazdan biri bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    count 5: Eşleştirilmiş 2 cihazdan 5 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    count 1000000: Eşleştirilmiş 2 cihazdan 1000000 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    total 0: Eşleştirilmiş 0 cihazdan 2 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    total 1: Eşleştirilmiş 1 cihazdan 2 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    total 5: Eşleştirilmiş 5 cihazdan 2 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+    total 1000000: Eşleştirilmiş 1000000 cihazdan 2 tanesi bağlanamıyor.
+        help: Her birinin nedenini görmek için cihazlara bakın.
+
+still_starting
+    all: CortexKit studio bilgisayarında hâlâ başlatılıyor.
+    target without a name: CortexKit o bilgisayarda hâlâ başlatılıyor.
+
+store_damaged
+    all: Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: studio bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de kayboldu.
+        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: Bağlı Cihazlar veritabanı, gerekenden çok daha fazla yer kaplıyor.
+        help: Bağlı Cihazlar bölümünü yeniden başlatın.
+
+target_left_account
+    all: studio bilgisayarı artık hesabınızda değil.
+    target without a name: O bilgisayar artık hesabınızda değil.
+
+too_large
+    all: Bu, bağlantı için çok büyük. En fazla 5 MB olabilir.
+    without most: Bu, bağlantı için çok büyük.
+
+too_many_unconfirmed
+    all: studio bilgisayarı studio bilgisayarından artık değişiklik kabul etmiyor, çünkü teyit edilmeyi bekleyen çok fazla değişiklik var.
+        help: Değişikliklerin teyit edilmesi için studio bilgisayarını bir dakika açık bırakın.
+    device without a name: studio bilgisayarı o bilgisayardan artık değişiklik kabul etmiyor, çünkü teyit edilmeyi bekleyen çok fazla değişiklik var.
+        help: Değişikliklerin teyit edilmesi için o bilgisayarı bir dakika açık bırakın.
+    without device: studio bilgisayarı bu cihazdan artık değişiklik kabul etmiyor, çünkü teyit edilmeyi bekleyen çok fazla değişiklik var.
+        help: Değişikliklerin teyit edilmesi için uygulamayı bir dakika açık bırakın.
+    target without a name: Diğer bilgisayar studio bilgisayarından artık değişiklik kabul etmiyor, çünkü teyit edilmeyi bekleyen çok fazla değişiklik var.
+        help: Değişikliklerin teyit edilmesi için studio bilgisayarını bir dakika açık bırakın.
+
+too_much_at_once
+    all: studio bilgisayarıyla aynı anda çok fazla işlem yürütülüyor.
+        help: Biraz bekleyin.
+    target without a name: O bilgisayarla aynı anda çok fazla işlem yürütülüyor.
+        help: Biraz bekleyin.
+
+unpaired_again
+    all: Eski bir cihaz listesi geri yüklendi. Eşleştirmesini kaldırmış olduğunuz 2 cihazın eşleştirmesi bu yüzden bir kez daha kaldırıldı.
+        help: Bunlardan birini kullanmak istiyorsanız yeniden eşleştirin.
+    count 0: Eski bir cihaz listesi geri yüklendi. Eşleştirmesini kaldırmış olduğunuz 0 cihazın eşleştirmesi bu yüzden bir kez daha kaldırıldı.
+        help: Bunlardan birini kullanmak istiyorsanız yeniden eşleştirin.
+    count 1: Eski bir cihaz listesi geri yüklendi. Eşleştirmesini kaldırmış olduğunuz bir cihazın eşleştirmesi bu yüzden bir kez daha kaldırıldı.
+        help: O cihazı kullanmak istiyorsanız yeniden eşleştirin.
+    count 5: Eski bir cihaz listesi geri yüklendi. Eşleştirmesini kaldırmış olduğunuz 5 cihazın eşleştirmesi bu yüzden bir kez daha kaldırıldı.
+        help: Bunlardan birini kullanmak istiyorsanız yeniden eşleştirin.
+    count 1000000: Eski bir cihaz listesi geri yüklendi. Eşleştirmesini kaldırmış olduğunuz 1000000 cihazın eşleştirmesi bu yüzden bir kez daha kaldırıldı.
+        help: Bunlardan birini kullanmak istiyorsanız yeniden eşleştirin.
+
+unpaired_device_fault
+    all: Henüz eşleştirilmemiş bir cihaz bağlanamıyor.
+        help: Nedenini görmek için cihaza bakın.
+
+unpaired_record_damaged
+    all: Eşleştirmesini kaldırdığınız cihazların kaydı bozulmuş veya okunamıyor. Kayıt onarılana kadar eşleştirilmiş cihazlar yedekten geri getirilemez. Diğer her şey çalışıyor.
+        help: Kaydın onarılabilmesi için bir tanılama raporu gönderin.
+
+vault_too_old
+    all: Kimlik Bilgileri Kasası çok eski olduğu için Bağlı Cihazlar başlatılamıyor.
+        help: Kimlik Bilgileri Kasası bölümünü güncelleyin.
+
+words_wrong
+    all: Yazılan kelimeler telefondakilerle aynı değil.
+        help: Yeni bir kodla baştan başlayın.
+
+wrong_kind_of_device
+    all: Cihaz, seçtiğiniz türden değil.
+        help: Doğru türü seçip baştan başlayın.
+

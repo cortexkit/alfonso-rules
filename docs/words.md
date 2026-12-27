@@ -18,6 +18,8 @@ A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`,
 - `causes.json` is the list of everything that can go wrong there, with one line about each. The part itself makes this list. Take it unchanged.
 - `steps.json` says what the button beside a sentence does, for example `"vault_locked": "unlock_vault"`.
 
+It can also have `no_retry.json`: the codes for which another try never helps, although nothing was started. They get no "Try again".
+
 ## What a good sentence is
 
 - **What happened first, then what to do.** What to do stands in `.help`.

@@ -1,0 +1,593 @@
+account_deleted
+    all: Este equipo ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+    on studio: studio ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+    on one without a name: Ese equipo ya no tiene la sesión iniciada, porque su cuenta de CortexKit se eliminó. Sus vinculaciones se conservan.
+
+account_key_changed
+    all: Tu cuenta presenta una clave de firma distinta de la que conoce este equipo, así que el equipo no se conecta a la cuenta.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en este equipo y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on studio: Tu cuenta presenta una clave de firma distinta de la que conoce studio, así que el equipo no se conecta a la cuenta.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en studio y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+    on one without a name: Tu cuenta presenta una clave de firma distinta de la que conoce ese equipo, así que el equipo no se conecta a la cuenta.
+        help: Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+account_refused_computer
+    all: Tu cuenta de CortexKit rechazó la conexión de este equipo. Las conexiones directas siguen funcionando.
+        help: Comprueba que el equipo siga siendo uno de tus dispositivos.
+    on studio: Tu cuenta de CortexKit rechazó la conexión de studio. Las conexiones directas siguen funcionando.
+        help: Comprueba que el equipo siga siendo uno de tus dispositivos.
+    on one without a name: Tu cuenta de CortexKit rechazó la conexión de ese equipo. Las conexiones directas siguen funcionando.
+        help: Comprueba que el equipo siga siendo uno de tus dispositivos.
+
+account_unreachable
+    all: No hay conexión con tu cuenta de CortexKit desde: 09:00. En la misma red, tus dispositivos se siguen conectando.
+        help: Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+    on studio: studio no tiene conexión con tu cuenta de CortexKit desde: 09:00. En la misma red, tus dispositivos se siguen conectando.
+        help: Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+    on one without a name: Ese equipo no tiene conexión con tu cuenta de CortexKit desde: 09:00. En la misma red, tus dispositivos se siguen conectando.
+        help: Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+    without since: No hay conexión con tu cuenta de CortexKit en este momento. En la misma red, tus dispositivos se siguen conectando.
+        help: Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+
+address_unusable
+    all: Otro programa usa model.json, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+        help: Libera el puerto o cambia la dirección y reinicia «Dispositivos conectados».
+    why not_allowed: Este equipo no permite usar model.json, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+        help: Libera el puerto o cambia la dirección y reinicia «Dispositivos conectados».
+    why not_here: Este equipo no tiene la dirección model.json, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+        help: Libera el puerto o cambia la dirección y reinicia «Dispositivos conectados».
+    why other: No se puede usar model.json, así que los dispositivos se conectan a través de tu cuenta y no directamente.
+        help: Libera el puerto o cambia la dirección y reinicia «Dispositivos conectados».
+
+app_proof_missing
+    all: El teléfono no pudo demostrar que usa una versión publicada de Alfonso.
+        help: Instala Alfonso desde la tienda de aplicaciones del teléfono y empieza de nuevo.
+
+backup_list_old
+    all: Falta la lista de lo que las copias de seguridad deben incluir de «Dispositivos conectados», o está anticuada. Es posible que en las copias hechas desde entonces falten tus dispositivos vinculados.
+        help: Reinicia «Dispositivos conectados».
+
+bus_unreachable
+    all: «Dispositivos conectados» lleva 1:30 sin poder conectar con el Bus de mensajes. Mientras tanto, otras partes de CortexKit no se enteran de qué dispositivos has quitado.
+        help: Comprueba que el Bus de mensajes esté en marcha.
+
+changes_full
+    all: Un dispositivo vinculado no puede cambiar nada en este equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
+        help: Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
+    on studio: Un dispositivo vinculado no puede cambiar nada en studio, porque demasiados de sus cambios anteriores siguen sin confirmar.
+        help: Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
+    on one without a name: Un dispositivo vinculado no puede cambiar nada en ese equipo, porque demasiados de sus cambios anteriores siguen sin confirmar.
+        help: Abre Alfonso en ese dispositivo y déjalo abierto un minuto.
+
+check_failed
+    all: «Dispositivos conectados» no pudo revisarse a sí mismo.
+        help: Si sigue así, reinicia «Dispositivos conectados».
+
+check_unfinished
+    all: Esta vez no se pudieron comprobar los datos de «Dispositivos conectados». Eso no significa que tengan algún problema.
+        help: Deja que CortexKit se revise a sí mismo otra vez.
+        command: ck doctor
+
+code_expired
+    all: Este código ya no es válido.
+        help: Muestra uno nuevo en el equipo.
+
+code_not_from_account
+    all: El equipo que muestra este código no está en tu cuenta.
+        help: Comprueba que los dos tengan la sesión iniciada en la misma cuenta.
+
+code_too_new
+    all: Este código viene de una versión más reciente de CortexKit.
+        help: Actualiza Alfonso.
+
+code_unknown
+    all: Esto no es un código de vinculación.
+        help: Escanea el que muestra el equipo.
+
+codes_differ
+    all: Los códigos de los dos dispositivos no coinciden, así que no se vinculó nada. Es posible que alguien se haya interpuesto entre ellos.
+        help: Vuelve a intentarlo en una red de confianza.
+
+computer_away
+    all: No hay conexión con studio desde: 09:00. Es posible que esté apagado, en reposo o sin conexión.
+    without since: No se puede conectar con studio. Es posible que esté apagado, en reposo o sin conexión.
+    target without a name: No hay conexión con ese equipo desde: 09:00. Es posible que esté apagado, en reposo o sin conexión.
+
+computer_hung_up
+    all: La conexión con studio se cerró sin indicar el motivo.
+    target without a name: La conexión con ese equipo se cerró sin indicar el motivo.
+
+computer_lists_failed
+    all: Un equipo vinculado no pudo comunicar lo que ofrece, así que es posible que falte algo suyo.
+        help: Actualiza CortexKit en los dos equipos.
+
+computer_needs_permission
+    all: studio no permite que este equipo añada dispositivos.
+        help: Permítelo en studio.
+    on studio: studio no permite que studio añada dispositivos.
+        help: Permítelo en studio.
+    on one without a name: studio no permite que ese equipo añada dispositivos.
+        help: Permítelo en studio.
+    target without a name: Otro equipo no permite que este equipo añada dispositivos.
+        help: Permítelo allí.
+
+computer_needs_update
+    all: La versión de CortexKit de studio es demasiado antigua para esto.
+        help: Actualízala allí.
+    target without a name: La versión de CortexKit de ese equipo es demasiado antigua para esto.
+        help: Actualízala allí.
+
+computer_removed
+    all: Este equipo se quitó de tu cuenta.
+        help: Para volver a añadirlo, inicia sesión en él y después vincúlalo.
+        command: ck account login --pair
+    on studio: studio se quitó de tu cuenta.
+        help: Para volver a añadirlo, inicia sesión allí y después vincúlalo.
+        command: ck account login --pair
+    on one without a name: Ese equipo se quitó de tu cuenta.
+        help: Para volver a añadirlo, inicia sesión allí y después vincúlalo.
+        command: ck account login --pair
+
+computer_replaced
+    all: Otro de tus equipos sustituyó a este el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
+        help: También puedes conservar este equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+        command: ck callosum keep-as-new
+    on studio: Otro de tus equipos sustituyó a studio el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
+        help: También puedes conservar studio como un equipo nuevo. Sus Fonsos se quedan en el otro.
+        command: ck callosum keep-as-new
+    on one without a name: Otro de tus equipos sustituyó a ese equipo el 15/01/2027. Ahora sus Fonsos trabajan en el otro.
+        help: También puedes conservar ese equipo como un equipo nuevo. Sus Fonsos se quedan en el otro.
+        command: ck callosum keep-as-new
+
+computer_restarting
+    all: CortexKit se está reiniciando en studio.
+        help: Vuelve a intentarlo en un minuto.
+    target without a name: CortexKit se está reiniciando en ese equipo.
+        help: Vuelve a intentarlo en un minuto.
+
+connection_lost
+    all: La conexión con studio se perdió antes de que llegara la respuesta.
+    target without a name: La conexión con ese equipo se perdió antes de que llegara la respuesta.
+
+device_changed
+    all: Algo del dispositivo cambió durante la vinculación, así que no se vinculó.
+        help: Empieza de nuevo.
+
+device_gone
+    all: El dispositivo ya no está en tu cuenta, así que no se vinculó.
+        help: Comprueba que tenga la sesión iniciada en tu cuenta.
+
+device_key_unusable
+    all: Este dispositivo no pudo usar su propia clave.
+        help: Reinicia la aplicación. Si sigue así, vuelve a vincular el dispositivo.
+
+device_link_failed
+    all: La conexión con un dispositivo vinculado terminó con un error.
+        help: Si sigue así, actualiza CortexKit en los dos dispositivos.
+
+device_list_missing
+    all: La lista de tus dispositivos aún no ha llegado.
+        help: Comprueba la conexión a internet y espera un momento.
+
+device_needs_update
+    all: Esta versión de Alfonso es demasiado antigua para esto.
+        help: Actualiza Alfonso.
+
+device_not_pairable
+    all: El dispositivo que elegiste no se puede vincular en este momento.
+        help: Mira la lista otra vez y vuelve a elegirlo.
+
+device_settings_unread
+    all: No se pudieron leer los ajustes guardados de tus dispositivos vinculados.
+        help: Reinicia «Dispositivos conectados». Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+devices_cannot_connect
+    all: Ninguno de tus dispositivos vinculados está conectado, y al menos uno no se puede conectar.
+        help: Mira los dispositivos para ver el motivo.
+
+devices_held
+    all: Se recuperó una lista de dispositivos antigua y no se sabe cuáles habías desvinculado desde entonces. Por eso no se permite que se conecte ningún dispositivo.
+        help: Vuelve a vincular los dispositivos que quieras usar.
+
+history_broken
+    all: El registro de lo que hicieron los dispositivos en este equipo está dañado. Algo en él se modificó o falta.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+    on studio: El registro de lo que hicieron los dispositivos en studio está dañado. Algo en él se modificó o falta.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+    on one without a name: El registro de lo que hicieron los dispositivos en ese equipo está dañado. Algo en él se modificó o falta.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+
+history_not_kept
+    all: En este momento no se registra lo que hacen los dispositivos en este equipo.
+        help: Deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    on studio: En este momento no se registra lo que hacen los dispositivos en studio.
+        help: Deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    on one without a name: En este momento no se registra lo que hacen los dispositivos en ese equipo.
+        help: Deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+identity_in_two_places
+    all: Otro equipo usa la misma identidad de CortexKit que este. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+        help: Quita CortexKit del equipo en el que no quieras conservarlo. Sus ajustes y datos se conservan.
+    on studio: Otro equipo usa la misma identidad de CortexKit que studio. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+        help: Quita CortexKit del equipo en el que no quieras conservarlo. Sus ajustes y datos se conservan.
+    on one without a name: Otro equipo usa la misma identidad de CortexKit que ese equipo. Esto ocurre, por ejemplo, después de copiar una carpeta de usuario. Mientras sea así, tus dispositivos se conectan unas veces a uno y otras veces al otro.
+        help: Quita CortexKit del equipo en el que no quieras conservarlo. Sus ajustes y datos se conservan.
+
+identity_missing
+    all: La identidad de este equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+        help: Recupera los datos anteriores de la bóveda.
+    on studio: La identidad de studio ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+        help: Recupera los datos anteriores de la bóveda.
+    on one without a name: La identidad de ese equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+        help: Recupera los datos anteriores de la bóveda.
+
+identity_of_another_computer
+    all: La bóveda de este equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+        help: Recupera los datos de la bóveda propios de este equipo.
+    on studio: La bóveda de studio contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+        help: Recupera los datos de la bóveda propios de studio.
+    on one without a name: La bóveda de ese equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
+        help: Recupera los datos de la bóveda propios de ese equipo.
+
+identity_waiting
+    all: «Dispositivos conectados» espera a la Bóveda de credenciales. Hasta que responda, ningún dispositivo puede conectarse.
+
+internal_fault
+    all: Se produjo un error en «Dispositivos conectados».
+        help: Si vuelve a pasar, envía un informe de diagnóstico.
+
+no_answer_in_time
+    all: studio no respondió a tiempo.
+    target without a name: Ese equipo no respondió a tiempo.
+
+no_network
+    all: Este dispositivo no está conectado a ninguna red.
+
+no_network_address
+    all: No se pudieron leer las direcciones de red de este equipo, así que es posible que los dispositivos no lo encuentren directamente.
+        help: Comprueba la conexión de red del equipo.
+    on studio: No se pudieron leer las direcciones de red de studio, así que es posible que los dispositivos no lo encuentren directamente.
+        help: Comprueba la conexión de red del equipo.
+    on one without a name: No se pudieron leer las direcciones de red de ese equipo, así que es posible que los dispositivos no lo encuentren directamente.
+        help: Comprueba la conexión de red del equipo.
+
+no_way_to_computer
+    all: No se pudo establecer ninguna conexión con el equipo.
+        help: Comprueba la conexión a internet de los dos dispositivos.
+
+nobody_can_connect
+    all: En este momento ningún teléfono puede conectar con este equipo.
+        help: Comprueba la conexión a internet del equipo.
+    on studio: En este momento ningún teléfono puede conectar con studio.
+        help: Comprueba la conexión a internet del equipo.
+    on one without a name: En este momento ningún teléfono puede conectar con ese equipo.
+        help: Comprueba la conexión a internet del equipo.
+
+not_allowed_there
+    all: studio no tiene permiso para hacer eso en studio.
+        help: Permíteselo a studio en studio.
+    device without a name: Ese equipo no tiene permiso para hacer eso en studio.
+        help: Permíteselo a ese equipo en studio.
+    without device: studio no permite que este dispositivo haga eso.
+        help: Permíteselo a este dispositivo en studio.
+    target without a name: studio no tiene permiso para hacer eso en el otro equipo.
+        help: Permíteselo a studio en el otro equipo.
+
+not_from_this_program
+    all: Este programa no tiene permiso para pedir eso.
+
+not_in_account
+    all: Este equipo aún no está en tu cuenta de CortexKit.
+        help: Primero inicia sesión en él.
+        command: ck account login --pair
+    on studio: studio aún no está en tu cuenta de CortexKit.
+        help: Primero inicia sesión allí.
+        command: ck account login --pair
+    on one without a name: Ese equipo aún no está en tu cuenta de CortexKit.
+        help: Primero inicia sesión allí.
+        command: ck account login --pair
+
+not_paired
+    all: Este dispositivo no está vinculado con studio.
+        help: Vincúlalos.
+    target without a name: Este dispositivo no está vinculado con ese equipo.
+        help: Vincúlalos.
+
+not_sent
+    all: La conexión con studio se perdió antes de enviar esto.
+    target without a name: La conexión con ese equipo se perdió antes de enviar esto.
+
+older_data_here
+    all: Un dispositivo vinculado conoce claves de este equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+        help: Desvincula los dos y vuelve a vincularlos.
+    on studio: Un dispositivo vinculado conoce claves de studio más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+        help: Desvincula los dos y vuelve a vincularlos.
+    on one without a name: Un dispositivo vinculado conoce claves de ese equipo más recientes que las que conoce el propio equipo. Quizá se recuperó una copia de seguridad antigua. Por ahora, es posible que las notificaciones y los mensajes de ese dispositivo no lleguen al equipo.
+        help: Desvincula los dos y vuelve a vincularlos.
+
+outcome_forgotten
+    all: studio ya no sabe cómo terminó esto.
+        help: Mira allí cómo quedó.
+    target without a name: Ese equipo ya no sabe cómo terminó esto.
+        help: Mira allí cómo quedó.
+
+paired_otherwise
+    all: El dispositivo ya está vinculado de otra forma.
+        help: Primero desvincúlalo.
+
+pairing_busy
+    all: Otra vinculación sigue en curso. Vuelve a intentarlo dentro de 1:30.
+    without for: Otra vinculación sigue en curso.
+
+pairing_changed_meanwhile
+    all: La vinculación con studio cambió mientras tanto, así que no se hizo nada.
+        help: Mira el dispositivo otra vez y repítelo.
+    target without a name: La vinculación con ese equipo cambió mientras tanto, así que no se hizo nada.
+        help: Mira el dispositivo otra vez y repítelo.
+
+pairing_declined
+    all: Rechazaste la vinculación.
+    where there: La vinculación se rechazó en el otro dispositivo.
+    where unknown: La vinculación se rechazó.
+
+pairing_expired
+    all: Nadie respondió a tiempo, así que no se vinculó nada.
+        help: Empieza de nuevo en los dos dispositivos.
+
+pairing_failed
+    all: La vinculación falló.
+        help: Empieza de nuevo en los dos dispositivos.
+
+pairing_failed_there
+    all: La vinculación con studio no se pudo completar.
+        help: Mira allí el motivo.
+    target without a name: La vinculación con ese equipo no se pudo completar.
+        help: Mira allí el motivo.
+
+pairing_interrupted
+    all: La vinculación se interrumpió.
+        help: Si el otro dispositivo muestra este como vinculado, desvincúlalo allí. Después empieza de nuevo.
+
+pairing_not_confirmed
+    all: No confirmaste las palabras, así que aquí no se vinculó nada.
+        help: Si el equipo muestra este dispositivo como vinculado, desvincúlalo allí.
+
+pairing_over
+    all: Este intento de vinculación ha terminado.
+        help: Empieza uno nuevo.
+
+pairing_refused
+    all: El equipo puso fin a este intento de vinculación.
+        help: Mira el motivo en el equipo y empieza de nuevo con otro código.
+
+pairing_unanswered
+    all: El otro dispositivo no completó la vinculación.
+        help: Empieza de nuevo con otro código.
+
+part_not_answering
+    all: «Bóveda de credenciales» no responde en studio.
+    part without a name: «newer-than-this» no responde en studio.
+    target without a name: «Bóveda de credenciales» no responde en ese equipo.
+
+part_not_offered
+    all: studio no ofrece «Bóveda de credenciales».
+    part without a name: studio no ofrece «newer-than-this».
+    target without a name: Ese equipo no ofrece «Bóveda de credenciales».
+
+part_restoring
+    all: «Bóveda de credenciales» se está recuperando de una copia de seguridad en studio. Puede tardar horas.
+    part without a name: «newer-than-this» se está recuperando de una copia de seguridad en studio. Puede tardar horas.
+    target without a name: «Bóveda de credenciales» se está recuperando de una copia de seguridad en ese equipo. Puede tardar horas.
+
+part_starting
+    all: «Bóveda de credenciales» se está iniciando en studio.
+    part without a name: «newer-than-this» se está iniciando en studio.
+    target without a name: «Bóveda de credenciales» se está iniciando en ese equipo.
+
+permissions_paused
+    all: Los permisos que diste para todos tus equipos no valen por ahora en este equipo. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+        help: Enciende otro de tus equipos.
+    on studio: Los permisos que diste para todos tus equipos no valen por ahora en studio. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+        help: Enciende otro de tus equipos.
+    on one without a name: Los permisos que diste para todos tus equipos no valen por ahora en ese equipo. El equipo estuvo un tiempo fuera de tu cuenta y primero tiene que preguntar a otro de tus equipos si has revocado alguno desde entonces.
+        help: Enciende otro de tus equipos.
+
+permissions_unread
+    all: Es posible que un permiso que revocaste en otro equipo aún valga en este equipo, porque los cambios de tus otros equipos no llegan aquí desde: 09:00.
+        help: Enciende tu equipo principal.
+    on studio: Es posible que un permiso que revocaste en otro equipo aún valga en studio, porque los cambios de tus otros equipos no llegan allí desde: 09:00.
+        help: Enciende tu equipo principal.
+    on one without a name: Es posible que un permiso que revocaste en otro sitio aún valga en ese equipo, porque los cambios de tus otros equipos no llegan allí desde: 09:00.
+        help: Enciende tu equipo principal.
+
+phone_not_verified
+    all: El teléfono ya no está vinculado y verificado en este equipo.
+        help: Vuelve a vincularlo.
+    on studio: El teléfono ya no está vinculado y verificado en studio.
+        help: Vuelve a vincularlo.
+    on one without a name: El teléfono ya no está vinculado y verificado en ese equipo.
+        help: Vuelve a vincularlo.
+
+port_moved
+    all: El puerto model.json estaba ocupado, así que «Dispositivos conectados» usa el puerto model.json.
+        help: No tienes que hacer nada, salvo si creaste una regla del cortafuegos para el puerto anterior. En ese caso, cámbiala.
+
+remote_tools_off
+    all: Las herramientas de otros equipos están desactivadas para este equipo.
+        help: Puedes activarlas en los ajustes de «Dispositivos conectados».
+    on studio: Las herramientas de otros equipos están desactivadas para studio.
+        help: Puedes activarlas en los ajustes de «Dispositivos conectados».
+    on one without a name: Las herramientas de otros equipos están desactivadas para ese equipo.
+        help: Puedes activarlas en los ajustes de «Dispositivos conectados».
+
+removal_too_new
+    all: Este equipo no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+        help: Actualiza CortexKit en este equipo. Hasta entonces, es posible que el permiso aún valga aquí.
+    on studio: studio no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+        help: Actualiza CortexKit en studio. Hasta entonces, es posible que el permiso aún valga allí.
+    on one without a name: Ese equipo no puede leer qué permiso revocaste, porque se hizo en un equipo con una versión más reciente de CortexKit.
+        help: Actualiza CortexKit en el equipo que tiene la versión antigua. Hasta entonces, es posible que el permiso aún valga allí.
+
+removed_by_computer
+    all: studio ya no acepta este dispositivo.
+        help: Vuelve a vincularlos.
+    target without a name: Ese equipo ya no acepta este dispositivo.
+        help: Vuelve a vincularlos.
+
+router_port_lost
+    all: El router ya no deja entrar directamente a tus dispositivos desde fuera, así que desde fuera se conectan a través de tu cuenta.
+        help: Comprueba el ajuste UPnP de tu router.
+
+same_computer_id
+    all: studio tiene el mismo ID que otro de tus equipos. Probablemente uno de ellos es una copia del otro.
+        help: Configura CortexKit desde cero en la copia.
+    target without a name: Ese equipo tiene el mismo ID que otro de tus equipos. Probablemente uno de ellos es una copia del otro.
+        help: Configura CortexKit desde cero en la copia.
+
+saved_request_unreadable
+    all: No se puede leer la solicitud guardada de este equipo para unirse a tu cuenta.
+        help: Quita la solicitud y vuelve a iniciar sesión.
+        command: ck callosum join cancel
+    on studio: No se puede leer la solicitud guardada de studio para unirse a tu cuenta.
+        help: Quita allí la solicitud y vuelve a iniciar sesión.
+        command: ck callosum join cancel
+    on one without a name: No se puede leer la solicitud guardada de ese equipo para unirse a tu cuenta.
+        help: Quita allí la solicitud y vuelve a iniciar sesión.
+        command: ck callosum join cancel
+
+settings_not_approved
+    all: «Dispositivos conectados» usa los ajustes predeterminados hasta que apruebes los tuyos.
+        help: Revisa tus ajustes y apruébalos.
+
+settings_refused
+    all: Los ajustes de «Dispositivos conectados» tienen un error, así que no se usan.
+        help: Corrígelos.
+
+sharing_switch_gone
+    all: Esta opción ya no existe para ese dispositivo.
+        help: Mira el dispositivo otra vez.
+
+sign_in_ending
+    all: No se pudo renovar la sesión en tu cuenta de CortexKit. Termina el 15/01/2027.
+        help: Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión.
+        command: ck account login --pair
+    on studio: No se pudo renovar la sesión de studio en tu cuenta de CortexKit. Termina el 15/01/2027.
+        help: Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión allí.
+        command: ck account login --pair
+    on one without a name: No se pudo renovar la sesión de ese equipo en tu cuenta de CortexKit. Termina el 15/01/2027.
+        help: Se volverá a intentar automáticamente. Si la sesión ha terminado, vuelve a iniciar sesión allí.
+        command: ck account login --pair
+
+sign_in_needed
+    all: Este equipo tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+        help: Vuelve a iniciar sesión.
+        command: ck account login --pair
+    on studio: studio tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+        help: Vuelve a iniciar sesión allí.
+        command: ck account login --pair
+    on one without a name: Ese equipo tiene que volver a iniciar sesión en tu cuenta de CortexKit.
+        help: Vuelve a iniciar sesión allí.
+        command: ck account login --pair
+
+some_devices_cannot_connect
+    all: 2 de los 2 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    count 0: 0 de los 2 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    count 1: Uno de los 2 dispositivos vinculados no se puede conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    count 5: 5 de los 2 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    count 1000000: 1000000 de los 2 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    total 0: 2 de los 0 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    total 1: 2 de los 1 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    total 5: 2 de los 5 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+    total 1000000: 2 de los 1000000 dispositivos vinculados no se pueden conectar.
+        help: Mira los dispositivos para ver el motivo de cada uno.
+
+still_starting
+    all: CortexKit aún se está iniciando en studio.
+    target without a name: CortexKit aún se está iniciando en ese equipo.
+
+store_damaged
+    all: Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on studio: Los datos sobre tus dispositivos vinculados en studio están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+    on one without a name: Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. También se han perdido los permisos de cada dispositivo.
+        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+        link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
+
+store_log_large
+    all: La base de datos de «Dispositivos conectados» ocupa mucho más espacio del necesario.
+        help: Reinicia «Dispositivos conectados».
+
+target_left_account
+    all: studio ya no está en tu cuenta.
+    target without a name: Ese equipo ya no está en tu cuenta.
+
+too_large
+    all: Esto es demasiado grande para la conexión. El máximo es 5 MB.
+    without most: Esto es demasiado grande para la conexión.
+
+too_many_unconfirmed
+    all: studio no acepta más cambios de studio, porque demasiados cambios anteriores siguen sin confirmar.
+        help: Deja studio encendido un minuto para que se confirmen.
+    device without a name: studio no acepta más cambios de ese equipo, porque demasiados cambios anteriores siguen sin confirmar.
+        help: Deja ese equipo encendido un minuto para que se confirmen.
+    without device: studio no acepta más cambios de este dispositivo, porque demasiados cambios anteriores siguen sin confirmar.
+        help: Deja la aplicación abierta un minuto para que se confirmen.
+    target without a name: El otro equipo no acepta más cambios de studio, porque demasiados cambios anteriores siguen sin confirmar.
+        help: Deja studio encendido un minuto para que se confirmen.
+
+too_much_at_once
+    all: Hay demasiadas cosas en curso a la vez con studio.
+        help: Espera un momento.
+    target without a name: Hay demasiadas cosas en curso a la vez con ese equipo.
+        help: Espera un momento.
+
+unpaired_again
+    all: Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular 2 dispositivos que ya habías desvinculado.
+        help: Si quieres usar alguno, vuelve a vincularlo.
+    count 0: Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular 0 dispositivos que ya habías desvinculado.
+        help: Si quieres usar alguno, vuelve a vincularlo.
+    count 1: Se recuperó una lista de dispositivos antigua. Por eso se volvió a desvincular un dispositivo que ya habías desvinculado.
+        help: Si quieres usarlo, vuelve a vincularlo.
+    count 5: Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular 5 dispositivos que ya habías desvinculado.
+        help: Si quieres usar alguno, vuelve a vincularlo.
+    count 1000000: Se recuperó una lista de dispositivos antigua. Por eso se volvieron a desvincular 1000000 de dispositivos que ya habías desvinculado.
+        help: Si quieres usar alguno, vuelve a vincularlo.
+
+unpaired_device_fault
+    all: Un dispositivo que aún no está vinculado no se puede conectar.
+        help: Mira el dispositivo para ver el motivo.
+
+unpaired_record_damaged
+    all: El registro de los dispositivos que desvinculaste está dañado o no se puede leer. Hasta que se repare, no se pueden recuperar dispositivos vinculados de una copia de seguridad. Todo lo demás funciona.
+        help: Envía un informe de diagnóstico para que se pueda reparar.
+
+vault_too_old
+    all: «Dispositivos conectados» no puede iniciarse, porque la Bóveda de credenciales es demasiado antigua.
+        help: Actualiza la Bóveda de credenciales.
+
+words_wrong
+    all: Las palabras escritas no coinciden con las del teléfono.
+        help: Empieza de nuevo con otro código.
+
+wrong_kind_of_device
+    all: El dispositivo es de otro tipo que el que elegiste.
+        help: Elige el tipo correcto y empieza de nuevo.
+

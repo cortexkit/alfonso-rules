@@ -19,6 +19,7 @@ fn main() {
     let asked = Asked {
         module: "insula",
         changes: false,
+        same_again: false,
         on: Where::Here,
     };
     for (what, entry) in [

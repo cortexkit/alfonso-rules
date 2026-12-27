@@ -83,9 +83,21 @@ calendar_missing
     on one without a name: O bilgisayarda okunabilecek bir takvim yok.
         help: GNOME Calendar veya Evolution yükleyip bir takvim ekleyin. Sonra yeniden deneyin.
 
+calendar_reader_missing
+    all: Bu bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
+    on studio: studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
+    on one without a name: O bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
+
 calls_not_saved
     all: Tarayıcı ve Bilgisayar Kullanımı, Fonsolarınızın istediği her şeyi reddediyor, çünkü kayıt tutamıyor.
-        help: Sorun sürerse diskte yer açın ve Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Sorun sürerse diskte yer açın ve Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck doctor
 
 cards_newer
     all: Fonsolarınız sizden yeni bir şey isteyemiyor, çünkü açık onay kartlarının listesini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş.
@@ -101,7 +113,7 @@ check_declined
         help: Yeteneği hâlâ açmak istiyorsanız yeniden deneyin.
 
 check_failed
-    all: “Siz olduğunuzu doğrulayın” sorusu, CortexKit yazılımındaki bir hata yüzünden gösterilemedi.
+    all: “Siz olduğunuzu doğrulayın” sorusu, bizden kaynaklanan bir hata yüzünden gösterilemedi.
         help: Yeniden deneyin. Sorun sürerse daha yeni bir sürüm olup olmadığına bakın.
 
 check_not_completed
@@ -115,6 +127,27 @@ check_unavailable
         help: studio bilgisayarının ekranı kilitliyse kilidini açın. Sonra yeniden deneyin.
     on one without a name: “Siz olduğunuzu doğrulayın” sorusu şu anda o bilgisayarda gösterilemiyor.
         help: O bilgisayarın ekranı kilitliyse kilidini açın. Sonra yeniden deneyin.
+
+chrome_folder_not_checked
+    all: Bu bilgisayardaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+    on studio: studio bilgisayarındaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+    on one without a name: O bilgisayardaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+
+chrome_folder_open
+    all: Bu bilgisayardaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+        help: Chrome tarayıcısını bilgisayarın tüm kullanıcıları için yükleyin. Böylece bu tür değişikliklere karşı korunur.
+    on studio: studio bilgisayarındaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+        help: Chrome tarayıcısını bilgisayarın tüm kullanıcıları için yükleyin. Böylece bu tür değişikliklere karşı korunur.
+    on one without a name: O bilgisayardaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+        help: Chrome tarayıcısını bilgisayarın tüm kullanıcıları için yükleyin. Böylece bu tür değişikliklere karşı korunur.
+
+chrome_for_everyone_not_used
+    all: Bu bilgisayarda değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+        help: Tüm kullanıcılar için yüklenmiş olan Chrome tarayıcısını seçin.
+    on studio: studio bilgisayarında değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+        help: Tüm kullanıcılar için yüklenmiş olan Chrome tarayıcısını seçin.
+    on one without a name: O bilgisayarda değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+        help: Tüm kullanıcılar için yüklenmiş olan Chrome tarayıcısını seçin.
 
 chrome_not_listened
     all: Fonsolarınız bu bilgisayardaki Chrome tarayıcınıza ulaşamıyor, çünkü Alfonso uzantısıyla bağlantı kurulamadı.
@@ -137,11 +170,11 @@ computer_id_missing
 
 connected_devices_silent
     all: Bağlı Cihazlar yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız bu bilgisayara ulaşmıyor.
-        help: Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Yanıt gelene kadar izinleri doğrudan bu bilgisayarda verin veya geri alın. Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
     on studio: Bağlı Cihazlar yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız studio bilgisayarına ulaşmıyor.
-        help: Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Yanıt gelene kadar izinleri doğrudan studio bilgisayarında verin veya geri alın. Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
     on one without a name: Bağlı Cihazlar yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız o bilgisayara ulaşmıyor.
-        help: Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Yanıt gelene kadar izinleri doğrudan o bilgisayarda verin veya geri alın. Sorun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
 
 contacts_missing
     all: Bu bilgisayarda okunabilecek bir adres defteri yok.
@@ -150,6 +183,33 @@ contacts_missing
         help: GNOME Contacts veya Evolution yükleyip bir adres defteri ekleyin. Sonra yeniden deneyin.
     on one without a name: O bilgisayarda okunabilecek bir adres defteri yok.
         help: GNOME Contacts veya Evolution yükleyip bir adres defteri ekleyin. Sonra yeniden deneyin.
+
+data_folder_open
+    all: Bu bilgisayardaki başka hesaplar Tarayıcı ve Bilgisayar Kullanımı tarafından kaydedilen verileri okuyabiliyor.
+        help: CortexKit kendini denetlesin. Bunu bundan sonra engelleyebilir.
+        command: ck doctor
+    on studio: studio bilgisayarındaki başka hesaplar Tarayıcı ve Bilgisayar Kullanımı tarafından kaydedilen verileri okuyabiliyor.
+        help: CortexKit kendini denetlesin. Bunu bundan sonra engelleyebilir.
+        command: ck doctor
+    on one without a name: O bilgisayardaki başka hesaplar Tarayıcı ve Bilgisayar Kullanımı tarafından kaydedilen verileri okuyabiliyor.
+        help: CortexKit kendini denetlesin. Bunu bundan sonra engelleyebilir.
+        command: ck doctor
+
+data_newer
+    all: Tarayıcı ve Bilgisayar Kullanımı verilerini bu bilgisayarda daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+    on studio: Tarayıcı ve Bilgisayar Kullanımı verilerini studio bilgisayarında daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+    on one without a name: Tarayıcı ve Bilgisayar Kullanımı verilerini o bilgisayarda daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+
+data_unreadable
+    all: Tarayıcı ve Bilgisayar Kullanımı, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
+    on studio: Tarayıcı ve Bilgisayar Kullanımı, studio bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
+    on one without a name: Tarayıcı ve Bilgisayar Kullanımı, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
 
 deleted_fonso_browser_left
     all: Silinmiş bir Fonso için kullanılan tarayıcı henüz kaldırılamadı, bu yüzden oradaki oturumlar hâlâ bu bilgisayarda olabilir.
@@ -165,27 +225,27 @@ deny_needs_your_device
 
 deny_of_another_group
     all: Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda artık geçerli değil, çünkü bu bilgisayar artık o bilgisayar grubunda değil.
-        help: Hâlâ istiyorsanız yeniden yasaklayın.
+        help: Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini bu bilgisayarda kapatın.
     on studio: Birden fazla bilgisayar için koyduğunuz bir yasak studio bilgisayarında artık geçerli değil, çünkü studio artık o bilgisayar grubunda değil.
-        help: Hâlâ istiyorsanız yeniden yasaklayın.
+        help: Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini studio bilgisayarında kapatın.
     on one without a name: Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde artık geçerli değil, çünkü o bilgisayar artık grupta değil.
-        help: Hâlâ istiyorsanız yeniden yasaklayın.
+        help: Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini o bilgisayarda kapatın.
 
 deny_unread
     all: Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda geçerli değil, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü yasağı okuyamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü kapalı tutun.
     on studio: Birden fazla bilgisayar için koyduğunuz bir yasak studio bilgisayarında geçerli değil, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü yasağı okuyamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü studio bilgisayarında kapalı tutun.
     on one without a name: Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde geçerli değil, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü yasağı okuyamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü orada kapalı tutun.
 
 deny_without_effect
     all: Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda ya hiç geçerli değil ya da yalnızca kısmen geçerli.
-        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi yasaklayabilirsiniz, bunu da ancak tüm e-posta hesapları için birden yapabilirsiniz.
+        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için bu bilgisayarda izni geri alın veya yeteneği kapatın.
     on studio: Birden fazla bilgisayar için koyduğunuz bir yasak studio bilgisayarında ya hiç geçerli değil ya da yalnızca kısmen geçerli.
-        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi yasaklayabilirsiniz, bunu da ancak tüm e-posta hesapları için birden yapabilirsiniz.
+        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için studio bilgisayarında izni geri alın veya yeteneği kapatın.
     on one without a name: Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde ya hiç geçerli değil ya da yalnızca kısmen geçerli.
-        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi yasaklayabilirsiniz, bunu da ancak tüm e-posta hesapları için birden yapabilirsiniz.
+        help: Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için o bilgisayarda izni geri alın veya yeteneği kapatın.
 
 email_permissions_unavailable
     all: E-posta göndermek için verdiğiniz izinler ve koyduğunuz yasaklar şu anda okunamıyor ve değiştirilemiyor.
@@ -203,6 +263,27 @@ email_still_handed_over
     on one without a name: Onay kartlarında verdiğiniz izinler şimdilik geçerli değil, çünkü Apple Mail hâlâ bir e-postayla meşgul.
         help: Birkaç dakikadan uzun sürerse o bilgisayarda Mail uygulamasından çıkıp yeniden açın.
 
+fonso_browser_moved
+    all: Fonsolarınız bu bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+        help: Fonsolarınızdan birine tarayıcısını kullanmasını söyleyin. Ardından gelen onay kartında klasörün doğru olduğunu belirtebilirsiniz.
+    on studio: Fonsolarınız studio bilgisayarında kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+        help: Fonsolarınızdan birine tarayıcısını kullanmasını söyleyin. Ardından gelen onay kartında klasörün doğru olduğunu belirtebilirsiniz.
+    on one without a name: Fonsolarınız o bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+        help: Fonsolarınızdan birine tarayıcısını kullanmasını söyleyin. Ardından gelen onay kartında klasörün doğru olduğunu belirtebilirsiniz.
+
+fonso_chrome_left_open
+    all: Bir Fonso için açılan bir Chrome penceresi bu bilgisayarda hâlâ açık olabilir.
+        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+    on studio: Bir Fonso için açılan bir Chrome penceresi studio bilgisayarında hâlâ açık olabilir.
+        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+    on one without a name: Bir Fonso için açılan bir Chrome penceresi o bilgisayarda hâlâ açık olabilir.
+        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+
+fonso_chrome_not_checked
+    all: Bir Fonso için bu bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+    on studio: Bir Fonso için studio bilgisayarında açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+    on one without a name: Bir Fonso için o bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+
 mail_may_still_finish
     all: Erişim kapatıldı. Apple Mail yalnızca daha önce aldığı bir e-postayı veya taslağı tamamlayabilir.
 
@@ -213,6 +294,17 @@ mail_missing
         help: studio bilgisayarında Mail uygulamasını açın, bir e-posta hesabı ekleyin ve e-postalarınız gelene kadar bekleyin. Sonra yeniden deneyin.
     on one without a name: O bilgisayardaki Apple Mail uygulamasında e-posta yok.
         help: O bilgisayarda Mail uygulamasını açın, bir e-posta hesabı ekleyin ve e-postalarınız gelene kadar bekleyin. Sonra yeniden deneyin.
+
+mail_reader_missing
+    all: Bu bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
+    on studio: studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
+    on one without a name: O bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+        command: ck setup cerebellum
 
 mail_text_left
     all: Bir e-postanın metni, Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
@@ -229,6 +321,14 @@ mail_text_left_no_permission
         help: studio bilgisayarındaki Mail uygulamasında “Alfonso temporary text” adlı imzayı silin.
     on one without a name: Bir e-postanın metni Mail uygulamasında kalmış olabilir ve Alfonso uygulamasının onu kaldırma izni yok.
         help: O bilgisayardaki Mail uygulamasında “Alfonso temporary text” adlı imzayı silin.
+
+mail_text_may_be_left
+    all: Bir e-postanın metni, bu bilgisayardaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+        help: Bu bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+    on studio: Bir e-postanın metni, studio bilgisayarındaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+        help: studio bilgisayarında Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+    on one without a name: Bir e-postanın metni, o bilgisayardaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+        help: O bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
 
 message_service_unreachable
     all: Tarayıcı ve Bilgisayar Kullanımı şu anda diğer CortexKit bölümlerinden haber alamıyor, bu yüzden geri aldığınız bir izin bir süre daha geçerli kalabilir.
@@ -261,7 +361,8 @@ nothing_to_pick
 
 permission_change_interrupted
     all: İzinlerinizdeki bir değişiklik yarıda kaldı, bu yüzden şimdilik web siteleri ve uygulamalar için izin veremiyor veya verdiğiniz izinleri geri alamıyorsunuz.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Değişiklik böylece tamamlanır.
+        help: Değişikliğin tamamlanması için Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
 
 permission_dated_ahead
     all: İzin verme, yasaklama veya izni geri alma kararlarınızdan biri bu bilgisayarda henüz geçerli değil, çünkü tarihi gelecekte görünüyor.
@@ -282,17 +383,28 @@ permission_files_unsafe
         help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
         command: ck doctor
 
+permission_folder_unsafe
+    all: Kayıtlı izinleriniz şu anda geçerli değil, çünkü bu bilgisayardaki başka hesaplar onları değiştirebilir.
+        help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+    on studio: Kayıtlı izinleriniz şu anda geçerli değil, çünkü studio bilgisayarındaki başka hesaplar onları değiştirebilir.
+        help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+    on one without a name: Kayıtlı izinleriniz şu anda geçerli değil, çünkü o bilgisayardaki başka hesaplar onları değiştirebilir.
+        help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+
 permission_gone
     all: Bu izin artık yok veya birden fazla bilgisayarda geçerli değil.
         help: İzinlerinize yeniden bakın.
 
 permission_not_removed
     all: Geri alma işlemi kaydedilemedi, bu yüzden bu izin hâlâ geçerli olabilir.
-        help: Bu bilgisayarın diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
+        help: Bu bilgisayarın diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
     on studio: Geri alma işlemi kaydedilemedi, bu yüzden bu izin hâlâ geçerli olabilir.
-        help: studio bilgisayarının diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
+        help: studio bilgisayarının diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
     on one without a name: Geri alma işlemi kaydedilemedi, bu yüzden bu izin hâlâ geçerli olabilir.
-        help: O bilgisayarın diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
+        help: O bilgisayarın diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
 
 permissions_unreadable
     all: Kayıtlı izinleriniz okunamıyor, bu yüzden Fonsolarınız daha önce izin verdiğiniz şeyleri yeniden soruyor.
@@ -316,7 +428,7 @@ platform_unlisted
         help: Yeteneği, desteklediği bir bilgisayarda kullanın.
 
 private_record_unreadable
-    all: Tarayıcı ve Bilgisayar Kullanımı, hangi sohbetlerde e-posta gibi özel bir şey geçtiğini okuyamıyor. Bu yüzden şimdilik tüm sohbetler özel sayılıyor.
+    all: Tarayıcı ve Bilgisayar Kullanımı, hangi sohbetlerde e-posta gibi özel bir şey geçtiğini okuyamıyor. Şimdilik tüm sohbetler özel sayılıyor, bu yüzden bir sohbet yapay zekâ sağlayıcısına gönderilmeden önce size sorulabilir.
         help: CortexKit kendini denetlesin. Ne yapmanız gerektiğini size söyler.
         command: ck doctor
 
@@ -366,22 +478,22 @@ removal_not_saved
 
 removal_refused
     all: Geri aldığınız bir izin bu bilgisayarda hâlâ geçerli, çünkü geri alma işlemi kaydedilemedi.
-        help: Yeniden denemek işe yaramaz. cortexkit.io/support adresinden yardım isteyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
     on studio: Geri aldığınız bir izin studio bilgisayarında hâlâ geçerli, çünkü geri alma işlemi kaydedilemedi.
-        help: Yeniden denemek işe yaramaz. cortexkit.io/support adresinden yardım isteyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü studio bilgisayarında şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
     on one without a name: Geri aldığınız bir izin o bilgisayarda hâlâ geçerli, çünkü geri alma işlemi kaydedilemedi.
-        help: Yeniden denemek işe yaramaz. cortexkit.io/support adresinden yardım isteyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü o bilgisayarda şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
 
 removal_unfinished
     all: Geri aldığınız bir izin bu bilgisayarda hâlâ geçerli olabilir, çünkü geri alma işlemi henüz tamamlanmadı. Onay kartlarında verdiğiniz izinler de bunun bitmesini bekliyor.
-        help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Bu bitene kadar Tarayıcı ve Bilgisayar Kullanımı bölümünü kapatın. Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
     on studio: Geri aldığınız bir izin studio bilgisayarında hâlâ geçerli olabilir, çünkü geri alma işlemi henüz tamamlanmadı. Onay kartlarında verdiğiniz izinler de bunun bitmesini bekliyor.
-        help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Bu bitene kadar Tarayıcı ve Bilgisayar Kullanımı bölümünü studio bilgisayarında kapatın. Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
     on one without a name: Geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü geri alma işlemi henüz tamamlanmadı. Onay kartlarında verdiğiniz izinler de bunun bitmesini bekliyor.
-        help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
+        help: Bu bitene kadar Tarayıcı ve Bilgisayar Kullanımı bölümünü o bilgisayarda kapatın. Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
 
 removals_still_checked
     all: Onay kartlarında verdiğiniz izinler şimdilik geçerli değil, çünkü Tarayıcı ve Bilgisayar Kullanımı hangi izinleri geri aldığınızı hâlâ kontrol ediyor.
@@ -438,33 +550,33 @@ shared_permission_unusable
         help: O bilgisayarın diğer bilgisayarlarınıza hâlâ bağlı olup olmadığına bakın.
 
 shared_permissions_missing
-    all: Bilgisayarlarınızın ortak izinleri bu bilgisayarda bulunamıyor, bu yüzden burada hiçbiri geçerli değil.
+    all: Bilgisayarlarınızın ortak izinleri bu bilgisayarda bulunamıyor, bu yüzden burada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
-    on studio: Bilgisayarlarınızın ortak izinleri studio bilgisayarında bulunamıyor, bu yüzden orada hiçbiri geçerli değil.
+    on studio: Bilgisayarlarınızın ortak izinleri studio bilgisayarında bulunamıyor, bu yüzden orada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
-    on one without a name: Bilgisayarlarınızın ortak izinleri bilgisayarlardan birinde bulunamıyor, bu yüzden orada hiçbiri geçerli değil.
+    on one without a name: Bilgisayarlarınızın ortak izinleri bilgisayarlardan birinde bulunamıyor, bu yüzden orada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Birkaç dakikadan uzun sürerse Bağlı Cihazlar bölümünü yeniden başlatın.
 
 shared_permissions_nearly_full
-    all: Bilgisayarlarınızın ortak izinlerindeki değişiklikler için neredeyse hiç yer kalmadı.
+    all: Bilgisayarlarınızın ortak izinlerindeki değişiklikler için neredeyse hiç yer kalmadı. Şimdilik her şey çalışıyor.
         help: İzinleri geri almak yer açmaz. Yer tamamen dolmadan cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
 
 shared_permissions_newer
-    all: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    all: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
-    on studio: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    on studio: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
-    on one without a name: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    on one without a name: Bilgisayarlarınızın ortak izinlerini daha yeni bir Tarayıcı ve Bilgisayar Kullanımı sürümü kaydetmiş, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
 
 shared_permissions_not_opened
-    all: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        help: Bu bilgisayarın diskinin dolu olup olmadığına bakın.
-    on studio: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        help: studio bilgisayarının diskinin dolu olup olmadığına bakın.
-    on one without a name: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        help: O bilgisayarın diskinin dolu olup olmadığına bakın.
+    all: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        help: Bu bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
+    on studio: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        help: studio bilgisayarının diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
+    on one without a name: Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        help: O bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
 
 shared_permissions_paused
     all: Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi buraya ulaşana kadar bu bilgisayarda geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
@@ -475,23 +587,23 @@ shared_permissions_paused
         help: Sorun sürerse o bilgisayarın çevrim içi olup olmadığına bakın.
 
 shared_permissions_unreadable
-    all: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    all: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
-    on studio: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    on studio: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden studio bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
-    on one without a name: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+    on one without a name: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
 
 signer_unread
     all: Telefonlarınızdan veya bilgisayarlarınızdan biriyle bir şeye izin verir, bir şeyi yasaklar veya bir izni geri alırsanız bunlar bu bilgisayarda henüz geçerli olmayabilir, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü onları doğrulayamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. O zamana kadar izinleri doğrudan bu bilgisayarda verin veya geri alın.
     on studio: Telefonlarınızdan veya bilgisayarlarınızdan biriyle bir şeye izin verir, bir şeyi yasaklar veya bir izni geri alırsanız bunlar studio bilgisayarında henüz geçerli olmayabilir, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü onları doğrulayamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. O zamana kadar izinleri doğrudan studio bilgisayarında verin veya geri alın.
     on one without a name: Telefonlarınızdan veya bilgisayarlarınızdan biriyle bir şeye izin verir, bir şeyi yasaklar veya bir izni geri alırsanız bunlar bilgisayarlarınızdan birinde henüz geçerli olmayabilir, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü onları doğrulayamıyor.
-        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin. O zamana kadar izinleri doğrudan o bilgisayarda verin veya geri alın.
 
 still_starting
     all: Tarayıcı ve Bilgisayar Kullanımı bölümünün başlaması uzun sürüyor. Bu bitene kadar Fonsolarınızın istediği her şey reddediliyor.

@@ -3,7 +3,11 @@ removal_refused = { $computer ->
         [unnamed] Geri aldığınız bir izin o bilgisayarda hâlâ geçerli, çünkü geri alma işlemi kaydedilemedi.
        *[other] Geri aldığınız bir izin { $computer } bilgisayarında hâlâ geçerli, çünkü geri alma işlemi kaydedilemedi.
     }
-    .help = Yeniden denemek işe yaramaz. cortexkit.io/support adresinden yardım isteyin.
+    .help = { $computer ->
+        [here] { -browser-and-computer-use } bölümünü şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
+        [unnamed] { -browser-and-computer-use } bölümünü o bilgisayarda şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
+       *[other] { -browser-and-computer-use } bölümünü { $computer } bilgisayarında şimdilik kapatın, böylece izni hiçbir şey kullanamaz. Ardından cortexkit.io/support adresinden yardım isteyin.
+    }
 shared_change_not_saved = { $computer ->
         [here] Bilgisayarlarınızın ortak izinlerindeki bir değişiklik kaydedilemedi, bu yüzden bu bilgisayarda hâlâ eski izinler geçerli.
         [unnamed] Bilgisayarlarınızın ortak izinlerindeki bir değişiklik kaydedilemedi, bu yüzden bilgisayarlardan birinde hâlâ eski izinler geçerli.
@@ -19,25 +23,41 @@ removal_unfinished = { $computer ->
         [unnamed] Geri aldığınız bir izin o bilgisayarda hâlâ geçerli olabilir, çünkü geri alma işlemi henüz tamamlanmadı. Onay kartlarında verdiğiniz izinler de bunun bitmesini bekliyor.
        *[other] Geri aldığınız bir izin { $computer } bilgisayarında hâlâ geçerli olabilir, çünkü geri alma işlemi henüz tamamlanmadı. Onay kartlarında verdiğiniz izinler de bunun bitmesini bekliyor.
     }
-    .help = Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
+    .help = { $computer ->
+        [here] Bu bitene kadar { -browser-and-computer-use } bölümünü kapatın. Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
+        [unnamed] Bu bitene kadar { -browser-and-computer-use } bölümünü o bilgisayarda kapatın. Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
+       *[other] Bu bitene kadar { -browser-and-computer-use } bölümünü { $computer } bilgisayarında kapatın. Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
+    }
 deny_unread = { $computer ->
         [here] Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda geçerli değil, çünkü bu { -browser-and-computer-use } sürümü yasağı okuyamıyor.
         [unnamed] Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde geçerli değil, çünkü bu { -browser-and-computer-use } sürümü yasağı okuyamıyor.
        *[other] Birden fazla bilgisayar için koyduğunuz bir yasak { $computer } bilgisayarında geçerli değil, çünkü bu { -browser-and-computer-use } sürümü yasağı okuyamıyor.
     }
-    .help = { -browser-and-computer-use } bölümünü güncelleyin.
+    .help = { $computer ->
+        [here] { -browser-and-computer-use } bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü kapalı tutun.
+        [unnamed] { -browser-and-computer-use } bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü orada kapalı tutun.
+       *[other] { -browser-and-computer-use } bölümünü güncelleyin. Fonsolarınızın bunu yapmasını istemiyorsanız o zamana kadar bölümü { $computer } bilgisayarında kapalı tutun.
+    }
 deny_of_another_group = { $computer ->
         [here] Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda artık geçerli değil, çünkü bu bilgisayar artık o bilgisayar grubunda değil.
         [unnamed] Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde artık geçerli değil, çünkü o bilgisayar artık grupta değil.
        *[other] Birden fazla bilgisayar için koyduğunuz bir yasak { $computer } bilgisayarında artık geçerli değil, çünkü { $computer } artık o bilgisayar grubunda değil.
     }
-    .help = Hâlâ istiyorsanız yeniden yasaklayın.
+    .help = { $computer ->
+        [here] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini bu bilgisayarda kapatın.
+        [unnamed] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini o bilgisayarda kapatın.
+       *[other] Hâlâ istiyorsanız Fonsolarınızın Apple Mail ile e-posta yazma yeteneğini { $computer } bilgisayarında kapatın.
+    }
 deny_without_effect = { $computer ->
         [here] Birden fazla bilgisayar için koyduğunuz bir yasak bu bilgisayarda ya hiç geçerli değil ya da yalnızca kısmen geçerli.
         [unnamed] Birden fazla bilgisayar için koyduğunuz bir yasak bilgisayarlardan birinde ya hiç geçerli değil ya da yalnızca kısmen geçerli.
        *[other] Birden fazla bilgisayar için koyduğunuz bir yasak { $computer } bilgisayarında ya hiç geçerli değil ya da yalnızca kısmen geçerli.
     }
-    .help = Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi yasaklayabilirsiniz, bunu da ancak tüm e-posta hesapları için birden yapabilirsiniz.
+    .help = { $computer ->
+        [here] Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için bu bilgisayarda izni geri alın veya yeteneği kapatın.
+        [unnamed] Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için o bilgisayarda izni geri alın veya yeteneği kapatın.
+       *[other] Birden fazla bilgisayar için yalnızca Apple Mail ile e-posta göndermeyi, onu da tüm e-posta hesapları için birden yasaklayabilirsiniz. Diğer her şey için { $computer } bilgisayarında izni geri alın veya yeteneği kapatın.
+    }
 permissions_were_open = { $computer ->
         [here] Bu bilgisayardaki başka hesaplar kayıtlı izinlerinizi değiştirebiliyordu. Artık değiştiremiyorlar.
         [unnamed] O bilgisayardaki başka hesaplar kayıtlı izinlerinizi değiştirebiliyordu. Artık değiştiremiyorlar.
@@ -49,13 +69,21 @@ signer_unread = { $computer ->
         [unnamed] Telefonlarınızdan veya bilgisayarlarınızdan biriyle bir şeye izin verir, bir şeyi yasaklar veya bir izni geri alırsanız bunlar bilgisayarlarınızdan birinde henüz geçerli olmayabilir, çünkü bu { -browser-and-computer-use } sürümü onları doğrulayamıyor.
        *[other] Telefonlarınızdan veya bilgisayarlarınızdan biriyle bir şeye izin verir, bir şeyi yasaklar veya bir izni geri alırsanız bunlar { $computer } bilgisayarında henüz geçerli olmayabilir, çünkü bu { -browser-and-computer-use } sürümü onları doğrulayamıyor.
     }
-    .help = { -browser-and-computer-use } bölümünü güncelleyin.
+    .help = { $computer ->
+        [here] { -browser-and-computer-use } bölümünü güncelleyin. O zamana kadar izinleri doğrudan bu bilgisayarda verin veya geri alın.
+        [unnamed] { -browser-and-computer-use } bölümünü güncelleyin. O zamana kadar izinleri doğrudan o bilgisayarda verin veya geri alın.
+       *[other] { -browser-and-computer-use } bölümünü güncelleyin. O zamana kadar izinleri doğrudan { $computer } bilgisayarında verin veya geri alın.
+    }
 connected_devices_silent = { $computer ->
         [here] { -connected-devices } yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız bu bilgisayara ulaşmıyor.
         [unnamed] { -connected-devices } yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız o bilgisayara ulaşmıyor.
        *[other] { -connected-devices } yanıt vermiyor, bu yüzden diğer cihazlarınızda neye izin verdiğiniz, neyi yasakladığınız ve hangi izni geri aldığınız { $computer } bilgisayarına ulaşmıyor.
     }
-    .help = Sorun sürerse { -connected-devices } bölümünü yeniden başlatın.
+    .help = { $computer ->
+        [here] Yanıt gelene kadar izinleri doğrudan bu bilgisayarda verin veya geri alın. Sorun sürerse { -connected-devices } bölümünü yeniden başlatın.
+        [unnamed] Yanıt gelene kadar izinleri doğrudan o bilgisayarda verin veya geri alın. Sorun sürerse { -connected-devices } bölümünü yeniden başlatın.
+       *[other] Yanıt gelene kadar izinleri doğrudan { $computer } bilgisayarında verin veya geri alın. Sorun sürerse { -connected-devices } bölümünü yeniden başlatın.
+    }
 permission_dated_ahead = { $computer ->
         [here] İzin verme, yasaklama veya izni geri alma kararlarınızdan biri bu bilgisayarda henüz geçerli değil, çünkü tarihi gelecekte görünüyor.
         [unnamed] İzin verme, yasaklama veya izni geri alma kararlarınızdan biri o bilgisayarda henüz geçerli değil, çünkü tarihi gelecekte görünüyor.
@@ -101,33 +129,33 @@ removals_still_checked = Onay kartlarında verdiğiniz izinler şimdilik geçerl
        *[other] Sorun sürerse { $computer } bilgisayarını yeniden başlatın.
     }
 permission_change_interrupted = İzinlerinizdeki bir değişiklik yarıda kaldı, bu yüzden şimdilik web siteleri ve uygulamalar için izin veremiyor veya verdiğiniz izinleri geri alamıyorsunuz.
-    .help = { -browser-and-computer-use } bölümünü yeniden başlatın. Değişiklik böylece tamamlanır.
+    .help = Değişikliğin tamamlanması için { -browser-and-computer-use } bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
 shared_permissions_unreadable = { $computer ->
-        [here] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        [unnamed] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-       *[other] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+        [here] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        [unnamed] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+       *[other] Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
     }
     .help = { -browser-and-computer-use } bölümünü yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
 shared_permissions_newer = { $computer ->
-        [here] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        [unnamed] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-       *[other] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+        [here] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        [unnamed] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+       *[other] Bilgisayarlarınızın ortak izinlerini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
     }
     .help = { -browser-and-computer-use } bölümünü güncelleyin.
 shared_permissions_not_opened = { $computer ->
-        [here] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-        [unnamed] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
-       *[other] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez.
+        [here] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        [unnamed] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden bilgisayarlardan birinde hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+       *[other] Bilgisayarlarınızın ortak izinleri kaydedilemedi, bu yüzden { $computer } bilgisayarında hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
     }
     .help = { $computer ->
-        [here] Bu bilgisayarın diskinin dolu olup olmadığına bakın.
-        [unnamed] O bilgisayarın diskinin dolu olup olmadığına bakın.
-       *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın.
+        [here] Bu bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
+        [unnamed] O bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
+       *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
     }
 shared_permissions_missing = { $computer ->
-        [here] Bilgisayarlarınızın ortak izinleri bu bilgisayarda bulunamıyor, bu yüzden burada hiçbiri geçerli değil.
-        [unnamed] Bilgisayarlarınızın ortak izinleri bilgisayarlardan birinde bulunamıyor, bu yüzden orada hiçbiri geçerli değil.
-       *[other] Bilgisayarlarınızın ortak izinleri { $computer } bilgisayarında bulunamıyor, bu yüzden orada hiçbiri geçerli değil.
+        [here] Bilgisayarlarınızın ortak izinleri bu bilgisayarda bulunamıyor, bu yüzden burada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+        [unnamed] Bilgisayarlarınızın ortak izinleri bilgisayarlardan birinde bulunamıyor, bu yüzden orada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
+       *[other] Bilgisayarlarınızın ortak izinleri { $computer } bilgisayarında bulunamıyor, bu yüzden orada hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
     }
     .help = Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
 shared_permissions_paused = { $computer ->
@@ -185,7 +213,7 @@ activity_not_saved = Fonsolarınızın tarayıcılarda ve uygulamalarda yaptıkl
        *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın.
     }
 calls_not_saved = { -browser-and-computer-use }, Fonsolarınızın istediği her şeyi reddediyor, çünkü kayıt tutamıyor.
-    .help = Sorun sürerse diskte yer açın ve { -browser-and-computer-use } bölümünü yeniden başlatın.
+    .help = Sorun sürerse diskte yer açın ve { -browser-and-computer-use } bölümünü yeniden başlatın. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
 cards_newer = Fonsolarınız sizden yeni bir şey isteyemiyor, çünkü açık onay kartlarının listesini daha yeni bir { -browser-and-computer-use } sürümü kaydetmiş.
     .help = { -browser-and-computer-use } bölümünü güncelleyin.
 cards_unreadable = Fonsolarınız sizden yeni bir şey isteyemiyor, çünkü açık onay kartlarının listesi okunamıyor.
@@ -200,7 +228,7 @@ chrome_not_listened = { $computer ->
         [unnamed] Sorun sürerse o bilgisayarı yeniden başlatın.
        *[other] Sorun sürerse { $computer } bilgisayarını yeniden başlatın.
     }
-private_record_unreadable = { -browser-and-computer-use }, hangi sohbetlerde e-posta gibi özel bir şey geçtiğini okuyamıyor. Bu yüzden şimdilik tüm sohbetler özel sayılıyor.
+private_record_unreadable = { -browser-and-computer-use }, hangi sohbetlerde e-posta gibi özel bir şey geçtiğini okuyamıyor. Şimdilik tüm sohbetler özel sayılıyor, bu yüzden bir sohbet yapay zekâ sağlayıcısına gönderilmeden önce size sorulabilir.
     .help = { -cortexkit } kendini denetlesin. Ne yapmanız gerektiğini size söyler.
 computer_id_missing = { $computer ->
         [here] Bu bilgisayarın kimliği okunamıyor, bu yüzden izinler kalıcı olarak kaydedilemiyor veya geri alınamıyor.
@@ -212,7 +240,7 @@ computer_id_missing = { $computer ->
         [unnamed] O bilgisayarı yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
        *[other] { $computer } bilgisayarını yeniden başlatın. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
     }
-shared_permissions_nearly_full = Bilgisayarlarınızın ortak izinlerindeki değişiklikler için neredeyse hiç yer kalmadı.
+shared_permissions_nearly_full = Bilgisayarlarınızın ortak izinlerindeki değişiklikler için neredeyse hiç yer kalmadı. Şimdilik her şey çalışıyor.
     .help = İzinleri geri almak yer açmaz. Yer tamamen dolmadan cortexkit.io/support adresinden yardım isteyin.
 action_doesnt_end = Bir uygulamada veya tarayıcıda süren bir işlem bitmiyor, bu yüzden sonraki işlemlerin beklemesi gerekebilir.
     .help = Birkaç dakikadan uzun sürerse { -browser-and-computer-use } bölümünü yeniden başlatın.
@@ -418,7 +446,7 @@ check_unavailable = { $computer ->
         [unnamed] O bilgisayarın ekranı kilitliyse kilidini açın. Sonra yeniden deneyin.
        *[other] { $computer } bilgisayarının ekranı kilitliyse kilidini açın. Sonra yeniden deneyin.
     }
-check_failed = “Siz olduğunuzu doğrulayın” sorusu, { -cortexkit } yazılımındaki bir hata yüzünden gösterilemedi.
+check_failed = “Siz olduğunuzu doğrulayın” sorusu, bizden kaynaklanan bir hata yüzünden gösterilemedi.
     .help = Yeniden deneyin. Sorun sürerse daha yeni bir sürüm olup olmadığına bakın.
 deny_needs_your_device = Bunu birden fazla bilgisayarınızda yasakladınız, bu yüzden yasak doğrudan kaldırılamıyor.
     .help = “Yeniden izin ver” seçeneğini seçin ve siz olduğunuzu doğrulayın.
@@ -432,9 +460,9 @@ permission_gone = Bu izin artık yok veya birden fazla bilgisayarda geçerli de�
     .help = İzinlerinize yeniden bakın.
 permission_not_removed = Geri alma işlemi kaydedilemedi, bu yüzden bu izin hâlâ geçerli olabilir.
     .help = { $computer ->
-        [here] Bu bilgisayarın diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
-        [unnamed] O bilgisayarın diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
-       *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın. Sonra yeniden deneyin.
+        [here] Bu bilgisayarın diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+        [unnamed] O bilgisayarın diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
+       *[other] { $computer } bilgisayarının diskinin dolu olup olmadığına bakın, sonra yeniden deneyin. Bu işe yaramazsa cortexkit.io/support adresinden yardım isteyin.
     }
 shared_permission_unusable = { $computer ->
         [here] Bu, bilgisayarlarınızın ortak izinlerinden biri, ama bu bilgisayar onu kullanamıyor.
@@ -445,4 +473,84 @@ shared_permission_unusable = { $computer ->
         [here] Bu bilgisayarın diğer bilgisayarlarınıza hâlâ bağlı olup olmadığına bakın.
         [unnamed] O bilgisayarın diğer bilgisayarlarınıza hâlâ bağlı olup olmadığına bakın.
        *[other] { $computer } bilgisayarının diğer bilgisayarlarınıza hâlâ bağlı olup olmadığına bakın.
+    }
+data_newer = { $computer ->
+        [here] { -browser-and-computer-use } verilerini bu bilgisayarda daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+        [unnamed] { -browser-and-computer-use } verilerini o bilgisayarda daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+       *[other] { -browser-and-computer-use } verilerini { $computer } bilgisayarında daha yeni bir sürüm kaydetmiş. Bu sürüm onları açamıyor.
+    }
+    .help = { -browser-and-computer-use } bölümünü güncelleyin.
+data_unreadable = { $computer ->
+        [here] { -browser-and-computer-use }, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+        [unnamed] { -browser-and-computer-use }, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+       *[other] { -browser-and-computer-use }, { $computer } bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+    }
+    .help = { -browser-and-computer-use } bölümünü bir yedekten geri yükleyin.
+data_folder_open = { $computer ->
+        [here] Bu bilgisayardaki başka hesaplar { -browser-and-computer-use } tarafından kaydedilen verileri okuyabiliyor.
+        [unnamed] O bilgisayardaki başka hesaplar { -browser-and-computer-use } tarafından kaydedilen verileri okuyabiliyor.
+       *[other] { $computer } bilgisayarındaki başka hesaplar { -browser-and-computer-use } tarafından kaydedilen verileri okuyabiliyor.
+    }
+    .help = { -cortexkit } kendini denetlesin. Bunu bundan sonra engelleyebilir.
+permission_folder_unsafe = { $computer ->
+        [here] Kayıtlı izinleriniz şu anda geçerli değil, çünkü bu bilgisayardaki başka hesaplar onları değiştirebilir.
+        [unnamed] Kayıtlı izinleriniz şu anda geçerli değil, çünkü o bilgisayardaki başka hesaplar onları değiştirebilir.
+       *[other] Kayıtlı izinleriniz şu anda geçerli değil, çünkü { $computer } bilgisayarındaki başka hesaplar onları değiştirebilir.
+    }
+    .help = Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından { -browser-and-computer-use } bölümünü yeniden başlatın.
+fonso_browser_moved = { $computer ->
+        [here] Fonsolarınız bu bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+        [unnamed] Fonsolarınız o bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+       *[other] Fonsolarınız { $computer } bilgisayarında kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
+    }
+    .help = Fonsolarınızdan birine tarayıcısını kullanmasını söyleyin. Ardından gelen onay kartında klasörün doğru olduğunu belirtebilirsiniz.
+calendar_reader_missing = { $computer ->
+        [here] Bu bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+        [unnamed] O bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+       *[other] { $computer } bilgisayarında { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+    }
+    .help = { -browser-and-computer-use } kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+mail_reader_missing = { $computer ->
+        [here] Bu bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+        [unnamed] O bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+       *[other] { $computer } bilgisayarında { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız e-postalarınızı ve “Mesajlar” uygulamasındaki sohbetlerinizi okuyamıyor.
+    }
+    .help = { -browser-and-computer-use } kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
+mail_text_may_be_left = { $computer ->
+        [here] Bir e-postanın metni, bu bilgisayardaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+        [unnamed] Bir e-postanın metni, o bilgisayardaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+       *[other] Bir e-postanın metni, { $computer } bilgisayarındaki Mail uygulamasında “Alfonso temporary text” adlı imza olarak kalmış olabilir.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+        [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+       *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso, Mail uygulamasını denetleme izni varsa metni kaldırır. İzni yoksa imzayı Mail ayarlarından silin.
+    }
+chrome_folder_open = { $computer ->
+        [here] Bu bilgisayardaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+        [unnamed] O bilgisayardaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+       *[other] { $computer } bilgisayarındaki başka programlar, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirebilir. Alfonso yalnızca tarayıcının ana dosyasını denetliyor, bu yüzden her değişikliği fark etmez.
+    }
+    .help = Chrome tarayıcısını bilgisayarın tüm kullanıcıları için yükleyin. Böylece bu tür değişikliklere karşı korunur.
+chrome_folder_not_checked = { $computer ->
+        [here] Bu bilgisayardaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+        [unnamed] O bilgisayardaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+       *[other] { $computer } bilgisayarındaki başka programların, Fonsolarınızın kullandığı Chrome tarayıcısını değiştirip değiştiremeyeceği denetlenemedi. Bu, bir sorun olduğu anlamına gelmez.
+    }
+chrome_for_everyone_not_used = { $computer ->
+        [here] Bu bilgisayarda değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+        [unnamed] O bilgisayarda değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+       *[other] { $computer } bilgisayarında değişikliklere karşı korunan bir Chrome var, ama Fonsolarınız başka birini kullanıyor.
+    }
+    .help = Tüm kullanıcılar için yüklenmiş olan Chrome tarayıcısını seçin.
+fonso_chrome_left_open = { $computer ->
+        [here] Bir Fonso için açılan bir Chrome penceresi bu bilgisayarda hâlâ açık olabilir.
+        [unnamed] Bir Fonso için açılan bir Chrome penceresi o bilgisayarda hâlâ açık olabilir.
+       *[other] Bir Fonso için açılan bir Chrome penceresi { $computer } bilgisayarında hâlâ açık olabilir.
+    }
+    .help = Pencereyi kapatın veya { -browser-and-computer-use } bölümünü yeniden başlatın.
+fonso_chrome_not_checked = { $computer ->
+        [here] Bir Fonso için bu bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+        [unnamed] Bir Fonso için o bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+       *[other] Bir Fonso için { $computer } bilgisayarında açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
     }

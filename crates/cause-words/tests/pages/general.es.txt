@@ -84,6 +84,7 @@ other
 
 doubt
     Es posible que se haya hecho de todos modos. Compruébalo antes de volver a intentarlo.
+    Es posible que se haya hecho. Puedes volver a intentarlo sin riesgo: no se hará dos veces.
 
 command_title
     En un terminal de este equipo:

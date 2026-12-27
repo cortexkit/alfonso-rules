@@ -140,6 +140,10 @@ reset_answer_missing
     all: Z.AI 没有给出明确的回应。
     provider without a name: Newer Than This 没有给出明确的回应。
 
+reset_not_on_plan
+    all: Z.AI 不允许这个账户的套餐使用已存的重置机会。没有用掉任何机会。
+    provider without a name: Newer Than This 不允许这个账户的套餐使用已存的重置机会。没有用掉任何机会。
+
 reset_not_recorded
     all: Z.AI 的重置机会已使用，但“用量限额”未能记录下来。
         help: 请先查看这个账户，再使用下一次。

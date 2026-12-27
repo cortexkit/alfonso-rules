@@ -1,0 +1,13 @@
+[
+  "account_deleted",
+  "account_key_changed",
+  "code_too_new",
+  "computer_needs_update",
+  "device_needs_update",
+  "not_from_this_program",
+  "outcome_forgotten",
+  "removal_too_new",
+  "target_left_account",
+  "too_large",
+  "vault_too_old"
+]

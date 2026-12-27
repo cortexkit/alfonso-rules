@@ -33,6 +33,7 @@ fn told(language: Language, entry: &Value) -> Told {
     let asked = Asked {
         module: "insula",
         changes: false,
+        same_again: false,
         on: Where::Here,
     };
     told_when(language, entry, &asked)

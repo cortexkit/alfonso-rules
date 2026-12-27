@@ -101,6 +101,7 @@ pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(F
         ));
     }
     let steps = steps(&path.join("steps.json"), &list, problems);
+    let no_retry = no_retry(&path.join("no_retry.json"), &list, problems);
     let listed = list.causes.iter().map(|cause| Listed {
         id: cause.code.clone(),
         values: wants(&cause.values),
@@ -108,6 +109,7 @@ pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(F
             group: known_group(cause.group.as_str()),
             step: steps.get(&cause.code).copied(),
             is_retired: cause.retired,
+            never_again: no_retry.contains(&cause.code),
         }
         .to_number(),
         is_retired: cause.retired,
@@ -152,6 +154,27 @@ fn steps(file: &Path, list: &CauseList, problems: &mut Vec<Problem>) -> BTreeMap
     steps
 }
 
+/// The codes for which another try can't help. Most lists have none, and then the file isn't there.
+fn no_retry(file: &Path, list: &CauseList, problems: &mut Vec<Problem>) -> BTreeSet<String> {
+    let mut codes = BTreeSet::new();
+    if !file.exists() {
+        return codes;
+    }
+    let Some((text, json)) = json(file, problems) else {
+        return codes;
+    };
+    for code in json.as_array().into_iter().flatten() {
+        let code = code.as_str().unwrap_or_default();
+        if !list.causes.iter().any(|cause| cause.code == code) {
+            let at = text.find(code).unwrap_or_default();
+            let line = 1 + text.bytes().take(at).filter(|byte| *byte == b'\n').count();
+            problems.push(problem(file, line, format!("the list has no `{code}`")));
+        }
+        codes.insert(code.to_owned());
+    }
+    codes
+}
+
 /// The sentences for each group, and the few words that every module's sentences need.
 fn general(path: &Path) -> Folder {
     let value = |name: &str, kind| Wanted {
@@ -179,6 +202,7 @@ fn general(path: &Path) -> Folder {
     all.push(listed("command_title", vec![value(COMPUTER, Kind::Place)]));
     for id in [
         "doubt",
+        "doubt_same_again",
         "link_title",
         "a_fonso",
         "a_fonso_first",

@@ -11,6 +11,7 @@ fn whoever_repairs_it_gets_everything_in_english_and_nothing_can_look_like_anoth
     let asked = Asked {
         module: "insula",
         changes: true,
+        same_again: false,
         on: Where::Here,
     };
     let told = tell(

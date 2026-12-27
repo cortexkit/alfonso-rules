@@ -6,7 +6,11 @@ account_key_mismatch = { $computer ->
         [unnamed] Bir bilgisayar hesabın imza anahtarını tanımıyor.
        *[other] { $computer } bilgisayarı hesabın imza anahtarını tanımıyor.
     }
-    .help = Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
+    .help = { $computer ->
+        [here] Bu hiçbir zaman kendi kendine olmaz. Bu bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+        [unnamed] Bu hiçbir zaman kendi kendine olmaz. O bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+       *[other] Bu hiçbir zaman kendi kendine olmaz. { $computer } bilgisayarında oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
+    }
 account_mismatch = Açılan oturum, beklenen hesaba ait değil.
     .help = Hesabı kontrol edip yeniden oturum açın.
 address_has_account = Bu adresin zaten bir CortexKit hesabı var.

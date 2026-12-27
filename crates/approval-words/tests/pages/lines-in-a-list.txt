@@ -48,6 +48,11 @@ Above: ALF asks
 Card's line: Let ALF browse garden.example?
 Place: On studio
 
+=== config-plan-authors-v1/a-change-without-authors.json/operator_reads/0/reply/result/records/0 ===
+Above: From studio
+Line: A setting was changed in CortexKit’s files
+Place: On studio
+
 === config-plan-local-v1.1/local-approve.json/answer/reply/result/elicitation ===
 Above: From studio
 Line: A setting was changed in CortexKit’s files

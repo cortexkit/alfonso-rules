@@ -25,6 +25,9 @@ read.
 `SHA256SUMS` begin with `02e24e0c` and `852f2c0b`. Each has a README and checksums of its own, which also name files that no phone has to do with and that
 are missing here.
 
+`config-plan-authors-v1` says who changed a setting and what the two answers do, **from before its tag.** Its `SHA256SUMS` begins with
+`cbed5934` and names one more file, with what the service refuses.
+
 `config-field-texts` is from Connected Devices (Callosum), given out on 24 December 2026, before that repository had a tag for it: what it
 files for 19 changes of settings, with their words and directions. **It has no served card, so the frame around it is made up:**
 `tests/behaviour/in_words.rs` makes one with the rows unchanged. Cards as Approvals serves them are in `config-plan-texts-v1`.

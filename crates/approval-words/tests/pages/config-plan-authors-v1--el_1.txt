@@ -1,0 +1,88 @@
+=== a-change-without-authors.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 3 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Another service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Module: Another service
+Old exact: on
+New exact: off
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Projects: Projects
+Yes: Approve with your fingerprint
+
+=== added-in-place.json/watch/items/0/card ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Another service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Projects: Projects
+Yes: Approve with your fingerprint
+
+=== approve.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: 2 settings were changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Another service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Projects: Projects
+
+=== decline.json/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: 2 settings were changed in CortexKit’s files
+Module: Another service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Module: Another service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Projects: Projects

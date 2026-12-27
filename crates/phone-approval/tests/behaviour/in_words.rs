@@ -156,6 +156,50 @@ fn served_cards_are_read_as_recorded() {
     }
 }
 
+/// Who changed a setting, and what each button does: this crate shows neither yet. Until then such a card reads as one without them.
+#[test]
+fn who_changed_a_setting_changes_nothing_in_what_is_read() {
+    let without = |card: &Value| {
+        with(card.clone(), |card| {
+            let card = card.as_object_mut().unwrap();
+            card.remove("changedBy");
+            card.remove("answerNote");
+        })
+    };
+    let mut count = 0;
+    for file in ["two-changes", "a-change-without-authors"] {
+        let sample = sample(&format!("config-plan-authors-v1/{file}.json"));
+        for read in sample["operator_reads"].as_array().unwrap() {
+            let result = &read["reply"]["result"];
+            let card = [&result["records"][0], result, &read["item"]["card"]]
+                .into_iter()
+                .find(|card| card["kind"] == "config_plan")
+                .expect("each has one");
+            assert!(card["changedBy"].is_array(), "{file}");
+            let (as_filed, bare) = (Phone::signs(card), Phone::signs(&without(card)));
+            assert_eq!(as_filed.page(), bare.page(), "{file}");
+            assert!(as_filed.signed().yes.is_some(), "{file}");
+            // The app's record names what this version leaves out.
+            assert_eq!(as_filed.approval.unknown(), ["card.changedBy"], "{file}");
+            count += 1;
+        }
+    }
+    assert!(count >= 6, "{count}");
+
+    // The open card takes both later, under its id. The words on the buttons are the app's own, so the person sees no change.
+    let sample = sample("config-plan-authors-v1/added-in-place.json");
+    let items = sample["watch"]["items"].as_array().unwrap();
+    let [first, second] = [
+        &items[items.len() - 2]["card"],
+        &items[items.len() - 1]["card"],
+    ];
+    let mut phone = Phone::signs(first);
+    let before = phone.page();
+    assert!(before.options.iter().all(|offer| offer.label.0.is_empty()));
+    phone.hears(second);
+    assert_eq!(phone.page(), before);
+}
+
 /// The same plan is filed once more with other words. The open card keeps its id, and the person looks at the new words.
 #[test]
 fn other_words_come_under_the_same_id() {

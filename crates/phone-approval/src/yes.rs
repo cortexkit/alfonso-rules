@@ -294,15 +294,15 @@ impl OpenCard {
             }
             return None;
         }
+        let verified = if is_by_tap { turn.now.steady } else { at };
         if let Some(tapped) = &ceremony.option {
-            let verified = if is_by_tap { turn.now.steady } else { at };
             return self.choice_leaves(&ceremony, tapped, &signature, verified, turn);
         }
         if !self.is_as_at_the_tap(&ceremony, turn) {
             self.line = Some(Line::Signed(SignedLine::ChangedMeanwhile));
             return None;
         }
-        self.leaves(&ceremony, &signature, at, turn)
+        self.leaves(&ceremony, &signature, verified, turn)
     }
 
     /// Whether nothing is another one than when the bytes were made. Each change ends the signing by itself, at once. This is
@@ -324,7 +324,7 @@ impl OpenCard {
         &mut self,
         ceremony: &Ceremony,
         signature: &[u8],
-        at: Millis,
+        verified: Millis,
         turn: &mut Turn,
     ) -> Option<Leaves> {
         let (key, to_sign) = (&ceremony.signer.key, &ceremony.to_sign);
@@ -342,7 +342,7 @@ impl OpenCard {
                     let call = calls::signed_answer(&self.computer, members);
                     // The requests on the card can end sooner than the card itself.
                     let end = self.end_of_all(self.held.as_ref()?.end);
-                    let sent = self.goes_out(call, &option, None, Some(at), end, turn);
+                    let sent = self.goes_out(call, &option, None, Some(verified), end, turn);
                     return sent.map(Leaves::ToTheCard);
                 }
                 Err(wrong) => wrong,

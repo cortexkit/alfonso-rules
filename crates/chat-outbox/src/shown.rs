@@ -119,6 +119,8 @@ pub enum ForNow {
     NoAccountNow,
     /// The Fonso's account is busy with other answers.
     AccountBusy,
+    /// Spending could not be checked before the message was taken.
+    SpendCheck,
     /// Something is wrong with the list of models.
     ModelList(ModelList),
     /// The computer's Credential Vault is locked or still starting, and without its key the chat can't be opened.
@@ -139,6 +141,14 @@ pub enum ForNow {
 }
 
 impl ForNow {
+    /// What to say when the outbox gives up after one of these refusals.
+    pub(crate) fn stopped(self, until: Option<Millis>) -> Why {
+        match self {
+            Self::SpendCheck => Why::SpendCheckUnavailable,
+            by => Why::Refused { by, until },
+        }
+    }
+
     /// Whether the app goes on trying until it's over, without counting the ten minutes. **This is the only place that says
     /// it.**
     pub(crate) fn has_no_end(&self) -> bool {
@@ -149,11 +159,13 @@ impl ForNow {
                 PausedBy::SignIn
                     | PausedBy::AccountLimit
                     | PausedBy::SpendLimit
+                    | PausedBy::SpendCheck
                     | PausedBy::HeldTool
             ),
             Self::AccountLimit
             | Self::NoAccountNow
             | Self::AccountBusy
+            | Self::SpendCheck
             | Self::ModelList(_)
             | Self::Busy => false,
         }
@@ -207,6 +219,8 @@ pub enum PausedBy {
     AccountLimit,
     /// A spending limit holds it.
     SpendLimit,
+    /// It waits for the runner to be able to check spending.
+    SpendCheck,
     /// A tool waits for the person's yes.
     HeldTool,
     /// The program that runs the Fonso restarts.
@@ -221,6 +235,7 @@ impl PausedBy {
             Some("auth_required") => Self::SignIn,
             Some("account_limit") => Self::AccountLimit,
             Some("spend_limit") => Self::SpendLimit,
+            Some("spend_check") => Self::SpendCheck,
             Some("tool_held") => Self::HeldTool,
             Some("restart") => Self::Restart,
             _ => Self::Other(cause),
@@ -278,6 +293,8 @@ pub enum Why {
     NoAccount,
     /// An earlier spending check does not cover this key or cost. A new message id starts a new check.
     SpendingPlacementChanged,
+    /// Spending could not be checked, so the message was not delivered.
+    SpendCheckUnavailable,
     /// The Fonso's program isn't on this computer, or the only copy of it doesn't run. The computer has recorded nothing, so the
     /// same message goes through once the program is installed.
     NoProgram {

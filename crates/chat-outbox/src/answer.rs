@@ -133,6 +133,13 @@ fn chat_receipt(receipt: &Map<String, Value>) -> Verdict {
         ("not_delivered", Some("host_refused")) | ("host_refused", _) => {
             (Why::HostRefused(text(receipt, "cause")), Again::No)
         }
+        ("not_delivered", reason)
+            if reason == Some(SPEND_CHECK_UNAVAILABLE)
+                || receipt.get("runnerCode").and_then(Value::as_str)
+                    == Some(SPEND_CHECK_UNAVAILABLE) =>
+        {
+            (Why::SpendCheckUnavailable, NEW_ID)
+        }
         (code, _) if ModelEnd::of(code).is_some() => {
             let detail = receipt.get("detail").and_then(Value::as_object);
             let why = model_gone(code, model(detail.unwrap_or(receipt)));
@@ -242,6 +249,17 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
     let passes = class.as_deref() == Some("transient");
     let named = number(detail, "retryAfterMs").or_else(|| number(detail, "retry_after_ms"));
 
+    if !is_room
+        && (code == SPEND_CHECK_UNAVAILABLE
+            || (code == "runner_refused"
+                && runner_code.as_deref() == Some(SPEND_CHECK_UNAVAILABLE)))
+    {
+        return Verdict::Refused(Passing {
+            by: ForNow::SpendCheck,
+            code: SPEND_CHECK_UNAVAILABLE.into(),
+            named,
+        });
+    }
     if !is_room && let Some(verdict) = chat_is_closed(code, detail, named) {
         return verdict;
     }
@@ -404,6 +422,7 @@ const NOT_BACKED_UP: &str = "session_not_backed_up";
 const RUN_PAUSED: &str = "run_paused";
 /// A module that has to see each message before the Fonso gets it wasn't there, took too long or gave no usable answer.
 const NOT_CHECKED: &str = "pre_user_unavailable";
+const SPEND_CHECK_UNAVAILABLE: &str = "spend_check_unavailable";
 
 /// Whether this cause says that the folder of the chat isn't there. The runner calls it like the first one, and Chat Views, when
 /// a file should go there, like the second one.
@@ -488,6 +507,8 @@ pub(crate) fn unsent(unsent: &Unsent) -> Stop {
     let passing = |by| (Why::Refused { by, until: None }, NEW_ID);
     let (why, again) = if unsent.reason.as_deref() == Some("host_refused") {
         (Why::HostRefused(unsent.cause.clone()), Again::No)
+    } else if [runner_code, unsent.reason.as_deref()].contains(&Some(SPEND_CHECK_UNAVAILABLE)) {
+        (Why::SpendCheckUnavailable, NEW_ID)
     } else if let Some(by) = account {
         // The pause counts from the end of the message, not from the moment at which somebody reads it.
         let length = unsent.retry_after.unwrap_or(0).max(AFTER_REFUSAL);

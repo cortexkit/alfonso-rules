@@ -452,10 +452,7 @@ fn reason_to_stop(
             .ends
             .is_some_and(|ends| turn.is_overdue(ends.steady))
     {
-        let why = Why::Refused {
-            by: refused.by.clone(),
-            until: None,
-        };
+        let why = refused.by.clone().stopped(None);
         return Some((why, Some(refused.code.clone())));
     }
     if is_not_moving_in_time {

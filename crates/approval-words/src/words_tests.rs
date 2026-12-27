@@ -4,6 +4,8 @@ use sentences::{Filling, Kind, Language, Of, Wanted, text};
 
 use crate::{language, parts::unnamed, w};
 
+mod reference;
+
 fn samples(want: &Wanted<&str>) -> Vec<Option<Filling>> {
     let named = || Filling::name("sample", Of::Other, None).unwrap();
     let mut samples = match &want.kind {

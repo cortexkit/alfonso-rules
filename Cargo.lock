@@ -73,6 +73,7 @@ dependencies = [
 name = "approval-words"
 version = "0.26.0"
 dependencies = [
+ "fluent-syntax",
  "phone-approval",
  "phone-signed",
  "phone-signed-fakes",

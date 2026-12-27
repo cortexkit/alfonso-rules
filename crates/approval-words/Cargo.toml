@@ -17,6 +17,7 @@ service-answers.workspace = true
 sentences-build.workspace = true
 
 [dev-dependencies]
+fluent-syntax = "0.12"
 phone-signed-fakes.workspace = true
 serde_json = { workspace = true, features = ["raw_value"] }
 

@@ -1,0 +1,14 @@
+=== access-escalated-phone-get-after-head-deny-reply.json/result ===
+Who: A worker asks
+Place: On studio
+Filed by: From AFT
+State: A Fonso declined it
+Ended: <at 1000>
+Card title: Worker permission
+Card question: An AFT worker wants to read 1 path: /tmp/alternative
+Operation: read
+Paths: /tmp/alternative
+Reason: Inspect file
+Pattern: /tmp/alternative
+Lead agent's note: Please decide
+Note: Please decide

@@ -1,0 +1,115 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Location",
+      "value": "C:\\ada\\browser\\profiles"
+    },
+    {
+      "label": "Profiles affected",
+      "value": "1"
+    },
+    {
+      "label": "Limit",
+      "value": "Only Fonso browser profiles are affected."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Use them here"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Use the Fonso browser profiles at their new location?\nKeeps 1 browser profile.",
+  "scope": {
+    "generation": 7,
+    "new_identity": {
+      "formula": 2,
+      "inode": 42
+    },
+    "old_identity": {
+      "digest": "a1b2c3"
+    }
+  },
+  "target": {
+    "kind": "machine",
+    "label": "the Fonso browser profiles"
+  },
+  "title": "Browser profiles moved",
+  "urgency": "normal",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "location"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "profiles_affected"
+        },
+        "value": {
+          "code": "number_of_profiles",
+          "values": {
+            "count": 1
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "limit"
+        },
+        "value": {
+          "code": "only_fonso_profiles"
+        }
+      }
+    ],
+    "options": {
+      "allow": {
+        "label": {
+          "code": "use_them_here"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "ask_to_use_profiles_here"
+        },
+        {
+          "code": "keeps_profiles",
+          "values": {
+            "count": 1
+          }
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_fonso_browser_profiles"
+      }
+    },
+    "title": {
+      "code": "browser_profiles_moved"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Safari",
+      "value": "can't be copied from Safari"
+    },
+    {
+      "label": "Privacy",
+      "value": "No cookie value is read by any Fonso or worker"
+    },
+    {
+      "label": "From",
+      "value": "A browser on this computer."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "hand_off",
+      "label": "I'll sign in myself"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Copy your shop.example login into the Fonso browser?",
+  "scope": {
+    "origin": "https://shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Copy a login",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "safari"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "privacy"
+        },
+        "value": {
+          "code": "no_cookie_is_read"
+        }
+      },
+      {
+        "label": {
+          "code": "from"
+        },
+        "value": {
+          "code": "a_browser_on_this_computer"
+        }
+      }
+    ],
+    "options": {
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      },
+      "hand_off": {
+        "label": {
+          "code": "i_sign_in_myself"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_copy_login",
+      "values": {
+        "site": "shop.example"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "copy_a_login"
+    }
+  }
+}

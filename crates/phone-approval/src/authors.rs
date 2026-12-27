@@ -170,7 +170,7 @@ impl Noted {
         Some(Author {
             who,
             by_command,
-            wrote: wrote.map(|text| CardText(crate::unseen::line(&text))),
+            wrote: wrote.map(|text| CardText::as_written(crate::unseen::line(&text))),
         })
     }
 }

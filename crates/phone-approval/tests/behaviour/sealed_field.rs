@@ -36,7 +36,7 @@ fn sealed_field_names_the_requesting_service_not_the_subject() {
         Some(phone_approval::Who::Fonso(_))
     ));
     assert_eq!(
-        field(&phone).requester.unwrap().0,
+        field(&phone).requester.unwrap().text,
         raw["requesterName"].as_str().unwrap()
     );
     raw.as_object_mut().unwrap().remove("requesterName");
@@ -135,7 +135,7 @@ fn recorded_sealed_field_forms_can_send_or_decline() {
             let card = sample_card(&file, pointer);
             let mut phone = on(&card);
             assert_eq!(
-                field(&phone).label.0,
+                field(&phone).label.text,
                 card["inputs"][0]["label"].as_str().unwrap()
             );
             assert_eq!(field(&phone).state, FieldState::Empty);
@@ -212,7 +212,7 @@ fn a_sealed_field_is_emptied_when_somebody_else_asks_for_the_same() {
     let other = with(raw, |card| card["requesterName"] = json!("Another service"));
     phone.hears(&other);
     let now = field(&phone);
-    assert_eq!(now.requester.unwrap().0, "Another service");
+    assert_eq!(now.requester.unwrap().text, "Another service");
     assert!(now.cleared && now.state == FieldState::Empty && now.version != first.version);
     assert_eq!(phone.does(send), []);
 }

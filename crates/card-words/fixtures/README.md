@@ -31,4 +31,8 @@ These six folders are recordings of Approvals 0.90.0, copied before the Approval
 
 In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.
 
-`permission-rows/` has one invented row for each kind of permission that a service keeps, as it serves them for the page of the permissions: `aft.json` is Agent Foundational Toolkit’s, for its version after 0.76.0. `tests/rows.rs` reads each of them in every language.
+`permission-rows/` has one invented row for each kind of permission that a service keeps, as it serves them for the page of the permissions: `aft.json` is Agent Foundational Toolkit’s, for its version after 0.76.0, and `prefrontal.json` is Agent Coordination’s own list, for its version after 0.1.3. `tests/rows.rs` reads each of them in every language.
+
+`browser-cards-v1/` has 80 cards of Browser and Computer Use as Approvals sends them, for its version after 0.2.0, built from its commit `b53af3958` before that was public. 79 have `words`. `websites-too-many.json` has none on purpose: it names more than 20 sites, and an app would say “and 3 more” where the person has to see what they allow. The words are in `cause-words/words/cerebellum`, and `tests/pages/browser-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/browser-cards.json`.
+
+`deny-words-v1/samples.json` is from the library of Approvals for permissions, for its version 0.6.7 and before that was released: 24 refusals that count on all computers, each with its English line and the phrase that says it.

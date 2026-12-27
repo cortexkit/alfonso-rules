@@ -699,3 +699,565 @@ store_unsupported
     store reminders: Your reminders can’t be read with the system of this computer.
         help: Updating the system may help. Otherwise, use another computer.
 
+Phrases
+
+a_browser_on_this_computer (sentence)
+    all: A browser on this computer.
+
+access_on_listed_sites (label)
+    all: Browse on the listed sites
+    access edit: Edit on the listed sites
+    access full: Full site access on the listed sites
+
+access_on_public_sites (label)
+    all: Browse on eligible public sites
+    access edit: Edit on eligible public sites
+    access full: Full site access on eligible public sites
+
+accessibility (label)
+    all: Accessibility
+
+account (label)
+    all: Account
+
+account_without_junk (label)
+    without account: Another account 2 (model.json) · all mailboxes except Junk, Spam and Trash
+    without number: model.json (model.json) · all mailboxes except Junk, Spam and Trash
+
+all_chats (label)
+    all: All chats
+
+allow (button)
+    all: Allow
+
+allow_ability (title)
+    all: Allow Bike Rides?
+
+allow_access_in_your_chrome (title)
+    all: Allow access in your Chrome
+
+allow_app_control (title)
+    all: Allow app control
+
+allow_browser_access (title)
+    all: Allow browser access
+
+allow_in_app_for_a_while (button)
+    all: Allow in model.json for 1:30
+    without app: Allow in an app without a readable name for 1:30
+
+allow_mouse_and_keyboard (title)
+    all: Allow mouse and keyboard control
+
+allow_mouse_in_app (title)
+    all: Allow mouse control in model.json for 1:30
+    without app: Allow mouse control in an app without a readable name for 1:30
+
+allow_on_listed_sites_for_a_while (button)
+    all: Allow for up to 1:30 on the sites listed below
+
+allow_on_public_sites_for_a_while (button)
+    all: Allow on eligible public sites for up to 1:30
+
+allow_on_sites_for_a_while (button)
+    all: Allow on a.txt, b.txt and c.txt for up to 1:30
+    sites 1 of 1: Allow on a.txt for up to 1:30
+    sites 2 of 2: Allow on a.txt and b.txt for up to 1:30
+    sites 2 of 3: Allow on a.txt, b.txt and 1 more for up to 1:30
+    sites 2 of 7: Allow on a.txt, b.txt and 5 more for up to 1:30
+    sites 2 of 1000002: Allow on a.txt, b.txt and 1000000 more for up to 1:30
+
+allow_this_call_once (button)
+    all: Allow this call once
+
+allow_this_takeover_once (button)
+    all: Allow this takeover once
+
+allow_until_app_closes (button)
+    all: Allow until the app closes
+
+always_allow_app (button)
+    all: Always allow model.json
+    without app: Always allow an app without a readable name
+
+always_allow_computer (button)
+    all: Always allow the whole computer
+
+always_allow_emails_to (button)
+    all: Always allow emails to model.json
+    where this_computer: Always allow emails to model.json on this computer
+
+always_allow_on_listed_sites (button)
+    all: Always allow on the sites listed below
+    where this_computer: Always allow on the sites listed below on this computer
+
+always_allow_on_public_sites (button)
+    all: Always allow on eligible public sites
+    where this_computer: Always allow on eligible public sites on this computer
+
+always_allow_on_sites (button)
+    all: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt, b.txt and c.txt
+    domains 1 of 1: Always allow on a.txt and its subdomains, and on a.txt, b.txt and c.txt
+    domains 2 of 2: Always allow on a.txt and b.txt and their subdomains, and on a.txt, b.txt and c.txt
+    domains 2 of 3: Always allow on a.txt, b.txt and 1 more and their subdomains, and on a.txt, b.txt and c.txt
+    domains 2 of 7: Always allow on a.txt, b.txt and 5 more and their subdomains, and on a.txt, b.txt and c.txt
+    domains 2 of 1000002: Always allow on a.txt, b.txt and 1000000 more and their subdomains, and on a.txt, b.txt and c.txt
+    without domains: Always allow on a.txt, b.txt and c.txt
+    sites 1 of 1: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt
+    sites 2 of 2: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt and b.txt
+    sites 2 of 3: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt, b.txt and 1 more
+    sites 2 of 7: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt, b.txt and 5 more
+    sites 2 of 1000002: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt, b.txt and 1000000 more
+    without sites: Always allow on a.txt, b.txt and c.txt and their subdomains
+    where this_computer: Always allow on a.txt, b.txt and c.txt and their subdomains, and on a.txt, b.txt and c.txt on this computer
+
+an_app_without_a_readable_name (value)
+    all: an app without a readable name
+
+another_account (label)
+    all: Another account 2
+    number 0: Another account 0
+    number 1: Another account 1
+    number 5: Another account 5
+    number 1000000: Another account 1000000
+    without number: Another account
+
+app (label)
+    all: App
+
+application_changed (label)
+    all: Application changed
+
+apps_it_may_use (label)
+    all: Apps it may use
+
+ask_for_app (sentence)
+    all: Allow access to model.json?
+    without app: Allow access to an app without a readable name?
+
+ask_for_more_website_access (sentence)
+    all: Fonso’s own browser: increase access to Edit?
+    access full: Fonso’s own browser: switch to Full site access, including sign-in and payment forms?
+    browser yours: Your Chrome: increase access to Edit?
+    public browse: Fonso’s own browser: increase access to Edit on the listed sites, or Browse on eligible public sites?
+    public edit: Fonso’s own browser: increase access to Edit on the listed sites, or Edit on eligible public sites?
+
+ask_for_mouse_and_keyboard (sentence)
+    all: Allow control of your mouse and keyboard?
+
+ask_for_mouse_in_app (sentence)
+    all: Allow use of your mouse in model.json for 1:30?
+    without app: Allow use of your mouse in an app without a readable name for 1:30?
+
+ask_for_website_access (sentence)
+    all: Fonso’s own browser: allow Browse access?
+    access edit: Fonso’s own browser: allow Edit access?
+    access full: Fonso’s own browser: allow Full site access, including sign-in and payment forms?
+    browser yours: Your Chrome: allow Browse access?
+    public browse: Fonso’s own browser: allow Browse access on the listed sites, or Browse on eligible public sites?
+    public edit: Fonso’s own browser: allow Browse access on the listed sites, or Edit on eligible public sites?
+
+ask_to_clear_the_record (sentence)
+    all: Clear the stuck record so the Fonso browser can open again?
+
+ask_to_copy_login (sentence)
+    all: Copy your model.json login into the Fonso browser?
+
+ask_to_save_login (sentence)
+    all: Save your model.json login in the Credential Vault?
+
+ask_to_send_this_email (sentence)
+    all: Send this email with Apple Mail?
+
+ask_to_send_this_reply (sentence)
+    all: Send this reply with Apple Mail?
+
+ask_to_use_profiles_here (sentence)
+    all: Use the Fonso browser profiles at their new location?
+
+before_clearing (label)
+    all: Before clearing
+
+browser (label)
+    all: Browser
+
+browser_checks (sentence)
+    all: No running program is using the Fonso browser profile; The browser’s lock file is gone
+    lock closed_program: No running program is using the Fonso browser profile; The browser’s lock points to a program that has closed
+    lock other_program: No running program is using the Fonso browser profile; The browser’s lock points to a program that isn’t a browser
+    lock running_browser: No running program is using the Fonso browser profile; The browser’s lock points to a running browser
+    lock other_computer: No running program is using the Fonso browser profile; The browser’s lock was created on another computer
+    lock unreadable: No running program is using the Fonso browser profile; The browser’s lock could not be read
+    programs one_uses_it: A running program is using the Fonso browser profile; The browser’s lock file is gone
+    programs not_all_checked: The running programs could not all be checked; The browser’s lock file is gone
+
+browser_launched (label)
+    all: Browser launched
+
+browser_profiles_moved (title)
+    all: Browser profiles moved
+
+browser_state (value)
+    all: login available
+    state other_keychain: can’t be copied (different keychain)
+    state temporary: only a temporary login is saved
+    state nothing_saved: nothing saved
+    state protected_by_system: The operating system protects this browser’s data
+    state unreadable: can’t read saved logins
+    state safari: can’t be copied from Safari
+    state not_copyable: can’t be copied
+
+calendars_it_may_read (label)
+    all: Calendars it may read
+
+can_read (sentence)
+    all: It can read.
+
+can_read_and_act (sentence)
+    all: It can read, and press, fill and type.
+
+chats_it_may_read (label)
+    all: Chats it may read
+
+checked (label)
+    all: Checked
+
+checks_run_again (sentence)
+    all: These checks run again.
+
+choose_people_in_abilities (sentence)
+    all: To choose specific people instead, turn Bike Rides on in Abilities.
+
+clear_it (button)
+    all: Clear it
+
+commands (label)
+    all: Commands
+
+contact_groups_it_may_read (label)
+    all: Contact groups it may read
+
+copy_a_login (title)
+    all: Copy a login
+
+copy_login_from (button)
+    all: Copy my login from model.json
+
+covers (label)
+    all: Covers
+
+covers_every_app (sentence)
+    all: Covers every app, including taking over your mouse and keyboard.
+
+covers_every_app_but_terminals (sentence)
+    all: Covers every app except terminals, including taking over your mouse and keyboard.
+
+create_draft_in_mail (label)
+    all: Create a draft email in Mail
+
+decline (button)
+    all: Decline
+
+different_apps_run_in_it (sentence)
+    all: Different apps can run in this program
+
+domains_are (sentence)
+    all: Sites with their subdomains: a.txt, b.txt and c.txt
+    domains 1 of 1: Sites with their subdomains: a.txt
+    domains 2 of 2: Sites with their subdomains: a.txt and b.txt
+    domains 2 of 3: Sites with their subdomains: a.txt, b.txt and 1 more
+    domains 2 of 7: Sites with their subdomains: a.txt, b.txt and 5 more
+    domains 2 of 1000002: Sites with their subdomains: a.txt, b.txt and 1000000 more
+
+dont_allow (button)
+    all: Don’t allow
+
+dont_reply (button)
+    all: Don’t reply
+
+dont_send (button)
+    all: Don’t send
+
+email (label)
+    all: Email
+
+email_already_answered (sentence)
+    all: This email was already answered.
+
+email_looks_automatic (sentence)
+    all: This looks like an automatic email. Maybe nobody reads the answer.
+
+email_not_checked (sentence)
+    all: Alfonso couldn’t check this email. It may be faked or already answered.
+
+email_sender_not_proven (sentence)
+    all: Alfonso can’t tell whether this email really comes from this address.
+
+ends_early_after_a_restart (sentence)
+    all: Ends early if Browser and Computer Use restarts.
+
+fix_the_fonso_browser (title)
+    all: Fix the Fonso browser
+
+from (label)
+    all: From
+
+front_and_pointer_in_any_app (sentence)
+    all: Bringing apps to the front, typing into them and moving your real pointer, in any app on the screen.
+
+i_sign_in_myself (button)
+    all: I’ll sign in myself
+
+in_a_new_empty_window (sentence)
+    all: Sign in in a new, empty browser window; your own browser is not touched
+    system windows: Sign in in a new, empty browser window; your own browser is not touched. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+
+in_your_login_store (sentence)
+    all: Your CortexKit login store.
+
+keep_it_locked (button)
+    all: Keep it locked
+
+keeps_profiles (sentence)
+    all: Keeps 2 browser profiles.
+    count 0: Keeps 0 browser profiles.
+    count 1: Keeps 1 browser profile.
+    count 5: Keeps 5 browser profiles.
+    count 1000000: Keeps 1000000 browser profiles.
+
+last_browser_not_confirmed_closed (sentence)
+    all: After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
+
+launched_at (value)
+    all: 09:00
+
+let_fonso_use_ability (title)
+    all: Let f1 use Bike Rides?
+    fonso without a name: Let f2 use Bike Rides?
+
+limit (label)
+    all: Limit
+
+location (label)
+    all: Location
+
+mail_adds_it_below (sentence)
+    all: Mail adds it below the reply.
+
+mail_it_may_read (label)
+    all: Mail it may read
+
+mailboxes_it_may_read (label)
+    all: Mailboxes it may read
+
+may_sign_you_out_elsewhere (sentence)
+    all: Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
+
+mouse_in_app_covers (sentence)
+    all: This covers the use of your mouse in model.json for the next 1:30. model.json may come to the front during that time.
+    without app: This covers the use of your mouse in an app without a readable name for the next 1:30. an app without a readable name may come to the front during that time.
+
+named_access_covers (sentence)
+    all: Browse: Read pages and click ordinary links and buttons.
+    access edit: Edit: Browse, type and change form fields.
+    access full: Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+
+no_cookie_is_read (sentence)
+    all: No cookie value is read by any Fonso or worker
+
+not_audited (sentence)
+    all: Not audited by CortexKit.
+
+note (label)
+    all: Note
+
+noun_app (value)
+    all: app
+
+noun_calendar (value)
+    all: calendar
+
+noun_chat (value)
+    all: chat
+
+noun_contact_group (value)
+    all: contact group
+
+noun_mail_command (value)
+    all: command
+
+noun_mailbox (value)
+    all: mailbox
+
+noun_reminder_list (value)
+    all: reminder list
+
+noun_site (value)
+    all: site
+
+number_of_profiles (value)
+    all: 2
+    count 0: 0
+    count 1: 1
+    count 5: 5
+    count 1000000: 1000000
+
+only_fonso_profiles (sentence)
+    all: Only Fonso browser profiles are affected.
+
+only_over_https (sentence)
+    all: Only over HTTPS on the standard port (443).
+
+opened_after_sign_in (label)
+    all: Opened after sign-in
+
+original_email (label)
+    all: Original email
+
+other_browsers (label)
+    all: Other browsers
+
+other_programs_can_change_it (sentence)
+    all: Other programs can change this app’s files
+
+privacy (label)
+    all: Privacy
+
+profiles_affected (label)
+    all: Profiles affected
+
+public_sites_ask_again (sentence)
+    all: The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+
+publisher (label)
+    all: Publisher
+
+publisher_and_version (value)
+    all: model.json · version model.json
+
+reading_and_acting_in_app (sentence)
+    all: Reading and acting inside this app.
+
+reminder_lists_it_may_read (label)
+    all: Reminder lists it may read
+
+reply (button)
+    all: Reply
+
+reply_to_this_email (title)
+    all: Reply to this email?
+
+save_a_login (title)
+    all: Save a login
+
+send (button)
+    all: Send
+
+send_email_in_mail (label)
+    all: Send an email in Mail
+
+send_email_with_apple_mail (title)
+    all: Send email with Apple Mail
+
+shows_your_own_network (sentence)
+    all: This page also shows content from your own network. If you allow it, the Fonso sees that, too.
+
+sign_in_page (label)
+    all: Sign-in page
+
+signature_has_changed (sentence)
+    all: This application’s code signature has changed since it was approved, so it may not be the application you approved
+
+site (label)
+    all: Site
+
+site_can_save_by_itself (sentence)
+    all: A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
+
+sites_are (sentence)
+    all: Sites: a.txt, b.txt and c.txt
+    sites 1 of 1: Sites: a.txt
+    sites 2 of 2: Sites: a.txt and b.txt
+    sites 2 of 3: Sites: a.txt, b.txt and 1 more
+    sites 2 of 7: Sites: a.txt, b.txt and 5 more
+    sites 2 of 1000002: Sites: a.txt, b.txt and 1000000 more
+
+sites_it_may_open (label)
+    all: Sites it may open
+
+storage (label)
+    all: Storage
+
+subdomains_only_over_https (sentence)
+    all: Entries that include subdomains: only over HTTPS on the standard port (443).
+
+switches_accessibility_on (sentence)
+    all: This also switches on your desktop’s accessibility support, so that Fonsos can see your apps.
+
+terminal_runs_commands (sentence)
+    all: In a terminal, f1 can run any command as you.
+    fonso without a name: In a terminal, f2 can run any command as you.
+    without fonso: In a terminal, a Fonso can run any command as you.
+
+the_ability (value)
+    all: Bike Rides
+
+the_fonso_browser_profile (value)
+    all: the Fonso browser profile
+
+the_fonso_browser_profiles (value)
+    all: the Fonso browser profiles
+
+these_sites (value)
+    all: a.txt, b.txt and c.txt
+    sites 1 of 1: a.txt
+    sites 2 of 2: a.txt and b.txt
+    sites 2 of 3: a.txt, b.txt and 1 more
+    sites 2 of 7: a.txt, b.txt and 5 more
+    sites 2 of 1000002: a.txt, b.txt and 1000000 more
+
+time_not_recorded (value)
+    all: Time not recorded
+
+to_stop (label)
+    all: To stop
+
+touch_mouse_or_keyboard (sentence)
+    all: Touch your mouse or keyboard.
+
+unknown (value)
+    all: unknown
+
+use_app_for_a_while (button)
+    all: Use model.json for 1:30
+    without app: Use an app without a readable name for 1:30
+
+use_computer_for_a_while (button)
+    all: Use the whole computer for 1:30
+
+use_them_here (button)
+    all: Use them here
+
+warning (label)
+    all: Warning
+
+what_access_covers (sentence)
+    all: Read pages and click ordinary links and buttons.
+    access edit: Browse, type and change form fields.
+    access full: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+
+why (label)
+    all: Why
+
+writing_in_apple_mail (label)
+    all: Writing in Apple Mail
+
+your_mouse_and_keyboard (value)
+    all: your mouse and keyboard
+
+your_own_chrome (value)
+    all: Your own Chrome, signed in as you
+
+your_own_network (label)
+    all: Your own network
+

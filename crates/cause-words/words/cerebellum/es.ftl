@@ -558,3 +558,308 @@ fonso_chrome_not_checked = { $computer ->
        *[other] No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en { $computer } sigue en uso. Eso no significa que haya un problema.
     }
     .help = Si sigue así, reinicia «{ -browser-and-computer-use }».
+
+a_browser_on_this_computer = Un navegador de este equipo.
+access_on_listed_sites = { $access ->
+    [browse] Navegar en los sitios web indicados
+    [edit] Editar en los sitios web indicados
+   *[full] Acceso completo al sitio en los sitios web indicados
+ }
+access_on_public_sites = { $access ->
+    [browse] Navegar en todos los sitios web públicos
+    [edit] Editar en todos los sitios web públicos
+   *[full] Acceso completo al sitio en todos los sitios web públicos
+ }
+accessibility = Accesibilidad
+account = Cuenta
+account_without_junk = { $account ->
+    [missing] { $number ->
+        [missing] { $address ->
+            [missing] Otra cuenta · todos los buzones excepto Correo no deseado, Spam y Papelera
+           *[other] Otra cuenta ({ $address }) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        }
+       *[other] { $address ->
+            [missing] Otra cuenta { $number } · todos los buzones excepto Correo no deseado, Spam y Papelera
+           *[other] Otra cuenta { $number } ({ $address }) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        }
+    }
+   *[other] { $address ->
+        [missing] { $account } · todos los buzones excepto Correo no deseado, Spam y Papelera
+       *[other] { $account } ({ $address }) · todos los buzones excepto Correo no deseado, Spam y Papelera
+    }
+ }
+all_chats = Todos los chats
+allow = Permitir
+allow_ability = ¿Permitir la capacidad «{ $ability }»?
+allow_access_in_your_chrome = ¿Permitir el acceso en tu Chrome?
+allow_app_control = ¿Permitir el control de una aplicación?
+allow_browser_access = ¿Permitir el acceso en el navegador del Fonso?
+allow_in_app_for_a_while = { $app ->
+    [missing] Permitir durante { $time } usar tu ratón en una aplicación sin nombre legible
+   *[other] Permitir durante { $time } usar tu ratón en { $app }
+ }
+allow_mouse_and_keyboard = ¿Permitir el control del ratón y el teclado?
+allow_mouse_in_app = { $app ->
+    [missing] ¿Permitir durante { $time } el control del ratón en una aplicación sin nombre legible?
+   *[other] ¿Permitir durante { $time } el control del ratón en { $app }?
+ }
+allow_on_listed_sites_for_a_while = Permitir durante { $time } como máximo en los sitios web que figuran abajo
+allow_on_public_sites_for_a_while = Permitir en todos los sitios web públicos durante { $time } como máximo
+allow_on_sites_for_a_while = Permitir durante { $time } como máximo, sin subdominios: { $sites }
+allow_this_call_once = Permitir una vez, solo para esta acción
+allow_this_takeover_once = Permitir una vez el control del ratón y el teclado, solo para esta acción
+allow_until_app_closes = Permitir hasta que se cierre la aplicación
+always_allow_app = { $app ->
+    [missing] Permitir siempre una aplicación sin nombre legible
+   *[other] Permitir siempre { $app }
+ }
+always_allow_computer = Permitir siempre todo el equipo
+always_allow_emails_to = { $where ->
+    [this_computer] Permitir siempre que este Fonso envíe correos a { $address }, solo en este equipo
+   *[unsaid] Permitir siempre que este Fonso envíe correos a { $address }
+ }
+always_allow_on_listed_sites = { $where ->
+    [this_computer] Permitir siempre (solo en este equipo) en los sitios web que figuran abajo
+   *[unsaid] Permitir siempre en los sitios web que figuran abajo
+ }
+always_allow_on_public_sites = { $where ->
+    [this_computer] Permitir siempre en todos los sitios web públicos (solo en este equipo)
+   *[unsaid] Permitir siempre en todos los sitios web públicos
+ }
+always_allow_on_sites = { $where ->
+    [this_computer] { $domains ->
+        [missing] { $sites ->
+            [missing] Permitir siempre (solo en este equipo) en estos sitios web
+           *[other] Permitir siempre (solo en este equipo), sin subdominios: { $sites }
+        }
+       *[other] { $sites ->
+            [missing] Permitir siempre (solo en este equipo), con todos los subdominios: { $domains }
+           *[other] Permitir siempre (solo en este equipo), con todos los subdominios: { $domains }; sin subdominios: { $sites }
+        }
+    }
+   *[unsaid] { $domains ->
+        [missing] { $sites ->
+            [missing] Permitir siempre en estos sitios web
+           *[other] Permitir siempre, sin subdominios: { $sites }
+        }
+       *[other] { $sites ->
+            [missing] Permitir siempre, con todos los subdominios: { $domains }
+           *[other] Permitir siempre, con todos los subdominios: { $domains }; sin subdominios: { $sites }
+        }
+    }
+ }
+an_app_without_a_readable_name = Una aplicación sin nombre legible
+another_account = { $number ->
+    [missing] Otra cuenta
+   *[other] Otra cuenta { $number }
+ }
+app = Aplicación
+application_changed = Aplicación modificada
+apps_it_may_use = Aplicaciones que se pueden usar
+ask_for_app = { $app ->
+    [missing] ¿Permitir el acceso a una aplicación sin nombre legible?
+   *[other] ¿Permitir el acceso a { $app }?
+ }
+ask_for_more_website_access = { $browser ->
+    [own] Navegador propio del Fonso
+   *[yours] Tu Chrome
+ }: { $access ->
+    [edit] { $public ->
+        [none] ¿ampliar el permiso a «Editar»?
+        [browse] ¿ampliar el permiso a «Editar» en los sitios web indicados, o permitir «Navegar» en todos los sitios web públicos?
+       *[edit] ¿ampliar el permiso a «Editar» en los sitios web indicados, o permitir «Editar» en todos los sitios web públicos?
+     }
+   *[full] { $public ->
+        [none] ¿ampliar el permiso a «Acceso completo al sitio», incluidos los formularios de inicio de sesión y de pago?
+        [browse] ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o permitir «Navegar» en todos los sitios web públicos?
+       *[edit] ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o permitir «Editar» en todos los sitios web públicos?
+     }
+ }
+ask_for_mouse_and_keyboard = ¿Permitir el control de tu ratón y tu teclado?
+ask_for_mouse_in_app = { $app ->
+    [missing] ¿Permitir durante { $time } que se use tu ratón en una aplicación sin nombre legible?
+   *[other] ¿Permitir durante { $time } que se use tu ratón en { $app }?
+ }
+ask_for_website_access = { $browser ->
+    [own] Navegador propio del Fonso
+   *[yours] Tu Chrome
+ }: { $access ->
+    [browse] { $public ->
+        [none] ¿permitir «Navegar»?
+        [browse] ¿permitir «Navegar» en los sitios web indicados, o «Navegar» en todos los sitios web públicos?
+       *[edit] ¿permitir «Navegar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+     }
+    [edit] { $public ->
+        [none] ¿permitir «Editar»?
+        [browse] ¿permitir «Editar» en los sitios web indicados, o «Navegar» en todos los sitios web públicos?
+       *[edit] ¿permitir «Editar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+     }
+   *[full] { $public ->
+        [none] ¿permitir «Acceso completo al sitio», incluidos los formularios de inicio de sesión y de pago?
+        [browse] ¿permitir «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o «Navegar» en todos los sitios web públicos?
+       *[edit] ¿permitir «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o «Editar» en todos los sitios web públicos?
+     }
+ }
+ask_to_clear_the_record = ¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+ask_to_copy_login = ¿Copiar tu acceso de { $site } en el navegador del Fonso?
+ask_to_save_login = ¿Guardar tu acceso de { $site } en «{ -credential-vault }»?
+ask_to_send_this_email = ¿Enviar este correo con Apple Mail?
+ask_to_send_this_reply = ¿Enviar esta respuesta con Apple Mail?
+ask_to_use_profiles_here = ¿Usar los perfiles del navegador de los Fonsos en su nueva ubicación?
+before_clearing = Antes de eliminarlo
+browser = Navegador
+browser_checks = { $programs ->
+    [none_uses_it] Ningún programa en marcha usa el perfil del navegador del Fonso.
+    [one_uses_it] Un programa en marcha usa el perfil del navegador del Fonso.
+   *[not_all_checked] No se pudieron comprobar todos los programas en marcha.
+ } { $lock ->
+    [gone] El archivo de bloqueo del navegador ya no está.
+    [closed_program] El archivo de bloqueo del navegador señala un programa que ya se ha cerrado.
+    [other_program] El archivo de bloqueo del navegador señala un programa que no es un navegador.
+    [running_browser] El archivo de bloqueo del navegador señala un navegador en marcha.
+    [other_computer] El archivo de bloqueo del navegador se creó en otro equipo.
+   *[unreadable] No se pudo leer el archivo de bloqueo del navegador.
+ }
+browser_launched = Inicio del navegador
+browser_profiles_moved = Se han movido los perfiles del navegador
+browser_state = { $state ->
+    [available] acceso disponible
+    [other_keychain] no se puede copiar (otro llavero)
+    [temporary] solo hay guardado un acceso temporal
+    [nothing_saved] nada guardado
+    [protected_by_system] El sistema operativo protege los datos de este navegador
+    [unreadable] no se pueden leer los accesos guardados
+    [safari] no se puede copiar de Safari
+   *[not_copyable] no se puede copiar
+ }
+calendars_it_may_read = Calendarios que se pueden leer
+can_read = Puede leer.
+can_read_and_act = Puede leer, pulsar botones, rellenar campos y escribir.
+chats_it_may_read = Chats que se pueden leer
+checked = Comprobado
+checks_run_again = Todo esto se vuelve a comprobar.
+choose_people_in_abilities = Si prefieres elegir personas concretas, activa «{ $ability }» en «Capacidades».
+clear_it = Eliminar el registro
+commands = Comandos
+contact_groups_it_may_read = Grupos de contactos que se pueden leer
+copy_a_login = Copiar un acceso
+copy_login_from = Copiar mi acceso desde { $browser }
+covers = Se aplica a
+covers_every_app = Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado.
+covers_every_app_but_terminals = Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
+create_draft_in_mail = Crear borradores de correo en Mail
+decline = Rechazar
+different_apps_run_in_it = En este programa pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+domains_are = Sitios web con todos los subdominios: { $domains }
+dont_allow = No permitir
+dont_reply = No enviar la respuesta
+dont_send = No enviar
+email = Correo
+email_already_answered = Este correo ya se ha respondido.
+email_looks_automatic = Parece un correo automático. Es posible que nadie lea la respuesta.
+email_not_checked = Alfonso no pudo comprobar este correo. Es posible que sea falso o que ya se haya respondido.
+email_sender_not_proven = Alfonso no puede saber si este correo viene de verdad de esta dirección.
+ends_early_after_a_restart = Termina antes si se reinicia «{ -browser-and-computer-use }».
+fix_the_fonso_browser = Reparar el navegador del Fonso
+from = Se copia de
+front_and_pointer_in_any_app = Traer aplicaciones al primer plano, escribir en ellas y mover tu puntero real, en cualquier aplicación de la pantalla.
+i_sign_in_myself = Iniciaré sesión yo
+in_a_new_empty_window = { $system ->
+    [windows] Inicias sesión en una ventana nueva y vacía del navegador. Tu propio navegador no se toca. Durante unos minutos hay una carpeta temporal para este inicio de sesión. En Windows, los programas de copia de seguridad que no sean el del propio Windows pueden copiarla en ese tiempo.
+   *[any] Inicias sesión en una ventana nueva y vacía del navegador. Tu propio navegador no se toca.
+ }
+in_your_login_store = En «{ -credential-vault }», en este equipo.
+keep_it_locked = Dejarlo bloqueado
+keeps_profiles = { $count ->
+    [1] Se conserva 1 perfil del navegador.
+    [many] Se conservan { $count } de perfiles del navegador.
+   *[other] Se conservan { $count } perfiles del navegador.
+ }
+last_browser_not_confirmed_closed = Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
+launched_at = { $at }
+let_fonso_use_ability = ¿Permitir que { $fonso } use la capacidad «{ $ability }»?
+limit = Alcance
+location = Ubicación
+mail_adds_it_below = Mail lo añade debajo de la respuesta.
+mail_it_may_read = Correo que se puede leer
+mailboxes_it_may_read = Buzones que se pueden leer
+may_sign_you_out_elsewhere = Algunos sitios web solo permiten una sesión a la vez. Si inicias sesión aquí, es posible que se cierre tu sesión de este sitio web en tus otros navegadores.
+mouse_in_app_covers = { $app ->
+    [missing] El uso de tu ratón en una aplicación sin nombre legible durante { $time }. En ese tiempo, esta aplicación puede pasar al primer plano.
+   *[other] El uso de tu ratón en { $app } durante { $time }. En ese tiempo, { $app } puede pasar al primer plano.
+ }
+named_access_covers = { $access ->
+    [browse] Navegar: Leer páginas y hacer clic en enlaces y botones corrientes.
+    [edit] Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+   *[full] Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+ }
+no_cookie_is_read = Ningún Fonso ni agente auxiliar lee el contenido de ninguna cookie.
+not_audited = CortexKit no la ha revisado.
+note = Nota
+noun_app = aplicación
+noun_calendar = calendario
+noun_chat = chat
+noun_contact_group = grupo de contactos
+noun_mail_command = comando
+noun_mailbox = buzón
+noun_reminder_list = lista de recordatorios
+noun_site = sitio web
+number_of_profiles = { $count }
+only_fonso_profiles = Solo afecta a los perfiles del navegador de los Fonsos, no a tus propios navegadores.
+only_over_https = Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
+opened_after_sign_in = Se abre después de iniciar sesión
+original_email = Correo original
+other_browsers = Otros navegadores
+other_programs_can_change_it = Otros programas pueden modificar los archivos de esta aplicación.
+privacy = Privacidad
+profiles_affected = Perfiles afectados
+public_sites_ask_again = El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
+publisher = Editor
+publisher_and_version = { $publisher } · versión { $version }
+reading_and_acting_in_app = Leer y actuar dentro de esta aplicación.
+reminder_lists_it_may_read = Listas de recordatorios que se pueden leer
+reply = Enviar la respuesta
+reply_to_this_email = ¿Responder a este correo?
+save_a_login = Guardar un acceso
+send = Enviar
+send_email_in_mail = Enviar correos con Mail
+send_email_with_apple_mail = Enviar un correo con Apple Mail
+shows_your_own_network = Esta página también muestra contenido de tu propia red. Si permites el acceso, el Fonso también lo ve.
+sign_in_page = Página de inicio de sesión
+signature_has_changed = La firma digital de esta aplicación ha cambiado desde que la permitiste. Es posible que no sea la aplicación que permitiste.
+site = Sitio web
+site_can_save_by_itself = Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
+sites_are = Sitios web sin subdominios: { $sites }
+sites_it_may_open = Sitios web que se pueden abrir
+storage = Dónde se guarda
+subdomains_only_over_https = Para los sitios web con subdominios: solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
+switches_accessibility_on = Esto también activa las funciones de accesibilidad de tu escritorio. Sin ellas, los Fonsos no pueden ver tus aplicaciones.
+terminal_runs_commands = { $fonso ->
+    [missing] En un terminal, este Fonso puede ejecutar cualquier comando como si fueras tú.
+   *[other] En un terminal, { $fonso } puede ejecutar cualquier comando como si fueras tú.
+ }
+the_ability = { $ability }
+the_fonso_browser_profile = Perfil del navegador del Fonso
+the_fonso_browser_profiles = Perfiles del navegador de los Fonsos
+these_sites = { $sites }
+time_not_recorded = Hora no registrada
+to_stop = Para detenerlo
+touch_mouse_or_keyboard = Mueve el ratón o pulsa una tecla.
+unknown = se desconoce
+use_app_for_a_while = { $app ->
+    [missing] Permitir durante { $time }: una aplicación sin nombre legible
+   *[other] Permitir durante { $time }: { $app }
+ }
+use_computer_for_a_while = Permitir todo el equipo durante { $time }
+use_them_here = Usarlos en la nueva ubicación
+warning = Advertencia
+what_access_covers = { $access ->
+    [browse] Leer páginas y hacer clic en enlaces y botones corrientes.
+    [edit] Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+   *[full] Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+ }
+why = Motivo
+writing_in_apple_mail = Escribir en Apple Mail
+your_mouse_and_keyboard = Tu ratón y tu teclado
+your_own_chrome = Tu propio Chrome, con tus sesiones iniciadas
+your_own_network = Tu propia red

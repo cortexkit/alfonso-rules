@@ -190,9 +190,9 @@ fn the_yes_goes_out_as_recorded_with_the_box_and_without() {
     let shown = programs(&phone);
     assert_eq!(shown.are, ProgramsAre::Offered);
     let filed = &card()["sandboxEscape"]["always_programs"];
-    assert_eq!(json!(shown.project.0), filed["project_root"]);
+    assert_eq!(json!(shown.project.text), filed["project_root"]);
     let texts = |all: &[phone_approval::CardText]| -> Value {
-        all.iter().map(|text| json!(text.0)).collect()
+        all.iter().map(|text| json!(text.text)).collect()
     };
     assert_eq!(texts(&shown.programs), filed["programs"]);
     let worktrees = shown.worktrees.expect("it has some");

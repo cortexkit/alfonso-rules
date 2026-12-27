@@ -110,6 +110,8 @@ setting = { $setting ->
 
 **A form for each word of a choice.** The words are in the list. They're for programs, so a sentence never shows them.
 
+In a phrase, a word can have the name of a value that can be missing, such as `[address]` and `$address`. Then the value is there with this word, and its form shows it without a choice of its own. If a program sends the word without the value all the same, or the value with another word, the phrase isn't said at all, and the card keeps its English.
+
 ```
 gone = { $why ->
     [ended] The sign-in has ended.
@@ -250,7 +252,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 
 - an English sentence that is missing, or a sentence that the list doesn't have
 - a value, a term, a form of a term or a word of a choice that doesn't exist
-- a value that can be missing, outside of a choice with `[missing]`
+- a value that can be missing, outside of a choice with `[missing]` and, in a phrase, of the form for the word of its name
 - `{ $computer }` outside of a choice with `[here]`
 - a translated phrase that doesn't choose by the computer where English does
 - a system reason without `.alone`, in English or in a translation, and `.alone` anywhere else

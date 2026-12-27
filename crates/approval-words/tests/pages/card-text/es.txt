@@ -1,0 +1,1146 @@
+=== card-words/approvals-cards-v1/command.json ===
+Card texts: es
+List: Cedar quiere ejecutar: ls
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere ejecutar: ls
+Acción: Ejecutar un comando
+Carpeta: /example/orchard
+Comando: ls
+Motivo: List the orchard folder.
+Se aplica a: ls
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Permitir siempre ejecutar este comando
+Option: No permitir
+
+=== card-words/approvals-cards-v1/common-folder.json ===
+Card texts: es
+List: Cedar quiere leer 2 archivos o carpetas en /example/orchard
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere leer 2 archivos o carpetas en /example/orchard
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Motivo: Read the inventory.
+Se aplica a: /example/orchard y todo lo que hay dentro
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Permitir siempre leer todo lo que hay en orchard
+Option: No permitir
+
+=== card-words/approvals-cards-v1/file-after-name.json ===
+Card texts: es
+List: Cedar quiere leer /example/orchard/inventory.txt
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Permitir una vez
+Option: Permitir siempre leer inventory.txt
+Option: No permitir
+
+=== card-words/approvals-cards-v1/file.json ===
+Card texts: es
+List: Un Fonso quiere leer /example/orchard/inventory.txt
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Un Fonso quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Permitir una vez
+Option: Permitir siempre leer inventory.txt
+Option: No permitir
+
+=== card-words/approvals-cards-v1/folder.json ===
+Card texts: es
+List: Cedar quiere leer /example/orchard
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere leer /example/orchard
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard
+Motivo: Read the inventory.
+Se aplica a: /example/orchard y todo lo que hay dentro
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Permitir siempre leer todo lo que hay en orchard
+Option: No permitir
+
+=== card-words/approvals-cards-v1/hidden-path.json ===
+Card texts: es
+List: Cedar quiere leer /example/orchard/a�.txt
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere leer /example/orchard/a�.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/a�.txt
+Motivo: Read the inventory.
+Without an answer: Si no respondes: «No permitir»
+Option: No permitir
+Only decline: Esta solicitud tiene caracteres que este teléfono no puede mostrar, así que no se puede permitir desde aquí. Aun así, puedes rechazarla.
+
+=== card-words/approvals-cards-v1/macos.json ===
+Card texts: es
+List: Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+State: Aquí no hay nada que responder. Los detalles de abajo explican qué hacer.
+Card title: Permiso de macOS
+Card question: Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
+Carpeta: /example/orchard
+Motivo: Open System Settings.
+
+=== card-words/approvals-cards-v1/quick-session.json ===
+Card texts: es
+List: Un chat rápido quiere leer /example/orchard/inventory.txt
+Who: Un chat rápido pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un chat rápido
+Card question: Un chat rápido quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: Read the inventory.
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: No permitir
+
+=== card-words/approvals-cards-v1/sandbox-without-note.json ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/approvals-cards-v1/sandbox.json ===
+=== card-words/card-words-v1.1/cards.json/sandbox-app/reply/result ===
+Card texts: es
+Who: ALF pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Service's note: «Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+Whose reason: Por qué, en palabras de ALF
+Reason: List the orchard folder
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/approvals-cards-v1/separate-folders.json ===
+Card texts: es
+List: Cedar quiere leer 2 archivos o carpetas: C:\orchard\plan.md y D:\inventory.txt
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un Fonso
+Card question: Cedar quiere leer 2 archivos o carpetas: C:\orchard\plan.md y D:\inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: C:\orchard\plan.md
+D:\inventory.txt
+Motivo: Read the inventory.
+Se aplica a: *
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Permitir siempre leer todo lo que figura en «Se aplica a»
+Option: No permitir
+
+=== card-words/approvals-cards-v1/worker.json ===
+Card texts: es
+List: Un Fonso quiere leer /example/orchard/inventory.txt
+Who: Un agente auxiliar de Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un agente auxiliar
+Card question: Un Fonso quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: I want to compare this with my notes.
+Nota del Fonso: Please review this read.
+Note: Please review this read.
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Hasta que termine este agente auxiliar, permitir leer inventory.txt
+Option: No permitir
+
+=== card-words/card-words-v1.1/cards.json/command-app/reply/result ===
+Card texts: English
+List: A Fonso wants to run: ls
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to run: ls
+Action: Runs a command
+Folder: /example/orchard
+Command: ls
+Reason: List the orchard folder.
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/common-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders in /example/orchard
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app-after-name/reply/result ===
+Card texts: English
+List: Cedar wants to read /example/orchard/inventory.txt
+Who: Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: Cedar wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard
+Action: Reads files
+Files and folders: /example/orchard
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/hidden-path-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/a�.txt
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/a�.txt
+Action: Reads files
+Files and folders: /example/orchard/a�.txt
+Reason: Read the inventory.
+Without an answer: Si no respondes: «Don't allow»
+Option: Don't allow
+Only decline: Esta solicitud tiene caracteres que este teléfono no puede mostrar, así que no se puede permitir desde aquí. Aun así, puedes rechazarla.
+
+=== card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /example/orchard
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+State: Aquí no hay nada que responder. Los detalles de abajo explican qué hacer.
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /example/orchard
+Folder: /example/orchard
+Reason: Open System Settings.
+
+=== card-words/card-words-v1.1/cards.json/quick-session-app/reply/result ===
+Card texts: English
+List: A quick session wants to read /example/orchard/inventory.txt
+Who: Un chat rápido pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Session permission
+Card question: A quick session wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
+Card texts: es
+Who: Un Fonso pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Por qué, en palabras del Fonso
+Reason: List the orchard folder
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /usr/bin/ls
+Warning: El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: Permitir siempre estos programas para este proyecto
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
+Card texts: es
+Who: Un Fonso pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Por qué, en palabras del Fonso
+Reason: List the orchard folder
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /usr/bin/ls
+Warning: El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
+Card texts: es
+Who: Un Fonso pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Por qué, en palabras del Fonso
+Reason: List the orchard folder
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/card-words-v1.1/cards.json/separate-folders-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Action: Reads files
+Files and folders: C:\orchard\plan.md
+D:\inventory.txt
+Reason: Read the inventory.
+Covers: Everything
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Always allow reading everything under “Covers”
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/unnamed-file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Who: Un Fonso pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Fonso permission
+Card question: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Action: Reads files
+Reason: Read the inventory.
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-app-after-name/reply/result ===
+Card texts: es
+List: Un agente auxiliar de Cedar quiere leer /example/orchard/inventory.txt
+Who: Un agente auxiliar de Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un agente auxiliar
+Card question: Un agente auxiliar de Cedar quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: I want to compare this with my notes.
+Nota del Fonso: Please review this read.
+Note: Please review this read.
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Hasta que termine este agente auxiliar, permitir leer inventory.txt
+Option: No permitir
+
+=== card-words/card-words-v1.1/cards.json/worker-app/reply/result ===
+Card texts: es
+List: Un Fonso quiere leer /example/orchard/inventory.txt
+Who: Un agente auxiliar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Permiso para un agente auxiliar
+Card question: Un Fonso quiere leer /example/orchard/inventory.txt
+Acción: Leer archivos
+Archivos y carpetas: /example/orchard/inventory.txt
+Motivo: I want to compare this with my notes.
+Nota del Fonso: Please review this read.
+Note: Please review this read.
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Option: Hasta que termine este agente auxiliar, permitir leer inventory.txt
+Option: No permitir
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app-after-name/reply/result ===
+Card texts: English
+List: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Who: Un agente auxiliar de Cedar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Worker permission
+Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: Un agente auxiliar pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Worker permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: Si no respondes: «Don't allow»
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1/cards.json/plugin-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1.1/cards.json/plugin-app/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF pregunta
+Place: En studio
+Filed by: Presentada por «Service Connections»
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «Don't send»
+Option: Send
+Hint: Para aprobar, verifica que eres tú
+Option: Permitir siempre
+Permission: agent-cedar may send an email with @example/plugin-gmail.
+Where: En otro equipo · 10000000 y otro equipo · 20000000
+Hint: Para aprobar, verifica que eres tú
+Option: Don't send
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1/cards.json/picks-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1.1/cards.json/picks-app/reply/result ===
+Card texts: English
+List: Which calendars may Cedar read?
+Who: ALF pregunta
+Place: En studio
+Filed by: Presentada por «Service Connections»
+Card title: Choose calendars
+Card question: Which calendars may Cedar read?
+Target: Calendar
+Without an answer: Si no respondes: «Not now»
+Section: Calendars
+Limit: Elige 1 o 2
+[ ]: Cedar's calendars
+Its second line: cedar@example.com
+    [ ]: Work week
+Missing: Elige primero al menos un elemento (calendars).
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1/cards.json/automation-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1.1/cards.json/automation-app/reply/result ===
+Card texts: English
+List: Update the orchard report?
+Who: Agent Coordination pregunta
+Place: En studio
+Card title: Update the orchard report?
+Card question: The report now runs every hour.
+Target: Orchard report
+Oddity: This report may send more mail.
+Comparison: Qué cambió
+Difference: Interval
+Change: Modificado
+Text: Daily
+Text: Hourly
+Rest: Todo lo demás es igual que en la versión «Version 1».
+About the report: I wrote it to count the apple crates.
+Lo que mostró una prueba: Dry run
+Would: Send one email to cedar@example.com
+Without an answer: Si no respondes: «Not now»
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1/cards.json/password-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1.1/cards.json/password-app/reply/result ===
+Card texts: English
+List: The password opens only for this command.
+Who: ALF pregunta
+Place: En studio
+Filed by: Presentada por «Agent Foundational Toolkit»
+Card title: Enter a one-use password
+Card question: The password opens only for this command.
+Target: Terminal
+Field: Sudo password
+In the field: Escríbelo aquí
+Sealed: Cifrado en este teléfono. Solo puede abrirlo Agent Foundational Toolkit en studio.
+Without an answer: Si no respondes: «Not now»
+Option: Allow once
+Waits: Escríbelo primero.
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1/cards.json/spending-refiled-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1.1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/spending-refiled-app/reply/result ===
+Card texts: English
+List: Allow this run to spend $2.50 over today's limit?
+Who: ALF pregunta
+Place: En studio
+Filed by: Presentada por «Service Connections»
+Card title: Go over the daily limit by $2.50?
+Card question: Allow this run to spend $2.50 over today's limit?
+Target: Spending
+Daily limit: $10.00
+Total with this run: $12.50
+Without an answer: Si no respondes: «Not now»
+Option: Allow $2.50 over the limit
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/plugin-app-without-signing/reply/result ===
+=== card-words/card-words-v1.1/cards.json/plugin-app-without-signing/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF pregunta
+Place: En studio
+Filed by: Presentada por «Service Connections»
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «Don't send»
+Option: Always allow emails to anna@example.com on this computer
+Option: Don't send
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-without-presence/answer/reply/body/result/elicitation ===
+Card texts: es
+Who: ALF pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Always allow these programs for this project»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de ALF
+Reason: Show the inventory report in the example folder.
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /example/orchard/bin/inventory
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/decline/answer/reply/body/result/elicitation ===
+Card texts: es
+Who: ALF pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Don't run»
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de ALF
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-without-presence/answer/reply/body/result/elicitation ===
+Card texts: es
+Who: ALF pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Run once»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de ALF
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
+Card texts: es
+Who: Un agente auxiliar de Lark pregunta
+Work: La tarea del agente auxiliar: «Restore the index»
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar
+
+=== card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
+=== card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
+=== card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
+Card texts: es
+Who: Un chat rápido pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras del Fonso
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
+Card texts: es
+Who: Un chat rápido pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras del Fonso
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar
+
+=== card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
+Card texts: es
+Who: Un chat rápido pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Run once»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 10000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras del Fonso
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+State: Elegiste: «Always allow these programs for this project»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+Programs section: A partir de ahora
+Proyecto: /example/cedar-orchard
+Programas: /example/bin/cedar-inventory
+Programas: /example/bin/cedar-report
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+State: Elegiste: «Run once»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+State: La solicitud caducó sin respuesta
+Ended: <at 1800000060000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+State: Elegiste: «Run once»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000060000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+State: Elegiste: «Don't run»
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+Card texts: es
+Who: Cedar pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Por qué, en palabras de Cedar
+Reason: List the orchard folder outside the sandbox
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No ejecutar»
+Programs section: A partir de ahora
+Proyecto: /example/cedar-orchard
+Programas: /example/bin/cedar-inventory
+Programas: /example/bin/cedar-report
+Warning: El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Ejecutar una vez
+Option: Permitir siempre estos programas para este proyecto
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Always allow these programs for this project»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /example/bin/inventory
+Programas: /example/bin/report
+Worktrees: También en las demás copias de trabajo de este proyecto
+[x]: /example/orchard-spring
+[x]: /example/orchard-autumn
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Always allow these programs for this project»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /example/bin/inventory
+Programas: /example/bin/report
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Programs section: A partir de ahora
+Proyecto: /example/orchard
+Programas: /example/bin/inventory
+Programas: /example/bin/report
+Worktrees: También en las demás copias de trabajo de este proyecto
+[ ]: /example/orchard-spring
+[ ]: /example/orchard-autumn
+Warning: El Fonso puede hacer que estos programas ejecuten cualquier código con todos tus permisos. Puede hacerlo mediante las opciones de esos programas o los archivos de compilación del proyecto.
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Ejecutar una vez
+Option: Permitir siempre estos programas para este proyecto
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Don't run»
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+Card texts: es
+Who: Un agente auxiliar de Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+Card texts: es
+Who: Un agente auxiliar de Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+Card texts: es
+Who: Un agente auxiliar de Lark pregunta
+Place: En studio
+State: Se respondió desde otro dispositivo: «Run once»
+Explanation: Esperando a que el Fonso haga uso del permiso.
+Ended: <at 1800000000000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: «Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Hint: Para aprobar, verifica que eres tú
+Option: No ejecutar
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: «Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No ejecutar»
+Option: Ejecutar una vez
+Option: No ejecutar

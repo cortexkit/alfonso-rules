@@ -11,7 +11,7 @@ use phone_signed::{Facts, PublicKey};
 use serde_json::{Map, Value, json};
 
 use crate::signed_support::{
-    decode, encode, handed_of, own_key, pairing, parts, recorded, session, sign_of,
+    decode, digest, encode, handed_of, own_key, pairing, parts, recorded, session, sign_of,
 };
 use crate::support::{Phone, SECOND, START, answer_of, id};
 
@@ -243,6 +243,54 @@ fn recorded_bot_grants_sign_the_served_rows() {
         let end = &case["approve"]["reply"]["result"]["elicitation"];
         assert_eq!(end["answeredChoiceId"], params["choiceId"]);
     }
+}
+
+/// Seven groups at once, one of them newer than this version, and as many repositories as fit in one record. Nobody has recorded a
+/// yes to these cards, so this phone's own key signs. What it signs are the bytes that the vault filed.
+#[test]
+fn a_bots_card_with_every_group_is_whole_and_signs_the_filed_bytes() {
+    let recording = sample("bot-grants-served-v1.3/issue-label-cards.json");
+    let mut seen = Vec::new();
+    for case in recording["cases"].as_array().unwrap() {
+        let name = case["case"].as_str().unwrap();
+        let card = &case["get"]["reply"]["result"];
+        let filed = &case["file"]["params"]["grant"];
+        for bytes in ["record_b64url", "payload_b64url"] {
+            assert_eq!(card["grant"][bytes], filed[bytes], "{name}");
+        }
+        let mut phone = Phone::new();
+        phone.now.real = card["createdAtMs"].as_i64().unwrap();
+        phone.vault = home_of(card);
+        phone.opens(Some(card), id(card));
+        phone.reads(card);
+        phone.may_sign(ready(&own_key().public()));
+        phone.waits(SECOND);
+
+        let signed = phone.page().signed.expect("a card to sign");
+        assert_eq!(signed.only_no, [], "{name}");
+        let Some(Facts::Permission(permission)) = signed.facts.as_deref() else {
+            panic!("{name}: a permission")
+        };
+        let row = &parts(&filed["payload_b64url"])["rows"];
+        assert_eq!(permission.rows.len(), row.as_array().unwrap().len());
+        seen.push((permission.rows.len(), permission.rows[0].abilities.len()));
+
+        let sign = phone.allows_for_sure();
+        // The signature covers the digest of the record, and the record names that of its payload.
+        let says: Value = serde_json::from_slice(&sign.bytes).unwrap();
+        let record = decode(&filed["record_b64url"]);
+        assert_eq!(says["record_digest"], digest(&record), "{name}");
+        let named = &parts(&filed["record_b64url"])["payload_digest"];
+        assert_eq!(*named, digest(&decode(&filed["payload_b64url"])), "{name}");
+        let (_, sent) = answer_of(&phone.gives(&sign)).expect("the yes goes out");
+        assert_eq!(sent["choiceId"], "approve", "{name}");
+        let one = sent
+            .get("grantSignature")
+            .unwrap_or_else(|| &sent["grantSignatures"][0]);
+        let signature = decode(&one["signature_b64url"]);
+        assert!(own_key().public().has_signed(&sign.bytes, &signature));
+    }
+    assert_eq!(seen, [(1, 7), (42, 7), (3, 1)]);
 }
 
 #[test]

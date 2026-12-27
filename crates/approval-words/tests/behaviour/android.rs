@@ -1,7 +1,8 @@
 use std::sync::Arc;
 
 use super::text;
-use approval_words::{CheckTitle, Heading, check, page};
+use crate::page;
+use approval_words::{CheckTitle, Heading, check};
 use phone_approval::{
     By, CardText, Check, CheckAbout, CheckId, Choosing, Ending, Fonso, Kind, Outcome, Place,
     Section, Settled, State, Thing, Who,
@@ -27,7 +28,12 @@ fn heading(heading: Heading) -> String {
 
 #[test]
 fn an_approval_has_androids_state_and_choice_sentences() {
-    let once = || Some(CardText("Allow once".into()));
+    let once = || {
+        Some(CardText {
+            text: "Allow once".into(),
+            at: phone_approval::At::AsWritten,
+        })
+    };
     let settled = |how, by, outcome| {
         State::Settled(Settled {
             how,
@@ -87,11 +93,22 @@ fn an_approval_has_androids_state_and_choice_sentences() {
     let section = |min, max, noun: Option<&str>| Choosing {
         section: Section::for_tests(
             "k".into(),
-            CardText("Your calendars".into()),
+            CardText {
+                text: "Your calendars".into(),
+                at: phone_approval::At::AsWritten,
+            },
             noun.map(str::to_owned),
             (min, max),
             (0..4)
-                .map(|id| Thing::new(id.to_string(), CardText(format!("Calendar {id}"))))
+                .map(|id| {
+                    Thing::new(
+                        id.to_string(),
+                        CardText {
+                            text: format!("Calendar {id}"),
+                            at: phone_approval::At::AsWritten,
+                        },
+                    )
+                })
                 .collect(),
             false,
         ),
@@ -135,14 +152,20 @@ fn an_approval_has_androids_state_and_choice_sentences() {
 fn the_system_prompt_stays_separate_from_the_card_question() {
     let check_ = Check {
         number: CheckId::for_tests(1),
-        question: CardText("Allow using the key?".into()),
+        question: CardText {
+            text: "Allow using the key?".into(),
+            at: phone_approval::At::AsWritten,
+        },
         who: Who::Fonso(Fonso {
             id: "f".into(),
             name: Some("Tally".into()),
             needs_id: false,
         }),
         place: Place::On("home-pc".into()),
-        option: CardText("Allow once".into()),
+        option: CardText {
+            text: "Allow once".into(),
+            at: phone_approval::At::AsWritten,
+        },
         about: CheckAbout::TheCard,
     };
     let said = check(&check_, None, &APP);
@@ -192,13 +215,31 @@ fn a_whole_card_keeps_hostile_names_and_quotes_separate_from_app_words() {
                     name: Some(raw.into()),
                     needs_id: false,
                 },
-                title: Some(CardText(raw.into())),
+                title: Some(CardText {
+                    text: raw.into(),
+                    at: phone_approval::At::AsWritten,
+                }),
             }),
             place: Place::On(raw.into()),
-            request_calls_itself: Some(CardText(raw.into())),
-            filed_by: Some(CardText(raw.into())),
+            request_calls_itself: Some(CardText {
+                text: raw.into(),
+                at: phone_approval::At::AsWritten,
+            }),
+            filed_by: Some(CardText {
+                text: raw.into(),
+                at: phone_approval::At::AsWritten,
+            }),
             line: Some(phone_approval::Line::ChoicesGone {
-                names: vec![CardText(raw.into()), CardText("work”".into())],
+                names: vec![
+                    CardText {
+                        text: raw.into(),
+                        at: phone_approval::At::AsWritten,
+                    },
+                    CardText {
+                        text: "work”".into(),
+                        at: phone_approval::At::AsWritten,
+                    },
+                ],
                 more: 3,
             }),
             ..blank()

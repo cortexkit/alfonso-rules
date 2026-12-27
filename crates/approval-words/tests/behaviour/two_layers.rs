@@ -1,7 +1,8 @@
 //! The sentences in the rows of a list in which things lie inside another.
 
 use super::text;
-use approval_words::{RowWords, SectionWords, page};
+use crate::page;
+use approval_words::{RowWords, SectionWords};
 use phone_approval::{CardText, Choosing, Mark, Section, Thing, Ticked};
 
 use super::{APP, blank};
@@ -10,12 +11,24 @@ use super::{APP, blank};
 fn shown(noun: Option<&str>, more: Option<u64>, can_change: bool) -> SectionWords {
     let whole = Thing {
         more,
-        ..Thing::new("whole", CardText("iCloud".into()))
+        ..Thing::new(
+            "whole",
+            CardText {
+                text: "iCloud".into(),
+                at: phone_approval::At::AsWritten,
+            },
+        )
     };
     let junk = Thing {
         within: Some("whole".into()),
         stays_out: true,
-        ..Thing::new("junk", CardText("Junk".into()))
+        ..Thing::new(
+            "junk",
+            CardText {
+                text: "Junk".into(),
+                at: phone_approval::At::AsWritten,
+            },
+        )
     };
     let row = |mark, no_longer_follows| Ticked {
         mark,
@@ -25,7 +38,10 @@ fn shown(noun: Option<&str>, more: Option<u64>, can_change: bool) -> SectionWord
     let choosing = Choosing {
         section: Section::for_tests(
             "mail".into(),
-            CardText("Mail it may read".into()),
+            CardText {
+                text: "Mail it may read".into(),
+                at: phone_approval::At::AsWritten,
+            },
             noun.map(str::to_owned),
             (1, 64),
             vec![whole, junk],

@@ -26,10 +26,10 @@ fn the_card_says_itself_how_much_and_for_what() {
         assert_eq!(page.only_decline, None, "{name}");
         let what = page.what.expect("it can be read");
         assert_eq!((&what.kind, &what.media), (&Kind::Consent, &None));
-        assert_eq!(what.title.as_ref().unwrap().0, card["title"]);
-        assert_eq!(what.prompt.as_ref().unwrap().0, card["prompt"]);
+        assert_eq!(what.title.as_ref().unwrap().text, card["title"]);
+        assert_eq!(what.prompt.as_ref().unwrap().text, card["prompt"]);
         let facts: Vec<_> = (what.facts.iter())
-            .map(|fact| (fact.label.0.as_str(), fact.value.0.as_str()))
+            .map(|fact| (fact.label.text.as_str(), fact.value.text.as_str()))
             .collect();
         let sent: Vec<_> = (card["facts"].as_array().unwrap().iter())
             .map(|fact| {
@@ -41,12 +41,12 @@ fn the_card_says_itself_how_much_and_for_what() {
             .collect();
         assert_eq!(facts, sent, "{name}");
         assert!(
-            matches!(&page.silence, Silence::Words(text) if text.0 == card["noAnswer"]),
+            matches!(&page.silence, Silence::Words(text) if text.text == card["noAnswer"]),
             "{:?}",
             page.silence
         );
         let offer = phone.offer(choice);
-        assert_eq!(offer.label.0, button);
+        assert_eq!(offer.label.text, button);
         assert!(offer.allows && offer.needs_check, "{name}");
     }
 }
@@ -87,7 +87,7 @@ fn a_list_says_that_a_limit_is_reached() {
     assert_eq!(records.len(), 3);
     for record in records {
         let raw = serde_json::value::to_raw_value(record).unwrap().into();
-        assert_eq!(glance(&raw, &names()).line, GlanceLine::Spending);
+        assert_eq!(glance(&raw, &names()).glance().line, GlanceLine::Spending);
     }
 }
 

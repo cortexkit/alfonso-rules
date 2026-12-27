@@ -72,7 +72,10 @@ fn what_is_no_change() {
     }
     assert_eq!(
         phone.page().silence,
-        Silence::Words(phone_approval::CardText("It waits.".into()))
+        Silence::Words(phone_approval::CardText {
+            text: "It waits.".into(),
+            at: phone_approval::At::Card("no_answer".into())
+        })
     );
 
     // It needs a check now, because the person has switched that on for all cards. The button's words are others, and what a yes
@@ -95,7 +98,10 @@ fn the_request_cannot_rename_a_known_fonso() {
     assert_eq!(page.who, originally.who);
     assert_eq!(
         page.request_calls_itself,
-        Some(phone_approval::CardText("Someone Else".into()))
+        Some(phone_approval::CardText {
+            text: "Someone Else".into(),
+            at: phone_approval::At::AsWritten
+        })
     );
     assert_eq!(page.version, originally.version);
 }
@@ -156,7 +162,10 @@ fn choices_that_still_exist_stay() {
         page.line,
         Some(Line::ChoicesGone {
             names: ["Orchard", "Garden Club"]
-                .map(|name| phone_approval::CardText(name.into()))
+                .map(|name| phone_approval::CardText {
+                    text: name.into(),
+                    at: phone_approval::At::AsWritten
+                })
                 .to_vec(),
             more: 0,
         })

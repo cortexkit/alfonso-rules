@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: 仅限 a.txt、b.txt以及另外 5 个。
     tools 2 of 1000002: 仅限 a.txt、b.txt以及另外 1000000 个。
 
+hook_removed_both (sentence)
+    all: 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查，看到的消息和工具结果也不再经过它的更改。
+
+hook_removed_changes (sentence)
+    all: 从现在起，你的 Fonso 看到的消息和工具结果不再经过它的更改。
+
+hook_removed_checks (sentence)
+    all: 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查。
+
 hook_result_add (sentence)
     all: 可以读取工具返回的结果，并添加文字。
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: 模块
 
+module_answer_faulty (sentence)
+    all: “claustrum”正在运行，但它对自己在聊天中做什么的说明有误。换一个版本可能会解决这个问题。
+    module without a name: “newer-than-this”正在运行，但它对自己在聊天中做什么的说明有误。换一个版本可能会解决这个问题。
+
 module_as_before_until_answer (sentence)
     all: 在你回答之前，“claustrum”只会做你之前允许的事。
     module without a name: 在你回答之前，“newer-than-this”只会做你之前允许的事。
+
+module_chats_go_on (sentence)
+    all: 你的聊天会继续，但不使用这个程序。
+
+module_chats_wait (sentence)
+    all: 新聊天会等待，直到情况改变，或者你关闭这个程序，或在“权限”页面撤销它的权限。已经在运行的聊天会照常继续。
+
+module_denied (sentence)
+    all: 不允许“claustrum”在你的聊天中运行。
+    module without a name: 不允许“newer-than-this”在你的聊天中运行。
+
+module_denied_more (sentence)
+    all: 不允许“claustrum”在你的聊天中执行超出你之前允许范围的操作。
+    module without a name: 不允许“newer-than-this”在你的聊天中执行超出你之前允许范围的操作。
+
+module_needs_newer (sentence)
+    all: “claustrum”需要“模型运行器”做不到的功能。更新“模型运行器”或这个程序可能会解决这个问题。
+    module without a name: “newer-than-this”需要“模型运行器”做不到的功能。更新“模型运行器”或这个程序可能会解决这个问题。
+    programs thalamus: “claustrum”需要“第三方智能体程序”做不到的功能。更新“第三方智能体程序”或这个程序可能会解决这个问题。
+    programs both: “claustrum”需要“模型运行器”和“第三方智能体程序”做不到的功能。更新这两者或这个程序可能会解决这个问题。
+
+module_not_answering (sentence)
+    all: “claustrum”正在运行，但上次有聊天询问它做什么时，它没有回答。
+    module without a name: “newer-than-this”正在运行，但上次有聊天询问它做什么时，它没有回答。
+
+module_not_supported (sentence)
+    all: “模型运行器”无法使用“claustrum”这类程序。更新“模型运行器”可能会解决这个问题。
+    module without a name: “模型运行器”无法使用“newer-than-this”这类程序。更新“模型运行器”可能会解决这个问题。
+    programs thalamus: “第三方智能体程序”无法使用“claustrum”这类程序。更新“第三方智能体程序”可能会解决这个问题。
+    programs both: “模型运行器”和“第三方智能体程序”无法使用“claustrum”这类程序。更新这两者可能会解决这个问题。
+
+module_program_too_old (sentence)
+    all: “claustrum”在聊天中的功能需要更新版本的“模型运行器”。
+    module without a name: “newer-than-this”在聊天中的功能需要更新版本的“模型运行器”。
+    programs thalamus: “claustrum”在聊天中的功能需要更新版本的“第三方智能体程序”。
+    programs both: “claustrum”在聊天中的功能需要更新版本的“模型运行器”和“第三方智能体程序”。
+
+module_refused_to_say (sentence)
+    all: “claustrum”正在运行，但拒绝说明它在聊天中做什么。
+    module without a name: “newer-than-this”正在运行，但拒绝说明它在聊天中做什么。
 
 module_unused_until_answer (sentence)
     all: 在你回答之前，“claustrum”不会用于任何聊天。
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: 有一个任务正在等待。开始等待的时间：09:00。下次尝试：09:00。工作会自动继续。
     count 5: 有 5 个任务正在等待。开始等待的时间：09:00。下次尝试：09:00。工作会自动继续。
     count 1000000: 有 1000000 个任务正在等待。开始等待的时间：09:00。下次尝试：09:00。工作会自动继续。
+
+your_chats (label)
+    all: 你的聊天
 

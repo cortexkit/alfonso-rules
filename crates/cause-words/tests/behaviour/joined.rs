@@ -1,7 +1,7 @@
-//! The list of Agent Coordination comes in four files, and here it's one.
+//! The list of Agent Coordination comes in four files, and here it's one. Its phrases for the rows of the permissions have joined it later.
 //!
-//! The rule: the causes stay as they came, and behind them stand the phrases of the other three, sorted by their codes. Taken apart again,
-//! each file has to be the owner's, byte for byte.
+//! The rule: the causes stay as they came, and behind them stand the phrases of the others, sorted by their codes. Taken apart again,
+//! each of the four files has to be the owner's, byte for byte.
 
 use serde_json::{Value, json};
 use sha2::{Digest as _, Sha256};
@@ -16,9 +16,25 @@ enum Part {
     Cards,
     /// Fonsos, imports and limits.
     Notices,
+    /// The rows of the permissions.
+    Rows,
 }
 
 fn part(code: &str) -> Part {
+    let rows = [
+        "hook_removed_",
+        "module_answer_faulty",
+        "module_chats_",
+        "module_denied",
+        "module_needs_newer",
+        "module_not_",
+        "module_program_too_old",
+        "module_refused_to_say",
+        "your_chats",
+    ];
+    if rows.iter().any(|start| code.starts_with(start)) {
+        return Part::Rows;
+    }
     let cards = [
         "allow",
         "do_not_allow",
@@ -84,4 +100,6 @@ fn the_list_is_the_owner_s_files_put_together() {
         let file = json!({"schema": list["schema"], "owner": list["owner"], "phrases": phrases});
         assert_eq!(hash(&file), theirs);
     }
+    let rows = |one: &&Value| part(one["code"].as_str().unwrap()) == Part::Rows;
+    assert_eq!(phrases.iter().filter(rows).count(), 14);
 }

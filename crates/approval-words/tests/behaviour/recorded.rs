@@ -19,6 +19,8 @@ use serde_json::{Value, json};
 
 use super::{APP, no_naked_quotes, snapshot};
 
+mod localized;
+
 const START: i64 = 1_800_000_000_000;
 const STEADY: i64 = 5_000_000;
 const COMPUTER: &str = "computer-studio";
@@ -201,8 +203,8 @@ impl Replay {
     }
 
     fn snapshot(&self) -> String {
-        let source = self.page();
-        snapshot::write(&source, &page(&source, &APP))
+        let reading = self.core.reading().expect("an open page");
+        snapshot::write(reading.page(), &page(&reading, &APP))
     }
 
     fn reads_text(&mut self, reply: &Value) -> String {
@@ -250,7 +252,7 @@ impl Replay {
             let said = check(prompt, page.what.as_deref(), &APP);
             let title = match said.title {
                 CheckTitle::App(sentence) => text(&sentence),
-                CheckTitle::Card(card) => card.0,
+                CheckTitle::Card(card) => card.text,
             };
             no_naked_quotes(&said.line);
             prompts.push_str(&format!("--- check ---\n{title}\n{}\n", text(&said.line)));
@@ -305,7 +307,7 @@ fn add_to_list(pages: &mut Snapshots, set: &str, at: &str, card: &Value, vault: 
             no_naked_quotes(sentence);
             shown.push_str(&format!("Line: {}\n", text(sentence)));
         }
-        Headline::Card(own) => shown.push_str(&format!("Card's line: {}\n", own.0)),
+        Headline::Card(own) => shown.push_str(&format!("Card's line: {}\n", own.text)),
     }
     shown.push_str(&format!("Place: {}\n", text(&row.place)));
     if let Some(asked_on) = &row.asked_on {
@@ -462,7 +464,8 @@ fn a_setting_that_its_module_holds_back_counts_later() {
             "options": [{"id": "approve", "label": "Approve", "effect": "choose"}, {"id": "decline", "label": "Decline", "effect": "decline"}],
         });
         plan["apply"]["modules"][0]["deferred_live_fields"] = json!([]);
-        let words = page(&Replay::new(&card).page(), &APP);
+        let replay = Replay::new(&card);
+        let words = page(&replay.core.reading().unwrap(), &APP);
         let settings = words.signed.unwrap().settings.unwrap();
         crate::text(settings.changes[0].applies.as_ref().unwrap())
     };

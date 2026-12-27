@@ -5,10 +5,9 @@
 use phone_approval::{Fonso, Media, MediaKind, MediaReason, MediaRule, Offer, SpendingFor, Who};
 
 use crate::{
-    App, Device,
+    App, CardSays, Device, card,
     parts::{
-        FillSentence, Filling, money, name, plain_address_or_marked, quoted, render, render1,
-        unnamed,
+        FillSentence, Filling, money, name, plain_address_or_marked, render, render1, unnamed,
     },
     w,
 };
@@ -111,8 +110,8 @@ pub(crate) fn show(
             w::media::media_model,
             w::approval::parts(
                 lang,
-                plain_address_or_marked(lang, &media.model.0),
-                provider(&media.provider.0, app),
+                plain_address_or_marked(lang, &media.model.text),
+                provider(&media.provider.text, app),
             ),
         ),
         cost: if holds_more {
@@ -178,10 +177,15 @@ pub(crate) fn spends_for(of: &SpendingFor, who: Option<&Who>, app: &App<'_>) -> 
 }
 
 /// "Ada wants to make “one 10-second video”". The output is the Spending Tracker's word, so it stands between marks.
-pub(crate) fn question(media: &Media, who: Option<&Who>, app: &App<'_>) -> Sentence {
+pub(crate) fn question(
+    media: &Media,
+    who: Option<&Who>,
+    card: Option<&CardSays>,
+    app: &App<'_>,
+) -> Sentence {
     let lang = crate::language(app.language);
     let asks = fonso(Some(&media.agent_id), who, app);
-    match quoted(lang, Some(&media.output.0)) {
+    match card::quoted(card, &media.output, lang) {
         Some(output) => w::media::media_wants(lang, asks, output),
         None => w::media::media_wants_unnamed(lang, asks),
     }

@@ -1,0 +1,131 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Account",
+      "value": "work"
+    },
+    {
+      "label": "Sign-in page",
+      "value": "accounts.shop.example"
+    },
+    {
+      "label": "Opened after sign-in",
+      "value": "shop.example/orders?id=…"
+    },
+    {
+      "label": "Browser",
+      "value": "Sign in in a new, empty browser window; your own browser is not touched"
+    },
+    {
+      "label": "Storage",
+      "value": "Your CortexKit login store."
+    },
+    {
+      "label": "Other browsers",
+      "value": "Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Save your shop.example login in the Credential Vault?",
+  "scope": {
+    "account": "work",
+    "credential_domain": "shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Save a login",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "account"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "sign_in_page"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "opened_after_sign_in"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "browser"
+        },
+        "value": {
+          "code": "in_a_new_empty_window",
+          "values": {
+            "system": "any"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "storage"
+        },
+        "value": {
+          "code": "in_your_login_store"
+        }
+      },
+      {
+        "label": {
+          "code": "other_browsers"
+        },
+        "value": {
+          "code": "may_sign_you_out_elsewhere"
+        }
+      }
+    ],
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_save_login",
+      "values": {
+        "site": "shop.example"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "save_a_login"
+    }
+  }
+}

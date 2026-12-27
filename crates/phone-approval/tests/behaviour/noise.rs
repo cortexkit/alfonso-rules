@@ -3,8 +3,8 @@
 //! The judge here reads the card in its own way and knows nothing of how the crate does it.
 
 use phone_approval::{
-    Answered, CardText, Checked, Event, Kind, Offer, Page, Place, ProgramsAre, Reading, TextEnd,
-    TextIs,
+    Action, Answered, CardText, Checked, Event, Kind, Offer, Page, Place, ProgramsAre, Reading,
+    TextEnd, TextIs,
 };
 use phone_approval_fakes::sample;
 use serde_json::{Value, json};
@@ -219,8 +219,12 @@ fn doubled(card: &Value, place: &str) -> String {
     marked.to_string().replace(&json!(mark).to_string(), &twice)
 }
 
-fn text(value: &Value) -> Option<CardText> {
-    value.as_str().map(|text| CardText(text.to_owned()))
+fn text(value: &Value) -> Option<&str> {
+    value.as_str()
+}
+
+fn shown(text: &CardText) -> &str {
+    text.text.as_str()
 }
 
 /// Whether the page says everything that this yes allows.
@@ -236,25 +240,28 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
     assert_eq!(what.kind, kind);
     assert_eq!(card["state"], "pending");
     assert_eq!(
-        (&what.prompt, &what.title),
-        (&text(&card["prompt"]), &text(&card["title"]))
+        (
+            what.prompt.as_ref().map(shown),
+            what.title.as_ref().map(shown)
+        ),
+        (text(&card["prompt"]), text(&card["title"]))
     );
     assert!(what.prompt.is_some());
-    for (member, shown) in [
+    for (member, part) in [
         ("preview", &what.preview),
         ("explanation", &what.explanation),
         ("changes", &what.changes),
     ] {
-        let shown = shown
+        let shown = part
             .as_ref()
-            .map(|shown| (Some(shown.label.clone()), Some(shown.text.clone())));
+            .map(|part| (Some(shown(&part.label)), Some(shown(&part.text))));
         let there = card
             .get(member)
             .map(|part| (text(&part["label"]), text(&part["text"])));
         assert_eq!(shown, there);
     }
     let facts: Vec<_> = (what.facts.iter())
-        .map(|fact| (Some(fact.label.clone()), Some(fact.value.clone())))
+        .map(|fact| (Some(shown(&fact.label)), Some(shown(&fact.value))))
         .collect();
     let there: Vec<_> = match card.get("facts") {
         Some(facts) => {
@@ -268,7 +275,7 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
     };
     assert_eq!(facts, there);
     assert_eq!(
-        what.target.as_ref().map(|target| target.label.clone()),
+        what.target.as_ref().map(|target| shown(&target.label)),
         card.get("target").and_then(|target| text(&target["label"]))
     );
 
@@ -293,7 +300,7 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
     };
     assert_eq!(option["effect"], "grant");
     assert_eq!(
-        (Some(offer.label.clone()), offer.detail.clone()),
+        (Some(shown(&offer.label)), offer.detail.as_ref().map(shown)),
         (text(&option["label"]), option.get("detail").and_then(text))
     );
     let is_for_programs = kind == Kind::SandboxEscape && offer.id == "always_programs";
@@ -302,18 +309,25 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
         is_for_programs || option.get("group").is_some()
     );
     if is_for_programs {
-        let shown = page.programs.as_ref().expect("they are shown");
-        assert_eq!(shown.are, ProgramsAre::Offered);
+        let programs = page.programs.as_ref().expect("they are shown");
+        assert_eq!(programs.are, ProgramsAre::Offered);
         let filed = &card["sandboxEscape"]["always_programs"];
         let texts = |all: &Value| {
             let all = all.as_array().expect("a list").iter();
-            all.map(|path| text(path).expect("a path"))
+            all.map(|path| text(path).expect("a path").to_owned())
                 .collect::<Vec<_>>()
         };
-        assert_eq!(Some(&shown.project), text(&filed["project_root"]).as_ref());
-        assert_eq!(shown.programs, texts(&filed["programs"]));
+        assert_eq!(Some(shown(&programs.project)), text(&filed["project_root"]));
         assert_eq!(
-            shown.worktrees.as_ref().map(|its| its.folders.clone()),
+            programs.programs.iter().map(shown).collect::<Vec<_>>(),
+            texts(&filed["programs"])
+        );
+        assert_eq!(
+            programs.worktrees.as_ref().map(|its| its
+                .folders
+                .iter()
+                .map(|text| text.text.clone())
+                .collect::<Vec<_>>()),
             filed.get("worktrees").map(texts)
         );
     }
@@ -355,14 +369,14 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
             assert_eq!(page.sections.len(), sections.len());
             for (shown, there) in page.sections.iter().zip(sections) {
                 assert_eq!(
-                    (json!(shown.section.key), json!(shown.section.label.0)),
+                    (json!(shown.section.key), json!(shown.section.label.text)),
                     (there["key"].clone(), there["label"].clone())
                 );
                 let things: Vec<_> = shown
                     .section
                     .options
                     .iter()
-                    .map(|thing| json!([thing.id, thing.label.0]))
+                    .map(|thing| json!([thing.id, thing.label.text]))
                     .collect();
                 let there: Vec<_> = there["options"]
                     .as_array()
@@ -382,11 +396,11 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
         assert!(is_for_programs || offer.id == "run_once", "{}", offer.id);
         assert_eq!(
             json!([
-                command.text.0,
-                command.folder.0,
-                command.shell.0,
+                command.text.text,
+                command.folder.text,
+                command.shell.text,
                 command.keeps_running,
-                command.reason.0
+                command.reason.text
             ]),
             json!([
                 there["command"],
@@ -396,15 +410,137 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
                 there["reason"]
             ])
         );
-        assert!(!command.text.0.contains(['\u{202E}', '\u{0}']));
+        assert!(!command.text.text.contains(['\u{202E}', '\u{0}']));
     }
     if let Some(tool) = &what.tool {
-        assert_eq!(tool.command, card.get("command").and_then(text));
         assert_eq!(
-            json!(tool.paths.iter().map(|path| &path.0).collect::<Vec<_>>()),
+            tool.command.as_ref().map(shown),
+            card.get("command").and_then(text)
+        );
+        assert_eq!(
+            json!(tool.paths.iter().map(|path| &path.text).collect::<Vec<_>>()),
             card.get("paths").cloned().unwrap_or(json!([]))
         );
     }
+}
+
+fn drive(card: &Value, text: String) -> (Page, Vec<Action>, Vec<Action>) {
+    let mut phone = Phone::new();
+    let number = phone.opens(None, "el_1");
+    let end = Reading::Answered(text.into_bytes(), phone.age());
+    let mut trace = phone.does(Event::Read(number, end));
+    if let Some((number, _)) = opening_of(&trace) {
+        // The computer opens exactly what the card has announced.
+        let marker = &card["transientPreview"];
+        let size = marker["bytes"].as_u64().expect("a number") as usize;
+        let opened =
+            json!({"label": marker["label"], "text": "x".repeat(size), "challenge": "word"});
+        trace.extend(phone.does(Event::TextCame(number, TextEnd::Answered(bytes(&opened)))));
+        trace.extend(phone.does(Event::TextWasRead(number)));
+    }
+    trace.extend(phone.waits(SECOND));
+    for section in phone.page().sections {
+        for thing in section
+            .section
+            .options
+            .iter()
+            .take(section.section.min as usize)
+        {
+            trace.extend(phone.picks(&section.section.key, &thing.id, true));
+        }
+    }
+    let page = phone.page();
+    for pale in page.options.iter().filter(|offer| offer.pale.is_some()) {
+        assert_eq!(phone.taps(&pale.id), [], "{card}");
+    }
+    if page.ticks_allow.is_some() {
+        return (page, trace, vec![]);
+    }
+    let offer = page
+        .options
+        .iter()
+        .find(|offer| offer.allows && offer.pale.is_none())
+        .or_else(|| page.options.iter().find(|offer| !offer.allows));
+    let Some(offer) = offer else {
+        return (page, trace, vec![]);
+    };
+    let mut actions = phone.taps(&offer.id);
+    if offer.takes_two_taps {
+        assert_eq!(actions, []);
+        trace.extend(phone.waits(SECOND));
+        actions = phone.taps(&offer.id);
+    }
+    if offer.needs_check {
+        assert_eq!(answer_of(&actions), None);
+        let check = check_of(&actions).expect("a check");
+        let end = phone.is_checked(check, Checked::Verified);
+        trace.extend(actions);
+        actions = end;
+    }
+    (page, trace, actions)
+}
+
+/// A card can explicitly give all its own text as written. These are valid words for an unspoiled random consent card.
+fn own_words(card: &Value) -> Value {
+    let mark = json!("as_written");
+    let fields = |value: &Value, names: &[&str]| -> Value {
+        names
+            .iter()
+            .filter(|name| value[**name].is_string())
+            .map(|&name| (name.to_owned(), mark.clone()))
+            .collect::<serde_json::Map<_, _>>()
+            .into()
+    };
+    let keyed = |list: &Value, id: &str, names: &[&str]| -> Value {
+        list.as_array()
+            .unwrap()
+            .iter()
+            .filter_map(|row| Some((row[id].as_str()?.to_owned(), fields(row, names))))
+            .collect::<serde_json::Map<_, _>>()
+            .into()
+    };
+    let mut words = fields(card, &["title", "prompt"]);
+    for (member, path) in [("commandNote", "command_note"), ("noAnswer", "no_answer")] {
+        if card[member].is_string() {
+            words[path] = mark.clone();
+        }
+    }
+    for (member, path) in [
+        ("target", "target"),
+        ("preview", "preview"),
+        ("transientPreview", "transient_preview"),
+        ("signIn", "sign_in"),
+    ] {
+        if card[member].is_object() {
+            words[path] = fields(&card[member], &["label"]);
+        }
+    }
+    for (member, labels) in [
+        ("options", &["label", "detail", "local_label"][..]),
+        ("inputs", &["label"][..]),
+    ] {
+        if card[member].is_array() {
+            words[member] = keyed(&card[member], "id", labels);
+        }
+    }
+    if let Some(facts) = card["facts"].as_array() {
+        words["facts"] = facts
+            .iter()
+            .map(|one| fields(one, &["label", "value"]))
+            .collect();
+    }
+    if let Some(sections) = card["cardPicks"]["sections"].as_array() {
+        words["picks"] = sections
+            .iter()
+            .filter_map(|section| {
+                let mut words = fields(section, &["label"]);
+                words["rows"] = keyed(&section["options"], "id", &["label", "name", "detail"]);
+                Some((section["key"].as_str()?.to_owned(), words))
+            })
+            .collect::<serde_json::Map<_, _>>()
+            .into();
+    }
+    words
 }
 
 #[test]
@@ -417,6 +553,8 @@ fn a_yes_only_to_what_is_shown() {
         if card["kind"] == "sandbox_escape" {
             card["expiresAtMs"] = json!(crate::support::START + 600_000);
         }
+        card.as_object_mut().unwrap().remove("words");
+        let right = own_words(&card);
         let mut twice = None;
         for _ in 0..random.below(4) {
             twice = spoil(&mut card, random);
@@ -424,39 +562,31 @@ fn a_yes_only_to_what_is_shown() {
                 break;
             }
         }
-        let text = match &twice {
-            Some(place) => doubled(&card, place),
+        let wire = |card: &Value| match &twice {
+            Some(place) => doubled(card, place),
             None => card.to_string(),
         };
-        let mut phone = Phone::new();
-        let number = phone.opens(None, "el_1");
-        let end = Reading::Answered(text.into_bytes(), phone.age());
-        let actions = phone.does(Event::Read(number, end));
-        if let Some((number, _)) = opening_of(&actions) {
-            // The computer opens exactly what the card has announced.
-            let marker = &card["transientPreview"];
-            let size = marker["bytes"].as_u64().expect("a number") as usize;
-            let opened =
-                json!({"label": marker["label"], "text": "x".repeat(size), "challenge": "word"});
-            phone.does(Event::TextCame(number, TextEnd::Answered(bytes(&opened))));
-            phone.does(Event::TextWasRead(number));
-        }
-        phone.waits(SECOND);
-        for section in phone.page().sections {
-            for thing in section
-                .section
-                .options
-                .iter()
-                .take(section.section.min as usize)
-            {
-                phone.picks(&section.section.key, &thing.id, true);
+        let baseline = drive(&card, wire(&card));
+        if card.is_object() {
+            let other = own_words(&with(dangerous(), |card| {
+                card["title"] = json!("A different question");
+                card["options"][0]["id"] = json!("other-option");
+            }));
+            for (name, words) in [
+                ("right", right),
+                ("other card", other),
+                ("damaged", json!({"title": 17})),
+            ] {
+                let with_words = with(card.clone(), |card| card["words"] = words);
+                let against = drive(&with_words, wire(&with_words));
+                // Action equality includes the calls' original JSON, not a reconstruction of their parameters.
+                assert_eq!(
+                    against, baseline,
+                    "{name} words changed a decision in case {case}"
+                );
             }
         }
-        let page = phone.page();
-        // A choice that needs a signature is of no use to a phone that can't give one, whatever stands behind it.
-        for pale in page.options.iter().filter(|offer| offer.pale.is_some()) {
-            assert_eq!(phone.taps(&pale.id), [], "{card}");
-        }
+        let (page, _, actions) = baseline;
         if page.ticks_allow.is_some() {
             // The computer hasn't said what the ticks allow.
             assert!(!page.options.iter().any(|its| its.allows && its.is_ready));
@@ -474,17 +604,6 @@ fn a_yes_only_to_what_is_shown() {
         judge(&card, &page, offer);
 
         // And what goes out is just that.
-        let mut actions = phone.taps(&offer.id);
-        if offer.takes_two_taps {
-            assert_eq!(actions, []);
-            phone.waits(SECOND);
-            actions = phone.taps(&offer.id);
-        }
-        if offer.needs_check {
-            assert_eq!(answer_of(&actions), None);
-            let check = check_of(&actions).expect("a check");
-            actions = phone.is_checked(check, Checked::Verified);
-        }
         let (_, params) = answer_of(&actions).expect("it goes out");
         assert_eq!(params["choiceId"], offer.id.as_str());
         let mut options = card["options"].as_array().expect("a list").iter();

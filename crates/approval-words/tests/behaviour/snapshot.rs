@@ -1,16 +1,17 @@
-use std::fmt::Write as _;
+use std::{borrow::Cow, fmt::Write as _};
 
 use approval_words::{
-    ComparisonWords, DestinationWords, Heading, MediaWords, SettingValue, Shown, SignedWords,
+    CardSays, CardWording, ComparisonWords, DestinationWords, Heading, MediaWords, SettingValue,
+    Shown, SignedWords,
 };
-use phone_approval::{Change, Comparison, Fact, Mark, Page, Silence};
+use phone_approval::{At, CardText, Change, Comparison, Fact, Mark, Page, Silence};
 use phone_signed::{Destination, Facts, Permission, Wants};
 use sentences::Sentence;
 
 use super::{no_naked_quotes, text};
 
 pub(super) fn write(source: &Page, shown: &Shown) -> String {
-    let mut out = View(String::new());
+    let mut out = View(String::new(), shown.card.as_ref());
     out.say("Who", &shown.head.title);
     out.maybe("Work", &shown.head.work);
     out.say("Place", &shown.head.place);
@@ -40,49 +41,49 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     if let Some(what) = &source.what {
         if shown.question.is_none() {
             if let Some(title) = &what.title {
-                out.raw("Card title", &title.0);
+                out.own("Card title", title);
             }
             if let Some(prompt) = &what.prompt {
-                out.raw("Card question", &prompt.0);
+                out.own("Card question", prompt);
             }
         }
         for line in &shown.spends_for {
             out.say("For whom", &line.title);
         }
         if let Some(target) = &what.target {
-            out.raw("Target", &target.label.0);
+            out.own("Target", &target.label);
         }
         if let Some(command) = &what.command {
-            out.raw("Command", &command.text.0);
-            out.raw("Folder", &command.folder.0);
-            out.raw("Shell", &command.shell.0);
+            out.raw("Command", &command.text.text);
+            out.raw("Folder", &command.folder.text);
+            out.raw("Shell", &command.shell.text);
             out.maybe("Lookalikes", &shown.lookalikes);
             if let Some(note) = &command.note {
-                out.raw("Service's note", &note.0);
+                out.own("Service's note", note);
             }
             out.maybe("Continues", &shown.details.keeps_running);
-            if !command.reason.0.is_empty() {
+            if !command.reason.text.is_empty() {
                 out.maybe("Whose reason", &shown.details.in_their_words);
-                out.raw("Reason", &command.reason.0);
+                out.raw("Reason", &command.reason.text);
             }
         }
         for warning in &what.warnings {
-            out.raw("Oddity", &warning.0);
+            out.own("Oddity", warning);
         }
         out.compared(&shown.details.comparison, what.comparison.as_ref());
         out.capabilities(&shown.details.capabilities, &what.capabilities);
         for fact in &what.facts {
-            out.raw(&fact.label.0, &fact.value.0);
+            out.pair(&fact.label, &fact.value);
         }
         if let Some(note) = &what.note {
             out.maybe("Whose note", &shown.details.in_their_words);
-            out.raw("Note", &note.0);
+            out.raw("Note", &note.text);
         }
         for item in [&what.explanation, &what.changes, &what.preview]
             .into_iter()
             .flatten()
         {
-            out.raw(&item.label.0, &item.text.0);
+            out.pair(&item.label, &item.text);
         }
         out.code_and_trial(
             &shown.details.source,
@@ -92,7 +93,7 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
         );
         out.heading("Sign in", &shown.details.sign_in);
         if let (Some(words), Some(field)) = (&shown.field, &what.field) {
-            out.raw("Field", &field.label.0);
+            out.own("Field", &field.label);
             out.say("In the field", &words.hint);
             out.say("Sealed", &words.sealed);
             out.maybe("Field note", &words.note);
@@ -102,10 +103,10 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     out.maybe("Continue", &shown.continue_until);
     out.maybe("Without an answer", &shown.silence);
     if let Silence::Words(custom) = &source.silence {
-        out.raw("Card without an answer", &custom.0);
+        out.own("Card without an answer", custom);
     }
     for (spec, wording) in source.sections.iter().zip(&shown.sections) {
-        out.raw("Section", &spec.section.label.0);
+        out.own("Section", &spec.section.label);
         out.say("Limit", &wording.limit);
         for ((item, row), words) in (spec.section.options.iter())
             .zip(&spec.rows)
@@ -119,9 +120,9 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
                 (true, Mark::On) => "    [x]",
                 (true, Mark::Through) => "    (x)",
             };
-            out.raw(mark, &item.title.0);
+            out.own(mark, &item.title);
             if let Some(detail) = &item.detail {
-                out.raw("Its second line", &detail.0);
+                out.own("Its second line", detail);
             }
             out.maybe("Below it", &words.stays_out);
             out.maybe("Below it", &words.more);
@@ -152,14 +153,14 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     }
     if let (Some(programs), Some(data)) = (&shown.programs, &source.programs) {
         out.say("Programs section", &programs.title);
-        out.raw(&text(&programs.project), &data.project.0);
+        out.raw(&text(&programs.project), &data.project.text);
         for one in &data.programs {
-            out.raw(&text(&programs.programs), &one.0);
+            out.raw(&text(&programs.programs), &one.text);
         }
         if let Some(trees) = &data.worktrees {
             out.maybe("Worktrees", &programs.worktrees);
             for folder in &trees.folders {
-                out.raw(if trees.is_ticked { "[x]" } else { "[ ]" }, &folder.0);
+                out.raw(if trees.is_ticked { "[x]" } else { "[ ]" }, &folder.text);
             }
         }
         out.maybe("Warning", &programs.note);
@@ -169,10 +170,10 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
         if let Some(title) = &wording.title {
             out.say("Option", title);
         } else {
-            out.raw("Option", &option.label.0);
+            out.own("Option", &option.label);
         }
         if let Some(detail) = &option.detail {
-            out.raw("Detail", &detail.0);
+            out.own("Detail", detail);
         }
         if let Some(permission) = &wording.permission {
             if let Some(record) = option
@@ -205,9 +206,32 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     out.0
 }
 
-struct View(String);
+struct View<'a>(String, Option<&'a CardSays>);
 
-impl View {
+pub(super) fn card_text<'a>(card: Option<&CardSays>, source: &'a CardText) -> Cow<'a, str> {
+    if let At::Card(path) = &source.at
+        && let Some(CardWording::Ours(paragraphs)) = card.and_then(|card| card.get(path))
+    {
+        return Cow::Owned(
+            paragraphs
+                .iter()
+                .map(|one| one.lines.iter().map(text).collect::<Vec<_>>().join("\n"))
+                .collect::<Vec<_>>()
+                .join("\n\n"),
+        );
+    }
+    Cow::Borrowed(&source.text)
+}
+
+impl View<'_> {
+    fn own(&mut self, field: &str, value: &CardText) {
+        self.raw(field, &card_text(self.1, value));
+    }
+
+    fn pair(&mut self, field: &CardText, value: &CardText) {
+        self.own(&card_text(self.1, field), value);
+    }
+
     fn raw(&mut self, field: &str, value: &str) {
         write!(self.0, "{field}:").unwrap();
         if !value.is_empty() {
@@ -387,21 +411,21 @@ impl View {
             self.maybe("Unsigned claims", &install.says_itself);
             if let Some(claims) = &source.says_itself {
                 if let Some(title) = &claims.title {
-                    self.raw("Title", &title.0);
+                    self.raw("Title", &title.text);
                 }
                 for body in [&claims.explanation, &claims.changes, &claims.preview]
                     .into_iter()
                     .flatten()
                 {
-                    self.raw(&body.label.0, &body.text.0);
+                    self.raw(&body.label.text, &body.text.text);
                 }
                 for warning in &claims.warnings {
-                    self.raw("Oddity", &warning.0);
+                    self.raw("Oddity", &warning.text);
                 }
                 self.compared(&install.comparison, claims.comparison.as_ref());
                 self.capabilities(&install.capabilities, &claims.capabilities);
                 for fact in &claims.facts {
-                    self.raw(&fact.label.0, &fact.value.0);
+                    self.raw(&fact.label.text, &fact.value.text);
                 }
                 self.code_and_trial(
                     &install.source,
@@ -501,11 +525,11 @@ impl View {
         };
         self.say("Comparison", &words.title);
         if let Some(note) = &source.note {
-            self.raw("Author's note", &note.0);
+            self.own("Author's note", note);
         }
         assert_eq!(words.rows.len(), source.rows.len());
         for (row, said) in source.rows.iter().zip(&words.rows) {
-            self.raw("Difference", &row.label.0);
+            self.own("Difference", &row.label);
             self.maybe("Change", said);
             let texts: Vec<_> = match &row.change {
                 Change::Changed { before, after } => before.iter().chain([after]).collect(),
@@ -513,7 +537,7 @@ impl View {
                 Change::Other(texts) => texts.iter().collect(),
             };
             for one in texts {
-                self.raw("Text", &one.0);
+                self.own("Text", one);
             }
         }
         self.say("Rest", &words.rest);
@@ -523,7 +547,7 @@ impl View {
         assert_eq!(title.is_some(), !facts.is_empty());
         self.maybe("Capabilities", title);
         for fact in facts {
-            self.raw(&fact.label.0, &fact.value.0);
+            self.pair(&fact.label, &fact.value);
         }
     }
 
@@ -535,15 +559,15 @@ impl View {
         trial: Option<&phone_approval::DryRun>,
     ) {
         if let (Some(label), Some(code)) = (code_label, code) {
-            self.raw(&text(label), &code.text.0);
+            self.raw(&text(label), &code.text.text);
         }
         if let (Some(label), Some(trial)) = (trial_label, trial) {
-            self.raw(&text(label), &trial.summary.0);
+            self.own(&text(label), &trial.summary);
             for effect in &trial.would {
-                self.raw("Would", &effect.0);
+                self.own("Would", effect);
             }
             for problem in &trial.problems {
-                self.raw("Problem", &problem.0);
+                self.own("Problem", problem);
             }
         }
     }

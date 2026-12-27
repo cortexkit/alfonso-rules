@@ -1,0 +1,116 @@
+{
+  "default": "keep",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Browser launched",
+      "value": "14 Nov 2023, 22:13 UTC"
+    },
+    {
+      "label": "Checked",
+      "value": "No running program is using the Fonso browser profile; The browser's lock points to a program that isn't a browser"
+    },
+    {
+      "label": "Why",
+      "value": "After a restart, CortexKit couldn't confirm the last Fonso browser had closed."
+    },
+    {
+      "label": "Before clearing",
+      "value": "These checks run again."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "clear",
+      "label": "Clear it"
+    },
+    {
+      "effect": "decline",
+      "id": "keep",
+      "label": "Keep it locked"
+    }
+  ],
+  "prompt": "Clear the stuck record so the Fonso browser can open again?",
+  "scope": {
+    "profile_uuid": "7f0c2a8e-0000-4000-8000-000000000001",
+    "sequence": 12
+  },
+  "target": {
+    "kind": "machine",
+    "label": "the Fonso browser profile"
+  },
+  "title": "Fix the Fonso browser",
+  "urgency": "normal",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "browser_launched"
+        },
+        "value": {
+          "code": "launched_at",
+          "values": {
+            "at": 1700000000250
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "checked"
+        },
+        "value": {
+          "code": "browser_checks",
+          "values": {
+            "lock": "other_program",
+            "programs": "none_uses_it"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "why"
+        },
+        "value": {
+          "code": "last_browser_not_confirmed_closed"
+        }
+      },
+      {
+        "label": {
+          "code": "before_clearing"
+        },
+        "value": {
+          "code": "checks_run_again"
+        }
+      }
+    ],
+    "options": {
+      "clear": {
+        "label": {
+          "code": "clear_it"
+        }
+      },
+      "keep": {
+        "label": {
+          "code": "keep_it_locked"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_clear_the_record"
+    },
+    "target": {
+      "label": {
+        "code": "the_fonso_browser_profile"
+      }
+    },
+    "title": {
+      "code": "fix_the_fonso_browser"
+    }
+  }
+}

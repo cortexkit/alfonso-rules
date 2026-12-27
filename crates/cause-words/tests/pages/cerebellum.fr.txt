@@ -699,3 +699,565 @@ store_unsupported
     store reminders: Vos rappels ne peuvent pas être lus avec le système de cet ordinateur.
         help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
 
+Phrases
+
+a_browser_on_this_computer (sentence)
+    all: Un navigateur sur cet ordinateur.
+
+access_on_listed_sites (label)
+    all: Naviguer sur les sites web indiqués
+    access edit: Modifier sur les sites web indiqués
+    access full: Accès complet au site sur les sites web indiqués
+
+access_on_public_sites (label)
+    all: Naviguer sur tous les sites web publics
+    access edit: Modifier sur tous les sites web publics
+    access full: Accès complet au site sur tous les sites web publics
+
+accessibility (label)
+    all: Accessibilité
+
+account (label)
+    all: Compte
+
+account_without_junk (label)
+    without account: Autre compte 2 (model.json) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+    without number: model.json (model.json) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+
+all_chats (label)
+    all: Toutes les discussions
+
+allow (button)
+    all: Autoriser
+
+allow_ability (title)
+    all: Autoriser la capacité « Bike Rides » ?
+
+allow_access_in_your_chrome (title)
+    all: Autoriser l’accès dans votre Chrome ?
+
+allow_app_control (title)
+    all: Autoriser le contrôle d’une application ?
+
+allow_browser_access (title)
+    all: Autoriser l’accès dans le navigateur du Fonso ?
+
+allow_in_app_for_a_while (button)
+    all: Autoriser pendant 1:30 : utiliser votre souris dans model.json
+    without app: Autoriser pendant 1:30 : utiliser votre souris dans une application sans nom lisible
+
+allow_mouse_and_keyboard (title)
+    all: Autoriser le contrôle de la souris et du clavier ?
+
+allow_mouse_in_app (title)
+    all: Autoriser pendant 1:30 le contrôle de la souris dans model.json ?
+    without app: Autoriser pendant 1:30 le contrôle de la souris dans une application sans nom lisible ?
+
+allow_on_listed_sites_for_a_while (button)
+    all: Autoriser pendant 1:30 au maximum sur les sites web indiqués ci-dessous
+
+allow_on_public_sites_for_a_while (button)
+    all: Autoriser sur tous les sites web publics pendant 1:30 au maximum
+
+allow_on_sites_for_a_while (button)
+    all: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt, b.txt et c.txt
+    sites 1 of 1: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt
+    sites 2 of 2: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt et b.txt
+    sites 2 of 3: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt, b.txt et 1 autre
+    sites 2 of 7: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt, b.txt et 5 autres
+    sites 2 of 1000002: Autoriser pendant 1:30 au maximum, sans les sous-domaines : a.txt, b.txt et 1000000 d’autres
+
+allow_this_call_once (button)
+    all: Autoriser une fois, uniquement pour cette action
+
+allow_this_takeover_once (button)
+    all: Autoriser une fois le contrôle de la souris et du clavier, uniquement pour cette action
+
+allow_until_app_closes (button)
+    all: Autoriser jusqu’à la fermeture de l’application
+
+always_allow_app (button)
+    all: Toujours autoriser : model.json
+    without app: Toujours autoriser : une application sans nom lisible
+
+always_allow_computer (button)
+    all: Toujours autoriser tout l’ordinateur
+
+always_allow_emails_to (button)
+    all: Toujours autoriser ce Fonso à envoyer des e-mails à model.json
+    where this_computer: Toujours autoriser ce Fonso à envoyer des e-mails à model.json, uniquement sur cet ordinateur
+
+always_allow_on_listed_sites (button)
+    all: Toujours autoriser sur les sites web indiqués ci-dessous
+    where this_computer: Toujours autoriser (uniquement sur cet ordinateur) sur les sites web indiqués ci-dessous
+
+always_allow_on_public_sites (button)
+    all: Toujours autoriser sur tous les sites web publics
+    where this_computer: Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur)
+
+always_allow_on_sites (button)
+    all: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt, b.txt et c.txt
+    domains 1 of 1: Toujours autoriser, avec tous les sous-domaines : a.txt ; sans les sous-domaines : a.txt, b.txt et c.txt
+    domains 2 of 2: Toujours autoriser, avec tous les sous-domaines : a.txt et b.txt ; sans les sous-domaines : a.txt, b.txt et c.txt
+    domains 2 of 3: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et 1 autre ; sans les sous-domaines : a.txt, b.txt et c.txt
+    domains 2 of 7: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et 5 autres ; sans les sous-domaines : a.txt, b.txt et c.txt
+    domains 2 of 1000002: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et 1000000 d’autres ; sans les sous-domaines : a.txt, b.txt et c.txt
+    without domains: Toujours autoriser, sans les sous-domaines : a.txt, b.txt et c.txt
+    sites 1 of 1: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt
+    sites 2 of 2: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt et b.txt
+    sites 2 of 3: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt, b.txt et 1 autre
+    sites 2 of 7: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt, b.txt et 5 autres
+    sites 2 of 1000002: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt, b.txt et 1000000 d’autres
+    without sites: Toujours autoriser, avec tous les sous-domaines : a.txt, b.txt et c.txt
+    where this_computer: Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : a.txt, b.txt et c.txt ; sans les sous-domaines : a.txt, b.txt et c.txt
+
+an_app_without_a_readable_name (value)
+    all: Une application sans nom lisible
+
+another_account (label)
+    all: Autre compte 2
+    number 0: Autre compte 0
+    number 1: Autre compte 1
+    number 5: Autre compte 5
+    number 1000000: Autre compte 1000000
+    without number: Autre compte
+
+app (label)
+    all: Application
+
+application_changed (label)
+    all: Application modifiée
+
+apps_it_may_use (label)
+    all: Applications qui peuvent être utilisées
+
+ask_for_app (sentence)
+    all: Autoriser l’accès à model.json ?
+    without app: Autoriser l’accès à une application sans nom lisible ?
+
+ask_for_more_website_access (sentence)
+    all: Navigateur propre au Fonso : passer à « Modifier » ?
+    access full: Navigateur propre au Fonso : passer à « Accès complet au site », y compris les formulaires de connexion et de paiement ?
+    browser yours: Votre Chrome : passer à « Modifier » ?
+    public browse: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués, ou autoriser « Naviguer » sur tous les sites web publics ?
+    public edit: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués, ou autoriser « Modifier » sur tous les sites web publics ?
+
+ask_for_mouse_and_keyboard (sentence)
+    all: Autoriser le contrôle de votre souris et de votre clavier ?
+
+ask_for_mouse_in_app (sentence)
+    all: Autoriser pendant 1:30 l’utilisation de votre souris dans model.json ?
+    without app: Autoriser pendant 1:30 l’utilisation de votre souris dans une application sans nom lisible ?
+
+ask_for_website_access (sentence)
+    all: Navigateur propre au Fonso : autoriser « Naviguer » ?
+    access edit: Navigateur propre au Fonso : autoriser « Modifier » ?
+    access full: Navigateur propre au Fonso : autoriser « Accès complet au site », y compris les formulaires de connexion et de paiement ?
+    browser yours: Votre Chrome : autoriser « Naviguer » ?
+    public browse: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués, ou « Naviguer » sur tous les sites web publics ?
+    public edit: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+
+ask_to_clear_the_record (sentence)
+    all: Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+
+ask_to_copy_login (sentence)
+    all: Copier votre identifiant pour model.json dans le navigateur du Fonso ?
+
+ask_to_save_login (sentence)
+    all: Enregistrer votre identifiant pour model.json dans « Coffre d’identifiants » ?
+
+ask_to_send_this_email (sentence)
+    all: Envoyer cet e-mail avec Apple Mail ?
+
+ask_to_send_this_reply (sentence)
+    all: Envoyer cette réponse avec Apple Mail ?
+
+ask_to_use_profiles_here (sentence)
+    all: Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+
+before_clearing (label)
+    all: Avant la suppression
+
+browser (label)
+    all: Navigateur
+
+browser_checks (sentence)
+    all: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
+    lock closed_program: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme déjà fermé.
+    lock other_program: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme qui n’est pas un navigateur.
+    lock running_browser: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un navigateur en cours d’utilisation.
+    lock other_computer: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur a été créé sur un autre ordinateur.
+    lock unreadable: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’a pas pu être lu.
+    programs one_uses_it: Un programme en cours utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
+    programs not_all_checked: Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur n’existe plus.
+
+browser_launched (label)
+    all: Ouverture du navigateur
+
+browser_profiles_moved (title)
+    all: Les profils du navigateur ont été déplacés
+
+browser_state (value)
+    all: identifiant disponible
+    state other_keychain: copie impossible (autre trousseau)
+    state temporary: seul un identifiant temporaire est enregistré
+    state nothing_saved: rien d’enregistré
+    state protected_by_system: Le système d’exploitation protège les données de ce navigateur
+    state unreadable: identifiants enregistrés illisibles
+    state safari: copie impossible depuis Safari
+    state not_copyable: copie impossible
+
+calendars_it_may_read (label)
+    all: Calendriers qui peuvent être lus
+
+can_read (sentence)
+    all: Peut lire.
+
+can_read_and_act (sentence)
+    all: Peut lire, appuyer sur des boutons, remplir des champs et saisir du texte.
+
+chats_it_may_read (label)
+    all: Discussions qui peuvent être lues
+
+checked (label)
+    all: Vérification
+
+checks_run_again (sentence)
+    all: Tout cela est vérifié une nouvelle fois.
+
+choose_people_in_abilities (sentence)
+    all: Pour choisir plutôt des personnes précises, activez « Bike Rides » dans « Capacités ».
+
+clear_it (button)
+    all: Supprimer l’enregistrement
+
+commands (label)
+    all: Commandes
+
+contact_groups_it_may_read (label)
+    all: Groupes de contacts qui peuvent être lus
+
+copy_a_login (title)
+    all: Copier un identifiant
+
+copy_login_from (button)
+    all: Copier mon identifiant depuis model.json
+
+covers (label)
+    all: S’applique à
+
+covers_every_app (sentence)
+    all: S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier.
+
+covers_every_app_but_terminals (sentence)
+    all: S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
+
+create_draft_in_mail (label)
+    all: Créer des brouillons d’e-mails dans Mail
+
+decline (button)
+    all: Refuser
+
+different_apps_run_in_it (sentence)
+    all: Différentes applications peuvent s’exécuter dans ce programme. Votre accord vaut pour chacune d’elles.
+
+domains_are (sentence)
+    all: Sites web avec tous les sous-domaines : a.txt, b.txt et c.txt
+    domains 1 of 1: Sites web avec tous les sous-domaines : a.txt
+    domains 2 of 2: Sites web avec tous les sous-domaines : a.txt et b.txt
+    domains 2 of 3: Sites web avec tous les sous-domaines : a.txt, b.txt et 1 autre
+    domains 2 of 7: Sites web avec tous les sous-domaines : a.txt, b.txt et 5 autres
+    domains 2 of 1000002: Sites web avec tous les sous-domaines : a.txt, b.txt et 1000000 d’autres
+
+dont_allow (button)
+    all: Ne pas autoriser
+
+dont_reply (button)
+    all: Ne pas envoyer la réponse
+
+dont_send (button)
+    all: Ne pas envoyer
+
+email (label)
+    all: E-mail
+
+email_already_answered (sentence)
+    all: Cet e-mail a déjà reçu une réponse.
+
+email_looks_automatic (sentence)
+    all: Cela ressemble à un e-mail automatique. Il se peut que personne ne lise la réponse.
+
+email_not_checked (sentence)
+    all: Alfonso n’a pas pu vérifier cet e-mail. Il est peut-être falsifié ou a peut-être déjà reçu une réponse.
+
+email_sender_not_proven (sentence)
+    all: Alfonso ne peut pas savoir si cet e-mail vient vraiment de cette adresse.
+
+ends_early_after_a_restart (sentence)
+    all: Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
+
+fix_the_fonso_browser (title)
+    all: Réparer le navigateur du Fonso
+
+from (label)
+    all: Copié depuis
+
+front_and_pointer_in_any_app (sentence)
+    all: Mettre des applications au premier plan, y saisir du texte et déplacer votre vrai pointeur, dans n’importe quelle application à l’écran.
+
+i_sign_in_myself (button)
+    all: Je me connecterai moi-même
+
+in_a_new_empty_window (sentence)
+    all: Vous vous connectez dans une nouvelle fenêtre de navigateur vide. Votre propre navigateur reste tel quel.
+    system windows: Vous vous connectez dans une nouvelle fenêtre de navigateur vide. Votre propre navigateur reste tel quel. Un dossier temporaire existe pendant quelques minutes pour cette connexion. Sous Windows, les programmes de sauvegarde autres que celui de Windows peuvent le copier pendant ce temps.
+
+in_your_login_store (sentence)
+    all: Dans « Coffre d’identifiants », sur cet ordinateur.
+
+keep_it_locked (button)
+    all: Le laisser verrouillé
+
+keeps_profiles (sentence)
+    all: 2 profils de navigateur sont conservés.
+    count 0: 0 profil de navigateur est conservé.
+    count 1: 1 profil de navigateur est conservé.
+    count 5: 5 profils de navigateur sont conservés.
+    count 1000000: 1000000 de profils de navigateur sont conservés.
+
+last_browser_not_confirmed_closed (sentence)
+    all: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
+
+launched_at (value)
+    all: 09:00
+
+let_fonso_use_ability (title)
+    all: Autoriser f1 à utiliser la capacité « Bike Rides » ?
+    fonso without a name: Autoriser f2 à utiliser la capacité « Bike Rides » ?
+
+limit (label)
+    all: Portée
+
+location (label)
+    all: Emplacement
+
+mail_adds_it_below (sentence)
+    all: Mail l’ajoute sous la réponse.
+
+mail_it_may_read (label)
+    all: E-mails qui peuvent être lus
+
+mailboxes_it_may_read (label)
+    all: Boîtes mail qui peuvent être lues
+
+may_sign_you_out_elsewhere (sentence)
+    all: Certains sites web n’acceptent qu’une session à la fois. Si vous vous connectez ici, vous serez peut-être déconnecté de ce site web dans vos autres navigateurs.
+
+mouse_in_app_covers (sentence)
+    all: L’utilisation de votre souris dans model.json pendant 1:30. Pendant ce temps, model.json peut passer au premier plan.
+    without app: L’utilisation de votre souris dans une application sans nom lisible pendant 1:30. Pendant ce temps, cette application peut passer au premier plan.
+
+named_access_covers (sentence)
+    all: Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    access edit: Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    access full: Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+
+no_cookie_is_read (sentence)
+    all: Aucun Fonso ni agent auxiliaire ne lit le contenu des cookies.
+
+not_audited (sentence)
+    all: Non vérifiée par CortexKit.
+
+note (label)
+    all: Remarque
+
+noun_app (value)
+    all: application
+
+noun_calendar (value)
+    all: calendrier
+
+noun_chat (value)
+    all: discussion
+
+noun_contact_group (value)
+    all: groupe de contacts
+
+noun_mail_command (value)
+    all: commande
+
+noun_mailbox (value)
+    all: boîte mail
+
+noun_reminder_list (value)
+    all: liste de rappels
+
+noun_site (value)
+    all: site web
+
+number_of_profiles (value)
+    all: 2
+    count 0: 0
+    count 1: 1
+    count 5: 5
+    count 1000000: 1000000
+
+only_fonso_profiles (sentence)
+    all: Concerne uniquement les profils du navigateur des Fonsos, pas vos propres navigateurs.
+
+only_over_https (sentence)
+    all: Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
+
+opened_after_sign_in (label)
+    all: Page ouverte après la connexion
+
+original_email (label)
+    all: E-mail d’origine
+
+other_browsers (label)
+    all: Autres navigateurs
+
+other_programs_can_change_it (sentence)
+    all: D’autres programmes peuvent modifier les fichiers de cette application.
+
+privacy (label)
+    all: Confidentialité
+
+profiles_affected (label)
+    all: Profils concernés
+
+public_sites_ask_again (sentence)
+    all: Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
+
+publisher (label)
+    all: Éditeur
+
+publisher_and_version (value)
+    all: model.json · version model.json
+
+reading_and_acting_in_app (sentence)
+    all: Lire et agir dans cette application.
+
+reminder_lists_it_may_read (label)
+    all: Listes de rappels qui peuvent être lues
+
+reply (button)
+    all: Envoyer la réponse
+
+reply_to_this_email (title)
+    all: Répondre à cet e-mail ?
+
+save_a_login (title)
+    all: Enregistrer un identifiant
+
+send (button)
+    all: Envoyer
+
+send_email_in_mail (label)
+    all: Envoyer des e-mails avec Mail
+
+send_email_with_apple_mail (title)
+    all: Envoyer un e-mail avec Apple Mail
+
+shows_your_own_network (sentence)
+    all: Cette page affiche aussi du contenu de votre propre réseau. Si vous autorisez l’accès, le Fonso le voit aussi.
+
+sign_in_page (label)
+    all: Page de connexion
+
+signature_has_changed (sentence)
+    all: La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus l’application que vous avez autorisée.
+
+site (label)
+    all: Site web
+
+site_can_save_by_itself (sentence)
+    all: Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
+
+sites_are (sentence)
+    all: Sites web sans les sous-domaines : a.txt, b.txt et c.txt
+    sites 1 of 1: Sites web sans les sous-domaines : a.txt
+    sites 2 of 2: Sites web sans les sous-domaines : a.txt et b.txt
+    sites 2 of 3: Sites web sans les sous-domaines : a.txt, b.txt et 1 autre
+    sites 2 of 7: Sites web sans les sous-domaines : a.txt, b.txt et 5 autres
+    sites 2 of 1000002: Sites web sans les sous-domaines : a.txt, b.txt et 1000000 d’autres
+
+sites_it_may_open (label)
+    all: Sites web qui peuvent être ouverts
+
+storage (label)
+    all: Lieu d’enregistrement
+
+subdomains_only_over_https (sentence)
+    all: Pour les sites web avec sous-domaines : uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
+
+switches_accessibility_on (sentence)
+    all: Cela active aussi les fonctions d’accessibilité de votre bureau. Sans elles, les Fonsos ne peuvent pas voir vos applications.
+
+terminal_runs_commands (sentence)
+    all: Dans un terminal, f1 peut exécuter n’importe quelle commande avec vos droits.
+    fonso without a name: Dans un terminal, f2 peut exécuter n’importe quelle commande avec vos droits.
+    without fonso: Dans un terminal, ce Fonso peut exécuter n’importe quelle commande avec vos droits.
+
+the_ability (value)
+    all: Bike Rides
+
+the_fonso_browser_profile (value)
+    all: Profil du navigateur du Fonso
+
+the_fonso_browser_profiles (value)
+    all: Profils du navigateur des Fonsos
+
+these_sites (value)
+    all: a.txt, b.txt et c.txt
+    sites 1 of 1: a.txt
+    sites 2 of 2: a.txt et b.txt
+    sites 2 of 3: a.txt, b.txt et 1 autre
+    sites 2 of 7: a.txt, b.txt et 5 autres
+    sites 2 of 1000002: a.txt, b.txt et 1000000 d’autres
+
+time_not_recorded (value)
+    all: Heure non enregistrée
+
+to_stop (label)
+    all: Pour arrêter
+
+touch_mouse_or_keyboard (sentence)
+    all: Bougez votre souris ou appuyez sur une touche.
+
+unknown (value)
+    all: information inconnue
+
+use_app_for_a_while (button)
+    all: Autoriser pendant 1:30 : model.json
+    without app: Autoriser pendant 1:30 : une application sans nom lisible
+
+use_computer_for_a_while (button)
+    all: Autoriser tout l’ordinateur pendant 1:30
+
+use_them_here (button)
+    all: Les utiliser au nouvel emplacement
+
+warning (label)
+    all: Avertissement
+
+what_access_covers (sentence)
+    all: Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    access edit: Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    access full: Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+
+why (label)
+    all: Raison
+
+writing_in_apple_mail (label)
+    all: Écrire dans Apple Mail
+
+your_mouse_and_keyboard (value)
+    all: Votre souris et votre clavier
+
+your_own_chrome (value)
+    all: Votre propre Chrome, avec vos sessions ouvertes
+
+your_own_network (label)
+    all: Votre propre réseau
+

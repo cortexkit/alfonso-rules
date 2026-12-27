@@ -1,0 +1,25 @@
+=== tool-permission.json/steps/28/reply/result ===
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Session permission
+Card question: A quick session wants to read /example/orchard/summary.txt
+Action: Reads files
+Files and folders: /example/orchard/summary.txt
+Reason: Read today's orchard summary
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== tool-permission.json/steps/30/reply/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Session permission
+Card question: A quick session wants to read /example/orchard/summary.txt
+Action: Reads files
+Files and folders: /example/orchard/summary.txt
+Reason: Read today's orchard summary

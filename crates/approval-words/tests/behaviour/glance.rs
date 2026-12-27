@@ -3,21 +3,22 @@
 use super::text;
 use approval_words::{App, Device, Headline, glance};
 use phone_approval::{
-    CardText, Fonso, Glance, GlanceAsker, GlanceLine, MediaKind, Place, SecretGlance, Who,
+    CardText, Fonso, Glance, GlanceAsker, GlanceLine, GlanceReading, MediaKind, Place,
+    SecretGlance, Who,
 };
 use phone_signed::Decision;
 
 use super::{APP, no_naked_quotes};
 
-fn from(line: GlanceLine, asker: GlanceAsker) -> Glance {
-    Glance {
+fn from(line: GlanceLine, asker: GlanceAsker) -> GlanceReading {
+    GlanceReading::without_served(Glance {
         line,
         asker,
         place: Place::On("home-pc".into()),
         expires_at_ms: None,
         state: None,
         protected: false,
-    }
+    })
 }
 
 fn fonso(name: Option<&str>) -> Fonso {
@@ -40,7 +41,7 @@ fn line(line: GlanceLine, asker: GlanceAsker) -> String {
             no_naked_quotes(&sentence);
             text(&sentence)
         }
-        Headline::Card(CardText(own)) => format!("card: {own}"),
+        Headline::Card(CardText { text: own, .. }) => format!("card: {own}"),
     }
 }
 
@@ -52,7 +53,10 @@ fn every_line_says_what_the_page_would() {
     let permission = |decision, count| GlanceLine::Permission { decision, count };
     for (one, expected) in [
         (
-            GlanceLine::Question(CardText("Open the gate?".into())),
+            GlanceLine::Question(CardText {
+                text: "Open the gate?".into(),
+                at: phone_approval::At::AsWritten,
+            }),
             "card: Open the gate?",
         ),
         (GlanceLine::Sandbox, "Run one command outside the sandbox?"),
@@ -131,7 +135,10 @@ fn every_line_says_what_the_page_would() {
 fn a_media_line_begins_with_the_cost_and_holds_apart_what_is_reserved() {
     let media = |reservation_nanos| GlanceLine::Media {
         kind: MediaKind::Video,
-        output: CardText("one 10-second video".into()),
+        output: CardText {
+            text: "one 10-second video".into(),
+            at: phone_approval::At::AsWritten,
+        },
         estimate_nanos: 1_120_000_000,
         reservation_nanos,
     };
@@ -203,12 +210,12 @@ fn a_list_that_does_not_know_who_asks_does_not_say_that_a_fonso_does() {
 #[test]
 fn a_card_for_every_computer_says_so_and_who_has_it() {
     let said = glance(
-        &Glance {
+        &GlanceReading::without_served(Glance {
             place: Place::EveryComputer {
                 asked_on: "home-pc".into(),
             },
-            ..from(GlanceLine::Sandbox, ada())
-        },
+            ..from(GlanceLine::Sandbox, ada()).into_glance()
+        }),
         &APP,
     );
     assert_eq!(text(&said.place), "On every computer");

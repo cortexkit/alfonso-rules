@@ -63,7 +63,10 @@ impl Definition {
             (!hidden::is_blank(&text) && hidden::is_faithful(&text, false)).then_some(text)
         };
         let id = visible(field.need("id")?)?;
-        let label = CardText(visible(field.need("label")?)?);
+        let label = CardText::card(
+            visible(field.need("label")?)?,
+            format!("inputs/{}/label", crate::page::segment(&id)),
+        );
         let max_bytes = field.need("max_bytes")?;
         if !(1..=4096).contains(&max_bytes) {
             return None;
@@ -104,7 +107,7 @@ impl Definition {
         Field {
             version,
             label: self.label.clone(),
-            requester: requester.map(|name| CardText(name.to_owned())),
+            requester: requester.map(|name| CardText::as_written(name.to_owned())),
             max_bytes: self.max_bytes,
             state,
             cleared,

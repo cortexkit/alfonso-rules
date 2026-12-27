@@ -699,3 +699,565 @@ store_unsupported
     store reminders: Hatırlatmalarınız bu bilgisayarın sistemiyle okunamıyor.
         help: Sistemi güncellemek işe yarayabilir. Yaramazsa başka bir bilgisayar kullanın.
 
+Phrases
+
+a_browser_on_this_computer (sentence)
+    all: Bu bilgisayardaki bir tarayıcı.
+
+access_on_listed_sites (label)
+    all: Belirtilen web sitelerinde gezinme
+    access edit: Belirtilen web sitelerinde düzenleme
+    access full: Belirtilen web sitelerinde tam site erişimi
+
+access_on_public_sites (label)
+    all: Herkese açık tüm web sitelerinde gezinme
+    access edit: Herkese açık tüm web sitelerinde düzenleme
+    access full: Herkese açık tüm web sitelerinde tam site erişimi
+
+accessibility (label)
+    all: Erişilebilirlik
+
+account (label)
+    all: Hesap
+
+account_without_junk (label)
+    without account: Başka hesap 2 (model.json) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+    without number: model.json (model.json) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+
+all_chats (label)
+    all: Tüm sohbetler
+
+allow (button)
+    all: İzin ver
+
+allow_ability (title)
+    all: “Bike Rides” yeteneğine izin verilsin mi?
+
+allow_access_in_your_chrome (title)
+    all: Chrome tarayıcınızda erişime izin verilsin mi?
+
+allow_app_control (title)
+    all: Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+allow_browser_access (title)
+    all: Fonso tarayıcısında erişime izin verilsin mi?
+
+allow_in_app_for_a_while (button)
+    all: 1:30 boyunca farenizin kullanılmasına izin ver: model.json
+    without app: 1:30 boyunca farenizin kullanılmasına izin ver: adı okunamayan bir uygulama
+
+allow_mouse_and_keyboard (title)
+    all: Fare ve klavye kontrolüne izin verilsin mi?
+
+allow_mouse_in_app (title)
+    all: model.json uygulamasında 1:30 boyunca fare kontrolüne izin verilsin mi?
+    without app: Adı okunamayan bir uygulamada 1:30 boyunca fare kontrolüne izin verilsin mi?
+
+allow_on_listed_sites_for_a_while (button)
+    all: Aşağıda yazan web sitelerinde en fazla 1:30 boyunca izin ver
+
+allow_on_public_sites_for_a_while (button)
+    all: Herkese açık tüm web sitelerinde en fazla 1:30 boyunca izin ver
+
+allow_on_sites_for_a_while (button)
+    all: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve c.txt
+    sites 1 of 1: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt
+    sites 2 of 2: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt ve b.txt
+    sites 2 of 3: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 1000000 tane daha
+
+allow_this_call_once (button)
+    all: Bir kez izin ver, yalnızca bu tek işlem için
+
+allow_this_takeover_once (button)
+    all: Fare ve klavyeye bir kez izin ver, yalnızca bu tek işlem için
+
+allow_until_app_closes (button)
+    all: Uygulama kapanana kadar izin ver
+
+always_allow_app (button)
+    all: Her zaman izin ver: model.json
+    without app: Her zaman izin ver: adı okunamayan bir uygulama
+
+always_allow_computer (button)
+    all: Bilgisayarın tamamına her zaman izin ver
+
+always_allow_emails_to (button)
+    all: Bu Fonso için model.json adresine e-posta göndermeye her zaman izin ver
+    where this_computer: Bu Fonso için model.json adresine e-posta göndermeye yalnızca bu bilgisayarda her zaman izin ver
+
+always_allow_on_listed_sites (button)
+    all: Aşağıda yazan web sitelerinde her zaman izin ver
+    where this_computer: Aşağıda yazan web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+
+always_allow_on_public_sites (button)
+    all: Herkese açık tüm web sitelerinde her zaman izin ver
+    where this_computer: Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+
+always_allow_on_sites (button)
+    all: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
+    domains 1 of 1: Her zaman izin ver, tüm alt alan adları dahil: a.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
+    domains 2 of 2: Her zaman izin ver, tüm alt alan adları dahil: a.txt ve b.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
+    domains 2 of 3: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 1 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
+    domains 2 of 7: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 5 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
+    domains 2 of 1000002: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 1000000 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
+    without domains: Her zaman izin ver, alt alan adları hariç: a.txt, b.txt ve c.txt
+    sites 1 of 1: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt
+    sites 2 of 2: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt ve b.txt
+    sites 2 of 3: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 1000000 tane daha
+    without sites: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt
+    where this_computer: Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
+
+an_app_without_a_readable_name (value)
+    all: Adı okunamayan bir uygulama
+
+another_account (label)
+    all: Başka hesap 2
+    number 0: Başka hesap 0
+    number 1: Başka hesap 1
+    number 5: Başka hesap 5
+    number 1000000: Başka hesap 1000000
+    without number: Başka bir hesap
+
+app (label)
+    all: Uygulama
+
+application_changed (label)
+    all: Değişen uygulama
+
+apps_it_may_use (label)
+    all: Kullanılabilecek uygulamalar
+
+ask_for_app (sentence)
+    all: model.json uygulamasına erişime izin verilsin mi?
+    without app: Adı okunamayan bir uygulamaya erişime izin verilsin mi?
+
+ask_for_more_website_access (sentence)
+    all: Fonsonun kendi tarayıcısı: İzin “Düzenleme” düzeyine çıkarılsın mı?
+    access full: Fonsonun kendi tarayıcısı: İzin, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı?
+    browser yours: Chrome tarayıcınız: İzin “Düzenleme” düzeyine çıkarılsın mı?
+    public browse: Fonsonun kendi tarayıcısı: İzin belirtilen web sitelerinde “Düzenleme” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+    public edit: Fonsonun kendi tarayıcısı: İzin belirtilen web sitelerinde “Düzenleme” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+
+ask_for_mouse_and_keyboard (sentence)
+    all: Farenizin ve klavyenizin kontrol edilmesine izin verilsin mi?
+
+ask_for_mouse_in_app (sentence)
+    all: model.json uygulamasında 1:30 boyunca farenizin kullanılmasına izin verilsin mi?
+    without app: Adı okunamayan bir uygulamada 1:30 boyunca farenizin kullanılmasına izin verilsin mi?
+
+ask_for_website_access (sentence)
+    all: Fonsonun kendi tarayıcısı: “Gezinme” erişimine izin verilsin mi?
+    access edit: Fonsonun kendi tarayıcısı: “Düzenleme” erişimine izin verilsin mi?
+    access full: Fonsonun kendi tarayıcısı: Oturum açma ve ödeme formları dahil “Tam site erişimi” verilsin mi?
+    browser yours: Chrome tarayıcınız: “Gezinme” erişimine izin verilsin mi?
+    public browse: Fonsonun kendi tarayıcısı: Belirtilen web sitelerinde “Gezinme” ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+    public edit: Fonsonun kendi tarayıcısı: Belirtilen web sitelerinde “Gezinme” ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+
+ask_to_clear_the_record (sentence)
+    all: Fonso tarayıcısının yeniden açılabilmesi için takılı kalan kayıt silinsin mi?
+
+ask_to_copy_login (sentence)
+    all: model.json için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+
+ask_to_save_login (sentence)
+    all: model.json için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+ask_to_send_this_email (sentence)
+    all: Bu e-posta Apple Mail ile gönderilsin mi?
+
+ask_to_send_this_reply (sentence)
+    all: Bu yanıt Apple Mail ile gönderilsin mi?
+
+ask_to_use_profiles_here (sentence)
+    all: Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+
+before_clearing (label)
+    all: Silmeden önce
+
+browser (label)
+    all: Tarayıcı
+
+browser_checks (sentence)
+    all: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası artık yok.
+    lock closed_program: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, kapanmış bir programı gösteriyor.
+    lock other_program: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, tarayıcı olmayan bir programı gösteriyor.
+    lock running_browser: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, çalışan bir tarayıcıyı gösteriyor.
+    lock other_computer: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası başka bir bilgisayarda oluşturulmuş.
+    lock unreadable: Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası okunamadı.
+    programs one_uses_it: Çalışan bir program Fonso tarayıcısının profilini kullanıyor. Tarayıcının kilit dosyası artık yok.
+    programs not_all_checked: Çalışan programların hepsi denetlenemedi. Tarayıcının kilit dosyası artık yok.
+
+browser_launched (label)
+    all: Tarayıcının açıldığı zaman
+
+browser_profiles_moved (title)
+    all: Tarayıcı profilleri taşındı
+
+browser_state (value)
+    all: giriş bilgisi var
+    state other_keychain: kopyalanamaz (farklı anahtar zinciri)
+    state temporary: yalnızca geçici bir giriş bilgisi kayıtlı
+    state nothing_saved: kayıtlı bir şey yok
+    state protected_by_system: Bu tarayıcının verilerini işletim sistemi koruyor
+    state unreadable: kayıtlı giriş bilgileri okunamıyor
+    state safari: Safari tarayıcısından kopyalanamaz
+    state not_copyable: kopyalanamaz
+
+calendars_it_may_read (label)
+    all: Okunabilecek takvimler
+
+can_read (sentence)
+    all: Okuyabilir.
+
+can_read_and_act (sentence)
+    all: Okuyabilir, düğmelere basabilir, alanları doldurabilir ve yazı yazabilir.
+
+chats_it_may_read (label)
+    all: Okunabilecek sohbetler
+
+checked (label)
+    all: Denetim sonucu
+
+checks_run_again (sentence)
+    all: Bunların hepsi bir kez daha denetlenir.
+
+choose_people_in_abilities (sentence)
+    all: Bunun yerine belirli kişileri seçmek için “Bike Rides” yeteneğini “Yetenekler” sayfasında açın.
+
+clear_it (button)
+    all: Kaydı sil
+
+commands (label)
+    all: Komutlar
+
+contact_groups_it_may_read (label)
+    all: Okunabilecek kişi grupları
+
+copy_a_login (title)
+    all: Giriş bilgisi kopyalama
+
+copy_login_from (button)
+    all: Giriş bilgimi kopyala: model.json
+
+covers (label)
+    all: Kapsam
+
+covers_every_app (sentence)
+    all: Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+
+covers_every_app_but_terminals (sentence)
+    all: Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+
+create_draft_in_mail (label)
+    all: Mail uygulamasında e-posta taslakları oluşturma
+
+decline (button)
+    all: Reddet
+
+different_apps_run_in_it (sentence)
+    all: Bu programda farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+
+domains_are (sentence)
+    all: Tüm alt alan adları dahil web siteleri: a.txt, b.txt ve c.txt
+    domains 1 of 1: Tüm alt alan adları dahil web siteleri: a.txt
+    domains 2 of 2: Tüm alt alan adları dahil web siteleri: a.txt ve b.txt
+    domains 2 of 3: Tüm alt alan adları dahil web siteleri: a.txt, b.txt ve 1 tane daha
+    domains 2 of 7: Tüm alt alan adları dahil web siteleri: a.txt, b.txt ve 5 tane daha
+    domains 2 of 1000002: Tüm alt alan adları dahil web siteleri: a.txt, b.txt ve 1000000 tane daha
+
+dont_allow (button)
+    all: İzin verme
+
+dont_reply (button)
+    all: Yanıtı gönderme
+
+dont_send (button)
+    all: Gönderme
+
+email (label)
+    all: E-posta
+
+email_already_answered (sentence)
+    all: Bu e-posta zaten yanıtlanmış.
+
+email_looks_automatic (sentence)
+    all: Bu, otomatik bir e-postaya benziyor. Yanıtı belki kimse okumaz.
+
+email_not_checked (sentence)
+    all: Alfonso bu e-postayı denetleyemedi. Sahte olabilir veya zaten yanıtlanmış olabilir.
+
+email_sender_not_proven (sentence)
+    all: Alfonso, bu e-postanın gerçekten bu adresten gelip gelmediğini anlayamıyor.
+
+ends_early_after_a_restart (sentence)
+    all: Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+
+fix_the_fonso_browser (title)
+    all: Fonso tarayıcısını onarma
+
+from (label)
+    all: Kaynak
+
+front_and_pointer_in_any_app (sentence)
+    all: Ekrandaki her uygulamada: uygulamaları öne getirme, içlerine yazı yazma ve gerçek fare imlecinizi hareket ettirme.
+
+i_sign_in_myself (button)
+    all: Oturumu kendim açacağım
+
+in_a_new_empty_window (sentence)
+    all: Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz.
+    system windows: Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz. Bu iş için birkaç dakikalığına geçici bir klasör oluşturulur. Windows’ta bu süre içinde, Windows’un kendi programı dışındaki yedekleme programları bu klasörü yedekleyebilir.
+
+in_your_login_store (sentence)
+    all: Bu bilgisayardaki Kimlik Bilgileri Kasası.
+
+keep_it_locked (button)
+    all: Kilitli kalsın
+
+keeps_profiles (sentence)
+    all: 2 tarayıcı profili korunur.
+    count 0: 0 tarayıcı profili korunur.
+    count 1: 1 tarayıcı profili korunur.
+    count 5: 5 tarayıcı profili korunur.
+    count 1000000: 1000000 tarayıcı profili korunur.
+
+last_browser_not_confirmed_closed (sentence)
+    all: CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+
+launched_at (value)
+    all: 09:00
+
+let_fonso_use_ability (title)
+    all: f1 “Bike Rides” yeteneğini kullanabilsin mi?
+    fonso without a name: f2 “Bike Rides” yeteneğini kullanabilsin mi?
+
+limit (label)
+    all: Sınırlama
+
+location (label)
+    all: Konum
+
+mail_adds_it_below (sentence)
+    all: Mail bunu yanıtın altına ekler.
+
+mail_it_may_read (label)
+    all: Okunabilecek e-postalar
+
+mailboxes_it_may_read (label)
+    all: Okunabilecek posta kutuları
+
+may_sign_you_out_elsewhere (sentence)
+    all: Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
+
+mouse_in_app_covers (sentence)
+    all: 1:30 boyunca farenizin model.json uygulamasında kullanılması. model.json bu süre içinde öne gelebilir.
+    without app: 1:30 boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+
+named_access_covers (sentence)
+    all: Gezinme: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama.
+    access edit: Düzenleme: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama, yazı yazma ve form alanlarını değiştirme.
+    access full: Tam site erişimi: Okuma, tıklama, form doldurma ve kalıcı değişiklikler yapma. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+
+no_cookie_is_read (sentence)
+    all: Hiçbir Fonso veya yardımcı ajan çerezlerin içeriğini okumaz.
+
+not_audited (sentence)
+    all: CortexKit tarafından incelenmedi.
+
+note (label)
+    all: Not
+
+noun_app (value)
+    all: uygulama
+
+noun_calendar (value)
+    all: takvim
+
+noun_chat (value)
+    all: sohbet
+
+noun_contact_group (value)
+    all: kişi grubu
+
+noun_mail_command (value)
+    all: komut
+
+noun_mailbox (value)
+    all: posta kutusu
+
+noun_reminder_list (value)
+    all: hatırlatma listesi
+
+noun_site (value)
+    all: web sitesi
+
+number_of_profiles (value)
+    all: 2
+    count 0: 0
+    count 1: 1
+    count 5: 5
+    count 1000000: 1000000
+
+only_fonso_profiles (sentence)
+    all: Yalnızca Fonso tarayıcısının profillerini etkiler, kendi tarayıcılarınızı etkilemez.
+
+only_over_https (sentence)
+    all: Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+
+opened_after_sign_in (label)
+    all: Oturum açtıktan sonra açılan sayfa
+
+original_email (label)
+    all: Asıl e-posta
+
+other_browsers (label)
+    all: Diğer tarayıcılar
+
+other_programs_can_change_it (sentence)
+    all: Başka programlar bu uygulamanın dosyalarını değiştirebilir.
+
+privacy (label)
+    all: Gizlilik
+
+profiles_affected (label)
+    all: Etkilenen profiller
+
+public_sites_ask_again (sentence)
+    all: Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+
+publisher (label)
+    all: Yayıncı
+
+publisher_and_version (value)
+    all: model.json · sürüm model.json
+
+reading_and_acting_in_app (sentence)
+    all: Bu uygulamanın içini okuma ve orada işlem yapma.
+
+reminder_lists_it_may_read (label)
+    all: Okunabilecek hatırlatma listeleri
+
+reply (button)
+    all: Yanıtı gönder
+
+reply_to_this_email (title)
+    all: Bu e-posta yanıtlansın mı?
+
+save_a_login (title)
+    all: Giriş bilgisi kaydetme
+
+send (button)
+    all: Gönder
+
+send_email_in_mail (label)
+    all: Mail uygulamasıyla e-posta gönderme
+
+send_email_with_apple_mail (title)
+    all: Apple Mail ile e-posta gönderme
+
+shows_your_own_network (sentence)
+    all: Bu sayfa, kendi ağınızdan da içerik gösteriyor. İzin verirseniz Fonso onu da görür.
+
+sign_in_page (label)
+    all: Oturum açma sayfası
+
+signature_has_changed (sentence)
+    all: Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+
+site (label)
+    all: Web sitesi
+
+site_can_save_by_itself (sentence)
+    all: Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+sites_are (sentence)
+    all: Alt alan adları hariç web siteleri: a.txt, b.txt ve c.txt
+    sites 1 of 1: Alt alan adları hariç web siteleri: a.txt
+    sites 2 of 2: Alt alan adları hariç web siteleri: a.txt ve b.txt
+    sites 2 of 3: Alt alan adları hariç web siteleri: a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: Alt alan adları hariç web siteleri: a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: Alt alan adları hariç web siteleri: a.txt, b.txt ve 1000000 tane daha
+
+sites_it_may_open (label)
+    all: Açılabilecek web siteleri
+
+storage (label)
+    all: Kaydedildiği yer
+
+subdomains_only_over_https (sentence)
+    all: Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
+
+switches_accessibility_on (sentence)
+    all: Bu, masaüstünüzün erişilebilirlik desteğini de açar. O olmadan Fonsolar uygulamalarınızı göremez.
+
+terminal_runs_commands (sentence)
+    all: f1 bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+    fonso without a name: f2 bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+    without fonso: Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+
+the_ability (value)
+    all: Bike Rides
+
+the_fonso_browser_profile (value)
+    all: Fonso tarayıcısının profili
+
+the_fonso_browser_profiles (value)
+    all: Fonso tarayıcısının profilleri
+
+these_sites (value)
+    all: a.txt, b.txt ve c.txt
+    sites 1 of 1: a.txt
+    sites 2 of 2: a.txt ve b.txt
+    sites 2 of 3: a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: a.txt, b.txt ve 1000000 tane daha
+
+time_not_recorded (value)
+    all: Zaman kaydedilmemiş
+
+to_stop (label)
+    all: Durdurmak için
+
+touch_mouse_or_keyboard (sentence)
+    all: Farenizi hareket ettirin veya bir tuşa basın.
+
+unknown (value)
+    all: bilinmiyor
+
+use_app_for_a_while (button)
+    all: 1:30 boyunca izin ver: model.json
+    without app: 1:30 boyunca izin ver: adı okunamayan bir uygulama
+
+use_computer_for_a_while (button)
+    all: Bilgisayarın tamamına 1:30 boyunca izin ver
+
+use_them_here (button)
+    all: Yeni yerlerinde kullan
+
+warning (label)
+    all: Uyarı
+
+what_access_covers (sentence)
+    all: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama.
+    access edit: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama, yazı yazma ve form alanlarını değiştirme.
+    access full: Okuma, tıklama, form doldurma ve kalıcı değişiklikler yapma. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+
+why (label)
+    all: Neden
+
+writing_in_apple_mail (label)
+    all: Apple Mail içinde yazma
+
+your_mouse_and_keyboard (value)
+    all: Fareniz ve klavyeniz
+
+your_own_chrome (value)
+    all: Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+
+your_own_network (label)
+    all: Kendi ağınız
+

@@ -1,0 +1,56 @@
+Phrases
+
+may_not_do (sentence)
+    all: 任何 Fonso 都不能使用“model.json”执行以下操作：“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能使用“model.json”执行以下操作：“model.json”。
+    holder fonso: Juniper 不能使用“model.json”执行以下操作：“model.json”。
+    without subject: 任何 Fonso 都不能执行以下操作：“model.json”。
+
+may_not_do_at (sentence)
+    all: 任何 Fonso 都不能在 a host 上使用“model.json”执行以下操作：“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能在 a host 上使用“model.json”执行以下操作：“model.json”。
+    holder fonso: Juniper 不能在 a host 上使用“model.json”执行以下操作：“model.json”。
+    site domain: 任何 Fonso 都不能在 a domain 及其所有子域名上使用“model.json”执行以下操作：“model.json”。
+    site public: 任何 Fonso 都不能在任何公开网站上使用“model.json”执行以下操作：“model.json”。
+    without subject: 任何 Fonso 都不能在 a host 上执行以下操作：“model.json”。
+
+may_not_do_on (sentence)
+    all: 任何 Fonso 都不能在“model.json”上使用“model.json”执行以下操作：“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能在“model.json”上使用“model.json”执行以下操作：“model.json”。
+    holder fonso: Juniper 不能在“model.json”上使用“model.json”执行以下操作：“model.json”。
+    without subject: 任何 Fonso 都不能在“model.json”上执行以下操作：“model.json”。
+
+may_not_do_to (sentence)
+    all: 任何 Fonso 都不能向 a address 使用“model.json”执行以下操作：“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能向 a address 使用“model.json”执行以下操作：“model.json”。
+    holder fonso: Juniper 不能向 a address 使用“model.json”执行以下操作：“model.json”。
+    without subject: 任何 Fonso 都不能向 a address 执行以下操作：“model.json”。
+    to domain: 任何 Fonso 都不能向 a domain 的任何人使用“model.json”执行以下操作：“model.json”。
+    to anyone: 任何 Fonso 都不能向任何人使用“model.json”执行以下操作：“model.json”。
+
+may_not_email (sentence)
+    all: 任何 Fonso 都不能使用“model.json”向 a address 发送邮件。
+    holder project: 项目“a project”中的任何 Fonso 都不能使用“model.json”向 a address 发送邮件。
+    holder fonso: Juniper 不能使用“model.json”向 a address 发送邮件。
+    without subject: 任何 Fonso 都不能向 a address 发送邮件。
+    to domain: 任何 Fonso 都不能使用“model.json”向 a domain 的任何人发送邮件。
+    to anyone: 任何 Fonso 都不能使用“model.json”向任何人发送邮件。
+
+may_not_open (sentence)
+    all: 任何 Fonso 都不能使用“model.json”打开 a host。
+    holder project: 项目“a project”中的任何 Fonso 都不能使用“model.json”打开 a host。
+    holder fonso: Juniper 不能使用“model.json”打开 a host。
+    site domain: 任何 Fonso 都不能使用“model.json”打开 a domain 及其所有子域名。
+    site public: 任何 Fonso 都不能使用“model.json”打开任何公开网站。
+    without subject: 任何 Fonso 都不能打开 a host。
+
+may_not_use (sentence)
+    all: 任何 Fonso 都不能使用“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能使用“model.json”。
+    holder fonso: Juniper 不能使用“model.json”。
+
+may_not_use_on (sentence)
+    all: 任何 Fonso 都不能在“model.json”上使用“model.json”。
+    holder project: 项目“a project”中的任何 Fonso 都不能在“model.json”上使用“model.json”。
+    holder fonso: Juniper 不能在“model.json”上使用“model.json”。
+

@@ -1,0 +1,105 @@
+{
+  "default": "deny",
+  "expires_in_ms": 10000,
+  "facts": [
+    {
+      "label": "Note",
+      "value": "This email was already answered. Alfonso couldn't check this email. It may be faked or already answered. This looks like an automatic email. Maybe nobody reads the answer."
+    },
+    {
+      "label": "Original email",
+      "value": "Mail adds it below the reply."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "approve",
+      "label": "Reply",
+      "once": true
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't reply"
+    }
+  ],
+  "prompt": "Send this reply with Apple Mail?",
+  "requester_ref": "00000000000000000000000000000001",
+  "scope": {
+    "operation": "mail.reply"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Apple Mail"
+  },
+  "title": "Reply to this email?",
+  "transient_preview": {
+    "complete": true,
+    "label": "Email",
+    "text": "From: ada@example.com\nTo: anna@example.com\nSubject: Apples\n\nTwelve."
+  },
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "note"
+        },
+        "value": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "email_already_answered"
+            },
+            {
+              "code": "email_not_checked"
+            },
+            {
+              "code": "email_looks_automatic"
+            }
+          ]
+        }
+      },
+      {
+        "label": {
+          "code": "original_email"
+        },
+        "value": {
+          "code": "mail_adds_it_below"
+        }
+      }
+    ],
+    "options": {
+      "approve": {
+        "label": {
+          "code": "reply"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_reply"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_send_this_reply"
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "reply_to_this_email"
+    },
+    "transient_preview": {
+      "label": {
+        "code": "email"
+      }
+    }
+  }
+}

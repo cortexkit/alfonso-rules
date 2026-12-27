@@ -31,7 +31,10 @@ fn settled(phone: &Phone) -> (Ending, By) {
 }
 
 fn allowed() -> Ending {
-    Ending::Allowed(Some(CardText("Allow once".to_owned())))
+    Ending::Allowed(Some(CardText {
+        text: "Allow once".to_owned(),
+        at: phone_approval::At::Card("options/allow/label".into()),
+    }))
 }
 
 #[test]
@@ -118,7 +121,10 @@ fn a_conflict_shows_what_counts() {
     let ends = [
         (
             answered(&card(), "deny", Some(OTHER)),
-            Ending::Declined(Some(CardText("Not now".to_owned()))),
+            Ending::Declined(Some(CardText {
+                text: "Not now".to_owned(),
+                at: phone_approval::At::Card("options/deny/label".into()),
+            })),
             By::AnotherDevice,
         ),
         (ended(&card(), "expired"), Ending::Expired, By::Nobody),

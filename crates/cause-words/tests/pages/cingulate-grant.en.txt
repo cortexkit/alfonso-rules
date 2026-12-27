@@ -1,0 +1,56 @@
+Phrases
+
+may_not_do (sentence)
+    all: No Fonso may model.json with model.json.
+    holder project: No Fonso in a project may model.json with model.json.
+    holder fonso: Juniper may not model.json with model.json.
+    without subject: No Fonso may model.json.
+
+may_not_do_at (sentence)
+    all: No Fonso may model.json with model.json on a host.
+    holder project: No Fonso in a project may model.json with model.json on a host.
+    holder fonso: Juniper may not model.json with model.json on a host.
+    site domain: No Fonso may model.json with model.json on a domain and everything below it.
+    site public: No Fonso may model.json with model.json on any public website.
+    without subject: No Fonso may model.json on a host.
+
+may_not_do_on (sentence)
+    all: No Fonso may model.json with model.json on model.json.
+    holder project: No Fonso in a project may model.json with model.json on model.json.
+    holder fonso: Juniper may not model.json with model.json on model.json.
+    without subject: No Fonso may model.json on model.json.
+
+may_not_do_to (sentence)
+    all: No Fonso may model.json with model.json to a address.
+    holder project: No Fonso in a project may model.json with model.json to a address.
+    holder fonso: Juniper may not model.json with model.json to a address.
+    without subject: No Fonso may model.json to a address.
+    to domain: No Fonso may model.json with model.json to anyone at a domain.
+    to anyone: No Fonso may model.json with model.json to anyone.
+
+may_not_email (sentence)
+    all: No Fonso may email a address with model.json.
+    holder project: No Fonso in a project may email a address with model.json.
+    holder fonso: Juniper may not email a address with model.json.
+    without subject: No Fonso may email a address.
+    to domain: No Fonso may email anyone at a domain with model.json.
+    to anyone: No Fonso may email anyone with model.json.
+
+may_not_open (sentence)
+    all: No Fonso may open a host with model.json.
+    holder project: No Fonso in a project may open a host with model.json.
+    holder fonso: Juniper may not open a host with model.json.
+    site domain: No Fonso may open a domain and everything below it with model.json.
+    site public: No Fonso may open any public website with model.json.
+    without subject: No Fonso may open a host.
+
+may_not_use (sentence)
+    all: No Fonso may use model.json.
+    holder project: No Fonso in a project may use model.json.
+    holder fonso: Juniper may not use model.json.
+
+may_not_use_on (sentence)
+    all: No Fonso may use model.json on model.json.
+    holder project: No Fonso in a project may use model.json on model.json.
+    holder fonso: Juniper may not use model.json on model.json.
+

@@ -28,6 +28,7 @@ fn all_sentences_read_as_they_did() {
             ("callosum", module("callosum", language)),
             ("cerebellum", module("cerebellum", language)),
             ("cingulate", module("cingulate", language)),
+            ("cingulate-grant", module("cingulate-grant", language)),
             ("ck", module("ck", language)),
             ("claustrum", module("claustrum", language)),
             ("colliculus", module("colliculus", language)),
@@ -140,6 +141,27 @@ fn module(module: &str, language: Language) -> String {
             // A card of Approvals has the name of whoever asks only when it says that there is one.
             if module == "cingulate" && values.get("who").is_some_and(|who| who != "named") {
                 values.remove("asker");
+            }
+            // The word of a choice says which of these values a refusal has.
+            if module == "cingulate-grant" {
+                for (choice, words) in [
+                    ("holder", ["project", "fonso"]),
+                    ("site", ["host", "domain"]),
+                    ("to", ["address", "domain"]),
+                ] {
+                    let Some(chosen) = values.get(choice).cloned() else {
+                        continue;
+                    };
+                    for word in words {
+                        if chosen != word {
+                            values.remove(word);
+                        } else if word == "fonso" {
+                            values.insert(word.to_owned(), json!({"id": "f1", "name": "Juniper"}));
+                        } else {
+                            values.insert(word.to_owned(), json!(format!("a {word}")));
+                        }
+                    }
+                }
             }
             // Only a sign-in in the browser has a profile, and nobody sends one with another kind.
             if definition.code == "sign_in_with" && values["how"] != "oauth" {

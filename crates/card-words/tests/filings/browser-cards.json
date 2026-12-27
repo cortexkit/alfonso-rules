@@ -1,0 +1,657 @@
+[
+ {
+  "case": "ability-that-acts-on-linux",
+  "card": {
+   "kind": "consent",
+   "title": "Let Cedar use Test window?",
+   "prompt": "@acme · version 1.0.0\nNot audited by CortexKit.\nIt can read, and press, fill and type.",
+   "target": {
+    "kind": "ability",
+    "label": "Test window"
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "allow",
+     "label": "Allow"
+    },
+    {
+     "effect": "decline",
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "card_picks": {
+    "sections": [
+     {
+      "item_noun": "app",
+      "key": "apps",
+      "kind": "ability.apps",
+      "label": "Apps it may use",
+      "max": 2,
+      "min": 0,
+      "options": [
+       {
+        "id": "0",
+        "label": "Editor · com.example.Editor (ABCDE12345)"
+       },
+       {
+        "id": "1",
+        "label": "com.example.Viewer"
+       }
+      ]
+     },
+     {
+      "item_noun": "site",
+      "key": "sites",
+      "kind": "ability.sites",
+      "label": "Sites it may open",
+      "max": 2,
+      "min": 0,
+      "options": [
+       {
+        "id": "0",
+        "label": "https://example.com"
+       },
+       {
+        "id": "1",
+        "label": "https://example.org"
+       }
+      ]
+     },
+     {
+      "item_noun": "command",
+      "key": "app_commands",
+      "kind": "ability.app_commands",
+      "label": "Writing in Apple Mail",
+      "max": 2,
+      "min": 2,
+      "options": [
+       {
+        "id": "create_draft",
+        "label": "Create a draft email in Mail"
+       },
+       {
+        "id": "send",
+        "label": "Send an email in Mail"
+       }
+      ]
+     }
+    ]
+   },
+   "words": {
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "decline"
+      }
+     }
+    },
+    "picks": {
+     "app_commands": {
+      "item_noun": {
+       "code": "noun_mail_command"
+      },
+      "label": {
+       "code": "writing_in_apple_mail"
+      },
+      "rows": {
+       "create_draft": {
+        "label": {
+         "code": "create_draft_in_mail"
+        }
+       },
+       "send": {
+        "label": {
+         "code": "send_email_in_mail"
+        }
+       }
+      }
+     },
+     "apps": {
+      "item_noun": {
+       "code": "noun_app"
+      },
+      "label": {
+       "code": "apps_it_may_use"
+      },
+      "rows": {
+       "0": {
+        "label": "as_written"
+       },
+       "1": {
+        "label": "as_written"
+       }
+      }
+     },
+     "sites": {
+      "item_noun": {
+       "code": "noun_site"
+      },
+      "label": {
+       "code": "sites_it_may_open"
+      },
+      "rows": {
+       "0": {
+        "label": "as_written"
+       },
+       "1": {
+        "label": "as_written"
+       }
+      }
+     }
+    },
+    "prompt": {
+     "join": "lines",
+     "of": [
+      {
+       "code": "publisher_and_version",
+       "values": {
+        "publisher": "@acme",
+        "version": "1.0.0"
+       }
+      },
+      {
+       "code": "not_audited"
+      },
+      {
+       "code": "can_read_and_act"
+      }
+     ]
+    },
+    "target": {
+     "label": {
+      "code": "the_ability",
+      "values": {
+       "ability": {
+        "id": "@acme/ability-window",
+        "name": "Test window"
+       }
+      }
+     }
+    },
+    "title": {
+     "code": "let_fonso_use_ability",
+     "values": {
+      "ability": {
+       "id": "@acme/ability-window",
+       "name": "Test window"
+      },
+      "fonso": {
+       "id": "agent-cedar",
+       "name": "Cedar"
+      }
+     }
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "accessibility"
+      },
+      "value": {
+       "code": "switches_accessibility_on"
+      }
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Accessibility",
+     "value": "This also switches on your desktop's accessibility support, so that Fonsos can see your apps."
+    }
+   ]
+  }
+ },
+ {
+  "case": "login-capture-on-windows",
+  "card": {
+   "kind": "consent",
+   "title": "Save a login",
+   "prompt": "Save your shop.example login in the Credential Vault?",
+   "target": {
+    "kind": "site",
+    "label": "shop.example"
+   },
+   "facts": [
+    {
+     "label": "Account",
+     "value": "work"
+    },
+    {
+     "label": "Browser",
+     "value": "Sign in in a new, empty browser window; your own browser is not touched. On Windows, the temporary sign-in folder isn't excluded from backup programs other than Windows' own, for the few minutes it exists."
+    },
+    {
+     "label": "Storage",
+     "value": "Your CortexKit login store."
+    },
+    {
+     "label": "Other browsers",
+     "value": "Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers."
+    }
+   ],
+   "options": [
+    {
+     "effect": "grant",
+     "id": "allow",
+     "label": "Allow"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "facts": [
+     {
+      "label": {
+       "code": "account"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "browser"
+      },
+      "value": {
+       "code": "in_a_new_empty_window",
+       "values": {
+        "system": "windows"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "storage"
+      },
+      "value": {
+       "code": "in_your_login_store"
+      }
+     },
+     {
+      "label": {
+       "code": "other_browsers"
+      },
+      "value": {
+       "code": "may_sign_you_out_elsewhere"
+      }
+     }
+    ],
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    },
+    "prompt": {
+     "code": "ask_to_save_login",
+     "values": {
+      "site": "shop.example"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "title": {
+     "code": "save_a_login"
+    }
+   }
+  }
+ },
+ {
+  "case": "websites-exact-on-this-computer",
+  "card": {
+   "kind": "consent",
+   "title": "Allow browser access",
+   "prompt": "Fonso's own browser: allow Edit access?",
+   "target": {
+    "kind": "site",
+    "label": "http://localhost:3000 and example.com:8443"
+   },
+   "facts": [
+    {
+     "label": "Edit on the listed sites",
+     "value": "Browse, type and change form fields."
+    },
+    {
+     "label": "Warning",
+     "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+   ],
+   "options": [
+    {
+     "detail": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.",
+     "effect": "grant",
+     "id": "allow_30m",
+     "label": "Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes"
+    },
+    {
+     "detail": "Edit: Browse, type and change form fields.",
+     "effect": "grant",
+     "id": "allow_origin_always",
+     "label": "Always allow on http://localhost:3000 and example.com:8443 on this computer"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "facts": [
+     {
+      "label": {
+       "code": "access_on_listed_sites",
+       "values": {
+        "access": "edit"
+       }
+      },
+      "value": {
+       "code": "what_access_covers",
+       "values": {
+        "access": "edit"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "warning"
+      },
+      "value": {
+       "code": "site_can_save_by_itself"
+      }
+     }
+    ],
+    "options": {
+     "allow_30m": {
+      "detail": {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "named_access_covers",
+         "values": {
+          "access": "edit"
+         }
+        },
+        {
+         "code": "ends_early_after_a_restart"
+        }
+       ]
+      },
+      "label": {
+       "code": "allow_on_sites_for_a_while",
+       "values": {
+        "sites": {
+         "names": [
+          "http://localhost:3000",
+          "example.com:8443"
+         ],
+         "total": 2
+        },
+        "time": 1800000
+       }
+      }
+     },
+     "allow_origin_always": {
+      "detail": {
+       "code": "named_access_covers",
+       "values": {
+        "access": "edit"
+       }
+      },
+      "label": {
+       "code": "always_allow_on_sites",
+       "values": {
+        "sites": {
+         "names": [
+          "http://localhost:3000",
+          "example.com:8443"
+         ],
+         "total": 2
+        },
+        "where": "this_computer"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    },
+    "prompt": {
+     "code": "ask_for_website_access",
+     "values": {
+      "access": "edit",
+      "browser": "own",
+      "public": "none"
+     }
+    },
+    "target": {
+     "label": {
+      "code": "these_sites",
+      "values": {
+       "sites": {
+        "names": [
+         "http://localhost:3000",
+         "example.com:8443"
+        ],
+        "total": 2
+       }
+      }
+     }
+    },
+    "title": {
+     "code": "allow_browser_access"
+    }
+   }
+  }
+ },
+ {
+  "case": "websites-mixed-on-this-computer",
+  "card": {
+   "kind": "consent",
+   "title": "Allow browser access",
+   "prompt": "Fonso's own browser: allow Edit access?",
+   "target": {
+    "kind": "site",
+    "label": "http://localhost:3000, example.com, example.org and 10.0.0.5"
+   },
+   "facts": [
+    {
+     "label": "Edit on the listed sites",
+     "value": "Browse, type and change form fields."
+    },
+    {
+     "label": "Warning",
+     "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+   ],
+   "options": [
+    {
+     "detail": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.",
+     "effect": "grant",
+     "id": "allow_30m",
+     "label": "Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes"
+    },
+    {
+     "detail": "Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).",
+     "effect": "grant",
+     "grant": {
+      "computers": [
+       "studio",
+       "laptop"
+      ]
+     },
+     "id": "allow_origin_always",
+     "label": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer",
+     "local_label": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "facts": [
+     {
+      "label": {
+       "code": "access_on_listed_sites",
+       "values": {
+        "access": "edit"
+       }
+      },
+      "value": {
+       "code": "what_access_covers",
+       "values": {
+        "access": "edit"
+       }
+      }
+     },
+     {
+      "label": {
+       "code": "warning"
+      },
+      "value": {
+       "code": "site_can_save_by_itself"
+      }
+     }
+    ],
+    "options": {
+     "allow_30m": {
+      "detail": {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "named_access_covers",
+         "values": {
+          "access": "edit"
+         }
+        },
+        {
+         "code": "ends_early_after_a_restart"
+        }
+       ]
+      },
+      "label": {
+       "code": "allow_on_sites_for_a_while",
+       "values": {
+        "sites": {
+         "names": [
+          "http://localhost:3000",
+          "example.com",
+          "example.org",
+          "10.0.0.5"
+         ],
+         "total": 4
+        },
+        "time": 1800000
+       }
+      }
+     },
+     "allow_origin_always": {
+      "detail": {
+       "join": "sentences",
+       "of": [
+        {
+         "code": "named_access_covers",
+         "values": {
+          "access": "edit"
+         }
+        },
+        {
+         "code": "subdomains_only_over_https"
+        }
+       ]
+      },
+      "label": {
+       "code": "always_allow_on_sites",
+       "values": {
+        "domains": {
+         "names": [
+          "example.com",
+          "example.org"
+         ],
+         "total": 2
+        },
+        "sites": {
+         "names": [
+          "http://localhost:3000",
+          "10.0.0.5"
+         ],
+         "total": 2
+        },
+        "where": "this_computer"
+       }
+      },
+      "local_label": {
+       "code": "always_allow_on_sites",
+       "values": {
+        "domains": {
+         "names": [
+          "example.com",
+          "example.org"
+         ],
+         "total": 2
+        },
+        "sites": {
+         "names": [
+          "http://localhost:3000",
+          "10.0.0.5"
+         ],
+         "total": 2
+        },
+        "where": "this_computer"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    },
+    "prompt": {
+     "code": "ask_for_website_access",
+     "values": {
+      "access": "edit",
+      "browser": "own",
+      "public": "none"
+     }
+    },
+    "target": {
+     "label": {
+      "code": "these_sites",
+      "values": {
+       "sites": {
+        "names": [
+         "http://localhost:3000",
+         "example.com",
+         "example.org",
+         "10.0.0.5"
+        ],
+        "total": 4
+       }
+      }
+     }
+    },
+    "title": {
+     "code": "allow_browser_access"
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,13 @@
+=== operator-app-answer-reply.json/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+Filed by: From AFT
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Worker permission
+Card question: An AFT agent wants to run: pwd
+Operation: exec
+Command: pwd
+Reason: Inspect directory
+Pattern: pwd

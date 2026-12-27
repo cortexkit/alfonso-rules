@@ -83,8 +83,8 @@ fn a_row_says_what_its_place_does_not() {
     let rows: Vec<_> = (section.options.iter())
         .map(|thing| {
             (
-                thing.title.0.as_str(),
-                thing.detail.as_ref().map(|text| text.0.as_str()),
+                thing.title.text.as_str(),
+                thing.detail.as_ref().map(|text| text.text.as_str()),
                 thing.within.as_deref(),
                 thing.stays_out,
                 thing.more,
@@ -103,7 +103,7 @@ fn a_row_says_what_its_place_does_not() {
             ("Receipts", None, Some("s6"), false, None),
         ]
     );
-    assert_eq!(section.options[1].label.0, "iCloud · Inbox");
+    assert_eq!(section.options[1].label.text, "iCloud · Inbox");
 }
 
 /// A mailbox can be taken out of its account. The person has to learn that the account doesn't stand for new ones any more.
@@ -201,7 +201,7 @@ fn an_account_without_a_listed_mailbox_keeps_its_label() {
     let phone = Phone::with(&alone);
     let page = phone.page();
     let options = &page.sections[0].section.options;
-    assert_eq!(options[1].title.0, "Google · all mailboxes");
+    assert_eq!(options[1].title.text, "Google · all mailboxes");
     assert_eq!(options[1].more, Some(120));
 }
 

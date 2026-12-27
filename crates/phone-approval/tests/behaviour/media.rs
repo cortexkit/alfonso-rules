@@ -60,7 +60,7 @@ fn served_label(card: &Value, id: &str) -> String {
 /// Runs a card through both the list and the page and checks that they say the same thing, and what a tap may send.
 fn check(card: &Value, expect: Expect) -> Page {
     let label = format!("case: {}", brief(card));
-    let row: Glance = glance(&raw(card), &names());
+    let row: Glance = glance(&raw(card), &names()).into_glance();
     let phone = opened(card);
     let page = phone.page();
     let open = matches!(&page.state, State::Open { .. });
@@ -103,7 +103,7 @@ fn check(card: &Value, expect: Expect) -> Page {
                 assert!(
                     page.options
                         .iter()
-                        .all(|offer| offer.label.0.is_empty() && offer.signs.is_none()),
+                        .all(|offer| offer.label.text.is_empty() && offer.signs.is_none()),
                     "{label}"
                 );
                 let ids: Vec<&str> = page.options.iter().map(|offer| offer.id.as_str()).collect();
@@ -122,7 +122,7 @@ fn check(card: &Value, expect: Expect) -> Page {
             assert_eq!(row.line, GlanceLine::Unreadable, "{label}");
             assert!(row.protected, "{label}");
             assert_eq!(
-                what.prompt.as_ref().map(|text| text.0.as_str()),
+                what.prompt.as_ref().map(|text| text.text.as_str()),
                 card["prompt"].as_str(),
                 "served words stay on a card that can't be read: {label}"
             );
@@ -164,7 +164,14 @@ fn check(card: &Value, expect: Expect) -> Page {
                     "{label}"
                 );
                 assert!(offer.signs.is_none() && offer.pale.is_none(), "{label}");
-                assert_eq!(offer.label, CardText(served_label(card, "deny")), "{label}");
+                assert_eq!(
+                    offer.label,
+                    CardText {
+                        text: served_label(card, "deny"),
+                        at: phone_approval::At::Card("options/deny/label".into())
+                    },
+                    "{label}"
+                );
 
                 let deny_actions = phone.taps("deny");
                 let (_, params) =
@@ -191,7 +198,7 @@ fn check(card: &Value, expect: Expect) -> Page {
                 assert!(page.options.iter().any(|offer| offer.allows));
                 for offer in &page.options {
                     assert_eq!(
-                        offer.label.0,
+                        offer.label.text,
                         served_label(card, &offer.id),
                         "an ordinary card keeps its served option labels: {label}"
                     );
@@ -261,7 +268,10 @@ fn expect_unfit(base: Value, changed: Value, expect: Expect) {
 
 fn media_fits(card: &Value) -> bool {
     let page = opened(card).page();
-    let line_is_media = matches!(glance(&raw(card), &names()).line, GlanceLine::Media { .. });
+    let line_is_media = matches!(
+        glance(&raw(card), &names()).glance().line,
+        GlanceLine::Media { .. }
+    );
     let page_has_media = page.what.as_ref().is_some_and(|what| what.media.is_some());
     assert_eq!(
         line_is_media,
@@ -289,9 +299,27 @@ fn recorded_media_cards_read_the_same_facts_on_page_and_list() {
         assert_eq!(media.agent_id, "example-agent");
         assert_eq!(media.project_id.as_deref(), Some("example-project"));
         assert_eq!(media.kind, MediaKind::Video);
-        assert_eq!(media.output, CardText("one 10-second video".to_owned()));
-        assert_eq!(media.provider, CardText("example-provider".to_owned()));
-        assert_eq!(media.model, CardText("example-model".to_owned()));
+        assert_eq!(
+            media.output,
+            CardText {
+                text: "one 10-second video".to_owned(),
+                at: phone_approval::At::Card("facts/0/value".into())
+            }
+        );
+        assert_eq!(
+            media.provider,
+            CardText {
+                text: "example-provider".to_owned(),
+                at: phone_approval::At::AsWritten
+            }
+        );
+        assert_eq!(
+            media.model,
+            CardText {
+                text: "example-model".to_owned(),
+                at: phone_approval::At::AsWritten
+            }
+        );
         assert_eq!(media.estimate_nanos, 1_120_000_000);
         assert_eq!(
             media.allowances.len(),
@@ -319,7 +347,7 @@ fn recorded_media_cards_read_the_same_facts_on_page_and_list() {
             page.what
                 .as_ref()
                 .and_then(|what| what.target.as_ref())
-                .map(|target| target.label.0.as_str()),
+                .map(|target| target.label.text.as_str()),
             Some("Spending Tracker"),
             "target is still named on a media card"
         );
@@ -422,7 +450,7 @@ fn the_pages_words_never_come_from_the_requester_on_a_media_card() {
     assert_eq!(
         page.options
             .iter()
-            .map(|offer| offer.label.0.as_str())
+            .map(|offer| offer.label.text.as_str())
             .collect::<Vec<_>>(),
         ["", ""]
     );
@@ -433,7 +461,10 @@ fn the_pages_words_never_come_from_the_requester_on_a_media_card() {
     let page = check(&with_no_answer, Expect::Fits);
     assert_eq!(
         page.silence,
-        Silence::Words(CardText("The request stays unmade.".to_owned()))
+        Silence::Words(CardText {
+            text: "The request stays unmade.".to_owned(),
+            at: phone_approval::At::Card("no_answer".into())
+        })
     );
 }
 
@@ -456,10 +487,19 @@ fn taps_on_readable_media_cards_go_through_the_served_checks_and_only_once() {
                 .expect("check action");
             assert_eq!(
                 check.question,
-                CardText(String::new()),
+                CardText {
+                    text: String::new(),
+                    at: phone_approval::At::AsWritten
+                },
                 "check words are the app's"
             );
-            assert_eq!(check.option, CardText(String::new()));
+            assert_eq!(
+                check.option,
+                CardText {
+                    text: String::new(),
+                    at: phone_approval::At::AsWritten
+                }
+            );
             assert_eq!(
                 check.who,
                 phone_approval::Who::Fonso(phone_approval::Fonso {
@@ -618,7 +658,10 @@ fn unmarked_spending_cards_are_ordinary_on_page_and_in_the_list() {
         });
         check(
             &card,
-            Expect::Ordinary(GlanceLine::Question(CardText(expected_prompt.clone()))),
+            Expect::Ordinary(GlanceLine::Question(CardText {
+                text: expected_prompt.clone(),
+                at: phone_approval::At::Card("prompt".into()),
+            })),
         );
     }
 
@@ -628,12 +671,13 @@ fn unmarked_spending_cards_are_ordinary_on_page_and_in_the_list() {
     });
     check(
         &other_requester,
-        Expect::Ordinary(GlanceLine::Question(CardText(
-            recorded("default-ask")["prompt"]
+        Expect::Ordinary(GlanceLine::Question(CardText {
+            text: recorded("default-ask")["prompt"]
                 .as_str()
                 .unwrap()
                 .to_owned(),
-        ))),
+            at: phone_approval::At::Card("prompt".into()),
+        })),
     );
 }
 
@@ -1680,7 +1724,10 @@ fn only_the_exact_allow_once_and_deny_fit_a_readable_media_card() {
     let page = check(&deny_detail, Expect::OnlyDeny);
     assert_eq!(
         page.options[0].detail,
-        Some(CardText("Keeps the money".to_owned()))
+        Some(CardText {
+            text: "Keeps the money".to_owned(),
+            at: phone_approval::At::Card("options/deny/detail".into())
+        })
     );
 }
 
@@ -1702,7 +1749,7 @@ fn a_deadline_must_be_whole_milliseconds_within_i64() {
     });
     let page = check(&absent, Expect::Fits);
     assert_eq!(page.end, End::Never);
-    assert_eq!(glance(&raw(&absent), &names()).expires_at_ms, None);
+    assert_eq!(glance(&raw(&absent), &names()).glance().expires_at_ms, None);
 
     // `0` is a whole non-negative deadline, whatever moment on the clock it names.
     let zero = with(base.clone(), |card| card["expiresAtMs"] = json!(0));

@@ -152,6 +152,8 @@ enum State {
     Shown,
     /// It isn't there, or has no name to show.
     Hidden,
+    /// The word of a choice says that it's there. A phrase that comes without it all the same isn't said at all.
+    Named,
 }
 
 struct Writer<'a> {
@@ -489,7 +491,8 @@ impl Writer<'_> {
             }
             _ => None,
         };
-        let can_be_missing = value.is_optional && !states.contains_key(&which);
+        let can_be_missing =
+            value.is_optional && matches!(states.get(&which), None | Some(State::Named));
         let mut branches: Vec<(Branch, Vec<Node>)> = Vec::new();
         for variant in variants {
             let (VariantKey::Identifier { name: key } | VariantKey::NumberLiteral { value: key }) =
@@ -531,6 +534,14 @@ impl Writer<'_> {
                     State::Shown
                 },
             );
+            // "[address] … { $address }": a list has a word and a value of one name when the value is there with this word.
+            if self.phrase
+                && let Branch::Word(word) = &branch
+                && let Some(named) =
+                    (self.values.iter()).position(|value| value.is_optional && value.name == *word)
+            {
+                states.entry(named).or_insert(State::Named);
+            }
             let nodes = self.pattern(&variant.value, key, &states, depth + 1);
             branches.push((branch, nodes));
         }

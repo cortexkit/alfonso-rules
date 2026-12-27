@@ -325,6 +325,7 @@ mod programs;
 pub mod raw;
 mod reply;
 mod seal;
+mod served;
 mod show;
 mod signed;
 mod signing;
@@ -352,7 +353,7 @@ pub use limits::{
 pub use machine::Approval;
 pub use media::{Media, MediaKind, MediaLimit, MediaReason, MediaRule};
 pub use page::{
-    AtVault, By, CardText, Change, ChoicesVersion, Choosing, Command, CommandParts, Comparison,
+    At, AtVault, By, CardText, Change, ChoicesVersion, Choosing, Command, CommandParts, Comparison,
     Difference, DryRun, End, Ending, Fact, Field, FieldState, Fonso, Gone, Kind, Labeled, Line,
     NoCheck, Offer, OnlyDecline, Outcome, Page, Place, Settled, Silence, Source, SpendingFor,
     State, Target, Tool, Version, What, Who, Without,
@@ -363,6 +364,7 @@ pub use phone_signed;
 pub use picks::{Section, Thing, Ticked};
 pub use programs::{Programs, ProgramsAre, Worktrees};
 pub use seal::{Sealed, ToSeal};
+pub use served::{GlanceReading, PageReading, Served};
 pub use signed::{
     NoYes, NotHere, SaysItself, Signed, SignedLine, StaysOff, Switch, VaultPlace, Yes,
 };

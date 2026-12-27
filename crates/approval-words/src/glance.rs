@@ -1,11 +1,13 @@
 //! The one line about a card in a list, and what stands above it.
 
-use phone_approval::{CardText, Glance, GlanceAsker, GlanceLine, Place, SecretGlance, Who};
+use phone_approval::{
+    CardText, Glance, GlanceAsker, GlanceLine, GlanceReading, Place, SecretGlance, Who,
+};
 
 use crate::{
-    App, Device,
+    App, CardSays, Device,
     approval::{place_words, who_asks},
-    media,
+    card, media,
     parts::{FillSentence, Requester, home_name, quoted, unnamed},
     settings::module,
     signed::{access_title, permission_title, secrets_title, sign_in_title, ssh_title, sudo_title},
@@ -16,6 +18,8 @@ use sentences::{Language, Sentence};
 /// The words of one row in a list.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct GlanceWords {
+    /// The card's question in the person's language, if it can be read from the whole card.
+    pub card: Option<CardSays>,
     /// What stands above the line: who asks, or which computer.
     pub above: Sentence,
     /// What the card is about.
@@ -37,26 +41,30 @@ pub enum Headline {
 
 /// Puts words to one row of a list. The end of the card stays in [`Glance::expires_at_ms`], because only the app's clock can say how
 /// long that is.
-pub fn glance(glance: &Glance, app: &App<'_>) -> GlanceWords {
+pub fn glance(reading: &GlanceReading, app: &App<'_>) -> GlanceWords {
     let lang = crate::language(app.language);
+    let glance = reading.glance();
     let (place, asked_on) = place_words(lang, &glance.place);
     let here = match &glance.place {
         Place::On(name) | Place::EveryComputer { asked_on: name } => name.as_str(),
     };
+    let card = card::for_glance(reading, lang, app);
+    let line = line(glance, here, card.as_ref(), app);
     GlanceWords {
+        card,
         above: match &glance.asker {
             GlanceAsker::Person { person } => who_asks(lang, Some(person)),
             GlanceAsker::Issuer { module: id } => w::glance::module_asks(lang, module(id)),
             GlanceAsker::Computer => w::glance::glance_from(lang, home_name(Some(here), None)),
             GlanceAsker::ApprovalNeeded => w::approval::approval_needed(lang),
         },
-        line: line(glance, here, app),
+        line,
         place,
         asked_on,
     }
 }
 
-fn line(glance: &Glance, here: &str, app: &App<'_>) -> Headline {
+fn line(glance: &Glance, here: &str, card: Option<&CardSays>, app: &App<'_>) -> Headline {
     let lang = crate::language(app.language);
     Headline::App(match &glance.line {
         GlanceLine::Question(question) => return Headline::Card(question.clone()),
@@ -79,7 +87,7 @@ fn line(glance: &Glance, here: &str, app: &App<'_>) -> Headline {
                 | GlanceAsker::Computer
                 | GlanceAsker::ApprovalNeeded => unnamed(),
             };
-            match quoted(lang, Some(&output.0)) {
+            match card::quoted(card, output, lang) {
                 Some(output) => w::glance::glance_media(lang, cost.fill(), who, output),
                 None => w::glance::glance_media_no_output(lang, cost.fill(), who),
             }

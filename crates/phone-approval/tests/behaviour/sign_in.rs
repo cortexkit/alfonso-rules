@@ -83,7 +83,7 @@ fn a_changed_text_simply_comes_to_the_page() {
         let page = phone.page();
         assert_eq!((page.state, page.line), (OPEN, None));
         assert_eq!(
-            page.what.unwrap().facts[0].value.0,
+            page.what.unwrap().facts[0].value.text,
             "workers:write, d1:write"
         );
         phone.waits(SECOND);
@@ -147,7 +147,7 @@ fn a_card_about_google_or_slack_is_read_like_the_others() {
             let phone = Phone::with(&card);
             let what = phone.page().what.unwrap();
             assert!(what.has_sign_in);
-            assert_eq!(what.title.as_ref().unwrap().0, title);
+            assert_eq!(what.title.as_ref().unwrap().text, title);
             assert_eq!((phone.state(), phone.page().only_decline), (OPEN, None));
             assert_eq!(phone.offered(), ["not_now", "dont_ask"]);
             assert!(phone.approval.unknown().is_empty());
@@ -161,7 +161,7 @@ fn a_card_about_google_or_slack_is_read_like_the_others() {
     let page = phone.page();
     assert_eq!((page.state, page.line), (OPEN, None));
     assert_eq!(
-        page.what.unwrap().facts[0].value.0,
+        page.what.unwrap().facts[0].value.text,
         "gmail.modify, gmail.labels"
     );
 
@@ -176,7 +176,7 @@ fn the_fonso_that_needs_more_access_is_named() {
     let recorded = |name: &str| sample(&format!("consent-sign-in-asked-by-v1/{name}.json"));
     let asks = |phone: &Phone| match phone.page().who.unwrap() {
         Who::Fonso(fonso) => (fonso.id, fonso.name),
-        Who::Program(name) => (String::new(), Some(name.0)),
+        Who::Program(name) => (String::new(), Some(name.text)),
         other => panic!("{other:?}"),
     };
     let is = |id: &str, name: Option<&str>| (id.to_owned(), name.map(str::to_owned));

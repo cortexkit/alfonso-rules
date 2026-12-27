@@ -45,11 +45,14 @@ pub(crate) fn offers(
             Offer {
                 id: option.id.clone(),
                 label: if is_media {
-                    CardText(String::new())
+                    CardText::as_written(String::new())
                 } else {
-                    CardText(option.label.clone())
+                    option.shown_label()
                 },
-                detail: option.detail.clone().map(CardText),
+                detail: option
+                    .detail
+                    .clone()
+                    .map(|text| option.text("detail", text)),
                 allows,
                 is_dangerous,
                 takes_two_taps: is_dangerous && !(option.once && has_read_all),
@@ -70,7 +73,7 @@ fn no_of_signed(id: &str) -> Offer {
     Offer {
         id: id.to_owned(),
         // The card's own word for it isn't signed.
-        label: CardText(String::new()),
+        label: CardText::as_written(String::new()),
         detail: None,
         allows: false,
         is_dangerous: false,

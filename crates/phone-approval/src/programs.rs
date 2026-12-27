@@ -100,14 +100,14 @@ impl Always {
     }
 
     pub fn shown(&self, are: ProgramsAre, is_ticked: bool) -> Programs {
-        let texts = |all: &[String]| all.iter().cloned().map(CardText).collect();
+        let texts = |all: &[String]| all.iter().cloned().map(CardText::as_written).collect();
         let marked = |all: &[String]| {
             all.iter()
                 .map(|text| crate::lookalikes::marked(text, false))
                 .collect()
         };
         Programs {
-            project: CardText(self.project.clone()),
+            project: CardText::as_written(self.project.clone()),
             marked_project: crate::lookalikes::marked(&self.project, false),
             programs: texts(&self.programs),
             marked_programs: marked(&self.programs),

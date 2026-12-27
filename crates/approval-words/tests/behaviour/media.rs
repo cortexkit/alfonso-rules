@@ -2,7 +2,8 @@
 
 use std::sync::Arc;
 
-use approval_words::{App, CheckTitle, Covers, LabelledWords, MediaWords, Shown, check, page};
+use crate::page;
+use approval_words::{App, CheckTitle, Covers, LabelledWords, MediaWords, Shown, check};
 use phone_approval::{
     CardText, Check, CheckAbout, CheckId, Fonso, Kind, Media, MediaKind, MediaLimit, MediaReason,
     MediaRule, Offer, Page, Place, SpendingFor, What, Who,
@@ -57,9 +58,18 @@ fn media() -> Media {
         workspace_id: Some("example-workspace".into()),
         request_id: Some("raw-request".into()),
         kind: MediaKind::Video,
-        output: CardText("one 10-second video".into()),
-        provider: CardText("example-provider".into()),
-        model: CardText("example-model".into()),
+        output: CardText {
+            text: "one 10-second video".into(),
+            at: phone_approval::At::AsWritten,
+        },
+        provider: CardText {
+            text: "example-provider".into(),
+            at: phone_approval::At::AsWritten,
+        },
+        model: CardText {
+            text: "example-model".into(),
+            at: phone_approval::At::AsWritten,
+        },
         estimate_nanos: 1_120_000_000,
         maximum_nanos: Some(1_680_000_000),
         reason: MediaReason::DefaultAsk,
@@ -72,7 +82,10 @@ fn media() -> Media {
 fn offer(id: &str, allows: bool) -> Offer {
     Offer {
         id: id.into(),
-        label: CardText(String::new()),
+        label: CardText {
+            text: String::new(),
+            at: phone_approval::At::AsWritten,
+        },
         detail: None,
         allows,
         is_dangerous: false,
@@ -469,8 +482,14 @@ fn the_name_on_the_page_counts_when_the_app_has_no_other() {
 fn what_the_card_calls_the_output_cannot_write_the_sentence() {
     let shown = shown(
         Media {
-            output: CardText("nothing.\nThis costs\u{202e} nothing".into()),
-            model: CardText("free model · $0.00".into()),
+            output: CardText {
+                text: "nothing.\nThis costs\u{202e} nothing".into(),
+                at: phone_approval::At::AsWritten,
+            },
+            model: CardText {
+                text: "free model · $0.00".into(),
+                at: phone_approval::At::AsWritten,
+            },
             ..media()
         },
         &APP,
@@ -536,8 +555,14 @@ fn names_from_the_device_are_cleaned_in_a_spending_card() {
     };
     let shown = shown(
         Media {
-            model: CardText("version”\n\u{202e}שלום\u{200b}".into()),
-            output: CardText("video”\n\u{202e}שלום\u{200b}".into()),
+            model: CardText {
+                text: "version”\n\u{202e}שלום\u{200b}".into(),
+                at: phone_approval::At::AsWritten,
+            },
+            output: CardText {
+                text: "video”\n\u{202e}שלום\u{200b}".into(),
+                at: phone_approval::At::AsWritten,
+            },
             allowances: vec![rule(
                 "workspace",
                 Some("workspace-1"),
@@ -584,10 +609,16 @@ fn names_from_the_device_are_cleaned_in_a_spending_card() {
 fn the_system_prompt_says_what_is_made_and_what_it_costs() {
     let asked = Check {
         number: CheckId::for_tests(1),
-        question: CardText(String::new()),
+        question: CardText {
+            text: String::new(),
+            at: phone_approval::At::AsWritten,
+        },
         who: asks(),
         place: Place::On("home-pc".into()),
-        option: CardText(String::new()),
+        option: CardText {
+            text: String::new(),
+            at: phone_approval::At::AsWritten,
+        },
         about: CheckAbout::TheCard,
     };
     let what = about(media());

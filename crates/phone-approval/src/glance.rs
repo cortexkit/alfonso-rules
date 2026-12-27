@@ -5,6 +5,7 @@ use service_answers::{ApprovalState, Json};
 
 use crate::media::{self, MediaKind};
 use crate::raw::Object;
+use crate::served::{GlanceReading, Served};
 use crate::{CardText, Fonso, Kind, Millis, Names, Place, Who};
 
 /// A card as a list can describe it. On a signed card, the outer fields that say whether it is open and when it expires
@@ -125,7 +126,7 @@ pub enum SecretGlance {
 }
 
 /// Reads only the facts a list needs. In a partially readable card it returns a specific line only if that part is safe to show.
-pub fn glance(raw: &Json, names: &Names) -> Glance {
+pub fn glance(raw: &Json, names: &Names) -> GlanceReading {
     let mut glance = Glance {
         line: GlanceLine::Unreadable,
         asker: GlanceAsker::ApprovalNeeded,
@@ -135,9 +136,15 @@ pub fn glance(raw: &Json, names: &Names) -> Glance {
         protected: false,
     };
     let Some(mut card) = Object::read(raw) else {
-        return glance;
+        return GlanceReading::without_served(glance);
     };
     let kind = Kind::from(card.need::<String>("kind").unwrap_or_default());
+    let signed = signed_candidate(&card, &kind);
+    let served = if signed || kind == Kind::RecoveryFile {
+        None
+    } else {
+        Served::read(raw, &card)
+    };
     if media::is_marked(&card) {
         // Strict reading is only for marked media cards. An unreadable one says nothing with the card's own words.
         glance.protected = true;
@@ -152,16 +159,16 @@ pub fn glance(raw: &Json, names: &Names) -> Glance {
                 reservation_nanos: facts.maximum_nanos,
             };
         }
-        return glance;
+        return GlanceReading { glance, served };
     }
-    if signed_candidate(&card, &kind) {
+    if signed {
         glance.protected = true;
         if let Reading::Here(signed) = phone_signed::read(raw, &names.computers)
             && let Some(facts) = signed.facts()
         {
             glance.read_signed(facts, names);
         }
-        return glance;
+        return GlanceReading::without_served(glance);
     }
     glance.state = card.glance("state");
     glance.expires_at_ms = card.glance("expiresAtMs");
@@ -169,7 +176,7 @@ pub fn glance(raw: &Json, names: &Names) -> Glance {
         glance.protected = true;
         glance.asker = GlanceAsker::Computer;
         glance.line = GlanceLine::RecoveryFile;
-        return glance;
+        return GlanceReading::without_served(glance);
     }
     if card.glance::<String>("appliesTo").as_deref() == Some("every_computer") {
         glance.place = Place::EveryComputer {
@@ -189,7 +196,7 @@ pub fn glance(raw: &Json, names: &Names) -> Glance {
             |id| Who::Fonso(Fonso::from(&names.computers.fonso(&id, None))),
         ),
     };
-    glance
+    GlanceReading { glance, served }
 }
 
 /// A damaged or contradictory signed card must not pass for an ordinary request.
@@ -333,8 +340,8 @@ fn ordinary_line(card: &Object<'_>, kind: &Kind) -> GlanceLine {
         }
     }
     let text = |value: Option<String>| value.filter(|text| !crate::hidden::is_blank(text));
-    let title = text(card.glance("title"));
-    let prompt = text(card.glance("prompt"));
+    let title = text(card.glance("title")).map(|text| CardText::card(text, "title"));
+    let prompt = text(card.glance("prompt")).map(|text| CardText::card(text, "prompt"));
     let target = card.object("target");
     if *kind == Kind::Consent
         && card.glance::<String>("requesterLabel").as_deref() == Some("reserved:astrocyte")
@@ -359,14 +366,14 @@ fn ordinary_line(card: &Object<'_>, kind: &Kind) -> GlanceLine {
     let tool_names_its_target = *kind == Kind::ToolPermission && target.is_some();
     let title_asks = title
         .as_ref()
-        .is_some_and(|title| title.trim_end().ends_with('?'))
-        && prompt.as_ref().is_none_or(|prompt| !prompt.contains('?'));
+        .is_some_and(|title| title.text.trim_end().ends_with('?'))
+        && prompt
+            .as_ref()
+            .is_none_or(|prompt| !prompt.text.contains('?'));
     let chosen = if tool_names_its_target || title_asks {
         title.or(prompt)
     } else {
         prompt.or(title)
     };
-    chosen.map_or(GlanceLine::Unreadable, |words| {
-        GlanceLine::Question(CardText(words))
-    })
+    chosen.map_or(GlanceLine::Unreadable, GlanceLine::Question)
 }

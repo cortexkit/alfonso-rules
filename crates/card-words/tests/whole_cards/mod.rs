@@ -9,6 +9,9 @@ use card_words::{Reader, Text, Words, explain, read};
 use sentences::{EnglishZone, Language, english};
 use serde_json::Value;
 
+/// How many rows of a list are written out if they're the same in every language.
+const ROWS_AS_WRITTEN: usize = 5;
+
 /// Every filed English text has to be the one that its facts give, letter for letter. Gives how many texts the cards have.
 pub fn prove(filed_by: &str, cards: &[(String, Value)], zone: EnglishZone) -> usize {
     let reader = Reader {
@@ -59,7 +62,8 @@ pub fn compare(name: &str, language: Language, page: &str) {
     );
 }
 
-/// The title, the question, the facts, the fields to type in, the buttons in brackets, and what happens without an answer.
+/// The title, the question, the facts, the fields to type in, what stands above a preview, the lists to pick from, the buttons in
+/// brackets, and what happens without an answer.
 fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: EnglishZone) {
     let say = |at: &str| {
         Some(match words.get(at)? {
@@ -90,13 +94,45 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
         let label = say(&format!("inputs/{id}/label")).unwrap();
         writeln!(page, "    {label} | ________").unwrap();
     }
+    if let Some(label) = say("transient_preview/label") {
+        writeln!(page, "\n    {label}").unwrap();
+    }
+    for section in card["card_picks"]["sections"]
+        .as_array()
+        .into_iter()
+        .flatten()
+    {
+        let key = section["key"].as_str().unwrap();
+        let label = say(&format!("picks/{key}/label")).unwrap();
+        writeln!(page, "\n    {label}").unwrap();
+        let mut as_written = 0;
+        for row in section["options"].as_array().unwrap() {
+            let id = row["id"].as_str().unwrap();
+            let at = format!("picks/{key}/rows/{id}/label");
+            // The names of a person's own folders read alike in every language, so a few of them are enough.
+            if matches!(words.get(&at), Some(Text::AsWritten)) {
+                as_written += 1;
+                if as_written > ROWS_AS_WRITTEN {
+                    continue;
+                }
+            }
+            writeln!(page, "        ( ) {}", say(&at).unwrap()).unwrap();
+        }
+        if as_written > ROWS_AS_WRITTEN {
+            let more = as_written - ROWS_AS_WRITTEN;
+            writeln!(page, "        (+ {more})").unwrap();
+        }
+    }
     page.push('\n');
     for option in card["options"].as_array().unwrap() {
         let id = option["id"].as_str().unwrap();
         let label = say(&format!("options/{id}/label")).unwrap();
         writeln!(page, "[ {label} ]").unwrap();
-        if let Some(detail) = say(&format!("options/{id}/detail")) {
-            writeln!(page, "    {detail}").unwrap();
+        for part in ["local_label", "detail"] {
+            if let Some(more) = say(&format!("options/{id}/{part}")) {
+                let more = more.replace('\n', "\n    ");
+                writeln!(page, "    {more}").unwrap();
+            }
         }
     }
     if let Some(text) = say("no_answer") {

@@ -245,7 +245,7 @@
     {
       "code": "mail_text_left",
       "group": "other",
-      "about": "An email's text may be left in Mail as the signature \"Alfonso temporary text\". It's removed once the person opens Mail."
+      "about": "An email's text may be left in Mail as the signature \"Alfonso temporary text\". The signature is removed once the person opens Mail."
     },
     {
       "code": "mail_text_left_no_permission",
@@ -285,7 +285,7 @@
     {
       "code": "permission_dated_ahead",
       "group": "permission",
-      "about": "A permission, a removal or a \"Don't allow\" doesn't count here yet, because its date lies in the future. The person can check the clocks of their computers and phones."
+      "about": "Something that was allowed, revoked or refused doesn't count here yet, because its date lies in the future. The person can check the clocks of their computers and phones."
     },
     {
       "code": "permission_files_unsafe",
@@ -307,12 +307,12 @@
     {
       "code": "permission_gone",
       "group": "not_found",
-      "about": "The permission that the person wanted to confirm isn't there any more, or it doesn't count on several computers. They can look at the list of permissions again."
+      "about": "The permission that the person wanted to confirm isn't there any more, or it counts on one computer only. They can look at the list of permissions again."
     },
     {
       "code": "permission_not_removed",
       "group": "disk",
-      "about": "The permission that the person wants to take back may still count, because the removal couldn't be written to the disk. With removal_not_saved it's the other way round: what was allowed on cards stops counting. They can check that the disk isn't full and try again."
+      "about": "The permission that the person wants to revoke may still count, because that couldn't be written to the disk. With removal_not_saved it's the other way round: what was allowed on cards stops counting. They can check that the disk isn't full and try again."
     },
     {
       "code": "permissions_unreadable",
@@ -375,12 +375,12 @@
     {
       "code": "removal_refused",
       "group": "permission",
-      "about": "A permission that the person took back still counts on this computer, because the removal was refused. Trying again doesn't help, so they need help from somebody."
+      "about": "A permission that the person revoked still counts on this computer, because that was refused. Trying again doesn't help, so they need help from somebody."
     },
     {
       "code": "removal_unfinished",
       "group": "permission",
-      "about": "A permission that the person took back may still count on this computer, because the removal isn't finished. It mostly ends by itself in a few minutes; if not, restarting Connected Devices helps."
+      "about": "A permission that the person revoked may still count on this computer, because that isn't finished. It mostly ends by itself in a few minutes; if not, restarting Connected Devices helps."
     },
     {
       "code": "removals_still_checked",
@@ -445,7 +445,7 @@
     {
       "code": "shared_permissions_paused",
       "group": "permission",
-      "about": "Permissions shared between the person's computers don't count here until every removal has arrived, so Fonsos ask again. It ends by itself while this computer is online."
+      "about": "Permissions shared between the person's computers don't count here until everything that you revoked has arrived, so Fonsos ask again. It ends by itself while this computer is online."
     },
     {
       "code": "shared_permissions_unreadable",
@@ -569,6 +569,1216 @@
           ]
         }
       ]
+    }
+  ],
+  "phrases": [
+    {
+      "code": "a_browser_on_this_computer",
+      "as": "sentence",
+      "about": "Where a login is copied from: one of the browsers of the person, never another computer."
+    },
+    {
+      "code": "access_on_listed_sites",
+      "as": "label",
+      "about": "In front of what this kind of access allows on the sites that the card names.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "browse",
+            "edit",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "access_on_public_sites",
+      "as": "label",
+      "about": "In front of what this kind of access allows on every public site, if the person picks that answer.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "browse",
+            "edit",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "accessibility",
+      "as": "label",
+      "about": "Linux only: in front of the sentence that a yes also switches on the accessibility support of the desktop."
+    },
+    {
+      "code": "account",
+      "as": "label",
+      "about": "In front of the account that a login belongs to, such as \"work\"."
+    },
+    {
+      "code": "account_without_junk",
+      "as": "label",
+      "about": "A row to pick in the list of mailboxes: every mailbox of this account but the ones for junk and trash. \"address\" is only there to tell accounts of the same name apart. Without \"account\" it has no readable name, and \"number\" counts such accounts if there are several.",
+      "values": [
+        {
+          "name": "account",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "address",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "number",
+          "type": "count",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "all_chats",
+      "as": "label",
+      "about": "The only row on the card for Messages: a yes covers every chat."
+    },
+    {
+      "code": "allow",
+      "as": "button",
+      "about": "The answer that allows what the card asks, on a card with one such answer."
+    },
+    {
+      "code": "allow_ability",
+      "as": "title",
+      "about": "The title of the card that asks whether an ability is switched on for a Fonso, if the name of the Fonso isn't known.",
+      "values": [
+        {
+          "name": "ability",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "allow_access_in_your_chrome",
+      "as": "title",
+      "about": "The title of the card that asks what a Fonso may do on a website in the person's own Chrome."
+    },
+    {
+      "code": "allow_app_control",
+      "as": "title",
+      "about": "The title of the card that asks whether a Fonso may use an app."
+    },
+    {
+      "code": "allow_browser_access",
+      "as": "title",
+      "about": "The title of the card that asks what a Fonso may do on a website with its own browser."
+    },
+    {
+      "code": "allow_in_app_for_a_while",
+      "as": "button",
+      "about": "The answer that lets a Fonso use the mouse in this app for the given time. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "allow_mouse_and_keyboard",
+      "as": "title",
+      "about": "The title of the card that asks whether a Fonso may move the real pointer and type into any app."
+    },
+    {
+      "code": "allow_mouse_in_app",
+      "as": "title",
+      "about": "The title of the card that asks whether a Fonso may use the mouse in one app for the given time. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "allow_on_listed_sites_for_a_while",
+      "as": "button",
+      "about": "The answer that allows the access for at most the given time, if the names of the sites are too long for a button. They stand below it.",
+      "values": [
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "allow_on_public_sites_for_a_while",
+      "as": "button",
+      "about": "The answer that allows the access on every public site for at most the given time.",
+      "values": [
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "allow_on_sites_for_a_while",
+      "as": "button",
+      "about": "The answer that allows the access on these sites for at most the given time.",
+      "values": [
+        {
+          "name": "sites",
+          "type": "names"
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "allow_this_call_once",
+      "as": "button",
+      "about": "The answer that lets a Fonso use the app for this one step only."
+    },
+    {
+      "code": "allow_this_takeover_once",
+      "as": "button",
+      "about": "The answer that lets a Fonso use the mouse and keyboard for this one step only."
+    },
+    {
+      "code": "allow_until_app_closes",
+      "as": "button",
+      "about": "The answer that lets a Fonso use the app that is running now. Once that app has closed, the Fonso has to ask again."
+    },
+    {
+      "code": "always_allow_app",
+      "as": "button",
+      "about": "The answer that lets a Fonso use this app until the person takes it back. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "always_allow_computer",
+      "as": "button",
+      "about": "The answer that lets a Fonso use every app but terminals, the mouse and the keyboard until the person takes it back."
+    },
+    {
+      "code": "always_allow_emails_to",
+      "as": "button",
+      "about": "The answer that sends this email and lets the Fonso send every later one from the same sender to this address without asking. \"where\" is \"this_computer\" if it counts on this one only although the person has others.",
+      "values": [
+        {
+          "name": "address",
+          "type": "name"
+        },
+        {
+          "name": "where",
+          "type": "choice",
+          "options": [
+            "unsaid",
+            "this_computer"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "always_allow_on_listed_sites",
+      "as": "button",
+      "about": "The answer that allows the access until the person takes it back, if the names of the sites are too long for a button. They stand below it.",
+      "values": [
+        {
+          "name": "where",
+          "type": "choice",
+          "options": [
+            "unsaid",
+            "this_computer"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "always_allow_on_public_sites",
+      "as": "button",
+      "about": "The answer that allows the access on every public site until the person takes it back.",
+      "values": [
+        {
+          "name": "where",
+          "type": "choice",
+          "options": [
+            "unsaid",
+            "this_computer"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "always_allow_on_sites",
+      "as": "button",
+      "about": "The answer that allows the access until the person takes it back. \"domains\" are sites that include their subdomains, \"sites\" only count exactly. At least one of the two is there. \"where\" is \"this_computer\" if it counts on this one only although the person has others.",
+      "values": [
+        {
+          "name": "domains",
+          "type": "names",
+          "optional": true
+        },
+        {
+          "name": "sites",
+          "type": "names",
+          "optional": true
+        },
+        {
+          "name": "where",
+          "type": "choice",
+          "options": [
+            "unsaid",
+            "this_computer"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "an_app_without_a_readable_name",
+      "as": "value",
+      "about": "What the card is about, where another card has the name of an app: this app has no name that could be shown."
+    },
+    {
+      "code": "another_account",
+      "as": "label",
+      "about": "A mail account without a readable name, as a row or in front of the name of its mailbox. \"number\" counts such accounts if there are several.",
+      "values": [
+        {
+          "name": "number",
+          "type": "count",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "app",
+      "as": "label",
+      "about": "In front of what identifies an app on this computer, such as com.example.Editor or a path."
+    },
+    {
+      "code": "application_changed",
+      "as": "label",
+      "about": "In front of the warning that an app is no longer signed as it was when the person approved it."
+    },
+    {
+      "code": "apps_it_may_use",
+      "as": "label",
+      "about": "Above the list of apps to pick from when an ability is switched on."
+    },
+    {
+      "code": "ask_for_app",
+      "as": "sentence",
+      "about": "The question on the card that asks whether a Fonso may use this app. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "ask_for_more_website_access",
+      "as": "sentence",
+      "about": "The question on the card of a website if the Fonso can already read it. \"browser\" is the one of the Fonso or the person's own Chrome. \"public\" is what an answer for all public sites allows there, and with \"none\" the card has no such answer. \"full\" includes signing in and paying.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "edit",
+            "full"
+          ]
+        },
+        {
+          "name": "browser",
+          "type": "choice",
+          "options": [
+            "own",
+            "yours"
+          ]
+        },
+        {
+          "name": "public",
+          "type": "choice",
+          "options": [
+            "none",
+            "browse",
+            "edit"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ask_for_mouse_and_keyboard",
+      "as": "sentence",
+      "about": "The question on the card that asks whether a Fonso may move the real pointer and type into any app."
+    },
+    {
+      "code": "ask_for_mouse_in_app",
+      "as": "sentence",
+      "about": "The question on the card that asks whether a Fonso may use the mouse in one app for the given time. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "ask_for_website_access",
+      "as": "sentence",
+      "about": "The question on the card of a website. \"browser\" is the one of the Fonso or the person's own Chrome. \"public\" is what an answer for all public sites allows there, and with \"none\" the card has no such answer. \"full\" includes signing in and paying.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "browse",
+            "edit",
+            "full"
+          ]
+        },
+        {
+          "name": "browser",
+          "type": "choice",
+          "options": [
+            "own",
+            "yours"
+          ]
+        },
+        {
+          "name": "public",
+          "type": "choice",
+          "options": [
+            "none",
+            "browse",
+            "edit"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ask_to_clear_the_record",
+      "as": "sentence",
+      "about": "The question whether to forget that the last Fonso browser may still be running, so that a new one can open."
+    },
+    {
+      "code": "ask_to_copy_login",
+      "as": "sentence",
+      "about": "The question on the card that asks whether the login for this site is copied from the person's browser.",
+      "values": [
+        {
+          "name": "site",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_to_save_login",
+      "as": "sentence",
+      "about": "The question on the card before the person signs in to a site in a new window, so that Fonsos can use that login later.",
+      "values": [
+        {
+          "name": "site",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_to_send_this_email",
+      "as": "sentence",
+      "about": "The question on the card that shows a whole email before it is sent."
+    },
+    {
+      "code": "ask_to_send_this_reply",
+      "as": "sentence",
+      "about": "The question on the card that shows a whole reply before it is sent."
+    },
+    {
+      "code": "ask_to_use_profiles_here",
+      "as": "sentence",
+      "about": "The question on the card for when the folder of the Fonso browser was moved or restored."
+    },
+    {
+      "code": "before_clearing",
+      "as": "label",
+      "about": "In front of what still happens after a yes, before the record is cleared."
+    },
+    {
+      "code": "browser",
+      "as": "label",
+      "about": "In front of the browser that the card is about."
+    },
+    {
+      "code": "browser_checks",
+      "as": "sentence",
+      "about": "What was found when it was checked whether the last Fonso browser still runs: first in the running programs, then in the lock file that a browser keeps while it runs.",
+      "values": [
+        {
+          "name": "lock",
+          "type": "choice",
+          "options": [
+            "gone",
+            "closed_program",
+            "other_program",
+            "running_browser",
+            "other_computer",
+            "unreadable"
+          ]
+        },
+        {
+          "name": "programs",
+          "type": "choice",
+          "options": [
+            "none_uses_it",
+            "one_uses_it",
+            "not_all_checked"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "browser_launched",
+      "as": "label",
+      "about": "In front of the time at which the last Fonso browser was started."
+    },
+    {
+      "code": "browser_profiles_moved",
+      "as": "title",
+      "about": "The title of the card for when the folder of the Fonso browser was moved or restored."
+    },
+    {
+      "code": "browser_state",
+      "as": "value",
+      "about": "Beside the name of one of the person's browsers: whether the login for the site can be copied from it, and if not, why.",
+      "values": [
+        {
+          "name": "state",
+          "type": "choice",
+          "options": [
+            "available",
+            "other_keychain",
+            "temporary",
+            "nothing_saved",
+            "protected_by_system",
+            "unreadable",
+            "safari",
+            "not_copyable"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "calendars_it_may_read",
+      "as": "label",
+      "about": "Above the list of calendars to pick from when an ability is switched on."
+    },
+    {
+      "code": "can_read",
+      "as": "sentence",
+      "about": "What an ability can do in the apps and websites that it may use: only read them."
+    },
+    {
+      "code": "can_read_and_act",
+      "as": "sentence",
+      "about": "What an ability can do in the apps and websites that it may use: read them and also operate them."
+    },
+    {
+      "code": "chats_it_may_read",
+      "as": "label",
+      "about": "Above the list of chats to pick from when an ability is switched on."
+    },
+    {
+      "code": "checked",
+      "as": "label",
+      "about": "In front of what was found when it was checked whether the last Fonso browser still runs."
+    },
+    {
+      "code": "checks_run_again",
+      "as": "sentence",
+      "about": "After a yes it's checked once more whether the last Fonso browser still runs. If it does, nothing is cleared."
+    },
+    {
+      "code": "choose_people_in_abilities",
+      "as": "sentence",
+      "about": "The card for Messages only offers all chats. On the page Abilities the person can pick single people instead.",
+      "values": [
+        {
+          "name": "ability",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "clear_it",
+      "as": "button",
+      "about": "The answer that forgets the last Fonso browser, so that a new one can open."
+    },
+    {
+      "code": "commands",
+      "as": "label",
+      "about": "In front of the sentence that a Fonso can run commands in a terminal."
+    },
+    {
+      "code": "contact_groups_it_may_read",
+      "as": "label",
+      "about": "Above the list of contact groups to pick from when an ability is switched on."
+    },
+    {
+      "code": "copy_a_login",
+      "as": "title",
+      "about": "The title of the card that asks whether a login is copied from the person's browser into the one of the Fonso."
+    },
+    {
+      "code": "copy_login_from",
+      "as": "button",
+      "about": "The answer that copies the login from this browser of the person.",
+      "values": [
+        {
+          "name": "browser",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "covers",
+      "as": "label",
+      "about": "In front of what the person allows with this card."
+    },
+    {
+      "code": "covers_every_app",
+      "as": "sentence",
+      "about": "Below the answer that allows the whole computer for a while."
+    },
+    {
+      "code": "covers_every_app_but_terminals",
+      "as": "sentence",
+      "about": "Below the answer that allows the whole computer for good."
+    },
+    {
+      "code": "create_draft_in_mail",
+      "as": "label",
+      "about": "A row to pick when an ability is switched on: it may put drafts into Apple Mail."
+    },
+    {
+      "code": "decline",
+      "as": "button",
+      "about": "The answer that leaves an ability switched off."
+    },
+    {
+      "code": "different_apps_run_in_it",
+      "as": "sentence",
+      "about": "Below the answer for a program such as Python or Java, because a yes for it covers each app that runs in it."
+    },
+    {
+      "code": "domains_are",
+      "as": "sentence",
+      "about": "Below an answer whose button has no room for them: the sites that include their subdomains.",
+      "values": [
+        {
+          "name": "domains",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "dont_allow",
+      "as": "button",
+      "about": "The answer that turns down what the card asks."
+    },
+    {
+      "code": "dont_reply",
+      "as": "button",
+      "about": "On the card with a whole reply: the answer that doesn't send it."
+    },
+    {
+      "code": "dont_send",
+      "as": "button",
+      "about": "On the card with a whole email: the answer that doesn't send it."
+    },
+    {
+      "code": "email",
+      "as": "label",
+      "about": "In front of the whole email or reply that the person is asked to send."
+    },
+    {
+      "code": "email_already_answered",
+      "as": "sentence",
+      "about": "On the card for a reply: somebody already answered the email."
+    },
+    {
+      "code": "email_looks_automatic",
+      "as": "sentence",
+      "about": "On the card for a reply: the email seems to come from a program."
+    },
+    {
+      "code": "email_not_checked",
+      "as": "sentence",
+      "about": "On the card for a reply: nothing could be found out about the email that is answered."
+    },
+    {
+      "code": "email_sender_not_proven",
+      "as": "sentence",
+      "about": "On the card for a reply: the sender of the email could be somebody else than it says."
+    },
+    {
+      "code": "ends_early_after_a_restart",
+      "as": "sentence",
+      "about": "Below an answer for a while: it ends before its time if this part of CortexKit restarts."
+    },
+    {
+      "code": "fix_the_fonso_browser",
+      "as": "title",
+      "about": "The title of the card for when the Fonso browser doesn't open, because it may still be running since before a restart."
+    },
+    {
+      "code": "from",
+      "as": "label",
+      "about": "In front of where the login is copied from."
+    },
+    {
+      "code": "front_and_pointer_in_any_app",
+      "as": "sentence",
+      "about": "What the person allows on the card about their mouse and keyboard."
+    },
+    {
+      "code": "i_sign_in_myself",
+      "as": "button",
+      "about": "The answer that copies nothing: the person signs in to the site in the Fonso browser."
+    },
+    {
+      "code": "in_a_new_empty_window",
+      "as": "sentence",
+      "about": "Where the person signs in when a login is saved. The word \"windows\" adds that on Windows the temporary folder of the sign-in can get into backups.",
+      "values": [
+        {
+          "name": "system",
+          "type": "choice",
+          "options": [
+            "any",
+            "windows"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "in_your_login_store",
+      "as": "sentence",
+      "about": "Where a saved login is kept: in the Credential Vault on this computer."
+    },
+    {
+      "code": "keep_it_locked",
+      "as": "button",
+      "about": "The answer that changes nothing, so the Fonso browser stays closed."
+    },
+    {
+      "code": "keeps_profiles",
+      "as": "sentence",
+      "about": "Windows only: below the question whether the moved folder is used, how many Fonsos keep their browser with its sign-ins.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "last_browser_not_confirmed_closed",
+      "as": "sentence",
+      "about": "The reason why the Fonso browser doesn't open."
+    },
+    {
+      "code": "launched_at",
+      "as": "value",
+      "about": "When the last Fonso browser was started. The English has the time in UTC.",
+      "values": [
+        {
+          "name": "at",
+          "type": "time"
+        }
+      ]
+    },
+    {
+      "code": "let_fonso_use_ability",
+      "as": "title",
+      "about": "The title of the card that asks whether an ability is switched on for this Fonso.",
+      "values": [
+        {
+          "name": "ability",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "limit",
+      "as": "label",
+      "about": "In front of what an answer doesn't change."
+    },
+    {
+      "code": "location",
+      "as": "label",
+      "about": "In front of the path of the folder where the Fonso browser is now."
+    },
+    {
+      "code": "mail_adds_it_below",
+      "as": "sentence",
+      "about": "Beside Original email: Apple Mail puts the email that is answered below the reply."
+    },
+    {
+      "code": "mail_it_may_read",
+      "as": "label",
+      "about": "Mac only: above the list of mail accounts and their mailboxes to pick from when an ability is switched on."
+    },
+    {
+      "code": "mailboxes_it_may_read",
+      "as": "label",
+      "about": "Windows only: above the list of mailboxes to pick from when an ability is switched on."
+    },
+    {
+      "code": "may_sign_you_out_elsewhere",
+      "as": "sentence",
+      "about": "What saving a login can do to the person's other browsers."
+    },
+    {
+      "code": "mouse_in_app_covers",
+      "as": "sentence",
+      "about": "What the person allows on the card about the mouse in one app for the given time. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "named_access_covers",
+      "as": "sentence",
+      "about": "Below an answer: the kind of access, and what a Fonso can do with it.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "browse",
+            "edit",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "no_cookie_is_read",
+      "as": "sentence",
+      "about": "What the person can rely on when a login is copied. A login is kept in cookies."
+    },
+    {
+      "code": "not_audited",
+      "as": "sentence",
+      "about": "The ability comes from another publisher, and CortexKit hasn't looked through it."
+    },
+    {
+      "code": "note",
+      "as": "label",
+      "about": "In front of what the person should know about an email before they let a Fonso answer it."
+    },
+    {
+      "code": "noun_app",
+      "as": "value",
+      "about": "One app, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_calendar",
+      "as": "value",
+      "about": "One calendar, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_chat",
+      "as": "value",
+      "about": "One chat, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_contact_group",
+      "as": "value",
+      "about": "One contact group, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_mail_command",
+      "as": "value",
+      "about": "One thing an ability may do in Apple Mail, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_mailbox",
+      "as": "value",
+      "about": "One mailbox, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_reminder_list",
+      "as": "value",
+      "about": "One reminder list, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "noun_site",
+      "as": "value",
+      "about": "One website, as it stands in a sentence such as \"Choose at least one … first\"."
+    },
+    {
+      "code": "number_of_profiles",
+      "as": "value",
+      "about": "How many Fonsos have their browser in the moved folder. The number stands alone.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "only_fonso_profiles",
+      "as": "sentence",
+      "about": "The answer changes nothing about the person's own browsers."
+    },
+    {
+      "code": "only_over_https",
+      "as": "sentence",
+      "about": "Below a lasting answer for sites with their subdomains: which addresses count."
+    },
+    {
+      "code": "opened_after_sign_in",
+      "as": "label",
+      "about": "In front of the page that is opened as the person once they have signed in, to see whether the login works."
+    },
+    {
+      "code": "original_email",
+      "as": "label",
+      "about": "In front of what happens to the email that is answered."
+    },
+    {
+      "code": "other_browsers",
+      "as": "label",
+      "about": "In front of what saving a login can do to the person's other browsers."
+    },
+    {
+      "code": "other_programs_can_change_it",
+      "as": "sentence",
+      "about": "Windows only: below an answer that counts until the app closes, as the reason why it can't count for longer."
+    },
+    {
+      "code": "privacy",
+      "as": "label",
+      "about": "In front of the sentence that no Fonso reads the login that is copied."
+    },
+    {
+      "code": "profiles_affected",
+      "as": "label",
+      "about": "In front of the number of Fonsos whose browser is in the moved folder."
+    },
+    {
+      "code": "public_sites_ask_again",
+      "as": "sentence",
+      "about": "What the answer for all public sites leaves out. For that the person gets another card."
+    },
+    {
+      "code": "publisher",
+      "as": "label",
+      "about": "In front of the name of the company that signed an app."
+    },
+    {
+      "code": "publisher_and_version",
+      "as": "value",
+      "about": "Who made the ability and which version it is, such as @example and 1.2.0.",
+      "values": [
+        {
+          "name": "publisher",
+          "type": "name"
+        },
+        {
+          "name": "version",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "reading_and_acting_in_app",
+      "as": "sentence",
+      "about": "What the person allows on the card of an app."
+    },
+    {
+      "code": "reminder_lists_it_may_read",
+      "as": "label",
+      "about": "Above the list of reminder lists to pick from when an ability is switched on."
+    },
+    {
+      "code": "reply",
+      "as": "button",
+      "about": "On the card with a whole reply: the answer that sends it."
+    },
+    {
+      "code": "reply_to_this_email",
+      "as": "title",
+      "about": "The title of the card that shows a whole reply before it is sent."
+    },
+    {
+      "code": "save_a_login",
+      "as": "title",
+      "about": "The title of the card before the person signs in to a site so that the login can be saved."
+    },
+    {
+      "code": "send",
+      "as": "button",
+      "about": "On the card with a whole email: the answer that sends it."
+    },
+    {
+      "code": "send_email_in_mail",
+      "as": "label",
+      "about": "A row to pick when an ability is switched on: it may send emails with Apple Mail."
+    },
+    {
+      "code": "send_email_with_apple_mail",
+      "as": "title",
+      "about": "The title of the card that shows a whole email before it is sent."
+    },
+    {
+      "code": "shows_your_own_network",
+      "as": "sentence",
+      "about": "A page on the internet also shows something from the person's own network, such as the page of a router."
+    },
+    {
+      "code": "sign_in_page",
+      "as": "label",
+      "about": "In front of the address where the person will type their password."
+    },
+    {
+      "code": "signature_has_changed",
+      "as": "sentence",
+      "about": "The warning that an app is no longer signed as it was when the person approved it, so somebody could have replaced it."
+    },
+    {
+      "code": "site",
+      "as": "label",
+      "about": "In front of the address of the website on the card about the person's own Chrome."
+    },
+    {
+      "code": "site_can_save_by_itself",
+      "as": "sentence",
+      "about": "The limit binds the Fonso and not the website: a site can save something as soon as somebody types."
+    },
+    {
+      "code": "sites_are",
+      "as": "sentence",
+      "about": "Below an answer whose button has no room for them: the sites that only count exactly.",
+      "values": [
+        {
+          "name": "sites",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "sites_it_may_open",
+      "as": "label",
+      "about": "Above the list of websites to pick from when an ability is switched on."
+    },
+    {
+      "code": "storage",
+      "as": "label",
+      "about": "In front of the place where a saved login is kept."
+    },
+    {
+      "code": "subdomains_only_over_https",
+      "as": "sentence",
+      "about": "The same if the answer also names sites without their subdomains, for which it does not hold."
+    },
+    {
+      "code": "switches_accessibility_on",
+      "as": "sentence",
+      "about": "Linux only: a yes also changes this setting of the desktop, because apps can't be read without it."
+    },
+    {
+      "code": "terminal_runs_commands",
+      "as": "sentence",
+      "about": "What using a terminal means, on the card of a terminal and of the whole computer. Without a name it's any Fonso.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "the_ability",
+      "as": "value",
+      "about": "What the card is about, where another card has the name of an app. The name stands alone.",
+      "values": [
+        {
+          "name": "ability",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "the_fonso_browser_profile",
+      "as": "value",
+      "about": "What the card is about, shown where another card has the name of an app."
+    },
+    {
+      "code": "the_fonso_browser_profiles",
+      "as": "value",
+      "about": "What the card is about, shown where another card has the name of an app."
+    },
+    {
+      "code": "these_sites",
+      "as": "value",
+      "about": "What the card is about if it asks for several sites. The names stand alone.",
+      "values": [
+        {
+          "name": "sites",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "time_not_recorded",
+      "as": "value",
+      "about": "If it isn't known when the last Fonso browser was started."
+    },
+    {
+      "code": "to_stop",
+      "as": "label",
+      "about": "In front of how the person stops a Fonso that moves the pointer or types."
+    },
+    {
+      "code": "touch_mouse_or_keyboard",
+      "as": "sentence",
+      "about": "How the person stops a Fonso that moves the pointer or types."
+    },
+    {
+      "code": "unknown",
+      "as": "value",
+      "about": "Beside Publisher or App, if the computer can't tell who published an app or which one it is."
+    },
+    {
+      "code": "use_app_for_a_while",
+      "as": "button",
+      "about": "The answer that lets a Fonso use this app for the given time. The name can be missing.",
+      "values": [
+        {
+          "name": "app",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "use_computer_for_a_while",
+      "as": "button",
+      "about": "The answer that lets a Fonso use every app, the mouse and the keyboard for the given time.",
+      "values": [
+        {
+          "name": "time",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "use_them_here",
+      "as": "button",
+      "about": "The answer that says that the moved folder of the Fonso browser is the right one."
+    },
+    {
+      "code": "warning",
+      "as": "label",
+      "about": "In front of what the person should know before they allow a website."
+    },
+    {
+      "code": "what_access_covers",
+      "as": "sentence",
+      "about": "What a Fonso can do on a website with this kind of access.",
+      "values": [
+        {
+          "name": "access",
+          "type": "choice",
+          "options": [
+            "browse",
+            "edit",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "why",
+      "as": "label",
+      "about": "In front of the reason why the Fonso browser doesn't open."
+    },
+    {
+      "code": "writing_in_apple_mail",
+      "as": "label",
+      "about": "Above what an ability may do in Apple Mail when it is switched on."
+    },
+    {
+      "code": "your_mouse_and_keyboard",
+      "as": "value",
+      "about": "What the card is about, shown where another card has the name of an app."
+    },
+    {
+      "code": "your_own_chrome",
+      "as": "value",
+      "about": "Beside Browser: the person's own Chrome, where they are signed in to their sites."
+    },
+    {
+      "code": "your_own_network",
+      "as": "label",
+      "about": "In front of the sentence that a page also shows something from the person's own network."
     }
   ]
 }

@@ -1227,3 +1227,29 @@ work_waits_for_room_more = { $count ->
         [1] Une tâche attend.
        *[other] { $count } tâches attendent.
     } Début de l’attente : { $since }. Prochain essai : { $next }. Le travail continuera tout seul.
+hook_removed_both = Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module, et vos Fonsos voient vos messages et les résultats des outils sans ses modifications.
+hook_removed_changes = Désormais, vos Fonsos voient vos messages et les résultats des outils sans les modifications de ce module.
+hook_removed_checks = Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module.
+module_answer_faulty = Le module « { $module } » est en marche, mais sa description de ce qu’il fait dans les discussions est incorrecte. Une autre version du module peut y remédier.
+module_chats_go_on = Vos discussions continuent sans ce module.
+module_chats_wait = Les nouvelles discussions attendent que cela change, ou que vous désactiviez le module ou révoquiez son autorisation sur la page « Autorisations ». Celles qui sont déjà en cours continuent telles quelles.
+module_denied = « { $module } » n’est pas autorisé à intervenir dans vos discussions.
+module_denied_more = « { $module } » n’est pas autorisé à faire plus dans vos discussions que ce que vous avez autorisé avant.
+module_needs_newer = { $programs ->
+        [broca] Le module « { $module } » a besoin de quelque chose que « { -model-runner } » ne sait pas faire. Une version plus récente de « { -model-runner } » ou du module peut y remédier.
+        [thalamus] Le module « { $module } » a besoin de quelque chose que « { -third-party-harnesses } » ne sait pas faire. Une version plus récente de « { -third-party-harnesses } » ou du module peut y remédier.
+       *[both] Le module « { $module } » a besoin de quelque chose que « { -model-runner } » et « { -third-party-harnesses } » ne savent pas faire. Des versions plus récentes des deux ou du module peuvent y remédier.
+    }
+module_not_answering = Le module « { $module } » est en marche, mais il n’a pas répondu la dernière fois qu’une discussion lui a demandé ce qu’il fait.
+module_not_supported = { $programs ->
+        [broca] « { -model-runner } » ne sait pas utiliser des modules comme « { $module } ». Une mise à jour de « { -model-runner } » peut y remédier.
+        [thalamus] « { -third-party-harnesses } » ne sait pas utiliser des modules comme « { $module } ». Une mise à jour de « { -third-party-harnesses } » peut y remédier.
+       *[both] « { -model-runner } » et « { -third-party-harnesses } » ne savent pas utiliser des modules comme « { $module } ». Une mise à jour des deux peut y remédier.
+    }
+module_program_too_old = { $programs ->
+        [broca] Ce que le module « { $module } » fait dans les discussions nécessite une version plus récente de « { -model-runner } ».
+        [thalamus] Ce que le module « { $module } » fait dans les discussions nécessite une version plus récente de « { -third-party-harnesses } ».
+       *[both] Ce que le module « { $module } » fait dans les discussions nécessite des versions plus récentes de « { -model-runner } » et « { -third-party-harnesses } ».
+    }
+module_refused_to_say = Le module « { $module } » est en marche, mais il a refusé de dire ce qu’il fait dans les discussions.
+your_chats = Vos discussions

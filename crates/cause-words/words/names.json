@@ -8,6 +8,7 @@
     "callosum": "connected-devices",
     "cerebellum": "browser-and-computer-use",
     "cingulate": "approvals",
+    "cingulate-grant": "approvals",
     "ck": "cortexkit",
     "ckbus": "message-bus",
     "claustrum": "credential-vault",

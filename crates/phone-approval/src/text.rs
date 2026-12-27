@@ -122,7 +122,7 @@ impl Marker {
     }
 
     pub fn shown_label(&self) -> CardText {
-        CardText(unseen::line(&self.label))
+        CardText::card(unseen::line(&self.label), "transient_preview/label")
     }
 }
 

@@ -13,20 +13,30 @@ use crate::support::{
 };
 
 fn text(text: &str) -> CardText {
-    CardText(text.to_owned())
+    CardText {
+        text: text.to_owned(),
+        at: phone_approval::At::AsWritten,
+    }
 }
 
-fn fact(label: &str, value: &str) -> Fact {
+fn at(path: impl Into<std::sync::Arc<str>>, text: &str) -> CardText {
+    CardText {
+        text: text.to_owned(),
+        at: phone_approval::At::Card(path.into()),
+    }
+}
+
+fn fact(index: usize, label: &str, value: &str) -> Fact {
     Fact {
-        label: text(label),
-        value: text(value),
+        label: at(format!("facts/{index}/label"), label),
+        value: at(format!("facts/{index}/value"), value),
     }
 }
 
 fn offer(id: &str, label: &str, allows: bool) -> Offer {
     Offer {
         id: id.to_owned(),
-        label: text(label),
+        label: at(format!("options/{id}/label"), label),
         detail: None,
         allows,
         is_dangerous: false,
@@ -78,8 +88,8 @@ fn what(kind: Kind, title: &str, prompt: &str) -> What {
         kind,
         media: None,
         spending: None,
-        title: Some(text(title)),
-        prompt: Some(text(prompt)),
+        title: Some(at("title", title)),
+        prompt: Some(at("prompt", prompt)),
         target: None,
         command: None,
         tool: None,
@@ -121,10 +131,10 @@ fn a_permission_that_a_fonso_has_passed_on() {
         }),
         note: Some(text("Please decide")),
         facts: vec![
-            fact("Action", "Reads files"),
-            fact("Paths", "/tmp/file"),
-            fact("Reason", "Inspect file"),
-            fact("Fonso's note", "Please decide"),
+            fact(0, "Action", "Reads files"),
+            fact(1, "Paths", "/tmp/file"),
+            fact(2, "Reason", "Inspect file"),
+            fact(3, "Fonso's note", "Please decide"),
         ],
         ..what(
             Kind::ToolPermission,
@@ -138,16 +148,16 @@ fn a_permission_that_a_fonso_has_passed_on() {
         offer("deny", "Don't allow", false),
     ];
     let expected = Page {
-        silence: Silence::Option(text("Don't allow")),
+        silence: Silence::Option(at("options/deny/label", "Don't allow")),
         filed_by: Some(text("Agent Foundational Toolkit")),
         ..bare(&page, who, what, options)
     };
     assert_eq!(page, expected);
 }
 
-fn differs(label: &str, change: Change) -> Difference {
+fn differs(index: usize, label: &str, change: Change) -> Difference {
     Difference {
-        label: text(label),
+        label: at(format!("comparison/rows/{index}/label"), label),
         change,
     }
 }
@@ -170,7 +180,7 @@ fn an_automation_says_what_it_can_do_and_what_has_changed() {
     let what = new.page().what.expect("it can be read");
     assert_eq!(what.kind, Kind::Install);
     let rows: Vec<&str> = (what.capabilities.iter())
-        .map(|row| row.label.0.as_str())
+        .map(|row| row.label.text.as_str())
         .collect();
     assert_eq!(
         rows,
@@ -183,7 +193,7 @@ fn an_automation_says_what_it_can_do_and_what_has_changed() {
         ]
     );
     let last = what.capabilities.last().expect("five");
-    assert_eq!(last.value, text("synapse"));
+    assert_eq!(last.value, at("capabilities/rows/4/value", "synapse"));
     assert!(what.comparison.is_none() && what.warnings.is_empty());
     assert_eq!(new.offered(), ["allow", "deny"]);
     assert!(new.approval.unknown().is_empty());
@@ -191,9 +201,12 @@ fn an_automation_says_what_it_can_do_and_what_has_changed() {
     let update = Phone::with(&served("flow-card-structure-v1/update-phone-get.json"));
     let what = update.page().what.expect("it can be read");
     let odd = "synapse doesn't announce findings changes yet, so for now this flow runs only on its 6-hour timer.";
-    assert_eq!(what.warnings, [text(odd)]);
+    assert_eq!(what.warnings, [at("warnings/0", odd)]);
     let comparison = what.comparison.as_ref().expect("a comparison");
-    assert_eq!(comparison.against, text("version 2, which you approved"));
+    assert_eq!(
+        comparison.against,
+        at("comparison/against", "version 2, which you approved")
+    );
     assert!(comparison.note.is_some());
     // The card says the same twice, for apps that don't know the comparison.
     assert_eq!(what.changes, None);
@@ -202,29 +215,43 @@ fn an_automation_says_what_it_can_do_and_what_has_changed() {
     let old = "Health findings of prefrontal, striatum, basal, synapse, broca and aft";
     let expected = [
         differs(
+            0,
             "Runs",
             Change::Changed {
-                before: Some(text(every)),
-                after: text(runs),
+                before: Some(at("comparison/rows/0/before", every)),
+                after: at("comparison/rows/0/after", runs),
             },
         ),
-        differs("Can read", Change::Removed(text(old))),
         differs(
+            1,
             "Can read",
-            Change::Added(text("Health findings and events of the chosen module")),
+            Change::Removed(at("comparison/rows/1/before", old)),
         ),
         differs(
+            2,
+            "Can read",
+            Change::Added(at(
+                "comparison/rows/2/after",
+                "Health findings and events of the chosen module",
+            )),
+        ),
+        differs(
+            3,
             "Can be set up for",
             Change::Changed {
-                before: Some(text("prefrontal, striatum, basal, synapse, broca, aft")),
-                after: text("synapse"),
+                before: Some(at(
+                    "comparison/rows/3/before",
+                    "prefrontal, striatum, basal, synapse, broca, aft",
+                )),
+                after: at("comparison/rows/3/after", "synapse"),
             },
         ),
         differs(
+            4,
             "Script",
             Change::Changed {
                 before: None,
-                after: text("New version. Source shows it."),
+                after: at("comparison/rows/4/after", "New version. Source shows it."),
             },
         ),
     ];
@@ -283,8 +310,11 @@ fn a_comparison_counts_as_a_whole() {
     let phone = Phone::with(&with_row(row));
     let what = phone.page().what.expect("it can be read");
     let rows = &what.comparison.as_ref().expect("a comparison").rows;
-    let both = Change::Other(vec![text("At eight"), text("At nine")]);
-    assert_eq!(rows[0], differs("Runs", both));
+    let both = Change::Other(vec![
+        at("comparison/rows/0/before", "At eight"),
+        at("comparison/rows/0/after", "At nine"),
+    ]);
+    assert_eq!(rows[0], differs(0, "Runs", both));
     assert_eq!(phone.offered(), ["allow", "deny"]);
 
     for (member, wrong) in [
@@ -312,7 +342,7 @@ fn a_command_of_which_something_could_not_be_read() {
     let phone = Phone::with(&card);
     let what = phone.page().what.expect("it can be read");
     let command = what.command.as_ref().expect("a command");
-    assert_eq!(command.note, Some(text(NOTE)));
+    assert_eq!(command.note, Some(at("command_note", NOTE)));
     assert!(phone.approval.unknown().is_empty());
     assert_eq!(phone.offered(), ["run_once", "decline"]);
 
@@ -350,7 +380,7 @@ fn a_command_outside_the_sandbox() {
     let what = What {
         target: Some(Target {
             kind: "sandbox_escape".to_owned(),
-            label: text("Shell command"),
+            label: at("target/label", "Shell command"),
             id: None,
         }),
         command: Some(Command {
@@ -379,7 +409,7 @@ fn a_command_outside_the_sandbox() {
     let expected = Page {
         // Ten minutes from the moment it was read.
         end: End::At(5_000_000 + 600_000),
-        silence: Silence::Option(text("Don't run")),
+        silence: Silence::Option(at("options/decline/label", "Don't run")),
         ..bare(
             &page,
             who,
@@ -407,15 +437,15 @@ fn an_ordinary_request_with_a_preview() {
     let what = What {
         target: Some(Target {
             kind: "browser".to_owned(),
-            label: text("docs.example.org"),
+            label: at("target/label", "docs.example.org"),
             id: None,
         }),
         facts: vec![
-            fact("Origin", "https://docs.example.org"),
-            fact("Action", "Read page"),
+            fact(0, "Origin", "https://docs.example.org"),
+            fact(1, "Action", "Read page"),
         ],
         preview: Some(Labeled {
-            label: text("Page preview"),
+            label: at("preview/label", "Page preview"),
             text: text("Documentation index"),
         }),
         ..what(
@@ -429,7 +459,7 @@ fn an_ordinary_request_with_a_preview() {
         offer("deny", "Not now", false),
     ];
     let expected = Page {
-        silence: Silence::Option(text("Not now")),
+        silence: Silence::Option(at("options/deny/label", "Not now")),
         filed_by: Some(text("Browser and Computer Use")),
         ..bare(&page, who, what, options)
     };
@@ -449,8 +479,9 @@ fn a_card_that_only_informs() {
     });
     let what = What {
         facts: vec![
-            fact("Folder", "/protected"),
+            fact(0, "Folder", "/protected"),
             fact(
+                1,
                 "Reason",
                 "Open System Settings, Privacy & Security, Files and Folders",
             ),
@@ -763,10 +794,15 @@ fn a_question_about_an_automation_can_be_answered() {
         let mut phone = opened(&path, "/result");
         let what = phone.page().what.unwrap();
         assert_eq!(what.kind, Kind::FlowDecision, "{name}");
-        assert_eq!(what.title, Some(text(card["title"].as_str().unwrap())));
+        assert_eq!(
+            what.title,
+            Some(at("title", card["title"].as_str().unwrap()))
+        );
         let filed: Vec<_> = (card["facts"].as_array().unwrap().iter())
-            .map(|one| {
+            .enumerate()
+            .map(|(index, one)| {
                 fact(
+                    index,
                     one["label"].as_str().unwrap(),
                     one["value"].as_str().unwrap(),
                 )
@@ -778,7 +814,10 @@ fn a_question_about_an_automation_can_be_answered() {
             let offer = phone.offer(id);
             assert_eq!(
                 offer.label,
-                text(option["label"].as_str().unwrap()),
+                at(
+                    format!("options/{id}/label"),
+                    option["label"].as_str().unwrap()
+                ),
                 "{name}"
             );
             assert_eq!(offer.allows, option["effect"] == "choose", "{name}: {id}");
@@ -824,12 +863,21 @@ fn where_it_counts_and_what_silence_does() {
 
     let path = "consent-card-no-answer-v1/operator-get-reply.json";
     let words = "The flow stays disabled and keeps checking the grant in the background.";
-    assert_eq!(opened(path, "").page().silence, Silence::Words(text(words)));
+    assert_eq!(
+        opened(path, "").page().silence,
+        Silence::Words(at("no_answer", words))
+    );
 }
 
 #[test]
 fn how_it_ended() {
-    let answered = |by| (Ending::Allowed(Some(text("Allow once"))), by, None);
+    let answered = |by| {
+        (
+            Ending::Allowed(Some(at("options/allow_once/label", "Allow once"))),
+            by,
+            None,
+        )
+    };
     let rows = [
         (
             "answer-any-device-v1/phone-answer-reply.json",
@@ -871,7 +919,7 @@ fn how_it_ended() {
             "consent-phone-settled-v1/answered-after-ack-executed-phone-get.json",
             "",
             (
-                Ending::Allowed(Some(text("Approve"))),
+                Ending::Allowed(Some(at("options/allow/label", "Approve"))),
                 By::Somebody,
                 Some(Outcome::Done),
             ),
@@ -880,7 +928,7 @@ fn how_it_ended() {
             "consent-no-expiry-v1/execution-reason-phone-get-reply.json",
             "",
             (
-                Ending::Allowed(Some(text("Allow once"))),
+                Ending::Allowed(Some(at("options/allow_once/label", "Allow once"))),
                 By::Somebody,
                 Some(Outcome::NotDone(Some("session_ended".to_owned()))),
             ),
@@ -1061,7 +1109,10 @@ fn choices_go_out_as_recorded() {
     assert_eq!(
         phone.page().line,
         Some(phone_approval::Line::ChoicesGone {
-            names: vec![text("Orchard shifts")],
+            names: vec![CardText {
+                text: "Orchard shifts".to_owned(),
+                at: phone_approval::At::AsWritten
+            }],
             more: 0,
         }),
     );
@@ -1242,7 +1293,7 @@ fn a_target_has_the_name_of_its_package() {
     };
     let mail = |id: Option<&str>| Target {
         kind: "app".to_owned(),
-        label: text("Mail"),
+        label: at("target/label", "Mail"),
         id: id.map(str::to_owned),
     };
     assert_eq!(target(Some(json!(7))), mail(None));
@@ -1261,18 +1312,21 @@ fn the_recorded_spending_request_names_the_amount_and_requires_presence() {
     let mut phone = Phone::with(&card);
     let page = phone.page();
     let what = page.what.unwrap();
-    assert_eq!(what.prompt.as_ref().unwrap().0, card["prompt"]);
+    assert_eq!(what.prompt.as_ref().unwrap().text, card["prompt"]);
     assert_eq!(
         what.facts,
         [
-            fact("Daily limit", "$1.00"),
-            fact("Spent today", "$0.00"),
-            fact("This needs about", "$2.00")
+            fact(0, "Daily limit", "$1.00"),
+            fact(1, "Spent today", "$0.00"),
+            fact(2, "This needs about", "$2.00")
         ]
     );
     assert_eq!(
         page.silence,
-        phone_approval::Silence::Words(text("The spend stays blocked while it exceeds the limit."))
+        phone_approval::Silence::Words(at(
+            "no_answer",
+            "The spend stays blocked while it exceeds the limit."
+        ))
     );
     assert!(check_of(&phone.taps("allow_once")).is_some());
 }

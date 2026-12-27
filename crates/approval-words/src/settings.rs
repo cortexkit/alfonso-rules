@@ -169,10 +169,9 @@ fn author(lang: Language, author: &Author) -> AuthorWords {
     };
     AuthorWords {
         line,
-        wrote: author
-            .wrote
-            .as_ref()
-            .map(|one| w::settings::changed_wrote(lang, kind, fonso, marked(lang, Some(&one.0)))),
+        wrote: author.wrote.as_ref().map(|one| {
+            w::settings::changed_wrote(lang, kind, fonso, marked(lang, Some(&one.text)))
+        }),
     }
 }
 

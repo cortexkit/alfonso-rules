@@ -1,0 +1,1146 @@
+=== card-words/approvals-cards-v1/command.json ===
+Card texts: zh-Hans
+List: Cedar 想运行：ls
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想运行：ls
+操作: 运行命令
+文件夹: /example/orchard
+命令: ls
+原因: List the orchard folder.
+适用范围: ls
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 始终允许运行这条命令
+Option: 不允许
+
+=== card-words/approvals-cards-v1/common-folder.json ===
+Card texts: zh-Hans
+List: Cedar 想读取 /example/orchard 中的 2 个文件或文件夹
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想读取 /example/orchard 中的 2 个文件或文件夹
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+/example/orchard/plan.md
+原因: Read the inventory.
+适用范围: /example/orchard 及其中的所有内容
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 始终允许读取 orchard 中的所有内容
+Option: 不允许
+
+=== card-words/approvals-cards-v1/file-after-name.json ===
+Card texts: zh-Hans
+List: Cedar 想读取 /example/orchard/inventory.txt
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: 允许一次
+Option: 始终允许读取 inventory.txt
+Option: 不允许
+
+=== card-words/approvals-cards-v1/file.json ===
+Card texts: zh-Hans
+List: 一个 Fonso 想读取 /example/orchard/inventory.txt
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: 一个 Fonso 想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: 允许一次
+Option: 始终允许读取 inventory.txt
+Option: 不允许
+
+=== card-words/approvals-cards-v1/folder.json ===
+Card texts: zh-Hans
+List: Cedar 想读取 /example/orchard
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想读取 /example/orchard
+操作: 读取文件
+文件和文件夹: /example/orchard
+原因: Read the inventory.
+适用范围: /example/orchard 及其中的所有内容
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 始终允许读取 orchard 中的所有内容
+Option: 不允许
+
+=== card-words/approvals-cards-v1/hidden-path.json ===
+Card texts: zh-Hans
+List: Cedar 想读取 /example/orchard/a�.txt
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想读取 /example/orchard/a�.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/a�.txt
+原因: Read the inventory.
+Without an answer: 如果你不回答：“不允许”
+Option: 不允许
+Only decline: 这个请求含有这部手机无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+
+=== card-words/approvals-cards-v1/macos.json ===
+Card texts: zh-Hans
+List: Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+State: 这里不需要回答。请看下面的详细信息，了解该怎么做。
+Card title: macOS 权限
+Card question: Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
+文件夹: /example/orchard
+原因: Open System Settings.
+
+=== card-words/approvals-cards-v1/quick-session.json ===
+Card texts: zh-Hans
+List: 一个快速聊天想读取 /example/orchard/inventory.txt
+Who: 一个快速聊天有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 快速聊天的权限
+Card question: 一个快速聊天想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: Read the inventory.
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 不允许
+
+=== card-words/approvals-cards-v1/sandbox-without-note.json ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/approvals-cards-v1/sandbox.json ===
+=== card-words/card-words-v1.1/cards.json/sandbox-app/reply/result ===
+Card texts: zh-Hans
+Who: ALF 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Service's note: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
+Whose reason: 原因（ALF 的原话）
+Reason: List the orchard folder
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/approvals-cards-v1/separate-folders.json ===
+Card texts: zh-Hans
+List: Cedar 想读取 2 个文件或文件夹：C:\orchard\plan.md 和 D:\inventory.txt
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso 的权限
+Card question: Cedar 想读取 2 个文件或文件夹：C:\orchard\plan.md 和 D:\inventory.txt
+操作: 读取文件
+文件和文件夹: C:\orchard\plan.md
+D:\inventory.txt
+原因: Read the inventory.
+适用范围: *
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 始终允许读取“适用范围”中的所有内容
+Option: 不允许
+
+=== card-words/approvals-cards-v1/worker.json ===
+Card texts: zh-Hans
+List: 一个 Fonso 想读取 /example/orchard/inventory.txt
+Who: Cedar 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 辅助智能体的权限
+Card question: 一个 Fonso 想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: I want to compare this with my notes.
+Fonso 的备注: Please review this read.
+Note: Please review this read.
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 在这个辅助智能体结束工作之前允许读取 inventory.txt
+Option: 不允许
+
+=== card-words/card-words-v1.1/cards.json/command-app/reply/result ===
+Card texts: English
+List: A Fonso wants to run: ls
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to run: ls
+Action: Runs a command
+Folder: /example/orchard
+Command: ls
+Reason: List the orchard folder.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/common-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders in /example/orchard
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app-after-name/reply/result ===
+Card texts: English
+List: Cedar wants to read /example/orchard/inventory.txt
+Who: Cedar 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: Cedar wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard
+Action: Reads files
+Files and folders: /example/orchard
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/hidden-path-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/a�.txt
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/a�.txt
+Action: Reads files
+Files and folders: /example/orchard/a�.txt
+Reason: Read the inventory.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Don't allow
+Only decline: 这个请求含有这部手机无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+
+=== card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /example/orchard
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+State: 这里不需要回答。请看下面的详细信息，了解该怎么做。
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /example/orchard
+Folder: /example/orchard
+Reason: Open System Settings.
+
+=== card-words/card-words-v1.1/cards.json/quick-session-app/reply/result ===
+Card texts: English
+List: A quick session wants to read /example/orchard/inventory.txt
+Who: 一个快速聊天有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Session permission
+Card question: A quick session wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
+Card texts: zh-Hans
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: 原因（Fonso 的原话）
+Reason: List the orchard folder
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Programs section: 从现在起
+项目: /example/orchard
+程序: /usr/bin/ls
+Warning: Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 始终允许这些程序用于此项目
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
+Card texts: zh-Hans
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: 原因（Fonso 的原话）
+Reason: List the orchard folder
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Programs section: 从现在起
+项目: /example/orchard
+程序: /usr/bin/ls
+Warning: Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 始终允许在此项目中于沙盒之外运行这些程序
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
+Card texts: zh-Hans
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: 原因（Fonso 的原话）
+Reason: List the orchard folder
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/card-words-v1.1/cards.json/separate-folders-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Action: Reads files
+Files and folders: C:\orchard\plan.md
+D:\inventory.txt
+Reason: Read the inventory.
+Covers: Everything
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Always allow reading everything under “Covers”
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/unnamed-file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Who: 一个 Fonso 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Fonso permission
+Card question: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Action: Reads files
+Reason: Read the inventory.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-app-after-name/reply/result ===
+Card texts: zh-Hans
+List: Cedar 的一个辅助智能体想读取 /example/orchard/inventory.txt
+Who: Cedar 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 辅助智能体的权限
+Card question: Cedar 的一个辅助智能体想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: I want to compare this with my notes.
+Fonso 的备注: Please review this read.
+Note: Please review this read.
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 在这个辅助智能体结束工作之前允许读取 inventory.txt
+Option: 不允许
+
+=== card-words/card-words-v1.1/cards.json/worker-app/reply/result ===
+Card texts: zh-Hans
+List: 一个 Fonso 想读取 /example/orchard/inventory.txt
+Who: 一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 辅助智能体的权限
+Card question: 一个 Fonso 想读取 /example/orchard/inventory.txt
+操作: 读取文件
+文件和文件夹: /example/orchard/inventory.txt
+原因: I want to compare this with my notes.
+Fonso 的备注: Please review this read.
+Note: Please review this read.
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 在这个辅助智能体结束工作之前允许读取 inventory.txt
+Option: 不允许
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app-after-name/reply/result ===
+Card texts: English
+List: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Who: Cedar 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Worker permission
+Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: 一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Worker permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1/cards.json/plugin-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1.1/cards.json/plugin-app/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF 有事询问
+Place: 在 studio 上
+Filed by: 来自“Service Connections”
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“Don't send”
+Option: Send
+Hint: 需要验证身份才能批准
+Option: 始终允许
+Permission: agent-cedar may send an email with @example/plugin-gmail.
+Where: 适用的电脑：另一台电脑 · 10000000 和另一台电脑 · 20000000
+Hint: 需要验证身份才能批准
+Option: Don't send
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1/cards.json/picks-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1.1/cards.json/picks-app/reply/result ===
+Card texts: English
+List: Which calendars may Cedar read?
+Who: ALF 有事询问
+Place: 在 studio 上
+Filed by: 来自“Service Connections”
+Card title: Choose calendars
+Card question: Which calendars may Cedar read?
+Target: Calendar
+Without an answer: 如果你不回答：“Not now”
+Section: Calendars
+Limit: 选择 1 或 2 项
+[ ]: Cedar's calendars
+Its second line: cedar@example.com
+    [ ]: Work week
+Missing: 请先至少选择 1 项：calendars。
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1/cards.json/automation-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1.1/cards.json/automation-app/reply/result ===
+Card texts: English
+List: Update the orchard report?
+Who: Agent Coordination 有事询问
+Place: 在 studio 上
+Card title: Update the orchard report?
+Card question: The report now runs every hour.
+Target: Orchard report
+Oddity: This report may send more mail.
+Comparison: 有哪些变化
+Difference: Interval
+Change: 更改
+Text: Daily
+Text: Hourly
+Rest: 其他内容都与“Version 1”相同。
+About the report: I wrote it to count the apple crates.
+试运行的结果: Dry run
+Would: Send one email to cedar@example.com
+Without an answer: 如果你不回答：“Not now”
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1/cards.json/password-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1.1/cards.json/password-app/reply/result ===
+Card texts: English
+List: The password opens only for this command.
+Who: ALF 有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: Enter a one-use password
+Card question: The password opens only for this command.
+Target: Terminal
+Field: Sudo password
+In the field: 在这里输入
+Sealed: 已在这部手机上加密。只有 studio 上的 Agent Foundational Toolkit 能打开。
+Without an answer: 如果你不回答：“Not now”
+Option: Allow once
+Waits: 请先输入内容。
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1/cards.json/spending-refiled-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1.1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/spending-refiled-app/reply/result ===
+Card texts: English
+List: Allow this run to spend $2.50 over today's limit?
+Who: ALF 有事询问
+Place: 在 studio 上
+Filed by: 来自“Service Connections”
+Card title: Go over the daily limit by $2.50?
+Card question: Allow this run to spend $2.50 over today's limit?
+Target: Spending
+Daily limit: $10.00
+Total with this run: $12.50
+Without an answer: 如果你不回答：“Not now”
+Option: Allow $2.50 over the limit
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/plugin-app-without-signing/reply/result ===
+=== card-words/card-words-v1.1/cards.json/plugin-app-without-signing/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF 有事询问
+Place: 在 studio 上
+Filed by: 来自“Service Connections”
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“Don't send”
+Option: Always allow emails to anna@example.com on this computer
+Option: Don't send
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-without-presence/answer/reply/body/result/elicitation ===
+Card texts: zh-Hans
+Who: ALF 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Always allow these programs for this project”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory report in the example folder.
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/orchard/bin/inventory
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/decline/answer/reply/body/result/elicitation ===
+Card texts: zh-Hans
+Who: ALF 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Don't run”
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-without-presence/answer/reply/body/result/elicitation ===
+Card texts: zh-Hans
+Who: ALF 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
+Card texts: zh-Hans
+Who: Lark 的一个辅助智能体有事询问
+Work: 辅助智能体的任务：“Restore the index”
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
+=== card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
+=== card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
+Card texts: zh-Hans
+Who: 一个快速聊天有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Fonso 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
+Card texts: zh-Hans
+Who: 一个快速聊天有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Fonso 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
+Card texts: zh-Hans
+Who: 一个快速聊天有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Fonso 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+State: 你选择了：“Always allow these programs for this project”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+Programs section: 从现在起
+项目: /example/cedar-orchard
+程序: /example/bin/cedar-inventory
+程序: /example/bin/cedar-report
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+State: 你选择了：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+State: 已过期，没有得到回答
+Ended: <at 1800000060000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+State: 你选择了：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000060000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+State: 你选择了：“Don't run”
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+Card texts: zh-Hans
+Who: Cedar 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: 原因（Cedar 的原话）
+Reason: List the orchard folder outside the sandbox
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Programs section: 从现在起
+项目: /example/cedar-orchard
+程序: /example/bin/cedar-inventory
+程序: /example/bin/cedar-report
+Warning: Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 运行一次
+Option: 始终允许这些程序用于此项目
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Always allow these programs for this project”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/bin/inventory
+程序: /example/bin/report
+Worktrees: 也适用于此项目的其他工作树
+[x]: /example/orchard-spring
+[x]: /example/orchard-autumn
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Always allow these programs for this project”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/bin/inventory
+程序: /example/bin/report
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/bin/inventory
+程序: /example/bin/report
+Worktrees: 也适用于此项目的其他工作树
+[ ]: /example/orchard-spring
+[ ]: /example/orchard-autumn
+Warning: Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 运行一次
+Option: 始终允许这些程序用于此项目
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Don't run”
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+Card texts: zh-Hans
+Who: Lark 的一个辅助智能体有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+Card texts: zh-Hans
+Who: Lark 的一个辅助智能体有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+Card texts: zh-Hans
+Who: Lark 的一个辅助智能体有事询问
+Place: 在 studio 上
+State: 已在另一台设备上回答：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 1800000000000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行

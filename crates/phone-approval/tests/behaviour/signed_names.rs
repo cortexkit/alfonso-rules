@@ -20,7 +20,10 @@ fn a_secret_request_warns_of_a_different_name_only_if_its_signed_fonso_is_known(
     assert!(matches!(page.who, Some(Who::Fonso(fonso)) if fonso.name.as_deref() == Some("Lark")));
     assert_eq!(
         page.request_calls_itself,
-        Some(CardText("Harbour\\u202e House".into()))
+        Some(CardText {
+            text: "Harbour\\u202e House".into(),
+            at: phone_approval::At::AsWritten
+        })
     );
 
     let mut names = all_names();
@@ -37,7 +40,13 @@ fn the_unsigned_warning_does_not_change_the_title_glance_or_yes() {
     let before = phone.page();
     phone.hears(&other);
     let after = phone.page();
-    assert_eq!(after.request_calls_itself, Some(CardText("Harbour".into())));
+    assert_eq!(
+        after.request_calls_itself,
+        Some(CardText {
+            text: "Harbour".into(),
+            at: phone_approval::At::AsWritten
+        })
+    );
     assert_eq!(
         (after.version, after.who, after.what, after.signed),
         (before.version, before.who, before.what, before.signed)

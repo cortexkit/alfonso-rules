@@ -1,0 +1,1146 @@
+=== card-words/approvals-cards-v1/command.json ===
+Card texts: tr
+List: Cedar şunu çalıştırmak istiyor: ls
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar şunu çalıştırmak istiyor: ls
+İşlem: Bir komut çalıştırmak
+Klasör: /example/orchard
+Komut: ls
+Neden: List the orchard folder.
+Kapsam: ls
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Her zaman çalıştırmaya izin ver: bu komut
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/common-folder.json ===
+Card texts: tr
+List: Cedar şu klasörde 2 dosya veya klasör okumak istiyor: /example/orchard
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar şu klasörde 2 dosya veya klasör okumak istiyor: /example/orchard
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Neden: Read the inventory.
+Kapsam: /example/orchard ve içindeki her şey
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Her zaman okumaya izin ver: orchard içindeki her şey
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/file-after-name.json ===
+Card texts: tr
+List: Cedar şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Bir kez izin ver
+Option: Her zaman okumaya izin ver: inventory.txt
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/file.json ===
+Card texts: tr
+List: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Bir kez izin ver
+Option: Her zaman okumaya izin ver: inventory.txt
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/folder.json ===
+Card texts: tr
+List: Cedar şunu okumak istiyor: /example/orchard
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar şunu okumak istiyor: /example/orchard
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard
+Neden: Read the inventory.
+Kapsam: /example/orchard ve içindeki her şey
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Her zaman okumaya izin ver: orchard içindeki her şey
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/hidden-path.json ===
+Card texts: tr
+List: Cedar şunu okumak istiyor: /example/orchard/a�.txt
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar şunu okumak istiyor: /example/orchard/a�.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/a�.txt
+Neden: Read the inventory.
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: İzin verme
+Only decline: Bu istekte bu telefonun gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+
+=== card-words/approvals-cards-v1/macos.json ===
+Card texts: tr
+List: Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: /example/orchard
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+State: Burada cevaplanacak bir şey yok. Ne yapmanız gerektiği aşağıdaki ayrıntılarda yazıyor.
+Card title: macOS izni
+Card question: Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: /example/orchard
+Klasör: /example/orchard
+Neden: Open System Settings.
+
+=== card-words/approvals-cards-v1/quick-session.json ===
+Card texts: tr
+List: Bir hızlı sohbet şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Bir hızlı sohbet onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Hızlı sohbet için izin
+Card question: Bir hızlı sohbet şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: Read the inventory.
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/sandbox-without-note.json ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/approvals-cards-v1/sandbox.json ===
+=== card-words/card-words-v1.1/cards.json/sandbox-app/reply/result ===
+Card texts: tr
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Service's note: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+Whose reason: ALF nedenini şöyle açıklıyor
+Reason: List the orchard folder
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/approvals-cards-v1/separate-folders.json ===
+Card texts: tr
+List: Cedar 2 dosya veya klasör okumak istiyor: C:\orchard\plan.md ve D:\inventory.txt
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso için izin
+Card question: Cedar 2 dosya veya klasör okumak istiyor: C:\orchard\plan.md ve D:\inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: C:\orchard\plan.md
+D:\inventory.txt
+Neden: Read the inventory.
+Kapsam: *
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Her zaman okumaya izin ver: “Kapsam” altındaki her şey
+Option: İzin verme
+
+=== card-words/approvals-cards-v1/worker.json ===
+Card texts: tr
+List: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Cedar için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Yardımcı ajan için izin
+Card question: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: I want to compare this with my notes.
+Fonsonun notu: Please review this read.
+Note: Please review this read.
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt
+Option: İzin verme
+
+=== card-words/card-words-v1.1/cards.json/command-app/reply/result ===
+Card texts: English
+List: A Fonso wants to run: ls
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to run: ls
+Action: Runs a command
+Folder: /example/orchard
+Command: ls
+Reason: List the orchard folder.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/common-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders in /example/orchard
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app-after-name/reply/result ===
+Card texts: English
+List: Cedar wants to read /example/orchard/inventory.txt
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard
+Action: Reads files
+Files and folders: /example/orchard
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/hidden-path-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/a�.txt
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read /example/orchard/a�.txt
+Action: Reads files
+Files and folders: /example/orchard/a�.txt
+Reason: Read the inventory.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Don't allow
+Only decline: Bu istekte bu telefonun gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+
+=== card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /example/orchard
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+State: Burada cevaplanacak bir şey yok. Ne yapmanız gerektiği aşağıdaki ayrıntılarda yazıyor.
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /example/orchard
+Folder: /example/orchard
+Reason: Open System Settings.
+
+=== card-words/card-words-v1.1/cards.json/quick-session-app/reply/result ===
+Card texts: English
+List: A quick session wants to read /example/orchard/inventory.txt
+Who: Bir hızlı sohbet onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Session permission
+Card question: A quick session wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
+Card texts: tr
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: List the orchard folder
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /usr/bin/ls
+Warning: Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Her zaman bu programlara bu proje için izin ver
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
+Card texts: tr
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: List the orchard folder
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /usr/bin/ls
+Warning: Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Her zaman bu programların bu projede korumalı alanın dışında çalışmasına izin ver
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
+Card texts: tr
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: List the orchard folder
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/card-words-v1.1/cards.json/separate-folders-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Action: Reads files
+Files and folders: C:\orchard\plan.md
+D:\inventory.txt
+Reason: Read the inventory.
+Covers: Everything
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything under “Covers”
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/unnamed-file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Who: Bir Fonso onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Action: Reads files
+Reason: Read the inventory.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-app-after-name/reply/result ===
+Card texts: tr
+List: Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Cedar için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Yardımcı ajan için izin
+Card question: Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: I want to compare this with my notes.
+Fonsonun notu: Please review this read.
+Note: Please review this read.
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt
+Option: İzin verme
+
+=== card-words/card-words-v1.1/cards.json/worker-app/reply/result ===
+Card texts: tr
+List: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+Who: Bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Yardımcı ajan için izin
+Card question: Bir Fonso şunu okumak istiyor: /example/orchard/inventory.txt
+İşlem: Dosyaları okumak
+Dosyalar ve klasörler: /example/orchard/inventory.txt
+Neden: I want to compare this with my notes.
+Fonsonun notu: Please review this read.
+Note: Please review this read.
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Option: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: inventory.txt
+Option: İzin verme
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app-after-name/reply/result ===
+Card texts: English
+List: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Who: Cedar için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Worker permission
+Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1.1/cards.json/worker-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read /example/orchard/inventory.txt
+Who: Bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read /example/orchard/inventory.txt
+Action: Reads files
+Files and folders: /example/orchard/inventory.txt
+Reason: Read the inventory.
+Covers: /example/orchard and everything in it
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: Cevaplamazsanız: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in orchard
+Option: Don't allow
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1/cards.json/plugin-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1.1/cards.json/plugin-app/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Service Connections
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Don't send”
+Option: Send
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Her zaman izin ver
+Permission: agent-cedar may send an email with @example/plugin-gmail.
+Where: Şurada geçerli: başka bir bilgisayar · 10000000 ve başka bir bilgisayar · 20000000
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Don't send
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1/cards.json/picks-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1.1/cards.json/picks-app/reply/result ===
+Card texts: English
+List: Which calendars may Cedar read?
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Service Connections
+Card title: Choose calendars
+Card question: Which calendars may Cedar read?
+Target: Calendar
+Without an answer: Cevaplamazsanız: “Not now”
+Section: Calendars
+Limit: 1 veya 2 tane seçin
+[ ]: Cedar's calendars
+Its second line: cedar@example.com
+    [ ]: Work week
+Missing: Önce en az bir calendars seçin.
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1/cards.json/automation-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1.1/cards.json/automation-app/reply/result ===
+Card texts: English
+List: Update the orchard report?
+Who: Agent Coordination onay istiyor
+Place: studio bilgisayarında
+Card title: Update the orchard report?
+Card question: The report now runs every hour.
+Target: Orchard report
+Oddity: This report may send more mail.
+Comparison: Neler değişti
+Difference: Interval
+Change: Değişti
+Text: Daily
+Text: Hourly
+Rest: Geri kalan her şey “Version 1” sürümüyle aynı.
+About the report: I wrote it to count the apple crates.
+Denemenin sonucu: Dry run
+Would: Send one email to cedar@example.com
+Without an answer: Cevaplamazsanız: “Not now”
+Option: Allow once
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1/cards.json/password-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1.1/cards.json/password-app/reply/result ===
+Card texts: English
+List: The password opens only for this command.
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Agent Foundational Toolkit
+Card title: Enter a one-use password
+Card question: The password opens only for this command.
+Target: Terminal
+Field: Sudo password
+In the field: Buraya yazın
+Sealed: Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca studio bilgisayarındaki Agent Foundational Toolkit açabilir.
+Without an answer: Cevaplamazsanız: “Not now”
+Option: Allow once
+Waits: Önce metni yazın.
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1/cards.json/spending-refiled-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1.1/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/spending-refiled-app/reply/result ===
+Card texts: English
+List: Allow this run to spend $2.50 over today's limit?
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Service Connections
+Card title: Go over the daily limit by $2.50?
+Card question: Allow this run to spend $2.50 over today's limit?
+Target: Spending
+Daily limit: $10.00
+Total with this run: $12.50
+Without an answer: Cevaplamazsanız: “Not now”
+Option: Allow $2.50 over the limit
+Option: Not now
+
+=== card-words/card-words-v1/cards.json/plugin-app-without-signing/reply/result ===
+=== card-words/card-words-v1.1/cards.json/plugin-app-without-signing/reply/result ===
+Card texts: English
+List: Cedar wants to send an email with Gmail.
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+Filed by: Gönderen: Service Connections
+Card title: Send an email
+Card question: Cedar wants to send an email with Gmail.
+Target: Gmail
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Don't send”
+Option: Always allow emails to anna@example.com on this computer
+Option: Don't send
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/always-programs-without-presence/answer/reply/body/result/elicitation ===
+Card texts: tr
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: ALF nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/orchard/bin/inventory
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/decline/answer/reply/body/result/elicitation ===
+Card texts: tr
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Don't run”
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: ALF nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-confirmed/answer/reply/body/result/elicitation ===
+=== card-words/sandbox-escape-desktop-v1.4/cases.json/run-once-without-presence/answer/reply/body/result/elicitation ===
+Card texts: tr
+Who: ALF onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: printf '%s\n' 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: ALF nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
+Card texts: tr
+Who: Lark için çalışan bir yardımcı ajan onay istiyor
+Work: Yardımcı ajanın görevi: “Restore the index”
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
+=== card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
+=== card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
+Card texts: tr
+Who: Bir hızlı sohbet onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
+Card texts: tr
+Who: Bir hızlı sohbet onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
+Card texts: tr
+Who: Bir hızlı sohbet onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 10000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Fonso nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Always allow these programs for this project”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+Programs section: Bundan böyle
+Proje: /example/cedar-orchard
+Programlar: /example/bin/cedar-inventory
+Programlar: /example/bin/cedar-report
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+State: Cevaplanmadan süresi doldu
+Ended: <at 1800000060000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000060000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Don't run”
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+
+=== phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+=== card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
+Card texts: tr
+Who: Cedar onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Cedar nedenini şöyle açıklıyor
+Reason: List the orchard folder outside the sandbox
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Programs section: Bundan böyle
+Proje: /example/cedar-orchard
+Programlar: /example/bin/cedar-inventory
+Programlar: /example/bin/cedar-report
+Warning: Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez çalıştır
+Option: Her zaman bu programlara bu proje için izin ver
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-with-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/bin/inventory
+Programlar: /example/bin/report
+Worktrees: Bu projenin diğer çalışma kopyalarında da
+[x]: /example/orchard-spring
+[x]: /example/orchard-autumn
+
+=== phone-approval/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.5/always.json/always-without-checkbox/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/bin/inventory
+Programlar: /example/bin/report
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-with-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/bin/inventory
+Programlar: /example/bin/report
+Worktrees: Bu projenin diğer çalışma kopyalarında da
+[ ]: /example/orchard-spring
+[ ]: /example/orchard-autumn
+Warning: Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez çalıştır
+Option: Her zaman bu programlara bu proje için izin ver
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Don't run”
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
+Card texts: tr
+Who: Lark için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
+Card texts: tr
+Who: Lark için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+=== card-words/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
+Card texts: tr
+Who: Lark için çalışan bir yardımcı ajan onay istiyor
+Place: studio bilgisayarında
+State: Başka bir cihazda cevaplandı: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 1800000000000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/desktop-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== phone-approval/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.5/partly-read.json/phone-get/reply/result ===
+=== card-words/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma

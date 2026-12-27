@@ -6,6 +6,7 @@ use crate::events::{Action, AnswerId, AppProof, Event, Millis, Now};
 use crate::open::{OpenCard, Sent};
 use crate::page::Page;
 use crate::reply;
+use crate::served::PageReading;
 use crate::signing::{Handed, SignsFor};
 use crate::turn::Turn;
 use crate::vault::{Known, VaultNews, VaultStage};
@@ -88,6 +89,11 @@ impl Approval {
     /// What the page shows now. `None` if none is open.
     pub fn page(&self) -> Option<Page> {
         self.open.as_ref().map(OpenCard::page)
+    }
+
+    /// What the page shows now, together with the ordinary card it was read from.
+    pub fn reading(&self) -> Option<PageReading<'_>> {
+        self.open.as_ref().map(OpenCard::reading)
     }
 
     /// Whether an answer that still waits for its computer may leave now. To be asked right before its bytes go, beside `until`.

@@ -1,0 +1,146 @@
+{
+  "default": "deny",
+  "expires_in_ms": 300000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Fixture Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.example.Editor"
+    },
+    {
+      "label": "Covers",
+      "value": "This covers the use of your mouse in Editor for the next 30 minutes. Editor may come to the front during that time."
+    },
+    {
+      "label": "To stop",
+      "value": "Touch your mouse or keyboard."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_once",
+      "label": "Allow in Editor for 30 minutes"
+    },
+    {
+      "detail": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_30m",
+      "label": "Use the whole computer for 30 minutes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Allow use of your mouse in Editor for 30 minutes?",
+  "scope": {
+    "app": "com.example.Editor",
+    "duration_ms": 1800000,
+    "takeover": "mouse"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Editor"
+  },
+  "title": "Allow mouse control in Editor for 30 minutes",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "covers"
+        },
+        "value": {
+          "code": "mouse_in_app_covers",
+          "values": {
+            "app": "Editor",
+            "time": 1800000
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "to_stop"
+        },
+        "value": {
+          "code": "touch_mouse_or_keyboard"
+        }
+      }
+    ],
+    "options": {
+      "allow_once": {
+        "label": {
+          "code": "allow_in_app_for_a_while",
+          "values": {
+            "app": "Editor",
+            "time": 1800000
+          }
+        }
+      },
+      "computer_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "covers_every_app"
+            },
+            {
+              "code": "terminal_runs_commands"
+            }
+          ]
+        },
+        "label": {
+          "code": "use_computer_for_a_while",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_mouse_in_app",
+      "values": {
+        "app": "Editor",
+        "time": 1800000
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_mouse_in_app",
+      "values": {
+        "app": "Editor",
+        "time": 1800000
+      }
+    }
+  }
+}

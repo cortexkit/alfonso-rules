@@ -14,10 +14,54 @@ use crate::text::ToRead;
 
 /// Words that somebody wrote into the card: the program that asks, or a Fonso.
 ///
-/// They are unchanged, and they are data. The screen draws them as plain text in a look of their own, never as Markdown
-/// and never as links, because the one who asks may write anything.
+/// They are data. Without a translation the screen draws `text` in a look of its own, never as Markdown or links, because the
+/// one who asks may write anything.
 #[derive(Clone, Debug, PartialEq, Eq, Hash)]
-pub struct CardText(pub String);
+pub struct CardText {
+    /// What the page shows without a translation.
+    pub text: String,
+    /// Where these words came from.
+    pub at: At,
+}
+
+/// How the page obtained a text from the card.
+#[derive(Clone, Debug, PartialEq, Eq, Hash)]
+pub enum At {
+    /// A whole text, at the same path as in `card_words::Words::all`.
+    Card(Arc<str>),
+    /// A cut or joined text, or a sentence of the filing program without a translation path.
+    Piece,
+    /// A name, data (such as a command or path), or somebody's own words. Show it as it stands, set apart, without claiming a language.
+    AsWritten,
+}
+
+impl CardText {
+    pub(crate) fn card(text: String, path: impl Into<Arc<str>>) -> Self {
+        Self {
+            text,
+            at: At::Card(path.into()),
+        }
+    }
+
+    pub(crate) fn piece(text: String) -> Self {
+        Self {
+            text,
+            at: At::Piece,
+        }
+    }
+
+    pub(crate) fn as_written(text: String) -> Self {
+        Self {
+            text,
+            at: At::AsWritten,
+        }
+    }
+}
+
+/// One keyed segment in a card-words path.
+pub(crate) fn segment(id: &str) -> String {
+    id.replace('~', "~0").replace('/', "~1")
+}
 
 /// The page of one approval.
 ///

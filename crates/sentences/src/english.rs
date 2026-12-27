@@ -2,7 +2,7 @@
 
 use std::fmt::Write as _;
 
-use chrono::{DateTime, Datelike, FixedOffset};
+use chrono::{DateTime, Datelike, FixedOffset, Offset as _, Utc};
 
 use crate::{Millis, Piece, Sentence, TimeForm};
 
@@ -13,6 +13,16 @@ pub struct EnglishZone {
     pub offset: FixedOffset,
     /// The reference instant, for the current year and time left.
     pub now: Millis,
+}
+
+impl EnglishZone {
+    /// UTC at the beginning of 1970, for a text of which nobody knows the clock. One without a time in it reads the same everywhere.
+    pub fn without_clock() -> Self {
+        Self {
+            offset: Utc.fix(),
+            now: 0,
+        }
+    }
 }
 
 /// Writes the pieces of a sentence in fixed English forms, with nothing added between them.

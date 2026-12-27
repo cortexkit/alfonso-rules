@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: Yalnızca şunlar için: a.txt, b.txt ve 5 tane daha.
     tools 2 of 1000002: Yalnızca şunlar için: a.txt, b.txt ve 1000000 tane daha.
 
+hook_removed_both (sentence)
+    all: Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır. Mesajlarınızı ve araç sonuçlarını da onun değişiklikleri olmadan görürler.
+
+hook_removed_changes (sentence)
+    all: Bundan sonra Fonsolarınız mesajlarınızı ve araç sonuçlarını bu modülün değişiklikleri olmadan görür.
+
+hook_removed_checks (sentence)
+    all: Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır.
+
 hook_result_add (sentence)
     all: Araçların döndürdüğü sonuçları okuyabilir ve onlara metin ekleyebilir.
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: Modül
 
+module_answer_faulty (sentence)
+    all: “claustrum” modülü çalışıyor, ancak sohbetlerde ne yaptığına ilişkin açıklaması hatalı. Modülün başka bir sürümü bunu düzeltebilir.
+    module without a name: “newer-than-this” modülü çalışıyor, ancak sohbetlerde ne yaptığına ilişkin açıklaması hatalı. Modülün başka bir sürümü bunu düzeltebilir.
+
 module_as_before_until_answer (sentence)
     all: Siz cevap verene kadar claustrum yalnızca daha önce izin verdiklerinizi yapar.
     module without a name: Siz cevap verene kadar newer-than-this yalnızca daha önce izin verdiklerinizi yapar.
+
+module_chats_go_on (sentence)
+    all: Sohbetleriniz bu modül olmadan devam eder.
+
+module_chats_wait (sentence)
+    all: Yeni sohbetler, bu durum değişene kadar ya da siz modülü kapatana veya iznini İzinler sayfasında geri alana kadar bekler. Şu anda çalışan sohbetler olduğu gibi devam eder.
+
+module_denied (sentence)
+    all: “claustrum” modülünün sohbetlerinizde çalışmasına izin verilmiyor.
+    module without a name: “newer-than-this” modülünün sohbetlerinizde çalışmasına izin verilmiyor.
+
+module_denied_more (sentence)
+    all: “claustrum” modülünün sohbetlerinizde daha önce izin verdiğinizden fazlasını yapmasına izin verilmiyor.
+    module without a name: “newer-than-this” modülünün sohbetlerinizde daha önce izin verdiğinizden fazlasını yapmasına izin verilmiyor.
+
+module_needs_newer (sentence)
+    all: “claustrum” modülünün, Model Çalıştırıcı bölümünün yapamadığı bir şeye ihtiyacı var. Model Çalıştırıcı bölümünün veya modülün daha yeni bir sürümü bunu değiştirebilir.
+    module without a name: “newer-than-this” modülünün, Model Çalıştırıcı bölümünün yapamadığı bir şeye ihtiyacı var. Model Çalıştırıcı bölümünün veya modülün daha yeni bir sürümü bunu değiştirebilir.
+    programs thalamus: “claustrum” modülünün, Üçüncü Taraf Ajan Programları bölümünün yapamadığı bir şeye ihtiyacı var. Üçüncü Taraf Ajan Programları bölümünün veya modülün daha yeni bir sürümü bunu değiştirebilir.
+    programs both: “claustrum” modülünün, Model Çalıştırıcı ve Üçüncü Taraf Ajan Programları bölümlerinin yapamadığı bir şeye ihtiyacı var. İki bölümün veya modülün daha yeni sürümleri bunu değiştirebilir.
+
+module_not_answering (sentence)
+    all: “claustrum” modülü çalışıyor, ancak bir sohbet ona en son ne yaptığını sorduğunda yanıt vermedi.
+    module without a name: “newer-than-this” modülü çalışıyor, ancak bir sohbet ona en son ne yaptığını sorduğunda yanıt vermedi.
+
+module_not_supported (sentence)
+    all: Model Çalıştırıcı bölümü “claustrum” gibi modüllerle çalışamıyor. Model Çalıştırıcı için bir güncelleme bunu değiştirebilir.
+    module without a name: Model Çalıştırıcı bölümü “newer-than-this” gibi modüllerle çalışamıyor. Model Çalıştırıcı için bir güncelleme bunu değiştirebilir.
+    programs thalamus: Üçüncü Taraf Ajan Programları bölümü “claustrum” gibi modüllerle çalışamıyor. Üçüncü Taraf Ajan Programları için bir güncelleme bunu değiştirebilir.
+    programs both: Model Çalıştırıcı ve Üçüncü Taraf Ajan Programları bölümleri “claustrum” gibi modüllerle çalışamıyor. İkisi için birer güncelleme bunu değiştirebilir.
+
+module_program_too_old (sentence)
+    all: “claustrum” modülünün sohbetlerde yaptığı iş için Model Çalıştırıcı bölümünün daha yeni bir sürümü gerekiyor.
+    module without a name: “newer-than-this” modülünün sohbetlerde yaptığı iş için Model Çalıştırıcı bölümünün daha yeni bir sürümü gerekiyor.
+    programs thalamus: “claustrum” modülünün sohbetlerde yaptığı iş için Üçüncü Taraf Ajan Programları bölümünün daha yeni bir sürümü gerekiyor.
+    programs both: “claustrum” modülünün sohbetlerde yaptığı iş için Model Çalıştırıcı ve Üçüncü Taraf Ajan Programları bölümlerinin daha yeni sürümleri gerekiyor.
+
+module_refused_to_say (sentence)
+    all: “claustrum” modülü çalışıyor, ancak sohbetlerde ne yaptığını söylemeyi reddetti.
+    module without a name: “newer-than-this” modülü çalışıyor, ancak sohbetlerde ne yaptığını söylemeyi reddetti.
 
 module_unused_until_answer (sentence)
     all: Siz cevap verene kadar claustrum hiçbir sohbette kullanılmaz.
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: Bir görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
     count 5: 5 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
     count 1000000: 1000000 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+
+your_chats (label)
+    all: Sohbetleriniz
 

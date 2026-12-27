@@ -2,8 +2,8 @@
 //!
 //! [`page`] puts words to a [`phone_approval::Page`], and [`glance()`] to one line about a card in a list. [`check`] and [`sign`] supply
 //! the title and line for a system prompt: [`check`] for checking the person, and [`sign`] for a signature. None of them changes what the person can do or what an
-//! answer means. Use the original page for those decisions and for the card's own title, prompt, labels, and identifiers.
-//! Keep those separate from the app's words.
+//! answer means. Use the original page for decisions and identifiers. The card's own displayed texts are separate from the app's words:
+//! look them up at their paths in [`CardSays`], or show the English from the original page when no translation is given.
 //!
 //! # What the caller does
 //!
@@ -31,6 +31,7 @@
 )]
 
 mod approval;
+mod card;
 mod glance;
 mod media;
 mod parts;
@@ -49,6 +50,8 @@ pub use approval::{
     PermissionWords, ProgramWords, RowWords, SectionWords, SettledWords, Shown, TextWords,
     TicksWords, check, page,
 };
+pub use card::CardSays;
+pub use card_words::{Paragraph as CardParagraph, Text as CardWording};
 pub use glance::{GlanceWords, Headline, glance};
 pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
 pub use phone_approval::SignWords;

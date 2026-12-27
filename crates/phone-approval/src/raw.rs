@@ -119,10 +119,23 @@ impl<'a> Object<'a> {
         name: &str,
         read: impl Fn(&'a RawValue) -> Option<T>,
     ) -> Option<Vec<T>> {
+        self.list_at(name, |_, entry| read(entry))
+    }
+
+    /// Retains each entry's original list position even when an earlier entry cannot be read.
+    pub fn list_at<T>(
+        &mut self,
+        name: &str,
+        read: impl Fn(usize, &'a RawValue) -> Option<T>,
+    ) -> Option<Vec<T>> {
         let entries: Vec<&'a RawValue> =
             self.take_with(name, |raw| serde_json::from_str(raw.get()).ok())?;
         let count = entries.len();
-        let read: Vec<T> = entries.into_iter().filter_map(read).collect();
+        let read: Vec<T> = entries
+            .into_iter()
+            .enumerate()
+            .filter_map(|(at, entry)| read(at, entry))
+            .collect();
         self.broken |= read.len() != count;
         Some(read)
     }

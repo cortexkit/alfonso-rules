@@ -1,0 +1,30 @@
+=== tool-permission.json/steps/14/reply/result ===
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: River wants to read /example/orchard/seeds.csv
+Action: Reads files
+Files and folders: /example/orchard/seeds.csv
+Reason: Read the seed inventory
+Fonso's note: River needs the seed inventory for the spring plan
+Note: River needs the seed inventory for the spring plan
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading seeds.csv
+Option: Don't allow
+
+=== tool-permission.json/steps/15/reply/result/elicitation ===
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Worker permission
+Card question: River wants to read /example/orchard/seeds.csv
+Action: Reads files
+Files and folders: /example/orchard/seeds.csv
+Reason: Read the seed inventory
+Fonso's note: River needs the seed inventory for the spring plan
+Note: River needs the seed inventory for the spring plan

@@ -1,0 +1,1633 @@
+=== ability-calendars
+
+Darf Cedar die Fähigkeit „Calendar“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Calendar
+
+
+    Kalender, die gelesen werden dürfen
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-chats
+
+Darf Cedar die Fähigkeit „Messages“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+Wenn du stattdessen bestimmte Personen auswählen willst, schalte „Messages“ unter „Fähigkeiten“ ein.
+
+Messages
+
+
+    Chats, die gelesen werden dürfen
+        ( ) Alle Chats
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-contact-groups
+
+Darf Cedar die Fähigkeit „Contacts“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Contacts
+
+
+    Kontaktgruppen, die gelesen werden dürfen
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-for-an-unnamed-fonso
+
+Die Fähigkeit „Test window“ erlauben?
+
+@acme · Version 1.0.0
+Von CortexKit nicht geprüft.
+Kann lesen.
+
+Test window
+
+
+    Apps, die verwendet werden dürfen
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Websites, die geöffnet werden dürfen
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Schreiben in Apple Mail
+        ( ) E-Mail-Entwürfe in Mail erstellen
+        ( ) E-Mails mit Mail senden
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-mailboxes
+
+Darf Cedar die Fähigkeit „Mail“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Mail
+
+
+    E-Mails, die gelesen werden dürfen
+        ( ) Weiteres Konto · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto · Inbox
+        ( ) Weiteres Konto 1 · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto 1 · Inbox
+        ( ) Weiteres Konto 2 · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto 2 · Mailbox
+        ( ) Google · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Google · Inbox · 1
+        ( ) Google · alle Postfächer außer Junk, Spam und Papierkorb · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Weiteres Konto · Alone
+        (+ 1)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+Darf Cedar die Fähigkeit „Mail“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Mail
+
+
+    E-Mails, die gelesen werden dürfen
+        ( ) Weiteres Konto · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto · Inbox
+        ( ) Weiteres Konto 1 · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto 1 · Inbox
+        ( ) Weiteres Konto 2 · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Weiteres Konto 2 · Mailbox
+        ( ) Google · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) Google · Inbox · 1
+        ( ) Google · alle Postfächer außer Junk, Spam und Papierkorb · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Weiteres Konto · Alone
+        (+ 1)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-mailboxes-on-linux
+
+Darf Cedar die Fähigkeit „Mail“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Mail
+
+
+    Postfächer, die gelesen werden dürfen
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-mailboxes-too-many
+
+Darf Cedar die Fähigkeit „Mail“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Mail
+
+
+    E-Mails, die gelesen werden dürfen
+        ( ) iCloud · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-of-another-publisher
+
+Darf Cedar die Fähigkeit „Test window“ verwenden?
+
+@acme · Version 1.0.0
+Von CortexKit nicht geprüft.
+Kann lesen.
+
+Test window
+
+
+    Apps, die verwendet werden dürfen
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Websites, die geöffnet werden dürfen
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Schreiben in Apple Mail
+        ( ) E-Mail-Entwürfe in Mail erstellen
+        ( ) E-Mails mit Mail senden
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-one-calendar
+
+Darf Cedar die Fähigkeit „Calendar“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Calendar
+
+
+    Kalender, die gelesen werden dürfen
+        ( ) Work
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-one-contact-group
+
+Darf Cedar die Fähigkeit „Contacts“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Contacts
+
+
+    Kontaktgruppen, die gelesen werden dürfen
+        ( ) Work
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-one-mailbox
+
+Die Fähigkeit „Mail“ erlauben?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Mail
+
+
+    E-Mails, die gelesen werden dürfen
+        ( ) iCloud · alle Postfächer außer Junk, Spam und Papierkorb
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-one-reminder-list
+
+Darf Cedar die Fähigkeit „Reminders“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Reminders
+
+
+    Erinnerungslisten, die gelesen werden dürfen
+        ( ) Work
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== ability-reminder-lists
+
+Darf Cedar die Fähigkeit „Reminders“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+
+Reminders
+
+
+    Erinnerungslisten, die gelesen werden dürfen
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== app
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor erlauben?
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Editor ]
+[ Immer erlauben: Editor ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== app-changed
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor erlauben?
+
+Editor
+
+    Geänderte App | Die digitale Signatur dieser App hat sich geändert, seit du die App erlaubt hast. Vielleicht ist es nicht mehr dieselbe App.
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Editor ]
+[ Nicht erlauben ]
+
+
+=== app-for-a-named-fonso
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor erlauben?
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Editor ]
+[ Immer erlauben: Editor ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann Cedar jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== app-of-an-unknown-publisher
+
+Steuerung einer App erlauben?
+
+Zugriff auf com.example.Editor erlauben?
+
+com.example.Editor
+
+    Herausgeber | unbekannt
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: com.example.Editor ]
+[ Immer erlauben: com.example.Editor ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann Cedar jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== app-once
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor erlauben?
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Einmal erlauben, nur für diese eine Aktion ]
+[ Nicht erlauben ]
+
+
+=== app-with-a-hostile-name
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor? Publisher Example OK erlauben?
+
+Editor? Publisher Example OK
+
+    Herausgeber | Example (Publisher) Ltd…079ba6adbde381ca…
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Editor? Publisher Example OK ]
+[ Immer erlauben: Editor? Publisher Example OK ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann Cedar OK jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== app-with-a-long-name
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… erlauben?
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ Immer erlauben: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== app-without-a-readable-name
+
+Steuerung einer App erlauben?
+
+Zugriff auf eine App ohne lesbaren Namen erlauben?
+
+App ohne lesbaren Namen
+
+    Herausgeber | Example Publisher
+    App | unbekannt
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: eine App ohne lesbaren Namen ]
+[ Immer erlauben: eine App ohne lesbaren Namen ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== browser-profiles-moved
+
+Browserprofile wurden verschoben
+
+Die Profile des Fonso-Browsers am neuen Ort verwenden?
+
+Profile des Fonso-Browsers
+
+    Ort | /home/ada/browser/profiles
+    Betroffene Profile | 3
+    Einschränkung | Betrifft nur die Profile des Fonso-Browsers, nicht deine eigenen Browser.
+
+[ Am neuen Ort verwenden ]
+[ Nicht erlauben ]
+
+
+=== browser-profiles-moved-on-windows
+
+Browserprofile wurden verschoben
+
+Die Profile des Fonso-Browsers am neuen Ort verwenden?
+1 Browserprofil bleibt erhalten.
+
+Profile des Fonso-Browsers
+
+    Ort | C:\ada\browser\profiles
+    Betroffene Profile | 1
+    Einschränkung | Betrifft nur die Profile des Fonso-Browsers, nicht deine eigenen Browser.
+
+[ Am neuen Ort verwenden ]
+[ Nicht erlauben ]
+
+
+=== email
+
+E-Mail mit Apple Mail senden
+
+Diese E-Mail mit Apple Mail senden?
+
+Apple Mail
+
+
+    E-Mail
+
+[ Senden ]
+[ Nicht senden ]
+
+
+=== email-always
+
+E-Mail mit Apple Mail senden
+
+Diese E-Mail mit Apple Mail senden?
+
+Apple Mail
+
+
+    E-Mail
+
+[ Senden ]
+[ Diesem Fonso immer erlauben, E-Mails an anna@example.com zu senden ]
+[ Nicht senden ]
+
+
+=== email-always-on-all-computers
+
+E-Mail mit Apple Mail senden
+
+Diese E-Mail mit Apple Mail senden?
+
+Apple Mail
+
+
+    E-Mail
+
+[ Senden ]
+[ Diesem Fonso immer erlauben, E-Mails an anna@example.com zu senden ]
+    Diesem Fonso immer erlauben, nur auf diesem Computer E-Mails an anna@example.com zu senden
+[ Nicht senden ]
+
+
+=== email-always-on-this-computer
+
+E-Mail mit Apple Mail senden
+
+Diese E-Mail mit Apple Mail senden?
+
+Apple Mail
+
+
+    E-Mail
+
+[ Senden ]
+[ Diesem Fonso immer erlauben, nur auf diesem Computer E-Mails an anna@example.com zu senden ]
+[ Nicht senden ]
+
+
+=== email-reply
+
+Diese E-Mail beantworten?
+
+Diese Antwort mit Apple Mail senden?
+
+Apple Mail
+
+
+    E-Mail
+
+[ Antwort senden ]
+[ Antwort nicht senden ]
+
+
+=== email-reply-not-proven
+
+Diese E-Mail beantworten?
+
+Diese Antwort mit Apple Mail senden?
+
+Apple Mail
+
+    Hinweis | Alfonso kann nicht feststellen, ob diese E-Mail wirklich von dieser Adresse kommt.
+
+    E-Mail
+
+[ Antwort senden ]
+[ Antwort nicht senden ]
+
+
+=== email-reply-with-notes
+
+Diese E-Mail beantworten?
+
+Diese Antwort mit Apple Mail senden?
+
+Apple Mail
+
+    Hinweis | Diese E-Mail wurde schon beantwortet. Alfonso konnte diese E-Mail nicht prüfen. Vielleicht ist sie gefälscht oder schon beantwortet. Das sieht nach einer automatischen E-Mail aus. Vielleicht liest niemand die Antwort.
+    Ursprüngliche E-Mail | Mail fügt sie unter der Antwort an.
+
+    E-Mail
+
+[ Antwort senden ]
+[ Antwort nicht senden ]
+
+
+=== login-capture
+
+Login speichern
+
+Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+
+shop.example
+
+    Konto | work
+    Browser | Du meldest dich in einem neuen, leeren Browserfenster an. Dein eigener Browser bleibt, wie er ist.
+    Speicherort | Im „Zugangsdaten-Tresor“ auf diesem Computer.
+    Andere Browser | Manche Websites erlauben nur eine Anmeldung gleichzeitig. Wenn du dich hier anmeldest, wirst du auf dieser Website vielleicht in deinen anderen Browsern abgemeldet.
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+
+=== login-capture-with-other-pages
+
+Login speichern
+
+Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+
+shop.example
+
+    Konto | work
+    Anmeldeseite | accounts.shop.example
+    Nach der Anmeldung geöffnet | shop.example/orders?id=…
+    Browser | Du meldest dich in einem neuen, leeren Browserfenster an. Dein eigener Browser bleibt, wie er ist.
+    Speicherort | Im „Zugangsdaten-Tresor“ auf diesem Computer.
+    Andere Browser | Manche Websites erlauben nur eine Anmeldung gleichzeitig. Wenn du dich hier anmeldest, wirst du auf dieser Website vielleicht in deinen anderen Browsern abgemeldet.
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+
+=== login-import-by-hand-only
+
+Login kopieren
+
+Deinen Login für shop.example in den Fonso-Browser kopieren?
+
+shop.example
+
+    Safari | aus Safari nicht kopierbar
+    Datenschutz | Kein Fonso und kein Hilfsagent liest den Inhalt eines Cookies.
+    Kopiert aus | Ein Browser auf diesem Computer.
+
+[ Ich melde mich selbst an ]
+[ Nicht erlauben ]
+
+
+=== login-import-from-every-browser
+
+Login kopieren
+
+Deinen Login für shop.example in den Fonso-Browser kopieren?
+
+shop.example
+
+    Google Chrome | Login vorhanden
+    Brave | Login vorhanden
+    Chrome Canary | nicht kopierbar (anderer Schlüsselbund)
+    Microsoft Edge | nur ein vorübergehender Login gespeichert
+    Chromium | nichts gespeichert
+    Opera | Das Betriebssystem schützt die Daten dieses Browsers
+    Vivaldi | gespeicherte Logins nicht lesbar
+    Safari | aus Safari nicht kopierbar
+    Arc | nicht kopierbar
+    Datenschutz | Kein Fonso und kein Hilfsagent liest den Inhalt eines Cookies.
+    Kopiert aus | Ein Browser auf diesem Computer.
+
+[ Meinen Login aus Google Chrome kopieren ]
+[ Meinen Login aus Brave kopieren ]
+[ Ich melde mich selbst an ]
+[ Nicht erlauben ]
+
+
+=== mouse-and-keyboard
+
+Steuerung von Maus und Tastatur erlauben?
+
+Die Steuerung deiner Maus und Tastatur erlauben?
+
+Deine Maus und Tastatur
+
+    Gilt für | Apps in den Vordergrund holen, darin tippen und deinen echten Mauszeiger bewegen, und zwar in jeder App auf dem Bildschirm.
+    Zum Stoppen | Beweg deine Maus oder drück eine Taste.
+
+[ Maus und Tastatur einmal erlauben, nur für diese eine Aktion ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Steuerung von Maus und Tastatur erlauben?
+
+Die Steuerung deiner Maus und Tastatur erlauben?
+
+Deine Maus und Tastatur
+
+    Gilt für | Apps in den Vordergrund holen, darin tippen und deinen echten Mauszeiger bewegen, und zwar in jeder App auf dem Bildschirm.
+    Zum Stoppen | Beweg deine Maus oder drück eine Taste.
+
+[ Maus und Tastatur einmal erlauben, nur für diese eine Aktion ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann Cedar jeden Befehl mit deinen Rechten ausführen.
+[ Den ganzen Computer immer erlauben ]
+    Gilt für jede App außer Terminals, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+Für 30 minutes Maussteuerung in einer App ohne lesbaren Namen erlauben?
+
+Für 30 minutes erlauben, dass deine Maus in einer App ohne lesbaren Namen verwendet wird?
+
+App ohne lesbaren Namen
+
+    Herausgeber | Fixture Publisher
+    App | com.example.Editor
+    Gilt für | Deine Maus in einer App ohne lesbaren Namen, 30 minutes lang. Diese App kann in dieser Zeit in den Vordergrund kommen.
+    Zum Stoppen | Beweg deine Maus oder drück eine Taste.
+
+[ Für 30 minutes erlauben: deine Maus in einer App ohne lesbaren Namen ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Nicht erlauben ]
+
+
+=== mouse-in-one-app
+
+Für 30 minutes Maussteuerung in Editor erlauben?
+
+Für 30 minutes erlauben, dass deine Maus in Editor verwendet wird?
+
+Editor
+
+    Herausgeber | Fixture Publisher
+    App | com.example.Editor
+    Gilt für | Deine Maus in Editor, 30 minutes lang. Editor kann in dieser Zeit in den Vordergrund kommen.
+    Zum Stoppen | Beweg deine Maus oder drück eine Taste.
+
+[ Für 30 minutes erlauben: deine Maus in Editor ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Nicht erlauben ]
+
+
+=== running-app
+
+Steuerung einer App erlauben?
+
+Zugriff auf Editor erlauben?
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Erlauben, bis die App geschlossen wird ]
+    Andere Programme können die Dateien dieser App ändern.
+[ Nicht erlauben ]
+
+
+=== running-shared-runtime
+
+Steuerung einer App erlauben?
+
+Zugriff auf Python erlauben?
+
+Python
+
+    Herausgeber | Example Publisher
+    App | com.apple.python3
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Erlauben, bis die App geschlossen wird ]
+    In diesem Programm können verschiedene Apps laufen. Dein Ja gilt für jede davon.
+[ Nicht erlauben ]
+
+
+=== running-terminal
+
+Steuerung einer App erlauben?
+
+Zugriff auf Ghostty erlauben?
+
+Ghostty
+
+    Herausgeber | Example Publisher
+    App | com.mitchellh.ghostty
+    Gilt für | Das Lesen und Bedienen dieser App.
+    Befehle | In einem Terminal kann Cedar jeden Befehl mit deinen Rechten ausführen.
+
+[ Für 30 minutes erlauben: Ghostty ]
+    Andere Programme können die Dateien dieser App ändern.
+[ Nicht erlauben ]
+
+
+=== shared-runtime
+
+Steuerung einer App erlauben?
+
+Zugriff auf Python erlauben?
+
+Python
+
+    Herausgeber | Example Publisher
+    App | com.apple.python3
+    Gilt für | Das Lesen und Bedienen dieser App.
+
+[ Für 30 minutes erlauben: Python ]
+    In diesem Programm können verschiedene Apps laufen. Dein Ja gilt für jede davon.
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur. In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Nicht erlauben ]
+
+
+=== stuck-browser
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | 14 Nov 2023, 22:13
+    Geprüft | Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers ist weg.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== stuck-browser-in-use
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | 14 Nov 2023, 22:13
+    Geprüft | Ein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt einen Browser, der gerade läuft.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== stuck-browser-of-another-computer
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | 14 Nov 2023, 22:13
+    Geprüft | Es konnten nicht alle laufenden Programme geprüft werden. Die Sperrdatei des Browsers wurde auf einem anderen Computer erstellt.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | 14 Nov 2023, 22:13
+    Geprüft | Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt ein Programm, das kein Browser ist.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== stuck-browser-with-an-old-lock
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | Zeitpunkt nicht gespeichert
+    Geprüft | Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt ein Programm, das schon geschlossen ist.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+Fonso-Browser reparieren
+
+Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+
+Profil des Fonso-Browsers
+
+    Browser gestartet | 14 Nov 2023, 22:13
+    Geprüft | Es konnten nicht alle laufenden Programme geprüft werden. Die Sperrdatei des Browsers konnte nicht gelesen werden.
+    Grund | Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
+    Vor dem Löschen | All das wird noch einmal geprüft.
+
+[ Eintrag löschen ]
+[ Gesperrt lassen ]
+
+
+=== terminal
+
+Steuerung einer App erlauben?
+
+Zugriff auf Ghostty erlauben?
+
+Ghostty
+
+    Herausgeber | Example Publisher
+    App | com.mitchellh.ghostty
+    Gilt für | Das Lesen und Bedienen dieser App.
+    Befehle | In einem Terminal kann dieser Fonso jeden Befehl mit deinen Rechten ausführen.
+
+[ Für 30 minutes erlauben: Ghostty ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== terminal-for-a-named-fonso
+
+Steuerung einer App erlauben?
+
+Zugriff auf Ghostty erlauben?
+
+Ghostty
+
+    Herausgeber | Example Publisher
+    App | com.mitchellh.ghostty
+    Gilt für | Das Lesen und Bedienen dieser App.
+    Befehle | In einem Terminal kann Cedar jeden Befehl mit deinen Rechten ausführen.
+
+[ Für 30 minutes erlauben: Ghostty ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App, auch für die Übernahme deiner Maus und Tastatur.
+[ Nicht erlauben ]
+
+
+=== website-browse
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Surfen“ auf den genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
+
+example.com
+
+    Surfen auf den genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
+    Surfen auf allen öffentlichen Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-browse-site
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Surfen“ erlauben?
+
+example.com
+
+    Surfen auf den genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== website-edit
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-edit-more
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: Berechtigung für die genannten Websites auf „Bearbeiten“ erweitern oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-edit-more-site
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: Berechtigung auf „Bearbeiten“ erweitern?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== website-edit-site
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== website-exact
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+http://localhost:3000
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, ohne Subdomains: http://localhost:3000 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+[ Nicht erlauben ]
+
+
+=== website-full
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Voller Website-Zugriff“ auf den genannten Websites erlauben, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites?
+
+example.com
+
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-full-more
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: Berechtigung für die genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
+
+example.com
+
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-full-more-site
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: Berechtigung auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare?
+
+example.com
+
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== website-full-site
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Voller Website-Zugriff“ erlauben, auch für Anmelde- und Zahlungsformulare?
+
+example.com
+
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== website-on-all-computers
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-on-this-computer
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+
+example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer) ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== website-with-a-local-page
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+example.com
+
+    Dein eigenes Netzwerk | Diese Seite zeigt auch etwas aus deinem eigenen Netzwerk. Wenn du den Zugriff erlaubst, sieht der Fonso auch das.
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== websites-exact
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+http://localhost:3000 und example.com:8443
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+[ Nicht erlauben ]
+
+
+=== websites-mixed
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+http://localhost:3000, example.com, example.org und 10.0.0.5
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000, example.com, example.org und 10.0.0.5 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5 ]
+    Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== websites-of-one-domain
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+example.com und shop.example.com
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und shop.example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== websites-one-with-subdomains
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+example.com und http://localhost:3000
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und http://localhost:3000 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com; ohne Subdomains: http://localhost:3000 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== websites-too-long
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+    Websites ohne Subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+[ Immer erlauben auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+    Websites mit allen Subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+[ Nicht erlauben ]
+
+
+=== websites-too-long-exact
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 und a-rather-long-name-of-a-shop-8.example:8443
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+    Websites ohne Subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 und a-rather-long-name-of-a-shop-8.example:8443
+[ Immer erlauben auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Websites ohne Subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 und a-rather-long-name-of-a-shop-8.example:8443
+[ Nicht erlauben ]
+
+
+=== websites-too-long-mixed
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+    Websites ohne Subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+[ Immer erlauben (nur auf diesem Computer) auf den Websites, die unten stehen ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+    Websites mit allen Subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+    Websites ohne Subdomains: http://localhost:3000
+[ Nicht erlauben ]
+
+
+=== websites-with-subdomains
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+example.com und example.org
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und example.org ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com und example.org ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== your-chrome-browse
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: „Surfen“ auf den genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
+
+https://example.com
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | https://example.com
+    Surfen auf den genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
+    Surfen auf allen öffentlichen Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== your-chrome-edit
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: „Bearbeiten“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+
+https://example.com
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | https://example.com
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== your-chrome-edit-more
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: Berechtigung auf „Bearbeiten“ erweitern?
+
+https://example.com
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | https://example.com
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== your-chrome-exact
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: „Surfen“ erlauben?
+
+http://localhost:3000
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | http://localhost:3000
+    Surfen auf den genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, ohne Subdomains: http://localhost:3000 ]
+    Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
+[ Nicht erlauben ]
+
+
+=== your-chrome-full
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: „Voller Website-Zugriff“ erlauben, auch für Anmelde- und Zahlungsformulare?
+
+https://example.com
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | https://example.com
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+
+=== your-chrome-full-more
+
+Zugriff in deinem Chrome erlauben?
+
+Dein Chrome: Berechtigung für die genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
+
+https://example.com
+
+    Browser | Dein eigenes Chrome, in dem du angemeldet bist
+    Website | https://example.com
+    Voller Website-Zugriff auf den genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
+    Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben, mit allen Subdomains: example.com ]
+    Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
+[ Nicht erlauben ]
+
+
+=== ability-that-acts-on-linux
+
+Darf Cedar die Fähigkeit „Test window“ verwenden?
+
+@acme · Version 1.0.0
+Von CortexKit nicht geprüft.
+Kann lesen, Schaltflächen drücken, Felder ausfüllen und tippen.
+
+Test window
+
+    Barrierefreiheit | Das schaltet auch die Barrierefreiheit deines Desktops ein. Ohne sie können Fonsos deine Apps nicht sehen.
+
+    Apps, die verwendet werden dürfen
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Websites, die geöffnet werden dürfen
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Schreiben in Apple Mail
+        ( ) E-Mail-Entwürfe in Mail erstellen
+        ( ) E-Mails mit Mail senden
+
+[ Erlauben ]
+[ Ablehnen ]
+
+
+=== login-capture-on-windows
+
+Login speichern
+
+Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+
+shop.example
+
+    Konto | work
+    Browser | Du meldest dich in einem neuen, leeren Browserfenster an. Dein eigener Browser bleibt, wie er ist. Der Ordner für diese Anmeldung besteht nur ein paar Minuten. In dieser Zeit können ihn unter Windows andere Sicherungsprogramme als das von Windows selbst mitsichern.
+    Speicherort | Im „Zugangsdaten-Tresor“ auf diesem Computer.
+    Andere Browser | Manche Websites erlauben nur eine Anmeldung gleichzeitig. Wenn du dich hier anmeldest, wirst du auf dieser Website vielleicht in deinen anderen Browsern abgemeldet.
+
+[ Erlauben ]
+[ Nicht erlauben ]
+
+
+=== websites-exact-on-this-computer
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+http://localhost:3000 und example.com:8443
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben (nur auf diesem Computer), ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+[ Nicht erlauben ]
+
+
+=== websites-mixed-on-this-computer
+
+Zugriff im Fonso-Browser erlauben?
+
+Eigener Browser des Fonsos: „Bearbeiten“ erlauben?
+
+http://localhost:3000, example.com, example.org und 10.0.0.5
+
+    Bearbeiten auf den genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
+    Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+
+[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000, example.com, example.org und 10.0.0.5 ]
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
+[ Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5 ]
+    Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5
+    Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
+[ Nicht erlauben ]
+
+

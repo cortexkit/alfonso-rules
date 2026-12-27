@@ -1,7 +1,8 @@
 use std::sync::Arc;
 
 use super::text;
-use approval_words::{App, CheckBy, page};
+use crate::page;
+use approval_words::{App, CheckBy};
 use phone_approval::{
     AtVault, By, CardText, End, Ending, Gone, Line, NoCheck, NoYes, NotHere, Offer, OnlyDecline,
     Outcome, Pale, Settled, SignedLine, State, StaysOff, Switch, Without, Yes,
@@ -127,7 +128,13 @@ fn each_state_has_its_heading_or_deliberate_silence() {
 fn choices_that_fell_away_are_named_and_counted() {
     let said = |names: &[&str], more| {
         let line = Line::ChoicesGone {
-            names: names.iter().map(|one| CardText((*one).into())).collect(),
+            names: names
+                .iter()
+                .map(|one| CardText {
+                    text: (*one).into(),
+                    at: phone_approval::At::AsWritten,
+                })
+                .collect(),
             more,
         };
         let shown = page(
@@ -674,7 +681,10 @@ fn each_reason_a_yes_is_unavailable_has_words() {
     ] {
         let offer = Offer {
             id: "yes".into(),
-            label: CardText("Allow".into()),
+            label: CardText {
+                text: "Allow".into(),
+                at: phone_approval::At::AsWritten,
+            },
             detail: None,
             allows: true,
             is_dangerous: false,

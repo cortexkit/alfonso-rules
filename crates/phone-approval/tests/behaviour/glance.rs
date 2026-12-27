@@ -11,24 +11,27 @@ fn raw(card: &Value) -> Json {
 
 #[test]
 fn an_ordinary_glance_puts_the_question_first() {
-    for (kind, title, prompt, expected) in [
+    for (kind, title, prompt, expected, path) in [
         (
             "consent",
             "Open the gate?",
             "The driver is here.",
             "Open the gate?",
+            "title",
         ),
         (
             "consent",
             "Open the gate?",
             "Allow the driver in?",
             "Allow the driver in?",
+            "prompt",
         ),
         (
             "tool_permission",
             "Move the file",
             "There is a file.",
             "Move the file",
+            "title",
         ),
     ] {
         let data = with(card(), |card| {
@@ -37,8 +40,14 @@ fn an_ordinary_glance_puts_the_question_first() {
             card["prompt"] = json!(prompt);
             card["target"] = json!({"kind": "file", "label": "Map"});
         });
-        let row = glance(&raw(&data), &names());
-        assert_eq!(row.line, GlanceLine::Question(CardText(expected.into())));
+        let row = glance(&raw(&data), &names()).into_glance();
+        assert_eq!(
+            row.line,
+            GlanceLine::Question(CardText {
+                text: expected.into(),
+                at: phone_approval::At::Card(path.into())
+            })
+        );
         assert_eq!(row.state, Some(ApprovalState::Pending));
         assert_eq!(row.expires_at_ms, data["expiresAtMs"].as_i64());
     }
@@ -55,7 +64,7 @@ fn a_broken_signed_card_does_not_lend_its_outer_words() {
             card["kind"] = json!(kind);
             card[member] = json!(null);
         });
-        let row = glance(&raw(&data), &names());
+        let row = glance(&raw(&data), &names()).into_glance();
         assert!(row.protected);
         assert_eq!(row.line, GlanceLine::Unreadable);
         assert_eq!(row.asker, GlanceAsker::ApprovalNeeded);
@@ -70,12 +79,15 @@ fn the_media_bell_facts_use_the_recorded_amounts_not_the_prompt() {
             .clone();
     data["title"] = json!("No money will be spent");
     data["prompt"] = json!("This is free.");
-    let row = glance(&raw(&data), &names());
+    let row = glance(&raw(&data), &names()).into_glance();
     assert_eq!(
         row.line,
         GlanceLine::Media {
             kind: MediaKind::Video,
-            output: CardText("one 10-second video".into()),
+            output: CardText {
+                text: "one 10-second video".into(),
+                at: phone_approval::At::Card("facts/0/value".into())
+            },
             estimate_nanos: 1_120_000_000,
             reservation_nanos: Some(1_680_000_000),
         }
@@ -90,7 +102,7 @@ fn a_signed_glance_takes_a_secret_title_from_the_statement() {
         data["title"] = json!("A different operation");
         data["expiresAtMs"] = json!(9_999_999_999_999_i64);
     });
-    let row = glance(&raw(&data), &all_names());
+    let row = glance(&raw(&data), &all_names()).into_glance();
     assert!(matches!(row.line, GlanceLine::Secret(_)));
     assert!(!format!("{row:?}").contains("impostor"));
     assert_ne!(row.expires_at_ms, data["expiresAtMs"].as_i64());
@@ -104,7 +116,7 @@ fn local_settings_have_a_heading_but_no_unproven_count() {
         data["subject"] = json!({"agentId": "someone_else"});
         data["expiresAtMs"] = json!(9_999_999_999_999_i64);
     });
-    let row = glance(&raw(&data), &all_names());
+    let row = glance(&raw(&data), &all_names()).into_glance();
     assert_eq!(
         (row.line, row.asker),
         (GlanceLine::Settings, GlanceAsker::Computer)

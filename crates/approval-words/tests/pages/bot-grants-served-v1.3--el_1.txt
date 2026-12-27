@@ -1,0 +1,609 @@
+=== issue-label-cards.json/cases/0/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 84200000>
+Option: Decline
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/alpha
+Exact resource: github:example-org/alpha
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== issue-label-cards.json/cases/1/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 84200000>
+Option: Decline
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0000
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0000
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0001
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0001
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0002
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0002
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0003
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0003
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0004
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0004
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0005
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0005
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0006
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0006
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0007
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0007
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0008
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0008
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0009
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0009
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0010
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0010
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0011
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0011
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0012
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0012
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0013
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0013
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0014
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0014
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0015
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0015
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0016
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0016
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0017
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0017
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0018
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0018
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0019
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0019
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0020
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0020
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0021
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0021
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0022
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0022
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0023
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0023
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0024
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0024
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0025
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0025
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0026
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0026
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0027
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0027
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0028
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0028
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0029
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0029
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0030
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0030
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0031
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0031
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0032
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0032
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0033
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0033
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0034
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0034
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0035
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0035
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0036
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0036
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0037
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0037
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0038
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0038
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0039
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0039
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0040
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0040
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr…rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0041
+Exact resource: github:ooooooooooooooooooooooooooooooooooooooo/rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0041
+Change: Change
+Change: Delete harmful comments from strangers
+Change: Set labels on other people's issues
+Read: Read
+Send: Send
+Send: Start test runs and releases
+Send: Cancel and repeat test runs
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked
+
+=== issue-label-cards.json/cases/2/get/reply/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 91400000>
+Option: Decline
+Signed question: Allow this access?
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/alpha
+Exact resource: github:example-org/alpha
+Change: Set labels on other people's issues
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20418
+Repository: example-org/beta
+Exact resource: github:example-org/beta
+Change: Set labels on other people's issues
+Holder: A Fonso this phone doesn’t know
+Subject: Bot
+Unnamed: It has no name that this phone can check.
+Exact subject: github_app:20419
+Repository: example-org/gamma
+Exact resource: github:example-org/gamma
+Change: Set labels on other people's issues
+Computers: On another computer · 00000000
+Length: Until you revoke it
+Yes: Allow until revoked

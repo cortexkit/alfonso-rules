@@ -284,10 +284,13 @@ fn every_notice_reads_whole_on_its_computer_and_on_a_phone() {
         let page = format!("Only the titles, on a phone, from Studio\n\n{titles}\n{page}");
         whole_cards::compare("notices", language, &page);
     }
-    // Together with the cards, every phrase of the owner stands on a page beside what belongs to it.
-    let cards: Value =
-        serde_json::from_str(include_str!("filings/coordination-cards.json")).unwrap();
-    collect(&cards, &mut codes);
+    // Together with the cards and the rows of the permissions, every phrase of the owner stands beside what belongs to it.
+    for filed in [
+        include_str!("filings/coordination-cards.json"),
+        include_str!("../fixtures/permission-rows/prefrontal.json"),
+    ] {
+        collect(&serde_json::from_str(filed).unwrap(), &mut codes);
+    }
     let list: Value = serde_json::from_str(include_str!(
         "../../cause-words/words/prefrontal/causes.json"
     ))

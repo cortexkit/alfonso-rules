@@ -1232,3 +1232,29 @@ work_waits_for_room_more = { $count ->
         [many] Hay { $count } de tareas en espera.
    *[other] Hay { $count } tareas en espera.
     } Inicio de la espera: { $since }. Próximo intento: { $next }. El trabajo continuará por sí solo.
+hook_removed_both = A partir de ahora, las llamadas a herramientas de tus Fonsos se ejecutan sin que este módulo las compruebe, y tus Fonsos ven tus mensajes y los resultados de las herramientas sin sus cambios.
+hook_removed_changes = A partir de ahora, tus Fonsos ven tus mensajes y los resultados de las herramientas sin los cambios de este módulo.
+hook_removed_checks = A partir de ahora, las llamadas a herramientas de tus Fonsos se ejecutan sin que este módulo las compruebe.
+module_answer_faulty = El módulo «{ $module }» está en marcha, pero su descripción de lo que hace en los chats es incorrecta. Otra versión del módulo puede solucionarlo.
+module_chats_go_on = Tus chats continúan, pero sin este módulo.
+module_chats_wait = Los chats nuevos esperan hasta que eso cambie, o hasta que desactives el módulo o revoques su permiso en la página «Permisos». Los chats que ya están en marcha siguen como están.
+module_denied = «{ $module }» no tiene permiso para actuar en tus chats.
+module_denied_more = «{ $module }» no tiene permiso para hacer en tus chats más de lo que permitiste antes.
+module_needs_newer = { $programs ->
+        [broca] El módulo «{ $module }» necesita algo que «{ -model-runner }» no puede hacer. Una versión más reciente de «{ -model-runner }» o del módulo puede cambiarlo.
+        [thalamus] El módulo «{ $module }» necesita algo que «{ -third-party-harnesses }» no puede hacer. Una versión más reciente de «{ -third-party-harnesses }» o del módulo puede cambiarlo.
+       *[both] El módulo «{ $module }» necesita algo que «{ -model-runner }» y «{ -third-party-harnesses }» no pueden hacer. Unas versiones más recientes de ambos o del módulo pueden cambiarlo.
+    }
+module_not_answering = El módulo «{ $module }» está en marcha, pero no respondió la última vez que un chat le preguntó qué hace.
+module_not_supported = { $programs ->
+        [broca] «{ -model-runner }» no puede trabajar con módulos como «{ $module }». Una actualización de «{ -model-runner }» puede cambiarlo.
+        [thalamus] «{ -third-party-harnesses }» no puede trabajar con módulos como «{ $module }». Una actualización de «{ -third-party-harnesses }» puede cambiarlo.
+       *[both] «{ -model-runner }» y «{ -third-party-harnesses }» no pueden trabajar con módulos como «{ $module }». Una actualización de ambos puede cambiarlo.
+    }
+module_program_too_old = { $programs ->
+        [broca] Lo que el módulo «{ $module }» hace en los chats necesita una versión más reciente de «{ -model-runner }».
+        [thalamus] Lo que el módulo «{ $module }» hace en los chats necesita una versión más reciente de «{ -third-party-harnesses }».
+       *[both] Lo que el módulo «{ $module }» hace en los chats necesita versiones más recientes de «{ -model-runner }» y «{ -third-party-harnesses }».
+    }
+module_refused_to_say = El módulo «{ $module }» está en marcha, pero se negó a decir qué hace en los chats.
+your_chats = Tus chats

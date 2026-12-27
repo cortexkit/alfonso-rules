@@ -755,7 +755,7 @@ fn the_cards_of_service_connections() {
             let lines = shown.paragraphs.len();
             assert!((count..count + 5).contains(&lines), "{file}: {lines}");
         }
-        assert_eq!(phone.page().text.unwrap().label.0, label);
+        assert_eq!(phone.page().text.unwrap().label.text, label);
         phone.waits(SECOND);
         assert_eq!(phone.taps("approve"), []);
         is_read(&mut phone, number);

@@ -1118,7 +1118,7 @@ fn install_words(
             .map(|_| w::approval::approval_trial(lang)),
         comparison: says
             .and_then(|said| said.comparison.as_ref())
-            .map(|one| compared(lang, one)),
+            .map(|one| compared(lang, one, None)),
         capabilities: says
             .filter(|said| !said.capabilities.is_empty())
             .map(|_| w::approval::capabilities_title(lang)),

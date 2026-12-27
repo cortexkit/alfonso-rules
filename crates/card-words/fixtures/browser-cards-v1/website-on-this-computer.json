@@ -1,0 +1,241 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Edit on the listed sites",
+      "value": "Browse, type and change form fields."
+    },
+    {
+      "label": "Edit on eligible public sites",
+      "value": "Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms."
+    },
+    {
+      "label": "Warning",
+      "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.",
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow on example.com for up to 30 minutes"
+    },
+    {
+      "detail": "Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).",
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow on example.com and its subdomains on this computer"
+    },
+    {
+      "detail": "Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "allow_all_sites_30m",
+      "label": "Allow on eligible public sites for up to 30 minutes"
+    },
+    {
+      "detail": "Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "allow_all_sites_always",
+      "label": "Always allow on eligible public sites on this computer"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Fonso's own browser: allow Edit access on the listed sites, or Edit on eligible public sites?",
+  "scope": {
+    "origins": [
+      "https://example.com"
+    ],
+    "tier": 3
+  },
+  "target": {
+    "kind": "site",
+    "label": "example.com"
+  },
+  "title": "Allow browser access",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "access_on_listed_sites",
+          "values": {
+            "access": "edit"
+          }
+        },
+        "value": {
+          "code": "what_access_covers",
+          "values": {
+            "access": "edit"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "access_on_public_sites",
+          "values": {
+            "access": "edit"
+          }
+        },
+        "value": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "what_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "public_sites_ask_again"
+            }
+          ]
+        }
+      },
+      {
+        "label": {
+          "code": "warning"
+        },
+        "value": {
+          "code": "site_can_save_by_itself"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "ends_early_after_a_restart"
+            }
+          ]
+        },
+        "label": {
+          "code": "allow_on_sites_for_a_while",
+          "values": {
+            "sites": {
+              "names": [
+                "example.com"
+              ],
+              "total": 1
+            },
+            "time": 1800000
+          }
+        }
+      },
+      "allow_all_sites_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "public_sites_ask_again"
+            },
+            {
+              "code": "ends_early_after_a_restart"
+            }
+          ]
+        },
+        "label": {
+          "code": "allow_on_public_sites_for_a_while",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_all_sites_always": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "public_sites_ask_again"
+            }
+          ]
+        },
+        "label": {
+          "code": "always_allow_on_public_sites",
+          "values": {
+            "where": "this_computer"
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "only_over_https"
+            }
+          ]
+        },
+        "label": {
+          "code": "always_allow_on_sites",
+          "values": {
+            "domains": {
+              "names": [
+                "example.com"
+              ],
+              "total": 1
+            },
+            "where": "this_computer"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_website_access",
+      "values": {
+        "access": "edit",
+        "browser": "own",
+        "public": "edit"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_browser_access"
+    }
+  }
+}

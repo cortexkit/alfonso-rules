@@ -50,9 +50,9 @@ fn what_an_automation_says_about_itself_stands_apart() {
     let phone = Phone::signs(&card);
     let page = phone.page();
     let own = page.signed.as_ref().unwrap().says_itself.as_ref().unwrap();
-    assert_eq!(own.title.as_ref().unwrap().0, "Install daily-fetch");
-    assert_eq!(own.explanation.as_ref().unwrap().text.0, "It fetches.");
-    assert_eq!(own.source.as_ref().unwrap().text.0, "fetch()");
+    assert_eq!(own.title.as_ref().unwrap().text, "Install daily-fetch");
+    assert_eq!(own.explanation.as_ref().unwrap().text.text, "It fetches.");
+    assert_eq!(own.source.as_ref().unwrap().text.text, "fetch()");
     assert_eq!(own.facts.len(), 1);
     assert_eq!(page.what.unwrap().kind, Kind::Install);
     // Another text of it is another card, although nothing that is signed has changed.

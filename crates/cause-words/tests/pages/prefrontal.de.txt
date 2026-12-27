@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: Nur für a.txt, b.txt und noch 5.
     tools 2 of 1000002: Nur für a.txt, b.txt und noch 1000000.
 
+hook_removed_both (sentence)
+    all: Ab jetzt werden Werkzeugaufrufe deiner Fonsos ohne Prüfung durch diesen Teil ausgeführt. Deine Nachrichten und die Ergebnisse von Werkzeugen sehen deine Fonsos ohne seine Änderungen.
+
+hook_removed_changes (sentence)
+    all: Ab jetzt sehen deine Fonsos deine Nachrichten und die Ergebnisse von Werkzeugen ohne Änderungen durch diesen Teil.
+
+hook_removed_checks (sentence)
+    all: Ab jetzt werden Werkzeugaufrufe deiner Fonsos ohne Prüfung durch diesen Teil ausgeführt.
+
 hook_result_add (sentence)
     all: Kann die Ergebnisse von Werkzeugen lesen und sie mit Text ergänzen.
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: Teil von CortexKit
 
+module_answer_faulty (sentence)
+    all: „claustrum“ läuft, aber die Beschreibung, was dieser Teil in Chats tut, ist fehlerhaft. Eine andere Version davon kann das ändern.
+    module without a name: „newer-than-this“ läuft, aber die Beschreibung, was dieser Teil in Chats tut, ist fehlerhaft. Eine andere Version davon kann das ändern.
+
 module_as_before_until_answer (sentence)
     all: Bis du antwortest, tut „claustrum“ nur, was du früher erlaubt hast.
     module without a name: Bis du antwortest, tut „newer-than-this“ nur, was du früher erlaubt hast.
+
+module_chats_go_on (sentence)
+    all: Deine Chats gehen ohne diesen Teil weiter.
+
+module_chats_wait (sentence)
+    all: Neue Chats warten, bis sich das ändert oder bis du diesen Teil ausschaltest oder seine Berechtigung auf der Seite „Berechtigungen“ widerrufst. Chats, die schon laufen, gehen unverändert weiter.
+
+module_denied (sentence)
+    all: „claustrum“ darf in deinen Chats nicht arbeiten.
+    module without a name: „newer-than-this“ darf in deinen Chats nicht arbeiten.
+
+module_denied_more (sentence)
+    all: „claustrum“ darf in deinen Chats nur tun, was du vorher erlaubt hast.
+    module without a name: „newer-than-this“ darf in deinen Chats nur tun, was du vorher erlaubt hast.
+
+module_needs_newer (sentence)
+    all: „claustrum“ braucht etwas, das „Modellausführung“ nicht kann. Eine neuere Version von „Modellausführung“ oder von diesem Teil kann das ändern.
+    module without a name: „newer-than-this“ braucht etwas, das „Modellausführung“ nicht kann. Eine neuere Version von „Modellausführung“ oder von diesem Teil kann das ändern.
+    programs thalamus: „claustrum“ braucht etwas, das „Agentenprogramme von Drittanbietern“ nicht kann. Eine neuere Version von „Agentenprogramme von Drittanbietern“ oder von diesem Teil kann das ändern.
+    programs both: „claustrum“ braucht etwas, das „Modellausführung“ und „Agentenprogramme von Drittanbietern“ nicht können. Neuere Versionen von beiden oder von diesem Teil können das ändern.
+
+module_not_answering (sentence)
+    all: „claustrum“ läuft, hat aber nicht geantwortet, als ein Chat zuletzt gefragt hat, was dieser Teil tut.
+    module without a name: „newer-than-this“ läuft, hat aber nicht geantwortet, als ein Chat zuletzt gefragt hat, was dieser Teil tut.
+
+module_not_supported (sentence)
+    all: „Modellausführung“ kann mit Teilen wie „claustrum“ nicht arbeiten. Ein Update von „Modellausführung“ kann das ändern.
+    module without a name: „Modellausführung“ kann mit Teilen wie „newer-than-this“ nicht arbeiten. Ein Update von „Modellausführung“ kann das ändern.
+    programs thalamus: „Agentenprogramme von Drittanbietern“ kann mit Teilen wie „claustrum“ nicht arbeiten. Ein Update von „Agentenprogramme von Drittanbietern“ kann das ändern.
+    programs both: „Modellausführung“ und „Agentenprogramme von Drittanbietern“ können mit Teilen wie „claustrum“ nicht arbeiten. Ein Update von beiden kann das ändern.
+
+module_program_too_old (sentence)
+    all: Was „claustrum“ in Chats tut, braucht eine neuere Version von „Modellausführung“.
+    module without a name: Was „newer-than-this“ in Chats tut, braucht eine neuere Version von „Modellausführung“.
+    programs thalamus: Was „claustrum“ in Chats tut, braucht eine neuere Version von „Agentenprogramme von Drittanbietern“.
+    programs both: Was „claustrum“ in Chats tut, braucht neuere Versionen von „Modellausführung“ und „Agentenprogramme von Drittanbietern“.
+
+module_refused_to_say (sentence)
+    all: „claustrum“ läuft, hat sich aber geweigert zu sagen, was dieser Teil in Chats tut.
+    module without a name: „newer-than-this“ läuft, hat sich aber geweigert zu sagen, was dieser Teil in Chats tut.
 
 module_unused_until_answer (sentence)
     all: Bis du antwortest, wird „claustrum“ in keinem Chat verwendet.
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: Eine Aufgabe wartet seit 09:00. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
     count 5: 5 Aufgaben warten seit 09:00. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
     count 1000000: 1000000 Aufgaben warten seit 09:00. Nächster Versuch: 09:00. Die Arbeit geht von selbst weiter.
+
+your_chats (label)
+    all: Deine Chats
 

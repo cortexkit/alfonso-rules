@@ -1,0 +1,314 @@
+//! The served card's words on the page and in the list, not just how a phrase reads by itself.
+
+use std::{
+    collections::{BTreeMap, BTreeSet},
+    fmt::Write as _,
+    fs,
+    path::{Path, PathBuf},
+};
+
+use approval_words::{App, CardWording, Headline, glance, page};
+use phone_approval::At;
+use sentences::Language;
+use serde_json::{Value, json, value::to_raw_value};
+
+use super::{APP, Replay, cards, directories, manifest, names, read, snapshot, text};
+
+fn files(root: &Path) -> Vec<PathBuf> {
+    let mut files_seen = Vec::new();
+    for path in directories(root) {
+        if path.is_dir() {
+            files_seen.extend(files(&path));
+        } else if path.extension().is_some_and(|ext| ext == "json") {
+            files_seen.push(path);
+        }
+    }
+    files_seen
+}
+
+fn check_file(name: &str, body: &str) {
+    let bless = std::env::var_os("BLESS_CARD_PAGE_WORDS");
+    let root = bless
+        .as_deref()
+        .filter(|value| *value != "1")
+        .map_or_else(|| manifest().join("tests/pages/card-text"), PathBuf::from);
+    if bless.is_some() {
+        fs::create_dir_all(&root).unwrap();
+        fs::write(root.join(name), body).unwrap();
+    }
+    let file = root.join(name);
+    assert_eq!(
+        fs::read_to_string(&file).unwrap_or_else(|error| panic!("{}: {error}", file.display())),
+        body,
+        "{name}"
+    );
+}
+
+#[test]
+fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
+    let app = |language| App { language, ..APP };
+    let mut pages = BTreeMap::<_, BTreeMap<_, Vec<_>>>::new();
+    let mut without = BTreeSet::new();
+    let mut translated = 0;
+    let mut with_words = 0;
+    for which in ["phone-approval", "phone-signed", "card-words"] {
+        let root = manifest().join("..").join(which).join("fixtures");
+        for file in files(&root) {
+            let sample = read(&file);
+            let name = file.strip_prefix(&root).unwrap().to_string_lossy();
+            let mut found = Vec::new();
+            cards(&sample, &name, &mut found);
+            for (at, card) in found {
+                let at = format!("{which}/{at}");
+                let replay = Replay::new(card);
+                let reading = replay.core.reading().unwrap();
+                let row = phone_approval::glance(&to_raw_value(card).unwrap().into(), &names(None));
+                if card.get("words").is_none() {
+                    assert!(
+                        page(&reading, &app(Language::French)).card.is_none(),
+                        "{at}"
+                    );
+                    assert!(glance(&row, &app(Language::French)).card.is_none(), "{at}");
+                    without.insert(format!("{at}: English\n"));
+                    continue;
+                }
+                with_words += 1;
+                for language in Language::ALL {
+                    let shown = page(&reading, &app(language));
+                    let list = glance(&row, &app(language));
+                    if let Headline::Card(question) = &list.line
+                        && let At::Card(path) = &question.at
+                        && let Some(said) = &list.card
+                    {
+                        assert_eq!(said.all().count(), 1, "{at}: row shows only its question");
+                        let page_text = shown.card.as_ref().and_then(|card| card.get(path));
+                        assert_eq!(page_text, said.get(path), "{at}: {path}, {language:?}");
+                    }
+                    if let Some(card) = &shown.card {
+                        translated += 1;
+                        assert_eq!(card.language, language, "{at}");
+                    }
+                    let label = if shown.card.is_some() {
+                        language.tag()
+                    } else {
+                        "English"
+                    };
+                    let mut body = format!("Card texts: {label}\n");
+                    if let Headline::Card(question) = &list.line {
+                        writeln!(
+                            body,
+                            "List: {}",
+                            snapshot::card_text(list.card.as_ref(), question)
+                        )
+                        .unwrap();
+                    }
+                    body.push_str(&snapshot::write(reading.page(), &shown));
+                    pages
+                        .entry(language.tag())
+                        .or_default()
+                        .entry(body)
+                        .or_default()
+                        .push(at.clone());
+                }
+            }
+        }
+    }
+    assert!(
+        with_words > 20 && translated > 100 && without.len() > 80,
+        "{with_words} with facts, {translated} localized pages, {} without facts",
+        without.len()
+    );
+    for (lang, pages) in pages {
+        let mut output = String::new();
+        let mut groups = pages
+            .into_iter()
+            .map(|(body, at)| (at, body))
+            .collect::<Vec<_>>();
+        groups.sort();
+        for (at, body) in groups {
+            for place in at {
+                writeln!(output, "=== {place} ===").unwrap();
+            }
+            writeln!(output, "{body}").unwrap();
+        }
+        output.pop();
+        check_file(&format!("{lang}.txt"), &output);
+    }
+    check_file(
+        "without-words.txt",
+        &without.into_iter().collect::<String>(),
+    );
+}
+
+fn example() -> Value {
+    json!({
+        "elicitationId": "example", "state": "pending", "kind": "consent",
+        "title": "Ask for help?", "prompt": "Ask for help?", "requesterLabel": "reserved:plexus",
+        "options": [{"id": "allow", "effect": "grant", "label": "Allow once"},
+                    {"id": "deny", "effect": "decline", "label": "Not now"}],
+        "default": "deny",
+        "words": {"title": "as_written", "prompt": "as_written",
+                  "options": {"allow": {"label": {"code": "allow_once"}},
+                              "deny": {"label": {"code": "not_now"}}}}
+    })
+}
+
+#[test]
+fn all_or_nothing_is_checked_against_the_texts_this_view_shows() {
+    let app = App {
+        language: Language::French,
+        ..APP
+    };
+    let card = example();
+    let shown = |card: &Value| {
+        let replay = Replay::new(card);
+        page(&replay.core.reading().unwrap(), &app)
+    };
+    let result = shown(&card);
+    let translated = result.card.unwrap();
+    assert_eq!(
+        translated.all().map(|(path, _)| path).collect::<Vec<_>>(),
+        [
+            "options/allow/label",
+            "options/deny/label",
+            "prompt",
+            "title"
+        ]
+    );
+    assert!(super::text(&result.silence.unwrap()).contains("Pas maintenant"));
+
+    let mut two_labels = card.clone();
+    two_labels["options"][1]["local_label"] = json!("Allow once");
+    two_labels["words"]["options"]["deny"]["local_label"] = json!({"code": "allow_once"});
+    let result = shown(&two_labels);
+    let translation = result.card.unwrap();
+    assert!(translation.get("options/deny/local_label").is_none());
+    assert!(super::text(&result.silence.unwrap()).contains("Pas maintenant"));
+
+    let mut no_path = card.clone();
+    // The full card is readable, but no text is made for an empty member with no words of its own.
+    no_path["title"] = json!("");
+    no_path["words"].as_object_mut().unwrap().remove("title");
+    let reader = card_words::Reader {
+        language: app.language,
+        names: &(),
+    };
+    assert!(card_words::read(&no_path, "plexus", &reader).is_some());
+    assert!(shown(&no_path).card.is_none());
+    let row = phone_approval::glance(&to_raw_value(&no_path).unwrap().into(), &names(None));
+    assert!(glance(&row, &app).card.is_some());
+
+    let mut no_module = card.clone();
+    no_module["requesterLabel"] = json!("direct");
+    assert!(shown(&no_module).card.is_none());
+    no_module["words"]["options"]["deny"]["label"]["module"] = json!("plexus");
+    no_module["words"]["options"]["allow"]["label"]["module"] = json!("plexus");
+    assert!(shown(&no_module).card.is_some());
+
+    let mut damaged = card.clone();
+    damaged["words"]["options"]["deny"] = json!(7);
+    assert!(shown(&damaged).card.is_none());
+}
+
+/// A recorded request for paid media, with words for every text on it: each says that the text stays as it is.
+fn paid_with_words() -> Value {
+    let mut card = super::fixture(
+        "consent-requester-astrocyte-media-v1.3/rule-ask-phone-get-reply.json",
+    )["result"]
+        .clone();
+    let words = json!("as_written");
+    let mark = |fields: &Value, candidates: &[&str]| -> Value {
+        candidates
+            .iter()
+            .filter(|name| fields[**name].is_string())
+            .map(|&name| (name.to_owned(), words.clone()))
+            .collect::<serde_json::Map<_, _>>()
+            .into()
+    };
+    let options = card["options"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|option| {
+            (
+                option["id"].as_str().unwrap().to_owned(),
+                mark(option, &["label", "detail", "local_label"]),
+            )
+        })
+        .collect::<serde_json::Map<_, _>>();
+    let facts = card["facts"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .map(|fact| mark(fact, &["label", "value"]))
+        .collect::<Vec<_>>();
+    let mut all = mark(&card, &["title", "prompt"]);
+    all["target"] = mark(&card["target"], &["label"]);
+    all["options"] = options.into();
+    if card["facts"].is_array() {
+        all["facts"] = json!(facts);
+    }
+    if card["noAnswer"].is_string() {
+        all["no_answer"] = words;
+    }
+    card["words"] = all;
+    card
+}
+
+/// What a paid request makes stands in its closed scope, where no words fit beside it. The card's own list says the same, and that row
+/// has words.
+#[test]
+fn what_a_paid_request_makes_is_said_with_the_words_of_its_row() {
+    let app = App {
+        language: Language::French,
+        ..APP
+    };
+    let mut card = paid_with_words();
+    // Spending Tracker has no recording yet with words for an output, so another text of its list stands in for one.
+    card["scope"]["media"]["output"] = json!("Output");
+    card["facts"][0]["value"] = json!("Output");
+    card["words"]["facts"][0]["value"] = json!({"code": "output"});
+    let replay = Replay::new(&card);
+    let reading = replay.core.reading().unwrap();
+    let shown = page(&reading, &app);
+    let title = text(&shown.question.unwrap().title);
+    let of_row = shown.card.expect("the card is in French");
+    let CardWording::Ours(said) = of_row.get("facts/0/value").unwrap() else {
+        panic!("words of the service")
+    };
+    let said = text(&said[0].lines[0]);
+    assert_ne!(said, "Output");
+    assert!(
+        title.contains(&format!("«\u{202f}{said}\u{202f}»")),
+        "{title}"
+    );
+
+    let raw = to_raw_value(&card).unwrap().into();
+    let list = glance(&phone_approval::glance(&raw, &names(None)), &app);
+    let Headline::App(line) = list.line else {
+        panic!("a sentence of the app")
+    };
+    assert!(text(&line).contains(&said), "{line:?}");
+}
+
+/// Without such a row nothing says it in the person's language, so the texts of the card stay English together.
+#[test]
+fn an_output_that_no_row_repeats_keeps_the_card_english() {
+    let app = App {
+        language: Language::French,
+        ..APP
+    };
+    let mut card = paid_with_words();
+    let is_there = |card: &Value| {
+        let replay = Replay::new(card);
+        let reading = replay.core.reading().unwrap();
+        assert!(reading.page().what.as_ref().unwrap().media.is_some());
+        page(&reading, &app).card.is_some()
+    };
+    assert!(
+        is_there(&card),
+        "each text stays as it is, and that is known"
+    );
+    card["facts"][0]["value"] = json!("Something else");
+    assert!(!is_there(&card));
+}

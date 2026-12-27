@@ -1,0 +1,143 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "calendar",
+        "key": "calendar",
+        "kind": "ability.store.calendar",
+        "label": "Calendars it may read",
+        "max": 4,
+        "min": 0,
+        "options": [
+          {
+            "id": "s3b5cda16b1f7c34ca05651f8",
+            "label": "Work"
+          },
+          {
+            "id": "s4409881a9ae9b3f732cb5b7a",
+            "label": "Family · iCloud"
+          },
+          {
+            "id": "s73bf671d66dcb9bbbdaec576",
+            "label": "Family · Google"
+          },
+          {
+            "detail": "cedar@example.com",
+            "id": "s90e8e2e643d0543557306bd7",
+            "label": "Ho[li]‮days (all)"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-calendar\",\"sha256:c908b2c2651bcb32947090fee432bee84a4eb56845818b7fe41d2c3e5a65b52c\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:98f6c9109e5977f4b53796c3d9d7f784185404bbefaae44982c7d040f33a94a6",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-calendar"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Calendar"
+  },
+  "title": "Let Cedar use Calendar?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "calendar": {
+        "item_noun": {
+          "code": "noun_calendar"
+        },
+        "label": {
+          "code": "calendars_it_may_read"
+        },
+        "rows": {
+          "s3b5cda16b1f7c34ca05651f8": {
+            "label": "as_written"
+          },
+          "s4409881a9ae9b3f732cb5b7a": {
+            "label": "as_written"
+          },
+          "s73bf671d66dcb9bbbdaec576": {
+            "label": "as_written"
+          },
+          "s90e8e2e643d0543557306bd7": {
+            "detail": "as_written",
+            "label": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-calendar",
+            "name": "Calendar"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-calendar",
+          "name": "Calendar"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

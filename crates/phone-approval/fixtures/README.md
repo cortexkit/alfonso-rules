@@ -52,6 +52,7 @@ These are the names of the published recording sets:
 | Corpus | Service |
 |---|---|
 | `bot-grants-served-v1` | Approvals, `ck-cingulate` 0.48.0 or later |
+| `bot-grants-served-v1.3` | Approvals and Credential Vault, `bot-grants-served-v1.3`: three cards for a bot, one with seven groups for 42 repositories |
 | `budget-card-wait-v1` | Spending Tracker, `budget-card-wait-v1` |
 | `config-plan-local-v1.1` | Approvals, `config-plan-local-v1.1` |
 | `consent-requester-astrocyte-card-wait-v1` | Approvals and Search, `consent-requester-astrocyte-card-wait-v1` |
@@ -65,6 +66,7 @@ These are the names of the published recording sets:
 | `phone-reader-carried-cards-v1` | Chat Views, `phone-reader-carried-cards-v1` |
 | `vault-app-approval-vectors-v2.1` | Credential Vault, `vault-app-approval-vectors-v2.1` |
 | `local-secret-cards-served-v1.3` | Approvals and Code Tools, `local-secret-cards-served-v1.3` |
+| `phone-ordinary-cards-v1.7`, `sandbox-escape-v1.6`, `tool-permission-v1.5` | Approvals 0.90.0, the tags of the same names. The commands outside the sandbox have `words` beside every text. The older sets stay, because older computers send them |
 | `sealed-text-v1.2` | Approvals, `ck-cingulate` 0.23.1 |
 
 `consent-requester-astrocyte-media-v1.3` is copied unchanged from the published set of the same name, which the service records in

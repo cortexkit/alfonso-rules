@@ -26,6 +26,7 @@ use crate::picks::{self, Section};
 use crate::programs::Always;
 use crate::raw::{Object, whole};
 use crate::seal::Definition;
+use crate::served::Served;
 use crate::signed::SaysItself;
 use crate::text::Marker;
 
@@ -42,6 +43,8 @@ pub(crate) struct Card {
     pub signed: Option<Box<Signed>>,
     /// What else is needed of an ordinary card on which a choice can be signed.
     pub grants: Option<Grants>,
+    /// The original envelope for drawing, never for deciding what an answer means.
+    pub served: Option<Served>,
     /// Every yes needs a check of the person.
     pub require_presence: bool,
     /// The card says nothing about a check, although its kind always does. Its computer has an older version.
@@ -132,6 +135,17 @@ pub(crate) struct Choice {
 }
 
 impl Choice {
+    pub fn text(&self, member: &str, text: String) -> CardText {
+        CardText::card(
+            text,
+            format!("options/{}/{member}", crate::page::segment(&self.id)),
+        )
+    }
+
+    pub fn shown_label(&self) -> CardText {
+        self.text("label", self.label.clone())
+    }
+
     /// Whether the person would read the same on it. A card that has ended can leave out what was only about tapping it, such as `once`. The
     /// permission behind it isn't compared, because its signature is for that one alone.
     pub fn says_the_same(&self, other: &Self) -> bool {
@@ -537,7 +551,10 @@ impl Card {
         }
 
         // The first reason that fits is the one that's told, so the most general stand first.
-        let is_prompted = what.prompt.as_ref().is_some_and(|text| !is_blank(&text.0));
+        let is_prompted = what
+            .prompt
+            .as_ref()
+            .is_some_and(|text| !is_blank(&text.text));
         let is_signed_elsewhere = crate::glance::signed_candidate(card, &what.kind);
         let only_decline = if media_marked {
             if media_facts.is_some() {
@@ -586,6 +603,11 @@ impl Card {
         });
         Some(Self {
             grants,
+            served: if is_signed || is_signed_elsewhere {
+                None
+            } else {
+                Served::read(raw, card)
+            },
             id,
             state,
             round,
@@ -683,6 +705,7 @@ impl Card {
         match (&self.signed, &other.signed) {
             (None, None) => {
                 self.terms == other.terms
+                    && self.same_words(other)
                     && (self.terms.field.is_none() || self.round == other.round)
             }
             // Only `phone-signed` knows the bytes that would be signed. The rest is what is shown beside them.
@@ -716,6 +739,13 @@ impl Card {
             && a.always == b.always
             && a.only_decline == b.only_decline
             && a.media_marked == b.media_marked
+            && self.same_words(other)
+    }
+
+    fn same_words(&self, other: &Self) -> bool {
+        // A tap on an old translation must not count for a different text, even when the English didn't change.
+        self.served.as_ref().and_then(Served::words)
+            == other.served.as_ref().and_then(Served::words)
     }
 
     /// Whether the asker may change this card under its own id, and nobody has to review it again: it's about a sign-in, and
@@ -793,8 +823,8 @@ fn own_parts(card: &mut Object<'_>) -> OwnParts {
     let labeled = |card: &mut Object<'_>, name: &str| {
         card.inner(name, |inner| {
             Some(Labeled {
-                label: CardText(inner.need("label")?),
-                text: CardText(inner.need("text")?),
+                label: CardText::card(inner.need("label")?, format!("{name}/label")),
+                text: CardText::as_written(inner.need("text")?),
             })
         })
     };
@@ -808,26 +838,35 @@ fn own_parts(card: &mut Object<'_>) -> OwnParts {
             .take::<Vec<String>>("warnings")
             .unwrap_or_default()
             .into_iter())
-        .map(CardText)
+        .enumerate()
+        .map(|(at, text)| CardText::card(text, format!("warnings/{at}")))
         .collect(),
         comparison,
         capabilities: card
-            .inner("capabilities", |its| its.list("rows", fact))
+            .inner("capabilities", |its| {
+                its.list_at("rows", |at, raw| fact("capabilities/rows", at, raw))
+            })
             .unwrap_or_default(),
         preview: labeled(card, "preview"),
         source: card.inner("source", |source| {
             Some(Source {
                 language: source.need("language")?,
-                text: CardText(source.need("text")?),
+                text: CardText::as_written(source.need("text")?),
             })
         }),
         dry_run: card.inner("dryRunText", |run| {
             let lines = |run: &mut Object<'_>, name| {
                 let lines: Vec<String> = run.need(name)?;
-                Some(lines.into_iter().map(CardText).collect())
+                Some(
+                    lines
+                        .into_iter()
+                        .enumerate()
+                        .map(|(at, text)| CardText::card(text, format!("dry_run_text/{name}/{at}")))
+                        .collect(),
+                )
             };
             Some(DryRun {
-                summary: CardText(run.need("summary")?),
+                summary: CardText::card(run.need("summary")?, "dry_run_text/summary"),
                 would: lines(run, "would")?,
                 problems: lines(run, "problems")?,
             })
@@ -835,11 +874,11 @@ fn own_parts(card: &mut Object<'_>) -> OwnParts {
     }
 }
 
-fn fact(raw: &RawValue) -> Option<Fact> {
+fn fact(list: &str, at: usize, raw: &RawValue) -> Option<Fact> {
     whole(raw, |fact| {
         Some(Fact {
-            label: CardText(fact.need("label")?),
-            value: CardText(fact.need("value")?),
+            label: CardText::card(fact.need("label")?, format!("{list}/{at}/label")),
+            value: CardText::card(fact.need("value")?, format!("{list}/{at}/value")),
         })
     })
 }
@@ -847,17 +886,25 @@ fn fact(raw: &RawValue) -> Option<Fact> {
 /// A comparison counts only as a whole: what is missing in one could be the very thing that the person wouldn't have allowed.
 fn comparison(from: &mut Object<'_>) -> Option<Comparison> {
     Some(Comparison {
-        against: CardText(from.need("against")?),
-        note: from.take("note").map(CardText),
-        rows: from.has("rows").then(|| from.list("rows", difference))??,
+        against: CardText::card(from.need("against")?, "comparison/against"),
+        note: from
+            .take("note")
+            .map(|text| CardText::card(text, "comparison/note")),
+        rows: from
+            .has("rows")
+            .then(|| from.list_at("rows", difference))??,
     })
 }
 
-fn difference(raw: &RawValue) -> Option<Difference> {
+fn difference(at: usize, raw: &RawValue) -> Option<Difference> {
     whole(raw, |row| {
         let word: String = row.need("change")?;
-        let before = row.take("before").map(CardText);
-        let after = row.take("after").map(CardText);
+        let mut read = |member| {
+            row.take(member)
+                .map(|text| CardText::card(text, format!("comparison/rows/{at}/{member}")))
+        };
+        let before = read("before");
+        let after = read("after");
         let change = match (&*word, before, after) {
             ("changed", before, Some(after)) => Change::Changed { before, after },
             ("added", None, Some(after)) => Change::Added(after),
@@ -867,7 +914,7 @@ fn difference(raw: &RawValue) -> Option<Difference> {
             (_, before, after) => Change::Other([before, after].into_iter().flatten().collect()),
         };
         Some(Difference {
-            label: CardText(row.need("label")?),
+            label: CardText::card(row.need("label")?, format!("comparison/rows/{at}/label")),
             change,
         })
     })
@@ -875,21 +922,24 @@ fn difference(raw: &RawValue) -> Option<Difference> {
 
 /// Everything of the card that is there to be read.
 fn what(card: &mut Object<'_>, kind: Kind) -> What {
-    let text = |card: &mut Object<'_>, name| card.take::<String>(name).map(CardText);
+    let text = |card: &mut Object<'_>, name: &'static str| {
+        card.take::<String>(name)
+            .map(|text| CardText::card(text, name))
+    };
     let own = own_parts(card);
     let command = (kind == Kind::SandboxEscape)
         .then(|| card.inner("sandboxEscape", command))
         .flatten()
         .and_then(|command| with_note(card, command));
     let tool = (kind == Kind::ToolPermission).then(|| Tool {
-        command: text(card, "command"),
+        command: card.take("command").map(CardText::as_written),
         paths: (card
             .take::<Vec<String>>("paths")
             .unwrap_or_default()
             .into_iter())
-        .map(CardText)
+        .map(CardText::as_written)
         .collect(),
-        covers: text(card, "pattern"),
+        covers: card.take("pattern").map(CardText::as_written),
     });
     What {
         media: None,
@@ -899,15 +949,17 @@ fn what(card: &mut Object<'_>, kind: Kind) -> What {
         target: card.inner("target", |target| {
             Some(Target {
                 kind: target.need("kind")?,
-                label: CardText(target.need("label")?),
+                label: CardText::card(target.need("label")?, "target/label"),
                 // Without it only a picture is missing.
                 id: filled(target.glance("id")),
             })
         }),
         command,
         tool,
-        note: text(card, "escalationNote"),
-        facts: card.list("facts", fact).unwrap_or_default(),
+        note: card.take("escalationNote").map(CardText::as_written),
+        facts: card
+            .list_at("facts", |at, raw| fact("facts", at, raw))
+            .unwrap_or_default(),
         explanation: own.explanation,
         changes: own.changes,
         warnings: own.warnings,
@@ -952,13 +1004,13 @@ fn command(sandbox: &mut Object<'_>) -> Option<Command> {
         shell: crate::lookalikes::marked(&shell, false),
     };
     Some(Command {
-        text: CardText(text),
-        folder: CardText(folder),
-        shell: CardText(shell),
+        text: CardText::as_written(text),
+        folder: CardText::as_written(folder),
+        shell: CardText::as_written(shell),
         marked,
         level: sandbox.need("escapes_level")?,
         keeps_running: sandbox.need("background")?,
-        reason: CardText(sandbox.need("reason")?),
+        reason: CardText::as_written(sandbox.need("reason")?),
         note: None,
     })
 }
@@ -972,7 +1024,7 @@ fn with_note(card: &mut Object<'_>, command: Command) -> Option<Command> {
     let note = card.take::<String>("commandNote")?;
     let is_fine = !is_blank(&note) && note.chars().count() <= 500 && is_faithful(&note, false);
     is_fine.then_some(Command {
-        note: Some(CardText(note)),
+        note: Some(CardText::card(note, "command_note")),
         ..command
     })
 }
@@ -980,7 +1032,7 @@ fn with_note(card: &mut Object<'_>, command: Command) -> Option<Command> {
 impl What {
     /// Whether what would run, and where, can be seen for what it is.
     fn is_faithful(&self) -> bool {
-        let is_fine = |text: &CardText, may_break| is_faithful(&text.0, may_break);
+        let is_fine = |text: &CardText, may_break| is_faithful(&text.text, may_break);
         let command = self.command.as_ref().is_none_or(|command| {
             is_fine(&command.text, true)
                 && is_fine(&command.folder, false)

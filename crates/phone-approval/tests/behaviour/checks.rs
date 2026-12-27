@@ -28,9 +28,18 @@ fn a_check_and_then_the_answer() {
     };
     assert_eq!(
         check.question,
-        CardText("Lark wants to use the garden calendar.".to_owned())
+        CardText {
+            text: "Lark wants to use the garden calendar.".to_owned(),
+            at: phone_approval::At::Card("prompt".into())
+        }
     );
-    assert_eq!(check.option, CardText("Allow once".to_owned()));
+    assert_eq!(
+        check.option,
+        CardText {
+            text: "Allow once".to_owned(),
+            at: phone_approval::At::Card("options/allow/label".into())
+        }
+    );
     assert!(matches!(&check.who, Who::Fonso(fonso) if fonso.name.as_deref() == Some("Lark")));
     let place = Place::EveryComputer {
         asked_on: "studio".to_owned(),

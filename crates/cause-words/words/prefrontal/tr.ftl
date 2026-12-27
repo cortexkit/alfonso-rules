@@ -1205,3 +1205,29 @@ work_waits_for_room_more = { $count ->
         [1] Bir görev bekliyor.
        *[other] { $count } görev bekliyor.
     } Beklemenin başlangıcı: { $since }. Sonraki deneme: { $next }. İş kendiliğinden devam edecek.
+hook_removed_both = Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır. Mesajlarınızı ve araç sonuçlarını da onun değişiklikleri olmadan görürler.
+hook_removed_changes = Bundan sonra Fonsolarınız mesajlarınızı ve araç sonuçlarını bu modülün değişiklikleri olmadan görür.
+hook_removed_checks = Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır.
+module_answer_faulty = “{ $module }” modülü çalışıyor, ancak sohbetlerde ne yaptığına ilişkin açıklaması hatalı. Modülün başka bir sürümü bunu düzeltebilir.
+module_chats_go_on = Sohbetleriniz bu modül olmadan devam eder.
+module_chats_wait = Yeni sohbetler, bu durum değişene kadar ya da siz modülü kapatana veya iznini İzinler sayfasında geri alana kadar bekler. Şu anda çalışan sohbetler olduğu gibi devam eder.
+module_denied = “{ $module }” modülünün sohbetlerinizde çalışmasına izin verilmiyor.
+module_denied_more = “{ $module }” modülünün sohbetlerinizde daha önce izin verdiğinizden fazlasını yapmasına izin verilmiyor.
+module_needs_newer = { $programs ->
+        [broca] “{ $module }” modülünün, { -model-runner } bölümünün yapamadığı bir şeye ihtiyacı var. { -model-runner } bölümünün veya modülün daha yeni bir sürümü bunu değiştirebilir.
+        [thalamus] “{ $module }” modülünün, { -third-party-harnesses } bölümünün yapamadığı bir şeye ihtiyacı var. { -third-party-harnesses } bölümünün veya modülün daha yeni bir sürümü bunu değiştirebilir.
+       *[both] “{ $module }” modülünün, { -model-runner } ve { -third-party-harnesses } bölümlerinin yapamadığı bir şeye ihtiyacı var. İki bölümün veya modülün daha yeni sürümleri bunu değiştirebilir.
+    }
+module_not_answering = “{ $module }” modülü çalışıyor, ancak bir sohbet ona en son ne yaptığını sorduğunda yanıt vermedi.
+module_not_supported = { $programs ->
+        [broca] { -model-runner } bölümü “{ $module }” gibi modüllerle çalışamıyor. { -model-runner } için bir güncelleme bunu değiştirebilir.
+        [thalamus] { -third-party-harnesses } bölümü “{ $module }” gibi modüllerle çalışamıyor. { -third-party-harnesses } için bir güncelleme bunu değiştirebilir.
+       *[both] { -model-runner } ve { -third-party-harnesses } bölümleri “{ $module }” gibi modüllerle çalışamıyor. İkisi için birer güncelleme bunu değiştirebilir.
+    }
+module_program_too_old = { $programs ->
+        [broca] “{ $module }” modülünün sohbetlerde yaptığı iş için { -model-runner } bölümünün daha yeni bir sürümü gerekiyor.
+        [thalamus] “{ $module }” modülünün sohbetlerde yaptığı iş için { -third-party-harnesses } bölümünün daha yeni bir sürümü gerekiyor.
+       *[both] “{ $module }” modülünün sohbetlerde yaptığı iş için { -model-runner } ve { -third-party-harnesses } bölümlerinin daha yeni sürümleri gerekiyor.
+    }
+module_refused_to_say = “{ $module }” modülü çalışıyor, ancak sohbetlerde ne yaptığını söylemeyi reddetti.
+your_chats = Sohbetleriniz

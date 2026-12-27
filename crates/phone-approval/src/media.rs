@@ -325,8 +325,18 @@ pub(crate) fn read(card: &Object<'_>, kind: &Kind) -> Option<Media> {
         return None;
     }
     let mut scope = card.object("scope")?;
-    let media = read_scope(&mut scope)?;
+    let mut media = read_scope(&mut scope)?;
+    if let Some(at) = row_of(card, &media.output.text) {
+        media.output = CardText::card(media.output.text, format!("facts/{at}/value"));
+    }
     (!scope.is_broken()).then_some(media)
+}
+
+/// The row of the card's own list that says the same as this text of the scope, letter for letter. The words for that row are the
+/// words for this text, too: the scope is closed and has none beside it.
+fn row_of(card: &Object<'_>, says: &str) -> Option<usize> {
+    let rows = card.glance::<Vec<Value>>("facts")?;
+    (rows.iter()).position(|row| row.get("value").and_then(Value::as_str) == Some(says))
 }
 
 fn ordinary_parts(card: &Object<'_>) -> bool {
@@ -553,9 +563,9 @@ fn read_media(
         workspace_id,
         request_id,
         kind,
-        output: CardText(output),
-        provider: CardText(provider),
-        model: CardText(model),
+        output: CardText::piece(output),
+        provider: CardText::as_written(provider),
+        model: CardText::as_written(model),
         estimate_nanos,
         maximum_nanos,
         reason,
@@ -614,8 +624,8 @@ fn deciding_rule(fields: &mut Object<'_>) -> Option<MediaRule> {
                 return None;
             }
             let limit_nanos: u64 = fields.take("limit_nanos")?;
-            let spent_nanos = optional_nanos(fields, "spent_nanos")?;
-            let remaining_nanos = optional_nanos(fields, "remaining_nanos")?;
+            let spent_nanos = optional_number(fields, "spent_nanos")?;
+            let remaining_nanos = optional_number(fields, "remaining_nanos")?;
             Some(MediaRule {
                 rule_id: String::new(),
                 scope,
@@ -663,7 +673,7 @@ fn allowance(raw: &RawValue) -> Option<MediaRule> {
         let rule_id_value = text(fields.take("rule_id"))?;
         let limit_nanos: u64 = fields.take("limit_nanos")?;
         let remaining_nanos: u64 = fields.take("remaining_nanos")?;
-        let spent_nanos = optional_nanos(fields, "spent_nanos")?;
+        let spent_nanos = optional_number(fields, "spent_nanos")?;
         let id = owner_id(fields, &scope)?;
         Some(MediaRule {
             rule_id: rule_id_value,
@@ -698,8 +708,8 @@ fn limit(raw: &RawValue) -> Option<MediaLimit> {
         }
         let limit_nanos: u64 = fields.take("limit_nanos")?;
         let remaining_nanos: u64 = fields.take("remaining_nanos")?;
-        let spent_nanos = optional_nanos(fields, "spent_nanos")?;
-        let resets_at_ms = optional_nanos(fields, "resets_at_ms")?;
+        let spent_nanos = optional_number(fields, "spent_nanos")?;
+        let resets_at_ms = optional_number(fields, "resets_at_ms")?;
         let id = owner_id(fields, &scope)?;
         let extra_names: Vec<String> = fields
             .names()
@@ -786,7 +796,7 @@ fn owner_id(fields: &Object<'_>, scope: &str) -> Option<Option<String>> {
     text(fields.glance::<String>("id")).map(Some)
 }
 
-fn optional_nanos(fields: &mut Object<'_>, key: &str) -> Option<Option<u64>> {
+fn optional_number(fields: &mut Object<'_>, key: &str) -> Option<Option<u64>> {
     if !fields.has(key) {
         return Some(None);
     }

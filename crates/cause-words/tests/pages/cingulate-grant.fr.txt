@@ -1,0 +1,56 @@
+Phrases
+
+may_not_do (sentence)
+    all: Aucun Fonso ne peut faire ceci avec « model.json » : « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut faire ceci avec « model.json » : « model.json ».
+    holder fonso: Juniper ne peut pas faire ceci avec « model.json » : « model.json ».
+    without subject: Aucun Fonso ne peut faire ceci : « model.json ».
+
+may_not_do_at (sentence)
+    all: Aucun Fonso ne peut faire ceci avec « model.json » sur a host : « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut faire ceci avec « model.json » sur a host : « model.json ».
+    holder fonso: Juniper ne peut pas faire ceci avec « model.json » sur a host : « model.json ».
+    site domain: Aucun Fonso ne peut faire ceci avec « model.json » sur a domain ou l’un de ses sous-domaines : « model.json ».
+    site public: Aucun Fonso ne peut faire ceci avec « model.json » sur un site web public, quel qu’il soit : « model.json ».
+    without subject: Aucun Fonso ne peut faire ceci sur a host : « model.json ».
+
+may_not_do_on (sentence)
+    all: Aucun Fonso ne peut faire ceci avec « model.json » sur « model.json » : « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut faire ceci avec « model.json » sur « model.json » : « model.json ».
+    holder fonso: Juniper ne peut pas faire ceci avec « model.json » sur « model.json » : « model.json ».
+    without subject: Aucun Fonso ne peut faire ceci sur « model.json » : « model.json ».
+
+may_not_do_to (sentence)
+    all: Aucun Fonso ne peut faire ceci avec « model.json » à destination de a address : « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut faire ceci avec « model.json » à destination de a address : « model.json ».
+    holder fonso: Juniper ne peut pas faire ceci avec « model.json » à destination de a address : « model.json ».
+    without subject: Aucun Fonso ne peut faire ceci à destination de a address : « model.json ».
+    to domain: Aucun Fonso ne peut faire ceci avec « model.json » à destination d’une adresse de a domain : « model.json ».
+    to anyone: Aucun Fonso ne peut faire ceci avec « model.json », quel que soit le destinataire : « model.json ».
+
+may_not_email (sentence)
+    all: Aucun Fonso ne peut envoyer d’e-mails avec « model.json » à a address.
+    holder project: Aucun Fonso du projet « a project » ne peut envoyer d’e-mails avec « model.json » à a address.
+    holder fonso: Juniper ne peut pas envoyer d’e-mails avec « model.json » à a address.
+    without subject: Aucun Fonso ne peut envoyer d’e-mails à a address.
+    to domain: Aucun Fonso ne peut envoyer d’e-mails avec « model.json » à une adresse de a domain.
+    to anyone: Aucun Fonso ne peut envoyer d’e-mails avec « model.json », quel que soit le destinataire.
+
+may_not_open (sentence)
+    all: Aucun Fonso ne peut ouvrir a host avec « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut ouvrir a host avec « model.json ».
+    holder fonso: Juniper ne peut pas ouvrir a host avec « model.json ».
+    site domain: Aucun Fonso ne peut ouvrir a domain ni ses sous-domaines avec « model.json ».
+    site public: Aucun Fonso ne peut ouvrir de site web public avec « model.json ».
+    without subject: Aucun Fonso ne peut ouvrir a host.
+
+may_not_use (sentence)
+    all: Aucun Fonso ne peut utiliser « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut utiliser « model.json ».
+    holder fonso: Juniper ne peut pas utiliser « model.json ».
+
+may_not_use_on (sentence)
+    all: Aucun Fonso ne peut utiliser « model.json » sur « model.json ».
+    holder project: Aucun Fonso du projet « a project » ne peut utiliser « model.json » sur « model.json ».
+    holder fonso: Juniper ne peut pas utiliser « model.json » sur « model.json ».
+

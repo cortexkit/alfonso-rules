@@ -1,0 +1,208 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Edit on the listed sites",
+      "value": "Browse, type and change form fields."
+    },
+    {
+      "label": "Warning",
+      "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.",
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes"
+    },
+    {
+      "detail": "Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).",
+      "effect": "grant",
+      "grant": {
+        "computers": [
+          "studio",
+          "laptop"
+        ]
+      },
+      "id": "allow_origin_always",
+      "label": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5",
+      "local_label": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Fonso's own browser: allow Edit access?",
+  "scope": {
+    "origins": [
+      "http://localhost:3000",
+      "https://example.com",
+      "https://example.org",
+      "https://10.0.0.5"
+    ],
+    "tier": 3
+  },
+  "target": {
+    "kind": "site",
+    "label": "http://localhost:3000, example.com, example.org and 10.0.0.5"
+  },
+  "title": "Allow browser access",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "access_on_listed_sites",
+          "values": {
+            "access": "edit"
+          }
+        },
+        "value": {
+          "code": "what_access_covers",
+          "values": {
+            "access": "edit"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "warning"
+        },
+        "value": {
+          "code": "site_can_save_by_itself"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "ends_early_after_a_restart"
+            }
+          ]
+        },
+        "label": {
+          "code": "allow_on_sites_for_a_while",
+          "values": {
+            "sites": {
+              "names": [
+                "http://localhost:3000",
+                "example.com",
+                "example.org",
+                "10.0.0.5"
+              ],
+              "total": 4
+            },
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "edit"
+              }
+            },
+            {
+              "code": "subdomains_only_over_https"
+            }
+          ]
+        },
+        "label": {
+          "code": "always_allow_on_sites",
+          "values": {
+            "domains": {
+              "names": [
+                "example.com",
+                "example.org"
+              ],
+              "total": 2
+            },
+            "sites": {
+              "names": [
+                "http://localhost:3000",
+                "10.0.0.5"
+              ],
+              "total": 2
+            },
+            "where": "unsaid"
+          }
+        },
+        "local_label": {
+          "code": "always_allow_on_sites",
+          "values": {
+            "domains": {
+              "names": [
+                "example.com",
+                "example.org"
+              ],
+              "total": 2
+            },
+            "sites": {
+              "names": [
+                "http://localhost:3000",
+                "10.0.0.5"
+              ],
+              "total": 2
+            },
+            "where": "this_computer"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_website_access",
+      "values": {
+        "access": "edit",
+        "browser": "own",
+        "public": "none"
+      }
+    },
+    "target": {
+      "label": {
+        "code": "these_sites",
+        "values": {
+          "sites": {
+            "names": [
+              "http://localhost:3000",
+              "example.com",
+              "example.org",
+              "10.0.0.5"
+            ],
+            "total": 4
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "allow_browser_access"
+    }
+  }
+}

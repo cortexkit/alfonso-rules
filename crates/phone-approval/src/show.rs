@@ -10,9 +10,24 @@ use crate::page::{
     Silence, State, Who, Without,
 };
 use crate::programs::{ALWAYS, Programs, ProgramsAre};
+use crate::served::PageReading;
 use crate::vault::VaultStage;
 
 impl OpenCard {
+    pub fn reading(&self) -> PageReading<'_> {
+        let served = self
+            .held
+            .as_ref()
+            .and_then(|held| held.card.served.as_ref());
+        PageReading {
+            page: self.page(),
+            served: match self.stage {
+                Stage::Gone(..) | Stage::Unreadable | Stage::HasItsOwnPage => None,
+                _ => served,
+            },
+        }
+    }
+
     pub fn page(&self) -> Page {
         let card = self.held.as_ref().map(|held| &held.card);
         let terms = card.map(|card| &card.terms);
@@ -110,7 +125,7 @@ impl OpenCard {
         {
             return None;
         }
-        Some(CardText(crate::unseen::line(label)))
+        Some(CardText::as_written(crate::unseen::line(label)))
     }
 
     pub fn state(&self) -> State {
@@ -236,7 +251,7 @@ impl OpenCard {
         let what = &self.held.as_ref()?.card.terms.what;
         if what.media.is_some() {
             // What the check says about a media card is the app's own sentence from the typed facts.
-            return Some(CardText(String::new()));
+            return Some(CardText::as_written(String::new()));
         }
         match what.kind {
             Kind::SandboxEscape => what.title.clone().or_else(|| what.prompt.clone()),
@@ -293,7 +308,7 @@ fn filed_by(card: &Card, who: Option<&Who>) -> Option<CardText> {
         .then(|| card.requester_name.clone())
         .flatten()
         .filter(|name| !crate::hidden::is_blank(name))
-        .map(CardText)
+        .map(CardText::as_written)
 }
 
 pub(crate) fn who(
@@ -314,7 +329,9 @@ pub(crate) fn who(
         if let Some(who) = asker.label.as_deref().and_then(quick_session) {
             return who;
         }
-        return program.map_or(Who::NotNamed, |name| Who::Program(CardText(name.clone())));
+        return program.map_or(Who::NotNamed, |name| {
+            Who::Program(CardText::as_written(name.clone()))
+        });
     };
     // A computer that doesn't know the name puts the id there, or the name of the program that has filed the card.
     let label = asker
@@ -325,7 +342,7 @@ pub(crate) fn who(
     if asker.by_worker {
         Who::Worker {
             of: fonso,
-            title: asker.worker_title.clone().map(CardText),
+            title: asker.worker_title.clone().map(CardText::as_written),
         }
     } else {
         Who::Fonso(fonso)
@@ -360,7 +377,7 @@ fn answered_with(card: &Card) -> Ending {
     let label = option.filter(|option| {
         card.signed.is_none() && option.grant.is_none() && card.terms.what.media.is_none()
     });
-    let label = label.map(|option| CardText(option.label.clone()));
+    let label = label.map(|option| option.shown_label());
     match card.answered_with() {
         Some(Effect::Grant) => Ending::Allowed(label),
         Some(Effect::Decline) => Ending::Declined(label),
@@ -377,17 +394,15 @@ fn silence(card: &Card) -> Silence {
     if card.terms.media_marked {
         // The choice's label on a media card is the app's own word for `deny`; a filed `noAnswer` still stands.
         return card.no_answer.as_ref().map_or(Silence::NotSaid, |words| {
-            Silence::Words(CardText(words.clone()))
+            Silence::Words(CardText::card(words.clone(), "no_answer"))
         });
     }
     if let Some(words) = &card.no_answer {
-        return Silence::Words(CardText(words.clone()));
+        return Silence::Words(CardText::card(words.clone(), "no_answer"));
     }
     let default = (card.default.as_deref()).and_then(|id| card.option(id));
     match default {
-        Some(option) if option.effect == Effect::Decline => {
-            Silence::Option(CardText(option.label.clone()))
-        }
+        Some(option) if option.effect == Effect::Decline => Silence::Option(option.shown_label()),
         _ => Silence::NotSaid,
     }
 }
@@ -398,6 +413,6 @@ fn quick_session(label: &str) -> Option<Who> {
     let rest = label.strip_prefix(QUICK_SESSION)?;
     let project = rest.strip_prefix(" in project ").map(str::to_owned);
     (rest.is_empty() || project.is_some()).then(|| Who::QuickSession {
-        project: project.map(CardText),
+        project: project.map(CardText::as_written),
     })
 }

@@ -1,0 +1,95 @@
+{
+  "default": "deny",
+  "expires_in_ms": 10000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "approve",
+      "label": "Send",
+      "once": true
+    },
+    {
+      "effect": "grant",
+      "grant": {
+        "computers": [
+          "studio",
+          "laptop"
+        ]
+      },
+      "id": "always_exact",
+      "label": "Always allow emails to anna@example.com",
+      "local_label": "Always allow emails to anna@example.com on this computer",
+      "require_presence": true
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't send"
+    }
+  ],
+  "prompt": "Send this email with Apple Mail?",
+  "requester_ref": "00000000000000000000000000000001",
+  "scope": {
+    "operation": "mail.send"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Apple Mail"
+  },
+  "title": "Send email with Apple Mail",
+  "transient_preview": {
+    "complete": true,
+    "label": "Email",
+    "text": "From: ada@example.com\nTo: anna@example.com\nSubject: Apples\n\nTwelve."
+  },
+  "urgency": "high",
+  "words": {
+    "options": {
+      "always_exact": {
+        "label": {
+          "code": "always_allow_emails_to",
+          "values": {
+            "address": "anna@example.com",
+            "where": "unsaid"
+          }
+        },
+        "local_label": {
+          "code": "always_allow_emails_to",
+          "values": {
+            "address": "anna@example.com",
+            "where": "this_computer"
+          }
+        }
+      },
+      "approve": {
+        "label": {
+          "code": "send"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_send"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_send_this_email"
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "send_email_with_apple_mail"
+    },
+    "transient_preview": {
+      "label": {
+        "code": "email"
+      }
+    }
+  }
+}

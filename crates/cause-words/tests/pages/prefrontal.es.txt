@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: Solo para a.txt, b.txt y 5 más.
     tools 2 of 1000002: Solo para a.txt, b.txt y 1000000 más.
 
+hook_removed_both (sentence)
+    all: A partir de ahora, las llamadas a herramientas de tus Fonsos se ejecutan sin que este módulo las compruebe, y tus Fonsos ven tus mensajes y los resultados de las herramientas sin sus cambios.
+
+hook_removed_changes (sentence)
+    all: A partir de ahora, tus Fonsos ven tus mensajes y los resultados de las herramientas sin los cambios de este módulo.
+
+hook_removed_checks (sentence)
+    all: A partir de ahora, las llamadas a herramientas de tus Fonsos se ejecutan sin que este módulo las compruebe.
+
 hook_result_add (sentence)
     all: Puede leer los resultados de las herramientas y añadirles texto.
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: Módulo
 
+module_answer_faulty (sentence)
+    all: El módulo «claustrum» está en marcha, pero su descripción de lo que hace en los chats es incorrecta. Otra versión del módulo puede solucionarlo.
+    module without a name: El módulo «newer-than-this» está en marcha, pero su descripción de lo que hace en los chats es incorrecta. Otra versión del módulo puede solucionarlo.
+
 module_as_before_until_answer (sentence)
     all: Hasta que respondas, «claustrum» solo hace lo que permitiste antes.
     module without a name: Hasta que respondas, «newer-than-this» solo hace lo que permitiste antes.
+
+module_chats_go_on (sentence)
+    all: Tus chats continúan, pero sin este módulo.
+
+module_chats_wait (sentence)
+    all: Los chats nuevos esperan hasta que eso cambie, o hasta que desactives el módulo o revoques su permiso en la página «Permisos». Los chats que ya están en marcha siguen como están.
+
+module_denied (sentence)
+    all: «claustrum» no tiene permiso para actuar en tus chats.
+    module without a name: «newer-than-this» no tiene permiso para actuar en tus chats.
+
+module_denied_more (sentence)
+    all: «claustrum» no tiene permiso para hacer en tus chats más de lo que permitiste antes.
+    module without a name: «newer-than-this» no tiene permiso para hacer en tus chats más de lo que permitiste antes.
+
+module_needs_newer (sentence)
+    all: El módulo «claustrum» necesita algo que «Ejecutor de modelos» no puede hacer. Una versión más reciente de «Ejecutor de modelos» o del módulo puede cambiarlo.
+    module without a name: El módulo «newer-than-this» necesita algo que «Ejecutor de modelos» no puede hacer. Una versión más reciente de «Ejecutor de modelos» o del módulo puede cambiarlo.
+    programs thalamus: El módulo «claustrum» necesita algo que «Programas de agentes de terceros» no puede hacer. Una versión más reciente de «Programas de agentes de terceros» o del módulo puede cambiarlo.
+    programs both: El módulo «claustrum» necesita algo que «Ejecutor de modelos» y «Programas de agentes de terceros» no pueden hacer. Unas versiones más recientes de ambos o del módulo pueden cambiarlo.
+
+module_not_answering (sentence)
+    all: El módulo «claustrum» está en marcha, pero no respondió la última vez que un chat le preguntó qué hace.
+    module without a name: El módulo «newer-than-this» está en marcha, pero no respondió la última vez que un chat le preguntó qué hace.
+
+module_not_supported (sentence)
+    all: «Ejecutor de modelos» no puede trabajar con módulos como «claustrum». Una actualización de «Ejecutor de modelos» puede cambiarlo.
+    module without a name: «Ejecutor de modelos» no puede trabajar con módulos como «newer-than-this». Una actualización de «Ejecutor de modelos» puede cambiarlo.
+    programs thalamus: «Programas de agentes de terceros» no puede trabajar con módulos como «claustrum». Una actualización de «Programas de agentes de terceros» puede cambiarlo.
+    programs both: «Ejecutor de modelos» y «Programas de agentes de terceros» no pueden trabajar con módulos como «claustrum». Una actualización de ambos puede cambiarlo.
+
+module_program_too_old (sentence)
+    all: Lo que el módulo «claustrum» hace en los chats necesita una versión más reciente de «Ejecutor de modelos».
+    module without a name: Lo que el módulo «newer-than-this» hace en los chats necesita una versión más reciente de «Ejecutor de modelos».
+    programs thalamus: Lo que el módulo «claustrum» hace en los chats necesita una versión más reciente de «Programas de agentes de terceros».
+    programs both: Lo que el módulo «claustrum» hace en los chats necesita versiones más recientes de «Ejecutor de modelos» y «Programas de agentes de terceros».
+
+module_refused_to_say (sentence)
+    all: El módulo «claustrum» está en marcha, pero se negó a decir qué hace en los chats.
+    module without a name: El módulo «newer-than-this» está en marcha, pero se negó a decir qué hace en los chats.
 
 module_unused_until_answer (sentence)
     all: Hasta que respondas, «claustrum» no se usa en ningún chat.
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: Hay una tarea en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
     count 5: Hay 5 tareas en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
     count 1000000: Hay 1000000 de tareas en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
+
+your_chats (label)
+    all: Tus chats
 

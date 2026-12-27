@@ -1,0 +1,56 @@
+Phrases
+
+may_not_do (sentence)
+    all: Hiçbir Fonso “model.json” ile şunu yapamaz: “model.json”.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” ile şunu yapamaz: “model.json”.
+    holder fonso: Juniper “model.json” ile şunu yapamaz: “model.json”.
+    without subject: Hiçbir Fonso şunu yapamaz: “model.json”.
+
+may_not_do_at (sentence)
+    all: Hiçbir Fonso a host sitesinde “model.json” ile şunu yapamaz: “model.json”.
+    holder project: “a project” projesindeki hiçbir Fonso a host sitesinde “model.json” ile şunu yapamaz: “model.json”.
+    holder fonso: Juniper a host sitesinde “model.json” ile şunu yapamaz: “model.json”.
+    site domain: Hiçbir Fonso a domain sitesinde ve alt alan adlarında “model.json” ile şunu yapamaz: “model.json”.
+    site public: Hiçbir Fonso herkese açık hiçbir web sitesinde “model.json” ile şunu yapamaz: “model.json”.
+    without subject: Hiçbir Fonso a host sitesinde şunu yapamaz: “model.json”.
+
+may_not_do_on (sentence)
+    all: Hiçbir Fonso “model.json” üzerinde “model.json” ile şunu yapamaz: “model.json”.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” üzerinde “model.json” ile şunu yapamaz: “model.json”.
+    holder fonso: Juniper “model.json” üzerinde “model.json” ile şunu yapamaz: “model.json”.
+    without subject: Hiçbir Fonso “model.json” üzerinde şunu yapamaz: “model.json”.
+
+may_not_do_to (sentence)
+    all: Hiçbir Fonso a address adresine yönelik olarak “model.json” ile şunu yapamaz: “model.json”.
+    holder project: “a project” projesindeki hiçbir Fonso a address adresine yönelik olarak “model.json” ile şunu yapamaz: “model.json”.
+    holder fonso: Juniper a address adresine yönelik olarak “model.json” ile şunu yapamaz: “model.json”.
+    without subject: Hiçbir Fonso a address adresine yönelik olarak şunu yapamaz: “model.json”.
+    to domain: Hiçbir Fonso a domain alan adındaki hiç kimseye yönelik olarak “model.json” ile şunu yapamaz: “model.json”.
+    to anyone: Hiçbir Fonso hiç kimseye yönelik olarak “model.json” ile şunu yapamaz: “model.json”.
+
+may_not_email (sentence)
+    all: Hiçbir Fonso “model.json” ile a address adresine e-posta gönderemez.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” ile a address adresine e-posta gönderemez.
+    holder fonso: Juniper “model.json” ile a address adresine e-posta gönderemez.
+    without subject: Hiçbir Fonso a address adresine e-posta gönderemez.
+    to domain: Hiçbir Fonso “model.json” ile a domain alan adındaki hiç kimseye e-posta gönderemez.
+    to anyone: Hiçbir Fonso “model.json” ile hiç kimseye e-posta gönderemez.
+
+may_not_open (sentence)
+    all: Hiçbir Fonso “model.json” ile a host sitesini açamaz.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” ile a host sitesini açamaz.
+    holder fonso: Juniper “model.json” ile a host sitesini açamaz.
+    site domain: Hiçbir Fonso “model.json” ile a domain sitesini ve alt alan adlarını açamaz.
+    site public: Hiçbir Fonso “model.json” ile herkese açık hiçbir web sitesini açamaz.
+    without subject: Hiçbir Fonso a host sitesini açamaz.
+
+may_not_use (sentence)
+    all: Hiçbir Fonso “model.json” öğesini kullanamaz.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” öğesini kullanamaz.
+    holder fonso: Juniper “model.json” öğesini kullanamaz.
+
+may_not_use_on (sentence)
+    all: Hiçbir Fonso “model.json” üzerinde “model.json” öğesini kullanamaz.
+    holder project: “a project” projesindeki hiçbir Fonso “model.json” üzerinde “model.json” öğesini kullanamaz.
+    holder fonso: Juniper “model.json” üzerinde “model.json” öğesini kullanamaz.
+

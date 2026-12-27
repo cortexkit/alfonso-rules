@@ -1,7 +1,8 @@
 use std::sync::Arc;
 
 use super::text;
-use approval_words::{App, CheckBy, Device, page};
+use crate::page;
+use approval_words::{App, CheckBy, Device};
 use phone_approval::{
     By, CardText, End, Ending, Line, NoCheck, NoYes, NotHere, OnlyDecline, Outcome, Page,
     Paragraph, Programs, ProgramsAre, Settled, SignedLine, State, TicksAllow, What,
@@ -482,7 +483,10 @@ fn device_sentences(device: Device) -> Vec<Sentence> {
         let shown = page(
             &Page {
                 programs: Some(Programs {
-                    project: CardText("proj".into()),
+                    project: CardText {
+                        text: "proj".into(),
+                        at: phone_approval::At::AsWritten,
+                    },
                     marked_project: Paragraph { parts: Vec::new() },
                     marked_programs: Vec::new(),
                     programs: Vec::new(),

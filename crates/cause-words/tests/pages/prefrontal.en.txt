@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: Only for a.txt, b.txt and 5 more.
     tools 2 of 1000002: Only for a.txt, b.txt and 1000000 more.
 
+hook_removed_both (sentence)
+    all: From now on, your Fonsos’ tool calls run without its check, and they see your messages and tool results without its changes.
+
+hook_removed_changes (sentence)
+    all: From now on, your Fonsos see your messages and tool results without its changes.
+
+hook_removed_checks (sentence)
+    all: From now on, your Fonsos’ tool calls run without its check.
+
 hook_result_add (sentence)
     all: Can read what tools return and add text to it.
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: Module
 
+module_answer_faulty (sentence)
+    all: The module claustrum runs, but its description of what it does in chats is faulty. Another version of the module can change that.
+    module without a name: The module newer-than-this runs, but its description of what it does in chats is faulty. Another version of the module can change that.
+
 module_as_before_until_answer (sentence)
     all: Until you answer, claustrum does only what you allowed before.
     module without a name: Until you answer, newer-than-this does only what you allowed before.
+
+module_chats_go_on (sentence)
+    all: Your chats go on without this module.
+
+module_chats_wait (sentence)
+    all: New chats wait until that changes, or until you turn the module off or revoke its permission on the Permissions page. Chats that already run go on as they are.
+
+module_denied (sentence)
+    all: claustrum isn’t allowed to work in your chats.
+    module without a name: newer-than-this isn’t allowed to work in your chats.
+
+module_denied_more (sentence)
+    all: claustrum isn’t allowed to do more in your chats than you allowed before.
+    module without a name: newer-than-this isn’t allowed to do more in your chats than you allowed before.
+
+module_needs_newer (sentence)
+    all: The module claustrum needs something that Model Runner can’t do. A newer version of Model Runner or of the module can change that.
+    module without a name: The module newer-than-this needs something that Model Runner can’t do. A newer version of Model Runner or of the module can change that.
+    programs thalamus: The module claustrum needs something that Third-Party Harnesses can’t do. A newer version of Third-Party Harnesses or of the module can change that.
+    programs both: The module claustrum needs something that Model Runner and Third-Party Harnesses can’t do. Newer versions of both or of the module can change that.
+
+module_not_answering (sentence)
+    all: The module claustrum runs, but didn’t answer when a chat last asked what it does.
+    module without a name: The module newer-than-this runs, but didn’t answer when a chat last asked what it does.
+
+module_not_supported (sentence)
+    all: Model Runner can’t work with modules like claustrum. An update of Model Runner can change that.
+    module without a name: Model Runner can’t work with modules like newer-than-this. An update of Model Runner can change that.
+    programs thalamus: Third-Party Harnesses can’t work with modules like claustrum. An update of Third-Party Harnesses can change that.
+    programs both: Model Runner and Third-Party Harnesses can’t work with modules like claustrum. An update of both can change that.
+
+module_program_too_old (sentence)
+    all: What the module claustrum does in chats needs a newer version of Model Runner.
+    module without a name: What the module newer-than-this does in chats needs a newer version of Model Runner.
+    programs thalamus: What the module claustrum does in chats needs a newer version of Third-Party Harnesses.
+    programs both: What the module claustrum does in chats needs newer versions of Model Runner and Third-Party Harnesses.
+
+module_refused_to_say (sentence)
+    all: The module claustrum runs, but refused to say what it does in chats.
+    module without a name: The module newer-than-this runs, but refused to say what it does in chats.
 
 module_unused_until_answer (sentence)
     all: Until you answer, claustrum isn’t used in any chat.
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: One task has waited since 09:00. The next try is at 09:00, and the work goes on by itself.
     count 5: 5 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
     count 1000000: 1000000 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+
+your_chats (label)
+    all: Your chats
 

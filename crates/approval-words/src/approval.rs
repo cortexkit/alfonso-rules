@@ -3,13 +3,13 @@
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
     FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, NoDoes, Offer, OnlyDecline,
-    Outcome, Page, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs,
-    Thing, Ticked, TicksAllow, ToRead, What, Who, Without,
+    Outcome, Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence,
+    State, TextIs, Thing, Ticked, TicksAllow, ToRead, What, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
 use crate::{
-    App, Device, media,
+    App, CardSays, Device, card, media,
     parts::{
         FillSentence, Filling, Requester, address, home_name, marked, name, quoted, render,
         render1, unnamed,
@@ -21,6 +21,8 @@ use sentences::{Language, Of, Sentence};
 /// The words that go beside the facts and card text in an approval page.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Shown {
+    /// The card's own displayed texts. `None` leaves them as filed, with English for the screen reader.
+    pub card: Option<CardSays>,
     /// The requester and the scope of the answer.
     pub head: Head,
     /// How the request stands, when there's something to say.
@@ -272,8 +274,26 @@ pub enum CheckTitle {
 }
 
 /// Translate the approval page without changing what the page offers or says has happened.
-pub fn page(page: &Page, app: &App<'_>) -> Shown {
+pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
     let lang = crate::language(app.language);
+    let page = reading.page();
+    let mut question = question(page, app);
+    let options = page
+        .options
+        .iter()
+        .map(|one| option(lang, one, page, app.device))
+        .collect::<Vec<_>>();
+    let card = card::for_page(reading, question.is_none(), &options, lang, app);
+    if let (Some(media), Some(card)) = (
+        page.what.as_ref().and_then(|what| what.media.as_ref()),
+        card.as_ref(),
+    ) {
+        // The card itself can say in this language what the request makes.
+        question = Some(Heading::new(
+            media::question(media, page.who.as_ref(), Some(card), app),
+            None,
+        ));
+    }
     let head = head(lang, page);
     let state = state(lang, page, app.device);
     let line = page
@@ -300,17 +320,17 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
         } else {
             None
         },
-        question: question(page, app),
+        question,
         end: end(lang, page.end, app.device),
         continue_until: page
             .continue_until
             .map(|until| w::approval::approval_continue(lang, until)),
         silence: match &page.silence {
-            Silence::Option(choice) => quoted(lang, Some(&choice.0))
+            Silence::Option(choice) => card::quoted(card.as_ref(), choice, lang)
                 .map(|choice| w::approval::approval_silence(lang, choice)),
             Silence::NotSaid | Silence::Words(_) => None,
         },
-        details: details(lang, page),
+        details: details(lang, page, card.as_ref()),
         media: media_of(page).map(|one| media::show(one, page.who.as_ref(), &page.options, app)),
         spends_for: (page.what.as_ref())
             .and_then(|what| what.spending.as_ref())
@@ -321,22 +341,21 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
         sections: page
             .sections
             .iter()
-            .map(|value| section(lang, value))
+            .map(|value| section(lang, value, card.as_ref()))
             .collect(),
         ticks: page
             .ticks_allow
             .as_ref()
             .map(|one| ticks(lang, one, app.device)),
-        to_read: page.text.as_ref().map(|value| to_read(lang, value)),
+        to_read: page
+            .text
+            .as_ref()
+            .map(|value| to_read(lang, value, card.as_ref())),
         programs: page
             .programs
             .as_ref()
             .map(|one| programs(lang, one, app.device)),
-        options: page
-            .options
-            .iter()
-            .map(|one| option(lang, one, page, app.device))
-            .collect(),
+        options,
         only_decline: page
             .only_decline
             .and_then(|one| only_decline(lang, one, page, app.device)),
@@ -357,6 +376,7 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
             State::AtTheVault(AtVault::NotHeard | AtVault::MayBeAllowed)
         ) || matches!(&page.state, State::Settled(settled) if !settled.lasting.is_empty()))
         .then(|| w::approval::approval_open_permissions(lang)),
+        card,
     }
 }
 
@@ -376,21 +396,21 @@ pub fn check(check: &Check, about: Option<&What>, app: &App<'_>) -> CheckWords {
         // A prompt that is cut loses its end, so the cost stands before the place.
         let cost = media::cost_line(lang, media.estimate_nanos, media.reservation_nanos());
         return CheckWords {
-            title: CheckTitle::App(media::question(media, Some(&check.who), app)),
+            title: CheckTitle::App(media::question(media, Some(&check.who), None, app)),
             line: w::approval::parts(lang, cost.fill(), place),
         };
     }
     let who = requester(Some(&check.who));
     let who = (who.kind != w::Asker::Nobody)
         .then(|| w::approval::check_requester(lang, who.kind, who.fonso, who.program).fill());
-    let line = match (who, quoted(lang, Some(&check.option.0))) {
+    let line = match (who, quoted(lang, Some(&check.option.text))) {
         (Some(who), Some(choice)) => w::approval::check_line(lang, choice, place, who),
         (None, Some(choice)) => w::approval::check_line_nobody(lang, choice, place),
         (Some(who), None) => w::approval::parts(lang, who, place),
         (None, None) => w::approval::name_alone(lang, place),
     };
     let title = match check.about {
-        CheckAbout::TheCard if !check.question.0.trim().is_empty() => {
+        CheckAbout::TheCard if !check.question.text.trim().is_empty() => {
             CheckTitle::Card(check.question.clone())
         }
         CheckAbout::TheCard => CheckTitle::App(w::approval::check_title(lang)),
@@ -421,7 +441,7 @@ fn requester(who: Option<&Who>) -> Requester {
     match who {
         Some(Who::Fonso(fonso)) => Requester::new(w::Asker::Fonso, fonso_name(fonso)),
         Some(Who::Worker { of, .. }) => Requester::new(w::Asker::Worker, fonso_name(of)),
-        Some(Who::Program(program)) => match name(Some(&program.0), Of::Program, None) {
+        Some(Who::Program(program)) => match name(Some(&program.text), Of::Program, None) {
             Some(program) => Requester {
                 program,
                 ..Requester::new(w::Asker::Program, None)
@@ -458,10 +478,12 @@ pub(crate) fn place_words(lang: Language, place: &Place) -> (Sentence, Option<Se
 
 fn head(lang: Language, page: &Page) -> Head {
     let work = match page.who.as_ref() {
-        Some(Who::Worker { title, .. }) => quoted(lang, title.as_ref().map(|text| text.0.as_str()))
-            .map(|what| w::approval::approval_worker_title(lang, what)),
+        Some(Who::Worker { title, .. }) => {
+            quoted(lang, title.as_ref().map(|text| text.text.as_str()))
+                .map(|what| w::approval::approval_worker_title(lang, what))
+        }
         Some(Who::QuickSession { project }) => {
-            quoted(lang, project.as_ref().map(|text| text.0.as_str()))
+            quoted(lang, project.as_ref().map(|text| text.text.as_str()))
                 .map(|what| w::approval::quick_project(lang, what))
         }
         Some(Who::Fonso(_) | Who::Program(_) | Who::NotNamed) | None => None,
@@ -476,11 +498,11 @@ fn head(lang: Language, page: &Page) -> Head {
             lang,
             page.request_calls_itself
                 .as_ref()
-                .map(|text| text.0.as_str()),
+                .map(|text| text.text.as_str()),
         )
         .map(|name| w::approval::request_calls_itself(lang, name)),
         filed_by: name(
-            page.filed_by.as_ref().map(|text| text.0.as_str()),
+            page.filed_by.as_ref().map(|text| text.text.as_str()),
             Of::Program,
             None,
         )
@@ -617,7 +639,7 @@ fn ending(lang: Language, settled: &Settled, kind: Option<&Kind>) -> Sentence {
         if kind == Some(&Kind::Settings) {
             return None;
         }
-        let choice = quoted(lang, choice.as_ref().map(|choice| choice.0.as_str()))?;
+        let choice = quoted(lang, choice.as_ref().map(|choice| choice.text.as_str()))?;
         Some(render1(
             lang,
             by(
@@ -806,18 +828,18 @@ fn line(lang: Language, line: &Line, page: &Page, device: Device) -> Sentence {
 fn choices_gone(lang: Language, names: &[CardText], more: usize) -> Sentence {
     let readable: Vec<_> = names
         .iter()
-        .filter(|one| quoted(lang, Some(&one.0)).is_some())
+        .filter(|one| quoted(lang, Some(&one.text)).is_some())
         .collect();
     let unnamed = (names.len() - readable.len()).saturating_add(more);
     match (readable.as_slice(), unnamed) {
         ([], _) => w::approval::line_choices_gone_unnamed(lang, unnamed as u64),
-        ([only], 0) => quoted(lang, Some(&only.0)).map_or_else(
+        ([only], 0) => quoted(lang, Some(&only.text)).map_or_else(
             || w::approval::line_choices_gone_unnamed(lang, 1),
             |one| w::approval::line_choice_gone(lang, one),
         ),
         (_, _) => Filling::first_quotes(
             lang,
-            readable.into_iter().map(|one| one.0.as_str()),
+            readable.into_iter().map(|one| one.text.as_str()),
             unnamed as u64,
         )
         .map_or_else(
@@ -861,7 +883,7 @@ fn field_of(page: &Page) -> Option<&Field> {
 fn field(lang: Language, page: &Page, device: Device) -> Option<FieldWords> {
     let field = field_of(page)?;
     let here = || home_name(Some(computer_of(&page.place)), None);
-    let requester = field.requester.as_ref().map(|name| name.0.as_str());
+    let requester = field.requester.as_ref().map(|name| name.text.as_str());
     Some(FieldWords {
         hint: w::approval::field_type_here(lang),
         sealed: name(requester, Of::Program, None).map_or_else(
@@ -879,7 +901,11 @@ fn field(lang: Language, page: &Page, device: Device) -> Option<FieldWords> {
     })
 }
 
-pub(crate) fn compared(lang: Language, comparison: &Comparison) -> ComparisonWords {
+pub(crate) fn compared(
+    lang: Language,
+    comparison: &Comparison,
+    card: Option<&CardSays>,
+) -> ComparisonWords {
     ComparisonWords {
         title: w::approval::comparison_title(lang),
         rows: comparison
@@ -892,10 +918,19 @@ pub(crate) fn compared(lang: Language, comparison: &Comparison) -> ComparisonWor
                 Change::Other(_) => None,
             })
             .collect(),
-        rest: address(&comparison.against.0).map_or_else(
-            || w::approval::comparison_rest_quoted(lang, marked(lang, Some(&comparison.against.0))),
-            |version| w::approval::comparison_rest(lang, version),
-        ),
+        rest: if let Some(version) = card::translated(card, &comparison.against) {
+            w::approval::comparison_rest_quoted(lang, version)
+        } else {
+            address(&comparison.against.text).map_or_else(
+                || {
+                    w::approval::comparison_rest_quoted(
+                        lang,
+                        marked(lang, Some(&comparison.against.text)),
+                    )
+                },
+                |version| w::approval::comparison_rest(lang, version),
+            )
+        },
     }
 }
 
@@ -904,7 +939,7 @@ fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
     let what = page.what.as_ref()?;
     if let Some(media) = &what.media {
         return Some(Heading::new(
-            media::question(media, page.who.as_ref(), app),
+            media::question(media, page.who.as_ref(), None, app),
             None,
         ));
     }
@@ -927,18 +962,18 @@ fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
     }
 }
 
-fn details(lang: Language, page: &Page) -> Details {
+fn details(lang: Language, page: &Page, card: Option<&CardSays>) -> Details {
     let Some(what) = &page.what else {
         return Details::default();
     };
     let reason = what
         .command
         .as_ref()
-        .is_some_and(|cmd| quoted(lang, Some(&cmd.reason.0)).is_some());
+        .is_some_and(|cmd| quoted(lang, Some(&cmd.reason.text)).is_some());
     let note = what
         .note
         .as_ref()
-        .is_some_and(|note| what.facts.iter().all(|fact| fact.value != *note));
+        .is_some_and(|note| what.facts.iter().all(|fact| fact.value.text != note.text));
     let has_ended = matches!(page.state, State::Over | State::Settled(_) | State::Gone(_));
     let fonso = match page.who.as_ref() {
         Some(Who::Fonso(fonso) | Who::Worker { of: fonso, .. }) => Some(fonso),
@@ -967,7 +1002,10 @@ fn details(lang: Language, page: &Page) -> Details {
                 Some(w::approval::sign_in_button_there(lang)),
             )
         }),
-        comparison: what.comparison.as_ref().map(|value| compared(lang, value)),
+        comparison: what
+            .comparison
+            .as_ref()
+            .map(|value| compared(lang, value, card)),
         capabilities: (!what.capabilities.is_empty())
             .then(|| w::approval::capabilities_title(lang)),
     }
@@ -1003,7 +1041,7 @@ fn limit(lang: Language, section: &Section) -> Sentence {
     }
 }
 
-fn section(lang: Language, choosing: &Choosing) -> SectionWords {
+fn section(lang: Language, choosing: &Choosing, card: Option<&CardSays>) -> SectionWords {
     let section = &choosing.section;
     let limit = limit(lang, section);
     // The card has the word for one thing in English only. Those that are known have a sentence of their own in every language.
@@ -1017,7 +1055,12 @@ fn section(lang: Language, choosing: &Choosing) -> SectionWords {
     let missing = (!choosing.fits).then(|| {
         if let Some(known) = known {
             w::approval::pick_first_known(lang, known)
-        } else if let Some(noun) = name(section.item_noun.as_deref(), Of::Other, None) {
+        } else if let Some(noun) = section
+            .item_noun
+            .as_deref()
+            .filter(|_| card.is_none())
+            .and_then(|noun| name(Some(noun), Of::Other, None))
+        {
             render1(
                 lang,
                 if section.max == 1 {
@@ -1027,7 +1070,7 @@ fn section(lang: Language, choosing: &Choosing) -> SectionWords {
                 },
                 noun,
             )
-        } else if let Some(label) = quoted(lang, Some(&section.label.0)) {
+        } else if let Some(label) = card::quoted(card, &section.label, lang) {
             w::approval::pick_first_in(lang, label)
         } else {
             limit.clone()
@@ -1039,12 +1082,18 @@ fn section(lang: Language, choosing: &Choosing) -> SectionWords {
         missing,
         full: is_full.then(|| w::approval::pick_too_many(lang, Filling::count(section.max))),
         rows: (section.options.iter().zip(&choosing.rows))
-            .map(|(thing, row)| row_words(lang, section, thing, *row))
+            .map(|(thing, row)| row_words(lang, section, thing, *row, card))
             .collect(),
     }
 }
 
-fn row_words(lang: Language, section: &Section, thing: &Thing, row: Ticked) -> RowWords {
+fn row_words(
+    lang: Language,
+    section: &Section,
+    thing: &Thing,
+    row: Ticked,
+    card: Option<&CardSays>,
+) -> RowWords {
     // A card has only the word for one thing. Where several of it are to be named, the sentence has to know them by heart.
     let is_mail = section.item_noun.as_deref() == Some("mailbox");
     RowWords {
@@ -1057,7 +1106,7 @@ fn row_words(lang: Language, section: &Section, thing: &Thing, row: Ticked) -> R
             }
         }),
         no_longer_follows: row.no_longer_follows.then(|| {
-            let what = name(Some(&thing.title.0), Of::Other, None).unwrap_or_else(unnamed);
+            let what = card::named(card, &thing.title).unwrap_or_else(unnamed);
             match (is_mail, thing.more) {
                 (true, None) => w::approval::pick_no_new_mailboxes(lang, what),
                 (false, None) => w::approval::pick_no_new(lang, what),
@@ -1096,9 +1145,9 @@ fn permission(lang: Language, permission: &ForGood) -> PermissionWords {
     }
 }
 
-fn to_read(lang: Language, text: &ToRead) -> TextWords {
+fn to_read(lang: Language, text: &ToRead, card: Option<&CardSays>) -> TextWords {
     TextWords {
-        label: name(Some(&text.label.0), Of::Other, None).map_or_else(
+        label: card::named(card, &text.label).map_or_else(
             || w::approval::details(lang),
             |label| w::approval::text_shown_here(lang, label),
         ),
@@ -1143,7 +1192,7 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
                 w::approval::media_deny
             },
         ))
-    } else if !offer.allows && offer.label.0.trim().is_empty() {
+    } else if !offer.allows && offer.label.text.trim().is_empty() {
         let changes = match page
             .signed
             .as_ref()

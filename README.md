@@ -54,9 +54,37 @@ Name one commit for all crates from here.
 `approval-words` gives a `sentences::Sentence`: the app's own words, names, quotes, and values such as numbers, money and times. Draw its
 pieces in order and add nothing between them, because spaces and quotation marks are in the app's words already. A name keeps its kind and
 id, so a face or symbol can stand beside it. Use the sentence's language to draw numbers and times. Keep all the digits of money that matter,
-even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
-page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
+even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It is drawn
+separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.31.0
+
+**An approval page and its list row can show the card's own words in the person's language.** Give
+`approval_words::page(&reading, &app)` the reading from `Approval::reading()` rather than a bare `Page`.
+`phone_approval::glance` now gives a reading, too; pass it to `approval_words::glance(&reading, &app)`.
+The readings keep the typed view and its source together. Use `reading.page()` or `reading.glance()` for the typed view;
+`Approval::page()` still gives just the page. A reading's `served()` is for display, not for deciding what a tap does.
+
+A `CardText` now has `text` and `at`. When `at` is `At::Card(path)`, look up that path in the result's `card` with `get(path)`.
+Draw `CardWording::Ours` as its paragraphs and their sentence pieces, with the supplied language. Keep `CardWording::AsWritten`
+and `At::AsWritten` as they stand, set apart without claiming a language for them. If `card` is `None`, show the page or row's
+own sentences from `CardText::text`, marked as English for the screen reader. Keep the app's own sentences in their own language.
+
+What a request for paid media makes stands in its closed scope. Its words are those of the row in the card's own list that says the same.
+Without them the app's question quotes the English.
+
+Keep the original page for tap versions, choices, and what can be pressed. A new set of filed `words` invalidates an old tap,
+even if the English is unchanged. When the person switches the app's language, redraw and start **“Scroll down to allow”** again:
+don't carry over the scroll position or let a previous scroll satisfy the prompt in the new language. History keeps the English as filed.
+
+**The cards of Browser and Computer Use can be read in all six languages:** websites, apps, the mouse and the keyboard, logins, emails with Apple Mail and abilities. An app that calls `card_words::read` gets them without any change of its own, as soon as the cards name their phrases.
+
+**The rows of Agent Coordination on the page of the permissions can be read in all six languages:** whether a module may work in your chats, why an allowed one isn’t used, and what that means for the chats.
+
+**The question of “Verify it’s you” can be shown in the person’s language.** `card_words::read_beside` takes the question, the `words` beside it, the module that asks and the computer. It gives them only if their English is the question letter for letter; otherwise show the question as it came. What is signed stays the question.
+
+**What a “Don’t allow” for all computers forbids can be said in all six languages:** the line of such a rule on the page of the permissions, which `card_words::read_row` gives as `forbids()`. What is forbidden stays an English verb in it, such as “send email”, because the signed text has no other word.
 
 ### Moving to 0.30.0
 

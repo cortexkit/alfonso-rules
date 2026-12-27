@@ -1215,3 +1215,29 @@ work_waits_for_room_more = { $count ->
         [1] Eine Aufgabe wartet seit { $since }.
        *[other] { $count } Aufgaben warten seit { $since }.
     } Nächster Versuch: { $next }. Die Arbeit geht von selbst weiter.
+hook_removed_both = Ab jetzt werden Werkzeugaufrufe deiner Fonsos ohne Prüfung durch diesen Teil ausgeführt. Deine Nachrichten und die Ergebnisse von Werkzeugen sehen deine Fonsos ohne seine Änderungen.
+hook_removed_changes = Ab jetzt sehen deine Fonsos deine Nachrichten und die Ergebnisse von Werkzeugen ohne Änderungen durch diesen Teil.
+hook_removed_checks = Ab jetzt werden Werkzeugaufrufe deiner Fonsos ohne Prüfung durch diesen Teil ausgeführt.
+module_answer_faulty = „{ $module }“ läuft, aber die Beschreibung, was dieser Teil in Chats tut, ist fehlerhaft. Eine andere Version davon kann das ändern.
+module_chats_go_on = Deine Chats gehen ohne diesen Teil weiter.
+module_chats_wait = Neue Chats warten, bis sich das ändert oder bis du diesen Teil ausschaltest oder seine Berechtigung auf der Seite „Berechtigungen“ widerrufst. Chats, die schon laufen, gehen unverändert weiter.
+module_denied = „{ $module }“ darf in deinen Chats nicht arbeiten.
+module_denied_more = „{ $module }“ darf in deinen Chats nur tun, was du vorher erlaubt hast.
+module_needs_newer = { $programs ->
+        [broca] „{ $module }“ braucht etwas, das „{ -model-runner }“ nicht kann. Eine neuere Version von „{ -model-runner }“ oder von diesem Teil kann das ändern.
+        [thalamus] „{ $module }“ braucht etwas, das „{ -third-party-harnesses }“ nicht kann. Eine neuere Version von „{ -third-party-harnesses }“ oder von diesem Teil kann das ändern.
+       *[both] „{ $module }“ braucht etwas, das „{ -model-runner }“ und „{ -third-party-harnesses }“ nicht können. Neuere Versionen von beiden oder von diesem Teil können das ändern.
+    }
+module_not_answering = „{ $module }“ läuft, hat aber nicht geantwortet, als ein Chat zuletzt gefragt hat, was dieser Teil tut.
+module_not_supported = { $programs ->
+        [broca] „{ -model-runner }“ kann mit Teilen wie „{ $module }“ nicht arbeiten. Ein Update von „{ -model-runner }“ kann das ändern.
+        [thalamus] „{ -third-party-harnesses }“ kann mit Teilen wie „{ $module }“ nicht arbeiten. Ein Update von „{ -third-party-harnesses }“ kann das ändern.
+       *[both] „{ -model-runner }“ und „{ -third-party-harnesses }“ können mit Teilen wie „{ $module }“ nicht arbeiten. Ein Update von beiden kann das ändern.
+    }
+module_program_too_old = { $programs ->
+        [broca] Was „{ $module }“ in Chats tut, braucht eine neuere Version von „{ -model-runner }“.
+        [thalamus] Was „{ $module }“ in Chats tut, braucht eine neuere Version von „{ -third-party-harnesses }“.
+       *[both] Was „{ $module }“ in Chats tut, braucht neuere Versionen von „{ -model-runner }“ und „{ -third-party-harnesses }“.
+    }
+module_refused_to_say = „{ $module }“ läuft, hat sich aber geweigert zu sagen, was dieser Teil in Chats tut.
+your_chats = Deine Chats

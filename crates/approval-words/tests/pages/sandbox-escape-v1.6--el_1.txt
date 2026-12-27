@@ -1,0 +1,199 @@
+=== always.json/always-with-checkbox/reply/result/elicitation ===
+Who: Lark asks
+Place: On studio
+State: Answered on another device: “Always allow these programs for this project”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+Worktrees: Also in this project’s other worktrees
+[x]: /example/orchard-spring
+[x]: /example/orchard-autumn
+
+=== always.json/get-with-feature/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+Worktrees: Also in this project’s other worktrees
+[ ]: /example/orchard-spring
+[ ]: /example/orchard-autumn
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
+Option: Don't run
+
+=== always.json/get-without-feature/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== cases.json/desktop-get/reply/result ===
+Who: One of Lark’s workers asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== cases.json/phone-get/reply/result ===
+Who: One of Lark’s workers asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== cases.json/run-once/reply/result/elicitation ===
+Who: One of Lark’s workers asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== development.json/desktop-get/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== development.json/desktop-run-once/reply/result/elicitation ===
+Who: Lark asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== partly-read.json/desktop-get/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: AFT couldn't read every part of this command, so it may use files that aren't shown here.
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== partly-read.json/phone-get/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: AFT couldn't read every part of this command, so it may use files that aren't shown here.
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run

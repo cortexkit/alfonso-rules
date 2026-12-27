@@ -589,7 +589,7 @@ impl OpenCard {
             None => None,
         };
         if own.is_some() {
-            offer.label = CardText(String::new());
+            offer.label = CardText::as_written(String::new());
             // It isn't signed either, and could say something else.
             offer.detail = None;
         }

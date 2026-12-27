@@ -67,20 +67,21 @@ impl Thing {
     }
 
     /// Gives the thing, and whether its place in the list is clear.
-    fn read(thing: &mut Object<'_>) -> Option<(Self, bool)> {
+    fn read(thing: &mut Object<'_>, section: &str) -> Option<(Self, bool)> {
         let id: String = thing.need("id")?;
         let label: String = thing.need("label")?;
         if is_blank(&label) {
             return None;
         }
-        let mut read = Self::new(id, CardText(label));
+        let path = format!("{section}/rows/{}", crate::page::segment(&id));
+        let mut read = Self::new(id, CardText::card(label, format!("{path}/label")));
         let mut is_clear = true;
         // These say where it stands and what stands there. The label says it all by itself, so a broken one here doesn't make the
         // card unreadable: the list is then drawn by the labels.
         let mut text = |name| {
             let text = thing.glance(name).filter(|text: &String| !is_blank(text));
             is_clear &= text.is_some() || !thing.has(name);
-            text.map(CardText)
+            text.map(|text| CardText::card(text, format!("{path}/{name}")))
         };
         let name = text("name");
         read.detail = text("detail");
@@ -175,7 +176,10 @@ impl Section {
         let label: String = section.need("label")?;
         let min: u64 = section.need("min")?;
         let max: u64 = section.need("max")?;
-        let options = section.list("options", |thing| whole(thing, Thing::read))?;
+        let path = format!("picks/{}", crate::page::segment(&key));
+        let options = section.list("options", |thing| {
+            whole(thing, |thing| Thing::read(thing, &path))
+        })?;
         let is_clear = options.iter().all(|(_, is_clear)| *is_clear);
         let options: Vec<Thing> = options.into_iter().map(|(thing, _)| thing).collect();
         let signs_grants = section.take("signsGrants").unwrap_or(false);
@@ -199,7 +203,7 @@ impl Section {
         });
         let section = Self {
             key,
-            label: CardText(label),
+            label: CardText::card(label, format!("{path}/label")),
             item_noun,
             min,
             max,
@@ -259,7 +263,9 @@ impl Chosen {
                     .is_some_and(|ids| ids.contains(&old.id))
                 {
                     if names.len() < 3 {
-                        names.push(old.label.clone());
+                        // A label of the card before. The app quotes it in a line of its own, as it was, so it doesn't hold back what the card
+                        // of now says in the person's language.
+                        names.push(CardText::as_written(old.label.text.clone()));
                     } else {
                         more = more.saturating_add(1);
                     }

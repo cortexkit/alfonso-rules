@@ -1186,3 +1186,29 @@ work_waits_for_room_more = { $count ->
         [1] 有一个任务正在等待。
        *[other] 有 { $count } 个任务正在等待。
     }开始等待的时间：{ $since }。下次尝试：{ $next }。工作会自动继续。
+hook_removed_both = 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查，看到的消息和工具结果也不再经过它的更改。
+hook_removed_changes = 从现在起，你的 Fonso 看到的消息和工具结果不再经过它的更改。
+hook_removed_checks = 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查。
+module_answer_faulty = “{ $module }”正在运行，但它对自己在聊天中做什么的说明有误。换一个版本可能会解决这个问题。
+module_chats_go_on = 你的聊天会继续，但不使用这个程序。
+module_chats_wait = 新聊天会等待，直到情况改变，或者你关闭这个程序，或在“权限”页面撤销它的权限。已经在运行的聊天会照常继续。
+module_denied = 不允许“{ $module }”在你的聊天中运行。
+module_denied_more = 不允许“{ $module }”在你的聊天中执行超出你之前允许范围的操作。
+module_needs_newer = { $programs ->
+        [broca] “{ $module }”需要“{ -model-runner }”做不到的功能。更新“{ -model-runner }”或这个程序可能会解决这个问题。
+        [thalamus] “{ $module }”需要“{ -third-party-harnesses }”做不到的功能。更新“{ -third-party-harnesses }”或这个程序可能会解决这个问题。
+       *[both] “{ $module }”需要“{ -model-runner }”和“{ -third-party-harnesses }”做不到的功能。更新这两者或这个程序可能会解决这个问题。
+    }
+module_not_answering = “{ $module }”正在运行，但上次有聊天询问它做什么时，它没有回答。
+module_not_supported = { $programs ->
+        [broca] “{ -model-runner }”无法使用“{ $module }”这类程序。更新“{ -model-runner }”可能会解决这个问题。
+        [thalamus] “{ -third-party-harnesses }”无法使用“{ $module }”这类程序。更新“{ -third-party-harnesses }”可能会解决这个问题。
+       *[both] “{ -model-runner }”和“{ -third-party-harnesses }”无法使用“{ $module }”这类程序。更新这两者可能会解决这个问题。
+    }
+module_program_too_old = { $programs ->
+        [broca] “{ $module }”在聊天中的功能需要更新版本的“{ -model-runner }”。
+        [thalamus] “{ $module }”在聊天中的功能需要更新版本的“{ -third-party-harnesses }”。
+       *[both] “{ $module }”在聊天中的功能需要更新版本的“{ -model-runner }”和“{ -third-party-harnesses }”。
+    }
+module_refused_to_say = “{ $module }”正在运行，但拒绝说明它在聊天中做什么。
+your_chats = 你的聊天

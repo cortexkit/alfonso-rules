@@ -1,7 +1,7 @@
 //! The served texts of an approval card, of a notice or of a permission, either all in the requested language or left as filed.
 //!
-//! [`read`] takes a card, [`read_notice`] a notice and [`read_row`] a row on the page of the permissions, by the same rules. Where one gives `None`, show the English as it came, with its
-//! own screen reader language. This crate neither checks nor answers an approval. A button's effect is still decided by the card.
+//! [`read`] takes a card, [`read_notice`] a notice, [`read_row`] a row on the page of the permissions and [`read_beside`] a single text such as
+//! a question, by the same rules. Where one gives `None`, show the English as it came, with its own screen reader language. This crate neither checks nor answers an approval. A button's effect is still decided by the card.
 
 #![cfg_attr(
     not(test),
@@ -19,10 +19,11 @@
 mod shape;
 mod text;
 
+pub use cause_words::Names as ReaderNames;
 use cause_words::PhraseProblem;
 pub use cause_words::{Reader, Where, on_computer, system_question, system_reason};
 use sentences::{EnglishZone, Language, Piece, Sentence, TimeForm, english};
-use serde_json::Value;
+use serde_json::{Value, json};
 use std::fmt;
 use text::Source;
 
@@ -497,6 +498,39 @@ pub fn read_row(row: &Value, kept_by: &str, on: &Where, reader: &Reader<'_>) -> 
         reader,
     };
     shape::row(row, from, false).ok()
+}
+
+/// Reads the `words` that stand beside a single text, such as the question of "Verify it's you", in the person's language. `filed_by` is the
+/// module that asks, and `on` the computer that asks, as in [`read_notice`].
+///
+/// Only the text itself was checked or signed, and the person says yes to it. So the English of these words has to be that text, letter for
+/// letter, or the text stays as it came. That's also so for a text with a time in it, because nobody here knows the clock of the computer
+/// that wrote it.
+///
+/// `None` means: show the text, as English. Only for showing: what is signed or sent back is the text.
+pub fn read_beside(
+    text: &str,
+    words: &Value,
+    filed_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Option<Vec<Paragraph>> {
+    let notice = json!({"title": text, "words": {"title": words}});
+    let in_english = Reader {
+        language: Language::English,
+        names: &(),
+    };
+    let filed = explain_notice(&notice, filed_by, &Where::Here, &in_english).ok()?;
+    if filed
+        .first_difference(EnglishZone::without_clock())
+        .is_some()
+    {
+        return None;
+    }
+    match read_notice(&notice, filed_by, on, reader)?.title() {
+        Text::Ours(paragraphs) => Some(paragraphs.clone()),
+        Text::AsWritten => None,
+    }
 }
 
 /// Reads for a test or a filer's proof, including in English. Uses only the filed names, and keeps

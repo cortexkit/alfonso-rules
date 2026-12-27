@@ -12,6 +12,13 @@ mod snapshot;
 mod two_layers;
 
 use approval_words::{App, CheckBy, Device};
+
+fn page(source: &phone_approval::Page, app: &App<'_>) -> approval_words::Shown {
+    approval_words::page(
+        &phone_approval::PageReading::without_served(source.clone()),
+        app,
+    )
+}
 use phone_approval::{ChoicesVersion, End, Page, Place, Signed, Silence, State, Version, What};
 use sentences::{Language, Piece, Sentence};
 
@@ -95,13 +102,16 @@ fn signed() -> Signed {
 }
 
 fn no_naked_quotes(sentence: &Sentence) {
+    let quotes = sentence.language.quotes();
     for (at, part) in sentence.pieces.iter().enumerate() {
         if matches!(part, Piece::Quote { .. }) {
             let before = at.checked_sub(1).and_then(|at| sentence.pieces.get(at));
             let after = sentence.pieces.get(at + 1);
             assert!(
                 matches!((before, after), (Some(Piece::Words(left)), Some(Piece::Words(right))) if
-                (left.ends_with('“') && right.starts_with('”')) || (left.ends_with('‹') && right.starts_with('›'))),
+                (left.trim_end().ends_with(quotes.open) && right.trim_start().starts_with(quotes.close))
+                    || (left.trim_end().ends_with(quotes.inner_open) && right.trim_start().starts_with(quotes.inner_close))
+                    || (left.ends_with('‹') && right.starts_with('›'))),
                 "{sentence:?}"
             );
         }
@@ -153,7 +163,10 @@ fn who_changed_a_setting_is_said_for_each_kind_of_author() {
                 authors: vec![Author {
                     who,
                     by_command,
-                    wrote: by_command.then(|| CardText("Tidy up".to_owned())),
+                    wrote: by_command.then(|| CardText {
+                        text: "Tidy up".to_owned(),
+                        at: phone_approval::At::AsWritten,
+                    }),
                 }],
                 others,
             },

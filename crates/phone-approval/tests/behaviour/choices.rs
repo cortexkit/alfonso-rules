@@ -76,9 +76,9 @@ fn the_words_on_a_choice_are_those_that_are_signed() {
     );
     assert!((offer.is_ready, offer.needs_check, offer.takes_two_taps) == (true, true, false));
     // Nothing that nobody has signed stands on it. The other options are the card's own.
-    assert_eq!((offer.label.0.as_str(), &offer.detail), ("", &None));
+    assert_eq!((offer.label.text.as_str(), &offer.detail), ("", &None));
     assert!(!format!("{:?}", phone.page()).contains("UNSIGNED"));
-    assert_eq!(phone.offer("once").label.0, "Send it once");
+    assert_eq!(phone.offer("once").label.text, "Send it once");
     let computers = offer.signs.unwrap().choice.unwrap();
     let computers = computers.permission.computers.iter();
     let names: Vec<_> = computers.map(|its| its.name.clone().unwrap()).collect();
@@ -139,7 +139,7 @@ fn a_choice_that_cannot_be_signed_stands_there_pale_and_the_others_work() {
         let offer = phone.offer("always");
         assert_eq!(offer.pale, Some(Pale::CannotBeSigned(why)));
         // Only here stands the card's own word, so that somebody sees what is missing. It's on nothing that can be tapped.
-        assert_eq!(offer.label.0, "UNSIGNED always");
+        assert_eq!(offer.label.text, "UNSIGNED always");
         assert!(!offer.is_ready);
         assert_eq!(phone.taps("always"), [], "{why:?}");
         let (_, params) = answer_of(&phone.taps("once")).expect("the other one works");

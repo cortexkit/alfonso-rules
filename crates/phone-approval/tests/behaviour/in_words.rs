@@ -207,7 +207,10 @@ fn who_changed_a_setting_stands_at_that_setting() {
                                 title: None,
                             },
                             by_command: true,
-                            wrote: Some(CardText("Raise the wait for the long build".to_owned())),
+                            wrote: Some(CardText {
+                                text: "Raise the wait for the long build".to_owned(),
+                                at: phone_approval::At::AsWritten,
+                            }),
                         }],
                         others: true,
                     }),
@@ -267,7 +270,7 @@ fn names_that_do_not_fit_the_plan_are_left_out() {
     };
     assert!(first.authors.is_empty() && first.others);
     assert_eq!(second.authors[0].who, Who::QuickSession { project: None });
-    let wrote = &second.authors[0].wrote.as_ref().unwrap().0;
+    let wrote = &second.authors[0].wrote.as_ref().unwrap().text;
     assert!(wrote.starts_with("Tidy up") && !wrote.contains('\u{202e}'));
 }
 

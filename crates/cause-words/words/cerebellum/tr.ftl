@@ -558,3 +558,307 @@ fonso_chrome_not_checked = { $computer ->
        *[other] Bir Fonso için { $computer } bilgisayarında açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
     }
     .help = Sorun sürerse { -browser-and-computer-use } bölümünü yeniden başlatın.
+
+a_browser_on_this_computer = Bu bilgisayardaki bir tarayıcı.
+access_on_listed_sites = { $access ->
+    [browse] Belirtilen web sitelerinde gezinme
+    [edit] Belirtilen web sitelerinde düzenleme
+   *[full] Belirtilen web sitelerinde tam site erişimi
+ }
+access_on_public_sites = { $access ->
+    [browse] Herkese açık tüm web sitelerinde gezinme
+    [edit] Herkese açık tüm web sitelerinde düzenleme
+   *[full] Herkese açık tüm web sitelerinde tam site erişimi
+ }
+accessibility = Erişilebilirlik
+account = Hesap
+account_without_junk = { $account ->
+    [missing] { $number ->
+        [missing] { $address ->
+            [missing] Başka bir hesap · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+           *[other] Başka bir hesap ({ $address }) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        }
+       *[other] { $address ->
+            [missing] Başka hesap { $number } · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+           *[other] Başka hesap { $number } ({ $address }) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        }
+    }
+   *[other] { $address ->
+        [missing] { $account } · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+       *[other] { $account } ({ $address }) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+    }
+ }
+all_chats = Tüm sohbetler
+allow = İzin ver
+allow_ability = “{ $ability }” yeteneğine izin verilsin mi?
+allow_access_in_your_chrome = Chrome tarayıcınızda erişime izin verilsin mi?
+allow_app_control = Bir uygulamanın kontrol edilmesine izin verilsin mi?
+allow_browser_access = Fonso tarayıcısında erişime izin verilsin mi?
+allow_in_app_for_a_while = { $app ->
+    [missing] { $time } boyunca farenizin kullanılmasına izin ver: adı okunamayan bir uygulama
+   *[other] { $time } boyunca farenizin kullanılmasına izin ver: { $app }
+ }
+allow_mouse_and_keyboard = Fare ve klavye kontrolüne izin verilsin mi?
+allow_mouse_in_app = { $app ->
+    [missing] Adı okunamayan bir uygulamada { $time } boyunca fare kontrolüne izin verilsin mi?
+   *[other] { $app } uygulamasında { $time } boyunca fare kontrolüne izin verilsin mi?
+ }
+allow_on_listed_sites_for_a_while = Aşağıda yazan web sitelerinde en fazla { $time } boyunca izin ver
+allow_on_public_sites_for_a_while = Herkese açık tüm web sitelerinde en fazla { $time } boyunca izin ver
+allow_on_sites_for_a_while = En fazla { $time } boyunca izin ver, alt alan adları hariç: { $sites }
+allow_this_call_once = Bir kez izin ver, yalnızca bu tek işlem için
+allow_this_takeover_once = Fare ve klavyeye bir kez izin ver, yalnızca bu tek işlem için
+allow_until_app_closes = Uygulama kapanana kadar izin ver
+always_allow_app = { $app ->
+    [missing] Her zaman izin ver: adı okunamayan bir uygulama
+   *[other] Her zaman izin ver: { $app }
+ }
+always_allow_computer = Bilgisayarın tamamına her zaman izin ver
+always_allow_emails_to = { $where ->
+    [this_computer] Bu Fonso için { $address } adresine e-posta göndermeye yalnızca bu bilgisayarda her zaman izin ver
+   *[unsaid] Bu Fonso için { $address } adresine e-posta göndermeye her zaman izin ver
+ }
+always_allow_on_listed_sites = { $where ->
+    [this_computer] Aşağıda yazan web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+   *[unsaid] Aşağıda yazan web sitelerinde her zaman izin ver
+ }
+always_allow_on_public_sites = { $where ->
+    [this_computer] Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+   *[unsaid] Herkese açık tüm web sitelerinde her zaman izin ver
+ }
+always_allow_on_sites = { $where ->
+    [this_computer] { $domains ->
+        [missing] { $sites ->
+            [missing] Bu web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), alt alan adları hariç: { $sites }
+        }
+       *[other] { $sites ->
+            [missing] Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: { $domains }
+           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: { $domains }; alt alan adları hariç: { $sites }
+        }
+    }
+   *[unsaid] { $domains ->
+        [missing] { $sites ->
+            [missing] Bu web sitelerinde her zaman izin ver
+           *[other] Her zaman izin ver, alt alan adları hariç: { $sites }
+        }
+       *[other] { $sites ->
+            [missing] Her zaman izin ver, tüm alt alan adları dahil: { $domains }
+           *[other] Her zaman izin ver, tüm alt alan adları dahil: { $domains }; alt alan adları hariç: { $sites }
+        }
+    }
+ }
+an_app_without_a_readable_name = Adı okunamayan bir uygulama
+another_account = { $number ->
+    [missing] Başka bir hesap
+   *[other] Başka hesap { $number }
+ }
+app = Uygulama
+application_changed = Değişen uygulama
+apps_it_may_use = Kullanılabilecek uygulamalar
+ask_for_app = { $app ->
+    [missing] Adı okunamayan bir uygulamaya erişime izin verilsin mi?
+   *[other] { $app } uygulamasına erişime izin verilsin mi?
+ }
+ask_for_more_website_access = { $browser ->
+    [own] Fonsonun kendi tarayıcısı
+   *[yours] Chrome tarayıcınız
+ }: { $access ->
+    [edit] { $public ->
+        [none] İzin “Düzenleme” düzeyine çıkarılsın mı?
+        [browse] İzin belirtilen web sitelerinde “Düzenleme” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+       *[edit] İzin belirtilen web sitelerinde “Düzenleme” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+     }
+   *[full] { $public ->
+        [none] İzin, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı?
+        [browse] İzin belirtilen web sitelerinde, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+       *[edit] İzin belirtilen web sitelerinde, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+     }
+ }
+ask_for_mouse_and_keyboard = Farenizin ve klavyenizin kontrol edilmesine izin verilsin mi?
+ask_for_mouse_in_app = { $app ->
+    [missing] Adı okunamayan bir uygulamada { $time } boyunca farenizin kullanılmasına izin verilsin mi?
+   *[other] { $app } uygulamasında { $time } boyunca farenizin kullanılmasına izin verilsin mi?
+ }
+ask_for_website_access = { $browser ->
+    [own] Fonsonun kendi tarayıcısı
+   *[yours] Chrome tarayıcınız
+ }: { $access ->
+    [browse] { $public ->
+        [none] “Gezinme” erişimine izin verilsin mi?
+        [browse] Belirtilen web sitelerinde “Gezinme” ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+       *[edit] Belirtilen web sitelerinde “Gezinme” ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+     }
+    [edit] { $public ->
+        [none] “Düzenleme” erişimine izin verilsin mi?
+        [browse] Belirtilen web sitelerinde “Düzenleme” ya da herkese açık tüm web sitelerinde “Gezinme” erişimine izin verilsin mi?
+       *[edit] Belirtilen web sitelerinde “Düzenleme” ya da herkese açık tüm web sitelerinde “Düzenleme” erişimine izin verilsin mi?
+     }
+   *[full] { $public ->
+        [none] Oturum açma ve ödeme formları dahil “Tam site erişimi” verilsin mi?
+        [browse] Belirtilen web sitelerinde oturum açma ve ödeme formları dahil “Tam site erişimi” ya da herkese açık tüm web sitelerinde “Gezinme” erişimi verilsin mi?
+       *[edit] Belirtilen web sitelerinde oturum açma ve ödeme formları dahil “Tam site erişimi” ya da herkese açık tüm web sitelerinde “Düzenleme” erişimi verilsin mi?
+     }
+ }
+ask_to_clear_the_record = Fonso tarayıcısının yeniden açılabilmesi için takılı kalan kayıt silinsin mi?
+ask_to_copy_login = { $site } için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+ask_to_save_login = { $site } için giriş bilginiz { -credential-vault } bölümüne kaydedilsin mi?
+ask_to_send_this_email = Bu e-posta Apple Mail ile gönderilsin mi?
+ask_to_send_this_reply = Bu yanıt Apple Mail ile gönderilsin mi?
+ask_to_use_profiles_here = Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+before_clearing = Silmeden önce
+browser = Tarayıcı
+browser_checks = { $programs ->
+    [none_uses_it] Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor.
+    [one_uses_it] Çalışan bir program Fonso tarayıcısının profilini kullanıyor.
+   *[not_all_checked] Çalışan programların hepsi denetlenemedi.
+ } { $lock ->
+    [gone] Tarayıcının kilit dosyası artık yok.
+    [closed_program] Tarayıcının kilit dosyası, kapanmış bir programı gösteriyor.
+    [other_program] Tarayıcının kilit dosyası, tarayıcı olmayan bir programı gösteriyor.
+    [running_browser] Tarayıcının kilit dosyası, çalışan bir tarayıcıyı gösteriyor.
+    [other_computer] Tarayıcının kilit dosyası başka bir bilgisayarda oluşturulmuş.
+   *[unreadable] Tarayıcının kilit dosyası okunamadı.
+ }
+browser_launched = Tarayıcının açıldığı zaman
+browser_profiles_moved = Tarayıcı profilleri taşındı
+browser_state = { $state ->
+    [available] giriş bilgisi var
+    [other_keychain] kopyalanamaz (farklı anahtar zinciri)
+    [temporary] yalnızca geçici bir giriş bilgisi kayıtlı
+    [nothing_saved] kayıtlı bir şey yok
+    [protected_by_system] Bu tarayıcının verilerini işletim sistemi koruyor
+    [unreadable] kayıtlı giriş bilgileri okunamıyor
+    [safari] Safari tarayıcısından kopyalanamaz
+   *[not_copyable] kopyalanamaz
+ }
+calendars_it_may_read = Okunabilecek takvimler
+can_read = Okuyabilir.
+can_read_and_act = Okuyabilir, düğmelere basabilir, alanları doldurabilir ve yazı yazabilir.
+chats_it_may_read = Okunabilecek sohbetler
+checked = Denetim sonucu
+checks_run_again = Bunların hepsi bir kez daha denetlenir.
+choose_people_in_abilities = Bunun yerine belirli kişileri seçmek için “{ $ability }” yeteneğini “Yetenekler” sayfasında açın.
+clear_it = Kaydı sil
+commands = Komutlar
+contact_groups_it_may_read = Okunabilecek kişi grupları
+copy_a_login = Giriş bilgisi kopyalama
+copy_login_from = Giriş bilgimi kopyala: { $browser }
+covers = Kapsam
+covers_every_app = Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+covers_every_app_but_terminals = Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+create_draft_in_mail = Mail uygulamasında e-posta taslakları oluşturma
+decline = Reddet
+different_apps_run_in_it = Bu programda farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+domains_are = Tüm alt alan adları dahil web siteleri: { $domains }
+dont_allow = İzin verme
+dont_reply = Yanıtı gönderme
+dont_send = Gönderme
+email = E-posta
+email_already_answered = Bu e-posta zaten yanıtlanmış.
+email_looks_automatic = Bu, otomatik bir e-postaya benziyor. Yanıtı belki kimse okumaz.
+email_not_checked = Alfonso bu e-postayı denetleyemedi. Sahte olabilir veya zaten yanıtlanmış olabilir.
+email_sender_not_proven = Alfonso, bu e-postanın gerçekten bu adresten gelip gelmediğini anlayamıyor.
+ends_early_after_a_restart = { -browser-and-computer-use } bölümü yeniden başlarsa daha erken biter.
+fix_the_fonso_browser = Fonso tarayıcısını onarma
+from = Kaynak
+front_and_pointer_in_any_app = Ekrandaki her uygulamada: uygulamaları öne getirme, içlerine yazı yazma ve gerçek fare imlecinizi hareket ettirme.
+i_sign_in_myself = Oturumu kendim açacağım
+in_a_new_empty_window = { $system ->
+    [windows] Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz. Bu iş için birkaç dakikalığına geçici bir klasör oluşturulur. Windows’ta bu süre içinde, Windows’un kendi programı dışındaki yedekleme programları bu klasörü yedekleyebilir.
+   *[any] Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz.
+ }
+in_your_login_store = Bu bilgisayardaki { -credential-vault }.
+keep_it_locked = Kilitli kalsın
+keeps_profiles = { $count ->
+    [1] 1 tarayıcı profili korunur.
+   *[other] { $count } tarayıcı profili korunur.
+ }
+last_browser_not_confirmed_closed = CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+launched_at = { $at }
+let_fonso_use_ability = { $fonso } “{ $ability }” yeteneğini kullanabilsin mi?
+limit = Sınırlama
+location = Konum
+mail_adds_it_below = Mail bunu yanıtın altına ekler.
+mail_it_may_read = Okunabilecek e-postalar
+mailboxes_it_may_read = Okunabilecek posta kutuları
+may_sign_you_out_elsewhere = Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
+mouse_in_app_covers = { $app ->
+    [missing] { $time } boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+   *[other] { $time } boyunca farenizin { $app } uygulamasında kullanılması. { $app } bu süre içinde öne gelebilir.
+ }
+named_access_covers = { $access ->
+    [browse] Gezinme: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama.
+    [edit] Düzenleme: Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama, yazı yazma ve form alanlarını değiştirme.
+   *[full] Tam site erişimi: Okuma, tıklama, form doldurma ve kalıcı değişiklikler yapma. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+ }
+no_cookie_is_read = Hiçbir Fonso veya yardımcı ajan çerezlerin içeriğini okumaz.
+not_audited = CortexKit tarafından incelenmedi.
+note = Not
+noun_app = uygulama
+noun_calendar = takvim
+noun_chat = sohbet
+noun_contact_group = kişi grubu
+noun_mail_command = komut
+noun_mailbox = posta kutusu
+noun_reminder_list = hatırlatma listesi
+noun_site = web sitesi
+number_of_profiles = { $count }
+only_fonso_profiles = Yalnızca Fonso tarayıcısının profillerini etkiler, kendi tarayıcılarınızı etkilemez.
+only_over_https = Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+opened_after_sign_in = Oturum açtıktan sonra açılan sayfa
+original_email = Asıl e-posta
+other_browsers = Diğer tarayıcılar
+other_programs_can_change_it = Başka programlar bu uygulamanın dosyalarını değiştirebilir.
+privacy = Gizlilik
+profiles_affected = Etkilenen profiller
+public_sites_ask_again = Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+publisher = Yayıncı
+publisher_and_version = { $publisher } · sürüm { $version }
+reading_and_acting_in_app = Bu uygulamanın içini okuma ve orada işlem yapma.
+reminder_lists_it_may_read = Okunabilecek hatırlatma listeleri
+reply = Yanıtı gönder
+reply_to_this_email = Bu e-posta yanıtlansın mı?
+save_a_login = Giriş bilgisi kaydetme
+send = Gönder
+send_email_in_mail = Mail uygulamasıyla e-posta gönderme
+send_email_with_apple_mail = Apple Mail ile e-posta gönderme
+shows_your_own_network = Bu sayfa, kendi ağınızdan da içerik gösteriyor. İzin verirseniz Fonso onu da görür.
+sign_in_page = Oturum açma sayfası
+signature_has_changed = Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+site = Web sitesi
+site_can_save_by_itself = Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+sites_are = Alt alan adları hariç web siteleri: { $sites }
+sites_it_may_open = Açılabilecek web siteleri
+storage = Kaydedildiği yer
+subdomains_only_over_https = Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
+switches_accessibility_on = Bu, masaüstünüzün erişilebilirlik desteğini de açar. O olmadan Fonsolar uygulamalarınızı göremez.
+terminal_runs_commands = { $fonso ->
+    [missing] Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+   *[other] { $fonso } bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+ }
+the_ability = { $ability }
+the_fonso_browser_profile = Fonso tarayıcısının profili
+the_fonso_browser_profiles = Fonso tarayıcısının profilleri
+these_sites = { $sites }
+time_not_recorded = Zaman kaydedilmemiş
+to_stop = Durdurmak için
+touch_mouse_or_keyboard = Farenizi hareket ettirin veya bir tuşa basın.
+unknown = bilinmiyor
+use_app_for_a_while = { $app ->
+    [missing] { $time } boyunca izin ver: adı okunamayan bir uygulama
+   *[other] { $time } boyunca izin ver: { $app }
+ }
+use_computer_for_a_while = Bilgisayarın tamamına { $time } boyunca izin ver
+use_them_here = Yeni yerlerinde kullan
+warning = Uyarı
+what_access_covers = { $access ->
+    [browse] Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama.
+    [edit] Sayfaları okuma, sıradan bağlantılara ve düğmelere tıklama, yazı yazma ve form alanlarını değiştirme.
+   *[full] Okuma, tıklama, form doldurma ve kalıcı değişiklikler yapma. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+ }
+why = Neden
+writing_in_apple_mail = Apple Mail içinde yazma
+your_mouse_and_keyboard = Fareniz ve klavyeniz
+your_own_chrome = Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+your_own_network = Kendi ağınız

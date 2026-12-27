@@ -3,7 +3,8 @@
 use std::sync::Arc;
 
 use super::text;
-use approval_words::{App, Device, page};
+use crate::page;
+use approval_words::{App, Device};
 use phone_approval::{
     AtVault, By, CardText, Change, Comparison, Difference, Ending, Fact, Field, FieldState, Kind,
     Line, Offer, OnlyDecline, Page, Settled, State, TextId, TextIs, ToRead, Version, What, Without,
@@ -16,7 +17,10 @@ use super::{APP, blank, no_naked_quotes, what};
 fn offer(id: &str, allows: bool) -> Offer {
     Offer {
         id: id.into(),
-        label: CardText(id.into()),
+        label: CardText {
+            text: id.into(),
+            at: phone_approval::At::AsWritten,
+        },
         detail: None,
         allows,
         is_dangerous: false,
@@ -100,7 +104,10 @@ fn a_warning_about_letters_that_look_alike_names_only_buttons_that_are_there() {
 fn a_request_with_another_name_is_a_warning_beside_the_known_one() {
     let shown = page(
         &Page {
-            request_calls_itself: Some(CardText("Ada\u{202e}".into())),
+            request_calls_itself: Some(CardText {
+                text: "Ada\u{202e}".into(),
+                at: phone_approval::At::AsWritten,
+            }),
             ..blank()
         },
         &APP,
@@ -123,8 +130,14 @@ fn field(state: FieldState, cleared: bool, requester: Option<&str>) -> Page {
         ..with(What {
             field: Some(Field {
                 version: Version(1),
-                label: CardText("Password".into()),
-                requester: requester.map(|name| CardText(name.into())),
+                label: CardText {
+                    text: "Password".into(),
+                    at: phone_approval::At::AsWritten,
+                },
+                requester: requester.map(|name| CardText {
+                    text: name.into(),
+                    at: phone_approval::At::AsWritten,
+                }),
                 max_bytes: 64,
                 state,
                 cleared,
@@ -192,7 +205,10 @@ fn a_text_has_to_be_scrolled_to_its_end_before_a_yes() {
         page(
             &Page {
                 text: Some(ToRead {
-                    label: CardText("Draft".into()),
+                    label: CardText {
+                        text: "Draft".into(),
+                        at: phone_approval::At::AsWritten,
+                    },
                     is: TextIs::Here {
                         text: TextId(1),
                         was_read,
@@ -223,7 +239,10 @@ fn a_text_has_to_be_scrolled_to_its_end_before_a_yes() {
 
 #[test]
 fn a_new_version_says_what_changed_and_what_did_not() {
-    let words = |text: &str| CardText(text.into());
+    let words = |text: &str| CardText {
+        text: text.into(),
+        at: phone_approval::At::AsWritten,
+    };
     let row = |label: &str, change| Difference {
         label: words(label),
         change,
@@ -302,7 +321,13 @@ fn a_card_that_cannot_even_be_declined_offers_no_no() {
 
 #[test]
 fn a_declined_change_of_settings_says_only_that() {
-    for choice in [None, Some(CardText("Undo the change".into()))] {
+    for choice in [
+        None,
+        Some(CardText {
+            text: "Undo the change".into(),
+            at: phone_approval::At::AsWritten,
+        }),
+    ] {
         let shown = page(
             &Page {
                 state: State::Settled(Settled {

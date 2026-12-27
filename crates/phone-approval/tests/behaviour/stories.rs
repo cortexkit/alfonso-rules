@@ -102,7 +102,8 @@ fn waiting(file: &str, id: &str) -> Value {
 fn words(page: &Page) -> String {
     let mark = |offer: &Offer| format!("{}{}", offer.id, if offer.needs_check { "!" } else { "" });
     let options: Vec<String> = page.options.iter().map(mark).collect();
-    let label = |label: &Option<CardText>| label.as_ref().map_or("?", |label| &label.0).to_owned();
+    let label =
+        |label: &Option<CardText>| label.as_ref().map_or("?", |label| &label.text).to_owned();
     let state = match &page.state {
         State::Open {
             without: Some(without),
@@ -658,7 +659,10 @@ fn a_card_and_the_one_that_replaces_it() {
 #[test]
 fn what_the_cards_say() {
     let name = "no-answer and every-computer text";
-    let words = CardText("If you don't answer, the dashboard stays closed.".to_owned());
+    let words = CardText {
+        text: "If you don't answer, the dashboard stays closed.".to_owned(),
+        at: phone_approval::At::Card("no_answer".into()),
+    };
     let page = Phone::with(&of("consent", name, "consent.get", 0)).page();
     assert_eq!(page.silence, Silence::Words(words));
     assert_eq!(page.place, Place::On("studio".to_owned()));
@@ -669,7 +673,10 @@ fn what_the_cards_say() {
     assert_eq!(page.place, everywhere);
     assert_eq!(
         page.silence,
-        Silence::Option(CardText("Don't allow".to_owned()))
+        Silence::Option(CardText {
+            text: "Don't allow".to_owned(),
+            at: phone_approval::At::Card("options/deny/label".into())
+        })
     );
 
     let page = Phone::with(&of(
@@ -684,7 +691,13 @@ fn what_the_cards_say() {
     };
     assert_eq!(fonso.name.as_deref(), Some("Cedar"));
     let note = "River needs the seed inventory for the spring plan";
-    assert_eq!(page.what.unwrap().note, Some(CardText(note.to_owned())));
+    assert_eq!(
+        page.what.unwrap().note,
+        Some(CardText {
+            text: note.to_owned(),
+            at: phone_approval::At::AsWritten
+        })
+    );
 
     // It ends by itself, and nothing on it can be tapped before.
     let mut phone = Phone::with(&of(

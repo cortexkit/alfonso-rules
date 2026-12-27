@@ -176,5 +176,57 @@ fn the_recorded_rows_say_exactly_what_their_words_say() {
             read += 1;
         }
     }
-    assert_eq!(read, 8);
+    assert_eq!(read, 24);
+}
+
+/// A row with this line of a refusal in it.
+fn refusal(line: &Value, phrase: &Value) -> Value {
+    let mut row = good();
+    row["line"] = line.clone();
+    row["words"]["line"] = phrase.clone();
+    row
+}
+
+/// The recorded refusals for all computers: the English of each is the line that came, and each has its sentence in every language.
+#[test]
+fn every_recorded_refusal_has_its_sentence() {
+    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/deny-words-v1/samples.json");
+    let samples: Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
+    let cases = samples["cases"].as_array().unwrap();
+    assert_eq!(cases.len(), 24);
+    for case in cases {
+        let row = refusal(&case["line"], &case["phrase"]);
+        let words = explain_row(&row, KEEPER, &Where::Here, &reader(Language::English));
+        let words = words.unwrap_or_else(|wrong| panic!("{}: {wrong:?}", case["case"]));
+        assert_eq!(words.first_difference(zone()), None, "{}", case["case"]);
+        for language in Language::ALL {
+            let words = explain_row(&row, KEEPER, &Where::Here, &reader(language)).unwrap();
+            assert!(!said(words.forbids()).is_empty(), "{}", case["case"]);
+        }
+    }
+}
+
+/// The word of a choice says which value comes with it. A sentence with a gap, or one that leaves out what came, would forbid something else.
+#[test]
+fn a_refusal_whose_words_dont_fit_each_other_stays_english() {
+    let is_said = |values: Value| {
+        let phrase =
+            json!({"module": "cingulate-grant", "code": "may_not_email", "values": values});
+        german(&refusal(&json!("Cedar may not."), &phrase)).is_some()
+    };
+    let cedar = json!({"id": "agent-cedar", "name": "Cedar"});
+    let anna = "anna@example.com";
+    assert!(is_said(
+        json!({"holder": "fonso", "fonso": cedar, "to": "address", "address": anna})
+    ));
+    assert!(!is_said(
+        json!({"holder": "fonso", "fonso": cedar, "to": "address"})
+    ));
+    assert!(!is_said(json!({"holder": "fonso", "to": "anyone"})));
+    assert!(!is_said(
+        json!({"holder": "every_fonso", "fonso": cedar, "to": "anyone"})
+    ));
+    assert!(!is_said(
+        json!({"holder": "every_fonso", "to": "anyone", "address": anna})
+    ));
 }

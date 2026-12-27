@@ -1542,6 +1542,15 @@ hook_only_tools (sentence)
     tools 2 of 7: Seulement pour a.txt, b.txt et 5 autres.
     tools 2 of 1000002: Seulement pour a.txt, b.txt et 1000000 d’autres.
 
+hook_removed_both (sentence)
+    all: Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module, et vos Fonsos voient vos messages et les résultats des outils sans ses modifications.
+
+hook_removed_changes (sentence)
+    all: Désormais, vos Fonsos voient vos messages et les résultats des outils sans les modifications de ce module.
+
+hook_removed_checks (sentence)
+    all: Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module.
+
 hook_result_add (sentence)
     all: Peut lire les résultats des outils et y ajouter du texte.
 
@@ -1692,9 +1701,53 @@ message_not_delivered_offline (sentence)
 module (label)
     all: Module
 
+module_answer_faulty (sentence)
+    all: Le module « claustrum » est en marche, mais sa description de ce qu’il fait dans les discussions est incorrecte. Une autre version du module peut y remédier.
+    module without a name: Le module « newer-than-this » est en marche, mais sa description de ce qu’il fait dans les discussions est incorrecte. Une autre version du module peut y remédier.
+
 module_as_before_until_answer (sentence)
     all: Tant que vous n’avez pas répondu, « claustrum » fait seulement ce que vous avez autorisé avant.
     module without a name: Tant que vous n’avez pas répondu, « newer-than-this » fait seulement ce que vous avez autorisé avant.
+
+module_chats_go_on (sentence)
+    all: Vos discussions continuent sans ce module.
+
+module_chats_wait (sentence)
+    all: Les nouvelles discussions attendent que cela change, ou que vous désactiviez le module ou révoquiez son autorisation sur la page « Autorisations ». Celles qui sont déjà en cours continuent telles quelles.
+
+module_denied (sentence)
+    all: « claustrum » n’est pas autorisé à intervenir dans vos discussions.
+    module without a name: « newer-than-this » n’est pas autorisé à intervenir dans vos discussions.
+
+module_denied_more (sentence)
+    all: « claustrum » n’est pas autorisé à faire plus dans vos discussions que ce que vous avez autorisé avant.
+    module without a name: « newer-than-this » n’est pas autorisé à faire plus dans vos discussions que ce que vous avez autorisé avant.
+
+module_needs_newer (sentence)
+    all: Le module « claustrum » a besoin de quelque chose que « Exécution des modèles » ne sait pas faire. Une version plus récente de « Exécution des modèles » ou du module peut y remédier.
+    module without a name: Le module « newer-than-this » a besoin de quelque chose que « Exécution des modèles » ne sait pas faire. Une version plus récente de « Exécution des modèles » ou du module peut y remédier.
+    programs thalamus: Le module « claustrum » a besoin de quelque chose que « Programmes d’agents tiers » ne sait pas faire. Une version plus récente de « Programmes d’agents tiers » ou du module peut y remédier.
+    programs both: Le module « claustrum » a besoin de quelque chose que « Exécution des modèles » et « Programmes d’agents tiers » ne savent pas faire. Des versions plus récentes des deux ou du module peuvent y remédier.
+
+module_not_answering (sentence)
+    all: Le module « claustrum » est en marche, mais il n’a pas répondu la dernière fois qu’une discussion lui a demandé ce qu’il fait.
+    module without a name: Le module « newer-than-this » est en marche, mais il n’a pas répondu la dernière fois qu’une discussion lui a demandé ce qu’il fait.
+
+module_not_supported (sentence)
+    all: « Exécution des modèles » ne sait pas utiliser des modules comme « claustrum ». Une mise à jour de « Exécution des modèles » peut y remédier.
+    module without a name: « Exécution des modèles » ne sait pas utiliser des modules comme « newer-than-this ». Une mise à jour de « Exécution des modèles » peut y remédier.
+    programs thalamus: « Programmes d’agents tiers » ne sait pas utiliser des modules comme « claustrum ». Une mise à jour de « Programmes d’agents tiers » peut y remédier.
+    programs both: « Exécution des modèles » et « Programmes d’agents tiers » ne savent pas utiliser des modules comme « claustrum ». Une mise à jour des deux peut y remédier.
+
+module_program_too_old (sentence)
+    all: Ce que le module « claustrum » fait dans les discussions nécessite une version plus récente de « Exécution des modèles ».
+    module without a name: Ce que le module « newer-than-this » fait dans les discussions nécessite une version plus récente de « Exécution des modèles ».
+    programs thalamus: Ce que le module « claustrum » fait dans les discussions nécessite une version plus récente de « Programmes d’agents tiers ».
+    programs both: Ce que le module « claustrum » fait dans les discussions nécessite des versions plus récentes de « Exécution des modèles » et « Programmes d’agents tiers ».
+
+module_refused_to_say (sentence)
+    all: Le module « claustrum » est en marche, mais il a refusé de dire ce qu’il fait dans les discussions.
+    module without a name: Le module « newer-than-this » est en marche, mais il a refusé de dire ce qu’il fait dans les discussions.
 
 module_unused_until_answer (sentence)
     all: Tant que vous n’avez pas répondu, « claustrum » n’est utilisé dans aucune discussion.
@@ -1920,4 +1973,7 @@ work_waits_for_room_more (sentence)
     count 1: Une tâche attend. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
     count 5: 5 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
     count 1000000: 1000000 tâches attendent. Début de l’attente : 09:00. Prochain essai : 09:00. Le travail continuera tout seul.
+
+your_chats (label)
+    all: Vos discussions
 

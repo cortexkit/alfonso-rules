@@ -1,0 +1,93 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.example.Editor"
+    },
+    {
+      "label": "Covers",
+      "value": "Reading and acting inside this app."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_once",
+      "label": "Allow this call once"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Allow access to Editor?",
+  "scope": {
+    "app": "com.example.Editor"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Editor"
+  },
+  "title": "Allow app control",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "covers"
+        },
+        "value": {
+          "code": "reading_and_acting_in_app"
+        }
+      }
+    ],
+    "options": {
+      "allow_once": {
+        "label": {
+          "code": "allow_this_call_once"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_app",
+      "values": {
+        "app": "Editor"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_app_control"
+    }
+  }
+}

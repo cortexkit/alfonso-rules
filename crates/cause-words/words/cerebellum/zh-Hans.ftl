@@ -558,3 +558,304 @@ fonso_chrome_not_checked = { $computer ->
        *[other] 无法得知在 { $computer } 上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
     }
     .help = 如果一直这样，请重新启动“{ -browser-and-computer-use }”。
+
+a_browser_on_this_computer = 这台电脑上的一个浏览器。
+access_on_listed_sites = { $access ->
+    [browse] 在列出的网站上浏览
+    [edit] 在列出的网站上编辑
+   *[full] 在列出的网站上完全访问网站
+ }
+access_on_public_sites = { $access ->
+    [browse] 在所有公开网站上浏览
+    [edit] 在所有公开网站上编辑
+   *[full] 在所有公开网站上完全访问网站
+ }
+accessibility = 无障碍功能
+account = 账户
+account_without_junk = { $account ->
+    [missing] { $number ->
+        [missing] { $address ->
+            [missing] 另一个账户 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+           *[other] 另一个账户（{ $address }）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        }
+       *[other] { $address ->
+            [missing] 另一个账户 { $number } · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+           *[other] 另一个账户 { $number }（{ $address }）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        }
+    }
+   *[other] { $address ->
+        [missing] { $account } · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+       *[other] { $account }（{ $address }）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+    }
+ }
+all_chats = 所有聊天
+allow = 允许
+allow_ability = 允许能力“{ $ability }”吗？
+allow_access_in_your_chrome = 允许在你的 Chrome 中访问吗？
+allow_app_control = 允许控制应用吗？
+allow_browser_access = 允许在 Fonso 的浏览器中访问吗？
+allow_in_app_for_a_while = { $app ->
+    [missing] 允许 { $time }：在一个名称无法读取的应用中使用你的鼠标
+   *[other] 允许 { $time }：在 { $app } 中使用你的鼠标
+ }
+allow_mouse_and_keyboard = 允许控制鼠标和键盘吗？
+allow_mouse_in_app = { $app ->
+    [missing] 允许在一个名称无法读取的应用中控制鼠标 { $time } 吗？
+   *[other] 允许在 { $app } 中控制鼠标 { $time } 吗？
+ }
+allow_on_listed_sites_for_a_while = 最多允许 { $time }：下方列出的网站
+allow_on_public_sites_for_a_while = 在所有公开网站上最多允许 { $time }
+allow_on_sites_for_a_while = 最多允许 { $time }，不包括子域名：{ $sites }
+allow_this_call_once = 允许一次，仅限这一个操作
+allow_this_takeover_once = 允许控制鼠标和键盘一次，仅限这一个操作
+allow_until_app_closes = 在应用关闭之前允许
+always_allow_app = { $app ->
+    [missing] 始终允许一个名称无法读取的应用
+   *[other] 始终允许 { $app }
+ }
+always_allow_computer = 始终允许使用整台电脑
+always_allow_emails_to = { $where ->
+    [this_computer] 始终允许这个 Fonso 仅在这台电脑上向 { $address } 发送邮件
+   *[unsaid] 始终允许这个 Fonso 向 { $address } 发送邮件
+ }
+always_allow_on_listed_sites = { $where ->
+    [this_computer] 始终允许（仅限在这台电脑上）：下方列出的网站
+   *[unsaid] 始终允许：下方列出的网站
+ }
+always_allow_on_public_sites = { $where ->
+    [this_computer] 在所有公开网站上始终允许（仅限在这台电脑上）
+   *[unsaid] 在所有公开网站上始终允许
+ }
+always_allow_on_sites = { $where ->
+    [this_computer] { $domains ->
+        [missing] { $sites ->
+            [missing] 在这些网站上始终允许（仅限在这台电脑上）
+           *[other] 始终允许（仅限在这台电脑上），不包括子域名：{ $sites }
+        }
+       *[other] { $sites ->
+            [missing] 始终允许（仅限在这台电脑上），包括所有子域名：{ $domains }
+           *[other] 始终允许（仅限在这台电脑上），包括所有子域名：{ $domains }；不包括子域名：{ $sites }
+        }
+    }
+   *[unsaid] { $domains ->
+        [missing] { $sites ->
+            [missing] 在这些网站上始终允许
+           *[other] 始终允许，不包括子域名：{ $sites }
+        }
+       *[other] { $sites ->
+            [missing] 始终允许，包括所有子域名：{ $domains }
+           *[other] 始终允许，包括所有子域名：{ $domains }；不包括子域名：{ $sites }
+        }
+    }
+ }
+an_app_without_a_readable_name = 一个名称无法读取的应用
+another_account = { $number ->
+    [missing] 另一个账户
+   *[other] 另一个账户 { $number }
+ }
+app = 应用
+application_changed = 应用已改变
+apps_it_may_use = 可以使用的应用
+ask_for_app = { $app ->
+    [missing] 允许访问一个名称无法读取的应用吗？
+   *[other] 允许访问 { $app } 吗？
+ }
+ask_for_more_website_access = { $browser ->
+    [own] Fonso 自己的浏览器
+   *[yours] 你的 Chrome
+ }：{ $access ->
+    [edit] { $public ->
+        [none] 把权限提高到“编辑”吗？
+        [browse] 要在列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“编辑”吗？
+     }
+   *[full] { $public ->
+        [none] 把权限提高到“完全访问网站”，包括登录和付款表单吗？
+        [browse] 要在列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+     }
+ }
+ask_for_mouse_and_keyboard = 允许控制你的鼠标和键盘吗？
+ask_for_mouse_in_app = { $app ->
+    [missing] 允许在一个名称无法读取的应用中使用你的鼠标 { $time } 吗？
+   *[other] 允许在 { $app } 中使用你的鼠标 { $time } 吗？
+ }
+ask_for_website_access = { $browser ->
+    [own] Fonso 自己的浏览器
+   *[yours] 你的 Chrome
+ }：{ $access ->
+    [browse] { $public ->
+        [none] 允许“浏览”吗？
+        [browse] 要在列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在列出的网站上允许“浏览”，或在所有公开网站上允许“编辑”吗？
+     }
+    [edit] { $public ->
+        [none] 允许“编辑”吗？
+        [browse] 要在列出的网站上允许“编辑”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+     }
+   *[full] { $public ->
+        [none] 允许“完全访问网站”，包括登录和付款表单吗？
+        [browse] 要在列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+     }
+ }
+ask_to_clear_the_record = 删除卡住的记录，让 Fonso 的浏览器能重新打开吗？
+ask_to_copy_login = 把你在 { $site } 的登录信息复制到 Fonso 的浏览器中吗？
+ask_to_save_login = 把你在 { $site } 的登录信息保存到“{ -credential-vault }”中吗？
+ask_to_send_this_email = 用 Apple Mail 发送这封邮件吗？
+ask_to_send_this_reply = 用 Apple Mail 发送这封回复吗？
+ask_to_use_profiles_here = 使用新位置上的 Fonso 浏览器配置文件吗？
+before_clearing = 删除之前
+browser = 浏览器
+browser_checks = { $programs ->
+    [none_uses_it] 没有正在运行的程序在使用 Fonso 浏览器的配置文件。
+    [one_uses_it] 有一个正在运行的程序在使用 Fonso 浏览器的配置文件。
+   *[not_all_checked] 未能检查所有正在运行的程序。
+ }{ $lock ->
+    [gone] 浏览器的锁定文件已经不在。
+    [closed_program] 浏览器的锁定文件指向一个已关闭的程序。
+    [other_program] 浏览器的锁定文件指向一个不是浏览器的程序。
+    [running_browser] 浏览器的锁定文件指向一个正在运行的浏览器。
+    [other_computer] 浏览器的锁定文件是在另一台电脑上创建的。
+   *[unreadable] 无法读取浏览器的锁定文件。
+ }
+browser_launched = 浏览器启动时间
+browser_profiles_moved = 浏览器配置文件已移动
+browser_state = { $state ->
+    [available] 有登录信息
+    [other_keychain] 无法复制（钥匙串不同）
+    [temporary] 只保存了临时登录信息
+    [nothing_saved] 没有保存任何内容
+    [protected_by_system] 操作系统保护着这个浏览器的数据
+    [unreadable] 无法读取已保存的登录信息
+    [safari] 无法从 Safari 复制
+   *[not_copyable] 无法复制
+ }
+calendars_it_may_read = 可以读取的日历
+can_read = 可以读取。
+can_read_and_act = 可以读取，也可以按按钮、填写内容和输入文字。
+chats_it_may_read = 可以读取的聊天
+checked = 检查结果
+checks_run_again = 以上内容会再检查一次。
+choose_people_in_abilities = 如果只想选择特定的人，请改在“能力”页面开启“{ $ability }”。
+clear_it = 删除记录
+commands = 命令
+contact_groups_it_may_read = 可以读取的联系人群组
+copy_a_login = 复制登录信息
+copy_login_from = 从 { $browser } 复制我的登录信息
+covers = 适用范围
+covers_every_app = 适用于所有应用，包括接管你的鼠标和键盘。
+covers_every_app_but_terminals = 适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+create_draft_in_mail = 在“邮件”应用中创建邮件草稿
+decline = 拒绝
+different_apps_run_in_it = 这个程序中可以运行不同的应用。你的允许对其中每一个都有效。
+domains_are = 网站（包括所有子域名）：{ $domains }
+dont_allow = 不允许
+dont_reply = 不发送回复
+dont_send = 不发送
+email = 邮件
+email_already_answered = 这封邮件已经有人回复过。
+email_looks_automatic = 这看起来是一封自动邮件。回复可能没有人看。
+email_not_checked = Alfonso 未能检查这封邮件。它可能是伪造的，也可能已经有人回复过。
+email_sender_not_proven = Alfonso 无法判断这封邮件是否真的来自这个地址。
+ends_early_after_a_restart = 如果“{ -browser-and-computer-use }”重新启动，会提前结束。
+fix_the_fonso_browser = 修复 Fonso 的浏览器
+from = 复制来源
+front_and_pointer_in_any_app = 在屏幕上的任何应用中：把应用切换到最前面，在其中输入文字，并移动你真正的鼠标指针。
+i_sign_in_myself = 我自己登录
+in_a_new_empty_window = { $system ->
+    [windows] 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。这次登录使用的临时文件夹只存在几分钟。在 Windows 上，除系统自带的备份外，其他备份程序在此期间可能会备份它。
+   *[any] 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。
+ }
+in_your_login_store = 这台电脑上的“{ -credential-vault }”。
+keep_it_locked = 保持锁定
+keeps_profiles = 保留 { $count } 个浏览器配置文件。
+last_browser_not_confirmed_closed = 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+launched_at = { $at }
+let_fonso_use_ability = 允许 { $fonso } 使用能力“{ $ability }”吗？
+limit = 影响范围
+location = 位置
+mail_adds_it_below = “邮件”应用会把它加在回复下方。
+mail_it_may_read = 可以读取的邮件
+mailboxes_it_may_read = 可以读取的邮箱
+may_sign_you_out_elsewhere = 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
+mouse_in_app_covers = { $app ->
+    [missing] { $time } 内在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
+   *[other] { $time } 内在 { $app } 中使用你的鼠标。在此期间，{ $app } 可能会切换到最前面。
+ }
+named_access_covers = { $access ->
+    [browse] 浏览：读取页面，点击普通的链接和按钮。
+    [edit] 编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+   *[full] 完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+ }
+no_cookie_is_read = 任何 Fonso 或辅助智能体都不会读取 Cookie 的内容。
+not_audited = 未经 CortexKit 审查。
+note = 注意
+noun_app = 应用
+noun_calendar = 日历
+noun_chat = 聊天
+noun_contact_group = 联系人群组
+noun_mail_command = 命令
+noun_mailbox = 邮箱
+noun_reminder_list = 提醒列表
+noun_site = 网站
+number_of_profiles = { $count }
+only_fonso_profiles = 只影响 Fonso 浏览器的配置文件，不影响你自己的浏览器。
+only_over_https = 仅限通过标准端口（443）的加密连接（HTTPS）。
+opened_after_sign_in = 登录后打开的页面
+original_email = 原邮件
+other_browsers = 其他浏览器
+other_programs_can_change_it = 其他程序可以更改这个应用的文件。
+privacy = 隐私
+profiles_affected = 受影响的配置文件
+public_sites_ask_again = 对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+publisher = 发布者
+publisher_and_version = { $publisher } · 版本 { $version }
+reading_and_acting_in_app = 在这个应用中读取和操作。
+reminder_lists_it_may_read = 可以读取的提醒列表
+reply = 发送回复
+reply_to_this_email = 回复这封邮件吗？
+save_a_login = 保存登录信息
+send = 发送
+send_email_in_mail = 用“邮件”应用发送邮件
+send_email_with_apple_mail = 用 Apple Mail 发送邮件
+shows_your_own_network = 这个页面还会显示你自己网络中的内容。如果你允许访问，Fonso 也会看到这些内容。
+sign_in_page = 登录页面
+signature_has_changed = 自你允许这个应用以来，它的数字签名已经改变。它可能不是你当时允许的那个应用。
+site = 网站
+site_can_save_by_itself = Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+sites_are = 网站（不包括子域名）：{ $sites }
+sites_it_may_open = 可以打开的网站
+storage = 保存位置
+subdomains_only_over_https = 对于包括子域名的网站：仅限通过标准端口（443）的加密连接（HTTPS）。
+switches_accessibility_on = 这也会开启桌面的无障碍功能。没有它，Fonso 就看不到你的应用。
+terminal_runs_commands = { $fonso ->
+    [missing] 在终端中，这个 Fonso 可以用你的身份运行任何命令。
+   *[other] 在终端中，{ $fonso } 可以用你的身份运行任何命令。
+ }
+the_ability = { $ability }
+the_fonso_browser_profile = Fonso 浏览器的配置文件
+the_fonso_browser_profiles = Fonso 浏览器的配置文件
+these_sites = { $sites }
+time_not_recorded = 时间没有记录
+to_stop = 如何停止
+touch_mouse_or_keyboard = 移动鼠标或按任意键。
+unknown = 未知
+use_app_for_a_while = { $app ->
+    [missing] 允许 { $time }：一个名称无法读取的应用
+   *[other] 允许 { $time }：{ $app }
+ }
+use_computer_for_a_while = 允许使用整台电脑 { $time }
+use_them_here = 在新位置使用
+warning = 警告
+what_access_covers = { $access ->
+    [browse] 读取页面，点击普通的链接和按钮。
+    [edit] 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+   *[full] 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+ }
+why = 原因
+writing_in_apple_mail = 在 Apple Mail 中写邮件
+your_mouse_and_keyboard = 你的鼠标和键盘
+your_own_chrome = 你自己的 Chrome，其中有你的登录状态
+your_own_network = 你自己的网络

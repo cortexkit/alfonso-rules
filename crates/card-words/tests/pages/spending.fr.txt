@@ -301,5 +301,3 @@ Votre limite quotidienne de $5.00 est épuisée. Cette demande pourrait coûter 
 [ Ne pas autoriser ]
 
 La dépense reste bloquée tant qu’elle dépasse la limite.
-
-

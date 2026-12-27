@@ -685,3 +685,9 @@ row_catching_up = { $computer ->
         [unnamed] Henüz geçerli değil: O bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
        *[other] Henüz geçerli değil: { $computer }, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
     }
+fonso_not_made_here = { $computer ->
+        [here] Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        [unnamed] Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+       *[other] Şu anda { $computer } bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+    }
+    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.

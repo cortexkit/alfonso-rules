@@ -242,5 +242,3 @@ Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: 
     Klasör | /example/orchard
     Neden | Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde Cedar Sync programının bu klasöre erişmesine izin verin ve yeniden deneyin.
 
-
-

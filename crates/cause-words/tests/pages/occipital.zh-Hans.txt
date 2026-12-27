@@ -16,4 +16,3 @@ session_unknown
 watch_capacity
     all: 同时打开的聊天太多。
         help: 请关闭另一个聊天，然后重试。
-

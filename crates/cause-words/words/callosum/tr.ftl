@@ -853,6 +853,20 @@ pair_device_with_computers = { $class ->
                     }
             }
     }
+# Asked before pairing a phone or desktop app to one or more computers. Yes gives the named device standard access to them.
+# $class: phone or desktop app. $key: its short fingerprint. $computers: every name in straight quotes; if two computers have the same name,
+# each has its short key in brackets after it.
+pair_device_with_listed_computers = { $class ->
+        [phone] { $computers ->
+                [one] “{ $device }” telefonuna (anahtarı: { $key }) { $computers } bilgisayarında standart erişim verilsin mi? Oturumlar ve anahtarlar için o bilgisayarda ayrıca onay gerekir.
+               *[other] “{ $device }” telefonuna (anahtarı: { $key }) şu bilgisayarlarda ({ $computers }) standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+            }
+       *[app] { $computers ->
+                [one] “{ $device }” masaüstü uygulamasına (anahtarı: { $key }) { $computers } bilgisayarında standart erişim verilsin mi? Oturumlar ve anahtarlar için o bilgisayarda ayrıca onay gerekebilir.
+               *[other] “{ $device }” masaüstü uygulamasına (anahtarı: { $key }) şu bilgisayarlarda ({ $computers }) standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
+            }
+    }
+
 pair_introduced_computer = { $here ->
         [named] { $local_computer ->
                 [missing] Bu bilgisayar “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin mi? “{ $introducer }”, “{ $target }” bilgisayarına kefil oluyor. “{ $target }”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.

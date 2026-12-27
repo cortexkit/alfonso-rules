@@ -5,11 +5,11 @@
 //! when there's exactly one for each change of the plan, in its order. A single one that doesn't fit could stand at another setting
 //! than its own. Then all of them are dropped, and the page shows path and values.
 
-use phone_signed::Change;
+use phone_signed::{Change, Facts, Place, Reading, Settings};
 use serde::Deserialize;
 use serde_json::value::RawValue;
 
-use crate::authors::{self, ChangedBy};
+use crate::authors::{self, ChangedBy, NoDoes};
 use crate::hidden::is_blank;
 use crate::path::one_line;
 use crate::raw::Object;
@@ -67,6 +67,58 @@ struct Texts {
 #[derive(Deserialize)]
 struct Direction {
     direction: String,
+}
+
+/// A card of changed settings, read without the page of an approval.
+#[derive(Clone, Debug, PartialEq)]
+pub struct ChangedSettings {
+    /// The plan itself, which is what a yes is about.
+    pub plan: Settings,
+    /// Its changes in the order in which they are drawn, each with its words and with who changed it. There's one for each change of the plan.
+    pub rows: Vec<ChangeRow>,
+    /// What the no does.
+    pub no_does: NoDoes,
+}
+
+/// Reads what stands on a card of changed settings, for an app that has a page and an answer of its own for it.
+///
+/// It gives the same rows as [`Signed::changes`](crate::Signed::changes), after the same comparison with the plan, so that no name and no
+/// text can stand at another setting than its own. `place` has this device's names for the Fonsos.
+///
+/// **It doesn't say whether the card may be allowed,** or whether it's still open. An app that answers through
+/// [`Approval`](crate::Approval) takes the rows from its page.
+///
+/// `None` if it isn't such a card, or if its plan can't be read.
+pub fn changed_settings(card: &RawValue, place: &Place) -> Option<ChangedSettings> {
+    let Reading::Here(signed) = phone_signed::read(card, place) else {
+        return None;
+    };
+    let Some(Facts::Settings(plan)) = signed.facts() else {
+        return None;
+    };
+    let card = Object::read(card)?;
+    let mut unknown = Vec::new();
+    let mut all = rows(&card, &plan.changes, &mut unknown);
+    for row in &mut all {
+        row.changed_by = row.changed_by.as_ref().map(|by| by.named(place));
+    }
+    let options: Vec<Answer> = card.glance("options").unwrap_or_default();
+    let label = |id: &str| {
+        let mut its = options.iter().filter(|option| option.id == id);
+        its.next().map(|option| option.label.as_str())
+    };
+    Some(ChangedSettings {
+        plan: plan.clone(),
+        rows: all,
+        no_does: NoDoes::read(&card, label, &mut unknown),
+    })
+}
+
+/// One of the card's answers, as far as its text says what the no does.
+#[derive(Deserialize)]
+struct Answer {
+    id: String,
+    label: String,
 }
 
 /// The changes of this plan in the order of the page. What doesn't fit the plan is noted and left out.

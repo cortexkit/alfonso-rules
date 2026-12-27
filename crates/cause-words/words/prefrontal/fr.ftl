@@ -336,6 +336,20 @@ model_not_offered = { $computer ->
        *[other] { $model } n’est pas disponible sur { $computer }.
     }
     .help = Choisissez un autre modèle.
+move_part_missing = { $problem ->
+        [switched_off] « { $module } » est désactivé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        [too_old] « { $module } » est trop ancien sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        [not_running] « { $module } » ne fonctionne pas sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        [not_installed] « { $module } » n’est pas installé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+       *[other] « { $module } » ne peut pas être utilisé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+    }
+    .help = { $problem ->
+        [switched_off] Activez-le là-bas, puis déplacez à nouveau le Fonso.
+        [too_old] Mettez-le à jour là-bas, puis déplacez à nouveau le Fonso.
+        [not_running] Démarrez-le là-bas, puis déplacez à nouveau le Fonso.
+        [not_installed] Installez-le là-bas, puis déplacez à nouveau le Fonso.
+       *[other] Vérifiez-le là-bas, puis déplacez à nouveau le Fonso.
+    }
 needed_by_persona = Le persona de ce Fonso en a besoin, donc cela reste activé.
 no_account_usable = Aucun compte ne peut être utilisé pour les modèles de cette tâche.
     .help = Vérifiez vos sessions.
@@ -557,6 +571,28 @@ restore_cut_off = La restauration s’est arrêtée en cours de route, donc vos 
         [here] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur cet ordinateur sont toujours là.
         [unnamed] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur l’ordinateur sont toujours là.
        *[other] Annulez la restauration, puis relancez-la. Les données qui étaient auparavant sur { $computer } sont toujours là.
+    }
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+                [unnamed] Un Fonso qui vit maintenant sur l’ordinateur concerné perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+               *[other] Un Fonso qui vit maintenant sur { $computer } perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+            }
+        [one] { $computer ->
+                [here] { $fonsos } vit maintenant sur cet ordinateur et perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+                [unnamed] { $fonsos } vit maintenant sur l’ordinateur concerné et perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+               *[other] { $fonsos } vit maintenant sur { $computer } et perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+            }
+       *[other] { $computer ->
+                [here] { $fonsos } vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+                [unnamed] { $fonsos } vivent maintenant sur l’ordinateur concerné et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+               *[other] { $fonsos } vivent maintenant sur { $computer } et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+            }
+    }
+    .help = { $fonsos ->
+        [missing] Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+        [one] Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+       *[other] Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
     }
 review_gone = Cette relecture n’existe plus.
 review_note_too_long = Cette note est trop longue.

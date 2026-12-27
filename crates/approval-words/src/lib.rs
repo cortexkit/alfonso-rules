@@ -57,7 +57,7 @@ pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
 pub use phone_approval::SignWords;
 pub use settings::{
     AuthorWords, ChangeWords, ChangedByWords, EntryWords, PolicyWords, RollbackWords, SettingValue,
-    SettingsWords, StartWords, changed_by,
+    SettingsCardWords, SettingsWords, StartWords, changed_by, settings_card,
 };
 pub use signed::{
     DestinationWords, InstallRequestWords, InstallWords, PermissionRow, RequestWords,

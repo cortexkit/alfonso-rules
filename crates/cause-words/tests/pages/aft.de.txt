@@ -1,3 +1,384 @@
+bubblewrap_blocked
+    all: Linux lässt das Programm bubblewrap auf diesem Computer nicht laufen. Die Befehle der Fonsos sind hier weniger gut geschützt.
+        short: Befehle sind weniger gut geschützt
+    on studio: Linux lässt das Programm bubblewrap auf studio nicht laufen. Die Befehle der Fonsos sind dort weniger gut geschützt.
+        short: Befehle sind weniger gut geschützt
+    on one without a name: Linux lässt das Programm bubblewrap auf dem anderen Computer nicht laufen. Die Befehle der Fonsos sind dort weniger gut geschützt.
+        short: Befehle sind weniger gut geschützt
+
+bubblewrap_install_apt
+    all: Die Befehle der Fonsos brauchen bubblewrap für einen besseren Schutz.
+        help: Installiere bubblewrap mit apt.
+        command: sudo apt install bubblewrap
+
+bubblewrap_install_dnf
+    all: Die Befehle der Fonsos brauchen bubblewrap für einen besseren Schutz.
+        help: Installiere bubblewrap mit dnf.
+        command: sudo dnf install bubblewrap
+
+bubblewrap_missing
+    all: Die Befehle der Fonsos sind auf diesem Computer weniger gut geschützt. Das Programm bubblewrap fehlt.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere das Paket bubblewrap und lass CortexKit sich danach erneut prüfen.
+    on studio: Die Befehle der Fonsos sind auf studio weniger gut geschützt. Das Programm bubblewrap fehlt.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere das Paket bubblewrap und lass CortexKit sich danach erneut prüfen.
+    on one without a name: Die Befehle der Fonsos sind auf dem anderen Computer weniger gut geschützt. Das Programm bubblewrap fehlt.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere das Paket bubblewrap und lass CortexKit sich danach erneut prüfen.
+
+bubblewrap_needs_ubuntu_setup
+    all: Die Befehle der Fonsos sind auf diesem Computer weniger gut geschützt. Unter Ubuntu braucht bubblewrap eine zusätzliche Einrichtung.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere bubblewrap und lade das Profil, das Ubuntu dafür mitliefert.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on studio: Die Befehle der Fonsos sind auf studio weniger gut geschützt. Unter Ubuntu braucht bubblewrap eine zusätzliche Einrichtung.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere bubblewrap und lade das Profil, das Ubuntu dafür mitliefert.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on one without a name: Die Befehle der Fonsos sind auf dem anderen Computer weniger gut geschützt. Unter Ubuntu braucht bubblewrap eine zusätzliche Einrichtung.
+        short: Befehle sind weniger gut geschützt
+        help: Installiere bubblewrap und lade das Profil, das Ubuntu dafür mitliefert.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+
+bubblewrap_needs_update
+    all: Die Befehle der Fonsos sind auf diesem Computer weniger gut geschützt. Das Programm bubblewrap ist hier zu alt.
+        short: Befehle sind weniger gut geschützt
+        help: Eine neuere Hauptversion von Linux auf diesem Computer sollte ein neueres bubblewrap mitbringen. Bis dahin kannst du CortexKit wie bisher benutzen.
+    on studio: Die Befehle der Fonsos sind auf studio weniger gut geschützt. Das Programm bubblewrap ist dort zu alt.
+        short: Befehle sind weniger gut geschützt
+        help: Eine neuere Hauptversion von Linux auf studio sollte ein neueres bubblewrap mitbringen. Bis dahin kannst du CortexKit wie bisher benutzen.
+    on one without a name: Die Befehle der Fonsos sind auf dem anderen Computer weniger gut geschützt. Das Programm bubblewrap ist dort zu alt.
+        short: Befehle sind weniger gut geschützt
+        help: Eine neuere Hauptversion von Linux auf dem anderen Computer sollte ein neueres bubblewrap mitbringen. Bis dahin kannst du CortexKit wie bisher benutzen.
+
+call_graph_late
+    all: „Grundwerkzeuge für Agenten“ konnten seit über einer Stunde die Übersicht darüber, welche Funktionen einander aufrufen, nicht fertigstellen. Dateien und Befehle funktionieren. Die Suche nach solchen Aufrufen kann unvollständig sein.
+        short: Funktionsaufrufe werden eventuell nicht alle gefunden
+
+card_check_moved
+    all: Die Einstellung für die Identitätsprüfung vor einer Genehmigung gehört jetzt zu „Genehmigungen“. „Grundwerkzeuge für Agenten“ lesen approvals.card_check nicht mehr.
+        short: Identitätsprüfung jetzt unter „Genehmigungen“
+
+chat_busy
+    all: Der Verlauf zum Rückgängigmachen in diesem Chat wird gerade verwendet.
+        help: Versuche es in einer Minute erneut.
+
+command_lookup_unconfirmed
+    all: „Grundwerkzeuge für Agenten“ können nicht feststellen, ob dieser Befehl noch läuft, und haben daher kein Stoppsignal gesendet.
+        short: Status des Befehls unklar
+        help: Sieh nach, in welchem Zustand der Befehl ist.
+
+command_message_check
+    all: „Grundwerkzeuge für Agenten“ prüfen, ob eine Nachricht zu einem laufenden Befehl fehlt. Du musst nichts tun.
+        short: Prüfung auf fehlende Befehlsnachricht
+
+command_message_missed
+    all: „Grundwerkzeuge für Agenten“ haben möglicherweise eine Nachricht zu einem Befehl verpasst. Der Befehl selbst ist nicht betroffen. Prüfe seine Ausgabe direkt.
+        short: Eine Befehlsnachricht fehlt möglicherweise
+
+command_record_gone
+    all: Dieser Befehl steht hier nicht in der Liste.
+        help: Aktualisiere die Liste der Befehle.
+    on studio: Dieser Befehl steht auf studio nicht in der Liste.
+        help: Aktualisiere die Liste der Befehle.
+    on one without a name: Dieser Befehl steht auf dem anderen Computer nicht in der Liste.
+        help: Aktualisiere die Liste der Befehle.
+
+command_results_delayed
+    all: „Grundwerkzeuge für Agenten“ können gerade einige Ergebnisse von Hintergrundbefehlen nicht zustellen. Dateien und Befehle funktionieren. Die Zustellung wird von selbst weiter versucht.
+        short: Einige Befehlsergebnisse verspäten sich
+
+command_stop_unconfirmed
+    all: „Grundwerkzeuge für Agenten“ konnten nicht bestätigen, dass der Befehl gestoppt wurde.
+        help: Prüfe den Status des Befehls, bevor du es erneut versuchst.
+
+data_folder_unusable
+    all: „Grundwerkzeuge für Agenten“ können nicht starten, weil sie ihren Datenordner nicht verwenden können.
+        help: Prüfe, ob das Laufwerk verfügbar und nicht schreibgeschützt ist.
+
+data_format_file_unreadable
+    all: „Grundwerkzeuge für Agenten“ können die Datei model.json mit dem Datenformat nicht lesen und deshalb nicht starten.
+        short: Kein Start: Datenformatdatei nicht lesbar
+        help: Schick uns einen Bericht, damit wir uns das ansehen können.
+        command: ck doctor --issue
+    without path: „Grundwerkzeuge für Agenten“ können die Datei mit dem Datenformat nicht lesen und deshalb nicht starten.
+        short: Kein Start: Datenformatdatei nicht lesbar
+        help: Schick uns einen Bericht, damit wir uns das ansehen können.
+        command: ck doctor --issue
+
+data_format_needs_update
+    all: Die gespeicherten Daten brauchen eine neuere Version von „Grundwerkzeuge für Agenten“.
+        help: Aktualisiere „Grundwerkzeuge für Agenten“.
+
+disk_almost_full
+    all: Auf dem Laufwerk mit den Daten von „Grundwerkzeuge für Agenten“ sind nur noch 5 MB frei.
+        help: Mach etwas Platz frei.
+
+disk_check_unavailable
+    all: „Grundwerkzeuge für Agenten“ konnten nicht prüfen, wie viel Platz auf dem Laufwerk frei ist.
+
+first_check_pending
+    all: „Grundwerkzeuge für Agenten“ funktionieren, haben ihre erste Prüfung aber noch nicht abgeschlossen.
+        help: Sieh in ein paar Minuten wieder nach.
+
+first_settings_wait_for_approval
+    all: „Grundwerkzeuge für Agenten“ warten auf dich. Prüfe und genehmige ihre Einstellungen in CortexKit, dann starten die Werkzeuge.
+        short: Einstellungen genehmigen, um Werkzeuge zu starten
+
+github_bot_unconfirmed
+    all: Fonsos können gerade nicht als dein Bot auf GitHub schreiben, weil „Dienstverbindungen“ den Bot nicht bestätigen können. Andere Funktionen von „Grundwerkzeuge für Agenten“ sind nicht betroffen.
+        short: Fonsos können nicht als dein GitHub-Bot schreiben
+
+head_landlock_unavailable
+    all: Deine Fonsos können auf der gewählten Sicherheitsstufe der Sandbox selbst keine Befehle ausführen. Die Sandbox braucht Linux 5.13 oder neuer mit aktiviertem Landlock.
+        short: Fonsos können auf dieser Stufe keine Befehle ausführen
+
+head_sandbox_needs_landlock
+    all: Die eigenen Befehle deiner Fonsos laufen ohne Sandbox, weil Landlock nicht verfügbar ist. Die Sandbox braucht Linux 5.13 oder neuer mit aktiviertem Landlock.
+        short: Befehle der Fonsos laufen ohne Sandbox
+
+index_from_newer_version
+    all: Ein Suchindex stammt aus einer neueren Version von „Grundwerkzeuge für Agenten“.
+        help: Aktualisiere „Grundwerkzeuge für Agenten“.
+
+index_update_failed
+    all: „Grundwerkzeuge für Agenten“ konnten die Suchindizes für 2 Projekte nicht aktualisieren. Dateien und Befehle funktionieren. Die Suche dort kann langsamer sein oder die neuesten Änderungen übersehen.
+        short: Die Projektsuche kann Änderungen übersehen
+    projects 0: „Grundwerkzeuge für Agenten“ konnten die Suchindizes einiger Projekte nicht aktualisieren. Dateien und Befehle funktionieren. Die Suche dort kann langsamer sein oder die neuesten Änderungen übersehen.
+        short: Die Projektsuche kann Änderungen übersehen
+    projects 1: „Grundwerkzeuge für Agenten“ konnten den Suchindex eines Projekts nicht aktualisieren. Dateien und Befehle funktionieren. Die Suche dort kann langsamer sein oder die neuesten Änderungen übersehen.
+        short: Die Projektsuche kann Änderungen übersehen
+    projects 5: „Grundwerkzeuge für Agenten“ konnten die Suchindizes für 5 Projekte nicht aktualisieren. Dateien und Befehle funktionieren. Die Suche dort kann langsamer sein oder die neuesten Änderungen übersehen.
+        short: Die Projektsuche kann Änderungen übersehen
+    projects 1000000: „Grundwerkzeuge für Agenten“ konnten die Suchindizes für 1000000 Projekte nicht aktualisieren. Dateien und Befehle funktionieren. Die Suche dort kann langsamer sein oder die neuesten Änderungen übersehen.
+        short: Die Projektsuche kann Änderungen übersehen
+
+indexes_preparing
+    all: „Grundwerkzeuge für Agenten“ bereiten die Suchindizes deiner Projekte vor. Du kannst die Werkzeuge in der Zwischenzeit weiterverwenden.
+
+landlock_unavailable
+    all: Hilfsagenten können auf diesem Computer keine Befehle ausführen. Die Sandbox von „Grundwerkzeuge für Agenten“ braucht Linux 5.13 oder neuer mit aktiviertem Landlock.
+        short: Hilfsagenten können keine Befehle ausführen
+    on studio: Hilfsagenten können auf studio keine Befehle ausführen. Die Sandbox von „Grundwerkzeuge für Agenten“ braucht Linux 5.13 oder neuer mit aktiviertem Landlock.
+        short: Hilfsagenten können keine Befehle ausführen
+    on one without a name: Hilfsagenten können auf dem anderen Computer keine Befehle ausführen. Die Sandbox von „Grundwerkzeuge für Agenten“ braucht Linux 5.13 oder neuer mit aktiviertem Landlock.
+        short: Hilfsagenten können keine Befehle ausführen
+
+meaning_engine_missing
+    all: Die Suche nach Bedeutung ist aus, weil „Zugangsdaten-Tresor“ nicht installiert ist. Die Textsuche funktioniert weiterhin.
+        help: Installiere „Zugangsdaten-Tresor“.
+    module without a name: Die Suche nach Bedeutung ist aus, weil „newer-than-this“ nicht installiert ist. Die Textsuche funktioniert weiterhin.
+        help: Installiere „newer-than-this“.
+
+meaning_graphics_unsupported
+    all: Die Suche nach Bedeutung ist aus, weil die Grafikhardware auf diesem Computer sie nicht unterstützt. Die Textsuche funktioniert weiterhin.
+        short: Nur die Textsuche ist verfügbar
+    on studio: Die Suche nach Bedeutung ist aus, weil die Grafikhardware auf studio sie nicht unterstützt. Die Textsuche funktioniert weiterhin.
+        short: Nur die Textsuche ist verfügbar
+    on one without a name: Die Suche nach Bedeutung ist aus, weil die Grafikhardware auf dem anderen Computer sie nicht unterstützt. Die Textsuche funktioniert weiterhin.
+        short: Nur die Textsuche ist verfügbar
+
+meaning_index_late
+    all: „Grundwerkzeuge für Agenten“ konnten die Suche nach Bedeutung seit über einer Stunde nicht vorbereiten. Dateien und Befehle funktionieren. Die Suche kann langsamer sein oder weniger finden.
+        short: Suche nach Bedeutung noch nicht bereit
+
+meaning_model_missing
+    all: Die Suche nach Bedeutung ist aus, weil das Modell Claude Opus 5 nicht installiert ist. Die Textsuche funktioniert weiterhin.
+        help: Lade das Modell herunter (5 MB).
+
+page_file_closed
+    all: Deine Zugriffsregeln lassen nicht zu, dass „Grundwerkzeuge für Agenten“ die Datei model.json öffnen.
+        short: Zugriffsregeln sperren die Seitendatei
+    without file: Deine Zugriffsregeln lassen nicht zu, dass „Grundwerkzeuge für Agenten“ die Seitendatei öffnen.
+        short: Zugriffsregeln sperren die Seitendatei
+
+page_file_missing
+    all: Die Seitendatei model.json wurde nicht gefunden.
+        help: Prüfe, ob es die ausgewählte Datei gibt.
+    without file: Die Seitendatei wurde nicht gefunden.
+        help: Prüfe, ob es die ausgewählte Datei gibt.
+
+page_file_unconfirmed
+    all: „Grundwerkzeuge für Agenten“ konnten nicht feststellen, warum sie die Datei model.json nicht lesen konnten.
+        short: Unklar, warum die Datei nicht lesbar ist
+        help: Prüfe, ob die Datei verfügbar ist.
+    without file: „Grundwerkzeuge für Agenten“ konnten nicht feststellen, warum sie die Seitendatei nicht lesen konnten.
+        short: Unklar, warum die Datei nicht lesbar ist
+        help: Prüfe, ob die Datei verfügbar ist.
+
+page_too_big
+    all: Die Seite ist größer als 5 MB und kann deshalb nicht angezeigt werden.
+
+permission_gone
+    all: Diese gespeicherte Berechtigung steht nicht mehr in der Liste.
+        help: Aktualisiere die Liste der Berechtigungen.
+
+plugin_needs_update
+    all: Das Plugin Bike Rides ist älter als die installierte Version von „Grundwerkzeuge für Agenten“. Es kann keine Dateien mehr bearbeiten und keine Befehle mehr ausführen.
+        short: Zum Bearbeiten und Ausführen Bike Rides aktualisieren
+        help: Aktualisiere das Plugin.
+        command: npx @cortexkit/aft@latest doctor --fix
+
+sandbox_sockets_open
+    all: Ein Befehl kann auf deine gespeicherten Schlüssel und Passwörter sowie auf CortexKits eigene Dateien zugreifen, weil er Programme außerhalb seiner Grenzen starten kann.
+        short: Befehle erreichen gespeicherte Schlüssel und Passwörter
+
+sandbox_sockets_restricted
+    all: Befehle können weiterhin die meisten deiner Dateien ändern und CortexKits eigene Dateien lesen. Docker, dein SSH-Agent und andere Programme außerhalb des Projekts lassen sich damit nicht nutzen.
+        short: Befehle haben weiter Zugriff auf viele Dateien
+
+saved_folder_moved
+    all: „Grundwerkzeuge für Agenten“ halten den Suchindex für einen gespeicherten Ordner nicht mehr aktuell, weil der Ordner jetzt auf einen anderen Ort verweist. Die Suche kann andere Ordner weiter erfassen.
+        short: Suchindex eines Ordners wird nicht mehr aktualisiert
+
+saved_keys_memory_unsupported
+    all: Fonsos können auf diesem Computer keine gespeicherten Schlüssel verwenden, weil Linux hier nicht verhindern kann, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz fehlt
+    on studio: Fonsos können auf studio keine gespeicherten Schlüssel verwenden, weil Linux dort nicht verhindern kann, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz fehlt
+    on one without a name: Fonsos können auf dem anderen Computer keine gespeicherten Schlüssel verwenden, weil Linux dort nicht verhindern kann, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz fehlt
+
+saved_keys_need_memory_protection
+    all: Fonsos können auf diesem Computer keine gespeicherten Schlüssel verwenden, weil Linux hier zulässt, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz aus
+        help: Verhindere mit diesem Befehl, dass Programme gegenseitig ihren Speicher lesen.
+        command: ck setup operator-prompt
+    on studio: Fonsos können auf studio keine gespeicherten Schlüssel verwenden, weil Linux dort zulässt, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz aus
+        help: Verhindere mit diesem Befehl, dass Programme gegenseitig ihren Speicher lesen.
+        command: ck setup operator-prompt
+    on one without a name: Fonsos können auf dem anderen Computer keine gespeicherten Schlüssel verwenden, weil Linux dort zulässt, dass Programme gegenseitig ihren Speicher lesen.
+        short: Gespeicherte Schlüssel gesperrt: Speicherschutz aus
+        help: Verhindere mit diesem Befehl, dass Programme gegenseitig ihren Speicher lesen.
+        command: ck setup operator-prompt
+
+search_paused_disk_full
+    all: Das Laufwerk ist voll. „Grundwerkzeuge für Agenten“ funktionieren, aber die Suche kann die neuesten Änderungen übersehen, bis wieder Platz frei ist.
+        short: Laufwerk voll: Suche kann Änderungen übersehen
+
+service_setup_unfinished
+    all: „Grundwerkzeuge für Agenten“ können ihre Werkzeuge nicht starten, weil die Einrichtung mit dem CortexKit-Dienst noch nicht abgeschlossen ist. Sie versuchen es von selbst weiter.
+        short: Werkzeuge warten auf den Abschluss der Einrichtung
+
+service_too_old
+    all: Einige Funktionen von „Grundwerkzeuge für Agenten“ brauchen eine neuere Version von CortexKit. Dateien, Suche und Befehle funktionieren.
+        short: Einige Werkzeuge brauchen ein neueres CortexKit
+        help: Aktualisiere CortexKit.
+
+settings_disagree
+    all: „Grundwerkzeuge für Agenten“ können nicht starten, weil ihre Einstellungen nicht mit denen in CortexKit übereinstimmen.
+        short: Kein Start: Einstellungen stimmen nicht überein
+        help: Prüfe die Einstellungen und aktualisiere danach CortexKit.
+
+settings_file_could_not_read
+    all: „Grundwerkzeuge für Agenten“ konnten ihre Einstellungsdatei model.json nicht lesen.
+        help: Prüfe, ob die Datei verfügbar und lesbar ist.
+    without path: „Grundwerkzeuge für Agenten“ konnten ihre Einstellungsdatei nicht lesen.
+        help: Prüfe, ob die Datei verfügbar und lesbar ist.
+
+settings_file_not_utf8
+    all: Die Einstellungsdatei model.json ist nicht im Textformat UTF-8 gespeichert.
+        help: Speichere die Datei als UTF-8.
+    without path: Die Einstellungsdatei ist nicht im Textformat UTF-8 gespeichert.
+        help: Speichere die Datei als UTF-8.
+
+settings_file_too_large
+    all: Die Einstellungsdatei model.json ist zu groß zum Lesen.
+        help: Verkleinere die Datei.
+    without path: Die Einstellungsdatei ist zu groß zum Lesen.
+        help: Verkleinere die Datei.
+
+settings_file_unusable
+    all: „Grundwerkzeuge für Agenten“ können ihre Einstellungsdatei nicht verwenden. Sie verwenden die Standardeinstellungen und können strengere Grenzen anwenden.
+        short: Standardeinstellungen werden verwendet
+        help: Prüfe, welche Einstellungen nicht gelesen werden konnten.
+
+settings_invalid_jsonc
+    all: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 2 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    line 0: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 0 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    line 1: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 1 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    line 5: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 5 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    line 1000000: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 1000000 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    without line: Die Einstellungsdatei model.json enthält einen Schreibfehler.
+        help: Suche nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    without path: Die Einstellungsdatei von „Grundwerkzeuge für Agenten“ enthält einen Schreibfehler.
+        help: Suche in der Nähe von Zeile 2 nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+    without path or line: Die Einstellungsdatei von „Grundwerkzeuge für Agenten“ enthält einen Schreibfehler.
+        help: Suche nach einem fehlenden Komma, Anführungszeichen oder einer fehlenden Klammer.
+
+settings_retired_keys
+    all: Die Einstellungsdatei von „Grundwerkzeuge für Agenten“ verwendet alte Namen für Einstellungen.
+        help: Lass CortexKit diese Namen ändern.
+        command: ck doctor --fix
+
+settings_skipped
+    all: „Grundwerkzeuge für Agenten“ lassen einige Einstellungen in ihrer Datei aus, weil sie sie nicht verwenden können. Die restlichen Einstellungen funktionieren.
+        short: Einige Einstellungen wurden ausgelassen
+        help: Prüfe die ausgelassenen Einstellungen.
+
+settings_wait_for_approval
+    all: Neue Einstellungen für „Grundwerkzeuge für Agenten“ warten auf deine Genehmigung. Bis dahin gelten die Einstellungen, die du zuletzt genehmigt hast.
+        short: Neue Einstellungen warten auf Genehmigung
+
+starting
+    all: „Grundwerkzeuge für Agenten“ starten. Ihre Werkzeuge sind noch nicht bereit.
+
+stop_not_allowed_here
+    all: Von hier aus kannst du Befehle sehen, aber nicht stoppen.
+    on studio: Auf diesem Weg kannst du Befehle auf studio sehen, aber nicht stoppen.
+    on one without a name: Auf diesem Weg kannst du Befehle auf dem anderen Computer sehen, aber nicht stoppen.
+
+text_index_late
+    all: „Grundwerkzeuge für Agenten“ konnten den Index für die Textsuche seit über einer Stunde nicht fertigstellen. Dateien und Befehle funktionieren. Die Suche kann langsamer sein oder weniger finden.
+        short: Die Textsuche kann unvollständig sein
+
+too_busy_to_check
+    all: „Grundwerkzeuge für Agenten“ funktionieren, sind aber gerade zu beschäftigt, um sich selbst zu prüfen.
+        help: Sieh in ein paar Minuten wieder nach.
+
+tools_not_ready
+    all: „Grundwerkzeuge für Agenten“ konnten ihre Werkzeuge nicht startklar machen.
+        help: Starte „Grundwerkzeuge für Agenten“ neu. Wenn das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+undo_history_exists
+    all: Der Chat, der den Verlauf zum Rückgängigmachen bekommen soll, hat bereits einen eigenen Verlauf.
+
+undo_history_of_another_fonso
+    all: Der Verlauf zum Rückgängigmachen lässt sich nicht von einem Fonso zu einem anderen kopieren.
+
+undo_history_unconfirmed
+    all: „Grundwerkzeuge für Agenten“ konnten nicht bestätigen, dass der Verlauf zum Rückgängigmachen kopiert wurde.
+        help: Prüfe im neuen Chat, ob das Rückgängigmachen funktioniert, bevor du es erneut versuchst.
+
+windows_sandbox_launcher_invalid
+    all: „Grundwerkzeuge für Agenten“ konnten das Programm Claude Code zum Starten der Windows-Sandbox nicht überprüfen.
+        help: Installiere „Grundwerkzeuge für Agenten“ erneut.
+    program without a name: „Grundwerkzeuge für Agenten“ konnten das Programm newer-than-this zum Starten der Windows-Sandbox nicht überprüfen.
+        help: Installiere „Grundwerkzeuge für Agenten“ erneut.
+
+windows_sandbox_launcher_missing
+    all: Das Programm Claude Code zum Starten der Windows-Sandbox fehlt.
+        help: Installiere „Grundwerkzeuge für Agenten“ erneut.
+    program without a name: Das Programm newer-than-this zum Starten der Windows-Sandbox fehlt.
+        help: Installiere „Grundwerkzeuge für Agenten“ erneut.
+
+windows_sandbox_needs_shell
+    all: Die Windows-Sandbox braucht PowerShell 7 oder Git Bash.
+        help: Installiere PowerShell 7 mit diesem Befehl oder installiere Git Bash.
+        command: winget install --id Microsoft.PowerShell --source winget
+
+windows_sandbox_needs_update
+    all: Die Sandbox braucht Windows 11 mit den neuesten Updates.
+        help: Führe Windows Update aus und starte den Computer neu.
+
 Phrases
 
 local_secret_allow_hours (button)
@@ -155,4 +536,3 @@ permission_write_file (sentence)
 
 permission_write_tree (sentence)
     all: Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
-

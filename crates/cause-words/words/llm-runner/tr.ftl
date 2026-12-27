@@ -99,6 +99,12 @@ model_retired = { $company ->
 model_list_waits = Model listesi şu anda kontrol edilemiyor, bu yüzden yeni bir şey başlamıyor. Kontrol yapılabildiğinde bu kendiliğinden devam edecek.
 model_list_changed = Bu yanıt yazılırken model listesi değiştirildi, bu yüzden yanıt yarıda kesildi.
     .help = Yeniden sorun.
+spending_unsettled = { -spending-tracker } şimdiye kadarki harcamalarınızı hâlâ topluyor, bu yüzden sınırlarınız henüz kontrol edilemiyor.
+    .help = Bir dakika sonra tekrar deneyin.
+replaced_send_unproven = İlk mesajın modele ulaşıp ulaşmadığı bilinmiyor. Mesaj kendiliğinden yeniden gönderilmeyecek.
+    .help = Sohbeti kontrol edin. Yanıt yoksa mesajı yeniden gönderin.
+selection_changed = Mesaj gönderilmeden önce model yeniden değişti. Mesaj gönderilmedi.
+    .help = Şu anda seçili olan modeli kullanmak için mesajı yeniden gönderin.
 speed_not_available = { $model ->
         [missing] Bu model, seçtiğiniz hızda çalışamıyor.
        *[other] { $model }, seçtiğiniz hızda çalışamıyor.

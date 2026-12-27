@@ -301,5 +301,3 @@ Ausgabenübersicht
 [ Nicht erlauben ]
 
 Die Ausgabe bleibt gesperrt, solange sie das Limit überschreitet.
-
-

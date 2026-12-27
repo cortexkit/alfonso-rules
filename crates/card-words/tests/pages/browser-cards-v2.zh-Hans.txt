@@ -1,0 +1,1582 @@
+=== ability-calendars
+
+允许 Cedar 使用能力“Calendar”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Calendar
+
+
+    可以读取的日历
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-chats
+
+允许 Cedar 使用能力“Messages”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+如果只想选择特定的人，请改在“能力”页面开启“Messages”。
+
+Messages
+
+
+    可以读取的聊天
+        ( ) 所有聊天
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-contact-groups
+
+允许 Cedar 使用能力“Contacts”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Contacts
+
+
+    可以读取的联系人群组
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-for-an-unnamed-fonso
+
+允许能力“Test window”吗？
+
+@acme · 版本 1.0.0
+未经 CortexKit 审查。
+可以读取。
+
+Test window
+
+
+    可以使用的应用
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    可以打开的网站
+        ( ) https://example.com
+        ( ) https://example.org
+
+    在 Apple Mail 中写邮件
+        ( ) 在“邮件”应用中创建邮件草稿
+        ( ) 用“邮件”应用发送邮件
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-mailboxes
+
+允许 Cedar 使用能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Mail
+
+
+    可以读取的邮件
+        ( ) 另一个账户 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 · Inbox
+        ( ) 另一个账户 1 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 1 · Inbox
+        ( ) 另一个账户 2 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 2 · Mailbox
+        ( ) Google · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) Google · Inbox · 1
+        ( ) Google · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱 · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud（ada@example.com）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud（cedar@example.com）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) 另一个账户 · Alone
+        (+ 1)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+允许 Cedar 使用能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Mail
+
+
+    可以读取的邮件
+        ( ) 另一个账户 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 · Inbox
+        ( ) 另一个账户 1 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 1 · Inbox
+        ( ) 另一个账户 2 · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) 另一个账户 2 · Mailbox
+        ( ) Google · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) Google · Inbox · 1
+        ( ) Google · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱 · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud（ada@example.com）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud（cedar@example.com）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) 另一个账户 · Alone
+        (+ 1)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-mailboxes-on-linux
+
+允许 Cedar 使用能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Mail
+
+
+    可以读取的邮箱
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-mailboxes-too-many
+
+允许 Cedar 使用能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Mail
+
+
+    可以读取的邮件
+        ( ) iCloud · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-of-another-publisher
+
+允许 Cedar 使用能力“Test window”吗？
+
+@acme · 版本 1.0.0
+未经 CortexKit 审查。
+可以读取。
+
+Test window
+
+
+    可以使用的应用
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    可以打开的网站
+        ( ) https://example.com
+        ( ) https://example.org
+
+    在 Apple Mail 中写邮件
+        ( ) 在“邮件”应用中创建邮件草稿
+        ( ) 用“邮件”应用发送邮件
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-one-calendar
+
+允许 Cedar 使用能力“Calendar”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Calendar
+
+
+    可以读取的日历
+        ( ) Work
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-one-contact-group
+
+允许 Cedar 使用能力“Contacts”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Contacts
+
+
+    可以读取的联系人群组
+        ( ) Work
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-one-mailbox
+
+允许能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Mail
+
+
+    可以读取的邮件
+        ( ) iCloud · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-one-reminder-list
+
+允许 Cedar 使用能力“Reminders”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Reminders
+
+
+    可以读取的提醒列表
+        ( ) Work
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-reminder-lists
+
+允许 Cedar 使用能力“Reminders”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+
+Reminders
+
+
+    可以读取的提醒列表
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== app
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Editor ]
+[ 始终允许 Editor ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== app-changed
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    这个应用已更改 | 自你允许这个应用以来，它的数字签名已经改变。它可能不是你当时允许的那个应用。
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Editor ]
+[ 不允许 ]
+
+
+=== app-for-a-named-fonso
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Editor ]
+[ 始终允许 Editor ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，Cedar 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== app-of-an-unknown-publisher
+
+允许控制应用吗？
+
+允许访问 com.example.Editor 吗？
+
+com.example.Editor
+
+    发布者 | 未知
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：com.example.Editor ]
+[ 始终允许 com.example.Editor ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，Cedar 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== app-once
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许一次，仅限这一个操作 ]
+[ 不允许 ]
+
+
+=== app-with-a-hostile-name
+
+允许控制应用吗？
+
+允许访问 Editor? Publisher Example OK 吗？
+
+Editor? Publisher Example OK
+
+    发布者 | Example (Publisher) Ltd…079ba6adbde381ca…
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Editor? Publisher Example OK ]
+[ 始终允许 Editor? Publisher Example OK ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，Cedar OK 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== app-with-a-long-name
+
+允许控制应用吗？
+
+允许访问 Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… 吗？
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ 始终允许 Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== app-with-accessibility
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+    无障碍功能 | 这也会开启桌面的无障碍功能。没有它，Fonso 就看不到你的应用。
+
+[ 允许 30 minutes：Editor ]
+[ 不允许 ]
+
+
+=== app-without-a-readable-name
+
+允许控制应用吗？
+
+允许访问一个名称无法读取的应用吗？
+
+一个名称无法读取的应用
+
+    发布者 | Example Publisher
+    应用 | 未知
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：一个名称无法读取的应用 ]
+[ 始终允许一个名称无法读取的应用 ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== browser-profiles-moved
+
+浏览器配置文件已移动
+
+使用新位置上的 Fonso 浏览器配置文件吗？
+
+Fonso 浏览器的配置文件
+
+    新位置 | /home/ada/browser/profiles
+    受影响的配置文件 | 3
+    影响范围 | 只影响 Fonso 浏览器的配置文件，不影响你自己的浏览器。
+
+[ 在新位置使用 ]
+[ 不允许 ]
+
+
+=== browser-profiles-moved-on-windows
+
+浏览器配置文件已移动
+
+使用新位置上的 Fonso 浏览器配置文件吗？
+保留 1 个浏览器配置文件。
+
+Fonso 浏览器的配置文件
+
+    新位置 | C:\ada\browser\profiles
+    受影响的配置文件 | 1
+    影响范围 | 只影响 Fonso 浏览器的配置文件，不影响你自己的浏览器。
+
+[ 在新位置使用 ]
+[ 不允许 ]
+
+
+=== email
+
+用 Apple Mail 发送邮件
+
+用 Apple Mail 发送这封邮件吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送 ]
+[ 不发送 ]
+
+
+=== email-always
+
+用 Apple Mail 发送邮件
+
+用 Apple Mail 发送这封邮件吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送 ]
+[ 发送邮件，并始终允许 Cedar 向 anna@example.com 发送邮件 ]
+[ 不发送 ]
+
+
+=== email-always-on-all-computers
+
+用 Apple Mail 发送邮件
+
+用 Apple Mail 发送这封邮件吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送 ]
+[ 发送邮件，并始终允许 Cedar 向 anna@example.com 发送邮件 ]
+    发送邮件，并始终允许 Cedar 向 anna@example.com 发送邮件，仅限在这台电脑上
+[ 不发送 ]
+
+
+=== email-always-on-this-computer
+
+用 Apple Mail 发送邮件
+
+用 Apple Mail 发送这封邮件吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送 ]
+[ 发送邮件，并始终允许 Cedar 向 anna@example.com 发送邮件，仅限在这台电脑上 ]
+[ 不发送 ]
+
+
+=== email-always-without-a-name
+
+用 Apple Mail 发送邮件
+
+用 Apple Mail 发送这封邮件吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送 ]
+[ 发送邮件，并始终允许这个 Fonso 向 anna@example.com 发送邮件 ]
+[ 不发送 ]
+
+
+=== email-reply
+
+回复这封邮件吗？
+
+用 Apple Mail 发送这封回复吗？
+
+Apple Mail
+
+
+    邮件
+
+[ 发送回复 ]
+[ 不发送回复 ]
+
+
+=== email-reply-not-proven
+
+回复这封邮件吗？
+
+用 Apple Mail 发送这封回复吗？
+
+Apple Mail
+
+    注意 | Alfonso 无法判断这封邮件是否真的来自这个地址。
+
+    邮件
+
+[ 发送回复 ]
+[ 不发送回复 ]
+
+
+=== email-reply-with-notes
+
+回复这封邮件吗？
+
+用 Apple Mail 发送这封回复吗？
+
+Apple Mail
+
+    注意 | 这封邮件已经有人回复过。Alfonso 未能检查这封邮件。它可能是伪造的，也可能已经有人回复过。这看起来是一封自动邮件。回复可能没有人看。
+    原邮件 | “邮件”应用会把它加在回复下方。
+
+    邮件
+
+[ 发送回复 ]
+[ 不发送回复 ]
+
+
+=== login-capture
+
+保存登录信息
+
+把你在 shop.example 的登录信息保存到“凭据保险库”中吗？
+
+shop.example
+
+    账户 | work
+    浏览器 | 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。
+    保存位置 | 在这台电脑上的“凭据保险库”里。
+    其他浏览器 | 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
+
+[ 允许 ]
+[ 不允许 ]
+
+
+=== login-capture-with-other-pages
+
+保存登录信息
+
+把你在 shop.example 的登录信息保存到“凭据保险库”中吗？
+
+shop.example
+
+    账户 | work
+    登录页面 | accounts.shop.example
+    登录后打开的页面 | shop.example/orders?id=…
+    浏览器 | 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。
+    保存位置 | 在这台电脑上的“凭据保险库”里。
+    其他浏览器 | 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
+
+[ 允许 ]
+[ 不允许 ]
+
+
+=== login-import-by-hand-only
+
+复制登录信息
+
+把你在 shop.example 的登录信息复制到 Fonso 的浏览器中吗？
+
+shop.example
+
+    Safari | 无法从 Safari 复制
+    隐私 | 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
+    复制来源 | 这台电脑上的一个浏览器。
+
+[ 我自己登录 ]
+[ 不允许 ]
+
+
+=== login-import-from-every-browser
+
+复制登录信息
+
+把你在 shop.example 的登录信息复制到 Fonso 的浏览器中吗？
+
+shop.example
+
+    Google Chrome | 有登录信息
+    Brave | 有登录信息
+    Chrome Canary | 无法复制（钥匙串不同）
+    Microsoft Edge | 只保存了临时登录信息
+    Chromium | 没有保存任何内容
+    Opera | 操作系统保护着这个浏览器的数据
+    Vivaldi | 无法读取已保存的登录信息
+    Safari | 无法从 Safari 复制
+    Arc | 无法复制
+    隐私 | 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
+    复制来源 | 这台电脑上的一个浏览器。
+
+[ 从 Google Chrome 复制我的登录信息 ]
+[ 从 Brave 复制我的登录信息 ]
+[ 我自己登录 ]
+[ 不允许 ]
+
+
+=== mouse-and-keyboard
+
+允许控制鼠标和键盘吗？
+
+允许控制你的鼠标和键盘吗？
+
+你的鼠标和键盘
+
+    适用范围 | 在屏幕上的任何应用中：把应用切换到最前面，在其中输入文字，并移动你真正的鼠标指针。
+    如何停止 | 移动鼠标或按任意键。
+
+[ 允许控制你的鼠标和键盘一次，仅限这一个操作 ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+允许控制鼠标和键盘吗？
+
+允许控制你的鼠标和键盘吗？
+
+你的鼠标和键盘
+
+    适用范围 | 在屏幕上的任何应用中：把应用切换到最前面，在其中输入文字，并移动你真正的鼠标指针。
+    如何停止 | 移动鼠标或按任意键。
+
+[ 允许控制你的鼠标和键盘一次，仅限这一个操作 ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，Cedar 可以用你的身份运行任何命令。
+[ 始终允许使用整台电脑，但不包括终端 ]
+    适用于除终端外的所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+允许在一个名称无法读取的应用中控制鼠标 30 minutes 吗？
+
+允许在一个名称无法读取的应用中使用你的鼠标 30 minutes 吗？
+
+一个名称无法读取的应用
+
+    发布者 | Fixture Publisher
+    应用 | com.example.Editor
+    适用范围 | 30 minutes 内在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
+    如何停止 | 移动鼠标或按任意键。
+
+[ 允许 30 minutes：在一个名称无法读取的应用中使用你的鼠标 ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 不允许 ]
+
+
+=== mouse-in-one-app
+
+允许在 Editor 中控制鼠标 30 minutes 吗？
+
+允许在 Editor 中使用你的鼠标 30 minutes 吗？
+
+Editor
+
+    发布者 | Fixture Publisher
+    应用 | com.example.Editor
+    适用范围 | 30 minutes 内在 Editor 中使用你的鼠标。在此期间，这个应用 可能会切换到最前面。
+    如何停止 | 移动鼠标或按任意键。
+
+[ 允许 30 minutes：在 Editor 中使用你的鼠标 ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 不允许 ]
+
+
+=== running-app
+
+允许控制应用吗？
+
+允许访问 Editor 吗？
+
+Editor
+
+    发布者 | Example Publisher
+    应用 | com.example.Editor
+    适用范围 | 在这个应用中读取和操作。
+
+[ 在应用关闭之前允许 ]
+    其他程序可以更改这个应用的文件。
+[ 不允许 ]
+
+
+=== running-shared-runtime
+
+允许控制应用吗？
+
+允许访问 Python 吗？
+
+Python
+
+    发布者 | Example Publisher
+    应用 | com.apple.python3
+    适用范围 | 在这个应用中读取和操作。
+
+[ 在应用关闭之前允许 ]
+    这个程序中可以运行不同的应用。你的允许对其中每一个都有效。
+[ 不允许 ]
+
+
+=== running-terminal
+
+允许控制应用吗？
+
+允许访问 Ghostty 吗？
+
+Ghostty
+
+    发布者 | Example Publisher
+    应用 | com.mitchellh.ghostty
+    适用范围 | 在这个应用中读取和操作。
+    命令 | 在终端中，Cedar 可以用你的身份运行任何命令。
+
+[ 允许 30 minutes：Ghostty ]
+    其他程序可以更改这个应用的文件。
+[ 不允许 ]
+
+
+=== shared-runtime
+
+允许控制应用吗？
+
+允许访问 Python 吗？
+
+Python
+
+    发布者 | Example Publisher
+    应用 | com.apple.python3
+    适用范围 | 在这个应用中读取和操作。
+
+[ 允许 30 minutes：Python ]
+    这个程序中可以运行不同的应用。你的允许对其中每一个都有效。
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。在终端中，这个 Fonso 可以用你的身份运行任何命令。
+[ 不允许 ]
+
+
+=== stuck-browser
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 14 Nov 2023, 22:13
+    检查结果 | 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件已经不在。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== stuck-browser-in-use
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 14 Nov 2023, 22:13
+    检查结果 | 有一个正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个正在运行的浏览器。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== stuck-browser-of-another-computer
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 14 Nov 2023, 22:13
+    检查结果 | 未能检查所有正在运行的程序。浏览器的锁定文件是在另一台电脑上创建的。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 14 Nov 2023, 22:13
+    检查结果 | 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个不是浏览器的程序。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== stuck-browser-with-an-old-lock
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 时间没有记录
+    检查结果 | 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个已关闭的程序。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+修复 Fonso 的浏览器
+
+忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
+
+Fonso 浏览器的配置文件
+
+    浏览器启动时间 | 14 Nov 2023, 22:13
+    检查结果 | 未能检查所有正在运行的程序。无法读取浏览器的锁定文件。
+    原因 | 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
+    在此之前 | 以上内容会再检查一次。
+
+[ 忘记它 ]
+[ 保持锁定 ]
+
+
+=== terminal
+
+允许控制应用吗？
+
+允许访问 Ghostty 吗？
+
+Ghostty
+
+    发布者 | Example Publisher
+    应用 | com.mitchellh.ghostty
+    适用范围 | 在这个应用中读取和操作。
+    命令 | 在终端中，这个 Fonso 可以用你的身份运行任何命令。
+
+[ 允许 30 minutes：Ghostty ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== terminal-for-a-named-fonso
+
+允许控制应用吗？
+
+允许访问 Ghostty 吗？
+
+Ghostty
+
+    发布者 | Example Publisher
+    应用 | com.mitchellh.ghostty
+    适用范围 | 在这个应用中读取和操作。
+    命令 | 在终端中，Cedar 可以用你的身份运行任何命令。
+
+[ 允许 30 minutes：Ghostty ]
+[ 允许使用整台电脑 30 minutes ]
+    适用于所有应用，包括接管你的鼠标和键盘。
+[ 不允许 ]
+
+
+=== website-browse
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
+
+example.com
+
+    在此卡片列出的网站上浏览 | 读取页面，点击普通的链接和按钮。
+    在所有公开网站上浏览 | 读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    浏览：读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    浏览：读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-browse-site
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“浏览”吗？
+
+example.com
+
+    在此卡片列出的网站上浏览 | 读取页面，点击普通的链接和按钮。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== website-edit
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-edit-more
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-edit-more-site
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：把权限提高到“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== website-edit-site
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== website-exact
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+http://localhost:3000
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：http://localhost:3000 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，不包括子域名：http://localhost:3000 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+[ 不允许 ]
+
+
+=== website-full
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-full-more
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-full-more-site
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：把权限提高到“完全访问网站”，包括登录和付款表单吗？
+
+example.com
+
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== website-full-site
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“完全访问网站”，包括登录和付款表单吗？
+
+example.com
+
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== website-on-all-computers
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    始终允许（仅限在这台电脑上），包括所有子域名：example.com
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    在所有公开网站上始终允许（仅限在这台电脑上）
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-on-this-computer
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+
+example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许（仅限在这台电脑上），包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许（仅限在这台电脑上） ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== website-with-a-local-page
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+example.com
+
+    你自己的网络 | 这个页面还会显示你自己网络中的内容。如果你允许访问，Fonso 也会看到这些内容。
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== websites-exact
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+http://localhost:3000 和 example.com:8443
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：http://localhost:3000 和 example.com:8443 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，不包括子域名：http://localhost:3000 和 example.com:8443 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+[ 不允许 ]
+
+
+=== websites-mixed
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+http://localhost:3000、example.com、example.org 和 10.0.0.5
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：http://localhost:3000、example.com、example.org 和 10.0.0.5 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com 和 example.org；不包括子域名：http://localhost:3000 和 10.0.0.5 ]
+    始终允许（仅限在这台电脑上），包括所有子域名：example.com 和 example.org；不包括子域名：http://localhost:3000 和 10.0.0.5
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于包括子域名的网站：仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== websites-of-one-domain
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+example.com 和 shop.example.com
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com 和 shop.example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== websites-one-with-subdomains
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+example.com 和 http://localhost:3000
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com 和 http://localhost:3000 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com；不包括子域名：http://localhost:3000 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于包括子域名的网站：仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== websites-too-long
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+    网站（不包括子域名）：a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+[ 始终允许：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+    网站（包括所有子域名）：a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+[ 不允许 ]
+
+
+=== websites-too-long-exact
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+a-rather-long-name-of-a-shop-0.example:8443、a-rather-long-name-of-a-shop-1.example:8443、a-rather-long-name-of-a-shop-2.example:8443、a-rather-long-name-of-a-shop-3.example:8443、a-rather-long-name-of-a-shop-4.example:8443、a-rather-long-name-of-a-shop-5.example:8443、a-rather-long-name-of-a-shop-6.example:8443、a-rather-long-name-of-a-shop-7.example:8443 和 a-rather-long-name-of-a-shop-8.example:8443
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+    网站（不包括子域名）：a-rather-long-name-of-a-shop-0.example:8443、a-rather-long-name-of-a-shop-1.example:8443、a-rather-long-name-of-a-shop-2.example:8443、a-rather-long-name-of-a-shop-3.example:8443、a-rather-long-name-of-a-shop-4.example:8443、a-rather-long-name-of-a-shop-5.example:8443、a-rather-long-name-of-a-shop-6.example:8443、a-rather-long-name-of-a-shop-7.example:8443 和 a-rather-long-name-of-a-shop-8.example:8443
+[ 始终允许：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    网站（不包括子域名）：a-rather-long-name-of-a-shop-0.example:8443、a-rather-long-name-of-a-shop-1.example:8443、a-rather-long-name-of-a-shop-2.example:8443、a-rather-long-name-of-a-shop-3.example:8443、a-rather-long-name-of-a-shop-4.example:8443、a-rather-long-name-of-a-shop-5.example:8443、a-rather-long-name-of-a-shop-6.example:8443、a-rather-long-name-of-a-shop-7.example:8443 和 a-rather-long-name-of-a-shop-8.example:8443
+[ 不允许 ]
+
+
+=== websites-too-long-mixed
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、http://localhost:3000、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+    网站（不包括子域名）：a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、http://localhost:3000、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+[ 始终允许（仅限在这台电脑上）：下方列出的网站 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于包括子域名的网站：仅限通过标准端口（443）的加密连接（HTTPS）。
+    网站（包括所有子域名）：a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+    网站（不包括子域名）：http://localhost:3000
+[ 不允许 ]
+
+
+=== websites-with-subdomains
+
+允许在 Fonso 的浏览器中访问吗？
+
+Fonso 自己的浏览器：允许“编辑”吗？
+
+example.com 和 example.org
+
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com 和 example.org ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com 和 example.org ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== your-chrome-browse
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
+
+https://example.com
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | https://example.com
+    在此卡片列出的网站上浏览 | 读取页面，点击普通的链接和按钮。
+    在所有公开网站上浏览 | 读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    浏览：读取页面，点击普通的链接和按钮。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    浏览：读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    浏览：读取页面，点击普通的链接和按钮。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== your-chrome-edit
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+
+https://example.com
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | https://example.com
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]
+
+
+=== your-chrome-edit-more
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：把权限提高到“编辑”吗？
+
+https://example.com
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | https://example.com
+    在此卡片列出的网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== your-chrome-exact
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：允许“浏览”吗？
+
+http://localhost:3000
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | http://localhost:3000
+    在此卡片列出的网站上浏览 | 读取页面，点击普通的链接和按钮。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：http://localhost:3000 ]
+    浏览：读取页面，点击普通的链接和按钮。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，不包括子域名：http://localhost:3000 ]
+    浏览：读取页面，点击普通的链接和按钮。
+[ 不允许 ]
+
+
+=== your-chrome-full
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：允许“完全访问网站”，包括登录和付款表单吗？
+
+https://example.com
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | https://example.com
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 不允许 ]
+
+
+=== your-chrome-full-more
+
+允许在你的 Chrome 中访问吗？
+
+你的 Chrome：要在此卡片列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+
+https://example.com
+
+    浏览器 | 你自己的 Chrome，其中有你的登录状态
+    网站 | https://example.com
+    在此卡片列出的网站上完全访问网站 | 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
+    在所有公开网站上编辑 | 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+    警告 | Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+
+[ 最多允许 30 minutes，不包括子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 始终允许，包括所有子域名：example.com ]
+    完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。仅限通过标准端口（443）的加密连接（HTTPS）。
+[ 在所有公开网站上最多允许 30 minutes ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。如果“浏览器与电脑使用”重新启动，会提前结束。
+[ 在所有公开网站上始终允许 ]
+    编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
+[ 不允许 ]

@@ -324,4 +324,3 @@ vault_stalled
 writer_changed
     all: Ein anderes Programm hat die Daten des Tresors übernommen. Dieser Tresor speichert keine Änderungen mehr.
         help: Starte den „Zugangsdaten-Tresor“ neu.
-

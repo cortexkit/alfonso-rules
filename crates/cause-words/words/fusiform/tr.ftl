@@ -64,3 +64,9 @@ server_answer_unusable = { -model-catalog } sunucudan işe yarar bir yanıt alam
 server_unreachable = { -model-catalog } sunucuya ulaşamıyor. Otomatik olarak denemeye devam ediyor.
     .help = İnternet bağlantınızı kontrol edin. Başka web siteleri açılıyorsa beklemeniz yeterli.
 starting = { -model-catalog } başlatılıyor. Modeller birazdan hazır olur.
+vault_locked = { -credential-vault } kilitli, bu yüzden { -model-catalog } kataloğunu denetleyemiyor ve hiçbir model sunmuyor.
+    .help = { $computer ->
+        [here] Bu bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+        [unnamed] O bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+       *[other] { $computer } bilgisayarında oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+    }

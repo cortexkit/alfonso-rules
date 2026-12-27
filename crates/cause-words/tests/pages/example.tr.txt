@@ -226,4 +226,3 @@ wants_to_send_email (sentence)
 which_calendars_to_read (sentence)
     all: f1 hangi takvimleri okuyabilir?
     agent without a name: f2 hangi takvimleri okuyabilir?
-

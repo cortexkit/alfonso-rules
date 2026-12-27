@@ -2981,6 +2981,11 @@ steps/ask_updated_title
     更新问题
 
 
+steps/automation_did
+    Managed automations
+    管理了自动化
+
+
 steps/automation_now
     Managing automations
     正在管理自动化

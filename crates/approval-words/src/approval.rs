@@ -2,9 +2,9 @@
 
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
-    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, NoDoes, Offer, OnlyDecline,
-    Outcome, Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence,
-    State, TextIs, Thing, Ticked, TicksAllow, ToRead, Who, Without,
+    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, Offer, OnlyDecline, Outcome,
+    Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State,
+    TextIs, Thing, Ticked, TicksAllow, ToRead, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
@@ -1213,13 +1213,10 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
             | None => 0,
         };
         let no_does = page.signed.as_ref().map(|signed| signed.no_does);
-        Some(match no_does {
-            Some(NoDoes::LeavesTheFile) => w::approval::settings_keep(lang),
-            Some(NoDoes::PutsBack) if changes > 0 => {
-                w::approval::settings_undo(lang, (changes) as u64)
-            }
-            Some(NoDoes::PutsBack | NoDoes::NotKnown) | None => w::approval::act_decline(lang),
-        })
+        Some(no_does.map_or_else(
+            || w::approval::act_decline(lang),
+            |does| crate::settings::no(lang, does, changes),
+        ))
     } else {
         lasting.map(|lasting| {
             if lasting.lasts == Lasts::UntilRevoked {

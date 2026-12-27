@@ -129,3 +129,10 @@ server_unreachable
 starting
     all: „Modellkatalog“ startet gerade. Die Modelle sind gleich da.
 
+vault_locked
+    all: „Zugangsdaten-Tresor“ ist gesperrt, deshalb kann „Modellkatalog“ seinen Katalog nicht prüfen und bietet keine Modelle an.
+        help: Melde dich an diesem Computer an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
+    on studio: „Zugangsdaten-Tresor“ ist gesperrt, deshalb kann „Modellkatalog“ seinen Katalog nicht prüfen und bietet keine Modelle an.
+        help: Melde dich an studio an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
+    on one without a name: „Zugangsdaten-Tresor“ ist gesperrt, deshalb kann „Modellkatalog“ seinen Katalog nicht prüfen und bietet keine Modelle an.
+        help: Melde dich an dem anderen Computer an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.

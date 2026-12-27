@@ -1058,5 +1058,3 @@ Comando de shell
 [ Ejecutar una vez ]
 [ No ejecutar ]
 [ Permitir siempre estos programas para este proyecto ]
-
-

@@ -1,0 +1,1582 @@
+=== ability-calendars
+
+Cedar “Calendar” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Calendar
+
+
+    Okunabilecek takvimler
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-chats
+
+Cedar “Messages” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+Bunun yerine belirli kişileri seçmek için “Messages” yeteneğini “Yetenekler” sayfasında açın.
+
+Messages
+
+
+    Okunabilecek sohbetler
+        ( ) Tüm sohbetler
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-contact-groups
+
+Cedar “Contacts” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Contacts
+
+
+    Okunabilecek kişi grupları
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-for-an-unnamed-fonso
+
+“Test window” yeteneğine izin verilsin mi?
+
+@acme · sürüm 1.0.0
+CortexKit tarafından incelenmedi.
+Okuyabilir.
+
+Test window
+
+
+    Kullanılabilecek uygulamalar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Açılabilecek web siteleri
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Apple Mail içinde yazmak
+        ( ) Mail uygulamasında e-posta taslakları oluşturmak
+        ( ) Mail uygulamasıyla e-posta göndermek
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) Başka bir hesap · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka bir hesap · Inbox
+        ( ) Başka hesap 1 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 1 · Inbox
+        ( ) Başka hesap 2 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 2 · Mailbox
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Google · Inbox · 1
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Başka bir hesap · Alone
+        (+ 1)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) Başka bir hesap · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka bir hesap · Inbox
+        ( ) Başka hesap 1 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 1 · Inbox
+        ( ) Başka hesap 2 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 2 · Mailbox
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Google · Inbox · 1
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Başka bir hesap · Alone
+        (+ 1)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-on-linux
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-too-many
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) iCloud · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-of-another-publisher
+
+Cedar “Test window” yeteneğini kullanabilsin mi?
+
+@acme · sürüm 1.0.0
+CortexKit tarafından incelenmedi.
+Okuyabilir.
+
+Test window
+
+
+    Kullanılabilecek uygulamalar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Açılabilecek web siteleri
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Apple Mail içinde yazmak
+        ( ) Mail uygulamasında e-posta taslakları oluşturmak
+        ( ) Mail uygulamasıyla e-posta göndermek
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-calendar
+
+Cedar “Calendar” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Calendar
+
+
+    Okunabilecek takvimler
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-contact-group
+
+Cedar “Contacts” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Contacts
+
+
+    Okunabilecek kişi grupları
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-mailbox
+
+“Mail” yeteneğine izin verilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) iCloud · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-reminder-list
+
+Cedar “Reminders” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Reminders
+
+
+    Okunabilecek hatırlatma listeleri
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-reminder-lists
+
+Cedar “Reminders” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Reminders
+
+
+    Okunabilecek hatırlatma listeleri
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== app
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Editor ]
+[ Her zaman izin ver: Editor ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== app-changed
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Bu uygulama değişti | Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Editor ]
+[ İzin verme ]
+
+
+=== app-for-a-named-fonso
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Editor ]
+[ Her zaman izin ver: Editor ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== app-of-an-unknown-publisher
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+com.example.Editor uygulamasına erişime izin verilsin mi?
+
+com.example.Editor
+
+    Yayıncı | bilinmiyor
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: com.example.Editor ]
+[ Her zaman izin ver: com.example.Editor ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== app-once
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ Bir kez izin ver, yalnızca bu tek işlem için ]
+[ İzin verme ]
+
+
+=== app-with-a-hostile-name
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor? Publisher Example OK uygulamasına erişime izin verilsin mi?
+
+Editor? Publisher Example OK
+
+    Yayıncı | Example (Publisher) Ltd…079ba6adbde381ca…
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Editor? Publisher Example OK ]
+[ Her zaman izin ver: Editor? Publisher Example OK ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Cedar OK bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== app-with-a-long-name
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… uygulamasına erişime izin verilsin mi?
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ Her zaman izin ver: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== app-with-accessibility
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+    Erişilebilirlik | Bu, masaüstünüzün erişilebilirlik desteğini de açar. O olmadan Fonsolar uygulamalarınızı göremez.
+
+[ 30 minutes boyunca izin ver: Editor ]
+[ İzin verme ]
+
+
+=== app-without-a-readable-name
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Adı okunamayan bir uygulamaya erişime izin verilsin mi?
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Example Publisher
+    Uygulama | bilinmiyor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: adı okunamayan bir uygulama ]
+[ Her zaman izin ver: adı okunamayan bir uygulama ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== browser-profiles-moved
+
+Tarayıcı profilleri taşındı
+
+Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+
+Fonso tarayıcısının profilleri
+
+    Yeni konum | /home/ada/browser/profiles
+    Etkilenen profiller | 3
+    Neleri etkiler | Yalnızca Fonso tarayıcısının profillerini etkiler, kendi tarayıcılarınızı etkilemez.
+
+[ Yeni yerlerinde kullan ]
+[ İzin verme ]
+
+
+=== browser-profiles-moved-on-windows
+
+Tarayıcı profilleri taşındı
+
+Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+1 tarayıcı profili korunur.
+
+Fonso tarayıcısının profilleri
+
+    Yeni konum | C:\ada\browser\profiles
+    Etkilenen profiller | 1
+    Neleri etkiler | Yalnızca Fonso tarayıcısının profillerini etkiler, kendi tarayıcılarınızı etkilemez.
+
+[ Yeni yerlerinde kullan ]
+[ İzin verme ]
+
+
+=== email
+
+Apple Mail ile e-posta göndermek
+
+Bu e-posta Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Gönder ]
+[ Gönderme ]
+
+
+=== email-always
+
+Apple Mail ile e-posta göndermek
+
+Bu e-posta Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Gönder ]
+[ Gönder ve Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönderme ]
+
+
+=== email-always-on-all-computers
+
+Apple Mail ile e-posta göndermek
+
+Bu e-posta Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Gönder ]
+[ Gönder ve Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+    Gönder ve yalnızca bu bilgisayarda Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver
+[ Gönderme ]
+
+
+=== email-always-on-this-computer
+
+Apple Mail ile e-posta göndermek
+
+Bu e-posta Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Gönder ]
+[ Gönder ve yalnızca bu bilgisayarda Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönderme ]
+
+
+=== email-always-without-a-name
+
+Apple Mail ile e-posta göndermek
+
+Bu e-posta Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Gönder ]
+[ Gönder ve bu Fonso için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönderme ]
+
+
+=== email-reply
+
+Bu e-posta yanıtlansın mı?
+
+Bu yanıt Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+
+    E-posta
+
+[ Yanıtı gönder ]
+[ Yanıtı gönderme ]
+
+
+=== email-reply-not-proven
+
+Bu e-posta yanıtlansın mı?
+
+Bu yanıt Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+    Not | Alfonso, bu e-postanın gerçekten bu adresten gelip gelmediğini anlayamıyor.
+
+    E-posta
+
+[ Yanıtı gönder ]
+[ Yanıtı gönderme ]
+
+
+=== email-reply-with-notes
+
+Bu e-posta yanıtlansın mı?
+
+Bu yanıt Apple Mail ile gönderilsin mi?
+
+Apple Mail
+
+    Not | Bu e-posta zaten yanıtlanmış. Alfonso bu e-postayı denetleyemedi. Sahte olabilir veya zaten yanıtlanmış olabilir. Bu, otomatik bir e-postaya benziyor. Yanıtı belki kimse okumaz.
+    Asıl e-posta | Mail bunu yanıtın altına ekler.
+
+    E-posta
+
+[ Yanıtı gönder ]
+[ Yanıtı gönderme ]
+
+
+=== login-capture
+
+Giriş bilgisi kaydetmek
+
+shop.example için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+shop.example
+
+    Hesap | work
+    Tarayıcı | Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz.
+    Kaydedildiği yer | Bu bilgisayardaki Kimlik Bilgileri Kasası içinde.
+    Diğer tarayıcılar | Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
+
+[ İzin ver ]
+[ İzin verme ]
+
+
+=== login-capture-with-other-pages
+
+Giriş bilgisi kaydetmek
+
+shop.example için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+shop.example
+
+    Hesap | work
+    Oturum açma sayfası | accounts.shop.example
+    Oturum açtıktan sonra açılan sayfa | shop.example/orders?id=…
+    Tarayıcı | Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz.
+    Kaydedildiği yer | Bu bilgisayardaki Kimlik Bilgileri Kasası içinde.
+    Diğer tarayıcılar | Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
+
+[ İzin ver ]
+[ İzin verme ]
+
+
+=== login-import-by-hand-only
+
+Giriş bilgisi kopyalamak
+
+shop.example için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+
+shop.example
+
+    Safari | Safari tarayıcısından kopyalanamaz
+    Gizlilik | Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
+    Kopyalandığı yer | Bu bilgisayardaki bir tarayıcı.
+
+[ Oturumu kendim açacağım ]
+[ İzin verme ]
+
+
+=== login-import-from-every-browser
+
+Giriş bilgisi kopyalamak
+
+shop.example için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+
+shop.example
+
+    Google Chrome | giriş bilgisi var
+    Brave | giriş bilgisi var
+    Chrome Canary | kopyalanamaz (farklı anahtar zinciri)
+    Microsoft Edge | yalnızca geçici bir giriş bilgisi kayıtlı
+    Chromium | kayıtlı bir şey yok
+    Opera | Bu tarayıcının verilerini işletim sistemi koruyor
+    Vivaldi | kayıtlı giriş bilgileri okunamıyor
+    Safari | Safari tarayıcısından kopyalanamaz
+    Arc | kopyalanamaz
+    Gizlilik | Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
+    Kopyalandığı yer | Bu bilgisayardaki bir tarayıcı.
+
+[ Giriş bilgimi kopyala: Google Chrome ]
+[ Giriş bilgimi kopyala: Brave ]
+[ Oturumu kendim açacağım ]
+[ İzin verme ]
+
+
+=== mouse-and-keyboard
+
+Fare ve klavye kontrolüne izin verilsin mi?
+
+Farenizin ve klavyenizin kontrol edilmesine izin verilsin mi?
+
+Fareniz ve klavyeniz
+
+    Kapsam | Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
+    Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
+
+[ Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Fare ve klavye kontrolüne izin verilsin mi?
+
+Farenizin ve klavyenizin kontrol edilmesine izin verilsin mi?
+
+Fareniz ve klavyeniz
+
+    Kapsam | Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
+    Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
+
+[ Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+Adı okunamayan bir uygulamada 30 minutes boyunca fare kontrolüne izin verilsin mi?
+
+Adı okunamayan bir uygulamada 30 minutes boyunca farenizin kullanılmasına izin verilsin mi?
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Fixture Publisher
+    Uygulama | com.example.Editor
+    Kapsam | 30 minutes boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
+
+[ 30 minutes boyunca farenizin kullanılmasına izin ver: adı okunamayan bir uygulama ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ İzin verme ]
+
+
+=== mouse-in-one-app
+
+Editor uygulamasında 30 minutes boyunca fare kontrolüne izin verilsin mi?
+
+Editor uygulamasında 30 minutes boyunca farenizin kullanılmasına izin verilsin mi?
+
+Editor
+
+    Yayıncı | Fixture Publisher
+    Uygulama | com.example.Editor
+    Kapsam | 30 minutes boyunca farenizin Editor uygulamasında kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
+
+[ 30 minutes boyunca farenizin kullanılmasına izin ver: Editor ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ İzin verme ]
+
+
+=== running-app
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Editor uygulamasına erişime izin verilsin mi?
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ Uygulama kapanana kadar izin ver ]
+    Başka programlar bu uygulamanın dosyalarını değiştirebilir.
+[ İzin verme ]
+
+
+=== running-shared-runtime
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Python uygulamasına erişime izin verilsin mi?
+
+Python
+
+    Yayıncı | Example Publisher
+    Uygulama | com.apple.python3
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ Uygulama kapanana kadar izin ver ]
+    Bu programda farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+[ İzin verme ]
+
+
+=== running-terminal
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Ghostty uygulamasına erişime izin verilsin mi?
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+    Komutlar | Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+
+[ 30 minutes boyunca izin ver: Ghostty ]
+    Başka programlar bu uygulamanın dosyalarını değiştirebilir.
+[ İzin verme ]
+
+
+=== shared-runtime
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Python uygulamasına erişime izin verilsin mi?
+
+Python
+
+    Yayıncı | Example Publisher
+    Uygulama | com.apple.python3
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+
+[ 30 minutes boyunca izin ver: Python ]
+    Bu programda farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+[ İzin verme ]
+
+
+=== stuck-browser
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası artık yok.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-in-use
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan bir program Fonso tarayıcısının profilini kullanıyor. Tarayıcının kilit dosyası, çalışan bir tarayıcıyı gösteriyor.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-of-another-computer
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan programların hepsi denetlenemedi. Tarayıcının kilit dosyası başka bir bilgisayarda oluşturulmuş.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, tarayıcı olmayan bir programı gösteriyor.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-an-old-lock
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | Zaman kaydedilmemiş
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, kapanmış bir programı gösteriyor.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+Fonso tarayıcısını onarmak
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
+
+Fonso tarayıcısının profili
+
+    Tarayıcının açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan programların hepsi denetlenemedi. Tarayıcının kilit dosyası okunamadı.
+    Neden | CortexKit, yeniden başlatmadan sonra son Fonso tarayıcısının kapanıp kapanmadığını anlayamadı.
+    Bundan önce | Bunların hepsi bir kez daha denetlenir.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== terminal
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Ghostty uygulamasına erişime izin verilsin mi?
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+    Komutlar | Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+
+[ 30 minutes boyunca izin ver: Ghostty ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== terminal-for-a-named-fonso
+
+Bir uygulamanın kontrol edilmesine izin verilsin mi?
+
+Ghostty uygulamasına erişime izin verilsin mi?
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+    Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
+    Komutlar | Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
+
+[ 30 minutes boyunca izin ver: Ghostty ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
+[ İzin verme ]
+
+
+=== website-browse
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Gezinmek” ya da herkese açık tüm web sitelerinde “Gezinmek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Herkese açık tüm web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-browse-site
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Gezinmek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== website-edit
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlemek” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-edit-more
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: İzin bu kartta adı geçen web sitelerinde “Düzenlemek” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-edit-more-site
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: İzin “Düzenlemek” düzeyine çıkarılsın mı?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== website-edit-site
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== website-exact
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+http://localhost:3000
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+[ İzin verme ]
+
+
+=== website-full
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde oturum açma ve ödeme formları dahil “Tam site erişimi” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimi verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-full-more
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: İzin bu kartta adı geçen web sitelerinde, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-full-more-site
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: İzin, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== website-full-site
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Oturum açma ve ödeme formları dahil “Tam site erişimi” verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== website-on-all-computers
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlemek” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-on-this-computer
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlemek” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== website-with-a-local-page
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+example.com
+
+    Kendi ağınız | Bu sayfa, kendi ağınızdan da içerik gösteriyor. İzin verirseniz Fonso onu da görür.
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== websites-exact
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+http://localhost:3000 ve example.com:8443
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ve example.com:8443 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ve example.com:8443 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+[ İzin verme ]
+
+
+=== websites-mixed
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+http://localhost:3000, example.com, example.org ve 10.0.0.5
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000, example.com, example.org ve 10.0.0.5 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ve example.org; alt alan adları hariç: http://localhost:3000 ve 10.0.0.5 ]
+    Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com ve example.org; alt alan adları hariç: http://localhost:3000 ve 10.0.0.5
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
+[ İzin verme ]
+
+
+=== websites-of-one-domain
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+example.com ve shop.example.com
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve shop.example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== websites-one-with-subdomains
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+example.com ve http://localhost:3000
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve http://localhost:3000 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com; alt alan adları hariç: http://localhost:3000 ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
+[ İzin verme ]
+
+
+=== websites-too-long
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+    Alt alan adları hariç web siteleri: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+[ Aşağıda yazan web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+    Tüm alt alan adları dahil web siteleri: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+[ İzin verme ]
+
+
+=== websites-too-long-exact
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+    Alt alan adları hariç web siteleri: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
+[ Aşağıda yazan web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Alt alan adları hariç web siteleri: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
+[ İzin verme ]
+
+
+=== websites-too-long-mixed
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+    Alt alan adları hariç web siteleri: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+[ Aşağıda yazan web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
+    Tüm alt alan adları dahil web siteleri: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+    Alt alan adları hariç web siteleri: http://localhost:3000
+[ İzin verme ]
+
+
+=== websites-with-subdomains
+
+Fonso tarayıcısında erişime izin verilsin mi?
+
+Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
+
+example.com ve example.org
+
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve example.org ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ve example.org ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-browse
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: Bu kartta adı geçen web sitelerinde “Gezinmek” ya da herkese açık tüm web sitelerinde “Gezinmek” erişimine izin verilsin mi?
+
+https://example.com
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | https://example.com
+    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Herkese açık tüm web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== your-chrome-edit
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: Bu kartta adı geçen web sitelerinde “Düzenlemek” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+https://example.com
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | https://example.com
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]
+
+
+=== your-chrome-edit-more
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: İzin “Düzenlemek” düzeyine çıkarılsın mı?
+
+https://example.com
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | https://example.com
+    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-exact
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: “Gezinmek” erişimine izin verilsin mi?
+
+http://localhost:3000
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | http://localhost:3000
+    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ]
+    Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+[ İzin verme ]
+
+
+=== your-chrome-full
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: Oturum açma ve ödeme formları dahil “Tam site erişimi” verilsin mi?
+
+https://example.com
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | https://example.com
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-full-more
+
+Chrome tarayıcınızda erişime izin verilsin mi?
+
+Chrome tarayıcınız: İzin bu kartta adı geçen web sitelerinde, oturum açma ve ödeme formları dahil “Tam site erişimi” düzeyine çıkarılsın mı ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
+
+https://example.com
+
+    Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
+    Web sitesi | https://example.com
+    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
+
+[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+    Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
+[ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+[ İzin verme ]

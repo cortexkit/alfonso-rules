@@ -199,4 +199,3 @@ work_crashed
 work_interrupted
     all: «Motor de IA local» se reinició antes de que esto terminara.
         help: Vuelve a iniciar lo que habías pedido.
-

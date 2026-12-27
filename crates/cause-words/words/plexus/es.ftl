@@ -663,3 +663,9 @@ row_catching_up = { $computer ->
         [unnamed] Todavía no vale: ese equipo aún está recibiendo los permisos de tus otros equipos. Hasta que termine, se te pregunta.
        *[other] Todavía no vale: { $computer } aún está recibiendo los permisos de tus otros equipos. Hasta que termine, se te pregunta.
     }
+fonso_not_made_here = { $computer ->
+        [here] Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        [unnamed] Un Fonso que ahora vive en ese equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+       *[other] Un Fonso que ahora vive en { $computer } perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+    }
+    .help = Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.

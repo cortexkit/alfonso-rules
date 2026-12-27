@@ -64,3 +64,9 @@ server_answer_unusable = «{ -model-catalog }» no recibe una respuesta útil de
 server_unreachable = «{ -model-catalog }» no puede conectar con su servidor. Lo sigue intentando automáticamente.
     .help = Comprueba tu conexión a internet. Si otros sitios web funcionan, solo tienes que esperar.
 starting = «{ -model-catalog }» se está iniciando. Los modelos estarán disponibles en un momento.
+vault_locked = La «{ -credential-vault }» está bloqueada, así que «{ -model-catalog }» no puede comprobar su catálogo y no ofrece ningún modelo.
+    .help = { $computer ->
+        [here] Inicia sesión en este equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+        [unnamed] Inicia sesión en ese equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+       *[other] Inicia sesión en { $computer } o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+    }

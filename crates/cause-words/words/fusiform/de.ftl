@@ -64,3 +64,9 @@ server_answer_unusable = „{ -model-catalog }“ bekommt vom Server keine brauc
 server_unreachable = „{ -model-catalog }“ erreicht den Server nicht und versucht es automatisch weiter.
     .help = Prüfe deine Internetverbindung. Wenn andere Websites funktionieren, warte einfach ab.
 starting = „{ -model-catalog }“ startet gerade. Die Modelle sind gleich da.
+vault_locked = „{ -credential-vault }“ ist gesperrt, deshalb kann „{ -model-catalog }“ seinen Katalog nicht prüfen und bietet keine Modelle an.
+    .help = { $computer ->
+        [here] Melde dich an diesem Computer an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
+        [unnamed] Melde dich an dem anderen Computer an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
+       *[other] Melde dich an { $computer } an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
+    }

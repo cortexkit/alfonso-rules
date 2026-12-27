@@ -324,4 +324,3 @@ vault_stalled
 writer_changed
     all: Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.
         help: Redémarrez « Coffre d’identifiants ».
-

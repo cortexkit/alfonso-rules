@@ -413,3 +413,23 @@ ask_update_service = den { -cortexkit }-Dienst ohne Neustart aktualisieren. { $w
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
+continue_no_progress = Die Wiederherstellung wurde dreimal neu gestartet und kam nicht weiter.
+    .help = Setze sie fort oder mach sie rückgängig.
+module_not_stopped = Ein Teil von { -cortexkit } ließ sich nicht beenden, deshalb konnten seine Daten noch nicht ersetzt werden.
+    .help = Setze die Wiederherstellung fort, um es noch einmal zu versuchen.
+copied_computer = { $computer ->
+        [here] { -cortexkit } wurde von einem anderen Computer auf diesen kopiert und läuft hier deshalb noch nicht.
+        [unnamed] { -cortexkit } wurde von einem anderen Computer auf den Computer kopiert und läuft dort deshalb noch nicht.
+       *[other] { -cortexkit } wurde von einem anderen Computer auf { $computer } kopiert und läuft dort deshalb noch nicht.
+    }
+    .help = Wähle, mit welchem der beiden Computer du weitermachst.
+replaced_computer = { $computer ->
+        [here] Ein anderer Computer hat diesen ersetzt, deshalb läuft { -cortexkit } hier nicht.
+        [unnamed] Ein anderer Computer hat den Computer ersetzt, deshalb läuft { -cortexkit } dort nicht.
+       *[other] Ein anderer Computer hat { $computer } ersetzt, deshalb läuft { -cortexkit } dort nicht.
+    }
+    .help = { $computer ->
+            [here] Du kannst diesen Computer wieder verwenden. Dann läuft { -cortexkit } auf dem anderen nicht mehr.
+            [unnamed] Du kannst den Computer wieder verwenden. Dann läuft { -cortexkit } auf dem anderen nicht mehr.
+           *[other] Du kannst { $computer } wieder verwenden. Dann läuft { -cortexkit } auf dem anderen Computer nicht mehr.
+        }

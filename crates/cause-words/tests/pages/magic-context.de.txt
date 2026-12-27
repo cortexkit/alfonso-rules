@@ -25,6 +25,14 @@ chats_unreadable
         help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
+fonso_not_made_here
+    all: Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+    on studio: Ein Fonso, der jetzt auf studio lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+    on one without a name: Ein Fonso, der jetzt auf dem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+
 function_unknown
     all: Die laufende Version von „Kontext- und Gedächtnisverwaltung“ kann das noch nicht.
         help: Aktualisiere „Kontext- und Gedächtnisverwaltung“.
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: „Kontext- und Gedächtnisverwaltung“ konnte nicht zur Sicherung hinzufügen, was du auf diesem Computer gemacht hast, deshalb bleibt hier alles, wie es vorher war.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on studio: „Kontext- und Gedächtnisverwaltung“ konnte nicht zur Sicherung hinzufügen, was du auf studio gemacht hast, deshalb bleibt dort alles, wie es vorher war.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    on one without a name: „Kontext- und Gedächtnisverwaltung“ konnte nicht zur Sicherung hinzufügen, was du auf dem Computer gemacht hast, deshalb bleibt dort alles, wie es vorher war.
         help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: „Kontext- und Gedächtnisverwaltung“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt hier alles, wie es vorher war.
         help: Versuch es mit einer anderen Sicherung.
+    on studio: „Kontext- und Gedächtnisverwaltung“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt auf studio alles, wie es vorher war.
+        help: Versuch es mit einer anderen Sicherung.
+    on one without a name: „Kontext- und Gedächtnisverwaltung“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt auf dem Computer alles, wie es vorher war.
+        help: Versuch es mit einer anderen Sicherung.
+
+summary_approval_changed
+    all: Nach der Prüfung deines Ausgabenlimits hat sich der Preis oder das Konto für die Zusammenfassung dieses Chats geändert.
+        help: Vor der nächsten Zusammenfassung wird das Limit noch einmal geprüft.
 
 summary_gone
     all: Diese Zusammenfassung gibt es nicht mehr.
 
+summary_totals_missing
+    all: Die Zusammenfassungen dieses Chats warten, weil die Ausgaben auf deinen anderen Computern nicht geprüft werden konnten.
+        help: Alle paar Minuten wird es noch einmal versucht.
+
+summary_without_model
+    all: Im Moment kann kein KI-Modell diesen Chat zusammenfassen.

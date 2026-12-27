@@ -64,3 +64,9 @@ server_answer_unusable = “{ -model-catalog }”没有收到服务器的有效�
 server_unreachable = “{ -model-catalog }”连接不上服务器，会继续自动重试。
     .help = 请检查网络连接。如果能打开其他网站，等一等就好。
 starting = “{ -model-catalog }”正在启动，模型马上就能使用。
+vault_locked = “{ -credential-vault }”已锁定，因此“{ -model-catalog }”无法检查自己的目录，也不提供任何模型。
+    .help = { $computer ->
+        [here] 请登录这台电脑，或解锁保险库。之后模型会自动恢复。
+        [unnamed] 请登录那台电脑，或解锁保险库。之后模型会自动恢复。
+       *[other] 请登录 { $computer }，或解锁保险库。之后模型会自动恢复。
+    }

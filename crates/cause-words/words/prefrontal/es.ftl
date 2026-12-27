@@ -336,6 +336,20 @@ model_not_offered = { $computer ->
        *[other] { $model } no está disponible en { $computer }.
     }
     .help = Elige otro modelo.
+move_part_missing = { $problem ->
+        [switched_off] «{ $module }» está desactivado en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        [too_old] «{ $module }» es demasiado antiguo en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        [not_running] «{ $module }» no se está ejecutando en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        [not_installed] «{ $module }» no está instalado en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+       *[other] «{ $module }» no se puede usar en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+    }
+    .help = { $problem ->
+        [switched_off] Actívalo allí y vuelve a trasladar el Fonso.
+        [too_old] Actualízalo allí y vuelve a trasladar el Fonso.
+        [not_running] Inícialo allí y vuelve a trasladar el Fonso.
+        [not_installed] Instálalo allí y vuelve a trasladar el Fonso.
+       *[other] Revísalo allí y vuelve a trasladar el Fonso.
+    }
 needed_by_persona = La «persona» de este Fonso necesita esto, así que sigue activado.
 no_account_usable = No se puede usar ninguna cuenta para los modelos de esta tarea.
     .help = Comprueba tus sesiones.
@@ -557,6 +571,28 @@ restore_cut_off = La restauración se quedó a medias, así que tus Fonsos aún 
         [here] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en este equipo siguen ahí.
         [unnamed] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en ese equipo siguen ahí.
        *[other] Deshaz la restauración y vuelve a iniciarla. Los datos que había antes en { $computer } siguen ahí.
+    }
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+                [unnamed] Un Fonso que ahora vive en ese equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+               *[other] Un Fonso que ahora vive en { $computer } perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+            }
+        [one] { $computer ->
+                [here] { $fonsos } vive ahora en este equipo y perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+                [unnamed] { $fonsos } vive ahora en ese equipo y perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+               *[other] { $fonsos } vive ahora en { $computer } y perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+            }
+       *[other] { $computer ->
+                [here] { $fonsos } viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+                [unnamed] { $fonsos } viven ahora en ese equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+               *[other] { $fonsos } viven ahora en { $computer } y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+            }
+    }
+    .help = { $fonsos ->
+        [missing] Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+        [one] Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+       *[other] Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
     }
 review_gone = Esta revisión ya no está disponible.
 review_note_too_long = Esta nota es demasiado larga.

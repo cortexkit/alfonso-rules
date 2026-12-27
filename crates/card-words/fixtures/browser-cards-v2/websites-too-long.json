@@ -1,0 +1,216 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Edit on the sites named on this card",
+      "value": "Browse, type and change form fields."
+    },
+    {
+      "label": "Warning",
+      "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites without their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org",
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for up to 30 minutes on the sites named below"
+    },
+    {
+      "detail": "Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).\nSites with their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org",
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow on the sites named below"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Fonso's own browser: allow Edit access?",
+  "scope": {
+    "origins": [
+      "https://a-rather-long-name-of-a-shop-0.org",
+      "https://a-rather-long-name-of-a-shop-1.org",
+      "https://a-rather-long-name-of-a-shop-2.org",
+      "https://a-rather-long-name-of-a-shop-3.org",
+      "https://a-rather-long-name-of-a-shop-4.org",
+      "https://a-rather-long-name-of-a-shop-5.org",
+      "https://a-rather-long-name-of-a-shop-6.org",
+      "https://a-rather-long-name-of-a-shop-7.org",
+      "https://a-rather-long-name-of-a-shop-8.org"
+    ],
+    "tier": 3
+  },
+  "target": {
+    "kind": "site",
+    "label": "a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org"
+  },
+  "title": "Allow browser access",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "access_on_listed_sites",
+          "values": {
+            "access": "edit"
+          }
+        },
+        "value": {
+          "code": "what_access_covers",
+          "values": {
+            "access": "edit"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "warning"
+        },
+        "value": {
+          "code": "site_can_save_by_itself"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "detail": {
+          "join": "lines",
+          "of": [
+            {
+              "join": "sentences",
+              "of": [
+                {
+                  "code": "named_access_covers",
+                  "values": {
+                    "access": "edit"
+                  }
+                },
+                {
+                  "code": "ends_early_after_a_restart"
+                }
+              ]
+            },
+            {
+              "code": "sites_are",
+              "values": {
+                "sites": {
+                  "names": [
+                    "a-rather-long-name-of-a-shop-0.org",
+                    "a-rather-long-name-of-a-shop-1.org",
+                    "a-rather-long-name-of-a-shop-2.org",
+                    "a-rather-long-name-of-a-shop-3.org",
+                    "a-rather-long-name-of-a-shop-4.org",
+                    "a-rather-long-name-of-a-shop-5.org",
+                    "a-rather-long-name-of-a-shop-6.org",
+                    "a-rather-long-name-of-a-shop-7.org",
+                    "a-rather-long-name-of-a-shop-8.org"
+                  ],
+                  "total": 9
+                }
+              }
+            }
+          ]
+        },
+        "label": {
+          "code": "allow_on_listed_sites_for_a_while",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "join": "lines",
+          "of": [
+            {
+              "join": "sentences",
+              "of": [
+                {
+                  "code": "named_access_covers",
+                  "values": {
+                    "access": "edit"
+                  }
+                },
+                {
+                  "code": "only_over_https"
+                }
+              ]
+            },
+            {
+              "code": "domains_are",
+              "values": {
+                "domains": {
+                  "names": [
+                    "a-rather-long-name-of-a-shop-0.org",
+                    "a-rather-long-name-of-a-shop-1.org",
+                    "a-rather-long-name-of-a-shop-2.org",
+                    "a-rather-long-name-of-a-shop-3.org",
+                    "a-rather-long-name-of-a-shop-4.org",
+                    "a-rather-long-name-of-a-shop-5.org",
+                    "a-rather-long-name-of-a-shop-6.org",
+                    "a-rather-long-name-of-a-shop-7.org",
+                    "a-rather-long-name-of-a-shop-8.org"
+                  ],
+                  "total": 9
+                }
+              }
+            }
+          ]
+        },
+        "label": {
+          "code": "always_allow_on_listed_sites",
+          "values": {
+            "where": "unsaid"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_website_access",
+      "values": {
+        "access": "edit",
+        "browser": "own",
+        "public": "none"
+      }
+    },
+    "target": {
+      "label": {
+        "code": "these_sites",
+        "values": {
+          "sites": {
+            "names": [
+              "a-rather-long-name-of-a-shop-0.org",
+              "a-rather-long-name-of-a-shop-1.org",
+              "a-rather-long-name-of-a-shop-2.org",
+              "a-rather-long-name-of-a-shop-3.org",
+              "a-rather-long-name-of-a-shop-4.org",
+              "a-rather-long-name-of-a-shop-5.org",
+              "a-rather-long-name-of-a-shop-6.org",
+              "a-rather-long-name-of-a-shop-7.org",
+              "a-rather-long-name-of-a-shop-8.org"
+            ],
+            "total": 9
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "allow_browser_access"
+    }
+  }
+}

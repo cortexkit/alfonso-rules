@@ -227,6 +227,7 @@ reminder_did = { $count ->
     [one] { $count } Erinnerung eingerichtet
    *[other] { $count } Erinnerungen eingerichtet
 }
+automation_did = Automatisierungen verwaltet
 notice_send_did = { $count ->
     [one] { $count } Hinweis gesendet
    *[other] { $count } Hinweise gesendet

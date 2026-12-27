@@ -25,6 +25,14 @@ chats_unreadable
         help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
+fonso_not_made_here
+    all: 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+    on studio: 有一个 Fonso 现在在 studio 上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+    on one without a name: 有一个 Fonso 现在在那台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+
 function_unknown
     all: 当前运行的“上下文与记忆管理”版本还不支持这项功能。
         help: 请更新“上下文与记忆管理”。
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: “上下文与记忆管理”无法把你在这台电脑上新增的内容加入备份，因此这台电脑上原有的数据保持不变。
+        help: 请再试一次。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+    on studio: “上下文与记忆管理”无法把你在 studio 上新增的内容加入备份，因此 studio 上原有的数据保持不变。
+        help: 请再试一次。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+    on one without a name: “上下文与记忆管理”无法把你在那台电脑上新增的内容加入备份，因此那台电脑上原有的数据保持不变。
         help: 请再试一次。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: “上下文与记忆管理”无法读取备份中属于它的数据，因此这台电脑上原有的数据保持不变。
         help: 请换一个备份再试。
+    on studio: “上下文与记忆管理”无法读取备份中属于它的数据，因此 studio 上原有的数据保持不变。
+        help: 请换一个备份再试。
+    on one without a name: “上下文与记忆管理”无法读取备份中属于它的数据，因此那台电脑上原有的数据保持不变。
+        help: 请换一个备份再试。
+
+summary_approval_changed
+    all: 检查你的支出限额之后，为这个聊天生成摘要所用的价格或账户发生了变化。
+        help: 生成下一份摘要之前会重新检查限额。
 
 summary_gone
     all: 这份摘要已经不存在了。
 
+summary_totals_missing
+    all: 未能检查你其他电脑上的支出，因此这个聊天的摘要正在等待生成。
+        help: 每隔几分钟会重试一次。
+
+summary_without_model
+    all: 目前没有 AI 模型可以为这个聊天生成摘要。

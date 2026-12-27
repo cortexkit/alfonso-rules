@@ -242,5 +242,3 @@ Cedar Sync needs macOS permission to access /example/orchard
     Folder | /example/orchard
     Reason | System Settings → Privacy & Security → Files and Folders: allow Cedar Sync access to this folder, then retry.
 
-
-

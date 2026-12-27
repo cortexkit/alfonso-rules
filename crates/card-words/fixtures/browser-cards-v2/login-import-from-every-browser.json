@@ -1,0 +1,228 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Google Chrome",
+      "value": "login available"
+    },
+    {
+      "label": "Brave",
+      "value": "login available"
+    },
+    {
+      "label": "Chrome Canary",
+      "value": "can't be copied (different keychain)"
+    },
+    {
+      "label": "Microsoft Edge",
+      "value": "only a temporary login is saved"
+    },
+    {
+      "label": "Chromium",
+      "value": "nothing saved"
+    },
+    {
+      "label": "Opera",
+      "value": "The operating system protects this browser's data"
+    },
+    {
+      "label": "Vivaldi",
+      "value": "can't read saved logins"
+    },
+    {
+      "label": "Safari",
+      "value": "can't be copied from Safari"
+    },
+    {
+      "label": "Arc",
+      "value": "can't be copied"
+    },
+    {
+      "label": "Privacy",
+      "value": "The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves."
+    },
+    {
+      "label": "Copied from",
+      "value": "A browser on this computer."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "transfer:google chrome",
+      "label": "Copy my login from Google Chrome"
+    },
+    {
+      "effect": "grant",
+      "id": "transfer:brave",
+      "label": "Copy my login from Brave"
+    },
+    {
+      "effect": "grant",
+      "id": "hand_off",
+      "label": "I'll sign in myself"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Copy your shop.example login into the Fonso browser?",
+  "scope": {
+    "origin": "https://shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Copy a login",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "available"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "available"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "other_keychain"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "temporary"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "nothing_saved"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "protected_by_system"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "unreadable"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "safari"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "not_copyable"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "privacy"
+        },
+        "value": {
+          "code": "no_cookie_is_read"
+        }
+      },
+      {
+        "label": {
+          "code": "from"
+        },
+        "value": {
+          "code": "a_browser_on_this_computer"
+        }
+      }
+    ],
+    "options": {
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      },
+      "hand_off": {
+        "label": {
+          "code": "i_sign_in_myself"
+        }
+      },
+      "transfer:brave": {
+        "label": {
+          "code": "copy_login_from",
+          "values": {
+            "browser": "Brave"
+          }
+        }
+      },
+      "transfer:google chrome": {
+        "label": {
+          "code": "copy_login_from",
+          "values": {
+            "browser": "Google Chrome"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_to_copy_login",
+      "values": {
+        "site": "shop.example"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "copy_a_login"
+    }
+  }
+}

@@ -139,5 +139,3 @@ Reads a change once more.
 
 [ Approve ]
 [ Decline ]
-
-

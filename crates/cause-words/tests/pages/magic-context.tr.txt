@@ -25,6 +25,14 @@ chats_unreadable
         help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
+fonso_not_made_here
+    all: Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+    on studio: Şu anda studio bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+    on one without a name: Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+
 function_unknown
     all: Bu Bağlam ve Bellek Yöneticisi sürümü bunu henüz yapamıyor.
         help: Bağlam ve Bellek Yöneticisi bölümünü güncelleyin.
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: Bağlam ve Bellek Yöneticisi bu bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+        help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+    on studio: Bağlam ve Bellek Yöneticisi, studio bilgisayarında oluşturduklarınızı yedeğe ekleyemedi, bu yüzden oradaki önceki veriler olduğu gibi duruyor.
+        help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+    on one without a name: Bağlam ve Bellek Yöneticisi, o bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden o bilgisayardaki önceki veriler olduğu gibi duruyor.
         help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: Bağlam ve Bellek Yöneticisi yedekteki kendi verilerini okuyamadı, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
         help: Başka bir yedeği deneyin.
+    on studio: Bağlam ve Bellek Yöneticisi yedekteki kendi verilerini okuyamadı, bu yüzden studio bilgisayarındaki önceki veriler olduğu gibi duruyor.
+        help: Başka bir yedeği deneyin.
+    on one without a name: Bağlam ve Bellek Yöneticisi yedekteki kendi verilerini okuyamadı, bu yüzden o bilgisayardaki önceki veriler olduğu gibi duruyor.
+        help: Başka bir yedeği deneyin.
+
+summary_approval_changed
+    all: Harcama sınırınız kontrol edildikten sonra bu sohbetin özeti için geçerli olan fiyat veya hesap değişti.
+        help: Sınır, bir sonraki özet için yeniden kontrol edilir.
 
 summary_gone
     all: Bu özet artık yok.
 
+summary_totals_missing
+    all: Diğer bilgisayarlarınızdaki harcamalar kontrol edilemediği için bu sohbetin özetleri bekliyor.
+        help: Birkaç dakikada bir yeniden denenir.
+
+summary_without_model
+    all: Şu anda hiçbir yapay zekâ modeli bu sohbeti özetleyemiyor.

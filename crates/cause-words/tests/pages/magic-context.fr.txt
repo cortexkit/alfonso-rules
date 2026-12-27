@@ -25,6 +25,14 @@ chats_unreadable
         help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
+fonso_not_made_here
+    all: Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+    on studio: Un Fonso qui vit maintenant sur studio perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+    on one without a name: Un Fonso qui vit maintenant sur l’ordinateur concerné perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+
 function_unknown
     all: Cette version de « Gestionnaire de contexte et de mémoire » ne sait pas encore faire cela.
         help: Mettez « Gestionnaire de contexte et de mémoire » à jour.
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: « Gestionnaire de contexte et de mémoire » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur cet ordinateur, donc tout reste ici comme avant.
+        help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    on studio: « Gestionnaire de contexte et de mémoire » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur studio, donc tout y reste comme avant.
+        help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    on one without a name: « Gestionnaire de contexte et de mémoire » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur l’ordinateur concerné, donc tout y reste comme avant.
         help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: « Gestionnaire de contexte et de mémoire » n’a pas pu lire ses données dans la sauvegarde, donc tout reste ici comme avant.
         help: Essayez avec une autre sauvegarde.
+    on studio: « Gestionnaire de contexte et de mémoire » n’a pas pu lire ses données dans la sauvegarde, donc tout reste comme avant sur studio.
+        help: Essayez avec une autre sauvegarde.
+    on one without a name: « Gestionnaire de contexte et de mémoire » n’a pas pu lire ses données dans la sauvegarde, donc tout reste comme avant sur cet ordinateur.
+        help: Essayez avec une autre sauvegarde.
+
+summary_approval_changed
+    all: Le prix ou le compte utilisé pour résumer cette discussion a changé après la vérification de votre limite de dépenses.
+        help: La limite est vérifiée à nouveau pour le prochain résumé.
 
 summary_gone
     all: Ce résumé n’est plus disponible.
 
+summary_totals_missing
+    all: Les résumés de cette discussion sont en attente, car les dépenses sur vos autres ordinateurs n’ont pas pu être vérifiées.
+        help: Une nouvelle tentative a lieu régulièrement, à quelques minutes d’intervalle.
+
+summary_without_model
+    all: Aucun modèle d’IA ne peut résumer cette discussion en ce moment.

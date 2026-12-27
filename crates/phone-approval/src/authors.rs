@@ -3,7 +3,7 @@
 //! **Nobody signs any of this.** It stands beside the plan and tells the person whom to ask, so it never decides whether the card can be
 //! allowed. All of it is left out if a single part doesn't fit the plan, because a name could then stand at another setting than its own.
 
-use phone_signed::Change;
+use phone_signed::{Change, Place};
 use serde::Deserialize;
 
 use crate::hidden::is_blank;
@@ -188,11 +188,11 @@ impl Noted {
 
 impl ChangedBy {
     /// The same with the names that this device has for the Fonsos.
-    pub(crate) fn named(&self, names: &crate::Names) -> Self {
+    pub(crate) fn named(&self, known: &Place) -> Self {
         let mut all = self.clone();
         for author in &mut all.authors {
             if let Who::Fonso(fonso) | Who::Worker { of: fonso, .. } = &mut author.who {
-                *fonso = Fonso::from(&names.computers.fonso(&fonso.id, None));
+                *fonso = Fonso::from(&known.fonso(&fonso.id, None));
             }
         }
         all

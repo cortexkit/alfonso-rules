@@ -79,4 +79,3 @@ vault_locked
     on one without a name: New builds can’t start because the vault can’t open the account key.
         help: Check the vault’s status on that computer.
         command: ck auth status
-

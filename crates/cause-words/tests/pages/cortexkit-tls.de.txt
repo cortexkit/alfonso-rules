@@ -53,4 +53,3 @@ proxy_unreachable
         help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
     without host: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
         help: Prüfe seine Adresse in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
-

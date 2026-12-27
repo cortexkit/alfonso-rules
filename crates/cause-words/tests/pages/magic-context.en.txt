@@ -25,6 +25,14 @@ chats_unreadable
         help: Try again in a moment. If this continues, let CortexKit check itself.
         command: ck doctor
 
+fonso_not_made_here
+    all: A Fonso that lives on this computer now would lose newer data with this backup, so nothing was changed.
+        help: Bring the backup back on another computer, or move this Fonso to another computer first.
+    on studio: A Fonso that lives on studio now would lose newer data with this backup, so nothing was changed.
+        help: Bring the backup back on another computer, or move this Fonso to another computer first.
+    on one without a name: A Fonso that lives on that computer now would lose newer data with this backup, so nothing was changed.
+        help: Bring the backup back on another computer, or move this Fonso to another computer first.
+
 function_unknown
     all: This version of Context and Memory Manager can’t do that yet.
         help: Update Context and Memory Manager.
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: Context and Memory Manager couldn’t add what you made on this computer to the backup, so what was here before stays.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+    on studio: Context and Memory Manager couldn’t add what you made on studio to the backup, so what was there before stays.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+    on one without a name: Context and Memory Manager couldn’t add what you made on that computer to the backup, so what was there before stays.
         help: Try again. If this continues, let CortexKit check itself.
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: Context and Memory Manager couldn’t read its part of the backup, so what was here before stays.
         help: Try another backup.
+    on studio: Context and Memory Manager couldn’t read its part of the backup, so what was on studio before stays.
+        help: Try another backup.
+    on one without a name: Context and Memory Manager couldn’t read its part of the backup, so what was on that computer before stays.
+        help: Try another backup.
+
+summary_approval_changed
+    all: The price or the account for this chat’s summary changed after your spending limit was checked.
+        help: The limit is checked again for the next summary.
 
 summary_gone
     all: This summary isn’t there any more.
 
+summary_totals_missing
+    all: This chat’s summaries wait because the spending on your other computers couldn’t be checked.
+        help: It’s tried again every few minutes.
+
+summary_without_model
+    all: No AI model can summarize this chat at the moment.

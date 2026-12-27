@@ -199,4 +199,3 @@ work_crashed
 work_interrupted
     all: „Lokale KI-Engine“ wurde neu gestartet, bevor das fertig war.
         help: Starte es noch einmal.
-

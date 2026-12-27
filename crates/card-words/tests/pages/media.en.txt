@@ -91,5 +91,3 @@ Spending Tracker
 
 [ Allow once ]
 [ Don’t allow ]
-
-

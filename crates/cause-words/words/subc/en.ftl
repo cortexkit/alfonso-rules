@@ -468,3 +468,30 @@ ask_update_service = update the { -cortexkit } service without restarting it. { 
            *[other] Requested by the program “{ $program }”.
         }
     }
+# The service starts a restore again by itself, for example after a restart. After three starts without one finished step it waits for the person.
+continue_no_progress = The restore was started again three times and got no further.
+    .help = Continue it, or undo it.
+# During a restore: nobody may replace the data of a part that still runs.
+module_not_stopped = A part of { -cortexkit } didn’t stop, so its data couldn’t be replaced yet.
+    .help = Continue the restore to try again.
+# The next two hold everything back until the person has decided. The command shows the choices and what each of them means.
+# Somebody has put a copy of the whole disk, or of the folder with the data, on a second computer.
+copied_computer = { $computer ->
+        [here] { -cortexkit } on this computer was copied from another computer, so it doesn’t run here yet.
+        [unnamed] { -cortexkit } on that computer was copied from another computer, so it doesn’t run there yet.
+       *[other] { -cortexkit } on { $computer } was copied from another computer, so it doesn’t run there yet.
+    }
+    .help = Choose which of the two computers you go on with.
+    .command = ck machine
+# The person has said on another computer that it replaces this one, for example after moving to a new computer.
+replaced_computer = { $computer ->
+        [here] Another computer took the place of this one, so { -cortexkit } doesn’t run here.
+        [unnamed] Another computer took the place of that one, so { -cortexkit } doesn’t run there.
+       *[other] Another computer took the place of { $computer }, so { -cortexkit } doesn’t run there.
+    }
+    .help = { $computer ->
+            [here] You can use this computer again. { -cortexkit } then stops on the other one.
+            [unnamed] You can use that computer again. { -cortexkit } then stops on the other one.
+           *[other] You can use { $computer } again. { -cortexkit } then stops on the other computer.
+        }
+    .command = ck machine

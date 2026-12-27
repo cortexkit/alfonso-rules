@@ -1,0 +1,1310 @@
+[
+  {
+    "card": "ability-for-an-unnamed-fonso",
+    "path": "picks/app_commands/rows/create_draft/label",
+    "filed": "Create a draft email in Mail",
+    "rendered": "Create draft emails in Mail"
+  },
+  {
+    "card": "ability-for-an-unnamed-fonso",
+    "path": "picks/app_commands/rows/send/label",
+    "filed": "Send an email in Mail",
+    "rendered": "Send emails with Mail"
+  },
+  {
+    "card": "ability-of-another-publisher",
+    "path": "picks/app_commands/rows/create_draft/label",
+    "filed": "Create a draft email in Mail",
+    "rendered": "Create draft emails in Mail"
+  },
+  {
+    "card": "ability-of-another-publisher",
+    "path": "picks/app_commands/rows/send/label",
+    "filed": "Send an email in Mail",
+    "rendered": "Send emails with Mail"
+  },
+  {
+    "card": "app",
+    "path": "options/allow_30m/label",
+    "filed": "Use Editor for 30 minutes",
+    "rendered": "Allow Editor for 30 minutes"
+  },
+  {
+    "card": "app",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "app",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "app-changed",
+    "path": "facts/0/label",
+    "filed": "Application changed",
+    "rendered": "This app has changed"
+  },
+  {
+    "card": "app-changed",
+    "path": "facts/0/value",
+    "filed": "This application's code signature has changed since it was approved, so it may not be the application you approved",
+    "rendered": "This app’s digital signature has changed since you allowed it. It may not be the same app any more."
+  },
+  {
+    "card": "app-changed",
+    "path": "options/allow_30m/label",
+    "filed": "Use Editor for 30 minutes",
+    "rendered": "Allow Editor for 30 minutes"
+  },
+  {
+    "card": "app-for-a-named-fonso",
+    "path": "options/allow_30m/label",
+    "filed": "Use Editor for 30 minutes",
+    "rendered": "Allow Editor for 30 minutes"
+  },
+  {
+    "card": "app-for-a-named-fonso",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app-for-a-named-fonso",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "app-of-an-unknown-publisher",
+    "path": "options/allow_30m/label",
+    "filed": "Use com.example.Editor for 30 minutes",
+    "rendered": "Allow com.example.Editor for 30 minutes"
+  },
+  {
+    "card": "app-of-an-unknown-publisher",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app-of-an-unknown-publisher",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "app-once",
+    "path": "options/allow_once/label",
+    "filed": "Allow this call once",
+    "rendered": "Allow once, only for this one action"
+  },
+  {
+    "card": "app-with-a-hostile-name",
+    "path": "options/allow_30m/label",
+    "filed": "Use Editor? Publisher Example OK for 30 minutes",
+    "rendered": "Allow Editor? Publisher Example OK for 30 minutes"
+  },
+  {
+    "card": "app-with-a-hostile-name",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app-with-a-hostile-name",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "app-with-a-long-name",
+    "path": "options/allow_30m/label",
+    "filed": "Use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… for 30 minutes",
+    "rendered": "Allow Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… for 30 minutes"
+  },
+  {
+    "card": "app-with-a-long-name",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app-with-a-long-name",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "app-with-a-long-name",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "app-without-a-readable-name",
+    "path": "options/allow_30m/label",
+    "filed": "Use an app without a readable name for 30 minutes",
+    "rendered": "Allow an app without a readable name for 30 minutes"
+  },
+  {
+    "card": "app-without-a-readable-name",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "app-without-a-readable-name",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "app-without-a-readable-name",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "browser-profiles-moved",
+    "path": "facts/0/label",
+    "filed": "Location",
+    "rendered": "New location"
+  },
+  {
+    "card": "browser-profiles-moved",
+    "path": "facts/2/label",
+    "filed": "Limit",
+    "rendered": "What it affects"
+  },
+  {
+    "card": "browser-profiles-moved-on-windows",
+    "path": "facts/0/label",
+    "filed": "Location",
+    "rendered": "New location"
+  },
+  {
+    "card": "browser-profiles-moved-on-windows",
+    "path": "facts/2/label",
+    "filed": "Limit",
+    "rendered": "What it affects"
+  },
+  {
+    "card": "email-always",
+    "path": "options/always_exact/label",
+    "filed": "Always allow emails to anna@example.com",
+    "rendered": "Send, and always allow this Fonso to email anna@example.com"
+  },
+  {
+    "card": "email-always-on-all-computers",
+    "path": "options/always_exact/label",
+    "filed": "Always allow emails to anna@example.com",
+    "rendered": "Send, and always allow this Fonso to email anna@example.com"
+  },
+  {
+    "card": "email-always-on-all-computers",
+    "path": "options/always_exact/local_label",
+    "filed": "Always allow emails to anna@example.com on this computer",
+    "rendered": "Send, and always allow this Fonso to email anna@example.com, on this computer only"
+  },
+  {
+    "card": "email-always-on-this-computer",
+    "path": "options/always_exact/label",
+    "filed": "Always allow emails to anna@example.com on this computer",
+    "rendered": "Send, and always allow this Fonso to email anna@example.com, on this computer only"
+  },
+  {
+    "card": "email-reply",
+    "path": "options/approve/label",
+    "filed": "Reply",
+    "rendered": "Send the reply"
+  },
+  {
+    "card": "email-reply",
+    "path": "options/deny/label",
+    "filed": "Don't reply",
+    "rendered": "Don’t send the reply"
+  },
+  {
+    "card": "email-reply-not-proven",
+    "path": "options/approve/label",
+    "filed": "Reply",
+    "rendered": "Send the reply"
+  },
+  {
+    "card": "email-reply-not-proven",
+    "path": "options/deny/label",
+    "filed": "Don't reply",
+    "rendered": "Don’t send the reply"
+  },
+  {
+    "card": "email-reply-with-notes",
+    "path": "options/approve/label",
+    "filed": "Reply",
+    "rendered": "Send the reply"
+  },
+  {
+    "card": "email-reply-with-notes",
+    "path": "options/deny/label",
+    "filed": "Don't reply",
+    "rendered": "Don’t send the reply"
+  },
+  {
+    "card": "login-capture",
+    "path": "facts/1/value",
+    "filed": "Sign in in a new, empty browser window; your own browser is not touched",
+    "rendered": "You sign in in a new, empty browser window. Your own browser is not touched."
+  },
+  {
+    "card": "login-capture",
+    "path": "facts/2/value",
+    "filed": "Your CortexKit login store.",
+    "rendered": "In the Credential Vault on this computer."
+  },
+  {
+    "card": "login-capture-with-other-pages",
+    "path": "facts/3/value",
+    "filed": "Sign in in a new, empty browser window; your own browser is not touched",
+    "rendered": "You sign in in a new, empty browser window. Your own browser is not touched."
+  },
+  {
+    "card": "login-capture-with-other-pages",
+    "path": "facts/4/value",
+    "filed": "Your CortexKit login store.",
+    "rendered": "In the Credential Vault on this computer."
+  },
+  {
+    "card": "login-import-by-hand-only",
+    "path": "facts/1/value",
+    "filed": "No cookie value is read by any Fonso or worker",
+    "rendered": "The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves."
+  },
+  {
+    "card": "login-import-by-hand-only",
+    "path": "facts/2/label",
+    "filed": "From",
+    "rendered": "Copied from"
+  },
+  {
+    "card": "login-import-from-every-browser",
+    "path": "facts/9/value",
+    "filed": "No cookie value is read by any Fonso or worker",
+    "rendered": "The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves."
+  },
+  {
+    "card": "login-import-from-every-browser",
+    "path": "facts/10/label",
+    "filed": "From",
+    "rendered": "Copied from"
+  },
+  {
+    "card": "mouse-and-keyboard",
+    "path": "facts/1/value",
+    "filed": "Touch your mouse or keyboard.",
+    "rendered": "Move your mouse or press a key."
+  },
+  {
+    "card": "mouse-and-keyboard",
+    "path": "options/allow_once/label",
+    "filed": "Allow this takeover once",
+    "rendered": "Allow your mouse and keyboard once, only for this one action"
+  },
+  {
+    "card": "mouse-and-keyboard",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "mouse-and-keyboard",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "mouse-and-keyboard",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "mouse-and-keyboard-for-a-named-fonso",
+    "path": "facts/1/value",
+    "filed": "Touch your mouse or keyboard.",
+    "rendered": "Move your mouse or press a key."
+  },
+  {
+    "card": "mouse-and-keyboard-for-a-named-fonso",
+    "path": "options/allow_once/label",
+    "filed": "Allow this takeover once",
+    "rendered": "Allow your mouse and keyboard once, only for this one action"
+  },
+  {
+    "card": "mouse-and-keyboard-for-a-named-fonso",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "mouse-and-keyboard-for-a-named-fonso",
+    "path": "options/computer_always/label",
+    "filed": "Always allow the whole computer",
+    "rendered": "Always allow the whole computer, except terminals"
+  },
+  {
+    "card": "mouse-in-an-app-without-a-readable-name",
+    "path": "facts/2/value",
+    "filed": "This covers the use of your mouse in an app without a readable name for the next 30 minutes. an app without a readable name may come to the front during that time.",
+    "rendered": "This covers the use of your mouse in an app without a readable name for the next 30 minutes. This app may come to the front during that time."
+  },
+  {
+    "card": "mouse-in-an-app-without-a-readable-name",
+    "path": "facts/3/value",
+    "filed": "Touch your mouse or keyboard.",
+    "rendered": "Move your mouse or press a key."
+  },
+  {
+    "card": "mouse-in-an-app-without-a-readable-name",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "mouse-in-an-app-without-a-readable-name",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "mouse-in-one-app",
+    "path": "facts/2/value",
+    "filed": "This covers the use of your mouse in Editor for the next 30 minutes. Editor may come to the front during that time.",
+    "rendered": "This covers the use of your mouse in Editor for the next 30 minutes. This app may come to the front during that time."
+  },
+  {
+    "card": "mouse-in-one-app",
+    "path": "facts/3/value",
+    "filed": "Touch your mouse or keyboard.",
+    "rendered": "Move your mouse or press a key."
+  },
+  {
+    "card": "mouse-in-one-app",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "mouse-in-one-app",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "running-app",
+    "path": "options/allow_running_app/detail",
+    "filed": "Other programs can change this app's files",
+    "rendered": "Other programs can change this app’s files."
+  },
+  {
+    "card": "running-shared-runtime",
+    "path": "options/allow_running_app/detail",
+    "filed": "Different apps can run in this program",
+    "rendered": "Different apps can run in this program. Your yes covers all of them."
+  },
+  {
+    "card": "running-terminal",
+    "path": "options/allow_running_app/label",
+    "filed": "Use Ghostty for 30 minutes",
+    "rendered": "Allow Ghostty for 30 minutes"
+  },
+  {
+    "card": "running-terminal",
+    "path": "options/allow_running_app/detail",
+    "filed": "Other programs can change this app's files",
+    "rendered": "Other programs can change this app’s files."
+  },
+  {
+    "card": "shared-runtime",
+    "path": "options/allow_30m/label",
+    "filed": "Use Python for 30 minutes",
+    "rendered": "Allow Python for 30 minutes"
+  },
+  {
+    "card": "shared-runtime",
+    "path": "options/allow_30m/detail",
+    "filed": "Different apps can run in this program",
+    "rendered": "Different apps can run in this program. Your yes covers all of them."
+  },
+  {
+    "card": "shared-runtime",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "shared-runtime",
+    "path": "options/computer_30m/detail",
+    "filed": "Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.",
+    "rendered": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "stuck-browser",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "stuck-browser-in-use",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser-in-use",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser-in-use",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser-in-use",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "stuck-browser-of-another-computer",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser-of-another-computer",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser-of-another-computer",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser-of-another-computer",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "stuck-browser-with-a-reused-lock",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser-with-a-reused-lock",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser-with-a-reused-lock",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser-with-a-reused-lock",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "stuck-browser-with-an-old-lock",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser-with-an-old-lock",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser-with-an-old-lock",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser-with-an-old-lock",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "stuck-browser-with-an-unreadable-lock",
+    "path": "prompt",
+    "filed": "Clear the stuck record so the Fonso browser can open again?",
+    "rendered": "Forget the last Fonso browser, so that a new one can open?"
+  },
+  {
+    "card": "stuck-browser-with-an-unreadable-lock",
+    "path": "facts/1/label",
+    "filed": "Checked",
+    "rendered": "What the check found"
+  },
+  {
+    "card": "stuck-browser-with-an-unreadable-lock",
+    "path": "facts/3/label",
+    "filed": "Before clearing",
+    "rendered": "Before that"
+  },
+  {
+    "card": "stuck-browser-with-an-unreadable-lock",
+    "path": "options/clear/label",
+    "filed": "Clear it",
+    "rendered": "Forget it"
+  },
+  {
+    "card": "terminal",
+    "path": "facts/3/value",
+    "filed": "In a terminal, a Fonso can run any command as you.",
+    "rendered": "In a terminal, this Fonso can run any command as you."
+  },
+  {
+    "card": "terminal",
+    "path": "options/allow_30m/label",
+    "filed": "Use Ghostty for 30 minutes",
+    "rendered": "Allow Ghostty for 30 minutes"
+  },
+  {
+    "card": "terminal",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "terminal-for-a-named-fonso",
+    "path": "options/allow_30m/label",
+    "filed": "Use Ghostty for 30 minutes",
+    "rendered": "Allow Ghostty for 30 minutes"
+  },
+  {
+    "card": "terminal-for-a-named-fonso",
+    "path": "options/computer_30m/label",
+    "filed": "Use the whole computer for 30 minutes",
+    "rendered": "Allow the whole computer for 30 minutes"
+  },
+  {
+    "card": "website-browse",
+    "path": "prompt",
+    "filed": "Fonso's own browser: allow Browse access on the listed sites, or Browse on eligible public sites?",
+    "rendered": "Fonso’s own browser: allow Browse access on the sites named on this card, or Browse on all public websites?"
+  },
+  {
+    "card": "website-browse",
+    "path": "facts/0/label",
+    "filed": "Browse on the listed sites",
+    "rendered": "Browse on the sites named on this card"
+  },
+  {
+    "card": "website-browse",
+    "path": "facts/1/label",
+    "filed": "Browse on eligible public sites",
+    "rendered": "Browse on all public websites"
+  },
+  {
+    "card": "website-browse",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-browse",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-browse",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-browse-site",
+    "path": "facts/0/label",
+    "filed": "Browse on the listed sites",
+    "rendered": "Browse on the sites named on this card"
+  },
+  {
+    "card": "website-browse-site",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-edit",
+    "path": "prompt",
+    "filed": "Fonso's own browser: allow Edit access on the listed sites, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?"
+  },
+  {
+    "card": "website-edit",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-edit",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-edit",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-edit",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-edit",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "prompt",
+    "filed": "Fonso's own browser: increase access to Edit on the listed sites, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: increase access to Edit on the sites named on this card, or Edit on all public websites?"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-edit-more",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-edit-more-site",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-edit-more-site",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-edit-site",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-edit-site",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-exact",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-exact",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on http://localhost:3000 for up to 30 minutes",
+    "rendered": "Allow on http://localhost:3000 for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-exact",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on http://localhost:3000",
+    "rendered": "Always allow on http://localhost:3000, without subdomains"
+  },
+  {
+    "card": "website-full",
+    "path": "prompt",
+    "filed": "Fonso's own browser: allow Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: allow Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?"
+  },
+  {
+    "card": "website-full",
+    "path": "facts/0/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "website-full",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-full",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-full",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-full",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-full-more",
+    "path": "prompt",
+    "filed": "Fonso's own browser: switch to Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: switch to Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?"
+  },
+  {
+    "card": "website-full-more",
+    "path": "facts/0/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "website-full-more",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-full-more",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-full-more",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-full-more",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-full-more-site",
+    "path": "facts/0/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "website-full-more-site",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-full-site",
+    "path": "facts/0/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "website-full-site",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "prompt",
+    "filed": "Fonso's own browser: allow Edit access on the listed sites, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "options/allow_origin_always/local_label",
+    "filed": "Always allow on example.com and its subdomains on this computer",
+    "rendered": "Always allow, on this computer only: example.com and its subdomains"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "website-on-all-computers",
+    "path": "options/allow_all_sites_always/local_label",
+    "filed": "Always allow on eligible public sites on this computer",
+    "rendered": "Always allow on all public websites, on this computer only"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "prompt",
+    "filed": "Fonso's own browser: allow Edit access on the listed sites, or Edit on eligible public sites?",
+    "rendered": "Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "facts/1/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on example.com and its subdomains on this computer",
+    "rendered": "Always allow, on this computer only: example.com and its subdomains"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "website-on-this-computer",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites on this computer",
+    "rendered": "Always allow on all public websites, on this computer only"
+  },
+  {
+    "card": "website-with-a-local-page",
+    "path": "facts/1/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "website-with-a-local-page",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "websites-exact",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-exact",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes",
+    "rendered": "Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "websites-exact",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on http://localhost:3000 and example.com:8443",
+    "rendered": "Always allow on http://localhost:3000 and example.com:8443, without subdomains"
+  },
+  {
+    "card": "websites-mixed",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-mixed",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes",
+    "rendered": "Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "websites-mixed",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5",
+    "rendered": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 without subdomains"
+  },
+  {
+    "card": "websites-mixed",
+    "path": "options/allow_origin_always/local_label",
+    "filed": "Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer",
+    "rendered": "Always allow, on this computer only: example.com and example.org and their subdomains, and http://localhost:3000 and 10.0.0.5 without subdomains"
+  },
+  {
+    "card": "websites-of-one-domain",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-of-one-domain",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com and shop.example.com for up to 30 minutes",
+    "rendered": "Allow on example.com and shop.example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "websites-one-with-subdomains",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-one-with-subdomains",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com and http://localhost:3000 for up to 30 minutes",
+    "rendered": "Allow on example.com and http://localhost:3000 for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "websites-one-with-subdomains",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on example.com and its subdomains, and on http://localhost:3000",
+    "rendered": "Always allow on example.com and its subdomains, and on http://localhost:3000 without subdomains"
+  },
+  {
+    "card": "websites-too-long",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-too-long",
+    "path": "options/allow_30m/label",
+    "filed": "Allow for up to 30 minutes on the sites listed below",
+    "rendered": "Allow for up to 30 minutes on the sites named below"
+  },
+  {
+    "card": "websites-too-long",
+    "path": "options/allow_30m/detail",
+    "filed": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org",
+    "rendered": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites without their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org"
+  },
+  {
+    "card": "websites-too-long",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on the sites listed below",
+    "rendered": "Always allow on the sites named below"
+  },
+  {
+    "card": "websites-too-long-exact",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-too-long-exact",
+    "path": "options/allow_30m/label",
+    "filed": "Allow for up to 30 minutes on the sites listed below",
+    "rendered": "Allow for up to 30 minutes on the sites named below"
+  },
+  {
+    "card": "websites-too-long-exact",
+    "path": "options/allow_30m/detail",
+    "filed": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443",
+    "rendered": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites without their subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443"
+  },
+  {
+    "card": "websites-too-long-exact",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on the sites listed below",
+    "rendered": "Always allow on the sites named below"
+  },
+  {
+    "card": "websites-too-long-exact",
+    "path": "options/allow_origin_always/detail",
+    "filed": "Edit: Browse, type and change form fields.\nSites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443",
+    "rendered": "Edit: Browse, type and change form fields.\nSites without their subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443"
+  },
+  {
+    "card": "websites-too-long-mixed",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-too-long-mixed",
+    "path": "options/allow_30m/label",
+    "filed": "Allow for up to 30 minutes on the sites listed below",
+    "rendered": "Allow for up to 30 minutes on the sites named below"
+  },
+  {
+    "card": "websites-too-long-mixed",
+    "path": "options/allow_30m/detail",
+    "filed": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org",
+    "rendered": "Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.\nSites without their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org"
+  },
+  {
+    "card": "websites-too-long-mixed",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on the sites listed below on this computer",
+    "rendered": "Always allow on the sites named below, on this computer only"
+  },
+  {
+    "card": "websites-too-long-mixed",
+    "path": "options/allow_origin_always/detail",
+    "filed": "Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).\nSites with their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org\nSites: http://localhost:3000",
+    "rendered": "Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).\nSites with their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org\nSites without their subdomains: http://localhost:3000"
+  },
+  {
+    "card": "websites-with-subdomains",
+    "path": "facts/0/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "websites-with-subdomains",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com and example.org for up to 30 minutes",
+    "rendered": "Allow on example.com and example.org for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "prompt",
+    "filed": "Your Chrome: allow Browse access on the listed sites, or Browse on eligible public sites?",
+    "rendered": "Your Chrome: allow Browse access on the sites named on this card, or Browse on all public websites?"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "facts/2/label",
+    "filed": "Browse on the listed sites",
+    "rendered": "Browse on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "facts/3/label",
+    "filed": "Browse on eligible public sites",
+    "rendered": "Browse on all public websites"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "your-chrome-browse",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "prompt",
+    "filed": "Your Chrome: allow Edit access on the listed sites, or Edit on eligible public sites?",
+    "rendered": "Your Chrome: allow Edit access on the sites named on this card, or Edit on all public websites?"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "facts/2/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "facts/3/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "your-chrome-edit",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  },
+  {
+    "card": "your-chrome-edit-more",
+    "path": "facts/2/label",
+    "filed": "Edit on the listed sites",
+    "rendered": "Edit on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-edit-more",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-exact",
+    "path": "facts/2/label",
+    "filed": "Browse on the listed sites",
+    "rendered": "Browse on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-exact",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on http://localhost:3000 for up to 30 minutes",
+    "rendered": "Allow on http://localhost:3000 for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-exact",
+    "path": "options/allow_origin_always/label",
+    "filed": "Always allow on http://localhost:3000",
+    "rendered": "Always allow on http://localhost:3000, without subdomains"
+  },
+  {
+    "card": "your-chrome-full",
+    "path": "facts/2/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-full",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "prompt",
+    "filed": "Your Chrome: switch to Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?",
+    "rendered": "Your Chrome: switch to Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "facts/2/label",
+    "filed": "Full site access on the listed sites",
+    "rendered": "Full site access on the sites named on this card"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "facts/3/label",
+    "filed": "Edit on eligible public sites",
+    "rendered": "Edit on all public websites"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "options/allow_30m/label",
+    "filed": "Allow on example.com for up to 30 minutes",
+    "rendered": "Allow on example.com for up to 30 minutes, without subdomains"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "options/allow_all_sites_30m/label",
+    "filed": "Allow on eligible public sites for up to 30 minutes",
+    "rendered": "Allow on all public websites for up to 30 minutes"
+  },
+  {
+    "card": "your-chrome-full-more",
+    "path": "options/allow_all_sites_always/label",
+    "filed": "Always allow on eligible public sites",
+    "rendered": "Always allow on all public websites"
+  }
+]

@@ -95,5 +95,3 @@ Studio
     Fonsos auf Studio fragen dich bis dahin jedes Mal
 
 Fonsos auf Studio fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
-
-

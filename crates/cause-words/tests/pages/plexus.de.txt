@@ -206,6 +206,14 @@ fonso_gone
     all: Lark gibt es nicht mehr.
     fonso without a name: Diesen Fonso gibt es nicht mehr.
 
+fonso_not_made_here
+    all: Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+    on studio: Ein Fonso, der jetzt auf studio lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+    on one without a name: Ein Fonso, der jetzt auf dem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+
 fonsos_unavailable
     all: „Fonsos und Projekte“ antwortet nicht, deshalb können deine Fonsos nicht angezeigt werden.
         help: Versuch es gleich noch einmal.
@@ -1219,4 +1227,3 @@ you_decide_there (sentence)
 
 your_sign_in_lacks_it (sentence)
     all: Deine Anmeldung bei model.json erlaubt das noch nicht.
-

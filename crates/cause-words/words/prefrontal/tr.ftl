@@ -336,6 +336,20 @@ model_not_offered = { $computer ->
        *[other] { $model }, { $computer } bilgisayarında kullanılamıyor.
     }
     .help = Başka bir model seçin.
+move_part_missing = { $problem ->
+        [switched_off] { $module }, Fonso’nun taşınacağı bilgisayarda kapalı ve Fonso’nun ona ihtiyacı var.
+        [too_old] { $module }, Fonso’nun taşınacağı bilgisayarda çok eski ve Fonso’nun ona ihtiyacı var.
+        [not_running] { $module }, Fonso’nun taşınacağı bilgisayarda çalışmıyor ve Fonso’nun ona ihtiyacı var.
+        [not_installed] { $module }, Fonso’nun taşınacağı bilgisayarda yüklü değil ve Fonso’nun ona ihtiyacı var.
+       *[other] { $module }, Fonso’nun taşınacağı bilgisayarda kullanılamıyor ve Fonso’nun ona ihtiyacı var.
+    }
+    .help = { $problem ->
+        [switched_off] Orada açın, sonra Fonso’yu yeniden taşıyın.
+        [too_old] Orada güncelleyin, sonra Fonso’yu yeniden taşıyın.
+        [not_running] Orada başlatın, sonra Fonso’yu yeniden taşıyın.
+        [not_installed] Orada yükleyin, sonra Fonso’yu yeniden taşıyın.
+       *[other] Orada kontrol edin, sonra Fonso’yu yeniden taşıyın.
+    }
 needed_by_persona = Bu Fonso için seçilen personanın buna ihtiyacı var, bu yüzden açık kalıyor.
 no_account_usable = Bu görevin modelleri için kullanılabilecek bir hesap yok.
     .help = Oturumlarınızı kontrol edin.
@@ -556,6 +570,28 @@ restore_cut_off = Geri yükleme yarıda kaldı, bu yüzden Fonsolarınız henüz
         [here] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce bu bilgisayarda olan veriler hâlâ duruyor.
         [unnamed] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce o bilgisayarda olan veriler hâlâ duruyor.
        *[other] Geri yükleme işlemini geri alın, sonra yeniden başlatın. Daha önce { $computer } bilgisayarında olan veriler hâlâ duruyor.
+    }
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+                [unnamed] Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+               *[other] Şu anda { $computer } bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+            }
+        [one] { $computer ->
+                [here] { $fonsos } şu anda bu bilgisayarda yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+                [unnamed] { $fonsos } şu anda o bilgisayarda yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+               *[other] { $fonsos } şu anda { $computer } bilgisayarında yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+            }
+       *[other] { $computer ->
+                [here] { $fonsos } şu anda bu bilgisayarda yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+                [unnamed] { $fonsos } şu anda o bilgisayarda yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+               *[other] { $fonsos } şu anda { $computer } bilgisayarında yaşıyor ve bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+            }
+    }
+    .help = { $fonsos ->
+        [missing] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        [one] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+       *[other] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoları başka bir bilgisayara taşıyın.
     }
 review_gone = Bu inceleme artık yok.
 review_note_too_long = Bu not çok uzun.

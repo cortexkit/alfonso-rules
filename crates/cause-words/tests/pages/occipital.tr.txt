@@ -16,4 +16,3 @@ session_unknown
 watch_capacity
     all: Aynı anda çok fazla sohbet açık.
         help: Başka bir sohbeti kapatıp yeniden deneyin.
-

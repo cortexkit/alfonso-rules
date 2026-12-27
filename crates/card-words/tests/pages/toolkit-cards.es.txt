@@ -242,5 +242,3 @@ Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
     Carpeta | /example/orchard
     Motivo | En «Ajustes del Sistema» → «Privacidad y seguridad» → «Archivos y carpetas», permite que Cedar Sync acceda a esta carpeta y vuelve a intentarlo.
 
-
-

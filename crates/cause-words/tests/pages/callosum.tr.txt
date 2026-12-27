@@ -872,6 +872,12 @@ pair_device_with_computers (sentence)
     class app, targets listed: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) şu bilgisayarlarda standart erişim verilsin mi: "studio" (key 7c1e), "attic" (key 09bd)? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
     class phone, targets listed, but no computers: “Pixel 9” telefonuna (anahtarı: 4f7k) bilgisayarlarınızda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
 
+pair_device_with_listed_computers (sentence)
+    class phone, computers 1: “Pixel 9” telefonuna (anahtarı: 4f7k) "studio" bilgisayarında standart erişim verilsin mi? Oturumlar ve anahtarlar için o bilgisayarda ayrıca onay gerekir.
+    class phone, computers 2: “Pixel 9” telefonuna (anahtarı: 4f7k) şu bilgisayarlarda ("studio" (01234567) ve "studio" (76543210)) standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.
+    class app, computers 1: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) "studio" bilgisayarında standart erişim verilsin mi? Oturumlar ve anahtarlar için o bilgisayarda ayrıca onay gerekebilir.
+    class app, computers 2: “Pixel 9” masaüstü uygulamasına (anahtarı: 4f7k) şu bilgisayarlarda ("studio" (01234567) ve "studio" (76543210)) standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekebilir.
+
 pair_introduced_computer (sentence)
     here named: “garden” bilgisayarı “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
     here this_computer: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
@@ -1026,4 +1032,3 @@ wait_for_others (button)
 
 what_can_happen (label)
     all: Ne olabilir
-

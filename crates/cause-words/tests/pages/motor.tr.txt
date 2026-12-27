@@ -79,4 +79,3 @@ vault_locked
     on one without a name: Kasa hesap anahtarını açamadığı için yeni derlemeler başlayamıyor.
         help: O bilgisayarda kasanın durumuna bakın.
         command: ck auth status
-

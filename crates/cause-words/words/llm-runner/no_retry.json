@@ -8,6 +8,7 @@
   "message_too_long",
   "model_retired",
   "program_not_allowed",
+  "replaced_send_unproven",
   "speed_not_available",
   "spending_placement_changed"
 ]

@@ -872,6 +872,12 @@ pair_device_with_computers (sentence)
     class app, targets listed: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑的标准访问权限吗："studio" (key 7c1e), "attic" (key 09bd)？要使用登录和密钥，可能仍需在每台电脑上确认。
     class phone, targets listed, but no computers: 要授予手机“Pixel 9”（密钥 4f7k）对你的电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
 
+pair_device_with_listed_computers (sentence)
+    class phone, computers 1: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+    class phone, computers 2: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+    class app, computers 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    class app, computers 2: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+
 pair_introduced_computer (sentence)
     here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
     here this_computer: 要把这台电脑与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
@@ -1026,4 +1032,3 @@ wait_for_others (button)
 
 what_can_happen (label)
     all: 可能发生的情况
-

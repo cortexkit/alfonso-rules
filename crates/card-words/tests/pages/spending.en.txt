@@ -301,5 +301,3 @@ Spending Tracker
 [ Don’t allow ]
 
 The spend stays blocked while it exceeds the limit.
-
-

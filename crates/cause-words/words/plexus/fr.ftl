@@ -673,3 +673,9 @@ row_catching_up = { $computer ->
         [unnamed] Pas encore valable : l’ordinateur est encore en train de recevoir les autorisations de vos autres ordinateurs. D’ici là, la question vous est posée.
        *[other] Pas encore valable : { $computer } est encore en train de recevoir les autorisations de vos autres ordinateurs. D’ici là, la question vous est posée.
     }
+fonso_not_made_here = { $computer ->
+        [here] Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        [unnamed] Un Fonso qui vit maintenant sur l’ordinateur concerné perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+       *[other] Un Fonso qui vit maintenant sur { $computer } perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+    }
+    .help = Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.

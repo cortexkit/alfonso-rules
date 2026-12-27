@@ -2981,6 +2981,11 @@ steps/ask_updated_title
     Mettre à jour la question
 
 
+steps/automation_did
+    Managed automations
+    Automatisations gérées
+
+
 steps/automation_now
     Managing automations
     Gère les automatisations

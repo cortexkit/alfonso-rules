@@ -91,5 +91,3 @@ Ausgabenübersicht
 
 [ Einmal erlauben ]
 [ Nicht erlauben ]
-
-

@@ -790,3 +790,10 @@ row_catching_up = { $computer ->
         [unnamed] Doesn’t count yet: that computer is still catching up with your other computers. Until then, you’re asked.
        *[other] Doesn’t count yet: { $computer } is still catching up with your other computers. Until then, you’re asked.
     }
+# A backup would take the place of data that a Fonso living here now has made since. Bringing it back was refused, and nothing changed.
+fonso_not_made_here = { $computer ->
+        [here] A Fonso that lives on this computer now would lose newer data with this backup, so nothing was changed.
+        [unnamed] A Fonso that lives on that computer now would lose newer data with this backup, so nothing was changed.
+       *[other] A Fonso that lives on { $computer } now would lose newer data with this backup, so nothing was changed.
+    }
+    .help = Bring the backup back on another computer, or move this Fonso to another computer first.

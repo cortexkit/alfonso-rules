@@ -199,4 +199,3 @@ work_crashed
 work_interrupted
     all: Yerel Yapay Zekâ Motoru bu iş bitmeden yeniden başlatıldı.
         help: İşi yeniden başlatın.
-

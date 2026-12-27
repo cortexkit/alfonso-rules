@@ -53,4 +53,3 @@ may_not_use_on (sentence)
     all: Aucun Fonso ne peut utiliser « model.json » sur « model.json ».
     holder project: Aucun Fonso du projet « a project » ne peut utiliser « model.json » sur « model.json ».
     holder fonso: Juniper ne peut pas utiliser « model.json » sur « model.json ».
-

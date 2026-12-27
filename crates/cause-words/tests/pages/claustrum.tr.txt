@@ -324,4 +324,3 @@ vault_stalled
 writer_changed
     all: Kasanın verilerini başka bir program devraldı. Bu kasa artık değişiklikleri kaydetmiyor.
         help: Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
-

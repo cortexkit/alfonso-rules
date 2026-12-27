@@ -288,4 +288,3 @@ too_many_waiting
 upload_incomplete
     all: La grabación o el archivo solo se recibió en parte.
         help: Vuelve a enviar la grabación o el archivo.
-

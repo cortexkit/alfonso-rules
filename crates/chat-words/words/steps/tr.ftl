@@ -162,6 +162,7 @@ command_stop_did = { $count } komutu durdurdu
 program_more_did = { $count } sonuç parçası okudu
 program_run_did = { $count } program çalıştırdı
 reminder_did = { $count } hatırlatma kurdu
+automation_did = Otomasyonları yönetti
 notice_send_did = { $count } duyuru gönderdi
 pm_send_did = { $count } özel mesaj gönderdi
 generic_calls_did = { $count } araç çağrısı yaptı

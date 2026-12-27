@@ -871,6 +871,20 @@ pair_device_with_computers = { $class ->
                     }
             }
     }
+# Asked before pairing a phone or desktop app to one or more computers. Yes gives the named device standard access to them.
+# $class: phone or desktop app. $key: its short fingerprint. $computers: every name in straight quotes; if two computers have the same name,
+# each has its short key in brackets after it.
+pair_device_with_listed_computers = { $class ->
+        [phone] { $computers ->
+                [one] Dem Telefon „{ $device }“ (Schlüssel { $key }) den Standardzugriff auf den Computer { $computers } geben? Für Anmeldungen und Schlüssel ist dort noch eine Bestätigung nötig.
+               *[other] Dem Telefon „{ $device }“ (Schlüssel { $key }) den Standardzugriff auf diese Computer geben: { $computers }? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
+            }
+       *[app] { $computers ->
+                [one] Der Desktop-App „{ $device }“ (Schlüssel { $key }) den Standardzugriff auf den Computer { $computers } geben? Für Anmeldungen und Schlüssel ist dort vielleicht noch eine Bestätigung nötig.
+               *[other] Der Desktop-App „{ $device }“ (Schlüssel { $key }) den Standardzugriff auf diese Computer geben: { $computers }? Für Anmeldungen und Schlüssel ist auf jedem Computer vielleicht noch eine Bestätigung nötig.
+            }
+    }
+
 pair_introduced_computer = { $here ->
         [named] { $local_computer ->
                 [missing] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $introducer }“ bürgt für „{ $target }“. „{ $target }“ teilt dann genauso viel wie ein Computer, den du von Hand koppelst.

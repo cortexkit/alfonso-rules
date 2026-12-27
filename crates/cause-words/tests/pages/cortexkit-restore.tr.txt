@@ -89,4 +89,3 @@ would_delete
         help: Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.
     on one without a name: O bilgisayarda bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
         help: Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.
-

@@ -95,5 +95,3 @@ Studio
     Studio bilgisayarındaki Fonsolar o zamana kadar her seferinde size sorar
 
 Studio bilgisayarındaki Fonsolar, başka bir bilgisayarınız açılana kadar her seferinde size sormaya devam eder.
-
-

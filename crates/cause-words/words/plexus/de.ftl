@@ -660,3 +660,9 @@ row_catching_up = { $computer ->
         [unnamed] Gilt noch nicht: Der Computer bekommt gerade noch die Berechtigungen deiner anderen Computer. Bis dahin wirst du gefragt.
        *[other] Gilt noch nicht: { $computer } bekommt gerade noch die Berechtigungen deiner anderen Computer. Bis dahin wirst du gefragt.
     }
+fonso_not_made_here = { $computer ->
+        [here] Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        [unnamed] Ein Fonso, der jetzt auf dem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+       *[other] Ein Fonso, der jetzt auf { $computer } lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+    }
+    .help = Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.

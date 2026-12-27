@@ -10,6 +10,8 @@ use sentences::{EnglishZone, Language, text};
 use serde_json::{Value, json};
 
 const OWNER: &str = "cerebellum";
+const FIRST_RECORDING: &str = "browser-cards-v1";
+const CURRENT_RECORDING: &str = "browser-cards-v2";
 
 /// It names more sites than a list in a sentence shows. An app would say "and 3 more" where the person has to see everything that they
 /// allow, so this card comes without words.
@@ -20,8 +22,10 @@ fn json_at(path: &Path) -> Value {
 }
 
 /// All recorded cards, in the order of their names.
-fn recorded() -> Vec<(String, Value)> {
-    let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/browser-cards-v1");
+fn recorded(recording: &str) -> Vec<(String, Value)> {
+    let folder = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("fixtures")
+        .join(recording);
     let mut cards: Vec<_> = fs::read_dir(folder)
         .unwrap()
         .map(|file| {
@@ -34,8 +38,8 @@ fn recorded() -> Vec<(String, Value)> {
     cards
 }
 
-fn recorded_with_words() -> Vec<(String, Value)> {
-    let mut cards = recorded();
+fn recorded_with_words(recording: &str) -> Vec<(String, Value)> {
+    let mut cards = recorded(recording);
     cards.retain(|(name, _)| name != WITHOUT_WORDS);
     cards
 }
@@ -68,37 +72,73 @@ fn zone() -> EnglishZone {
 }
 
 #[test]
-fn the_cards_about_browsers_and_apps_say_exactly_what_their_words_say() {
-    let cards = recorded_with_words();
-    whole_cards::prove(OWNER, &cards, zone());
+fn the_earlier_browser_cards_keep_their_known_english_differences() {
+    let cards = recorded_with_words(FIRST_RECORDING);
     assert_eq!(cards.len(), 79);
+    let english = reader(Language::English);
+    let mut differences = Vec::new();
+    for (name, card) in cards {
+        let words = explain(&card, OWNER, &english).unwrap_or_else(|why| panic!("{name}: {why}"));
+        differences.extend(words.differences(zone()).map(|one| {
+            json!({"card": name, "path": one.path, "filed": one.filed, "rendered": one.rendered})
+        }));
+    }
+    let expected: Vec<Value> =
+        serde_json::from_str(include_str!("filings/browser-cards-v1-differences.json")).unwrap();
+    for (actual, expected) in differences.iter().zip(&expected) {
+        assert_eq!(actual, expected);
+    }
+    assert_eq!(differences.len(), expected.len());
+}
+
+#[test]
+fn the_invented_browser_cards_match_their_filed_english() {
     whole_cards::prove(OWNER, &own(), zone());
 }
 
 #[test]
+fn the_current_browser_cards_match_their_filed_english() {
+    let cards = recorded_with_words(CURRENT_RECORDING);
+    assert_eq!(cards.len(), 81);
+    whole_cards::prove(OWNER, &cards, zone());
+}
+
+#[test]
 fn the_cards_about_browsers_and_apps_read_whole_in_every_language() {
-    let mut cards = recorded_with_words();
+    let mut cards = recorded_with_words(FIRST_RECORDING);
     cards.extend(own());
     whole_cards::pages("browser-cards", OWNER, &cards, zone());
 }
 
 #[test]
+fn the_current_browser_cards_read_whole_in_every_language() {
+    let cards = recorded_with_words(CURRENT_RECORDING);
+    whole_cards::pages(CURRENT_RECORDING, OWNER, &cards, zone());
+}
+
+#[test]
 fn a_card_with_too_many_sites_stays_as_it_came() {
-    let cards = recorded();
-    let (_, card) = cards
-        .iter()
-        .find(|(name, _)| name == WITHOUT_WORDS)
-        .unwrap();
-    assert!(card.get("words").is_none());
-    for language in Language::ALL {
-        let why = explain(card, OWNER, &reader(language)).unwrap_err();
-        assert_eq!(why.reason, Why::MissingWords);
-        assert!(read(card, OWNER, &reader(language)).is_none());
+    for (recording, count) in [(FIRST_RECORDING, 80), (CURRENT_RECORDING, 82)] {
+        let cards = recorded(recording);
+        assert_eq!(cards.len(), count, "{recording}");
+        let (_, card) = cards
+            .iter()
+            .find(|(name, _)| name == WITHOUT_WORDS)
+            .unwrap();
+        assert!(card.get("words").is_none(), "{recording}");
+        for language in Language::ALL {
+            let why = explain(card, OWNER, &reader(language)).unwrap_err();
+            assert_eq!(why.reason, Why::MissingWords, "{recording}");
+            assert!(
+                read(card, OWNER, &reader(language)).is_none(),
+                "{recording}"
+            );
+        }
     }
 }
 
 #[test]
-fn each_phrase_about_browsers_and_apps_stands_on_a_card() {
+fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
     fn walk(value: &Value, codes: &mut BTreeSet<String>) {
         match value {
             Value::Object(fields) => {
@@ -119,10 +159,21 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card() {
         .map(|one| one["code"].as_str().unwrap().to_owned())
         .collect();
     let mut codes = BTreeSet::new();
-    for (_, card) in recorded_with_words().into_iter().chain(own()) {
+    for (_, card) in recorded_with_words(FIRST_RECORDING)
+        .into_iter()
+        .chain(recorded_with_words(CURRENT_RECORDING))
+        .chain(own())
+    {
         walk(&card["words"], &mut codes);
     }
-    assert_eq!(listed.len(), 156);
+    let rows: Value = serde_json::from_str(include_str!(
+        "../fixtures/browser-permission-rows-v1/rows.json"
+    ))
+    .unwrap();
+    for row in rows["grants"].as_array().unwrap() {
+        walk(&row["words"], &mut codes);
+    }
+    assert_eq!(listed.len(), 180);
     assert_eq!(codes, listed);
 }
 
@@ -138,14 +189,87 @@ fn say(code: &str, values: Value, language: Language) -> String {
     });
     let words =
         explain(&card, OWNER, &reader(language)).unwrap_or_else(|why| panic!("{code}: {why}"));
-    let Some(Text::Ours(paragraphs)) = words.get("title") else {
-        panic!("{code}")
+    rendered(words.get("title"))
+}
+
+fn rendered(at: Option<&Text>) -> String {
+    let Some(Text::Ours(paragraphs)) = at else {
+        panic!("expected a rendered text, got {at:?}");
     };
     paragraphs
         .iter()
         .flat_map(|one| &one.lines)
         .map(text)
         .collect()
+}
+
+#[test]
+fn the_email_button_says_it_sends_and_names_who_may_keep_sending() {
+    let address = "anna@example.com";
+    let button = |values: Value, language| {
+        let card = json!({
+            "kind": "consent", "title": "Title", "prompt": "Question",
+            "options": [{"id": "send_always", "label": "Send"}],
+            "words": {
+                "title": "as_written", "prompt": "as_written",
+                "options": {
+                    "send_always": {"label": {"code": "always_allow_emails_to", "values": values}}
+                },
+            },
+        });
+        let words = explain(&card, OWNER, &reader(language)).unwrap();
+        if language != Language::English {
+            assert!(read(&card, OWNER, &reader(language)).is_some());
+        }
+        rendered(words.get("options/send_always/label"))
+    };
+    for (where_, expected) in [
+        (
+            "unsaid",
+            [
+                "Send, and always allow this Fonso to email anna@example.com",
+                "Send, and always allow Cedar to email anna@example.com",
+            ],
+        ),
+        (
+            "this_computer",
+            [
+                "Send, and always allow this Fonso to email anna@example.com, on this computer only",
+                "Send, and always allow Cedar to email anna@example.com, on this computer only",
+            ],
+        ),
+    ] {
+        let unnamed = json!({"address": address, "where": where_});
+        let mut named = unnamed.clone();
+        named["fonso"] = json!({"id": "agent-cedar", "name": "Cedar"});
+        for (values, expected) in [unnamed.clone(), named.clone()].into_iter().zip(expected) {
+            assert_eq!(button(values, Language::English), expected);
+        }
+        for (reach, this_fonso) in REACH.into_iter().zip([
+            "bu fonso",
+            "este fonso",
+            "diesem fonso",
+            "ce fonso",
+            "这个 fonso",
+        ]) {
+            for (values, sender) in [(unnamed.clone(), this_fonso), (named.clone(), "cedar")] {
+                let button = button(values, reach.language).to_lowercase();
+                for piece in [address, reach.always, sender] {
+                    assert!(button.contains(piece), "{button}");
+                }
+                assert_eq!(
+                    button.contains(this_fonso),
+                    sender == this_fonso,
+                    "{button}"
+                );
+                assert_eq!(
+                    button.contains(reach.only_here),
+                    where_ == "this_computer",
+                    "{button}"
+                );
+            }
+        }
+    }
 }
 
 /// What a language says for a site with everything below it, for a site alone, for this computer alone, for at most a time, and for the
@@ -294,7 +418,7 @@ fn a_kind_of_access_has_one_name_everywhere() {
     for (language, names) in [
         (
             Language::Turkish,
-            ["Gezinme", "Düzenleme", "Tam site erişimi"],
+            ["Gezinmek", "Düzenlemek", "Tam site erişimi"],
         ),
         (
             Language::Spanish,
@@ -321,6 +445,16 @@ fn a_kind_of_access_has_one_name_everywhere() {
             for code in ["access_on_listed_sites", "access_on_public_sites"] {
                 let label = say(code, of_access.clone(), language).to_lowercase();
                 assert!(label.contains(&name.to_lowercase()), "{label}");
+            }
+            for (code, values) in [
+                ("all_public_websites_permission", of_access.clone()),
+                (
+                    "website_permission",
+                    json!({"access": access, "reach": "exact", "site": "orchard.example"}),
+                ),
+            ] {
+                let label = say(code, values, language);
+                assert!(label.ends_with(name), "{label}");
             }
             for browser in ["own", "yours"] {
                 for (public, public_name) in [("browse", names[0]), ("edit", names[1])] {

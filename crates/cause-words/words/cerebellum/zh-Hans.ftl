@@ -561,9 +561,9 @@ fonso_chrome_not_checked = { $computer ->
 
 a_browser_on_this_computer = 这台电脑上的一个浏览器。
 access_on_listed_sites = { $access ->
-    [browse] 在列出的网站上浏览
-    [edit] 在列出的网站上编辑
-   *[full] 在列出的网站上完全访问网站
+    [browse] 在此卡片列出的网站上浏览
+    [edit] 在此卡片列出的网站上编辑
+   *[full] 在此卡片列出的网站上完全访问网站
  }
 access_on_public_sites = { $access ->
     [browse] 在所有公开网站上浏览
@@ -589,6 +589,20 @@ account_without_junk = { $account ->
     }
  }
 all_chats = 所有聊天
+all_public_websites_in_browser = { $browser ->
+    [own] 所有公开网站，在 Fonso 自己的浏览器中。
+   *[yours] 所有公开网站，在你的 Chrome 中。
+ }
+all_public_websites_permission = 所有公开网站：{ $access ->
+    [browse] 浏览
+    [edit] 编辑
+    [full] 完全访问网站
+    [read_only] 只读
+    [read] 读取
+    [read_and_click] 读取并使用普通链接和按钮
+    [read_and_type] 读取、输入和更改表单字段
+   *[read_and_change] 读取、填写表单和进行持久性更改
+ }
 allow = 允许
 allow_ability = 允许能力“{ $ability }”吗？
 allow_access_in_your_chrome = 允许在你的 Chrome 中访问吗？
@@ -607,16 +621,22 @@ allow_on_listed_sites_for_a_while = 最多允许 { $time }：下方列出的网�
 allow_on_public_sites_for_a_while = 在所有公开网站上最多允许 { $time }
 allow_on_sites_for_a_while = 最多允许 { $time }，不包括子域名：{ $sites }
 allow_this_call_once = 允许一次，仅限这一个操作
-allow_this_takeover_once = 允许控制鼠标和键盘一次，仅限这一个操作
+allow_this_takeover_once = 允许控制你的鼠标和键盘一次，仅限这一个操作
 allow_until_app_closes = 在应用关闭之前允许
 always_allow_app = { $app ->
     [missing] 始终允许一个名称无法读取的应用
    *[other] 始终允许 { $app }
  }
-always_allow_computer = 始终允许使用整台电脑
+always_allow_computer = 始终允许使用整台电脑，但不包括终端
 always_allow_emails_to = { $where ->
-    [this_computer] 始终允许这个 Fonso 仅在这台电脑上向 { $address } 发送邮件
-   *[unsaid] 始终允许这个 Fonso 向 { $address } 发送邮件
+    [this_computer] { $fonso ->
+        [missing] 发送邮件，并始终允许这个 Fonso 向 { $address } 发送邮件，仅限在这台电脑上
+       *[other] 发送邮件，并始终允许 { $fonso } 向 { $address } 发送邮件，仅限在这台电脑上
+    }
+   *[unsaid] { $fonso ->
+        [missing] 发送邮件，并始终允许这个 Fonso 向 { $address } 发送邮件
+       *[other] 发送邮件，并始终允许 { $fonso } 向 { $address } 发送邮件
+    }
  }
 always_allow_on_listed_sites = { $where ->
     [this_computer] 始终允许（仅限在这台电脑上）：下方列出的网站
@@ -654,7 +674,8 @@ another_account = { $number ->
    *[other] 另一个账户 { $number }
  }
 app = 应用
-application_changed = 应用已改变
+app_by_identifier = 应用 { $app }
+application_changed = 这个应用已更改
 apps_it_may_use = 可以使用的应用
 ask_for_app = { $app ->
     [missing] 允许访问一个名称无法读取的应用吗？
@@ -666,13 +687,13 @@ ask_for_more_website_access = { $browser ->
  }：{ $access ->
     [edit] { $public ->
         [none] 把权限提高到“编辑”吗？
-        [browse] 要在列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“浏览”吗？
-       *[edit] 要在列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“编辑”吗？
+        [browse] 要在此卡片列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在此卡片列出的网站上把权限提高到“编辑”，或在所有公开网站上允许“编辑”吗？
      }
    *[full] { $public ->
         [none] 把权限提高到“完全访问网站”，包括登录和付款表单吗？
-        [browse] 要在列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
-       *[edit] 要在列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+        [browse] 要在此卡片列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在此卡片列出的网站上把权限提高到“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
      }
  }
 ask_for_mouse_and_keyboard = 允许控制你的鼠标和键盘吗？
@@ -686,27 +707,33 @@ ask_for_website_access = { $browser ->
  }：{ $access ->
     [browse] { $public ->
         [none] 允许“浏览”吗？
-        [browse] 要在列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
-       *[edit] 要在列出的网站上允许“浏览”，或在所有公开网站上允许“编辑”吗？
+        [browse] 要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“编辑”吗？
      }
     [edit] { $public ->
         [none] 允许“编辑”吗？
-        [browse] 要在列出的网站上允许“编辑”，或在所有公开网站上允许“浏览”吗？
-       *[edit] 要在列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
+        [browse] 要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在此卡片列出的网站上允许“编辑”，或在所有公开网站上允许“编辑”吗？
      }
    *[full] { $public ->
         [none] 允许“完全访问网站”，包括登录和付款表单吗？
-        [browse] 要在列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
-       *[edit] 要在列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
+        [browse] 要在此卡片列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“浏览”吗？
+       *[edit] 要在此卡片列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
      }
  }
-ask_to_clear_the_record = 删除卡住的记录，让 Fonso 的浏览器能重新打开吗？
+ask_to_clear_the_record = 忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
 ask_to_copy_login = 把你在 { $site } 的登录信息复制到 Fonso 的浏览器中吗？
 ask_to_save_login = 把你在 { $site } 的登录信息保存到“{ -credential-vault }”中吗？
 ask_to_send_this_email = 用 Apple Mail 发送这封邮件吗？
 ask_to_send_this_reply = 用 Apple Mail 发送这封回复吗？
 ask_to_use_profiles_here = 使用新位置上的 Fonso 浏览器配置文件吗？
-before_clearing = 删除之前
+before_clearing = 在此之前
+block_email = 阻止发送邮件
+block_email_anywhere = 阻止用 Apple Mail 从任何账户发送邮件
+block_email_anywhere_to = 阻止用 Apple Mail 从任何账户向 { $to } 发送邮件
+block_email_anywhere_to_anyone = 阻止用 Apple Mail 从任何账户向任何收件人发送邮件
+block_email_anywhere_to_domain = 阻止用 Apple Mail 从任何账户向 { $domain } 域名下的任何收件人发送邮件
+block_email_from_this_account = 阻止从这个账户发送邮件
 browser = 浏览器
 browser_checks = { $programs ->
     [none_uses_it] 没有正在运行的程序在使用 Fonso 浏览器的配置文件。
@@ -739,7 +766,7 @@ chats_it_may_read = 可以读取的聊天
 checked = 检查结果
 checks_run_again = 以上内容会再检查一次。
 choose_people_in_abilities = 如果只想选择特定的人，请改在“能力”页面开启“{ $ability }”。
-clear_it = 删除记录
+clear_it = 忘记它
 commands = 命令
 contact_groups_it_may_read = 可以读取的联系人群组
 copy_a_login = 复制登录信息
@@ -768,28 +795,34 @@ in_a_new_empty_window = { $system ->
     [windows] 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。这次登录使用的临时文件夹只存在几分钟。在 Windows 上，除系统自带的备份外，其他备份程序在此期间可能会备份它。
    *[any] 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。
  }
-in_your_login_store = 这台电脑上的“{ -credential-vault }”。
+in_your_login_store = 在这台电脑上的“{ -credential-vault }”里。
 keep_it_locked = 保持锁定
 keeps_profiles = 保留 { $count } 个浏览器配置文件。
 last_browser_not_confirmed_closed = 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
 launched_at = { $at }
 let_fonso_use_ability = 允许 { $fonso } 使用能力“{ $ability }”吗？
 limit = 影响范围
-location = 位置
+location = 新位置
 mail_adds_it_below = “邮件”应用会把它加在回复下方。
 mail_it_may_read = 可以读取的邮件
 mailboxes_it_may_read = 可以读取的邮箱
 may_sign_you_out_elsewhere = 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
+may_submit_forms = Fonso 可以提交以下表单：{ WORDS($forms, -cerebellum-forms) }。
+mouse_by_identifier = 在应用 { $app } 中使用你的鼠标
+mouse_control_in_app = { $app ->
+    [missing] 在名称无法读取的应用中控制鼠标
+   *[other] 在 { $app } 中控制鼠标
+ }
 mouse_in_app_covers = { $app ->
     [missing] { $time } 内在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
-   *[other] { $time } 内在 { $app } 中使用你的鼠标。在此期间，{ $app } 可能会切换到最前面。
+   *[other] { $time } 内在 { $app } 中使用你的鼠标。在此期间，这个应用 可能会切换到最前面。
  }
 named_access_covers = { $access ->
     [browse] 浏览：读取页面，点击普通的链接和按钮。
     [edit] 编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
    *[full] 完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
  }
-no_cookie_is_read = 任何 Fonso 或辅助智能体都不会读取 Cookie 的内容。
+no_cookie_is_read = 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
 not_audited = 未经 CortexKit 审查。
 note = 注意
 noun_app = 应用
@@ -807,6 +840,7 @@ opened_after_sign_in = 登录后打开的页面
 original_email = 原邮件
 other_browsers = 其他浏览器
 other_programs_can_change_it = 其他程序可以更改这个应用的文件。
+permission_catching_up = 尚未生效：这台电脑仍在与你的其他电脑同步。在此之前，仍会征求你的许可。
 privacy = 隐私
 profiles_affected = 受影响的配置文件
 public_sites_ask_again = 对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
@@ -818,6 +852,11 @@ reply = 发送回复
 reply_to_this_email = 回复这封邮件吗？
 save_a_login = 保存登录信息
 send = 发送
+send_email = 发送邮件
+send_email_from_this_account = 从这个账户发送邮件
+send_email_from_to = 从 { $from } 向 { $to } 发送邮件
+send_email_from_to_anyone = 从 { $from } 向任何收件人发送邮件
+send_email_from_to_domain = 从 { $from } 向 { $domain } 域名下的任何收件人发送邮件
 send_email_in_mail = 用“邮件”应用发送邮件
 send_email_with_apple_mail = 用 Apple Mail 发送邮件
 shows_your_own_network = 这个页面还会显示你自己网络中的内容。如果你允许访问，Fonso 也会看到这些内容。
@@ -825,6 +864,14 @@ sign_in_page = 登录页面
 signature_has_changed = 自你允许这个应用以来，它的数字签名已经改变。它可能不是你当时允许的那个应用。
 site = 网站
 site_can_save_by_itself = Fonso 点击或输入时，网站可能会保存更改。这些限制只约束 Fonso 的操作，不约束网站如何响应。
+site_with_subdomains_in_browser = { $browser ->
+    [own] { $site }（包括所有子域名），在 Fonso 自己的浏览器中。
+   *[yours] { $site }（包括所有子域名），在你的 Chrome 中。
+ }
+site_without_subdomains_in_browser = { $browser ->
+    [own] { $site }（不包括子域名），在 Fonso 自己的浏览器中。
+   *[yours] { $site }（不包括子域名），在你的 Chrome 中。
+ }
 sites_are = 网站（不包括子域名）：{ $sites }
 sites_it_may_open = 可以打开的网站
 storage = 保存位置
@@ -849,13 +896,29 @@ use_app_for_a_while = { $app ->
 use_computer_for_a_while = 允许使用整台电脑 { $time }
 use_them_here = 在新位置使用
 warning = 警告
+website_permission = { $reach ->
+    [exact] { $site }
+   *[with_subdomains] { $site }（包括所有子域名）
+ }：{ $access ->
+    [browse] 浏览
+    [edit] 编辑
+    [full] 完全访问网站
+    [read_only] 只读
+    [read] 读取
+    [read_and_click] 读取并使用普通链接和按钮
+    [read_and_type] 读取、输入和更改表单字段
+   *[read_and_change] 读取、填写表单和进行持久性更改
+ }
 what_access_covers = { $access ->
     [browse] 读取页面，点击普通的链接和按钮。
     [edit] 读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
    *[full] 读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
  }
+whole_computer = 整台电脑
+whole_computer_with_mouse = 整台电脑，包括你的鼠标和键盘
 why = 原因
 writing_in_apple_mail = 在 Apple Mail 中写邮件
+your_chrome = 你的 Chrome
 your_mouse_and_keyboard = 你的鼠标和键盘
 your_own_chrome = 你自己的 Chrome，其中有你的登录状态
 your_own_network = 你自己的网络

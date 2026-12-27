@@ -16,4 +16,3 @@ session_unknown
 watch_capacity
     all: Es sind zu viele Chats gleichzeitig offen.
         help: Schließ einen anderen Chat und versuch es noch einmal.
-

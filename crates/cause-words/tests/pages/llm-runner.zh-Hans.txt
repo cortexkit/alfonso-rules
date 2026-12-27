@@ -57,13 +57,13 @@ chat_without_fonso
 content_refused
     all: Z.AI 有关计算机安全的规则阻止了回复。
         help: 请换一种说法，或选择另一个模型。
-    provider without a name: Newer Than This 有关计算机安全的规则阻止了回复。
-        help: 请换一种说法，或选择另一个模型。
-    without provider: 这个模型有关计算机安全的规则阻止了回复。
-        help: 请换一种说法，或选择另一个模型。
     about biology: Z.AI 有关生物学的规则阻止了回复。
         help: 请换一种说法，或选择另一个模型。
     about other: Z.AI 的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    provider without a name: Newer Than This 有关计算机安全的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    without provider: 这个模型有关计算机安全的规则阻止了回复。
         help: 请换一种说法，或选择另一个模型。
 
 credit_used_up
@@ -99,9 +99,9 @@ file_kind_not_read
 file_too_large
     all: 这个文件太大。它的大小是 5 MB，最多可发送 5 MB。
         help: 请发送小一些的文件。
-    without size: 这个文件太大。最多可发送 5 MB。
-        help: 请发送小一些的文件。
     without limit: 这个文件太大。它的大小是 5 MB。
+        help: 请发送小一些的文件。
+    without size: 这个文件太大。最多可发送 5 MB。
         help: 请发送小一些的文件。
 
 file_unreadable
@@ -335,6 +335,10 @@ repeats_itself
     without tool: 模型一再重复同一个步骤，因此回复已停止。
         help: 请换一种说法告诉它你想要什么。
 
+replaced_send_unproven
+    all: 无法确定模型是否收到了第一条消息。系统不会自动重新发送这条消息。
+        help: 请查看聊天。如果没有回复，请重新发送消息。
+
 restarting
     all: CortexKit 正在重新启动。启动后会自动继续。
 
@@ -342,6 +346,10 @@ runner_fault
     all: CortexKit 内部出了错。
         help: 请重试。如果再次出现，请让 CortexKit 自行检查。
         command: ck doctor
+
+selection_changed
+    all: 发送前模型又变了。消息未发送。
+        help: 请重新发送消息，以使用当前选择的模型。
 
 sign_in_ended
     all: 你的 Z.AI 登录已失效。
@@ -372,6 +380,10 @@ spending_limit
 spending_placement_changed
     all: 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
         help: 请重新发送消息。系统会重新检查限额。
+
+spending_unsettled
+    all: “支出跟踪”还在统计你到目前为止的支出，所以暂时无法检查你的限额。
+        help: 请过一分钟再试。
 
 steps_used_up
     all: 回复已达到为它设定的 2 个步骤。
@@ -456,4 +468,3 @@ waits_for_sign_in
 
 work_ended
     all: 它所属的工作已结束，因此它也结束了。
-

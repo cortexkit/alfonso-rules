@@ -185,7 +185,10 @@ fix_risky_not_allowed = 这项修复有风险，因此只有你允许时才会�
     .help = 允许之前，请先阅读它会做什么。
 fix_stop_failed = 修复前未能停止这个部分。
     .help = 再次尝试修复之前，请让 { -cortexkit } 再次自行检查。
-folder_has_unknown_files = 用于 { -cortexkit } 的文件夹不是空的，而初始设置不认识里面的内容。
+folder_has_unknown_files = { $folder ->
+        [missing] 用于 { -cortexkit } 的文件夹不是空的，而初始设置不认识里面的内容。
+       *[other] 用于 { -cortexkit } 的文件夹 { $folder } 不是空的，而初始设置不认识里面的内容。
+    }
 folder_permissions = { $computer ->
         [here] 这台电脑上的其他账户可能可以访问 { -cortexkit } 的文件。
         [unnamed] 那台电脑上的其他账户可能可以访问 { -cortexkit } 的文件。
@@ -456,14 +459,26 @@ module_restarting = { $module ->
         [missing] { -cortexkit } 的一个部分正在重新启动。
        *[other] “{ $module }”正在重新启动。
     }
-module_setting_invalid = { $module ->
-        [missing] 已保存的设置中有一项的值，当前运行的版本不接受。
-       *[other] “{ $module }”已保存的设置中有一项的值，当前运行的版本不接受。
+module_setting_invalid = { $setting ->
+        [missing] { $module ->
+                [missing] 已保存的设置中有一项的值，当前运行的版本不接受。
+               *[other] “{ $module }”已保存的设置中有一项的值，当前运行的版本不接受。
+            }
+       *[other] { $module ->
+                [missing] 当前运行的版本不接受已保存设置“{ $setting }”的值。
+               *[other] 当前运行的“{ $module }”版本不接受已保存设置“{ $setting }”的值。
+            }
     }
     .help = 请更正这个值，或移除这项设置。
-module_setting_unknown = { $module ->
-        [missing] 当前运行的版本无法识别一项已保存的设置。
-       *[other] 当前运行的“{ $module }”版本无法识别一项已保存的设置。
+module_setting_unknown = { $setting ->
+        [missing] { $module ->
+                [missing] 当前运行的版本无法识别一项已保存的设置。
+               *[other] 当前运行的“{ $module }”版本无法识别一项已保存的设置。
+            }
+       *[other] { $module ->
+                [missing] 当前运行的版本无法识别已保存的设置“{ $setting }”。
+               *[other] 当前运行的“{ $module }”版本无法识别已保存的设置“{ $setting }”。
+            }
     }
     .help = 请更正它的名称，或移除这项设置。
 module_settings_problems_partial = 设置中的问题太多，无法一次全部显示。
@@ -740,7 +755,10 @@ proxy_refused = 你网络的代理服务器不让这个连接通过。
     }
 proxy_script_unsupported = 你的网络用脚本来选择代理服务器。{ -cortexkit } 不支持这种方式，而且不用代理也未能连接。
     .help = 请自己输入代理服务器的地址。管理你网络的人知道这个地址。
-proxy_setting_invalid = { -cortexkit } 无法使用已保存的代理设置。
+proxy_setting_invalid = { $setting ->
+        [missing] { -cortexkit } 无法使用已保存的代理设置。
+       *[other] { -cortexkit } 无法使用已保存的代理设置“{ $setting }”。
+    }
     .help = 请更正代理设置。
 proxy_sign_in = 你网络的代理服务器要求登录，因此无法连接。
     .help = { $setting ->
@@ -811,7 +829,10 @@ service_not_running = { $computer ->
        *[other] { -cortexkit } 服务没有在 { $computer } 上运行。
     }
     .help = 请启动它，然后重试。
-service_port_in_use = 另一个程序正在使用 { -cortexkit } 服务需要的端口。
+service_port_in_use = { $program ->
+        [missing] 另一个程序正在使用 { -cortexkit } 服务需要的端口 { $port }。
+       *[other] 程序 { $program } 正在使用 { -cortexkit } 服务需要的端口 { $port }。
+    }
     .help = 请释放该端口，或在设置中选择另一个端口。
 service_start_blocked = { -cortexkit } 服务无法启动，因为还没有完成对一次更新的撤销。
     .help = 请先完成这次撤销。
@@ -968,6 +989,8 @@ unfinished_safety_level = 还没有选择安全级别，因此只有各个部分
     .help = 请再次运行初始设置，选择一个安全级别。
 unfinished_search_models = 搜索只能找到完全相同的词，因为按含义搜索所需的模型还没有下载。
     .help = 请再次运行初始设置，它会下载这些模型。
+unfinished_settings_protection = 设置保护尚未开启，因此设置的更改不会先等你批准。
+    .help = 请再次运行初始设置，它会开启这项保护。
 unfinished_setup_cut_off = 初始设置还没有完成就结束了，因此可能缺少 { -cortexkit } 的某些部分。
     .help = 请再次运行初始设置，它会补上缺少的部分。
 unfinished_vault_closed = 保险库已关闭，因此无法使用你已保存的密钥。原因不是缺少密码。
@@ -986,24 +1009,65 @@ unfinished_vault_missing = 保险库还没有设置好，因此你的 Fonso 无�
     .help = 请再次运行初始设置，它会设置好保险库。
 unfinished_vault_protection = 你的 Fonso 运行的命令无法使用你已保存的密钥。
     .help = 请再次运行初始设置，它会开启为此缺少的保护。
-update_cleanup_blocked = 磁盘快满了，但还不能删除某次更新保存的数据。
+unknown_module = { $computer ->
+        [here] { $module ->
+                [missing] 应用请求检查一个不在这台电脑上的部分。
+               *[other] 应用请求检查“{ $module }”，但这台电脑上没有这个部分。
+            }
+        [unnamed] { $module ->
+                [missing] 应用请求检查一个不在那台电脑上的部分。
+               *[other] 应用请求检查“{ $module }”，但那台电脑上没有这个部分。
+            }
+       *[other] { $module ->
+                [missing] 应用请求检查一个不在 { $computer } 上的部分。
+               *[other] 应用请求检查“{ $module }”，但在 { $computer } 上没有这个部分。
+            }
+    }
+update_cleanup_blocked = { $parts ->
+        [missing] 磁盘快满了，但还不能删除某次更新保存的数据。
+       *[other] 磁盘快满了，但还不能删除某次更新保存的数据。此次更新包含的部分：{ $parts }。
+    }
     .help = 请在磁盘的其他地方腾出一些空间。
-update_closed_low_space = 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。
+update_closed_low_space = { $parts ->
+        [missing] { $at ->
+                [missing] 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。
+               *[other] 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。更新时间：{ $at }。
+            }
+       *[other] { $at ->
+                [missing] 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。此次更新包含的部分：{ $parts }。
+               *[other] 磁盘快满了，因此提前删除了某次更新保存的数据。这次更新已无法再撤销。此次更新包含的部分：{ $parts }。更新时间：{ $at }。
+            }
+    }
 update_did_not_start = 无法确定更新是否已开始。
     .help = 重试之前，请先查看最近一次更新。
 update_failed = 更新失败，所有部分都仍是旧版本。
     .help = 请稍后重试。
-update_interrupted = { $step ->
-        [missing] 有一次更新还没有完成就停止了。
-       *[other] { $total ->
-                [missing] 有一次更新在第 { $step } 步停止了，还没有完成。
-               *[other] 有一次更新在第 { $step } 步停止了，一共有 { $total } 步。
+update_interrupted = { $parts ->
+        [missing] { $step ->
+                [missing] 有一次更新还没有完成就停止了。
+               *[other] { $total ->
+                        [missing] 有一次更新在第 { $step } 步停止了，还没有完成。
+                       *[other] 有一次更新在第 { $step } 步停止了，一共有 { $total } 步。
+                    }
+            }
+       *[other] { $step ->
+                [missing] 有一次更新还没有完成就停止了。此次更新包含的部分：{ $parts }。
+               *[other] { $total ->
+                        [missing] 有一次更新在第 { $step } 步停止了，还没有完成。此次更新包含的部分：{ $parts }。
+                       *[other] 有一次更新在第 { $step } 步停止了，一共有 { $total } 步。此次更新包含的部分：{ $parts }。
+                    }
             }
     }
     .help = 请查看这次更新，或撤销它。
-update_module_unhealthy = { $module ->
-        [missing] 在一次更新之后，{ -cortexkit } 的一个部分无法工作了。
-       *[other] 在一次更新之后，“{ $module }”无法工作了。
+update_module_unhealthy = { $parts ->
+        [missing] { $module ->
+                [missing] 在一次更新之后，{ -cortexkit } 的一个部分无法工作了。
+               *[other] 在一次更新之后，“{ $module }”无法工作了。
+            }
+       *[other] { $module ->
+                [missing] 在一次更新之后，{ -cortexkit } 的一个部分无法工作了。此次更新包含的部分：{ $parts }。
+               *[other] 在一次更新之后，“{ $module }”无法工作了。此次更新包含的部分：{ $parts }。
+            }
     }
     .help = 请查看这次更新，或撤销它。
 update_not_finished = { $updated ->
@@ -1027,11 +1091,23 @@ update_recovery_failed = 之前有一次更新停止了，既未能完成，也�
     .help = 请重试。如果一直这样，请到 cortexkit.io/support 寻求帮助。
 update_run_not_found = 这次更新的详细信息已经不在了。
     .help = 请改为查看最近一次更新。
-update_running = 有一次更新仍在进行。
-update_undo_interrupted = 撤销某次更新时停止了，还没有完成。
+update_running = { $parts ->
+        [missing] 有一次更新仍在进行。
+       *[other] 有一次更新仍在进行。此次更新包含的部分：{ $parts }。
+    }
+update_undo_interrupted = { $parts ->
+        [missing] 撤销某次更新时停止了，还没有完成。
+       *[other] 撤销某次更新时停止了，还没有完成。此次更新包含的部分：{ $parts }。
+    }
     .help = 请查看这次更新，或继续撤销。
-update_undo_running = 正在撤销一次更新。
-update_undo_unconfirmed = 无法确定是否仍在撤销某次更新。
+update_undo_running = { $parts ->
+        [missing] 正在撤销一次更新。
+       *[other] 正在撤销一次更新。此次更新包含的部分：{ $parts }。
+    }
+update_undo_unconfirmed = { $parts ->
+        [missing] 无法确定是否仍在撤销某次更新。
+       *[other] 无法确定是否仍在撤销某次更新。此次更新包含的部分：{ $parts }。
+    }
     .help = 启动 { -cortexkit } 之前，请再查看一下这次更新。
 vault_did_not_restart = “{ -credential-vault }”停止后没有重新启动。
     .help = 请再次启动 { -cortexkit } 服务。如果不起作用，请让 { -cortexkit } 自行检查。
@@ -1072,3 +1148,302 @@ verify_unavailable = { $computer ->
        *[other] “请验证身份”未能在 { $computer } 上使用。
     }
     .help = 请重试，或在另一台已配对的设备上操作。
+
+account_entry_changed = 所选电脑与账户中的任何一项都不匹配。
+    .help = 请重新选择这台电脑在账户中对应的条目。
+
+account_list_unreadable = { -cortexkit } 无法读取你账户中的电脑列表。
+    .help = 请重试。
+
+backup_changed = 那份备份已不可用。
+    .help = 请重新选择一份备份。
+
+backup_needed = 尚未选择备份。
+    .help = 请先列出备份，再用备份 ID 选择一份。
+
+backup_not_ready = 这份备份尚未准备好用于恢复。
+    .help = 请先检查网络连接，再继续恢复。
+
+backup_unreadable = { -cortexkit } 无法读取备份列表或详细信息。
+    .help = 请重试。
+
+data_on_other_disk = { $module } 使用另一块磁盘，其数据保持不变。
+
+delete_last_backup = { $computer ->
+        [unnamed] 不再需要丢失的电脑的最后一份备份时，删除这份备份
+       *[other] 不再需要 { $computer } 的最后一份备份时，删除这份备份
+    }
+
+destination_unreadable = { $computer ->
+        [here] { -cortexkit } 无法检查这台电脑上的数据文件夹。没有任何更改。
+        [unnamed] { -cortexkit } 无法检查那台电脑上的数据文件夹。没有任何更改。
+       *[other] { -cortexkit } 无法检查{ $computer } 上的数据文件夹。没有任何更改。
+    }
+    .short = 无法检查数据文件夹。没有任何更改。
+
+dismiss_not_allowed = 目前无法关闭这次恢复。
+
+download_models = 下载搜索和语音所需的模型
+    .help = 你已开启的搜索或语音功能需要这些模型。
+
+download_timed_out = 下载已有五分钟没有进展。
+    .help = 请检查网络连接，然后继续恢复。
+
+folder_unreadable = 备份中的数据或用于存放这些数据的文件夹无法使用。
+    .short = 备份数据或目标文件夹无法使用
+
+here_unreadable = { $computer ->
+        [here] { -cortexkit } 无法检查这台电脑上有哪些数据会丢失。没有任何更改。
+        [unnamed] { -cortexkit } 无法检查那台电脑上有哪些数据会丢失。没有任何更改。
+       *[other] { -cortexkit } 无法检查 { $computer } 上有哪些数据会丢失。没有任何更改。
+    }
+    .short = 无法确认会丢失哪些数据。没有任何更改。
+
+installer_busy = 已有安装、更新、卸载或恢复正在进行。
+    .help = 请等它结束后再继续。
+
+interrupted = 恢复在放置其中一个部分的数据时中断了。
+    .short = 恢复在放置数据时中断
+
+look_at_permissions = { $computer ->
+        [here] 查看这台电脑上的权限
+        [unnamed] 查看那台电脑上的权限
+       *[other] 查看 { $computer } 上的权限
+    }
+    .help = 有些权限需要重新授予。
+
+loss_changed = { $computer ->
+        [here] 自你看过计划后，这台电脑上会被删除的数据已经变了。
+        [unnamed] 自你看过计划后，那台电脑上会被删除的数据已经变了。
+       *[other] 自你看过计划后， { $computer } 上会被删除的数据已经变了。
+    }
+    .short = 将被删除的数据列表已变更
+    .help = 请制定新计划。
+
+machine_bad_args = 此版本无法识别用于选择继续使用哪台电脑的请求。
+    .short = 此版本无法识别这项选择
+    .help = 请检查是否有更新。
+
+machine_keep_both_not_yet = 此版本还不能保留两台电脑。在你作出选择之前，{ -cortexkit } 的所有功能都不会在复制后的电脑上运行。
+    .short = 复制后的电脑正在等待你的选择
+    .help = 请选择继续使用哪一台电脑。
+
+machine_needs_person = 保险库需要你的恢复密钥或密码，但没能向你询问。
+    .short = 保险库需要恢复密钥或密码
+    .help = 请从终端打开保险库。
+
+machine_not_waiting = { $computer ->
+        [here] 这台电脑并未在等待你选择继续使用哪台电脑。
+        [unnamed] 那台电脑并未在等待你选择继续使用哪台电脑。
+       *[other] { $computer }并未在等待你选择继续使用哪台电脑。
+    }
+    .short = 无需作出选择
+
+machine_service_too_old = { -cortexkit } 服务的版本太旧，无法询问你要继续使用哪台电脑。
+    .short = 服务版本太旧，无法询问
+    .help = 请安装更新。
+
+machine_service_unreadable = { $computer ->
+        [here] 服务没有说明 { -cortexkit } 是否是复制到这台电脑上的。
+        [unnamed] 服务没有说明 { -cortexkit } 是否是复制到那台电脑上的。
+       *[other] 服务没有说明 { -cortexkit } 是否是复制到 { $computer } 上的。
+    }
+    .short = 服务没有说明是否是从另一台电脑复制的
+    .help = 请确认 { -cortexkit } 正在运行，然后重试。
+
+machine_state_changed = { $computer ->
+        [here] 自上次询问你要使用哪台电脑以来，这台电脑的状态已经变了。
+        [unnamed] 自上次询问你要使用哪台电脑以来，那台电脑的状态已经变了。
+       *[other] 自上次询问你要使用哪台电脑以来， { $computer } 的状态已经变了。
+    }
+    .short = 电脑的状态已改变
+    .help = 请重新打开问题。
+
+machine_vault_closed = { $computer ->
+        [here] 无法在这台电脑上打开已保存的密钥。
+        [unnamed] 无法在那台电脑上打开已保存的密钥。
+       *[other] 无法在 { $computer } 上打开已保存的密钥。
+    }
+    .help = 请使用恢复密钥或密码打开保险库。
+
+machine_vault_not_opened = 无法从你发出请求的地方打开已保存的密钥。
+    .short = 无法打开已保存的密钥
+    .help = { $computer ->
+            [here] 请在这台电脑上使用终端打开保险库。
+            [unnamed] 请在那台电脑上使用终端打开保险库。
+           *[other] 请在 { $computer } 上使用终端打开保险库。
+        }
+
+machine_vault_too_old = { $computer ->
+        [here] “{ -credential-vault }”的版本太旧，无法检查已保存的密钥能否在这台电脑上打开。
+        [unnamed] “{ -credential-vault }”的版本太旧，无法检查已保存的密钥能否在那台电脑上打开。
+       *[other] “{ -credential-vault }”的版本太旧，无法检查已保存的密钥能否在 { $computer } 上打开。
+    }
+    .short = 保险库版本太旧，无法检查已保存的密钥
+    .help = 请安装更新。
+
+machine_vault_unsure = { $computer ->
+        [here] “{ -credential-vault }”无法确认已保存的密钥能否在这台电脑上打开。
+        [unnamed] “{ -credential-vault }”无法确认已保存的密钥能否在那台电脑上打开。
+       *[other] “{ -credential-vault }”无法确认已保存的密钥能否在 { $computer } 上打开。
+    }
+    .short = 无法确认能否打开已保存的密钥
+    .help = 请重试。
+
+module_restore_failed = { -cortexkit } 的一个部分没有完整报告恢复结果。
+    .short = 有一个部分没有报告恢复结果
+
+module_start_failed = { -cortexkit } 的一个部分无法用备份中的数据启动。
+    .short = 有一个部分无法用备份中的数据启动
+
+new_plan_needed = { $computer ->
+        [here] 这台电脑上没有任何更改。
+        [unnamed] 那台电脑上没有任何更改。
+       *[other] { $computer } 上没有任何更改。
+    }
+    .help = 请制定新的恢复计划，确认现在会丢失哪些数据。
+
+new_recovery_key = 创建新的恢复密钥
+    .help = 如果保险库自己的密钥丢失，你可以用这个恢复密钥打开保险库。
+
+no_device_list = “{ -connected-devices }”还没有读取你账户中的电脑列表。
+    .short = 账户中的电脑列表尚未就绪
+    .help = 请检查网络连接。
+
+no_room = 没有足够的空间恢复这些数据。可用空间：{ $free_bytes }。所需空间：{ $needed_bytes }。
+    .short = 恢复所需空间不足
+    .help = 请腾出空间后重试。
+
+not_in_account = { $computer ->
+        [here] 这台电脑还没有加入你的 { -cortexkit } 账户。
+        [unnamed] 那台电脑还没有加入你的 { -cortexkit } 账户。
+       *[other] { $computer }还没有加入你的 { -cortexkit } 账户。
+    }
+    .help = 请先在那台电脑上加入你的账户，再恢复备份。
+
+operator_declined = 请求未获批准。没有任何更改。
+
+operator_presence_unavailable = { -cortexkit } 没能请你验证身份。
+
+output_unavailable = { -cortexkit } 无法显示恢复的详细信息。
+
+pair_phone = { $computer ->
+        [here] 将你的手机与这台电脑配对
+        [unnamed] 将你的手机与那台电脑配对
+       *[other] 将你的手机与 { $computer } 配对
+    }
+
+plan_invalid = { -cortexkit } 无法为这份备份制定恢复计划。
+    .help = 请检查是否有更新。
+
+programs_changed = { $computer ->
+        [here] 自这次恢复开始后，这台电脑上的程序已经变了。
+        [unnamed] 自这次恢复开始后，那台电脑上的程序已经变了。
+       *[other] 自这次恢复开始后， { $computer } 上的程序已经变了。
+    }
+    .short = 恢复期间程序发生了变化
+    .help = 请先撤销恢复，再制定新计划。
+
+remove_lost_unavailable = 此版本的 { -cortexkit } 无法在恢复期间从你的账户中移除丢失的电脑。
+    .short = 恢复期间无法移除丢失的电脑
+    .help = 请先从账户中移除丢失的电脑，再重新开始。
+
+restore_interrupted = 不清楚恢复已经进行到哪一步。
+    .help = 请检查恢复状态，再决定是否重试。
+
+restore_open = 已有一项恢复尚未结束。
+
+restore_record_unreadable = 请让数据文件夹留在原处。{ -cortexkit } 无法检查或记录发生了哪些更改。
+    .short = 请让数据文件夹留在原处。
+    .help = 请在不移动文件夹的情况下尝试继续恢复。
+
+restore_running = 这次恢复已在进行中。
+
+resume_not_allowed = 这次恢复当前无法继续。
+    .help = 请检查恢复状态。
+
+review_too_long = { $computer ->
+        [here] 如果进行这次恢复，这台电脑上要删除的数据太多，无法在一次询问中全部列出。
+        [unnamed] 如果进行这次恢复，那台电脑上要删除的数据太多，无法在一次询问中全部列出。
+       *[other] 如果进行这次恢复，{ $computer } 上要删除的数据太多，无法在一次询问中全部列出。
+    }
+    .short = 将被删除的数据太多，无法全部列出
+    .help = 请先移动或删除其中一些数据。
+
+run_unknown = { -cortexkit } 找不到那次恢复。
+    .help = 请检查恢复 ID。
+
+service_unavailable = { -cortexkit } 无法确认恢复请求的结果。
+    .short = 恢复请求的结果不明确
+    .help = 请检查恢复状态，再决定是否重试。
+
+settings_unavailable = 此版本的 { -cortexkit } 无法应用那份恢复计划中的设置。
+    .short = 无法应用计划中的设置
+    .help = 请先制定新计划，再继续恢复。
+
+space_unknown = { -cortexkit } 无法确认这份备份需要多少空间。没有任何更改。
+    .short = 所需空间不明。没有任何更改。
+
+start_timed_out = 这个部分尚未用备份中的数据完成启动。
+    .short = 有一个部分尚未完成启动
+
+still_writing = 先前一次尝试启动的程序仍在处理这个部分的数据。没有其他更改。
+    .short = 数据仍在处理。没有其他更改。
+    .help = 请等该程序结束后再试。
+
+too_many_fonsos = { $computer ->
+        [here] 如果进行这次恢复，这台电脑上会有超过 200 个 Fonso 被删除，无法逐一列出。
+        [unnamed] 如果进行这次恢复，那台电脑上会有超过 200 个 Fonso 被删除，无法逐一列出。
+       *[other] 如果进行这次恢复，{ $computer } 上会有超过 200 个 Fonso 被删除，无法逐一列出。
+    }
+    .short = 将被删除的 Fonso 太多，无法全部列出
+    .help = 请先迁移或删除这些 Fonso。
+
+undo_not_allowed = 这次恢复目前没有可撤销的内容。
+
+update_first = { $parts ->
+        [missing] 继续恢复需要更新 { -cortexkit }。
+       *[other] 需要先更新以下部分，才能继续恢复：{ $parts }。
+    }
+    .short = 更新后才能继续恢复
+    .help = 请先更新 { -cortexkit }。
+
+update_required = 恢复这份备份需要较新版本。
+    .help = 请先更新 { -cortexkit }。
+
+wrong_account = 这份备份来自另一个账户。
+    .help = 请选择当前账户中的备份。
+
+needs_recovery_key = 没有你账户的恢复密钥，就无法打开这份备份。
+    .short = 需要恢复密钥
+    .help = 请输入恢复密钥，然后继续恢复。
+
+needs_sign_in = 恢复备份前，需要先登录你的 { -cortexkit } 账户。
+    .short = 需要登录
+    .help = 请先登录，再继续恢复。
+
+plan_not_confirmed = { -cortexkit } 暂时无法检查这份备份或你账户中的电脑。
+    .short = 无法检查备份或电脑
+    .help = 请检查互联网连接，然后重试。
+
+recovery_key_wrong = 这个恢复密钥没能打开你账户的备份。
+    .help = 请检查恢复密钥，然后重新输入。
+
+recovery_not_set_up = 这份备份无法用恢复密钥打开，因为备份时还没有设置恢复密钥。
+    .short = 这份备份没有对应的恢复密钥
+    .help = 如果旧电脑还能使用，请在那里设置恢复密钥并创建新的备份，然后恢复那份新备份。
+
+recovery_unavailable = 保险库无法检查恢复密钥。
+    .help = 请重试。
+
+recovery_unreachable = 无法连接你的 { -cortexkit } 账户，因此没有检查恢复密钥。
+    .short = 无法检查恢复密钥
+    .help = 请检查互联网连接，然后重试。
+
+restore_data_moved = 恢复之后，“{ $module }”的数据文件夹设置已更改，因此没有移动任何内容。
+    .short = 有数据文件夹的设置发生了变化
+    .help = 请在设置中把数据文件夹的位置改回原处，然后重试。
+
+restore_name_taken = 恢复需要用到的位置已被占用：{ $path }。
+    .short = 恢复需要的名称已被占用
+    .help = 请查看那里的内容。如果不需要，请把它移到其他位置，然后重试。

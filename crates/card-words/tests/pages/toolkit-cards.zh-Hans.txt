@@ -242,5 +242,3 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
     文件夹 | /example/orchard
     原因 | 请在“系统设置” → “隐私与安全” → “文件和文件夹”中允许 Cedar Sync 访问这个文件夹，然后重试。
 
-
-

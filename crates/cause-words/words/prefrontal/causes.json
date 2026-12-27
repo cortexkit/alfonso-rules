@@ -263,6 +263,18 @@
       ]
     },
     {
+      "code": "fonso_not_made_here",
+      "group": "other",
+      "about": "Fonsos that live on this computer would lose newer data to the backup.",
+      "values": [
+        {
+          "name": "fonsos",
+          "type": "names",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "fonso_on_other_computer",
       "group": "other",
       "about": "The Fonso lives on another computer, which keeps its settings.",
@@ -763,6 +775,28 @@
           "name": "model",
           "type": "thing",
           "of": "model"
+        }
+      ]
+    },
+    {
+      "code": "move_part_missing",
+      "group": "settings",
+      "about": "A move to another computer ended, because a plugin that the Fonso needs can't be used on that computer.",
+      "values": [
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
+        },
+        {
+          "name": "problem",
+          "type": "choice",
+          "options": [
+            "not_installed",
+            "switched_off",
+            "too_old",
+            "not_running"
+          ]
         }
       ]
     },

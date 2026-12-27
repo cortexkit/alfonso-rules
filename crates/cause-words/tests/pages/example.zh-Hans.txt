@@ -226,4 +226,3 @@ wants_to_send_email (sentence)
 which_calendars_to_read (sentence)
     all: f1 可以读取哪些日历？
     agent without a name: f2 可以读取哪些日历？
-

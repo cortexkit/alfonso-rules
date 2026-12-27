@@ -1,3 +1,22 @@
+continue_no_progress
+    all: Die Wiederherstellung wurde dreimal neu gestartet und kam nicht weiter.
+        help: Setze sie fort oder mach sie rückgängig.
+
+copied_computer
+    all: CortexKit wurde von einem anderen Computer auf diesen kopiert und läuft hier deshalb noch nicht.
+        help: Wähle, mit welchem der beiden Computer du weitermachst.
+        command: ck machine
+    on studio: CortexKit wurde von einem anderen Computer auf studio kopiert und läuft dort deshalb noch nicht.
+        help: Wähle, mit welchem der beiden Computer du weitermachst.
+        command: ck machine
+    on one without a name: CortexKit wurde von einem anderen Computer auf den Computer kopiert und läuft dort deshalb noch nicht.
+        help: Wähle, mit welchem der beiden Computer du weitermachst.
+        command: ck machine
+
+module_not_stopped
+    all: Ein Teil von CortexKit ließ sich nicht beenden, deshalb konnten seine Daten noch nicht ersetzt werden.
+        help: Setze die Wiederherstellung fort, um es noch einmal zu versuchen.
+
 part_busy
     all: „Zugangsdaten-Tresor“ ist gerade mit etwas anderem beschäftigt.
         help: Versuch es gleich noch einmal.
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
     module without a name: „newer-than-this“ kann erst starten, wenn eine Änderung an den Einstellungen oder am Programm genehmigt ist.
         help: Sieh dir die Änderungen an, die auf deine Genehmigung warten.
+
+replaced_computer
+    all: Ein anderer Computer hat diesen ersetzt, deshalb läuft CortexKit hier nicht.
+        help: Du kannst diesen Computer wieder verwenden. Dann läuft CortexKit auf dem anderen nicht mehr.
+        command: ck machine
+    on studio: Ein anderer Computer hat studio ersetzt, deshalb läuft CortexKit dort nicht.
+        help: Du kannst studio wieder verwenden. Dann läuft CortexKit auf dem anderen Computer nicht mehr.
+        command: ck machine
+    on one without a name: Ein anderer Computer hat den Computer ersetzt, deshalb läuft CortexKit dort nicht.
+        help: Du kannst den Computer wieder verwenden. Dann läuft CortexKit auf dem anderen nicht mehr.
+        command: ck machine
 
 update_cut_off
     all: Das letzte Update ist zu Ende gegangen, ohne ein Ergebnis zu melden.
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Angefordert vom Programm „~/bin/alfonso-helper“.
     who unknown: den CortexKit-Dienst ohne Neustart aktualisieren. Achtung: Das will ein unbekanntes Programm
         alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Achtung: Das will ein unbekanntes Programm.
-

@@ -129,3 +129,10 @@ server_unreachable
 starting
     all: Model Catalog is starting. Its models are there in a moment.
 
+vault_locked
+    all: The Credential Vault is locked, so Model Catalog can’t check its catalog and offers no models.
+        help: Sign in at this computer or unlock the vault. The models then come back by themselves.
+    on studio: The Credential Vault is locked, so Model Catalog can’t check its catalog and offers no models.
+        help: Sign in at studio or unlock the vault. The models then come back by themselves.
+    on one without a name: The Credential Vault is locked, so Model Catalog can’t check its catalog and offers no models.
+        help: Sign in at that computer or unlock the vault. The models then come back by themselves.

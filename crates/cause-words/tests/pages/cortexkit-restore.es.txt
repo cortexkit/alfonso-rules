@@ -89,4 +89,3 @@ would_delete
         help: Mira lo que se eliminaría y confírmalo si ya no necesitas nada de eso.
     on one without a name: En ese equipo hay datos de esta parte que se eliminarían, y aún no lo has confirmado. Por eso no se han eliminado.
         help: Mira lo que se eliminaría y confírmalo si ya no necesitas nada de eso.
-

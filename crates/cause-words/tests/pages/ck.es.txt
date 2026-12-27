@@ -4,6 +4,10 @@ account_deletion_pending
     without at: La eliminación de tu cuenta de CortexKit está pendiente.
         help: Detén la eliminación si quieres conservar tu cuenta.
 
+account_entry_changed
+    all: No se ha encontrado en tu cuenta una entrada que coincida con el equipo elegido.
+        help: Vuelve a elegir su entrada en tu cuenta.
+
 account_has_no_password
     all: Tu cuenta de usuario en este equipo no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
         help: Ponle una contraseña y vuelve a intentarlo.
@@ -11,6 +15,10 @@ account_has_no_password
         help: Ponle una contraseña y vuelve a intentarlo.
     on one without a name: Tu cuenta de usuario en ese equipo no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
         help: Ponle una contraseña y vuelve a intentarlo.
+
+account_list_unreadable
+    all: CortexKit no ha podido leer la lista de equipos de tu cuenta.
+        help: Vuelve a intentarlo.
 
 administrator_needed
     all: Tu cuenta de usuario en este equipo no tiene permiso para hacer este cambio.
@@ -117,9 +125,26 @@ asked_too_often
     without wait: Hace un momento se respondió que no a «Verifica que eres tú», así que la próxima pregunta tiene que esperar.
         help: Vuelve a intentarlo en un momento.
 
+backup_changed
+    all: Esa copia de seguridad ya no está disponible.
+        help: Vuelve a elegir una copia de seguridad.
+
+backup_needed
+    all: No se ha elegido ninguna copia de seguridad.
+        help: Consulta la lista de copias de seguridad y elige una por su ID.
+        command: ck restore --list
+
 backup_not_possible
     all: CortexKit no pudo hacer una copia de seguridad antes de la actualización, así que no se actualizó nada.
         help: Comprueba que el disco no esté lleno antes de decidir si actualizas sin copia de seguridad.
+
+backup_not_ready
+    all: Esta copia de seguridad aún no está lista para restaurarse.
+        help: Comprueba tu conexión antes de continuar.
+
+backup_unreadable
+    all: CortexKit no ha podido leer la lista o los detalles de las copias de seguridad.
+        help: Vuelve a intentarlo.
 
 bad_args
     all: La versión en uso de CortexKit no entiende la solicitud, así que no puede unir tus equipos.
@@ -239,9 +264,25 @@ daemon_override_not_answering
     all: El servicio de CortexKit elegido para esta revisión no responde.
         help: Comprueba que se haya elegido el correcto.
 
+data_on_other_disk
+    all: Bóveda de credenciales usa otro disco. Sus datos se quedan como están.
+    module without a name: newer-than-this usa otro disco. Sus datos se quedan como están.
+
 declined
     all: Tus equipos no se unieron, porque no se confirmó que eres tú.
         help: Vuelve a intentarlo y responde a la pregunta.
+
+delete_last_backup
+    all: Eliminar la última copia de seguridad de studio cuando ya no la necesites
+    computer without a name: Eliminar la última copia de seguridad del equipo perdido cuando ya no la necesites
+
+destination_unreadable
+    all: CortexKit no ha podido comprobar las carpetas de datos de este equipo. No se ha cambiado nada.
+        short: No se han comprobado las carpetas. Nada ha cambiado.
+    on studio: CortexKit no ha podido comprobar las carpetas de datos de studio. No se ha cambiado nada.
+        short: No se han comprobado las carpetas. Nada ha cambiado.
+    on one without a name: CortexKit no ha podido comprobar las carpetas de datos de ese equipo. No se ha cambiado nada.
+        short: No se han comprobado las carpetas. Nada ha cambiado.
 
 devices_unavailable
     all: Tus equipos vinculados aún no se pueden mostrar, porque «Dispositivos conectados» no respondió.
@@ -258,6 +299,9 @@ disk_too_full
         help: Libera espacio y vuelve a intentarlo.
     without needed: No hay suficiente espacio libre en el disco.
         help: Libera espacio y vuelve a intentarlo.
+
+dismiss_not_allowed
+    all: Esta restauración no se puede cerrar ahora.
 
 doctor_context_refused
     all: La revisión no pudo usar los datos adicionales que recibió.
@@ -285,6 +329,14 @@ download_failed
 download_missing
     all: La configuración inicial no puede comprobar la aplicación, porque el archivo descargado ya no está.
         help: Abre tú la aplicación.
+
+download_models
+    all: Descargar los modelos de búsqueda y voz
+        help: Los modelos son necesarios para las funciones de búsqueda o voz que has activado.
+
+download_timed_out
+    all: La descarga no ha avanzado durante cinco minutos.
+        help: Comprueba tu conexión y luego continúa la restauración.
 
 files_not_saved
     all: La configuración inicial no pudo guardar un archivo que necesita.
@@ -348,7 +400,8 @@ fix_stop_failed
         command: ck doctor
 
 folder_has_unknown_files
-    all: La carpeta para CortexKit no está vacía y la configuración inicial no reconoce lo que contiene.
+    all: La carpeta ~/CortexKit para CortexKit no está vacía y la configuración inicial no reconoce lo que contiene.
+    without folder: La carpeta para CortexKit no está vacía y la configuración inicial no reconoce lo que contiene.
 
 folder_permissions
     all: Es posible que otras cuentas de este equipo tengan acceso a archivos de CortexKit.
@@ -358,17 +411,29 @@ folder_permissions
     on one without a name: Es posible que otras cuentas de ese equipo tengan acceso a archivos de CortexKit.
         help: Asegúrate de que solo tu propia cuenta de usuario pueda abrir los archivos y las carpetas de CortexKit.
 
+folder_unreadable
+    all: No se pueden usar los datos de la copia de seguridad o la carpeta donde deben guardarse.
+        short: No se pueden usar los datos o la carpeta de destino
+
 fonso_stays_behind
     all: Lark se queda en el equipo donde está.
-        help: Funciona en studio.
-    fonso without a name: Un Fonso se queda en el equipo donde está.
-        help: Funciona en studio.
-    without fonso: model.json se queda en el equipo donde está.
         help: Funciona en studio.
     computer without a name: Lark se queda en el equipo donde está.
         help: Funciona en otro equipo.
     without computer: Lark se queda en el equipo donde está.
         help: Funciona en model.json.
+    fonso without a name: Un Fonso se queda en el equipo donde está.
+        help: Funciona en studio.
+    without fonso: model.json se queda en el equipo donde está.
+        help: Funciona en studio.
+
+here_unreadable
+    all: CortexKit no ha podido comprobar qué se perdería en este equipo. No se ha cambiado nada.
+        short: No se saben las posibles pérdidas. Nada ha cambiado.
+    on studio: CortexKit no ha podido comprobar qué se perdería en studio. No se ha cambiado nada.
+        short: No se saben las posibles pérdidas. Nada ha cambiado.
+    on one without a name: CortexKit no ha podido comprobar qué se perdería en ese equipo. No se ha cambiado nada.
+        short: No se saben las posibles pérdidas. Nada ha cambiado.
 
 hub_change_refused
     all: «Dispositivos conectados» rechazó el cambio al otro equipo principal.
@@ -494,9 +559,17 @@ installation_needs_repair
         help: Deja que CortexKit se revise a sí mismo y usa las reparaciones que ofrezca. Después, vuelve a intentarlo.
         command: ck doctor
 
+installer_busy
+    all: Ya hay una instalación, actualización, desinstalación o restauración en curso.
+        help: Espera a que termine antes de continuar.
+
 installer_too_new
     all: La versión que se puede descargar en este momento es demasiado antigua para este programa de instalación.
         help: Vuelve a intentarlo más tarde.
+
+interrupted
+    all: La restauración se ha interrumpido mientras colocaba los datos de una parte en su sitio.
+        short: Restauración interrumpida al colocar los datos
 
 issue_no_targets
     all: No hay ningún informe que se pueda publicar en GitHub.
@@ -588,6 +661,133 @@ list_not_usable
 lists_parted
     all: studio y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de CortexKit no puede volver a juntar las listas.
     computer without a name: Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de CortexKit no puede volver a juntar las listas.
+
+look_at_permissions
+    all: Revisar los permisos de este equipo
+        help: Tendrás que volver a conceder algunos.
+    on studio: Revisar los permisos de studio
+        help: Tendrás que volver a conceder algunos.
+    on one without a name: Revisar los permisos de ese equipo
+        help: Tendrás que volver a conceder algunos.
+
+loss_changed
+    all: Los datos que se eliminarían en este equipo han cambiado desde que viste el plan.
+        short: Ha cambiado la lista de datos que se eliminarían
+        help: Crea un plan nuevo.
+    on studio: Los datos que se eliminarían en studio han cambiado desde que viste el plan.
+        short: Ha cambiado la lista de datos que se eliminarían
+        help: Crea un plan nuevo.
+    on one without a name: Los datos que se eliminarían en ese equipo han cambiado desde que viste el plan.
+        short: Ha cambiado la lista de datos que se eliminarían
+        help: Crea un plan nuevo.
+
+machine_bad_args
+    all: Esta versión no reconoce la solicitud para elegir con cuál de los equipos sigues.
+        short: Esta versión no reconoce la elección
+        help: Comprueba si hay actualizaciones.
+
+machine_keep_both_not_yet
+    all: Esta versión aún no permite conservar los dos equipos. Nada de CortexKit funciona en el equipo copiado hasta que elijas.
+        short: El equipo copiado está a la espera de tu elección
+        help: Elige con cuál de los dos equipos sigues.
+        command: ck machine
+
+machine_needs_person
+    all: La bóveda necesita tu clave de recuperación o contraseña, pero no ha podido pedírtela.
+        short: Hace falta la clave de recuperación o la contraseña
+        help: Abre la bóveda desde un terminal.
+        command: ck machine
+
+machine_not_waiting
+    all: Este equipo no está a la espera de que elijas con qué equipo seguir.
+        short: No hay ninguna elección pendiente
+    on studio: studio no está a la espera de que elijas con qué equipo seguir.
+        short: No hay ninguna elección pendiente
+    on one without a name: Ese equipo no está a la espera de que elijas con qué equipo seguir.
+        short: No hay ninguna elección pendiente
+
+machine_service_too_old
+    all: El servicio de CortexKit es demasiado antiguo para preguntar con cuál de los equipos sigues.
+        short: El servicio es demasiado antiguo para preguntar
+        help: Instala la actualización.
+
+machine_service_unreadable
+    all: El servicio no ha indicado si CortexKit se copió a este equipo.
+        short: El servicio no ha indicado si es una copia
+        help: Comprueba que CortexKit esté en marcha y vuelve a intentarlo.
+        command: ck machine
+    on studio: El servicio no ha indicado si CortexKit se copió a studio.
+        short: El servicio no ha indicado si es una copia
+        help: Comprueba que CortexKit esté en marcha y vuelve a intentarlo.
+        command: ck machine
+    on one without a name: El servicio no ha indicado si CortexKit se copió a ese equipo.
+        short: El servicio no ha indicado si es una copia
+        help: Comprueba que CortexKit esté en marcha y vuelve a intentarlo.
+        command: ck machine
+
+machine_state_changed
+    all: El estado de este equipo ha cambiado desde que se te preguntó qué equipo querías usar.
+        short: Ha cambiado el estado del equipo
+        help: Vuelve a abrir la pregunta.
+        command: ck machine
+    on studio: El estado de studio ha cambiado desde que se te preguntó qué equipo querías usar.
+        short: Ha cambiado el estado del equipo
+        help: Vuelve a abrir la pregunta.
+        command: ck machine
+    on one without a name: El estado de ese equipo ha cambiado desde que se te preguntó qué equipo querías usar.
+        short: Ha cambiado el estado del equipo
+        help: Vuelve a abrir la pregunta.
+        command: ck machine
+
+machine_vault_closed
+    all: Las claves guardadas no se pueden abrir en este equipo.
+        help: Usa la clave de recuperación o la contraseña para abrir la bóveda.
+        command: ck machine
+    on studio: Las claves guardadas no se pueden abrir en studio.
+        help: Usa la clave de recuperación o la contraseña para abrir la bóveda.
+        command: ck machine
+    on one without a name: Las claves guardadas no se pueden abrir en ese equipo.
+        help: Usa la clave de recuperación o la contraseña para abrir la bóveda.
+        command: ck machine
+
+machine_vault_not_opened
+    all: No se han podido abrir las claves guardadas desde donde hiciste la solicitud.
+        short: No se han podido abrir las claves guardadas
+        help: Abre la bóveda desde un terminal en este equipo.
+        command: ck machine
+    on studio: No se han podido abrir las claves guardadas desde donde hiciste la solicitud.
+        short: No se han podido abrir las claves guardadas
+        help: Abre la bóveda desde un terminal en studio.
+        command: ck machine
+    on one without a name: No se han podido abrir las claves guardadas desde donde hiciste la solicitud.
+        short: No se han podido abrir las claves guardadas
+        help: Abre la bóveda desde un terminal en ese equipo.
+        command: ck machine
+
+machine_vault_too_old
+    all: «Bóveda de credenciales» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en este equipo.
+        short: La bóveda es demasiado antigua para comprobar las claves
+        help: Instala la actualización.
+    on studio: «Bóveda de credenciales» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en studio.
+        short: La bóveda es demasiado antigua para comprobar las claves
+        help: Instala la actualización.
+    on one without a name: «Bóveda de credenciales» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en ese equipo.
+        short: La bóveda es demasiado antigua para comprobar las claves
+        help: Instala la actualización.
+
+machine_vault_unsure
+    all: «Bóveda de credenciales» no ha podido comprobar si las claves guardadas se pueden abrir en este equipo.
+        short: No se sabe si se pueden abrir las claves guardadas
+        help: Vuelve a intentarlo.
+        command: ck machine
+    on studio: «Bóveda de credenciales» no ha podido comprobar si las claves guardadas se pueden abrir en studio.
+        short: No se sabe si se pueden abrir las claves guardadas
+        help: Vuelve a intentarlo.
+        command: ck machine
+    on one without a name: «Bóveda de credenciales» no ha podido comprobar si las claves guardadas se pueden abrir en ese equipo.
+        short: No se sabe si se pueden abrir las claves guardadas
+        help: Vuelve a intentarlo.
+        command: ck machine
 
 message_hub_missing
     all: Aún no se pueden compartir salas, carpetas ni recuerdos, porque ninguno de tus equipos es el equipo principal.
@@ -730,20 +930,32 @@ module_restarting
     module without a name: «newer-than-this» se está reiniciando.
     without module: Una parte de CortexKit se está reiniciando.
 
+module_restore_failed
+    all: Una parte de CortexKit no ha informado del resultado completo de su restauración.
+        short: Una parte no ha informado de su restauración
+
 module_setting_invalid
-    all: Uno de los ajustes guardados de «Bóveda de credenciales» tiene un valor que la versión en uso no acepta.
+    all: El ajuste guardado «tools.timeout» de «Bóveda de credenciales» tiene un valor que la versión en uso no acepta.
         help: Corrige el valor o quita el ajuste.
-    module without a name: Uno de los ajustes guardados de «newer-than-this» tiene un valor que la versión en uso no acepta.
+    module without a name: El ajuste guardado «tools.timeout» de «newer-than-this» tiene un valor que la versión en uso no acepta.
         help: Corrige el valor o quita el ajuste.
-    without module: Uno de los ajustes guardados tiene un valor que la versión en uso no acepta.
+    without module: El ajuste guardado «tools.timeout» tiene un valor que la versión en uso no acepta.
+        help: Corrige el valor o quita el ajuste.
+    without setting: Uno de los ajustes guardados de «Bóveda de credenciales» tiene un valor que la versión en uso no acepta.
+        help: Corrige el valor o quita el ajuste.
+    without module or setting: Uno de los ajustes guardados tiene un valor que la versión en uso no acepta.
         help: Corrige el valor o quita el ajuste.
 
 module_setting_unknown
-    all: La versión en uso de «Bóveda de credenciales» no conoce uno de los ajustes guardados.
+    all: La versión en uso de «Bóveda de credenciales» no reconoce el ajuste guardado «tools.timeout».
         help: Corrige su nombre o quita el ajuste.
-    module without a name: La versión en uso de «newer-than-this» no conoce uno de los ajustes guardados.
+    module without a name: La versión en uso de «newer-than-this» no reconoce el ajuste guardado «tools.timeout».
         help: Corrige su nombre o quita el ajuste.
-    without module: La versión en uso no conoce uno de los ajustes guardados.
+    without module: La versión en uso no reconoce el ajuste guardado «tools.timeout».
+        help: Corrige su nombre o quita el ajuste.
+    without setting: La versión en uso de «Bóveda de credenciales» no conoce uno de los ajustes guardados.
+        help: Corrige su nombre o quita el ajuste.
+    without module or setting: La versión en uso no conoce uno de los ajustes guardados.
         help: Corrige su nombre o quita el ajuste.
 
 module_settings_problems_partial
@@ -758,6 +970,10 @@ module_settings_refused
         help: Revisa los ajustes.
     without module: Los ajustes guardados de una parte no corresponden a la versión en uso.
         help: Revisa los ajustes.
+
+module_start_failed
+    all: Una parte de CortexKit no ha podido iniciarse con los datos de la copia de seguridad.
+        short: Una parte no se inicia con los datos de la copia
 
 module_starting
     all: «Bóveda de credenciales» todavía se está iniciando.
@@ -837,6 +1053,16 @@ needs_pairing_again
     computer without a name: Ese equipo estuvo un tiempo fuera de tu cuenta, así que hay que volver a vincularlo.
         help: Vincula los dos equipos.
 
+needs_recovery_key
+    all: La copia de seguridad no se puede abrir sin la clave de recuperación de tu cuenta.
+        short: Hace falta la clave de recuperación
+        help: Introduce la clave de recuperación para continuar la restauración.
+
+needs_sign_in
+    all: Para restaurar una copia de seguridad, tienes que haber iniciado sesión en tu cuenta de CortexKit.
+        short: Hace falta iniciar sesión
+        help: Inicia sesión y continúa la restauración.
+
 network_inspected
     all: Algo en tu red inspecciona las conexiones cifradas. Aun así, CortexKit puede conectarse.
 
@@ -847,6 +1073,18 @@ network_inspection_blocks
         help: studio tiene que confiar en ese certificado. Pregúntale a quien administra tu red.
     on one without a name: CortexKit no puede conectarse, porque algo en tu red inspecciona las conexiones cifradas y el equipo no confía en el certificado que usa para ello.
         help: Ese equipo tiene que confiar en ese certificado. Pregúntale a quien administra tu red.
+
+new_plan_needed
+    all: No se ha cambiado nada en este equipo.
+        help: Crea un nuevo plan de restauración para comprobar qué se perdería ahora.
+    on studio: No se ha cambiado nada en studio.
+        help: Crea un nuevo plan de restauración para comprobar qué se perdería ahora.
+    on one without a name: No se ha cambiado nada en ese equipo.
+        help: Crea un nuevo plan de restauración para comprobar qué se perdería ahora.
+
+new_recovery_key
+    all: Crear una nueva clave de recuperación
+        help: Podrás usarla para abrir la bóveda si la bóveda pierde su propia clave.
 
 new_version_not_proved
     all: No se sabe con certeza si la nueva versión de «Bóveda de credenciales» funciona.
@@ -871,6 +1109,11 @@ new_version_put_back
     module without a name: La nueva versión de «newer-than-this» no funcionó, así que se ha vuelto a la antigua.
         help: Actualiza otra vez cuando haya una versión más reciente.
 
+no_device_list
+    all: «Dispositivos conectados» aún no ha leído la lista de equipos de tu cuenta.
+        short: La lista de equipos aún no está lista
+        help: Comprueba la conexión a internet.
+
 no_join_pending
     all: Ya no hay ninguna solicitud para unir equipos que espere tu respuesta.
         help: Si todavía quieres unirlos, empieza desde el principio.
@@ -880,9 +1123,22 @@ no_module_checks
     module without a name: Todavía no hay comprobaciones para «newer-than-this».
     without module: Todavía no hay comprobaciones para esta parte.
 
+no_room
+    all: No hay espacio suficiente para restaurar estos datos. Espacio disponible: 2 MB. Espacio necesario: 5 MB.
+        short: No hay espacio suficiente para restaurar
+        help: Libera espacio y vuelve a intentarlo.
+
 not_approved
     all: Este cambio aún no está aprobado.
         help: Míralo y apruébalo si lo quieres.
+
+not_in_account
+    all: Este equipo aún no está en tu cuenta de CortexKit.
+        help: Une ese equipo a tu cuenta antes de restaurar la copia de seguridad.
+    on studio: studio aún no está en tu cuenta de CortexKit.
+        help: Une ese equipo a tu cuenta antes de restaurar la copia de seguridad.
+    on one without a name: Ese equipo aún no está en tu cuenta de CortexKit.
+        help: Une ese equipo a tu cuenta antes de restaurar la copia de seguridad.
 
 not_installed
     all: CortexKit aún no está configurado en este equipo.
@@ -913,10 +1169,16 @@ old_hub_unknown
 old_version_kept
     all: La actualización se detuvo, así que esta parte sigue en su versión antigua.
 
+operator_declined
+    all: La solicitud no se ha aprobado. No se ha cambiado nada.
+
 operator_install_timed_out
     all: La instalación de un programa que CortexKit necesita tardó demasiado, así que la configuración inicial se detuvo.
         help: Espera un poco y vuelve a ejecutar la configuración inicial. Continuará donde se quedó.
         command: ck setup
+
+operator_presence_unavailable
+    all: CortexKit no ha podido pedirte que verifiques que eres tú.
 
 operator_setup_left_for_later
     all: Dejaste para más tarde el último paso de la configuración inicial.
@@ -951,6 +1213,14 @@ other_installer_running
         help: Espera a que termine y vuelve a intentarlo.
     on one without a name: Otra configuración inicial está modificando CortexKit en ese equipo en este momento.
         help: Espera a que termine y vuelve a intentarlo.
+
+output_unavailable
+    all: CortexKit no ha podido mostrar los detalles de la restauración.
+
+pair_phone
+    all: Vincular tu teléfono con este equipo
+    on studio: Vincular tu teléfono con studio
+    on one without a name: Vincular tu teléfono con ese equipo
 
 pair_with_hub
     all: Este equipo no está vinculado con studio, el equipo principal de tus otros equipos.
@@ -1034,6 +1304,15 @@ plan_changed
     without earlier_update: El plan de la actualización ha cambiado desde que lo miraste.
         help: Mira el nuevo plan antes de volver a intentarlo.
 
+plan_invalid
+    all: CortexKit no ha podido crear un plan de restauración para esta copia de seguridad.
+        help: Comprueba si hay alguna actualización.
+
+plan_not_confirmed
+    all: CortexKit no ha podido comprobar en este momento la copia de seguridad o los equipos de tu cuenta.
+        short: Copia de seguridad o equipos sin comprobar
+        help: Comprueba la conexión a internet y vuelve a intentarlo.
+
 program_changed
     all: Claude Code se modificó después de la instalación.
         help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
@@ -1066,6 +1345,17 @@ program_signature_invalid
     without program: No se pudo confirmar que un programa de CortexKit venga de verdad de su editor.
         help: Vuelve a ejecutar la configuración inicial. Volverá a poner el programa correcto.
         command: ck setup
+
+programs_changed
+    all: Los programas de este equipo han cambiado desde que empezó esta restauración.
+        short: Los programas han cambiado durante la restauración
+        help: Deshaz la restauración y luego crea un plan nuevo.
+    on studio: Los programas de studio han cambiado desde que empezó esta restauración.
+        short: Los programas han cambiado durante la restauración
+        help: Deshaz la restauración y luego crea un plan nuevo.
+    on one without a name: Los programas de ese equipo han cambiado desde que empezó esta restauración.
+        short: Los programas han cambiado durante la restauración
+        help: Deshaz la restauración y luego crea un plan nuevo.
 
 programs_emulated
     all: El CortexKit instalado en este equipo está hecho para otro tipo de procesador, así que algunas partes no funcionan.
@@ -1187,7 +1477,9 @@ proxy_script_unsupported
         help: Escribe tú la dirección del proxy. Quien administra tu red la conoce.
 
 proxy_setting_invalid
-    all: CortexKit no puede usar el ajuste de proxy que está guardado.
+    all: CortexKit no puede usar el ajuste guardado de proxy «network.proxy».
+        help: Corrige el ajuste del proxy.
+    without setting: CortexKit no puede usar el ajuste de proxy que está guardado.
         help: Corrige el ajuste del proxy.
 
 proxy_sign_in
@@ -1210,6 +1502,24 @@ proxy_terminal_only
         help: Vuelve a ejecutar la configuración inicial si también deben usarlo.
         command: ck setup
 
+recovery_key_wrong
+    all: Esa clave de recuperación no ha abierto la copia de seguridad de tu cuenta.
+        help: Comprueba la clave de recuperación y vuelve a introducirla.
+
+recovery_not_set_up
+    all: Esta copia de seguridad no se puede abrir con una clave de recuperación, porque no había ninguna configurada cuando se hizo.
+        short: Esta copia de seguridad no tiene clave de recuperación
+        help: Si el equipo antiguo todavía funciona, configura allí una clave de recuperación y haz una copia de seguridad nueva. Después, restaura esa.
+
+recovery_unavailable
+    all: La bóveda no ha podido comprobar la clave de recuperación.
+        help: Vuelve a intentarlo.
+
+recovery_unreachable
+    all: No se ha podido acceder a tu cuenta de CortexKit, así que la clave de recuperación no se ha comprobado.
+        short: Clave de recuperación sin comprobar
+        help: Comprueba la conexión a internet y vuelve a intentarlo.
+
 release_list_too_old
     all: La lista de versiones nuevas está anticuada, así que en este momento no se puede actualizar nada.
         help: Vuelve a intentarlo más tarde.
@@ -1221,6 +1531,11 @@ release_not_published
 release_withdrawn
     all: La nueva versión que estaba en espera ya no se ofrece.
         help: La próxima actualización traerá la versión más reciente que se ofrezca.
+
+remove_lost_unavailable
+    all: Esta versión de CortexKit no puede quitar un equipo perdido de tu cuenta durante una restauración.
+        short: La restauración no puede quitar el equipo perdido
+        help: Quita primero el equipo perdido de tu cuenta y luego vuelve a empezar.
 
 report_changed
     all: Lo que se incorporará al unir los equipos ha cambiado entretanto.
@@ -1243,6 +1558,53 @@ report_timeout
 report_unreadable
     all: No se pudo leer la lista de lo que se incorporará al unir los equipos.
         help: Vuelve a intentarlo en un momento.
+
+restore_data_moved
+    all: El ajuste de la carpeta de datos de «Bóveda de credenciales» ha cambiado desde la restauración, así que no se ha movido nada.
+        short: El ajuste de una carpeta de datos ha cambiado
+        help: Deja el ajuste de la carpeta como estaba y vuelve a intentarlo.
+    module without a name: El ajuste de la carpeta de datos de «newer-than-this» ha cambiado desde la restauración, así que no se ha movido nada.
+        short: El ajuste de una carpeta de datos ha cambiado
+        help: Deja el ajuste de la carpeta como estaba y vuelve a intentarlo.
+
+restore_interrupted
+    all: No se sabe hasta dónde ha llegado la restauración.
+        help: Comprueba el estado de la restauración antes de volver a intentarlo.
+
+restore_name_taken
+    all: Ya hay algo en el lugar que necesita la restauración: model.json.
+        short: Un nombre que necesita la restauración está ocupado
+        help: Mira qué hay ahí. Si no lo necesitas, muévelo a otro lugar y vuelve a intentarlo.
+
+restore_open
+    all: Ya hay una restauración abierta.
+
+restore_record_unreadable
+    all: Deja las carpetas de datos donde están. CortexKit no ha podido comprobar o registrar qué ha cambiado.
+        short: Deja las carpetas de datos donde están.
+        help: Intenta continuar la restauración sin mover las carpetas.
+
+restore_running
+    all: Esta restauración ya está en curso.
+
+resume_not_allowed
+    all: Esta restauración no puede continuar desde el punto en que está.
+        help: Comprueba su estado.
+
+review_too_long
+    all: Esta restauración eliminaría en este equipo más datos de los que se pueden mostrar en una sola pregunta.
+        short: Se eliminarían demasiados datos para enumerarlos
+        help: Traslada o elimina primero parte de esos datos.
+    on studio: Esta restauración eliminaría en studio más datos de los que se pueden mostrar en una sola pregunta.
+        short: Se eliminarían demasiados datos para enumerarlos
+        help: Traslada o elimina primero parte de esos datos.
+    on one without a name: Esta restauración eliminaría en ese equipo más datos de los que se pueden mostrar en una sola pregunta.
+        short: Se eliminarían demasiados datos para enumerarlos
+        help: Traslada o elimina primero parte de esos datos.
+
+run_unknown
+    all: CortexKit no ha podido encontrar esa restauración.
+        help: Comprueba el ID de la restauración.
 
 safety_level_failed
     all: No se pudo guardar el nivel de seguridad que elegiste.
@@ -1289,7 +1651,9 @@ service_not_running
         command: ck stack start
 
 service_port_in_use
-    all: Otro programa usa el puerto que necesita el servicio de CortexKit.
+    all: El programa nginx usa el puerto 8080, que necesita el servicio de CortexKit.
+        help: Libera el puerto o elige otro en los ajustes.
+    without program: Otro programa usa el puerto 8080, que necesita el servicio de CortexKit.
         help: Libera el puerto o elige otro en los ajustes.
 
 service_start_blocked
@@ -1308,6 +1672,11 @@ service_stopped
         help: Vuelve a iniciarlo cuando lo necesites.
         command: ck stack start
 
+service_unavailable
+    all: CortexKit no ha podido confirmar qué ha pasado con la solicitud de restauración.
+        short: No se sabe qué ha pasado con la solicitud
+        help: Comprueba el estado de la restauración antes de volver a intentarlo.
+
 settings_change_refused
     all: CortexKit no permite que esta cuenta de usuario cambie sus ajustes.
         help: Usa la cuenta con la que funciona CortexKit.
@@ -1315,6 +1684,11 @@ settings_change_refused
 settings_protection_off
     all: La protección de los ajustes está desactivada.
         help: Actívala si quieres que los cambios en los ajustes esperen tu aprobación.
+
+settings_unavailable
+    all: Esta versión de CortexKit no puede aplicar los ajustes de ese plan de restauración.
+        short: No se pueden aplicar los ajustes del plan
+        help: Crea un plan nuevo antes de continuar.
 
 settings_waiting
     all: 2 cambios en los ajustes esperan tu aprobación.
@@ -1362,6 +1736,10 @@ signature_not_accepted
         help: Vuelve a ejecutar la configuración inicial antes de abrir la aplicación. Volverá a poner la correcta.
         command: ck setup
 
+space_unknown
+    all: CortexKit no ha podido comprobar cuánto espacio necesita esta copia de seguridad. No se ha cambiado nada.
+        short: No se sabe cuánto espacio hace falta. Nada ha cambiado.
+
 stack_container_unproven
     all: Claude Code no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
     program without a name: newer-than-this no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.
@@ -1404,6 +1782,10 @@ stack_roster_unreadable
         help: Deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
+start_timed_out
+    all: Esta parte no ha terminado de iniciarse con los datos de la copia de seguridad.
+        short: Una parte no ha terminado de iniciarse
+
 status_unread
     all: CortexKit no pudo averiguar si algún equipo está esperando a unirse.
         help: Vuelve a intentarlo en un momento.
@@ -1418,6 +1800,11 @@ still_connecting
     main_computer without a name: La conexión de este equipo con tu equipo principal aún no está lista.
         help: Comprueba que tu equipo principal esté encendido y conectado, y vuelve a intentarlo.
 
+still_writing
+    all: Un programa de un intento anterior sigue trabajando con los datos de esta parte. No se ha cambiado nada más.
+        short: Aún se trabaja con los datos. Nada más ha cambiado.
+        help: Vuelve a intentarlo cuando el programa haya terminado.
+
 system_too_old
     all: El macOS model.json instalado es demasiado antiguo. CortexKit necesita macOS model.json.
         help: Actualiza el sistema o usa otro equipo.
@@ -1428,9 +1815,23 @@ system_too_old
     system linux: El Linux instalado es demasiado antiguo para la aplicación. Se necesita model.json y el equipo tiene model.json.
         help: Actualiza el sistema o usa otro equipo.
 
+too_many_fonsos
+    all: Se eliminarían más de 200 Fonsos en este equipo, demasiados para mostrarlos uno por uno.
+        short: Se eliminarían demasiados Fonsos para enumerarlos
+        help: Trasládalos o elimínalos primero.
+    on studio: Se eliminarían más de 200 Fonsos en studio, demasiados para mostrarlos uno por uno.
+        short: Se eliminarían demasiados Fonsos para enumerarlos
+        help: Trasládalos o elimínalos primero.
+    on one without a name: Se eliminarían más de 200 Fonsos en ese equipo, demasiados para mostrarlos uno por uno.
+        short: Se eliminarían demasiados Fonsos para enumerarlos
+        help: Trasládalos o elimínalos primero.
+
 took_too_long
     all: La comprobación de la aplicación tardó demasiado, así que la aplicación no se abrió.
         help: Vuelve a intentarlo.
+
+undo_not_allowed
+    all: Ahora mismo no hay nada que deshacer de esta restauración.
 
 unfinished_app_protection
     all: La aplicación no puede conectarse y los comandos de tus Fonsos no pueden usar claves de API guardadas.
@@ -1535,6 +1936,11 @@ unfinished_search_models
         help: Vuelve a ejecutar la configuración inicial. Descargará los modelos.
         command: ck setup
 
+unfinished_settings_protection
+    all: La protección de los ajustes aún no está activada, así que los cambios en los ajustes no esperan tu aprobación.
+        help: Vuelve a ejecutar la configuración inicial. Activará esta protección.
+        command: ck setup
+
 unfinished_setup_cut_off
     all: La configuración inicial terminó antes de tiempo, así que es posible que falten partes de CortexKit.
         help: Vuelve a ejecutar la configuración inicial. Completará lo que falte.
@@ -1572,12 +1978,23 @@ unfinished_vault_protection
         help: Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
         command: ck setup
 
+unknown_module
+    all: La aplicación pidió comprobar «example-tools», pero esa parte no está en este equipo.
+    on studio: La aplicación pidió comprobar «example-tools», pero esa parte no está en studio.
+    on one without a name: La aplicación pidió comprobar «example-tools», pero esa parte no está en ese equipo.
+    without module: La aplicación pidió comprobar una parte que no está en este equipo.
+
 update_cleanup_blocked
-    all: El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
+    all: El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Libera espacio en otra parte del disco.
+    without parts: El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
         help: Libera espacio en otra parte del disco.
 
 update_closed_low_space
-    all: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
+    all: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Partes incluidas en la actualización: Límites de uso y Aprobaciones. Momento de la actualización: 09:00.
+    without at: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+    without parts: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Momento de la actualización: 09:00.
+    without at or parts: El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
 
 update_did_not_start
     all: No está claro si la actualización ha empezado.
@@ -1587,49 +2004,87 @@ update_failed
     all: La actualización falló y todas las partes tienen su versión antigua.
         help: Vuelve a intentarlo más tarde.
 
+update_first
+    all: Estas partes necesitan una actualización antes de que puedas continuar la restauración: a.txt, b.txt y c.txt.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    parts 1 of 1: a.txt necesita una actualización antes de que puedas continuar la restauración.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    parts 2 of 2: Estas partes necesitan una actualización antes de que puedas continuar la restauración: a.txt y b.txt.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    parts 2 of 3: Estas partes necesitan una actualización antes de que puedas continuar la restauración: a.txt, b.txt y 1 más.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    parts 2 of 7: Estas partes necesitan una actualización antes de que puedas continuar la restauración: a.txt, b.txt y 5 más.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    parts 2 of 1000002: Estas partes necesitan una actualización antes de que puedas continuar la restauración: a.txt, b.txt y 1000000 más.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+    without parts: CortexKit necesita una actualización antes de que puedas continuar la restauración.
+        short: Hace falta una actualización para continuar
+        help: Actualiza CortexKit primero.
+
 update_interrupted
-    all: Una actualización se detuvo en el paso 2 de 2.
+    all: Una actualización se detuvo en el paso 2 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    step 0: Una actualización se detuvo en el paso 0 de 2.
+    without parts: Una actualización se detuvo en el paso 2 de 2.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    step 1: Una actualización se detuvo en el paso 1 de 2.
+    step 0: Una actualización se detuvo en el paso 0 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    step 5: Una actualización se detuvo en el paso 5 de 2.
+    step 1: Una actualización se detuvo en el paso 1 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    step 1000000: Una actualización se detuvo en el paso 1000000 de 2.
+    step 5: Una actualización se detuvo en el paso 5 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    without step: Una actualización se detuvo antes de terminar.
+    step 1000000: Una actualización se detuvo en el paso 1000000 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    total 0: Una actualización se detuvo en el paso 2 de 0.
+    without step: Una actualización se detuvo antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    total 1: Una actualización se detuvo en el paso 2 de 1.
+    total 0: Una actualización se detuvo en el paso 2 de 0. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    total 5: Una actualización se detuvo en el paso 2 de 5.
+    total 1: Una actualización se detuvo en el paso 2 de 1. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    total 1000000: Una actualización se detuvo en el paso 2 de 1000000.
+    total 5: Una actualización se detuvo en el paso 2 de 5. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    without total: Una actualización se detuvo en el paso 2, antes de terminar.
+    total 1000000: Una actualización se detuvo en el paso 2 de 1000000. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
+    without total: Una actualización se detuvo en el paso 2, antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
+    without parts or step: Una actualización se detuvo antes de terminar.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
+    without parts or total: Una actualización se detuvo en el paso 2, antes de terminar.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
 
 update_module_unhealthy
-    all: «Bóveda de credenciales» dejó de funcionar después de una actualización.
+    all: «Bóveda de credenciales» dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    module without a name: «newer-than-this» dejó de funcionar después de una actualización.
+    module without a name: «newer-than-this» dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
-    without module: Una parte de CortexKit dejó de funcionar después de una actualización.
+    without module: Una parte de CortexKit dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
+    without parts: «Bóveda de credenciales» dejó de funcionar después de una actualización.
+        help: Mira la actualización o deshazla.
+        command: ck upgrade --undo
+    without module or parts: Una parte de CortexKit dejó de funcionar después de una actualización.
         help: Mira la actualización o deshazla.
         command: ck upgrade --undo
 
@@ -1680,23 +2135,34 @@ update_recovery_failed
         help: Vuelve a intentarlo. Si sigue así, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
 
+update_required
+    all: Esta copia de seguridad necesita una versión más reciente.
+        help: Actualiza CortexKit primero.
+
 update_run_not_found
     all: Los detalles de esta actualización ya no están.
         help: Mira en su lugar la última actualización.
 
 update_running
-    all: Una actualización sigue en curso.
+    all: Una actualización sigue en curso. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+    without parts: Una actualización sigue en curso.
 
 update_undo_interrupted
-    all: Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
+    all: Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Mira la actualización o sigue deshaciéndola.
+        command: ck upgrade --undo
+    without parts: Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
         help: Mira la actualización o sigue deshaciéndola.
         command: ck upgrade --undo
 
 update_undo_running
-    all: Se está deshaciendo una actualización en este momento.
+    all: Se está deshaciendo una actualización en este momento. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+    without parts: Se está deshaciendo una actualización en este momento.
 
 update_undo_unconfirmed
-    all: No está claro si todavía se está deshaciendo una actualización.
+    all: No está claro si todavía se está deshaciendo una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
+        help: Vuelve a mirar la actualización antes de iniciar CortexKit.
+    without parts: No está claro si todavía se está deshaciendo una actualización.
         help: Vuelve a mirar la actualización antes de iniciar CortexKit.
 
 vault_did_not_restart
@@ -1767,3 +2233,6 @@ verify_unavailable
     on one without a name: «Verifica que eres tú» no funcionó en ese equipo.
         help: Vuelve a intentarlo o hazlo en otro dispositivo vinculado.
 
+wrong_account
+    all: La copia de seguridad es de otra cuenta.
+        help: Elige una copia de seguridad de esta cuenta.

@@ -248,6 +248,7 @@ reminder_did = { $count ->
     [many] { $count } de rappels programmés
    *[other] { $count } rappels programmés
 }
+automation_did = Automatisations gérées
 notice_send_did = { $count ->
     [one] { $count } avis envoyé
     [many] { $count } d’avis envoyés

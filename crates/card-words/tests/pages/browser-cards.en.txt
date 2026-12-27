@@ -76,8 +76,8 @@ Test window
         ( ) https://example.org
 
     Writing in Apple Mail
-        ( ) Create a draft email in Mail
-        ( ) Send an email in Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
 
 [ Allow ]
 [ Decline ]
@@ -210,8 +210,8 @@ Test window
         ( ) https://example.org
 
     Writing in Apple Mail
-        ( ) Create a draft email in Mail
-        ( ) Send an email in Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
 
 [ Allow ]
 [ Decline ]
@@ -318,11 +318,11 @@ Editor
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use Editor for 30 minutes ]
+[ Allow Editor for 30 minutes ]
 [ Always allow Editor ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
-[ Always allow the whole computer ]
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -335,12 +335,12 @@ Allow access to Editor?
 
 Editor
 
-    Application changed | This application’s code signature has changed since it was approved, so it may not be the application you approved
+    This app has changed | This app’s digital signature has changed since you allowed it. It may not be the same app any more.
     Publisher | Example Publisher
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use Editor for 30 minutes ]
+[ Allow Editor for 30 minutes ]
 [ Don’t allow ]
 
 
@@ -356,11 +356,11 @@ Editor
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use Editor for 30 minutes ]
+[ Allow Editor for 30 minutes ]
 [ Always allow Editor ]
-[ Use the whole computer for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard. In a terminal, Cedar can run any command as you.
-[ Always allow the whole computer ]
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -377,11 +377,11 @@ com.example.Editor
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use com.example.Editor for 30 minutes ]
+[ Allow com.example.Editor for 30 minutes ]
 [ Always allow com.example.Editor ]
-[ Use the whole computer for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard. In a terminal, Cedar can run any command as you.
-[ Always allow the whole computer ]
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -398,7 +398,7 @@ Editor
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Allow this call once ]
+[ Allow once, only for this one action ]
 [ Don’t allow ]
 
 
@@ -414,11 +414,11 @@ Editor? Publisher Example OK
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use Editor? Publisher Example OK for 30 minutes ]
+[ Allow Editor? Publisher Example OK for 30 minutes ]
 [ Always allow Editor? Publisher Example OK ]
-[ Use the whole computer for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard. In a terminal, Cedar OK can run any command as you.
-[ Always allow the whole computer ]
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -435,11 +435,11 @@ Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edi
     App | com.example.Editor
     Covers | Reading and acting inside this app.
 
-[ Use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… for 30 minutes ]
+[ Allow Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… for 30 minutes ]
 [ Always allow Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
-[ Always allow the whole computer ]
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -456,11 +456,11 @@ an app without a readable name
     App | unknown
     Covers | Reading and acting inside this app.
 
-[ Use an app without a readable name for 30 minutes ]
+[ Allow an app without a readable name for 30 minutes ]
 [ Always allow an app without a readable name ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
-[ Always allow the whole computer ]
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -473,9 +473,9 @@ Use the Fonso browser profiles at their new location?
 
 the Fonso browser profiles
 
-    Location | /home/ada/browser/profiles
+    New location | /home/ada/browser/profiles
     Profiles affected | 3
-    Limit | Only Fonso browser profiles are affected.
+    What it affects | Only Fonso browser profiles are affected.
 
 [ Use them here ]
 [ Don’t allow ]
@@ -490,9 +490,9 @@ Keeps 1 browser profile.
 
 the Fonso browser profiles
 
-    Location | C:\ada\browser\profiles
+    New location | C:\ada\browser\profiles
     Profiles affected | 1
-    Limit | Only Fonso browser profiles are affected.
+    What it affects | Only Fonso browser profiles are affected.
 
 [ Use them here ]
 [ Don’t allow ]
@@ -525,7 +525,7 @@ Apple Mail
     Email
 
 [ Send ]
-[ Always allow emails to anna@example.com ]
+[ Send, and always allow this Fonso to email anna@example.com ]
 [ Don’t send ]
 
 
@@ -541,8 +541,8 @@ Apple Mail
     Email
 
 [ Send ]
-[ Always allow emails to anna@example.com ]
-    Always allow emails to anna@example.com on this computer
+[ Send, and always allow this Fonso to email anna@example.com ]
+    Send, and always allow this Fonso to email anna@example.com, on this computer only
 [ Don’t send ]
 
 
@@ -558,7 +558,7 @@ Apple Mail
     Email
 
 [ Send ]
-[ Always allow emails to anna@example.com on this computer ]
+[ Send, and always allow this Fonso to email anna@example.com, on this computer only ]
 [ Don’t send ]
 
 
@@ -573,8 +573,8 @@ Apple Mail
 
     Email
 
-[ Reply ]
-[ Don’t reply ]
+[ Send the reply ]
+[ Don’t send the reply ]
 
 
 === email-reply-not-proven
@@ -589,8 +589,8 @@ Apple Mail
 
     Email
 
-[ Reply ]
-[ Don’t reply ]
+[ Send the reply ]
+[ Don’t send the reply ]
 
 
 === email-reply-with-notes
@@ -606,8 +606,8 @@ Apple Mail
 
     Email
 
-[ Reply ]
-[ Don’t reply ]
+[ Send the reply ]
+[ Don’t send the reply ]
 
 
 === login-capture
@@ -619,8 +619,8 @@ Save your shop.example login in the Credential Vault?
 shop.example
 
     Account | work
-    Browser | Sign in in a new, empty browser window; your own browser is not touched
-    Storage | Your CortexKit login store.
+    Browser | You sign in in a new, empty browser window. Your own browser is not touched.
+    Storage | In the Credential Vault on this computer.
     Other browsers | Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
 
 [ Allow ]
@@ -638,8 +638,8 @@ shop.example
     Account | work
     Sign-in page | accounts.shop.example
     Opened after sign-in | shop.example/orders?id=…
-    Browser | Sign in in a new, empty browser window; your own browser is not touched
-    Storage | Your CortexKit login store.
+    Browser | You sign in in a new, empty browser window. Your own browser is not touched.
+    Storage | In the Credential Vault on this computer.
     Other browsers | Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
 
 [ Allow ]
@@ -655,8 +655,8 @@ Copy your shop.example login into the Fonso browser?
 shop.example
 
     Safari | can’t be copied from Safari
-    Privacy | No cookie value is read by any Fonso or worker
-    From | A browser on this computer.
+    Privacy | The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves.
+    Copied from | A browser on this computer.
 
 [ I’ll sign in myself ]
 [ Don’t allow ]
@@ -679,8 +679,8 @@ shop.example
     Vivaldi | can’t read saved logins
     Safari | can’t be copied from Safari
     Arc | can’t be copied
-    Privacy | No cookie value is read by any Fonso or worker
-    From | A browser on this computer.
+    Privacy | The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves.
+    Copied from | A browser on this computer.
 
 [ Copy my login from Google Chrome ]
 [ Copy my login from Brave ]
@@ -697,12 +697,12 @@ Allow control of your mouse and keyboard?
 your mouse and keyboard
 
     Covers | Bringing apps to the front, typing into them and moving your real pointer, in any app on the screen.
-    To stop | Touch your mouse or keyboard.
+    To stop | Move your mouse or press a key.
 
-[ Allow this takeover once ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
-[ Always allow the whole computer ]
+[ Allow your mouse and keyboard once, only for this one action ]
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -716,12 +716,12 @@ Allow control of your mouse and keyboard?
 your mouse and keyboard
 
     Covers | Bringing apps to the front, typing into them and moving your real pointer, in any app on the screen.
-    To stop | Touch your mouse or keyboard.
+    To stop | Move your mouse or press a key.
 
-[ Allow this takeover once ]
-[ Use the whole computer for 30 minutes ]
+[ Allow your mouse and keyboard once, only for this one action ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard. In a terminal, Cedar can run any command as you.
-[ Always allow the whole computer ]
+[ Always allow the whole computer, except terminals ]
     Covers every app except terminals, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -736,12 +736,12 @@ an app without a readable name
 
     Publisher | Fixture Publisher
     App | com.example.Editor
-    Covers | This covers the use of your mouse in an app without a readable name for the next 30 minutes. an app without a readable name may come to the front during that time.
-    To stop | Touch your mouse or keyboard.
+    Covers | This covers the use of your mouse in an app without a readable name for the next 30 minutes. This app may come to the front during that time.
+    To stop | Move your mouse or press a key.
 
 [ Allow in an app without a readable name for 30 minutes ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
 [ Don’t allow ]
 
 
@@ -755,12 +755,12 @@ Editor
 
     Publisher | Fixture Publisher
     App | com.example.Editor
-    Covers | This covers the use of your mouse in Editor for the next 30 minutes. Editor may come to the front during that time.
-    To stop | Touch your mouse or keyboard.
+    Covers | This covers the use of your mouse in Editor for the next 30 minutes. This app may come to the front during that time.
+    To stop | Move your mouse or press a key.
 
 [ Allow in Editor for 30 minutes ]
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
 [ Don’t allow ]
 
 
@@ -777,7 +777,7 @@ Editor
     Covers | Reading and acting inside this app.
 
 [ Allow until the app closes ]
-    Other programs can change this app’s files
+    Other programs can change this app’s files.
 [ Don’t allow ]
 
 
@@ -794,7 +794,7 @@ Python
     Covers | Reading and acting inside this app.
 
 [ Allow until the app closes ]
-    Different apps can run in this program
+    Different apps can run in this program. Your yes covers all of them.
 [ Don’t allow ]
 
 
@@ -811,8 +811,8 @@ Ghostty
     Covers | Reading and acting inside this app.
     Commands | In a terminal, Cedar can run any command as you.
 
-[ Use Ghostty for 30 minutes ]
-    Other programs can change this app’s files
+[ Allow Ghostty for 30 minutes ]
+    Other programs can change this app’s files.
 [ Don’t allow ]
 
 
@@ -828,10 +828,10 @@ Python
     App | com.apple.python3
     Covers | Reading and acting inside this app.
 
-[ Use Python for 30 minutes ]
-    Different apps can run in this program
-[ Use the whole computer for 30 minutes ]
-    Covers every app, including taking over your mouse and keyboard. In a terminal, a Fonso can run any command as you.
+[ Allow Python for 30 minutes ]
+    Different apps can run in this program. Your yes covers all of them.
+[ Allow the whole computer for 30 minutes ]
+    Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.
 [ Don’t allow ]
 
 
@@ -839,16 +839,16 @@ Python
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | 14 Nov 2023, 22:13
-    Checked | No running program is using the Fonso browser profile; The browser’s lock file is gone
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock file is gone
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -856,16 +856,16 @@ the Fonso browser profile
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | 14 Nov 2023, 22:13
-    Checked | A running program is using the Fonso browser profile; The browser’s lock points to a running browser
+    What the check found | A running program is using the Fonso browser profile; The browser’s lock points to a running browser
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -873,16 +873,16 @@ the Fonso browser profile
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | 14 Nov 2023, 22:13
-    Checked | The running programs could not all be checked; The browser’s lock was created on another computer
+    What the check found | The running programs could not all be checked; The browser’s lock was created on another computer
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -890,16 +890,16 @@ the Fonso browser profile
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | 14 Nov 2023, 22:13
-    Checked | No running program is using the Fonso browser profile; The browser’s lock points to a program that isn’t a browser
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock points to a program that isn’t a browser
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -907,16 +907,16 @@ the Fonso browser profile
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | Time not recorded
-    Checked | No running program is using the Fonso browser profile; The browser’s lock points to a program that has closed
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock points to a program that has closed
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -924,16 +924,16 @@ the Fonso browser profile
 
 Fix the Fonso browser
 
-Clear the stuck record so the Fonso browser can open again?
+Forget the last Fonso browser, so that a new one can open?
 
 the Fonso browser profile
 
     Browser launched | 14 Nov 2023, 22:13
-    Checked | The running programs could not all be checked; The browser’s lock could not be read
+    What the check found | The running programs could not all be checked; The browser’s lock could not be read
     Why | After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
-    Before clearing | These checks run again.
+    Before that | These checks run again.
 
-[ Clear it ]
+[ Forget it ]
 [ Keep it locked ]
 
 
@@ -948,10 +948,10 @@ Ghostty
     Publisher | Example Publisher
     App | com.mitchellh.ghostty
     Covers | Reading and acting inside this app.
-    Commands | In a terminal, a Fonso can run any command as you.
+    Commands | In a terminal, this Fonso can run any command as you.
 
-[ Use Ghostty for 30 minutes ]
-[ Use the whole computer for 30 minutes ]
+[ Allow Ghostty for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -969,8 +969,8 @@ Ghostty
     Covers | Reading and acting inside this app.
     Commands | In a terminal, Cedar can run any command as you.
 
-[ Use Ghostty for 30 minutes ]
-[ Use the whole computer for 30 minutes ]
+[ Allow Ghostty for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
     Covers every app, including taking over your mouse and keyboard.
 [ Don’t allow ]
 
@@ -979,21 +979,21 @@ Ghostty
 
 Allow browser access
 
-Fonso’s own browser: allow Browse access on the listed sites, or Browse on eligible public sites?
+Fonso’s own browser: allow Browse access on the sites named on this card, or Browse on all public websites?
 
 example.com
 
-    Browse on the listed sites | Read pages and click ordinary links and buttons.
-    Browse on eligible public sites | Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Browse on the sites named on this card | Read pages and click ordinary links and buttons.
+    Browse on all public websites | Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Browse: Read pages and click ordinary links and buttons. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Browse: Read pages and click ordinary links and buttons. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Browse: Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Browse: Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1006,10 +1006,10 @@ Fonso’s own browser: allow Browse access?
 
 example.com
 
-    Browse on the listed sites | Read pages and click ordinary links and buttons.
+    Browse on the sites named on this card | Read pages and click ordinary links and buttons.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Browse: Read pages and click ordinary links and buttons. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Browse: Read pages and click ordinary links and buttons. Only over HTTPS on the standard port (443).
@@ -1020,21 +1020,21 @@ example.com
 
 Allow browser access
 
-Fonso’s own browser: allow Edit access on the listed sites, or Edit on eligible public sites?
+Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Edit on the sites named on this card | Browse, type and change form fields.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1043,21 +1043,21 @@ example.com
 
 Allow browser access
 
-Fonso’s own browser: increase access to Edit on the listed sites, or Edit on eligible public sites?
+Fonso’s own browser: increase access to Edit on the sites named on this card, or Edit on all public websites?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Edit on the sites named on this card | Browse, type and change form fields.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1070,10 +1070,10 @@ Fonso’s own browser: increase access to Edit?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1088,10 +1088,10 @@ Fonso’s own browser: allow Edit access?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1106,12 +1106,12 @@ Fonso’s own browser: allow Edit access?
 
 http://localhost:3000
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000 for up to 30 minutes ]
+[ Allow on http://localhost:3000 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on http://localhost:3000 ]
+[ Always allow on http://localhost:3000, without subdomains ]
     Edit: Browse, type and change form fields.
 [ Don’t allow ]
 
@@ -1120,21 +1120,21 @@ http://localhost:3000
 
 Allow browser access
 
-Fonso’s own browser: allow Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?
+Fonso’s own browser: allow Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
 
 example.com
 
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1143,21 +1143,21 @@ example.com
 
 Allow browser access
 
-Fonso’s own browser: switch to Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?
+Fonso’s own browser: switch to Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
 
 example.com
 
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1170,9 +1170,9 @@ Fonso’s own browser: switch to Full site access, including sign-in and payment
 
 example.com
 
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
@@ -1187,9 +1187,9 @@ Fonso’s own browser: allow Full site access, including sign-in and payment for
 
 example.com
 
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
@@ -1200,23 +1200,23 @@ example.com
 
 Allow browser access
 
-Fonso’s own browser: allow Edit access on the listed sites, or Edit on eligible public sites?
+Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Edit on the sites named on this card | Browse, type and change form fields.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
-    Always allow on example.com and its subdomains on this computer
+    Always allow, on this computer only: example.com and its subdomains
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
-    Always allow on eligible public sites on this computer
+[ Always allow on all public websites ]
+    Always allow on all public websites, on this computer only
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1225,21 +1225,21 @@ example.com
 
 Allow browser access
 
-Fonso’s own browser: allow Edit access on the listed sites, or Edit on eligible public sites?
+Fonso’s own browser: allow Edit access on the sites named on this card, or Edit on all public websites?
 
 example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Edit on the sites named on this card | Browse, type and change form fields.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on example.com and its subdomains on this computer ]
+[ Always allow, on this computer only: example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites on this computer ]
+[ Always allow on all public websites, on this computer only ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1253,10 +1253,10 @@ Fonso’s own browser: allow Edit access?
 example.com
 
     Your own network | This page also shows content from your own network. If you allow it, the Fonso sees that, too.
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1271,12 +1271,12 @@ Fonso’s own browser: allow Edit access?
 
 http://localhost:3000 and example.com:8443
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes ]
+[ Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on http://localhost:3000 and example.com:8443 ]
+[ Always allow on http://localhost:3000 and example.com:8443, without subdomains ]
     Edit: Browse, type and change form fields.
 [ Don’t allow ]
 
@@ -1289,13 +1289,13 @@ Fonso’s own browser: allow Edit access?
 
 http://localhost:3000, example.com, example.org and 10.0.0.5
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes ]
+[ Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 ]
-    Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer
+[ Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 without subdomains ]
+    Always allow, on this computer only: example.com and example.org and their subdomains, and http://localhost:3000 and 10.0.0.5 without subdomains
     Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).
 [ Don’t allow ]
 
@@ -1308,10 +1308,10 @@ Fonso’s own browser: allow Edit access?
 
 example.com and shop.example.com
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com and shop.example.com for up to 30 minutes ]
+[ Allow on example.com and shop.example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1326,12 +1326,12 @@ Fonso’s own browser: allow Edit access?
 
 example.com and http://localhost:3000
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com and http://localhost:3000 for up to 30 minutes ]
+[ Allow on example.com and http://localhost:3000 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on example.com and its subdomains, and on http://localhost:3000 ]
+[ Always allow on example.com and its subdomains, and on http://localhost:3000 without subdomains ]
     Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).
 [ Don’t allow ]
 
@@ -1344,13 +1344,13 @@ Fonso’s own browser: allow Edit access?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow for up to 30 minutes on the sites listed below ]
+[ Allow for up to 30 minutes on the sites named below ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-    Sites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
-[ Always allow on the sites listed below ]
+    Sites without their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+[ Always allow on the sites named below ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
     Sites with their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
 [ Don’t allow ]
@@ -1364,15 +1364,15 @@ Fonso’s own browser: allow Edit access?
 
 a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow for up to 30 minutes on the sites listed below ]
+[ Allow for up to 30 minutes on the sites named below ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-    Sites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
-[ Always allow on the sites listed below ]
+    Sites without their subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+[ Always allow on the sites named below ]
     Edit: Browse, type and change form fields.
-    Sites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+    Sites without their subdomains: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
 [ Don’t allow ]
 
 
@@ -1384,16 +1384,16 @@ Fonso’s own browser: allow Edit access?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow for up to 30 minutes on the sites listed below ]
+[ Allow for up to 30 minutes on the sites named below ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-    Sites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
-[ Always allow on the sites listed below on this computer ]
+    Sites without their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+[ Always allow on the sites named below, on this computer only ]
     Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).
     Sites with their subdomains: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
-    Sites: http://localhost:3000
+    Sites without their subdomains: http://localhost:3000
 [ Don’t allow ]
 
 
@@ -1405,10 +1405,10 @@ Fonso’s own browser: allow Edit access?
 
 example.com and example.org
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com and example.org for up to 30 minutes ]
+[ Allow on example.com and example.org for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and example.org and their subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1419,23 +1419,23 @@ example.com and example.org
 
 Allow access in your Chrome
 
-Your Chrome: allow Browse access on the listed sites, or Browse on eligible public sites?
+Your Chrome: allow Browse access on the sites named on this card, or Browse on all public websites?
 
 https://example.com
 
     Browser | Your own Chrome, signed in as you
     Site | https://example.com
-    Browse on the listed sites | Read pages and click ordinary links and buttons.
-    Browse on eligible public sites | Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Browse on the sites named on this card | Read pages and click ordinary links and buttons.
+    Browse on all public websites | Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Browse: Read pages and click ordinary links and buttons. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Browse: Read pages and click ordinary links and buttons. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Browse: Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Browse: Read pages and click ordinary links and buttons. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1444,23 +1444,23 @@ https://example.com
 
 Allow access in your Chrome
 
-Your Chrome: allow Edit access on the listed sites, or Edit on eligible public sites?
+Your Chrome: allow Edit access on the sites named on this card, or Edit on all public websites?
 
 https://example.com
 
     Browser | Your own Chrome, signed in as you
     Site | https://example.com
-    Edit on the listed sites | Browse, type and change form fields.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Edit on the sites named on this card | Browse, type and change form fields.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1475,10 +1475,10 @@ https://example.com
 
     Browser | Your own Chrome, signed in as you
     Site | https://example.com
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Edit: Browse, type and change form fields. Only over HTTPS on the standard port (443).
@@ -1495,12 +1495,12 @@ http://localhost:3000
 
     Browser | Your own Chrome, signed in as you
     Site | http://localhost:3000
-    Browse on the listed sites | Read pages and click ordinary links and buttons.
+    Browse on the sites named on this card | Read pages and click ordinary links and buttons.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000 for up to 30 minutes ]
+[ Allow on http://localhost:3000 for up to 30 minutes, without subdomains ]
     Browse: Read pages and click ordinary links and buttons. Ends early if Browser and Computer Use restarts.
-[ Always allow on http://localhost:3000 ]
+[ Always allow on http://localhost:3000, without subdomains ]
     Browse: Read pages and click ordinary links and buttons.
 [ Don’t allow ]
 
@@ -1515,9 +1515,9 @@ https://example.com
 
     Browser | Your own Chrome, signed in as you
     Site | https://example.com
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
@@ -1528,23 +1528,23 @@ https://example.com
 
 Allow access in your Chrome
 
-Your Chrome: switch to Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?
+Your Chrome: switch to Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
 
 https://example.com
 
     Browser | Your own Chrome, signed in as you
     Site | https://example.com
-    Full site access on the listed sites | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
-    Edit on eligible public sites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
+    Full site access on the sites named on this card | Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
+    Edit on all public websites | Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on example.com for up to 30 minutes ]
+[ Allow on example.com for up to 30 minutes, without subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Ends early if Browser and Computer Use restarts.
 [ Always allow on example.com and its subdomains ]
     Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check. Only over HTTPS on the standard port (443).
-[ Allow on eligible public sites for up to 30 minutes ]
+[ Allow on all public websites for up to 30 minutes ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms. Ends early if Browser and Computer Use restarts.
-[ Always allow on eligible public sites ]
+[ Always allow on all public websites ]
     Edit: Browse, type and change form fields. The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
 [ Don’t allow ]
 
@@ -1559,7 +1559,7 @@ It can read, and press, fill and type.
 
 Test window
 
-    Accessibility | This also switches on your desktop’s accessibility support, so that Fonsos can see your apps.
+    Accessibility | This also switches on your desktop’s accessibility support. Without it, Fonsos can’t see your apps.
 
     Apps it may use
         ( ) Editor · com.example.Editor (ABCDE12345)
@@ -1570,8 +1570,8 @@ Test window
         ( ) https://example.org
 
     Writing in Apple Mail
-        ( ) Create a draft email in Mail
-        ( ) Send an email in Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
 
 [ Allow ]
 [ Decline ]
@@ -1586,8 +1586,8 @@ Save your shop.example login in the Credential Vault?
 shop.example
 
     Account | work
-    Browser | Sign in in a new, empty browser window; your own browser is not touched. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
-    Storage | Your CortexKit login store.
+    Browser | You sign in in a new, empty browser window. Your own browser is not touched. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+    Storage | In the Credential Vault on this computer.
     Other browsers | Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
 
 [ Allow ]
@@ -1602,12 +1602,12 @@ Fonso’s own browser: allow Edit access?
 
 http://localhost:3000 and example.com:8443
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes ]
+[ Allow on http://localhost:3000 and example.com:8443 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on http://localhost:3000 and example.com:8443 on this computer ]
+[ Always allow, on this computer only: http://localhost:3000 and example.com:8443, without subdomains ]
     Edit: Browse, type and change form fields.
 [ Don’t allow ]
 
@@ -1620,14 +1620,12 @@ Fonso’s own browser: allow Edit access?
 
 http://localhost:3000, example.com, example.org and 10.0.0.5
 
-    Edit on the listed sites | Browse, type and change form fields.
+    Edit on the sites named on this card | Browse, type and change form fields.
     Warning | A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
 
-[ Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes ]
+[ Allow on http://localhost:3000, example.com, example.org and 10.0.0.5 for up to 30 minutes, without subdomains ]
     Edit: Browse, type and change form fields. Ends early if Browser and Computer Use restarts.
-[ Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer ]
-    Always allow on example.com and example.org and their subdomains, and on http://localhost:3000 and 10.0.0.5 on this computer
+[ Always allow, on this computer only: example.com and example.org and their subdomains, and http://localhost:3000 and 10.0.0.5 without subdomains ]
+    Always allow, on this computer only: example.com and example.org and their subdomains, and http://localhost:3000 and 10.0.0.5 without subdomains
     Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).
 [ Don’t allow ]
-
-

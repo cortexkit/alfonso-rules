@@ -5,4 +5,3 @@ chat_address_in_use
         help: Conserva la copia de seguridad y los chats que haya en studio.
     on one without a name: «Ejecutor de modelos» no restauró ningún chat, porque el ID de un chat ya está en uso.
         help: Conserva la copia de seguridad y los chats que haya en ese equipo.
-

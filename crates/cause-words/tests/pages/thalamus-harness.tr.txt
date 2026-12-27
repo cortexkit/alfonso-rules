@@ -325,4 +325,3 @@ version_list_missing
 version_list_old
     all: Test edilmiş ajan programları listesinin süresi doldu ve daha yenisi alınamadı. Sürenin dolduğu gün: 15/01/2027.
         help: İnternet bağlantısını kontrol edip yeniden deneyin.
-

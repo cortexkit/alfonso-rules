@@ -606,7 +606,10 @@ impl OpenCard {
             changes: if signed.changes.iter().any(|row| row.changed_by.is_some()) {
                 let mut rows = signed.changes.to_vec();
                 for row in &mut rows {
-                    row.changed_by = row.changed_by.as_ref().map(|by| by.named(&self.names));
+                    row.changed_by = row
+                        .changed_by
+                        .as_ref()
+                        .map(|by| by.named(&self.names.computers));
                 }
                 rows.into()
             } else {

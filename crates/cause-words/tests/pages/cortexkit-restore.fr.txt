@@ -89,4 +89,3 @@ would_delete
         help: Regardez ce qui serait supprimé, et confirmez-le si plus rien de tout cela ne vous est utile.
     on one without a name: Des données de cette partie sur l’ordinateur seraient supprimées, et vous ne l’avez pas encore confirmé. Elles n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé, et confirmez-le si plus rien de tout cela ne vous est utile.
-

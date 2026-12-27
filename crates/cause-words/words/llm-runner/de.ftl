@@ -99,6 +99,12 @@ model_retired = { $company ->
 model_list_waits = Die Liste der Modelle kann gerade nicht geprüft werden, deshalb startet nichts Neues. Das geht von selbst weiter.
 model_list_changed = Die Liste der Modelle wurde ersetzt, während diese Antwort entstand. Deshalb wurde die Antwort beendet.
     .help = Frag noch einmal.
+spending_unsettled = „{ -spending-tracker }“ rechnet deine bisherigen Ausgaben noch zusammen. Deshalb können deine Limits noch nicht geprüft werden.
+    .help = Versuche es in einer Minute erneut.
+replaced_send_unproven = Es ist unklar, ob die erste Nachricht das Modell erreicht hat. Sie wird nicht automatisch erneut gesendet.
+    .help = Sieh im Chat nach. Wenn dort keine Antwort steht, sende die Nachricht erneut.
+selection_changed = Das Modell wurde vor dem Senden erneut gewechselt. Die Nachricht wurde nicht gesendet.
+    .help = Sende die Nachricht erneut, um das jetzt ausgewählte Modell zu verwenden.
 speed_not_available = { $model ->
         [missing] Dieses Modell gibt es nicht mit der gewählten Geschwindigkeit.
        *[other] { $model } gibt es nicht mit der gewählten Geschwindigkeit.

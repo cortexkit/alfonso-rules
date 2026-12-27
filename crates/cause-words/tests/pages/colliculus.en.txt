@@ -288,4 +288,3 @@ too_many_waiting
 upload_incomplete
     all: The recording or the file didn’t arrive completely.
         help: Send it again.
-

@@ -59,6 +59,46 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.36.0
+
+**A settings review can use the same labels outside the approval page.** `phone_approval::changed_settings` reads the rows and their authors. Pass that result to `approval_words::settings_card` for the title, explanation, changes and decline button. Neither function authorizes a change.
+
+**All 68 Agent Foundational Toolkit messages about problems and limits are available in six languages.** Warnings distinguish commands that can’t
+run from commands that run without a sandbox or with less protection.
+
+**Checks can name the setting, folder, program, or update involved.** A chat also explains when earlier spending is still being added up and
+its limits can’t be checked yet.
+
+**Backup and Restore has 92 reasons in six languages.** The app distinguishes deleted backups from ones that are damaged, unchecked,
+unreachable or still waiting to upload.
+
+**The reasons of the Context and Memory Manager in a restore name the computer.** A phone reads “what was on Laptop before stays” where it read
+“here”.
+
+**`fonso_not_made_here`, from every part that sends it, says the same:** “Mila lives on Laptop now and would lose newer data with this backup, so
+nothing was changed.” Without names it speaks of “a Fonso”.
+
+**Four reasons of the service:** a restore that got no further, a part that didn’t stop during one, and a CortexKit that was copied from
+another computer or whose place another computer took.
+
+**Fonsos and Projects has a list, too,** so far with one reason: the Fonsos of a backup that doesn’t say which computer it’s from weren’t taken
+over. It’s a row of what is left to do, so its first text is a title.
+
+**The CortexKit command-line tool (`ck`) explains more restore problems** in six languages, including when a backup needs a recovery key and how to choose which computer to use after a copy or replacement.
+
+**Browser and Computer Use permissions distinguish access to specific sites from access to all public sites.** The email button says who can send future messages and whether that permission applies only on this computer.
+
+**Why a chat isn’t being summarized at the moment** has three reasons, beside the status of its summaries: no AI model can do it (the next entry
+says why, in the words of AI Model Routing), the price or the account changed after the check, or the spending of other computers isn’t known.
+
+**A stretch of work says “Managed automations” until the words of Automations have come.** It said “Set 2 reminders” even if a Fonso had only
+listed them. Now only a call that sets a reminder counts as one, under the template’s new name, too.
+
+**Two more outcomes for a replacement message.** A change of model before sending is different from an earlier delivery that cannot be confirmed. Neither is a reason to resend the message automatically.
+
+**An app that reads a card on its own after a lost answer** can hand in a reading that began before a list came without that card. The page stays
+unsure then and reads once more. Before, it opened again with its buttons, although the request was gone. (On `main` since `a662c1af`.)
+
 ### Moving to 0.35.0
 
 **A notice that is over says how it ended in the person's language, too.** Hand `read_notice` the notice's own `resolution` beside its title,

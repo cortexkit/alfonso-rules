@@ -57,13 +57,13 @@ chat_without_fonso
 content_refused
     all: Z.AI’s rules on computer security stopped the answer.
         help: Put it in other words, or choose another model.
-    provider without a name: Newer Than This’s rules on computer security stopped the answer.
-        help: Put it in other words, or choose another model.
-    without provider: The rules for this model on computer security stopped the answer.
-        help: Put it in other words, or choose another model.
     about biology: Z.AI’s rules on biology stopped the answer.
         help: Put it in other words, or choose another model.
     about other: Z.AI’s rules stopped the answer.
+        help: Put it in other words, or choose another model.
+    provider without a name: Newer Than This’s rules on computer security stopped the answer.
+        help: Put it in other words, or choose another model.
+    without provider: The rules for this model on computer security stopped the answer.
         help: Put it in other words, or choose another model.
 
 credit_used_up
@@ -99,9 +99,9 @@ file_kind_not_read
 file_too_large
     all: This file is too large. It has 5 MB, and at most 5 MB can be sent.
         help: Send a smaller one.
-    without size: This file is too large. At most 5 MB can be sent.
-        help: Send a smaller one.
     without limit: This file is too large. It has 5 MB.
+        help: Send a smaller one.
+    without size: This file is too large. At most 5 MB can be sent.
         help: Send a smaller one.
 
 file_unreadable
@@ -335,6 +335,10 @@ repeats_itself
     without tool: The model repeated the same step again and again, so the answer was stopped.
         help: Say in other words what you want.
 
+replaced_send_unproven
+    all: It’s not clear whether the first message reached the model. It won’t be sent again automatically.
+        help: Check the chat. If there’s no answer, send the message again.
+
 restarting
     all: CortexKit is restarting. This goes on by itself afterwards.
 
@@ -342,6 +346,10 @@ runner_fault
     all: Something went wrong inside CortexKit.
         help: Try again. If it happens again, let CortexKit check itself.
         command: ck doctor
+
+selection_changed
+    all: The message wasn’t sent because the model changed again.
+        help: Send the message again to use the model selected now.
 
 sign_in_ended
     all: Your sign-in for Z.AI has ended.
@@ -372,6 +380,10 @@ spending_limit
 spending_placement_changed
     all: The price or the key changed after the spending limit was checked, so this wasn’t sent.
         help: Send your message again. The limit is checked anew.
+
+spending_unsettled
+    all: Spending Tracker is still adding up what you’ve spent so far, so your limits can’t be checked yet.
+        help: Try again in a minute.
 
 steps_used_up
     all: The answer reached the 2 steps that are set for it.
@@ -456,4 +468,3 @@ waits_for_sign_in
 
 work_ended
     all: The work that this belonged to has ended, so this ended, too.
-

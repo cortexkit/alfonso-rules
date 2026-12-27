@@ -74,6 +74,14 @@ pub(crate) fn samples(
     phrase: &PhraseDefinition,
     language: Language,
 ) -> Option<Vec<(String, Map<String, Value>)>> {
+    if phrase.r#as.as_str() != "sentence"
+        && phrase
+            .values
+            .iter()
+            .any(|value| value.value_type == ValueType::Names)
+    {
+        return None;
+    }
     let mut all = vec![Map::new()];
     for value in &phrase.values {
         let forms = forms(value, language)?;
@@ -147,6 +155,7 @@ fn label(phrase: &PhraseDefinition, sample: &Map<String, Value>) -> String {
         match value.value_type {
             ValueType::Choice => Some(format!("{} {}", value.name, said.as_str()?)),
             ValueType::Count => Some(format!("{} {said}", value.name)),
+            ValueType::Names => Some(format!("{} {}", value.name, said["total"])),
             _ => None,
         }
     });
@@ -195,6 +204,11 @@ fn forms(value: &ValueSpec, language: Language) -> Option<Vec<Value>> {
             }
             Some(counts)
         }
+        // Two with the same name are told apart by their short keys.
+        ValueType::Names => Some(vec![
+            json!({"names": ["\"studio\""], "total": 1}),
+            json!({"names": ["\"studio\" (01234567)", "\"studio\" (76543210)"], "total": 2}),
+        ]),
         _ => None,
     }
 }

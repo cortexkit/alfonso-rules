@@ -25,7 +25,26 @@ answer_too_large = 内容太大，无法显示。
 chat_being_deleted = 正在删除这个聊天。
 function_unknown = 当前运行的“{ -context-and-memory-manager }”版本还不支持这项功能。
     .help = 请更新“{ -context-and-memory-manager }”。
-store_unreadable = “{ -context-and-memory-manager }”无法读取备份中属于它的数据，因此这台电脑上原有的数据保持不变。
+store_unreadable = { $computer ->
+        [here] “{ -context-and-memory-manager }”无法读取备份中属于它的数据，因此这台电脑上原有的数据保持不变。
+        [unnamed] “{ -context-and-memory-manager }”无法读取备份中属于它的数据，因此那台电脑上原有的数据保持不变。
+       *[other] “{ -context-and-memory-manager }”无法读取备份中属于它的数据，因此 { $computer } 上原有的数据保持不变。
+    }
     .help = 请换一个备份再试。
-kept_not_written = “{ -context-and-memory-manager }”无法把你在这台电脑上新增的内容加入备份，因此这台电脑上原有的数据保持不变。
+kept_not_written = { $computer ->
+        [here] “{ -context-and-memory-manager }”无法把你在这台电脑上新增的内容加入备份，因此这台电脑上原有的数据保持不变。
+        [unnamed] “{ -context-and-memory-manager }”无法把你在那台电脑上新增的内容加入备份，因此那台电脑上原有的数据保持不变。
+       *[other] “{ -context-and-memory-manager }”无法把你在 { $computer } 上新增的内容加入备份，因此 { $computer } 上原有的数据保持不变。
+    }
     .help = 请再试一次。如果一直这样，请让 { -cortexkit } 自行检查。
+fonso_not_made_here = { $computer ->
+        [here] 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        [unnamed] 有一个 Fonso 现在在那台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+       *[other] 有一个 Fonso 现在在 { $computer } 上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+    }
+    .help = 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+summary_without_model = 目前没有 AI 模型可以为这个聊天生成摘要。
+summary_approval_changed = 检查你的支出限额之后，为这个聊天生成摘要所用的价格或账户发生了变化。
+    .help = 生成下一份摘要之前会重新检查限额。
+summary_totals_missing = 未能检查你其他电脑上的支出，因此这个聊天的摘要正在等待生成。
+    .help = 每隔几分钟会重试一次。

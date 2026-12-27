@@ -91,5 +91,3 @@ Control de gastos
 
 [ Permitir una vez ]
 [ No permitir ]
-
-

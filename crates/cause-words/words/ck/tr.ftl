@@ -185,7 +185,10 @@ fix_risky_not_allowed = Bu onarım riskli, bu yüzden yalnızca siz izin verirse
     .help = İzin vermeden önce ne yapacağını okuyun.
 fix_stop_failed = Bölüm onarım için durdurulamadı.
     .help = Onarımı bir daha denemeden önce { -cortexkit } kendini bir kez daha denetlesin.
-folder_has_unknown_files = { -cortexkit } klasörü boş değil ve kurulum içindekileri tanımıyor.
+folder_has_unknown_files = { $folder ->
+        [missing] { -cortexkit } klasörü boş değil ve kurulum içindekileri tanımıyor.
+       *[other] { -cortexkit } için ayrılan { $folder } klasörü boş değil ve kurulum içindekileri tanımıyor.
+    }
 folder_permissions = { $computer ->
         [here] Bu bilgisayardaki başka hesaplar { -cortexkit } dosyalarına erişebiliyor olabilir.
         [unnamed] O bilgisayardaki başka hesaplar { -cortexkit } dosyalarına erişebiliyor olabilir.
@@ -456,14 +459,26 @@ module_restarting = { $module ->
         [missing] Bir { -cortexkit } bölümü yeniden başlatılıyor.
        *[other] { $module } yeniden başlatılıyor.
     }
-module_setting_invalid = { $module ->
-        [missing] Kayıtlı ayarlardan birinde, bu sürümün kabul etmediği bir değer var.
-       *[other] Kayıtlı { $module } ayarlarından birinde, bu sürümün kabul etmediği bir değer var.
+module_setting_invalid = { $setting ->
+        [missing] { $module ->
+                [missing] Kayıtlı ayarlardan birinde, bu sürümün kabul etmediği bir değer var.
+               *[other] Kayıtlı { $module } ayarlarından birinde, bu sürümün kabul etmediği bir değer var.
+            }
+       *[other] { $module ->
+                [missing] Kayıtlı “{ $setting }” ayarının değeri bu sürümde kabul edilmiyor.
+               *[other] { $module } için kayıtlı “{ $setting }” ayarının değeri bu sürümde kabul edilmiyor.
+            }
     }
     .help = Değeri düzeltin veya ayarı kaldırın.
-module_setting_unknown = { $module ->
-        [missing] Bu sürüm, kayıtlı ayarlardan birini tanımıyor.
-       *[other] Bu { $module } sürümü, kayıtlı ayarlardan birini tanımıyor.
+module_setting_unknown = { $setting ->
+        [missing] { $module ->
+                [missing] Bu sürüm, kayıtlı ayarlardan birini tanımıyor.
+               *[other] Bu { $module } sürümü, kayıtlı ayarlardan birini tanımıyor.
+            }
+       *[other] { $module ->
+                [missing] Bu sürüm kayıtlı “{ $setting }” ayarını tanımıyor.
+               *[other] Bu { $module } sürümü kayıtlı “{ $setting }” ayarını tanımıyor.
+            }
     }
     .help = Ayarın adını düzeltin veya ayarı kaldırın.
 module_settings_problems_partial = Ayarlarda, tek seferde gösterilebilenden daha fazla sorun var.
@@ -746,7 +761,10 @@ proxy_refused = Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
     }
 proxy_script_unsupported = Ağınız, proxy sunucusunu bir betikle seçiyor. { -cortexkit } bunu kullanamıyor, proxy olmadan da bağlanamadı.
     .help = Proxy adresini kendiniz girin. Ağınızı yöneten kişi bu adresi bilir.
-proxy_setting_invalid = { -cortexkit }, kayıtlı proxy ayarını kullanamıyor.
+proxy_setting_invalid = { $setting ->
+        [missing] { -cortexkit }, kayıtlı proxy ayarını kullanamıyor.
+       *[other] { -cortexkit } kayıtlı “{ $setting }” proxy ayarını kullanamıyor.
+    }
     .help = Proxy ayarını düzeltin.
 proxy_sign_in = Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
     .help = { $setting ->
@@ -817,7 +835,10 @@ service_not_running = { $computer ->
        *[other] { -cortexkit } hizmeti { $computer } bilgisayarında çalışmıyor.
     }
     .help = Hizmeti başlatın, sonra yeniden deneyin.
-service_port_in_use = { -cortexkit } hizmeti için gereken bağlantı noktasını başka bir program kullanıyor.
+service_port_in_use = { $program ->
+        [missing] { -cortexkit } hizmeti için gereken { $port } numaralı bağlantı noktasını başka bir program kullanıyor.
+       *[other] { -cortexkit } hizmeti için gereken { $port } numaralı bağlantı noktasını { $program } programı kullanıyor.
+    }
     .help = Bağlantı noktasını boşaltın veya ayarlardan başka birini seçin.
 service_start_blocked = Bir güncellemenin geri alınması tamamlanmadığı için { -cortexkit } hizmeti başlatılamıyor.
     .help = Önce güncellemeyi geri alma işlemini tamamlayın.
@@ -975,6 +996,8 @@ unfinished_safety_level = Henüz bir güvenlik düzeyi seçilmedi. Fonsolarını
     .help = Bir güvenlik düzeyi seçmek için kurulumu yeniden çalıştırın.
 unfinished_search_models = Anlama göre arama için gereken modeller henüz indirilmedi, bu yüzden arama yalnızca birebir aynı kelimeleri buluyor.
     .help = Kurulumu yeniden çalıştırın. Modelleri indirir.
+unfinished_settings_protection = Ayar koruması henüz açık değil, bu yüzden ayar değişiklikleri onayınızı beklemiyor.
+    .help = Kurulumu yeniden çalıştırın. Bu korumayı açar.
 unfinished_setup_cut_off = Kurulum tamamlanmadan sona erdi, bu yüzden bazı { -cortexkit } bölümleri eksik olabilir.
     .help = Kurulumu yeniden çalıştırın. Eksik olanı tamamlar.
 unfinished_vault_closed = Kasa kapalı olduğu için kayıtlı anahtarlarınız kullanılamıyor. Bunun nedeni eksik bir parola değil.
@@ -993,24 +1016,65 @@ unfinished_vault_missing = Kasa henüz kurulmadığı için Fonsolarınız oturu
     .help = Kurulumu yeniden çalıştırın. Kasayı kurar.
 unfinished_vault_protection = Fonsolarınızın komutları kayıtlı anahtarlarınızı kullanamıyor.
     .help = Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
-update_cleanup_blocked = Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
+unknown_module = { $computer ->
+        [here] { $module ->
+                [missing] Uygulama bu bilgisayarda bulunmayan bir bölümü denetlemek istedi.
+               *[other] Uygulama “{ $module }” bölümünü denetlemek istedi, ancak o bölüm bu bilgisayarda yok.
+            }
+        [unnamed] { $module ->
+                [missing] Uygulama o bilgisayarda bulunmayan bir bölümü denetlemek istedi.
+               *[other] Uygulama “{ $module }” bölümünü denetlemek istedi, ancak o bölüm o bilgisayarda yok.
+            }
+       *[other] { $module ->
+                [missing] Uygulama { $computer } bilgisayarında bulunmayan bir bölümü denetlemek istedi.
+               *[other] Uygulama “{ $module }” bölümünü denetlemek istedi, ancak o bölüm { $computer } bilgisayarında yok.
+            }
+    }
+update_cleanup_blocked = { $parts ->
+        [missing] Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
+       *[other] Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor. Güncellemenin kapsadığı bölümler: { $parts }.
+    }
     .help = Diskin başka bir yerinde biraz yer açın.
-update_closed_low_space = Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
+update_closed_low_space = { $parts ->
+        [missing] { $at ->
+                [missing] Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
+               *[other] Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin zamanı: { $at }.
+            }
+       *[other] { $at ->
+                [missing] Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin kapsadığı bölümler: { $parts }.
+               *[other] Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin kapsadığı bölümler: { $parts }. Güncellemenin zamanı: { $at }.
+            }
+    }
 update_did_not_start = Güncellemenin başlayıp başlamadığı belli değil.
     .help = Yeniden denemeden önce son güncellemeye bakın.
 update_failed = Güncelleme başarısız oldu, tüm bölümler eski sürümlerinde.
     .help = Daha sonra yeniden deneyin.
-update_interrupted = { $step ->
-        [missing] Bir güncelleme tamamlanmadan durdu.
-       *[other] { $total ->
-                [missing] Bir güncelleme { $step }. adımda, tamamlanmadan durdu.
-               *[other] Bir güncelleme { $total } adımın { $step }. adımında durdu.
+update_interrupted = { $parts ->
+        [missing] { $step ->
+                [missing] Bir güncelleme tamamlanmadan durdu.
+               *[other] { $total ->
+                        [missing] Bir güncelleme { $step }. adımda, tamamlanmadan durdu.
+                       *[other] Bir güncelleme { $total } adımın { $step }. adımında durdu.
+                    }
+            }
+       *[other] { $step ->
+                [missing] Bir güncelleme tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: { $parts }.
+               *[other] { $total ->
+                        [missing] Bir güncelleme { $step }. adımda, tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: { $parts }.
+                       *[other] Bir güncelleme { $total } adımın { $step }. adımında durdu. Güncellemenin kapsadığı bölümler: { $parts }.
+                    }
             }
     }
     .help = Güncellemeye bakın veya onu geri alın.
-update_module_unhealthy = { $module ->
-        [missing] Bir { -cortexkit } bölümü, bir güncellemeden beri çalışmıyor.
-       *[other] { $module }, bir güncellemeden beri çalışmıyor.
+update_module_unhealthy = { $parts ->
+        [missing] { $module ->
+                [missing] Bir { -cortexkit } bölümü, bir güncellemeden beri çalışmıyor.
+               *[other] { $module }, bir güncellemeden beri çalışmıyor.
+            }
+       *[other] { $module ->
+                [missing] Bir { -cortexkit } bölümü, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: { $parts }.
+               *[other] { $module }, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: { $parts }.
+            }
     }
     .help = Güncellemeye bakın veya onu geri alın.
 update_not_finished = { $updated ->
@@ -1034,11 +1098,23 @@ update_recovery_failed = Önceki bir güncelleme yarıda kaldı. Ne tamamlanabil
     .help = Yeniden deneyin. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
 update_run_not_found = Bu güncellemenin ayrıntıları artık yok.
     .help = Onun yerine son güncellemeye bakın.
-update_running = Bir güncelleme hâlâ sürüyor.
-update_undo_interrupted = Bir güncellemenin geri alınması yarıda kaldı.
+update_running = { $parts ->
+        [missing] Bir güncelleme hâlâ sürüyor.
+       *[other] Bir güncelleme hâlâ sürüyor. Güncellemenin kapsadığı bölümler: { $parts }.
+    }
+update_undo_interrupted = { $parts ->
+        [missing] Bir güncellemenin geri alınması yarıda kaldı.
+       *[other] Bir güncellemenin geri alınması yarıda kaldı. Güncellemenin kapsadığı bölümler: { $parts }.
+    }
     .help = Güncellemeye bakın veya geri almayı sürdürün.
-update_undo_running = Bir güncelleme şu anda geri alınıyor.
-update_undo_unconfirmed = Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
+update_undo_running = { $parts ->
+        [missing] Bir güncelleme şu anda geri alınıyor.
+       *[other] Bir güncelleme şu anda geri alınıyor. Güncellemenin kapsadığı bölümler: { $parts }.
+    }
+update_undo_unconfirmed = { $parts ->
+        [missing] Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
+       *[other] Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil. Güncellemenin kapsadığı bölümler: { $parts }.
+    }
     .help = { -cortexkit } yazılımını başlatmadan önce güncellemeye yeniden bakın.
 vault_did_not_restart = { -credential-vault } durduruldu ve yeniden başlamadı.
     .help = { -cortexkit } hizmetini yeniden başlatmayı deneyin. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
@@ -1079,3 +1155,303 @@ verify_unavailable = { $computer ->
        *[other] “Siz olduğunuzu doğrulayın” { $computer } bilgisayarında çalışmadı.
     }
     .help = Yeniden deneyin veya eşleştirilmiş başka bir cihazda yapın.
+
+account_entry_changed = Seçtiğiniz bilgisayar hesabınızdaki bir kayıtla eşleştirilemedi.
+    .help = Hesabınızdaki kaydını yeniden seçin.
+
+account_list_unreadable = { -cortexkit }, hesabınızdaki bilgisayarların listesini okuyamadı.
+    .help = Yeniden deneyin.
+
+backup_changed = O yedek artık kullanılamıyor.
+    .help = Yeniden bir yedek seçin.
+
+backup_needed = Yedek seçilmedi.
+    .help = Yedekleri listeleyin, sonra kimliğini kullanarak bir yedek seçin.
+
+backup_not_ready = Bu yedek geri yüklemeye hazır değil.
+    .help = Devam etmeden önce bağlantınızı kontrol edin.
+
+backup_unreadable = { -cortexkit }, yedeklerin listesini veya ayrıntılarını okuyamadı.
+    .help = Yeniden deneyin.
+
+data_on_other_disk = { $module } başka bir disk kullanıyor. Verileri olduğu gibi kalır.
+
+delete_last_backup = { $computer ->
+        [unnamed] Artık gerek kalmadığında kayıp bilgisayarın son yedeğini silmek
+       *[other] Artık gerek kalmadığında { $computer } bilgisayarının son yedeğini silmek
+    }
+
+destination_unreadable = { $computer ->
+        [here] { -cortexkit }, bu bilgisayarın veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+        [unnamed] { -cortexkit }, o bilgisayarın veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+       *[other] { -cortexkit }, { $computer } bilgisayarının veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+    }
+    .short = Klasörler kontrol edilemedi. Hiçbir şey değişmedi.
+
+dismiss_not_allowed = Bu geri yükleme şimdilik kapatılamıyor.
+
+download_models = Arama ve konuşma için gereken modelleri indirmek
+    .help = Bu modeller, açtığınız arama veya konuşma özelliklerinin çalışması için gerekli.
+
+download_timed_out = İndirme beş dakika boyunca ilerlemedi.
+    .help = Bağlantınızı kontrol edin, sonra geri yüklemeye devam edin.
+
+folder_unreadable = Yedekten alınan veriler veya bu verilerin konacağı klasör kullanılamıyor.
+    .short = Yedek verileri veya hedef klasör kullanılamıyor
+
+here_unreadable = { $computer ->
+        [here] { -cortexkit }, bu bilgisayarda nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+        [unnamed] { -cortexkit }, o bilgisayarda nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+       *[other] { -cortexkit }, { $computer } bilgisayarında nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+    }
+    .short = Kayıplar belirlenemedi. Hiçbir şey değişmedi.
+
+installer_busy = Bir kurulum, güncelleme, kaldırma veya geri yükleme zaten sürüyor.
+    .help = Devam etmeden önce bitmesini bekleyin.
+
+interrupted = Bir bölümün verileri yerine konurken geri yükleme kesildi.
+    .short = Veriler yerine konurken geri yükleme kesildi
+
+look_at_permissions = { $computer ->
+        [here] Bu bilgisayardaki izinleri gözden geçirmek
+        [unnamed] O bilgisayardaki izinleri gözden geçirmek
+       *[other] { $computer } bilgisayarındaki izinleri gözden geçirmek
+    }
+    .help = Bazı izinleri yeniden vermeniz gerekiyor.
+
+loss_changed = { $computer ->
+        [here] Planı gördüğünüzden beri bu bilgisayarda silinecek veriler değişti.
+        [unnamed] Planı gördüğünüzden beri o bilgisayarda silinecek veriler değişti.
+       *[other] Planı gördüğünüzden beri { $computer } bilgisayarında silinecek veriler değişti.
+    }
+    .short = Silinecek verilerin listesi değişti
+    .help = Yeni bir plan hazırlayın.
+
+machine_bad_args = Bu sürüm, hangi bilgisayarla devam edeceğinize ilişkin seçim isteğini anlayamadı.
+    .short = Bu sürüm seçimi anlayamadı
+    .help = Güncelleme olup olmadığını kontrol edin.
+
+machine_keep_both_not_yet = Bu sürüm henüz iki bilgisayarı birden kullanmanıza izin vermiyor. Seçim yapana kadar { -cortexkit } kopyalanan bilgisayarda çalışmaz.
+    .short = Kopyalanan bilgisayar seçiminizi bekliyor
+    .help = İki bilgisayardan hangisiyle devam edeceğinizi seçin.
+
+machine_needs_person = Kasanın kurtarma anahtarınıza veya parolanıza ihtiyacı var, ama bunu sizden isteyemedi.
+    .short = Kasa için kurtarma anahtarı veya parola gerekiyor
+    .help = Kasayı bir terminalden açın.
+
+machine_not_waiting = { $computer ->
+        [here] Bu bilgisayar, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+        [unnamed] O bilgisayar, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+       *[other] { $computer } bilgisayarı, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+    }
+    .short = Bekleyen bir seçim yok
+
+machine_service_too_old = { -cortexkit } hizmeti, hangi bilgisayarla devam edeceğinizi soramayacak kadar eski.
+    .short = Hizmet bu soruyu soramayacak kadar eski
+    .help = Güncellemeyi yükleyin.
+
+machine_service_unreadable = { $computer ->
+        [here] Hizmet, { -cortexkit } uygulamasının bu bilgisayara kopyalanıp kopyalanmadığını bildirmedi.
+        [unnamed] Hizmet, { -cortexkit } uygulamasının o bilgisayara kopyalanıp kopyalanmadığını bildirmedi.
+       *[other] Hizmet, { -cortexkit } uygulamasının { $computer } bilgisayarına kopyalanıp kopyalanmadığını bildirmedi.
+    }
+    .short = Hizmet bilgisayarın kopya olup olmadığını bildirmedi
+    .help = { -cortexkit } çalışıyor mu kontrol edin, sonra yeniden deneyin.
+
+machine_state_changed = { $computer ->
+        [here] Hangi bilgisayarı kullanacağınız sorulduğundan beri bu bilgisayarın durumu değişti.
+        [unnamed] Hangi bilgisayarı kullanacağınız sorulduğundan beri o bilgisayarın durumu değişti.
+       *[other] Hangi bilgisayarı kullanacağınız sorulduğundan beri { $computer } bilgisayarının durumu değişti.
+    }
+    .short = Bilgisayarın durumu değişti
+    .help = Soruyu yeniden açın.
+
+machine_vault_closed = { $computer ->
+        [here] Kayıtlı anahtarlar bu bilgisayarda açılamıyor.
+        [unnamed] Kayıtlı anahtarlar o bilgisayarda açılamıyor.
+       *[other] Kayıtlı anahtarlar { $computer } bilgisayarında açılamıyor.
+    }
+    .help = Kasayı açmak için kurtarma anahtarını veya parolayı kullanın.
+
+machine_vault_not_opened = İsteği gönderdiğiniz yerden kayıtlı anahtarlar açılamadı.
+    .short = Kayıtlı anahtarlar açılamadı
+    .help = { $computer ->
+            [here] Kasayı bu bilgisayardaki bir terminalden açın.
+            [unnamed] Kasayı o bilgisayardaki bir terminalden açın.
+           *[other] Kasayı { $computer } bilgisayarındaki bir terminalden açın.
+        }
+
+machine_vault_too_old = { $computer ->
+        [here] { -credential-vault }, kayıtlı anahtarların bu bilgisayarda açılıp açılamayacağını belirleyemeyecek kadar eski.
+        [unnamed] { -credential-vault }, kayıtlı anahtarların o bilgisayarda açılıp açılamayacağını belirleyemeyecek kadar eski.
+       *[other] { -credential-vault }, kayıtlı anahtarların { $computer } bilgisayarında açılıp açılamayacağını belirleyemeyecek kadar eski.
+    }
+    .short = Kasa, kayıtlı anahtarları kontrol edemeyecek kadar eski
+    .help = Güncellemeyi yükleyin.
+
+machine_vault_unsure = { $computer ->
+        [here] { -credential-vault }, kayıtlı anahtarların bu bilgisayarda açılıp açılamayacağını belirleyemedi.
+        [unnamed] { -credential-vault }, kayıtlı anahtarların o bilgisayarda açılıp açılamayacağını belirleyemedi.
+       *[other] { -credential-vault }, kayıtlı anahtarların { $computer } bilgisayarında açılıp açılamayacağını belirleyemedi.
+    }
+    .short = Kayıtlı anahtarların açılıp açılamayacağı bilinmiyor
+    .help = Yeniden deneyin.
+
+module_restore_failed = Bir { -cortexkit } bölümü geri yükleme sonucunu eksiksiz bildirmedi.
+    .short = Bir bölüm geri yükleme sonucunu bildirmedi
+
+module_start_failed = Bir { -cortexkit } bölümü yedekteki verilerle başlatılamadı.
+    .short = Bir bölüm yedekteki verilerle başlatılamadı
+
+new_plan_needed = { $computer ->
+        [here] Bu bilgisayarda hiçbir şey değişmedi.
+        [unnamed] O bilgisayarda hiçbir şey değişmedi.
+       *[other] { $computer } bilgisayarında hiçbir şey değişmedi.
+    }
+    .help = Şimdi nelerin kaybolacağını görmek için yeni bir geri yükleme planı hazırlayın.
+
+new_recovery_key = Yeni bir kurtarma anahtarı oluşturmak
+    .help = Kasa kendi anahtarını kaybederse bu anahtarla kasayı açabilirsiniz.
+
+no_device_list = { -connected-devices }, hesabınızdaki bilgisayarların listesini henüz okumadı.
+    .short = Hesabınızdaki bilgisayarların listesi hazır değil
+    .help = İnternet bağlantısını kontrol edin.
+
+no_room = Bu verileri geri yüklemek için yeterli alan yok. Kullanılabilir alan: { $free_bytes }. Gereken alan: { $needed_bytes }.
+    .short = Geri yükleme için yeterli alan yok
+    .help = Yer açın ve yeniden deneyin.
+
+not_in_account = { $computer ->
+        [here] Bu bilgisayar henüz { -cortexkit } hesabınıza katılmadı.
+        [unnamed] O bilgisayar henüz { -cortexkit } hesabınıza katılmadı.
+       *[other] { $computer } bilgisayarı henüz { -cortexkit } hesabınıza katılmadı.
+    }
+    .help = Yedeği geri yüklemeden önce o bilgisayarda hesabınıza katılın.
+
+operator_declined = İstek onaylanmadı. Hiçbir şey değişmedi.
+
+operator_presence_unavailable = { -cortexkit }, siz olduğunuzu doğrulamanızı isteyemedi.
+
+output_unavailable = { -cortexkit }, geri yükleme ayrıntılarını ekrana yazamadı.
+
+pair_phone = { $computer ->
+        [here] Telefonunuzu bu bilgisayarla eşleştirmek
+        [unnamed] Telefonunuzu o bilgisayarla eşleştirmek
+       *[other] Telefonunuzu { $computer } bilgisayarıyla eşleştirmek
+    }
+
+plan_invalid = { -cortexkit }, bu yedek için bir geri yükleme planı hazırlayamadı.
+    .help = Güncelleme olup olmadığını kontrol edin.
+
+programs_changed = { $computer ->
+        [here] Bu geri yükleme başladığından beri bu bilgisayardaki programlar değişti.
+        [unnamed] Bu geri yükleme başladığından beri o bilgisayardaki programlar değişti.
+       *[other] Bu geri yükleme başladığından beri { $computer } bilgisayarındaki programlar değişti.
+    }
+    .short = Geri yükleme sırasında programlar değişti
+    .help = Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
+
+remove_lost_unavailable = { -cortexkit } uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
+    .short = Kayıp bilgisayar geri yükleme sırasında kaldırılamıyor
+    .help = Önce kayıp bilgisayarı hesabınızdan kaldırın, sonra yeniden başlayın.
+
+restore_interrupted = Geri yüklemenin ne kadar ilerlediği belli değil.
+    .help = Yeniden denemeden önce geri yüklemenin durumunu kontrol edin.
+
+restore_open = Açık bir geri yükleme zaten var.
+
+restore_record_unreadable = Veri klasörlerini oldukları yerde bırakın. { -cortexkit }, nelerin değiştiğini kontrol edemedi veya kaydedemedi.
+    .short = Veri klasörlerini oldukları yerde bırakın.
+    .help = Klasörleri taşımadan geri yüklemeye devam etmeyi deneyin.
+
+restore_running = Bu geri yükleme zaten sürüyor.
+
+resume_not_allowed = Bu geri yükleme kaldığı yerden devam edemiyor.
+    .help = Durumunu kontrol edin.
+
+review_too_long = { $computer ->
+        [here] Bu geri yükleme yapılırsa bu bilgisayarda tek bir soruda gösterilemeyecek kadar çok veri silinir.
+        [unnamed] Bu geri yükleme yapılırsa o bilgisayarda tek bir soruda gösterilemeyecek kadar çok veri silinir.
+       *[other] Bu geri yükleme yapılırsa { $computer } bilgisayarında tek bir soruda gösterilemeyecek kadar çok veri silinir.
+    }
+    .short = Silinecek veriler listelenemeyecek kadar çok
+    .help = Önce bu verilerin bir kısmını taşıyın veya silin.
+
+run_unknown = { -cortexkit }, o geri yüklemeyi bulamadı.
+    .help = Geri yüklemenin kimliğini kontrol edin.
+
+service_unavailable = { -cortexkit }, geri yükleme isteğinin sonucunu doğrulayamadı.
+    .short = Geri yükleme isteğinin sonucu belli değil
+    .help = Yeniden denemeden önce geri yüklemenin durumunu kontrol edin.
+
+settings_unavailable = { -cortexkit } uygulamasının bu sürümü, o geri yükleme planındaki ayarları uygulayamıyor.
+    .short = Plandaki ayarlar uygulanamıyor
+    .help = Devam etmeden önce yeni bir plan hazırlayın.
+
+space_unknown = { -cortexkit }, bu yedek için ne kadar alan gerektiğini belirleyemedi. Hiçbir şey değişmedi.
+    .short = Gereken alan bilinmiyor. Hiçbir şey değişmedi.
+
+start_timed_out = Bu bölümün yedekteki verilerle başlatılması tamamlanmadı.
+    .short = Bir bölümün başlatılması tamamlanmadı
+
+still_writing = Önceki bir denemeden kalan bir program hâlâ bu bölümün verileri üzerinde çalışıyor. Başka hiçbir şey değişmedi.
+    .short = Veriler işleniyor. Başka hiçbir şey değişmedi.
+    .help = Programın işi bitince yeniden deneyin.
+
+too_many_fonsos = { $computer ->
+        [here] Bu geri yükleme yapılırsa bu bilgisayarda 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+        [unnamed] Bu geri yükleme yapılırsa o bilgisayarda 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+       *[other] Bu geri yükleme yapılırsa { $computer } bilgisayarında 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+    }
+    .short = Silinecek Fonsolar listelenemeyecek kadar çok
+    .help = Önce onları taşıyın veya silin.
+
+undo_not_allowed = Şu anda bu geri yüklemeden geri alınabilecek bir şey yok.
+
+update_first = { $parts ->
+        [missing] Geri yüklemeye devam etmek için { -cortexkit } güncellenmeli.
+        [one] Geri yüklemeye devam etmek için şu bölüm güncellenmeli: { $parts }.
+       *[other] Geri yüklemeye devam etmek için şu bölümler güncellenmeli: { $parts }.
+    }
+    .short = Geri yüklemeye devam etmek için güncelleme gerekiyor
+    .help = Önce { -cortexkit } uygulamasını güncelleyin.
+
+update_required = Bu yedek daha yeni bir sürüm gerektiriyor.
+    .help = Önce { -cortexkit } uygulamasını güncelleyin.
+
+wrong_account = Yedek başka bir hesaba ait.
+    .help = Bu hesaba ait bir yedek seçin.
+
+needs_recovery_key = Yedek, hesabınızın kurtarma anahtarı olmadan açılamaz.
+    .short = Yedek için kurtarma anahtarı gerekiyor
+    .help = Geri yüklemeye devam etmek için kurtarma anahtarını girin.
+
+needs_sign_in = Bir yedeği geri yüklemek için { -cortexkit } hesabınızda oturum açmış olmanız gerekir.
+    .short = Geri yüklemek için oturum açılmalı
+    .help = Oturum açın, sonra geri yüklemeye devam edin.
+
+plan_not_confirmed = { -cortexkit }, yedeği veya hesabınızdaki bilgisayarları şu anda kontrol edemedi.
+    .short = Yedek veya bilgisayarlar kontrol edilemedi
+    .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+recovery_key_wrong = Girilen kurtarma anahtarı hesabınızın yedeğini açmadı.
+    .help = Kurtarma anahtarını kontrol edin, sonra yeniden girin.
+
+recovery_not_set_up = Bu yedek bir kurtarma anahtarıyla açılamaz, çünkü yedek alındığında henüz bir kurtarma anahtarı yoktu.
+    .short = Bu yedek için kurtarma anahtarı yok
+    .help = Eski bilgisayar hâlâ çalışıyorsa orada bir kurtarma anahtarı oluşturun ve yeni bir yedek alın. Ardından o yedeği geri yükleyin.
+
+recovery_unavailable = Kasa, kurtarma anahtarını kontrol edemedi.
+    .help = Yeniden deneyin.
+
+recovery_unreachable = { -cortexkit } hesabınıza ulaşılamadı, bu yüzden kurtarma anahtarı kontrol edilmedi.
+    .short = Kurtarma anahtarı kontrol edilemedi
+    .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+restore_data_moved = “{ $module }” için veri klasörü ayarı geri yüklemeden sonra değişmiş, bu yüzden hiçbir şey taşınmadı.
+    .short = Bir veri klasörünün ayarı değişmiş
+    .help = Klasör ayarını eski hâline getirin, sonra yeniden deneyin.
+
+restore_name_taken = Geri yüklemenin kullanması gereken yerde zaten bir şey var: { $path }.
+    .short = Geri yükleme için gereken bir ad zaten kullanılıyor
+    .help = Orada ne olduğuna bakın. İhtiyacınız yoksa başka bir yere taşıyın, sonra yeniden deneyin.

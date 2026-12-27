@@ -324,4 +324,3 @@ vault_stalled
 writer_changed
     all: Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.
         help: Reinicia «Bóveda de credenciales».
-

@@ -324,4 +324,3 @@ vault_stalled
 writer_changed
     all: Another program took over the vault’s data. This vault is no longer saving changes.
         help: Restart the Credential Vault.
-

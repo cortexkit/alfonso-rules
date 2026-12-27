@@ -288,4 +288,3 @@ too_many_waiting
 upload_incomplete
     all: Kayıt veya dosya eksik ulaştı.
         help: Yeniden gönderin.
-

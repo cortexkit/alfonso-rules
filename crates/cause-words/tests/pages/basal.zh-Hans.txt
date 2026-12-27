@@ -229,4 +229,3 @@ worker_start_failed
     all: 未能启动运行你的自动化的程序。
         help: CortexKit 会再次尝试启动它。如果仍然失败，请让 CortexKit 自行检查。
         command: ck doctor
-

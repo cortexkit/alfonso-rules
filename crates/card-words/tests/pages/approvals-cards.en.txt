@@ -1058,5 +1058,3 @@ Shell command
 [ Run once ]
 [ Don’t run ]
 [ Always allow these programs for this project ]
-
-

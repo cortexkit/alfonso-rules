@@ -61,4 +61,3 @@ not_checked_unreadable
     without module: Bir CortexKit bölümünün veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
         help: CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
-

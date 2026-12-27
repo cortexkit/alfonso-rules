@@ -53,4 +53,3 @@ may_not_use_on (sentence)
     all: Hiçbir Fonso “model.json” üzerinde “model.json” öğesini kullanamaz.
     holder project: “a project” projesindeki hiçbir Fonso “model.json” üzerinde “model.json” öğesini kullanamaz.
     holder fonso: Juniper “model.json” üzerinde “model.json” öğesini kullanamaz.
-

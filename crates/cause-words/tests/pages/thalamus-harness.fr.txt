@@ -318,4 +318,3 @@ version_list_missing
 version_list_old
     all: La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue. Date d’expiration : 15/01/2027.
         help: Vérifiez la connexion à internet, puis réessayez.
-

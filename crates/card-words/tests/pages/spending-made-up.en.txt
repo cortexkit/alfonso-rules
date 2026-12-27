@@ -17,5 +17,3 @@ Spending Tracker
 [ Don’t allow ]
 
 The request stays blocked without approval.
-
-

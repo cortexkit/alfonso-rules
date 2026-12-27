@@ -162,6 +162,7 @@ command_stop_did = 停止了 { $count } 条命令
 program_more_did = 读取了 { $count } 段结果
 program_run_did = 运行了 { $count } 个程序
 reminder_did = 设置了 { $count } 个提醒
+automation_did = 管理了自动化
 notice_send_did = 发送了 { $count } 条提示
 pm_send_did = 发送了 { $count } 条私信
 generic_calls_did = 进行了 { $count } 次工具调用

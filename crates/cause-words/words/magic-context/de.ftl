@@ -25,7 +25,26 @@ answer_too_large = Das ist zu groß, um es anzuzeigen.
 chat_being_deleted = Dieser Chat wird gerade gelöscht.
 function_unknown = Die laufende Version von „{ -context-and-memory-manager }“ kann das noch nicht.
     .help = Aktualisiere „{ -context-and-memory-manager }“.
-store_unreadable = „{ -context-and-memory-manager }“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt hier alles, wie es vorher war.
+store_unreadable = { $computer ->
+        [here] „{ -context-and-memory-manager }“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt hier alles, wie es vorher war.
+        [unnamed] „{ -context-and-memory-manager }“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt auf dem Computer alles, wie es vorher war.
+       *[other] „{ -context-and-memory-manager }“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt auf { $computer } alles, wie es vorher war.
+    }
     .help = Versuch es mit einer anderen Sicherung.
-kept_not_written = „{ -context-and-memory-manager }“ konnte nicht zur Sicherung hinzufügen, was du auf diesem Computer gemacht hast, deshalb bleibt hier alles, wie es vorher war.
+kept_not_written = { $computer ->
+        [here] „{ -context-and-memory-manager }“ konnte nicht zur Sicherung hinzufügen, was du auf diesem Computer gemacht hast, deshalb bleibt hier alles, wie es vorher war.
+        [unnamed] „{ -context-and-memory-manager }“ konnte nicht zur Sicherung hinzufügen, was du auf dem Computer gemacht hast, deshalb bleibt dort alles, wie es vorher war.
+       *[other] „{ -context-and-memory-manager }“ konnte nicht zur Sicherung hinzufügen, was du auf { $computer } gemacht hast, deshalb bleibt dort alles, wie es vorher war.
+    }
     .help = Versuch es noch einmal. Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
+fonso_not_made_here = { $computer ->
+        [here] Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+        [unnamed] Ein Fonso, der jetzt auf dem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+       *[other] Ein Fonso, der jetzt auf { $computer } lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+    }
+    .help = Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+summary_without_model = Im Moment kann kein KI-Modell diesen Chat zusammenfassen.
+summary_approval_changed = Nach der Prüfung deines Ausgabenlimits hat sich der Preis oder das Konto für die Zusammenfassung dieses Chats geändert.
+    .help = Vor der nächsten Zusammenfassung wird das Limit noch einmal geprüft.
+summary_totals_missing = Die Zusammenfassungen dieses Chats warten, weil die Ausgaben auf deinen anderen Computern nicht geprüft werden konnten.
+    .help = Alle paar Minuten wird es noch einmal versucht.

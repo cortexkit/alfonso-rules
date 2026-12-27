@@ -1,3 +1,384 @@
+bubblewrap_blocked
+    all: Linux doesn’t let the program bubblewrap work here. Fonsos’ commands are less protected on this computer.
+        short: Commands are less protected
+    on studio: Linux doesn’t let the program bubblewrap work on studio. Fonsos’ commands are less protected there.
+        short: Commands are less protected
+    on one without a name: Linux doesn’t let the program bubblewrap work on that computer. Fonsos’ commands are less protected there.
+        short: Commands are less protected
+
+bubblewrap_install_apt
+    all: Fonsos’ commands need bubblewrap for stronger protection.
+        help: Install bubblewrap using apt.
+        command: sudo apt install bubblewrap
+
+bubblewrap_install_dnf
+    all: Fonsos’ commands need bubblewrap for stronger protection.
+        help: Install bubblewrap using dnf.
+        command: sudo dnf install bubblewrap
+
+bubblewrap_missing
+    all: Fonsos’ commands are less protected on this computer. The program bubblewrap is missing.
+        short: Commands are less protected
+        help: Install the package bubblewrap and let CortexKit check itself again.
+    on studio: Fonsos’ commands are less protected on studio. The program bubblewrap is missing.
+        short: Commands are less protected
+        help: Install the package bubblewrap and let CortexKit check itself again.
+    on one without a name: Fonsos’ commands are less protected on that computer. The program bubblewrap is missing.
+        short: Commands are less protected
+        help: Install the package bubblewrap and let CortexKit check itself again.
+
+bubblewrap_needs_ubuntu_setup
+    all: Fonsos’ commands are less protected on this computer. Ubuntu needs extra setup for bubblewrap.
+        short: Commands are less protected
+        help: Install bubblewrap and load Ubuntu’s profile for it.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on studio: Fonsos’ commands are less protected on studio. Ubuntu needs extra setup for bubblewrap.
+        short: Commands are less protected
+        help: Install bubblewrap and load Ubuntu’s profile for it.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on one without a name: Fonsos’ commands are less protected on that computer. Ubuntu needs extra setup for bubblewrap.
+        short: Commands are less protected
+        help: Install bubblewrap and load Ubuntu’s profile for it.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+
+bubblewrap_needs_update
+    all: Fonsos’ commands are less protected on this computer. The program bubblewrap here is too old.
+        short: Commands are less protected
+        help: A later main version of this Linux system should bring a newer one. Until then, you can use CortexKit as it is.
+    on studio: Fonsos’ commands are less protected on studio. The program bubblewrap there is too old.
+        short: Commands are less protected
+        help: A later main version of the Linux system on studio should bring a newer one. Until then, you can use CortexKit as it is.
+    on one without a name: Fonsos’ commands are less protected on that computer. The program bubblewrap there is too old.
+        short: Commands are less protected
+        help: A later main version of the Linux system on that computer should bring a newer one. Until then, you can use CortexKit as it is.
+
+call_graph_late
+    all: Agent Foundational Toolkit hasn’t got its call graph ready for over an hour. Files and commands work; lookups of which functions call one another may be incomplete.
+        short: Function lookups may be incomplete
+
+card_check_moved
+    all: The check that it’s you before an approval is a setting of Approvals now. Agent Foundational Toolkit no longer reads approvals.card_check.
+        short: Identity check setting moved to Approvals
+
+chat_busy
+    all: This chat’s undo history is in use at the moment.
+        help: Try again in a minute.
+
+command_lookup_unconfirmed
+    all: Agent Foundational Toolkit can’t tell whether this command still runs, so it didn’t stop anything.
+        short: Command state couldn’t be confirmed
+        help: Look at the command’s state.
+
+command_message_check
+    all: Agent Foundational Toolkit is checking whether it missed a message about a running command. There’s nothing to do.
+        short: Checking for a missed command message
+
+command_message_missed
+    all: Agent Foundational Toolkit may have missed a message about a command. The command isn’t affected; check its output directly.
+        short: A command message may be missing
+
+command_record_gone
+    all: This command is not listed here.
+        help: Refresh the list of commands.
+    on studio: This command is not listed on studio.
+        help: Refresh the list of commands.
+    on one without a name: This command is not listed on that computer.
+        help: Refresh the list of commands.
+
+command_results_delayed
+    all: Agent Foundational Toolkit can’t deliver some results of background commands at the moment. Files and commands work. It goes on trying by itself.
+        short: Some command results are delayed
+
+command_stop_unconfirmed
+    all: Agent Foundational Toolkit couldn’t confirm that the command stopped.
+        help: Check the command’s state before trying again.
+
+data_folder_unusable
+    all: Agent Foundational Toolkit can’t start because it can’t use its data folder.
+        help: Check that the disk is there and not write-protected.
+
+data_format_file_unreadable
+    all: Agent Foundational Toolkit can’t read its data format file model.json, so it can’t start.
+        short: Can’t start: data format file unreadable
+        help: Send us a report, so that we can look at it.
+        command: ck doctor --issue
+    without path: Agent Foundational Toolkit can’t read its data format file, so it can’t start.
+        short: Can’t start: data format file unreadable
+        help: Send us a report, so that we can look at it.
+        command: ck doctor --issue
+
+data_format_needs_update
+    all: The stored data needs a newer version of Agent Foundational Toolkit.
+        help: Update Agent Foundational Toolkit.
+
+disk_almost_full
+    all: Only 5 MB is free on the disk that holds the data of Agent Foundational Toolkit.
+        help: Free some space.
+
+disk_check_unavailable
+    all: Agent Foundational Toolkit couldn’t check how much space is free on its disk.
+
+first_check_pending
+    all: Agent Foundational Toolkit works, but its first health check isn’t ready.
+        help: Look again in a few minutes.
+
+first_settings_wait_for_approval
+    all: Agent Foundational Toolkit waits for you: review and approve its settings in CortexKit, then its tools start.
+        short: Approve settings to start the tools
+
+github_bot_unconfirmed
+    all: Fonsos can’t write on GitHub as your bot at the moment, because Service Connections can’t confirm the bot. Other features of Agent Foundational Toolkit are unaffected.
+        short: Fonsos can’t write as your GitHub bot
+
+head_landlock_unavailable
+    all: Your Fonsos can’t run commands themselves at the sandbox level that was chosen. The sandbox needs Linux 5.13 or newer with Landlock switched on.
+        short: Fonsos can’t run commands at this level
+
+head_sandbox_needs_landlock
+    all: Your Fonsos’ own commands run without a sandbox, because Landlock isn’t available. The sandbox needs Linux 5.13 or newer with Landlock switched on.
+        short: Fonsos’ commands run without a sandbox
+
+index_from_newer_version
+    all: An index was made by a newer version of Agent Foundational Toolkit.
+        help: Update Agent Foundational Toolkit.
+
+index_update_failed
+    all: Agent Foundational Toolkit couldn’t update its indexes for 2 projects. Files and commands work; searches there may be slower or miss the newest changes.
+        short: Some project searches may miss changes
+    projects 0: Agent Foundational Toolkit couldn’t update some project indexes. Files and commands work; searches there may be slower or miss the newest changes.
+        short: Some project searches may miss changes
+    projects 1: Agent Foundational Toolkit couldn’t update its index for a project. Files and commands work; searches there may be slower or miss the newest changes.
+        short: Some project searches may miss changes
+    projects 5: Agent Foundational Toolkit couldn’t update its indexes for 5 projects. Files and commands work; searches there may be slower or miss the newest changes.
+        short: Some project searches may miss changes
+    projects 1000000: Agent Foundational Toolkit couldn’t update its indexes for 1000000 projects. Files and commands work; searches there may be slower or miss the newest changes.
+        short: Some project searches may miss changes
+
+indexes_preparing
+    all: Agent Foundational Toolkit is preparing indexes for your projects. You can keep using its tools meanwhile.
+
+landlock_unavailable
+    all: Workers can’t run commands on this computer. The sandbox of Agent Foundational Toolkit needs Linux 5.13 or newer with Landlock switched on.
+        short: Workers can’t run commands
+    on studio: Workers can’t run commands on studio. The sandbox of Agent Foundational Toolkit needs Linux 5.13 or newer with Landlock switched on.
+        short: Workers can’t run commands
+    on one without a name: Workers can’t run commands on that computer. The sandbox of Agent Foundational Toolkit needs Linux 5.13 or newer with Landlock switched on.
+        short: Workers can’t run commands
+
+meaning_engine_missing
+    all: Search by meaning is off because Credential Vault isn’t installed. Text search works.
+        help: Install Credential Vault.
+    module without a name: Search by meaning is off because newer-than-this isn’t installed. Text search works.
+        help: Install newer-than-this.
+
+meaning_graphics_unsupported
+    all: Search by meaning is off because this computer’s graphics can’t run it. Text search works.
+        short: Only text search is available
+    on studio: Search by meaning is off because the graphics on studio can’t run it. Text search works.
+        short: Only text search is available
+    on one without a name: Search by meaning is off because that computer’s graphics can’t run it. Text search works.
+        short: Only text search is available
+
+meaning_index_late
+    all: Agent Foundational Toolkit hasn’t got search by meaning ready for over an hour. Files and commands work; searches may be slower or find less.
+        short: Search by meaning isn’t ready
+
+meaning_model_missing
+    all: Search by meaning is off because Claude Opus 5 isn’t installed. Text search works.
+        help: Download the model (5 MB).
+
+page_file_closed
+    all: Agent Foundational Toolkit can’t open model.json, because your access rules don’t allow it.
+        short: Access rules block opening the page file
+    without file: Agent Foundational Toolkit can’t open the page file, because your access rules don’t allow it.
+        short: Access rules block opening the page file
+
+page_file_missing
+    all: The page file model.json wasn’t found.
+        help: Check that the selected file exists.
+    without file: The page file wasn’t found.
+        help: Check that the selected file exists.
+
+page_file_unconfirmed
+    all: Agent Foundational Toolkit couldn’t find out why it couldn’t read model.json.
+        short: Why the page file can’t be read is unknown
+        help: Check that the file is available.
+    without file: Agent Foundational Toolkit couldn’t find out why it couldn’t read the page file.
+        short: Why the page file can’t be read is unknown
+        help: Check that the file is available.
+
+page_too_big
+    all: The page is larger than 5 MB, so it can’t be shown.
+
+permission_gone
+    all: This saved permission is no longer listed.
+        help: Refresh the list of permissions.
+
+plugin_needs_update
+    all: The plugin Bike Rides is older than the installed Agent Foundational Toolkit. It can no longer edit files or run commands.
+        short: Update Bike Rides to edit files or run commands
+        help: Update the plugin.
+        command: npx @cortexkit/aft@latest doctor --fix
+
+sandbox_sockets_open
+    all: A command can reach your saved keys and passwords, and CortexKit’s own files, because it can start programs outside its limits.
+        short: Commands can reach saved keys and passwords
+
+sandbox_sockets_restricted
+    all: Commands can still change most of your files and read CortexKit’s own files. Docker, your SSH agent and other programs outside the project don’t work in them.
+        short: Commands still have broad file access
+
+saved_folder_moved
+    all: Agent Foundational Toolkit no longer keeps the index of a saved folder up to date, because the folder leads somewhere else now. Other folders can still be indexed.
+        short: A moved folder’s index isn’t kept up to date
+
+saved_keys_memory_unsupported
+    all: Fonsos can’t use saved keys on this computer, because this Linux system can’t keep programs from reading each other’s memory.
+        short: Saved keys blocked: protection unavailable
+    on studio: Fonsos can’t use saved keys on studio, because its Linux system can’t keep programs from reading each other’s memory.
+        short: Saved keys blocked: protection unavailable
+    on one without a name: Fonsos can’t use saved keys on that computer, because its Linux system can’t keep programs from reading each other’s memory.
+        short: Saved keys blocked: protection unavailable
+
+saved_keys_need_memory_protection
+    all: Fonsos can’t use saved keys on this computer, because Linux lets programs read each other’s memory here.
+        short: Saved keys blocked: protection is off
+        help: Switch that off with this command.
+        command: ck setup operator-prompt
+    on studio: Fonsos can’t use saved keys on studio, because Linux lets programs read each other’s memory there.
+        short: Saved keys blocked: protection is off
+        help: Switch that off with this command.
+        command: ck setup operator-prompt
+    on one without a name: Fonsos can’t use saved keys on that computer, because Linux lets programs read each other’s memory there.
+        short: Saved keys blocked: protection is off
+        help: Switch that off with this command.
+        command: ck setup operator-prompt
+
+search_paused_disk_full
+    all: The disk is full. Agent Foundational Toolkit works, but its search may miss the newest changes until there’s space again.
+        short: Disk full; search may miss recent changes
+
+service_setup_unfinished
+    all: Agent Foundational Toolkit can’t start its tools because setup with the CortexKit service hasn’t finished. It goes on trying by itself.
+        short: Tools can’t start until setup finishes
+
+service_too_old
+    all: Some parts of Agent Foundational Toolkit need a newer CortexKit. Files, search and commands work.
+        short: Some tools need a newer CortexKit
+        help: Update CortexKit.
+
+settings_disagree
+    all: Agent Foundational Toolkit can’t start because it and CortexKit don’t agree about its settings.
+        short: Can’t start: settings don’t agree
+        help: Check its settings, then update CortexKit.
+
+settings_file_could_not_read
+    all: Agent Foundational Toolkit couldn’t read its settings file model.json.
+        help: Check that the file is available and readable.
+    without path: Agent Foundational Toolkit couldn’t read its settings file.
+        help: Check that the file is available and readable.
+
+settings_file_not_utf8
+    all: The settings file model.json is not written in UTF-8.
+        help: Save the file as UTF-8.
+    without path: The settings file is not written in UTF-8.
+        help: Save the file as UTF-8.
+
+settings_file_too_large
+    all: The settings file model.json is too large to read.
+        help: Reduce the size of the file.
+    without path: The settings file is too large to read.
+        help: Reduce the size of the file.
+
+settings_file_unusable
+    all: Agent Foundational Toolkit can’t use its settings file, so it works with the standard settings and may apply stricter limits.
+        short: Using standard settings
+        help: Check which settings couldn’t be read.
+
+settings_invalid_jsonc
+    all: The settings file model.json has a typing mistake.
+        help: Look near line 2 for a missing comma, quote or bracket.
+    line 0: The settings file model.json has a typing mistake.
+        help: Look near line 0 for a missing comma, quote or bracket.
+    line 1: The settings file model.json has a typing mistake.
+        help: Look near line 1 for a missing comma, quote or bracket.
+    line 5: The settings file model.json has a typing mistake.
+        help: Look near line 5 for a missing comma, quote or bracket.
+    line 1000000: The settings file model.json has a typing mistake.
+        help: Look near line 1000000 for a missing comma, quote or bracket.
+    without line: The settings file model.json has a typing mistake.
+        help: Look for a missing comma, quote or bracket.
+    without path: The settings file of Agent Foundational Toolkit has a typing mistake.
+        help: Look near line 2 for a missing comma, quote or bracket.
+    without path or line: The settings file of Agent Foundational Toolkit has a typing mistake.
+        help: Look for a missing comma, quote or bracket.
+
+settings_retired_keys
+    all: The settings file of Agent Foundational Toolkit uses old setting names.
+        help: Let CortexKit rename them.
+        command: ck doctor --fix
+
+settings_skipped
+    all: Agent Foundational Toolkit leaves out some settings in its file because it can’t use them. The rest works.
+        short: Some settings were skipped
+        help: Check the skipped settings.
+
+settings_wait_for_approval
+    all: New settings for Agent Foundational Toolkit wait for your approval. Until then it works with the ones you approved last.
+        short: New settings await approval
+
+starting
+    all: Agent Foundational Toolkit is starting. Its tools aren’t ready yet.
+
+stop_not_allowed_here
+    all: From here you can see commands, but not stop them.
+    on studio: You can see commands on studio this way, but not stop them.
+    on one without a name: You can see commands on that computer this way, but not stop them.
+
+text_index_late
+    all: Agent Foundational Toolkit hasn’t got its text index ready for over an hour. Files and commands work; searches may be slower or find less.
+        short: Text searches may be incomplete
+
+too_busy_to_check
+    all: Agent Foundational Toolkit works, but is too busy to check itself.
+        help: Look again in a few minutes.
+
+tools_not_ready
+    all: Agent Foundational Toolkit couldn’t get its tools ready.
+        help: Restart Agent Foundational Toolkit. If that doesn’t help, let CortexKit check itself.
+        command: ck doctor
+
+undo_history_exists
+    all: The chat that should get the undo history already has one of its own.
+
+undo_history_of_another_fonso
+    all: Undo history can’t be copied from one Fonso to another.
+
+undo_history_unconfirmed
+    all: Agent Foundational Toolkit couldn’t confirm that the undo history was copied.
+        help: Look in the new chat whether undo works before you try again.
+
+windows_sandbox_launcher_invalid
+    all: Agent Foundational Toolkit couldn’t verify the Windows sandbox launcher Claude Code.
+        help: Install Agent Foundational Toolkit again.
+    program without a name: Agent Foundational Toolkit couldn’t verify the Windows sandbox launcher newer-than-this.
+        help: Install Agent Foundational Toolkit again.
+
+windows_sandbox_launcher_missing
+    all: The Windows sandbox launcher Claude Code is missing.
+        help: Install Agent Foundational Toolkit again.
+    program without a name: The Windows sandbox launcher newer-than-this is missing.
+        help: Install Agent Foundational Toolkit again.
+
+windows_sandbox_needs_shell
+    all: The Windows sandbox needs PowerShell 7 or Git Bash.
+        help: Install PowerShell 7 with this command, or install Git Bash.
+        command: winget install --id Microsoft.PowerShell --source winget
+
+windows_sandbox_needs_update
+    all: The sandbox needs Windows 11 with its newest updates.
+        help: Run Windows Update and restart the computer.
+
 Phrases
 
 local_secret_allow_hours (button)
@@ -155,4 +536,3 @@ permission_write_file (sentence)
 
 permission_write_tree (sentence)
     all: Covers reading and changing everything in this folder, except places that are always closed, such as saved logins.
-

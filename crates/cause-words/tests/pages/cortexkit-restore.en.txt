@@ -89,4 +89,3 @@ would_delete
         help: Look at what would be deleted, and confirm it if you don’t need any of it any more.
     on one without a name: There’s data of this part on that computer that would be deleted, and you haven’t confirmed that yet. So this part’s data wasn’t deleted.
         help: Look at what would be deleted, and confirm it if you don’t need any of it any more.
-

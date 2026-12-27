@@ -301,5 +301,3 @@ Harcama Takibi
 [ İzin verme ]
 
 Sınırı aştığı sürece harcama engellenmiş olarak kalır.
-
-

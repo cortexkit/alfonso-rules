@@ -70,3 +70,10 @@ server_answer_unusable = { -model-catalog } gets no usable answer from its serve
 server_unreachable = { -model-catalog } can’t reach its server. It keeps trying by itself.
     .help = Check your internet connection. If other websites work, just wait.
 starting = { -model-catalog } is starting. Its models are there in a moment.
+# The person hasn’t signed in at that computer since it started, or has locked the vault. Nothing is broken, and nothing is lost.
+vault_locked = The { -credential-vault } is locked, so { -model-catalog } can’t check its catalog and offers no models.
+    .help = { $computer ->
+        [here] Sign in at this computer or unlock the vault. The models then come back by themselves.
+        [unnamed] Sign in at that computer or unlock the vault. The models then come back by themselves.
+       *[other] Sign in at { $computer } or unlock the vault. The models then come back by themselves.
+    }

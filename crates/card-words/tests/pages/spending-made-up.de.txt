@@ -17,5 +17,3 @@ Ausgabenübersicht
 [ Nicht erlauben ]
 
 Ohne Genehmigung bleibt die Anfrage gesperrt.
-
-

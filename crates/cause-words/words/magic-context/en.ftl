@@ -1,4 +1,4 @@
-# Everything here is only read, so nothing was changed.
+# Most of these answer a read, so nothing was changed.
 
 # The app tried to read from the memory store, which couldn't answer. A memory is one thing that was remembered.
 memories_unreadable = The memories can’t be read at the moment.
@@ -46,10 +46,35 @@ function_unknown = This version of { -context-and-memory-manager } can’t do th
     .help = Update { -context-and-memory-manager }.
 
 # Not a read: while a backup was put back, this part couldn't open its files from the backup. CortexKit then puts the files from before back.
-store_unreadable = { -context-and-memory-manager } couldn’t read its part of the backup, so what was here before stays.
+store_unreadable = { $computer ->
+        [here] { -context-and-memory-manager } couldn’t read its part of the backup, so what was here before stays.
+        [unnamed] { -context-and-memory-manager } couldn’t read its part of the backup, so what was on that computer before stays.
+       *[other] { -context-and-memory-manager } couldn’t read its part of the backup, so what was on { $computer } before stays.
+    }
     .help = Try another backup.
 # Not a read: the backup itself was fine, but the memories, notes and chats made on this computer since couldn't be added to it.
 # CortexKit then puts the files from before back.
-kept_not_written = { -context-and-memory-manager } couldn’t add what you made on this computer to the backup, so what was here before stays.
+kept_not_written = { $computer ->
+        [here] { -context-and-memory-manager } couldn’t add what you made on this computer to the backup, so what was here before stays.
+        [unnamed] { -context-and-memory-manager } couldn’t add what you made on that computer to the backup, so what was there before stays.
+       *[other] { -context-and-memory-manager } couldn’t add what you made on { $computer } to the backup, so what was there before stays.
+    }
     .help = Try again. If this continues, let { -cortexkit } check itself.
     .command = ck doctor
+# Not a read: the backup is another computer's, and one of the Fonsos on this computer had moved here from it.
+fonso_not_made_here = { $computer ->
+        [here] A Fonso that lives on this computer now would lose newer data with this backup, so nothing was changed.
+        [unnamed] A Fonso that lives on that computer now would lose newer data with this backup, so nothing was changed.
+       *[other] A Fonso that lives on { $computer } now would lose newer data with this backup, so nothing was changed.
+    }
+    .help = Bring the backup back on another computer, or move this Fonso to another computer first.
+# These three stand beside a chat's status and say why its older part isn't being summarized at the moment. Nothing is lost, and the chat goes on.
+# The next entry, if there is one, is the exact reason in the words of { -ai-model-routing }, with what to do about it. So this one has no
+# advice of its own.
+summary_without_model = No AI model can summarize this chat at the moment.
+# The spending check was made at an earlier price or for another key or account. After ten minutes the next summary starts with a new check.
+summary_approval_changed = The price or the account for this chat’s summary changed after your spending limit was checked.
+    .help = The limit is checked again for the next summary.
+# Which spending limit isn't known, and it may not be reached at all, so the text must not say that it is.
+summary_totals_missing = This chat’s summaries wait because the spending on your other computers couldn’t be checked.
+    .help = It’s tried again every few minutes.

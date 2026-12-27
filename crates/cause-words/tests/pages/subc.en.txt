@@ -1,3 +1,22 @@
+continue_no_progress
+    all: The restore was started again three times and got no further.
+        help: Continue it, or undo it.
+
+copied_computer
+    all: CortexKit on this computer was copied from another computer, so it doesn’t run here yet.
+        help: Choose which of the two computers you go on with.
+        command: ck machine
+    on studio: CortexKit on studio was copied from another computer, so it doesn’t run there yet.
+        help: Choose which of the two computers you go on with.
+        command: ck machine
+    on one without a name: CortexKit on that computer was copied from another computer, so it doesn’t run there yet.
+        help: Choose which of the two computers you go on with.
+        command: ck machine
+
+module_not_stopped
+    all: A part of CortexKit didn’t stop, so its data couldn’t be replaced yet.
+        help: Continue the restore to try again.
+
 part_busy
     all: Credential Vault is busy with something else right now.
         help: Try again in a moment.
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: Look at the changes that wait for your approval.
     module without a name: newer-than-this can’t start until a change to its settings or its program is approved.
         help: Look at the changes that wait for your approval.
+
+replaced_computer
+    all: Another computer took the place of this one, so CortexKit doesn’t run here.
+        help: You can use this computer again. CortexKit then stops on the other one.
+        command: ck machine
+    on studio: Another computer took the place of studio, so CortexKit doesn’t run there.
+        help: You can use studio again. CortexKit then stops on the other computer.
+        command: ck machine
+    on one without a name: Another computer took the place of that one, so CortexKit doesn’t run there.
+        help: You can use that computer again. CortexKit then stops on the other one.
+        command: ck machine
 
 update_cut_off
     all: The last update ended without saying how it went.
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: Update the CortexKit service without restarting it? Requested by the program “~/bin/alfonso-helper”.
     who unknown: update the CortexKit service without restarting it. Warning: an unknown program wants this
         alone: Update the CortexKit service without restarting it? Warning: an unknown program wants this.
-

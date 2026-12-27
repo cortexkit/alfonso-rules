@@ -89,4 +89,3 @@ would_delete
         help: Sieh dir an, was gelöscht würde, und bestätige es, wenn du nichts mehr davon brauchst.
     on one without a name: Auf dem Computer sind Daten dieses Teils, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurden sie nicht gelöscht.
         help: Sieh dir an, was gelöscht würde, und bestätige es, wenn du nichts mehr davon brauchst.
-

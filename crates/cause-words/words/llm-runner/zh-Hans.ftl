@@ -99,6 +99,12 @@ model_retired = { $company ->
 model_list_waits = 目前无法检查模型列表，因此不会开始新的回复。恢复正常后会自动继续。
 model_list_changed = 写这条回复时，模型列表被替换了，因此回复中断了。
     .help = 请重新提问。
+spending_unsettled = “{ -spending-tracker }”还在统计你到目前为止的支出，所以暂时无法检查你的限额。
+    .help = 请过一分钟再试。
+replaced_send_unproven = 无法确定模型是否收到了第一条消息。系统不会自动重新发送这条消息。
+    .help = 请查看聊天。如果没有回复，请重新发送消息。
+selection_changed = 发送前模型又变了。消息未发送。
+    .help = 请重新发送消息，以使用当前选择的模型。
 speed_not_available = { $model ->
         [missing] 这个模型无法以你选择的速度运行。
        *[other] { $model } 无法以你选择的速度运行。

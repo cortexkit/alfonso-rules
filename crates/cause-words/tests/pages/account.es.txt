@@ -164,4 +164,3 @@ vault_key_gone
         help: Vuelve a iniciar sesión.
     on one without a name: La clave de cuenta de ese equipo ya no está en la bóveda.
         help: Vuelve a iniciar sesión.
-

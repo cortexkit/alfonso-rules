@@ -1,3 +1,22 @@
+continue_no_progress
+    all: Geri yükleme üç kez yeniden başlatıldı, ama ilerlemedi.
+        help: Geri yüklemeye devam edin veya geri yüklemeyi geri alın.
+
+copied_computer
+    all: Bu bilgisayardaki CortexKit başka bir bilgisayardan kopyalandı, bu yüzden burada henüz çalışmıyor.
+        help: Hangi bilgisayarla devam edeceğinizi seçin.
+        command: ck machine
+    on studio: studio bilgisayarındaki CortexKit başka bir bilgisayardan kopyalandı, bu yüzden orada henüz çalışmıyor.
+        help: Hangi bilgisayarla devam edeceğinizi seçin.
+        command: ck machine
+    on one without a name: O bilgisayardaki CortexKit başka bir bilgisayardan kopyalandı, bu yüzden orada henüz çalışmıyor.
+        help: Hangi bilgisayarla devam edeceğinizi seçin.
+        command: ck machine
+
+module_not_stopped
+    all: Bir CortexKit bölümü durmadığı için verileri henüz değiştirilemedi.
+        help: Yeniden denemek için geri yüklemeye devam edin.
+
 part_busy
     all: Kimlik Bilgileri Kasası şu anda başka bir işle meşgul.
         help: Biraz sonra yeniden deneyin.
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: Onayınızı bekleyen değişikliklere bakın.
     module without a name: Ayarlarındaki veya programındaki bir değişiklik onaylanana kadar newer-than-this başlatılamıyor.
         help: Onayınızı bekleyen değişikliklere bakın.
+
+replaced_computer
+    all: Başka bir bilgisayar bu bilgisayarın yerini aldı, bu yüzden CortexKit burada çalışmıyor.
+        help: Bu bilgisayarı yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
+        command: ck machine
+    on studio: Başka bir bilgisayar studio bilgisayarının yerini aldı, bu yüzden CortexKit orada çalışmıyor.
+        help: studio bilgisayarını yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
+        command: ck machine
+    on one without a name: Başka bir bilgisayar o bilgisayarın yerini aldı, bu yüzden CortexKit orada çalışmıyor.
+        help: O bilgisayarı yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
+        command: ck machine
 
 update_cut_off
     all: Son güncelleme, nasıl sonuçlandığını bildirmeden sona erdi.
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? İsteyen program: “~/bin/alfonso-helper”.
     who unknown: CortexKit hizmetini yeniden başlatmadan güncellemek. Dikkat: Bilinmeyen bir program istiyor
         alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? Dikkat: Bilinmeyen bir program istiyor.
-

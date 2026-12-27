@@ -225,7 +225,10 @@ fix_risky_not_allowed = This fix is risky, so it runs only if you allow it.
 fix_stop_failed = The part couldn’t be stopped for the fix.
     .help = Let { -cortexkit } check itself again before you try the fix once more.
     .command = ck doctor
-folder_has_unknown_files = The folder for { -cortexkit } isn’t empty, and setup doesn’t know what’s in it.
+folder_has_unknown_files = { $folder ->
+        [missing] The folder for { -cortexkit } isn’t empty, and setup doesn’t know what’s in it.
+       *[other] The folder { $folder } for { -cortexkit } isn’t empty, and setup doesn’t know what’s in it.
+    }
 folder_permissions = { $computer ->
         [here] Other accounts on this computer may have access to files of { -cortexkit }.
         [unnamed] Other accounts on that computer may have access to files of { -cortexkit }.
@@ -516,14 +519,26 @@ module_restarting = { $module ->
         [missing] A part of { -cortexkit } is restarting.
        *[other] { $module } is restarting.
     }
-module_setting_invalid = { $module ->
-        [missing] One of the saved settings has a value that this version doesn’t accept.
-       *[other] One of the saved settings of { $module } has a value that this version doesn’t accept.
+module_setting_invalid = { $setting ->
+        [missing] { $module ->
+                [missing] One of the saved settings has a value that this version doesn’t accept.
+               *[other] One of the saved settings of { $module } has a value that this version doesn’t accept.
+            }
+       *[other] { $module ->
+                [missing] The saved setting “{ $setting }” has a value that this version doesn’t accept.
+               *[other] The saved setting “{ $setting }” of { $module } has a value that this version doesn’t accept.
+            }
     }
     .help = Correct the value, or remove the setting.
-module_setting_unknown = { $module ->
-        [missing] This version doesn’t know one of the saved settings.
-       *[other] This version of { $module } doesn’t know one of the saved settings.
+module_setting_unknown = { $setting ->
+        [missing] { $module ->
+                [missing] This version doesn’t know one of the saved settings.
+               *[other] This version of { $module } doesn’t know one of the saved settings.
+            }
+       *[other] { $module ->
+                [missing] This version doesn’t know the saved setting “{ $setting }”.
+               *[other] This version of { $module } doesn’t know the saved setting “{ $setting }”.
+            }
     }
     .help = Correct its name, or remove the setting.
 module_settings_problems_partial = There are more problems with settings than can be shown at once.
@@ -829,7 +844,10 @@ proxy_refused = Your network’s proxy doesn’t let this connection through.
     }
 proxy_script_unsupported = Your network uses a script to choose its proxy. { -cortexkit } can’t use that, and it couldn’t connect without a proxy.
     .help = Enter the address of the proxy yourself. Whoever runs your network knows it.
-proxy_setting_invalid = { -cortexkit } can’t use the proxy setting that’s saved.
+proxy_setting_invalid = { $setting ->
+        [missing] { -cortexkit } can’t use the proxy setting that’s saved.
+       *[other] { -cortexkit } can’t use the saved proxy setting “{ $setting }”.
+    }
     .help = Correct the proxy setting.
 proxy_sign_in = Your network’s proxy wants a sign-in, so there’s no connection.
     .help = { $setting ->
@@ -906,7 +924,10 @@ service_not_running = { $computer ->
     }
     .help = Start it, then try again.
     .command = ck stack start
-service_port_in_use = Another program uses the port that the { -cortexkit } service needs.
+service_port_in_use = { $program ->
+        [missing] Another program uses port { $port }, which the { -cortexkit } service needs.
+       *[other] The program { $program } uses port { $port }, which the { -cortexkit } service needs.
+    }
     .help = Free the port, or choose another one in the settings.
 service_start_blocked = The { -cortexkit } service can’t start, because undoing an update isn’t finished.
     .help = Finish undoing the update first.
@@ -1081,6 +1102,10 @@ unfinished_safety_level = No safety level is chosen yet, so only the settings of
 unfinished_search_models = Search finds only the exact words, because the models for searching by meaning aren’t downloaded yet.
     .help = Run the setup again. It downloads the models.
     .command = ck setup
+# The setup ended before this step. Settings protection makes changes to settings wait for the person’s approval.
+unfinished_settings_protection = Settings protection isn’t on yet, so changes to the settings don’t wait for your approval.
+    .help = Run the setup again. It turns this protection on.
+    .command = ck setup
 unfinished_setup_cut_off = The setup ended before it was finished, so parts of { -cortexkit } can be missing.
     .help = Run the setup again. It does what’s missing.
     .command = ck setup
@@ -1104,25 +1129,67 @@ unfinished_vault_missing = Your Fonsos can’t sign in or use saved keys, becaus
 unfinished_vault_protection = Your Fonsos’ commands can’t use your saved keys.
     .help = Run the setup again. It turns on the protection that’s missing for this.
     .command = ck setup
-update_cleanup_blocked = The disk is almost full, but the saved data of an update can’t be deleted yet.
+# The app tried to check a part that is not installed on the computer it asked.
+unknown_module = { $computer ->
+        [here] { $module ->
+                [missing] The app asked to check a part that isn’t on this computer.
+               *[other] The app asked to check “{ $module }”, but it isn’t on this computer.
+            }
+        [unnamed] { $module ->
+                [missing] The app asked to check a part that isn’t on that computer.
+               *[other] The app asked to check “{ $module }”, but it isn’t on that computer.
+            }
+       *[other] { $module ->
+                [missing] The app asked to check a part that isn’t on { $computer }.
+               *[other] The app asked to check “{ $module }”, but it isn’t on { $computer }.
+            }
+    }
+update_cleanup_blocked = { $parts ->
+        [missing] The disk is almost full, but the saved data of an update can’t be deleted yet.
+       *[other] The disk is almost full, but the saved data of an update can’t be deleted yet. Parts in the update: { $parts }.
+    }
     .help = Free up some space elsewhere on the disk.
-update_closed_low_space = The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
+update_closed_low_space = { $parts ->
+        [missing] { $at ->
+                [missing] The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
+               *[other] The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Update time: { $at }.
+            }
+       *[other] { $at ->
+                [missing] The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Parts in the update: { $parts }.
+               *[other] The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Parts in the update: { $parts }. Update time: { $at }.
+            }
+    }
 update_did_not_start = It isn’t clear whether the update has started.
     .help = Look at the latest update before you try again.
 update_failed = The update failed, and every part has its old version.
     .help = Try again later.
-update_interrupted = { $step ->
-        [missing] An update stopped before it was finished.
-       *[other] { $total ->
-                [missing] An update stopped at step { $step }, before it was finished.
-               *[other] An update stopped at step { $step } of { $total }.
+update_interrupted = { $parts ->
+        [missing] { $step ->
+                [missing] An update stopped before it was finished.
+               *[other] { $total ->
+                        [missing] An update stopped at step { $step }, before it was finished.
+                       *[other] An update stopped at step { $step } of { $total }.
+                    }
+            }
+       *[other] { $step ->
+                [missing] An update stopped before it was finished. Parts in the update: { $parts }.
+               *[other] { $total ->
+                        [missing] An update stopped at step { $step }, before it was finished. Parts in the update: { $parts }.
+                       *[other] An update stopped at step { $step } of { $total }. Parts in the update: { $parts }.
+                    }
             }
     }
     .help = Look at the update, or undo it.
     .command = ck upgrade --undo
-update_module_unhealthy = { $module ->
-        [missing] A part of { -cortexkit } doesn’t work any more since an update.
-       *[other] { $module } doesn’t work any more since an update.
+update_module_unhealthy = { $parts ->
+        [missing] { $module ->
+                [missing] A part of { -cortexkit } doesn’t work any more since an update.
+               *[other] { $module } doesn’t work any more since an update.
+            }
+       *[other] { $module ->
+                [missing] A part of { -cortexkit } doesn’t work any more since an update. Parts in the update: { $parts }.
+               *[other] { $module } doesn’t work any more since an update. Parts in the update: { $parts }.
+            }
     }
     .help = Look at the update, or undo it.
     .command = ck upgrade --undo
@@ -1150,12 +1217,24 @@ update_recovery_failed = An earlier update stopped, and it could neither be fini
     .link = https://cortexkit.io/support
 update_run_not_found = The details of this update aren’t there any more.
     .help = Look at the latest update instead.
-update_running = An update is still running.
-update_undo_interrupted = Undoing an update stopped before it was finished.
+update_running = { $parts ->
+        [missing] An update is still running.
+       *[other] An update is still running. Parts in the update: { $parts }.
+    }
+update_undo_interrupted = { $parts ->
+        [missing] Undoing an update stopped before it was finished.
+       *[other] Undoing an update stopped before it was finished. Parts in the update: { $parts }.
+    }
     .help = Look at the update, or go on undoing it.
     .command = ck upgrade --undo
-update_undo_running = An update is being undone right now.
-update_undo_unconfirmed = It isn’t clear whether an update is still being undone.
+update_undo_running = { $parts ->
+        [missing] An update is being undone right now.
+       *[other] An update is being undone right now. Parts in the update: { $parts }.
+    }
+update_undo_unconfirmed = { $parts ->
+        [missing] It isn’t clear whether an update is still being undone.
+       *[other] It isn’t clear whether an update is still being undone. Parts in the update: { $parts }.
+    }
     .help = Look at the update again before you start { -cortexkit }.
 vault_did_not_restart = The { -credential-vault } was stopped and didn’t start again.
     .help = Start the { -cortexkit } service again. If that doesn’t help, let { -cortexkit } check itself.
@@ -1203,3 +1282,382 @@ verify_unavailable = { $computer ->
        *[other] “Verify it’s you” didn’t work on { $computer }.
     }
     .help = Try again, or do it on another paired device.
+
+# The chosen computer no longer matches an entry in the account’s list of computers.
+account_entry_changed = That computer could not be matched in your account.
+    .help = Choose its account entry again.
+
+# Reading the account’s list failed; this does not mean the list is empty.
+account_list_unreadable = { -cortexkit } can’t read your account’s list of computers.
+    .help = Try again.
+
+# The selected backup is no longer available. This does not say why it became unavailable.
+backup_changed = That backup is no longer available.
+    .help = Choose a backup again.
+
+# No backup was selected. Listing backups is a fixed command; choosing one needs its ID.
+backup_needed = No backup was chosen.
+    .help = List the backups, then choose one by its backup ID.
+    .command = ck restore --list
+
+# The chosen backup could not be made ready, or was not ready when the restore checked again.
+backup_not_ready = This backup isn’t ready to restore.
+    .help = Check your connection before continuing.
+
+# The list or details couldn’t be read. The backup may still exist and be usable.
+backup_unreadable = { -cortexkit } could not read the backup list or details.
+    .help = Try again.
+
+# This part keeps its data: it’s on a different disk and can’t be moved aside for undo.
+data_on_other_disk = { $module } uses another disk. Its data stays as it is.
+
+# A checklist title, not a warning: this is the lost computer’s last backup, not the new computer’s backup.
+delete_last_backup = { $computer ->
+        [unnamed] Delete the lost computer’s last backup when you no longer need it
+       *[other] Delete the last backup of { $computer } when you no longer need it
+    }
+
+# The restore couldn’t check the destination folders, so it changed nothing.
+destination_unreadable = { $computer ->
+        [here] { -cortexkit } could not check this computer’s data folders. Nothing has changed.
+        [unnamed] { -cortexkit } could not check that computer’s data folders. Nothing has changed.
+       *[other] { -cortexkit } could not check the data folders on { $computer }. Nothing has changed.
+    }
+    .short = Data folders not checked. Nothing changed.
+
+# Putting this restore away is blocked while it runs or while it still holds data that needs a decision.
+dismiss_not_allowed = This restore can’t be put away now.
+
+# A checklist title: an enabled search or speech feature is missing a local model.
+download_models = Download the models for search and speech
+    .help = The models are needed for the search or speech features you’ve turned on.
+
+# The backup download made no progress for five minutes. Continuing needs the restore’s ID.
+download_timed_out = The download didn’t go on for five minutes.
+    .help = Check your connection, then continue the restore.
+
+# Either the prepared backup data or its destination couldn’t be used. Don’t promise that nothing moved.
+folder_unreadable = The data from the backup or the folder it should go into can’t be used.
+    .short = Backup data or destination can’t be used
+
+# The check of local data that would be deleted was incomplete. Nothing changed.
+here_unreadable = { $computer ->
+        [here] { -cortexkit } could not check what would be lost on this computer. Nothing has changed.
+        [unnamed] { -cortexkit } could not check what would be lost on that computer. Nothing has changed.
+       *[other] { -cortexkit } could not check what would be lost on { $computer }. Nothing has changed.
+    }
+    .short = Possible losses not checked. Nothing changed.
+
+# Only one install, update, uninstall or restore can change the installation at a time.
+installer_busy = An install, update, uninstall, or restore is already running.
+    .help = Wait for it before continuing.
+
+# The program stopped while putting one part’s data in place; how far it got isn’t known.
+interrupted = The restore was interrupted while putting one part’s data in place.
+    .short = Interrupted while putting data in place
+
+# A checklist title: review the permissions on the computer that received the restored data.
+look_at_permissions = { $computer ->
+        [here] Look through the permissions on this computer
+        [unnamed] Look through the permissions on that computer
+       *[other] Look through the permissions on { $computer }
+    }
+    .help = Some of them have to be given again.
+
+# The plan no longer matches what would be deleted on the destination computer, not in the backup.
+loss_changed = { $computer ->
+        [here] What would be deleted on this computer has changed since you saw the plan.
+        [unnamed] What would be deleted on that computer has changed since you saw the plan.
+       *[other] What would be deleted on { $computer } has changed since you saw the plan.
+    }
+    .short = The list of data to be deleted has changed
+    .help = Make a new plan.
+
+# This version doesn’t understand the request about which of the two computers to use.
+machine_bad_args = This version doesn’t understand the request to choose which computer you go on with.
+    .short = This version doesn’t understand the choice
+    .help = Check for updates.
+
+# This version can’t keep both computers. Until a choice is made, CortexKit doesn’t run on the copy.
+machine_keep_both_not_yet = This version can’t keep both computers yet. Nothing in { -cortexkit } runs on the copied computer until you choose.
+    .short = The copied computer is waiting for your choice
+    .help = Choose which of the two computers you go on with.
+    .command = ck machine
+
+# The vault needs a recovery key or password, but couldn’t ask the person for it there.
+machine_needs_person = The vault needs your recovery key or password, but couldn’t ask you for it.
+    .short = The vault needs a recovery key or password
+    .help = Open the vault from a terminal.
+    .command = ck machine
+
+# There is no pending choice on the computer the message is about.
+machine_not_waiting = { $computer ->
+        [here] This computer isn’t waiting for you to choose which computer you go on with.
+        [unnamed] That computer isn’t waiting for you to choose which computer you go on with.
+       *[other] { $computer } isn’t waiting for you to choose which computer you go on with.
+    }
+    .short = No choice is pending
+
+# The running CortexKit service needs an update before it can ask which computer to use.
+machine_service_too_old = The { -cortexkit } service is too old to ask which computer you go on with.
+    .short = The service is too old to ask
+    .help = Install the update.
+
+# The service didn’t say whether CortexKit was copied to the computer; don’t say it was or wasn’t.
+machine_service_unreadable = { $computer ->
+        [here] The service didn’t say whether { -cortexkit } was copied to this computer.
+        [unnamed] The service didn’t say whether { -cortexkit } was copied to that computer.
+       *[other] The service didn’t say whether { -cortexkit } was copied to { $computer }.
+    }
+    .short = The service didn’t say if the computer was copied
+    .help = Check that { -cortexkit } is running, then try again.
+    .command = ck machine
+
+# The computer’s state changed while the question about which computer to use was open.
+machine_state_changed = { $computer ->
+        [here] This computer’s state has changed since you were asked which computer to use.
+        [unnamed] That computer’s state has changed since you were asked which computer to use.
+       *[other] The state of { $computer } has changed since you were asked which computer to use.
+    }
+    .short = The computer’s state has changed
+    .help = Open the question again.
+    .command = ck machine
+
+# The vault’s saved keys can’t be opened on the computer the message is about.
+machine_vault_closed = { $computer ->
+        [here] The saved keys can’t be opened on this computer.
+        [unnamed] The saved keys can’t be opened on that computer.
+       *[other] The saved keys can’t be opened on { $computer }.
+    }
+    .help = Use the recovery key or the password to open the vault.
+    .command = ck machine
+
+# The vault couldn’t be opened from where the request came from; use the affected computer’s terminal.
+machine_vault_not_opened = The saved keys couldn’t be opened from where you made the request.
+    .short = The saved keys couldn’t be opened
+    .help = { $computer ->
+            [here] Open the vault from a terminal on this computer.
+            [unnamed] Open the vault from a terminal on that computer.
+           *[other] Open the vault from a terminal on { $computer }.
+        }
+    .command = ck machine
+
+# This version of Credential Vault can’t check whether its saved keys open on the computer.
+machine_vault_too_old = { $computer ->
+        [here] { -credential-vault } is too old to say whether the saved keys can be opened on this computer.
+        [unnamed] { -credential-vault } is too old to say whether the saved keys can be opened on that computer.
+       *[other] { -credential-vault } is too old to say whether the saved keys can be opened on { $computer }.
+    }
+    .short = The vault is too old to check the saved keys
+    .help = Install the update.
+
+# The vault couldn’t tell whether the keys open; neither success nor failure is known.
+machine_vault_unsure = { $computer ->
+        [here] { -credential-vault } couldn’t tell whether the saved keys can be opened on this computer.
+        [unnamed] { -credential-vault } couldn’t tell whether the saved keys can be opened on that computer.
+       *[other] { -credential-vault } couldn’t tell whether the saved keys can be opened on { $computer }.
+    }
+    .short = Couldn’t check whether the saved keys open
+    .help = Try again.
+    .command = ck machine
+
+# One part of CortexKit didn’t send a complete answer about its own restore.
+module_restore_failed = A part of { -cortexkit } didn’t report the full result of its restore.
+    .short = A part didn’t report its restore result
+
+# A part couldn’t start with the data restored from the backup.
+module_start_failed = A part of { -cortexkit } couldn’t start with the backup’s data.
+    .short = A part couldn’t start with the backup’s data
+
+# To approve a stopped restore again, the person needs a new plan showing what would be lost now.
+new_plan_needed = { $computer ->
+        [here] Nothing changed on this computer.
+        [unnamed] Nothing changed on that computer.
+       *[other] Nothing changed on { $computer }.
+    }
+    .help = Make a new restore plan to check what would be lost now.
+
+# A checklist title: set a new way to open the vault if its own key is ever lost.
+new_recovery_key = Create a new recovery key
+    .help = You can use it to open the vault if the vault loses its own key.
+
+# Connected Devices hasn’t read the list yet; this is not the same as an empty list.
+no_device_list = { -connected-devices } hasn’t read your account’s list of computers yet.
+    .short = The account’s list of computers isn’t ready
+    .help = Check the internet connection.
+
+# The restore needs more disk space than is available. The two sizes are supplied by the caller.
+no_room = There isn’t enough room to bring this data back. Space available: { $free_bytes }. Space needed: { $needed_bytes }.
+    .short = Not enough room for the restore
+    .help = Free up space and try again.
+
+# The destination computer hasn’t joined the person’s CortexKit account.
+not_in_account = { $computer ->
+        [here] This computer isn’t in your { -cortexkit } account yet.
+        [unnamed] That computer isn’t in your { -cortexkit } account yet.
+       *[other] { $computer } isn’t in your { -cortexkit } account yet.
+    }
+    .help = Join your account on that computer before restoring the backup.
+
+# The person didn’t approve starting, continuing or undoing the restore. Nothing changed in this attempt.
+operator_declined = The request wasn’t approved. Nothing has changed.
+
+# The service couldn’t get the person’s confirmation; this is not a refusal by the person.
+operator_presence_unavailable = { -cortexkit } couldn’t ask you to verify it’s you.
+
+# The restore details couldn’t be printed, regardless of the state of the restore itself.
+output_unavailable = { -cortexkit } could not print the restore details.
+
+# A checklist title: pair the phone with the computer that received the restored data.
+pair_phone = { $computer ->
+        [here] Pair your phone with this computer
+        [unnamed] Pair your phone with that computer
+       *[other] Pair your phone with { $computer }
+    }
+
+# The plan couldn’t be made for this backup; this does not say the backup itself is bad.
+plan_invalid = { -cortexkit } could not make a restore plan for this backup.
+    .help = Check for an update.
+
+# At least one installed program changed after the restore began. Undo needs the restore’s ID.
+programs_changed = { $computer ->
+        [here] The programs on this computer changed since this restore began.
+        [unnamed] The programs on that computer changed since this restore began.
+       *[other] The programs on { $computer } changed since this restore began.
+    }
+    .short = Programs changed during the restore
+    .help = Undo the restore, then make a new plan.
+
+# This version can’t remove the lost computer from the account as part of the restore.
+remove_lost_unavailable = This version of { -cortexkit } can’t remove a lost computer from your account during a restore.
+    .short = The restore can’t remove the lost computer
+    .help = Remove the lost computer from your account first, then start again.
+
+# No outcome came back. Don’t imply that the restore stopped, finished or will go on by itself.
+restore_interrupted = It isn’t clear how far the restore got.
+    .help = Check the restore’s status before trying again.
+
+# A restore is already open, whether it’s being confirmed, underway or waiting to continue.
+restore_open = A restore is already open.
+
+# The record couldn’t be written or checked. Moving a data folder now could put data at risk.
+restore_record_unreadable = Leave the data folders where they are. { -cortexkit } couldn’t check or record what changed.
+    .short = Leave the data folders where they are.
+    .help = Try continuing the restore without moving the folders.
+
+# Another process is already carrying out this same restore.
+restore_running = This restore is already running.
+
+# Continuing is not possible from the restore’s current state.
+resume_not_allowed = This restore can’t go on from where it is.
+    .help = Check its status.
+
+# There are too many local deletions to show in one question. The backup isn’t the thing being deleted.
+review_too_long = { $computer ->
+        [here] This restore would delete more data on this computer than one question can show.
+        [unnamed] This restore would delete more data on that computer than one question can show.
+       *[other] This restore would delete more data on { $computer } than one question can show.
+    }
+    .short = Too much data would be deleted to list
+    .help = Move or delete some of that data first.
+
+# The service couldn’t match the ID to a restore it knows about.
+run_unknown = { -cortexkit } could not find that restore.
+    .help = Check its restore ID.
+
+# The service couldn’t be reached or didn’t confirm the request. Don’t say whether it went through.
+service_unavailable = { -cortexkit } couldn’t confirm what happened to the restore request.
+    .short = What happened to the request is unclear
+    .help = Check the restore’s status before trying again.
+
+# This version can’t apply the settings in a plan that was already confirmed.
+settings_unavailable = This version of { -cortexkit } can’t apply the settings in that restore plan.
+    .short = Settings in the plan can’t be applied
+    .help = Make a new plan before continuing.
+
+# CortexKit couldn’t work out how much space this restore would need. Nothing changed.
+space_unknown = { -cortexkit } could not check how much room this backup needs. Nothing has changed.
+    .short = Space needed unknown. Nothing changed.
+
+# One part didn’t finish starting with the backup’s data. Don’t say that startup failed for good.
+start_timed_out = This part didn’t finish starting with the backup’s data.
+    .short = A part hasn’t finished starting
+
+# A program from an earlier attempt is still changing this part’s data. Nothing else was changed.
+still_writing = A program from an earlier attempt is still working on this part’s data. Nothing else was changed.
+    .short = Still working on the data. Nothing else changed.
+    .help = Try again when it has ended.
+
+# The plan would delete more than 200 Fonsos on the destination computer, not Fonsos in the backup.
+too_many_fonsos = { $computer ->
+        [here] More than 200 Fonsos on this computer would be deleted, too many to show one by one.
+        [unnamed] More than 200 Fonsos on that computer would be deleted, too many to show one by one.
+       *[other] More than 200 Fonsos on { $computer } would be deleted, too many to show one by one.
+    }
+    .short = Too many Fonsos would be deleted to list
+    .help = Move or delete them first.
+
+# There’s nothing from this restore that can be undone now.
+undo_not_allowed = There’s nothing to undo from this restore now.
+
+# The restore needs an update to CortexKit or one of its parts before it can proceed.
+# $parts: which ones, if they’re known.
+update_first = { $parts ->
+        [missing] { -cortexkit } needs an update before you can continue the restore.
+        [one] { $parts } needs an update before you can continue the restore.
+       *[other] These parts need an update before you can continue the restore: { $parts }.
+    }
+    .short = An update is needed to continue the restore
+    .help = Update { -cortexkit } first.
+
+# At least one installed part is too old to use the data in this backup.
+update_required = This backup needs a newer version.
+    .help = Update { -cortexkit } first.
+
+# The backup is from an account other than the one the person is using for this restore.
+wrong_account = The backup is from a different account.
+    .help = Choose a backup from this account.
+
+# The backup is sealed with the recovery key of the account. Nothing is wrong with the backup.
+needs_recovery_key = The backup can’t be opened without the recovery key of your account.
+    .short = The backup needs your recovery key
+    .help = Enter the recovery key to continue the restore.
+
+# The restore reads the backup through the person’s CortexKit account.
+needs_sign_in = You need to be signed in to your { -cortexkit } account to restore a backup.
+    .short = Sign in to restore the backup
+    .help = Sign in, then continue the restore.
+
+# The account’s backup or its list of computers couldn’t be checked just now. That doesn’t say that either is wrong.
+plan_not_confirmed = { -cortexkit } couldn’t check the backup or the computers in your account just now.
+    .short = Couldn’t check the backup or the computers
+    .help = Check the internet connection, then try again.
+
+# The key that was typed doesn’t fit. The backup is all right.
+recovery_key_wrong = That recovery key didn’t open your account’s backup.
+    .help = Check the recovery key, then enter it again.
+
+# A backup that was finished before the first recovery key can’t be opened with a later one, only a new backup can. Don’t say that the account
+# has no key: maybe only its copy in the account is missing. Don’t advise replacing a key that is there.
+recovery_not_set_up = This backup can’t be opened with a recovery key, because none was set up when it was made.
+    .short = No recovery key was set up for this backup
+    .help = If the old computer still works, set up a recovery key there and make a new backup. Then restore that one.
+
+# The vault itself failed at the check. That says nothing about the key.
+recovery_unavailable = The vault couldn’t check the recovery key.
+    .help = Try again.
+
+# No connection to the account. That says nothing about the key.
+recovery_unreachable = Your { -cortexkit } account couldn’t be reached, so the recovery key wasn’t checked.
+    .short = Couldn’t check the recovery key
+    .help = Check the internet connection, then try again.
+
+# Undoing would put the old data back, but the setting for the folder names another place now. $module: the part whose folder it is.
+restore_data_moved = The setting for the data folder of { $module } has changed since the restore, so nothing was moved.
+    .short = The setting for a data folder has changed
+    .help = Change the setting for the folder back, then try again.
+
+# A file or folder stands where the restore has to put one. It may be the person’s own. $path: where it is.
+restore_name_taken = Something already exists where the restore has to put something: { $path }.
+    .short = A name that the restore needs is taken
+    .help = Look at what’s there. If you don’t need it, move it somewhere else, then try again.

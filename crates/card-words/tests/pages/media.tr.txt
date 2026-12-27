@@ -91,5 +91,3 @@ Harcama Takibi
 
 [ Bir kez izin ver ]
 [ İzin verme ]
-
-

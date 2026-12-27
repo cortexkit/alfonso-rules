@@ -1543,6 +1543,9 @@ steps/ask_updated_now
 steps/ask_updated_title
     Updated the ask
 
+steps/automation_did
+    Managed automations
+
 steps/automation_now
     Managing automations
 

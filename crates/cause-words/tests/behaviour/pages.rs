@@ -36,6 +36,8 @@ fn all_sentences_read_as_they_did() {
             ("cortexkit-restore", module("cortexkit-restore", language)),
             ("cortexkit-store", module("cortexkit-store", language)),
             ("cortexkit-tls", module("cortexkit-tls", language)),
+            ("engram", module("engram", language)),
+            ("entorhinal", module("entorhinal", language)),
             ("fusiform", module("fusiform", language)),
             ("insula", module("insula", language)),
             ("llm-runner", module("llm-runner", language)),
@@ -70,17 +72,111 @@ fn all_sentences_read_as_they_did() {
     );
 }
 
+#[test]
+fn aft_pages_keep_the_released_causes_phrases_and_commands() {
+    let list = CauseList::parse(include_str!("../../words/aft/causes.json")).unwrap();
+    assert_eq!(list.causes.len(), 68);
+    assert_eq!(list.phrases.len(), 45);
+    let commands = [
+        ("bubblewrap_install_apt", "sudo apt install bubblewrap"),
+        ("bubblewrap_install_dnf", "sudo dnf install bubblewrap"),
+        (
+            "bubblewrap_needs_ubuntu_setup",
+            r#"sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict""#,
+        ),
+        ("data_format_file_unreadable", "ck doctor --issue"),
+        (
+            "plugin_needs_update",
+            "npx @cortexkit/aft@latest doctor --fix",
+        ),
+        (
+            "saved_keys_need_memory_protection",
+            "ck setup operator-prompt",
+        ),
+        ("settings_retired_keys", "ck doctor --fix"),
+        ("tools_not_ready", "ck doctor"),
+        (
+            "windows_sandbox_needs_shell",
+            "winget install --id Microsoft.PowerShell --source winget",
+        ),
+    ];
+    for language in Language::ALL {
+        for cause in &list.causes {
+            let expected = commands
+                .iter()
+                .find_map(|(code, command)| (*code == cause.code).then_some(*command));
+            for (label, values, on) in samples(&cause.values, language) {
+                let entry =
+                    json!({"code": cause.code, "group": cause.group.as_str(), "values": values});
+                let asked = Asked {
+                    module: "aft",
+                    changes: false,
+                    same_again: false,
+                    on,
+                };
+                let told = told_when(language, &entry, &asked);
+                assert!(told.is_known, "{}: {label}", cause.code);
+                assert_eq!(told.says.language, language, "{}: {label}", cause.code);
+                assert_eq!(told.command, expected, "{}: {label}", cause.code);
+            }
+        }
+    }
+}
+
 fn module(module: &str, language: Language) -> String {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))
         .join("words")
         .join(module)
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
+    if module == "ck" {
+        assert_eq!(list.causes.len(), 350);
+    }
+    let backup_and_restore = module == "engram";
+    if backup_and_restore {
+        assert_eq!(
+            list.causes.iter().filter(|cause| !cause.retired).count(),
+            92
+        );
+    }
     let mut page = String::new();
     for cause in list.causes.iter().filter(|cause| !cause.retired) {
         let _ = writeln!(page, "{}", cause.code);
         let mut before = BTreeSet::new();
-        for (label, values, on) in samples(&cause.values, language) {
+        let mut samples = if backup_and_restore {
+            backup_samples(&cause.values, language)
+        } else {
+            samples(&cause.values, language)
+        };
+        if module == "aft" && cause.code == "settings_invalid_jsonc" {
+            samples.push(("without path or line".to_owned(), Map::new(), Where::Here));
+        }
+        let ck_updated = module == "ck"
+            && matches!(
+                cause.code.as_str(),
+                "folder_has_unknown_files"
+                    | "module_setting_invalid"
+                    | "module_setting_unknown"
+                    | "no_room"
+                    | "proxy_setting_invalid"
+                    | "service_port_in_use"
+                    | "unknown_module"
+                    | "update_cleanup_blocked"
+                    | "update_closed_low_space"
+                    | "update_interrupted"
+                    | "update_module_unhealthy"
+                    | "update_running"
+                    | "update_undo_interrupted"
+                    | "update_undo_running"
+                    | "update_undo_unconfirmed"
+            );
+        if ck_updated {
+            samples.extend(without_optional_values(&cause.values, &samples[0].1));
+        }
+        for (label, mut values, on) in samples {
+            if ck_updated {
+                ck_values(&cause.code, &mut values, language);
+            }
             let entry =
                 json!({"code": cause.code, "group": cause.group.as_str(), "values": values});
             let asked = Asked {
@@ -91,6 +187,16 @@ fn module(module: &str, language: Language) -> String {
             };
             let told = told_when(language, &entry, &asked);
             assert!(told.is_known, "{module}/{} with {entry}", cause.code);
+            if backup_and_restore
+                || ck_updated
+                || (module == "llm-runner" && cause.code == "spending_unsettled")
+            {
+                assert_eq!(
+                    told.says.language, language,
+                    "{module}/{}: {label}",
+                    cause.code
+                );
+            }
             write(&mut page, &label, &told, language, &mut before);
         }
         page.push('\n');
@@ -252,6 +358,10 @@ fn module(module: &str, language: Language) -> String {
         }
         page.push('\n');
     }
+    // The empty line separates entries; it doesn't belong after the last one.
+    if page.ends_with("\n\n") {
+        page.pop();
+    }
     page
 }
 
@@ -392,6 +502,126 @@ fn monthly_scopes(definition: &PhraseDefinition) -> Vec<(String, Map<String, Val
 /// The label of a set of parts of CortexKit with one that somebody else made.
 const SOMEBODY_ELSES: &str = "with a part of somebody else";
 
+/// A report can leave out more than one optional detail, independently of the others.
+fn without_optional_values(
+    specs: &[ValueSpec],
+    full: &Map<String, Value>,
+) -> Vec<(String, Map<String, Value>, Where)> {
+    let names: Vec<_> = specs
+        .iter()
+        .filter(|value| value.optional)
+        .map(|value| value.name.as_str())
+        .collect();
+    (0_usize..1 << names.len())
+        .filter(|mask| mask.count_ones() > 1)
+        .map(|mask| {
+            let mut values = full.clone();
+            let mut omitted = Vec::new();
+            for (i, &name) in names.iter().enumerate() {
+                if mask & (1 << i) != 0 {
+                    values.remove(name);
+                    omitted.push(name);
+                }
+            }
+            (
+                format!("without {}", omitted.join(" or ")),
+                values,
+                Where::Here,
+            )
+        })
+        .collect()
+}
+
+fn ck_values(code: &str, values: &mut Map<String, Value>, language: Language) {
+    for (name, value) in values {
+        *value = match name.as_str() {
+            "folder" => json!("~/CortexKit"),
+            "free_bytes" if code == "no_room" => json!(2_000_000),
+            "module" if code == "unknown_module" => json!({"text": "example-tools"}),
+            "parts" => {
+                let names: Vec<_> = ["insula", "cingulate"]
+                    .into_iter()
+                    .map(|id| known_name(Of::Module, id, language).unwrap())
+                    .collect();
+                json!({"names": names, "total": names.len()})
+            }
+            "port" => json!(8080),
+            "program" => json!("nginx"),
+            "setting" if code == "proxy_setting_invalid" => json!("network.proxy"),
+            "setting" => json!("tools.timeout"),
+            _ => continue,
+        };
+    }
+}
+
+/// Backup and Restore gives the space and dates it knows, even when it knows only one of them.
+fn backup_samples(
+    values: &[ValueSpec],
+    language: Language,
+) -> Vec<(String, Map<String, Value>, Where)> {
+    let mut cases = vec![(Vec::new(), Map::new())];
+    for spec in values {
+        let forms = match spec.name.as_str() {
+            "computer_name" => vec![(String::new(), json!("Laptop"))],
+            "free" => vec![(String::new(), json!(2_000_000))],
+            _ => forms(spec),
+        };
+        let options: Vec<_> = forms
+            .into_iter()
+            .map(|(label, value)| {
+                let label = if label.is_empty() {
+                    spec.name.clone()
+                } else {
+                    format!("{} {label}", spec.name)
+                };
+                (label, Some(value))
+            })
+            .chain(
+                spec.optional
+                    .then(|| (format!("without {}", spec.name), None)),
+            )
+            .collect();
+        cases = cases
+            .into_iter()
+            .flat_map(|(labels, values)| {
+                options.iter().map(move |(label, value)| {
+                    let mut labels = labels.clone();
+                    labels.push(label.clone());
+                    let mut values = values.clone();
+                    if let Some(value) = value {
+                        values.insert(spec.name.clone(), value.clone());
+                    }
+                    (labels, values)
+                })
+            })
+            .collect();
+    }
+    cases
+        .into_iter()
+        .flat_map(|(labels, values)| {
+            [
+                ("here", Where::Here),
+                (
+                    "on studio",
+                    cause_words::on_computer("studio", Some("c1"), language),
+                ),
+                (
+                    "on one without a name",
+                    cause_words::on_computer("", None, language),
+                ),
+            ]
+            .map(|(place, on)| {
+                let label = if labels.is_empty() {
+                    place.to_owned()
+                } else {
+                    format!("{place}, {}", labels.join(", "))
+                };
+                (label, values.clone(), on)
+            })
+        })
+        .collect()
+}
+
 /// A first sample with everything in it, and then one for each other form that a value can have.
 fn samples(values: &[ValueSpec], language: Language) -> Vec<(String, Map<String, Value>, Where)> {
     let full: Map<String, Value> = values
@@ -530,6 +760,7 @@ fn shown(sentence: &Sentence) -> String {
                 out.push_str(text);
             }
             Piece::Count(count) => out.push_str(&count.to_string()),
+            Piece::Size(2_000_000) => out.push_str("2 MB"),
             Piece::Size(_) => out.push_str("5 MB"),
             Piece::Money { .. } => out.push_str("20 USD"),
             Piece::Time { form, .. } => out.push_str(match form {

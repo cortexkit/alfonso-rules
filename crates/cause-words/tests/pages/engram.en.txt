@@ -1,0 +1,626 @@
+account_gone
+    here: The backup account and its cloud copies were deleted. This computer has stopped making backups.
+        short: Backup account and cloud copies deleted
+        help: Keep your original files. Set up backup again to protect new changes.
+    on studio: The backup account and its cloud copies were deleted. studio has stopped making backups.
+        short: Backup account and cloud copies deleted
+        help: Keep your original files. Set up backup again to protect new changes.
+    on one without a name: The backup account and its cloud copies were deleted. That computer has stopped making backups.
+        short: Backup account and cloud copies deleted
+        help: Keep your original files. Set up backup again to protect new changes.
+
+archive_cleanup_pending
+    here: The computer hasn’t finished cleaning up after an archive task was interrupted.
+        short: Archive cleanup isn’t finished
+        help: It will try again. Keep the archive files in place.
+
+archive_in_use
+    here: The archive is in use.
+        help: Wait for the other task to finish.
+
+archive_not_found
+    here: The archive isn’t available.
+        help: Check that the archive file is still on the computer.
+
+archive_protection_unavailable
+    here: The requested protection for this archive isn’t available.
+
+archive_ticket_unknown
+    here: The password for this archive needs to be confirmed again.
+        help: Enter the password again.
+
+archive_unreadable
+    here: The archive couldn’t be opened.
+        help: Keep the file. Check that you’re using the right account or password.
+
+backup_cleanup_halted
+    here: Automatic cleanup stopped to protect backup data. Cloud storage may fill up.
+        short: Automatic backup cleanup stopped
+        help: Check the available storage and contact support before deleting anything.
+
+backup_exclusion_refused
+    here: The computer couldn’t apply a rule about what to leave out of the backup.
+        short: A backup rule couldn’t be applied
+        help: Check the backup rules for the affected data.
+
+backup_files_left_out
+    here: Some files were left out of the backup. Their newest contents may exist only on this computer.
+        short: Some files weren’t backed up
+        help: Check the affected files before removing the originals.
+    on studio: Some files were left out of the backup. Their newest contents may exist only on studio.
+        short: Some files weren’t backed up
+        help: Check the affected files before removing the originals.
+    on one without a name: Some files were left out of the backup. Their newest contents may exist only on that computer.
+        short: Some files weren’t backed up
+        help: Check the affected files before removing the originals.
+
+backup_journal_large
+    here: The list of files and changes in this backup is getting close to its size limit.
+        short: Backup list nearing its size limit
+        help: Check the backup selection before adding more folders.
+
+backup_list_rejected
+    here: A part of CortexKit supplied a backup list that couldn’t be used. Recent changes may be missing.
+        short: A backup list couldn’t be used
+        help: Check the affected part and its backup list before relying on this backup.
+
+backup_list_write_failed
+    here: The computer couldn’t save its backup list.
+        help: Check that the drive has free space and allows changes.
+
+backup_not_ready
+    here: Part of the backup wasn’t ready.
+        help: Check which data was included before relying on this backup.
+
+backup_project_over_limit
+    here: The backup reached its limit on the number of pieces it can store. Some project files may be missing or out of date.
+        short: Project backup reached its limit
+        help: Keep the originals and reduce the selection before the next backup.
+
+backup_project_skipped
+    here: A project folder couldn’t be included in this backup.
+        short: A project folder wasn’t backed up
+        help: Check that the folder is available and the computer can read its backup list.
+
+backup_retired_list_unavailable
+    here: The computer couldn’t refresh information about data no longer being backed up.
+        short: Couldn’t refresh what’s no longer backed up
+        help: Check again before removing a last copy.
+
+backup_source_missing
+    here: Data that used to be backed up couldn’t be found on this computer.
+        short: Couldn’t find the data to back up
+        help: Check whether the files were moved or the drive was disconnected.
+    on studio: Data that used to be backed up couldn’t be found on studio.
+        short: Couldn’t find the data to back up
+        help: Check whether the files were moved or the drive was disconnected.
+    on one without a name: Data that used to be backed up couldn’t be found on that computer.
+        short: Couldn’t find the data to back up
+        help: Check whether the files were moved or the drive was disconnected.
+
+backup_verification_failed
+    here: A check of the cloud backup found a problem. Some files may not come back from it.
+        short: Cloud backup check found a problem
+        help: Keep the originals and earlier backups. Check another restore point before relying on this one.
+
+backup_verification_inconclusive
+    here: The last backup check couldn’t tell whether the data was intact.
+        short: Backup check was inconclusive
+        help: Keep your other copies and check the backup again when the cloud is reachable.
+
+backup_verification_unknown
+    here: The result of the last backup check couldn’t be read.
+        short: Backup check result couldn’t be read
+        help: Keep the originals and check the backup again.
+
+busy
+    here: The computer can’t handle this backup request right now.
+        help: Check whether another task is running. If the problem continues, check the service.
+
+caller_forbidden
+    here: This app isn’t allowed to do that.
+
+capture_halted
+    here: This computer has stopped making new backups.
+        help: Check for waiting uploads and failed backups. Fix the problem before starting another backup.
+    on studio: studio has stopped making new backups.
+        help: Check for waiting uploads and failed backups. Fix the problem before starting another backup.
+    on one without a name: That computer has stopped making new backups.
+        help: Check for waiting uploads and failed backups. Fix the problem before starting another backup.
+
+capture_repeated_failures
+    here, failures 2, first_failure: Automatic backups stopped after 2 attempts failed in a row. First failed attempt: 09:00.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 2, without first_failure: Automatic backups stopped after 2 attempts failed in a row.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 0, first_failure: Automatic backups stopped after several attempts failed in a row. First failed attempt: 09:00.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 0, without first_failure: Automatic backups stopped after several attempts failed in a row.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 1, first_failure: Automatic backups stopped after one failed attempt. First failed attempt: 09:00.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 1, without first_failure: Automatic backups stopped after one failed attempt.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 5, first_failure: Automatic backups stopped after 5 attempts failed in a row. First failed attempt: 09:00.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 5, without first_failure: Automatic backups stopped after 5 attempts failed in a row.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 1000000, first_failure: Automatic backups stopped after 1000000 attempts failed in a row. First failed attempt: 09:00.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+    here, failures 1000000, without first_failure: Automatic backups stopped after 1000000 attempts failed in a row.
+        short: Automatic backups stopped after failures
+        help: Check the last backup error. Fix the problem, then start a backup to check that it’s fixed.
+
+capture_waiting_for_uploads
+    here, waiting 2: This computer has stopped making new backups because 2 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on studio, waiting 2: studio has stopped making new backups because 2 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on one without a name, waiting 2: That computer has stopped making new backups because 2 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    here, waiting 0: This computer has stopped making new backups because earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on studio, waiting 0: studio has stopped making new backups because earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on one without a name, waiting 0: That computer has stopped making new backups because earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    here, waiting 1: This computer has stopped making new backups because one earlier backup is waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on studio, waiting 1: studio has stopped making new backups because one earlier backup is waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on one without a name, waiting 1: That computer has stopped making new backups because one earlier backup is waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    here, waiting 5: This computer has stopped making new backups because 5 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on studio, waiting 5: studio has stopped making new backups because 5 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on one without a name, waiting 5: That computer has stopped making new backups because 5 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    here, waiting 1000000: This computer has stopped making new backups because 1000000 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on studio, waiting 1000000: studio has stopped making new backups because 1000000 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+    on one without a name, waiting 1000000: That computer has stopped making new backups because 1000000 earlier backups are waiting to upload.
+        short: Waiting uploads are blocking new backups
+        help: Check the connection and the storage limit. Automatic backups can resume when there’s room in the queue.
+
+clock_wrong
+    here: The computer’s clock is wrong, so it can’t use cloud backup.
+        short: Wrong clock blocks cloud backup
+        help: Turn on automatic date and time.
+
+cloud_purged
+    here: These cloud backups were deleted. The files left on this computer aren’t a complete backup.
+        short: Cloud backups deleted; remaining files aren’t a full backup
+        help: Keep your original files and any copies you exported.
+    on studio: These cloud backups were deleted. The files left on studio aren’t a complete backup.
+        short: Cloud backups deleted; remaining files aren’t a full backup
+        help: Keep your original files and any copies you exported.
+    on one without a name: These cloud backups were deleted. The files left on that computer aren’t a complete backup.
+        short: Cloud backups deleted; remaining files aren’t a full backup
+        help: Keep your original files and any copies you exported.
+
+cloud_read_error
+    here: The computer couldn’t read part of the cloud backup. That alone doesn’t mean it’s damaged.
+        short: Couldn’t read part of the cloud backup
+        help: Check the connection and access to the backup.
+
+cloud_unavailable
+    here: The backup service couldn’t be reached or couldn’t answer.
+
+cloud_unreachable
+    here: The computer couldn’t reach the backup service.
+
+export_cloud_not_configured
+    here: This computer isn’t set up to export from cloud backup.
+    on studio: studio isn’t set up to export from cloud backup.
+    on one without a name: That computer isn’t set up to export from cloud backup.
+
+export_failed
+    here: The export failed. Files in the destination may be incomplete.
+        short: Export failed; files may be incomplete
+        help: Keep the original backup and check the destination before exporting again.
+
+export_incomplete
+    here: Some files are missing from the exported backup.
+        help: Don’t rely on this copy. Keep the original backup.
+
+internal_error
+    here: Something went wrong in Backup and Restore.
+
+interrupted_by_restart
+    here: A restart interrupted the task.
+        help: Check what’s already in the destination before trying again.
+
+invalid_request
+    here: The backup request couldn’t be used.
+
+job_cancelled
+    here: The task was cancelled.
+
+key_change_needs_person
+    here, computer_name: Until the keys change, the removed computer could still read new backups if it gets hold of them.
+        short: Action needed to change backup keys
+        help: Remove Laptop from the backup again to finish changing the keys.
+    here, without computer_name: Until the keys change, the removed computer could still read new backups if it gets hold of them.
+        short: Action needed to change backup keys
+        help: Remove that computer from the backup again to finish changing the keys.
+
+key_change_owed
+    here: Until the keys change, the removed computer could still read new backups if it gets hold of them.
+        short: Backup key change still pending
+        help: The remaining computers will try to finish changing the keys automatically.
+
+keys_missing
+    here: The vault couldn’t find this computer’s backup keys. This doesn’t mean the cloud copies were deleted.
+        short: Backup keys couldn’t be found
+        help: If the keys stay missing, use another computer in the backup or your recovery key. Don’t delete the backup.
+    on studio: The vault couldn’t find the backup keys for studio. This doesn’t mean the cloud copies were deleted.
+        short: Backup keys couldn’t be found
+        help: If the keys stay missing, use another computer in the backup or your recovery key. Don’t delete the backup.
+    on one without a name: The vault couldn’t find that computer’s backup keys. This doesn’t mean the cloud copies were deleted.
+        short: Backup keys couldn’t be found
+        help: If the keys stay missing, use another computer in the backup or your recovery key. Don’t delete the backup.
+
+keys_out_of_date
+    here: This computer needs updated keys to make new backups. It can’t open backups that need the missing keys.
+        short: New backups need current keys
+        help: Bring another paired computer with the current keys online. The computers request the keys automatically.
+    on studio: studio needs updated keys to make new backups. It can’t open backups that need the missing keys.
+        short: New backups need current keys
+        help: Bring another paired computer with the current keys online. The computers request the keys automatically.
+    on one without a name: That computer needs updated keys to make new backups. It can’t open backups that need the missing keys.
+        short: New backups need current keys
+        help: Bring another paired computer with the current keys online. The computers request the keys automatically.
+
+keys_unavailable
+    here: The computer couldn’t get the backup keys from the vault. Work that needs those keys has to wait.
+        short: Waiting for backup keys from the vault
+        help: Check that the vault is running and unlocked. The computer checks again automatically.
+
+keystore_unreadable
+    here: This computer can’t read its backup setup. The cloud copies may still be available from another computer.
+        short: Backup setup couldn’t be read
+        help: Keep the backup files. Check that the computer can read its disk.
+    on studio: studio can’t read its backup setup. The cloud copies may still be available from another computer.
+        short: Backup setup couldn’t be read
+        help: Keep the backup files. Check that the computer can read its disk.
+    on one without a name: That computer can’t read its backup setup. The cloud copies may still be available from another computer.
+        short: Backup setup couldn’t be read
+        help: Keep the backup files. Check that the computer can read its disk.
+
+keystore_vault_conflict
+    here: The keys in the vault don’t match this computer’s backup setup. They can’t be used together.
+        short: The vault’s keys don’t match the backup setup
+        help: Keep both copies. Check whether the vault or the backup setup was restored from a different computer.
+    on studio: The keys in the vault don’t match the backup setup on studio. They can’t be used together.
+        short: The vault’s keys don’t match the backup setup
+        help: Keep both copies. Check whether the vault or the backup setup was restored from a different computer.
+    on one without a name: The keys in the vault don’t match that computer’s backup setup. They can’t be used together.
+        short: The vault’s keys don’t match the backup setup
+        help: Keep both copies. Check whether the vault or the backup setup was restored from a different computer.
+
+local_read_error
+    here: The computer couldn’t read some of its local backup files.
+        short: Couldn’t read some backup files on disk
+        help: Check the drive and keep the original files.
+
+network_metered
+    here: Automatic uploads are waiting because this connection may charge by the amount of data used.
+        short: Uploads waiting: this connection may charge for data
+        help: Use another network or allow uploads on networks that may charge by data use.
+
+not_enough_disk_space
+    here, free, needed: There isn’t enough room on this computer to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    on studio, free, needed: There isn’t enough room on studio to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    on one without a name, free, needed: There isn’t enough room on that computer to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    here, free, without needed: There isn’t enough room on this computer to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. Free some disk space. Automatic backups will try again.
+    on studio, free, without needed: There isn’t enough room on studio to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. Free some disk space. Automatic backups will try again.
+    on one without a name, free, without needed: There isn’t enough room on that computer to make the backup.
+        short: Not enough space to make the backup
+        help: There’s 2 MB free. Free some disk space. Automatic backups will try again.
+    here, without free, needed: There isn’t enough room on this computer to make the backup.
+        short: Not enough space to make the backup
+        help: The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    on studio, without free, needed: There isn’t enough room on studio to make the backup.
+        short: Not enough space to make the backup
+        help: The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    on one without a name, without free, needed: There isn’t enough room on that computer to make the backup.
+        short: Not enough space to make the backup
+        help: The backup needs about 5 MB. Free some disk space. Automatic backups will try again.
+    here, without free, without needed: There isn’t enough room on this computer to make the backup.
+        short: Not enough space to make the backup
+        help: Free some disk space. Automatic backups will try again.
+    on studio, without free, without needed: There isn’t enough room on studio to make the backup.
+        short: Not enough space to make the backup
+        help: Free some disk space. Automatic backups will try again.
+    on one without a name, without free, without needed: There isn’t enough room on that computer to make the backup.
+        short: Not enough space to make the backup
+        help: Free some disk space. Automatic backups will try again.
+
+not_enrolled
+    here: This computer isn’t part of the requested backup.
+        help: Check which account and computer you selected.
+    on studio: studio isn’t part of the requested backup.
+        help: Check which account and computer you selected.
+    on one without a name: That computer isn’t part of the requested backup.
+        help: Check which account and computer you selected.
+
+not_in_backup
+    here: This computer was removed from your backups.
+    on studio: studio was removed from your backups.
+    on one without a name: That computer was removed from your backups.
+
+object_corrupt
+    here: Part of the backup is damaged or doesn’t match the expected data.
+        short: Part of the backup is damaged or doesn’t match
+        help: Keep the originals and try another restore point.
+
+objects_unavailable
+    here: Some of the data needed for this backup isn’t available.
+        short: Some backup data isn’t available
+        help: Keep the original files and try another restore point.
+
+operator_carrier_required
+    here: Only a trusted app can make this request.
+
+operator_declined
+    here: The request wasn’t approved.
+
+operator_presence_unavailable
+    here: The computer couldn’t verify it was you.
+        help: Check that you can answer the verification request on the computer.
+
+publish_cloud_not_configured
+    here: This computer isn’t set up for cloud backup.
+    on studio: studio isn’t set up for cloud backup.
+    on one without a name: That computer isn’t set up for cloud backup.
+
+publish_cloud_purged
+    here: The cloud backups were deleted. This computer can’t add to them.
+        short: Cloud backups deleted; can’t add to them
+        help: Keep your original files and set up backup again.
+    on studio: The cloud backups were deleted. studio can’t add to them.
+        short: Cloud backups deleted; can’t add to them
+        help: Keep your original files and set up backup again.
+    on one without a name: The cloud backups were deleted. That computer can’t add to them.
+        short: Cloud backups deleted; can’t add to them
+        help: Keep your original files and set up backup again.
+
+publish_device_not_enrolled
+    here: This computer is no longer listed for cloud backup.
+    on studio: studio is no longer listed for cloud backup.
+    on one without a name: That computer is no longer listed for cloud backup.
+
+publish_stale
+    here, last_upload: This computer hasn’t confirmed a recent cloud backup. Recent changes may exist only on this computer. Last full upload confirmed: 09:00.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+    on studio, last_upload: studio hasn’t confirmed a recent cloud backup. Recent changes may exist only there. Last full upload confirmed: 09:00.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+    on one without a name, last_upload: That computer hasn’t confirmed a recent cloud backup. Recent changes may exist only on that computer. Last full upload confirmed: 09:00.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+    here, without last_upload: This computer hasn’t confirmed a recent cloud backup. Recent changes may exist only on this computer.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+    on studio, without last_upload: studio hasn’t confirmed a recent cloud backup. Recent changes may exist only there.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+    on one without a name, without last_upload: That computer hasn’t confirmed a recent cloud backup. Recent changes may exist only on that computer.
+        short: No recent cloud backup confirmed
+        help: Check the connection, paused uploads and available cloud storage.
+
+publish_storage_ceiling_exceeded
+    here: The upload would exceed your cloud storage limit. The cloud doesn’t have this new backup.
+        short: Cloud storage limit kept this backup from uploading
+        help: Raise the limit or free space in cloud storage. Keep the files on this computer.
+    on studio: The upload would exceed your cloud storage limit. The cloud doesn’t have this new backup.
+        short: Cloud storage limit kept this backup from uploading
+        help: Raise the limit or free space in cloud storage. Keep the files on studio.
+    on one without a name: The upload would exceed your cloud storage limit. The cloud doesn’t have this new backup.
+        short: Cloud storage limit kept this backup from uploading
+        help: Raise the limit or free space in cloud storage. Keep the files on that computer.
+
+quota_below_used
+    here: The new storage limit is below the amount already in use.
+
+recovery_key_wrong
+    here: The recovery key didn’t open this backup.
+        help: Check that the key belongs to this backup.
+
+restore_database_check_problem
+    here: A database was damaged or couldn’t be checked.
+        help: Keep the original and check the restore result.
+
+restore_database_damaged_as_is
+    here, module: The database for Credential Vault was restored as it was. It was already damaged when it was backed up.
+        short: Damaged database restored as it was
+        help: Keep any other copies until you’ve checked the restored data.
+    here, module without a name: The database for newer-than-this was restored as it was. It was already damaged when it was backed up.
+        short: Damaged database restored as it was
+        help: Keep any other copies until you’ve checked the restored data.
+    here, without module: A database was restored as it was. It was already damaged when it was backed up.
+        short: Damaged database restored as it was
+        help: Keep any other copies until you’ve checked the restored data.
+
+restore_database_unchecked
+    here, module: The database for Credential Vault wasn’t restored. It couldn’t be checked for damage.
+        short: Unchecked database not restored
+        help: Keep the original and check another restore point.
+    here, module without a name: The database for newer-than-this wasn’t restored. It couldn’t be checked for damage.
+        short: Unchecked database not restored
+        help: Keep the original and check another restore point.
+    here, without module: A database wasn’t restored. It couldn’t be checked for damage.
+        short: Unchecked database not restored
+        help: Keep the original and check another restore point.
+
+restore_database_unchecked_as_is
+    here, module: The database for Credential Vault was restored but couldn’t be checked for damage.
+        short: Unchecked database was restored
+        help: Check the restored data before deleting other copies.
+    here, module without a name: The database for newer-than-this was restored but couldn’t be checked for damage.
+        short: Unchecked database was restored
+        help: Check the restored data before deleting other copies.
+    here, without module: A database was restored but couldn’t be checked for damage.
+        short: Unchecked database was restored
+        help: Check the restored data before deleting other copies.
+
+restore_failed
+    here: The restore failed. Some files may already be in place.
+        short: Restore failed; some files may be in place
+        help: Check the destination before trying again. Keep the original files and any recovered copies.
+
+restore_from_another_machine
+    here: This backup was made on another computer.
+
+restore_installing
+    here: The restore is already putting files in place and can’t be cancelled.
+        short: Restore putting files in place; can’t cancel
+        help: Wait for it to finish before checking the files.
+
+restore_journal_failed
+    here: The computer couldn’t save which restore steps finished.
+        short: Couldn’t record which restore steps finished
+        help: Check the destination and keep both the old and new copies until you know which files are complete.
+
+restore_origin_unknown
+    here: The computer that made this backup couldn’t be identified.
+        short: Backup’s source computer is unknown
+
+restore_paths_unmatched
+    here: The selection doesn’t match anything in this backup.
+        help: Check the backup date and select the files again.
+
+restore_pin_failed
+    here: The computer couldn’t keep this backup available for the restore.
+        short: Couldn’t keep backup available for the restore
+        help: Check that the restore point still exists and the cloud is reachable.
+
+restore_plan_changed
+    here: The files no longer match the restore preview.
+        help: Review the changes again.
+
+restore_point_changed
+    here: The selected restore point has changed.
+        help: Check the current list before choosing again.
+
+restore_point_deleted
+    here: This restore point has been deleted.
+        help: Choose another restore point.
+
+restore_point_holds_last_copy
+    here: This restore point protects the last backup of some data.
+        short: Restore point protects a last backup
+        help: Check which copies it protects before deciding what to delete.
+
+restore_point_in_use
+    here: This restore point is in use.
+        help: Wait for the other task to finish.
+
+restore_point_is_newest
+    here: The newest restore point is protected from deletion.
+
+restore_prepared_content_changed
+    here: The files set aside for the restore changed before the step that puts them in place.
+        short: Files changed before being put in place
+        help: Check the destination before starting a new restore.
+
+restore_prepared_expectation_missing
+    here: The computer doesn’t have the information it needs to check the files set aside for this restore.
+        short: Missing information to check files for the restore
+        help: Keep the originals and choose the restore point again.
+
+restore_recovery_pending
+    here: The computer can’t safely finish or undo an earlier restore.
+        short: Can’t safely finish or undo an earlier restore
+        help: Keep all the copies. Check the files from the earlier restore before replacing anything.
+
+restore_target_unsafe
+    here: The selected destination isn’t safe to restore into.
+        help: Choose a different folder.
+
+restored_database_damaged
+    here, module: The database for Credential Vault wasn’t restored. It was already damaged when it was backed up.
+        short: Damaged database not restored
+        help: Keep the original and try another restore point.
+    here, module without a name: The database for newer-than-this wasn’t restored. It was already damaged when it was backed up.
+        short: Damaged database not restored
+        help: Keep the original and try another restore point.
+    here, without module: A database wasn’t restored. It was already damaged when it was backed up.
+        short: Damaged database not restored
+        help: Keep the original and try another restore point.
+
+target_in_use
+    here: Another program is using the restore destination.
+        help: Close the program or choose another folder.
+
+target_unsupported_reparse_point
+    here: The restore destination includes a link that can’t be used safely.
+        short: Restore destination has a link it can’t use
+        help: Choose a folder without links.
+
+unknown_job
+    here: The computer has no record of this task.
+
+update_required
+    here: An update is needed to continue.
+        help: Check for updates.
+
+upload_paused_by_person
+    here: The upload stopped because backups were paused.
+        help: Resume backups or wait for the pause to end.
+
+upload_stepped_aside
+    here: The upload stopped temporarily. This doesn’t delete the existing cloud backups.
+        short: Upload stopped for now
+        help: Check whether uploads are paused or the network may charge by data use. The upload can continue when the hold ends.
+
+upload_yielded
+    here: The upload paused to let another request finish.
+        help: It will continue automatically.
+
+waiting_backup_not_uploaded
+    here: An earlier backup is waiting on this computer. The project backup can’t go ahead until it uploads.
+        short: An earlier backup must upload first
+        help: Check what’s holding up the earlier upload.
+    on studio: An earlier backup is waiting on studio. The project backup can’t go ahead until it uploads.
+        short: An earlier backup must upload first
+        help: Check what’s holding up the earlier upload.
+    on one without a name: An earlier backup is waiting on that computer. The project backup can’t go ahead until it uploads.
+        short: An earlier backup must upload first
+        help: Check what’s holding up the earlier upload.

@@ -57,13 +57,13 @@ chat_without_fonso
 content_refused
     all: Z.AI a arrêté la réponse à cause de ses règles sur la sécurité informatique.
         help: Dites-le autrement ou choisissez un autre modèle.
-    provider without a name: Newer Than This a arrêté la réponse à cause de ses règles sur la sécurité informatique.
-        help: Dites-le autrement ou choisissez un autre modèle.
-    without provider: Les règles de ce modèle sur la sécurité informatique ont arrêté la réponse.
-        help: Dites-le autrement ou choisissez un autre modèle.
     about biology: Z.AI a arrêté la réponse à cause de ses règles sur la biologie.
         help: Dites-le autrement ou choisissez un autre modèle.
     about other: Z.AI a arrêté la réponse à cause de ses règles.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    provider without a name: Newer Than This a arrêté la réponse à cause de ses règles sur la sécurité informatique.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    without provider: Les règles de ce modèle sur la sécurité informatique ont arrêté la réponse.
         help: Dites-le autrement ou choisissez un autre modèle.
 
 credit_used_up
@@ -99,9 +99,9 @@ file_kind_not_read
 file_too_large
     all: Ce fichier est trop volumineux. Taille : 5 MB. Taille maximale : 5 MB.
         help: Envoyez-en un plus petit.
-    without size: Ce fichier est trop volumineux. Taille maximale : 5 MB.
-        help: Envoyez-en un plus petit.
     without limit: Ce fichier est trop volumineux. Taille : 5 MB.
+        help: Envoyez-en un plus petit.
+    without size: Ce fichier est trop volumineux. Taille maximale : 5 MB.
         help: Envoyez-en un plus petit.
 
 file_unreadable
@@ -335,6 +335,10 @@ repeats_itself
     without tool: Le modèle a répété sans cesse la même étape, donc la réponse a été arrêtée.
         help: Dites autrement ce que vous voulez.
 
+replaced_send_unproven
+    all: On ne sait pas si le modèle a reçu le premier message. Le message ne sera pas renvoyé automatiquement.
+        help: Vérifiez la discussion. Si vous ne voyez pas de réponse, renvoyez le message.
+
 restarting
     all: CortexKit redémarre. Cela continuera tout seul après le redémarrage.
 
@@ -342,6 +346,10 @@ runner_fault
     all: Un problème est survenu dans CortexKit.
         help: Réessayez. Si cela se reproduit, laissez CortexKit se vérifier lui-même.
         command: ck doctor
+
+selection_changed
+    all: Le modèle a encore changé avant l’envoi. Le message n’a pas été envoyé.
+        help: Renvoyez le message pour utiliser le modèle sélectionné maintenant.
 
 sign_in_ended
     all: Votre session Z.AI n’est plus valable.
@@ -372,6 +380,10 @@ spending_limit
 spending_placement_changed
     all: Le prix ou la clé a changé après la vérification de la limite de dépenses, donc rien n’a été envoyé.
         help: Envoyez à nouveau votre message. La limite sera vérifiée une nouvelle fois.
+
+spending_unsettled
+    all: « Suivi des dépenses » additionne encore ce que vous avez dépensé jusqu’ici. Vos limites ne peuvent donc pas encore être vérifiées.
+        help: Réessayez dans une minute.
 
 steps_used_up
     all: La réponse a atteint les 2 étapes qui lui sont fixées.
@@ -452,4 +464,3 @@ waits_for_sign_in
 
 work_ended
     all: Le travail dont cela faisait partie est terminé, donc cela s’est arrêté aussi.
-

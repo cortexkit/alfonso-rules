@@ -322,7 +322,7 @@ Editor
 [ Toujours autoriser : Editor ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, ce Fonso peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -335,7 +335,7 @@ Autoriser l’accès à Editor ?
 
 Editor
 
-    Application modifiée | La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus l’application que vous avez autorisée.
+    Cette application a changé | La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus l’application que vous avez autorisée.
     Éditeur | Example Publisher
     Application | com.example.Editor
     S’applique à | Lire et agir dans cette application.
@@ -360,7 +360,7 @@ Editor
 [ Toujours autoriser : Editor ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, Cedar peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -381,7 +381,7 @@ com.example.Editor
 [ Toujours autoriser : com.example.Editor ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, Cedar peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -418,7 +418,7 @@ Editor? Publisher Example OK
 [ Toujours autoriser : Editor? Publisher Example OK ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, Cedar OK peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -439,7 +439,7 @@ Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edi
 [ Toujours autoriser : Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, ce Fonso peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -460,7 +460,7 @@ Une application sans nom lisible
 [ Toujours autoriser : une application sans nom lisible ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, ce Fonso peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -473,7 +473,7 @@ Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
 
 Profils du navigateur des Fonsos
 
-    Emplacement | /home/ada/browser/profiles
+    Nouvel emplacement | /home/ada/browser/profiles
     Profils concernés | 3
     Portée | Concerne uniquement les profils du navigateur des Fonsos, pas vos propres navigateurs.
 
@@ -490,7 +490,7 @@ Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
 
 Profils du navigateur des Fonsos
 
-    Emplacement | C:\ada\browser\profiles
+    Nouvel emplacement | C:\ada\browser\profiles
     Profils concernés | 1
     Portée | Concerne uniquement les profils du navigateur des Fonsos, pas vos propres navigateurs.
 
@@ -525,7 +525,7 @@ Apple Mail
     E-mail
 
 [ Envoyer ]
-[ Toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com ]
+[ Envoyer et toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com ]
 [ Ne pas envoyer ]
 
 
@@ -541,8 +541,8 @@ Apple Mail
     E-mail
 
 [ Envoyer ]
-[ Toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com ]
-    Toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com, uniquement sur cet ordinateur
+[ Envoyer et toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com ]
+    Envoyer et toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com, uniquement sur cet ordinateur
 [ Ne pas envoyer ]
 
 
@@ -558,7 +558,7 @@ Apple Mail
     E-mail
 
 [ Envoyer ]
-[ Toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com, uniquement sur cet ordinateur ]
+[ Envoyer et toujours autoriser ce Fonso à envoyer des e-mails à anna@example.com, uniquement sur cet ordinateur ]
 [ Ne pas envoyer ]
 
 
@@ -655,7 +655,7 @@ Copier votre identifiant pour shop.example dans le navigateur du Fonso ?
 shop.example
 
     Safari | copie impossible depuis Safari
-    Confidentialité | Aucun Fonso ni agent auxiliaire ne lit le contenu des cookies.
+    Confidentialité | Le Fonso peut alors utiliser ce site comme s’il était vous. Aucun Fonso ni agent auxiliaire ne lit les cookies eux-mêmes.
     Copié depuis | Un navigateur sur cet ordinateur.
 
 [ Je me connecterai moi-même ]
@@ -679,7 +679,7 @@ shop.example
     Vivaldi | identifiants enregistrés illisibles
     Safari | copie impossible depuis Safari
     Arc | copie impossible
-    Confidentialité | Aucun Fonso ni agent auxiliaire ne lit le contenu des cookies.
+    Confidentialité | Le Fonso peut alors utiliser ce site comme s’il était vous. Aucun Fonso ni agent auxiliaire ne lit les cookies eux-mêmes.
     Copié depuis | Un navigateur sur cet ordinateur.
 
 [ Copier mon identifiant depuis Google Chrome ]
@@ -699,10 +699,10 @@ Votre souris et votre clavier
     S’applique à | Mettre des applications au premier plan, y saisir du texte et déplacer votre vrai pointeur, dans n’importe quelle application à l’écran.
     Pour arrêter | Bougez votre souris ou appuyez sur une touche.
 
-[ Autoriser une fois le contrôle de la souris et du clavier, uniquement pour cette action ]
+[ Autoriser une fois le contrôle de votre souris et de votre clavier, uniquement pour cette action ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, ce Fonso peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -718,10 +718,10 @@ Votre souris et votre clavier
     S’applique à | Mettre des applications au premier plan, y saisir du texte et déplacer votre vrai pointeur, dans n’importe quelle application à l’écran.
     Pour arrêter | Bougez votre souris ou appuyez sur une touche.
 
-[ Autoriser une fois le contrôle de la souris et du clavier, uniquement pour cette action ]
+[ Autoriser une fois le contrôle de votre souris et de votre clavier, uniquement pour cette action ]
 [ Autoriser tout l’ordinateur pendant 30 minutes ]
     S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier. Dans un terminal, Cedar peut exécuter n’importe quelle commande avec vos droits.
-[ Toujours autoriser tout l’ordinateur ]
+[ Toujours autoriser tout l’ordinateur, sauf les terminaux ]
     S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 [ Ne pas autoriser ]
 
@@ -755,7 +755,7 @@ Editor
 
     Éditeur | Fixture Publisher
     Application | com.example.Editor
-    S’applique à | L’utilisation de votre souris dans Editor pendant 30 minutes. Pendant ce temps, Editor peut passer au premier plan.
+    S’applique à | L’utilisation de votre souris dans Editor pendant 30 minutes. Pendant ce temps, cette application peut passer au premier plan.
     Pour arrêter | Bougez votre souris ou appuyez sur une touche.
 
 [ Autoriser pendant 30 minutes : utiliser votre souris dans Editor ]
@@ -839,16 +839,16 @@ Python
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | 14 Nov 2023, 22:13
-    Vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -856,16 +856,16 @@ Profil du navigateur du Fonso
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | 14 Nov 2023, 22:13
-    Vérification | Un programme en cours utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un navigateur en cours d’utilisation.
+    Résultat de la vérification | Un programme en cours utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un navigateur en cours d’utilisation.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -873,16 +873,16 @@ Profil du navigateur du Fonso
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | 14 Nov 2023, 22:13
-    Vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur a été créé sur un autre ordinateur.
+    Résultat de la vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur a été créé sur un autre ordinateur.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -890,16 +890,16 @@ Profil du navigateur du Fonso
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | 14 Nov 2023, 22:13
-    Vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme qui n’est pas un navigateur.
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme qui n’est pas un navigateur.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -907,16 +907,16 @@ Profil du navigateur du Fonso
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | Heure non enregistrée
-    Vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme déjà fermé.
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme déjà fermé.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -924,16 +924,16 @@ Profil du navigateur du Fonso
 
 Réparer le navigateur du Fonso
 
-Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 Profil du navigateur du Fonso
 
     Ouverture du navigateur | 14 Nov 2023, 22:13
-    Vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur n’a pas pu être lu.
+    Résultat de la vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur n’a pas pu être lu.
     Raison | Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur du Fonso s’était fermé.
-    Avant la suppression | Tout cela est vérifié une nouvelle fois.
+    Avant cela | Tout cela est vérifié une nouvelle fois.
 
-[ Supprimer l’enregistrement ]
+[ Oublier ]
 [ Le laisser verrouillé ]
 
 
@@ -979,11 +979,11 @@ Ghostty
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués, ou « Naviguer » sur tous les sites web publics ?
+Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Naviguer » sur tous les sites web publics ?
 
 example.com
 
-    Naviguer sur les sites web indiqués | Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Naviguer sur tous les sites web publics | Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1006,7 +1006,7 @@ Navigateur propre au Fonso : autoriser « Naviguer » ?
 
 example.com
 
-    Naviguer sur les sites web indiqués | Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
@@ -1020,11 +1020,11 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1043,11 +1043,11 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués, ou autoriser « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1070,7 +1070,7 @@ Navigateur propre au Fonso : passer à « Modifier » ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
@@ -1088,7 +1088,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
@@ -1106,7 +1106,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 http://localhost:3000
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 ]
@@ -1120,11 +1120,11 @@ http://localhost:3000
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : autoriser « Accès complet au site » sur les sites web indiqués, y compris les formulaires de connexion et de paiement, ou « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : autoriser « Accès complet au site » sur les sites web indiqués sur cette carte, y compris les formulaires de connexion et de paiement, ou « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1143,11 +1143,11 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : passer à « Accès complet au site » sur les sites web indiqués, y compris les formulaires de connexion et de paiement, ou autoriser « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : passer à « Accès complet au site » sur les sites web indiqués sur cette carte, y compris les formulaires de connexion et de paiement, ou autoriser « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1170,7 +1170,7 @@ Navigateur propre au Fonso : passer à « Accès complet au site », y comp
 
 example.com
 
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1187,7 +1187,7 @@ Navigateur propre au Fonso : autoriser « Accès complet au site », y comp
 
 example.com
 
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1200,11 +1200,11 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1225,11 +1225,11 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : autoriser « Modifier » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
 example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1253,7 +1253,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 example.com
 
     Votre propre réseau | Cette page affiche aussi du contenu de votre propre réseau. Si vous autorisez l’accès, le Fonso le voit aussi.
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
@@ -1271,7 +1271,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 http://localhost:3000 et example.com:8443
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
@@ -1289,7 +1289,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 http://localhost:3000, example.com, example.org et 10.0.0.5
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
@@ -1308,7 +1308,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 example.com et shop.example.com
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et shop.example.com ]
@@ -1326,7 +1326,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 example.com et http://localhost:3000
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et http://localhost:3000 ]
@@ -1344,7 +1344,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum sur les sites web indiqués ci-dessous ]
@@ -1364,7 +1364,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 et a-rather-long-name-of-a-shop-8.example:8443
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum sur les sites web indiqués ci-dessous ]
@@ -1384,7 +1384,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum sur les sites web indiqués ci-dessous ]
@@ -1405,7 +1405,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 example.com et example.org
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et example.org ]
@@ -1419,13 +1419,13 @@ example.com et example.org
 
 Autoriser l’accès dans votre Chrome ?
 
-Votre Chrome : autoriser « Naviguer » sur les sites web indiqués, ou « Naviguer » sur tous les sites web publics ?
+Votre Chrome : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Naviguer » sur tous les sites web publics ?
 
 https://example.com
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | https://example.com
-    Naviguer sur les sites web indiqués | Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Naviguer sur tous les sites web publics | Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1444,13 +1444,13 @@ https://example.com
 
 Autoriser l’accès dans votre Chrome ?
 
-Votre Chrome : autoriser « Modifier » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+Votre Chrome : autoriser « Modifier » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
 https://example.com
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | https://example.com
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1475,7 +1475,7 @@ https://example.com
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | https://example.com
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
@@ -1495,7 +1495,7 @@ http://localhost:3000
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | http://localhost:3000
-    Naviguer sur les sites web indiqués | Lire des pages et cliquer sur des liens et des boutons ordinaires.
+    Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 ]
@@ -1515,7 +1515,7 @@ https://example.com
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | https://example.com
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1528,13 +1528,13 @@ https://example.com
 
 Autoriser l’accès dans votre Chrome ?
 
-Votre Chrome : passer à « Accès complet au site » sur les sites web indiqués, y compris les formulaires de connexion et de paiement, ou autoriser « Modifier » sur tous les sites web publics ?
+Votre Chrome : passer à « Accès complet au site » sur les sites web indiqués sur cette carte, y compris les formulaires de connexion et de paiement, ou autoriser « Modifier » sur tous les sites web publics ?
 
 https://example.com
 
     Navigateur | Votre propre Chrome, avec vos sessions ouvertes
     Site web | https://example.com
-    Accès complet au site sur les sites web indiqués | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+    Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
@@ -1602,7 +1602,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 http://localhost:3000 et example.com:8443
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
@@ -1620,7 +1620,7 @@ Navigateur propre au Fonso : autoriser « Modifier » ?
 
 http://localhost:3000, example.com, example.org et 10.0.0.5
 
-    Modifier sur les sites web indiqués | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
+    Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
 [ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
@@ -1629,5 +1629,3 @@ http://localhost:3000, example.com, example.org et 10.0.0.5
     Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com et example.org ; sans les sous-domaines : http://localhost:3000 et 10.0.0.5
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Pour les sites web avec sous-domaines : uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
-
-

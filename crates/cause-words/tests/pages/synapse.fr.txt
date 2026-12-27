@@ -199,4 +199,3 @@ work_crashed
 work_interrupted
     all: « Moteur d’IA local » a redémarré avant que ce soit terminé.
         help: Relancez ce travail.
-

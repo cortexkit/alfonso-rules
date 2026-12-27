@@ -185,7 +185,10 @@ fix_risky_not_allowed = Esta reparación tiene riesgos, así que solo se hace si
     .help = Lee lo que hace antes de permitirla.
 fix_stop_failed = La parte no se pudo detener para la reparación.
     .help = Deja que { -cortexkit } se revise a sí mismo otra vez antes de repetir la reparación.
-folder_has_unknown_files = La carpeta para { -cortexkit } no está vacía y la configuración inicial no reconoce lo que contiene.
+folder_has_unknown_files = { $folder ->
+        [missing] La carpeta para { -cortexkit } no está vacía y la configuración inicial no reconoce lo que contiene.
+       *[other] La carpeta { $folder } para { -cortexkit } no está vacía y la configuración inicial no reconoce lo que contiene.
+    }
 folder_permissions = { $computer ->
         [here] Es posible que otras cuentas de este equipo tengan acceso a archivos de { -cortexkit }.
         [unnamed] Es posible que otras cuentas de ese equipo tengan acceso a archivos de { -cortexkit }.
@@ -456,14 +459,26 @@ module_restarting = { $module ->
         [missing] Una parte de { -cortexkit } se está reiniciando.
        *[other] «{ $module }» se está reiniciando.
     }
-module_setting_invalid = { $module ->
-        [missing] Uno de los ajustes guardados tiene un valor que la versión en uso no acepta.
-       *[other] Uno de los ajustes guardados de «{ $module }» tiene un valor que la versión en uso no acepta.
+module_setting_invalid = { $setting ->
+        [missing] { $module ->
+                [missing] Uno de los ajustes guardados tiene un valor que la versión en uso no acepta.
+               *[other] Uno de los ajustes guardados de «{ $module }» tiene un valor que la versión en uso no acepta.
+            }
+       *[other] { $module ->
+                [missing] El ajuste guardado «{ $setting }» tiene un valor que la versión en uso no acepta.
+               *[other] El ajuste guardado «{ $setting }» de «{ $module }» tiene un valor que la versión en uso no acepta.
+            }
     }
     .help = Corrige el valor o quita el ajuste.
-module_setting_unknown = { $module ->
-        [missing] La versión en uso no conoce uno de los ajustes guardados.
-       *[other] La versión en uso de «{ $module }» no conoce uno de los ajustes guardados.
+module_setting_unknown = { $setting ->
+        [missing] { $module ->
+                [missing] La versión en uso no conoce uno de los ajustes guardados.
+               *[other] La versión en uso de «{ $module }» no conoce uno de los ajustes guardados.
+            }
+       *[other] { $module ->
+                [missing] La versión en uso no reconoce el ajuste guardado «{ $setting }».
+               *[other] La versión en uso de «{ $module }» no reconoce el ajuste guardado «{ $setting }».
+            }
     }
     .help = Corrige su nombre o quita el ajuste.
 module_settings_problems_partial = Hay más problemas con los ajustes de los que se pueden mostrar a la vez.
@@ -752,7 +767,10 @@ proxy_refused = El proxy de tu red no deja pasar esta conexión.
     }
 proxy_script_unsupported = Tu red elige el proxy con un script. { -cortexkit } no puede usarlo, y sin proxy tampoco pudo conectarse.
     .help = Escribe tú la dirección del proxy. Quien administra tu red la conoce.
-proxy_setting_invalid = { -cortexkit } no puede usar el ajuste de proxy que está guardado.
+proxy_setting_invalid = { $setting ->
+        [missing] { -cortexkit } no puede usar el ajuste de proxy que está guardado.
+       *[other] { -cortexkit } no puede usar el ajuste guardado de proxy «{ $setting }».
+    }
     .help = Corrige el ajuste del proxy.
 proxy_sign_in = El proxy de tu red pide iniciar sesión, así que no hay conexión.
     .help = { $setting ->
@@ -823,7 +841,10 @@ service_not_running = { $computer ->
        *[other] El servicio de { -cortexkit } no está en marcha en { $computer }.
     }
     .help = Inícialo y vuelve a intentarlo.
-service_port_in_use = Otro programa usa el puerto que necesita el servicio de { -cortexkit }.
+service_port_in_use = { $program ->
+        [missing] Otro programa usa el puerto { $port }, que necesita el servicio de { -cortexkit }.
+       *[other] El programa { $program } usa el puerto { $port }, que necesita el servicio de { -cortexkit }.
+    }
     .help = Libera el puerto o elige otro en los ajustes.
 service_start_blocked = El servicio de { -cortexkit } no puede iniciarse, porque no se ha terminado de deshacer una actualización.
     .help = Primero, termina de deshacer la actualización.
@@ -982,6 +1003,8 @@ unfinished_safety_level = Aún no se ha elegido ningún nivel de seguridad, así
     .help = Vuelve a ejecutar la configuración inicial para elegir un nivel de seguridad.
 unfinished_search_models = La búsqueda solo encuentra las palabras exactas, porque los modelos para buscar por significado aún no están descargados.
     .help = Vuelve a ejecutar la configuración inicial. Descargará los modelos.
+unfinished_settings_protection = La protección de los ajustes aún no está activada, así que los cambios en los ajustes no esperan tu aprobación.
+    .help = Vuelve a ejecutar la configuración inicial. Activará esta protección.
 unfinished_setup_cut_off = La configuración inicial terminó antes de tiempo, así que es posible que falten partes de { -cortexkit }.
     .help = Vuelve a ejecutar la configuración inicial. Completará lo que falte.
 unfinished_vault_closed = Tus claves de API guardadas no se pueden usar, porque la bóveda está cerrada. El motivo no es que falte una contraseña.
@@ -1000,24 +1023,65 @@ unfinished_vault_missing = Tus Fonsos no pueden iniciar sesión ni usar claves d
     .help = Vuelve a ejecutar la configuración inicial. Configurará la bóveda.
 unfinished_vault_protection = Los comandos de tus Fonsos no pueden usar tus claves de API guardadas.
     .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
-update_cleanup_blocked = El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
+unknown_module = { $computer ->
+        [here] { $module ->
+                [missing] La aplicación pidió comprobar una parte que no está en este equipo.
+               *[other] La aplicación pidió comprobar «{ $module }», pero esa parte no está en este equipo.
+            }
+        [unnamed] { $module ->
+                [missing] La aplicación pidió comprobar una parte que no está en ese equipo.
+               *[other] La aplicación pidió comprobar «{ $module }», pero esa parte no está en ese equipo.
+            }
+       *[other] { $module ->
+                [missing] La aplicación pidió comprobar una parte que no está en { $computer }.
+               *[other] La aplicación pidió comprobar «{ $module }», pero esa parte no está en { $computer }.
+            }
+    }
+update_cleanup_blocked = { $parts ->
+        [missing] El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
+       *[other] El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar. Partes incluidas en la actualización: { $parts }.
+    }
     .help = Libera espacio en otra parte del disco.
-update_closed_low_space = El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
+update_closed_low_space = { $parts ->
+        [missing] { $at ->
+                [missing] El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer.
+               *[other] El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Momento de la actualización: { $at }.
+            }
+       *[other] { $at ->
+                [missing] El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Partes incluidas en la actualización: { $parts }.
+               *[other] El disco estaba casi lleno, así que los datos guardados de una actualización se eliminaron antes de lo previsto. Esa actualización ya no se puede deshacer. Partes incluidas en la actualización: { $parts }. Momento de la actualización: { $at }.
+            }
+    }
 update_did_not_start = No está claro si la actualización ha empezado.
     .help = Comprueba el estado de la última actualización antes de volver a iniciarla.
 update_failed = La actualización falló y todas las partes tienen su versión antigua.
     .help = Vuelve a intentarlo más tarde.
-update_interrupted = { $step ->
-        [missing] Una actualización se detuvo antes de terminar.
-       *[other] { $total ->
-                [missing] Una actualización se detuvo en el paso { $step }, antes de terminar.
-               *[other] Una actualización se detuvo en el paso { $step } de { $total }.
+update_interrupted = { $parts ->
+        [missing] { $step ->
+                [missing] Una actualización se detuvo antes de terminar.
+               *[other] { $total ->
+                        [missing] Una actualización se detuvo en el paso { $step }, antes de terminar.
+                       *[other] Una actualización se detuvo en el paso { $step } de { $total }.
+                    }
+            }
+       *[other] { $step ->
+                [missing] Una actualización se detuvo antes de terminar. Partes incluidas en la actualización: { $parts }.
+               *[other] { $total ->
+                        [missing] Una actualización se detuvo en el paso { $step }, antes de terminar. Partes incluidas en la actualización: { $parts }.
+                       *[other] Una actualización se detuvo en el paso { $step } de { $total }. Partes incluidas en la actualización: { $parts }.
+                    }
             }
     }
     .help = Mira la actualización o deshazla.
-update_module_unhealthy = { $module ->
-        [missing] Una parte de { -cortexkit } dejó de funcionar después de una actualización.
-       *[other] «{ $module }» dejó de funcionar después de una actualización.
+update_module_unhealthy = { $parts ->
+        [missing] { $module ->
+                [missing] Una parte de { -cortexkit } dejó de funcionar después de una actualización.
+               *[other] «{ $module }» dejó de funcionar después de una actualización.
+            }
+       *[other] { $module ->
+                [missing] Una parte de { -cortexkit } dejó de funcionar después de una actualización. Partes incluidas en la actualización: { $parts }.
+               *[other] «{ $module }» dejó de funcionar después de una actualización. Partes incluidas en la actualización: { $parts }.
+            }
     }
     .help = Mira la actualización o deshazla.
 update_not_finished = { $updated ->
@@ -1041,11 +1105,23 @@ update_recovery_failed = Una actualización anterior se detuvo, y no se pudo ter
     .help = Vuelve a intentarlo. Si sigue así, pide ayuda en cortexkit.io/support.
 update_run_not_found = Los detalles de esta actualización ya no están.
     .help = Mira en su lugar la última actualización.
-update_running = Una actualización sigue en curso.
-update_undo_interrupted = Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
+update_running = { $parts ->
+        [missing] Una actualización sigue en curso.
+       *[other] Una actualización sigue en curso. Partes incluidas en la actualización: { $parts }.
+    }
+update_undo_interrupted = { $parts ->
+        [missing] Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
+       *[other] Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar. Partes incluidas en la actualización: { $parts }.
+    }
     .help = Mira la actualización o sigue deshaciéndola.
-update_undo_running = Se está deshaciendo una actualización en este momento.
-update_undo_unconfirmed = No está claro si todavía se está deshaciendo una actualización.
+update_undo_running = { $parts ->
+        [missing] Se está deshaciendo una actualización en este momento.
+       *[other] Se está deshaciendo una actualización en este momento. Partes incluidas en la actualización: { $parts }.
+    }
+update_undo_unconfirmed = { $parts ->
+        [missing] No está claro si todavía se está deshaciendo una actualización.
+       *[other] No está claro si todavía se está deshaciendo una actualización. Partes incluidas en la actualización: { $parts }.
+    }
     .help = Vuelve a mirar la actualización antes de iniciar { -cortexkit }.
 vault_did_not_restart = Se detuvo «{ -credential-vault }» y no volvió a iniciarse.
     .help = Vuelve a iniciar el servicio de { -cortexkit }. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
@@ -1086,3 +1162,303 @@ verify_unavailable = { $computer ->
        *[other] «Verifica que eres tú» no funcionó en { $computer }.
     }
     .help = Vuelve a intentarlo o hazlo en otro dispositivo vinculado.
+
+account_entry_changed = No se ha encontrado en tu cuenta una entrada que coincida con el equipo elegido.
+    .help = Vuelve a elegir su entrada en tu cuenta.
+
+account_list_unreadable = { -cortexkit } no ha podido leer la lista de equipos de tu cuenta.
+    .help = Vuelve a intentarlo.
+
+backup_changed = Esa copia de seguridad ya no está disponible.
+    .help = Vuelve a elegir una copia de seguridad.
+
+backup_needed = No se ha elegido ninguna copia de seguridad.
+    .help = Consulta la lista de copias de seguridad y elige una por su ID.
+
+backup_not_ready = Esta copia de seguridad aún no está lista para restaurarse.
+    .help = Comprueba tu conexión antes de continuar.
+
+backup_unreadable = { -cortexkit } no ha podido leer la lista o los detalles de las copias de seguridad.
+    .help = Vuelve a intentarlo.
+
+data_on_other_disk = { $module } usa otro disco. Sus datos se quedan como están.
+
+delete_last_backup = { $computer ->
+        [unnamed] Eliminar la última copia de seguridad del equipo perdido cuando ya no la necesites
+       *[other] Eliminar la última copia de seguridad de { $computer } cuando ya no la necesites
+    }
+
+destination_unreadable = { $computer ->
+        [here] { -cortexkit } no ha podido comprobar las carpetas de datos de este equipo. No se ha cambiado nada.
+        [unnamed] { -cortexkit } no ha podido comprobar las carpetas de datos de ese equipo. No se ha cambiado nada.
+       *[other] { -cortexkit } no ha podido comprobar las carpetas de datos de { $computer }. No se ha cambiado nada.
+    }
+    .short = No se han comprobado las carpetas. Nada ha cambiado.
+
+dismiss_not_allowed = Esta restauración no se puede cerrar ahora.
+
+download_models = Descargar los modelos de búsqueda y voz
+    .help = Los modelos son necesarios para las funciones de búsqueda o voz que has activado.
+
+download_timed_out = La descarga no ha avanzado durante cinco minutos.
+    .help = Comprueba tu conexión y luego continúa la restauración.
+
+folder_unreadable = No se pueden usar los datos de la copia de seguridad o la carpeta donde deben guardarse.
+    .short = No se pueden usar los datos o la carpeta de destino
+
+here_unreadable = { $computer ->
+        [here] { -cortexkit } no ha podido comprobar qué se perdería en este equipo. No se ha cambiado nada.
+        [unnamed] { -cortexkit } no ha podido comprobar qué se perdería en ese equipo. No se ha cambiado nada.
+       *[other] { -cortexkit } no ha podido comprobar qué se perdería en { $computer }. No se ha cambiado nada.
+    }
+    .short = No se saben las posibles pérdidas. Nada ha cambiado.
+
+installer_busy = Ya hay una instalación, actualización, desinstalación o restauración en curso.
+    .help = Espera a que termine antes de continuar.
+
+interrupted = La restauración se ha interrumpido mientras colocaba los datos de una parte en su sitio.
+    .short = Restauración interrumpida al colocar los datos
+
+look_at_permissions = { $computer ->
+        [here] Revisar los permisos de este equipo
+        [unnamed] Revisar los permisos de ese equipo
+       *[other] Revisar los permisos de { $computer }
+    }
+    .help = Tendrás que volver a conceder algunos.
+
+loss_changed = { $computer ->
+        [here] Los datos que se eliminarían en este equipo han cambiado desde que viste el plan.
+        [unnamed] Los datos que se eliminarían en ese equipo han cambiado desde que viste el plan.
+       *[other] Los datos que se eliminarían en { $computer } han cambiado desde que viste el plan.
+    }
+    .short = Ha cambiado la lista de datos que se eliminarían
+    .help = Crea un plan nuevo.
+
+machine_bad_args = Esta versión no reconoce la solicitud para elegir con cuál de los equipos sigues.
+    .short = Esta versión no reconoce la elección
+    .help = Comprueba si hay actualizaciones.
+
+machine_keep_both_not_yet = Esta versión aún no permite conservar los dos equipos. Nada de { -cortexkit } funciona en el equipo copiado hasta que elijas.
+    .short = El equipo copiado está a la espera de tu elección
+    .help = Elige con cuál de los dos equipos sigues.
+
+machine_needs_person = La bóveda necesita tu clave de recuperación o contraseña, pero no ha podido pedírtela.
+    .short = Hace falta la clave de recuperación o la contraseña
+    .help = Abre la bóveda desde un terminal.
+
+machine_not_waiting = { $computer ->
+        [here] Este equipo no está a la espera de que elijas con qué equipo seguir.
+        [unnamed] Ese equipo no está a la espera de que elijas con qué equipo seguir.
+       *[other] { $computer } no está a la espera de que elijas con qué equipo seguir.
+    }
+    .short = No hay ninguna elección pendiente
+
+machine_service_too_old = El servicio de { -cortexkit } es demasiado antiguo para preguntar con cuál de los equipos sigues.
+    .short = El servicio es demasiado antiguo para preguntar
+    .help = Instala la actualización.
+
+machine_service_unreadable = { $computer ->
+        [here] El servicio no ha indicado si { -cortexkit } se copió a este equipo.
+        [unnamed] El servicio no ha indicado si { -cortexkit } se copió a ese equipo.
+       *[other] El servicio no ha indicado si { -cortexkit } se copió a { $computer }.
+    }
+    .short = El servicio no ha indicado si es una copia
+    .help = Comprueba que { -cortexkit } esté en marcha y vuelve a intentarlo.
+
+machine_state_changed = { $computer ->
+        [here] El estado de este equipo ha cambiado desde que se te preguntó qué equipo querías usar.
+        [unnamed] El estado de ese equipo ha cambiado desde que se te preguntó qué equipo querías usar.
+       *[other] El estado de { $computer } ha cambiado desde que se te preguntó qué equipo querías usar.
+    }
+    .short = Ha cambiado el estado del equipo
+    .help = Vuelve a abrir la pregunta.
+
+machine_vault_closed = { $computer ->
+        [here] Las claves guardadas no se pueden abrir en este equipo.
+        [unnamed] Las claves guardadas no se pueden abrir en ese equipo.
+       *[other] Las claves guardadas no se pueden abrir en { $computer }.
+    }
+    .help = Usa la clave de recuperación o la contraseña para abrir la bóveda.
+
+machine_vault_not_opened = No se han podido abrir las claves guardadas desde donde hiciste la solicitud.
+    .short = No se han podido abrir las claves guardadas
+    .help = { $computer ->
+            [here] Abre la bóveda desde un terminal en este equipo.
+            [unnamed] Abre la bóveda desde un terminal en ese equipo.
+           *[other] Abre la bóveda desde un terminal en { $computer }.
+        }
+
+machine_vault_too_old = { $computer ->
+        [here] «{ -credential-vault }» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en este equipo.
+        [unnamed] «{ -credential-vault }» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en ese equipo.
+       *[other] «{ -credential-vault }» es demasiado antigua para comprobar si las claves guardadas se pueden abrir en { $computer }.
+    }
+    .short = La bóveda es demasiado antigua para comprobar las claves
+    .help = Instala la actualización.
+
+machine_vault_unsure = { $computer ->
+        [here] «{ -credential-vault }» no ha podido comprobar si las claves guardadas se pueden abrir en este equipo.
+        [unnamed] «{ -credential-vault }» no ha podido comprobar si las claves guardadas se pueden abrir en ese equipo.
+       *[other] «{ -credential-vault }» no ha podido comprobar si las claves guardadas se pueden abrir en { $computer }.
+    }
+    .short = No se sabe si se pueden abrir las claves guardadas
+    .help = Vuelve a intentarlo.
+
+module_restore_failed = Una parte de { -cortexkit } no ha informado del resultado completo de su restauración.
+    .short = Una parte no ha informado de su restauración
+
+module_start_failed = Una parte de { -cortexkit } no ha podido iniciarse con los datos de la copia de seguridad.
+    .short = Una parte no se inicia con los datos de la copia
+
+new_plan_needed = { $computer ->
+        [here] No se ha cambiado nada en este equipo.
+        [unnamed] No se ha cambiado nada en ese equipo.
+       *[other] No se ha cambiado nada en { $computer }.
+    }
+    .help = Crea un nuevo plan de restauración para comprobar qué se perdería ahora.
+
+new_recovery_key = Crear una nueva clave de recuperación
+    .help = Podrás usarla para abrir la bóveda si la bóveda pierde su propia clave.
+
+no_device_list = «{ -connected-devices }» aún no ha leído la lista de equipos de tu cuenta.
+    .short = La lista de equipos aún no está lista
+    .help = Comprueba la conexión a internet.
+
+no_room = No hay espacio suficiente para restaurar estos datos. Espacio disponible: { $free_bytes }. Espacio necesario: { $needed_bytes }.
+    .short = No hay espacio suficiente para restaurar
+    .help = Libera espacio y vuelve a intentarlo.
+
+not_in_account = { $computer ->
+        [here] Este equipo aún no está en tu cuenta de { -cortexkit }.
+        [unnamed] Ese equipo aún no está en tu cuenta de { -cortexkit }.
+       *[other] { $computer } aún no está en tu cuenta de { -cortexkit }.
+    }
+    .help = Une ese equipo a tu cuenta antes de restaurar la copia de seguridad.
+
+operator_declined = La solicitud no se ha aprobado. No se ha cambiado nada.
+
+operator_presence_unavailable = { -cortexkit } no ha podido pedirte que verifiques que eres tú.
+
+output_unavailable = { -cortexkit } no ha podido mostrar los detalles de la restauración.
+
+pair_phone = { $computer ->
+        [here] Vincular tu teléfono con este equipo
+        [unnamed] Vincular tu teléfono con ese equipo
+       *[other] Vincular tu teléfono con { $computer }
+    }
+
+plan_invalid = { -cortexkit } no ha podido crear un plan de restauración para esta copia de seguridad.
+    .help = Comprueba si hay alguna actualización.
+
+programs_changed = { $computer ->
+        [here] Los programas de este equipo han cambiado desde que empezó esta restauración.
+        [unnamed] Los programas de ese equipo han cambiado desde que empezó esta restauración.
+       *[other] Los programas de { $computer } han cambiado desde que empezó esta restauración.
+    }
+    .short = Los programas han cambiado durante la restauración
+    .help = Deshaz la restauración y luego crea un plan nuevo.
+
+remove_lost_unavailable = Esta versión de { -cortexkit } no puede quitar un equipo perdido de tu cuenta durante una restauración.
+    .short = La restauración no puede quitar el equipo perdido
+    .help = Quita primero el equipo perdido de tu cuenta y luego vuelve a empezar.
+
+restore_interrupted = No se sabe hasta dónde ha llegado la restauración.
+    .help = Comprueba el estado de la restauración antes de volver a intentarlo.
+
+restore_open = Ya hay una restauración abierta.
+
+restore_record_unreadable = Deja las carpetas de datos donde están. { -cortexkit } no ha podido comprobar o registrar qué ha cambiado.
+    .short = Deja las carpetas de datos donde están.
+    .help = Intenta continuar la restauración sin mover las carpetas.
+
+restore_running = Esta restauración ya está en curso.
+
+resume_not_allowed = Esta restauración no puede continuar desde el punto en que está.
+    .help = Comprueba su estado.
+
+review_too_long = { $computer ->
+        [here] Esta restauración eliminaría en este equipo más datos de los que se pueden mostrar en una sola pregunta.
+        [unnamed] Esta restauración eliminaría en ese equipo más datos de los que se pueden mostrar en una sola pregunta.
+       *[other] Esta restauración eliminaría en { $computer } más datos de los que se pueden mostrar en una sola pregunta.
+    }
+    .short = Se eliminarían demasiados datos para enumerarlos
+    .help = Traslada o elimina primero parte de esos datos.
+
+run_unknown = { -cortexkit } no ha podido encontrar esa restauración.
+    .help = Comprueba el ID de la restauración.
+
+service_unavailable = { -cortexkit } no ha podido confirmar qué ha pasado con la solicitud de restauración.
+    .short = No se sabe qué ha pasado con la solicitud
+    .help = Comprueba el estado de la restauración antes de volver a intentarlo.
+
+settings_unavailable = Esta versión de { -cortexkit } no puede aplicar los ajustes de ese plan de restauración.
+    .short = No se pueden aplicar los ajustes del plan
+    .help = Crea un plan nuevo antes de continuar.
+
+space_unknown = { -cortexkit } no ha podido comprobar cuánto espacio necesita esta copia de seguridad. No se ha cambiado nada.
+    .short = No se sabe cuánto espacio hace falta. Nada ha cambiado.
+
+start_timed_out = Esta parte no ha terminado de iniciarse con los datos de la copia de seguridad.
+    .short = Una parte no ha terminado de iniciarse
+
+still_writing = Un programa de un intento anterior sigue trabajando con los datos de esta parte. No se ha cambiado nada más.
+    .short = Aún se trabaja con los datos. Nada más ha cambiado.
+    .help = Vuelve a intentarlo cuando el programa haya terminado.
+
+too_many_fonsos = { $computer ->
+        [here] Se eliminarían más de 200 Fonsos en este equipo, demasiados para mostrarlos uno por uno.
+        [unnamed] Se eliminarían más de 200 Fonsos en ese equipo, demasiados para mostrarlos uno por uno.
+       *[other] Se eliminarían más de 200 Fonsos en { $computer }, demasiados para mostrarlos uno por uno.
+    }
+    .short = Se eliminarían demasiados Fonsos para enumerarlos
+    .help = Trasládalos o elimínalos primero.
+
+undo_not_allowed = Ahora mismo no hay nada que deshacer de esta restauración.
+
+update_first = { $parts ->
+        [missing] { -cortexkit } necesita una actualización antes de que puedas continuar la restauración.
+        [one] { $parts } necesita una actualización antes de que puedas continuar la restauración.
+       *[other] Estas partes necesitan una actualización antes de que puedas continuar la restauración: { $parts }.
+    }
+    .short = Hace falta una actualización para continuar
+    .help = Actualiza { -cortexkit } primero.
+
+update_required = Esta copia de seguridad necesita una versión más reciente.
+    .help = Actualiza { -cortexkit } primero.
+
+wrong_account = La copia de seguridad es de otra cuenta.
+    .help = Elige una copia de seguridad de esta cuenta.
+
+needs_recovery_key = La copia de seguridad no se puede abrir sin la clave de recuperación de tu cuenta.
+    .short = Hace falta la clave de recuperación
+    .help = Introduce la clave de recuperación para continuar la restauración.
+
+needs_sign_in = Para restaurar una copia de seguridad, tienes que haber iniciado sesión en tu cuenta de { -cortexkit }.
+    .short = Hace falta iniciar sesión
+    .help = Inicia sesión y continúa la restauración.
+
+plan_not_confirmed = { -cortexkit } no ha podido comprobar en este momento la copia de seguridad o los equipos de tu cuenta.
+    .short = Copia de seguridad o equipos sin comprobar
+    .help = Comprueba la conexión a internet y vuelve a intentarlo.
+
+recovery_key_wrong = Esa clave de recuperación no ha abierto la copia de seguridad de tu cuenta.
+    .help = Comprueba la clave de recuperación y vuelve a introducirla.
+
+recovery_not_set_up = Esta copia de seguridad no se puede abrir con una clave de recuperación, porque no había ninguna configurada cuando se hizo.
+    .short = Esta copia de seguridad no tiene clave de recuperación
+    .help = Si el equipo antiguo todavía funciona, configura allí una clave de recuperación y haz una copia de seguridad nueva. Después, restaura esa.
+
+recovery_unavailable = La bóveda no ha podido comprobar la clave de recuperación.
+    .help = Vuelve a intentarlo.
+
+recovery_unreachable = No se ha podido acceder a tu cuenta de { -cortexkit }, así que la clave de recuperación no se ha comprobado.
+    .short = Clave de recuperación sin comprobar
+    .help = Comprueba la conexión a internet y vuelve a intentarlo.
+
+restore_data_moved = El ajuste de la carpeta de datos de «{ $module }» ha cambiado desde la restauración, así que no se ha movido nada.
+    .short = El ajuste de una carpeta de datos ha cambiado
+    .help = Deja el ajuste de la carpeta como estaba y vuelve a intentarlo.
+
+restore_name_taken = Ya hay algo en el lugar que necesita la restauración: { $path }.
+    .short = Un nombre que necesita la restauración está ocupado
+    .help = Mira qué hay ahí. Si no lo necesitas, muévelo a otro lugar y vuelve a intentarlo.

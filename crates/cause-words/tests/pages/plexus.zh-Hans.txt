@@ -206,6 +206,14 @@ fonso_gone
     all: Lark 已经不存在。
     fonso without a name: 这个 Fonso 已经不存在。
 
+fonso_not_made_here
+    all: 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+    on studio: 有一个 Fonso 现在在 studio 上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+    on one without a name: 有一个 Fonso 现在在那台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+
 fonsos_unavailable
     all: “Fonso 与项目”没有回应，因此无法显示你的 Fonso。
         help: 请稍后重试。
@@ -1219,4 +1227,3 @@ you_decide_there (sentence)
 
 your_sign_in_lacks_it (sentence)
     all: 你的 model.json 登录还不允许这样做。
-

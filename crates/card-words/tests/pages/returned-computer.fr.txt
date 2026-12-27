@@ -95,5 +95,3 @@ Studio
     D’ici là, les Fonsos sur Studio vous demandent votre accord à chaque fois
 
 Les Fonsos sur Studio continuent à vous demander votre accord à chaque fois, jusqu’à ce qu’un autre de vos ordinateurs soit allumé.
-
-

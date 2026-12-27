@@ -25,7 +25,26 @@ answer_too_large = Esto es demasiado grande para mostrarlo.
 chat_being_deleted = Este chat se está eliminando.
 function_unknown = La versión en uso de «{ -context-and-memory-manager }» todavía no puede hacer eso.
     .help = Actualiza «{ -context-and-memory-manager }».
-store_unreadable = «{ -context-and-memory-manager }» no pudo leer sus datos de la copia de seguridad, así que aquí todo sigue como estaba antes.
+store_unreadable = { $computer ->
+        [here] «{ -context-and-memory-manager }» no pudo leer sus datos de la copia de seguridad, así que aquí todo sigue como estaba antes.
+        [unnamed] «{ -context-and-memory-manager }» no pudo leer sus datos de la copia de seguridad, así que en ese equipo todo sigue como estaba antes.
+       *[other] «{ -context-and-memory-manager }» no pudo leer sus datos de la copia de seguridad, así que en { $computer } todo sigue como estaba antes.
+    }
     .help = Prueba con otra copia de seguridad.
-kept_not_written = «{ -context-and-memory-manager }» no pudo añadir a la copia de seguridad lo que has hecho en este equipo, así que aquí todo sigue como estaba antes.
+kept_not_written = { $computer ->
+        [here] «{ -context-and-memory-manager }» no pudo añadir a la copia de seguridad lo que has hecho en este equipo, así que aquí todo sigue como estaba antes.
+        [unnamed] «{ -context-and-memory-manager }» no pudo añadir a la copia de seguridad lo que has hecho en ese equipo, así que allí todo sigue como estaba antes.
+       *[other] «{ -context-and-memory-manager }» no pudo añadir a la copia de seguridad lo que has hecho en { $computer }, así que allí todo sigue como estaba antes.
+    }
     .help = Vuelve a intentarlo. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
+fonso_not_made_here = { $computer ->
+        [here] Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        [unnamed] Un Fonso que ahora vive en ese equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+       *[other] Un Fonso que ahora vive en { $computer } perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+    }
+    .help = Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+summary_without_model = Ningún modelo de IA puede resumir este chat en este momento.
+summary_approval_changed = El precio o la cuenta para el resumen de este chat cambió después de comprobar tu límite de gasto.
+    .help = El límite se vuelve a comprobar para el próximo resumen.
+summary_totals_missing = Los resúmenes de este chat están en espera porque no se pudo comprobar lo que has gastado en tus otros equipos.
+    .help = Se vuelve a intentar cada pocos minutos.

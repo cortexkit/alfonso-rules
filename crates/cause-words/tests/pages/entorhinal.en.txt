@@ -1,0 +1,3 @@
+fonsos_not_taken_over
+    all: Take over the Fonsos from the backup
+        help: The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.

@@ -561,9 +561,9 @@ fonso_chrome_not_checked = { $computer ->
 
 a_browser_on_this_computer = Ein Browser auf diesem Computer.
 access_on_listed_sites = { $access ->
-    [browse] Surfen auf den genannten Websites
-    [edit] Bearbeiten auf den genannten Websites
-   *[full] Voller Website-Zugriff auf den genannten Websites
+    [browse] Surfen auf den auf dieser Karte genannten Websites
+    [edit] Bearbeiten auf den auf dieser Karte genannten Websites
+   *[full] Voller Website-Zugriff auf den auf dieser Karte genannten Websites
  }
 access_on_public_sites = { $access ->
     [browse] Surfen auf allen öffentlichen Websites
@@ -589,6 +589,20 @@ account_without_junk = { $account ->
     }
  }
 all_chats = Alle Chats
+all_public_websites_in_browser = { $browser ->
+    [own] Alle öffentlichen Websites, im eigenen Browser des Fonso.
+   *[yours] Alle öffentlichen Websites, in deinem Chrome.
+ }
+all_public_websites_permission = Alle öffentlichen Websites: { $access ->
+    [browse] Surfen
+    [edit] Bearbeiten
+    [full] Voller Website-Zugriff
+    [read_only] Nur lesen
+    [read] Lesen
+    [read_and_click] Lesen und gewöhnliche Links und Schaltflächen benutzen
+    [read_and_type] Lesen, tippen und Formularfelder ändern
+   *[read_and_change] Lesen, Formulare ausfüllen und dauerhafte Änderungen vornehmen
+ }
 allow = Erlauben
 allow_ability = Die Fähigkeit „{ $ability }“ erlauben?
 allow_access_in_your_chrome = Zugriff in deinem Chrome erlauben?
@@ -607,16 +621,22 @@ allow_on_listed_sites_for_a_while = Für höchstens { $time } erlauben auf den W
 allow_on_public_sites_for_a_while = Auf allen öffentlichen Websites für höchstens { $time } erlauben
 allow_on_sites_for_a_while = Für höchstens { $time } erlauben, ohne Subdomains: { $sites }
 allow_this_call_once = Einmal erlauben, nur für diese eine Aktion
-allow_this_takeover_once = Maus und Tastatur einmal erlauben, nur für diese eine Aktion
+allow_this_takeover_once = Deine Maus und Tastatur einmal erlauben, nur für diese eine Aktion
 allow_until_app_closes = Erlauben, bis die App geschlossen wird
 always_allow_app = { $app ->
     [missing] Immer erlauben: eine App ohne lesbaren Namen
    *[other] Immer erlauben: { $app }
  }
-always_allow_computer = Den ganzen Computer immer erlauben
+always_allow_computer = Den ganzen Computer immer erlauben, außer Terminals
 always_allow_emails_to = { $where ->
-    [this_computer] Diesem Fonso immer erlauben, nur auf diesem Computer E-Mails an { $address } zu senden
-   *[unsaid] Diesem Fonso immer erlauben, E-Mails an { $address } zu senden
+    [this_computer] { $fonso ->
+        [missing] Senden und diesem Fonso immer erlauben, nur auf diesem Computer E-Mails an { $address } zu senden
+       *[other] Senden und { $fonso } immer erlauben, nur auf diesem Computer E-Mails an { $address } zu senden
+    }
+   *[unsaid] { $fonso ->
+        [missing] Senden und diesem Fonso immer erlauben, E-Mails an { $address } zu senden
+       *[other] Senden und { $fonso } immer erlauben, E-Mails an { $address } zu senden
+    }
  }
 always_allow_on_listed_sites = { $where ->
     [this_computer] Immer erlauben (nur auf diesem Computer) auf den Websites, die unten stehen
@@ -654,7 +674,8 @@ another_account = { $number ->
    *[other] Weiteres Konto { $number }
  }
 app = App
-application_changed = Geänderte App
+app_by_identifier = Die App { $app }
+application_changed = Diese App hat sich geändert
 apps_it_may_use = Apps, die verwendet werden dürfen
 ask_for_app = { $app ->
     [missing] Zugriff auf eine App ohne lesbaren Namen erlauben?
@@ -666,13 +687,13 @@ ask_for_more_website_access = { $browser ->
  }: { $access ->
     [edit] { $public ->
         [none] Berechtigung auf „Bearbeiten“ erweitern?
-        [browse] Berechtigung für die genannten Websites auf „Bearbeiten“ erweitern oder „Surfen“ auf allen öffentlichen Websites erlauben?
-       *[edit] Berechtigung für die genannten Websites auf „Bearbeiten“ erweitern oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
+        [browse] Berechtigung für die auf dieser Karte genannten Websites auf „Bearbeiten“ erweitern oder „Surfen“ auf allen öffentlichen Websites erlauben?
+       *[edit] Berechtigung für die auf dieser Karte genannten Websites auf „Bearbeiten“ erweitern oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
      }
    *[full] { $public ->
         [none] Berechtigung auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare?
-        [browse] Berechtigung für die genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Surfen“ auf allen öffentlichen Websites erlauben?
-       *[edit] Berechtigung für die genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
+        [browse] Berechtigung für die auf dieser Karte genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Surfen“ auf allen öffentlichen Websites erlauben?
+       *[edit] Berechtigung für die auf dieser Karte genannten Websites auf „Voller Website-Zugriff“ erweitern, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites erlauben?
      }
  }
 ask_for_mouse_and_keyboard = Die Steuerung deiner Maus und Tastatur erlauben?
@@ -686,27 +707,33 @@ ask_for_website_access = { $browser ->
  }: { $access ->
     [browse] { $public ->
         [none] „Surfen“ erlauben?
-        [browse] „Surfen“ auf den genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
-       *[edit] „Surfen“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+        [browse] „Surfen“ auf den auf dieser Karte genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
+       *[edit] „Surfen“ auf den auf dieser Karte genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
      }
     [edit] { $public ->
         [none] „Bearbeiten“ erlauben?
-        [browse] „Bearbeiten“ auf den genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
-       *[edit] „Bearbeiten“ auf den genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
+        [browse] „Bearbeiten“ auf den auf dieser Karte genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
+       *[edit] „Bearbeiten“ auf den auf dieser Karte genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
      }
    *[full] { $public ->
         [none] „Voller Website-Zugriff“ erlauben, auch für Anmelde- und Zahlungsformulare?
-        [browse] „Voller Website-Zugriff“ auf den genannten Websites erlauben, auch für Anmelde- und Zahlungsformulare, oder „Surfen“ auf allen öffentlichen Websites?
-       *[edit] „Voller Website-Zugriff“ auf den genannten Websites erlauben, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites?
+        [browse] „Voller Website-Zugriff“ auf den auf dieser Karte genannten Websites erlauben, auch für Anmelde- und Zahlungsformulare, oder „Surfen“ auf allen öffentlichen Websites?
+       *[edit] „Voller Website-Zugriff“ auf den auf dieser Karte genannten Websites erlauben, auch für Anmelde- und Zahlungsformulare, oder „Bearbeiten“ auf allen öffentlichen Websites?
      }
  }
-ask_to_clear_the_record = Den hängen gebliebenen Eintrag löschen, damit sich der Fonso-Browser wieder öffnen lässt?
+ask_to_clear_the_record = Den letzten Fonso-Browser vergessen, damit sich ein neuer öffnen kann?
 ask_to_copy_login = Deinen Login für { $site } in den Fonso-Browser kopieren?
 ask_to_save_login = Deinen Login für { $site } im „{ -credential-vault }“ speichern?
 ask_to_send_this_email = Diese E-Mail mit Apple Mail senden?
 ask_to_send_this_reply = Diese Antwort mit Apple Mail senden?
 ask_to_use_profiles_here = Die Profile des Fonso-Browsers am neuen Ort verwenden?
-before_clearing = Vor dem Löschen
+before_clearing = Davor
+block_email = E-Mails blockieren
+block_email_anywhere = E-Mails mit Apple Mail von jedem Konto blockieren
+block_email_anywhere_to = E-Mails an { $to } mit Apple Mail von jedem Konto blockieren
+block_email_anywhere_to_anyone = E-Mails an alle Empfänger mit Apple Mail von jedem Konto blockieren
+block_email_anywhere_to_domain = E-Mails an alle Empfänger bei { $domain } mit Apple Mail von jedem Konto blockieren
+block_email_from_this_account = E-Mails von diesem Konto blockieren
 browser = Browser
 browser_checks = { $programs ->
     [none_uses_it] Kein laufendes Programm verwendet das Profil des Fonso-Browsers.
@@ -736,10 +763,10 @@ calendars_it_may_read = Kalender, die gelesen werden dürfen
 can_read = Kann lesen.
 can_read_and_act = Kann lesen, Schaltflächen drücken, Felder ausfüllen und tippen.
 chats_it_may_read = Chats, die gelesen werden dürfen
-checked = Geprüft
+checked = Was die Prüfung ergeben hat
 checks_run_again = All das wird noch einmal geprüft.
 choose_people_in_abilities = Wenn du stattdessen bestimmte Personen auswählen willst, schalte „{ $ability }“ unter „Fähigkeiten“ ein.
-clear_it = Eintrag löschen
+clear_it = Vergessen
 commands = Befehle
 contact_groups_it_may_read = Kontaktgruppen, die gelesen werden dürfen
 copy_a_login = Login kopieren
@@ -777,22 +804,28 @@ keeps_profiles = { $count ->
 last_browser_not_confirmed_closed = Nach einem Neustart konnte CortexKit nicht feststellen, ob der letzte Fonso-Browser geschlossen wurde.
 launched_at = { $at }
 let_fonso_use_ability = Darf { $fonso } die Fähigkeit „{ $ability }“ verwenden?
-limit = Einschränkung
-location = Ort
+limit = Was davon betroffen ist
+location = Neuer Speicherort
 mail_adds_it_below = Mail fügt sie unter der Antwort an.
 mail_it_may_read = E-Mails, die gelesen werden dürfen
 mailboxes_it_may_read = Postfächer, die gelesen werden dürfen
 may_sign_you_out_elsewhere = Manche Websites erlauben nur eine Anmeldung gleichzeitig. Wenn du dich hier anmeldest, wirst du auf dieser Website vielleicht in deinen anderen Browsern abgemeldet.
+may_submit_forms = Der Fonso darf folgende Formulare absenden: { WORDS($forms, -cerebellum-forms) }.
+mouse_by_identifier = Deine Maus in der App { $app } verwenden
+mouse_control_in_app = { $app ->
+    [missing] Maussteuerung in einer App ohne lesbaren Namen
+   *[other] Maussteuerung in { $app }
+ }
 mouse_in_app_covers = { $app ->
     [missing] Deine Maus in einer App ohne lesbaren Namen, { $time } lang. Diese App kann in dieser Zeit in den Vordergrund kommen.
-   *[other] Deine Maus in { $app }, { $time } lang. { $app } kann in dieser Zeit in den Vordergrund kommen.
+   *[other] Deine Maus in { $app }, { $time } lang. Diese App kann in dieser Zeit in den Vordergrund kommen.
  }
 named_access_covers = { $access ->
     [browse] Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
     [edit] Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
    *[full] Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
  }
-no_cookie_is_read = Kein Fonso und kein Hilfsagent liest den Inhalt eines Cookies.
+no_cookie_is_read = Der Fonso kann diese Website dann in deinem Namen nutzen. Kein Fonso und kein Hilfsagent liest die Cookies selbst.
 not_audited = Von CortexKit nicht geprüft.
 note = Hinweis
 noun_app = App
@@ -810,6 +843,7 @@ opened_after_sign_in = Nach der Anmeldung geöffnet
 original_email = Ursprüngliche E-Mail
 other_browsers = Andere Browser
 other_programs_can_change_it = Andere Programme können die Dateien dieser App ändern.
+permission_catching_up = Gilt noch nicht: Dieser Computer gleicht sich noch mit deinen anderen Computern ab. Bis dahin wirst du gefragt.
 privacy = Datenschutz
 profiles_affected = Betroffene Profile
 public_sites_ask_again = Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
@@ -821,6 +855,11 @@ reply = Antwort senden
 reply_to_this_email = Diese E-Mail beantworten?
 save_a_login = Login speichern
 send = Senden
+send_email = E-Mails senden
+send_email_from_this_account = E-Mails von diesem Konto senden
+send_email_from_to = E-Mails von { $from } an { $to } senden
+send_email_from_to_anyone = E-Mails von { $from } an beliebige Empfänger senden
+send_email_from_to_domain = E-Mails von { $from } an beliebige Empfänger bei { $domain } senden
 send_email_in_mail = E-Mails mit Mail senden
 send_email_with_apple_mail = E-Mail mit Apple Mail senden
 shows_your_own_network = Diese Seite zeigt auch etwas aus deinem eigenen Netzwerk. Wenn du den Zugriff erlaubst, sieht der Fonso auch das.
@@ -828,6 +867,14 @@ sign_in_page = Anmeldeseite
 signature_has_changed = Die digitale Signatur dieser App hat sich geändert, seit du die App erlaubt hast. Vielleicht ist es nicht mehr dieselbe App.
 site = Website
 site_can_save_by_itself = Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
+site_with_subdomains_in_browser = { $browser ->
+    [own] { $site } mit allen Subdomains, im eigenen Browser des Fonso.
+   *[yours] { $site } mit allen Subdomains, in deinem Chrome.
+ }
+site_without_subdomains_in_browser = { $browser ->
+    [own] { $site } ohne Subdomains, im eigenen Browser des Fonso.
+   *[yours] { $site } ohne Subdomains, in deinem Chrome.
+ }
 sites_are = Websites ohne Subdomains: { $sites }
 sites_it_may_open = Websites, die geöffnet werden dürfen
 storage = Speicherort
@@ -852,13 +899,29 @@ use_app_for_a_while = { $app ->
 use_computer_for_a_while = Den ganzen Computer für { $time } erlauben
 use_them_here = Am neuen Ort verwenden
 warning = Warnung
+website_permission = { $reach ->
+    [exact] { $site }
+   *[with_subdomains] { $site } mit allen Subdomains
+ }: { $access ->
+    [browse] Surfen
+    [edit] Bearbeiten
+    [full] Voller Website-Zugriff
+    [read_only] Nur lesen
+    [read] Lesen
+    [read_and_click] Lesen und gewöhnliche Links und Schaltflächen benutzen
+    [read_and_type] Lesen, tippen und Formularfelder ändern
+   *[read_and_change] Lesen, Formulare ausfüllen und dauerhafte Änderungen vornehmen
+ }
 what_access_covers = { $access ->
     [browse] Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
     [edit] Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
    *[full] Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
  }
+whole_computer = Ganzer Computer
+whole_computer_with_mouse = Der ganze Computer, einschließlich deiner Maus und Tastatur
 why = Grund
 writing_in_apple_mail = Schreiben in Apple Mail
+your_chrome = Dein Chrome
 your_mouse_and_keyboard = Deine Maus und Tastatur
 your_own_chrome = Dein eigenes Chrome, in dem du angemeldet bist
 your_own_network = Dein eigenes Netzwerk

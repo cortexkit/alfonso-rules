@@ -191,7 +191,7 @@ ask_control_parts = permitir hasta 30 min: detener, iniciar y sustituir partes d
     }
 ask_delete_account = eliminar tu cuenta de { -cortexkit }. Una vez que empiece la eliminación, no se podrá deshacer
     .alone = ¿Eliminar tu cuenta de { -cortexkit }? Una vez que empiece la eliminación, no se podrá deshacer.
-ask_keep_level = mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. { $who ->
+ask_keep_level = mantener el nivel de seguridad incluso tras actualizar. Ahora no cambia ningún ajuste. { $who ->
         [alfonso] Lo pide Alfonso
         [unknown] Atención: programa desconocido
        *[program] { $program ->
@@ -199,7 +199,7 @@ ask_keep_level = mantener el nivel de seguridad incluso tras actualizar. No camb
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. { $who ->
+    .alone = ¿Mantener el nivel de seguridad incluso tras actualizar? Ahora no cambia ningún ajuste. { $who ->
         [alfonso] Lo pide Alfonso.
         [unknown] Atención: programa desconocido.
        *[program] { $program ->
@@ -415,3 +415,23 @@ ask_update_service = actualizar el servicio de { -cortexkit } sin reiniciarlo. {
            *[other] Lo pide el programa «{ $program }».
         }
     }
+continue_no_progress = La restauración se volvió a iniciar tres veces y no avanzó.
+    .help = Continúala o deshazla.
+module_not_stopped = Una parte de { -cortexkit } no se detuvo, así que sus datos aún no se han podido reemplazar.
+    .help = Continúa la restauración para volver a intentarlo.
+copied_computer = { $computer ->
+        [here] { -cortexkit } se copió a este equipo desde otro, así que aquí todavía no funciona.
+        [unnamed] { -cortexkit } se copió a ese equipo desde otro, así que allí todavía no funciona.
+       *[other] { -cortexkit } se copió a { $computer } desde otro equipo, así que allí todavía no funciona.
+    }
+    .help = Elige con cuál de los dos equipos sigues.
+replaced_computer = { $computer ->
+        [here] Otro equipo ha sustituido a este, así que { -cortexkit } no funciona aquí.
+        [unnamed] Otro equipo ha sustituido a ese, así que { -cortexkit } no funciona allí.
+       *[other] Otro equipo ha sustituido a { $computer }, así que { -cortexkit } no funciona allí.
+    }
+    .help = { $computer ->
+            [here] Puedes volver a usar este equipo. Entonces { -cortexkit } se detiene en el otro.
+            [unnamed] Puedes volver a usar ese equipo. Entonces { -cortexkit } se detiene en el otro.
+           *[other] Puedes volver a usar { $computer }. Entonces { -cortexkit } se detiene en el otro equipo.
+        }

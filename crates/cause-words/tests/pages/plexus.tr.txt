@@ -206,6 +206,14 @@ fonso_gone
     all: Lark artık yok.
     fonso without a name: Bu Fonso artık yok.
 
+fonso_not_made_here
+    all: Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+    on studio: Şu anda studio bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+    on one without a name: Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+
 fonsos_unavailable
     all: Fonsolar ve Projeler yanıt vermiyor, bu yüzden Fonso listeniz gösterilemiyor.
         help: Biraz sonra yeniden deneyin.
@@ -1219,4 +1227,3 @@ you_decide_there (sentence)
 
 your_sign_in_lacks_it (sentence)
     all: model.json oturumunuz buna henüz izin vermiyor.
-

@@ -40,6 +40,9 @@ pub fn pages(name: &str, filed_by: &str, cards: &[(String, Value)], zone: Englis
             if language != Language::English {
                 assert!(read(card, filed_by, &reader).is_some(), "{title}");
             }
+            if !page.is_empty() {
+                page.push_str("\n\n");
+            }
             write(&mut page, title, card, &words, zone);
         }
         compare(name, language, &page);
@@ -138,5 +141,4 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
     if let Some(text) = say("no_answer") {
         writeln!(page, "\n{text}").unwrap();
     }
-    page.push_str("\n\n");
 }

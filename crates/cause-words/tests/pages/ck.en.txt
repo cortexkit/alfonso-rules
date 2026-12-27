@@ -4,6 +4,10 @@ account_deletion_pending
     without at: Your CortexKit account is waiting to be deleted.
         help: Cancel the deletion if you want to keep your account.
 
+account_entry_changed
+    all: That computer could not be matched in your account.
+        help: Choose its account entry again.
+
 account_has_no_password
     all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
         help: Give the account a password, then try again.
@@ -11,6 +15,10 @@ account_has_no_password
         help: Give the account a password, then try again.
     on one without a name: Your account on that computer has no password, so CortexKit can’t check that it’s you.
         help: Give the account a password, then try again.
+
+account_list_unreadable
+    all: CortexKit can’t read your account’s list of computers.
+        help: Try again.
 
 administrator_needed
     all: Your account on this computer isn’t allowed to make this change.
@@ -117,9 +125,26 @@ asked_too_often
     without wait: “Verify it’s you” was answered with no a moment ago, so the next question has to wait.
         help: Try again in a moment.
 
+backup_changed
+    all: That backup is no longer available.
+        help: Choose a backup again.
+
+backup_needed
+    all: No backup was chosen.
+        help: List the backups, then choose one by its backup ID.
+        command: ck restore --list
+
 backup_not_possible
     all: CortexKit couldn’t make a backup before the update, so nothing was updated.
         help: Check that the disk isn’t full before you decide to update without a backup.
+
+backup_not_ready
+    all: This backup isn’t ready to restore.
+        help: Check your connection before continuing.
+
+backup_unreadable
+    all: CortexKit could not read the backup list or details.
+        help: Try again.
 
 bad_args
     all: This version of CortexKit doesn’t understand what was asked for, so it can’t join your computers.
@@ -239,9 +264,25 @@ daemon_override_not_answering
     all: The CortexKit service that was chosen for this check isn’t answering.
         help: Check that the right one was chosen.
 
+data_on_other_disk
+    all: Credential Vault uses another disk. Its data stays as it is.
+    module without a name: newer-than-this uses another disk. Its data stays as it is.
+
 declined
     all: Your computers weren’t joined, because it wasn’t confirmed that it’s you.
         help: Try again and answer the question.
+
+delete_last_backup
+    all: Delete the last backup of studio when you no longer need it
+    computer without a name: Delete the lost computer’s last backup when you no longer need it
+
+destination_unreadable
+    all: CortexKit could not check this computer’s data folders. Nothing has changed.
+        short: Data folders not checked. Nothing changed.
+    on studio: CortexKit could not check the data folders on studio. Nothing has changed.
+        short: Data folders not checked. Nothing changed.
+    on one without a name: CortexKit could not check that computer’s data folders. Nothing has changed.
+        short: Data folders not checked. Nothing changed.
 
 devices_unavailable
     all: Your paired computers can’t be shown yet, because Connected Devices didn’t answer.
@@ -258,6 +299,9 @@ disk_too_full
         help: Free up some space, then try again.
     without needed: There isn’t enough free space on the disk.
         help: Free up some space, then try again.
+
+dismiss_not_allowed
+    all: This restore can’t be put away now.
 
 doctor_context_refused
     all: The check couldn’t use the extra details that it was given.
@@ -285,6 +329,14 @@ download_failed
 download_missing
     all: Setup can’t check the app, because the downloaded file isn’t there any more.
         help: Open the app yourself.
+
+download_models
+    all: Download the models for search and speech
+        help: The models are needed for the search or speech features you’ve turned on.
+
+download_timed_out
+    all: The download didn’t go on for five minutes.
+        help: Check your connection, then continue the restore.
 
 files_not_saved
     all: Setup couldn’t save a file that it needs.
@@ -348,7 +400,8 @@ fix_stop_failed
         command: ck doctor
 
 folder_has_unknown_files
-    all: The folder for CortexKit isn’t empty, and setup doesn’t know what’s in it.
+    all: The folder ~/CortexKit for CortexKit isn’t empty, and setup doesn’t know what’s in it.
+    without folder: The folder for CortexKit isn’t empty, and setup doesn’t know what’s in it.
 
 folder_permissions
     all: Other accounts on this computer may have access to files of CortexKit.
@@ -358,17 +411,29 @@ folder_permissions
     on one without a name: Other accounts on that computer may have access to files of CortexKit.
         help: Make sure that only your own user account can open the files and folders of CortexKit.
 
+folder_unreadable
+    all: The data from the backup or the folder it should go into can’t be used.
+        short: Backup data or destination can’t be used
+
 fonso_stays_behind
     all: Lark stays behind.
-        help: It runs on studio.
-    fonso without a name: A Fonso stays behind.
-        help: It runs on studio.
-    without fonso: model.json stays behind.
         help: It runs on studio.
     computer without a name: Lark stays behind.
         help: It runs on another computer.
     without computer: Lark stays behind.
         help: It runs on model.json.
+    fonso without a name: A Fonso stays behind.
+        help: It runs on studio.
+    without fonso: model.json stays behind.
+        help: It runs on studio.
+
+here_unreadable
+    all: CortexKit could not check what would be lost on this computer. Nothing has changed.
+        short: Possible losses not checked. Nothing changed.
+    on studio: CortexKit could not check what would be lost on studio. Nothing has changed.
+        short: Possible losses not checked. Nothing changed.
+    on one without a name: CortexKit could not check what would be lost on that computer. Nothing has changed.
+        short: Possible losses not checked. Nothing changed.
 
 hub_change_refused
     all: Connected Devices refused to change to the other main computer.
@@ -494,9 +559,17 @@ installation_needs_repair
         help: Let CortexKit check itself, and use the fixes that it offers. Then try again.
         command: ck doctor
 
+installer_busy
+    all: An install, update, uninstall, or restore is already running.
+        help: Wait for it before continuing.
+
 installer_too_new
     all: The version that can be downloaded at the moment is too old for this setup program.
         help: Try again later.
+
+interrupted
+    all: The restore was interrupted while putting one part’s data in place.
+        short: Interrupted while putting data in place
 
 issue_no_targets
     all: There’s no report that can be published on GitHub.
@@ -588,6 +661,133 @@ list_not_usable
 lists_parted
     all: studio and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
     computer without a name: Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
+
+look_at_permissions
+    all: Look through the permissions on this computer
+        help: Some of them have to be given again.
+    on studio: Look through the permissions on studio
+        help: Some of them have to be given again.
+    on one without a name: Look through the permissions on that computer
+        help: Some of them have to be given again.
+
+loss_changed
+    all: What would be deleted on this computer has changed since you saw the plan.
+        short: The list of data to be deleted has changed
+        help: Make a new plan.
+    on studio: What would be deleted on studio has changed since you saw the plan.
+        short: The list of data to be deleted has changed
+        help: Make a new plan.
+    on one without a name: What would be deleted on that computer has changed since you saw the plan.
+        short: The list of data to be deleted has changed
+        help: Make a new plan.
+
+machine_bad_args
+    all: This version doesn’t understand the request to choose which computer you go on with.
+        short: This version doesn’t understand the choice
+        help: Check for updates.
+
+machine_keep_both_not_yet
+    all: This version can’t keep both computers yet. Nothing in CortexKit runs on the copied computer until you choose.
+        short: The copied computer is waiting for your choice
+        help: Choose which of the two computers you go on with.
+        command: ck machine
+
+machine_needs_person
+    all: The vault needs your recovery key or password, but couldn’t ask you for it.
+        short: The vault needs a recovery key or password
+        help: Open the vault from a terminal.
+        command: ck machine
+
+machine_not_waiting
+    all: This computer isn’t waiting for you to choose which computer you go on with.
+        short: No choice is pending
+    on studio: studio isn’t waiting for you to choose which computer you go on with.
+        short: No choice is pending
+    on one without a name: That computer isn’t waiting for you to choose which computer you go on with.
+        short: No choice is pending
+
+machine_service_too_old
+    all: The CortexKit service is too old to ask which computer you go on with.
+        short: The service is too old to ask
+        help: Install the update.
+
+machine_service_unreadable
+    all: The service didn’t say whether CortexKit was copied to this computer.
+        short: The service didn’t say if the computer was copied
+        help: Check that CortexKit is running, then try again.
+        command: ck machine
+    on studio: The service didn’t say whether CortexKit was copied to studio.
+        short: The service didn’t say if the computer was copied
+        help: Check that CortexKit is running, then try again.
+        command: ck machine
+    on one without a name: The service didn’t say whether CortexKit was copied to that computer.
+        short: The service didn’t say if the computer was copied
+        help: Check that CortexKit is running, then try again.
+        command: ck machine
+
+machine_state_changed
+    all: This computer’s state has changed since you were asked which computer to use.
+        short: The computer’s state has changed
+        help: Open the question again.
+        command: ck machine
+    on studio: The state of studio has changed since you were asked which computer to use.
+        short: The computer’s state has changed
+        help: Open the question again.
+        command: ck machine
+    on one without a name: That computer’s state has changed since you were asked which computer to use.
+        short: The computer’s state has changed
+        help: Open the question again.
+        command: ck machine
+
+machine_vault_closed
+    all: The saved keys can’t be opened on this computer.
+        help: Use the recovery key or the password to open the vault.
+        command: ck machine
+    on studio: The saved keys can’t be opened on studio.
+        help: Use the recovery key or the password to open the vault.
+        command: ck machine
+    on one without a name: The saved keys can’t be opened on that computer.
+        help: Use the recovery key or the password to open the vault.
+        command: ck machine
+
+machine_vault_not_opened
+    all: The saved keys couldn’t be opened from where you made the request.
+        short: The saved keys couldn’t be opened
+        help: Open the vault from a terminal on this computer.
+        command: ck machine
+    on studio: The saved keys couldn’t be opened from where you made the request.
+        short: The saved keys couldn’t be opened
+        help: Open the vault from a terminal on studio.
+        command: ck machine
+    on one without a name: The saved keys couldn’t be opened from where you made the request.
+        short: The saved keys couldn’t be opened
+        help: Open the vault from a terminal on that computer.
+        command: ck machine
+
+machine_vault_too_old
+    all: Credential Vault is too old to say whether the saved keys can be opened on this computer.
+        short: The vault is too old to check the saved keys
+        help: Install the update.
+    on studio: Credential Vault is too old to say whether the saved keys can be opened on studio.
+        short: The vault is too old to check the saved keys
+        help: Install the update.
+    on one without a name: Credential Vault is too old to say whether the saved keys can be opened on that computer.
+        short: The vault is too old to check the saved keys
+        help: Install the update.
+
+machine_vault_unsure
+    all: Credential Vault couldn’t tell whether the saved keys can be opened on this computer.
+        short: Couldn’t check whether the saved keys open
+        help: Try again.
+        command: ck machine
+    on studio: Credential Vault couldn’t tell whether the saved keys can be opened on studio.
+        short: Couldn’t check whether the saved keys open
+        help: Try again.
+        command: ck machine
+    on one without a name: Credential Vault couldn’t tell whether the saved keys can be opened on that computer.
+        short: Couldn’t check whether the saved keys open
+        help: Try again.
+        command: ck machine
 
 message_hub_missing
     all: Rooms, folders and memories can’t be shared yet, because none of your computers is the main computer.
@@ -730,20 +930,32 @@ module_restarting
     module without a name: newer-than-this is restarting.
     without module: A part of CortexKit is restarting.
 
+module_restore_failed
+    all: A part of CortexKit didn’t report the full result of its restore.
+        short: A part didn’t report its restore result
+
 module_setting_invalid
-    all: One of the saved settings of Credential Vault has a value that this version doesn’t accept.
+    all: The saved setting “tools.timeout” of Credential Vault has a value that this version doesn’t accept.
         help: Correct the value, or remove the setting.
-    module without a name: One of the saved settings of newer-than-this has a value that this version doesn’t accept.
+    module without a name: The saved setting “tools.timeout” of newer-than-this has a value that this version doesn’t accept.
         help: Correct the value, or remove the setting.
-    without module: One of the saved settings has a value that this version doesn’t accept.
+    without module: The saved setting “tools.timeout” has a value that this version doesn’t accept.
+        help: Correct the value, or remove the setting.
+    without setting: One of the saved settings of Credential Vault has a value that this version doesn’t accept.
+        help: Correct the value, or remove the setting.
+    without module or setting: One of the saved settings has a value that this version doesn’t accept.
         help: Correct the value, or remove the setting.
 
 module_setting_unknown
-    all: This version of Credential Vault doesn’t know one of the saved settings.
+    all: This version of Credential Vault doesn’t know the saved setting “tools.timeout”.
         help: Correct its name, or remove the setting.
-    module without a name: This version of newer-than-this doesn’t know one of the saved settings.
+    module without a name: This version of newer-than-this doesn’t know the saved setting “tools.timeout”.
         help: Correct its name, or remove the setting.
-    without module: This version doesn’t know one of the saved settings.
+    without module: This version doesn’t know the saved setting “tools.timeout”.
+        help: Correct its name, or remove the setting.
+    without setting: This version of Credential Vault doesn’t know one of the saved settings.
+        help: Correct its name, or remove the setting.
+    without module or setting: This version doesn’t know one of the saved settings.
         help: Correct its name, or remove the setting.
 
 module_settings_problems_partial
@@ -758,6 +970,10 @@ module_settings_refused
         help: Check the settings.
     without module: The saved settings of a part don’t fit its version.
         help: Check the settings.
+
+module_start_failed
+    all: A part of CortexKit couldn’t start with the backup’s data.
+        short: A part couldn’t start with the backup’s data
 
 module_starting
     all: Credential Vault is still starting.
@@ -837,6 +1053,16 @@ needs_pairing_again
     computer without a name: That computer was away from your account for a while, so it has to be paired again.
         help: Pair the two computers.
 
+needs_recovery_key
+    all: The backup can’t be opened without the recovery key of your account.
+        short: The backup needs your recovery key
+        help: Enter the recovery key to continue the restore.
+
+needs_sign_in
+    all: You need to be signed in to your CortexKit account to restore a backup.
+        short: Sign in to restore the backup
+        help: Sign in, then continue the restore.
+
 network_inspected
     all: Something in your network looks into encrypted connections. CortexKit can still connect.
 
@@ -847,6 +1073,18 @@ network_inspection_blocks
         help: studio has to trust that certificate. Ask whoever runs your network.
     on one without a name: CortexKit can’t connect, because something in your network looks into encrypted connections, and its certificate isn’t trusted.
         help: That computer has to trust that certificate. Ask whoever runs your network.
+
+new_plan_needed
+    all: Nothing changed on this computer.
+        help: Make a new restore plan to check what would be lost now.
+    on studio: Nothing changed on studio.
+        help: Make a new restore plan to check what would be lost now.
+    on one without a name: Nothing changed on that computer.
+        help: Make a new restore plan to check what would be lost now.
+
+new_recovery_key
+    all: Create a new recovery key
+        help: You can use it to open the vault if the vault loses its own key.
 
 new_version_not_proved
     all: It isn’t certain that the new version of Credential Vault works.
@@ -871,6 +1109,11 @@ new_version_put_back
     module without a name: The new version of newer-than-this didn’t work, so the old version is back.
         help: Update again when there’s a newer version.
 
+no_device_list
+    all: Connected Devices hasn’t read your account’s list of computers yet.
+        short: The account’s list of computers isn’t ready
+        help: Check the internet connection.
+
 no_join_pending
     all: There’s no request to join computers any more that waits for your answer.
         help: If you still want to join them, start from the beginning.
@@ -880,9 +1123,22 @@ no_module_checks
     module without a name: There are no checks for newer-than-this yet.
     without module: There are no checks for this part yet.
 
+no_room
+    all: There isn’t enough room to bring this data back. Space available: 2 MB. Space needed: 5 MB.
+        short: Not enough room for the restore
+        help: Free up space and try again.
+
 not_approved
     all: This change isn’t approved yet.
         help: Look at it, and approve it if you want it.
+
+not_in_account
+    all: This computer isn’t in your CortexKit account yet.
+        help: Join your account on that computer before restoring the backup.
+    on studio: studio isn’t in your CortexKit account yet.
+        help: Join your account on that computer before restoring the backup.
+    on one without a name: That computer isn’t in your CortexKit account yet.
+        help: Join your account on that computer before restoring the backup.
 
 not_installed
     all: CortexKit isn’t set up on this computer yet.
@@ -913,10 +1169,16 @@ old_hub_unknown
 old_version_kept
     all: The update stopped, so this part still has its old version.
 
+operator_declined
+    all: The request wasn’t approved. Nothing has changed.
+
 operator_install_timed_out
     all: Installing a program that CortexKit needs took too long, so setup stopped.
         help: Wait a little, then run the setup again. It goes on where it stopped.
         command: ck setup
+
+operator_presence_unavailable
+    all: CortexKit couldn’t ask you to verify it’s you.
 
 operator_setup_left_for_later
     all: You left the last step of the setup for later.
@@ -951,6 +1213,14 @@ other_installer_running
         help: Wait until it’s done, then try again.
     on one without a name: Another setup is changing CortexKit on that computer right now.
         help: Wait until it’s done, then try again.
+
+output_unavailable
+    all: CortexKit could not print the restore details.
+
+pair_phone
+    all: Pair your phone with this computer
+    on studio: Pair your phone with studio
+    on one without a name: Pair your phone with that computer
 
 pair_with_hub
     all: This computer isn’t paired with studio, the main computer of your other computers.
@@ -1034,6 +1304,15 @@ plan_changed
     without earlier_update: The plan for the update has changed since you looked at it.
         help: Look at the new plan before you try again.
 
+plan_invalid
+    all: CortexKit could not make a restore plan for this backup.
+        help: Check for an update.
+
+plan_not_confirmed
+    all: CortexKit couldn’t check the backup or the computers in your account just now.
+        short: Couldn’t check the backup or the computers
+        help: Check the internet connection, then try again.
+
 program_changed
     all: Claude Code was changed after it was installed.
         help: Run the setup again. It puts the right program back.
@@ -1066,6 +1345,17 @@ program_signature_invalid
     without program: It couldn’t be confirmed that a program of CortexKit comes from its publisher.
         help: Run the setup again. It puts the right program back.
         command: ck setup
+
+programs_changed
+    all: The programs on this computer changed since this restore began.
+        short: Programs changed during the restore
+        help: Undo the restore, then make a new plan.
+    on studio: The programs on studio changed since this restore began.
+        short: Programs changed during the restore
+        help: Undo the restore, then make a new plan.
+    on one without a name: The programs on that computer changed since this restore began.
+        short: Programs changed during the restore
+        help: Undo the restore, then make a new plan.
 
 programs_emulated
     all: CortexKit on this computer was made for another kind of processor, so some parts don’t work.
@@ -1187,7 +1477,9 @@ proxy_script_unsupported
         help: Enter the address of the proxy yourself. Whoever runs your network knows it.
 
 proxy_setting_invalid
-    all: CortexKit can’t use the proxy setting that’s saved.
+    all: CortexKit can’t use the saved proxy setting “network.proxy”.
+        help: Correct the proxy setting.
+    without setting: CortexKit can’t use the proxy setting that’s saved.
         help: Correct the proxy setting.
 
 proxy_sign_in
@@ -1210,6 +1502,24 @@ proxy_terminal_only
         help: Run the setup again if they should use it, too.
         command: ck setup
 
+recovery_key_wrong
+    all: That recovery key didn’t open your account’s backup.
+        help: Check the recovery key, then enter it again.
+
+recovery_not_set_up
+    all: This backup can’t be opened with a recovery key, because none was set up when it was made.
+        short: No recovery key was set up for this backup
+        help: If the old computer still works, set up a recovery key there and make a new backup. Then restore that one.
+
+recovery_unavailable
+    all: The vault couldn’t check the recovery key.
+        help: Try again.
+
+recovery_unreachable
+    all: Your CortexKit account couldn’t be reached, so the recovery key wasn’t checked.
+        short: Couldn’t check the recovery key
+        help: Check the internet connection, then try again.
+
 release_list_too_old
     all: The list of new versions is out of date, so nothing can be updated at the moment.
         help: Try again later.
@@ -1221,6 +1531,11 @@ release_not_published
 release_withdrawn
     all: The new version that was waiting isn’t offered any more.
         help: The next update brings the newest version that’s offered.
+
+remove_lost_unavailable
+    all: This version of CortexKit can’t remove a lost computer from your account during a restore.
+        short: The restore can’t remove the lost computer
+        help: Remove the lost computer from your account first, then start again.
 
 report_changed
     all: What comes along has changed in the meantime.
@@ -1243,6 +1558,53 @@ report_timeout
 report_unreadable
     all: The list of what comes along couldn’t be read.
         help: Try again in a moment.
+
+restore_data_moved
+    all: The setting for the data folder of Credential Vault has changed since the restore, so nothing was moved.
+        short: The setting for a data folder has changed
+        help: Change the setting for the folder back, then try again.
+    module without a name: The setting for the data folder of newer-than-this has changed since the restore, so nothing was moved.
+        short: The setting for a data folder has changed
+        help: Change the setting for the folder back, then try again.
+
+restore_interrupted
+    all: It isn’t clear how far the restore got.
+        help: Check the restore’s status before trying again.
+
+restore_name_taken
+    all: Something already exists where the restore has to put something: model.json.
+        short: A name that the restore needs is taken
+        help: Look at what’s there. If you don’t need it, move it somewhere else, then try again.
+
+restore_open
+    all: A restore is already open.
+
+restore_record_unreadable
+    all: Leave the data folders where they are. CortexKit couldn’t check or record what changed.
+        short: Leave the data folders where they are.
+        help: Try continuing the restore without moving the folders.
+
+restore_running
+    all: This restore is already running.
+
+resume_not_allowed
+    all: This restore can’t go on from where it is.
+        help: Check its status.
+
+review_too_long
+    all: This restore would delete more data on this computer than one question can show.
+        short: Too much data would be deleted to list
+        help: Move or delete some of that data first.
+    on studio: This restore would delete more data on studio than one question can show.
+        short: Too much data would be deleted to list
+        help: Move or delete some of that data first.
+    on one without a name: This restore would delete more data on that computer than one question can show.
+        short: Too much data would be deleted to list
+        help: Move or delete some of that data first.
+
+run_unknown
+    all: CortexKit could not find that restore.
+        help: Check its restore ID.
 
 safety_level_failed
     all: The safety level that you chose couldn’t be saved.
@@ -1289,7 +1651,9 @@ service_not_running
         command: ck stack start
 
 service_port_in_use
-    all: Another program uses the port that the CortexKit service needs.
+    all: The program nginx uses port 8080, which the CortexKit service needs.
+        help: Free the port, or choose another one in the settings.
+    without program: Another program uses port 8080, which the CortexKit service needs.
         help: Free the port, or choose another one in the settings.
 
 service_start_blocked
@@ -1308,6 +1672,11 @@ service_stopped
         help: Start it again when you need it.
         command: ck stack start
 
+service_unavailable
+    all: CortexKit couldn’t confirm what happened to the restore request.
+        short: What happened to the request is unclear
+        help: Check the restore’s status before trying again.
+
 settings_change_refused
     all: CortexKit doesn’t allow this account to change its settings.
         help: Use the account with which CortexKit runs.
@@ -1315,6 +1684,11 @@ settings_change_refused
 settings_protection_off
     all: Settings protection is off.
         help: Turn it on if changes to the settings should wait for your approval.
+
+settings_unavailable
+    all: This version of CortexKit can’t apply the settings in that restore plan.
+        short: Settings in the plan can’t be applied
+        help: Make a new plan before continuing.
 
 settings_waiting
     all: 2 changes to the settings are waiting for your approval.
@@ -1362,6 +1736,10 @@ signature_not_accepted
         help: Run the setup again before you open the app. It puts the right one back.
         command: ck setup
 
+space_unknown
+    all: CortexKit could not check how much room this backup needs. Nothing has changed.
+        short: Space needed unknown. Nothing changed.
+
 stack_container_unproven
     all: Claude Code wasn’t stopped, because it isn’t certain that it belongs to this installation.
     program without a name: newer-than-this wasn’t stopped, because it isn’t certain that it belongs to this installation.
@@ -1404,6 +1782,10 @@ stack_roster_unreadable
         help: Let CortexKit check itself.
         command: ck doctor
 
+start_timed_out
+    all: This part didn’t finish starting with the backup’s data.
+        short: A part hasn’t finished starting
+
 status_unread
     all: CortexKit couldn’t find out whether a computer is waiting to be joined.
         help: Try again in a moment.
@@ -1418,6 +1800,11 @@ still_connecting
     main_computer without a name: The connection from this computer to your main computer isn’t ready yet.
         help: Check that your main computer is on and connected, then try again.
 
+still_writing
+    all: A program from an earlier attempt is still working on this part’s data. Nothing else was changed.
+        short: Still working on the data. Nothing else changed.
+        help: Try again when it has ended.
+
 system_too_old
     all: The installed macOS model.json is too old. CortexKit needs macOS model.json.
         help: Update the system, or use another computer.
@@ -1428,9 +1815,23 @@ system_too_old
     system linux: The installed Linux is too old for the app. It needs model.json, and the computer has model.json.
         help: Update the system, or use another computer.
 
+too_many_fonsos
+    all: More than 200 Fonsos on this computer would be deleted, too many to show one by one.
+        short: Too many Fonsos would be deleted to list
+        help: Move or delete them first.
+    on studio: More than 200 Fonsos on studio would be deleted, too many to show one by one.
+        short: Too many Fonsos would be deleted to list
+        help: Move or delete them first.
+    on one without a name: More than 200 Fonsos on that computer would be deleted, too many to show one by one.
+        short: Too many Fonsos would be deleted to list
+        help: Move or delete them first.
+
 took_too_long
     all: Checking the app took too long, so it wasn’t opened.
         help: Try again.
+
+undo_not_allowed
+    all: There’s nothing to undo from this restore now.
 
 unfinished_app_protection
     all: The app can’t connect, and your Fonsos’ commands can’t use saved keys.
@@ -1535,6 +1936,11 @@ unfinished_search_models
         help: Run the setup again. It downloads the models.
         command: ck setup
 
+unfinished_settings_protection
+    all: Settings protection isn’t on yet, so changes to the settings don’t wait for your approval.
+        help: Run the setup again. It turns this protection on.
+        command: ck setup
+
 unfinished_setup_cut_off
     all: The setup ended before it was finished, so parts of CortexKit can be missing.
         help: Run the setup again. It does what’s missing.
@@ -1572,12 +1978,23 @@ unfinished_vault_protection
         help: Run the setup again. It turns on the protection that’s missing for this.
         command: ck setup
 
+unknown_module
+    all: The app asked to check “example-tools”, but it isn’t on this computer.
+    on studio: The app asked to check “example-tools”, but it isn’t on studio.
+    on one without a name: The app asked to check “example-tools”, but it isn’t on that computer.
+    without module: The app asked to check a part that isn’t on this computer.
+
 update_cleanup_blocked
-    all: The disk is almost full, but the saved data of an update can’t be deleted yet.
+    all: The disk is almost full, but the saved data of an update can’t be deleted yet. Parts in the update: Usage Limits and Approvals.
+        help: Free up some space elsewhere on the disk.
+    without parts: The disk is almost full, but the saved data of an update can’t be deleted yet.
         help: Free up some space elsewhere on the disk.
 
 update_closed_low_space
-    all: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
+    all: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Parts in the update: Usage Limits and Approvals. Update time: 09:00.
+    without at: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Parts in the update: Usage Limits and Approvals.
+    without parts: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more. Update time: 09:00.
+    without at or parts: The disk was almost full, so the saved data of an update was deleted earlier than planned. That update can’t be undone any more.
 
 update_did_not_start
     all: It isn’t clear whether the update has started.
@@ -1587,49 +2004,87 @@ update_failed
     all: The update failed, and every part has its old version.
         help: Try again later.
 
+update_first
+    all: These parts need an update before you can continue the restore: a.txt, b.txt and c.txt.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    parts 1 of 1: a.txt needs an update before you can continue the restore.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    parts 2 of 2: These parts need an update before you can continue the restore: a.txt and b.txt.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    parts 2 of 3: These parts need an update before you can continue the restore: a.txt, b.txt and 1 more.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    parts 2 of 7: These parts need an update before you can continue the restore: a.txt, b.txt and 5 more.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    parts 2 of 1000002: These parts need an update before you can continue the restore: a.txt, b.txt and 1000000 more.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+    without parts: CortexKit needs an update before you can continue the restore.
+        short: An update is needed to continue the restore
+        help: Update CortexKit first.
+
 update_interrupted
-    all: An update stopped at step 2 of 2.
+    all: An update stopped at step 2 of 2. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    step 0: An update stopped at step 0 of 2.
+    without parts: An update stopped at step 2 of 2.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    step 1: An update stopped at step 1 of 2.
+    step 0: An update stopped at step 0 of 2. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    step 5: An update stopped at step 5 of 2.
+    step 1: An update stopped at step 1 of 2. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    step 1000000: An update stopped at step 1000000 of 2.
+    step 5: An update stopped at step 5 of 2. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    without step: An update stopped before it was finished.
+    step 1000000: An update stopped at step 1000000 of 2. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    total 0: An update stopped at step 2 of 0.
+    without step: An update stopped before it was finished. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    total 1: An update stopped at step 2 of 1.
+    total 0: An update stopped at step 2 of 0. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    total 5: An update stopped at step 2 of 5.
+    total 1: An update stopped at step 2 of 1. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    total 1000000: An update stopped at step 2 of 1000000.
+    total 5: An update stopped at step 2 of 5. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    without total: An update stopped at step 2, before it was finished.
+    total 1000000: An update stopped at step 2 of 1000000. Parts in the update: Usage Limits and Approvals.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
+    without total: An update stopped at step 2, before it was finished. Parts in the update: Usage Limits and Approvals.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
+    without parts or step: An update stopped before it was finished.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
+    without parts or total: An update stopped at step 2, before it was finished.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
 
 update_module_unhealthy
-    all: Credential Vault doesn’t work any more since an update.
+    all: Credential Vault doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    module without a name: newer-than-this doesn’t work any more since an update.
+    module without a name: newer-than-this doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
-    without module: A part of CortexKit doesn’t work any more since an update.
+    without module: A part of CortexKit doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
+    without parts: Credential Vault doesn’t work any more since an update.
+        help: Look at the update, or undo it.
+        command: ck upgrade --undo
+    without module or parts: A part of CortexKit doesn’t work any more since an update.
         help: Look at the update, or undo it.
         command: ck upgrade --undo
 
@@ -1680,23 +2135,34 @@ update_recovery_failed
         help: Try again. If this continues, ask for help at cortexkit.io/support.
         link: https://cortexkit.io/support
 
+update_required
+    all: This backup needs a newer version.
+        help: Update CortexKit first.
+
 update_run_not_found
     all: The details of this update aren’t there any more.
         help: Look at the latest update instead.
 
 update_running
-    all: An update is still running.
+    all: An update is still running. Parts in the update: Usage Limits and Approvals.
+    without parts: An update is still running.
 
 update_undo_interrupted
-    all: Undoing an update stopped before it was finished.
+    all: Undoing an update stopped before it was finished. Parts in the update: Usage Limits and Approvals.
+        help: Look at the update, or go on undoing it.
+        command: ck upgrade --undo
+    without parts: Undoing an update stopped before it was finished.
         help: Look at the update, or go on undoing it.
         command: ck upgrade --undo
 
 update_undo_running
-    all: An update is being undone right now.
+    all: An update is being undone right now. Parts in the update: Usage Limits and Approvals.
+    without parts: An update is being undone right now.
 
 update_undo_unconfirmed
-    all: It isn’t clear whether an update is still being undone.
+    all: It isn’t clear whether an update is still being undone. Parts in the update: Usage Limits and Approvals.
+        help: Look at the update again before you start CortexKit.
+    without parts: It isn’t clear whether an update is still being undone.
         help: Look at the update again before you start CortexKit.
 
 vault_did_not_restart
@@ -1767,3 +2233,6 @@ verify_unavailable
     on one without a name: “Verify it’s you” didn’t work on that computer.
         help: Try again, or do it on another paired device.
 
+wrong_account
+    all: The backup is from a different account.
+        help: Choose a backup from this account.

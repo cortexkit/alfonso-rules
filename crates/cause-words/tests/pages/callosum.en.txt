@@ -872,6 +872,12 @@ pair_device_with_computers (sentence)
     class app, targets listed: Give desktop app “Pixel 9” (key 4f7k) standard access to: "studio" (key 7c1e), "attic" (key 09bd)? Each may still have to confirm sign-ins and keys.
     class phone, targets listed, but no computers: Give phone “Pixel 9” (key 4f7k) standard access to your computers? Each still has to confirm sign-ins and keys.
 
+pair_device_with_listed_computers (sentence)
+    class phone, computers 1: Give phone “Pixel 9” (key 4f7k) standard access to: "studio"? Each still has to confirm sign-ins and keys.
+    class phone, computers 2: Give phone “Pixel 9” (key 4f7k) standard access to: "studio" (01234567) and "studio" (76543210)? Each still has to confirm sign-ins and keys.
+    class app, computers 1: Give desktop app “Pixel 9” (key 4f7k) standard access to: "studio"? Each may still have to confirm sign-ins and keys.
+    class app, computers 2: Give desktop app “Pixel 9” (key 4f7k) standard access to: "studio" (01234567) and "studio" (76543210)? Each may still have to confirm sign-ins and keys.
+
 pair_introduced_computer (sentence)
     here named: Pair “garden” with “studio” (key 4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
     here this_computer: Pair this computer with “studio” (key 4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
@@ -1026,4 +1032,3 @@ wait_for_others (button)
 
 what_can_happen (label)
     all: What can happen
-

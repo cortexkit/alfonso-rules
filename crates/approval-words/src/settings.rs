@@ -1,12 +1,13 @@
 //! Words beside the signed settings facts. The computer's prose remains separate and can never stand in for the plan itself.
 
-use phone_approval::{Author, ChangeRow, ChangedBy, NoDoes, Who};
+use phone_approval::{Author, ChangeRow, ChangedBy, ChangedSettings, NoDoes, Who};
 use phone_signed::{
     Applies, Change, Compared, Entry, FileOperation, FileScope, Launch, ModuleEffect, Policy,
     ProgramFile, SafetyLevel, Settings, Source, Transition, Value,
 };
 
 use crate::{
+    Heading,
     parts::{home_name, marked, name, render, unnamed},
     w,
 };
@@ -137,6 +138,67 @@ pub struct RollbackWords {
     pub approved_then: SettingValue,
     /// The program now on disk.
     pub on_disk_now: SettingValue,
+}
+
+/// The words of a card of changed settings, for an app with a page and an answer of its own for it: [`settings_card`] makes them.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct SettingsCardWords {
+    /// What has happened, and that it doesn't count yet. Without that line once the card is answered.
+    pub question: Heading,
+    /// What stands beside the changes. Its `no_note` belongs to the no, so it goes away with the buttons.
+    pub settings: SettingsWords,
+    /// What stands on the no. It says what happens to the file, as a plain "Decline" wouldn't.
+    pub no: Sentence,
+}
+
+/// The words of a card that [`changed_settings`](phone_approval::changed_settings) has read. They're the ones on the page of an approval.
+///
+/// `computer` is the name of the computer whose settings these are. The card's `requesterName` belongs nowhere on the page: it's the part of
+/// CortexKit that brought the card, and not somebody who asks for anything.
+pub fn settings_card(
+    changed: &ChangedSettings,
+    computer: Option<&str>,
+    lang: Language,
+) -> SettingsCardWords {
+    let lang = crate::language(lang);
+    let ChangedSettings {
+        plan,
+        rows,
+        no_does,
+    } = changed;
+    SettingsCardWords {
+        question: question(lang, plan, computer),
+        settings: show(lang, plan, rows, *no_does, computer),
+        no: no(lang, *no_does, plan.changes.len()),
+    }
+}
+
+pub(crate) fn question(lang: Language, settings: &Settings, home: Option<&str>) -> Heading {
+    let changes = settings.changes.len();
+    let returns = settings
+        .effect
+        .as_ref()
+        .is_some_and(|effect| effect.rolls_back_to.is_some());
+    if changes == 0 || returns {
+        return Heading {
+            title: w::signed::settings_on(lang, home_name(home, None)),
+            line: None,
+            spoken: None,
+        };
+    }
+    Heading {
+        title: w::signed::settings_changed_in_files(lang, changes as u64),
+        line: Some(w::signed::settings_not_yet(lang, changes as u64)),
+        spoken: None,
+    }
+}
+
+pub(crate) fn no(lang: Language, no_does: NoDoes, changes: usize) -> Sentence {
+    match no_does {
+        NoDoes::LeavesTheFile => w::approval::settings_keep(lang),
+        NoDoes::PutsBack if changes > 0 => w::approval::settings_undo(lang, changes as u64),
+        NoDoes::PutsBack | NoDoes::NotKnown => w::approval::act_decline(lang),
+    }
 }
 
 /// Who changed a setting, for the page of an approval and for every other place that lists changed settings.

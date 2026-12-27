@@ -115,6 +115,14 @@ model_retired = { $company ->
 model_list_waits = The list of models can’t be checked right now, so nothing new starts. This goes on by itself.
 model_list_changed = The list of models was replaced while this answer was written, so it ended.
     .help = Ask again.
+# Earlier spending is still being added up, so the chat turn could not check its limits. No limit was reached.
+spending_unsettled = { -spending-tracker } is still adding up what you’ve spent so far, so your limits can’t be checked yet.
+    .help = Try again in a minute.
+
+replaced_send_unproven = It’s not clear whether the first message reached the model. It won’t be sent again automatically.
+    .help = Check the chat. If there’s no answer, send the message again.
+selection_changed = The message wasn’t sent because the model changed again.
+    .help = Send the message again to use the model selected now.
 speed_not_available = { $model ->
         [missing] This model can’t run at the speed you chose.
        *[other] { $model } can’t run at the speed you chose.

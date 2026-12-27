@@ -215,4 +215,3 @@ workspace_closed
         help: Retirez sa session.
     provider without a name: Cet espace de travail Newer Than This est fermé.
         help: Retirez sa session.
-

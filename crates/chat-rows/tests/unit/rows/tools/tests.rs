@@ -370,6 +370,11 @@ fn sentence_titled_tool_rows_have_their_own_working_words() {
             r#"{"action":"create","template":"remind-at"}"#,
             "Setting a reminder",
         ),
+        (
+            "flow",
+            r#"{"action":"instantiate","template":"cortexkit--flow-remind-at"}"#,
+            "Setting a reminder",
+        ),
         ("flow", r#"{"action":"list"}"#, "Managing automations"),
         ("notify", r#"{"title":"A notice"}"#, "Sending a notice"),
         ("knowhow", r#"{"query":"Help"}"#, "Looking up a how-to"),
@@ -629,4 +634,25 @@ fn earlier_calls_and_the_current_tool_names_keep_the_same_chat_controls() {
         Some("src/one.rs")
     );
     assert!(file_path("outline", &fields, &["/target".into()]).is_none());
+}
+
+/// Before the words of the service have come, a line may not call it a reminder when an automation was only listed or started.
+#[test]
+fn only_a_reminder_is_counted_as_one() {
+    let did = |json: &str, count: usize| {
+        let sum = sum("flow", &input(json));
+        sum.did
+            .phrase(if sum.once { 1 } else { count }, crate::Language::English)
+    };
+    for template in ["remind-at", "cortexkit--flow-remind-at"] {
+        let json = format!(r#"{{"action":"instantiate","template":"{template}"}}"#);
+        assert_eq!(did(&json, 2), "Set 2 reminders");
+    }
+    for json in [
+        r#"{"action":"list"}"#,
+        r#"{"action":"enable","flow_id":"nightly"}"#,
+        r#"{"action":"instantiate","template":"cortexkit--flow-watch-file"}"#,
+    ] {
+        assert_eq!(did(json, 2), "Managed automations");
+    }
 }

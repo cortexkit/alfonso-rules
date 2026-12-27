@@ -353,25 +353,7 @@ fn question(lang: Language, facts: &Facts, computer_name: Option<&str>, device: 
                 .map_or(Decision::Use, |one| one.decision);
             (permission_title(lang, first, permissions.len()), None)
         }
-        Facts::Settings(settings) => {
-            let n = settings.changes.len();
-            if n > 0
-                && settings
-                    .effect
-                    .as_ref()
-                    .is_none_or(|effect| effect.rolls_back_to.is_none())
-            {
-                (
-                    w::signed::settings_changed_in_files(lang, n as u64),
-                    Some(w::signed::settings_not_yet(lang, n as u64)),
-                )
-            } else {
-                (
-                    w::signed::settings_on(lang, home_name(computer_name, None)),
-                    None,
-                )
-            }
-        }
+        Facts::Settings(settings) => return settings::question(lang, settings, computer_name),
         Facts::Install(install) => (
             quoted(lang, Some(&install.automation.flow_id)).map_or_else(
                 || w::signed::permission_install(lang),

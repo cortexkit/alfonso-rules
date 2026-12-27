@@ -57,13 +57,13 @@ chat_without_fonso
 content_refused
     all: Las normas de Z.AI sobre seguridad informática detuvieron la respuesta.
         help: Dilo con otras palabras o elige otro modelo.
-    provider without a name: Las normas de Newer Than This sobre seguridad informática detuvieron la respuesta.
-        help: Dilo con otras palabras o elige otro modelo.
-    without provider: Las normas de este modelo sobre seguridad informática detuvieron la respuesta.
-        help: Dilo con otras palabras o elige otro modelo.
     about biology: Las normas de Z.AI sobre biología detuvieron la respuesta.
         help: Dilo con otras palabras o elige otro modelo.
     about other: Las normas de Z.AI detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    provider without a name: Las normas de Newer Than This sobre seguridad informática detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    without provider: Las normas de este modelo sobre seguridad informática detuvieron la respuesta.
         help: Dilo con otras palabras o elige otro modelo.
 
 credit_used_up
@@ -99,9 +99,9 @@ file_kind_not_read
 file_too_large
     all: Este archivo es demasiado grande. Ocupa 5 MB y se pueden enviar como máximo 5 MB.
         help: Envía uno más pequeño.
-    without size: Este archivo es demasiado grande. Se pueden enviar como máximo 5 MB.
-        help: Envía uno más pequeño.
     without limit: Este archivo es demasiado grande. Ocupa 5 MB.
+        help: Envía uno más pequeño.
+    without size: Este archivo es demasiado grande. Se pueden enviar como máximo 5 MB.
         help: Envía uno más pequeño.
 
 file_unreadable
@@ -335,6 +335,10 @@ repeats_itself
     without tool: El modelo repitió el mismo paso una y otra vez, así que la respuesta se detuvo.
         help: Di con otras palabras lo que quieres.
 
+replaced_send_unproven
+    all: No se sabe si el primer mensaje llegó al modelo. No se volverá a enviar automáticamente.
+        help: Revisa el chat. Si no hay respuesta, vuelve a enviar el mensaje.
+
 restarting
     all: CortexKit se está reiniciando. Esto continuará por sí solo cuando termine.
 
@@ -342,6 +346,10 @@ runner_fault
     all: Algo falló en CortexKit.
         help: Vuelve a intentarlo. Si vuelve a pasar, deja que CortexKit se revise a sí mismo.
         command: ck doctor
+
+selection_changed
+    all: El modelo volvió a cambiar antes del envío. No se envió el mensaje.
+        help: Vuelve a enviar el mensaje para usar el modelo seleccionado ahora.
 
 sign_in_ended
     all: Tu sesión de Z.AI ya no es válida.
@@ -372,6 +380,10 @@ spending_limit
 spending_placement_changed
     all: El precio o la clave de API cambió después de comprobar el límite de gasto, así que esto no se envió.
         help: Vuelve a enviar tu mensaje. El límite se comprobará de nuevo.
+
+spending_unsettled
+    all: «Control de gastos» todavía está sumando lo que has gastado hasta ahora, así que tus límites aún no se pueden comprobar.
+        help: Vuelve a intentarlo en un minuto.
 
 steps_used_up
     all: La respuesta llegó a los 2 pasos que tiene fijados.
@@ -456,4 +468,3 @@ waits_for_sign_in
 
 work_ended
     all: El trabajo del que esto formaba parte ha terminado, así que esto también se terminó.
-

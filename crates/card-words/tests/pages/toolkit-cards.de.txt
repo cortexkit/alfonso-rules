@@ -242,5 +242,3 @@ Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orch
     Ordner | /example/orchard
     Grund | Erlaube Cedar Sync unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Dateien & Ordner“ den Zugriff auf diesen Ordner und versuch es dann noch einmal.
 
-
-

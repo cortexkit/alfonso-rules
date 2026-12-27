@@ -17,5 +17,3 @@ Votre limite quotidienne est de $5.00. Le total d’aujourd’hui est déjà de 
 [ Ne pas autoriser ]
 
 Sans approbation, la demande reste bloquée.
-
-

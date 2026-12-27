@@ -55,4 +55,3 @@ disk_full
         help: Libérez de la place, puis réessayez.
     module without a name: Le disque est plein, donc « newer-than-this » ne peut rien enregistrer.
         help: Libérez de la place, puis réessayez.
-

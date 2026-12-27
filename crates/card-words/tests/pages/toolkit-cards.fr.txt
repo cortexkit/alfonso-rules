@@ -242,5 +242,3 @@ Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orcha
     Dossier | /example/orchard
     Raison | Dans « Réglages Système » → « Confidentialité et sécurité » → « Fichiers et dossiers », autorisez Cedar Sync à accéder à ce dossier, puis réessayez.
 
-
-

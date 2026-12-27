@@ -79,4 +79,3 @@ vault_locked
     on one without a name: Aucune nouvelle compilation ne peut démarrer, car le coffre n’arrive pas à ouvrir la clé du compte.
         help: Regardez l’état du coffre sur l’ordinateur.
         command: ck auth status
-

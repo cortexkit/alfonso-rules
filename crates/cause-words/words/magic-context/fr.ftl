@@ -25,7 +25,26 @@ answer_too_large = C’est trop volumineux pour être affiché.
 chat_being_deleted = Cette discussion est en cours de suppression.
 function_unknown = Cette version de « { -context-and-memory-manager } » ne sait pas encore faire cela.
     .help = Mettez « { -context-and-memory-manager } » à jour.
-store_unreadable = « { -context-and-memory-manager } » n’a pas pu lire ses données dans la sauvegarde, donc tout reste ici comme avant.
+store_unreadable = { $computer ->
+        [here] « { -context-and-memory-manager } » n’a pas pu lire ses données dans la sauvegarde, donc tout reste ici comme avant.
+        [unnamed] « { -context-and-memory-manager } » n’a pas pu lire ses données dans la sauvegarde, donc tout reste comme avant sur cet ordinateur.
+       *[other] « { -context-and-memory-manager } » n’a pas pu lire ses données dans la sauvegarde, donc tout reste comme avant sur { $computer }.
+    }
     .help = Essayez avec une autre sauvegarde.
-kept_not_written = « { -context-and-memory-manager } » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur cet ordinateur, donc tout reste ici comme avant.
+kept_not_written = { $computer ->
+        [here] « { -context-and-memory-manager } » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur cet ordinateur, donc tout reste ici comme avant.
+        [unnamed] « { -context-and-memory-manager } » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur l’ordinateur concerné, donc tout y reste comme avant.
+       *[other] « { -context-and-memory-manager } » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur { $computer }, donc tout y reste comme avant.
+    }
     .help = Réessayez. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
+fonso_not_made_here = { $computer ->
+        [here] Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        [unnamed] Un Fonso qui vit maintenant sur l’ordinateur concerné perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+       *[other] Un Fonso qui vit maintenant sur { $computer } perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+    }
+    .help = Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+summary_without_model = Aucun modèle d’IA ne peut résumer cette discussion en ce moment.
+summary_approval_changed = Le prix ou le compte utilisé pour résumer cette discussion a changé après la vérification de votre limite de dépenses.
+    .help = La limite est vérifiée à nouveau pour le prochain résumé.
+summary_totals_missing = Les résumés de cette discussion sont en attente, car les dépenses sur vos autres ordinateurs n’ont pas pu être vérifiées.
+    .help = Une nouvelle tentative a lieu régulièrement, à quelques minutes d’intervalle.

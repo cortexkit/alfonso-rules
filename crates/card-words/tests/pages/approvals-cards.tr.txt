@@ -1058,5 +1058,3 @@ Kabuk komutu
 [ Bir kez çalıştır ]
 [ Çalıştırma ]
 [ Her zaman bu programlara bu proje için izin ver ]
-
-

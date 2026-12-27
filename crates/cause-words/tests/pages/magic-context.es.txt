@@ -25,6 +25,14 @@ chats_unreadable
         help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
+fonso_not_made_here
+    all: Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+    on studio: Un Fonso que ahora vive en studio perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+    on one without a name: Un Fonso que ahora vive en ese equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+
 function_unknown
     all: La versión en uso de «Gestor de contexto y memoria» todavía no puede hacer eso.
         help: Actualiza «Gestor de contexto y memoria».
@@ -35,6 +43,12 @@ head_changed_meanwhile
 
 kept_not_written
     all: «Gestor de contexto y memoria» no pudo añadir a la copia de seguridad lo que has hecho en este equipo, así que aquí todo sigue como estaba antes.
+        help: Vuelve a intentarlo. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    on studio: «Gestor de contexto y memoria» no pudo añadir a la copia de seguridad lo que has hecho en studio, así que allí todo sigue como estaba antes.
+        help: Vuelve a intentarlo. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+    on one without a name: «Gestor de contexto y memoria» no pudo añadir a la copia de seguridad lo que has hecho en ese equipo, así que allí todo sigue como estaba antes.
         help: Vuelve a intentarlo. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
@@ -58,7 +72,21 @@ search_unreadable
 store_unreadable
     all: «Gestor de contexto y memoria» no pudo leer sus datos de la copia de seguridad, así que aquí todo sigue como estaba antes.
         help: Prueba con otra copia de seguridad.
+    on studio: «Gestor de contexto y memoria» no pudo leer sus datos de la copia de seguridad, así que en studio todo sigue como estaba antes.
+        help: Prueba con otra copia de seguridad.
+    on one without a name: «Gestor de contexto y memoria» no pudo leer sus datos de la copia de seguridad, así que en ese equipo todo sigue como estaba antes.
+        help: Prueba con otra copia de seguridad.
+
+summary_approval_changed
+    all: El precio o la cuenta para el resumen de este chat cambió después de comprobar tu límite de gasto.
+        help: El límite se vuelve a comprobar para el próximo resumen.
 
 summary_gone
     all: Este resumen ya no está disponible.
 
+summary_totals_missing
+    all: Los resúmenes de este chat están en espera porque no se pudo comprobar lo que has gastado en tus otros equipos.
+        help: Se vuelve a intentar cada pocos minutos.
+
+summary_without_model
+    all: Ningún modelo de IA puede resumir este chat en este momento.

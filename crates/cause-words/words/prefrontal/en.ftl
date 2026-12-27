@@ -895,6 +895,47 @@ restore_cut_off = The restore stopped halfway, so your Fonsos aren’t back yet.
        *[other] Undo the restore, then start it again. The data that was on { $computer } before is still there.
     }
 
+# Another computer's backup can't be put in place here, because Fonsos that live here now are in it, too, with older data, or came here by a
+# move and have no place in it. $fonsos are their names. The restore was refused before anything was touched.
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] A Fonso that lives on this computer now would lose newer data with this backup, so nothing was changed.
+                [unnamed] A Fonso that lives on that computer now would lose newer data with this backup, so nothing was changed.
+               *[other] A Fonso that lives on { $computer } now would lose newer data with this backup, so nothing was changed.
+            }
+        [one] { $computer ->
+                [here] { $fonsos } lives on this computer now and would lose newer data with this backup, so nothing was changed.
+                [unnamed] { $fonsos } lives on that computer now and would lose newer data with this backup, so nothing was changed.
+               *[other] { $fonsos } lives on { $computer } now and would lose newer data with this backup, so nothing was changed.
+            }
+       *[other] { $computer ->
+                [here] { $fonsos } live on this computer now and would lose newer data with this backup, so nothing was changed.
+                [unnamed] { $fonsos } live on that computer now and would lose newer data with this backup, so nothing was changed.
+               *[other] { $fonsos } live on { $computer } now and would lose newer data with this backup, so nothing was changed.
+            }
+    }
+    .help = { $fonsos ->
+        [missing] Bring the backup back on another computer, or move this Fonso to another computer first.
+        [one] Bring the backup back on another computer, or move this Fonso to another computer first.
+       *[other] Bring the backup back on another computer, or move them to another computer first.
+    }
+
+# A Fonso's move to another computer has ended, and the Fonso stays where it was, usable as before. A plugin that the Fonso needs can't be used on the computer that the Fonso should have moved to. Both computers and the phones show this, so it must not say "here". $module is the plugin. The person fixes it on that other computer and then starts the move again.
+move_part_missing = { $problem ->
+        [switched_off] { $module } is switched off on the computer that the Fonso should go to, and the Fonso needs it.
+        [too_old] { $module } is too old on the computer that the Fonso should go to, and the Fonso needs it.
+        [not_running] { $module } doesn’t run on the computer that the Fonso should go to, and the Fonso needs it.
+        [not_installed] { $module } isn’t installed on the computer that the Fonso should go to, and the Fonso needs it.
+       *[other] { $module } can’t be used on the computer that the Fonso should go to, and the Fonso needs it.
+    }
+    .help = { $problem ->
+        [switched_off] Switch it on there, then move the Fonso again.
+        [too_old] Update it there, then move the Fonso again.
+        [not_running] Start it there, then move the Fonso again.
+        [not_installed] Install it there, then move the Fonso again.
+       *[other] Look at it there, then move the Fonso again.
+    }
+
 # The review or the note isn't there any more.
 review_gone = This review isn’t there any more.
 

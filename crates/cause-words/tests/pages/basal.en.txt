@@ -229,4 +229,3 @@ worker_start_failed
     all: Automations couldn’t start the program that runs your automations.
         help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
         command: ck doctor
-

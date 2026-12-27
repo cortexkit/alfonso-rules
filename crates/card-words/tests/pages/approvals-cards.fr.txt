@@ -1058,5 +1058,3 @@ Commande shell
 [ Exécuter une fois ]
 [ Ne pas exécuter ]
 [ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]
-
-

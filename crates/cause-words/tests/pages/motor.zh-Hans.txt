@@ -79,4 +79,3 @@ vault_locked
     on one without a name: 保险库打不开账户密钥，因此无法开始新的构建。
         help: 请在那台电脑上查看保险库的状态。
         command: ck auth status
-

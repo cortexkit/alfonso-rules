@@ -1,0 +1,97 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.apple.python3"
+    },
+    {
+      "label": "Covers",
+      "value": "Reading and acting inside this app."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Different apps can run in this program. Your yes covers all of them.",
+      "effect": "grant",
+      "id": "allow_running_app",
+      "label": "Allow until the app closes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Allow access to Python?",
+  "scope": {
+    "app": "com.apple.python3"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Python"
+  },
+  "title": "Allow app control",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "covers"
+        },
+        "value": {
+          "code": "reading_and_acting_in_app"
+        }
+      }
+    ],
+    "options": {
+      "allow_running_app": {
+        "detail": {
+          "code": "different_apps_run_in_it"
+        },
+        "label": {
+          "code": "allow_until_app_closes"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_app",
+      "values": {
+        "app": "Python"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_app_control"
+    }
+  }
+}

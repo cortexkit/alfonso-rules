@@ -1,1 +1,19 @@
-{}
+{
+  "card_check_moved": "open_settings",
+  "data_format_needs_update": "open_updates",
+  "first_settings_wait_for_approval": "open_approvals",
+  "index_from_newer_version": "open_updates",
+  "meaning_model_missing": "download_model",
+  "permission_gone": "open_permissions",
+  "service_too_old": "open_updates",
+  "settings_disagree": "open_settings",
+  "settings_file_could_not_read": "open_settings",
+  "settings_file_not_utf8": "open_settings",
+  "settings_file_too_large": "open_settings",
+  "settings_file_unusable": "open_settings",
+  "settings_invalid_jsonc": "open_settings",
+  "settings_retired_keys": "open_settings",
+  "settings_skipped": "open_settings",
+  "settings_wait_for_approval": "open_approvals",
+  "tools_not_ready": "restart_module"
+}

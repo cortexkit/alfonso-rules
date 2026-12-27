@@ -661,14 +661,14 @@ fonso_chrome_not_checked = { $computer ->
 
 a_browser_on_this_computer = A browser on this computer.
 access_on_listed_sites = { $access ->
-    [browse] Browse on the listed sites
-    [edit] Edit on the listed sites
-   *[full] Full site access on the listed sites
+    [browse] Browse on the sites named on this card
+    [edit] Edit on the sites named on this card
+   *[full] Full site access on the sites named on this card
  }
 access_on_public_sites = { $access ->
-    [browse] Browse on eligible public sites
-    [edit] Edit on eligible public sites
-   *[full] Full site access on eligible public sites
+    [browse] Browse on all public websites
+    [edit] Edit on all public websites
+   *[full] Full site access on all public websites
  }
 accessibility = Accessibility
 account = Account
@@ -689,6 +689,20 @@ account_without_junk = { $account ->
     }
  }
 all_chats = All chats
+all_public_websites_in_browser = { $browser ->
+    [own] All public websites, in the Fonso’s own browser.
+   *[yours] All public websites, in your Chrome.
+ }
+all_public_websites_permission = All public websites: { $access ->
+    [browse] Browse
+    [edit] Edit
+    [full] Full site access
+    [read_only] Read only
+    [read] Read
+    [read_and_click] Read and use ordinary links and buttons
+    [read_and_type] Read, type and change form fields
+   *[read_and_change] Read, fill in forms and make lasting changes
+ }
 allow = Allow
 allow_ability = Allow { $ability }?
 allow_access_in_your_chrome = Allow access in your Chrome
@@ -703,56 +717,62 @@ allow_mouse_in_app = { $app ->
     [missing] Allow mouse control in an app without a readable name for { $time }
    *[other] Allow mouse control in { $app } for { $time }
  }
-allow_on_listed_sites_for_a_while = Allow for up to { $time } on the sites listed below
-allow_on_public_sites_for_a_while = Allow on eligible public sites for up to { $time }
-allow_on_sites_for_a_while = Allow on { $sites } for up to { $time }
-allow_this_call_once = Allow this call once
-allow_this_takeover_once = Allow this takeover once
+allow_on_listed_sites_for_a_while = Allow for up to { $time } on the sites named below
+allow_on_public_sites_for_a_while = Allow on all public websites for up to { $time }
+allow_on_sites_for_a_while = Allow on { $sites } for up to { $time }, without subdomains
+allow_this_call_once = Allow once, only for this one action
+allow_this_takeover_once = Allow your mouse and keyboard once, only for this one action
 allow_until_app_closes = Allow until the app closes
 always_allow_app = { $app ->
     [missing] Always allow an app without a readable name
    *[other] Always allow { $app }
  }
-always_allow_computer = Always allow the whole computer
+always_allow_computer = Always allow the whole computer, except terminals
 always_allow_emails_to = { $where ->
-    [this_computer] Always allow emails to { $address } on this computer
-   *[unsaid] Always allow emails to { $address }
+    [this_computer] { $fonso ->
+        [missing] Send, and always allow this Fonso to email { $address }, on this computer only
+       *[other] Send, and always allow { $fonso } to email { $address }, on this computer only
+    }
+   *[unsaid] { $fonso ->
+        [missing] Send, and always allow this Fonso to email { $address }
+       *[other] Send, and always allow { $fonso } to email { $address }
+    }
  }
 always_allow_on_listed_sites = { $where ->
-    [this_computer] Always allow on the sites listed below on this computer
-   *[unsaid] Always allow on the sites listed below
+    [this_computer] Always allow on the sites named below, on this computer only
+   *[unsaid] Always allow on the sites named below
  }
 always_allow_on_public_sites = { $where ->
-    [this_computer] Always allow on eligible public sites on this computer
-   *[unsaid] Always allow on eligible public sites
+    [this_computer] Always allow on all public websites, on this computer only
+   *[unsaid] Always allow on all public websites
  }
 always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
-            [missing] Always allow on these sites on this computer
-           *[other] Always allow on { $sites } on this computer
+            [missing] Always allow, on this computer only: these sites
+           *[other] Always allow, on this computer only: { $sites }, without subdomains
         }
         [one] { $sites ->
-            [missing] Always allow on { $domains } and its subdomains on this computer
-           *[other] Always allow on { $domains } and its subdomains, and on { $sites } on this computer
+            [missing] Always allow, on this computer only: { $domains } and its subdomains
+           *[other] Always allow, on this computer only: { $domains } and its subdomains, and { $sites } without subdomains
         }
        *[other] { $sites ->
-            [missing] Always allow on { $domains } and their subdomains on this computer
-           *[other] Always allow on { $domains } and their subdomains, and on { $sites } on this computer
+            [missing] Always allow, on this computer only: { $domains } and their subdomains
+           *[other] Always allow, on this computer only: { $domains } and their subdomains, and { $sites } without subdomains
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] Always allow on these sites
-           *[other] Always allow on { $sites }
+           *[other] Always allow on { $sites }, without subdomains
         }
         [one] { $sites ->
             [missing] Always allow on { $domains } and its subdomains
-           *[other] Always allow on { $domains } and its subdomains, and on { $sites }
+           *[other] Always allow on { $domains } and its subdomains, and on { $sites } without subdomains
         }
        *[other] { $sites ->
             [missing] Always allow on { $domains } and their subdomains
-           *[other] Always allow on { $domains } and their subdomains, and on { $sites }
+           *[other] Always allow on { $domains } and their subdomains, and on { $sites } without subdomains
         }
     }
  }
@@ -762,7 +782,8 @@ another_account = { $number ->
    *[other] Another account { $number }
  }
 app = App
-application_changed = Application changed
+app_by_identifier = The app { $app }
+application_changed = This app has changed
 apps_it_may_use = Apps it may use
 ask_for_app = { $app ->
     [missing] Allow access to an app without a readable name?
@@ -774,13 +795,13 @@ ask_for_more_website_access = { $browser ->
  }: { $access ->
     [edit] { $public ->
         [none] increase access to Edit?
-        [browse] increase access to Edit on the listed sites, or Browse on eligible public sites?
-       *[edit] increase access to Edit on the listed sites, or Edit on eligible public sites?
+        [browse] increase access to Edit on the sites named on this card, or Browse on all public websites?
+       *[edit] increase access to Edit on the sites named on this card, or Edit on all public websites?
      }
    *[full] { $public ->
         [none] switch to Full site access, including sign-in and payment forms?
-        [browse] switch to Full site access on the listed sites, including sign-in and payment forms, or Browse on eligible public sites?
-       *[edit] switch to Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?
+        [browse] switch to Full site access on the sites named on this card, including sign-in and payment forms, or Browse on all public websites?
+       *[edit] switch to Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
      }
  }
 ask_for_mouse_and_keyboard = Allow control of your mouse and keyboard?
@@ -794,27 +815,33 @@ ask_for_website_access = { $browser ->
  }: { $access ->
     [browse] { $public ->
         [none] allow Browse access?
-        [browse] allow Browse access on the listed sites, or Browse on eligible public sites?
-       *[edit] allow Browse access on the listed sites, or Edit on eligible public sites?
+        [browse] allow Browse access on the sites named on this card, or Browse on all public websites?
+       *[edit] allow Browse access on the sites named on this card, or Edit on all public websites?
      }
     [edit] { $public ->
         [none] allow Edit access?
-        [browse] allow Edit access on the listed sites, or Browse on eligible public sites?
-       *[edit] allow Edit access on the listed sites, or Edit on eligible public sites?
+        [browse] allow Edit access on the sites named on this card, or Browse on all public websites?
+       *[edit] allow Edit access on the sites named on this card, or Edit on all public websites?
      }
    *[full] { $public ->
         [none] allow Full site access, including sign-in and payment forms?
-        [browse] allow Full site access on the listed sites, including sign-in and payment forms, or Browse on eligible public sites?
-       *[edit] allow Full site access on the listed sites, including sign-in and payment forms, or Edit on eligible public sites?
+        [browse] allow Full site access on the sites named on this card, including sign-in and payment forms, or Browse on all public websites?
+       *[edit] allow Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
      }
  }
-ask_to_clear_the_record = Clear the stuck record so the Fonso browser can open again?
+ask_to_clear_the_record = Forget the last Fonso browser, so that a new one can open?
 ask_to_copy_login = Copy your { $site } login into the Fonso browser?
 ask_to_save_login = Save your { $site } login in the Credential Vault?
 ask_to_send_this_email = Send this email with Apple Mail?
 ask_to_send_this_reply = Send this reply with Apple Mail?
 ask_to_use_profiles_here = Use the Fonso browser profiles at their new location?
-before_clearing = Before clearing
+before_clearing = Before that
+block_email = Block email
+block_email_anywhere = Block email with Apple Mail, from any account
+block_email_anywhere_to = Block email to { $to } with Apple Mail, from any account
+block_email_anywhere_to_anyone = Block email to anyone with Apple Mail, from any account
+block_email_anywhere_to_domain = Block email to anyone at { $domain } with Apple Mail, from any account
+block_email_from_this_account = Block email from this account
 browser = Browser
 browser_checks = { $programs ->
     [none_uses_it] No running program is using the Fonso browser profile
@@ -844,10 +871,10 @@ calendars_it_may_read = Calendars it may read
 can_read = It can read.
 can_read_and_act = It can read, and press, fill and type.
 chats_it_may_read = Chats it may read
-checked = Checked
+checked = What the check found
 checks_run_again = These checks run again.
 choose_people_in_abilities = To choose specific people instead, turn { $ability } on in Abilities.
-clear_it = Clear it
+clear_it = Forget it
 commands = Commands
 contact_groups_it_may_read = Contact groups it may read
 copy_a_login = Copy a login
@@ -855,12 +882,12 @@ copy_login_from = Copy my login from { $browser }
 covers = Covers
 covers_every_app = Covers every app, including taking over your mouse and keyboard.
 covers_every_app_but_terminals = Covers every app except terminals, including taking over your mouse and keyboard.
-create_draft_in_mail = Create a draft email in Mail
+create_draft_in_mail = Create draft emails in Mail
 decline = Decline
-different_apps_run_in_it = Different apps can run in this program
+different_apps_run_in_it = Different apps can run in this program. Your yes covers all of them.
 domains_are = Sites with their subdomains: { $domains }
 dont_allow = Don’t allow
-dont_reply = Don’t reply
+dont_reply = Don’t send the reply
 dont_send = Don’t send
 email = Email
 email_already_answered = This email was already answered.
@@ -869,14 +896,14 @@ email_not_checked = Alfonso couldn’t check this email. It may be faked or alre
 email_sender_not_proven = Alfonso can’t tell whether this email really comes from this address.
 ends_early_after_a_restart = Ends early if Browser and Computer Use restarts.
 fix_the_fonso_browser = Fix the Fonso browser
-from = From
+from = Copied from
 front_and_pointer_in_any_app = Bringing apps to the front, typing into them and moving your real pointer, in any app on the screen.
 i_sign_in_myself = I’ll sign in myself
 in_a_new_empty_window = { $system ->
-    [windows] Sign in in a new, empty browser window; your own browser is not touched. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
-   *[any] Sign in in a new, empty browser window; your own browser is not touched
+    [windows] You sign in in a new, empty browser window. Your own browser is not touched. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+   *[any] You sign in in a new, empty browser window. Your own browser is not touched.
  }
-in_your_login_store = Your CortexKit login store.
+in_your_login_store = In the Credential Vault on this computer.
 keep_it_locked = Keep it locked
 keeps_profiles = { $count ->
     [1] Keeps 1 browser profile.
@@ -885,22 +912,28 @@ keeps_profiles = { $count ->
 last_browser_not_confirmed_closed = After a restart, CortexKit couldn’t confirm the last Fonso browser had closed.
 launched_at = { $at }
 let_fonso_use_ability = Let { $fonso } use { $ability }?
-limit = Limit
-location = Location
+limit = What it affects
+location = New location
 mail_adds_it_below = Mail adds it below the reply.
 mail_it_may_read = Mail it may read
 mailboxes_it_may_read = Mailboxes it may read
 may_sign_you_out_elsewhere = Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
+may_submit_forms = It may submit { WORDS($forms, -cerebellum-forms) }.
+mouse_by_identifier = Using your mouse in the app { $app }
+mouse_control_in_app = { $app ->
+    [missing] Mouse control in an app without a readable name
+   *[other] Mouse control in { $app }
+ }
 mouse_in_app_covers = { $app ->
-    [missing] This covers the use of your mouse in an app without a readable name for the next { $time }. an app without a readable name may come to the front during that time.
-   *[other] This covers the use of your mouse in { $app } for the next { $time }. { $app } may come to the front during that time.
+    [missing] This covers the use of your mouse in an app without a readable name for the next { $time }. This app may come to the front during that time.
+   *[other] This covers the use of your mouse in { $app } for the next { $time }. This app may come to the front during that time.
  }
 named_access_covers = { $access ->
     [browse] Browse: Read pages and click ordinary links and buttons.
     [edit] Edit: Browse, type and change form fields.
    *[full] Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
  }
-no_cookie_is_read = No cookie value is read by any Fonso or worker
+no_cookie_is_read = The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves.
 not_audited = Not audited by CortexKit.
 note = Note
 noun_app = app
@@ -917,7 +950,8 @@ only_over_https = Only over HTTPS on the standard port (443).
 opened_after_sign_in = Opened after sign-in
 original_email = Original email
 other_browsers = Other browsers
-other_programs_can_change_it = Other programs can change this app’s files
+other_programs_can_change_it = Other programs can change this app’s files.
+permission_catching_up = Doesn’t count yet: this computer is still catching up with your other computers. Until then, you’re asked.
 privacy = Privacy
 profiles_affected = Profiles affected
 public_sites_ask_again = The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
@@ -925,24 +959,37 @@ publisher = Publisher
 publisher_and_version = { $publisher } · version { $version }
 reading_and_acting_in_app = Reading and acting inside this app.
 reminder_lists_it_may_read = Reminder lists it may read
-reply = Reply
+reply = Send the reply
 reply_to_this_email = Reply to this email?
 save_a_login = Save a login
 send = Send
-send_email_in_mail = Send an email in Mail
+send_email = Send email
+send_email_from_this_account = Send email from this account
+send_email_from_to = Send email from { $from } to { $to }
+send_email_from_to_anyone = Send email from { $from } to anyone
+send_email_from_to_domain = Send email from { $from } to anyone at { $domain }
+send_email_in_mail = Send emails with Mail
 send_email_with_apple_mail = Send email with Apple Mail
 shows_your_own_network = This page also shows content from your own network. If you allow it, the Fonso sees that, too.
 sign_in_page = Sign-in page
-signature_has_changed = This application’s code signature has changed since it was approved, so it may not be the application you approved
+signature_has_changed = This app’s digital signature has changed since you allowed it. It may not be the same app any more.
 site = Site
 site_can_save_by_itself = A site can save changes when the Fonso clicks or types. These limits apply to the Fonso’s actions, not to how the site responds.
-sites_are = Sites: { $sites }
+site_with_subdomains_in_browser = { $browser ->
+    [own] { $site } and its subdomains, in the Fonso’s own browser.
+   *[yours] { $site } and its subdomains, in your Chrome.
+ }
+site_without_subdomains_in_browser = { $browser ->
+    [own] { $site } without its subdomains, in the Fonso’s own browser.
+   *[yours] { $site } without its subdomains, in your Chrome.
+ }
+sites_are = Sites without their subdomains: { $sites }
 sites_it_may_open = Sites it may open
 storage = Storage
 subdomains_only_over_https = Entries that include subdomains: only over HTTPS on the standard port (443).
-switches_accessibility_on = This also switches on your desktop’s accessibility support, so that Fonsos can see your apps.
+switches_accessibility_on = This also switches on your desktop’s accessibility support. Without it, Fonsos can’t see your apps.
 terminal_runs_commands = In a terminal, { $fonso ->
-    [missing] a Fonso
+    [missing] this Fonso
    *[other] { $fonso }
  } can run any command as you.
 the_ability = { $ability }
@@ -951,22 +998,38 @@ the_fonso_browser_profiles = the Fonso browser profiles
 these_sites = { $sites }
 time_not_recorded = Time not recorded
 to_stop = To stop
-touch_mouse_or_keyboard = Touch your mouse or keyboard.
+touch_mouse_or_keyboard = Move your mouse or press a key.
 unknown = unknown
 use_app_for_a_while = { $app ->
-    [missing] Use an app without a readable name for { $time }
-   *[other] Use { $app } for { $time }
+    [missing] Allow an app without a readable name for { $time }
+   *[other] Allow { $app } for { $time }
  }
-use_computer_for_a_while = Use the whole computer for { $time }
+use_computer_for_a_while = Allow the whole computer for { $time }
 use_them_here = Use them here
 warning = Warning
+website_permission = { $reach ->
+    [exact] { $site }
+   *[with_subdomains] { $site } and its subdomains
+ }: { $access ->
+    [browse] Browse
+    [edit] Edit
+    [full] Full site access
+    [read_only] Read only
+    [read] Read
+    [read_and_click] Read and use ordinary links and buttons
+    [read_and_type] Read, type and change form fields
+   *[read_and_change] Read, fill in forms and make lasting changes
+ }
 what_access_covers = { $access ->
     [browse] Read pages and click ordinary links and buttons.
     [edit] Browse, type and change form fields.
    *[full] Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
  }
+whole_computer = Whole computer
+whole_computer_with_mouse = The whole computer, including your mouse and keyboard
 why = Why
 writing_in_apple_mail = Writing in Apple Mail
+your_chrome = Your Chrome
 your_mouse_and_keyboard = your mouse and keyboard
 your_own_chrome = Your own Chrome, signed in as you
 your_own_network = Your own network

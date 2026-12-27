@@ -61,4 +61,3 @@ not_checked_unreadable
     without module: Die Datenbank eines Teils von CortexKit konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
         help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
-

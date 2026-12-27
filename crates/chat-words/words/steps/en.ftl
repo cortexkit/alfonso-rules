@@ -402,6 +402,9 @@ reminder_did = { $count ->
    *[other] Set { $count } reminders
 }
 
+# Automations were listed, started, stopped or changed. Only setting a reminder is counted as such.
+automation_did = Managed automations
+
 # Counts notices sent.
 notice_send_did = { $count ->
     [one] Sent { $count } notice

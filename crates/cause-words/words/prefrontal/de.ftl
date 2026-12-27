@@ -336,6 +336,20 @@ model_not_offered = { $computer ->
        *[other] { $model } ist auf { $computer } nicht verfügbar.
     }
     .help = Wähle ein anderes Modell.
+move_part_missing = { $problem ->
+        [switched_off] „{ $module }“ ist auf dem Computer, auf den der Fonso verschoben werden soll, ausgeschaltet. Der Fonso braucht es.
+        [too_old] „{ $module }“ ist auf dem Computer, auf den der Fonso verschoben werden soll, zu alt. Der Fonso braucht es.
+        [not_running] „{ $module }“ läuft auf dem Computer, auf den der Fonso verschoben werden soll, nicht. Der Fonso braucht es.
+        [not_installed] „{ $module }“ ist auf dem Computer, auf den der Fonso verschoben werden soll, nicht installiert. Der Fonso braucht es.
+       *[other] „{ $module }“ lässt sich auf dem Computer, auf den der Fonso verschoben werden soll, nicht verwenden. Der Fonso braucht es.
+    }
+    .help = { $problem ->
+        [switched_off] Schalte es dort ein und verschiebe den Fonso dann noch einmal.
+        [too_old] Aktualisiere es dort und verschiebe den Fonso dann noch einmal.
+        [not_running] Starte es dort und verschiebe den Fonso dann noch einmal.
+        [not_installed] Installiere es dort und verschiebe den Fonso dann noch einmal.
+       *[other] Sieh dort nach und verschiebe den Fonso dann noch einmal.
+    }
 needed_by_persona = Die Persona dieses Fonsos braucht das, deshalb bleibt es eingeschaltet.
 no_account_usable = Für die Modelle dieser Aufgabe lässt sich kein Konto verwenden.
     .help = Prüfe deine Anmeldungen.
@@ -556,6 +570,28 @@ restore_cut_off = Die Wiederherstellung ist auf halbem Weg stehen geblieben, des
         [here] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf diesem Computer waren, sind noch da.
         [unnamed] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf dem Computer waren, sind noch da.
        *[other] Mach die Wiederherstellung rückgängig und starte sie dann noch einmal. Die Daten, die vorher auf { $computer } waren, sind noch da.
+    }
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+                [unnamed] Ein Fonso, der jetzt auf dem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+               *[other] Ein Fonso, der jetzt auf { $computer } lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+            }
+        [one] { $computer ->
+                [here] { $fonsos } lebt jetzt auf diesem Computer und würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+                [unnamed] { $fonsos } lebt jetzt auf dem Computer und würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+               *[other] { $fonsos } lebt jetzt auf { $computer } und würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+            }
+       *[other] { $computer ->
+                [here] { $fonsos } leben jetzt auf diesem Computer und würden durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+                [unnamed] { $fonsos } leben jetzt auf dem Computer und würden durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+               *[other] { $fonsos } leben jetzt auf { $computer } und würden durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
+            }
+    }
+    .help = { $fonsos ->
+        [missing] Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+        [one] Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.
+       *[other] Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diese Fonsos zuerst auf einen anderen Computer.
     }
 review_gone = Diese Durchsicht gibt es nicht mehr.
 review_note_too_long = Diese Notiz ist zu lang.

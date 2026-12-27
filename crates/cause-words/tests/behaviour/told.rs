@@ -494,8 +494,9 @@ fn where_no_other_try_helps_no_sentence_asks_for_one() {
             lines
                 .take_while(|line| line.starts_with(' '))
                 .for_each(|line| its.push_str(line));
+            // The space keeps "entry again" out.
             assert!(
-                !its.to_lowercase().contains("try again"),
+                !its.to_lowercase().contains(" try again"),
                 "{folder:?} {its}"
             );
         }
@@ -598,4 +599,20 @@ fn a_button_that_opens_a_page_can_say_whose_page_it_is() {
         );
     }
     assert_eq!(cause_words::provider_company("claude"), Some("Anthropic"));
+}
+
+/// The names under which Third-Party Harnesses sends its programs. It sends no name beside them.
+#[test]
+fn a_program_that_comes_with_its_id_alone_has_its_name() {
+    for (id, name) in [
+        ("antigravity", "Antigravity"),
+        ("claude-code", "Claude Code"),
+        ("codex", "Codex"),
+        ("opencode", "OpenCode"),
+        ("opencode2", "OpenCode 2"),
+        ("pi", "Pi"),
+    ] {
+        let name = Some(name.to_owned());
+        assert_eq!(cause_words::known_name(Of::Program, id, ENGLISH), name);
+    }
 }

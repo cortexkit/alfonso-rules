@@ -1,3 +1,384 @@
+bubblewrap_blocked
+    all: Linux no permite que bubblewrap funcione en este equipo. Los comandos de los Fonsos están menos protegidos aquí.
+        short: Los comandos están menos protegidos
+    on studio: Linux no permite que bubblewrap funcione en studio. Los comandos de los Fonsos están menos protegidos allí.
+        short: Los comandos están menos protegidos
+    on one without a name: Linux no permite que bubblewrap funcione en ese equipo. Los comandos de los Fonsos están menos protegidos allí.
+        short: Los comandos están menos protegidos
+
+bubblewrap_install_apt
+    all: Los comandos de los Fonsos necesitan bubblewrap para estar mejor protegidos.
+        help: Instala bubblewrap con apt.
+        command: sudo apt install bubblewrap
+
+bubblewrap_install_dnf
+    all: Los comandos de los Fonsos necesitan bubblewrap para estar mejor protegidos.
+        help: Instala bubblewrap con dnf.
+        command: sudo dnf install bubblewrap
+
+bubblewrap_missing
+    all: Los comandos de los Fonsos están menos protegidos en este equipo. Falta el programa bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala el paquete bubblewrap y deja que CortexKit vuelva a comprobar su estado.
+    on studio: Los comandos de los Fonsos están menos protegidos en studio. Falta el programa bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala el paquete bubblewrap y deja que CortexKit vuelva a comprobar su estado.
+    on one without a name: Los comandos de los Fonsos están menos protegidos en ese equipo. Falta el programa bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala el paquete bubblewrap y deja que CortexKit vuelva a comprobar su estado.
+
+bubblewrap_needs_ubuntu_setup
+    all: Los comandos de los Fonsos están menos protegidos en este equipo. Ubuntu necesita ajustes adicionales para bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala bubblewrap y carga las reglas que Ubuntu proporciona para este programa.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on studio: Los comandos de los Fonsos están menos protegidos en studio. Ubuntu necesita ajustes adicionales para bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala bubblewrap y carga las reglas que Ubuntu proporciona para este programa.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+    on one without a name: Los comandos de los Fonsos están menos protegidos en ese equipo. Ubuntu necesita ajustes adicionales para bubblewrap.
+        short: Los comandos están menos protegidos
+        help: Instala bubblewrap y carga las reglas que Ubuntu proporciona para este programa.
+        command: sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict"
+
+bubblewrap_needs_update
+    all: Los comandos de los Fonsos están menos protegidos en este equipo. La versión de bubblewrap es demasiado antigua.
+        short: Los comandos están menos protegidos
+        help: Una versión principal más reciente del sistema Linux de este equipo debería incluir un bubblewrap más nuevo. Hasta entonces, puedes seguir usando CortexKit tal como está.
+    on studio: Los comandos de los Fonsos están menos protegidos en studio. La versión de bubblewrap es demasiado antigua.
+        short: Los comandos están menos protegidos
+        help: Una versión principal más reciente del sistema Linux de studio debería incluir un bubblewrap más nuevo. Hasta entonces, puedes seguir usando CortexKit tal como está.
+    on one without a name: Los comandos de los Fonsos están menos protegidos en ese equipo. La versión de bubblewrap es demasiado antigua.
+        short: Los comandos están menos protegidos
+        help: Una versión principal más reciente del sistema Linux de ese equipo debería incluir un bubblewrap más nuevo. Hasta entonces, puedes seguir usando CortexKit tal como está.
+
+call_graph_late
+    all: «Herramientas básicas de agentes» lleva más de una hora sin tener lista la información sobre qué funciones llaman a otras. Los archivos y los comandos funcionan, pero las búsquedas de esas llamadas pueden quedar incompletas.
+        short: Pueden faltar resultados al buscar llamadas entre funciones
+
+card_check_moved
+    all: El ajuste para verificar que eres tú antes de una aprobación está ahora en «Aprobaciones». «Herramientas básicas de agentes» ya no lee approvals.card_check.
+        short: Verificación de identidad ahora en «Aprobaciones»
+
+chat_busy
+    all: El historial para deshacer cambios de este chat está en uso.
+        help: Vuelve a intentarlo en un minuto.
+
+command_lookup_unconfirmed
+    all: «Herramientas básicas de agentes» no sabe si este comando sigue en marcha, así que no envió ninguna orden para detenerlo.
+        short: No se pudo confirmar el estado del comando
+        help: Consulta el estado del comando.
+
+command_message_check
+    all: «Herramientas básicas de agentes» está comprobando si se perdió un mensaje sobre un comando en marcha. No tienes que hacer nada.
+        short: Comprobando si se perdió un mensaje de un comando
+
+command_message_missed
+    all: Puede que «Herramientas básicas de agentes» no haya recibido un mensaje sobre un comando. El comando no se ve afectado: consulta su salida directamente.
+        short: Puede faltar un mensaje sobre el comando
+
+command_record_gone
+    all: Este comando no aparece en la lista de aquí.
+        help: Actualiza la lista de comandos.
+    on studio: Este comando no aparece en la lista de studio.
+        help: Actualiza la lista de comandos.
+    on one without a name: Este comando no aparece en la lista de ese equipo.
+        help: Actualiza la lista de comandos.
+
+command_results_delayed
+    all: «Herramientas básicas de agentes» no puede entregar ahora algunos resultados de los comandos en segundo plano. Los archivos y los comandos funcionan. Sigue intentando entregarlos sin que tengas que hacer nada.
+        short: Algunos resultados de comandos se retrasan
+
+command_stop_unconfirmed
+    all: «Herramientas básicas de agentes» no pudo confirmar que el comando se haya detenido.
+        help: Comprueba el estado del comando antes de volver a intentarlo.
+
+data_folder_unusable
+    all: «Herramientas básicas de agentes» no puede iniciarse porque no puede usar su carpeta de datos.
+        help: Comprueba que el disco esté disponible y que no esté protegido contra escritura.
+
+data_format_file_unreadable
+    all: «Herramientas básicas de agentes» no puede leer el archivo model.json, que indica el formato de los datos, así que no puede iniciarse.
+        short: No se inicia: no se puede leer el formato de los datos
+        help: Envíanos un informe para que podamos revisarlo.
+        command: ck doctor --issue
+    without path: «Herramientas básicas de agentes» no puede leer el archivo que indica el formato de los datos, así que no puede iniciarse.
+        short: No se inicia: no se puede leer el formato de los datos
+        help: Envíanos un informe para que podamos revisarlo.
+        command: ck doctor --issue
+
+data_format_needs_update
+    all: Los datos guardados necesitan una versión más reciente de «Herramientas básicas de agentes».
+        help: Actualiza «Herramientas básicas de agentes».
+
+disk_almost_full
+    all: Solo quedan 5 MB libres en el disco que guarda los datos de «Herramientas básicas de agentes».
+        help: Libera algo de espacio.
+
+disk_check_unavailable
+    all: «Herramientas básicas de agentes» no pudo comprobar cuánto espacio queda libre en su disco.
+
+first_check_pending
+    all: «Herramientas básicas de agentes» funciona, pero su primera comprobación aún no ha terminado.
+        help: Vuelve a mirar dentro de unos minutos.
+
+first_settings_wait_for_approval
+    all: «Herramientas básicas de agentes» te está esperando: revisa y aprueba sus ajustes en CortexKit para que se inicien sus herramientas.
+        short: Aprueba los ajustes para iniciar las herramientas
+
+github_bot_unconfirmed
+    all: Los Fonsos no pueden escribir en GitHub en nombre de tu bot por ahora, porque «Conexiones con servicios» no puede confirmar el bot. Las demás funciones de «Herramientas básicas de agentes» no se ven afectadas.
+        short: Los Fonsos no pueden escribir como tu bot de GitHub
+
+head_landlock_unavailable
+    all: Tus Fonsos no pueden ejecutar comandos por sí mismos con el nivel de aislamiento elegido. El entorno aislado necesita Linux 5.13 o posterior con Landlock activado.
+        short: Los Fonsos no pueden ejecutar comandos con ese nivel
+
+head_sandbox_needs_landlock
+    all: Los comandos propios de tus Fonsos se ejecutan sin un entorno aislado porque Landlock no está disponible. El entorno aislado necesita Linux 5.13 o posterior con Landlock activado.
+        short: Los comandos de los Fonsos se ejecutan sin aislamiento
+
+index_from_newer_version
+    all: Un índice de búsqueda se creó con una versión más reciente de «Herramientas básicas de agentes».
+        help: Actualiza «Herramientas básicas de agentes».
+
+index_update_failed
+    all: «Herramientas básicas de agentes» no pudo actualizar los índices de búsqueda de 2 proyectos. Los archivos y los comandos funcionan, pero las búsquedas allí pueden tardar más u omitir los cambios más recientes.
+        short: Algunas búsquedas en proyectos pueden omitir cambios
+    projects 0: «Herramientas básicas de agentes» no pudo actualizar los índices de búsqueda de algunos proyectos. Los archivos y los comandos funcionan, pero las búsquedas allí pueden tardar más u omitir los cambios más recientes.
+        short: Algunas búsquedas en proyectos pueden omitir cambios
+    projects 1: «Herramientas básicas de agentes» no pudo actualizar el índice de búsqueda de un proyecto. Los archivos y los comandos funcionan, pero las búsquedas allí pueden tardar más u omitir los cambios más recientes.
+        short: Algunas búsquedas en proyectos pueden omitir cambios
+    projects 5: «Herramientas básicas de agentes» no pudo actualizar los índices de búsqueda de 5 proyectos. Los archivos y los comandos funcionan, pero las búsquedas allí pueden tardar más u omitir los cambios más recientes.
+        short: Algunas búsquedas en proyectos pueden omitir cambios
+    projects 1000000: «Herramientas básicas de agentes» no pudo actualizar los índices de búsqueda de 1000000 proyectos. Los archivos y los comandos funcionan, pero las búsquedas allí pueden tardar más u omitir los cambios más recientes.
+        short: Algunas búsquedas en proyectos pueden omitir cambios
+
+indexes_preparing
+    all: «Herramientas básicas de agentes» está preparando los índices de búsqueda de tus proyectos. Mientras tanto, puedes seguir usando sus herramientas.
+
+landlock_unavailable
+    all: Los agentes auxiliares no pueden ejecutar comandos en este equipo. El entorno aislado de «Herramientas básicas de agentes» necesita Linux 5.13 o posterior con Landlock activado.
+        short: Los agentes auxiliares no pueden ejecutar comandos
+    on studio: Los agentes auxiliares no pueden ejecutar comandos en studio. El entorno aislado de «Herramientas básicas de agentes» necesita Linux 5.13 o posterior con Landlock activado.
+        short: Los agentes auxiliares no pueden ejecutar comandos
+    on one without a name: Los agentes auxiliares no pueden ejecutar comandos en ese equipo. El entorno aislado de «Herramientas básicas de agentes» necesita Linux 5.13 o posterior con Landlock activado.
+        short: Los agentes auxiliares no pueden ejecutar comandos
+
+meaning_engine_missing
+    all: La búsqueda por significado está desactivada porque «Bóveda de credenciales» no está instalado. La búsqueda de texto sigue funcionando.
+        help: Instala «Bóveda de credenciales».
+    module without a name: La búsqueda por significado está desactivada porque «newer-than-this» no está instalado. La búsqueda de texto sigue funcionando.
+        help: Instala «newer-than-this».
+
+meaning_graphics_unsupported
+    all: La búsqueda por significado está desactivada porque los gráficos de este equipo no son compatibles. La búsqueda de texto sigue funcionando.
+        short: Solo está disponible la búsqueda de texto
+    on studio: La búsqueda por significado está desactivada porque los gráficos de studio no son compatibles. La búsqueda de texto sigue funcionando.
+        short: Solo está disponible la búsqueda de texto
+    on one without a name: La búsqueda por significado está desactivada porque los gráficos de ese equipo no son compatibles. La búsqueda de texto sigue funcionando.
+        short: Solo está disponible la búsqueda de texto
+
+meaning_index_late
+    all: «Herramientas básicas de agentes» lleva más de una hora sin tener lista la búsqueda por significado. Los archivos y los comandos funcionan, pero las búsquedas pueden tardar más o encontrar menos resultados.
+        short: La búsqueda por significado aún no está lista
+
+meaning_model_missing
+    all: La búsqueda por significado está desactivada porque el modelo Claude Opus 5 no está instalado. La búsqueda de texto sigue funcionando.
+        help: Descarga el modelo (5 MB).
+
+page_file_closed
+    all: «Herramientas básicas de agentes» no puede abrir model.json porque tus reglas de acceso no lo permiten.
+        short: Las reglas de acceso bloquean el archivo de la página
+    without file: «Herramientas básicas de agentes» no puede abrir el archivo de la página porque tus reglas de acceso no lo permiten.
+        short: Las reglas de acceso bloquean el archivo de la página
+
+page_file_missing
+    all: No se encontró el archivo de la página model.json.
+        help: Comprueba que el archivo seleccionado exista.
+    without file: No se encontró el archivo de la página.
+        help: Comprueba que el archivo seleccionado exista.
+
+page_file_unconfirmed
+    all: «Herramientas básicas de agentes» no pudo averiguar por qué no pudo leer model.json.
+        short: No se sabe por qué no se puede leer el archivo
+        help: Comprueba que el archivo esté disponible.
+    without file: «Herramientas básicas de agentes» no pudo averiguar por qué no pudo leer el archivo de la página.
+        short: No se sabe por qué no se puede leer el archivo
+        help: Comprueba que el archivo esté disponible.
+
+page_too_big
+    all: La página supera los 5 MB y no se puede mostrar.
+
+permission_gone
+    all: Este permiso guardado ya no aparece en la lista.
+        help: Actualiza la lista de permisos.
+
+plugin_needs_update
+    all: El complemento Bike Rides es más antiguo que la versión instalada de «Herramientas básicas de agentes». Ya no puede editar archivos ni ejecutar comandos.
+        short: Actualiza Bike Rides para editar archivos o ejecutar comandos
+        help: Actualiza el complemento.
+        command: npx @cortexkit/aft@latest doctor --fix
+
+sandbox_sockets_open
+    all: Un comando puede acceder a tus claves de API guardadas y a tus contraseñas, y también a los archivos propios de CortexKit, porque puede iniciar programas fuera de sus límites.
+        short: Los comandos pueden acceder a claves y contraseñas guardadas
+
+sandbox_sockets_restricted
+    all: Los comandos aún pueden cambiar la mayoría de tus archivos y leer los archivos propios de CortexKit. No pueden usar Docker, tu agente SSH ni otros programas externos al proyecto.
+        short: Los comandos aún tienen acceso a muchos archivos
+
+saved_folder_moved
+    all: «Herramientas básicas de agentes» ya no actualiza el índice de búsqueda de una carpeta guardada porque esa carpeta ahora apunta a otro lugar. Puede seguir creando índices de otras carpetas.
+        short: El índice de una carpeta movida ya no se actualiza
+
+saved_keys_memory_unsupported
+    all: Los Fonsos no pueden usar claves de API guardadas en este equipo porque este sistema Linux no puede impedir que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria no disponible
+    on studio: Los Fonsos no pueden usar claves de API guardadas en studio porque su sistema Linux no puede impedir que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria no disponible
+    on one without a name: Los Fonsos no pueden usar claves de API guardadas en ese equipo porque su sistema Linux no puede impedir que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria no disponible
+
+saved_keys_need_memory_protection
+    all: Los Fonsos no pueden usar claves de API guardadas en este equipo porque Linux permite que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria desactivada
+        help: Usa este comando para impedir que los programas lean la memoria de otros programas.
+        command: ck setup operator-prompt
+    on studio: Los Fonsos no pueden usar claves de API guardadas en studio porque Linux permite que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria desactivada
+        help: Usa este comando para impedir que los programas lean la memoria de otros programas.
+        command: ck setup operator-prompt
+    on one without a name: Los Fonsos no pueden usar claves de API guardadas en ese equipo porque Linux permite que los programas lean la memoria de otros programas.
+        short: Claves guardadas bloqueadas: protección de memoria desactivada
+        help: Usa este comando para impedir que los programas lean la memoria de otros programas.
+        command: ck setup operator-prompt
+
+search_paused_disk_full
+    all: El disco está lleno. «Herramientas básicas de agentes» funciona, pero la búsqueda puede omitir los cambios más recientes hasta que haya espacio libre.
+        short: Disco lleno: la búsqueda puede omitir cambios
+
+service_setup_unfinished
+    all: «Herramientas básicas de agentes» no puede iniciar sus herramientas porque no ha terminado de configurarse con el servicio de CortexKit. Sigue intentándolo sin que tengas que hacer nada.
+        short: Las herramientas no se inician hasta terminar la configuración
+
+service_too_old
+    all: Algunas funciones de «Herramientas básicas de agentes» necesitan una versión más reciente de CortexKit. Los archivos, la búsqueda y los comandos funcionan.
+        short: Algunas herramientas necesitan un CortexKit más reciente
+        help: Actualiza CortexKit.
+
+settings_disagree
+    all: «Herramientas básicas de agentes» no puede iniciarse porque sus ajustes no coinciden con los de CortexKit.
+        short: No se inicia: los ajustes no coinciden
+        help: Revisa sus ajustes y después actualiza CortexKit.
+
+settings_file_could_not_read
+    all: «Herramientas básicas de agentes» no pudo leer su archivo de ajustes model.json.
+        help: Comprueba que el archivo esté disponible y que se pueda leer.
+    without path: «Herramientas básicas de agentes» no pudo leer su archivo de ajustes.
+        help: Comprueba que el archivo esté disponible y que se pueda leer.
+
+settings_file_not_utf8
+    all: El archivo de ajustes model.json no está guardado en el formato de texto UTF-8.
+        help: Guarda el archivo como UTF-8.
+    without path: El archivo de ajustes no está guardado en el formato de texto UTF-8.
+        help: Guarda el archivo como UTF-8.
+
+settings_file_too_large
+    all: El archivo de ajustes model.json es demasiado grande para poder leerlo.
+        help: Reduce el tamaño del archivo.
+    without path: El archivo de ajustes es demasiado grande para poder leerlo.
+        help: Reduce el tamaño del archivo.
+
+settings_file_unusable
+    all: «Herramientas básicas de agentes» no puede usar su archivo de ajustes. Está usando los ajustes predeterminados y puede aplicar restricciones más estrictas.
+        short: Se usan los ajustes predeterminados
+        help: Comprueba qué ajustes no se pudieron leer.
+
+settings_invalid_jsonc
+    all: El archivo de ajustes model.json tiene un error de escritura.
+        help: Cerca de la línea 2, busca una coma, unas comillas, un corchete o una llave que falten.
+    line 0: El archivo de ajustes model.json tiene un error de escritura.
+        help: Cerca de la línea 0, busca una coma, unas comillas, un corchete o una llave que falten.
+    line 1: El archivo de ajustes model.json tiene un error de escritura.
+        help: Cerca de la línea 1, busca una coma, unas comillas, un corchete o una llave que falten.
+    line 5: El archivo de ajustes model.json tiene un error de escritura.
+        help: Cerca de la línea 5, busca una coma, unas comillas, un corchete o una llave que falten.
+    line 1000000: El archivo de ajustes model.json tiene un error de escritura.
+        help: Cerca de la línea 1000000, busca una coma, unas comillas, un corchete o una llave que falten.
+    without line: El archivo de ajustes model.json tiene un error de escritura.
+        help: Busca una coma, unas comillas, un corchete o una llave que falten.
+    without path: El archivo de ajustes de «Herramientas básicas de agentes» tiene un error de escritura.
+        help: Cerca de la línea 2, busca una coma, unas comillas, un corchete o una llave que falten.
+    without path or line: El archivo de ajustes de «Herramientas básicas de agentes» tiene un error de escritura.
+        help: Busca una coma, unas comillas, un corchete o una llave que falten.
+
+settings_retired_keys
+    all: El archivo de ajustes de «Herramientas básicas de agentes» usa nombres de ajustes antiguos.
+        help: Deja que CortexKit cambie esos nombres.
+        command: ck doctor --fix
+
+settings_skipped
+    all: «Herramientas básicas de agentes» omite algunos ajustes de su archivo porque no puede usarlos. Los demás funcionan.
+        short: Se han omitido algunos ajustes
+        help: Revisa los ajustes omitidos.
+
+settings_wait_for_approval
+    all: Los nuevos ajustes de «Herramientas básicas de agentes» esperan tu aprobación. Mientras tanto, se usan los últimos que aprobaste.
+        short: Nuevos ajustes pendientes de aprobación
+
+starting
+    all: «Herramientas básicas de agentes» se está iniciando. Sus herramientas aún no están listas.
+
+stop_not_allowed_here
+    all: Desde aquí puedes ver los comandos, pero no detenerlos.
+    on studio: Así puedes ver los comandos de studio, pero no detenerlos.
+    on one without a name: Así puedes ver los comandos de ese equipo, pero no detenerlos.
+
+text_index_late
+    all: «Herramientas básicas de agentes» lleva más de una hora sin tener listo el índice de búsqueda de texto. Los archivos y los comandos funcionan, pero la búsqueda puede tardar más o encontrar menos resultados.
+        short: La búsqueda de texto puede quedar incompleta
+
+too_busy_to_check
+    all: «Herramientas básicas de agentes» funciona, pero ahora está demasiado ocupado para comprobar su estado.
+        help: Vuelve a mirar dentro de unos minutos.
+
+tools_not_ready
+    all: «Herramientas básicas de agentes» no pudo preparar sus herramientas.
+        help: Reinicia «Herramientas básicas de agentes». Si eso no ayuda, deja que CortexKit compruebe su estado.
+        command: ck doctor
+
+undo_history_exists
+    all: El chat que iba a recibir el historial para deshacer cambios ya tiene uno propio.
+
+undo_history_of_another_fonso
+    all: El historial para deshacer cambios no se puede copiar de un Fonso a otro.
+
+undo_history_unconfirmed
+    all: «Herramientas básicas de agentes» no pudo confirmar que se haya copiado el historial para deshacer cambios.
+        help: Comprueba si puedes deshacer cambios en el nuevo chat antes de volver a intentarlo.
+
+windows_sandbox_launcher_invalid
+    all: «Herramientas básicas de agentes» no pudo verificar el programa Claude Code que inicia el entorno aislado de Windows.
+        help: Vuelve a instalar «Herramientas básicas de agentes».
+    program without a name: «Herramientas básicas de agentes» no pudo verificar el programa newer-than-this que inicia el entorno aislado de Windows.
+        help: Vuelve a instalar «Herramientas básicas de agentes».
+
+windows_sandbox_launcher_missing
+    all: Falta el programa Claude Code que inicia el entorno aislado de Windows.
+        help: Vuelve a instalar «Herramientas básicas de agentes».
+    program without a name: Falta el programa newer-than-this que inicia el entorno aislado de Windows.
+        help: Vuelve a instalar «Herramientas básicas de agentes».
+
+windows_sandbox_needs_shell
+    all: El entorno aislado de Windows necesita PowerShell 7 o Git Bash.
+        help: Instala PowerShell 7 con este comando o instala Git Bash.
+        command: winget install --id Microsoft.PowerShell --source winget
+
+windows_sandbox_needs_update
+    all: El entorno aislado necesita Windows 11 con las últimas actualizaciones.
+        help: Ejecuta Windows Update y reinicia el equipo.
+
 Phrases
 
 local_secret_allow_hours (button)
@@ -155,4 +536,3 @@ permission_write_file (sentence)
 
 permission_write_tree (sentence)
     all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
-

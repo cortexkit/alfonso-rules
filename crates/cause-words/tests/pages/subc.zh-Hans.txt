@@ -1,3 +1,22 @@
+continue_no_progress
+    all: 恢复任务已重新启动三次，但没有进展。
+        help: 请继续恢复，或撤销恢复。
+
+copied_computer
+    all: 这台电脑上的 CortexKit 是从另一台电脑复制过来的，因此还没有在这里运行。
+        help: 请选择继续使用哪一台电脑。
+        command: ck machine
+    on studio: studio 上的 CortexKit 是从另一台电脑复制过来的，因此还没有在那里运行。
+        help: 请选择继续使用哪一台电脑。
+        command: ck machine
+    on one without a name: 那台电脑上的 CortexKit 是从另一台电脑复制过来的，因此还没有在那里运行。
+        help: 请选择继续使用哪一台电脑。
+        command: ck machine
+
+module_not_stopped
+    all: CortexKit 的一个部分没有停止，因此暂时无法替换它的数据。
+        help: 请继续恢复，以便重试。
+
 part_busy
     all: “凭据保险库”正忙于其他任务。
         help: 请稍后重试。
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: 请查看正在等待你批准的更改。
     module without a name: “newer-than-this”的设置或程序有一项更改需要批准，批准后它才能启动。
         help: 请查看正在等待你批准的更改。
+
+replaced_computer
+    all: 另一台电脑已取代这台电脑，因此 CortexKit 没有在这里运行。
+        help: 你可以重新使用这台电脑，届时 CortexKit 会在另一台电脑上停止运行。
+        command: ck machine
+    on studio: 另一台电脑已取代 studio，因此 CortexKit 没有在那里运行。
+        help: 你可以重新使用 studio，届时 CortexKit 会在另一台电脑上停止运行。
+        command: ck machine
+    on one without a name: 另一台电脑已取代那台电脑，因此 CortexKit 没有在那里运行。
+        help: 你可以重新使用那台电脑，届时 CortexKit 会在另一台电脑上停止运行。
+        command: ck machine
 
 update_cut_off
     all: 上一次更新结束时没有报告结果。
@@ -188,12 +218,12 @@ ask_change_level (system_reason)
         alone: 将安全级别从“谨慎”改为“开放”吗？将更改 2 项设置。警告：请求来自未知程序。
 
 ask_control_parts (system_reason)
-    all: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自 Alfonso
-        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自 Alfonso。
-    who program: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自程序“~/bin/alfonso-helper”
-        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自程序“~/bin/alfonso-helper”。
-    who unknown: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。警告：请求来自未知程序
-        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？警告：请求来自未知程序。
+    all: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。请求来自 Alfonso
+        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自 Alfonso。
+    who program: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。请求来自程序“~/bin/alfonso-helper”
+        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。警告：请求来自未知程序
+        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？警告：请求来自未知程序。
 
 ask_delete_account (system_reason)
     all: 删除你的 CortexKit 账户。删除一旦开始，就无法撤销
@@ -282,12 +312,12 @@ ask_repair_parts (system_reason)
         alone: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目吗？警告：请求来自未知程序。
 
 ask_rescan (system_reason)
-    all: 按现在的内容应用 CortexKit 服务的设置文件。请求来自 Alfonso
-        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？请求来自 Alfonso。
-    who program: 按现在的内容应用 CortexKit 服务的设置文件。请求来自程序“~/bin/alfonso-helper”
-        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？请求来自程序“~/bin/alfonso-helper”。
-    who unknown: 按现在的内容应用 CortexKit 服务的设置文件。警告：请求来自未知程序
-        alone: 按现在的内容应用 CortexKit 服务的设置文件吗？警告：请求来自未知程序。
+    all: 按你确认时的内容应用 CortexKit 服务的设置文件。请求来自 Alfonso
+        alone: 按你确认时的内容应用 CortexKit 服务的设置文件吗？请求来自 Alfonso。
+    who program: 按你确认时的内容应用 CortexKit 服务的设置文件。请求来自程序“~/bin/alfonso-helper”
+        alone: 按你确认时的内容应用 CortexKit 服务的设置文件吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 按你确认时的内容应用 CortexKit 服务的设置文件。警告：请求来自未知程序
+        alone: 按你确认时的内容应用 CortexKit 服务的设置文件吗？警告：请求来自未知程序。
 
 ask_restart (system_reason)
     all: 重新启动“凭据保险库”。请求来自 Alfonso
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: 更新 CortexKit 服务吗？更新时不重新启动。请求来自程序“~/bin/alfonso-helper”。
     who unknown: 更新 CortexKit 服务，更新时不重新启动。警告：请求来自未知程序
         alone: 更新 CortexKit 服务吗？更新时不重新启动。警告：请求来自未知程序。
-

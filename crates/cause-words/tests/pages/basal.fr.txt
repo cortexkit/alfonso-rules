@@ -229,4 +229,3 @@ worker_start_failed
     all: Le programme qui exécute vos automatisations n’a pas pu démarrer.
         help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
         command: ck doctor
-

@@ -206,6 +206,14 @@ fonso_gone
     all: Lark ya no está disponible.
     fonso without a name: Este Fonso ya no está disponible.
 
+fonso_not_made_here
+    all: Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+    on studio: Un Fonso que ahora vive en studio perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+    on one without a name: Un Fonso que ahora vive en ese equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+
 fonsos_unavailable
     all: «Fonsos y proyectos» no responde, así que no se pueden mostrar tus Fonsos.
         help: Vuelve a intentarlo en un momento.
@@ -1219,4 +1227,3 @@ you_decide_there (sentence)
 
 your_sign_in_lacks_it (sentence)
     all: Tu sesión de model.json aún no lo permite.
-

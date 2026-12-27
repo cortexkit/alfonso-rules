@@ -129,3 +129,10 @@ server_unreachable
 starting
     all: Model Kataloğu başlatılıyor. Modeller birazdan hazır olur.
 
+vault_locked
+    all: Kimlik Bilgileri Kasası kilitli, bu yüzden Model Kataloğu kataloğunu denetleyemiyor ve hiçbir model sunmuyor.
+        help: Bu bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+    on studio: Kimlik Bilgileri Kasası kilitli, bu yüzden Model Kataloğu kataloğunu denetleyemiyor ve hiçbir model sunmuyor.
+        help: studio bilgisayarında oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+    on one without a name: Kimlik Bilgileri Kasası kilitli, bu yüzden Model Kataloğu kataloğunu denetleyemiyor ve hiçbir model sunmuyor.
+        help: O bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.

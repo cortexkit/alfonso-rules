@@ -640,7 +640,7 @@ pub fn row(
                 .chain([word(input, "flow_id"), word(input, "template")])
                 .find(|about| !about.is_empty())
                 .unwrap_or_default();
-            let row = if word(input, "template") == "remind-at" {
+            let row = if sets_a_reminder(input) {
                 words(Sign::Timer, steps::reminder_title, steps::reminder_now)
             } else {
                 Row::words(
@@ -1088,6 +1088,15 @@ pub fn level_kind(work: WorkKind) -> Kind {
     }
 }
 
+/// Whether a call of `flow` starts the automation that wakes a Fonso at a time. Newer templates carry the name of their package.
+fn sets_a_reminder(input: &Input) -> bool {
+    let template = word(input, "template");
+    template
+        .strip_prefix("cortexkit--flow-")
+        .unwrap_or(template)
+        == "remind-at"
+}
+
 /// What a call of `tool` with `input` counts as when a stretch is folded
 /// into one line.
 pub fn sum(tool: &str, input: &Input) -> Sum {
@@ -1141,7 +1150,8 @@ pub fn sum(tool: &str, input: &Input) -> Sum {
         "sidekick" => other("sidekick", Did::Sidekick),
         "ctx_reduce" => once("stamp", Did::OutputsStamp),
         "codemode" => other("program", Did::ProgramRun),
-        "flow" => other("flow", Did::Reminder),
+        "flow" if sets_a_reminder(input) => other("flow", Did::Reminder),
+        "flow" => once("flow-manage", Did::AutomationsManage),
         "notify" => other("notify", Did::NoticeSend),
         _ => other(tool, Did::Unknown(tool.to_owned())),
     }

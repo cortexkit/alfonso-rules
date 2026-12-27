@@ -4,6 +4,10 @@ account_deletion_pending
     without at: Dein CortexKit-Konto ist zum Löschen vorgemerkt.
         help: Stopp die Löschung, wenn du dein Konto behalten willst.
 
+account_entry_changed
+    all: Der gewählte Computer ließ sich keinem Eintrag in deinem Konto zuordnen.
+        help: Wähle den Eintrag für den Computer noch einmal aus.
+
 account_has_no_password
     all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
         help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
@@ -11,6 +15,10 @@ account_has_no_password
         help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
     on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
         help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+
+account_list_unreadable
+    all: CortexKit konnte die Liste der Computer in deinem Konto nicht lesen.
+        help: Versuch es noch einmal.
 
 administrator_needed
     all: Dein Benutzerkonto auf diesem Computer darf diese Änderung nicht vornehmen.
@@ -117,9 +125,26 @@ asked_too_often
     without wait: Bei „Bestätige, dass du es bist“ wurde gerade eben mit Nein geantwortet, deshalb muss die nächste Frage warten.
         help: Versuch es gleich noch einmal.
 
+backup_changed
+    all: Diese Sicherung ist nicht mehr verfügbar.
+        help: Wähle erneut eine Sicherung aus.
+
+backup_needed
+    all: Es wurde keine Sicherung ausgewählt.
+        help: Lass dir die Sicherungen anzeigen und wähle dann eine anhand ihrer ID aus.
+        command: ck restore --list
+
 backup_not_possible
     all: CortexKit konnte vor dem Update keine Sicherung machen, deshalb wurde nichts aktualisiert.
         help: Prüfe, ob der Speicher voll ist, bevor du dich für ein Update ohne Sicherung entscheidest.
+
+backup_not_ready
+    all: Diese Sicherung ist noch nicht für die Wiederherstellung bereit.
+        help: Prüfe deine Verbindung, bevor du weitermachst.
+
+backup_unreadable
+    all: CortexKit konnte die Liste oder die Details der Sicherungen nicht lesen.
+        help: Versuch es noch einmal.
 
 bad_args
     all: Diese Version von CortexKit versteht die Anfrage nicht und kann deine Computer deshalb nicht zusammenführen.
@@ -239,9 +264,25 @@ daemon_override_not_answering
     all: Der CortexKit-Dienst, der für diese Prüfung gewählt wurde, antwortet nicht.
         help: Prüfe, ob der richtige gewählt wurde.
 
+data_on_other_disk
+    all: Zugangsdaten-Tresor verwendet ein anderes Laufwerk. Seine Daten bleiben unverändert.
+    module without a name: newer-than-this verwendet ein anderes Laufwerk. Seine Daten bleiben unverändert.
+
 declined
     all: Deine Computer wurden nicht zusammengeführt, weil nicht bestätigt wurde, dass du es bist.
         help: Versuch es noch einmal und beantworte dann die Frage.
+
+delete_last_backup
+    all: Die letzte Sicherung von studio löschen, sobald du sie nicht mehr brauchst
+    computer without a name: Die letzte Sicherung des verlorenen Computers löschen, sobald du sie nicht mehr brauchst
+
+destination_unreadable
+    all: CortexKit konnte die Datenordner auf diesem Computer nicht prüfen. Es wurde nichts geändert.
+        short: Datenordner nicht geprüft. Nichts geändert.
+    on studio: CortexKit konnte die Datenordner auf studio nicht prüfen. Es wurde nichts geändert.
+        short: Datenordner nicht geprüft. Nichts geändert.
+    on one without a name: CortexKit konnte die Datenordner auf dem betreffenden Computer nicht prüfen. Es wurde nichts geändert.
+        short: Datenordner nicht geprüft. Nichts geändert.
 
 devices_unavailable
     all: Deine gekoppelten Computer lassen sich noch nicht anzeigen, weil „Verbundene Geräte“ nicht geantwortet hat.
@@ -258,6 +299,9 @@ disk_too_full
         help: Schaff etwas Platz und versuch es dann noch einmal.
     without needed: Es ist nicht genug Speicherplatz frei.
         help: Schaff etwas Platz und versuch es dann noch einmal.
+
+dismiss_not_allowed
+    all: Diese Wiederherstellung lässt sich gerade nicht schließen.
 
 doctor_context_refused
     all: Die Prüfung konnte die zusätzlichen Angaben nicht verwenden, die sie bekommen hat.
@@ -285,6 +329,14 @@ download_failed
 download_missing
     all: Die Einrichtung kann die App nicht prüfen, weil die heruntergeladene Datei nicht mehr da ist.
         help: Öffne die App selbst.
+
+download_models
+    all: Die Modelle für Suche und Sprache herunterladen
+        help: Die Modelle werden für die Such- oder Sprachfunktionen gebraucht, die du eingeschaltet hast.
+
+download_timed_out
+    all: Der Download kam fünf Minuten lang nicht weiter.
+        help: Prüfe deine Verbindung und setze dann die Wiederherstellung fort.
 
 files_not_saved
     all: Die Einrichtung konnte eine Datei nicht speichern, die sie braucht.
@@ -348,7 +400,8 @@ fix_stop_failed
         command: ck doctor
 
 folder_has_unknown_files
-    all: Der Ordner für CortexKit ist nicht leer, und die Einrichtung kennt den Inhalt nicht.
+    all: Der Ordner ~/CortexKit für CortexKit ist nicht leer, und die Einrichtung kennt den Inhalt nicht.
+    without folder: Der Ordner für CortexKit ist nicht leer, und die Einrichtung kennt den Inhalt nicht.
 
 folder_permissions
     all: Andere Benutzerkonten auf diesem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
@@ -358,17 +411,29 @@ folder_permissions
     on one without a name: Andere Benutzerkonten auf dem Computer haben vielleicht Zugriff auf Dateien von CortexKit.
         help: Sorg dafür, dass nur dein eigenes Benutzerkonto die Dateien und Ordner von CortexKit öffnen kann.
 
+folder_unreadable
+    all: Die Daten aus der Sicherung oder der Ordner, in den sie sollen, lassen sich nicht verwenden.
+        short: Sicherungsdaten oder Zielordner nicht nutzbar
+
 fonso_stays_behind
     all: Lark kommt nicht mit.
-        help: Dieser Fonso läuft auf studio.
-    fonso without a name: Ein Fonso kommt nicht mit.
-        help: Dieser Fonso läuft auf studio.
-    without fonso: model.json kommt nicht mit.
         help: Dieser Fonso läuft auf studio.
     computer without a name: Lark kommt nicht mit.
         help: Dieser Fonso läuft auf einem anderen Computer.
     without computer: Lark kommt nicht mit.
         help: Dieser Fonso läuft auf model.json.
+    fonso without a name: Ein Fonso kommt nicht mit.
+        help: Dieser Fonso läuft auf studio.
+    without fonso: model.json kommt nicht mit.
+        help: Dieser Fonso läuft auf studio.
+
+here_unreadable
+    all: CortexKit konnte nicht prüfen, was auf diesem Computer verloren gehen würde. Es wurde nichts geändert.
+        short: Mögliche Verluste ungeklärt. Nichts geändert.
+    on studio: CortexKit konnte nicht prüfen, was auf studio verloren gehen würde. Es wurde nichts geändert.
+        short: Mögliche Verluste ungeklärt. Nichts geändert.
+    on one without a name: CortexKit konnte nicht prüfen, was auf dem betreffenden Computer verloren gehen würde. Es wurde nichts geändert.
+        short: Mögliche Verluste ungeklärt. Nichts geändert.
 
 hub_change_refused
     all: „Verbundene Geräte“ hat den Wechsel zum anderen Hauptcomputer abgelehnt.
@@ -494,9 +559,17 @@ installation_needs_repair
         help: Lass CortexKit sich selbst prüfen und führ die Reparaturen aus, die es anbietet. Versuch es dann noch einmal.
         command: ck doctor
 
+installer_busy
+    all: Eine Installation, ein Update, eine Deinstallation oder eine Wiederherstellung läuft bereits.
+        help: Warte, bis sie fertig ist, bevor du weitermachst.
+
 installer_too_new
     all: Die Version, die sich im Moment herunterladen lässt, ist für dieses Installationsprogramm zu alt.
         help: Versuch es später noch einmal.
+
+interrupted
+    all: Die Wiederherstellung wurde unterbrochen, als die Daten eines Teils an ihren Platz kamen.
+        short: Beim Einsetzen der Daten unterbrochen
 
 issue_no_targets
     all: Es gibt keinen Bericht, der sich auf GitHub veröffentlichen lässt.
@@ -588,6 +661,133 @@ list_not_usable
 lists_parted
     all: studio und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
     computer without a name: Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
+
+look_at_permissions
+    all: Die Berechtigungen auf diesem Computer durchsehen
+        help: Einige davon musst du erneut erteilen.
+    on studio: Die Berechtigungen auf studio durchsehen
+        help: Einige davon musst du erneut erteilen.
+    on one without a name: Die Berechtigungen auf dem betreffenden Computer durchsehen
+        help: Einige davon musst du erneut erteilen.
+
+loss_changed
+    all: Seit du den Plan gesehen hast, hat sich geändert, was auf diesem Computer gelöscht würde.
+        short: Die Liste der zu löschenden Daten hat sich geändert
+        help: Erstelle einen neuen Plan.
+    on studio: Seit du den Plan gesehen hast, hat sich geändert, was auf studio gelöscht würde.
+        short: Die Liste der zu löschenden Daten hat sich geändert
+        help: Erstelle einen neuen Plan.
+    on one without a name: Seit du den Plan gesehen hast, hat sich geändert, was auf dem betreffenden Computer gelöscht würde.
+        short: Die Liste der zu löschenden Daten hat sich geändert
+        help: Erstelle einen neuen Plan.
+
+machine_bad_args
+    all: Diese Version versteht die Anfrage nicht, mit welchem der beiden Computer du weitermachen willst.
+        short: Diese Version versteht die Auswahl nicht
+        help: Schau nach, ob es ein Update gibt.
+
+machine_keep_both_not_yet
+    all: Mit dieser Version kannst du noch nicht beide Computer behalten. Auf dem kopierten Computer läuft nichts von CortexKit, bis du dich entschieden hast.
+        short: Der kopierte Computer wartet auf deine Wahl
+        help: Wähle, mit welchem der beiden Computer du weitermachst.
+        command: ck machine
+
+machine_needs_person
+    all: Der Tresor braucht deinen Wiederherstellungsschlüssel oder dein Passwort, konnte dich aber nicht danach fragen.
+        short: Wiederherstellungsschlüssel oder Passwort nötig
+        help: Öffne den Tresor in einem Terminal.
+        command: ck machine
+
+machine_not_waiting
+    all: Dieser Computer wartet nicht darauf, dass du entscheidest, mit welchem Computer du weitermachst.
+        short: Es steht keine Wahl an
+    on studio: studio wartet nicht darauf, dass du entscheidest, mit welchem Computer du weitermachst.
+        short: Es steht keine Wahl an
+    on one without a name: Der betreffende Computer wartet nicht darauf, dass du entscheidest, mit welchem Computer du weitermachst.
+        short: Es steht keine Wahl an
+
+machine_service_too_old
+    all: Der Dienst von CortexKit ist zu alt, um zu fragen, mit welchem Computer du weitermachst.
+        short: Der Dienst ist zu alt für diese Frage
+        help: Installiere das Update.
+
+machine_service_unreadable
+    all: Der Dienst hat nicht gemeldet, ob CortexKit auf diesen Computer kopiert wurde.
+        short: Der Dienst hat nicht gemeldet, ob es eine Kopie ist
+        help: Prüfe, ob CortexKit läuft, und versuch es dann noch einmal.
+        command: ck machine
+    on studio: Der Dienst hat nicht gemeldet, ob CortexKit auf studio kopiert wurde.
+        short: Der Dienst hat nicht gemeldet, ob es eine Kopie ist
+        help: Prüfe, ob CortexKit läuft, und versuch es dann noch einmal.
+        command: ck machine
+    on one without a name: Der Dienst hat nicht gemeldet, ob CortexKit auf den betreffenden Computer kopiert wurde.
+        short: Der Dienst hat nicht gemeldet, ob es eine Kopie ist
+        help: Prüfe, ob CortexKit läuft, und versuch es dann noch einmal.
+        command: ck machine
+
+machine_state_changed
+    all: Seit der Frage, welchen Computer du verwenden willst, hat sich der Zustand dieses Computers geändert.
+        short: Der Zustand des Computers hat sich geändert
+        help: Öffne die Frage noch einmal.
+        command: ck machine
+    on studio: Seit der Frage, welchen Computer du verwenden willst, hat sich der Zustand von studio geändert.
+        short: Der Zustand des Computers hat sich geändert
+        help: Öffne die Frage noch einmal.
+        command: ck machine
+    on one without a name: Seit der Frage, welchen Computer du verwenden willst, hat sich der Zustand des betreffenden Computers geändert.
+        short: Der Zustand des Computers hat sich geändert
+        help: Öffne die Frage noch einmal.
+        command: ck machine
+
+machine_vault_closed
+    all: Die gespeicherten Schlüssel lassen sich auf diesem Computer nicht öffnen.
+        help: Öffne den Tresor mit dem Wiederherstellungsschlüssel oder dem Passwort.
+        command: ck machine
+    on studio: Die gespeicherten Schlüssel lassen sich auf studio nicht öffnen.
+        help: Öffne den Tresor mit dem Wiederherstellungsschlüssel oder dem Passwort.
+        command: ck machine
+    on one without a name: Die gespeicherten Schlüssel lassen sich auf dem betreffenden Computer nicht öffnen.
+        help: Öffne den Tresor mit dem Wiederherstellungsschlüssel oder dem Passwort.
+        command: ck machine
+
+machine_vault_not_opened
+    all: Von dort, wo du die Anfrage gestellt hast, ließen sich die gespeicherten Schlüssel nicht öffnen.
+        short: Gespeicherte Schlüssel ließen sich nicht öffnen
+        help: Öffne den Tresor in einem Terminal auf diesem Computer.
+        command: ck machine
+    on studio: Von dort, wo du die Anfrage gestellt hast, ließen sich die gespeicherten Schlüssel nicht öffnen.
+        short: Gespeicherte Schlüssel ließen sich nicht öffnen
+        help: Öffne den Tresor in einem Terminal auf studio.
+        command: ck machine
+    on one without a name: Von dort, wo du die Anfrage gestellt hast, ließen sich die gespeicherten Schlüssel nicht öffnen.
+        short: Gespeicherte Schlüssel ließen sich nicht öffnen
+        help: Öffne den Tresor in einem Terminal auf dem betreffenden Computer.
+        command: ck machine
+
+machine_vault_too_old
+    all: „Zugangsdaten-Tresor“ ist zu alt, um zu prüfen, ob sich die gespeicherten Schlüssel auf diesem Computer öffnen lassen.
+        short: Der Tresor ist zu alt, um die Schlüssel zu prüfen
+        help: Installiere das Update.
+    on studio: „Zugangsdaten-Tresor“ ist zu alt, um zu prüfen, ob sich die gespeicherten Schlüssel auf studio öffnen lassen.
+        short: Der Tresor ist zu alt, um die Schlüssel zu prüfen
+        help: Installiere das Update.
+    on one without a name: „Zugangsdaten-Tresor“ ist zu alt, um zu prüfen, ob sich die gespeicherten Schlüssel auf dem betreffenden Computer öffnen lassen.
+        short: Der Tresor ist zu alt, um die Schlüssel zu prüfen
+        help: Installiere das Update.
+
+machine_vault_unsure
+    all: „Zugangsdaten-Tresor“ konnte nicht prüfen, ob sich die gespeicherten Schlüssel auf diesem Computer öffnen lassen.
+        short: Unklar, ob sich die Schlüssel öffnen lassen
+        help: Versuch es noch einmal.
+        command: ck machine
+    on studio: „Zugangsdaten-Tresor“ konnte nicht prüfen, ob sich die gespeicherten Schlüssel auf studio öffnen lassen.
+        short: Unklar, ob sich die Schlüssel öffnen lassen
+        help: Versuch es noch einmal.
+        command: ck machine
+    on one without a name: „Zugangsdaten-Tresor“ konnte nicht prüfen, ob sich die gespeicherten Schlüssel auf dem betreffenden Computer öffnen lassen.
+        short: Unklar, ob sich die Schlüssel öffnen lassen
+        help: Versuch es noch einmal.
+        command: ck machine
 
 message_hub_missing
     all: Räume, Ordner und Gedächtniseinträge lassen sich noch nicht teilen, weil keiner deiner Computer der Hauptcomputer ist.
@@ -730,20 +930,32 @@ module_restarting
     module without a name: „newer-than-this“ startet gerade neu.
     without module: Ein Teil von CortexKit startet gerade neu.
 
+module_restore_failed
+    all: Ein Teil von CortexKit hat das Ergebnis der Wiederherstellung nicht vollständig gemeldet.
+        short: Ein Teil hat sein Ergebnis nicht gemeldet
+
 module_setting_invalid
-    all: Eine der gespeicherten Einstellungen von „Zugangsdaten-Tresor“ hat einen Wert, den diese Version nicht akzeptiert.
+    all: Die gespeicherte Einstellung „tools.timeout“ von „Zugangsdaten-Tresor“ hat einen Wert, den diese Version nicht akzeptiert.
         help: Korrigiere den Wert oder entferne die Einstellung.
-    module without a name: Eine der gespeicherten Einstellungen von „newer-than-this“ hat einen Wert, den diese Version nicht akzeptiert.
+    module without a name: Die gespeicherte Einstellung „tools.timeout“ von „newer-than-this“ hat einen Wert, den diese Version nicht akzeptiert.
         help: Korrigiere den Wert oder entferne die Einstellung.
-    without module: Eine der gespeicherten Einstellungen hat einen Wert, den diese Version nicht akzeptiert.
+    without module: Die gespeicherte Einstellung „tools.timeout“ hat einen Wert, den diese Version nicht akzeptiert.
+        help: Korrigiere den Wert oder entferne die Einstellung.
+    without setting: Eine der gespeicherten Einstellungen von „Zugangsdaten-Tresor“ hat einen Wert, den diese Version nicht akzeptiert.
+        help: Korrigiere den Wert oder entferne die Einstellung.
+    without module or setting: Eine der gespeicherten Einstellungen hat einen Wert, den diese Version nicht akzeptiert.
         help: Korrigiere den Wert oder entferne die Einstellung.
 
 module_setting_unknown
-    all: Diese Version von „Zugangsdaten-Tresor“ kennt eine der gespeicherten Einstellungen nicht.
+    all: Diese Version von „Zugangsdaten-Tresor“ kennt die gespeicherte Einstellung „tools.timeout“ nicht.
         help: Korrigiere ihren Namen oder entferne die Einstellung.
-    module without a name: Diese Version von „newer-than-this“ kennt eine der gespeicherten Einstellungen nicht.
+    module without a name: Diese Version von „newer-than-this“ kennt die gespeicherte Einstellung „tools.timeout“ nicht.
         help: Korrigiere ihren Namen oder entferne die Einstellung.
-    without module: Diese Version kennt eine der gespeicherten Einstellungen nicht.
+    without module: Diese Version kennt die gespeicherte Einstellung „tools.timeout“ nicht.
+        help: Korrigiere ihren Namen oder entferne die Einstellung.
+    without setting: Diese Version von „Zugangsdaten-Tresor“ kennt eine der gespeicherten Einstellungen nicht.
+        help: Korrigiere ihren Namen oder entferne die Einstellung.
+    without module or setting: Diese Version kennt eine der gespeicherten Einstellungen nicht.
         help: Korrigiere ihren Namen oder entferne die Einstellung.
 
 module_settings_problems_partial
@@ -758,6 +970,10 @@ module_settings_refused
         help: Prüfe die Einstellungen.
     without module: Die gespeicherten Einstellungen eines Teils passen nicht zu seiner Version.
         help: Prüfe die Einstellungen.
+
+module_start_failed
+    all: Ein Teil von CortexKit konnte mit den Daten aus der Sicherung nicht starten.
+        short: Ein Teil konnte mit den gesicherten Daten nicht starten
 
 module_starting
     all: „Zugangsdaten-Tresor“ startet noch.
@@ -837,6 +1053,16 @@ needs_pairing_again
     computer without a name: Der Computer war eine Zeit lang nicht in deinem Konto und muss deshalb neu gekoppelt werden.
         help: Kopple die beiden Computer.
 
+needs_recovery_key
+    all: Ohne den Wiederherstellungsschlüssel deines Kontos lässt sich die Sicherung nicht öffnen.
+        short: Wiederherstellungsschlüssel nötig
+        help: Gib den Wiederherstellungsschlüssel ein, um die Wiederherstellung fortzusetzen.
+
+needs_sign_in
+    all: Um eine Sicherung wiederherzustellen, musst du bei deinem CortexKit-Konto angemeldet sein.
+        short: Anmeldung nötig
+        help: Melde dich an und setz dann die Wiederherstellung fort.
+
 network_inspected
     all: Etwas in deinem Netzwerk prüft den Inhalt verschlüsselter Verbindungen. CortexKit kann sich trotzdem verbinden.
 
@@ -847,6 +1073,18 @@ network_inspection_blocks
         help: studio muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
     on one without a name: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk den Inhalt verschlüsselter Verbindungen prüft und sein Zertifikat nicht als vertrauenswürdig erkannt wird.
         help: Der Computer muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
+
+new_plan_needed
+    all: Es wurde auf diesem Computer nichts geändert.
+        help: Erstelle einen neuen Wiederherstellungsplan, um zu prüfen, was jetzt verloren gehen würde.
+    on studio: Es wurde auf studio nichts geändert.
+        help: Erstelle einen neuen Wiederherstellungsplan, um zu prüfen, was jetzt verloren gehen würde.
+    on one without a name: Es wurde auf dem betreffenden Computer nichts geändert.
+        help: Erstelle einen neuen Wiederherstellungsplan, um zu prüfen, was jetzt verloren gehen würde.
+
+new_recovery_key
+    all: Einen neuen Wiederherstellungsschlüssel erstellen
+        help: Damit kannst du den Tresor öffnen, falls er seinen eigenen Schlüssel verliert.
 
 new_version_not_proved
     all: Es ist nicht sicher, ob die neue Version von „Zugangsdaten-Tresor“ funktioniert.
@@ -871,6 +1109,11 @@ new_version_put_back
     module without a name: Die neue Version von „newer-than-this“ hat nicht funktioniert, deshalb ist die alte wieder da.
         help: Aktualisiere wieder, wenn es eine neuere Version gibt.
 
+no_device_list
+    all: „Verbundene Geräte“ hat die Liste der Computer in deinem Konto noch nicht gelesen.
+        short: Die Liste der Computer ist noch nicht bereit
+        help: Prüfe die Internetverbindung.
+
 no_join_pending
     all: Es wartet keine Anfrage zum Zusammenführen von Computern mehr auf deine Antwort.
         help: Wenn du sie immer noch zusammenführen willst, fang von vorn an.
@@ -880,9 +1123,22 @@ no_module_checks
     module without a name: Für „newer-than-this“ gibt es noch keine Prüfungen.
     without module: Für diesen Teil gibt es noch keine Prüfungen.
 
+no_room
+    all: Es ist nicht genug Platz da, um diese Daten wiederherzustellen. Frei: 2 MB. Benötigt: 5 MB.
+        short: Nicht genug Platz für die Wiederherstellung
+        help: Gib Speicherplatz frei und versuch es noch einmal.
+
 not_approved
     all: Diese Änderung ist noch nicht genehmigt.
         help: Sieh sie dir an und genehmige sie, wenn du sie willst.
+
+not_in_account
+    all: Dieser Computer gehört noch nicht zu deinem CortexKit-Konto.
+        help: Tritt auf dem betreffenden Computer deinem Konto bei, bevor du die Sicherung wiederherstellst.
+    on studio: studio gehört noch nicht zu deinem CortexKit-Konto.
+        help: Tritt auf dem betreffenden Computer deinem Konto bei, bevor du die Sicherung wiederherstellst.
+    on one without a name: Der betreffende Computer gehört noch nicht zu deinem CortexKit-Konto.
+        help: Tritt auf dem betreffenden Computer deinem Konto bei, bevor du die Sicherung wiederherstellst.
 
 not_installed
     all: CortexKit ist auf diesem Computer noch nicht eingerichtet.
@@ -913,10 +1169,16 @@ old_hub_unknown
 old_version_kept
     all: Das Update ist stehen geblieben, deshalb hat dieser Teil noch seine alte Version.
 
+operator_declined
+    all: Die Anfrage wurde nicht genehmigt. Es wurde nichts geändert.
+
 operator_install_timed_out
     all: Die Installation eines Programms, das CortexKit braucht, hat zu lange gedauert. Deshalb hat die Einrichtung aufgehört.
         help: Warte ein wenig und führ die Einrichtung dann noch einmal aus. Sie macht dort weiter, wo sie aufgehört hat.
         command: ck setup
+
+operator_presence_unavailable
+    all: CortexKit konnte dich nicht bitten zu bestätigen, dass du es bist.
 
 operator_setup_left_for_later
     all: Du hast den letzten Schritt der Einrichtung auf später verschoben.
@@ -951,6 +1213,14 @@ other_installer_running
         help: Warte, bis sie fertig ist, und versuch es dann noch einmal.
     on one without a name: Eine andere Einrichtung ändert gerade CortexKit auf dem Computer.
         help: Warte, bis sie fertig ist, und versuch es dann noch einmal.
+
+output_unavailable
+    all: CortexKit konnte die Einzelheiten zur Wiederherstellung nicht ausgeben.
+
+pair_phone
+    all: Dein Telefon mit diesem Computer koppeln
+    on studio: Dein Telefon mit studio koppeln
+    on one without a name: Dein Telefon mit dem betreffenden Computer koppeln
 
 pair_with_hub
     all: Dieser Computer ist nicht mit studio gekoppelt, dem Hauptcomputer deiner anderen Computer.
@@ -1034,6 +1304,15 @@ plan_changed
     without earlier_update: Der Plan für das Update hat sich geändert, seit du ihn angesehen hast.
         help: Sieh dir den neuen Plan an, bevor du es noch einmal versuchst.
 
+plan_invalid
+    all: CortexKit konnte für diese Sicherung keinen Wiederherstellungsplan erstellen.
+        help: Schau nach, ob es ein Update gibt.
+
+plan_not_confirmed
+    all: CortexKit konnte die Sicherung oder die Computer in deinem Konto gerade nicht prüfen.
+        short: Sicherung oder Computer nicht geprüft
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
 program_changed
     all: Claude Code wurde nach der Installation verändert.
         help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
@@ -1066,6 +1345,17 @@ program_signature_invalid
     without program: Es ließ sich nicht bestätigen, dass ein Programm von CortexKit wirklich von seinem Herausgeber stammt.
         help: Führ die Einrichtung noch einmal aus. Sie bringt das richtige Programm zurück.
         command: ck setup
+
+programs_changed
+    all: Die Programme auf diesem Computer haben sich seit Beginn der Wiederherstellung geändert.
+        short: Programme haben sich bei der Wiederherstellung geändert
+        help: Mach die Wiederherstellung rückgängig und erstelle dann einen neuen Plan.
+    on studio: Die Programme auf studio haben sich seit Beginn der Wiederherstellung geändert.
+        short: Programme haben sich bei der Wiederherstellung geändert
+        help: Mach die Wiederherstellung rückgängig und erstelle dann einen neuen Plan.
+    on one without a name: Die Programme auf dem betreffenden Computer haben sich seit Beginn der Wiederherstellung geändert.
+        short: Programme haben sich bei der Wiederherstellung geändert
+        help: Mach die Wiederherstellung rückgängig und erstelle dann einen neuen Plan.
 
 programs_emulated
     all: CortexKit auf diesem Computer ist für eine andere Art von Prozessor gemacht, deshalb funktionieren einige Teile nicht.
@@ -1187,7 +1477,9 @@ proxy_script_unsupported
         help: Gib die Adresse des Proxys selbst ein. Die Person, die dein Netzwerk verwaltet, kennt sie.
 
 proxy_setting_invalid
-    all: CortexKit kann die gespeicherte Proxy-Einstellung nicht verwenden.
+    all: CortexKit kann die gespeicherte Proxy-Einstellung „network.proxy“ nicht verwenden.
+        help: Korrigiere die Proxy-Einstellung.
+    without setting: CortexKit kann die gespeicherte Proxy-Einstellung nicht verwenden.
         help: Korrigiere die Proxy-Einstellung.
 
 proxy_sign_in
@@ -1210,6 +1502,24 @@ proxy_terminal_only
         help: Führ die Einrichtung noch einmal aus, wenn auch sie ihn verwenden sollen.
         command: ck setup
 
+recovery_key_wrong
+    all: Dieser Wiederherstellungsschlüssel hat die Sicherung deines Kontos nicht geöffnet.
+        help: Prüfe den Wiederherstellungsschlüssel und gib ihn dann noch einmal ein.
+
+recovery_not_set_up
+    all: Diese Sicherung lässt sich nicht mit einem Wiederherstellungsschlüssel öffnen, weil noch keiner eingerichtet war, als sie gemacht wurde.
+        short: Kein Wiederherstellungsschlüssel für diese Sicherung
+        help: Wenn der alte Computer noch läuft, richte dort einen Wiederherstellungsschlüssel ein und mach eine neue Sicherung. Stell dann diese wieder her.
+
+recovery_unavailable
+    all: Der Tresor konnte den Wiederherstellungsschlüssel nicht prüfen.
+        help: Versuch es noch einmal.
+
+recovery_unreachable
+    all: Dein CortexKit-Konto war nicht erreichbar. Deshalb wurde der Wiederherstellungsschlüssel nicht geprüft.
+        short: Wiederherstellungsschlüssel nicht geprüft
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
 release_list_too_old
     all: Die Liste der neuen Versionen ist veraltet, deshalb lässt sich im Moment nichts aktualisieren.
         help: Versuch es später noch einmal.
@@ -1221,6 +1531,11 @@ release_not_published
 release_withdrawn
     all: Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
         help: Das nächste Update bringt die neueste Version, die angeboten wird.
+
+remove_lost_unavailable
+    all: Diese Version von CortexKit kann einen verlorenen Computer während der Wiederherstellung nicht aus deinem Konto entfernen.
+        short: Die Wiederherstellung kann den Computer nicht entfernen
+        help: Entferne den verlorenen Computer zuerst aus deinem Konto und fang dann von vorn an.
 
 report_changed
     all: Was mitkommt, hat sich inzwischen geändert.
@@ -1243,6 +1558,53 @@ report_timeout
 report_unreadable
     all: Die Liste mit allem, was beim Zusammenführen mitkommt, ließ sich nicht lesen.
         help: Versuch es gleich noch einmal.
+
+restore_data_moved
+    all: Seit der Wiederherstellung hat sich die Einstellung für den Datenordner von „Zugangsdaten-Tresor“ geändert. Deshalb wurde nichts verschoben.
+        short: Die Einstellung für einen Datenordner hat sich geändert
+        help: Mach die Änderung an der Einstellung für den Ordner rückgängig und versuch es dann noch einmal.
+    module without a name: Seit der Wiederherstellung hat sich die Einstellung für den Datenordner von „newer-than-this“ geändert. Deshalb wurde nichts verschoben.
+        short: Die Einstellung für einen Datenordner hat sich geändert
+        help: Mach die Änderung an der Einstellung für den Ordner rückgängig und versuch es dann noch einmal.
+
+restore_interrupted
+    all: Es ist unklar, wie weit die Wiederherstellung gekommen ist.
+        help: Prüfe den Stand der Wiederherstellung, bevor du es noch einmal versuchst.
+
+restore_name_taken
+    all: Dort, wo die Wiederherstellung etwas ablegen muss, gibt es schon etwas: model.json.
+        short: Ein Name für die Wiederherstellung ist belegt
+        help: Sieh nach, was dort liegt. Wenn du es nicht brauchst, verschieb es an einen anderen Ort und versuch es dann noch einmal.
+
+restore_open
+    all: Es ist bereits eine Wiederherstellung offen.
+
+restore_record_unreadable
+    all: Lass die Datenordner, wo sie sind. CortexKit konnte nicht prüfen oder festhalten, was sich geändert hat.
+        short: Lass die Datenordner, wo sie sind.
+        help: Versuch, die Wiederherstellung fortzusetzen, ohne die Ordner zu verschieben.
+
+restore_running
+    all: Diese Wiederherstellung läuft bereits.
+
+resume_not_allowed
+    all: Die Wiederherstellung lässt sich von diesem Stand aus nicht fortsetzen.
+        help: Prüfe, wie weit sie ist.
+
+review_too_long
+    all: Diese Wiederherstellung würde auf diesem Computer mehr Daten löschen, als in einer Frage angezeigt werden können.
+        short: Zu viele Daten würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche zuerst einen Teil dieser Daten.
+    on studio: Diese Wiederherstellung würde auf studio mehr Daten löschen, als in einer Frage angezeigt werden können.
+        short: Zu viele Daten würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche zuerst einen Teil dieser Daten.
+    on one without a name: Diese Wiederherstellung würde auf dem betreffenden Computer mehr Daten löschen, als in einer Frage angezeigt werden können.
+        short: Zu viele Daten würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche zuerst einen Teil dieser Daten.
+
+run_unknown
+    all: CortexKit konnte diese Wiederherstellung nicht finden.
+        help: Prüfe die ID der Wiederherstellung.
 
 safety_level_failed
     all: Die Sicherheitsstufe, die du gewählt hast, konnte nicht gespeichert werden.
@@ -1289,7 +1651,9 @@ service_not_running
         command: ck stack start
 
 service_port_in_use
-    all: Ein anderes Programm verwendet den Port, den der CortexKit-Dienst braucht.
+    all: Das Programm nginx verwendet Port 8080, den der CortexKit-Dienst braucht.
+        help: Gib den Port frei oder wähle in den Einstellungen einen anderen.
+    without program: Ein anderes Programm verwendet Port 8080, den der CortexKit-Dienst braucht.
         help: Gib den Port frei oder wähle in den Einstellungen einen anderen.
 
 service_start_blocked
@@ -1308,6 +1672,11 @@ service_stopped
         help: Starte ihn wieder, wenn du ihn brauchst.
         command: ck stack start
 
+service_unavailable
+    all: CortexKit konnte nicht bestätigen, was mit der Anfrage zur Wiederherstellung passiert ist.
+        short: Unklar, was mit der Anfrage passiert ist
+        help: Prüfe den Stand der Wiederherstellung, bevor du es noch einmal versuchst.
+
 settings_change_refused
     all: CortexKit lässt mit diesem Benutzerkonto keine Änderungen an den eigenen Einstellungen zu.
         help: Verwende das Benutzerkonto, mit dem CortexKit läuft.
@@ -1315,6 +1684,11 @@ settings_change_refused
 settings_protection_off
     all: Der Schutz der Einstellungen ist aus.
         help: Schalte ihn ein, wenn Änderungen an den Einstellungen auf deine Genehmigung warten sollen.
+
+settings_unavailable
+    all: Diese Version von CortexKit kann die Einstellungen aus dem Wiederherstellungsplan nicht anwenden.
+        short: Einstellungen aus dem Plan nicht anwendbar
+        help: Erstelle einen neuen Plan, bevor du weitermachst.
 
 settings_waiting
     all: 2 Änderungen an den Einstellungen warten auf deine Genehmigung.
@@ -1362,6 +1736,10 @@ signature_not_accepted
         help: Führ die Einrichtung noch einmal aus, bevor du die App öffnest. Sie bringt die richtige zurück.
         command: ck setup
 
+space_unknown
+    all: CortexKit konnte nicht prüfen, wie viel Platz diese Sicherung braucht. Es wurde nichts geändert.
+        short: Platzbedarf unbekannt. Nichts geändert.
+
 stack_container_unproven
     all: Claude Code wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
     program without a name: newer-than-this wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.
@@ -1404,6 +1782,10 @@ stack_roster_unreadable
         help: Lass CortexKit sich selbst prüfen.
         command: ck doctor
 
+start_timed_out
+    all: Dieser Teil hat den Start mit den Daten aus der Sicherung nicht abgeschlossen.
+        short: Ein Teil hat den Start nicht abgeschlossen
+
 status_unread
     all: CortexKit konnte nicht herausfinden, ob ein Computer darauf wartet, zusammengeführt zu werden.
         help: Versuch es gleich noch einmal.
@@ -1418,6 +1800,11 @@ still_connecting
     main_computer without a name: Die Verbindung von diesem Computer zu deinem Hauptcomputer steht noch nicht.
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
+still_writing
+    all: Ein Programm von einem früheren Versuch arbeitet noch an den Daten dieses Teils. Sonst wurde nichts geändert.
+        short: Daten noch in Arbeit. Sonst nichts geändert.
+        help: Versuch es noch einmal, wenn das Programm fertig ist.
+
 system_too_old
     all: Das installierte macOS model.json ist zu alt. CortexKit braucht macOS model.json.
         help: Aktualisiere das System oder verwende einen anderen Computer.
@@ -1428,9 +1815,23 @@ system_too_old
     system linux: Das installierte Linux ist zu alt für die App. Nötig ist model.json, installiert ist model.json.
         help: Aktualisiere das System oder verwende einen anderen Computer.
 
+too_many_fonsos
+    all: Auf diesem Computer würden mehr als 200 Fonsos gelöscht. Das sind zu viele, um sie einzeln zu zeigen.
+        short: Zu viele Fonsos würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche sie zuerst.
+    on studio: Auf studio würden mehr als 200 Fonsos gelöscht. Das sind zu viele, um sie einzeln zu zeigen.
+        short: Zu viele Fonsos würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche sie zuerst.
+    on one without a name: Auf dem betreffenden Computer würden mehr als 200 Fonsos gelöscht. Das sind zu viele, um sie einzeln zu zeigen.
+        short: Zu viele Fonsos würden gelöscht, um sie aufzulisten
+        help: Verschiebe oder lösche sie zuerst.
+
 took_too_long
     all: Die Prüfung der App hat zu lange gedauert, deshalb wurde die App nicht geöffnet.
         help: Versuch es noch einmal.
+
+undo_not_allowed
+    all: Von dieser Wiederherstellung lässt sich jetzt nichts rückgängig machen.
 
 unfinished_app_protection
     all: Die App kann sich nicht verbinden, und die Befehle deiner Fonsos können keine gespeicherten Schlüssel verwenden.
@@ -1535,6 +1936,11 @@ unfinished_search_models
         help: Führ die Einrichtung noch einmal aus. Sie lädt die Modelle herunter.
         command: ck setup
 
+unfinished_settings_protection
+    all: Der Schutz der Einstellungen ist noch nicht eingeschaltet. Deshalb warten Änderungen an den Einstellungen nicht auf deine Genehmigung.
+        help: Führ die Einrichtung noch einmal aus. Sie schaltet diesen Schutz ein.
+        command: ck setup
+
 unfinished_setup_cut_off
     all: Die Einrichtung ist zu Ende gegangen, bevor sie fertig war. Deshalb fehlen vielleicht Teile von CortexKit.
         help: Führ die Einrichtung noch einmal aus. Sie ergänzt, was fehlt.
@@ -1572,12 +1978,23 @@ unfinished_vault_protection
         help: Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
         command: ck setup
 
+unknown_module
+    all: Die App wollte „example-tools“ prüfen, aber dieser Teil ist auf diesem Computer nicht vorhanden.
+    on studio: Die App wollte „example-tools“ prüfen, aber dieser Teil ist auf studio nicht vorhanden.
+    on one without a name: Die App wollte „example-tools“ prüfen, aber dieser Teil ist auf dem anderen Computer nicht vorhanden.
+    without module: Die App wollte einen Teil prüfen, der auf diesem Computer nicht vorhanden ist.
+
 update_cleanup_blocked
-    all: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen.
+    all: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Schaff auf demselben Laufwerk an anderer Stelle etwas Platz.
+    without parts: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen.
         help: Schaff auf demselben Laufwerk an anderer Stelle etwas Platz.
 
 update_closed_low_space
-    all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen.
+    all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen. Teile im Update: Nutzungslimits und Genehmigungen. Zeitpunkt des Updates: 09:00.
+    without at: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen. Teile im Update: Nutzungslimits und Genehmigungen.
+    without parts: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen. Zeitpunkt des Updates: 09:00.
+    without at or parts: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen.
 
 update_did_not_start
     all: Es ist nicht klar, ob das Update begonnen hat.
@@ -1587,49 +2004,87 @@ update_failed
     all: Das Update hat nicht geklappt, und jeder Teil hat seine alte Version.
         help: Versuch es später noch einmal.
 
+update_first
+    all: Diese Teile brauchen ein Update, bevor du die Wiederherstellung fortsetzen kannst: a.txt, b.txt und c.txt.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    parts 1 of 1: a.txt braucht ein Update, bevor du die Wiederherstellung fortsetzen kannst.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    parts 2 of 2: Diese Teile brauchen ein Update, bevor du die Wiederherstellung fortsetzen kannst: a.txt und b.txt.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    parts 2 of 3: Diese Teile brauchen ein Update, bevor du die Wiederherstellung fortsetzen kannst: a.txt, b.txt und noch 1.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    parts 2 of 7: Diese Teile brauchen ein Update, bevor du die Wiederherstellung fortsetzen kannst: a.txt, b.txt und noch 5.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    parts 2 of 1000002: Diese Teile brauchen ein Update, bevor du die Wiederherstellung fortsetzen kannst: a.txt, b.txt und noch 1000000.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+    without parts: CortexKit braucht ein Update, bevor du die Wiederherstellung fortsetzen kannst.
+        short: Zum Fortsetzen ist ein Update nötig
+        help: Aktualisiere zuerst CortexKit.
+
 update_interrupted
-    all: Ein Update ist bei Schritt 2 von 2 stehen geblieben.
+    all: Ein Update ist bei Schritt 2 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    step 0: Ein Update ist bei Schritt 0 von 2 stehen geblieben.
+    without parts: Ein Update ist bei Schritt 2 von 2 stehen geblieben.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    step 1: Ein Update ist bei Schritt 1 von 2 stehen geblieben.
+    step 0: Ein Update ist bei Schritt 0 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    step 5: Ein Update ist bei Schritt 5 von 2 stehen geblieben.
+    step 1: Ein Update ist bei Schritt 1 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    step 1000000: Ein Update ist bei Schritt 1000000 von 2 stehen geblieben.
+    step 5: Ein Update ist bei Schritt 5 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    without step: Ein Update ist stehen geblieben, bevor es fertig war.
+    step 1000000: Ein Update ist bei Schritt 1000000 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    total 0: Ein Update ist bei Schritt 2 von 0 stehen geblieben.
+    without step: Ein Update ist stehen geblieben, bevor es fertig war. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    total 1: Ein Update ist bei Schritt 2 von 1 stehen geblieben.
+    total 0: Ein Update ist bei Schritt 2 von 0 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    total 5: Ein Update ist bei Schritt 2 von 5 stehen geblieben.
+    total 1: Ein Update ist bei Schritt 2 von 1 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    total 1000000: Ein Update ist bei Schritt 2 von 1000000 stehen geblieben.
+    total 5: Ein Update ist bei Schritt 2 von 5 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    without total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war.
+    total 1000000: Ein Update ist bei Schritt 2 von 1000000 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
+    without total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
+    without parts or step: Ein Update ist stehen geblieben, bevor es fertig war.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
+    without parts or total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
 
 update_module_unhealthy
-    all: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr.
+    all: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    module without a name: „newer-than-this“ funktioniert seit einem Update nicht mehr.
+    module without a name: „newer-than-this“ funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
-    without module: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr.
+    without module: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
+    without parts: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr.
+        help: Sieh dir das Update an oder mach es rückgängig.
+        command: ck upgrade --undo
+    without module or parts: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr.
         help: Sieh dir das Update an oder mach es rückgängig.
         command: ck upgrade --undo
 
@@ -1680,23 +2135,34 @@ update_recovery_failed
         help: Versuch es noch einmal. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
 
+update_required
+    all: Diese Sicherung braucht eine neuere Version.
+        help: Aktualisiere zuerst CortexKit.
+
 update_run_not_found
     all: Die Einzelheiten zu diesem Update gibt es nicht mehr.
         help: Sieh dir stattdessen das letzte Update an.
 
 update_running
-    all: Ein Update läuft noch.
+    all: Ein Update läuft noch. Teile im Update: Nutzungslimits und Genehmigungen.
+    without parts: Ein Update läuft noch.
 
 update_undo_interrupted
-    all: Das Rückgängigmachen eines Updates wurde unterbrochen.
+    all: Das Rückgängigmachen eines Updates wurde unterbrochen. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Sieh dir das Update an oder setz das Rückgängigmachen fort.
+        command: ck upgrade --undo
+    without parts: Das Rückgängigmachen eines Updates wurde unterbrochen.
         help: Sieh dir das Update an oder setz das Rückgängigmachen fort.
         command: ck upgrade --undo
 
 update_undo_running
-    all: Ein Update wird gerade rückgängig gemacht.
+    all: Ein Update wird gerade rückgängig gemacht. Teile im Update: Nutzungslimits und Genehmigungen.
+    without parts: Ein Update wird gerade rückgängig gemacht.
 
 update_undo_unconfirmed
-    all: Es ist nicht klar, ob ein Update noch rückgängig gemacht wird.
+    all: Es ist nicht klar, ob ein Update noch rückgängig gemacht wird. Teile im Update: Nutzungslimits und Genehmigungen.
+        help: Sieh dir das Update noch einmal an, bevor du CortexKit startest.
+    without parts: Es ist nicht klar, ob ein Update noch rückgängig gemacht wird.
         help: Sieh dir das Update noch einmal an, bevor du CortexKit startest.
 
 vault_did_not_restart
@@ -1767,3 +2233,6 @@ verify_unavailable
     on one without a name: „Bestätige, dass du es bist“ hat auf dem Computer nicht funktioniert.
         help: Versuch es noch einmal oder mach es auf einem anderen gekoppelten Gerät.
 
+wrong_account
+    all: Die Sicherung gehört zu einem anderen Konto.
+        help: Wähle eine Sicherung aus diesem Konto.

@@ -25,7 +25,26 @@ answer_too_large = Bu içerik gösterilemeyecek kadar büyük.
 chat_being_deleted = Bu sohbet siliniyor.
 function_unknown = Bu { -context-and-memory-manager } sürümü bunu henüz yapamıyor.
     .help = { -context-and-memory-manager } bölümünü güncelleyin.
-store_unreadable = { -context-and-memory-manager } yedekteki kendi verilerini okuyamadı, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+store_unreadable = { $computer ->
+        [here] { -context-and-memory-manager } yedekteki kendi verilerini okuyamadı, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+        [unnamed] { -context-and-memory-manager } yedekteki kendi verilerini okuyamadı, bu yüzden o bilgisayardaki önceki veriler olduğu gibi duruyor.
+       *[other] { -context-and-memory-manager } yedekteki kendi verilerini okuyamadı, bu yüzden { $computer } bilgisayarındaki önceki veriler olduğu gibi duruyor.
+    }
     .help = Başka bir yedeği deneyin.
-kept_not_written = { -context-and-memory-manager } bu bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+kept_not_written = { $computer ->
+        [here] { -context-and-memory-manager } bu bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+        [unnamed] { -context-and-memory-manager }, o bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden o bilgisayardaki önceki veriler olduğu gibi duruyor.
+       *[other] { -context-and-memory-manager }, { $computer } bilgisayarında oluşturduklarınızı yedeğe ekleyemedi, bu yüzden oradaki önceki veriler olduğu gibi duruyor.
+    }
     .help = Yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
+fonso_not_made_here = { $computer ->
+        [here] Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+        [unnamed] Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+       *[other] Şu anda { $computer } bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
+    }
+    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+summary_without_model = Şu anda hiçbir yapay zekâ modeli bu sohbeti özetleyemiyor.
+summary_approval_changed = Harcama sınırınız kontrol edildikten sonra bu sohbetin özeti için geçerli olan fiyat veya hesap değişti.
+    .help = Sınır, bir sonraki özet için yeniden kontrol edilir.
+summary_totals_missing = Diğer bilgisayarlarınızdaki harcamalar kontrol edilemediği için bu sohbetin özetleri bekliyor.
+    .help = Birkaç dakikada bir yeniden denenir.

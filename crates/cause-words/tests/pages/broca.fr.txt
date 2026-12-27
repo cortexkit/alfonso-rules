@@ -5,4 +5,3 @@ chat_address_in_use
         help: Gardez la sauvegarde et les discussions de studio.
     on one without a name: « Exécution des modèles » n’a restauré aucune discussion, car l’identifiant d’une discussion est déjà utilisé.
         help: Gardez la sauvegarde et les discussions de l’ordinateur.
-

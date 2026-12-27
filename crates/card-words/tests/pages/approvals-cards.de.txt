@@ -1058,5 +1058,3 @@ Shell-Befehl
 [ Einmal ausführen ]
 [ Nicht ausführen ]
 [ Immer erlauben: diese Programme für dieses Projekt ]
-
-

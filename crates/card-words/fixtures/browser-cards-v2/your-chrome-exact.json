@@ -1,0 +1,170 @@
+{
+  "default": "deny",
+  "expires_in_ms": 120000,
+  "facts": [
+    {
+      "label": "Browser",
+      "value": "Your own Chrome, signed in as you"
+    },
+    {
+      "label": "Site",
+      "value": "http://localhost:3000"
+    },
+    {
+      "label": "Browse on the sites named on this card",
+      "value": "Read pages and click ordinary links and buttons."
+    },
+    {
+      "label": "Warning",
+      "value": "A site can save changes when the Fonso clicks or types. These limits apply to the Fonso's actions, not to how the site responds."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Browse: Read pages and click ordinary links and buttons. Ends early if Browser and Computer Use restarts.",
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow on http://localhost:3000 for up to 30 minutes, without subdomains"
+    },
+    {
+      "detail": "Browse: Read pages and click ordinary links and buttons.",
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow on http://localhost:3000, without subdomains"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Your Chrome: allow Browse access?",
+  "scope": {
+    "browser": "user",
+    "hazards": [],
+    "origins": [
+      "http://localhost:3000"
+    ],
+    "severity_tier": 2
+  },
+  "target": {
+    "kind": "site",
+    "label": "http://localhost:3000"
+  },
+  "title": "Allow access in your Chrome",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "browser"
+        },
+        "value": {
+          "code": "your_own_chrome"
+        }
+      },
+      {
+        "label": {
+          "code": "site"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "access_on_listed_sites",
+          "values": {
+            "access": "browse"
+          }
+        },
+        "value": {
+          "code": "what_access_covers",
+          "values": {
+            "access": "browse"
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "warning"
+        },
+        "value": {
+          "code": "site_can_save_by_itself"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "named_access_covers",
+              "values": {
+                "access": "browse"
+              }
+            },
+            {
+              "code": "ends_early_after_a_restart"
+            }
+          ]
+        },
+        "label": {
+          "code": "allow_on_sites_for_a_while",
+          "values": {
+            "sites": {
+              "names": [
+                "http://localhost:3000"
+              ],
+              "total": 1
+            },
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "code": "named_access_covers",
+          "values": {
+            "access": "browse"
+          }
+        },
+        "label": {
+          "code": "always_allow_on_sites",
+          "values": {
+            "sites": {
+              "names": [
+                "http://localhost:3000"
+              ],
+              "total": 1
+            },
+            "where": "unsaid"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_website_access",
+      "values": {
+        "access": "browse",
+        "browser": "yours",
+        "public": "none"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_access_in_your_chrome"
+    }
+  }
+}

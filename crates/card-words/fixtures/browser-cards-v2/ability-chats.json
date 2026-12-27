@@ -1,0 +1,131 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "chat",
+        "key": "conversation",
+        "kind": "ability.store.conversation",
+        "label": "Chats it may read",
+        "max": 1,
+        "min": 1,
+        "options": [
+          {
+            "id": "sfa7622bc7dca556607092fc1",
+            "label": "All chats"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-messages\",\"sha256:79aaa132ad47daf1b09c93663066b4d29d1f58d53edcdaf96f5859f44398a5fd\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:8de17124afbba2da158fbfafc6819b564a946ad5a8b79b8083defe21178e91d9",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.\nTo choose specific people instead, turn Messages on in Abilities.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-messages"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Messages"
+  },
+  "title": "Let Cedar use Messages?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "conversation": {
+        "item_noun": {
+          "code": "noun_chat"
+        },
+        "label": {
+          "code": "chats_it_may_read"
+        },
+        "rows": {
+          "sfa7622bc7dca556607092fc1": {
+            "label": {
+              "code": "all_chats"
+            }
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        },
+        {
+          "code": "choose_people_in_abilities",
+          "values": {
+            "ability": {
+              "id": "@cortexkit/ability-messages",
+              "name": "Messages"
+            }
+          }
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-messages",
+            "name": "Messages"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-messages",
+          "name": "Messages"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

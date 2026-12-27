@@ -844,6 +844,14 @@ pair_device_with_computers = { $class ->
                     }
             }
     }
+# Asked before pairing a phone or desktop app to one or more computers. Yes gives the named device standard access to them.
+# $class: phone or desktop app. $key: its short fingerprint. $computers: every name in straight quotes; if two computers have the same name,
+# each has its short key in brackets after it.
+pair_device_with_listed_computers = { $class ->
+        [phone] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    }
+
 pair_introduced_computer = { $here ->
         [named] { $local_computer ->
                 [missing] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。“{ $target }”的共享方式与你手动配对的电脑相同。

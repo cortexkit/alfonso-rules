@@ -338,7 +338,7 @@ mod yes;
 
 pub use authors::{Author, ChangedBy, NoDoes};
 pub use calls::CLIENT_FEATURES;
-pub use changes::{ChangeRow, ChangeWords};
+pub use changes::{ChangeRow, ChangeWords, ChangedSettings, changed_settings};
 pub use events::{
     Action, Age, AnswerId, Answered, AppProof, Call, Came, Check, CheckAbout, CheckId, Checked,
     Event, Listed, Millis, Names, Note, Now, Opening, ReadId, Reading, Tap, VaultName,

@@ -95,5 +95,3 @@ Studio
     在此之前，Studio 上的 Fonso 每次都会询问你
 
 Studio 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
-
-

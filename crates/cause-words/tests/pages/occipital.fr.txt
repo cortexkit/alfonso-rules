@@ -16,4 +16,3 @@ session_unknown
 watch_capacity
     all: Trop de discussions sont ouvertes en même temps.
         help: Fermez une autre discussion et réessayez.
-

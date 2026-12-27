@@ -129,3 +129,10 @@ server_unreachable
 starting
     all: «Catálogo de modelos» se está iniciando. Los modelos estarán disponibles en un momento.
 
+vault_locked
+    all: La «Bóveda de credenciales» está bloqueada, así que «Catálogo de modelos» no puede comprobar su catálogo y no ofrece ningún modelo.
+        help: Inicia sesión en este equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+    on studio: La «Bóveda de credenciales» está bloqueada, así que «Catálogo de modelos» no puede comprobar su catálogo y no ofrece ningún modelo.
+        help: Inicia sesión en studio o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+    on one without a name: La «Bóveda de credenciales» está bloqueada, así que «Catálogo de modelos» no puede comprobar su catálogo y no ofrece ningún modelo.
+        help: Inicia sesión en ese equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.

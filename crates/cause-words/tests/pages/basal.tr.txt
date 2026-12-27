@@ -229,4 +229,3 @@ worker_start_failed
     all: Otomasyonlarınızı çalıştıran program başlatılamadı.
         help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
-

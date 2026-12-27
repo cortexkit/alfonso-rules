@@ -301,5 +301,3 @@ Control de gastos
 [ No permitir ]
 
 El gasto seguirá bloqueado mientras supere el límite.
-
-

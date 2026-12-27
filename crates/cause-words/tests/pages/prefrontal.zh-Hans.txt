@@ -193,6 +193,26 @@ fonso_moving
     fonso without a name: 这个 Fonso 正在迁移到另一台电脑。
         help: 请在迁移完成后再更改。
 
+fonso_not_made_here
+    all: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 和 c.txt。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    on studio: 以下 Fonso 现在在 studio 上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 和 c.txt。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    on one without a name: 以下 Fonso 现在在那台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 和 c.txt。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    fonsos 1 of 1: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    fonsos 2 of 2: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt 和 b.txt。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    fonsos 2 of 3: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 1 个。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    fonsos 2 of 7: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 5 个。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    fonsos 2 of 1000002: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 1000000 个。
+        help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
+    without fonsos: 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+        help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+
 fonso_on_other_computer
     all: Lark 在 studio 上运行。
         help: 请在那里更改它的设置。
@@ -481,6 +501,18 @@ model_not_offered
         help: 请选择另一个模型。
     on one without a name: Claude Opus 5 在那台电脑上不可用。
         help: 请选择另一个模型。
+
+move_part_missing
+    all: 在这个 Fonso 要迁移到的电脑上，“凭据保险库”没有安装，而这个 Fonso 需要它。
+        help: 请在那台电脑上安装它，然后重新迁移这个 Fonso。
+    module without a name: 在这个 Fonso 要迁移到的电脑上，“newer-than-this”没有安装，而这个 Fonso 需要它。
+        help: 请在那台电脑上安装它，然后重新迁移这个 Fonso。
+    problem switched_off: 在这个 Fonso 要迁移到的电脑上，“凭据保险库”已关闭，而这个 Fonso 需要它。
+        help: 请在那台电脑上开启它，然后重新迁移这个 Fonso。
+    problem too_old: 在这个 Fonso 要迁移到的电脑上，“凭据保险库”版本太旧，而这个 Fonso 需要它。
+        help: 请在那台电脑上更新它，然后重新迁移这个 Fonso。
+    problem not_running: 在这个 Fonso 要迁移到的电脑上，“凭据保险库”没有运行，而这个 Fonso 需要它。
+        help: 请在那台电脑上启动它，然后重新迁移这个 Fonso。
 
 needed_by_persona
     all: 这个 Fonso 的角色设定需要它，因此它保持开启。
@@ -1987,4 +2019,3 @@ work_waits_for_room_more (sentence)
 
 your_chats (label)
     all: 你的聊天
-

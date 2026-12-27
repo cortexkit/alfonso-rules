@@ -226,4 +226,3 @@ wants_to_send_email (sentence)
 which_calendars_to_read (sentence)
     all: ¿Qué calendarios puede leer f1?
     agent without a name: ¿Qué calendarios puede leer f2?
-

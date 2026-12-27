@@ -1,0 +1,127 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.apple.python3"
+    },
+    {
+      "label": "Covers",
+      "value": "Reading and acting inside this app."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Different apps can run in this program. Your yes covers all of them.",
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow Python for 30 minutes"
+    },
+    {
+      "detail": "Covers every app, including taking over your mouse and keyboard. In a terminal, this Fonso can run any command as you.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_30m",
+      "label": "Allow the whole computer for 30 minutes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Allow access to Python?",
+  "scope": {
+    "app": "com.apple.python3"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Python"
+  },
+  "title": "Allow app control",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "covers"
+        },
+        "value": {
+          "code": "reading_and_acting_in_app"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "detail": {
+          "code": "different_apps_run_in_it"
+        },
+        "label": {
+          "code": "use_app_for_a_while",
+          "values": {
+            "app": "Python",
+            "time": 1800000
+          }
+        }
+      },
+      "computer_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "covers_every_app"
+            },
+            {
+              "code": "terminal_runs_commands"
+            }
+          ]
+        },
+        "label": {
+          "code": "use_computer_for_a_while",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_app",
+      "values": {
+        "app": "Python"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_app_control"
+    }
+  }
+}

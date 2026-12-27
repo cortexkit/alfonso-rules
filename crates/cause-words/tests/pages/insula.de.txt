@@ -215,4 +215,3 @@ workspace_closed
         help: Entferne die zugehörige Anmeldung.
     provider without a name: Dieser Arbeitsbereich bei Newer Than This ist geschlossen.
         help: Entferne die zugehörige Anmeldung.
-

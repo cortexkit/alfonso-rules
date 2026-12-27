@@ -288,4 +288,3 @@ too_many_waiting
 upload_incomplete
     all: Die Aufnahme oder die Datei ist nicht vollständig angekommen.
         help: Schick sie noch einmal.
-

@@ -1,0 +1,119 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.mitchellh.ghostty"
+    },
+    {
+      "label": "Covers",
+      "value": "Reading and acting inside this app."
+    },
+    {
+      "label": "Commands",
+      "value": "In a terminal, Cedar can run any command as you."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "detail": "Other programs can change this app's files.",
+      "effect": "grant",
+      "id": "allow_running_app",
+      "label": "Allow Ghostty for 30 minutes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Allow access to Ghostty?",
+  "scope": {
+    "app": "com.mitchellh.ghostty"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Ghostty"
+  },
+  "title": "Allow app control",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "covers"
+        },
+        "value": {
+          "code": "reading_and_acting_in_app"
+        }
+      },
+      {
+        "label": {
+          "code": "commands"
+        },
+        "value": {
+          "code": "terminal_runs_commands",
+          "values": {
+            "fonso": {
+              "id": "agent-cedar",
+              "name": "Cedar"
+            }
+          }
+        }
+      }
+    ],
+    "options": {
+      "allow_running_app": {
+        "detail": {
+          "code": "other_programs_can_change_it"
+        },
+        "label": {
+          "code": "use_app_for_a_while",
+          "values": {
+            "app": "Ghostty",
+            "time": 1800000
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "ask_for_app",
+      "values": {
+        "app": "Ghostty"
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "allow_app_control"
+    }
+  }
+}

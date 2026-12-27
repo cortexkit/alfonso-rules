@@ -1,0 +1,143 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "contact group",
+        "key": "group",
+        "kind": "ability.store.group",
+        "label": "Contact groups it may read",
+        "max": 4,
+        "min": 0,
+        "options": [
+          {
+            "id": "s35fdc535ab7f1bcd532794f7",
+            "label": "Work"
+          },
+          {
+            "id": "s4bdc5780d54cb21daf9d9cc5",
+            "label": "Family · iCloud"
+          },
+          {
+            "id": "s973f4e569987bb0db74a4d90",
+            "label": "Family · Google"
+          },
+          {
+            "detail": "cedar@example.com",
+            "id": "se5e9909d5317d43909ce286a",
+            "label": "Ho[li]‮days (all)"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-contacts\",\"sha256:7b8a73b8ac85691e1d49ccdd40b51571d3f80a20833764e5a104988e3c082c3e\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:b16f8ca5a9baa3a7eba59cf4bdadfd43908ab9fc65f46dd49c0d3d53c536c959",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-contacts"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Contacts"
+  },
+  "title": "Let Cedar use Contacts?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "group": {
+        "item_noun": {
+          "code": "noun_contact_group"
+        },
+        "label": {
+          "code": "contact_groups_it_may_read"
+        },
+        "rows": {
+          "s35fdc535ab7f1bcd532794f7": {
+            "label": "as_written"
+          },
+          "s4bdc5780d54cb21daf9d9cc5": {
+            "label": "as_written"
+          },
+          "s973f4e569987bb0db74a4d90": {
+            "label": "as_written"
+          },
+          "se5e9909d5317d43909ce286a": {
+            "detail": "as_written",
+            "label": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-contacts",
+            "name": "Contacts"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-contacts",
+          "name": "Contacts"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

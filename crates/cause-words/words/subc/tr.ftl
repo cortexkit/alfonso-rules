@@ -429,3 +429,23 @@ ask_update_service = { -cortexkit } hizmetini yeniden başlatmadan güncellemek.
            *[other] İsteyen program: “{ $program }”.
         }
     }
+continue_no_progress = Geri yükleme üç kez yeniden başlatıldı, ama ilerlemedi.
+    .help = Geri yüklemeye devam edin veya geri yüklemeyi geri alın.
+module_not_stopped = Bir { -cortexkit } bölümü durmadığı için verileri henüz değiştirilemedi.
+    .help = Yeniden denemek için geri yüklemeye devam edin.
+copied_computer = { $computer ->
+        [here] Bu bilgisayardaki { -cortexkit } başka bir bilgisayardan kopyalandı, bu yüzden burada henüz çalışmıyor.
+        [unnamed] O bilgisayardaki { -cortexkit } başka bir bilgisayardan kopyalandı, bu yüzden orada henüz çalışmıyor.
+       *[other] { $computer } bilgisayarındaki { -cortexkit } başka bir bilgisayardan kopyalandı, bu yüzden orada henüz çalışmıyor.
+    }
+    .help = Hangi bilgisayarla devam edeceğinizi seçin.
+replaced_computer = { $computer ->
+        [here] Başka bir bilgisayar bu bilgisayarın yerini aldı, bu yüzden { -cortexkit } burada çalışmıyor.
+        [unnamed] Başka bir bilgisayar o bilgisayarın yerini aldı, bu yüzden { -cortexkit } orada çalışmıyor.
+       *[other] Başka bir bilgisayar { $computer } bilgisayarının yerini aldı, bu yüzden { -cortexkit } orada çalışmıyor.
+    }
+    .help = { $computer ->
+            [here] Bu bilgisayarı yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
+            [unnamed] O bilgisayarı yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
+           *[other] { $computer } bilgisayarını yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
+        }

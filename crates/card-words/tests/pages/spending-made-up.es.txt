@@ -17,5 +17,3 @@ Control de gastos
 [ No permitir ]
 
 Sin aprobación, la solicitud seguirá bloqueada.
-
-

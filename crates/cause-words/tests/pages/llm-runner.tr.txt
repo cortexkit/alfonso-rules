@@ -57,13 +57,13 @@ chat_without_fonso
 content_refused
     all: Z.AI, bilgisayar güvenliğiyle ilgili kuralları gereği yanıtı durdurdu.
         help: Başka sözcüklerle anlatın veya başka bir model seçin.
-    provider without a name: Newer Than This, bilgisayar güvenliğiyle ilgili kuralları gereği yanıtı durdurdu.
-        help: Başka sözcüklerle anlatın veya başka bir model seçin.
-    without provider: Yanıt, bu modelin bilgisayar güvenliğiyle ilgili kurallarına takıldığı için durduruldu.
-        help: Başka sözcüklerle anlatın veya başka bir model seçin.
     about biology: Z.AI, biyolojiyle ilgili kuralları gereği yanıtı durdurdu.
         help: Başka sözcüklerle anlatın veya başka bir model seçin.
     about other: Z.AI, kuralları gereği yanıtı durdurdu.
+        help: Başka sözcüklerle anlatın veya başka bir model seçin.
+    provider without a name: Newer Than This, bilgisayar güvenliğiyle ilgili kuralları gereği yanıtı durdurdu.
+        help: Başka sözcüklerle anlatın veya başka bir model seçin.
+    without provider: Yanıt, bu modelin bilgisayar güvenliğiyle ilgili kurallarına takıldığı için durduruldu.
         help: Başka sözcüklerle anlatın veya başka bir model seçin.
 
 credit_used_up
@@ -99,9 +99,9 @@ file_kind_not_read
 file_too_large
     all: Bu dosya çok büyük. Boyutu: 5 MB. En fazla 5 MB gönderilebilir.
         help: Daha küçük bir dosya gönderin.
-    without size: Bu dosya çok büyük. En fazla 5 MB gönderilebilir.
-        help: Daha küçük bir dosya gönderin.
     without limit: Bu dosya çok büyük. Boyutu: 5 MB.
+        help: Daha küçük bir dosya gönderin.
+    without size: Bu dosya çok büyük. En fazla 5 MB gönderilebilir.
         help: Daha küçük bir dosya gönderin.
 
 file_unreadable
@@ -335,6 +335,10 @@ repeats_itself
     without tool: Model aynı adımı tekrar tekrar yaptı, bu yüzden yanıt durduruldu.
         help: Ne istediğinizi başka sözcüklerle anlatın.
 
+replaced_send_unproven
+    all: İlk mesajın modele ulaşıp ulaşmadığı bilinmiyor. Mesaj kendiliğinden yeniden gönderilmeyecek.
+        help: Sohbeti kontrol edin. Yanıt yoksa mesajı yeniden gönderin.
+
 restarting
     all: CortexKit yeniden başlatılıyor. Başlatma bitince bu kendiliğinden devam edecek.
 
@@ -342,6 +346,10 @@ runner_fault
     all: CortexKit içinde bir şeyler ters gitti.
         help: Yeniden deneyin. Aynı şey yeniden olursa CortexKit kendini denetlesin.
         command: ck doctor
+
+selection_changed
+    all: Mesaj gönderilmeden önce model yeniden değişti. Mesaj gönderilmedi.
+        help: Şu anda seçili olan modeli kullanmak için mesajı yeniden gönderin.
 
 sign_in_ended
     all: Z.AI oturumunuz sona erdi.
@@ -372,6 +380,10 @@ spending_limit
 spending_placement_changed
     all: Harcama sınırı kontrol edildikten sonra fiyat veya anahtar değişti, bu yüzden hiçbir şey gönderilmedi.
         help: Mesajınızı yeniden gönderin. Sınır yeniden kontrol edilecek.
+
+spending_unsettled
+    all: Harcama Takibi şimdiye kadarki harcamalarınızı hâlâ topluyor, bu yüzden sınırlarınız henüz kontrol edilemiyor.
+        help: Bir dakika sonra tekrar deneyin.
 
 steps_used_up
     all: Yanıt, kendisi için belirlenen 2 adıma ulaştı.
@@ -456,4 +468,3 @@ waits_for_sign_in
 
 work_ended
     all: Bunun ait olduğu iş bitti, bu yüzden bu da sona erdi.
-

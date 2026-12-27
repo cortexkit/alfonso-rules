@@ -169,7 +169,7 @@ ask_change_level = { $from ->
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_control_parts = 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 { -cortexkit } 的各个部分。{ $who ->
+ask_control_parts = 允许最长 30 分钟：停止、启动和替换 { -cortexkit } 的各个部分，并应用更改后的设置。{ $who ->
         [alfonso] 请求来自 Alfonso
         [unknown] 警告：请求来自未知程序
        *[program] { $program ->
@@ -177,7 +177,7 @@ ask_control_parts = 授予最长 30 分钟的权限，用于停止、启动、�
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 { -cortexkit } 的各个部分吗？{ $who ->
+    .alone = 要允许最长 30 分钟内停止、启动和替换 { -cortexkit } 的各个部分，并应用更改后的设置吗？{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->
@@ -315,7 +315,7 @@ ask_repair_parts = 修复 { -cortexkit } 设置中{ WORDS($parts, -cortexkit-par
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_rescan = 按现在的内容应用 { -cortexkit } 服务的设置文件。{ $who ->
+ask_rescan = 按你确认时的内容应用 { -cortexkit } 服务的设置文件。{ $who ->
         [alfonso] 请求来自 Alfonso
         [unknown] 警告：请求来自未知程序
        *[program] { $program ->
@@ -323,7 +323,7 @@ ask_rescan = 按现在的内容应用 { -cortexkit } 服务的设置文件。{ $
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 按现在的内容应用 { -cortexkit } 服务的设置文件吗？{ $who ->
+    .alone = 按你确认时的内容应用 { -cortexkit } 服务的设置文件吗？{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->
@@ -411,3 +411,23 @@ ask_update_service = 更新 { -cortexkit } 服务，更新时不重新启动。{
            *[other] 请求来自程序“{ $program }”。
         }
     }
+continue_no_progress = 恢复任务已重新启动三次，但没有进展。
+    .help = 请继续恢复，或撤销恢复。
+module_not_stopped = { -cortexkit } 的一个部分没有停止，因此暂时无法替换它的数据。
+    .help = 请继续恢复，以便重试。
+copied_computer = { $computer ->
+        [here] 这台电脑上的 { -cortexkit } 是从另一台电脑复制过来的，因此还没有在这里运行。
+        [unnamed] 那台电脑上的 { -cortexkit } 是从另一台电脑复制过来的，因此还没有在那里运行。
+       *[other] { $computer } 上的 { -cortexkit } 是从另一台电脑复制过来的，因此还没有在那里运行。
+    }
+    .help = 请选择继续使用哪一台电脑。
+replaced_computer = { $computer ->
+        [here] 另一台电脑已取代这台电脑，因此 { -cortexkit } 没有在这里运行。
+        [unnamed] 另一台电脑已取代那台电脑，因此 { -cortexkit } 没有在那里运行。
+       *[other] 另一台电脑已取代 { $computer }，因此 { -cortexkit } 没有在那里运行。
+    }
+    .help = { $computer ->
+            [here] 你可以重新使用这台电脑，届时 { -cortexkit } 会在另一台电脑上停止运行。
+            [unnamed] 你可以重新使用那台电脑，届时 { -cortexkit } 会在另一台电脑上停止运行。
+           *[other] 你可以重新使用 { $computer }，届时 { -cortexkit } 会在另一台电脑上停止运行。
+        }

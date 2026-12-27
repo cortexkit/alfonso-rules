@@ -335,6 +335,20 @@ model_not_offered = { $computer ->
        *[other] { $model } 在 { $computer } 上不可用。
     }
     .help = 请选择另一个模型。
+move_part_missing = { $problem ->
+        [switched_off] 在这个 Fonso 要迁移到的电脑上，“{ $module }”已关闭，而这个 Fonso 需要它。
+        [too_old] 在这个 Fonso 要迁移到的电脑上，“{ $module }”版本太旧，而这个 Fonso 需要它。
+        [not_running] 在这个 Fonso 要迁移到的电脑上，“{ $module }”没有运行，而这个 Fonso 需要它。
+        [not_installed] 在这个 Fonso 要迁移到的电脑上，“{ $module }”没有安装，而这个 Fonso 需要它。
+       *[other] 在这个 Fonso 要迁移到的电脑上，“{ $module }”无法使用，而这个 Fonso 需要它。
+    }
+    .help = { $problem ->
+        [switched_off] 请在那台电脑上开启它，然后重新迁移这个 Fonso。
+        [too_old] 请在那台电脑上更新它，然后重新迁移这个 Fonso。
+        [not_running] 请在那台电脑上启动它，然后重新迁移这个 Fonso。
+        [not_installed] 请在那台电脑上安装它，然后重新迁移这个 Fonso。
+       *[other] 请在那台电脑上检查它，然后重新迁移这个 Fonso。
+    }
 needed_by_persona = 这个 Fonso 的角色设定需要它，因此它保持开启。
 no_account_usable = 没有账户可用于这个任务的模型。
     .help = 请检查你的登录。
@@ -551,6 +565,22 @@ restore_cut_off = 恢复过程中途停止了，因此你的 Fonso 还没有回�
         [here] 请撤销这次恢复，然后重新开始。这台电脑上原有的数据仍然还在。
         [unnamed] 请撤销这次恢复，然后重新开始。那台电脑上原有的数据仍然还在。
        *[other] 请撤销这次恢复，然后重新开始。{ $computer } 上原有的数据仍然还在。
+    }
+fonso_not_made_here = { $fonsos ->
+        [missing] { $computer ->
+                [here] 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+                [unnamed] 有一个 Fonso 现在在那台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+               *[other] 有一个 Fonso 现在在 { $computer } 上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
+            }
+       *[other] { $computer ->
+                [here] 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：{ $fonsos }。
+                [unnamed] 以下 Fonso 现在在那台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：{ $fonsos }。
+               *[other] 以下 Fonso 现在在 { $computer } 上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：{ $fonsos }。
+            }
+    }
+    .help = { $fonsos ->
+        [missing] 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
+       *[other] 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
     }
 review_gone = 这次审阅已不存在。
 review_note_too_long = 这条批注太长。

@@ -2981,6 +2981,11 @@ steps/ask_updated_title
     Soruyu güncelleme
 
 
+steps/automation_did
+    Managed automations
+    Otomasyonları yönetti
+
+
 steps/automation_now
     Managing automations
     Otomasyonları yönetiyor

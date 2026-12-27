@@ -199,4 +199,3 @@ work_crashed
 work_interrupted
     all: Local AI Engine was restarted before this was finished.
         help: Start it again.
-

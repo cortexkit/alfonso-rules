@@ -79,4 +79,3 @@ vault_locked
     on one without a name: No se pueden iniciar compilaciones nuevas porque la bóveda no puede abrir la clave de la cuenta.
         help: Mira el estado de la bóveda en ese equipo.
         command: ck auth status
-

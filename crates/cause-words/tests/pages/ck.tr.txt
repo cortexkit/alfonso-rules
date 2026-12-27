@@ -4,6 +4,10 @@ account_deletion_pending
     without at: CortexKit hesabınız silinmeyi bekliyor.
         help: Hesabınızı korumak istiyorsanız silmeyi durdurun.
 
+account_entry_changed
+    all: Seçtiğiniz bilgisayar hesabınızdaki bir kayıtla eşleştirilemedi.
+        help: Hesabınızdaki kaydını yeniden seçin.
+
 account_has_no_password
     all: Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
         help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
@@ -11,6 +15,10 @@ account_has_no_password
         help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
     on one without a name: O bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
         help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+
+account_list_unreadable
+    all: CortexKit, hesabınızdaki bilgisayarların listesini okuyamadı.
+        help: Yeniden deneyin.
 
 administrator_needed
     all: Bu bilgisayardaki kullanıcı hesabınızın bu değişikliği yapma izni yok.
@@ -117,9 +125,26 @@ asked_too_often
     without wait: “Siz olduğunuzu doğrulayın” sorusuna az önce hayır cevabı verildi, bu yüzden bir sonraki soru için beklemek gerekiyor.
         help: Biraz sonra yeniden deneyin.
 
+backup_changed
+    all: O yedek artık kullanılamıyor.
+        help: Yeniden bir yedek seçin.
+
+backup_needed
+    all: Yedek seçilmedi.
+        help: Yedekleri listeleyin, sonra kimliğini kullanarak bir yedek seçin.
+        command: ck restore --list
+
 backup_not_possible
     all: CortexKit güncellemeden önce yedek alamadı, bu yüzden hiçbir şey güncellenmedi.
         help: Yedek almadan güncellemeye karar vermeden önce diskin dolu olup olmadığına bakın.
+
+backup_not_ready
+    all: Bu yedek geri yüklemeye hazır değil.
+        help: Devam etmeden önce bağlantınızı kontrol edin.
+
+backup_unreadable
+    all: CortexKit, yedeklerin listesini veya ayrıntılarını okuyamadı.
+        help: Yeniden deneyin.
 
 bad_args
     all: Bu CortexKit sürümü isteği anlamıyor, bu yüzden bilgisayarlarınızı birleştiremiyor.
@@ -239,9 +264,25 @@ daemon_override_not_answering
     all: Bu denetim için seçilen CortexKit hizmeti yanıt vermiyor.
         help: Doğru hizmetin seçildiğinden emin olun.
 
+data_on_other_disk
+    all: Kimlik Bilgileri Kasası başka bir disk kullanıyor. Verileri olduğu gibi kalır.
+    module without a name: newer-than-this başka bir disk kullanıyor. Verileri olduğu gibi kalır.
+
 declined
     all: Siz olduğunuz doğrulanmadığı için bilgisayarlarınız birleştirilmedi.
         help: Yeniden deneyin ve soruyu cevaplayın.
+
+delete_last_backup
+    all: Artık gerek kalmadığında studio bilgisayarının son yedeğini silmek
+    computer without a name: Artık gerek kalmadığında kayıp bilgisayarın son yedeğini silmek
+
+destination_unreadable
+    all: CortexKit, bu bilgisayarın veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+        short: Klasörler kontrol edilemedi. Hiçbir şey değişmedi.
+    on studio: CortexKit, studio bilgisayarının veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+        short: Klasörler kontrol edilemedi. Hiçbir şey değişmedi.
+    on one without a name: CortexKit, o bilgisayarın veri klasörlerini kontrol edemedi. Hiçbir şey değişmedi.
+        short: Klasörler kontrol edilemedi. Hiçbir şey değişmedi.
 
 devices_unavailable
     all: Bağlı Cihazlar yanıt vermediği için eşleştirilmiş bilgisayarlarınız henüz gösterilemiyor.
@@ -258,6 +299,9 @@ disk_too_full
         help: Biraz yer açın, sonra yeniden deneyin.
     without needed: Diskte yeterli boş yer yok.
         help: Biraz yer açın, sonra yeniden deneyin.
+
+dismiss_not_allowed
+    all: Bu geri yükleme şimdilik kapatılamıyor.
 
 doctor_context_refused
     all: Denetim, kendisine verilen ek bilgileri kullanamadı.
@@ -285,6 +329,14 @@ download_failed
 download_missing
     all: İndirilen dosya artık yerinde değil, bu yüzden kurulum, uygulamayı denetleyemiyor.
         help: Uygulamayı kendiniz açın.
+
+download_models
+    all: Arama ve konuşma için gereken modelleri indirmek
+        help: Bu modeller, açtığınız arama veya konuşma özelliklerinin çalışması için gerekli.
+
+download_timed_out
+    all: İndirme beş dakika boyunca ilerlemedi.
+        help: Bağlantınızı kontrol edin, sonra geri yüklemeye devam edin.
 
 files_not_saved
     all: Kurulum, ihtiyaç duyduğu bir dosyayı kaydedemedi.
@@ -348,7 +400,8 @@ fix_stop_failed
         command: ck doctor
 
 folder_has_unknown_files
-    all: CortexKit klasörü boş değil ve kurulum içindekileri tanımıyor.
+    all: CortexKit için ayrılan ~/CortexKit klasörü boş değil ve kurulum içindekileri tanımıyor.
+    without folder: CortexKit klasörü boş değil ve kurulum içindekileri tanımıyor.
 
 folder_permissions
     all: Bu bilgisayardaki başka hesaplar CortexKit dosyalarına erişebiliyor olabilir.
@@ -358,17 +411,29 @@ folder_permissions
     on one without a name: O bilgisayardaki başka hesaplar CortexKit dosyalarına erişebiliyor olabilir.
         help: CortexKit dosyalarını ve klasörlerini yalnızca kendi kullanıcı hesabınızın açabildiğinden emin olun.
 
+folder_unreadable
+    all: Yedekten alınan veriler veya bu verilerin konacağı klasör kullanılamıyor.
+        short: Yedek verileri veya hedef klasör kullanılamıyor
+
 fonso_stays_behind
     all: Lark gelmiyor, olduğu yerde kalıyor.
-        help: Çalıştığı bilgisayar: studio.
-    fonso without a name: Bir Fonso gelmiyor, olduğu yerde kalıyor.
-        help: Çalıştığı bilgisayar: studio.
-    without fonso: model.json gelmiyor, olduğu yerde kalıyor.
         help: Çalıştığı bilgisayar: studio.
     computer without a name: Lark gelmiyor, olduğu yerde kalıyor.
         help: Başka bir bilgisayarda çalışıyor.
     without computer: Lark gelmiyor, olduğu yerde kalıyor.
         help: Çalıştığı bilgisayar: model.json.
+    fonso without a name: Bir Fonso gelmiyor, olduğu yerde kalıyor.
+        help: Çalıştığı bilgisayar: studio.
+    without fonso: model.json gelmiyor, olduğu yerde kalıyor.
+        help: Çalıştığı bilgisayar: studio.
+
+here_unreadable
+    all: CortexKit, bu bilgisayarda nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+        short: Kayıplar belirlenemedi. Hiçbir şey değişmedi.
+    on studio: CortexKit, studio bilgisayarında nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+        short: Kayıplar belirlenemedi. Hiçbir şey değişmedi.
+    on one without a name: CortexKit, o bilgisayarda nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
+        short: Kayıplar belirlenemedi. Hiçbir şey değişmedi.
 
 hub_change_refused
     all: Bağlı Cihazlar, diğer ana bilgisayara geçmeyi reddetti.
@@ -494,9 +559,17 @@ installation_needs_repair
         help: CortexKit kendini denetlesin, siz de önerdiği onarımları uygulayın. Ardından yeniden deneyin.
         command: ck doctor
 
+installer_busy
+    all: Bir kurulum, güncelleme, kaldırma veya geri yükleme zaten sürüyor.
+        help: Devam etmeden önce bitmesini bekleyin.
+
 installer_too_new
     all: Şu anda indirilebilen sürüm, bu kurulum programı için çok eski.
         help: Daha sonra yeniden deneyin.
+
+interrupted
+    all: Bir bölümün verileri yerine konurken geri yükleme kesildi.
+        short: Veriler yerine konurken geri yükleme kesildi
 
 issue_no_targets
     all: GitHub üzerinde yayımlanabilecek bir rapor yok.
@@ -588,6 +661,133 @@ list_not_usable
 lists_parted
     all: studio ile diğer bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu CortexKit sürümü listeleri yeniden bir araya getiremiyor.
     computer without a name: Bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu CortexKit sürümü listeleri yeniden bir araya getiremiyor.
+
+look_at_permissions
+    all: Bu bilgisayardaki izinleri gözden geçirmek
+        help: Bazı izinleri yeniden vermeniz gerekiyor.
+    on studio: studio bilgisayarındaki izinleri gözden geçirmek
+        help: Bazı izinleri yeniden vermeniz gerekiyor.
+    on one without a name: O bilgisayardaki izinleri gözden geçirmek
+        help: Bazı izinleri yeniden vermeniz gerekiyor.
+
+loss_changed
+    all: Planı gördüğünüzden beri bu bilgisayarda silinecek veriler değişti.
+        short: Silinecek verilerin listesi değişti
+        help: Yeni bir plan hazırlayın.
+    on studio: Planı gördüğünüzden beri studio bilgisayarında silinecek veriler değişti.
+        short: Silinecek verilerin listesi değişti
+        help: Yeni bir plan hazırlayın.
+    on one without a name: Planı gördüğünüzden beri o bilgisayarda silinecek veriler değişti.
+        short: Silinecek verilerin listesi değişti
+        help: Yeni bir plan hazırlayın.
+
+machine_bad_args
+    all: Bu sürüm, hangi bilgisayarla devam edeceğinize ilişkin seçim isteğini anlayamadı.
+        short: Bu sürüm seçimi anlayamadı
+        help: Güncelleme olup olmadığını kontrol edin.
+
+machine_keep_both_not_yet
+    all: Bu sürüm henüz iki bilgisayarı birden kullanmanıza izin vermiyor. Seçim yapana kadar CortexKit kopyalanan bilgisayarda çalışmaz.
+        short: Kopyalanan bilgisayar seçiminizi bekliyor
+        help: İki bilgisayardan hangisiyle devam edeceğinizi seçin.
+        command: ck machine
+
+machine_needs_person
+    all: Kasanın kurtarma anahtarınıza veya parolanıza ihtiyacı var, ama bunu sizden isteyemedi.
+        short: Kasa için kurtarma anahtarı veya parola gerekiyor
+        help: Kasayı bir terminalden açın.
+        command: ck machine
+
+machine_not_waiting
+    all: Bu bilgisayar, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+        short: Bekleyen bir seçim yok
+    on studio: studio bilgisayarı, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+        short: Bekleyen bir seçim yok
+    on one without a name: O bilgisayar, hangi bilgisayarla devam edeceğinizi seçmenizi beklemiyor.
+        short: Bekleyen bir seçim yok
+
+machine_service_too_old
+    all: CortexKit hizmeti, hangi bilgisayarla devam edeceğinizi soramayacak kadar eski.
+        short: Hizmet bu soruyu soramayacak kadar eski
+        help: Güncellemeyi yükleyin.
+
+machine_service_unreadable
+    all: Hizmet, CortexKit uygulamasının bu bilgisayara kopyalanıp kopyalanmadığını bildirmedi.
+        short: Hizmet bilgisayarın kopya olup olmadığını bildirmedi
+        help: CortexKit çalışıyor mu kontrol edin, sonra yeniden deneyin.
+        command: ck machine
+    on studio: Hizmet, CortexKit uygulamasının studio bilgisayarına kopyalanıp kopyalanmadığını bildirmedi.
+        short: Hizmet bilgisayarın kopya olup olmadığını bildirmedi
+        help: CortexKit çalışıyor mu kontrol edin, sonra yeniden deneyin.
+        command: ck machine
+    on one without a name: Hizmet, CortexKit uygulamasının o bilgisayara kopyalanıp kopyalanmadığını bildirmedi.
+        short: Hizmet bilgisayarın kopya olup olmadığını bildirmedi
+        help: CortexKit çalışıyor mu kontrol edin, sonra yeniden deneyin.
+        command: ck machine
+
+machine_state_changed
+    all: Hangi bilgisayarı kullanacağınız sorulduğundan beri bu bilgisayarın durumu değişti.
+        short: Bilgisayarın durumu değişti
+        help: Soruyu yeniden açın.
+        command: ck machine
+    on studio: Hangi bilgisayarı kullanacağınız sorulduğundan beri studio bilgisayarının durumu değişti.
+        short: Bilgisayarın durumu değişti
+        help: Soruyu yeniden açın.
+        command: ck machine
+    on one without a name: Hangi bilgisayarı kullanacağınız sorulduğundan beri o bilgisayarın durumu değişti.
+        short: Bilgisayarın durumu değişti
+        help: Soruyu yeniden açın.
+        command: ck machine
+
+machine_vault_closed
+    all: Kayıtlı anahtarlar bu bilgisayarda açılamıyor.
+        help: Kasayı açmak için kurtarma anahtarını veya parolayı kullanın.
+        command: ck machine
+    on studio: Kayıtlı anahtarlar studio bilgisayarında açılamıyor.
+        help: Kasayı açmak için kurtarma anahtarını veya parolayı kullanın.
+        command: ck machine
+    on one without a name: Kayıtlı anahtarlar o bilgisayarda açılamıyor.
+        help: Kasayı açmak için kurtarma anahtarını veya parolayı kullanın.
+        command: ck machine
+
+machine_vault_not_opened
+    all: İsteği gönderdiğiniz yerden kayıtlı anahtarlar açılamadı.
+        short: Kayıtlı anahtarlar açılamadı
+        help: Kasayı bu bilgisayardaki bir terminalden açın.
+        command: ck machine
+    on studio: İsteği gönderdiğiniz yerden kayıtlı anahtarlar açılamadı.
+        short: Kayıtlı anahtarlar açılamadı
+        help: Kasayı studio bilgisayarındaki bir terminalden açın.
+        command: ck machine
+    on one without a name: İsteği gönderdiğiniz yerden kayıtlı anahtarlar açılamadı.
+        short: Kayıtlı anahtarlar açılamadı
+        help: Kasayı o bilgisayardaki bir terminalden açın.
+        command: ck machine
+
+machine_vault_too_old
+    all: Kimlik Bilgileri Kasası, kayıtlı anahtarların bu bilgisayarda açılıp açılamayacağını belirleyemeyecek kadar eski.
+        short: Kasa, kayıtlı anahtarları kontrol edemeyecek kadar eski
+        help: Güncellemeyi yükleyin.
+    on studio: Kimlik Bilgileri Kasası, kayıtlı anahtarların studio bilgisayarında açılıp açılamayacağını belirleyemeyecek kadar eski.
+        short: Kasa, kayıtlı anahtarları kontrol edemeyecek kadar eski
+        help: Güncellemeyi yükleyin.
+    on one without a name: Kimlik Bilgileri Kasası, kayıtlı anahtarların o bilgisayarda açılıp açılamayacağını belirleyemeyecek kadar eski.
+        short: Kasa, kayıtlı anahtarları kontrol edemeyecek kadar eski
+        help: Güncellemeyi yükleyin.
+
+machine_vault_unsure
+    all: Kimlik Bilgileri Kasası, kayıtlı anahtarların bu bilgisayarda açılıp açılamayacağını belirleyemedi.
+        short: Kayıtlı anahtarların açılıp açılamayacağı bilinmiyor
+        help: Yeniden deneyin.
+        command: ck machine
+    on studio: Kimlik Bilgileri Kasası, kayıtlı anahtarların studio bilgisayarında açılıp açılamayacağını belirleyemedi.
+        short: Kayıtlı anahtarların açılıp açılamayacağı bilinmiyor
+        help: Yeniden deneyin.
+        command: ck machine
+    on one without a name: Kimlik Bilgileri Kasası, kayıtlı anahtarların o bilgisayarda açılıp açılamayacağını belirleyemedi.
+        short: Kayıtlı anahtarların açılıp açılamayacağı bilinmiyor
+        help: Yeniden deneyin.
+        command: ck machine
 
 message_hub_missing
     all: Bilgisayarlarınızdan hiçbiri ana bilgisayar olmadığı için odalar, klasörler ve bellek kayıtları henüz paylaşılamıyor.
@@ -730,20 +930,32 @@ module_restarting
     module without a name: newer-than-this yeniden başlatılıyor.
     without module: Bir CortexKit bölümü yeniden başlatılıyor.
 
+module_restore_failed
+    all: Bir CortexKit bölümü geri yükleme sonucunu eksiksiz bildirmedi.
+        short: Bir bölüm geri yükleme sonucunu bildirmedi
+
 module_setting_invalid
-    all: Kayıtlı Kimlik Bilgileri Kasası ayarlarından birinde, bu sürümün kabul etmediği bir değer var.
+    all: Kimlik Bilgileri Kasası için kayıtlı “tools.timeout” ayarının değeri bu sürümde kabul edilmiyor.
         help: Değeri düzeltin veya ayarı kaldırın.
-    module without a name: Kayıtlı newer-than-this ayarlarından birinde, bu sürümün kabul etmediği bir değer var.
+    module without a name: newer-than-this için kayıtlı “tools.timeout” ayarının değeri bu sürümde kabul edilmiyor.
         help: Değeri düzeltin veya ayarı kaldırın.
-    without module: Kayıtlı ayarlardan birinde, bu sürümün kabul etmediği bir değer var.
+    without module: Kayıtlı “tools.timeout” ayarının değeri bu sürümde kabul edilmiyor.
+        help: Değeri düzeltin veya ayarı kaldırın.
+    without setting: Kayıtlı Kimlik Bilgileri Kasası ayarlarından birinde, bu sürümün kabul etmediği bir değer var.
+        help: Değeri düzeltin veya ayarı kaldırın.
+    without module or setting: Kayıtlı ayarlardan birinde, bu sürümün kabul etmediği bir değer var.
         help: Değeri düzeltin veya ayarı kaldırın.
 
 module_setting_unknown
-    all: Bu Kimlik Bilgileri Kasası sürümü, kayıtlı ayarlardan birini tanımıyor.
+    all: Bu Kimlik Bilgileri Kasası sürümü kayıtlı “tools.timeout” ayarını tanımıyor.
         help: Ayarın adını düzeltin veya ayarı kaldırın.
-    module without a name: Bu newer-than-this sürümü, kayıtlı ayarlardan birini tanımıyor.
+    module without a name: Bu newer-than-this sürümü kayıtlı “tools.timeout” ayarını tanımıyor.
         help: Ayarın adını düzeltin veya ayarı kaldırın.
-    without module: Bu sürüm, kayıtlı ayarlardan birini tanımıyor.
+    without module: Bu sürüm kayıtlı “tools.timeout” ayarını tanımıyor.
+        help: Ayarın adını düzeltin veya ayarı kaldırın.
+    without setting: Bu Kimlik Bilgileri Kasası sürümü, kayıtlı ayarlardan birini tanımıyor.
+        help: Ayarın adını düzeltin veya ayarı kaldırın.
+    without module or setting: Bu sürüm, kayıtlı ayarlardan birini tanımıyor.
         help: Ayarın adını düzeltin veya ayarı kaldırın.
 
 module_settings_problems_partial
@@ -758,6 +970,10 @@ module_settings_refused
         help: Ayarları kontrol edin.
     without module: Bir bölümün kayıtlı ayarları sürümüne uymuyor.
         help: Ayarları kontrol edin.
+
+module_start_failed
+    all: Bir CortexKit bölümü yedekteki verilerle başlatılamadı.
+        short: Bir bölüm yedekteki verilerle başlatılamadı
 
 module_starting
     all: Kimlik Bilgileri Kasası hâlâ başlatılıyor.
@@ -837,6 +1053,16 @@ needs_pairing_again
     computer without a name: O bilgisayar bir süre hesabınızda değildi, bu yüzden yeniden eşleştirilmesi gerekiyor.
         help: İki bilgisayarı eşleştirin.
 
+needs_recovery_key
+    all: Yedek, hesabınızın kurtarma anahtarı olmadan açılamaz.
+        short: Yedek için kurtarma anahtarı gerekiyor
+        help: Geri yüklemeye devam etmek için kurtarma anahtarını girin.
+
+needs_sign_in
+    all: Bir yedeği geri yüklemek için CortexKit hesabınızda oturum açmış olmanız gerekir.
+        short: Geri yüklemek için oturum açılmalı
+        help: Oturum açın, sonra geri yüklemeye devam edin.
+
 network_inspected
     all: Ağınızdaki bir şey, şifreli bağlantıların içine bakıyor. CortexKit yine de bağlanabiliyor.
 
@@ -847,6 +1073,18 @@ network_inspection_blocks
         help: studio bilgisayarının o sertifikaya güvenmesi gerekir. Ağınızı yöneten kişiye sorun.
     on one without a name: Ağınızdaki bir şey, şifreli bağlantıların içine bakıyor ve sertifikasına güvenilmiyor. Bu yüzden CortexKit bağlanamıyor.
         help: O bilgisayarın o sertifikaya güvenmesi gerekir. Ağınızı yöneten kişiye sorun.
+
+new_plan_needed
+    all: Bu bilgisayarda hiçbir şey değişmedi.
+        help: Şimdi nelerin kaybolacağını görmek için yeni bir geri yükleme planı hazırlayın.
+    on studio: studio bilgisayarında hiçbir şey değişmedi.
+        help: Şimdi nelerin kaybolacağını görmek için yeni bir geri yükleme planı hazırlayın.
+    on one without a name: O bilgisayarda hiçbir şey değişmedi.
+        help: Şimdi nelerin kaybolacağını görmek için yeni bir geri yükleme planı hazırlayın.
+
+new_recovery_key
+    all: Yeni bir kurtarma anahtarı oluşturmak
+        help: Kasa kendi anahtarını kaybederse bu anahtarla kasayı açabilirsiniz.
 
 new_version_not_proved
     all: Yeni Kimlik Bilgileri Kasası sürümünün çalıştığı kesin değil.
@@ -871,6 +1109,11 @@ new_version_put_back
     module without a name: Yeni newer-than-this sürümü çalışmadı, bu yüzden eski sürüme geri dönüldü.
         help: Daha yeni bir sürüm çıkınca yeniden güncelleyin.
 
+no_device_list
+    all: Bağlı Cihazlar, hesabınızdaki bilgisayarların listesini henüz okumadı.
+        short: Hesabınızdaki bilgisayarların listesi hazır değil
+        help: İnternet bağlantısını kontrol edin.
+
 no_join_pending
     all: Bilgisayarları birleştirmek için cevabınızı bekleyen bir istek artık yok.
         help: Hâlâ birleştirmek istiyorsanız baştan başlayın.
@@ -880,9 +1123,22 @@ no_module_checks
     module without a name: newer-than-this için henüz bir denetim yok.
     without module: Bu bölüm için henüz bir denetim yok.
 
+no_room
+    all: Bu verileri geri yüklemek için yeterli alan yok. Kullanılabilir alan: 2 MB. Gereken alan: 5 MB.
+        short: Geri yükleme için yeterli alan yok
+        help: Yer açın ve yeniden deneyin.
+
 not_approved
     all: Bu değişiklik henüz onaylanmadı.
         help: Değişikliğe bakın, istiyorsanız onaylayın.
+
+not_in_account
+    all: Bu bilgisayar henüz CortexKit hesabınıza katılmadı.
+        help: Yedeği geri yüklemeden önce o bilgisayarda hesabınıza katılın.
+    on studio: studio bilgisayarı henüz CortexKit hesabınıza katılmadı.
+        help: Yedeği geri yüklemeden önce o bilgisayarda hesabınıza katılın.
+    on one without a name: O bilgisayar henüz CortexKit hesabınıza katılmadı.
+        help: Yedeği geri yüklemeden önce o bilgisayarda hesabınıza katılın.
 
 not_installed
     all: CortexKit bu bilgisayarda henüz kurulmamış.
@@ -913,10 +1169,16 @@ old_hub_unknown
 old_version_kept
     all: Güncelleme durdu, bu yüzden bu bölüm hâlâ eski sürümünde.
 
+operator_declined
+    all: İstek onaylanmadı. Hiçbir şey değişmedi.
+
 operator_install_timed_out
     all: CortexKit için gereken bir programın yüklenmesi çok uzun sürdü, bu yüzden kurulum durdu.
         help: Biraz bekleyin, ardından kurulumu yeniden çalıştırın. Kaldığı yerden sürer.
         command: ck setup
+
+operator_presence_unavailable
+    all: CortexKit, siz olduğunuzu doğrulamanızı isteyemedi.
 
 operator_setup_left_for_later
     all: Kurulumun son adımını sonraya bıraktınız.
@@ -951,6 +1213,14 @@ other_installer_running
         help: Bitmesini bekleyin, sonra yeniden deneyin.
     on one without a name: Şu anda başka bir kurulum o bilgisayarda CortexKit üzerinde değişiklik yapıyor.
         help: Bitmesini bekleyin, sonra yeniden deneyin.
+
+output_unavailable
+    all: CortexKit, geri yükleme ayrıntılarını ekrana yazamadı.
+
+pair_phone
+    all: Telefonunuzu bu bilgisayarla eşleştirmek
+    on studio: Telefonunuzu studio bilgisayarıyla eşleştirmek
+    on one without a name: Telefonunuzu o bilgisayarla eşleştirmek
 
 pair_with_hub
     all: Bu bilgisayar, diğer bilgisayarlarınızın ana bilgisayarı olan studio ile eşleştirilmemiş.
@@ -1034,6 +1304,15 @@ plan_changed
     without earlier_update: Güncelleme planı, siz baktıktan sonra değişti.
         help: Yeniden denemeden önce yeni plana bakın.
 
+plan_invalid
+    all: CortexKit, bu yedek için bir geri yükleme planı hazırlayamadı.
+        help: Güncelleme olup olmadığını kontrol edin.
+
+plan_not_confirmed
+    all: CortexKit, yedeği veya hesabınızdaki bilgisayarları şu anda kontrol edemedi.
+        short: Yedek veya bilgisayarlar kontrol edilemedi
+        help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
 program_changed
     all: Claude Code, yüklendikten sonra değiştirilmiş.
         help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
@@ -1066,6 +1345,17 @@ program_signature_invalid
     without program: Bir CortexKit programının gerçekten yayıncısından geldiği doğrulanamadı.
         help: Kurulumu yeniden çalıştırın. Doğru programı geri getirir.
         command: ck setup
+
+programs_changed
+    all: Bu geri yükleme başladığından beri bu bilgisayardaki programlar değişti.
+        short: Geri yükleme sırasında programlar değişti
+        help: Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
+    on studio: Bu geri yükleme başladığından beri studio bilgisayarındaki programlar değişti.
+        short: Geri yükleme sırasında programlar değişti
+        help: Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
+    on one without a name: Bu geri yükleme başladığından beri o bilgisayardaki programlar değişti.
+        short: Geri yükleme sırasında programlar değişti
+        help: Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
 
 programs_emulated
     all: Bu bilgisayardaki CortexKit başka tür bir işlemci için yapılmış, bu yüzden bazı bölümler çalışmıyor.
@@ -1187,7 +1477,9 @@ proxy_script_unsupported
         help: Proxy adresini kendiniz girin. Ağınızı yöneten kişi bu adresi bilir.
 
 proxy_setting_invalid
-    all: CortexKit, kayıtlı proxy ayarını kullanamıyor.
+    all: CortexKit kayıtlı “network.proxy” proxy ayarını kullanamıyor.
+        help: Proxy ayarını düzeltin.
+    without setting: CortexKit, kayıtlı proxy ayarını kullanamıyor.
         help: Proxy ayarını düzeltin.
 
 proxy_sign_in
@@ -1210,6 +1502,24 @@ proxy_terminal_only
         help: Onların da kullanmasını istiyorsanız kurulumu yeniden çalıştırın.
         command: ck setup
 
+recovery_key_wrong
+    all: Girilen kurtarma anahtarı hesabınızın yedeğini açmadı.
+        help: Kurtarma anahtarını kontrol edin, sonra yeniden girin.
+
+recovery_not_set_up
+    all: Bu yedek bir kurtarma anahtarıyla açılamaz, çünkü yedek alındığında henüz bir kurtarma anahtarı yoktu.
+        short: Bu yedek için kurtarma anahtarı yok
+        help: Eski bilgisayar hâlâ çalışıyorsa orada bir kurtarma anahtarı oluşturun ve yeni bir yedek alın. Ardından o yedeği geri yükleyin.
+
+recovery_unavailable
+    all: Kasa, kurtarma anahtarını kontrol edemedi.
+        help: Yeniden deneyin.
+
+recovery_unreachable
+    all: CortexKit hesabınıza ulaşılamadı, bu yüzden kurtarma anahtarı kontrol edilmedi.
+        short: Kurtarma anahtarı kontrol edilemedi
+        help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
 release_list_too_old
     all: Yeni sürümlerin listesi güncel değil, bu yüzden şu anda hiçbir şey güncellenemiyor.
         help: Daha sonra yeniden deneyin.
@@ -1221,6 +1531,11 @@ release_not_published
 release_withdrawn
     all: Yüklenmeyi bekleyen yeni sürüm artık sunulmuyor.
         help: Bir sonraki güncelleme en güncel sürümü getirir.
+
+remove_lost_unavailable
+    all: CortexKit uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
+        short: Kayıp bilgisayar geri yükleme sırasında kaldırılamıyor
+        help: Önce kayıp bilgisayarı hesabınızdan kaldırın, sonra yeniden başlayın.
 
 report_changed
     all: Birlikte gelecekler bu arada değişti.
@@ -1243,6 +1558,53 @@ report_timeout
 report_unreadable
     all: Birlikte geleceklerin listesi okunamadı.
         help: Biraz sonra yeniden deneyin.
+
+restore_data_moved
+    all: “Kimlik Bilgileri Kasası” için veri klasörü ayarı geri yüklemeden sonra değişmiş, bu yüzden hiçbir şey taşınmadı.
+        short: Bir veri klasörünün ayarı değişmiş
+        help: Klasör ayarını eski hâline getirin, sonra yeniden deneyin.
+    module without a name: “newer-than-this” için veri klasörü ayarı geri yüklemeden sonra değişmiş, bu yüzden hiçbir şey taşınmadı.
+        short: Bir veri klasörünün ayarı değişmiş
+        help: Klasör ayarını eski hâline getirin, sonra yeniden deneyin.
+
+restore_interrupted
+    all: Geri yüklemenin ne kadar ilerlediği belli değil.
+        help: Yeniden denemeden önce geri yüklemenin durumunu kontrol edin.
+
+restore_name_taken
+    all: Geri yüklemenin kullanması gereken yerde zaten bir şey var: model.json.
+        short: Geri yükleme için gereken bir ad zaten kullanılıyor
+        help: Orada ne olduğuna bakın. İhtiyacınız yoksa başka bir yere taşıyın, sonra yeniden deneyin.
+
+restore_open
+    all: Açık bir geri yükleme zaten var.
+
+restore_record_unreadable
+    all: Veri klasörlerini oldukları yerde bırakın. CortexKit, nelerin değiştiğini kontrol edemedi veya kaydedemedi.
+        short: Veri klasörlerini oldukları yerde bırakın.
+        help: Klasörleri taşımadan geri yüklemeye devam etmeyi deneyin.
+
+restore_running
+    all: Bu geri yükleme zaten sürüyor.
+
+resume_not_allowed
+    all: Bu geri yükleme kaldığı yerden devam edemiyor.
+        help: Durumunu kontrol edin.
+
+review_too_long
+    all: Bu geri yükleme yapılırsa bu bilgisayarda tek bir soruda gösterilemeyecek kadar çok veri silinir.
+        short: Silinecek veriler listelenemeyecek kadar çok
+        help: Önce bu verilerin bir kısmını taşıyın veya silin.
+    on studio: Bu geri yükleme yapılırsa studio bilgisayarında tek bir soruda gösterilemeyecek kadar çok veri silinir.
+        short: Silinecek veriler listelenemeyecek kadar çok
+        help: Önce bu verilerin bir kısmını taşıyın veya silin.
+    on one without a name: Bu geri yükleme yapılırsa o bilgisayarda tek bir soruda gösterilemeyecek kadar çok veri silinir.
+        short: Silinecek veriler listelenemeyecek kadar çok
+        help: Önce bu verilerin bir kısmını taşıyın veya silin.
+
+run_unknown
+    all: CortexKit, o geri yüklemeyi bulamadı.
+        help: Geri yüklemenin kimliğini kontrol edin.
 
 safety_level_failed
     all: Seçtiğiniz güvenlik düzeyi kaydedilemedi.
@@ -1289,7 +1651,9 @@ service_not_running
         command: ck stack start
 
 service_port_in_use
-    all: CortexKit hizmeti için gereken bağlantı noktasını başka bir program kullanıyor.
+    all: CortexKit hizmeti için gereken 8080 numaralı bağlantı noktasını nginx programı kullanıyor.
+        help: Bağlantı noktasını boşaltın veya ayarlardan başka birini seçin.
+    without program: CortexKit hizmeti için gereken 8080 numaralı bağlantı noktasını başka bir program kullanıyor.
         help: Bağlantı noktasını boşaltın veya ayarlardan başka birini seçin.
 
 service_start_blocked
@@ -1308,6 +1672,11 @@ service_stopped
         help: İhtiyacınız olduğunda yeniden başlatın.
         command: ck stack start
 
+service_unavailable
+    all: CortexKit, geri yükleme isteğinin sonucunu doğrulayamadı.
+        short: Geri yükleme isteğinin sonucu belli değil
+        help: Yeniden denemeden önce geri yüklemenin durumunu kontrol edin.
+
 settings_change_refused
     all: CortexKit bu hesabın ayarları değiştirmesine izin vermiyor.
         help: CortexKit hangi hesapla çalışıyorsa o hesabı kullanın.
@@ -1315,6 +1684,11 @@ settings_change_refused
 settings_protection_off
     all: Ayar koruması kapalı.
         help: Ayar değişikliklerinin onayınızı beklemesini istiyorsanız açın.
+
+settings_unavailable
+    all: CortexKit uygulamasının bu sürümü, o geri yükleme planındaki ayarları uygulayamıyor.
+        short: Plandaki ayarlar uygulanamıyor
+        help: Devam etmeden önce yeni bir plan hazırlayın.
 
 settings_waiting
     all: 2 ayar değişikliği onayınızı bekliyor.
@@ -1362,6 +1736,10 @@ signature_not_accepted
         help: Uygulamayı açmadan önce kurulumu yeniden çalıştırın. Doğru uygulamayı geri getirir.
         command: ck setup
 
+space_unknown
+    all: CortexKit, bu yedek için ne kadar alan gerektiğini belirleyemedi. Hiçbir şey değişmedi.
+        short: Gereken alan bilinmiyor. Hiçbir şey değişmedi.
+
 stack_container_unproven
     all: Claude Code, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.
     program without a name: newer-than-this, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.
@@ -1404,6 +1782,10 @@ stack_roster_unreadable
         help: CortexKit kendini denetlesin.
         command: ck doctor
 
+start_timed_out
+    all: Bu bölümün yedekteki verilerle başlatılması tamamlanmadı.
+        short: Bir bölümün başlatılması tamamlanmadı
+
 status_unread
     all: CortexKit, birleştirilmeyi bekleyen bir bilgisayar olup olmadığını öğrenemedi.
         help: Biraz sonra yeniden deneyin.
@@ -1418,6 +1800,11 @@ still_connecting
     main_computer without a name: Bu bilgisayarın ana bilgisayarınızla bağlantısı henüz hazır değil.
         help: Ana bilgisayarınızın açık ve bağlı olduğundan emin olun, ardından yeniden deneyin.
 
+still_writing
+    all: Önceki bir denemeden kalan bir program hâlâ bu bölümün verileri üzerinde çalışıyor. Başka hiçbir şey değişmedi.
+        short: Veriler işleniyor. Başka hiçbir şey değişmedi.
+        help: Programın işi bitince yeniden deneyin.
+
 system_too_old
     all: Yüklü macOS model.json çok eski. CortexKit için gereken sürüm: macOS model.json.
         help: Sistemi güncelleyin veya başka bir bilgisayar kullanın.
@@ -1428,9 +1815,23 @@ system_too_old
     system linux: Yüklü Linux, uygulama için çok eski. Gereken sürüm: model.json, yüklü sürüm: model.json.
         help: Sistemi güncelleyin veya başka bir bilgisayar kullanın.
 
+too_many_fonsos
+    all: Bu geri yükleme yapılırsa bu bilgisayarda 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+        short: Silinecek Fonsolar listelenemeyecek kadar çok
+        help: Önce onları taşıyın veya silin.
+    on studio: Bu geri yükleme yapılırsa studio bilgisayarında 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+        short: Silinecek Fonsolar listelenemeyecek kadar çok
+        help: Önce onları taşıyın veya silin.
+    on one without a name: Bu geri yükleme yapılırsa o bilgisayarda 200’den fazla Fonso silinir. Hepsini tek tek göstermek mümkün değil.
+        short: Silinecek Fonsolar listelenemeyecek kadar çok
+        help: Önce onları taşıyın veya silin.
+
 took_too_long
     all: Uygulamanın denetlenmesi çok uzun sürdü, bu yüzden uygulama açılmadı.
         help: Yeniden deneyin.
+
+undo_not_allowed
+    all: Şu anda bu geri yüklemeden geri alınabilecek bir şey yok.
 
 unfinished_app_protection
     all: Uygulama bağlanamıyor, Fonsolarınızın komutları da kayıtlı anahtarları kullanamıyor.
@@ -1535,6 +1936,11 @@ unfinished_search_models
         help: Kurulumu yeniden çalıştırın. Modelleri indirir.
         command: ck setup
 
+unfinished_settings_protection
+    all: Ayar koruması henüz açık değil, bu yüzden ayar değişiklikleri onayınızı beklemiyor.
+        help: Kurulumu yeniden çalıştırın. Bu korumayı açar.
+        command: ck setup
+
 unfinished_setup_cut_off
     all: Kurulum tamamlanmadan sona erdi, bu yüzden bazı CortexKit bölümleri eksik olabilir.
         help: Kurulumu yeniden çalıştırın. Eksik olanı tamamlar.
@@ -1572,12 +1978,23 @@ unfinished_vault_protection
         help: Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
         command: ck setup
 
+unknown_module
+    all: Uygulama “example-tools” bölümünü denetlemek istedi, ancak o bölüm bu bilgisayarda yok.
+    on studio: Uygulama “example-tools” bölümünü denetlemek istedi, ancak o bölüm studio bilgisayarında yok.
+    on one without a name: Uygulama “example-tools” bölümünü denetlemek istedi, ancak o bölüm o bilgisayarda yok.
+    without module: Uygulama bu bilgisayarda bulunmayan bir bölümü denetlemek istedi.
+
 update_cleanup_blocked
-    all: Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
+    all: Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: Diskin başka bir yerinde biraz yer açın.
+    without parts: Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
         help: Diskin başka bir yerinde biraz yer açın.
 
 update_closed_low_space
-    all: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
+    all: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar. Güncellemenin zamanı: 09:00.
+    without at: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+    without parts: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz. Güncellemenin zamanı: 09:00.
+    without at or parts: Disk neredeyse dolu olduğu için bir güncellemenin kayıtlı verileri planlanandan önce silindi. Bu güncelleme artık geri alınamaz.
 
 update_did_not_start
     all: Güncellemenin başlayıp başlamadığı belli değil.
@@ -1587,49 +2004,87 @@ update_failed
     all: Güncelleme başarısız oldu, tüm bölümler eski sürümlerinde.
         help: Daha sonra yeniden deneyin.
 
+update_first
+    all: Geri yüklemeye devam etmek için şu bölümler güncellenmeli: a.txt, b.txt ve c.txt.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    parts 1 of 1: Geri yüklemeye devam etmek için şu bölüm güncellenmeli: a.txt.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    parts 2 of 2: Geri yüklemeye devam etmek için şu bölümler güncellenmeli: a.txt ve b.txt.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    parts 2 of 3: Geri yüklemeye devam etmek için şu bölümler güncellenmeli: a.txt, b.txt ve 1 tane daha.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    parts 2 of 7: Geri yüklemeye devam etmek için şu bölümler güncellenmeli: a.txt, b.txt ve 5 tane daha.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    parts 2 of 1000002: Geri yüklemeye devam etmek için şu bölümler güncellenmeli: a.txt, b.txt ve 1000000 tane daha.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+    without parts: Geri yüklemeye devam etmek için CortexKit güncellenmeli.
+        short: Geri yüklemeye devam etmek için güncelleme gerekiyor
+        help: Önce CortexKit uygulamasını güncelleyin.
+
 update_interrupted
-    all: Bir güncelleme 2 adımın 2. adımında durdu.
+    all: Bir güncelleme 2 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    step 0: Bir güncelleme 2 adımın 0. adımında durdu.
+    without parts: Bir güncelleme 2 adımın 2. adımında durdu.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    step 1: Bir güncelleme 2 adımın 1. adımında durdu.
+    step 0: Bir güncelleme 2 adımın 0. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    step 5: Bir güncelleme 2 adımın 5. adımında durdu.
+    step 1: Bir güncelleme 2 adımın 1. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    step 1000000: Bir güncelleme 2 adımın 1000000. adımında durdu.
+    step 5: Bir güncelleme 2 adımın 5. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    without step: Bir güncelleme tamamlanmadan durdu.
+    step 1000000: Bir güncelleme 2 adımın 1000000. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    total 0: Bir güncelleme 0 adımın 2. adımında durdu.
+    without step: Bir güncelleme tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    total 1: Bir güncelleme 1 adımın 2. adımında durdu.
+    total 0: Bir güncelleme 0 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    total 5: Bir güncelleme 5 adımın 2. adımında durdu.
+    total 1: Bir güncelleme 1 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    total 1000000: Bir güncelleme 1000000 adımın 2. adımında durdu.
+    total 5: Bir güncelleme 5 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    without total: Bir güncelleme 2. adımda, tamamlanmadan durdu.
+    total 1000000: Bir güncelleme 1000000 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
+    without total: Bir güncelleme 2. adımda, tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
+    without parts or step: Bir güncelleme tamamlanmadan durdu.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
+    without parts or total: Bir güncelleme 2. adımda, tamamlanmadan durdu.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
 
 update_module_unhealthy
-    all: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor.
+    all: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    module without a name: newer-than-this, bir güncellemeden beri çalışmıyor.
+    module without a name: newer-than-this, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
-    without module: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor.
+    without module: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
+    without parts: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor.
+        help: Güncellemeye bakın veya onu geri alın.
+        command: ck upgrade --undo
+    without module or parts: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor.
         help: Güncellemeye bakın veya onu geri alın.
         command: ck upgrade --undo
 
@@ -1680,23 +2135,34 @@ update_recovery_failed
         help: Yeniden deneyin. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
 
+update_required
+    all: Bu yedek daha yeni bir sürüm gerektiriyor.
+        help: Önce CortexKit uygulamasını güncelleyin.
+
 update_run_not_found
     all: Bu güncellemenin ayrıntıları artık yok.
         help: Onun yerine son güncellemeye bakın.
 
 update_running
-    all: Bir güncelleme hâlâ sürüyor.
+    all: Bir güncelleme hâlâ sürüyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+    without parts: Bir güncelleme hâlâ sürüyor.
 
 update_undo_interrupted
-    all: Bir güncellemenin geri alınması yarıda kaldı.
+    all: Bir güncellemenin geri alınması yarıda kaldı. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: Güncellemeye bakın veya geri almayı sürdürün.
+        command: ck upgrade --undo
+    without parts: Bir güncellemenin geri alınması yarıda kaldı.
         help: Güncellemeye bakın veya geri almayı sürdürün.
         command: ck upgrade --undo
 
 update_undo_running
-    all: Bir güncelleme şu anda geri alınıyor.
+    all: Bir güncelleme şu anda geri alınıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+    without parts: Bir güncelleme şu anda geri alınıyor.
 
 update_undo_unconfirmed
-    all: Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
+    all: Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
+        help: CortexKit yazılımını başlatmadan önce güncellemeye yeniden bakın.
+    without parts: Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
         help: CortexKit yazılımını başlatmadan önce güncellemeye yeniden bakın.
 
 vault_did_not_restart
@@ -1767,3 +2233,6 @@ verify_unavailable
     on one without a name: “Siz olduğunuzu doğrulayın” o bilgisayarda çalışmadı.
         help: Yeniden deneyin veya eşleştirilmiş başka bir cihazda yapın.
 
+wrong_account
+    all: Yedek başka bir hesaba ait.
+        help: Bu hesaba ait bir yedek seçin.

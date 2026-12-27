@@ -9,10 +9,10 @@ use std::{
 };
 
 use super::text;
-use approval_words::{CheckTitle, Headline, check, glance, page};
+use approval_words::{CheckTitle, Headline, check, glance, page, settings_card};
 use phone_approval::{
     Action, Age, Answered, Approval, Came, Checked, Event, Names, Now, Opening, Reading, Signer,
-    Signing, SigningHere, State, Tap, TextEnd, TextId, VaultName,
+    Signing, SigningHere, State, Tap, TextEnd, TextId, VaultName, changed_settings,
 };
 use phone_signed::{OwnFonso, Pairing, PublicKey, Session};
 use serde_json::{Value, json};
@@ -320,6 +320,58 @@ fn add_to_list(pages: &mut Snapshots, set: &str, at: &str, card: &Value, vault: 
     if !is_known {
         rows.push((format!("{set}/{at}"), shown));
     }
+}
+
+/// An app with a page of its own for such a card says the same as the page of an approval: the title, the line below it, every change, and what
+/// happens to the file after a no.
+#[test]
+fn a_settings_card_has_the_same_words_without_the_page_of_an_approval() {
+    let root = manifest().join("../phone-approval/fixtures");
+    let place = names(None).computers;
+    let mut nos = BTreeSet::new();
+    for folder in directories(&root) {
+        let set = folder.file_name().unwrap().to_string_lossy().into_owned();
+        if !set.starts_with("config-plan") {
+            continue;
+        }
+        for file in directories(&folder) {
+            if file.extension().is_none_or(|kind| kind != "json") {
+                continue;
+            }
+            let sample = read(&file);
+            let mut found = Vec::new();
+            cards(&sample, "", &mut found);
+            for (at, card) in found {
+                let raw = serde_json::value::to_raw_value(card).unwrap();
+                let Some(read) = changed_settings(&raw, &place) else {
+                    continue;
+                };
+                let replay = Replay::new(card);
+                let reading = replay.core.reading().expect("an open page");
+                let shown = page(&reading, &APP);
+                let offers = &reading.page().options;
+                let Some(no) = offers.iter().position(|offer| !offer.allows) else {
+                    continue;
+                };
+                let own = settings_card(&read, Some("studio"), APP.language);
+                let signed = shown.signed.expect("a settings card is signed");
+                let at = format!("{}{at}", file.display());
+                assert_eq!(own.question, signed.question, "{at}");
+                assert_eq!(Some(own.settings), signed.settings, "{at}");
+                assert_eq!(Some(&own.no), shown.options[no].title.as_ref(), "{at}");
+                nos.insert(text(&own.no));
+            }
+        }
+    }
+    let nos: Vec<_> = nos.iter().map(String::as_str).collect();
+    assert_eq!(
+        nos,
+        [
+            "Keep the approved ones",
+            "Undo the change",
+            "Undo the changes"
+        ]
+    );
 }
 
 #[test]

@@ -2,6 +2,7 @@
 
 use phone_approval::{
     Author, CardText, ChangeRow, ChangedBy, Event, Fonso, Line, NoDoes, NoYes, Part, State, Who,
+    changed_settings,
 };
 use phone_approval_fakes::sample;
 use phone_signed::Facts;
@@ -341,6 +342,58 @@ fn a_code_says_what_the_no_does() {
         assert_eq!(does(&newer), (NoDoes::NotKnown, vec![note]));
         assert!(Phone::signs(&newer).signed().yes.is_some());
     }
+}
+
+/// An app that draws such a card on a page of its own reads the same rows, with its own names, and never a second way.
+#[test]
+fn a_page_of_its_own_gets_the_rows_of_the_card() {
+    let mut place = names().computers;
+    place.own_fonsos = vec![own_fonso(CEDAR, "Cedar")];
+    let raw = |card: &Value| serde_json::value::to_raw_value(card).unwrap();
+    let mut count = 0;
+    for file in [
+        "authors-v1/two-changes",
+        "authors-v1/a-change-without-authors",
+        "authors-v1/project-decline-does",
+        "filed-v1/own-file",
+        "filed-v1/service-settings",
+        "filed-v1/project-file",
+        "filed-v1/project-file-with-decline-does",
+    ] {
+        for card in cards_of(&sample(&format!("config-plan-{file}.json"))) {
+            let mut phone = Phone::signs(card);
+            let mut own = names();
+            own.computers = place.clone();
+            phone.does(Event::Names(own));
+            let shown = phone.signed();
+
+            let read = changed_settings(&raw(card), &place).expect("it's such a card");
+            assert_eq!(read.rows, shown.changes.to_vec(), "{file}");
+            assert_eq!(read.no_does, shown.no_does, "{file}");
+            assert_eq!(
+                Some(&Facts::Settings(read.plan)),
+                shown.facts.as_deref(),
+                "{file}"
+            );
+            count += 1;
+        }
+    }
+    assert_eq!(count, 63);
+
+    // A row that doesn't fit the plan takes every name along, here as well.
+    let card = with(small(), |card| {
+        card["changedBy"] = json!([{"module_id": "lamp", "path": "/z", "others": true}]);
+    });
+    let read = changed_settings(&raw(&card), &place).unwrap();
+    assert_eq!(read.rows.len(), 3);
+    assert!(
+        read.rows
+            .iter()
+            .all(|row| row.changed_by.is_none() && row.words.is_some())
+    );
+
+    let another = with(card, |card| card["kind"] = json!("grant"));
+    assert_eq!(changed_settings(&raw(&another), &place), None);
 }
 
 /// Cards that a real service filed, as two versions of Approvals serve them. The yes is the answer that was recorded, but for the computer, the phone

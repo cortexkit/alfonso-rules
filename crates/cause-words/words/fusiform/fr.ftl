@@ -64,3 +64,9 @@ server_answer_unusable = « { -model-catalog } » ne reçoit pas de réponse
 server_unreachable = « { -model-catalog } » n’arrive pas à joindre son serveur. Les essais se poursuivent automatiquement.
     .help = Vérifiez votre connexion à Internet. Si d’autres sites web fonctionnent, il suffit d’attendre.
 starting = « { -model-catalog } » démarre. Les modèles seront là dans un instant.
+vault_locked = Le service « { -credential-vault } » est verrouillé, donc « { -model-catalog } » ne peut pas vérifier son catalogue et ne propose aucun modèle.
+    .help = { $computer ->
+        [here] Ouvrez votre session sur cet ordinateur ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
+        [unnamed] Ouvrez votre session sur l’autre ordinateur ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
+       *[other] Ouvrez votre session sur { $computer } ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
+    }

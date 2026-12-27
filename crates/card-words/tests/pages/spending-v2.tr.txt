@@ -305,5 +305,3 @@ Harcama Takibi
 [ İzin verme ]
 
 Onay verilmezse istek engellenmiş olarak kalır.
-
-

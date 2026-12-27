@@ -103,12 +103,6 @@
       "about": "The provider's rules on content stopped the answer. The person puts it in other words or chooses another model.",
       "values": [
         {
-          "name": "provider",
-          "type": "thing",
-          "of": "provider",
-          "optional": true
-        },
-        {
           "name": "about",
           "type": "choice",
           "options": [
@@ -116,6 +110,12 @@
             "biology",
             "other"
           ],
+          "optional": true
+        },
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
           "optional": true
         }
       ]
@@ -157,12 +157,6 @@
       "about": "The model can't read this kind of file. The person chooses another model or sends it another way.",
       "values": [
         {
-          "name": "model",
-          "type": "thing",
-          "of": "model",
-          "optional": true
-        },
-        {
           "name": "kind",
           "type": "choice",
           "options": [
@@ -173,6 +167,12 @@
             "other"
           ],
           "optional": true
+        },
+        {
+          "name": "model",
+          "type": "thing",
+          "of": "model",
+          "optional": true
         }
       ]
     },
@@ -182,12 +182,12 @@
       "about": "The file is larger than what can be sent.",
       "values": [
         {
-          "name": "size",
+          "name": "limit",
           "type": "size",
           "optional": true
         },
         {
-          "name": "limit",
+          "name": "size",
           "type": "size",
           "optional": true
         }
@@ -576,6 +576,11 @@
       ]
     },
     {
+      "code": "replaced_send_unproven",
+      "group": "other",
+      "about": "It isn't known whether the earlier message arrived. Nothing sends it again by itself."
+    },
+    {
       "code": "restarting",
       "group": "wait",
       "about": "CortexKit restarts, and the answer goes on by itself afterwards."
@@ -584,6 +589,11 @@
       "code": "runner_fault",
       "group": "defect",
       "about": "The runner failed inside."
+    },
+    {
+      "code": "selection_changed",
+      "group": "input",
+      "about": "The model chosen for this chat has changed. The message wasn't sent."
     },
     {
       "code": "sign_in_ended",
@@ -637,6 +647,11 @@
       "code": "spending_placement_changed",
       "group": "input",
       "about": "The price or the key changed since it was checked, so the earlier check doesn't count any more. The person sends again, and it's asked afresh."
+    },
+    {
+      "code": "spending_unsettled",
+      "group": "wait",
+      "about": "Earlier spending on this computer isn't added up yet. No limit was reached. Trying again in a minute usually helps."
     },
     {
       "code": "steps_used_up",

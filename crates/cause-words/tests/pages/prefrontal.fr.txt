@@ -193,6 +193,26 @@ fonso_moving
     fonso without a name: Ce Fonso est en cours de déplacement vers un autre ordinateur.
         help: Faites la modification après le déplacement.
 
+fonso_not_made_here
+    all: a.txt, b.txt et c.txt vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    on studio: a.txt, b.txt et c.txt vivent maintenant sur studio et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    on one without a name: a.txt, b.txt et c.txt vivent maintenant sur l’ordinateur concerné et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    fonsos 1 of 1: a.txt vit maintenant sur cet ordinateur et perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+    fonsos 2 of 2: a.txt et b.txt vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    fonsos 2 of 3: a.txt, b.txt et 1 autre vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    fonsos 2 of 7: a.txt, b.txt et 5 autres vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres vivent maintenant sur cet ordinateur et perdraient des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ces Fonsos vers un autre ordinateur.
+    without fonsos: Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
+        help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
+
 fonso_on_other_computer
     all: Lark travaille sur studio.
         help: Modifiez ses réglages là-bas.
@@ -481,6 +501,18 @@ model_not_offered
         help: Choisissez un autre modèle.
     on one without a name: Claude Opus 5 n’est pas disponible sur l’ordinateur.
         help: Choisissez un autre modèle.
+
+move_part_missing
+    all: « Coffre d’identifiants » n’est pas installé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        help: Installez-le là-bas, puis déplacez à nouveau le Fonso.
+    module without a name: « newer-than-this » n’est pas installé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        help: Installez-le là-bas, puis déplacez à nouveau le Fonso.
+    problem switched_off: « Coffre d’identifiants » est désactivé sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        help: Activez-le là-bas, puis déplacez à nouveau le Fonso.
+    problem too_old: « Coffre d’identifiants » est trop ancien sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        help: Mettez-le à jour là-bas, puis déplacez à nouveau le Fonso.
+    problem not_running: « Coffre d’identifiants » ne fonctionne pas sur l’ordinateur vers lequel le Fonso devait être déplacé, et le Fonso en a besoin.
+        help: Démarrez-le là-bas, puis déplacez à nouveau le Fonso.
 
 needed_by_persona
     all: Le persona de ce Fonso en a besoin, donc cela reste activé.
@@ -1987,4 +2019,3 @@ work_waits_for_room_more (sentence)
 
 your_chats (label)
     all: Vos discussions
-

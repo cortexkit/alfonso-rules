@@ -322,7 +322,7 @@ Editor
 [ Permitir siempre Editor ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, este Fonso puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -335,7 +335,7 @@ Editor
 
 Editor
 
-    Aplicación modificada | La firma digital de esta aplicación ha cambiado desde que la permitiste. Es posible que no sea la aplicación que permitiste.
+    Esta aplicación ha cambiado | La firma digital de esta aplicación ha cambiado desde que la permitiste. Es posible que no sea la aplicación que permitiste.
     Editor | Example Publisher
     Aplicación | com.example.Editor
     Se aplica a | Leer y actuar dentro de esta aplicación.
@@ -360,7 +360,7 @@ Editor
 [ Permitir siempre Editor ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, Cedar puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -381,7 +381,7 @@ com.example.Editor
 [ Permitir siempre com.example.Editor ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, Cedar puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -418,7 +418,7 @@ Editor? Publisher Example OK
 [ Permitir siempre Editor? Publisher Example OK ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, Cedar OK puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -439,7 +439,7 @@ Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edi
 [ Permitir siempre Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, este Fonso puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -460,7 +460,7 @@ Una aplicación sin nombre legible
 [ Permitir siempre una aplicación sin nombre legible ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, este Fonso puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -473,7 +473,7 @@ Se han movido los perfiles del navegador
 
 Perfiles del navegador de los Fonsos
 
-    Ubicación | /home/ada/browser/profiles
+    Nueva ubicación | /home/ada/browser/profiles
     Perfiles afectados | 3
     Alcance | Solo afecta a los perfiles del navegador de los Fonsos, no a tus propios navegadores.
 
@@ -490,7 +490,7 @@ Se conserva 1 perfil del navegador.
 
 Perfiles del navegador de los Fonsos
 
-    Ubicación | C:\ada\browser\profiles
+    Nueva ubicación | C:\ada\browser\profiles
     Perfiles afectados | 1
     Alcance | Solo afecta a los perfiles del navegador de los Fonsos, no a tus propios navegadores.
 
@@ -525,7 +525,7 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Permitir siempre que este Fonso envíe correos a anna@example.com ]
+[ Enviar y permitir siempre que este Fonso envíe correos a anna@example.com ]
 [ No enviar ]
 
 
@@ -541,8 +541,8 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Permitir siempre que este Fonso envíe correos a anna@example.com ]
-    Permitir siempre que este Fonso envíe correos a anna@example.com, solo en este equipo
+[ Enviar y permitir siempre que este Fonso envíe correos a anna@example.com ]
+    Enviar y permitir siempre que este Fonso envíe correos a anna@example.com, solo en este equipo
 [ No enviar ]
 
 
@@ -558,7 +558,7 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Permitir siempre que este Fonso envíe correos a anna@example.com, solo en este equipo ]
+[ Enviar y permitir siempre que este Fonso envíe correos a anna@example.com, solo en este equipo ]
 [ No enviar ]
 
 
@@ -655,7 +655,7 @@ Copiar un acceso
 shop.example
 
     Safari | no se puede copiar de Safari
-    Privacidad | Ningún Fonso ni agente auxiliar lee el contenido de ninguna cookie.
+    Privacidad | El Fonso podrá usar este sitio como si fueras tú. Ningún Fonso ni agente auxiliar lee las cookies en sí.
     Se copia de | Un navegador de este equipo.
 
 [ Iniciaré sesión yo ]
@@ -679,7 +679,7 @@ shop.example
     Vivaldi | no se pueden leer los accesos guardados
     Safari | no se puede copiar de Safari
     Arc | no se puede copiar
-    Privacidad | Ningún Fonso ni agente auxiliar lee el contenido de ninguna cookie.
+    Privacidad | El Fonso podrá usar este sitio como si fueras tú. Ningún Fonso ni agente auxiliar lee las cookies en sí.
     Se copia de | Un navegador de este equipo.
 
 [ Copiar mi acceso desde Google Chrome ]
@@ -699,10 +699,10 @@ Tu ratón y tu teclado
     Se aplica a | Traer aplicaciones al primer plano, escribir en ellas y mover tu puntero real, en cualquier aplicación de la pantalla.
     Para detenerlo | Mueve el ratón o pulsa una tecla.
 
-[ Permitir una vez el control del ratón y el teclado, solo para esta acción ]
+[ Permitir una vez el control de tu ratón y tu teclado, solo para esta acción ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, este Fonso puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -718,10 +718,10 @@ Tu ratón y tu teclado
     Se aplica a | Traer aplicaciones al primer plano, escribir en ellas y mover tu puntero real, en cualquier aplicación de la pantalla.
     Para detenerlo | Mueve el ratón o pulsa una tecla.
 
-[ Permitir una vez el control del ratón y el teclado, solo para esta acción ]
+[ Permitir una vez el control de tu ratón y tu teclado, solo para esta acción ]
 [ Permitir todo el equipo durante 30 minutes ]
     Se aplica a todas las aplicaciones y permite también tomar el control de tu ratón y tu teclado. En un terminal, Cedar puede ejecutar cualquier comando como si fueras tú.
-[ Permitir siempre todo el equipo ]
+[ Permitir siempre todo el equipo, excepto los terminales ]
     Se aplica a todas las aplicaciones excepto los terminales y permite también tomar el control de tu ratón y tu teclado.
 [ No permitir ]
 
@@ -755,7 +755,7 @@ Editor
 
     Editor | Fixture Publisher
     Aplicación | com.example.Editor
-    Se aplica a | El uso de tu ratón en Editor durante 30 minutes. En ese tiempo, Editor puede pasar al primer plano.
+    Se aplica a | El uso de tu ratón en Editor durante 30 minutes. En ese tiempo, esta aplicación puede pasar al primer plano.
     Para detenerlo | Mueve el ratón o pulsa una tecla.
 
 [ Permitir durante 30 minutes usar tu ratón en Editor ]
@@ -839,16 +839,16 @@ Python
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | 14 Nov 2023, 22:13
-    Comprobado | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador ya no está.
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador ya no está.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -856,16 +856,16 @@ Perfil del navegador del Fonso
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | 14 Nov 2023, 22:13
-    Comprobado | Un programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un navegador en marcha.
+    Resultado de la comprobación | Un programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un navegador en marcha.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -873,16 +873,16 @@ Perfil del navegador del Fonso
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | 14 Nov 2023, 22:13
-    Comprobado | No se pudieron comprobar todos los programas en marcha. El archivo de bloqueo del navegador se creó en otro equipo.
+    Resultado de la comprobación | No se pudieron comprobar todos los programas en marcha. El archivo de bloqueo del navegador se creó en otro equipo.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -890,16 +890,16 @@ Perfil del navegador del Fonso
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | 14 Nov 2023, 22:13
-    Comprobado | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que no es un navegador.
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que no es un navegador.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -907,16 +907,16 @@ Perfil del navegador del Fonso
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | Hora no registrada
-    Comprobado | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que ya se ha cerrado.
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que ya se ha cerrado.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -924,16 +924,16 @@ Perfil del navegador del Fonso
 
 Reparar el navegador del Fonso
 
-¿Eliminar el registro atascado para que el navegador del Fonso pueda volver a abrirse?
+¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 Perfil del navegador del Fonso
 
     Inicio del navegador | 14 Nov 2023, 22:13
-    Comprobado | No se pudieron comprobar todos los programas en marcha. No se pudo leer el archivo de bloqueo del navegador.
+    Resultado de la comprobación | No se pudieron comprobar todos los programas en marcha. No se pudo leer el archivo de bloqueo del navegador.
     Motivo | Después de un reinicio, CortexKit no pudo confirmar que el último navegador del Fonso se hubiera cerrado.
-    Antes de eliminarlo | Todo esto se vuelve a comprobar.
+    Antes de eso | Todo esto se vuelve a comprobar.
 
-[ Eliminar el registro ]
+[ Olvidarlo ]
 [ Dejarlo bloqueado ]
 
 
@@ -979,11 +979,11 @@ Ghostty
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿permitir «Navegar» en los sitios web indicados, o «Navegar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿permitir «Navegar» en los sitios web indicados en esta tarjeta, o «Navegar» en todos los sitios web públicos?
 
 example.com
 
-    Navegar en los sitios web indicados | Leer páginas y hacer clic en enlaces y botones corrientes.
+    Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Navegar en todos los sitios web públicos | Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1006,7 +1006,7 @@ Navegador propio del Fonso: ¿permitir «Navegar»?
 
 example.com
 
-    Navegar en los sitios web indicados | Leer páginas y hacer clic en enlaces y botones corrientes.
+    Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
@@ -1020,11 +1020,11 @@ example.com
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados en esta tarjeta, o «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1043,11 +1043,11 @@ example.com
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿ampliar el permiso a «Editar» en los sitios web indicados, o permitir «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿ampliar el permiso a «Editar» en los sitios web indicados en esta tarjeta, o permitir «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1070,7 +1070,7 @@ Navegador propio del Fonso: ¿ampliar el permiso a «Editar»?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
@@ -1088,7 +1088,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
@@ -1106,7 +1106,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 http://localhost:3000
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 ]
@@ -1120,11 +1120,11 @@ http://localhost:3000
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿permitir «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿permitir «Acceso completo al sitio» en los sitios web indicados en esta tarjeta, incluidos los formularios de inicio de sesión y de pago, o «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1143,11 +1143,11 @@ example.com
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o permitir «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados en esta tarjeta, incluidos los formularios de inicio de sesión y de pago, o permitir «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1170,7 +1170,7 @@ Navegador propio del Fonso: ¿ampliar el permiso a «Acceso completo al sitio»,
 
 example.com
 
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1187,7 +1187,7 @@ Navegador propio del Fonso: ¿permitir «Acceso completo al sitio», incluidos l
 
 example.com
 
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1200,11 +1200,11 @@ example.com
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados en esta tarjeta, o «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1225,11 +1225,11 @@ example.com
 
 ¿Permitir el acceso en el navegador del Fonso?
 
-Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+Navegador propio del Fonso: ¿permitir «Editar» en los sitios web indicados en esta tarjeta, o «Editar» en todos los sitios web públicos?
 
 example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1253,7 +1253,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 example.com
 
     Tu propia red | Esta página también muestra contenido de tu propia red. Si permites el acceso, el Fonso también lo ve.
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
@@ -1271,7 +1271,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 http://localhost:3000 y example.com:8443
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 y example.com:8443 ]
@@ -1289,7 +1289,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 http://localhost:3000, example.com, example.org y 10.0.0.5
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000, example.com, example.org y 10.0.0.5 ]
@@ -1308,7 +1308,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 example.com y shop.example.com
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com y shop.example.com ]
@@ -1326,7 +1326,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 example.com y http://localhost:3000
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com y http://localhost:3000 ]
@@ -1344,7 +1344,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo en los sitios web que figuran abajo ]
@@ -1364,7 +1364,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 y a-rather-long-name-of-a-shop-8.example:8443
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo en los sitios web que figuran abajo ]
@@ -1384,7 +1384,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo en los sitios web que figuran abajo ]
@@ -1405,7 +1405,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 example.com y example.org
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com y example.org ]
@@ -1419,13 +1419,13 @@ example.com y example.org
 
 ¿Permitir el acceso en tu Chrome?
 
-Tu Chrome: ¿permitir «Navegar» en los sitios web indicados, o «Navegar» en todos los sitios web públicos?
+Tu Chrome: ¿permitir «Navegar» en los sitios web indicados en esta tarjeta, o «Navegar» en todos los sitios web públicos?
 
 https://example.com
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | https://example.com
-    Navegar en los sitios web indicados | Leer páginas y hacer clic en enlaces y botones corrientes.
+    Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Navegar en todos los sitios web públicos | Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1444,13 +1444,13 @@ https://example.com
 
 ¿Permitir el acceso en tu Chrome?
 
-Tu Chrome: ¿permitir «Editar» en los sitios web indicados, o «Editar» en todos los sitios web públicos?
+Tu Chrome: ¿permitir «Editar» en los sitios web indicados en esta tarjeta, o «Editar» en todos los sitios web públicos?
 
 https://example.com
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | https://example.com
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1475,7 +1475,7 @@ https://example.com
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | https://example.com
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
@@ -1495,7 +1495,7 @@ http://localhost:3000
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | http://localhost:3000
-    Navegar en los sitios web indicados | Leer páginas y hacer clic en enlaces y botones corrientes.
+    Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 ]
@@ -1515,7 +1515,7 @@ https://example.com
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | https://example.com
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1528,13 +1528,13 @@ https://example.com
 
 ¿Permitir el acceso en tu Chrome?
 
-Tu Chrome: ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados, incluidos los formularios de inicio de sesión y de pago, o permitir «Editar» en todos los sitios web públicos?
+Tu Chrome: ¿ampliar el permiso a «Acceso completo al sitio» en los sitios web indicados en esta tarjeta, incluidos los formularios de inicio de sesión y de pago, o permitir «Editar» en todos los sitios web públicos?
 
 https://example.com
 
     Navegador | Tu propio Chrome, con tus sesiones iniciadas
     Sitio web | https://example.com
-    Acceso completo al sitio en los sitios web indicados | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
+    Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
@@ -1602,7 +1602,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 http://localhost:3000 y example.com:8443
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 y example.com:8443 ]
@@ -1620,7 +1620,7 @@ Navegador propio del Fonso: ¿permitir «Editar»?
 
 http://localhost:3000, example.com, example.org y 10.0.0.5
 
-    Editar en los sitios web indicados | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
+    Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
 [ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000, example.com, example.org y 10.0.0.5 ]
@@ -1629,5 +1629,3 @@ http://localhost:3000, example.com, example.org y 10.0.0.5
     Permitir siempre (solo en este equipo), con todos los subdominios: example.com y example.org; sin subdominios: http://localhost:3000 y 10.0.0.5
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Para los sitios web con subdominios: solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
-
-

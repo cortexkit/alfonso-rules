@@ -193,6 +193,26 @@ fonso_moving
     fonso without a name: Este Fonso se está trasladando a otro equipo.
         help: Haz el cambio después del traslado.
 
+fonso_not_made_here
+    all: a.txt, b.txt y c.txt viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    on studio: a.txt, b.txt y c.txt viven ahora en studio y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    on one without a name: a.txt, b.txt y c.txt viven ahora en ese equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    fonsos 1 of 1: a.txt vive ahora en este equipo y perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+    fonsos 2 of 2: a.txt y b.txt viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    fonsos 2 of 3: a.txt, b.txt y 1 más viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    fonsos 2 of 7: a.txt, b.txt y 5 más viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    fonsos 2 of 1000002: a.txt, b.txt y 1000000 más viven ahora en este equipo y perderían datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero estos Fonsos a otro equipo.
+    without fonsos: Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
+        help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.
+
 fonso_on_other_computer
     all: Lark funciona en studio.
         help: Cambia sus ajustes allí.
@@ -481,6 +501,18 @@ model_not_offered
         help: Elige otro modelo.
     on one without a name: Claude Opus 5 no está disponible en ese equipo.
         help: Elige otro modelo.
+
+move_part_missing
+    all: «Bóveda de credenciales» no está instalado en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        help: Instálalo allí y vuelve a trasladar el Fonso.
+    module without a name: «newer-than-this» no está instalado en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        help: Instálalo allí y vuelve a trasladar el Fonso.
+    problem switched_off: «Bóveda de credenciales» está desactivado en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        help: Actívalo allí y vuelve a trasladar el Fonso.
+    problem too_old: «Bóveda de credenciales» es demasiado antiguo en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        help: Actualízalo allí y vuelve a trasladar el Fonso.
+    problem not_running: «Bóveda de credenciales» no se está ejecutando en el equipo al que se iba a trasladar el Fonso, y el Fonso lo necesita.
+        help: Inícialo allí y vuelve a trasladar el Fonso.
 
 needed_by_persona
     all: La «persona» de este Fonso necesita esto, así que sigue activado.
@@ -1987,4 +2019,3 @@ work_waits_for_room_more (sentence)
 
 your_chats (label)
     all: Tus chats
-

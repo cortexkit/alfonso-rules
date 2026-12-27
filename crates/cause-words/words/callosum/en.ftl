@@ -1084,6 +1084,14 @@ pair_device_with_computers = { $class ->
             }
     }
 
+# Asked before pairing a phone or desktop app to one or more computers. Yes gives the named device standard access to them.
+# $class: phone or desktop app. $key: its short fingerprint. $computers: every name in straight quotes; if two computers have the same name,
+# each has its short key in brackets after it.
+pair_device_with_listed_computers = { $class ->
+        [phone] Give phone “{ $device }” (key { $key }) standard access to: { $computers }? Each still has to confirm sign-ins and keys.
+       *[app] Give desktop app “{ $device }” (key { $key }) standard access to: { $computers }? Each may still have to confirm sign-ins and keys.
+    }
+
 # Asked on receiving a request from a computer that vouches for another one. Yes pairs with target, the new computer's name, whose short fingerprint is key. Introducer is the name of the computer vouching for it. Here says whether local_computer, this computer's name, is supplied.
 pair_introduced_computer = { $here ->
         [named] { $local_computer ->

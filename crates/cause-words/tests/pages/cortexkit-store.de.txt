@@ -55,4 +55,3 @@ disk_full
         help: Schaff etwas Platz und versuch es dann noch einmal.
     module without a name: Der Speicher ist voll, deshalb kann „newer-than-this“ nichts speichern.
         help: Schaff etwas Platz und versuch es dann noch einmal.
-

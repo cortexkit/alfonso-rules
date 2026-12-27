@@ -288,4 +288,3 @@ too_many_waiting
 upload_incomplete
     all: 录音或文件没有完整送达。
         help: 请重新发送。
-

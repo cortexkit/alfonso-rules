@@ -1,3 +1,22 @@
+continue_no_progress
+    all: La restauration a été relancée trois fois sans avancer.
+        help: Continuez-la ou annulez-la.
+
+copied_computer
+    all: CortexKit a été copié sur cet ordinateur depuis un autre, donc il n’y fonctionne pas encore.
+        help: Choisissez avec lequel des deux ordinateurs vous continuez.
+        command: ck machine
+    on studio: CortexKit a été copié sur studio depuis un autre ordinateur, donc il n’y fonctionne pas encore.
+        help: Choisissez avec lequel des deux ordinateurs vous continuez.
+        command: ck machine
+    on one without a name: CortexKit a été copié sur l’ordinateur concerné depuis un autre, donc il n’y fonctionne pas encore.
+        help: Choisissez avec lequel des deux ordinateurs vous continuez.
+        command: ck machine
+
+module_not_stopped
+    all: Une partie de CortexKit ne s’est pas arrêtée, donc ses données n’ont pas encore pu être remplacées.
+        help: Continuez la restauration pour réessayer.
+
 part_busy
     all: La fonction « Coffre d’identifiants » est occupée à autre chose en ce moment.
         help: Réessayez dans un instant.
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: Regardez les modifications qui attendent votre approbation.
     module without a name: « newer-than-this » ne peut pas démarrer tant qu’une modification de ses réglages ou du programme n’est pas approuvée.
         help: Regardez les modifications qui attendent votre approbation.
+
+replaced_computer
+    all: Un autre ordinateur a remplacé celui-ci, donc CortexKit ne fonctionne pas ici.
+        help: Vous pouvez utiliser à nouveau cet ordinateur. CortexKit s’arrête alors sur l’autre.
+        command: ck machine
+    on studio: Un autre ordinateur a remplacé studio, donc CortexKit n’y fonctionne pas.
+        help: Vous pouvez utiliser à nouveau studio. CortexKit s’arrête alors sur l’autre ordinateur.
+        command: ck machine
+    on one without a name: Un autre ordinateur a remplacé l’ordinateur concerné, donc CortexKit n’y fonctionne pas.
+        help: Vous pouvez utiliser à nouveau l’ordinateur concerné. CortexKit s’arrête alors sur l’autre.
+        command: ck machine
 
 update_cut_off
     all: La dernière mise à jour s’est terminée sans indiquer son résultat.
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: Mettre à jour le service CortexKit sans le redémarrer ? Demandé par le programme « ~/bin/alfonso-helper ».
     who unknown: mettre à jour le service CortexKit sans le redémarrer. Attention : un programme inconnu le demande
         alone: Mettre à jour le service CortexKit sans le redémarrer ? Attention : un programme inconnu le demande.
-

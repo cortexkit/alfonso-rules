@@ -1,3 +1,22 @@
+continue_no_progress
+    all: La restauración se volvió a iniciar tres veces y no avanzó.
+        help: Continúala o deshazla.
+
+copied_computer
+    all: CortexKit se copió a este equipo desde otro, así que aquí todavía no funciona.
+        help: Elige con cuál de los dos equipos sigues.
+        command: ck machine
+    on studio: CortexKit se copió a studio desde otro equipo, así que allí todavía no funciona.
+        help: Elige con cuál de los dos equipos sigues.
+        command: ck machine
+    on one without a name: CortexKit se copió a ese equipo desde otro, así que allí todavía no funciona.
+        help: Elige con cuál de los dos equipos sigues.
+        command: ck machine
+
+module_not_stopped
+    all: Una parte de CortexKit no se detuvo, así que sus datos aún no se han podido reemplazar.
+        help: Continúa la restauración para volver a intentarlo.
+
 part_busy
     all: La parte «Bóveda de credenciales» está ocupada con otra cosa en este momento.
         help: Vuelve a intentarlo en un momento.
@@ -59,6 +78,17 @@ part_waits_for_settings
         help: Revisa los cambios que esperan tu aprobación.
     module without a name: «newer-than-this» no puede iniciarse hasta que se apruebe un cambio en sus ajustes o en el programa.
         help: Revisa los cambios que esperan tu aprobación.
+
+replaced_computer
+    all: Otro equipo ha sustituido a este, así que CortexKit no funciona aquí.
+        help: Puedes volver a usar este equipo. Entonces CortexKit se detiene en el otro.
+        command: ck machine
+    on studio: Otro equipo ha sustituido a studio, así que CortexKit no funciona allí.
+        help: Puedes volver a usar studio. Entonces CortexKit se detiene en el otro equipo.
+        command: ck machine
+    on one without a name: Otro equipo ha sustituido a ese, así que CortexKit no funciona allí.
+        help: Puedes volver a usar ese equipo. Entonces CortexKit se detiene en el otro.
+        command: ck machine
 
 update_cut_off
     all: La última actualización terminó sin comunicar el resultado.
@@ -200,12 +230,12 @@ ask_delete_account (system_reason)
         alone: ¿Eliminar tu cuenta de CortexKit? Una vez que empiece la eliminación, no se podrá deshacer.
 
 ask_keep_level (system_reason)
-    all: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Lo pide Alfonso
-        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Lo pide Alfonso.
-    who program: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: mantener el nivel de seguridad incluso tras actualizar. No cambian los ajustes. Atención: programa desconocido
-        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? No cambian los ajustes. Atención: programa desconocido.
+    all: mantener el nivel de seguridad incluso tras actualizar. Ahora no cambia ningún ajuste. Lo pide Alfonso
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? Ahora no cambia ningún ajuste. Lo pide Alfonso.
+    who program: mantener el nivel de seguridad incluso tras actualizar. Ahora no cambia ningún ajuste. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? Ahora no cambia ningún ajuste. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: mantener el nivel de seguridad incluso tras actualizar. Ahora no cambia ningún ajuste. Atención: programa desconocido
+        alone: ¿Mantener el nivel de seguridad incluso tras actualizar? Ahora no cambia ningún ajuste. Atención: programa desconocido.
 
 ask_prepare_update (system_reason)
     all: preparar una actualización del servicio de CortexKit. Se comprueba antes de iniciarlo. Lo pide Alfonso
@@ -336,4 +366,3 @@ ask_update_service (system_reason)
         alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Lo pide el programa «~/bin/alfonso-helper».
     who unknown: actualizar el servicio de CortexKit sin reiniciarlo. Atención: lo pide un programa desconocido
         alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Atención: lo pide un programa desconocido.
-

@@ -780,4 +780,3 @@ worker_permission (title)
 
 you (value)
     all: You
-

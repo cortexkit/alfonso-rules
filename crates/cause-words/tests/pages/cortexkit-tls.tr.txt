@@ -53,4 +53,3 @@ proxy_unreachable
         help: Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
     without host: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
         help: Proxy ayarlarındaki adresi kontrol edin veya ağınızı yöneten kişiye sorun.
-

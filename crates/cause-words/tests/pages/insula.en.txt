@@ -215,4 +215,3 @@ workspace_closed
         help: Remove its sign-in.
     provider without a name: This Newer Than This workspace is closed.
         help: Remove its sign-in.
-

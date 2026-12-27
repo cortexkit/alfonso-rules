@@ -705,9 +705,9 @@ a_browser_on_this_computer (sentence)
     all: Un navigateur sur cet ordinateur.
 
 access_on_listed_sites (label)
-    all: Naviguer sur les sites web indiqués
-    access edit: Modifier sur les sites web indiqués
-    access full: Accès complet au site sur les sites web indiqués
+    all: Naviguer sur les sites web indiqués sur cette carte
+    access edit: Modifier sur les sites web indiqués sur cette carte
+    access full: Accès complet au site sur les sites web indiqués sur cette carte
 
 access_on_public_sites (label)
     all: Naviguer sur tous les sites web publics
@@ -726,6 +726,20 @@ account_without_junk (label)
 
 all_chats (label)
     all: Toutes les discussions
+
+all_public_websites_in_browser (sentence)
+    all: Tous les sites web publics, dans le navigateur du Fonso.
+    browser yours: Tous les sites web publics, dans votre Chrome.
+
+all_public_websites_permission (label)
+    all: Tous les sites web publics : Naviguer
+    access edit: Tous les sites web publics : Modifier
+    access full: Tous les sites web publics : Accès complet au site
+    access read_only: Tous les sites web publics : Lecture seule
+    access read: Tous les sites web publics : Lire
+    access read_and_click: Tous les sites web publics : Lire et utiliser les liens et boutons ordinaires
+    access read_and_type: Tous les sites web publics : Lire, saisir du texte et modifier des champs de formulaire
+    access read_and_change: Tous les sites web publics : Lire, remplir des formulaires et apporter des modifications durables
 
 allow (button)
     all: Autoriser
@@ -771,7 +785,7 @@ allow_this_call_once (button)
     all: Autoriser une fois, uniquement pour cette action
 
 allow_this_takeover_once (button)
-    all: Autoriser une fois le contrôle de la souris et du clavier, uniquement pour cette action
+    all: Autoriser une fois le contrôle de votre souris et de votre clavier, uniquement pour cette action
 
 allow_until_app_closes (button)
     all: Autoriser jusqu’à la fermeture de l’application
@@ -781,11 +795,13 @@ always_allow_app (button)
     without app: Toujours autoriser : une application sans nom lisible
 
 always_allow_computer (button)
-    all: Toujours autoriser tout l’ordinateur
+    all: Toujours autoriser tout l’ordinateur, sauf les terminaux
 
 always_allow_emails_to (button)
-    all: Toujours autoriser ce Fonso à envoyer des e-mails à model.json
-    where this_computer: Toujours autoriser ce Fonso à envoyer des e-mails à model.json, uniquement sur cet ordinateur
+    all: Envoyer et toujours autoriser f1 à envoyer des e-mails à model.json
+    fonso without a name: Envoyer et toujours autoriser f2 à envoyer des e-mails à model.json
+    without fonso: Envoyer et toujours autoriser ce Fonso à envoyer des e-mails à model.json
+    where this_computer: Envoyer et toujours autoriser f1 à envoyer des e-mails à model.json, uniquement sur cet ordinateur
 
 always_allow_on_listed_sites (button)
     all: Toujours autoriser sur les sites web indiqués ci-dessous
@@ -825,8 +841,11 @@ another_account (label)
 app (label)
     all: Application
 
+app_by_identifier (label)
+    all: L’application model.json
+
 application_changed (label)
-    all: Application modifiée
+    all: Cette application a changé
 
 apps_it_may_use (label)
     all: Applications qui peuvent être utilisées
@@ -839,8 +858,8 @@ ask_for_more_website_access (sentence)
     all: Navigateur propre au Fonso : passer à « Modifier » ?
     access full: Navigateur propre au Fonso : passer à « Accès complet au site », y compris les formulaires de connexion et de paiement ?
     browser yours: Votre Chrome : passer à « Modifier » ?
-    public browse: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués, ou autoriser « Naviguer » sur tous les sites web publics ?
-    public edit: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués, ou autoriser « Modifier » sur tous les sites web publics ?
+    public browse: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Naviguer » sur tous les sites web publics ?
+    public edit: Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
 
 ask_for_mouse_and_keyboard (sentence)
     all: Autoriser le contrôle de votre souris et de votre clavier ?
@@ -854,11 +873,11 @@ ask_for_website_access (sentence)
     access edit: Navigateur propre au Fonso : autoriser « Modifier » ?
     access full: Navigateur propre au Fonso : autoriser « Accès complet au site », y compris les formulaires de connexion et de paiement ?
     browser yours: Votre Chrome : autoriser « Naviguer » ?
-    public browse: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués, ou « Naviguer » sur tous les sites web publics ?
-    public edit: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués, ou « Modifier » sur tous les sites web publics ?
+    public browse: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Naviguer » sur tous les sites web publics ?
+    public edit: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
 ask_to_clear_the_record (sentence)
-    all: Supprimer l’enregistrement bloqué pour que le navigateur du Fonso puisse se rouvrir ?
+    all: Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
 ask_to_copy_login (sentence)
     all: Copier votre identifiant pour model.json dans le navigateur du Fonso ?
@@ -876,7 +895,25 @@ ask_to_use_profiles_here (sentence)
     all: Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
 
 before_clearing (label)
-    all: Avant la suppression
+    all: Avant cela
+
+block_email (label)
+    all: Bloquer l’envoi d’e-mails
+
+block_email_anywhere (label)
+    all: Bloquer l’envoi d’e-mails avec Apple Mail depuis n’importe quel compte
+
+block_email_anywhere_to (label)
+    all: Bloquer l’envoi d’e-mails à model.json avec Apple Mail depuis n’importe quel compte
+
+block_email_anywhere_to_anyone (label)
+    all: Bloquer l’envoi d’e-mails à tout destinataire avec Apple Mail depuis n’importe quel compte
+
+block_email_anywhere_to_domain (label)
+    all: Bloquer l’envoi d’e-mails à tout destinataire du domaine model.json avec Apple Mail depuis n’importe quel compte
+
+block_email_from_this_account (label)
+    all: Bloquer l’envoi d’e-mails depuis ce compte
 
 browser (label)
     all: Navigateur
@@ -920,7 +957,7 @@ chats_it_may_read (label)
     all: Discussions qui peuvent être lues
 
 checked (label)
-    all: Vérification
+    all: Résultat de la vérification
 
 checks_run_again (sentence)
     all: Tout cela est vérifié une nouvelle fois.
@@ -929,7 +966,7 @@ choose_people_in_abilities (sentence)
     all: Pour choisir plutôt des personnes précises, activez « Bike Rides » dans « Capacités ».
 
 clear_it (button)
-    all: Supprimer l’enregistrement
+    all: Oublier
 
 commands (label)
     all: Commandes
@@ -1039,7 +1076,7 @@ limit (label)
     all: Portée
 
 location (label)
-    all: Emplacement
+    all: Nouvel emplacement
 
 mail_adds_it_below (sentence)
     all: Mail l’ajoute sous la réponse.
@@ -1053,8 +1090,19 @@ mailboxes_it_may_read (label)
 may_sign_you_out_elsewhere (sentence)
     all: Certains sites web n’acceptent qu’une session à la fois. Si vous vous connectez ici, vous serez peut-être déconnecté de ce site web dans vos autres navigateurs.
 
+may_submit_forms (sentence)
+    all: Le Fonso peut soumettre les formulaires suivants : formulaires de connexion, formulaires de paiement et formulaires que le navigateur ne peut pas vérifier entièrement.
+    forms cut: Le Fonso peut soumettre les formulaires suivants : formulaires de connexion et 1 autre.
+
+mouse_by_identifier (label)
+    all: Utiliser votre souris dans l’application model.json
+
+mouse_control_in_app (label)
+    all: Contrôle de la souris dans model.json
+    without app: Contrôle de la souris dans une application dont le nom est illisible
+
 mouse_in_app_covers (sentence)
-    all: L’utilisation de votre souris dans model.json pendant 1:30. Pendant ce temps, model.json peut passer au premier plan.
+    all: L’utilisation de votre souris dans model.json pendant 1:30. Pendant ce temps, cette application peut passer au premier plan.
     without app: L’utilisation de votre souris dans une application sans nom lisible pendant 1:30. Pendant ce temps, cette application peut passer au premier plan.
 
 named_access_covers (sentence)
@@ -1063,7 +1111,7 @@ named_access_covers (sentence)
     access full: Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
 no_cookie_is_read (sentence)
-    all: Aucun Fonso ni agent auxiliaire ne lit le contenu des cookies.
+    all: Le Fonso peut alors utiliser ce site comme s’il était vous. Aucun Fonso ni agent auxiliaire ne lit les cookies eux-mêmes.
 
 not_audited (sentence)
     all: Non vérifiée par CortexKit.
@@ -1120,6 +1168,9 @@ other_browsers (label)
 other_programs_can_change_it (sentence)
     all: D’autres programmes peuvent modifier les fichiers de cette application.
 
+permission_catching_up (sentence)
+    all: Pas encore en vigueur : cet ordinateur est encore en train de se synchroniser avec vos autres ordinateurs. D’ici là, votre accord est demandé.
+
 privacy (label)
     all: Confidentialité
 
@@ -1153,6 +1204,21 @@ save_a_login (title)
 send (button)
     all: Envoyer
 
+send_email (label)
+    all: Envoyer des e-mails
+
+send_email_from_this_account (label)
+    all: Envoyer des e-mails depuis ce compte
+
+send_email_from_to (label)
+    all: Envoyer des e-mails de model.json à model.json
+
+send_email_from_to_anyone (label)
+    all: Envoyer des e-mails de model.json à n’importe quel destinataire
+
+send_email_from_to_domain (label)
+    all: Envoyer des e-mails de model.json à n’importe quel destinataire du domaine model.json
+
 send_email_in_mail (label)
     all: Envoyer des e-mails avec Mail
 
@@ -1173,6 +1239,14 @@ site (label)
 
 site_can_save_by_itself (sentence)
     all: Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
+
+site_with_subdomains_in_browser (sentence)
+    all: model.json avec tous les sous-domaines, dans le navigateur du Fonso.
+    browser yours: model.json avec tous les sous-domaines, dans votre Chrome.
+
+site_without_subdomains_in_browser (sentence)
+    all: model.json sans les sous-domaines, dans le navigateur du Fonso.
+    browser yours: model.json sans les sous-domaines, dans votre Chrome.
 
 sites_are (sentence)
     all: Sites web sans les sous-domaines : a.txt, b.txt et c.txt
@@ -1241,16 +1315,36 @@ use_them_here (button)
 warning (label)
     all: Avertissement
 
+website_permission (label)
+    all: model.json : Naviguer
+    access edit: model.json : Modifier
+    access full: model.json : Accès complet au site
+    access read_only: model.json : Lecture seule
+    access read: model.json : Lire
+    access read_and_click: model.json : Lire et utiliser les liens et boutons ordinaires
+    access read_and_type: model.json : Lire, saisir du texte et modifier des champs de formulaire
+    access read_and_change: model.json : Lire, remplir des formulaires et apporter des modifications durables
+    reach with_subdomains: model.json avec tous les sous-domaines : Naviguer
+
 what_access_covers (sentence)
     all: Lire des pages et cliquer sur des liens et des boutons ordinaires.
     access edit: Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     access full: Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
+
+whole_computer (label)
+    all: Tout l’ordinateur
+
+whole_computer_with_mouse (label)
+    all: Tout l’ordinateur, y compris votre souris et votre clavier
 
 why (label)
     all: Raison
 
 writing_in_apple_mail (label)
     all: Écrire dans Apple Mail
+
+your_chrome (label)
+    all: Votre Chrome
 
 your_mouse_and_keyboard (value)
     all: Votre souris et votre clavier
@@ -1260,4 +1354,3 @@ your_own_chrome (value)
 
 your_own_network (label)
     all: Votre propre réseau
-

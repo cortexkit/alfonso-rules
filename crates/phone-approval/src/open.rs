@@ -1140,6 +1140,8 @@ impl OpenCard {
             Answered::NotKnown(came) => {
                 let card = came.filter(|came| came.computer == self.computer);
                 match card.and_then(|came| Some((self.read(&came.card)?, came.age))) {
+                    // A copy from before the round that was answered says nothing of the answer.
+                    Some((card, _)) if card.round < sent.round => self.doubt(sent, turn),
                     Some((card, age)) => {
                         self.hold(card, age, turn);
                         self.reopen(sent, Line::NotAnswered, turn);

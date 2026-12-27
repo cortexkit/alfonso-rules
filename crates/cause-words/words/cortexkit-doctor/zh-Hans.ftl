@@ -2,7 +2,7 @@ not_checked_elsewhere = { $module ->
         [missing] { -cortexkit } 某个部分的数据库在另一个文件夹中，因此没有检查。
        *[other] “{ $module }”的数据库在另一个文件夹中，因此没有检查。
     }
-    .help = 如果想检查它，请停止这个部分，然后把数据库移回这个部分自己的文件夹。
+    .help = 请把它移回这个部分自己的文件夹。在此之前，{ -cortexkit } 无法检查它；如果更新需要先保存它的副本，更新也会停止。
 not_checked_in_use = { $module ->
         [missing] { -cortexkit } 某个部分的数据库当时正在使用，因此没有检查。
        *[other] “{ $module }”的数据库当时正在使用，因此没有检查。

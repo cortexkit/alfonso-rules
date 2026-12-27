@@ -90,7 +90,7 @@ fn another_try_is_offered_only_where_it_can_end_differently() {
         ("striatum", "account_lists_differ", true),
         ("striatum", "account_paused", true),
         ("striatum", "account_unavailable", true),
-        ("striatum", "admission_conflict", true),
+        ("striatum", "admission_conflict", false),
         ("striatum", "caller_not_allowed", false),
         ("striatum", "credit_exhausted", true),
         ("striatum", "current_speed_unavailable", true),
@@ -110,7 +110,7 @@ fn another_try_is_offered_only_where_it_can_end_differently() {
 fn the_buttons_lead_to_what_helps() {
     for (code, step) in [
         ("account_lists_differ", Some(Step::OpenSettings)),
-        ("account_unavailable", None),
+        ("account_unavailable", Some(Step::ChooseModel)),
         ("credit_exhausted", Some(Step::ChooseModel)),
         ("login_needed", Some(Step::OpenSignIns)),
         ("model_not_in_plan", Some(Step::ChooseModel)),

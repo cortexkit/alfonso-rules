@@ -2,7 +2,7 @@ not_checked_elsewhere = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
        *[other] Die Datenbank von „{ $module }“ liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
     }
-    .help = Falls sie geprüft werden soll, stopp den Teil und verschieb die Datenbank zurück in seinen eigenen Ordner.
+    .help = Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann { -cortexkit } sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
 not_checked_in_use = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
        *[other] Die Datenbank von „{ $module }“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.

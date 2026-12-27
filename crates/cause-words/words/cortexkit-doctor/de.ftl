@@ -9,8 +9,8 @@ not_checked_in_use = { $module ->
     }
     .help = Das ist normal, solange der Teil läuft. Um die Datenbank zu prüfen, muss { -cortexkit } diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
 not_checked_maybe_in_use = { $module ->
-        [missing] Die Datenbank eines Teils von { -cortexkit } war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-       *[other] Die Datenbank von „{ $module }“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
+        [missing] Die Datenbank eines Teils von { -cortexkit } ist vielleicht noch in Gebrauch, deshalb wurde sie nicht geprüft.
+       *[other] Die Datenbank von „{ $module }“ ist vielleicht noch in Gebrauch, deshalb wurde sie nicht geprüft.
     }
     .help = Um die Datenbank zu prüfen, muss { -cortexkit } diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
 not_checked_needs_start = { $module ->

@@ -21,7 +21,7 @@
 //!
 //! assert_eq!(text(&told[0].says), "Die Anmeldung für Z.AI gilt nicht mehr.");
 //! assert_eq!(told[0].step, Some(cause_words::Step::SignInAgain));
-//! assert_eq!(text(&told[1].says), "„Nutzungslimits“ ist an eine Grenze gestoßen.");
+//! assert_eq!(text(&told[1].says), "„Nutzungslimits“ hat ein Limit erreicht.");
 //! assert!(!told[1].is_known);
 //! ```
 //!

@@ -18,13 +18,13 @@ not_checked_in_use
         command: ck doctor --full
 
 not_checked_maybe_in_use
-    all: Die Datenbank von „Zugangsdaten-Tresor“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
+    all: Die Datenbank von „Zugangsdaten-Tresor“ ist vielleicht noch in Gebrauch, deshalb wurde sie nicht geprüft.
         help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
         command: ck doctor --full
-    module without a name: Die Datenbank von „newer-than-this“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
+    module without a name: Die Datenbank von „newer-than-this“ ist vielleicht noch in Gebrauch, deshalb wurde sie nicht geprüft.
         help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
         command: ck doctor --full
-    without module: Die Datenbank eines Teils von CortexKit war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
+    without module: Die Datenbank eines Teils von CortexKit ist vielleicht noch in Gebrauch, deshalb wurde sie nicht geprüft.
         help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
         command: ck doctor --full
 

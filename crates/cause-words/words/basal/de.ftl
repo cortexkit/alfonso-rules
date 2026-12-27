@@ -6,18 +6,18 @@ agent_moving = Der Fonso wird gerade auf einen anderen Computer verschoben.
     .help = Bis er dort ist, beginnen keine neuen Durchläufe. Danach brauchen manche Automatisierungen vielleicht eine Genehmigung.
 agent_retired = Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
     .help = Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.
-approval_declined = Du hast es abgelehnt, diese Automatisierung auszuführen.
+approval_declined = Du hast die Anfrage abgelehnt, diese Automatisierung ausführen zu lassen.
     .help = Wenn du sie jetzt doch willst, bitte den Fonso, eine neue Version zu installieren.
 approval_expired = Die Genehmigungsanfrage ist ohne Antwort zu Ende gegangen.
     .help = Bitte den Fonso, die Automatisierung noch einmal zu installieren. Dann bekommst du eine neue Anfrage.
 bus_unreachable = { $duration ->
         [missing] „{ -automations }“ kann keine Ereignisse empfangen.
-       *[other] „{ -automations }“ kann keine Ereignisse empfangen. Das dauert schon { $duration }.
+       *[other] „{ -automations }“ kann schon { $duration } lang keine Ereignisse empfangen.
     }
     .help = Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
 event_reader_retrying = „{ -automations }“ versucht wieder, Ereignisse zu empfangen. Einige Automatisierungen starten vielleicht verspätet.
     .help = Manche Ereignisse sind vielleicht zu alt, wenn sie ankommen.
-flow_change_unknown = „{ -automations }“ konnte nicht feststellen, ob die Änderung angekommen ist.
+flow_change_unknown = „{ -automations }“ konnte nicht feststellen, ob die Änderung wirksam wurde.
     .help = Sieh dir die Automatisierung an, bevor du es noch einmal versuchst.
 flow_needs_reconcile = Es ist unklar, ob ein Schritt dieser Automatisierung fertig geworden ist.
     .help = Sieh nach, was der Schritt getan hat, bevor du ihn wiederholst.
@@ -40,7 +40,7 @@ module_not_running = { $computer ->
         [unnamed] Sieh nach, ob es dort installiert ist.
        *[other] Sieh nach, ob es auf { $computer } installiert ist.
     }
-move_check_pending = Diese Automatisierung konnte auf dem neuen Computer nicht fertig geprüft werden.
+move_check_pending = Die Prüfung dieser Automatisierung auf dem neuen Computer konnte nicht abgeschlossen werden.
     .help = „{ -automations }“ versucht es noch einmal.
 move_install_failed = Diese Automatisierung konnte auf dem neuen Computer nicht installiert werden.
     .help = „{ -automations }“ versucht es innerhalb einer Stunde noch einmal.
@@ -118,7 +118,7 @@ restore_reminders_unfinished = { $count ->
        *[other] Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
     }
 restore_stage_failed = Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
-    .help = Prüf, ob der Speicher funktioniert und noch Platz hat, und versuch es noch einmal.
+    .help = Prüf, ob der Datenträger funktioniert und noch Platz hat, und versuch es dann noch einmal.
 run_cancelled = Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
 run_engine_mismatch = Dieser Durchlauf kann nicht weitergehen, weil sich das Programm dafür geändert hat.
 run_failed = Der Durchlauf ist fehlgeschlagen. Einige Schritte sind vielleicht schon erledigt.

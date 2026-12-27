@@ -23,10 +23,10 @@ settings
     newer-than-this: „newer-than-this“ hat ein Problem mit einer Einstellung.
 
 limit
-    insula: „Nutzungslimits“ ist an eine Grenze gestoßen.
-    claustrum: „Zugangsdaten-Tresor“ ist an eine Grenze gestoßen.
-    daemon: „CortexKit“ ist an eine Grenze gestoßen.
-    newer-than-this: „newer-than-this“ ist an eine Grenze gestoßen.
+    insula: „Nutzungslimits“ hat ein Limit erreicht.
+    claustrum: „Zugangsdaten-Tresor“ hat ein Limit erreicht.
+    daemon: „CortexKit“ hat ein Limit erreicht.
+    newer-than-this: „newer-than-this“ hat ein Limit erreicht.
 
 connection
     insula: „Nutzungslimits“ kann einen benötigten Computer oder Dienst nicht erreichen.

@@ -15,7 +15,7 @@ agent_retired
         help: Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.
 
 approval_declined
-    all: Du hast es abgelehnt, diese Automatisierung auszuführen.
+    all: Du hast die Anfrage abgelehnt, diese Automatisierung ausführen zu lassen.
         help: Wenn du sie jetzt doch willst, bitte den Fonso, eine neue Version zu installieren.
 
 approval_expired
@@ -23,7 +23,7 @@ approval_expired
         help: Bitte den Fonso, die Automatisierung noch einmal zu installieren. Dann bekommst du eine neue Anfrage.
 
 bus_unreachable
-    all: „Automatisierungen“ kann keine Ereignisse empfangen. Das dauert schon 1:30.
+    all: „Automatisierungen“ kann schon 1:30 lang keine Ereignisse empfangen.
         help: Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
     without duration: „Automatisierungen“ kann keine Ereignisse empfangen.
         help: Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
@@ -33,7 +33,7 @@ event_reader_retrying
         help: Manche Ereignisse sind vielleicht zu alt, wenn sie ankommen.
 
 flow_change_unknown
-    all: „Automatisierungen“ konnte nicht feststellen, ob die Änderung angekommen ist.
+    all: „Automatisierungen“ konnte nicht feststellen, ob die Änderung wirksam wurde.
         help: Sieh dir die Automatisierung an, bevor du es noch einmal versuchst.
 
 flow_needs_reconcile
@@ -70,7 +70,7 @@ module_not_running
         help: Sieh nach, ob es hier installiert ist.
 
 move_check_pending
-    all: Diese Automatisierung konnte auf dem neuen Computer nicht fertig geprüft werden.
+    all: Die Prüfung dieser Automatisierung auf dem neuen Computer konnte nicht abgeschlossen werden.
         help: „Automatisierungen“ versucht es noch einmal.
 
 move_install_failed
@@ -179,7 +179,7 @@ restore_reminders_unfinished
 
 restore_stage_failed
     all: Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
-        help: Prüf, ob der Speicher funktioniert und noch Platz hat, und versuch es noch einmal.
+        help: Prüf, ob der Datenträger funktioniert und noch Platz hat, und versuch es dann noch einmal.
 
 run_cancelled
     all: Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.

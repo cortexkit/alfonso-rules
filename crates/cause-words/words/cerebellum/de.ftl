@@ -10,7 +10,7 @@ removal_refused = { $computer ->
     }
 shared_change_not_saved = { $computer ->
         [here] Eine Änderung an den gemeinsamen Berechtigungen deiner Computer konnte nicht gespeichert werden, deshalb gelten auf diesem Computer noch die alten.
-        [unnamed] Eine Änderung an den gemeinsamen Berechtigungen deiner Computer konnte nicht gespeichert werden, deshalb gelten auf einem der Computer noch die alten.
+        [unnamed] Eine Änderung an den gemeinsamen Berechtigungen deiner Computer konnte nicht gespeichert werden, deshalb gelten auf dem Computer noch die alten.
        *[other] Eine Änderung an den gemeinsamen Berechtigungen deiner Computer konnte nicht gespeichert werden, deshalb gelten auf { $computer } noch die alten.
     }
     .help = { $computer ->
@@ -105,9 +105,9 @@ permission_files_unsafe = { $computer ->
 permissions_unreadable = Deine gespeicherten Berechtigungen können nicht gelesen werden, deshalb fragen deine Fonsos noch einmal nach allem, was du schon erlaubt hattest.
     .help = Lass { -cortexkit } sich selbst prüfen. Es sagt dir, was zu tun ist.
 removal_newer = { $computer ->
-        [here] Was du auf Genehmigungskarten erlaubt hast, gilt auf diesem Computer nicht, weil diese Version von „{ -browser-and-computer-use }“ etwas nicht lesen kann, das du widerrufen hast.
-        [unnamed] Was du auf Genehmigungskarten erlaubt hast, gilt auf dem Computer nicht, weil diese Version von „{ -browser-and-computer-use }“ etwas nicht lesen kann, das du widerrufen hast.
-       *[other] Was du auf Genehmigungskarten erlaubt hast, gilt auf { $computer } nicht, weil diese Version von „{ -browser-and-computer-use }“ etwas nicht lesen kann, das du widerrufen hast.
+        [here] Was du auf Genehmigungskarten erlaubt hast, gilt auf diesem Computer nicht, weil diese Version von „{ -browser-and-computer-use }“ einen deiner Widerrufe nicht lesen kann.
+        [unnamed] Was du auf Genehmigungskarten erlaubt hast, gilt auf dem Computer nicht, weil diese Version von „{ -browser-and-computer-use }“ einen deiner Widerrufe nicht lesen kann.
+       *[other] Was du auf Genehmigungskarten erlaubt hast, gilt auf { $computer } nicht, weil diese Version von „{ -browser-and-computer-use }“ einen deiner Widerrufe nicht lesen kann.
     }
     .help = Aktualisiere „{ -browser-and-computer-use }“.
 removal_not_saved = Was du auf Genehmigungskarten erlaubt hast, gilt vorerst nicht, weil einer deiner Widerrufe nicht gespeichert werden konnte.
@@ -132,19 +132,19 @@ permission_change_interrupted = Eine Änderung an deinen Berechtigungen wurde un
     .help = Starte „{ -browser-and-computer-use }“ neu, damit die Änderung abgeschlossen wird. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
 shared_permissions_unreadable = { $computer ->
         [here] Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
-        [unnamed] Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        [unnamed] Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf dem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
        *[other] Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf { $computer } keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
     }
     .help = Starte „{ -browser-and-computer-use }“ neu. Falls das nicht hilft, hol dir Hilfe auf cortexkit.io/support.
 shared_permissions_newer = { $computer ->
         [here] Eine neuere Version von „{ -browser-and-computer-use }“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
-        [unnamed] Eine neuere Version von „{ -browser-and-computer-use }“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        [unnamed] Eine neuere Version von „{ -browser-and-computer-use }“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf dem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
        *[other] Eine neuere Version von „{ -browser-and-computer-use }“ hat die gemeinsamen Berechtigungen deiner Computer gespeichert, deshalb gilt auf { $computer } keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
     }
     .help = Aktualisiere „{ -browser-and-computer-use }“.
 shared_permissions_not_opened = { $computer ->
         [here] Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
-        [unnamed] Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf einem der Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        [unnamed] Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf dem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
        *[other] Die gemeinsamen Berechtigungen deiner Computer konnten nicht gespeichert werden, deshalb gilt auf { $computer } keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
     }
     .help = { $computer ->
@@ -154,13 +154,13 @@ shared_permissions_not_opened = { $computer ->
     }
 shared_permissions_missing = { $computer ->
         [here] Die gemeinsamen Berechtigungen deiner Computer fehlen auf diesem Computer, deshalb gilt hier keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
-        [unnamed] Die gemeinsamen Berechtigungen deiner Computer fehlen auf einem der Computer, deshalb gilt dort keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
+        [unnamed] Die gemeinsamen Berechtigungen deiner Computer fehlen auf dem Computer, deshalb gilt dort keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
        *[other] Die gemeinsamen Berechtigungen deiner Computer fehlen auf { $computer }, deshalb gilt dort keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.
     }
     .help = Falls das länger als ein paar Minuten dauert, starte „{ -connected-devices }“ neu.
 shared_permissions_paused = { $computer ->
         [here] Die gemeinsamen Berechtigungen deiner Computer gelten auf diesem Computer erst wieder, wenn hier alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
-        [unnamed] Die gemeinsamen Berechtigungen deiner Computer gelten auf einem der Computer erst wieder, wenn dort alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
+        [unnamed] Die gemeinsamen Berechtigungen deiner Computer gelten auf dem Computer erst wieder, wenn dort alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
        *[other] Die gemeinsamen Berechtigungen deiner Computer gelten auf { $computer } erst wieder, wenn dort alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
     }
     .help = { $computer ->
@@ -264,7 +264,7 @@ ability_host_unavailable = Diese Version von „{ -browser-and-computer-use }“
     .help = Verwende eine eingebaute Fähigkeit oder aktualisiere „{ -browser-and-computer-use }“.
 ability_not_installed = Diese Fähigkeit ist nicht mehr installiert.
     .help = Installiere sie noch einmal, falls du sie noch verwenden willst.
-ability_permissions_newer = Eine neuere Version von „{ -browser-and-computer-use }“ hat gespeichert, welche Fähigkeiten eingeschaltet sind. Diese Version kann das nicht lesen.
+ability_permissions_newer = Eine neuere Version von „{ -browser-and-computer-use }“ hat gespeichert, welche Fähigkeiten eingeschaltet sind. Die derzeit verwendete Version kann das nicht lesen.
     .help = Aktualisiere „{ -browser-and-computer-use }“.
 ability_permissions_not_saved = Die Änderung konnte nicht gespeichert werden.
     .help = { $computer ->
@@ -284,7 +284,7 @@ ability_version_revoked = Der Herausgeber hat diese Version der Fähigkeit zurü
     .help = Entferne die Fähigkeit oder installiere eine korrigierte Version.
 address_invalid = Das ist keine einzelne, vollständige E-Mail-Adresse.
     .help = Gib eine einzige E-Mail-Adresse ein, zum Beispiel billing@example.com.
-address_taken = Diese Adresse hat schon ein anderer Fonso.
+address_taken = Diese E-Mail-Adresse ist schon einem anderen Fonso zugeordnet.
     .help = Gib eine andere ein oder schalte die Fähigkeit zuerst bei dem anderen Fonso aus.
 nothing_to_pick = { $computer ->
         [here] Auf diesem Computer gibt es nichts, was du für diese Fähigkeit auswählen könntest.
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] „{ -browser-and-computer-use }“ kann auf { $computer } nicht sicherstellen, dass diese Fähigkeit nur die erlaubten Apps und Websites verwendet. Deshalb bleibt sie ausgeschaltet.
     }
     .help = Verwende diese Fähigkeit auf einem anderen Computer.
-mail_may_still_finish = Der Zugriff ist ausgeschaltet. Apple Mail bringt höchstens noch eine E-Mail oder einen Entwurf zu Ende, die es schon vorher bekommen hat.
+mail_may_still_finish = Der Zugriff ist ausgeschaltet. Apple Mail kann höchstens noch eine bereits übergebene E-Mail senden oder einen bereits übergebenen Entwurf speichern.
 store_setup_needed = { $store ->
         [calendar] „{ -browser-and-computer-use }“ darf deine Kalender noch nicht lesen.
         [contacts] „{ -browser-and-computer-use }“ darf deine Kontakte noch nicht lesen.
@@ -475,9 +475,9 @@ shared_permission_unusable = { $computer ->
        *[other] Prüfe, ob { $computer } noch mit deinen anderen Computern verbunden ist.
     }
 data_newer = { $computer ->
-        [here] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf diesem Computer ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
-        [unnamed] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf dem Computer ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
-       *[other] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf { $computer } ihre Daten gespeichert. Diese Version kann sie nicht öffnen.
+        [here] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf diesem Computer ihre Daten gespeichert. Die derzeit verwendete Version kann sie nicht öffnen.
+        [unnamed] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf dem Computer ihre Daten gespeichert. Die derzeit verwendete Version kann sie nicht öffnen.
+       *[other] Eine neuere Version von „{ -browser-and-computer-use }“ hat auf { $computer } ihre Daten gespeichert. Die derzeit verwendete Version kann sie nicht öffnen.
     }
     .help = Aktualisiere „{ -browser-and-computer-use }“.
 data_unreadable = { $computer ->
@@ -525,27 +525,27 @@ mail_text_may_be_left = { $computer ->
        *[other] Der Text einer E-Mail steht vielleicht noch in Mail auf { $computer }, und zwar als Signatur „Alfonso temporary text“.
     }
     .help = { $computer ->
-        [here] Öffne Mail auf diesem Computer. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
-        [unnamed] Öffne Mail auf dem Computer. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
-       *[other] Öffne Mail auf { $computer }. Alfonso entfernt ihn dann, falls es Mail steuern darf. Sonst lösche die Signatur in den Einstellungen von Mail.
+        [here] Öffne Mail auf diesem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
+        [unnamed] Öffne Mail auf dem Computer. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
+       *[other] Öffne Mail auf { $computer }. Wenn Alfonso Mail steuern darf, entfernt die App dann den Text. Sonst lösche die Signatur in den Einstellungen von Mail.
     }
 chrome_folder_open = { $computer ->
-        [here] Andere Programme auf diesem Computer können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
-        [unnamed] Andere Programme auf dem Computer können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
-       *[other] Andere Programme auf { $computer } können das Chrome verändern, das deine Fonsos verwenden. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+        [here] Andere Programme auf diesem Computer können die Chrome-Installation deiner Fonsos verändern. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+        [unnamed] Andere Programme auf dem Computer können die Chrome-Installation deiner Fonsos verändern. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
+       *[other] Andere Programme auf { $computer } können die Chrome-Installation deiner Fonsos verändern. Alfonso prüft nur die Hauptdatei von Chrome und würde deshalb nicht jede Änderung bemerken.
     }
     .help = Installiere Chrome für alle Benutzer des Computers. Dann ist es davor geschützt.
 chrome_folder_not_checked = { $computer ->
-        [here] Es konnte nicht geprüft werden, ob andere Programme auf diesem Computer das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
-        [unnamed] Es konnte nicht geprüft werden, ob andere Programme auf dem Computer das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
-       *[other] Es konnte nicht geprüft werden, ob andere Programme auf { $computer } das Chrome verändern können, das deine Fonsos verwenden. Das heißt nicht, dass etwas nicht stimmt.
+        [here] Es konnte nicht geprüft werden, ob andere Programme auf diesem Computer die Chrome-Installation deiner Fonsos verändern können. Das heißt nicht, dass etwas nicht stimmt.
+        [unnamed] Es konnte nicht geprüft werden, ob andere Programme auf dem Computer die Chrome-Installation deiner Fonsos verändern können. Das heißt nicht, dass etwas nicht stimmt.
+       *[other] Es konnte nicht geprüft werden, ob andere Programme auf { $computer } die Chrome-Installation deiner Fonsos verändern können. Das heißt nicht, dass etwas nicht stimmt.
     }
 chrome_for_everyone_not_used = { $computer ->
-        [here] Auf diesem Computer gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
-        [unnamed] Auf dem Computer gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
-       *[other] Auf { $computer } gibt es ein Chrome, das vor Änderungen geschützt ist, aber deine Fonsos verwenden ein anderes.
+        [here] Auf diesem Computer gibt es eine Chrome-Installation, die vor Änderungen geschützt ist, aber deine Fonsos verwenden eine andere.
+        [unnamed] Auf dem Computer gibt es eine Chrome-Installation, die vor Änderungen geschützt ist, aber deine Fonsos verwenden eine andere.
+       *[other] Auf { $computer } gibt es eine Chrome-Installation, die vor Änderungen geschützt ist, aber deine Fonsos verwenden eine andere.
     }
-    .help = Wähle das Chrome, das für alle Benutzer installiert ist.
+    .help = Wähle die Chrome-Installation für alle Benutzer.
 fonso_chrome_left_open = { $computer ->
         [here] Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf diesem Computer vielleicht noch offen.
         [unnamed] Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf dem Computer vielleicht noch offen.

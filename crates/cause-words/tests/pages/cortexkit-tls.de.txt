@@ -9,14 +9,14 @@ certificate_expired
         help: Prüfe, ob Datum und Uhrzeit dieses Computers stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
 
 certificate_not_trusted
-    all: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
-    on studio: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss studio auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
-    on one without a name: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
-    without host: Es gibt keine Verbindung, weil das Zertifikat eines Servers nicht vertrauenswürdig ist.
-        help: Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    all: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    on studio: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss studio auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    on one without a name: Zu model.json gibt es keine Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss der Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+    without host: Es gibt keine Verbindung, weil das Zertifikat eines Servers nicht als vertrauenswürdig erkannt wird.
+        help: Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
 
 certificate_wrong_address
     all: Das Zertifikat von model.json gilt für eine andere Adresse.
@@ -32,9 +32,9 @@ no_secure_connection
 
 proxy_needs_sign_in
     all: Der Proxy model.json verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
-        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+        help: Prüfe den Benutzernamen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
     without host: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
-        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+        help: Prüfe den Benutzernamen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
 
 proxy_not_usable
     all: CortexKit kann die gespeicherte Einstellung für den Proxy model.json nicht verwenden.

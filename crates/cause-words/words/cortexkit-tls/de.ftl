@@ -8,13 +8,13 @@ certificate_expired = { $host ->
        *[other] Prüfe, ob Datum und Uhrzeit von { $computer } stimmen. Wenn ja, muss die Person, die den Server betreibt, das Zertifikat erneuern.
     }
 certificate_not_trusted = { $host ->
-        [missing] Es gibt keine Verbindung, weil das Zertifikat eines Servers nicht vertrauenswürdig ist.
-       *[other] Zu { $host } gibt es keine Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        [missing] Es gibt keine Verbindung, weil das Zertifikat eines Servers nicht als vertrauenswürdig erkannt wird.
+       *[other] Zu { $host } gibt es keine Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
     }
     .help = { $computer ->
-        [here] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
-        [unnamed] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
-       *[other] Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss { $computer } auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+        [here] Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dieser Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+        [unnamed] Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss der Computer auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
+       *[other] Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss { $computer } auch dessen Zertifikat vertrauen. Das kann die Person einrichten, die dein Netzwerk verwaltet.
     }
 certificate_wrong_address = { $host ->
         [missing] Das Zertifikat eines Servers gilt für eine andere Adresse.
@@ -30,7 +30,7 @@ proxy_needs_sign_in = { $host ->
         [missing] Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
        *[other] Der Proxy { $host } verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
     }
-    .help = Prüfe den Namen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
+    .help = Prüfe den Benutzernamen und das Passwort in den Proxy-Einstellungen oder frag die Person, die dein Netzwerk verwaltet.
 proxy_not_usable = { $host ->
         [missing] { -cortexkit } kann die gespeicherte Proxy-Einstellung nicht verwenden.
        *[other] { -cortexkit } kann die gespeicherte Einstellung für den Proxy { $host } nicht verwenden.

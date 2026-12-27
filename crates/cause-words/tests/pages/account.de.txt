@@ -21,7 +21,7 @@ account_mismatch
         help: Prüfe das Konto und melde dich neu an.
 
 address_has_account
-    all: Zu dieser Adresse gibt es schon ein CortexKit-Konto.
+    all: Zu dieser E-Mail-Adresse gibt es schon ein CortexKit-Konto.
         help: Melde dich so an, wie du es bisher getan hast.
 
 already_waiting
@@ -47,7 +47,7 @@ credential_limit
 
 enroll_limit
     all: Für einen weiteren verbundenen Computer oder ein weiteres Telefon ist kein Platz mehr.
-        help: Entferne einen Computer oder ein Telefon, das du nicht mehr verwendest, und melde dich dann neu an.
+        help: Entferne ein Gerät, das du nicht mehr verwendest: einen Computer oder ein Telefon. Melde dich dann neu an.
 
 enrollment_cancelled
     all: Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
@@ -122,20 +122,20 @@ nothing_to_resume
         help: Fang mit dem Anmelden neu an.
 
 pair_reply_unconfirmed
-    all: Die Anfrage, diesen Computer hinzuzufügen, ist vielleicht angekommen.
+    all: Die Anfrage, diesen Computer hinzuzufügen, wurde vielleicht schon bearbeitet.
         help: Mach mit der gespeicherten Anfrage weiter, um zu sehen, was passiert ist.
-    on studio: Die Anfrage, studio hinzuzufügen, ist vielleicht angekommen.
+    on studio: Die Anfrage, studio hinzuzufügen, wurde vielleicht schon bearbeitet.
         help: Mach mit der gespeicherten Anfrage weiter, um zu sehen, was passiert ist.
-    on one without a name: Die Anfrage, einen Computer hinzuzufügen, ist vielleicht angekommen.
+    on one without a name: Die Anfrage, einen Computer hinzuzufügen, wurde vielleicht schon bearbeitet.
         help: Mach mit der gespeicherten Anfrage weiter, um zu sehen, was passiert ist.
 
 pair_request_held
     all: Deine Anfrage, diesen Computer hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
-        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht ist sie trotzdem angekommen.
+        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht wurde sie trotzdem schon bearbeitet.
     on studio: Deine Anfrage, studio hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
-        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht ist sie trotzdem angekommen.
+        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht wurde sie trotzdem schon bearbeitet.
     on one without a name: Deine Anfrage, einen Computer hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
-        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht ist sie trotzdem angekommen.
+        help: Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht wurde sie trotzdem schon bearbeitet.
 
 rate_limited
     all: Der Kontodienst bekommt gerade zu viele Anfragen.

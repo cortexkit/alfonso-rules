@@ -94,10 +94,13 @@ chat_was_replaced
 computer_starts_nothing
     all: Otro de tus equipos sustituyó a este, así que aquí no se inicia nada.
         help: Usa tus Fonsos en el otro equipo o conserva este como un equipo nuevo.
+        command: ck callosum keep-as-new
     on studio: Otro de tus equipos sustituyó a studio, así que allí no se inicia nada.
         help: Usa tus Fonsos en el otro equipo o conserva studio como un equipo nuevo.
+        command: ck callosum keep-as-new
     on one without a name: Otro de tus equipos sustituyó a ese equipo, así que allí no se inicia nada.
         help: Usa tus Fonsos en el otro equipo o conserva el sustituido como un equipo nuevo.
+        command: ck callosum keep-as-new
 
 confirmation_not_ready
     all: Aún no se puede mostrar «Verifica que eres tú».

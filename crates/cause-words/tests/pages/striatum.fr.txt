@@ -1,3 +1,37 @@
+account_check_pending
+    all: « Routage des modèles d’IA » n’a pas encore fini de vérifier vos comptes.
+        help: Réessayez dans 1:30.
+    without delay: « Routage des modèles d’IA » n’a pas encore fini de vérifier vos comptes.
+        help: Réessayez dans un instant.
+
+account_choice_changed
+    all: Aucun compte n’a pu être choisi pour cela à l’instant. L’erreur vient de nous, pas de vous.
+        help: Réessayez.
+
+account_lists_differ
+    all: Aucun compte n’est autorisé à la fois dans les réglages de « Routage des modèles d’IA » et pour le programme qui s’en charge.
+        help: Autorisez le même compte aux deux endroits.
+
+account_paused
+    all: Le compte prévu pour cela est en pause pour un court moment.
+        help: Réessayez dans 1:30.
+    without delay: Le compte prévu pour cela est en pause pour un court moment.
+        help: Réessayez plus tard.
+
+account_unavailable
+    all: Aucun de vos comptes ne peut être utilisé pour cela avec le modèle choisi.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+
+admission_conflict
+    all: Un problème est survenu lors du choix d’un compte. L’erreur vient de nous, pas de vous.
+        help: Réessayez. Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: Aucun de vos comptes n’est autorisé pour cela.
+        help: Vous reconnecter n’y changera rien. Choisissez un autre modèle. Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: La première liste de modèles n’est pas encore arrivée, donc aucun modèle n’est disponible.
         help: Vérifiez la connexion à internet sur cet ordinateur. La liste sera ensuite chargée automatiquement.
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: Trop de demandes sont en cours en même temps, donc celle-ci n’a pas pu commencer.
         help: Réessayez quand l’une d’elles sera terminée.
 
+credit_exhausted
+    all: Votre crédit chez Z.AI ne suffit pas pour cela.
+        help: Rechargez-le là-bas ou choisissez un autre modèle.
+    provider without a name: Votre crédit chez Newer Than This ne suffit pas pour cela.
+        help: Rechargez-le là-bas ou choisissez un autre modèle.
+    without provider: Le crédit ne suffit pas pour cela.
+        help: Rechargez-le ou choisissez un autre modèle.
+
+current_speed_unavailable
+    all: Cela ne peut pas continuer à la même vitesse, car aucun de vos comptes ne la propose plus.
+        help: Réessayez ou choisissez une autre vitesse.
+
 effort_unavailable
     all: Le modèle Z.AI choisi ne propose pas le niveau de réflexion réglé pour lui.
         help: Choisissez un autre niveau ou un autre modèle.
@@ -75,6 +121,10 @@ loading_settings
     all: « Routage des modèles d’IA » est encore en train de démarrer et charge ses réglages.
         help: Réessayez dans un instant.
 
+login_needed
+    all: Aucune session ni aucune clé n’est utilisable pour le modèle choisi.
+        help: Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
+
 logins_loading
     all: « Routage des modèles d’IA » est encore en train de charger les sessions et les clés.
         help: Réessayez dans un instant.
@@ -106,6 +156,14 @@ model_missing
         help: Choisissez un autre modèle.
     without provider: Le modèle choisi n’est pas dans la liste des modèles.
         help: Choisissez un autre modèle.
+
+model_not_in_plan
+    all: Votre compte Z.AI ne peut pas utiliser le modèle choisi.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+    provider without a name: Votre compte Newer Than This ne peut pas utiliser le modèle choisi.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+    without provider: Votre compte ne peut pas utiliser le modèle choisi.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
 
 model_paused
     all: Le modèle Z.AI prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
@@ -158,14 +216,14 @@ quality_unavailable
         help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
 
 quota_exhausted
-    all: La limite de votre abonnement Z.AI est atteinte pour l’instant.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    provider without a name: La limite de votre abonnement Newer Than This est atteinte pour l’instant.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    without provider: La limite de votre abonnement est atteinte.
-        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    without when: La limite de votre abonnement Z.AI est atteinte pour l’instant.
-        help: Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
+    all: La limite pour ce modèle avec votre abonnement Z.AI est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    provider without a name: La limite pour ce modèle avec votre abonnement Newer Than This est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    without provider: La limite pour ce modèle est atteinte.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un autre modèle.
+    without when: La limite pour ce modèle avec votre abonnement Z.AI est atteinte pour l’instant.
+        help: Attendez la réinitialisation ou choisissez un autre modèle.
 
 quota_reserved
     all: Ce qui reste de votre abonnement Z.AI est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
@@ -174,6 +232,14 @@ quota_reserved
         help: Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « Routage des modèles d’IA ».
     without provider: Ce qui reste de votre abonnement est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
         help: Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « Routage des modèles d’IA ».
+
+quota_unknown
+    all: On ne sait pas ce qu’il reste de votre abonnement, donc il n’est pas utilisé en ce moment.
+        help: Réessayez dans quelques minutes. Si cela continue, regardez l’abonnement dans « Limites d’utilisation ».
+
+requested_speed_unavailable
+    all: Aucun de vos comptes ne peut utiliser le modèle choisi à la vitesse choisie.
+        help: Choisissez une autre vitesse.
 
 required_feature_missing
     all: Aucun des modèles utilisables en ce moment n’a tout ce qu’il faut pour cela.

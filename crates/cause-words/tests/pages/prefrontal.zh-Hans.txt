@@ -94,10 +94,13 @@ chat_was_replaced
 computer_starts_nothing
     all: 你的另一台电脑已取代了这台电脑，因此这里不会启动任何内容。
         help: 请在另一台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
+        command: ck callosum keep-as-new
     on studio: 你的另一台电脑已取代了 studio，因此那里不会启动任何内容。
         help: 请在另一台电脑上使用你的 Fonso，或把 studio 作为一台新电脑保留下来。
+        command: ck callosum keep-as-new
     on one without a name: 你的另一台电脑已取代了那台电脑，因此那里不会启动任何内容。
         help: 请在另一台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
+        command: ck callosum keep-as-new
 
 confirmation_not_ready
     all: 目前还无法显示“请验证身份”。

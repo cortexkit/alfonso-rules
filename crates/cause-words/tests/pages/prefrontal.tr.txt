@@ -94,10 +94,13 @@ chat_was_replaced
 computer_starts_nothing
     all: Bu bilgisayarın yerini başka bir bilgisayarınız aldı, bu yüzden burada hiçbir şey başlatılmıyor.
         help: Fonsolarınızı diğer bilgisayarda kullanın veya bunu yeni bir bilgisayar olarak kullanın.
+        command: ck callosum keep-as-new
     on studio: studio bilgisayarının yerini başka bir bilgisayarınız aldı, bu yüzden orada hiçbir şey başlatılmıyor.
         help: Fonsolarınızı diğer bilgisayarda kullanın veya studio bilgisayarını yeni bir bilgisayar olarak kullanın.
+        command: ck callosum keep-as-new
     on one without a name: O bilgisayarın yerini başka bir bilgisayarınız aldı, bu yüzden orada hiçbir şey başlatılmıyor.
         help: Fonsolarınızı diğer bilgisayarda kullanın veya yeri alınan bilgisayarı yeni bir bilgisayar olarak kullanın.
+        command: ck callosum keep-as-new
 
 confirmation_not_ready
     all: “Siz olduğunuzu doğrulayın” sorusu henüz gösterilemiyor.

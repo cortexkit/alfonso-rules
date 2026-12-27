@@ -102,6 +102,7 @@ computer_starts_nothing = { $computer ->
         [unnamed] Use your Fonsos on the other computer, or keep that one as a new computer.
        *[other] Use your Fonsos on the other computer, or keep { $computer } as a new computer.
     }
+    .command = ck callosum keep-as-new
 
 # The computer can't show the question for a confirmation yet.
 confirmation_not_ready = “Verify it’s you” can’t be shown yet.

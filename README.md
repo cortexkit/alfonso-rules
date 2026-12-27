@@ -58,6 +58,14 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.26.0
+
+The list of AI Model Routing has 13 causes more: why no account could be used. Two of them, `caller_not_allowed` and `requested_speed_unavailable`, come without “Try again”, and so do `model_retired` and `effort_not_available` of Model Runner now.
+
+`quota_exhausted` of AI Model Routing speaks of the limit for a model and not of the whole plan, because one family of models can be used up while the plan has a lot left.
+
+`computer_starts_nothing` of Agent Coordination has a command now: the one that keeps a replaced computer as a new one.
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

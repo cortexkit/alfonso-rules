@@ -1,3 +1,37 @@
+account_check_pending
+    all: „KI-Modell-Routing“ hat deine Konten noch nicht fertig geprüft.
+        help: Versuch es in 1:30 noch einmal.
+    without delay: „KI-Modell-Routing“ hat deine Konten noch nicht fertig geprüft.
+        help: Versuch es gleich noch einmal.
+
+account_choice_changed
+    all: Dafür konnte gerade kein Konto gewählt werden. Der Fehler liegt bei uns, nicht bei dir.
+        help: Versuch es noch einmal.
+
+account_lists_differ
+    all: Kein Konto ist sowohl in den Einstellungen von „KI-Modell-Routing“ als auch für das Programm erlaubt, mit dem das läuft.
+        help: Erlaube an beiden Stellen dasselbe Konto.
+
+account_paused
+    all: Das Konto, das dafür vorgesehen ist, pausiert für kurze Zeit.
+        help: Versuch es in 1:30 noch einmal.
+    without delay: Das Konto, das dafür vorgesehen ist, pausiert für kurze Zeit.
+        help: Versuch es später noch einmal.
+
+account_unavailable
+    all: Keines deiner Konten lässt sich dafür mit dem gewählten Modell verwenden.
+        help: Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
+
+admission_conflict
+    all: Beim Auswählen eines Kontos ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
+        help: Versuch es noch einmal. Falls das wieder passiert, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: Keines deiner Konten darf dafür verwendet werden.
+        help: Eine neue Anmeldung ändert daran nichts. Wähle ein anderes Modell. Falls das wieder passiert, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: Die erste Liste der Modelle ist noch nicht da, deshalb gibt es noch keine Modelle.
         help: Prüfe die Internetverbindung dieses Computers. Die Liste wird dann automatisch geladen.
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: Gerade laufen zu viele Anfragen gleichzeitig, deshalb konnte diese nicht starten.
         help: Versuch es noch einmal, wenn eine davon fertig ist.
 
+credit_exhausted
+    all: Dein Guthaben bei Z.AI reicht dafür nicht aus.
+        help: Lade es dort auf oder wähle ein anderes Modell.
+    provider without a name: Dein Guthaben bei Newer Than This reicht dafür nicht aus.
+        help: Lade es dort auf oder wähle ein anderes Modell.
+    without provider: Das Guthaben reicht dafür nicht aus.
+        help: Lade es auf oder wähle ein anderes Modell.
+
+current_speed_unavailable
+    all: Das kann nicht mit derselben Geschwindigkeit weitergehen, weil keines deiner Konten sie noch anbietet.
+        help: Versuch es noch einmal oder wähle eine andere Geschwindigkeit.
+
 effort_unavailable
     all: Das gewählte Modell von Z.AI gibt es nicht mit dem Denkaufwand, der dafür eingestellt ist.
         help: Wähle einen anderen Denkaufwand oder ein anderes Modell.
@@ -75,6 +121,10 @@ loading_settings
     all: „KI-Modell-Routing“ startet noch und lädt die eigenen Einstellungen.
         help: Versuch es gleich noch einmal.
 
+login_needed
+    all: Für das gewählte Modell gibt es keine brauchbare Anmeldung und keinen brauchbaren Schlüssel.
+        help: Füge eins davon hinzu oder wähle ein Modell, für das du schon angemeldet bist.
+
 logins_loading
     all: „KI-Modell-Routing“ lädt noch die Anmeldungen und Schlüssel.
         help: Versuch es gleich noch einmal.
@@ -106,6 +156,14 @@ model_missing
         help: Wähle ein anderes Modell.
     without provider: Das gewählte Modell steht nicht in der Liste der Modelle.
         help: Wähle ein anderes Modell.
+
+model_not_in_plan
+    all: Dein Konto für Z.AI kann das gewählte Modell nicht verwenden.
+        help: Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
+    provider without a name: Dein Konto für Newer Than This kann das gewählte Modell nicht verwenden.
+        help: Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
+    without provider: Dein Konto kann das gewählte Modell nicht verwenden.
+        help: Wähle ein anderes Modell oder füge ein Konto hinzu, das dieses Modell hat.
 
 model_paused
     all: Das Modell von Z.AI, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
@@ -158,14 +216,14 @@ quality_unavailable
         help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 
 quota_exhausted
-    all: Dein Abo für Z.AI ist vorerst aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    provider without a name: Dein Abo für Newer Than This ist vorerst aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    without provider: Das Limit deines Abos ist aufgebraucht.
-        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    without when: Dein Abo für Z.AI ist vorerst aufgebraucht.
-        help: Warte, bis das Limit zurückgesetzt wird, oder wähle ein Modell aus einem anderen Abo.
+    all: Das Limit für dieses Modell in deinem Abo für Z.AI ist vorerst aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
+    provider without a name: Das Limit für dieses Modell in deinem Abo für Newer Than This ist vorerst aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
+    without provider: Das Limit für dieses Modell ist aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein anderes Modell wählen.
+    without when: Das Limit für dieses Modell in deinem Abo für Z.AI ist vorerst aufgebraucht.
+        help: Warte, bis das Limit zurückgesetzt wird, oder wähle ein anderes Modell.
 
 quota_reserved
     all: Was von deinem Abo für Z.AI übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
@@ -174,6 +232,14 @@ quota_reserved
         help: Warte, bis das Limit zurückgesetzt wird, wähle ein anderes Modell oder halte in den Einstellungen von „KI-Modell-Routing“ weniger frei.
     without provider: Was von deinem Abo übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
         help: Warte, bis das Limit zurückgesetzt wird, wähle ein anderes Modell oder halte in den Einstellungen von „KI-Modell-Routing“ weniger frei.
+
+quota_unknown
+    all: Es ist nicht bekannt, wie viel von deinem Abo noch übrig ist, deshalb wird es gerade nicht verwendet.
+        help: Versuch es in ein paar Minuten noch einmal. Falls das so bleibt, sieh dir das Abo unter „Nutzungslimits“ an.
+
+requested_speed_unavailable
+    all: Keines deiner Konten kann das gewählte Modell mit der gewählten Geschwindigkeit verwenden.
+        help: Wähle eine andere Geschwindigkeit.
 
 required_feature_missing
     all: Keines der Modelle, die gerade verwendet werden können, kann alles, was dafür nötig ist.

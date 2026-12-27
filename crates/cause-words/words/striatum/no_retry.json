@@ -1,7 +1,10 @@
 [
+  "admission_conflict",
+  "caller_not_allowed",
   "effort_unavailable",
   "model_choice_invalid",
   "model_retired",
   "prompt_too_large",
+  "requested_speed_unavailable",
   "task_not_allowed"
 ]

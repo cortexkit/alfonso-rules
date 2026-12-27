@@ -3,6 +3,55 @@
   "owner": "striatum",
   "causes": [
     {
+      "code": "account_check_pending",
+      "group": "wait",
+      "about": "Routing cannot finish the account check yet.",
+      "values": [
+        {
+          "name": "delay",
+          "type": "duration",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "account_choice_changed",
+      "group": "wait",
+      "about": "The conversation's account changed while the caller was asking. The caller needs a fresh choice."
+    },
+    {
+      "code": "account_lists_differ",
+      "group": "settings",
+      "about": "The runner and routing have no eligible login in common. Check the allowed accounts."
+    },
+    {
+      "code": "account_paused",
+      "group": "wait",
+      "about": "This account is temporarily paused. The caller can ask again later.",
+      "values": [
+        {
+          "name": "delay",
+          "type": "duration",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "account_unavailable",
+      "group": "other",
+      "about": "No eligible account can handle this request as submitted."
+    },
+    {
+      "code": "admission_conflict",
+      "group": "defect",
+      "about": "The caller reused an account request identifier for different work."
+    },
+    {
+      "code": "caller_not_allowed",
+      "group": "permission",
+      "about": "The calling program may not request this account operation. Signing in again will not fix it."
+    },
+    {
       "code": "catalog_not_confirmed",
       "group": "wait",
       "about": "The Model Catalog has no verified list yet."
@@ -38,6 +87,24 @@
           "optional": true
         }
       ]
+    },
+    {
+      "code": "credit_exhausted",
+      "group": "limit",
+      "about": "The key has no usable credit. Check billing with the provider.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "current_speed_unavailable",
+      "group": "limit",
+      "about": "No account can continue at the speed this run requires."
     },
     {
       "code": "effort_unavailable",
@@ -99,6 +166,11 @@
       "about": "Routing is waiting for its initial settings."
     },
     {
+      "code": "login_needed",
+      "group": "sign_in",
+      "about": "No usable sign-in or key is available. Add one for this service."
+    },
+    {
       "code": "logins_loading",
       "group": "wait",
       "about": "The first list of logins has not arrived yet."
@@ -133,6 +205,19 @@
       "code": "model_missing",
       "group": "not_found",
       "about": "The named model or service is not in the current list. Check the choice.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "model_not_in_plan",
+      "group": "provider",
+      "about": "This login cannot use that model. Check access or select another model.",
       "values": [
         {
           "name": "provider",
@@ -249,6 +334,16 @@
           "optional": true
         }
       ]
+    },
+    {
+      "code": "quota_unknown",
+      "group": "connection",
+      "about": "The remaining allowance could not be established. Check Usage Limits."
+    },
+    {
+      "code": "requested_speed_unavailable",
+      "group": "input",
+      "about": "No eligible account offers this speed. Choose another speed."
     },
     {
       "code": "required_feature_missing",

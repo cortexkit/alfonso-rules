@@ -1,3 +1,23 @@
+account_check_pending = « { -ai-model-routing } » n’a pas encore fini de vérifier vos comptes.
+    .help = { $delay ->
+        [missing] Réessayez dans un instant.
+       *[other] Réessayez dans { $delay }.
+    }
+account_choice_changed = Aucun compte n’a pu être choisi pour cela à l’instant. L’erreur vient de nous, pas de vous.
+    .help = Réessayez.
+account_lists_differ = Aucun compte n’est autorisé à la fois dans les réglages de « { -ai-model-routing } » et pour le programme qui s’en charge.
+    .help = Autorisez le même compte aux deux endroits.
+account_paused = Le compte prévu pour cela est en pause pour un court moment.
+    .help = { $delay ->
+        [missing] Réessayez plus tard.
+       *[other] Réessayez dans { $delay }.
+    }
+account_unavailable = Aucun de vos comptes ne peut être utilisé pour cela avec le modèle choisi.
+    .help = Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+admission_conflict = Un problème est survenu lors du choix d’un compte. L’erreur vient de nous, pas de vous.
+    .help = Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+caller_not_allowed = Aucun de vos comptes n’est autorisé pour cela.
+    .help = Vous reconnecter n’y changera rien. Choisissez un autre modèle. Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 catalog_not_confirmed = La première liste de modèles n’est pas encore arrivée, donc aucun modèle n’est disponible.
     .help = { $computer ->
         [here] Vérifiez la connexion à internet sur cet ordinateur. La liste sera ensuite chargée automatiquement.
@@ -24,6 +44,16 @@ concurrent_limit = Trop de demandes sont en cours en même temps, donc celle-ci 
         [missing] Réessayez quand l’une d’elles sera terminée.
        *[other] Réessayez dans { $delay }.
     }
+credit_exhausted = { $company ->
+        [missing] Le crédit ne suffit pas pour cela.
+       *[other] Votre crédit chez { $company } ne suffit pas pour cela.
+    }
+    .help = { $company ->
+        [missing] Rechargez-le ou choisissez un autre modèle.
+       *[other] Rechargez-le là-bas ou choisissez un autre modèle.
+    }
+current_speed_unavailable = Cela ne peut pas continuer à la même vitesse, car aucun de vos comptes ne la propose plus.
+    .help = Réessayez ou choisissez une autre vitesse.
 effort_unavailable = { $provider ->
         [missing] Le modèle choisi ne propose pas le niveau de réflexion réglé pour lui.
        *[other] Le modèle { $provider } choisi ne propose pas le niveau de réflexion réglé pour lui.
@@ -53,6 +83,8 @@ loading_data = « { -ai-model-routing } » est encore en train de démarrer 
     .help = Réessayez dans un instant.
 loading_settings = « { -ai-model-routing } » est encore en train de démarrer et charge ses réglages.
     .help = Réessayez dans un instant.
+login_needed = Aucune session ni aucune clé n’est utilisable pour le modèle choisi.
+    .help = Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
 logins_loading = « { -ai-model-routing } » est encore en train de charger les sessions et les clés.
     .help = Réessayez dans un instant.
 logins_missing = « { -ai-model-routing } » n’a trouvé aucune session ni aucune clé utilisable.
@@ -80,6 +112,11 @@ model_missing = { $provider ->
        *[other] Le modèle { $provider } choisi n’est pas dans la liste des modèles.
     }
     .help = Choisissez un autre modèle.
+model_not_in_plan = { $provider ->
+        [missing] Votre compte ne peut pas utiliser le modèle choisi.
+       *[other] Votre compte { $provider } ne peut pas utiliser le modèle choisi.
+    }
+    .help = Choisissez un autre modèle ou ajoutez un compte qui y a accès.
 model_paused = { $provider ->
         [missing] Le modèle prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
        *[other] Le modèle { $provider } prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
@@ -115,23 +152,27 @@ provider_verification_required = { $company ->
 quality_unavailable = Aucun des modèles utilisables en ce moment n’est assez bon pour cela.
     .help = Autorisez davantage de modèles dans les réglages de « { -ai-model-routing } » ou connectez-vous à un autre compte.
 quota_exhausted = { $provider ->
-        [missing] La limite de votre abonnement est atteinte.
-       *[other] La limite de votre abonnement { $provider } est atteinte pour l’instant.
+        [missing] La limite pour ce modèle est atteinte.
+       *[other] La limite pour ce modèle avec votre abonnement { $provider } est atteinte pour l’instant.
     }
     .help = { $when ->
-        [missing] Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
-       *[other] Il sera à nouveau utilisable à ce moment : { $when }. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+        [missing] Attendez la réinitialisation ou choisissez un autre modèle.
+       *[other] Il sera à nouveau utilisable à ce moment : { $when }. D’ici là, vous pouvez choisir un autre modèle.
     }
 quota_reserved = { $provider ->
         [missing] Ce qui reste de votre abonnement est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
        *[other] Ce qui reste de votre abonnement { $provider } est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
     }
     .help = Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « { -ai-model-routing } ».
+quota_unknown = On ne sait pas ce qu’il reste de votre abonnement, donc il n’est pas utilisé en ce moment.
+    .help = Réessayez dans quelques minutes. Si cela continue, regardez l’abonnement dans « { -usage-limits } ».
+requested_speed_unavailable = Aucun de vos comptes ne peut utiliser le modèle choisi à la vitesse choisie.
+    .help = Choisissez une autre vitesse.
 required_feature_missing = Aucun des modèles utilisables en ce moment n’a tout ce qu’il faut pour cela.
     .help = Autorisez davantage de modèles dans les réglages de « { -ai-model-routing } » ou connectez-vous à un autre compte.
 reset_in_progress = { $provider ->
-        [missing] La limite de votre abonnement est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
-       *[other] La limite de votre abonnement { $provider } est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+        [missing] La limite pour ce modèle est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+       *[other] La limite pour ce modèle avec votre abonnement { $provider } est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
     }
     .help = Elle fait repartir les limites à zéro. Réessayez dans un instant.
 runner_unavailable = { $computer ->

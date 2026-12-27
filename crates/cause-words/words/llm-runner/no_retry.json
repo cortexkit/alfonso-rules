@@ -2,8 +2,11 @@
   "chat_at_its_ceiling",
   "chat_deleted",
   "chat_elsewhere",
+  "effort_not_available",
   "file_too_large",
   "message_already_started",
   "message_too_long",
-  "program_not_allowed"
+  "model_retired",
+  "program_not_allowed",
+  "speed_not_available"
 ]

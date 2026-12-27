@@ -1,3 +1,23 @@
+account_check_pending = “{ -ai-model-routing }”还没有检查完你的账户。
+    .help = { $delay ->
+        [missing] 请稍后重试。
+       *[other] 请在 { $delay } 后重试。
+    }
+account_choice_changed = 刚才未能为此选出账户。这是我们的问题，不是你的问题。
+    .help = 请重试。
+account_lists_differ = 没有一个账户在“{ -ai-model-routing }”的设置中和执行这项工作的程序中都被允许使用。
+    .help = 请在这两处允许同一个账户。
+account_paused = 要用的账户暂停使用一小段时间。
+    .help = { $delay ->
+        [missing] 请稍后重试。
+       *[other] 请在 { $delay } 后重试。
+    }
+account_unavailable = 你的账户都无法用所选的模型做这件事。
+    .help = 请选择另一个模型，或添加可以使用它的账户。
+admission_conflict = 选择账户时出了错。这是我们的问题，不是你的问题。
+    .help = 如果再次出现，请发送一份诊断报告，以便找出原因。
+caller_not_allowed = 你的账户都不允许用于这件事。
+    .help = 重新登录也不会改变这一点。请选择另一个模型。如果再次出现，请发送一份诊断报告，以便找出原因。
 catalog_not_confirmed = 还没有收到第一份模型列表，因此没有可用的模型。
     .help = { $computer ->
         [here] 请检查这台电脑的互联网连接。之后会自动加载列表。
@@ -24,6 +44,16 @@ concurrent_limit = 同时进行的请求太多，因此这个请求未能开始�
         [missing] 请等其中一个完成后重试。
        *[other] 请在 { $delay } 后重试。
     }
+credit_exhausted = { $company ->
+        [missing] 余额不足以完成这个请求。
+       *[other] 你在 { $company } 的余额不足以完成这个请求。
+    }
+    .help = { $company ->
+        [missing] 请充值，或选择另一个模型。
+       *[other] 请在那里充值，或选择另一个模型。
+    }
+current_speed_unavailable = 无法以同样的速度继续，因为你的账户都不再提供这个速度。
+    .help = 请重试，或选择另一个速度。
 effort_unavailable = { $provider ->
         [missing] 所选的模型不支持为它设置的思考强度。
        *[other] 所选的 { $provider } 模型不支持为它设置的思考强度。
@@ -53,6 +83,8 @@ loading_data = “{ -ai-model-routing }”还在启动，正在加载自己的�
     .help = 请稍后重试。
 loading_settings = “{ -ai-model-routing }”还在启动，正在加载自己的设置。
     .help = 请稍后重试。
+login_needed = 没有可用于所选模型的登录或密钥。
+    .help = 请添加一个，或选择已有登录的模型。
 logins_loading = “{ -ai-model-routing }”还在加载登录和密钥。
     .help = 请稍后重试。
 logins_missing = “{ -ai-model-routing }”没有找到可以使用的登录或密钥。
@@ -80,6 +112,11 @@ model_missing = { $provider ->
        *[other] 所选的 { $provider } 模型不在模型列表中。
     }
     .help = 请选择另一个模型。
+model_not_in_plan = { $provider ->
+        [missing] 你的账户不能使用所选的模型。
+       *[other] 你的 { $provider } 账户不能使用所选的模型。
+    }
+    .help = 请选择另一个模型，或添加可以使用它的账户。
 model_paused = { $provider ->
         [missing] 要用的模型出过错，因此暂停使用一段时间。
        *[other] 要用的 { $provider } 模型出过错，因此暂停使用一段时间。
@@ -115,23 +152,27 @@ provider_verification_required = { $company ->
 quality_unavailable = 目前可用的模型都不够好，做不了这件事。
     .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
 quota_exhausted = { $provider ->
-        [missing] 你的订阅限额已用完。
-       *[other] 你的 { $provider } 订阅限额暂时用完了。
+        [missing] 这个模型的限额已用完。
+       *[other] 你的 { $provider } 订阅中，这个模型的限额暂时用完了。
     }
     .help = { $when ->
-        [missing] 请等待限额重置，或选择其他订阅中的模型。
-       *[other] 限额将在 { $when } 恢复。在此之前，你可以选择其他订阅中的模型。
+        [missing] 请等待限额重置，或选择其他模型。
+       *[other] 限额将在 { $when } 恢复。在此之前，你可以选择其他模型。
     }
 quota_reserved = { $provider ->
         [missing] 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
        *[other] 你的 { $provider } 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
     }
     .help = 请等待限额重置，选择另一个模型，或在“{ -ai-model-routing }”的设置中减少预留的用量。
+quota_unknown = 无法得知你的订阅还剩多少用量，因此目前没有使用它。
+    .help = 请几分钟后重试。如果一直这样，请在“{ -usage-limits }”中查看这个订阅。
+requested_speed_unavailable = 你的账户都无法以所选的速度使用所选的模型。
+    .help = 请选择另一个速度。
 required_feature_missing = 目前可用的模型都不具备这件事所需的全部功能。
     .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
 reset_in_progress = { $provider ->
-        [missing] 你的订阅限额已用完，因此正在使用一次已存的重置机会。
-       *[other] 你的 { $provider } 订阅限额已用完，因此正在使用一次已存的重置机会。
+        [missing] 这个模型的限额已用完，因此正在使用一次已存的重置机会。
+       *[other] 你的 { $provider } 订阅中，这个模型的限额已用完，因此正在使用一次已存的重置机会。
     }
     .help = 限额会随之重新开始。请稍后重试。
 runner_unavailable = { $computer ->

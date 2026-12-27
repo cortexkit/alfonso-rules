@@ -1,3 +1,37 @@
+account_check_pending
+    all: Yapay Zekâ Modeli Yönlendirme hesaplarınızın kontrolünü henüz bitirmedi.
+        help: 1:30 sonra yeniden deneyin.
+    without delay: Yapay Zekâ Modeli Yönlendirme hesaplarınızın kontrolünü henüz bitirmedi.
+        help: Biraz sonra yeniden deneyin.
+
+account_choice_changed
+    all: Bunun için şu anda bir hesap seçilemedi. Bu bizim hatamız, sizin değil.
+        help: Yeniden deneyin.
+
+account_lists_differ
+    all: Hem Yapay Zekâ Modeli Yönlendirme ayarlarında hem de bunu çalıştıran program için izin verilmiş bir hesap yok.
+        help: İki yerde de aynı hesaba izin verin.
+
+account_paused
+    all: Bunun için kullanılacak hesap kısa bir süreliğine duraklatıldı.
+        help: 1:30 sonra yeniden deneyin.
+    without delay: Bunun için kullanılacak hesap kısa bir süreliğine duraklatıldı.
+        help: Daha sonra yeniden deneyin.
+
+account_unavailable
+    all: Hesaplarınızdan hiçbiri, seçilen modelle bunun için kullanılamıyor.
+        help: Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
+
+admission_conflict
+    all: Bir hesap seçilirken bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+        help: Yeniden deneyin. Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: Hesaplarınızdan hiçbirinin bunun için kullanılmasına izin yok.
+        help: Yeniden oturum açmak bunu değiştirmez. Başka bir model seçin. Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
         help: Bu bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
         help: İsteklerden biri bitince yeniden deneyin.
 
+credit_exhausted
+    all: Z.AI hesabınızdaki kredi bunun için yeterli değil.
+        help: Oradan kredi yükleyin veya başka bir model seçin.
+    provider without a name: Newer Than This hesabınızdaki kredi bunun için yeterli değil.
+        help: Oradan kredi yükleyin veya başka bir model seçin.
+    without provider: Kredi bunun için yeterli değil.
+        help: Kredi yükleyin veya başka bir model seçin.
+
+current_speed_unavailable
+    all: Buna aynı hızda devam edilemiyor, çünkü hesaplarınızdan hiçbiri artık bu hızı sunmuyor.
+        help: Yeniden deneyin veya başka bir hız seçin.
+
 effort_unavailable
     all: Seçilen Z.AI modelinde, bu model için ayarlanan düşünme düzeyi yok.
         help: Başka bir düşünme düzeyi veya başka bir model seçin.
@@ -75,6 +121,10 @@ loading_settings
     all: Yapay Zekâ Modeli Yönlendirme hâlâ başlatılıyor ve ayarlarını yüklüyor.
         help: Biraz sonra yeniden deneyin.
 
+login_needed
+    all: Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
+        help: Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
+
 logins_loading
     all: Yapay Zekâ Modeli Yönlendirme oturumları ve anahtarları hâlâ yüklüyor.
         help: Biraz sonra yeniden deneyin.
@@ -106,6 +156,14 @@ model_missing
         help: Başka bir model seçin.
     without provider: Seçilen model, model listesinde yok.
         help: Başka bir model seçin.
+
+model_not_in_plan
+    all: Z.AI hesabınız seçilen modeli kullanamıyor.
+        help: Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
+    provider without a name: Newer Than This hesabınız seçilen modeli kullanamıyor.
+        help: Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
+    without provider: Hesabınız seçilen modeli kullanamıyor.
+        help: Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
 
 model_paused
     all: Bunun için kullanılacak Z.AI modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
@@ -158,14 +216,14 @@ quality_unavailable
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 
 quota_exhausted
-    all: Z.AI aboneliğinizin sınırı şimdilik doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
-    provider without a name: Newer Than This aboneliğinizin sınırı şimdilik doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
-    without provider: Aboneliğinizin sınırı doldu.
-        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
-    without when: Z.AI aboneliğinizin sınırı şimdilik doldu.
-        help: Sınırın sıfırlanmasını bekleyin veya başka bir aboneliğin modelini seçin.
+    all: Z.AI aboneliğinizde bu modelin sınırı şimdilik doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    provider without a name: Newer Than This aboneliğinizde bu modelin sınırı şimdilik doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    without provider: Bu modelin sınırı doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir model seçebilirsiniz.
+    without when: Z.AI aboneliğinizde bu modelin sınırı şimdilik doldu.
+        help: Sınırın sıfırlanmasını bekleyin veya başka bir model seçin.
 
 quota_reserved
     all: Z.AI aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
@@ -174,6 +232,14 @@ quota_reserved
         help: Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya Yapay Zekâ Modeli Yönlendirme ayarlarında ayrılan payı azaltın.
     without provider: Aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
         help: Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya Yapay Zekâ Modeli Yönlendirme ayarlarında ayrılan payı azaltın.
+
+quota_unknown
+    all: Aboneliğinizden ne kadar kaldığı bilinmiyor, bu yüzden abonelik şu anda kullanılmıyor.
+        help: Birkaç dakika sonra yeniden deneyin. Sorun sürerse Kullanım Sınırları bölümünde aboneliğinize bakın.
+
+requested_speed_unavailable
+    all: Hesaplarınızdan hiçbiri seçilen modeli seçilen hızda kullanamıyor.
+        help: Başka bir hız seçin.
 
 required_feature_missing
     all: Şu anda kullanılabilen modellerden hiçbirinde bunun için gereken her şey yok.

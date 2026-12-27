@@ -1,3 +1,37 @@
+account_check_pending
+    all: «Enrutamiento de modelos de IA» aún no ha terminado de comprobar tus cuentas.
+        help: Vuelve a intentarlo dentro de 1:30.
+    without delay: «Enrutamiento de modelos de IA» aún no ha terminado de comprobar tus cuentas.
+        help: Vuelve a intentarlo en un momento.
+
+account_choice_changed
+    all: En este momento no se pudo elegir una cuenta para esto. El error es nuestro, no tuyo.
+        help: Vuelve a intentarlo.
+
+account_lists_differ
+    all: Ninguna cuenta está permitida a la vez en los ajustes de «Enrutamiento de modelos de IA» y para el programa que se encarga de esto.
+        help: Permite la misma cuenta en los dos sitios.
+
+account_paused
+    all: La cuenta prevista para esto está en pausa durante un rato.
+        help: Vuelve a intentarlo dentro de 1:30.
+    without delay: La cuenta prevista para esto está en pausa durante un rato.
+        help: Vuelve a intentarlo más tarde.
+
+account_unavailable
+    all: Ninguna de tus cuentas se puede usar para esto con el modelo elegido.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+
+admission_conflict
+    all: Algo falló al elegir una cuenta. El error es nuestro, no tuyo.
+        help: Vuelve a intentarlo. Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: No está permitido usar ninguna de tus cuentas para esto.
+        help: Volver a iniciar sesión no cambiará nada. Elige otro modelo. Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: La primera lista de modelos aún no ha llegado, así que no hay modelos disponibles.
         help: Comprueba la conexión a internet de este equipo. Después, la lista se cargará automáticamente.
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: Hay demasiadas solicitudes en curso a la vez, así que esta no pudo empezar.
         help: Vuelve a intentarlo cuando termine alguna.
 
+credit_exhausted
+    all: Tu saldo en Z.AI no es suficiente para esto.
+        help: Añade saldo allí o elige otro modelo.
+    provider without a name: Tu saldo en Newer Than This no es suficiente para esto.
+        help: Añade saldo allí o elige otro modelo.
+    without provider: No hay saldo suficiente para esto.
+        help: Añade saldo o elige otro modelo.
+
+current_speed_unavailable
+    all: Esto no puede seguir a la misma velocidad, porque ninguna de tus cuentas la ofrece ya.
+        help: Vuelve a intentarlo o elige otra velocidad.
+
 effort_unavailable
     all: El modelo elegido de Z.AI no tiene el nivel de razonamiento que se ha fijado para él.
         help: Elige otro nivel u otro modelo.
@@ -75,6 +121,10 @@ loading_settings
     all: «Enrutamiento de modelos de IA» todavía se está iniciando y está cargando sus ajustes.
         help: Vuelve a intentarlo en un momento.
 
+login_needed
+    all: No hay ninguna sesión ni ninguna clave de API que se pueda usar para el modelo elegido.
+        help: Añade una o elige un modelo para el que ya tengas una sesión.
+
 logins_loading
     all: «Enrutamiento de modelos de IA» todavía está cargando las sesiones y las claves de API.
         help: Vuelve a intentarlo en un momento.
@@ -106,6 +156,14 @@ model_missing
         help: Elige otro modelo.
     without provider: El modelo elegido no está en la lista de modelos.
         help: Elige otro modelo.
+
+model_not_in_plan
+    all: Tu cuenta de Z.AI no puede usar el modelo elegido.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+    provider without a name: Tu cuenta de Newer Than This no puede usar el modelo elegido.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+    without provider: Tu cuenta no puede usar el modelo elegido.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
 
 model_paused
     all: El modelo de Z.AI previsto para esto tuvo errores, así que está en pausa durante un rato.
@@ -158,14 +216,14 @@ quality_unavailable
         help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
 
 quota_exhausted
-    all: Tu suscripción de Z.AI se ha agotado por ahora.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    provider without a name: Tu suscripción de Newer Than This se ha agotado por ahora.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    without provider: Se ha agotado el límite de tu suscripción.
-        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    without when: Tu suscripción de Z.AI se ha agotado por ahora.
-        help: Espera a que el límite se renueve o elige un modelo de otra suscripción.
+    all: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+    provider without a name: El límite de este modelo en tu suscripción de Newer Than This se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+    without provider: Se ha agotado el límite de este modelo.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir otro modelo.
+    without when: El límite de este modelo en tu suscripción de Z.AI se ha agotado por ahora.
+        help: Espera a que el límite se renueve o elige otro modelo.
 
 quota_reserved
     all: Lo que queda de tu suscripción de Z.AI se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
@@ -174,6 +232,14 @@ quota_reserved
         help: Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «Enrutamiento de modelos de IA».
     without provider: Lo que queda de tu suscripción se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
         help: Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «Enrutamiento de modelos de IA».
+
+quota_unknown
+    all: No se sabe cuánto queda de tu suscripción, así que no se usa en este momento.
+        help: Vuelve a intentarlo en unos minutos. Si sigue así, mira la suscripción en «Límites de uso».
+
+requested_speed_unavailable
+    all: Ninguna de tus cuentas puede usar el modelo elegido a la velocidad elegida.
+        help: Elige otra velocidad.
 
 required_feature_missing
     all: Ninguno de los modelos que se pueden usar en este momento tiene todo lo que hace falta para esto.

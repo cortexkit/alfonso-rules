@@ -1,3 +1,23 @@
+account_check_pending = { -ai-model-routing } hesaplarınızın kontrolünü henüz bitirmedi.
+    .help = { $delay ->
+        [missing] Biraz sonra yeniden deneyin.
+       *[other] { $delay } sonra yeniden deneyin.
+    }
+account_choice_changed = Bunun için şu anda bir hesap seçilemedi. Bu bizim hatamız, sizin değil.
+    .help = Yeniden deneyin.
+account_lists_differ = Hem { -ai-model-routing } ayarlarında hem de bunu çalıştıran program için izin verilmiş bir hesap yok.
+    .help = İki yerde de aynı hesaba izin verin.
+account_paused = Bunun için kullanılacak hesap kısa bir süreliğine duraklatıldı.
+    .help = { $delay ->
+        [missing] Daha sonra yeniden deneyin.
+       *[other] { $delay } sonra yeniden deneyin.
+    }
+account_unavailable = Hesaplarınızdan hiçbiri, seçilen modelle bunun için kullanılamıyor.
+    .help = Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
+admission_conflict = Bir hesap seçilirken bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
+    .help = Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+caller_not_allowed = Hesaplarınızdan hiçbirinin bunun için kullanılmasına izin yok.
+    .help = Yeniden oturum açmak bunu değiştirmez. Başka bir model seçin. Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 catalog_not_confirmed = İlk model listesi henüz gelmedi, bu yüzden model sunulmuyor.
     .help = { $computer ->
         [here] Bu bilgisayarın internet bağlantısını kontrol edin. Liste ardından otomatik olarak yüklenir.
@@ -24,6 +44,16 @@ concurrent_limit = Aynı anda çok fazla istek işleniyor, bu yüzden bu istek b
         [missing] İsteklerden biri bitince yeniden deneyin.
        *[other] { $delay } sonra yeniden deneyin.
     }
+credit_exhausted = { $company ->
+        [missing] Kredi bunun için yeterli değil.
+       *[other] { $company } hesabınızdaki kredi bunun için yeterli değil.
+    }
+    .help = { $company ->
+        [missing] Kredi yükleyin veya başka bir model seçin.
+       *[other] Oradan kredi yükleyin veya başka bir model seçin.
+    }
+current_speed_unavailable = Buna aynı hızda devam edilemiyor, çünkü hesaplarınızdan hiçbiri artık bu hızı sunmuyor.
+    .help = Yeniden deneyin veya başka bir hız seçin.
 effort_unavailable = { $provider ->
         [missing] Seçilen modelde, bu model için ayarlanan düşünme düzeyi yok.
        *[other] Seçilen { $provider } modelinde, bu model için ayarlanan düşünme düzeyi yok.
@@ -53,6 +83,8 @@ loading_data = { -ai-model-routing } hâlâ başlatılıyor ve verilerini yükl�
     .help = Biraz sonra yeniden deneyin.
 loading_settings = { -ai-model-routing } hâlâ başlatılıyor ve ayarlarını yüklüyor.
     .help = Biraz sonra yeniden deneyin.
+login_needed = Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
+    .help = Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
 logins_loading = { -ai-model-routing } oturumları ve anahtarları hâlâ yüklüyor.
     .help = Biraz sonra yeniden deneyin.
 logins_missing = { -ai-model-routing } kullanabileceği bir oturum veya anahtar bulamadı.
@@ -80,6 +112,11 @@ model_missing = { $provider ->
        *[other] Seçilen { $provider } modeli, model listesinde yok.
     }
     .help = Başka bir model seçin.
+model_not_in_plan = { $provider ->
+        [missing] Hesabınız seçilen modeli kullanamıyor.
+       *[other] { $provider } hesabınız seçilen modeli kullanamıyor.
+    }
+    .help = Başka bir model seçin veya bu modeli kullanabilen bir hesap ekleyin.
 model_paused = { $provider ->
         [missing] Bunun için kullanılacak model hata verdi, bu yüzden bir süreliğine duraklatıldı.
        *[other] Bunun için kullanılacak { $provider } modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
@@ -115,23 +152,27 @@ provider_verification_required = { $company ->
 quality_unavailable = Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.
     .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 quota_exhausted = { $provider ->
-        [missing] Aboneliğinizin sınırı doldu.
-       *[other] { $provider } aboneliğinizin sınırı şimdilik doldu.
+        [missing] Bu modelin sınırı doldu.
+       *[other] { $provider } aboneliğinizde bu modelin sınırı şimdilik doldu.
     }
     .help = { $when ->
-        [missing] Sınırın sıfırlanmasını bekleyin veya başka bir aboneliğin modelini seçin.
-       *[other] Yeniden kullanabileceğiniz zaman: { $when }. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
+        [missing] Sınırın sıfırlanmasını bekleyin veya başka bir model seçin.
+       *[other] Yeniden kullanabileceğiniz zaman: { $when }. O zamana kadar başka bir model seçebilirsiniz.
     }
 quota_reserved = { $provider ->
         [missing] Aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
        *[other] { $provider } aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
     }
     .help = Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya { -ai-model-routing } ayarlarında ayrılan payı azaltın.
+quota_unknown = Aboneliğinizden ne kadar kaldığı bilinmiyor, bu yüzden abonelik şu anda kullanılmıyor.
+    .help = Birkaç dakika sonra yeniden deneyin. Sorun sürerse { -usage-limits } bölümünde aboneliğinize bakın.
+requested_speed_unavailable = Hesaplarınızdan hiçbiri seçilen modeli seçilen hızda kullanamıyor.
+    .help = Başka bir hız seçin.
 required_feature_missing = Şu anda kullanılabilen modellerden hiçbirinde bunun için gereken her şey yok.
     .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 reset_in_progress = { $provider ->
-        [missing] Aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
-       *[other] { $provider } aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+        [missing] Bu modelin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+       *[other] { $provider } aboneliğinizde bu modelin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
     }
     .help = Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
 runner_unavailable = { $computer ->

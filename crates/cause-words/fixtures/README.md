@@ -6,3 +6,7 @@ own. All names and ids in them are invented.
 
 `quota-wire-v7`: what Usage Limits (`insula`) answers with causes, recorded by its own tests with invented accounts. The list of its causes
 that lies beside them there is `words/insula/causes.json` here.
+
+`route-account-causes-v1`: what AI Model Routing (`striatum`) answers when no account can be used, recorded by its own tests with invented
+accounts. Each pair has the answer as it was without causes (`before`) and with them (`after`). They show what that part itself answers,
+and not what a chat program makes of it.

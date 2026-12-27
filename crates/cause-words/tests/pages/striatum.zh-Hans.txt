@@ -1,3 +1,37 @@
+account_check_pending
+    all: “AI 模型路由”还没有检查完你的账户。
+        help: 请在 1:30 后重试。
+    without delay: “AI 模型路由”还没有检查完你的账户。
+        help: 请稍后重试。
+
+account_choice_changed
+    all: 刚才未能为此选出账户。这是我们的问题，不是你的问题。
+        help: 请重试。
+
+account_lists_differ
+    all: 没有一个账户在“AI 模型路由”的设置中和执行这项工作的程序中都被允许使用。
+        help: 请在这两处允许同一个账户。
+
+account_paused
+    all: 要用的账户暂停使用一小段时间。
+        help: 请在 1:30 后重试。
+    without delay: 要用的账户暂停使用一小段时间。
+        help: 请稍后重试。
+
+account_unavailable
+    all: 你的账户都无法用所选的模型做这件事。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+
+admission_conflict
+    all: 选择账户时出了错。这是我们的问题，不是你的问题。
+        help: 请重试。如果再次出现，请发送一份诊断报告，以便找出原因。
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: 你的账户都不允许用于这件事。
+        help: 重新登录也不会改变这一点。请选择另一个模型。如果再次出现，请发送一份诊断报告，以便找出原因。
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: 还没有收到第一份模型列表，因此没有可用的模型。
         help: 请检查这台电脑的互联网连接。之后会自动加载列表。
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: 同时进行的请求太多，因此这个请求未能开始。
         help: 请等其中一个完成后重试。
 
+credit_exhausted
+    all: 你在 Z.AI 的余额不足以完成这个请求。
+        help: 请在那里充值，或选择另一个模型。
+    provider without a name: 你在 Newer Than This 的余额不足以完成这个请求。
+        help: 请在那里充值，或选择另一个模型。
+    without provider: 余额不足以完成这个请求。
+        help: 请充值，或选择另一个模型。
+
+current_speed_unavailable
+    all: 无法以同样的速度继续，因为你的账户都不再提供这个速度。
+        help: 请重试，或选择另一个速度。
+
 effort_unavailable
     all: 所选的 Z.AI 模型不支持为它设置的思考强度。
         help: 请选择另一个思考强度或另一个模型。
@@ -75,6 +121,10 @@ loading_settings
     all: “AI 模型路由”还在启动，正在加载自己的设置。
         help: 请稍后重试。
 
+login_needed
+    all: 没有可用于所选模型的登录或密钥。
+        help: 请添加一个，或选择已有登录的模型。
+
 logins_loading
     all: “AI 模型路由”还在加载登录和密钥。
         help: 请稍后重试。
@@ -106,6 +156,14 @@ model_missing
         help: 请选择另一个模型。
     without provider: 所选的模型不在模型列表中。
         help: 请选择另一个模型。
+
+model_not_in_plan
+    all: 你的 Z.AI 账户不能使用所选的模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+    provider without a name: 你的 Newer Than This 账户不能使用所选的模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+    without provider: 你的账户不能使用所选的模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
 
 model_paused
     all: 要用的 Z.AI 模型出过错，因此暂停使用一段时间。
@@ -158,14 +216,14 @@ quality_unavailable
         help: 请在“AI 模型路由”的设置中允许更多模型，或登录另一个账户。
 
 quota_exhausted
-    all: 你的 Z.AI 订阅限额暂时用完了。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    provider without a name: 你的 Newer Than This 订阅限额暂时用完了。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    without provider: 你的订阅限额已用完。
-        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    without when: 你的 Z.AI 订阅限额暂时用完了。
-        help: 请等待限额重置，或选择其他订阅中的模型。
+    all: 你的 Z.AI 订阅中，这个模型的限额暂时用完了。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
+    provider without a name: 你的 Newer Than This 订阅中，这个模型的限额暂时用完了。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
+    without provider: 这个模型的限额已用完。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他模型。
+    without when: 你的 Z.AI 订阅中，这个模型的限额暂时用完了。
+        help: 请等待限额重置，或选择其他模型。
 
 quota_reserved
     all: 你的 Z.AI 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
@@ -174,6 +232,14 @@ quota_reserved
         help: 请等待限额重置，选择另一个模型，或在“AI 模型路由”的设置中减少预留的用量。
     without provider: 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
         help: 请等待限额重置，选择另一个模型，或在“AI 模型路由”的设置中减少预留的用量。
+
+quota_unknown
+    all: 无法得知你的订阅还剩多少用量，因此目前没有使用它。
+        help: 请几分钟后重试。如果一直这样，请在“用量限额”中查看这个订阅。
+
+requested_speed_unavailable
+    all: 你的账户都无法以所选的速度使用所选的模型。
+        help: 请选择另一个速度。
 
 required_feature_missing
     all: 目前可用的模型都不具备这件事所需的全部功能。

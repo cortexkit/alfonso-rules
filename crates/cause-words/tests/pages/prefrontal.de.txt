@@ -94,10 +94,13 @@ chat_was_replaced
 computer_starts_nothing
     all: Ein anderer deiner Computer hat diesen ersetzt, deshalb startet hier nichts.
         help: Nutze deine Fonsos auf dem anderen Computer oder behalte diesen als neuen Computer.
+        command: ck callosum keep-as-new
     on studio: Ein anderer deiner Computer hat studio ersetzt, deshalb startet dort nichts.
         help: Nutze deine Fonsos auf dem anderen Computer oder behalte studio als neuen Computer.
+        command: ck callosum keep-as-new
     on one without a name: Ein anderer deiner Computer hat den Computer ersetzt, deshalb startet dort nichts.
         help: Nutze deine Fonsos auf dem anderen Computer oder behalte den ersetzten als neuen Computer.
+        command: ck callosum keep-as-new
 
 confirmation_not_ready
     all: „Bestätige, dass du es bist“ kann noch nicht angezeigt werden.

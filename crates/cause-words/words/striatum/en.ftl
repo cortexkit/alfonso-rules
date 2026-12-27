@@ -1,5 +1,37 @@
 # Many of these stand below a message that couldn't go out, so what is said to be tried again is that message. No sentence may sound as if
 # the message went out later by itself. The list of models is what the Model Catalog offers.
+
+# The first check after a start, or the list of accounts is being read anew.
+account_check_pending = { -ai-model-routing } hasn’t finished checking your accounts yet.
+    .help = { $delay ->
+        [missing] Try again in a moment.
+       *[other] Try again in { $delay }.
+    }
+# Two requests met, and the chat has another account than the program thought. The person did nothing wrong, and one more try is enough.
+account_choice_changed = No account could be chosen for this just now. That’s our mistake, not yours.
+    .help = Try again.
+# Two settings, each with accounts of its own: what the program that does the work may use, and what this part may choose.
+account_lists_differ = No account is allowed both in the settings of { -ai-model-routing } and for the program that runs this.
+    .help = Allow the same account in both places.
+# The account gets no requests for a short time, for example because some have failed. The pause ends by itself, but the
+# request doesn’t go out then.
+account_paused = The account for this is paused for a short time.
+    .help = { $delay ->
+        [missing] Try again later.
+       *[other] Try again in { $delay }.
+    }
+# For example, the account is of a kind that this request may not use.
+account_unavailable = None of your accounts can be used for this with the chosen model.
+    .help = Choose another model, or add an account that has it.
+# A fault of ours: a program used one number for two requests. No sentence speaks of numbers, because nobody can do anything with that.
+admission_conflict = Something went wrong while an account was being chosen. That’s our mistake, not yours.
+    .help = If this happens again, send a diagnostic report, so that the cause can be found.
+    .command = ck doctor --issue
+# Either the program that asked may not have an account, or the provider doesn’t let the accounts do this. So the sentence says only what is
+# true for both.
+caller_not_allowed = None of your accounts may be used for this.
+    .help = Signing in again won’t change that. Choose another model. If this happens again, send a diagnostic report, so that the cause can be found.
+    .command = ck doctor --issue
 catalog_not_confirmed = The first list of models isn’t there yet, so no models are offered.
     .help = { $computer ->
         [here] Check the internet connection of this computer. The list is loaded by itself then.
@@ -28,6 +60,19 @@ concurrent_limit = Too many requests are running at once, so this one couldn’t
         [missing] Try again when one of them has finished.
        *[other] Try again in { $delay }.
     }
+# There can still be some credit, only not enough for this one request. So no form says that it’s used up.
+credit_exhausted = { $company ->
+        [missing] There isn’t enough credit for this.
+       *[other] Your credit with { $company } isn’t enough for this.
+    }
+    .help = { $company ->
+        [missing] Top it up, or choose another model.
+       *[other] Top it up there, or choose another model.
+    }
+# This and requested_speed_unavailable are about the fast and the ordinary speed of a model. Here an answer or other work has begun already,
+# and its speed doesn’t change on the way.
+current_speed_unavailable = This can’t go on at the same speed, because none of your accounts offers that speed any more.
+    .help = Try again, or choose another speed.
 effort_unavailable = { $provider ->
         [missing] The chosen model doesn’t have the thinking effort that’s set for it.
        *[other] The chosen { $provider } model doesn’t have the thinking effort that’s set for it.
@@ -60,6 +105,8 @@ loading_data = { -ai-model-routing } is still starting and loading its data.
     .help = Try again in a moment.
 loading_settings = { -ai-model-routing } is still starting and loading its settings.
     .help = Try again in a moment.
+login_needed = There’s no sign-in or key that can be used for the chosen model.
+    .help = Add one, or choose a model that you have a sign-in for.
 logins_loading = { -ai-model-routing } is still loading its sign-ins and keys.
     .help = Try again in a moment.
 logins_missing = { -ai-model-routing } found no sign-in and no key that it can use.
@@ -90,6 +137,12 @@ model_missing = { $provider ->
        *[other] The chosen { $provider } model isn’t in the list of models.
     }
     .help = Choose another model.
+# The provider has said that this account can’t have the model.
+model_not_in_plan = { $provider ->
+        [missing] Your account can’t use the chosen model.
+       *[other] Your account for { $provider } can’t use the chosen model.
+    }
+    .help = Choose another model, or add an account that has it.
 # Some requests to the model have failed, so it gets none for a short time. The pause ends by itself, but the request doesn’t go out then.
 model_paused = { $provider ->
         [missing] The model for this had errors, so it’s paused for a while.
@@ -130,13 +183,15 @@ provider_verification_required = { $company ->
     }
 quality_unavailable = No model that can be used right now is good enough for this.
     .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
+# Some plans have a limit of their own for one family of models. It can be used up while the plan has a lot left, so no form says that the plan
+# is used up.
 quota_exhausted = { $provider ->
-        [missing] Your plan’s limit is used up.
-       *[other] Your plan for { $provider } is used up for now.
+        [missing] The limit for this model is used up.
+       *[other] The limit for this model in your plan for { $provider } is used up for now.
     }
     .help = { $when ->
-        [missing] Wait for the reset, or choose a model of another plan.
-       *[other] It’s there again at { $when }. Until then, you can choose a model of another plan.
+        [missing] Wait for the reset, or choose another model.
+       *[other] It’s there again at { $when }. Until then, you can choose another model.
     }
 # The person has set a share of the plan that background work doesn’t touch. A model that somebody chooses by name may still use it.
 quota_reserved = { $provider ->
@@ -144,12 +199,17 @@ quota_reserved = { $provider ->
        *[other] What’s left of your plan for { $provider } is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
     }
     .help = Wait for the reset, choose another model, or keep less free in the settings of { -ai-model-routing }.
+# Usage Limits has no figures that can be used. That says nothing about the sign-in, so no form speaks of one.
+quota_unknown = It isn’t known how much of your plan is left, so the plan isn’t used at the moment.
+    .help = Try again in a few minutes. If this lasts, look at the plan in { -usage-limits }.
+requested_speed_unavailable = None of your accounts can use the chosen model at the chosen speed.
+    .help = Choose another speed.
 required_feature_missing = No model that can be used right now has everything that this needs.
     .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
 # A saved reset is one that the provider lets the person keep and use later. It’s used by itself here, because a setting allows it.
 reset_in_progress = { $provider ->
-        [missing] Your plan is used up, so a saved reset is being used right now.
-       *[other] Your plan for { $provider } is used up, so a saved reset is being used right now.
+        [missing] The limit for this model is used up, so a saved reset is being used right now.
+       *[other] The limit for this model in your plan for { $provider } is used up, so a saved reset is being used right now.
     }
     .help = It makes the limits start anew. Try again in a moment.
 runner_unavailable = { $computer ->

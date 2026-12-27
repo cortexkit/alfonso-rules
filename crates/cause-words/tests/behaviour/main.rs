@@ -6,6 +6,7 @@ mod hostile;
 mod joined;
 mod pages;
 mod refused;
+mod routing;
 mod samples;
 mod system;
 mod told;

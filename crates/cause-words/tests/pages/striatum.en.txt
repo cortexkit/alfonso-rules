@@ -1,3 +1,37 @@
+account_check_pending
+    all: AI Model Routing hasn’t finished checking your accounts yet.
+        help: Try again in 1:30.
+    without delay: AI Model Routing hasn’t finished checking your accounts yet.
+        help: Try again in a moment.
+
+account_choice_changed
+    all: No account could be chosen for this just now. That’s our mistake, not yours.
+        help: Try again.
+
+account_lists_differ
+    all: No account is allowed both in the settings of AI Model Routing and for the program that runs this.
+        help: Allow the same account in both places.
+
+account_paused
+    all: The account for this is paused for a short time.
+        help: Try again in 1:30.
+    without delay: The account for this is paused for a short time.
+        help: Try again later.
+
+account_unavailable
+    all: None of your accounts can be used for this with the chosen model.
+        help: Choose another model, or add an account that has it.
+
+admission_conflict
+    all: Something went wrong while an account was being chosen. That’s our mistake, not yours.
+        help: Try again. If this happens again, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+
+caller_not_allowed
+    all: None of your accounts may be used for this.
+        help: Signing in again won’t change that. Choose another model. If this happens again, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+
 catalog_not_confirmed
     all: The first list of models isn’t there yet, so no models are offered.
         help: Check the internet connection of this computer. The list is loaded by itself then.
@@ -38,6 +72,18 @@ concurrent_limit
     without delay: Too many requests are running at once, so this one couldn’t start.
         help: Try again when one of them has finished.
 
+credit_exhausted
+    all: Your credit with Z.AI isn’t enough for this.
+        help: Top it up there, or choose another model.
+    provider without a name: Your credit with Newer Than This isn’t enough for this.
+        help: Top it up there, or choose another model.
+    without provider: There isn’t enough credit for this.
+        help: Top it up, or choose another model.
+
+current_speed_unavailable
+    all: This can’t go on at the same speed, because none of your accounts offers that speed any more.
+        help: Try again, or choose another speed.
+
 effort_unavailable
     all: The chosen Z.AI model doesn’t have the thinking effort that’s set for it.
         help: Choose another effort or another model.
@@ -75,6 +121,10 @@ loading_settings
     all: AI Model Routing is still starting and loading its settings.
         help: Try again in a moment.
 
+login_needed
+    all: There’s no sign-in or key that can be used for the chosen model.
+        help: Add one, or choose a model that you have a sign-in for.
+
 logins_loading
     all: AI Model Routing is still loading its sign-ins and keys.
         help: Try again in a moment.
@@ -106,6 +156,14 @@ model_missing
         help: Choose another model.
     without provider: The chosen model isn’t in the list of models.
         help: Choose another model.
+
+model_not_in_plan
+    all: Your account for Z.AI can’t use the chosen model.
+        help: Choose another model, or add an account that has it.
+    provider without a name: Your account for Newer Than This can’t use the chosen model.
+        help: Choose another model, or add an account that has it.
+    without provider: Your account can’t use the chosen model.
+        help: Choose another model, or add an account that has it.
 
 model_paused
     all: The Z.AI model for this had errors, so it’s paused for a while.
@@ -158,14 +216,14 @@ quality_unavailable
         help: Allow more models in the settings of AI Model Routing, or sign in to another account.
 
 quota_exhausted
-    all: Your plan for Z.AI is used up for now.
-        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    provider without a name: Your plan for Newer Than This is used up for now.
-        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    without provider: Your plan’s limit is used up.
-        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    without when: Your plan for Z.AI is used up for now.
-        help: Wait for the reset, or choose a model of another plan.
+    all: The limit for this model in your plan for Z.AI is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose another model.
+    provider without a name: The limit for this model in your plan for Newer Than This is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose another model.
+    without provider: The limit for this model is used up.
+        help: It’s there again at 09:00. Until then, you can choose another model.
+    without when: The limit for this model in your plan for Z.AI is used up for now.
+        help: Wait for the reset, or choose another model.
 
 quota_reserved
     all: What’s left of your plan for Z.AI is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
@@ -174,6 +232,14 @@ quota_reserved
         help: Wait for the reset, choose another model, or keep less free in the settings of AI Model Routing.
     without provider: What’s left of your plan is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
         help: Wait for the reset, choose another model, or keep less free in the settings of AI Model Routing.
+
+quota_unknown
+    all: It isn’t known how much of your plan is left, so the plan isn’t used at the moment.
+        help: Try again in a few minutes. If this lasts, look at the plan in Usage Limits.
+
+requested_speed_unavailable
+    all: None of your accounts can use the chosen model at the chosen speed.
+        help: Choose another speed.
 
 required_feature_missing
     all: No model that can be used right now has everything that this needs.

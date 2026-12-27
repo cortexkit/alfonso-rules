@@ -94,10 +94,13 @@ chat_was_replaced
 computer_starts_nothing
     all: Un autre de vos ordinateurs a remplacé celui-ci, donc rien ne démarre ici.
         help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui-ci comme nouvel ordinateur.
+        command: ck callosum keep-as-new
     on studio: Un autre de vos ordinateurs a remplacé studio, donc rien n’y démarre.
         help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez studio comme nouvel ordinateur.
+        command: ck callosum keep-as-new
     on one without a name: Un autre de vos ordinateurs a remplacé l’ordinateur, donc rien n’y démarre.
         help: Utilisez vos Fonsos sur l’autre ordinateur, ou gardez celui qui a été remplacé comme nouvel ordinateur.
+        command: ck callosum keep-as-new
 
 confirmation_not_ready
     all: « Confirmez que c’est vous » ne peut pas encore s’afficher.

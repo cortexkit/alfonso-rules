@@ -81,6 +81,57 @@ fn a_quote_cannot_end_itself() {
 }
 
 #[test]
+fn a_quote_list_has_one_pair_of_marks_per_quote() {
+    let read = |language, filling: Filling| {
+        text(&Sentence {
+            language,
+            pieces: filling.pieces().to_vec(),
+        })
+    };
+    let english = Language::English;
+    assert_eq!(
+        read(english, Filling::quotes(english, ["A", "B", "C"]).unwrap()),
+        "“A”, “B” and “C”"
+    );
+    assert_eq!(
+        read(
+            english,
+            Filling::first_quotes(english, ["A", "B”"], 3).unwrap()
+        ),
+        "“A”, “B’” and 3 more"
+    );
+    let french = Language::French;
+    assert_eq!(
+        read(french, Filling::quotes(french, ["A", "B"]).unwrap()),
+        "«\u{202f}A\u{202f}» et «\u{202f}B\u{202f}»"
+    );
+    assert_eq!(Filling::quotes(english, ["\u{200b}\n"]), None);
+}
+
+#[test]
+fn a_mark_stays_with_its_name_and_not_its_identity() {
+    let named = Filling::name_with_mark(
+        "studio\n",
+        "\u{202e}ab12\u{200b}",
+        Of::Computer,
+        Some("computer-1"),
+    )
+    .unwrap();
+    assert_eq!(
+        named.pieces(),
+        [Piece::Name {
+            text: "studio · ab12".to_owned(),
+            of: Of::Computer,
+            id: Some("computer-1".to_owned())
+        }]
+    );
+    assert_eq!(
+        Filling::name_with_mark("\n\u{200b}", "ab12", Of::Computer, None),
+        None
+    );
+}
+
+#[test]
 fn a_currency_is_three_letters() {
     assert!(Filling::money(1, "USD").is_some());
     for wrong in ["", "usd", "US", "USDT", "U\nD", "€"] {

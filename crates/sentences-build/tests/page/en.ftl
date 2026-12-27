@@ -40,3 +40,10 @@ unreachable = The other computer can’t be reached.
 driver-old = The driver is too old.
     .help = Install a newer one.
     .link = https://example.com/drivers?for=cards
+
+wait = Time left: { COUNTDOWN($until) }.
+this-device = Use { WORDS($device, -this-device) }.
+device-title = { $device ->
+    [phone] Phone
+   *[computer] Computer
+}

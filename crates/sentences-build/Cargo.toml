@@ -9,6 +9,7 @@ publish.workspace = true
 
 [dependencies]
 fluent-syntax = "0.12"
+serde_json.workspace = true
 sentences.workspace = true
 
 [lints]

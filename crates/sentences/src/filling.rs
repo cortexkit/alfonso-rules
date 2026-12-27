@@ -55,6 +55,20 @@ impl Filling {
         }))
     }
 
+    /// A name followed by a mark that distinguishes it from others with the same name. The whole piece is still one name.
+    pub fn name_with_mark(text: &str, mark: &str, of: Of, id: Option<&str>) -> Option<Self> {
+        let text = outside(text)?;
+        let text = match outside(mark) {
+            Some(mark) => format!("{text} · {mark}"),
+            None => text,
+        };
+        Some(Self::of(Piece::Name {
+            text,
+            of,
+            id: id.map(str::to_owned),
+        }))
+    }
+
     /// Several names with the language's words between them: "A, B and C". Names that can't be seen are left out, and `None`
     /// comes if none is left. The sentence can choose its form by their number.
     pub fn names<'a>(
@@ -72,6 +86,30 @@ impl Filling {
         of: Of,
     ) -> Option<Self> {
         Self::row(language, names, of, false)
+    }
+
+    /// A list of names that already carry their identities, and how many names were left out. A neutral word from
+    /// [`Filling::unnamed`] can stand where the app doesn't know a name.
+    pub fn named_list(language: Language, names: Vec<Self>, more: u64) -> Option<Self> {
+        let (last, others) = names.split_last()?;
+        let [Piece::Name { text, .. } | Piece::Words(text)] = last.pieces() else {
+            return None;
+        };
+        let (before_last, before) = language.between_names(text);
+        let last_index = others.len();
+        let mut pieces = Vec::new();
+        for (at, name) in names.into_iter().enumerate() {
+            if at > 0 {
+                let join = if at == last_index && more == 0 {
+                    before_last
+                } else {
+                    before
+                };
+                pieces.push(Piece::Words(join.to_owned()));
+            }
+            pieces.extend(name.pieces);
+        }
+        Some(Self::end_list(language, pieces, last_index, more))
     }
 
     fn row<'a>(
@@ -117,6 +155,8 @@ impl Filling {
             .map(|ch| match ch {
                 _ if ch == marks.open => marks.inner_open,
                 _ if ch == marks.close => marks.inner_close,
+                '‹' if language == Language::English => marks.inner_open,
+                '›' if language == Language::English => marks.inner_close,
                 _ => ch,
             })
             .collect();
@@ -124,6 +164,83 @@ impl Filling {
             text,
             from: from.and_then(outside),
         }))
+    }
+
+    /// Several quotes with the language's marks and joining words: “A”, “B” and “C”. Unreadable quotes are left out.
+    pub fn quotes<'a>(
+        language: Language,
+        quotes: impl IntoIterator<Item = &'a str>,
+    ) -> Option<Self> {
+        Self::quote_row(language, quotes, 0)
+    }
+
+    /// The beginning of a longer row, with the number left out: “A”, “B” and 3 more.
+    pub fn first_quotes<'a>(
+        language: Language,
+        quotes: impl IntoIterator<Item = &'a str>,
+        more: u64,
+    ) -> Option<Self> {
+        Self::quote_row(language, quotes, more)
+    }
+
+    fn quote_row<'a>(
+        language: Language,
+        quotes: impl IntoIterator<Item = &'a str>,
+        more: u64,
+    ) -> Option<Self> {
+        let quotes: Vec<_> = quotes
+            .into_iter()
+            .filter_map(|text| Self::quote(language, text, None))
+            .collect();
+        let (last, others) = quotes.split_last()?;
+        let [Piece::Quote { text, .. }] = last.pieces() else {
+            return None;
+        };
+        let (before_last, before) = language.between_names(text);
+        let last_index = others.len();
+        let marks = language.quotes();
+        let space = if language == Language::French {
+            "\u{202f}"
+        } else {
+            ""
+        };
+        let mut pieces = Vec::new();
+        let mut words = format!("{}{space}", marks.open);
+        for (at, quote) in quotes.into_iter().enumerate() {
+            pieces.push(Piece::Words(std::mem::take(&mut words)));
+            pieces.extend(quote.pieces);
+            words = format!("{space}{}", marks.close);
+            if at < last_index {
+                words.push_str(if at + 1 == last_index && more == 0 {
+                    before_last
+                } else {
+                    before
+                });
+                words.push(marks.open);
+                words.push_str(space);
+            }
+        }
+        pieces.push(Piece::Words(words));
+        Some(Self::end_list(language, pieces, last_index, more))
+    }
+
+    fn end_list(language: Language, mut pieces: Vec<Piece>, last_index: usize, more: u64) -> Self {
+        if more != 0 {
+            let (before, after) = language.more_words(more);
+            if let Some(Piece::Words(words)) = pieces.last_mut() {
+                words.push_str(before);
+            } else {
+                pieces.push(Piece::Words(before.to_owned()));
+            }
+            pieces.push(Piece::Count(more));
+            if !after.is_empty() {
+                pieces.push(Piece::Words(after.to_owned()));
+            }
+        }
+        Self {
+            pieces,
+            picks: Picks::Count((last_index as u64 + 1).saturating_add(more)),
+        }
     }
 
     /// The app's own words, from another sentence.
@@ -173,6 +290,11 @@ impl Filling {
             at,
             form: TimeForm::Moment,
         })
+    }
+
+    /// The deadline on the app's steady clock. The app shows how long is left before that deadline.
+    pub fn countdown(until: Millis) -> Self {
+        Self::of(Piece::Countdown { until })
     }
 
     /// How long something takes.

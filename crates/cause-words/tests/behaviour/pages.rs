@@ -405,6 +405,7 @@ fn shown(sentence: &Sentence) -> String {
                 TimeForm::Left => "2:30",
             }),
             Piece::Duration(_) => out.push_str("1:30"),
+            Piece::Countdown { .. } => unreachable!("a cause has no steady-clock countdown"),
         }
     }
     out

@@ -149,6 +149,8 @@ pub enum Kind<S> {
     Place,
     /// Several of these words, each named by a term in the sentence.
     Choices(Vec<S>),
+    /// A deadline on the app's steady clock.
+    Countdown,
 }
 
 impl<S> Kind<S> {
@@ -168,6 +170,7 @@ impl<S> Kind<S> {
             Self::Any => 10,
             Self::Place => 11,
             Self::Choices(_) => 12,
+            Self::Countdown => 13,
         }
     }
 }
@@ -362,6 +365,7 @@ impl<'a> Entry<'a> {
                 9 => Kind::Duration,
                 10 => Kind::Any,
                 11 => Kind::Place,
+                13 => Kind::Countdown,
                 _ => return None,
             };
             wants.push(Wanted {
@@ -577,6 +581,11 @@ impl Laid<'_> {
         let value = values.get(which)?.as_ref()?;
         if value.pieces.is_empty() {
             return None;
+        }
+        match (form, value.pieces.as_slice()) {
+            (0, [Piece::Countdown { .. }]) => return None,
+            (3, [Piece::Countdown { .. }]) | (1 | 2, [Piece::Time { .. }]) | (0, _) => {}
+            _ => return None,
         }
         if let Some(shows) = self.shows.get_mut(which) {
             *shows = true;

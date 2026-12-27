@@ -1,7 +1,7 @@
 //! Calls the functions that a build makes for a folder without a list. The test program `behaviour` checks that `words.rs` is what
 //! the build writes today.
 
-use sentences::{Filling, Language, Of, Where, text};
+use sentences::{Filling, Language, Of, Piece, Where, text};
 
 mod words {
     include!("words.rs");
@@ -25,7 +25,7 @@ fn a_function_takes_what_its_sentence_needs() {
         text(&said.says),
         "Kasa içinde OpenAI için 3 anahtar kayıtlı."
     );
-    // Spanish has no help for it, so all of it is English.
+    // Spanish has no files at all, so the page reads in English.
     assert_eq!(
         page::keys_saved(Language::Spanish, 3, name("X"))
             .says
@@ -65,6 +65,48 @@ fn a_function_takes_what_its_sentence_needs() {
         text(&page::answered(Language::English, Some(unnamed))),
         "A computer that you didn’t name answered."
     );
+}
+
+#[test]
+fn one_choice_type_names_a_device_in_many_sentences() {
+    use words::Device;
+
+    let device = Device::Phone;
+    assert_eq!(
+        text(&page::device_title(Language::English, device)),
+        "Phone"
+    );
+    assert_eq!(
+        text(&page::device_title(Language::Turkish, Device::Computer)),
+        "Computer"
+    );
+    assert_eq!(
+        text(&page::this_device(Language::English, Device::Computer)),
+        "Use this computer."
+    );
+    assert_eq!(
+        text(&page::this_device(Language::Turkish, device)),
+        "Use that phone."
+    );
+}
+
+#[test]
+fn a_countdown_does_not_read_the_wall_clock() {
+    let since_boot = 17;
+    let sentence = page::wait(Language::English, since_boot);
+    assert_eq!(text(&sentence), "Time left: <left until 17>.");
+    assert!(matches!(
+        sentence.pieces.as_slice(),
+        [
+            Piece::Words(_),
+            Piece::Countdown { until: 17 },
+            Piece::Words(_)
+        ]
+    ));
+    assert!(matches!(
+        page::ends(Language::English, 5).pieces.as_slice(),
+        [_, Piece::Time { .. }, _, Piece::Time { .. }, _]
+    ));
 }
 
 #[test]

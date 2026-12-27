@@ -4,7 +4,7 @@ use std::{collections::BTreeMap, fmt::Write as _};
 
 use sentences::{Kind, Wanted};
 
-use crate::{Folder, Listed, Problem, files::File};
+use crate::{Folder, Listed, Problem, choices::Choices, files::File};
 
 /// The words that Rust keeps for itself, and `language`, which every function takes first.
 const TAKEN: [&str; 53] = [
@@ -86,8 +86,20 @@ impl Module {
     }
 }
 
-pub(crate) fn write(modules: &[Module], places: &BTreeMap<&str, usize>) -> String {
+pub(crate) fn write(
+    modules: &[Module],
+    choices: &Choices,
+    places: &BTreeMap<&str, usize>,
+) -> String {
     let mut out = String::new();
+    for (name, options) in choices {
+        write_choice(
+            &mut out,
+            &camel(name),
+            options,
+            &format!("The words that a sentence can choose by for `{name}`."),
+        );
+    }
     for module in modules {
         // Writing into a String can't fail.
         let _ = write!(
@@ -100,7 +112,7 @@ pub(crate) fn write(modules: &[Module], places: &BTreeMap<&str, usize>) -> Strin
         for function in &module.functions {
             let key = format!("{}/{}", module.name, function.id);
             if let Some(place) = places.get(key.as_str()) {
-                write_function(&mut out, function, *place);
+                write_function(&mut out, function, choices, *place);
             }
         }
         out.push_str("}\n");
@@ -108,7 +120,7 @@ pub(crate) fn write(modules: &[Module], places: &BTreeMap<&str, usize>) -> Strin
     out
 }
 
-fn write_function(out: &mut String, function: &Function, place: usize) {
+fn write_function(out: &mut String, function: &Function, choices: &Choices, place: usize) {
     let name = snake(&function.id);
     let mut arguments = String::new();
     let mut fillings = String::new();
@@ -122,13 +134,25 @@ fn write_function(out: &mut String, function: &Function, place: usize) {
                 "::sentences::Millis".to_owned(),
                 "::sentences::Filling::time",
             ),
+            Kind::Countdown => (
+                "::sentences::Millis".to_owned(),
+                "::sentences::Filling::countdown",
+            ),
             Kind::Place => (
                 "::sentences::Where".to_owned(),
                 "::sentences::Filling::place",
             ),
+            Kind::Choice(_) if choices.contains_key(&value.name) => {
+                (format!("super::{}", camel(&value.name)), "")
+            }
             Kind::Choice(options) => {
                 let kind = format!("{}{}", camel(&function.id), camel(&value.name));
-                write_choice(out, &kind, options, &function.id, &value.name);
+                write_choice(
+                    out,
+                    &kind,
+                    options,
+                    &format!("What `{}` chooses by `{}`.", function.id, value.name),
+                );
                 (kind, "")
             }
             _ => ("::sentences::Filling".to_owned(), ""),
@@ -165,17 +189,17 @@ fn write_function(out: &mut String, function: &Function, place: usize) {
     );
 }
 
-fn write_choice(out: &mut String, kind: &str, options: &[String], id: &str, value: &str) {
+fn write_choice(out: &mut String, kind: &str, options: &[String], doc: &str) {
     let _ = write!(
         out,
-        "/// What `{id}` chooses by `{value}`.\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub enum {kind} {{\n"
+        "/// {doc}\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub enum {kind} {{\n"
     );
     for option in options {
         let _ = writeln!(out, "    /// `{option}`\n    {},", camel(option));
     }
     let _ = write!(
         out,
-        "}}\nimpl {kind} {{\n    const fn word(self) -> &'static str {{\n        match self {{\n"
+        "}}\nimpl {kind} {{\n    /// The word as it is written in the files.\n    #[must_use]\n    pub const fn word(self) -> &'static str {{\n        match self {{\n"
     );
     for option in options {
         let _ = writeln!(out, "            Self::{} => {option:?},", camel(option));
@@ -183,7 +207,7 @@ fn write_choice(out: &mut String, kind: &str, options: &[String], id: &str, valu
     out.push_str("        }\n    }\n}\n");
 }
 
-fn can_be_rust(name: &str) -> bool {
+pub(crate) fn can_be_rust(name: &str) -> bool {
     let mut letters = name.bytes();
     letters
         .next()
@@ -196,7 +220,7 @@ fn snake(name: &str) -> String {
     name.replace('-', "_")
 }
 
-fn camel(name: &str) -> String {
+pub(crate) fn camel(name: &str) -> String {
     let words = name.split(['-', '_']);
     words
         .flat_map(|word| {

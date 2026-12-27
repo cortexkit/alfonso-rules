@@ -123,7 +123,14 @@ pub fn known_name(of: Of, id: &str, language: Language) -> Option<String> {
         Of::Provider => same_everywhere("provider", id).map(str::to_owned),
         Of::Program => same_everywhere("program", id).map(str::to_owned),
         Of::Module => part(id, language),
-        Of::Fonso | Of::Computer | Of::Project | Of::Model | Of::Other => None,
+        Of::Fonso
+        | Of::Computer
+        | Of::Project
+        | Of::Model
+        | Of::Other
+        | Of::Workspace
+        | Of::Plugin
+        | Of::Address => None,
     }
 }
 

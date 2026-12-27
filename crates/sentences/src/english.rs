@@ -31,6 +31,7 @@ pub fn english(sentence: &Sentence, zone: EnglishZone) -> String {
             Piece::Money { nanos, currency } => out.write_str(&money(*nanos, currency)),
             Piece::Time { at, form } => out.write_str(&moment(*at, *form, zone)),
             Piece::Duration(millis) => out.write_str(&span(*millis)),
+            Piece::Countdown { until } => write!(out, "<left until {until}>"),
         };
     }
     out

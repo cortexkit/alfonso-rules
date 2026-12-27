@@ -42,12 +42,23 @@ fn marks(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
     ];
     let own = language.quotes();
     let its = [own.open, own.close, own.inner_open, own.inner_close, '’'];
-    let mut is_open = false;
+    let mut open = None;
     let mut partners = Vec::new();
     for (at, sign) in signs.iter().enumerate() {
         match *sign {
             Sign::Letter('\'') => {
                 wrong.push("`'` is a mark for programs; an apostrophe is `’`".to_owned());
+            }
+            // The English approval page uses single angle quotes around the title of a worker's task.
+            Sign::Letter('‹') if language == Language::English => {
+                if open.replace(('‹', '›')).is_some() {
+                    partners.push("`‹` has no partner in the same branch".to_owned());
+                }
+            }
+            Sign::Letter('›') if language == Language::English => {
+                if open.take() != Some(('‹', '›')) {
+                    partners.push("`›` has no partner in the same branch".to_owned());
+                }
             }
             Sign::Letter(letter) if ALL.contains(&letter) && !its.contains(&letter) => {
                 wrong.push(format!(
@@ -55,11 +66,15 @@ fn marks(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
                     own.open, own.close, own.inner_open, own.inner_close
                 ));
             }
-            Sign::Letter(letter) if letter == own.open || letter == own.close => {
-                if is_open == (letter == own.open) {
+            Sign::Letter(letter) if letter == own.open => {
+                if open.replace((own.open, own.close)).is_some() {
                     partners.push(format!("`{letter}` has no partner in the same branch"));
                 }
-                is_open = letter == own.open;
+            }
+            Sign::Letter(letter) if letter == own.close => {
+                if open.take() != Some((own.open, own.close)) {
+                    partners.push(format!("`{letter}` has no partner in the same branch"));
+                }
             }
             Sign::Quote => {
                 let is_space = |sign: &&Sign| matches!(sign, Sign::Letter(NARROW | NO_BREAK));
@@ -77,8 +92,8 @@ fn marks(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
             _ => {}
         }
     }
-    if is_open {
-        partners.push(format!("`{}` has no partner in the same branch", own.open));
+    if let Some((open, _)) = open {
+        partners.push(format!("`{open}` has no partner in the same branch"));
     }
     // Where another language's mark stands, its partner is missing, too, and one message is enough.
     if wrong.is_empty() {

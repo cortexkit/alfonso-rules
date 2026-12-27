@@ -7,7 +7,7 @@ use fluent_syntax::ast::{
 };
 use sentences::{Kind, Language, Of, Plural, Wanted, layout};
 
-use crate::{Phrase, Problem, files::File, marks, terms::Terms};
+use crate::{Phrase, Problem, choices::Choices, files::File, marks, terms::Terms};
 
 /// A message, checked.
 #[derive(Default)]
@@ -69,6 +69,7 @@ pub(crate) fn compile(
     terms: &Terms,
     problems: &mut Vec<Problem>,
     phrase: Option<&Phrase>,
+    choices: Option<&Choices>,
 ) -> Compiled {
     let mut writer = Writer {
         file,
@@ -77,6 +78,7 @@ pub(crate) fn compile(
         problems,
         uses: BTreeMap::new(),
         phrase: phrase.is_some(),
+        choices,
     };
     let mut compiled = Compiled::default();
     match &message.value {
@@ -159,6 +161,7 @@ struct Writer<'a> {
     problems: &'a mut Vec<Problem>,
     uses: BTreeMap<usize, &'static str>,
     phrase: bool,
+    choices: Option<&'a Choices>,
 }
 
 impl Writer<'_> {
@@ -310,12 +313,13 @@ impl Writer<'_> {
                         line,
                     )?;
                     let wanted = self.values.get(which)?;
-                    let Kind::Choices(options) = &wanted.kind else {
-                        self.report(
-                            name,
-                            format!("`WORDS` needs a set of words, and `${name}` isn’t one"),
-                        );
-                        return None;
+                    let (options, is_one_word) = match &wanted.kind {
+                        Kind::Choices(options) => (options, false),
+                        Kind::Choice(options) if self.shared(name) => (options, true),
+                        _ => {
+                            self.report(name, format!("`WORDS` needs a set of words or a shared choice, and `${name}` isn’t one"));
+                            return None;
+                        }
                     };
                     if states.get(&which) == Some(&State::Hidden)
                         || wanted.is_optional && !states.contains_key(&which)
@@ -327,6 +331,15 @@ impl Writer<'_> {
                         return None;
                     }
                     return match self.terms.words(self.file.language, term.name, options) {
+                        Ok(texts) if is_one_word => Some(Node::Choose(
+                            which,
+                            options
+                                .iter()
+                                .cloned()
+                                .zip(texts)
+                                .map(|(word, text)| (Branch::Word(word), vec![Node::Words(text)]))
+                                .collect(),
+                        )),
                         Ok(options) => Some(Node::Choices(which, options)),
                         Err(says) => {
                             self.report(term.name, says);
@@ -412,14 +425,22 @@ impl Writer<'_> {
         self.uses.entry(which).or_insert(name);
         let kind = self.values.get(which).map(|value| &value.kind);
         let form = match (function, kind) {
+            (None, Some(Kind::Countdown)) => {
+                self.report(
+                    name,
+                    format!("`${name}` is a countdown; write `COUNTDOWN(${name})`"),
+                );
+                return None;
+            }
             (None, _) | (Some("NUMBER"), Some(Kind::Count)) => 0,
             (Some("DAY"), Some(Kind::Time)) => 1,
             (Some("LEFT"), Some(Kind::Time)) => 2,
-            (Some(function @ ("NUMBER" | "DAY" | "LEFT")), _) => {
-                let wanted = if function == "NUMBER" {
-                    "a number"
-                } else {
-                    "a time"
+            (Some("COUNTDOWN"), Some(Kind::Countdown)) => 3,
+            (Some(function @ ("NUMBER" | "DAY" | "LEFT" | "COUNTDOWN")), _) => {
+                let wanted = match function {
+                    "NUMBER" => "a number",
+                    "COUNTDOWN" => "a countdown",
+                    _ => "a time",
                 };
                 self.report(
                     name,
@@ -430,7 +451,7 @@ impl Writer<'_> {
             (Some(function), _) => {
                 self.report(
                     function,
-                    format!("there is no function `{function}`, only `NUMBER`, `DAY` and `LEFT`"),
+                    format!("there is no function `{function}`, only `NUMBER`, `DAY`, `LEFT` and `COUNTDOWN`"),
                 );
                 0
             }
@@ -446,10 +467,26 @@ impl Writer<'_> {
         states: &States,
         depth: usize,
     ) -> Option<Node> {
-        let (which, name, _) = self.value(selector, line)?;
+        let (which, name, form) = self.value(selector, line)?;
+        if form == 3 {
+            self.report(
+                name,
+                "a sentence shows a countdown, it doesn’t choose by it",
+            );
+            return None;
+        }
         let value = self.values.get(which)?.clone();
-        let phrase_choice = match &value.kind {
+        let closed_choice = match &value.kind {
             Kind::Choice(options) if self.phrase => Some(options),
+            Kind::Choice(options)
+                if self.shared(name)
+                    && !variants.iter().any(|variant| {
+                        matches!(variant.key, VariantKey::Identifier { name: "other" })
+                            && variant.default
+                    }) =>
+            {
+                Some(options)
+            }
             _ => None,
         };
         let can_be_missing = value.is_optional && !states.contains_key(&which);
@@ -464,11 +501,15 @@ impl Writer<'_> {
                     continue;
                 }
             };
-            if let Some(options) = phrase_choice {
+            if let Some(options) = closed_choice {
                 if variant.default && !options.iter().any(|option| option == key) {
                     self.report(
                         key,
-                        "a phrase ends a choice with `*` on one of its listed words",
+                        if self.phrase {
+                            "a phrase ends a choice with `*` on one of its listed words"
+                        } else {
+                            "put `*` on a word of the choice or `*[other]`"
+                        },
                     );
                 }
             } else if variant.default != (branch == Branch::Other) {
@@ -493,7 +534,7 @@ impl Writer<'_> {
             let nodes = self.pattern(&variant.value, key, &states, depth + 1);
             branches.push((branch, nodes));
         }
-        if let Some(options) = phrase_choice {
+        if let Some(options) = closed_choice {
             for option in options {
                 if !branches
                     .iter()
@@ -501,7 +542,7 @@ impl Writer<'_> {
                 {
                     self.report(
                         name,
-                        format!("the phrase’s choice `${name}` needs a form for `[{option}]`"),
+                        if self.phrase { format!("the phrase’s choice `${name}` needs a form for `[{option}]`") } else { format!("the shared choice `${name}` needs a form for `[{option}]` or `*[other]`") },
                     );
                 }
             }
@@ -540,6 +581,11 @@ impl Writer<'_> {
         // An exact number wins over a plural word, and `other` comes last.
         branches.sort_by(|(one, _), (two, _)| one.cmp(two));
         Some(Node::Choose(which, branches))
+    }
+
+    fn shared(&self, name: &str) -> bool {
+        self.choices
+            .is_some_and(|choices| choices.contains_key(name))
     }
 
     fn branch(

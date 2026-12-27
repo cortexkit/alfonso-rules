@@ -30,6 +30,7 @@
 //! }
 //! ```
 
+mod choices;
 mod compile;
 mod files;
 mod functions;
@@ -219,8 +220,31 @@ pub fn build(sources: &Sources) -> Result<Built, Vec<Problem>> {
     let terms = Terms::read(&sources.terms, &mut problems);
     let mut entries = BTreeMap::new();
     let mut functions = Vec::new();
+    let choices = choices::read(&sources.folders, &mut problems);
+    let translated = Language::ALL
+        .into_iter()
+        .filter(|language| {
+            *language != Language::English
+                && sources.folders.iter().any(|folder| {
+                    matches!(folder.schema, Schema::FromEnglish)
+                        && folder
+                            .path
+                            .join(format!("{}.ftl", language.tag()))
+                            .is_file()
+                })
+        })
+        .collect::<Vec<_>>();
     for folder in &sources.folders {
-        read_folder(folder, &terms, &mut entries, &mut functions, &mut problems);
+        let strict = matches!(folder.schema, Schema::FromEnglish)
+            .then_some((&choices, translated.as_slice()));
+        read_folder(
+            folder,
+            &terms,
+            strict,
+            &mut entries,
+            &mut functions,
+            &mut problems,
+        );
     }
     for name in &sources.names {
         let mut messages = BTreeMap::new();
@@ -254,7 +278,7 @@ pub fn build(sources: &Sources) -> Result<Built, Vec<Problem>> {
         .enumerate()
         .map(|(place, key)| (key.as_str(), place))
         .collect();
-    let functions = functions::write(&functions, &places);
+    let functions = functions::write(&functions, &choices, &places);
     let (text, index, code) = write::table(&entries);
     Ok(Built {
         text,
@@ -277,10 +301,12 @@ struct Entry {
 fn read_folder(
     folder: &Folder,
     terms: &Terms,
+    strict: Option<(&choices::Choices, &[Language])>,
     entries: &mut BTreeMap<String, Entry>,
     functions: &mut Vec<functions::Module>,
     problems: &mut Vec<Problem>,
 ) {
+    let choices = strict.map(|(choices, _)| choices);
     let mut files = files::folder(&folder.path, problems);
     let Some(english) = files.remove(&Language::English) else {
         problems.push(Problem {
@@ -308,7 +334,8 @@ fn read_folder(
             listed
         }
         Schema::FromEnglish => {
-            let listed = infer::listed(&english, problems);
+            let Some(choices) = choices else { return };
+            let listed = infer::listed(&english, choices, problems);
             functions.push(functions::Module::new(folder, &english, &listed, problems));
             listed
         }
@@ -335,7 +362,15 @@ fn read_folder(
             continue;
         };
         let phrase = phrases.get(&one.id);
-        let compiled = compile(&english, message, &one.values, terms, problems, phrase);
+        let compiled = compile(
+            &english,
+            message,
+            &one.values,
+            terms,
+            problems,
+            phrase,
+            choices,
+        );
         if let Some(phrase) = phrase {
             phrases::check(&english, message, phrase, &compiled, None, problems);
         }
@@ -353,7 +388,7 @@ fn read_folder(
                 continue;
             };
             let phrase = phrases.get(&one.id);
-            let compiled = compile(file, message, &one.values, terms, problems, phrase);
+            let compiled = compile(file, message, &one.values, terms, problems, phrase, choices);
             if let Some(phrase) = phrase {
                 phrases::check(file, message, phrase, &compiled, Some(english), problems);
             }
@@ -371,6 +406,34 @@ fn read_folder(
                     .entry(id)
                     .or_default()
                     .push((*language, compiled));
+            }
+        }
+    }
+    if let Some((_, languages)) = strict {
+        for language in languages {
+            if files.get(language).is_some_and(|file| !file.is_whole) {
+                continue;
+            }
+            let missing: Vec<_> = known
+                .keys()
+                .filter(|id| {
+                    !translated
+                        .get(*id)
+                        .is_some_and(|forms| forms.iter().any(|(own, _)| own == language))
+                })
+                .map(String::as_str)
+                .collect();
+            if !missing.is_empty() {
+                problems.push(Problem {
+                    at: Place {
+                        file: folder.path.join(format!("{}.ftl", language.tag())),
+                        line: 1,
+                    },
+                    says: format!(
+                        "a language needs every sentence, with all its parts; missing: {}",
+                        missing.join(", ")
+                    ),
+                });
             }
         }
     }

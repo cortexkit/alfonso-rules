@@ -1,0 +1,3 @@
+en.ftl:3: `$until` is a countdown; write `COUNTDOWN($until)`
+es.ftl:1: `LEFT` needs a time, and `$until` isn’t one
+es.ftl:2: `COUNTDOWN` needs a countdown, and `$at` isn’t one

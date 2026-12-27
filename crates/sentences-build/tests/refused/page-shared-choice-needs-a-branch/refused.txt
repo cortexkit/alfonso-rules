@@ -1,0 +1,1 @@
+en.ftl:1: the shared choice `$device` needs a form for `[computer]` or `*[other]`

@@ -2,7 +2,7 @@
 
 This page is for whoever writes a sentence for the apps, or translates one. You don't need to know how to program.
 
-The apps speak English, Turkish, Spanish, German, French and Simplified Chinese. English has every sentence. Where another language lacks one, the person reads that sentence in English.
+The apps speak English, Turkish, Spanish, German, French and Simplified Chinese. English has every sentence. Where an error has no translation, the person reads that sentence in English. The app’s own words on an approval page are all in one language, or all in English.
 
 ## Where the words are
 
@@ -12,6 +12,8 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/cause-words/words/general` | What the app says when it knows only roughly what went wrong |
 | `crates/cause-words/words/insula` | The sentences of one part of CortexKit, here Usage Limits. Each part has a folder, called by its id |
 | `crates/cause-words/words/names.json` | Which id belongs to which part, the names of providers and programs, and the companies behind providers. They're the same in all languages |
+| `crates/approval-words/words/approval`, `signed`, `settings`, `media` and `glance` | The app’s own words on the page, in a system prompt and in the list of approvals |
+| `crates/approval-words/words/terms` | The words that the approval page shares across those folders, such as “Unnamed service” and the different ways of saying “this device” |
 
 A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`, `fr.ftl` and `zh-Hans.ftl`. The folder of a part has two more:
 
@@ -93,6 +95,8 @@ keys = { $count ->
 
 A list of names counts, too: `{ $files -> [one] { $files } has changed. *[other] { $files } have changed. }`
 
+A name can carry a mark, as in “studio · ab12”, so that two computers with the same name can be told apart. The mark stays with the name wherever it stands. A workspace and a plugin can have names and pictures, too. An address, path or version written in plain characters stands in its own piece.
+
 **A form for a value that can be missing.** Where the list says `optional`, the sentence has to work without the value.
 
 ```
@@ -165,6 +169,10 @@ start_there = { $computer ->
 over = It ends on { DAY($at) }, that is in { LEFT($at) }.
 ```
 
+**A countdown for an approval** is `{ COUNTDOWN($until) }`. The device’s date and time can change without giving somebody more or less time to answer. Use the same function that the English has.
+
+**Money** keeps at least two digits after the decimal mark, and every digit up to the last one that isn’t zero. A request can cost less than a cent.
+
 **The name of a part of CortexKit** is a term, with a hyphen. Terms stand only in their own folder. One can have several forms if the language needs them; the star marks the usual one.
 
 ```
@@ -178,6 +186,8 @@ because = Because of { -usage-limits(case: "genitive") } rules.
 ```
 
 **Words from outside,** such as a provider's own message, stand between the language's quotation marks: `{ $provider } says: “{ $said }”`. If no sentence uses them, the app shows them below as a quote.
+
+**A list of quotes** already has the language’s marks and joining words: “A”, “B” and “C”. A longer list may be cut: “A”, “B” and 3 more. Don’t write another pair of marks around a list.
 
 **Marks and spaces**
 
@@ -253,7 +263,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a space at an end, two spaces, a line break or a character that nobody sees
 - a step or a part of CortexKit that doesn't exist
 
-A missing translation doesn't stop it. `scripts/translations.sh` counts the sentences of each language and names the missing ones.
+A missing translation of a cause doesn't stop the build. `scripts/translations.sh` counts the sentences of each language and names the missing ones. For the app’s own sentences below, once a language has a file it must have every sentence and every form, across all of the app’s folders. The build names everything that’s missing. A language with no files gets English for the whole page.
 
 ## Look at the result
 
@@ -275,8 +285,15 @@ An app can keep sentences of its own in the same files. Then the English file sa
 
 - A value that a choice has numbers or plural words for, or that stands in `NUMBER(…)`, is a number.
 - A value in `DAY(…)` or `LEFT(…)` is a time.
+- A value in `COUNTDOWN(…)` is a deadline on the app’s own clock, not a time of day. It can’t stand by itself or in `DAY` or `LEFT`.
 - A value with other words in a choice is that choice, and with `[here]` it's a computer.
 - Everything else is a name, a quote or words that the app fills in.
+
+The words of a choice that several sentences share are in `choices.json` next to `en.ftl`. For example, `$device` can be `android_phone`, `iphone`, `ipad` or `computer`. Write a form for each word and put the `*` on one of them, or use `*[other]` for all the words you haven’t written a form for.
+
+`WORDS($device, -this-device)` can show just one word of a shared choice. The term has a form for each listed word, chosen by `$word`, just as for a set of words. A language can have its own terms: “this phone” may need another form at the start of a sentence or after “on”. The term only has to be there in the language that uses it.
+
+For an approval, `$home` means the computer the page is about, not the device that shows the page. It can have a name, such as “studio”, or a form for `[unnamed]`, such as “the computer”. It has no `[here]` form.
 
 ## Where names come from
 

@@ -42,7 +42,8 @@ pub enum Piece {
     Count(u64),
     /// Bytes.
     Size(u64),
-    /// An amount of money.
+    /// An amount of money. Show at least two decimal digits and every digit up to the last nonzero one: a request can cost
+    /// less than a cent.
     Money {
         /// Billionths of the currency's unit.
         nanos: u64,
@@ -55,6 +56,11 @@ pub enum Piece {
         at: Millis,
         /// What of it is shown.
         form: TimeForm,
+    },
+    /// Time left on the app's steady clock, not the clock that shows the time of day.
+    Countdown {
+        /// The deadline in steady-clock milliseconds, not a duration.
+        until: Millis,
     },
     /// How long something takes, to the millisecond. An app shows seconds at the smallest and rounds up, so that nobody reads "Try again
     /// in 0 seconds".
@@ -80,11 +86,17 @@ pub enum Of {
     Model,
     /// Something without an id or a picture, such as a file or a setting.
     Other,
+    /// A workspace.
+    Workspace,
+    /// A plugin.
+    Plugin,
+    /// An address, path or version written in plain characters.
+    Address,
 }
 
 impl Of {
     /// All of them. The table keeps their places in this order.
-    pub const ALL: [Self; 8] = [
+    pub const ALL: [Self; 11] = [
         Self::Fonso,
         Self::Computer,
         Self::Project,
@@ -93,6 +105,9 @@ impl Of {
         Self::Module,
         Self::Model,
         Self::Other,
+        Self::Workspace,
+        Self::Plugin,
+        Self::Address,
     ];
 
     /// Whether only the person's own app knows a name for it. Then a neutral word stands in for a missing name and never the id,
@@ -134,6 +149,7 @@ pub fn text(sentence: &Sentence) -> String {
                 write!(out, "<{form} {at}>")
             }
             Piece::Duration(millis) => write!(out, "<{millis} ms>"),
+            Piece::Countdown { until } => write!(out, "<left until {until}>"),
         };
     }
     out

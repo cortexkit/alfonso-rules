@@ -33,11 +33,11 @@ caller_not_allowed
         command: ck doctor --issue
 
 catalog_not_confirmed
-    all: 还没有收到第一份模型列表，因此没有可用的模型。
+    all: 第一份模型列表还未就绪，因此没有可用的模型。
         help: 请检查这台电脑的互联网连接。之后会自动加载列表。
-    on studio: 还没有收到第一份模型列表，因此没有可用的模型。
+    on studio: 第一份模型列表还未就绪，因此没有可用的模型。
         help: 请检查 studio 的互联网连接。之后会自动加载列表。
-    on one without a name: 还没有收到第一份模型列表，因此没有可用的模型。
+    on one without a name: 第一份模型列表还未就绪，因此没有可用的模型。
         help: 请检查那台电脑的互联网连接。之后会自动加载列表。
 
 catalog_reloading
@@ -103,15 +103,15 @@ engine_unavailable
     without kind: 你用于图像、视频和语音的模型目前都做不了这件事。
 
 keys_withheld
-    all: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+    all: “AI 模型路由”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
         help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
-    on studio: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+    on studio: “AI 模型路由”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
         help: 请在 studio 上打开“AI 模型路由”的设置，允许它查看。
-    on one without a name: “AI 模型路由”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
+    on one without a name: “AI 模型路由”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
         help: 请在那台电脑上打开“AI 模型路由”的设置，允许它查看。
-    category llm-provider: “AI 模型路由”没有权限查看你为 Anthropic 等 AI 提供商保存了哪些密钥。
+    category llm-provider: “AI 模型路由”没有权限查看有无已保存的 Anthropic 等 AI 提供商的密钥，也无权读取其中任何密钥。
         help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
-    category media-provider: “AI 模型路由”没有权限查看你为图像、视频和语音保存了哪些密钥。
+    category media-provider: “AI 模型路由”没有权限查看有无已保存的图像、视频和语音密钥，也无权读取其中任何密钥。
         help: 请在这台电脑上打开“AI 模型路由”的设置，允许它查看。
 
 loading_data
@@ -143,11 +143,11 @@ logins_refresh_delayed
         help: 它会自动重试。
 
 logins_stale
-    all: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+    all: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已不是最新的。
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在这台电脑上运行，并且已解锁。
-    on studio: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+    on studio: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已不是最新的。
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在 studio 上运行，并且已解锁。
-    on one without a name: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+    on one without a name: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已不是最新的。
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在那台电脑上运行，并且已解锁。
 
 logins_unreadable
@@ -279,11 +279,11 @@ quota_exhausted
         help: 请等待限额重置，或选择其他模型。
 
 quota_reserved
-    all: 你的 Z.AI 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+    all: 你的 Z.AI 订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
         help: 请等待限额重置，选择另一个模型，或在“AI 模型路由”的设置中减少预留的用量。
-    provider without a name: 你的 Newer Than This 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+    provider without a name: 你的 Newer Than This 订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
         help: 请等待限额重置，选择另一个模型，或在“AI 模型路由”的设置中减少预留的用量。
-    without provider: 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+    without provider: 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
         help: 请等待限额重置，选择另一个模型，或在“AI 模型路由”的设置中减少预留的用量。
 
 quota_unknown
@@ -335,8 +335,8 @@ settings_not_delivered
         command: ck config status
 
 spending_approval_pending
-    all: 这个请求正在等待允许更多支出。
-        help: 请查看待处理的批准请求。
+    all: 这个请求正在等待你批准超出限额的支出。
+        help: 请查看待批准的请求。
 
 spending_check_refused
     all: 支出检查没有允许这个请求。
@@ -350,7 +350,7 @@ spending_limit
 
 spending_placement_changed
     all: 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
-        help: 请重新发送消息。限额会重新检查。
+        help: 请重新发送消息。系统会重新检查限额。
 
 spending_totals_unavailable
     all: 未能检查其他电脑上的支出。

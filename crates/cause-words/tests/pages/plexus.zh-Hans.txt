@@ -39,19 +39,19 @@ bot_has_several_apps
         help: 请删除你不需要的机器人。
 
 bot_has_several_owners
-    all: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
+    all: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt和c.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    fonso without a name: 某个 Fonso 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
+    fonso without a name: 某个 Fonso 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt和c.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 1 of 1: Lark 的 GitHub 机器人拥有多个所有者（a.txt）的代码仓库权限，因此它不会有任何变化。
+    owners 1 of 1: Lark 的 GitHub 机器人有权访问多个所有者（a.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 2 of 2: Lark 的 GitHub 机器人拥有多个所有者（a.txt和b.txt）的代码仓库权限，因此它不会有任何变化。
+    owners 2 of 2: Lark 的 GitHub 机器人有权访问多个所有者（a.txt和b.txt）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 2 of 3: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1 个）的代码仓库权限，因此它不会有任何变化。
+    owners 2 of 3: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt以及另外 1 个）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 2 of 7: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 5 个）的代码仓库权限，因此它不会有任何变化。
+    owners 2 of 7: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt以及另外 5 个）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
-    owners 2 of 1000002: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1000000 个）的代码仓库权限，因此它不会有任何变化。
+    owners 2 of 1000002: Lark 的 GitHub 机器人有权访问多个所有者（a.txt、b.txt以及另外 1000000 个）名下的代码仓库，因此机器人的权限没有更改。
         help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
 
 bot_identity_taken
@@ -80,7 +80,7 @@ bot_permissions_waiting
         command: ck doctor
 
 bus_unreachable
-    all: “服务连接”已有 1:30 连接不上“消息总线”。你的 Fonso 会晚一些收到通知。
+    all: “服务连接”已有 1:30 连接不上“消息总线”。你的 Fonso 会晚一些收到提示。
         help: 如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
@@ -122,23 +122,23 @@ certificate_expired
         help: 请检查这台电脑的日期和时间是否正确。
 
 certificate_untrusted
-    all: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+    all: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    on studio: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+    on studio: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，studio 也必须信任它的证书。
-    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为有一个证书不受信任。
+    on one without a name: 连接不上 a.txt、b.txt和c.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，那台电脑也必须信任它的证书。
-    services 1 of 1: 连接不上 a.txt，因为有一个证书不受信任。
+    services 1 of 1: 连接不上 a.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    services 2 of 2: 连接不上 a.txt和b.txt，因为有一个证书不受信任。
+    services 2 of 2: 连接不上 a.txt和b.txt，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为有一个证书不受信任。
+    services 2 of 3: 连接不上 a.txt、b.txt以及另外 1 个，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    services 2 of 7: 连接不上 a.txt、b.txt以及另外 5 个，因为有一个证书不受信任。
+    services 2 of 7: 连接不上 a.txt、b.txt以及另外 5 个，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    services 2 of 1000002: 连接不上 a.txt、b.txt以及另外 1000000 个，因为有一个证书不受信任。
+    services 2 of 1000002: 连接不上 a.txt、b.txt以及另外 1000000 个，因为发起连接的电脑不信任其中一张证书。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
-    without services: 无法与这项服务建立连接，因为它的证书不受信任。
+    without services: 发起连接的电脑不信任这项服务的证书，因此无法连接。
         help: 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
 
 certificate_wrong_host
@@ -200,18 +200,18 @@ fonsos_unavailable
 
 forbidden_everywhere
     all: 你已在所有电脑上禁止 model.json。
-        help: 请先解除这项禁止。
+        help: 请先撤销这项禁止。
     without target: 你已在所有电脑上禁止这样做。
-        help: 请先解除这项禁止。
+        help: 请先撤销这项禁止。
 
 forbidden_here
     all: 你已禁止 model.json。
-        help: 请先解除这项禁止。
+        help: 请先撤销这项禁止。
     without target: 你已禁止这样做。
-        help: 请先解除这项禁止。
+        help: 请先撤销这项禁止。
 
 github_app_sign_in
-    all: 收不到 GitHub 的通知，因为 CortexKit 的 GitHub 应用已断开连接。
+    all: 收不到 GitHub 的提示，因为 CortexKit 的 GitHub 应用已断开连接。
         help: 请重新连接 GitHub。
         command: ck account relay connect github
 
@@ -232,13 +232,13 @@ github_key_sign_in
         help: 请保存一个新密钥。
 
 hub_unreachable
-    all: GitHub 的通知已有 1:30 无法送达这台电脑。它们会晚一些到。
+    all: GitHub 的提示已有 1:30 无法送达这台电脑。它们会晚一些到。
         help: 如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
-    on studio: GitHub 的通知已有 1:30 无法送达 studio。它们会晚一些到。
+    on studio: GitHub 的提示已有 1:30 无法送达 studio。它们会晚一些到。
         help: 如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
-    on one without a name: GitHub 的通知已有 1:30 无法送达那台电脑。它们会晚一些到。
+    on one without a name: GitHub 的提示已有 1:30 无法送达那台电脑。它们会晚一些到。
         help: 如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
@@ -308,22 +308,22 @@ newer_version_for_device
         help: 请更新“服务连接”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
 
 not_watching
-    all: 你的电脑都没有关注 GitHub 的动态，因此收不到那里的通知。
+    all: 你的电脑都没有关注 GitHub 的动态，因此收不到那里的提示。
         help: 如果超过一分钟还是这样，请选定由哪台电脑关注 GitHub 的动态，并在那台电脑上运行命令。
         command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
-    all: 目前无法把通知传给你的 Fonso。它会自动重试。
+    all: 目前无法把提示传给你的 Fonso。它会自动重试。
 
 notices_skipped
-    all: 有 2 条通知未能传递，已跳过。
-    count 0: 有 0 条通知未能传递，已跳过。
-    count 1: 有 1 条通知未能传递，已跳过。
-    count 5: 有 5 条通知未能传递，已跳过。
-    count 1000000: 有 1000000 条通知未能传递，已跳过。
+    all: 有 2 条提示未能传递，已跳过。
+    count 0: 有 0 条提示未能传递，已跳过。
+    count 1: 有 1 条提示未能传递，已跳过。
+    count 5: 有 5 条提示未能传递，已跳过。
+    count 1000000: 有 1000000 条提示未能传递，已跳过。
 
 notices_stopped
-    all: 通知不再传给你的 Fonso。
+    all: 提示不再传给你的 Fonso。
         help: 请重新启动“服务连接”。
 
 only_on_this_computer
@@ -416,49 +416,49 @@ proxy_unreachable
 
 public_mail_domain
     all: 任何人都可以拥有 model.json 的邮箱地址，因此不能允许整个域名。
-        help: 请改为允许单个地址。
+        help: 请改为允许单个邮箱地址。
 
 reading_fails
-    all: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的议题，因此没有相关通知。
+    all: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 1 of 1: 无法在 GitHub 上读取 a.txt 的议题，因此没有相关通知。
+    repositories 1 of 1: 无法在 GitHub 上读取 a.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 2 of 2: 无法在 GitHub 上读取 a.txt和b.txt 的议题，因此没有相关通知。
+    repositories 2 of 2: 无法在 GitHub 上读取 a.txt和b.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 2 of 3: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1 个 的议题，因此没有相关通知。
+    repositories 2 of 3: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 2 of 7: 无法在 GitHub 上读取 a.txt、b.txt以及另外 5 个 的议题，因此没有相关通知。
+    repositories 2 of 7: 无法在 GitHub 上读取 a.txt、b.txt以及另外 5 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    repositories 2 of 1000002: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1000000 个 的议题，因此没有相关通知。
+    repositories 2 of 1000002: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1000000 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的拉取请求，因此没有相关通知。
+    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的拉取请求，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject builds: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的构建，因此没有相关通知。
+    subject builds: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的构建，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject releases: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的发布版本，因此没有相关通知。
+    subject releases: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的发布版本，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject something: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的某些内容，因此没有相关通知。
+    subject something: 无法在 GitHub 上读取 a.txt、b.txt和c.txt 的某些内容，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
 
 relay_not_for_account
-    all: 你的账户不能通过 CortexKit 接收 GitHub 的通知。
+    all: 你的账户不能通过 CortexKit 接收 GitHub 的提示。
         help: 请重新连接 GitHub。
         command: ck account relay connect github
 
 relay_replaced
-    all: GitHub 的通知现在由你的另一台电脑接收。
+    all: GitHub 的提示现在由你的另一台电脑接收。
 
 relay_sign_in
-    all: CortexKit 不再接受用于 GitHub 通知的登录。
+    all: CortexKit 不再接受用于 GitHub 提示的登录。
         help: 请重新连接 GitHub。
         command: ck account relay connect github
 
 relay_silent
-    all: 目前 GitHub 的通知不会立即送达，而是每隔几分钟查看一次。
+    all: 目前 GitHub 的提示不会立即送达，而是每隔几分钟查看一次。
 
 relay_unreachable
-    all: 目前收不到 GitHub 的通知。
-        help: 它会自动重试。通知最多保留 7 天，之后就会丢失。
+    all: 目前收不到 GitHub 的提示。
+        help: 它会自动重试。提示最多保留 7 天，之后就会丢失。
 
 removal_not_passed_on
     all: 你撤销的一项权限在其他电脑上可能仍然有效，因为“已连接的设备”已有一个多小时没有把这次撤销传过去。
@@ -479,17 +479,17 @@ repositories_unknown
         help: 请移除已保存的 GitHub 密钥，然后重新保存。
 
 repositories_unreadable
-    all: 已保存的 GitHub 密钥无法读取 a.txt、b.txt和c.txt，因此收不到那里的通知。
+    all: 已保存的 GitHub 密钥无法读取 a.txt、b.txt和c.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 1 of 1: 已保存的 GitHub 密钥无法读取 a.txt，因此收不到那里的通知。
+    repositories 1 of 1: 已保存的 GitHub 密钥无法读取 a.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 2 of 2: 已保存的 GitHub 密钥无法读取 a.txt和b.txt，因此收不到那里的通知。
+    repositories 2 of 2: 已保存的 GitHub 密钥无法读取 a.txt和b.txt，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 2 of 3: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1 个，因此收不到那里的通知。
+    repositories 2 of 3: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1 个，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 2 of 7: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 5 个，因此收不到那里的通知。
+    repositories 2 of 7: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 5 个，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
-    repositories 2 of 1000002: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1000000 个，因此收不到那里的通知。
+    repositories 2 of 1000002: 已保存的 GitHub 密钥无法读取 a.txt、b.txt以及另外 1000000 个，因此收不到那里的提示。
         help: 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
 
 server_already_added
@@ -500,7 +500,7 @@ server_name_taken
         help: 请选择另一个名称。
 
 service_changed_tools
-    all: model.json 更改了“服务连接”需要的内容，因此来自那里的一些通知无法送达。
+    all: model.json 更改了“服务连接”需要的内容，因此来自那里的一些提示无法送达。
         help: 请更新“服务连接”。
     affects code_search: model.json 更改了“服务连接”需要的内容，因此无法搜索公开代码。
         help: 请更新“服务连接”。
@@ -508,7 +508,7 @@ service_changed_tools
         help: 请更新“服务连接”。
 
 service_lost_tools
-    all: model.json 目前没有提供“服务连接”需要的内容，因此来自那里的一些通知无法送达。
+    all: model.json 目前没有提供“服务连接”需要的内容，因此来自那里的一些提示无法送达。
     affects code_search: model.json 目前没有提供“服务连接”需要的内容，因此无法搜索公开代码。
     affects web_search: model.json 目前没有提供“服务连接”需要的内容，因此无法用它进行网页搜索。
 
@@ -581,7 +581,7 @@ tool_returns_secrets
     all: model.json 会给出密码或密钥，因此不能允许它。
 
 vault_too_old
-    all: GitHub 机器人无法使用，因为“凭据保险库”的版本太旧，不适用于这个版本的“服务连接”。
+    all: GitHub 机器人无法使用，因为“凭据保险库”的版本太旧，不适用于当前运行的“服务连接”版本。
         help: 请更新“凭据保险库”。
 
 watched_elsewhere
@@ -672,7 +672,7 @@ calls_service (label)
     all: 连接到：mcp_remote · model.json
 
 can_delete_data (sentence)
-    all: 这个工具可能会删除或覆盖 Bike Rides 中的数据，而且可能无法恢复。
+    all: 这个工具可能会删除或覆盖 Bike Rides 中的数据，而且这些更改可能无法撤销。
 
 changes_data (sentence)
     all: 这个工具会更改 Bike Rides 中的数据。
@@ -826,15 +826,15 @@ signed_in_without_permissions (sentence)
     permissions cut: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”以及另外 1 个。
 
 skill_has_scripts (sentence)
-    all: 技能“model.json”包含脚本文件。它们不会自行运行。
+    all: 技能“model.json”包含脚本文件。不会自动运行这些脚本。
 
 skills_have_scripts (sentence)
-    all: 以下技能包含脚本文件：a.txt、b.txt和c.txt。它们不会自行运行。
-    skills 1 of 1: 以下技能包含脚本文件：a.txt。它们不会自行运行。
-    skills 2 of 2: 以下技能包含脚本文件：a.txt和b.txt。它们不会自行运行。
-    skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。它们不会自行运行。
-    skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。它们不会自行运行。
-    skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。它们不会自行运行。
+    all: 以下技能包含脚本文件：a.txt、b.txt和c.txt。不会自动运行这些脚本。
+    skills 1 of 1: 以下技能包含脚本文件：a.txt。不会自动运行这些脚本。
+    skills 2 of 2: 以下技能包含脚本文件：a.txt和b.txt。不会自动运行这些脚本。
+    skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。不会自动运行这些脚本。
+    skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。不会自动运行这些脚本。
+    skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。不会自动运行这些脚本。
 
 tick_again (value)
     all: 请勾选“model.json”，并重新勾选你以前允许过的内容。页面可能没有记住它们。

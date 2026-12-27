@@ -16,9 +16,9 @@ refused = { $why ->
         [too_many] 对 { $model } 的请求太多。{ $company } 说：“{ $said }”
        *[other] { $company } 拒绝使用 { $model }：“{ $said }”
     }
-spent = { $amount } 的上限已用完。
-    .help = { LEFT($ends) } 后重新开始。
-    .short = 上限已用完
+spent = { $amount } 的限额已用完。
+    .help = 再过 { LEFT($ends) }，限额会重置。
+    .short = 限额已用完
 two_keys_stored = { $count ->
         [missing] 为 { $provider } 保存了多个密钥
         [2] 为 { $provider } 保存了两个密钥
@@ -36,7 +36,7 @@ allow_over_limit = 允许超出限额 { $amount }
 allow_settings_change = 允许为 { $plugin } 更改 { $count } 项设置
     .alone = 允许为 { $plugin } 更改 { $count } 项设置吗？
 always_allow_recipient = { $where ->
-    [this_computer] 始终允许在此电脑上向 { $recipient } 发送邮件
+    [this_computer] 始终允许在这台电脑上向 { $recipient } 发送邮件
    *[signed_computers] 始终允许向 { $recipient } 发送邮件
 }
 amount = { $amount }
@@ -65,7 +65,7 @@ hourly = 每小时
 interval = 间隔
 may_send_more_mail = 这份报告可能会发送更多邮件。
 not_now = 暂不
-over_daily_limit = 超出每日限额 { $amount } 吗？
+over_daily_limit = 比每日限额多支出 { $amount } 吗？
 password_opens_for_this_command = 密码仅对此命令开放。
 report_interval = 报告现在每隔 { $interval } 运行一次。
 run_over_daily_limit = 允许此次运行超出今天的限额 { $amount } 吗？

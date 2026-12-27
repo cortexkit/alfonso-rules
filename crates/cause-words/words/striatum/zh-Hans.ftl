@@ -18,7 +18,7 @@ admission_conflict = 选择账户时出了错。这是我们的问题，不是�
     .help = 如果再次出现，请发送一份诊断报告，以便找出原因。
 caller_not_allowed = 你的账户都不允许用于这件事。
     .help = 重新登录也不会改变这一点。请选择另一个模型。如果再次出现，请发送一份诊断报告，以便找出原因。
-catalog_not_confirmed = 还没有收到第一份模型列表，因此没有可用的模型。
+catalog_not_confirmed = 第一份模型列表还未就绪，因此没有可用的模型。
     .help = { $computer ->
         [here] 请检查这台电脑的互联网连接。之后会自动加载列表。
         [unnamed] 请检查那台电脑的互联网连接。之后会自动加载列表。
@@ -71,9 +71,9 @@ engine_unavailable = { $kind ->
        *[other] 你用于图像、视频和语音的模型目前都做不了这件事。
     }
 keys_withheld = { $category ->
-        [llm-gateway] “{ -ai-model-routing }”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
-        [media-provider] “{ -ai-model-routing }”没有权限查看你为图像、视频和语音保存了哪些密钥。
-       *[other] “{ -ai-model-routing }”没有权限查看你为 Anthropic 等 AI 提供商保存了哪些密钥。
+        [llm-gateway] “{ -ai-model-routing }”没有权限查看有无已保存的 OpenRouter 等服务的密钥，也无权读取其中任何密钥。这类服务会把请求转给多家 AI 提供商。
+        [media-provider] “{ -ai-model-routing }”没有权限查看有无已保存的图像、视频和语音密钥，也无权读取其中任何密钥。
+       *[other] “{ -ai-model-routing }”没有权限查看有无已保存的 Anthropic 等 AI 提供商的密钥，也无权读取其中任何密钥。
     }
     .help = { $computer ->
         [here] 请在这台电脑上打开“{ -ai-model-routing }”的设置，允许它查看。
@@ -94,7 +94,7 @@ logins_missing = “{ -ai-model-routing }”没有找到可以使用的登录或
     .help = 请登录一个 AI 提供商，或保存一个密钥。
 logins_refresh_delayed = “{ -ai-model-routing }”正在等待登录和密钥的最新信息，在此之前会使用较早的列表。
     .help = 它会自动重试。
-logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥列表，因为这份列表已经过期。
+logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥列表，因为这份列表已不是最新的。
     .help = { $computer ->
         [here] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在这台电脑上运行，并且已解锁。
         [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行，并且已解锁。
@@ -194,8 +194,8 @@ quota_exhausted = { $provider ->
        *[other] 限额将在 { $when } 恢复。在此之前，你可以选择其他模型。
     }
 quota_reserved = { $provider ->
-        [missing] 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
-       *[other] 你的 { $provider } 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+        [missing] 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
+       *[other] 你的 { $provider } 订阅剩余的用量留给了其他工作，因此没有用在这里。这是按你的设置保留的。
     }
     .help = 请等待限额重置，选择另一个模型，或在“{ -ai-model-routing }”的设置中减少预留的用量。
 quota_unknown = 无法得知你的订阅还剩多少用量，因此目前没有使用它。
@@ -230,8 +230,8 @@ settings_not_delivered = { $previous ->
         [kept] 如果一直这样，请查看设置为什么没有送达。
        *[other] 请稍后重试。如果一直这样，请查看设置为什么没有送达。
     }
-spending_approval_pending = 这个请求正在等待允许更多支出。
-    .help = 请查看待处理的批准请求。
+spending_approval_pending = 这个请求正在等待你批准超出限额的支出。
+    .help = 请查看待批准的请求。
 spending_check_refused = 支出检查没有允许这个请求。
     .help = 请检查支出设置。
 spending_limit = { $until ->
@@ -240,7 +240,7 @@ spending_limit = { $until ->
     }
     .help = 请查看限额，或等待下一个支出周期。
 spending_placement_changed = 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
-    .help = 请重新发送消息。限额会重新检查。
+    .help = 请重新发送消息。系统会重新检查限额。
 spending_totals_unavailable = 未能检查其他电脑上的支出。
     .help = 请检查那些电脑的连接。
 spending_tracker_update_needed = “{ -spending-tracker }”的版本太旧，无法检查这个请求，因此没有发送任何内容。

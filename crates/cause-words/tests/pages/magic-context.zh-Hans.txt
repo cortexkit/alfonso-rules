@@ -10,7 +10,7 @@ chat_not_started
 
 chat_not_unique
     all: 两个聊天的 ID 相同，因此都无法显示。这是我们的问题，你这边无法解决。
-        help: 你的聊天仍可照常使用。
+        help: 你的聊天不受影响。
 
 chat_ready_with_next_message
     all: 聊天中有了下一条消息之后，这里才会显示内容。
@@ -26,7 +26,7 @@ chats_unreadable
         command: ck doctor
 
 function_unknown
-    all: 这个版本的“上下文与记忆管理”还不支持这项功能。
+    all: 当前运行的“上下文与记忆管理”版本还不支持这项功能。
         help: 请更新“上下文与记忆管理”。
 
 head_changed_meanwhile

@@ -71,7 +71,7 @@ change_not_made
         help: 请重试。
 
 change_unknown
-    all: 目前还不知道这项更改是否已完成。
+    all: 目前还不知道这项更改是否已生效。
         help: 重试之前，请先等一分钟再看一次。
 
 chat_already_here
@@ -93,13 +93,13 @@ chat_was_replaced
 
 computer_starts_nothing
     all: 你的另一台电脑已取代了这台电脑，因此这里不会启动任何内容。
-        help: 请在另一台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
+        help: 请在接替原电脑的那台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
         command: ck callosum keep-as-new
     on studio: 你的另一台电脑已取代了 studio，因此那里不会启动任何内容。
-        help: 请在另一台电脑上使用你的 Fonso，或把 studio 作为一台新电脑保留下来。
+        help: 请在接替原电脑的那台电脑上使用你的 Fonso，或把 studio 作为一台新电脑保留下来。
         command: ck callosum keep-as-new
     on one without a name: 你的另一台电脑已取代了那台电脑，因此那里不会启动任何内容。
-        help: 请在另一台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
+        help: 请在接替原电脑的那台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
         command: ck callosum keep-as-new
 
 confirmation_not_ready
@@ -210,7 +210,7 @@ health_outdated
 
 hire_chat_not_started
     all: 聊天未能开始。
-        help: 它会自动重试。
+        help: 系统会自动再次尝试启动聊天。
     again no: 聊天未能开始。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
 
@@ -220,25 +220,25 @@ hire_choices_open
 
 hire_first_message_unsent
     all: 聊天已开始，但第一条消息未能发送。
-        help: 它会自动重试。
+        help: 系统会自动再次尝试发送第一条消息。
     again no: 聊天已开始，但第一条消息未能发送。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
 
 hire_folder_left_project
     all: 这个 Fonso 开始工作的文件夹已不属于它的项目。
-        help: 请把文件夹重新添加到项目中，之后它会自动重试。
+        help: 请把文件夹重新添加到项目中，之后系统会自动再次尝试启动这个 Fonso。
     again no: 这个 Fonso 开始工作的文件夹已不属于它的项目。
         help: 请把文件夹重新添加到项目中。然后让这个 Fonso 退休，再重新聘用一个。
 
 hire_folder_missing
     all: 这个 Fonso 开始工作的文件夹已经不在了。
-        help: 请把文件夹放回原处，之后它会自动重试。
+        help: 请把文件夹放回原处，之后系统会自动再次尝试启动这个 Fonso。
     again no: 这个 Fonso 开始工作的文件夹已经不在了。
         help: 请让这个 Fonso 退休，然后用另一个文件夹重新聘用一个。
 
 hire_folder_not_approved
     all: 这个 Fonso 开始工作的文件夹还没有获准用于它的项目。
-        help: 请在项目中批准文件夹，之后它会自动重试。
+        help: 请在项目中批准文件夹，之后系统会自动再次尝试启动这个 Fonso。
     again no: 这个 Fonso 开始工作的文件夹还没有获准用于它的项目。
         help: 请在项目中批准文件夹。然后让这个 Fonso 退休，再重新聘用一个。
 
@@ -265,7 +265,7 @@ hire_model_not_offered
 
 hire_own_folder_unavailable
     all: 无法打开这个 Fonso 自己的文件夹。
-        help: 请检查磁盘是否正常，以及是否还有空间。它会自动重试。
+        help: 请检查磁盘是否正常，以及是否还有空间。系统会自动再次尝试启动这个 Fonso。
     again no: 无法打开这个 Fonso 自己的文件夹。
         help: 请检查磁盘是否正常，以及是否还有空间。然后让这个 Fonso 退休，再重新聘用一个。
 
@@ -288,21 +288,21 @@ hire_place_not_possible
         help: 请选择另一个项目或工作区。
 
 hire_program_busy
-    all: 运行这个 Fonso 的聊天的程序正忙。
+    all: 这个 Fonso 用来聊天的程序正忙。
         help: 它会自动重试。
-    again no: 运行这个 Fonso 的聊天的程序正忙。
+    again no: 这个 Fonso 用来聊天的程序正忙。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
 
 hire_program_too_old
-    all: 运行这个 Fonso 的聊天的程序无法开始新聊天。
+    all: 这个 Fonso 用来聊天的程序无法开始新聊天。
         help: 请安装更新，之后它会自动重试。
-    again no: 运行这个 Fonso 的聊天的程序无法开始新聊天。
+    again no: 这个 Fonso 用来聊天的程序无法开始新聊天。
         help: 请安装更新。然后让这个 Fonso 退休，再重新聘用一个。
 
 hire_program_unreachable
-    all: 运行这个 Fonso 的聊天的程序没有回应。
-        help: 请检查这个程序是否正在运行。它会自动重试。
-    again no: 运行这个 Fonso 的聊天的程序没有回应。
+    all: 这个 Fonso 用来聊天的程序没有回应。
+        help: 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
+    again no: 这个 Fonso 用来聊天的程序没有回应。
         help: 请让这个 Fonso 退休，然后重新聘用一个。
 
 hire_proposal_closed
@@ -314,11 +314,11 @@ hire_publisher_unconfirmed
 
 hire_workspace_folder_elsewhere
     all: 工作区的文件夹不在这台电脑上。
-        help: 请选择这台电脑上的文件夹，之后它会自动重试。
+        help: 请选择这台电脑上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
     on studio: 工作区的文件夹不在 studio 上。
-        help: 请选择 studio 上的文件夹，之后它会自动重试。
+        help: 请选择 studio 上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
     on one without a name: 工作区的文件夹不在那台电脑上。
-        help: 请选择那台电脑上的文件夹，之后它会自动重试。
+        help: 请选择那台电脑上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
     again no: 工作区的文件夹不在这台电脑上。
         help: 请选择这台电脑上的文件夹。然后让这个 Fonso 退休，再重新聘用一个。
 
@@ -330,7 +330,7 @@ hire_workspace_folder_not_approved
 
 hire_workspace_without_folder
     all: 工作区还没有文件夹。
-        help: 请为工作区选择一个文件夹，之后它会自动重试。
+        help: 请为工作区选择一个文件夹，之后系统会自动再次尝试启动这个 Fonso。
     again no: 工作区还没有文件夹。
         help: 请为工作区选择一个文件夹。然后让这个 Fonso 退休，再重新聘用一个。
 
@@ -362,7 +362,7 @@ import_not_enough_space
         help: 请腾出一些空间，然后重试。
 
 import_not_stopped
-    all: 这个聊天的导入没有停止，因此不需要重试。
+    all: 这个聊天的导入没有停止，因此没有可重试的内容。
 
 import_old_folder
     all: 这个聊天还无法在新文件夹中开始，因为它的程序仍在寻找旧文件夹。
@@ -427,8 +427,8 @@ import_undo_history_stopped
         help: 请重试。导入会用同一个 Fonso 从停下的地方接着进行。
 
 import_waits_for_main_fonso
-    all: 这个聊天正在等待项目负责人，而负责人的导入已停止。
-        help: 请先重试负责人的导入。
+    all: 这个聊天正在等待负责该项目的 Fonso，而这个 Fonso 的导入已停止。
+        help: 请先重试这个 Fonso 的导入。
 
 internal_fault
     all: “智能体协调”内部出了错，目前有些事情做不了。
@@ -524,7 +524,7 @@ own_store_unreadable
         help: 请检查磁盘是否正常，以及是否还有空间。
 
 permission_answers_slow
-    all: 你对权限问题的回答处理得很慢。这些回答不会丢失。
+    all: 你对权限问题的回答正在处理，但比平时慢。这些回答都没有丢失。
 
 persona_base_not_possible
     all: 你自己的角色设定不能以它为基础。
@@ -571,7 +571,7 @@ persona_name_taken
         help: 请选择另一个名称。
 
 persona_needed_for_sessions
-    all: 快速聊天使用这个角色设定，做了这项更改后，它们将无法开始。
+    all: 快速聊天使用这个角色设定，如果做这项更改，将无法开始新的快速聊天。
         help: 请先为快速聊天选择另一个角色设定。
 
 persona_not_installed
@@ -687,9 +687,9 @@ project_has_fonso
         help: 聘用新的 Fonso 时，请让它向项目负责人汇报。
 
 project_has_unfinished_hire
-    all: 已经为这个项目聘用了 Lark，但那次聘用没有完成。
+    all: 这个项目有一项未完成的聘用： Lark。
         help: 请让 Lark 退休，然后重新聘用。
-    fonso without a name: 已经为这个项目聘用了一个 Fonso，但那次聘用没有完成。
+    fonso without a name: 这个项目有一项未完成的聘用：一个 Fonso。
         help: 请让那个 Fonso 退休，然后重新聘用。
 
 project_unknown_here
@@ -969,9 +969,9 @@ switch_check_stalled
         help: 请过一段时间再试。
 
 switch_part_not_understood
-    all: “凭据保险库”的回应，这个版本的 CortexKit 读不了。
+    all: “凭据保险库”的回应，当前运行的 CortexKit 版本 读不了。
         help: 请更新 CortexKit，然后重试。
-    module without a name: “newer-than-this”的回应，这个版本的 CortexKit 读不了。
+    module without a name: “newer-than-this”的回应，当前运行的 CortexKit 版本 读不了。
         help: 请更新 CortexKit，然后重试。
 
 switch_part_refused
@@ -997,7 +997,7 @@ switch_summary_stalled
         help: 请过一段时间再试。
 
 switch_turn_paused
-    all: 这个 Fonso 正在写一条回复，而这条回复已暂停。
+    all: 这个 Fonso 的回复还没写完，目前已暂停。
         help: 请停止那条回复，然后重试。
 
 switch_turn_too_long
@@ -1010,7 +1010,7 @@ switch_turn_waits_for_limit
 
 switch_turn_waits_for_sign_in
     all: 这个 Fonso 的一条回复还没写完，正在等待你重新登录。
-        help: 请登录，或停止那条回复。然后重试。
+        help: 请重新登录，或停止那条回复。然后重试。
 
 switch_turn_waits_for_spending
     all: 这个 Fonso 的一条回复还没写完，正在等待你对支出限额作出决定。
@@ -1182,14 +1182,14 @@ allow (button)
     all: 允许
 
 allow_module (title)
-    all: 要允许“claustrum”用于你在 c1 上的聊天吗？
-    module without a name: 要允许“newer-than-this”用于你在 c1 上的聊天吗？
-    on without a name: 要允许“claustrum”用于你在 c2 上的聊天吗？
+    all: 要允许“claustrum”访问你在 c1 上的聊天吗？
+    module without a name: 要允许“newer-than-this”访问你在 c1 上的聊天吗？
+    on without a name: 要允许“claustrum”访问你在 c2 上的聊天吗？
 
 allow_module_more (title)
-    all: 要允许“claustrum”在你在 c1 上的聊天中做更多事吗？
-    module without a name: 要允许“newer-than-this”在你在 c1 上的聊天中做更多事吗？
-    on without a name: 要允许“claustrum”在你在 c2 上的聊天中做更多事吗？
+    all: 要允许“claustrum”对你在 c1 上的聊天执行更多操作吗？
+    module without a name: 要允许“newer-than-this”对你在 c1 上的聊天执行更多操作吗？
+    on without a name: 要允许“claustrum”对你在 c2 上的聊天执行更多操作吗？
 
 change_given_up (title)
     all: f1 继续使用 claude-code
@@ -1221,7 +1221,7 @@ change_part_failed (sentence)
     all: “claustrum”拒绝了更换到 claude-code 过程中的一个步骤，因此没有迁移任何内容。
     module without a name: “newer-than-this”拒绝了更换到 claude-code 过程中的一个步骤，因此没有迁移任何内容。
     how silent: “claustrum”十分钟没有回应，因此放弃了更换到 claude-code，没有迁移任何内容。
-    how not_understood: “claustrum”的回应，这个版本的 CortexKit 读不了，因此放弃了更换到 claude-code，没有迁移任何内容。
+    how not_understood: “claustrum”的回应，当前运行的 CortexKit 版本 读不了，因此放弃了更换到 claude-code，没有迁移任何内容。
     to without a name: “claustrum”拒绝了更换到 newer-than-this 过程中的一个步骤，因此没有迁移任何内容。
 
 change_stalled (sentence)
@@ -1242,7 +1242,7 @@ change_stuck_more (sentence)
 change_turn_paused (sentence)
     all: 有一条没写完的回复正在等待账户的限额重置，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
     why spending: 有一条没写完的回复正在等待你对支出限额作出决定，而更换程序只能在回复结束后开始。请作出决定，或停止那条回复，然后重试。
-    why sign_in: 有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请登录，或停止那条回复，然后重试。
+    why sign_in: 有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请重新登录，或停止那条回复，然后重试。
     why other: 有一条回复已暂停，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
 
 change_turn_too_long (sentence)
@@ -1261,28 +1261,28 @@ change_waits_more (sentence)
 chat_module_gone (title)
     all: “claustrum”已在这台电脑上关闭
     on studio: “claustrum”已在 studio 上关闭
-    on one without a name: “claustrum”已在一台电脑上关闭
+    on one without a name: “claustrum”已在那台电脑上关闭
     module without a name: “newer-than-this”已在这台电脑上关闭
     how removed: “claustrum”已从这台电脑上移除
 
 chat_module_gone_more (sentence)
-    all: 你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+    all: 你的聊天会继续，但不再使用这个程序。原本由它检查或更改的内容，现在会原样发给模型。
 
 chat_module_gone_needed (title)
     all: “claustrum”已在这台电脑上关闭
     on studio: “claustrum”已在 studio 上关闭
-    on one without a name: “claustrum”已在一台电脑上关闭
+    on one without a name: “claustrum”已在那台电脑上关闭
     module without a name: “newer-than-this”已在这台电脑上关闭
     how removed: “claustrum”已从这台电脑上移除
 
 chat_module_gone_needed_more (sentence)
-    all: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt和c.txt。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 1 of 1: a.txt 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 2 of 2: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt和b.txt。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 2 of 3: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1 个。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 2 of 7: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 5 个。你的其他聊天会在没有这个模块的情况下继续。
-    fonsos 2 of 1000002: 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1000000 个。你的其他聊天会在没有这个模块的情况下继续。
-    without fonsos: 有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个模块的情况下继续。
+    all: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt和c.txt。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 1 of 1: a.txt 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 2: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt和b.txt。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 3: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1 个。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 7: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 5 个。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 1000002: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1000000 个。你的其他聊天会在没有这个程序的情况下继续。
+    without fonsos: 有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 do_not_allow (button)
     all: 不允许
@@ -1342,11 +1342,11 @@ fonso_gets_no_messages (title)
     fonso without a name: f2 收不到消息
 
 fonso_gets_no_messages_more (sentence)
-    all: 运行这个聊天的程序一直拒收消息。等待中的 2 条消息都会保留，并会重试。
-    waiting 0: 运行这个聊天的程序一直拒收消息。等待中的 0 条消息都会保留，并会重试。
-    waiting 1: 运行这个聊天的程序一直拒收消息。等待中的消息会保留，并会重试。
-    waiting 5: 运行这个聊天的程序一直拒收消息。等待中的 5 条消息都会保留，并会重试。
-    waiting 1000000: 运行这个聊天的程序一直拒收消息。等待中的 1000000 条消息都会保留，并会重试。
+    all: 运行这个聊天的程序一直拒收消息。等待中的 2 条消息都会保留，系统会再次尝试发送。
+    waiting 0: 运行这个聊天的程序一直拒收消息。等待中的 0 条消息都会保留，系统会再次尝试发送。
+    waiting 1: 运行这个聊天的程序一直拒收消息。等待中的消息会保留，系统会再次尝试发送。
+    waiting 5: 运行这个聊天的程序一直拒收消息。等待中的 5 条消息都会保留，系统会再次尝试发送。
+    waiting 1000000: 运行这个聊天的程序一直拒收消息。等待中的 1000000 条消息都会保留，系统会再次尝试发送。
 
 fonso_messages_on_hold (title)
     all: 发给 f1 的消息已暂缓
@@ -1375,8 +1375,8 @@ fonso_needs_spending_check (title)
     fonso without a name: f2 正在等待重新检查费用
 
 fonso_needs_spending_check_more (sentence)
-    all: 之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 f1 发消息。届时会重新检查费用。
-    fonso without a name: 之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 f2 发消息。届时会重新检查费用。
+    all: 之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 f1 发消息。届时会重新检查费用。
+    fonso without a name: 之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 f2 发消息。届时会重新检查费用。
 
 fonso_runs_again (title)
     all: f1 已恢复运行，等待中的消息正在送出
@@ -1414,9 +1414,9 @@ fonso_without_account_more (sentence)
     all: 消息会保留。一有账户空闲，或你换了另一个模型，消息就会送出。
 
 fonsos_reported_elsewhere (title)
-    all: 这台电脑上的多个 Fonso 同时被报告在另一台电脑上
-    on studio: studio 上的多个 Fonso 同时被报告在另一台电脑上
-    on one without a name: 一台电脑上的多个 Fonso 同时被报告在另一台电脑上
+    all: 这台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
+    on studio: studio 上的多个 Fonso 同时被记录为在另一台电脑上运行
+    on one without a name: 一台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
 
 fonsos_reported_elsewhere_more (sentence)
     all: 这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“智能体协调”。
@@ -1477,7 +1477,7 @@ hook_call_change (sentence)
     all: 可以在工具调用运行之前更改它。
 
 hook_call_stop (sentence)
-    all: 可以在工具调用运行之前停止它。
+    all: 可以在工具调用开始前阻止它。
 
 hook_message_add (sentence)
     all: 可以读取你的消息，并添加文字。
@@ -1499,12 +1499,12 @@ hook_only_count (sentence)
     count 1000000: 仅限 1000000 个工具。
 
 hook_only_tools (sentence)
-    all: 仅限：a.txt、b.txt和c.txt。
-    tools 1 of 1: 仅限：a.txt。
-    tools 2 of 2: 仅限：a.txt和b.txt。
-    tools 2 of 3: 仅限：a.txt、b.txt以及另外 1 个。
-    tools 2 of 7: 仅限：a.txt、b.txt以及另外 5 个。
-    tools 2 of 1000002: 仅限：a.txt、b.txt以及另外 1000000 个。
+    all: 仅限 a.txt、b.txt和c.txt。
+    tools 1 of 1: 仅限 a.txt。
+    tools 2 of 2: 仅限 a.txt和b.txt。
+    tools 2 of 3: 仅限 a.txt、b.txt以及另外 1 个。
+    tools 2 of 7: 仅限 a.txt、b.txt以及另外 5 个。
+    tools 2 of 1000002: 仅限 a.txt、b.txt以及另外 1000000 个。
 
 hook_result_add (sentence)
     all: 可以读取工具返回的结果，并添加文字。
@@ -1517,7 +1517,7 @@ hook_result_read (sentence)
 
 hook_tools (label)
     all: 它可以停止的工具调用
-    what call_ask: 它可以询问你的工具调用
+    what call_ask: 它可以在执行前向你询问的工具调用
     what call_change: 它可以更改的工具调用
     what result_change: 它可以读取并更改结果的工具
     what result_add: 它可以读取结果并添加文字的工具
@@ -1528,13 +1528,13 @@ hook_until_removed (sentence)
     on without a name: 这项权限适用于你在 c2 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
 
 hook_waits_calls (sentence)
-    all: 如果这个模块没有运行，这些工具调用就不会运行。
+    all: 如果这个程序没有运行，这些工具调用就不会运行。
 
 hook_waits_messages (sentence)
-    all: 如果这个模块没有运行，你的消息就无法发送。
+    all: 如果这个程序没有运行，你的消息就无法发送。
 
 hook_waits_results (sentence)
-    all: 如果这个模块没有运行，模型就收不到这些工具返回的结果。
+    all: 如果这个程序没有运行，模型就收不到这些工具返回的结果。
 
 import_brought_nothing (title)
     all: 2 个聊天都没有导入
@@ -1636,22 +1636,22 @@ message_not_delivered (title)
     fonso without a name: 你的消息未能送达 f2
 
 message_not_delivered_file (sentence)
-    all: f1 在 c1 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 f1 的聊天里发送。
-    fonso without a name: f2 在 c1 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 f2 的聊天里发送。
-    to without a name: f1 在 c2 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 f1 的聊天里发送。
-    without to: f1 在另一台电脑上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中 f1 的聊天里发送。
+    all: f1 在 c1 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 f1 的聊天，再发送。
+    fonso without a name: f2 在 c1 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 f2 的聊天，再发送。
+    to without a name: f1 在 c2 上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 f1 的聊天，再发送。
+    without to: f1 在另一台电脑上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 f1 的聊天，再发送。
 
 message_not_delivered_long (sentence)
-    all: f1 在 c1 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 f1 的聊天里发送。
-    fonso without a name: f2 在 c1 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 f2 的聊天里发送。
-    to without a name: f1 在 c2 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 f1 的聊天里发送。
-    without to: f1 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中 f1 的聊天里发送。
+    all: f1 在 c1 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 f1 的聊天，再发送。
+    fonso without a name: f2 在 c1 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 f2 的聊天，再发送。
+    to without a name: f1 在 c2 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 f1 的聊天，再发送。
+    without to: f1 在另一台电脑上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 f1 的聊天，再发送。
 
 message_not_delivered_offline (sentence)
-    all: f1 在 c1 上运行，而那台电脑已有 1:30 无法连接。等 c1 开机后，请重新发送你的消息。
-    fonso without a name: f2 在 c1 上运行，而那台电脑已有 1:30 无法连接。等 c1 开机后，请重新发送你的消息。
-    to without a name: f1 在 c2 上运行，而那台电脑已有 1:30 无法连接。等 c2 开机后，请重新发送你的消息。
-    without to: f1 在另一台电脑上运行，而那台电脑已有 1:30 无法连接。等那台电脑开机后，请重新发送你的消息。
+    all: f1 在 c1 上运行，而已有 1:30 无法连接到那台电脑。等 c1 开机后，请重新发送你的消息。
+    fonso without a name: f2 在 c1 上运行，而已有 1:30 无法连接到那台电脑。等 c1 开机后，请重新发送你的消息。
+    to without a name: f1 在 c2 上运行，而已有 1:30 无法连接到那台电脑。等 c2 开机后，请重新发送你的消息。
+    without to: f1 在另一台电脑上运行，而已有 1:30 无法连接到那台电脑。等那台电脑开机后，请重新发送你的消息。
 
 module (label)
     all: 模块
@@ -1694,7 +1694,7 @@ records_set_back (title)
     all: CortexKit 的记录停留在较早的时间
 
 records_set_back_more (sentence)
-    all: 09:00 至 09:00 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+    all: 09:00 至 09:00 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
 
 retire_fonso (title)
     all: 要让聘用的 Fonso f1 退休吗？
@@ -1704,9 +1704,9 @@ retire_means (sentence)
     all: 退休是永久的。这个 Fonso 的聊天会被删除，它的工作会停止，它的问题会关闭，因此请先保存聊天中你还需要的内容。
 
 room_copy_removed (title)
-    all: 聊天室“model.json”已不在这台电脑上：副本无法重建
-    on studio: 聊天室“model.json”已不在 studio 上：副本无法重建
-    on one without a name: 聊天室“model.json”已不在一台电脑上：副本无法重建
+    all: 聊天室“model.json”在这台电脑上的副本无法重建，已被移除
+    on studio: 聊天室“model.json”在 studio 上的副本无法重建，已被移除
+    on one without a name: 聊天室“model.json”在那台电脑上的副本无法重建，已被移除
 
 room_flows_again (sentence)
     all: 消息又能正常送达了。
@@ -1731,9 +1731,9 @@ room_only_here_more (sentence)
     all: 聊天室中的新消息不再送达你的其他电脑。
 
 room_partly_rebuilt (title)
-    all: 聊天室“model.json”在这台电脑上只重建了一部分
-    on studio: 聊天室“model.json”在 studio 上只重建了一部分
-    on one without a name: 聊天室“model.json”在一台电脑上只重建了一部分
+    all: 聊天室“model.json”在这台电脑上的副本只重建了一部分
+    on studio: 聊天室“model.json”在 studio 上的副本只重建了一部分
+    on one without a name: 聊天室“model.json”在一台电脑上的副本只重建了一部分
 
 room_partly_rebuilt_more (sentence)
     all: 2 条消息中已恢复 2 条。其余消息在这台电脑上已无法读取。
@@ -1761,17 +1761,17 @@ room_posts_carried (sentence)
     on one without a name: 原本只在那台电脑上的消息，现在你的其他电脑上也有了。
 
 room_rebuilt (title)
-    all: 聊天室“model.json”已在这台电脑上重建
-    on studio: 聊天室“model.json”已在 studio 上重建
-    on one without a name: 聊天室“model.json”已在一台电脑上重建
+    all: 聊天室“model.json”在这台电脑上的副本已重建
+    on studio: 聊天室“model.json”在 studio 上的副本已重建
+    on one without a name: 聊天室“model.json”在那台电脑上的副本已重建
 
 room_rebuilt_more (sentence)
     all: 你的电脑之间共享的消息都在其中。
 
 room_still_damaged (title)
-    all: 聊天室“model.json”在这台电脑上仍然损坏
-    on studio: 聊天室“model.json”在 studio 上仍然损坏
-    on one without a name: 聊天室“model.json”在一台电脑上仍然损坏
+    all: 聊天室“model.json”在这台电脑上的副本仍然损坏
+    on studio: 聊天室“model.json”在 studio 上的副本仍然损坏
+    on one without a name: 聊天室“model.json”在一台电脑上的副本仍然损坏
 
 room_still_damaged_more (sentence)
     all: 这里的消息没有变化。
@@ -1819,9 +1819,9 @@ runs_scripts (sentence)
     scripts 2 of 1000002: 会运行脚本：a.txt、b.txt以及另外 1000000 个
 
 spend_limit_too_little_left (title)
-    all: 支出限额可能不够下一个步骤：每天 20 USD
-    period month: 支出限额可能不够下一个步骤：每月 20 USD
-    period other: 支出限额可能不够下一个步骤：每个周期 20 USD
+    all: 每日支出限额为 20 USD，剩余额度可能不够支付下一步
+    period month: 每月支出限额为 20 USD，剩余额度可能不够支付下一步
+    period other: 每个周期的支出限额为 20 USD，剩余额度可能不够支付下一步
 
 spend_limit_too_little_left_more (sentence)
     covers fonso: 这项限额统计 Fonso model.json 的支出。剩余 20 USD。已使用或为进行中的工作预留 20 USD。其他工作完成后、你提高限额后，或限额重置后，工作会自动继续。重置时间：09:00。

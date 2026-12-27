@@ -2,14 +2,14 @@ busy = “{ -local-ai-engine }”目前太忙。
     .help = 请稍后重试。
 could_not_start = “{ -local-ai-engine }”无法启动。
     .help = 它会自动重试。如果不起作用，请让 { -cortexkit } 自行检查。
-data_from_newer_version = 更新版本的“{ -local-ai-engine }”已经更改了数据，因此当前版本无法启动。
+data_from_newer_version = 更新版本的“{ -local-ai-engine }”已经更改了数据，因此当前安装的版本无法启动。
     .help = 请更新 { -cortexkit }。
-data_in_use = 另一个程序正在使用“{ -local-ai-engine }”的数据，因此它无法启动。
+data_in_use = “{ -local-ai-engine }”无法启动，因为另一个程序正在使用它的数据。
     .help = 它会自动重试。如果一直这样，请重新启动电脑。
 data_replaced = “{ -local-ai-engine }”的数据库曾经损坏，已换成新的。
     .help = 已下载的模型都找回来了。当时还在进行的任务（例如下载）需要重新开始。如果再次出现，请找人检查磁盘。
 data_unusable = “{ -local-ai-engine }”的数据库无法使用，因此它无法启动。
-    .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。它会自动重试。
+    .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。系统会自动再次尝试启动。
 disk_full = 磁盘已满，因此“{ -local-ai-engine }”无法启动。
     .help = 请腾出一些空间，它随后会自动启动。
 download_certificate_refused = { $computer ->
@@ -18,7 +18,7 @@ download_certificate_refused = { $computer ->
        *[other] 下载 { $model } 时收到的证书不受 { $computer } 信任。
     }
     .help = 公司网络可能会造成这种情况。请询问管理你网络的人，或在另一个网络中下载模型。
-download_damaged = { $model } 的一个文件在下载中损坏，已被删除。
+download_damaged = { $model } 的一个文件下载后发现已损坏，已被删除。
     .help = 请重新开始下载。已完整下载的文件会保留。
 download_interrupted = “{ -local-ai-engine }”重新启动了，因此 { $model } 的下载中断。
     .help = 请重新开始下载。它会从停止的地方接着下载。
@@ -99,11 +99,11 @@ model_resting = { $model ->
     }
 model_too_big = { $memory ->
         [missing] { $model } 需要的内存超出了现有的内存。
-        [graphics] { $model } 需要的显存超出了显卡的容量。
+        [graphics] { $model } 需要的显存超出了显卡的显存容量。
         [computer] { $computer ->
-                [here] { $model } 需要的内存超出了这台电脑的容量。
-                [unnamed] { $model } 需要的内存超出了那台电脑的容量。
-               *[other] { $model } 需要的内存超出了 { $computer } 的容量。
+                [here] { $model } 需要的内存超出了这台电脑的内存容量。
+                [unnamed] { $model } 需要的内存超出了那台电脑的内存容量。
+               *[other] { $model } 需要的内存超出了 { $computer } 的内存容量。
             }
        *[other] { $model } 需要的内存超出了现有的内存。
     }
@@ -111,7 +111,7 @@ model_too_big = { $memory ->
 model_unknown = “{ -local-ai-engine }”没有名为 { $asked_for } 的模型。
     .help = 请选择另一个。
 models_folder_unusable = 存放模型的文件夹无法使用，因此“{ -local-ai-engine }”无法启动。
-    .help = 请检查驱动器是否已连接，以及你的用户账户能否修改这个文件夹。它会自动重试。
+    .help = 请检查驱动器是否已连接，以及你的用户账户能否修改这个文件夹。系统会自动再次尝试启动。
 no_model_for_task = { $task ->
         [ranking] { $computer ->
                 [here] 这台电脑上还没有用来给搜索结果排序的模型。
@@ -145,7 +145,7 @@ no_usable_gpu = { $computer ->
     }
     .help = 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。如果没有，请选择在线模型。
 recordings_folder_unusable = 存放录音的文件夹无法使用，因此“{ -local-ai-engine }”无法启动。
-    .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。它会自动重试。
+    .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。系统会自动再次尝试启动。
 text_too_long = 这段文字对模型来说太长。
     .help = 请使用较短的文字。
 took_too_long = “{ -local-ai-engine }”没有及时回应。

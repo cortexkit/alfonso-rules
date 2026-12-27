@@ -16,7 +16,7 @@ chat_at_its_ceiling
 
 chat_at_work
     all: 这个聊天正在写回复。你要做的事只能在它空闲时进行。
-        help: 请等待回复，或将它停止。
+        help: 请等待回复，或停止回复。
 
 chat_deleted
     all: 这个聊天已不再保留。
@@ -286,11 +286,11 @@ program_starting
     without program: 这个聊天使用的程序正在启动。启动后会自动继续。
 
 provider_busy
-    all: Z.AI 目前请求太多。
+    all: Z.AI 目前收到的请求太多。
         help: 请几分钟后重试，或选择另一个模型。
-    provider without a name: Newer Than This 目前请求太多。
+    provider without a name: Newer Than This 目前收到的请求太多。
         help: 请几分钟后重试，或选择另一个模型。
-    without provider: 这个模型的提供商目前请求太多。
+    without provider: 这个模型的提供商目前收到的请求太多。
         help: 请几分钟后重试，或选择另一个模型。
 
 provider_has_a_fault
@@ -365,13 +365,13 @@ spending_check_away
 
 spending_limit
     all: 你的支出限额已用完。
-        help: 请提高限额，或等到 09:00 限额重新开始。
+        help: 请提高限额，或等待限额重置（09:00）。
     without until: 你的支出限额已用完。
-        help: 请提高限额，或等待它重新开始。
+        help: 请提高限额，或等待限额重置。
 
 spending_placement_changed
     all: 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
-        help: 请重新发送消息。限额会重新检查。
+        help: 请重新发送消息。系统会重新检查限额。
 
 steps_used_up
     all: 回复已达到为它设定的 2 个步骤。

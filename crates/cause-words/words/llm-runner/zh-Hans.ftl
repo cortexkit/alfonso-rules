@@ -77,12 +77,12 @@ no_account_fits = { $provider ->
     .help = 请选择另一个模型，或添加可以使用它的账户。
 spending_limit = 你的支出限额已用完。
     .help = { $until ->
-        [missing] 请提高限额，或等待它重新开始。
-       *[other] 请提高限额，或等到 { $until } 限额重新开始。
+        [missing] 请提高限额，或等待限额重置。
+       *[other] 请提高限额，或等待限额重置（{ $until }）。
     }
 spending_approval_pending = 正在等待你回答有关支出限额的问题。
 spending_placement_changed = 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
-    .help = 请重新发送消息。限额会重新检查。
+    .help = 请重新发送消息。系统会重新检查限额。
 spending_check_away = 这需要花钱，而“{ -spending-tracker }”没有回应，因此还没有发送。它会自动重试。
 
 model_missing = { $computer ->
@@ -110,8 +110,8 @@ effort_not_available = { $model ->
     }
     .help = 请选择另一个思考强度。
 provider_busy = { $company ->
-        [missing] 这个模型的提供商目前请求太多。
-       *[other] { $company } 目前请求太多。
+        [missing] 这个模型的提供商目前收到的请求太多。
+       *[other] { $company } 目前收到的请求太多。
     }
     .help = 请几分钟后重试，或选择另一个模型。
 provider_has_a_fault = { $company ->
@@ -221,7 +221,7 @@ chat_deleted = 这个聊天已不再保留。
 message_expired = 这条消息等待的时间超过了允许的时间，因此没有发送。
 chat_on_hold = 这个聊天已暂停。你的消息会等到暂停结束。
 chat_at_work = 这个聊天正在写回复。你要做的事只能在它空闲时进行。
-    .help = 请等待回复，或将它停止。
+    .help = 请等待回复，或停止回复。
 chat_without_fonso = { $computer ->
         [here] 在这台电脑上，没有谁在负责这个聊天。
         [unnamed] 在那台电脑上，没有谁在负责这个聊天。

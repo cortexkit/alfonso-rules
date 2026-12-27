@@ -12,9 +12,9 @@ address_not_allowed
         help: 请更正。这台电脑以外的地址必须以 https:// 开头。
 
 answer_not_understood
-    all: 这个版本的“用量限额”读不懂 Z.AI 的回应。
+    all: 当前运行的“用量限额”版本读不懂 Z.AI 的回应。
         help: 请更新“用量限额”。
-    provider without a name: 这个版本的“用量限额”读不懂 Newer Than This 的回应。
+    provider without a name: 当前运行的“用量限额”版本读不懂 Newer Than This 的回应。
         help: 请更新“用量限额”。
 
 failed_inside
@@ -79,18 +79,18 @@ no_limits
     provider without a name: Newer Than This 没有给出这个账户的限额。
 
 no_recent_reading
-    all: 没有来自 Claude Code 的最新数据。
+    all: 近期没有来自 Claude Code 的数据。
         help: 请在这台电脑上打开 Claude Code。
-    on studio: 没有来自 Claude Code 的最新数据。
+    on studio: 近期没有来自 Claude Code 的数据。
         help: 请在 studio 上打开 Claude Code。
-    on one without a name: 没有来自 Claude Code 的最新数据。
+    on one without a name: 近期没有来自 Claude Code 的数据。
         help: 请在那台电脑上打开 Claude Code。
-    program without a name: 没有来自 newer-than-this 的最新数据。
+    program without a name: 近期没有来自 newer-than-this 的数据。
         help: 请在这台电脑上打开 newer-than-this。
 
 no_reset_left
-    all: 这个 Z.AI 账户没有剩余的已存重置机会了。
-    provider without a name: 这个 Newer Than This 账户没有剩余的已存重置机会了。
+    all: 这个 Z.AI 账户没有任何已存的重置机会了。
+    provider without a name: 这个 Newer Than This 账户没有任何已存的重置机会了。
 
 not_from_here
     all: 已存的重置机会只能在 Alfonso 中使用。

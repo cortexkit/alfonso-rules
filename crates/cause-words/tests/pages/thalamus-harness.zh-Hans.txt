@@ -1,19 +1,19 @@
 backup_waits
-    all: 有 2 个聊天自 09:00 起没有备份。它会自动重试。
-    chats 0: 有 0 个聊天自 09:00 起没有备份。它会自动重试。
-    chats 1: 有 1 个聊天自 09:00 起没有备份。它会自动重试。
-    chats 5: 有 5 个聊天自 09:00 起没有备份。它会自动重试。
-    chats 1000000: 有 1000000 个聊天自 09:00 起没有备份。它会自动重试。
-    without chats: 一些聊天自 09:00 起没有备份。它会自动重试。
-    without since: 有 2 个聊天已有一个多小时没有备份。它会自动重试。
+    all: 有 2 个聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    chats 0: 有 0 个聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    chats 1: 有 1 个聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    chats 5: 有 5 个聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    chats 1000000: 有 1000000 个聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    without chats: 一些聊天自 09:00 起没有备份。系统会自动再次尝试备份。
+    without since: 有 2 个聊天已有一个多小时没有备份。系统会自动再次尝试备份。
 
 bus_not_reachable
-    all: 连接不上“消息总线”。聊天仍在进行，但有关它们的消息可能会晚到。
+    all: 连接不上“消息总线”。聊天仍在进行，但聊天的动态可能会晚一些显示。
 
 cleanup_waits
-    all: 已删除聊天在 Claude Code 中的副本还没有移除。它会自动重试。
-    program without a name: 已删除聊天在 newer-than-this 中的副本还没有移除。它会自动重试。
-    without program: 已删除聊天在某个智能体程序中的副本还没有移除。它会自动重试。
+    all: 已删除聊天在 Claude Code 中的副本还没有移除。系统会自动再次尝试移除这些副本。
+    program without a name: 已删除聊天在 newer-than-this 中的副本还没有移除。系统会自动再次尝试移除这些副本。
+    without program: 已删除聊天在某个智能体程序中的副本还没有移除。系统会自动再次尝试移除这些副本。
 
 clock_wrong
     all: 这台电脑的时钟似乎不准。它显示的是 09:00。
@@ -24,14 +24,14 @@ clock_wrong
         help: 请设置正确的日期和时间。
 
 company_forbids
-    all: 你公司的规定不允许 CortexKit 运行 Claude Code 所需的操作。
+    all: CortexKit 要运行 Claude Code，但你公司的规定不允许其中所需的操作。
         help: 请询问管理电脑的人。
-    program without a name: 你公司的规定不允许 CortexKit 运行 newer-than-this 所需的操作。
+    program without a name: CortexKit 要运行 newer-than-this，但你公司的规定不允许其中所需的操作。
         help: 请询问管理电脑的人。
 
 data_from_much_older
-    all: 这些聊天来自很旧的版本，当前版本无法使用。
-        help: 请先安装一个介于两者之间的版本，再安装当前版本。你的聊天会保留。
+    all: 这些聊天来自很旧的版本，当前运行的版本无法使用。
+        help: 请先安装一个介于两者之间的版本，再装回你现在使用的版本。你的聊天会保留。
 
 data_not_open
     all: 聊天还没有打开。更新后可能需要一点时间。
@@ -242,7 +242,7 @@ program_too_old
 
 restore_unfinished
     all: 从备份恢复聊天的过程中途停止了。没有聊天丢失。
-        help: 请重新开始同一次恢复。
+        help: 请重试刚才的恢复。
 
 restored_chats_unread
     all: 备份中有 2 个聊天无法读取，因此你不能在其中写消息。
@@ -262,7 +262,7 @@ service_not_connected
     all: “第三方智能体程序”与 CortexKit 的连接已断开。连接会自动恢复。
 
 service_too_old
-    all: CortexKit 太旧，不适用于这个版本的“第三方智能体程序”。
+    all: CortexKit 太旧，不适用于当前运行的“第三方智能体程序”版本。
         help: 请安装更新。
 
 setting_unusable

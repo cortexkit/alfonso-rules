@@ -21,7 +21,7 @@ part_switched_off = “{ $module }”已关闭。
 part_waits_for_settings = “{ $module }”的设置或程序有一项更改需要批准，批准后它才能启动。
     .help = 请查看正在等待你批准的更改。
 update_cut_off = 上一次更新结束时没有报告结果。
-    .help = 请重新开始更新。它会完成剩下的部分，或将其撤销。
+    .help = 请重新开始更新。它会完成剩下的部分，或撤销这次更新。
 verify_another_open = { -cortexkit } 还在等待之前一次“请验证身份”的回答。
     .help = 请先回答或关闭那个问题，然后重试。
 verify_declined = 对“请验证身份”的回答是“否”。
@@ -44,7 +44,7 @@ verify_nobody_here = { $computer ->
         [unnamed] 那台电脑上没有人登录，因此无法显示“请验证身份”。
        *[other] { $computer } 上没有人登录，因此无法显示“请验证身份”。
     }
-    .help = 请直接在电脑上登录，然后重试。
+    .help = 请到无法显示验证提示的那台电脑前登录，然后重试。
 verify_not_for_root = { $computer ->
         [here] { -cortexkit } 在这台电脑上以“root”账户运行，而“请验证身份”不适用于这个账户。
         [unnamed] { -cortexkit } 在那台电脑上以“root”账户运行，而“请验证身份”不适用于这个账户。
@@ -62,7 +62,7 @@ verify_timed_out = 没有人及时回答“请验证身份”。
     .help = 请重试并回答问题。
 verify_wait_a_moment = 对“请验证身份”的回答多次是“否”，因此下一次提问需要等一等。
     .help = 请在 { LEFT($until) } 后重试。
-verify_withdrawn = 还没有得到有效的回答，“请验证身份”就关闭了。
+verify_withdrawn = 还没有任何回答生效，“请验证身份”就关闭了。
     .help = 如果你仍想继续，请重试。
 verify_wrong_password = 密码没有得到确认。
     .help = 请用你登录电脑时使用的密码重试。
@@ -83,8 +83,8 @@ ask_add_parts = 将{ WORDS($parts, -cortexkit-part) }添加到 { -cortexkit }。
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_approve_review = 批准来自 { $computer } 的请求。请先确认 { $computer } 上显示的代码与此相同：{ $code }
-    .alone = 批准来自 { $computer } 的请求吗？请先确认 { $computer } 上显示的代码与此相同：{ $code }
+ask_approve_review = 批准来自 { $computer } 的请求。请先核对 { $computer } 上显示的确认码是否相同：{ $code }
+    .alone = 批准来自 { $computer } 的请求吗？请先核对 { $computer } 上显示的确认码是否相同：{ $code }
 ask_change_level = { $from ->
         [missing] 将安全级别设为“{ $to ->
                 [open] 开放
@@ -169,7 +169,7 @@ ask_change_level = { $from ->
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_control_parts = 允许在最长 30 分钟内停止、启动、重新启动和替换 { -cortexkit } 的各个部分。{ $who ->
+ask_control_parts = 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 { -cortexkit } 的各个部分。{ $who ->
         [alfonso] 请求来自 Alfonso
         [unknown] 警告：请求来自未知程序
        *[program] { $program ->
@@ -177,7 +177,7 @@ ask_control_parts = 允许在最长 30 分钟内停止、启动、重新启动�
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 允许在最长 30 分钟内停止、启动、重新启动和替换 { -cortexkit } 的各个部分吗？{ $who ->
+    .alone = 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 { -cortexkit } 的各个部分吗？{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->
@@ -379,7 +379,7 @@ ask_stop = 停止“{ $module }”。在有人启动它之前，它不会运行�
            *[other] 请求来自程序“{ $program }”。
         }
     }
-ask_swap = 把正在运行的“{ $module }”换成新的副本。运行不会中断。{ $who ->
+ask_swap = 让新启动的“{ $module }”接替正在运行的那份。运行不会中断。{ $who ->
         [alfonso] 请求来自 Alfonso
         [unknown] 警告：请求来自未知程序
        *[program] { $program ->
@@ -387,7 +387,7 @@ ask_swap = 把正在运行的“{ $module }”换成新的副本。运行不会�
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 把正在运行的“{ $module }”换成新的副本吗？运行不会中断。{ $who ->
+    .alone = 让新启动的“{ $module }”接替正在运行的那份吗？运行不会中断。{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->

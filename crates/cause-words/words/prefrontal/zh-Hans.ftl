@@ -36,7 +36,7 @@ bus_unreachable = “{ -agent-coordination }”连接不上“{ -message-bus }�
 change_not_confirmed = 对“请验证身份”的回答是“否”。
 change_not_made = 连接不上 { -cortexkit } 的某个部分，因此没有做任何更改。
     .help = 请重试。
-change_unknown = 目前还不知道这项更改是否已完成。
+change_unknown = 目前还不知道这项更改是否已生效。
     .help = 重试之前，请先等一分钟再看一次。
 chat_already_here = 其中一个聊天之前已经导入过。
     .help = 请不要选它，然后重试。
@@ -51,9 +51,9 @@ computer_starts_nothing = { $computer ->
        *[other] 你的另一台电脑已取代了 { $computer }，因此那里不会启动任何内容。
     }
     .help = { $computer ->
-        [here] 请在另一台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
-        [unnamed] 请在另一台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
-       *[other] 请在另一台电脑上使用你的 Fonso，或把 { $computer } 作为一台新电脑保留下来。
+        [here] 请在接替原电脑的那台电脑上使用你的 Fonso，或把这台电脑作为一台新电脑保留下来。
+        [unnamed] 请在接替原电脑的那台电脑上使用你的 Fonso，或把被取代的电脑作为一台新电脑保留下来。
+       *[other] 请在接替原电脑的那台电脑上使用你的 Fonso，或把 { $computer } 作为一台新电脑保留下来。
     }
 confirmation_not_ready = 目前还无法显示“请验证身份”。
     .help = 请稍后重试。
@@ -136,29 +136,29 @@ form_incomplete = 这份表单中有些回答缺失或不合适。
 health_outdated = “{ -agent-coordination }”的状态已有一段时间没有更新，因此可能已不准确。
 hire_chat_not_started = 聊天未能开始。
     .help = { $again ->
-        [by_itself] 它会自动重试。
+        [by_itself] 系统会自动再次尝试启动聊天。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
     }
 hire_choices_open = 这张卡片上还有选项没有选好。
     .help = 请先选好，再批准聘用。
 hire_first_message_unsent = 聊天已开始，但第一条消息未能发送。
     .help = { $again ->
-        [by_itself] 它会自动重试。
+        [by_itself] 系统会自动再次尝试发送第一条消息。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
     }
 hire_folder_left_project = 这个 Fonso 开始工作的文件夹已不属于它的项目。
     .help = { $again ->
-        [by_itself] 请把文件夹重新添加到项目中，之后它会自动重试。
+        [by_itself] 请把文件夹重新添加到项目中，之后系统会自动再次尝试启动这个 Fonso。
        *[other] 请把文件夹重新添加到项目中。然后让这个 Fonso 退休，再重新聘用一个。
     }
 hire_folder_missing = 这个 Fonso 开始工作的文件夹已经不在了。
     .help = { $again ->
-        [by_itself] 请把文件夹放回原处，之后它会自动重试。
+        [by_itself] 请把文件夹放回原处，之后系统会自动再次尝试启动这个 Fonso。
        *[other] 请让这个 Fonso 退休，然后用另一个文件夹重新聘用一个。
     }
 hire_folder_not_approved = 这个 Fonso 开始工作的文件夹还没有获准用于它的项目。
     .help = { $again ->
-        [by_itself] 请在项目中批准文件夹，之后它会自动重试。
+        [by_itself] 请在项目中批准文件夹，之后系统会自动再次尝试启动这个 Fonso。
        *[other] 请在项目中批准文件夹。然后让这个 Fonso 退休，再重新聘用一个。
     }
 hire_install_changed = 这个角色设定要安装的内容有变化，因此没有聘用任何 Fonso。
@@ -177,7 +177,7 @@ hire_model_not_offered = { $computer ->
     }
 hire_own_folder_unavailable = 无法打开这个 Fonso 自己的文件夹。
     .help = { $again ->
-        [by_itself] 请检查磁盘是否正常，以及是否还有空间。它会自动重试。
+        [by_itself] 请检查磁盘是否正常，以及是否还有空间。系统会自动再次尝试启动这个 Fonso。
        *[other] 请检查磁盘是否正常，以及是否还有空间。然后让这个 Fonso 退休，再重新聘用一个。
     }
 hire_persona_changed = 提议聘用之后，这个角色设定有变化，因此没有聘用任何 Fonso。
@@ -191,19 +191,19 @@ hire_persona_not_ready = 这个 Fonso 的角色设定还没有准备好。
     }
 hire_place_not_possible = 不能在这里聘用这样的 Fonso。
     .help = 请选择另一个项目或工作区。
-hire_program_busy = 运行这个 Fonso 的聊天的程序正忙。
+hire_program_busy = 这个 Fonso 用来聊天的程序正忙。
     .help = { $again ->
         [by_itself] 它会自动重试。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
     }
-hire_program_too_old = 运行这个 Fonso 的聊天的程序无法开始新聊天。
+hire_program_too_old = 这个 Fonso 用来聊天的程序无法开始新聊天。
     .help = { $again ->
         [by_itself] 请安装更新，之后它会自动重试。
        *[other] 请安装更新。然后让这个 Fonso 退休，再重新聘用一个。
     }
-hire_program_unreachable = 运行这个 Fonso 的聊天的程序没有回应。
+hire_program_unreachable = 这个 Fonso 用来聊天的程序没有回应。
     .help = { $again ->
-        [by_itself] 请检查这个程序是否正在运行。它会自动重试。
+        [by_itself] 请检查这个程序是否正在运行。系统会自动再次尝试启动这个 Fonso。
        *[other] 请让这个 Fonso 退休，然后重新聘用一个。
     }
 hire_proposal_closed = 这项提议已不再开放。
@@ -216,15 +216,15 @@ hire_workspace_folder_elsewhere = { $computer ->
     }
     .help = { $computer ->
         [here] { $again ->
-                [by_itself] 请选择这台电脑上的文件夹，之后它会自动重试。
+                [by_itself] 请选择这台电脑上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
                *[other] 请选择这台电脑上的文件夹。然后让这个 Fonso 退休，再重新聘用一个。
             }
         [unnamed] { $again ->
-                [by_itself] 请选择那台电脑上的文件夹，之后它会自动重试。
+                [by_itself] 请选择那台电脑上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
                *[other] 请选择那台电脑上的文件夹。然后让这个 Fonso 退休，再重新聘用一个。
             }
        *[other] { $again ->
-                [by_itself] 请选择 { $computer } 上的文件夹，之后它会自动重试。
+                [by_itself] 请选择 { $computer } 上的文件夹，之后系统会自动再次尝试启动这个 Fonso。
                *[other] 请选择 { $computer } 上的文件夹。然后让这个 Fonso 退休，再重新聘用一个。
             }
     }
@@ -235,7 +235,7 @@ hire_workspace_folder_not_approved = 工作区的文件夹还没有获得批准�
     }
 hire_workspace_without_folder = 工作区还没有文件夹。
     .help = { $again ->
-        [by_itself] 请为工作区选择一个文件夹，之后它会自动重试。
+        [by_itself] 请为工作区选择一个文件夹，之后系统会自动再次尝试启动这个 Fonso。
        *[other] 请为工作区选择一个文件夹。然后让这个 Fonso 退休，再重新聘用一个。
     }
 import_cannot_repeat = 重试无法解决这个聊天的导入问题。
@@ -251,7 +251,7 @@ import_main_fonso_gone = 这个聊天原本要向一个 Fonso 汇报，而那个
     .help = 请重新导入这个聊天。
 import_not_enough_space = 可用空间不足，无法转换这个聊天。
     .help = 请腾出一些空间，然后重试。
-import_not_stopped = 这个聊天的导入没有停止，因此不需要重试。
+import_not_stopped = 这个聊天的导入没有停止，因此没有可重试的内容。
 import_old_folder = 这个聊天还无法在新文件夹中开始，因为它的程序仍在寻找旧文件夹。
     .help = 请更新 { -cortexkit }，然后重试。
 import_persona_missing = { $computer ->
@@ -286,8 +286,8 @@ import_summaries_stopped = 复制这个聊天的摘要时，导入停止了。
     .help = 请重试。导入会用同一个 Fonso 从停下的地方接着进行。
 import_undo_history_stopped = 复制这个聊天的撤销历史记录时，导入停止了。
     .help = 请重试。导入会用同一个 Fonso 从停下的地方接着进行。
-import_waits_for_main_fonso = 这个聊天正在等待项目负责人，而负责人的导入已停止。
-    .help = 请先重试负责人的导入。
+import_waits_for_main_fonso = 这个聊天正在等待负责该项目的 Fonso，而这个 Fonso 的导入已停止。
+    .help = 请先重试这个 Fonso 的导入。
 internal_fault = “{ -agent-coordination }”内部出了错，目前有些事情做不了。
     .help = 请重新启动“{ -agent-coordination }”。
 item_not_available = { $computer ->
@@ -343,7 +343,7 @@ own_store_damaged = “{ -agent-coordination }”的数据库已损坏，因此�
 own_store_in_use = “{ -agent-coordination }”正在等待另一个程序释放它的数据库。通常用不了一分钟。
 own_store_unreadable = “{ -agent-coordination }”未能读取自己的数据库。
     .help = 请检查磁盘是否正常，以及是否还有空间。
-permission_answers_slow = 你对权限问题的回答处理得很慢。这些回答不会丢失。
+permission_answers_slow = 你对权限问题的回答正在处理，但比平时慢。这些回答都没有丢失。
 persona_base_not_possible = 你自己的角色设定不能以它为基础。
     .help = 请选择另一个作为基础。
 persona_edited_meanwhile = 你打开之后，这个角色设定又有了更改。
@@ -363,7 +363,7 @@ persona_in_use = { $fonsos ->
     }
 persona_name_taken = 你已经有一个同名的角色设定。
     .help = 请选择另一个名称。
-persona_needed_for_sessions = 快速聊天使用这个角色设定，做了这项更改后，它们将无法开始。
+persona_needed_for_sessions = 快速聊天使用这个角色设定，如果做这项更改，将无法开始新的快速聊天。
     .help = 请先为快速聊天选择另一个角色设定。
 persona_not_installed = { $computer ->
         [here] 这台电脑上没有安装这个角色设定。
@@ -451,8 +451,8 @@ project_has_fonso = { $fonso ->
        *[other] 聘用新的 Fonso 时，请让它向 { $fonso } 汇报。
     }
 project_has_unfinished_hire = { $fonso ->
-        [unnamed] 已经为这个项目聘用了一个 Fonso，但那次聘用没有完成。
-       *[other] 已经为这个项目聘用了 { $fonso }，但那次聘用没有完成。
+        [unnamed] 这个项目有一项未完成的聘用：一个 Fonso。
+       *[other] 这个项目有一项未完成的聘用： { $fonso }。
     }
     .help = { $fonso ->
         [unnamed] 请让那个 Fonso 退休，然后重新聘用。
@@ -621,7 +621,7 @@ starts_failed = “{ -agent-coordination }”多次未能正常启动，因此�
     .help = 请安装更新的版本，或让 { -cortexkit } 自行检查。
 switch_check_stalled = 对这个 Fonso 的记忆的检查一小时内没有完成，因此没有任何变化。
     .help = 请过一段时间再试。
-switch_part_not_understood = “{ $module }”的回应，这个版本的 { -cortexkit } 读不了。
+switch_part_not_understood = “{ $module }”的回应，当前运行的 { -cortexkit } 版本 读不了。
     .help = 请更新 { -cortexkit }，然后重试。
 switch_part_refused = “{ $module }”拒绝了更换程序过程中的一个步骤。
 switch_part_silent = “{ $module }”十分钟没有回应，因此更换程序的过程停止了。
@@ -632,14 +632,14 @@ switch_stopped = 更换程序的过程在完成之前停止了。
     .help = 请过一段时间再试。
 switch_summary_stalled = 总结这个聊天时，一小时没有进展，因此没有任何变化。
     .help = 请过一段时间再试。
-switch_turn_paused = 这个 Fonso 正在写一条回复，而这条回复已暂停。
+switch_turn_paused = 这个 Fonso 的回复还没写完，目前已暂停。
     .help = 请停止那条回复，然后重试。
 switch_turn_too_long = 这个 Fonso 在 15 分钟后仍在回复，因此没有任何变化。
     .help = 请等它回复完后重试。
 switch_turn_waits_for_limit = 这个 Fonso 的一条回复还没写完，正在等待账户的限额重置。
     .help = 请停止那条回复，然后重试。
 switch_turn_waits_for_sign_in = 这个 Fonso 的一条回复还没写完，正在等待你重新登录。
-    .help = 请登录，或停止那条回复。然后重试。
+    .help = 请重新登录，或停止那条回复。然后重试。
 switch_turn_waits_for_spending = 这个 Fonso 的一条回复还没写完，正在等待你对支出限额作出决定。
     .help = 请作出决定，或停止那条回复。然后重试。
 task_account_used_up = 这个任务所用账户的限额已用完。
@@ -720,8 +720,8 @@ worker_waits_for_fonso = { $fonso ->
 worker_without_pause = 这种任务无法暂停。
     .help = 请让它完成，或将它停止。
 allow = 允许
-allow_module = 要允许“{ $module }”用于你在 { $on } 上的聊天吗？
-allow_module_more = 要允许“{ $module }”在你在 { $on } 上的聊天中做更多事吗？
+allow_module = 要允许“{ $module }”访问你在 { $on } 上的聊天吗？
+allow_module_more = 要允许“{ $module }”对你在 { $on } 上的聊天执行更多操作吗？
 change_given_up = { $fonso } 继续使用 { $from }
 change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
         [unknown_chat] “{ -context-and-memory-manager }”不认识这个 Fonso 的聊天，因此无法带上它的记忆。
@@ -745,7 +745,7 @@ change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
 change_part_failed = { $how ->
         [refused] “{ $module }”拒绝了更换到 { $to } 过程中的一个步骤，因此没有迁移任何内容。
         [silent] “{ $module }”十分钟没有回应，因此放弃了更换到 { $to }，没有迁移任何内容。
-       *[not_understood] “{ $module }”的回应，这个版本的 { -cortexkit } 读不了，因此放弃了更换到 { $to }，没有迁移任何内容。
+       *[not_understood] “{ $module }”的回应，当前运行的 { -cortexkit } 版本 读不了，因此放弃了更换到 { $to }，没有迁移任何内容。
     }
 change_stalled = { $step ->
         [summary] 总结历史记录时，一小时没有进展，因此放弃了更换到 { $to }。
@@ -757,7 +757,7 @@ change_stuck_more = 在更换完成之前，消息会一直等待。请打开 { 
 change_turn_paused = { $why ->
         [limit] 有一条没写完的回复正在等待账户的限额重置，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
         [spending] 有一条没写完的回复正在等待你对支出限额作出决定，而更换程序只能在回复结束后开始。请作出决定，或停止那条回复，然后重试。
-        [sign_in] 有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请登录，或停止那条回复，然后重试。
+        [sign_in] 有一条没写完的回复正在等待你重新登录，而更换程序只能在回复结束后开始。请重新登录，或停止那条回复，然后重试。
        *[other] 有一条回复已暂停，而更换程序只能在回复结束后开始。请停止那条回复，然后重试。
     }
 change_turn_too_long = 15 分钟后仍在回复，因此放弃了更换到 { $to }。请等回复结束后重试。
@@ -766,33 +766,33 @@ change_waits_more = 聊天已保存。{ $to } 一有回应，更换就会自动�
 chat_module_gone = { $how ->
         [removed] { $computer ->
             [here] “{ $module }”已从这台电脑上移除
-            [unnamed] “{ $module }”已从一台电脑上移除
+            [unnamed] “{ $module }”已从那台电脑上移除
            *[other] “{ $module }”已从 { $computer } 上移除
         }
        *[stopped] { $computer ->
             [here] “{ $module }”已在这台电脑上关闭
-            [unnamed] “{ $module }”已在一台电脑上关闭
+            [unnamed] “{ $module }”已在那台电脑上关闭
            *[other] “{ $module }”已在 { $computer } 上关闭
         }
     }
-chat_module_gone_more = 你的聊天会在没有这个模块的情况下继续。原本由它检查或更改的内容，现在会原样发给模型。
+chat_module_gone_more = 你的聊天会继续，但不再使用这个程序。原本由它检查或更改的内容，现在会原样发给模型。
 chat_module_gone_needed = { $how ->
         [removed] { $computer ->
             [here] “{ $module }”已从这台电脑上移除
-            [unnamed] “{ $module }”已从一台电脑上移除
+            [unnamed] “{ $module }”已从那台电脑上移除
            *[other] “{ $module }”已从 { $computer } 上移除
         }
        *[stopped] { $computer ->
             [here] “{ $module }”已在这台电脑上关闭
-            [unnamed] “{ $module }”已在一台电脑上关闭
+            [unnamed] “{ $module }”已在那台电脑上关闭
            *[other] “{ $module }”已在 { $computer } 上关闭
         }
     }
 chat_module_gone_needed_more = { $fonsos ->
-        [missing] 有一个 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具。
-        [1] { $fonsos } 需要这个模块，在模块恢复之前，无法使用由它检查的工具。
-       *[other] 以下 Fonso 需要这个模块，在模块恢复之前，无法使用由它检查的工具：{ $fonsos }。
-    }你的其他聊天会在没有这个模块的情况下继续。
+        [missing] 有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。
+        [1] { $fonsos } 需要这个程序，在程序恢复之前，无法使用由它检查的工具。
+       *[other] 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：{ $fonsos }。
+    }你的其他聊天会在没有这个程序的情况下继续。
 do_not_allow = 不允许
 fonso_chat_not_started = { $fonso } 的聊天没有开始
 fonso_chat_not_started_more = 等待中的消息会保留。一小时内会再试一次；如果你更改模型或项目文件夹，会立即重试。
@@ -820,8 +820,8 @@ fonso_folder_not_approved_more = { $waiting ->
     }你在项目中批准这个文件夹后，消息会立即全部送出。
 fonso_gets_no_messages = { $fonso } 收不到消息
 fonso_gets_no_messages_more = 运行这个聊天的程序一直拒收消息。{ $waiting ->
-        [1] 等待中的消息会保留，并会重试。
-       *[other] 等待中的 { $waiting } 条消息都会保留，并会重试。
+        [1] 等待中的消息会保留，系统会再次尝试发送。
+       *[other] 等待中的 { $waiting } 条消息都会保留，系统会再次尝试发送。
     }
 fonso_messages_on_hold = 发给 { $fonso } 的消息已暂缓
 fonso_messages_on_hold_more = 运行这个聊天的程序拒收了这些消息，重试没有用。{ $waiting ->
@@ -835,7 +835,7 @@ fonso_needs_sign_in_more = { $computer ->
        *[other] 模型来自 { $company }，而 { $computer } 上没有登录 { $company }。
     }请登录，或换用另一个模型。在此之前，消息会一直等待。
 fonso_needs_spending_check = { $fonso } 正在等待重新检查费用
-fonso_needs_spending_check_more = 之前的批准不再适合这项工作，因此没有送出任何内容。如需继续，请给 { $fonso } 发消息。届时会重新检查费用。
+fonso_needs_spending_check_more = 之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 { $fonso } 发消息。届时会重新检查费用。
 fonso_runs_again = { $fonso } 已恢复运行，等待中的消息正在送出
 fonso_turns_fail = { $fonso } 无法回复：最近 { $count } 次回复都因出错而结束
 fonso_turns_fail_more = 开始时间：{ $since }。在回复恢复正常之前，消息会一直等待。
@@ -845,9 +845,9 @@ fonso_waits_for_module_more = 请在那里允许它，或让 { $fonso } 换用�
 fonso_without_account = { $fonso } 无法运行，因为没有空闲的账户可用于它的模型
 fonso_without_account_more = 消息会保留。一有账户空闲，或你换了另一个模型，消息就会送出。
 fonsos_reported_elsewhere = { $computer ->
-        [here] 这台电脑上的多个 Fonso 同时被报告在另一台电脑上
-        [unnamed] 一台电脑上的多个 Fonso 同时被报告在另一台电脑上
-       *[other] { $computer } 上的多个 Fonso 同时被报告在另一台电脑上
+        [here] 这台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
+        [unnamed] 一台电脑上的多个 Fonso 同时被记录为在另一台电脑上运行
+       *[other] { $computer } 上的多个 Fonso 同时被记录为在另一台电脑上运行
     }
 fonsos_reported_elsewhere_more = 这不是正常的迁移，因此没有结束它们的任何聊天。请在每个 Fonso 的页面上查看它在哪里运行。如果确实有 Fonso 迁移了，请在迁移完成后重新启动“{ -agent-coordination }”。
 fonsos_without_chat = 以下 Fonso 无法回复，因为它们是在那之后加入的：{ $fonsos }。请让它们退休，然后重新聘用。
@@ -866,28 +866,28 @@ hook_answer_add = 可以读取模型的回复，并添加文字。
 hook_answer_read = 可以读取模型的回复。
 hook_call_ask = 可以在工具调用运行之前询问你。
 hook_call_change = 可以在工具调用运行之前更改它。
-hook_call_stop = 可以在工具调用运行之前停止它。
+hook_call_stop = 可以在工具调用开始前阻止它。
 hook_message_add = 可以读取你的消息，并添加文字。
 hook_message_change = 可以读取你的消息，并在模型看到之前更改它们。
 hook_message_read = 可以读取你的消息。
 hook_new = 新增：
 hook_only_count = 仅限 { $count } 个工具。
-hook_only_tools = 仅限：{ $tools }。
+hook_only_tools = 仅限 { $tools }。
 hook_result_add = 可以读取工具返回的结果，并添加文字。
 hook_result_change = 可以读取工具返回的结果，并在模型或程序看到之前更改它们。
 hook_result_read = 可以读取工具返回的结果。
 hook_tools = { $what ->
         [call_stop] 它可以停止的工具调用
-        [call_ask] 它可以询问你的工具调用
+        [call_ask] 它可以在执行前向你询问的工具调用
         [call_change] 它可以更改的工具调用
         [result_change] 它可以读取并更改结果的工具
         [result_add] 它可以读取结果并添加文字的工具
        *[result_read] 它可以读取结果的工具
     }
 hook_until_removed = 这项权限适用于你在 { $on } 上的所有 Fonso，以及它们分派的工作，直到你在“权限”页面撤销为止。
-hook_waits_calls = 如果这个模块没有运行，这些工具调用就不会运行。
-hook_waits_messages = 如果这个模块没有运行，你的消息就无法发送。
-hook_waits_results = 如果这个模块没有运行，模型就收不到这些工具返回的结果。
+hook_waits_calls = 如果这个程序没有运行，这些工具调用就不会运行。
+hook_waits_messages = 如果这个程序没有运行，你的消息就无法发送。
+hook_waits_results = 如果这个程序没有运行，模型就收不到这些工具返回的结果。
 import_brought_nothing = { $chats ->
         [0] 你的项目的记忆和笔记未能导入
         [1] 聊天未能导入
@@ -971,16 +971,16 @@ message_not_delivered_file = { $to ->
         [missing] { $fonso } 在另一台电脑上运行，而带文件的消息还无法转发到那里。
         [unnamed] { $fonso } 在另一台电脑上运行，而带文件的消息还无法转发到那里。
        *[other] { $fonso } 在 { $to } 上运行，而带文件的消息还无法转发到那里。
-    }请改为在 Alfonso 中 { $fonso } 的聊天里发送。
+    }请改为在 Alfonso 中打开与 { $fonso } 的聊天，再发送。
 message_not_delivered_long = { $to ->
         [missing] { $fonso } 在另一台电脑上运行，而你的消息太长，无法转发到那里。
         [unnamed] { $fonso } 在另一台电脑上运行，而你的消息太长，无法转发到那里。
        *[other] { $fonso } 在 { $to } 上运行，而你的消息太长，无法转发到那里。
-    }请把它拆开，或在 Alfonso 中 { $fonso } 的聊天里发送。
+    }请把它拆开，或在 Alfonso 中打开与 { $fonso } 的聊天，再发送。
 message_not_delivered_offline = { $to ->
-        [missing] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
-        [unnamed] { $fonso } 在另一台电脑上运行，而那台电脑已有 { $waited } 无法连接。
-       *[other] { $fonso } 在 { $to } 上运行，而那台电脑已有 { $waited } 无法连接。
+        [missing] { $fonso } 在另一台电脑上运行，而已有 { $waited } 无法连接到那台电脑。
+        [unnamed] { $fonso } 在另一台电脑上运行，而已有 { $waited } 无法连接到那台电脑。
+       *[other] { $fonso } 在 { $to } 上运行，而已有 { $waited } 无法连接到那台电脑。
     }{ $to ->
         [missing] 等那台电脑开机后，请重新发送你的消息。
         [unnamed] 等那台电脑开机后，请重新发送你的消息。
@@ -1003,13 +1003,13 @@ program = 程序
 program_takes_no_messages = 消息无法送达“{ $module }”
 program_takes_no_messages_more = 以下 Fonso 已有 { $stuck } 没有收到消息：{ $fonsos }。这些消息正在等待，恢复正常后就会送达。
 records_set_back = { -cortexkit } 的记录停留在较早的时间
-records_set_back_more = { $from } 至 { $to } 之间发生的内容缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
+records_set_back_more = { $from } 至 { $to } 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
 retire_fonso = 要让聘用的 Fonso { $fonso } 退休吗？
 retire_means = 退休是永久的。这个 Fonso 的聊天会被删除，它的工作会停止，它的问题会关闭，因此请先保存聊天中你还需要的内容。
 room_copy_removed = { $computer ->
-        [here] 聊天室“{ $room }”已不在这台电脑上：副本无法重建
-        [unnamed] 聊天室“{ $room }”已不在一台电脑上：副本无法重建
-       *[other] 聊天室“{ $room }”已不在 { $computer } 上：副本无法重建
+        [here] 聊天室“{ $room }”在这台电脑上的副本无法重建，已被移除
+        [unnamed] 聊天室“{ $room }”在那台电脑上的副本无法重建，已被移除
+       *[other] 聊天室“{ $room }”在 { $computer } 上的副本无法重建，已被移除
     }
 room_flows_again = 消息又能正常送达了。
 room_gets_nothing = { $computer ->
@@ -1026,9 +1026,9 @@ room_only_here = { $computer ->
     }
 room_only_here_more = 聊天室中的新消息不再送达你的其他电脑。
 room_partly_rebuilt = { $computer ->
-        [here] 聊天室“{ $room }”在这台电脑上只重建了一部分
-        [unnamed] 聊天室“{ $room }”在一台电脑上只重建了一部分
-       *[other] 聊天室“{ $room }”在 { $computer } 上只重建了一部分
+        [here] 聊天室“{ $room }”在这台电脑上的副本只重建了一部分
+        [unnamed] 聊天室“{ $room }”在一台电脑上的副本只重建了一部分
+       *[other] 聊天室“{ $room }”在 { $computer } 上的副本只重建了一部分
     }
 room_partly_rebuilt_more = { $before ->
         [missing] 已恢复 { $back } 条消息。
@@ -1046,15 +1046,15 @@ room_posts_carried = { $computer ->
        *[other] 原本只在 { $computer } 上的消息，现在你的其他电脑上也有了。
     }
 room_rebuilt = { $computer ->
-        [here] 聊天室“{ $room }”已在这台电脑上重建
-        [unnamed] 聊天室“{ $room }”已在一台电脑上重建
-       *[other] 聊天室“{ $room }”已在 { $computer } 上重建
+        [here] 聊天室“{ $room }”在这台电脑上的副本已重建
+        [unnamed] 聊天室“{ $room }”在那台电脑上的副本已重建
+       *[other] 聊天室“{ $room }”在 { $computer } 上的副本已重建
     }
 room_rebuilt_more = 你的电脑之间共享的消息都在其中。
 room_still_damaged = { $computer ->
-        [here] 聊天室“{ $room }”在这台电脑上仍然损坏
-        [unnamed] 聊天室“{ $room }”在一台电脑上仍然损坏
-       *[other] 聊天室“{ $room }”在 { $computer } 上仍然损坏
+        [here] 聊天室“{ $room }”在这台电脑上的副本仍然损坏
+        [unnamed] 聊天室“{ $room }”在一台电脑上的副本仍然损坏
+       *[other] 聊天室“{ $room }”在 { $computer } 上的副本仍然损坏
     }
 room_still_damaged_more = { $computer ->
         [here] 这里的消息没有变化。
@@ -1091,9 +1091,9 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = 下一条要发出的消息是由另一台电脑写的。
 runs_scripts = 会运行脚本：{ $scripts }
 spend_limit_too_little_left = { $period ->
-        [day] 支出限额可能不够下一个步骤：每天 { $limit }
-        [month] 支出限额可能不够下一个步骤：每月 { $limit }
-       *[other] 支出限额可能不够下一个步骤：每个周期 { $limit }
+        [day] 每日支出限额为 { $limit }，剩余额度可能不够支付下一步
+        [month] 每月支出限额为 { $limit }，剩余额度可能不够支付下一步
+       *[other] 每个周期的支出限额为 { $limit }，剩余额度可能不够支付下一步
     }
 spend_limit_too_little_left_more = { $covers ->
         [everything] 这项限额统计所有付费工作。

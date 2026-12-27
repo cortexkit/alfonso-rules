@@ -32,7 +32,7 @@ job_store_missing
         help: “远程构建”下次启动时，会把其余文件存到单独的文件夹，并开始一份新的历史记录。以前的构建不会出现在新的历史记录中。
 
 job_store_newer
-    all: 构建历史记录由更新版本的“远程构建”写入，这个版本打不开它。
+    all: 构建历史记录由更新版本的“远程构建”写入，当前运行的版本无法打开这份记录。
         help: 请更新“远程构建”。
 
 job_store_not_created
@@ -66,7 +66,7 @@ sign_in_unconfirmed
         help: 请检查网络连接，并确认你已登录 CortexKit。
 
 update_required
-    all: 构建服务器不再接受这个版本的“远程构建”。
+    all: 构建服务器不再接受当前运行的“远程构建”版本。
         help: 请更新“远程构建”。
 
 vault_locked

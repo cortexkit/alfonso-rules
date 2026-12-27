@@ -8,8 +8,8 @@ certificate_expired = { $services ->
        *[other] 请检查 { $computer } 的日期和时间是否正确。
     }
 certificate_untrusted = { $services ->
-        [missing] 无法与这项服务建立连接，因为它的证书不受信任。
-       *[other] 连接不上 { $services }，因为有一个证书不受信任。
+        [missing] 发起连接的电脑不信任这项服务的证书，因此无法连接。
+       *[other] 连接不上 { $services }，因为发起连接的电脑不信任其中一张证书。
     }
     .help = { $computer ->
         [here] 如果你的网络或杀毒软件会查看连接内容，这台电脑也必须信任它的证书。
@@ -86,12 +86,12 @@ forbidden_everywhere = { $target ->
         [missing] 你已在所有电脑上禁止这样做。
        *[other] 你已在所有电脑上禁止 { $target }。
     }
-    .help = 请先解除这项禁止。
+    .help = 请先撤销这项禁止。
 forbidden_here = { $target ->
         [missing] 你已禁止这样做。
        *[other] 你已禁止 { $target }。
     }
-    .help = 请先解除这项禁止。
+    .help = 请先撤销这项禁止。
 keys_not_allowed = “{ -service-connections }”没有权限查看你在保险库中的密钥。
     .help = 请查看“{ -service-connections }”的权限。
 key_gone = 你选择的密钥已经不存在。
@@ -125,7 +125,7 @@ plugin_gone = { $plugin ->
        *[other] 电脑上已经没有插件 { $plugin }。
     }
 public_mail_domain = 任何人都可以拥有 { $domain } 的邮箱地址，因此不能允许整个域名。
-    .help = 请改为允许单个地址。
+    .help = 请改为允许单个邮箱地址。
 server_already_added = 你已经添加过这个服务器。
 server_name_taken = 你添加的另一个服务器已经使用这个名称。
     .help = 请选择另一个名称。
@@ -184,8 +184,8 @@ bot_has_several_apps = { $fonso ->
     }
     .help = 请删除你不需要的机器人。
 bot_has_several_owners = { $fonso ->
-        [unnamed] 某个 Fonso 的 GitHub 机器人拥有多个所有者（{ $owners }）的代码仓库权限，因此它不会有任何变化。
-       *[other] { $fonso } 的 GitHub 机器人拥有多个所有者（{ $owners }）的代码仓库权限，因此它不会有任何变化。
+        [unnamed] 某个 Fonso 的 GitHub 机器人有权访问多个所有者（{ $owners }）名下的代码仓库，因此机器人的权限没有更改。
+       *[other] { $fonso } 的 GitHub 机器人有权访问多个所有者（{ $owners }）名下的代码仓库，因此机器人的权限没有更改。
     }
     .help = 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
 bot_identity_taken = { $computer ->
@@ -205,12 +205,12 @@ bot_permissions_waiting = { $computer ->
        *[other] GitHub 机器人的新权限在 { $computer } 上还没有生效。
     }
     .help = 如果一直这样，请让 { -cortexkit } 自行检查。你以前允许的内容仍然有效。
-bus_unreachable = “{ -service-connections }”已有 { $for } 连接不上“{ -message-bus }”。你的 Fonso 会晚一些收到通知。
+bus_unreachable = “{ -service-connections }”已有 { $for } 连接不上“{ -message-bus }”。你的 Fonso 会晚一些收到提示。
     .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 denial_not_passed_on = 你的一项禁止在其他电脑上可能还没有生效，因为“{ -connected-devices }”还没有把它传过去。
     .help = 请检查“{ -connected-devices }”是否在运行。在它传过去之前，请直接在其他电脑上禁止。
 fault_recovered = “{ -service-connections }”出过错，已自行修复。
-github_app_sign_in = 收不到 GitHub 的通知，因为 { -cortexkit } 的 GitHub 应用已断开连接。
+github_app_sign_in = 收不到 GitHub 的提示，因为 { -cortexkit } 的 GitHub 应用已断开连接。
     .help = 请重新连接 GitHub。
 github_key_sign_in = { $repositories ->
         [missing] GitHub 不再接受已保存的密钥，因此 Fonso 无法读取失败构建的日志。
@@ -218,9 +218,9 @@ github_key_sign_in = { $repositories ->
     }
     .help = 请保存一个新密钥。
 hub_unreachable = { $computer ->
-        [here] GitHub 的通知已有 { $for } 无法送达这台电脑。它们会晚一些到。
-        [unnamed] GitHub 的通知已有 { $for } 无法送达那台电脑。它们会晚一些到。
-       *[other] GitHub 的通知已有 { $for } 无法送达 { $computer }。它们会晚一些到。
+        [here] GitHub 的提示已有 { $for } 无法送达这台电脑。它们会晚一些到。
+        [unnamed] GitHub 的提示已有 { $for } 无法送达那台电脑。它们会晚一些到。
+       *[other] GitHub 的提示已有 { $for } 无法送达 { $computer }。它们会晚一些到。
     }
     .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 newer_version_for_denial = { $computer ->
@@ -239,49 +239,49 @@ newer_version_for_device = { $computer ->
         [unnamed] 请更新“{ -service-connections }”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
        *[other] 请更新“{ -service-connections }”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
     }
-not_watching = 你的电脑都没有关注 GitHub 的动态，因此收不到那里的通知。
+not_watching = 你的电脑都没有关注 GitHub 的动态，因此收不到那里的提示。
     .help = 如果超过一分钟还是这样，请选定由哪台电脑关注 GitHub 的动态，并在那台电脑上运行命令。
-notices_failing = 目前无法把通知传给你的 Fonso。它会自动重试。
-notices_skipped = 有 { $count } 条通知未能传递，已跳过。
-notices_stopped = 通知不再传给你的 Fonso。
+notices_failing = 目前无法把提示传给你的 Fonso。它会自动重试。
+notices_skipped = 有 { $count } 条提示未能传递，已跳过。
+notices_stopped = 提示不再传给你的 Fonso。
     .help = 请重新启动“{ -service-connections }”。
 reading_fails = { $subject ->
-        [builds] 无法在 GitHub 上读取 { $repositories } 的构建，因此没有相关通知。
-        [issues] 无法在 GitHub 上读取 { $repositories } 的议题，因此没有相关通知。
-        [pull_requests] 无法在 GitHub 上读取 { $repositories } 的拉取请求，因此没有相关通知。
-        [releases] 无法在 GitHub 上读取 { $repositories } 的发布版本，因此没有相关通知。
-       *[other] 无法在 GitHub 上读取 { $repositories } 的某些内容，因此没有相关通知。
+        [builds] 无法在 GitHub 上读取 { $repositories } 的构建，因此没有相关提示。
+        [issues] 无法在 GitHub 上读取 { $repositories } 的议题，因此没有相关提示。
+        [pull_requests] 无法在 GitHub 上读取 { $repositories } 的拉取请求，因此没有相关提示。
+        [releases] 无法在 GitHub 上读取 { $repositories } 的发布版本，因此没有相关提示。
+       *[other] 无法在 GitHub 上读取 { $repositories } 的某些内容，因此没有相关提示。
     }
     .help = 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-relay_not_for_account = 你的账户不能通过 { -cortexkit } 接收 GitHub 的通知。
+relay_not_for_account = 你的账户不能通过 { -cortexkit } 接收 GitHub 的提示。
     .help = 请重新连接 GitHub。
-relay_replaced = GitHub 的通知现在由你的另一台电脑接收。
-relay_sign_in = { -cortexkit } 不再接受用于 GitHub 通知的登录。
+relay_replaced = GitHub 的提示现在由你的另一台电脑接收。
+relay_sign_in = { -cortexkit } 不再接受用于 GitHub 提示的登录。
     .help = 请重新连接 GitHub。
-relay_silent = 目前 GitHub 的通知不会立即送达，而是每隔几分钟查看一次。
-relay_unreachable = 目前收不到 GitHub 的通知。
-    .help = 它会自动重试。通知最多保留 7 天，之后就会丢失。
+relay_silent = 目前 GitHub 的提示不会立即送达，而是每隔几分钟查看一次。
+relay_unreachable = 目前收不到 GitHub 的提示。
+    .help = 它会自动重试。提示最多保留 7 天，之后就会丢失。
 removal_not_passed_on = 你撤销的一项权限在其他电脑上可能仍然有效，因为“{ -connected-devices }”已有一个多小时没有把这次撤销传过去。
     .help = 请检查“{ -connected-devices }”是否在运行。在它传过去之前，请直接在其他电脑上撤销这项权限。
 repositories_unknown = 无法关注 { $repositories } 的动态，因为“GitHub Actions”连接已被移除。
     .help = 请移除已保存的 GitHub 密钥，然后重新保存。
-repositories_unreadable = 已保存的 GitHub 密钥无法读取 { $repositories }，因此收不到那里的通知。
+repositories_unreadable = 已保存的 GitHub 密钥无法读取 { $repositories }，因此收不到那里的提示。
     .help = 请在 GitHub 上授予这个密钥访问权限，或保存另一个密钥。
 service_changed_tools = { $affects ->
-        [notices] { $service } 更改了“{ -service-connections }”需要的内容，因此来自那里的一些通知无法送达。
+        [notices] { $service } 更改了“{ -service-connections }”需要的内容，因此来自那里的一些提示无法送达。
         [code_search] { $service } 更改了“{ -service-connections }”需要的内容，因此无法搜索公开代码。
        *[other] { $service } 更改了“{ -service-connections }”需要的内容，因此无法用它进行网页搜索。
     }
     .help = 请更新“{ -service-connections }”。
 service_lost_tools = { $affects ->
-        [notices] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此来自那里的一些通知无法送达。
+        [notices] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此来自那里的一些提示无法送达。
         [code_search] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此无法搜索公开代码。
        *[other] { $service } 目前没有提供“{ -service-connections }”需要的内容，因此无法用它进行网页搜索。
     }
 sign_in_broken = { $services } 的登录或密钥已失效。
     .help = 请重新登录，或重新保存密钥。
 starting = “{ -service-connections }”正在启动。
-vault_too_old = GitHub 机器人无法使用，因为“{ -credential-vault }”的版本太旧，不适用于这个版本的“{ -service-connections }”。
+vault_too_old = GitHub 机器人无法使用，因为“{ -credential-vault }”的版本太旧，不适用于当前运行的“{ -service-connections }”版本。
     .help = 请更新“{ -credential-vault }”。
 watched_elsewhere = { $watcher ->
         [missing] 你的另一台电脑正在关注 GitHub 的动态。
@@ -320,7 +320,7 @@ allow_tool_once_cut = 要允许 { $tool } 在 { $plugin } 中运行一次吗？�
 secret_is_hidden = 有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。
 reads_only = 这个工具只读取 { $plugin } 中的数据，不会更改任何内容。
 changes_data = 这个工具会更改 { $plugin } 中的数据。
-can_delete_data = 这个工具可能会删除或覆盖 { $plugin } 中的数据，而且可能无法恢复。
+can_delete_data = 这个工具可能会删除或覆盖 { $plugin } 中的数据，而且这些更改可能无法撤销。
 service_asks_too = { $plugin } 要求你先确认，然后才会回应。
 action = 操作
 use_plugin_for = 用“{ $plugin }”执行 { $tool }
@@ -409,8 +409,8 @@ sign_in_access = 登录的权限：{ WORDS($permissions, -plexus-permission) }
 sign_in_access_names = 登录的权限：{ $names }
 already_installed = { $plugin }：已安装，不会改变。
 no_service_connection = 不会添加与任何服务的连接。
-skill_has_scripts = 技能“{ $skill }”包含脚本文件。它们不会自行运行。
-skills_have_scripts = 以下技能包含脚本文件：{ $skills }。它们不会自行运行。
+skill_has_scripts = 技能“{ $skill }”包含脚本文件。不会自动运行这些脚本。
+skills_have_scripts = 以下技能包含脚本文件：{ $skills }。不会自动运行这些脚本。
 which_fonsos_may_use = 哪些 Fonso 可以使用 { $plugins }？
 which_fonsos_after_update = 这次更新后，哪些 Fonso 可以使用 { $plugins }？没有选中的 Fonso 会失去访问权限。
 more_fonsos_may_use = 要让更多 Fonso 访问 { $plugin } 吗？

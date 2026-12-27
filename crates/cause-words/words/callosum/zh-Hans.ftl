@@ -18,7 +18,7 @@ account_refused_computer = { $computer ->
         [unnamed] 你的 CortexKit 账户拒绝了那台电脑的连接。直接连接仍然可用。
        *[other] 你的 CortexKit 账户拒绝了 { $computer } 的连接。直接连接仍然可用。
     }
-    .help = 请检查这台电脑是否仍在你的设备之中。
+    .help = 请检查被拒绝连接的电脑是否还在你的设备列表中。
 account_unreachable = { $computer ->
         [here] { $since ->
                 [missing] 目前连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
@@ -125,14 +125,14 @@ computer_removed = { $computer ->
        *[other] 要重新添加，请在那台电脑上登录，然后配对。
     }
 computer_replaced = { $computer ->
-        [here] 你的另一台电脑已于 { DAY($at) } 取代了这台电脑。它的 Fonso 现在在另一台电脑上工作。
-        [unnamed] 你的另一台电脑已于 { DAY($at) } 取代了那台电脑。它的 Fonso 现在在另一台电脑上工作。
-       *[other] 你的另一台电脑已于 { DAY($at) } 取代了 { $computer }。它的 Fonso 现在在另一台电脑上工作。
+        [here] 你的另一台电脑已于 { DAY($at) } 取代了这台电脑。原来在被取代的电脑上工作的 Fonso，现在在接替它的电脑上工作。
+        [unnamed] 你的另一台电脑已于 { DAY($at) } 取代了那台电脑。原来在被取代的电脑上工作的 Fonso，现在在接替它的电脑上工作。
+       *[other] 你的另一台电脑已于 { DAY($at) } 取代了 { $computer }。原来在被取代的电脑上工作的 Fonso，现在在接替它的电脑上工作。
     }
     .help = { $computer ->
-        [here] 你也可以把这台电脑作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
-        [unnamed] 你也可以把被取代的电脑作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
-       *[other] 你也可以把 { $computer } 作为一台新电脑保留下来。它的 Fonso 会留在另一台电脑上。
+        [here] 你也可以把这台电脑作为一台新电脑保留下来。原来的 Fonso 会留在接替它的电脑上。
+        [unnamed] 你也可以把被取代的电脑作为一台新电脑保留下来。原来的 Fonso 会留在接替它的电脑上。
+       *[other] 你也可以把 { $computer } 作为一台新电脑保留下来。原来的 Fonso 会留在接替它的电脑上。
     }
 computer_restarting = { $target ->
         [unnamed] 那台电脑上的 CortexKit 正在重新启动。
@@ -151,9 +151,9 @@ device_key_unusable = 这台设备未能使用自己的密钥。
     .help = 请重新启动应用。如果一直这样，请重新配对这台设备。
 device_link_failed = 与一台已配对设备的连接因错误而结束。
     .help = 如果一直这样，请在两台设备上更新 CortexKit。
-device_list_missing = 你的设备列表还没有收到。
+device_list_missing = 还没有收到你的设备列表。
     .help = 请检查网络连接，并稍等片刻。
-device_needs_update = 这个版本的 Alfonso 太旧，无法这样做。
+device_needs_update = 当前运行的 Alfonso 版本太旧，无法这样做。
     .help = 请更新 Alfonso。
 device_not_pairable = 你选择的设备目前无法配对。
     .help = 请再看一下列表，然后重新选择。
@@ -235,16 +235,16 @@ not_allowed_there = { $device ->
     }
     .help = { $device ->
         [missing] { $target ->
-                [unnamed] 请在那台电脑上为这台设备允许此操作。
-               *[other] 请在 { $target } 上为这台设备允许此操作。
+                [unnamed] 请在那台电脑上允许这台设备这样做。
+               *[other] 请在 { $target } 上允许这台设备这样做。
             }
         [unnamed] { $target ->
                 [unnamed] 请在另一台电脑上允许此操作。
-               *[other] 请在 { $target } 上为那台电脑允许此操作。
+               *[other] 请在 { $target } 上允许那台电脑这样做。
             }
        *[other] { $target ->
-                [unnamed] 请在另一台电脑上为 { $device } 允许此操作。
-               *[other] 请在 { $target } 上为 { $device } 允许此操作。
+                [unnamed] 请在另一台电脑上允许 { $device } 这样做。
+               *[other] 请在 { $target } 上允许 { $device } 这样做。
             }
     }
 not_from_this_program = 这个程序无权请求此操作。
@@ -326,8 +326,8 @@ part_not_offered = { $target ->
        *[other] { $target } 不提供“{ $part }”。
     }
 part_restoring = { $target ->
-        [unnamed] 那台电脑上的“{ $part }”正在从备份中恢复。这可能需要几个小时。
-       *[other] { $target } 上的“{ $part }”正在从备份中恢复。这可能需要几个小时。
+        [unnamed] 那台电脑上的“{ $part }”的数据正在从备份中恢复。这可能需要几个小时。
+       *[other] { $target } 上的“{ $part }”的数据正在从备份中恢复。这可能需要几个小时。
     }
 part_starting = { $target ->
         [unnamed] 那台电脑上的“{ $part }”正在启动。
@@ -382,9 +382,9 @@ same_computer_id = { $target ->
     }
     .help = 请在作为副本的电脑上从头设置 CortexKit。
 saved_request_unreadable = { $computer ->
-        [here] 这台电脑加入你账户的已保存请求无法读取。
-        [unnamed] 那台电脑加入你账户的已保存请求无法读取。
-       *[other] { $computer } 加入你账户的已保存请求无法读取。
+        [here] 这台电脑上保存了一条加入你账户的请求，但无法读取。
+        [unnamed] 那台电脑上保存了一条加入你账户的请求，但无法读取。
+       *[other] { $computer } 上保存了一条加入你账户的请求，但无法读取。
     }
     .help = { $computer ->
         [here] 请移除该请求，然后重新登录。
@@ -403,9 +403,9 @@ sign_in_ending = { $computer ->
        *[other] { $computer } 的 CortexKit 账户登录未能续期。登录将于 { DAY($at) } 失效。
     }
     .help = { $computer ->
-        [here] 它会自动重试。如果登录已失效，请重新登录。
-        [unnamed] 它会自动重试。如果登录已失效，请在那台电脑上重新登录。
-       *[other] 它会自动重试。如果登录已失效，请在那台电脑上重新登录。
+        [here] 系统会自动再次尝试续期。如果登录已失效，请重新登录。
+        [unnamed] 系统会自动再次尝试续期。如果登录已失效，请在那台电脑上重新登录。
+       *[other] 系统会自动再次尝试续期。如果登录已失效，请在那台电脑上重新登录。
     }
 sign_in_needed = { $computer ->
         [here] 这台电脑需要重新登录你的 CortexKit 账户。
@@ -482,7 +482,7 @@ ask_until_then = 在此之前，{ $target } 上的 Fonso 每次都会询问你
 back_in_account = { $target }，自 { DAY($since) } 起重新加入你的账户
 could_not_reach = 无法连接
 go_on_asking = { $target } 上的 Fonso 会继续每次都询问你，直到你的另一台电脑开机。
-removed_allowed_again = 这段时间里你在另一台电脑上撤销的权限，会在 { $target } 上重新生效，直到那台电脑开机
+removed_allowed_again = 如果现在重新使用权限，你这段时间在另一台电脑上撤销的权限会在 { $target } 上重新生效，直到撤销权限的那台电脑开机
 stop_asking = 对于你已允许用于所有电脑的事项，{ $target } 上的 Fonso 不再询问你
 this_computer = 这台电脑
 unreached_computers = { $computers }

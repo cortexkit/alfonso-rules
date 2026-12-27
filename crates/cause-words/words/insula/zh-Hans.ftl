@@ -5,7 +5,7 @@ address_not_allowed = 设置中 { $provider } 的地址无法使用。
         [unnamed] 那台电脑以外的地址必须以 https:// 开头。
        *[other] { $computer } 以外的地址必须以 https:// 开头。
     }
-answer_not_understood = 这个版本的“{ -usage-limits }”读不懂 { $company } 的回应。
+answer_not_understood = 当前运行的“{ -usage-limits }”版本读不懂 { $company } 的回应。
     .help = 请更新“{ -usage-limits }”。
 failed_inside = “{ -usage-limits }”内部出错，因此数字可能不准确。
     .help = { -cortexkit } 会自动重新启动这个部分。
@@ -33,13 +33,13 @@ local_login_ended = { $program } 中的 { $provider } 登录已失效。
 needs_owner = 这个账户无权查看 { $provider } 的账单。
     .help = 请联系组织的所有者。
 no_limits = { $company } 没有给出这个账户的限额。
-no_recent_reading = 没有来自 { $program } 的最新数据。
+no_recent_reading = 近期没有来自 { $program } 的数据。
     .help = { $computer ->
         [here] 请在这台电脑上打开 { $program }。
         [unnamed] 请在那台电脑上打开 { $program }。
        *[other] 请在 { $computer } 上打开 { $program }。
     }
-no_reset_left = 这个 { $provider } 账户没有剩余的已存重置机会了。
+no_reset_left = 这个 { $provider } 账户没有任何已存的重置机会了。
 not_from_here = 已存的重置机会只能在 Alfonso 中使用。
 not_set_up = 没有保存 { $provider } 的登录或密钥。
 old_settings_file = 旧版本留下的一个设置文件还在。它已不再使用。

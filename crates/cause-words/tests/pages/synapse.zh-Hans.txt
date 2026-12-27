@@ -8,11 +8,11 @@ could_not_start
         command: ck doctor
 
 data_from_newer_version
-    all: 更新版本的“本地 AI 引擎”已经更改了数据，因此当前版本无法启动。
+    all: 更新版本的“本地 AI 引擎”已经更改了数据，因此当前安装的版本无法启动。
         help: 请更新 CortexKit。
 
 data_in_use
-    all: 另一个程序正在使用“本地 AI 引擎”的数据，因此它无法启动。
+    all: “本地 AI 引擎”无法启动，因为另一个程序正在使用它的数据。
         help: 它会自动重试。如果一直这样，请重新启动电脑。
 
 data_replaced
@@ -21,7 +21,7 @@ data_replaced
 
 data_unusable
     all: “本地 AI 引擎”的数据库无法使用，因此它无法启动。
-        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。它会自动重试。
+        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。系统会自动再次尝试启动。
 
 disk_full
     all: 磁盘已满，因此“本地 AI 引擎”无法启动。
@@ -36,7 +36,7 @@ download_certificate_refused
         help: 公司网络可能会造成这种情况。请询问管理你网络的人，或在另一个网络中下载模型。
 
 download_damaged
-    all: Claude Opus 5 的一个文件在下载中损坏，已被删除。
+    all: Claude Opus 5 的一个文件下载后发现已损坏，已被删除。
         help: 请重新开始下载。已完整下载的文件会保留。
 
 download_interrupted
@@ -135,13 +135,13 @@ model_resting
         help: 十分钟后可以再次使用。
 
 model_too_big
-    all: Claude Opus 5 需要的内存超出了这台电脑的容量。
+    all: Claude Opus 5 需要的内存超出了这台电脑的内存容量。
         help: 请选择一个较小的模型。
-    on studio: Claude Opus 5 需要的内存超出了 studio 的容量。
+    on studio: Claude Opus 5 需要的内存超出了 studio 的内存容量。
         help: 请选择一个较小的模型。
-    on one without a name: Claude Opus 5 需要的内存超出了那台电脑的容量。
+    on one without a name: Claude Opus 5 需要的内存超出了那台电脑的内存容量。
         help: 请选择一个较小的模型。
-    memory graphics: Claude Opus 5 需要的显存超出了显卡的容量。
+    memory graphics: Claude Opus 5 需要的显存超出了显卡的显存容量。
         help: 请选择一个较小的模型。
     without memory: Claude Opus 5 需要的内存超出了现有的内存。
         help: 请选择一个较小的模型。
@@ -152,7 +152,7 @@ model_unknown
 
 models_folder_unusable
     all: 存放模型的文件夹无法使用，因此“本地 AI 引擎”无法启动。
-        help: 请检查驱动器是否已连接，以及你的用户账户能否修改这个文件夹。它会自动重试。
+        help: 请检查驱动器是否已连接，以及你的用户账户能否修改这个文件夹。系统会自动再次尝试启动。
 
 no_model_for_task
     all: 这台电脑上还没有用来给搜索结果排序的模型。
@@ -182,7 +182,7 @@ no_usable_gpu
 
 recordings_folder_unusable
     all: 存放录音的文件夹无法使用，因此“本地 AI 引擎”无法启动。
-        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。它会自动重试。
+        help: 请检查你的用户账户能否修改 CortexKit 的文件，以及磁盘是否正常。系统会自动再次尝试启动。
 
 text_too_long
     all: 这段文字对模型来说太长。

@@ -74,7 +74,7 @@ data_damaged_closed
         help: 请恢复一份备份，或从空数据重新开始。目录会自动重新加载，只有你自己的评分、标记和更正来自备份。
 
 data_from_newer_version
-    all: “模型目录”的版本比它的数据旧，因此没有可用的模型。
+    all: 这些数据由更新版本的“模型目录”写入，当前运行的版本无法使用，因此没有可用的模型。
         help: 请安装最新版本。
 
 data_wont_open
@@ -83,7 +83,7 @@ data_wont_open
 
 disk_full
     all: 磁盘空间不足，无法保存新的模型和价格。
-        help: 请腾出一些空间，之后它会自动重试。
+        help: 请腾出一些空间，之后会自动再次尝试保存。
 
 disk_full_closed
     all: 磁盘已满，“模型目录”无法启动，因此没有可用的模型。
@@ -108,7 +108,7 @@ proxy_unreachable
         help: 请检查设置中的代理地址。如果是公司网络，可以找 IT 部门帮忙。
 
 restore_needs_update
-    all: 备份中的数据来自更新版本的“模型目录”，当前版本无法使用。正在换回你之前的数据。
+    all: 备份中的数据来自更新版本的“模型目录”，当前运行的版本无法使用。正在换回你之前的数据。
         help: 请安装最新版本，然后重新恢复。
 
 restore_not_confirmed

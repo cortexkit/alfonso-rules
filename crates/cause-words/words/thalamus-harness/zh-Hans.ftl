@@ -21,22 +21,22 @@ settings_not_approved = “{ -third-party-harnesses }”的设置正在等待你
     .help = 请查看并批准这些设置。
 vault_not_answering = “{ -third-party-harnesses }”正在等待“{ -credential-vault }”，因此智能体程序中还不会开始任何聊天。
     .help = 如果保险库已锁定，请将它解锁。
-data_from_much_older = 这些聊天来自很旧的版本，当前版本无法使用。
-    .help = 请先安装一个介于两者之间的版本，再安装当前版本。你的聊天会保留。
+data_from_much_older = 这些聊天来自很旧的版本，当前运行的版本无法使用。
+    .help = 请先安装一个介于两者之间的版本，再装回你现在使用的版本。你的聊天会保留。
 older_programs_running = 由旧版本启动的智能体程序仍在工作。它们完成后，新聊天会自动开始。
 folder_closed = 你的用户账户无法打开存放聊天的文件夹：{ $folder }。
     .help = 请给你的用户账户授予读取和写入它的权限。
 restore_unfinished = 从备份恢复聊天的过程中途停止了。没有聊天丢失。
-    .help = 请重新开始同一次恢复。
+    .help = 请重试刚才的恢复。
 data_not_open = 聊天还没有打开。更新后可能需要一点时间。
 start_unclear = “{ -third-party-harnesses }”无法启动，也找不到原因。
     .help = 请让 { -cortexkit } 自行检查。
 start_failed = “{ -third-party-harnesses }”未能启动。它会自动重试。
     .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 service_not_connected = “{ -third-party-harnesses }”与 { -cortexkit } 的连接已断开。连接会自动恢复。
-service_too_old = { -cortexkit } 太旧，不适用于这个版本的“{ -third-party-harnesses }”。
+service_too_old = { -cortexkit } 太旧，不适用于当前运行的“{ -third-party-harnesses }”版本。
     .help = 请安装更新。
-bus_not_reachable = 连接不上“{ -message-bus }”。聊天仍在进行，但有关它们的消息可能会晚到。
+bus_not_reachable = 连接不上“{ -message-bus }”。聊天仍在进行，但聊天的动态可能会晚一些显示。
 program_not_ready = { $program ->
         [missing] 有一个智能体程序还没有运行。它会自动重试。
        *[other] { $program } 还没有运行。它会自动重试。
@@ -49,8 +49,8 @@ program_silent = { $program ->
 events_not_kept = 有关聊天的一些动态未能记录，因此列表中的内容可能不是最新的。
     .help = 请打开聊天，查看实际情况。
 cleanup_waits = { $program ->
-        [missing] 已删除聊天在某个智能体程序中的副本还没有移除。它会自动重试。
-       *[other] 已删除聊天在 { $program } 中的副本还没有移除。它会自动重试。
+        [missing] 已删除聊天在某个智能体程序中的副本还没有移除。系统会自动再次尝试移除这些副本。
+       *[other] 已删除聊天在 { $program } 中的副本还没有移除。系统会自动再次尝试移除这些副本。
     }
 usage_records_closed = 目前无法记录智能体程序的回复花了多少钱，因此“{ -spending-tracker }”显示的金额可能偏少。
     .help = 请检查磁盘是否已满。
@@ -67,12 +67,12 @@ moved_chats_differ = { $chats ->
     .help = 它们在原来的地方仍然完整。请重新迁移。
 backup_waits = { $since ->
         [missing] { $chats ->
-                [missing] 一些聊天已有一个多小时没有备份。它会自动重试。
-               *[other] 有 { $chats } 个聊天已有一个多小时没有备份。它会自动重试。
+                [missing] 一些聊天已有一个多小时没有备份。系统会自动再次尝试备份。
+               *[other] 有 { $chats } 个聊天已有一个多小时没有备份。系统会自动再次尝试备份。
             }
        *[other] { $chats ->
-                [missing] 一些聊天自 { $since } 起没有备份。它会自动重试。
-               *[other] 有 { $chats } 个聊天自 { $since } 起没有备份。它会自动重试。
+                [missing] 一些聊天自 { $since } 起没有备份。系统会自动再次尝试备份。
+               *[other] 有 { $chats } 个聊天自 { $since } 起没有备份。系统会自动再次尝试备份。
             }
     }
 login_part_failed = { $company ->
@@ -118,7 +118,7 @@ program_switched_off = { $program } 已关闭。
 program_not_for_system = { $program } 没有适用于这种电脑的版本。
 program_not_offered = { -cortexkit } 没有可以安装的、经过测试的 { $program } 版本。
     .help = 请稍后重试，或自己安装 { $program }。
-company_forbids = 你公司的规定不允许 { -cortexkit } 运行 { $program } 所需的操作。
+company_forbids = { -cortexkit } 要运行 { $program }，但你公司的规定不允许其中所需的操作。
     .help = 请询问管理电脑的人。
 machine_settings_in_way = 没有启动 { $program }，因为适用于整台电脑的设置会改变它的运行方式：{ $file }。
     .help = 请把这个文件移到别处，或询问管理电脑的人。

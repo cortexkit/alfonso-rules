@@ -62,7 +62,7 @@ part_waits_for_settings
 
 update_cut_off
     all: 上一次更新结束时没有报告结果。
-        help: 请重新开始更新。它会完成剩下的部分，或将其撤销。
+        help: 请重新开始更新。它会完成剩下的部分，或撤销这次更新。
 
 verify_another_open
     all: CortexKit 还在等待之前一次“请验证身份”的回答。
@@ -97,11 +97,11 @@ verify_no_password
 
 verify_nobody_here
     all: 这台电脑上没有人登录，因此无法显示“请验证身份”。
-        help: 请直接在电脑上登录，然后重试。
+        help: 请到无法显示验证提示的那台电脑前登录，然后重试。
     on studio: studio 上没有人登录，因此无法显示“请验证身份”。
-        help: 请直接在电脑上登录，然后重试。
+        help: 请到无法显示验证提示的那台电脑前登录，然后重试。
     on one without a name: 那台电脑上没有人登录，因此无法显示“请验证身份”。
-        help: 请直接在电脑上登录，然后重试。
+        help: 请到无法显示验证提示的那台电脑前登录，然后重试。
 
 verify_not_for_root
     all: CortexKit 在这台电脑上以“root”账户运行，而“请验证身份”不适用于这个账户。
@@ -129,7 +129,7 @@ verify_wait_a_moment
         help: 请在 2:30 后重试。
 
 verify_withdrawn
-    all: 还没有得到有效的回答，“请验证身份”就关闭了。
+    all: 还没有任何回答生效，“请验证身份”就关闭了。
         help: 如果你仍想继续，请重试。
 
 verify_wrong_password
@@ -154,10 +154,10 @@ ask_add_parts (system_reason)
         alone: 将“凭据保险库”、“用量限额”和“备份与恢复”添加到 CortexKit 吗？警告：请求来自未知程序。
 
 ask_approve_review (system_reason)
-    all: 批准来自 studio 的请求。请先确认 studio 上显示的代码与此相同：4F7K-92QD
-        alone: 批准来自 studio 的请求吗？请先确认 studio 上显示的代码与此相同：4F7K-92QD
-    computer without a name: 批准来自 c2 的请求。请先确认 c2 上显示的代码与此相同：4F7K-92QD
-        alone: 批准来自 c2 的请求吗？请先确认 c2 上显示的代码与此相同：4F7K-92QD
+    all: 批准来自 studio 的请求。请先核对 studio 上显示的确认码是否相同：4F7K-92QD
+        alone: 批准来自 studio 的请求吗？请先核对 studio 上显示的确认码是否相同：4F7K-92QD
+    computer without a name: 批准来自 c2 的请求。请先核对 c2 上显示的确认码是否相同：4F7K-92QD
+        alone: 批准来自 c2 的请求吗？请先核对 c2 上显示的确认码是否相同：4F7K-92QD
 
 ask_change_level (system_reason)
     all: 将安全级别从“谨慎”改为“开放”。将更改 2 项设置。请求来自 Alfonso
@@ -188,12 +188,12 @@ ask_change_level (system_reason)
         alone: 将安全级别从“谨慎”改为“开放”吗？将更改 2 项设置。警告：请求来自未知程序。
 
 ask_control_parts (system_reason)
-    all: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自 Alfonso
-        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自 Alfonso。
-    who program: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自程序“~/bin/alfonso-helper”
-        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自程序“~/bin/alfonso-helper”。
-    who unknown: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分。警告：请求来自未知程序
-        alone: 允许在最长 30 分钟内停止、启动、重新启动和替换 CortexKit 的各个部分吗？警告：请求来自未知程序。
+    all: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自 Alfonso
+        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自 Alfonso。
+    who program: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。请求来自程序“~/bin/alfonso-helper”
+        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分。警告：请求来自未知程序
+        alone: 授予最长 30 分钟的权限，用于停止、启动、重新启动和替换 CortexKit 的各个部分吗？警告：请求来自未知程序。
 
 ask_delete_account (system_reason)
     all: 删除你的 CortexKit 账户。删除一旦开始，就无法撤销
@@ -320,14 +320,14 @@ ask_stop (system_reason)
         alone: 停止“凭据保险库”吗？在有人启动它之前，它不会运行。警告：请求来自未知程序。
 
 ask_swap (system_reason)
-    all: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。请求来自 Alfonso
-        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。请求来自 Alfonso。
-    module without a name: 把正在运行的“newer-than-this”换成新的副本。运行不会中断。请求来自 Alfonso
-        alone: 把正在运行的“newer-than-this”换成新的副本吗？运行不会中断。请求来自 Alfonso。
-    who program: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。请求来自程序“~/bin/alfonso-helper”
-        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。请求来自程序“~/bin/alfonso-helper”。
-    who unknown: 把正在运行的“凭据保险库”换成新的副本。运行不会中断。警告：请求来自未知程序
-        alone: 把正在运行的“凭据保险库”换成新的副本吗？运行不会中断。警告：请求来自未知程序。
+    all: 让新启动的“凭据保险库”接替正在运行的那份。运行不会中断。请求来自 Alfonso
+        alone: 让新启动的“凭据保险库”接替正在运行的那份吗？运行不会中断。请求来自 Alfonso。
+    module without a name: 让新启动的“newer-than-this”接替正在运行的那份。运行不会中断。请求来自 Alfonso
+        alone: 让新启动的“newer-than-this”接替正在运行的那份吗？运行不会中断。请求来自 Alfonso。
+    who program: 让新启动的“凭据保险库”接替正在运行的那份。运行不会中断。请求来自程序“~/bin/alfonso-helper”
+        alone: 让新启动的“凭据保险库”接替正在运行的那份吗？运行不会中断。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 让新启动的“凭据保险库”接替正在运行的那份。运行不会中断。警告：请求来自未知程序
+        alone: 让新启动的“凭据保险库”接替正在运行的那份吗？运行不会中断。警告：请求来自未知程序。
 
 ask_update_service (system_reason)
     all: 更新 CortexKit 服务，更新时不重新启动。请求来自 Alfonso
